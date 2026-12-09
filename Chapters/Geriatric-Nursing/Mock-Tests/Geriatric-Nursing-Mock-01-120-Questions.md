@@ -6,30 +6,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 ## Block 1
 
-### Q001. Which oral structure requires inspection even when an older resident has no natural teeth?
+### Q001. An older resident who wears complete dentures agrees to a routine oral assessment. The dentures have been removed. Which assessment most directly checks for injury or lesions of the soft tissues inside the mouth?
 
 **Candidate ID:** GER-M01-001 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Only the tooth roots
-- **B.** The tongue and oral mucosa
-- **C.** Only the denture surface
-- **D.** No oral structure
+- **A.** Examine the denture surfaces for cracks and deposits
+- **B.** Inspect the tongue, palate, gums and inner cheeks
+- **C.** Observe the resident's ability to chew a familiar food
+- **D.** Ask how often the resident cleans the removable dentures
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. The tongue and oral mucosa**
+**Correct answer: B. Inspect the tongue, palate, gums and inner cheeks**
 
-**A. Incorrect:** Jab natural teeth nahi hote, toh nurse tooth roots par hi focus nahi kar sakti. Mouth ke soft tissues mein bhi problem ho sakti hai.
+**A. Incorrect:** Denture ki surface par crack ya jama hua deposit check karna appliance ki condition samajhne ke liye useful hai. Lekin denture ko dekhne se mouth ke andar ke soft tissues par redness, ulcer ya injury ka pata nahi lagta. Un tissues ko directly inspect karna zaroori hai.
 
-**B. Correct:** Oral mucosa mouth ki andar wali lining hai. Nurse tongue aur lining ko dekhkar sores, redness aur dryness jaise changes identify kar sakti hai, chahe teeth na hon.
+**B. Correct:** Complete dentures pehenne wale resident ke natural teeth nahi hote, lekin tongue, palate, gums aur cheeks ki andar wali lining mein problems ho sakti hain. Denture nikalne ke baad resident ki permission aur comfort ka dhyan rakhte hue nurse in tissues mein redness, swelling, sores aur doosre abnormal changes check karti hai. Abnormal finding document karke appropriate clinical ya dental review arrange karti hai.
 
-**C. Incorrect:** Denture ko inspect karna useful hai, lekin denture ke neeche gums aur baaki mouth ko bhi dekhna zaroori hai.
+**C. Incorrect:** Chewing ability ka observation oral function aur eating difficulty assess karne mein helpful hai. Lekin normal chewing se mucosal injury rule out nahi hoti. Soft tissues ko directly dekhna is specific assessment ka main step hai.
 
-**D. Incorrect:** Natural teeth na hone ka matlab yeh nahi ki infection ya oral injury ka risk khatam ho gaya hai.
+**D. Incorrect:** Denture cleaning routine poochhne se hygiene practices aur education ki need samajh aati hai. Regular cleaning karne ke bawajood bhi pressure injury ya doosri mucosal problem ho sakti hai. History direct tissue examination ka substitute nahi hai.
 
-**Exam clue:** Edentulous patient ko bhi oral assessment chahiye.
+**Exam clue:** Edentulous ka matlab teeth absent hain, oral soft tissues absent nahi. Appliance, function, hygiene history aur tissue inspection alag assessment tasks hain.
 
-**Clinical reference:** https://hign.org/consultgeri/resources/protocols/oral-healthcare-older-adults
+**Clinical reference:** https://hign.org/consultgeri/resources/protocols/oral-healthcare-older-adults and https://www.nice.org.uk/guidance/ng48/chapter/Recommendations
 
 **Video evidence:** Specific question-level video pending.
 
