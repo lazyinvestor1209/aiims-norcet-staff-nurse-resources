@@ -35,59 +35,59 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q002. What does the term root caries mean in an older adult's dental assessment?
+### Q002. A dental report for an older adult describes carious damage on the exposed tooth surface below the junction of enamel and cementum. Which term should the nurse recognize in the report?
 
 **Candidate ID:** GER-M01-002 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** An infection of the tongue muscle
-- **B.** An ulcer on the hard palate
-- **C.** Decay affecting the root surface of a tooth
-- **D.** A fracture of the jaw
+- **A.** Coronal caries
+- **B.** Gingival recession without caries
+- **C.** Root caries
+- **D.** Dental calculus
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Decay affecting the root surface of a tooth**
+**Correct answer: C. Root caries**
 
-**A. Incorrect:** Tongue muscle ka infection tooth root ki decay nahi hota. Dono alag anatomical sites hain.
+**A. Incorrect:** Coronal caries tooth ke crown yani mukut wale hisse mein decay hai. Yahan dental report exposed root surface par decay batati hai, isliye location coronal caries se alag hai.
 
-**B. Incorrect:** Hard palate mouth ki roof ka bony part hai. Wahan ulcer hone par assessment chahiye, lekin usse root caries nahi kehte.
+**B. Incorrect:** Gingival recession mein gum margin peeche hat sakta hai aur root expose ho sakti hai. Lekin recession ke saath har baar decay nahi hoti. Report mein carious damage bhi confirmed hai, isliye sirf recession kehna incomplete hai.
 
-**C. Correct:** Jab gums peeche hat jaate hain, toh tooth root expose ho sakta hai. Us root surface par hone wali decay ko root caries kehte hain.
+**C. Correct:** Cementoenamel junction tooth crown ke enamel aur root ke cementum ki boundary hai. Is boundary par ya root ki taraf carious lesion ko root caries kehte hain. Older adults mein gum recession aur dry mouth risk badha sakte hain. Nurse report samjhe, oral care support kare aur dental team ke plan ko follow kare; lesion ka independent dental diagnosis na kare.
 
-**D. Incorrect:** Jaw fracture bone ki injury hai. Caries tooth ke hard tissue ki decay hai.
+**D. Incorrect:** Dental calculus hardened plaque deposit hai. Yeh root surface par bhi ho sakta hai, lekin deposit aur tooth tissue ki decay alag problems hain. Report carious damage describe karti hai.
 
-**Exam clue:** Root caries ka naam hi affected tooth surface batata hai.
+**Exam clue:** Root caries = decay on root surface; gum recession = root exposure, not automatically decay.
 
-**Clinical reference:** https://www.ada.org/resources/ada-library/oral-health-topics/aging-and-dental-health/
+**Clinical reference:** https://www.ada.org/resources/ada-library/oral-health-topics/aging-and-dental-health/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8676711/
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Specific question-level video pending; no placement credited.
 
 </details>
 
-### Q003. Which geriatric oral screening tool is specifically intended to assess the condition of the mouth?
+### Q003. A nurse uses the Kayser-Jones Brief Oral Health Status Examination (BOHSE) for the same older resident at two visits. The second total score is higher than the first. What does this finding indicate on this screening tool?
 
 **Candidate ID:** GER-M01-003 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Modified Caregiver Strain Index
-- **B.** Kayser-Jones Brief Oral Health Status Examination
-- **C.** Timed Up and Go test
-- **D.** Geriatric Depression Scale
+- **A.** Fewer oral health problems have been recorded
+- **B.** More oral health problems have been recorded
+- **C.** Oral disease has been definitively diagnosed by the score alone
+- **D.** The resident's ability to perform daily self-care has improved
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Kayser-Jones Brief Oral Health Status Examination**
+**Correct answer: B. More oral health problems have been recorded**
 
-**A. Incorrect:** Modified Caregiver Strain Index caregiver par padne wale care-related burden ko assess karta hai. Yeh mouth assessment tool nahi hai.
+**A. Incorrect:** BOHSE mein higher score better oral health ka indication nahi hai. Score ki direction samajhna zaroori hai, warna nurse follow-up findings ko ulta interpret kar sakti hai.
 
-**B. Correct:** Kayser-Jones BOHSE mouth ki condition assess karne mein madad karta hai. Isse oral problems ko identify karke further dental assessment arrange ki ja sakti hai.
+**B. Correct:** BOHSE ten-item examiner-rated oral screening tool hai. Higher total score ka matlab assessment mein zyada oral problems record hui hain. Nurse individual item findings compare karti hai aur oral care ya dental referral ki need review karti hai.
 
-**C. Incorrect:** Timed Up and Go test functional mobility ko assess karta hai. Isme mouth ke tissues examine nahi hote.
+**C. Incorrect:** Screening score problem identify karne mein help karta hai, lekin specific dental disease ki definitive diagnosis nahi karta. Abnormal finding ki clinical ya dental assessment chahiye.
 
-**D. Incorrect:** Geriatric Depression Scale mood symptoms ki screening ke liye use hota hai. Yeh oral health ka tool nahi hai.
+**D. Incorrect:** Daily self-care ability ADL assessment ka alag objective hai. BOHSE oral status assess karta hai; iska score akela bathing, dressing ya feeding independence establish nahi karta.
 
-**Exam clue:** BOHSE mein Oral Health words yaad rakho.
+**Exam clue:** BOHSE high score = more recorded oral problems, not greater independence.
 
-**Clinical reference:** https://hign.org/consultgeri/resources/protocols/oral-healthcare-older-adults
+**Clinical reference:** https://hign.org/consultgeri/try-this-series/kayser-jones-brief-oral-health-status-examination-bohse and https://pubmed.ncbi.nlm.nih.gov/8557208/
 
 **Video evidence:** Specific question-level video pending.
 
@@ -2150,7 +2150,7 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **B. Incorrect:** Near miss mein injury nahi hui ho sakti hai, lekin future harm ka signal phir bhi mil sakta hai. Isliye injury na hona incident ko ignore karne ka reason nahi hai.
 
-**C. Incorrect:** Medical diagnoses useful background dete hain, lekin unse particular incident ka pattern samajhna zaroori nahi hai. Clinical review ke liye functional events ka description bhi chahiye.
+**C. Incorrect:** Medical diagnoses useful background dete hain, lekin sirf diagnoses se particular incident ka pattern samajh mein nahi aata. Clinical review ke liye functional events ka description bhi chahiye.
 
 **D. Correct:** Dated accounts se clinical team ko samajh aata hai ki kya hua, kis situation mein hua aur information kahan se aayi. Nurse reported information ko apni direct observation se alag rakhti hai. Isse risk assessment mein help milti hai bina kisi report ko automatically proven fact maan kar.
 
@@ -2249,32 +2249,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q078. An older resident spends 480 minutes in bed overnight and the sleep diary estimates 360 minutes of actual sleep. Using total sleep time divided by time in bed, what is the sleep efficiency?
+### Q078. An older resident's sleep diary records getting into bed and attempting sleep at 10 pm, falling asleep 20 minutes later, a total of 70 minutes awake during the night, and a final awakening at 5:30 am. The resident remains awake in bed until getting up at 6 am. Using total sleep time divided by total time in bed, which pair should the nurse record? Round sleep efficiency to the nearest whole percentage.
 
 **Candidate ID:** GER-M01-078 | **Difficulty:** Medium | **Priority:** Medium | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** 25%
-- **B.** 75%
-- **C.** 80%
-- **D.** 133%
+- **A.** 380 minutes; 79%
+- **B.** 360 minutes; 75%
+- **C.** 390 minutes; 81%
+- **D.** 430 minutes; 90%
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. 75%**
+**Correct answer: B. 360 minutes; 75%**
 
-**A. Incorrect:** 120 minutes actual sleep ke bina bed mein guzre. 120 divided by 480 times 100 se 25% milta hai, jo is example mein awake proportion hai, sleep efficiency nahi.
+**A. Incorrect:** 380 minutes tab milte hain jab 480 minutes mein se raat ke 70 minutes aur subah ke 30 minutes subtract karte hain, lekin initial 20 minutes awake rehne ka time bhool jaate hain. Bed mein hone ka matlab har minute soya hua hona nahi hai.
 
-**B. Correct:** Formula mein actual sleep time numerator aur bed mein total time denominator hota hai. 360 divided by 480 times 100 = 75%. Yeh diary-based estimate hai aur akela kisi sleep disorder ka diagnosis establish nahi karta.
+**B. Correct:** Raat 10 baje se subah 6 baje tak total time in bed 8 hours yani 480 minutes hai. Actual sleep time nikalne ke liye initial sleep latency 20 minutes, raat ke beech jagne ke 70 minutes aur final awakening ke baad 30 minutes subtract karo. TST = 480 − 20 − 70 − 30 = 360 minutes. Sleep efficiency = 360 ÷ 480 × 100 = 75%. Nurse is diary estimate ko patient ki daytime functioning aur sleep history ke saath interpret karti hai; ek value se insomnia diagnose nahi hota.
 
-**C. Incorrect:** 80% ke liye 480 minutes ka 80 percent yani 384 minutes sleep hona chahiye. Given sleep duration 360 minutes hai.
+**C. Incorrect:** 390 minutes tab milte hain jab final awakening ke baad bed mein awake guzare 30 minutes subtract nahi karte. Yeh period actual sleep nahi hai, isliye numerator mein include nahi hona chahiye.
 
-**D. Incorrect:** 480 ko 360 se divide karne par lagbhag 133% milta hai, lekin formula ulta ho gaya. Is definition ke hisab se actual sleep time bed mein total time se zyada nahi ho sakta.
+**D. Incorrect:** 430 minutes tab milte hain jab initial 20 aur final 30 minutes subtract karte hain, lekin raat ke beech 70 minutes awake rehne ko count nahi karte. Isse sleep duration aur efficiency dono overestimate ho jaate hain.
 
-**Exam clue:** SE = TST / TIB × 100.
+**Exam clue:** TST = time in bed minus all awake intervals within it. Sleep efficiency = TST / TIB × 100. Question mein diya denominator follow karo.
 
-**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC3250369/
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC3250369/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC11490934/ ; denominator convention nuance https://pmc.ncbi.nlm.nih.gov/articles/PMC4751425/
 
-**Video evidence:** Exact question-level teaching and practice video pending.
+**Video evidence:** Exact question-level video and timestamp pending; no placement credit.
 
 </details>
 
