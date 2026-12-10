@@ -296,32 +296,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q011. In an older adult's sleep history, which term refers to repeated difficulty initiating or maintaining sleep?
+### Q011. Which reported sleep pattern in an older adult is most consistent with insomnia requiring further assessment?
 
 **Candidate ID:** GER-M01-011 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Nocturia
-- **B.** Syncope
-- **C.** Dysphagia
-- **D.** Insomnia
+- **A.** Short sleep because caregiving duties allow only four hours in bed, with rapid sleep onset when free
+- **B.** Earlier evening sleep and morning awakening, with adequate sleep and normal daytime functioning
+- **C.** Repeated witnessed breathing pauses during sleep, with daytime drowsiness but no reported difficulty initiating or maintaining sleep
+- **D.** Repeated difficulty falling or staying asleep despite adequate opportunity, with impaired daytime concentration
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Insomnia**
+**Correct answer: D. Repeated difficulty falling or staying asleep despite adequate opportunity, with impaired daytime concentration**
 
-**A. Incorrect:** Nocturia mein patient raat ko urine pass karne ke liye uthta hai. Yeh sleep disturb kar sakta hai, lekin insomnia ka definition nahi hai.
+**A. Incorrect:** Yahan sone ke liye samay hi kam mil raha hai. Jab caregiving duty nahi hai tab patient jaldi so jata hai. Yeh inadequate sleep opportunity ka pattern hai; nurse rest aur caregiver support ki zaroorat assess karegi. Sirf kam hours ki sleep se insomnia disorder confirm nahi hota.
 
-**B. Incorrect:** Syncope temporary loss of consciousness hota hai jo brain tak blood flow kam hone se ho sakta hai. Yeh sleep disorder nahi hai.
+**B. Incorrect:** Kuch older adults ka sleep-wake timing age ke saath pehle shift ho sakta hai. Agar adequate sleep mil rahi hai aur daytime function normal hai, toh timing change akela insomnia ka evidence nahi hai. Patient ki preference aur actual functioning bhi assess karo.
 
-**C. Incorrect:** Dysphagia ka matlab swallowing mein problem hai. Yeh sone mein difficulty ko describe nahi karta.
+**C. Incorrect:** Sleep ke dauran breathing pauses aur daytime drowsiness sleep-disordered breathing ki possibility dikhate hain. Iske liye clinical assessment zaroori hai. Sleep apnea aur insomnia ek saath bhi ho sakte hain, lekin yahan insomnia ki characteristic sleep difficulty report nahi hui hai.
 
-**D. Correct:** Insomnia ka matlab hai sleep aane ya sleep maintain karne mein problem. Persistent symptoms aur daytime impact ko assess karna zaroori hai.
+**D. Correct:** Insomnia mein sleep shuru karne, maintain karne ya bahut jaldi jagne ki problem adequate opportunity ke bawajood ho sakti hai. Din mein concentration ya energy affect hona clinical importance batata hai. Nurse sleep history, symptom frequency, duration, medicines aur doosri possible causes assess karti hai. Sirf ek symptom se chronic insomnia diagnose nahi kiya jata.
 
-**Exam clue:** Insomnia mein sleep shuru ya continue karne mein dikkat hoti hai.
+**Exam clue:** Adequate opportunity + sleep difficulty + daytime impact = insomnia assessment ka important pattern.
 
-**Clinical reference:** https://www.nia.nih.gov/health/sleep/sleep-and-older-adults
+**Clinical reference:** https://www.nhlbi.nih.gov/health/insomnia/diagnosis ; https://doi.org/10.1111/jsr.14035 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7853211/
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Exact question-level video and timestamp pending; no credit.
 
 </details>
 
