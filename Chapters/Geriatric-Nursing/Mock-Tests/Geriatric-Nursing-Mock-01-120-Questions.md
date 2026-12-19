@@ -325,32 +325,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q012. An older adult spends two hours napping late in the afternoon and then stays awake for much of the night. Which initial sleep-habit adjustment is most appropriate?
+### Q012. A sleep diary shows that an older adult has prolonged afternoon naps from 4 pm to 6 pm, difficulty falling asleep at night, and a morning rising time that varies by two hours. After assessing for contributing illness and medicines, which initial schedule change should the nurse discuss with the resident?
 
 **Candidate ID:** GER-M01-012 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Discuss reducing late-day naps and maintaining a consistent wake time
-- **B.** Advise the patient to stay in bed all day
-- **C.** Recommend a caffeinated drink shortly before bedtime
-- **D.** Increase the duration of late-afternoon naps
+- **A.** Shorten the nap and move it earlier if needed; maintain a consistent morning rising time
+- **B.** Shorten the nap and move it earlier if needed; vary the morning rising time according to the previous night's sleep
+- **C.** Keep the two-hour late-afternoon nap; maintain a consistent morning rising time
+- **D.** Keep the two-hour late-afternoon nap; vary the morning rising time according to the previous night's sleep
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Discuss reducing late-day naps and maintaining a consistent wake time**
+**Correct answer: A. Shorten the nap and move it earlier if needed; maintain a consistent morning rising time**
 
-**A. Correct:** Consistent wake time aur late naps ko limit karna body ke sleep-wake rhythm ko support karta hai. Nurse persistent sleep complaints aur underlying illness ke liye further assessment bhi arrange karti hai.
+**A. Correct:** Din mein lambi aur late nap se raat tak jama hone wali sleep pressure kam ho sakti hai. Zaroorat ho toh nap ko chhota aur din mein pehle rakhna, saath mein roz lagbhag ek hi samay uthna, sleep-wake routine ko support karta hai. Nurse diary aur daytime functioning se response check kare. Excessive sleepiness ho toh cause assess karna zaroori hai; rest ko bina assessment zabardasti restrict mat karo.
 
-**B. Incorrect:** Poora din bed mein rehne se physical activity aur day-night routine disturb ho sakte hain. Individual health status ke hisaab se safe daytime activity helpful hai.
+**B. Incorrect:** Nap ka samay aur duration improve karna useful hai, lekin har kharab raat ke baad uthne ka samay badalne se routine irregular reh sakta hai. Is patient mein dono identified habits ko address karna behtar hai.
 
-**C. Incorrect:** Caffeine alertness badha sakta hai. Bedtime ke paas lene se neend aane mein aur difficulty ho sakti hai.
+**C. Incorrect:** Regular rising time ek helpful habit hai, lekin shaam ke kareeb do ghante ki nap ab bhi nighttime sleep pressure ko kam kar sakti hai. Diary mein is contributing pattern ko bhi address karna chahiye.
 
-**D. Incorrect:** Late nap ko aur lamba karne se night sleep ke liye natural sleep drive kam ho sakti hai. Isse current pattern aur bigad sakta hai.
+**D. Incorrect:** Is plan mein late prolonged nap aur irregular rising time dono unchanged rehte hain. Nurse feasible schedule discuss kare aur agar persistent symptoms hon toh further assessment arrange kare.
 
-**Exam clue:** Late nap night sleep drive ko kam kar sakta hai.
+**Exam clue:** Nap timing/duration affects sleep pressure; consistent wake time supports regular sleep-wake rhythm. Dono clues ko saath dekho.
 
-**Clinical reference:** https://www.nia.nih.gov/health/sleep/sleep-and-older-adults
+**Clinical reference:** https://www.nia.nih.gov/health/sleep/sleep-and-older-adults ; https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Exact question-level teaching video and timestamp pending; no placement credit.
 
 </details>
 
