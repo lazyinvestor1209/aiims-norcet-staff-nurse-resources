@@ -2,17 +2,6 @@ name: Nursing Study Hub PR regression
 on:
   pull_request:
     branches: [main]
-    paths:
-      - 'website/**'
-      - 'Chapters/**'
-      - 'Assets/**'
-      - '.github/workflows/nursing-study-website-pr.yml'
-      - 'AGENTS.md'
-      - 'SKILL.md'
-      - '.github/skills/norcet-staff-nurse-github-publisher/SKILL.md'
-      - '.github/copilot-instructions.md'
-      - '.github/VIDEO-UI-AND-EXAM-PRIORITY-RULES.md'
-      - '.github/COACHING-VIDEO-COVERAGE-PLAN.md'
 permissions:
   contents: read
 concurrency:
@@ -23,7 +12,9 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
       - name: Check scripts and regression units
         run: |
           for script in media titles study-ui build-metrics app progress routine quiz; do
