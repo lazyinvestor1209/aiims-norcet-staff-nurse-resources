@@ -354,32 +354,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q013. An older resident reports that the bed partner has observed punching and shouting during vivid dreams. Which nursing interpretation is most appropriate?
+### Q013. An older resident's partner reports repeated punching and shouting during sleep. The resident recalls vivid dreams on waking, and the partner has narrowly avoided injury. No acute injury is present. Which initial nursing plan is most appropriate while the cause is being investigated?
 
 **Candidate ID:** GER-M01-013 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** A definitive diagnosis of epilepsy based on this report alone
-- **B.** A normal feature of all older adults that requires no review
-- **C.** Possible dream-enactment behaviour requiring safety measures and clinical evaluation
-- **D.** An indication to physically restrain the resident every night
+- **A.** Record the episodes in a sleep diary and wait for diagnostic confirmation before changing the sleeping environment
+- **B.** Arrange a safer sleeping environment and reassess only if another episode causes an injury
+- **C.** Reduce bedroom injury hazards now and arrange clinical evaluation with a detailed witness history
+- **D.** Review sleep timing and daytime fatigue, then reassess after a trial of sleep-habit changes
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Possible dream-enactment behaviour requiring safety measures and clinical evaluation**
+**Correct answer: C. Reduce bedroom injury hazards now and arrange clinical evaluation with a detailed witness history**
 
-**A. Incorrect:** Seizure bhi differential mein ho sakta hai, lekin witness report se epilepsy confirm nahi hoti. Detailed history aur specialist assessment chahiye.
+**A. Incorrect:** Sleep diary se episode ki timing aur frequency samajhne mein help mil sakti hai. Lekin partner ko injury hone ka risk pehle se hai. Diagnosis confirm hone tak safety measures delay karna appropriate nahi hai.
 
-**B. Incorrect:** Age badhne se sabhi log dreams ko physically act out nahi karte. Repeated violent movements ko ignore karne se injury ka risk ho sakta hai.
+**B. Incorrect:** Safe sleeping environment banana useful hai, lekin actual injury ka wait karna zaroori nahi hai. Repeated dream enactment ke possible causes assess karne ke liye clinical evaluation abhi arrange karo.
 
-**C. Correct:** Dream-enactment behaviour mein sleep ke dauran patient dream se related movements kar sakta hai. REM sleep behaviour disorder ek possibility hai, lekin assessment se hi cause clear hoga. Nurse injury risk kam karti hai aur clinical evaluation arrange karti hai.
+**C. Correct:** Dream enactment mein patient sleep ke dauran dream se related movements kar sakta hai. REM sleep behaviour disorder ek possibility hai, lekin sirf witness report se diagnosis confirm nahi hota. Nurse dangerous bedside objects hata kar injury risk kam kare, partner ki safety discuss kare aur episode ki timing, movement, dream recall aur medicines ki history clinician ko de. Sleep specialist zaroorat ke hisaab se video polysomnography se assessment kar sakta hai.
 
-**D. Incorrect:** Routine restraint injury aur distress ka risk badha sakta hai. Safe sleep environment aur clinical review better first response hain.
+**D. Incorrect:** Sleep timing aur daytime fatigue ka assessment useful hai. Lekin sirf sleep habits change karne se repeated injurious dream enactment ka cause identify nahi hota. Is patient ko safety measures ke saath clinical evaluation chahiye.
 
-**Exam clue:** Dream enactment ko automatic normal aging mat samjho.
+**Exam clue:** Dream enactment with injury risk = immediate safety measures plus clinical evaluation. Report alone se confirmed RBD diagnose nahi karo.
 
-**Clinical reference:** https://hign.org/consultgeri/resources/protocols/disorders-sleep-older-adult
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC10071384/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10756822/
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Exact question-level video and timestamp pending. No placement credit.
 
 </details>
 
