@@ -223,3 +223,8 @@ These are effort priorities, not official exam weightages or forced content quot
 - Execute research, bounded authorship or eligible migration, deduplication, clinical/academic validation, commit, current-base CI, authorized guarded merge, production and live count readback, README synchronization, then next eligible batch. Report actual completed mock counts, mock-question slots, verified/reported PYQs separately, grand count, publication progress, staged versus live status, limitations and a successor checkpoint. No inflated inventory or fabricated publication.
 
 The learner's supplied text ends mid-sentence after the four provenance definitions. Implement the complete visible requirements without guessing omitted text.
+
+
+## Latest learner override — 19 December 2026 (Issue #72 comment 7868027935)
+
+For new standard 120-question mocks only, exactly 48 Easy, 48 Medium and 24 Difficult (40%/40%/20%), maximum NORCET Mains level, supersedes older mock difficulty splits. Topic-bank cycle rules remain unchanged. Prioritize least-covered eligible chapters, initially 4–5 whole-chapter mocks and 4–5 authenticated PYQ sets per chapter where evidence permits, retaining higher existing long-term goals. Count only unique live questions toward 40,000+. Preserve all clinical, provenance, four-option Roman Hinglish rationale, ownership, security, learner-history and mandatory CI/production gates. Research all five providers and authoritative sources, publish eligible existing drafts first, then repeat verified publication cycles. This override takes precedence over conflicting older mock targets.
