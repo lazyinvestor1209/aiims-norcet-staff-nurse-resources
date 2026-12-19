@@ -851,30 +851,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q030. An older adult with bilateral aidable hearing loss uses one hearing aid and reports difficulty identifying the direction of warning sounds. Which benefit of appropriately fitted bilateral hearing aids is most relevant to discuss with audiology?
+### Q030. An older adult with bilateral aidable hearing loss uses one hearing aid. Speech directly in front is usually understood, but the person cannot reliably tell which side a warning sound comes from. During an individualized bilateral hearing-aid trial, which outcome should the nurse ask audiology to assess as most directly relevant to this concern?
 
 **Candidate ID:** GER-M01-030 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** They guarantee restoration of normal hearing in every setting
-- **B.** They remove the need for communication strategies
-- **C.** They permanently eliminate all tinnitus
-- **D.** They may improve sound localization
+- **A.** Ability to follow a distant speaker when a compatible remote microphone is used
+- **B.** Clarity of a familiar speaker's words in a quiet face-to-face conversation
+- **C.** Listening effort during a routine one-to-one discussion after amplification
+- **D.** Ability to identify whether warning sounds originate from the left or right
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. They may improve sound localization**
+**Correct answer: D. Ability to identify whether warning sounds originate from the left or right**
 
-**A. Incorrect:** Hearing aids sound access improve kar sakte hain, lekin every situation mein normal hearing guarantee nahi karte. Realistic expectations zaroori hain.
+**A. Incorrect:** Remote microphone se distant voice samajhne mein help mil sakti hai, lekin yah sound ki left/right direction check nahi karta.
 
-**B. Incorrect:** Hearing aids ke baad bhi background noise aur communication environment matter karte hain. Suitable communication strategies continue karni chahiye.
+**B. Incorrect:** Quiet-room speech clarity useful result hai, par warning source ki direction ko specifically evaluate nahi karta.
 
-**C. Incorrect:** Tinnitus ka response variable hota hai. Bilateral aid fitting se permanent cure guarantee nahi hota.
+**C. Incorrect:** Listening effort kam ho sakta hai, par subjective aasani ko sound-localization accuracy nahi samajhna chahiye.
 
-**D. Correct:** Dono ears ko suitable amplification milne se sound direction ke cues use karne mein help mil sakti hai. Audiologist benefit aur fitting individual hearing profile ke hisaab se evaluate karta hai.
+**D. Correct:** Sound ke interaural time aur level cues se direction judge hoti hai. Bilateral fitting se kuch users mein help ho sakti hai, lekin guarantee nahi. Audiologist individualized comparison aur real-world safety goals check kare.
 
-**Exam clue:** Bilateral hearing ka ek benefit sound localization hai.
+**Exam clue:** Speech audibility aur sound localization alag functional outcomes hain.
 
-**Clinical reference:** https://www.nice.org.uk/guidance/ng98/chapter/recommendations
+**Clinical reference:** https://www.nice.org.uk/guidance/ng98/chapter/recommendations and https://www.asha.org/practice-portal/professional-issues/hearing-aids-for-adults/ and https://pubmed.ncbi.nlm.nih.gov/38385777/
 
 **Video evidence:** Specific question-level video pending.
 
@@ -3383,14 +3383,14 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-117 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate
 
-- **A.** Maintaining urinary continence
-- **B.** Remembering a three-word list
-- **C.** Recognizing a familiar face
-- **D.** Climbing a flight of stairs without assistance
+- **A.** Maintaining control of urinary leakage
+- **B.** Recalling three recently presented words
+- **C.** Recognizing a previously familiar face
+- **D.** Climbing a flight of stairs
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Climbing a flight of stairs without assistance**
+**Correct answer: D. Climbing a flight of stairs**
 
 **A. Incorrect:** Continence assessment bladder aur bowel control ke liye important hai, lekin five-item FRAIL scale mein Resistance ka meaning stair-climbing difficulty hai.
 
