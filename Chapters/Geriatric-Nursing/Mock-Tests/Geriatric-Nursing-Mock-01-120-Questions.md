@@ -267,32 +267,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q010. Which sleep-related complaint describes restless legs syndrome most characteristically?
+### Q010. Which symptom pattern in an older adult most strongly suggests restless legs syndrome rather than a common mimic?
 
 **Candidate ID:** GER-M01-010 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Painless swelling of both ankles throughout the day
-- **B.** Loss of hearing while falling asleep
-- **C.** An urge to move the legs during rest, often worse in the evening
-- **D.** Persistent thirst after every meal
+- **A.** Sudden painful calf tightening with a palpable muscle contraction
+- **B.** Burning feet that persist during walking and during rest
+- **C.** An urge to move the legs at evening rest that eases while walking
+- **D.** Leg discomfort after walking that resolves when resting
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. An urge to move the legs during rest, often worse in the evening**
+**Correct answer: C. An urge to move the legs at evening rest that eases while walking**
 
-**A. Incorrect:** Ankle swelling mein tissues mein fluid jama ho sakta hai. Yeh restless legs syndrome ki characteristic movement urge nahi hai.
+**A. Incorrect:** Calf cramp mein muscle achanak contract hoti hai aur patient ko tightness aur pain mehsoos ho sakta hai. Yeh pattern rest ke samay legs hilane ki urge se alag hai.
 
-**B. Incorrect:** Hearing loss ear ya auditory pathway ki problem ho sakti hai. Yeh restless legs ki characteristic complaint nahi hai.
+**B. Incorrect:** Peripheral neuropathy mein burning ya tingling ho sakti hai. Agar walking ke dauran bhi symptoms waise hi rehte hain, toh yeh movement se relief wale khas pattern ko support nahi karta.
 
-**C. Correct:** Restless legs syndrome mein rest ke samay legs hilane ki strong urge aa sakti hai. Movement se temporary relief milta hai aur symptoms aksar evening ya night mein badhte hain.
+**C. Correct:** Restless legs syndrome mein patient ko legs hilane ki strong urge hoti hai. Yeh aksar baithne ya letne par shuru hoti hai, evening mein badhti hai aur chalne se temporary relief milta hai. Nurse symptom history record kare aur clinical evaluation mein doosre causes ko exclude karne mein madad kare.
 
-**D. Incorrect:** Thirst fluid balance ya glucose problem se related ho sakti hai. Iska characteristic restless legs pattern se direct match nahi hai.
+**D. Incorrect:** Walking se leg discomfort aur rest se relief vascular claudication mein ho sakta hai. Yeh restless legs syndrome ke rest-induced aur movement-relieved pattern ke opposite hai.
 
-**Exam clue:** Rest, evening aur movement se relief ko ek saath yaad rakho.
+**Exam clue:** Restless legs mein rest aur evening se symptoms badh sakte hain, movement se relief milta hai. Mimics ko exclude karna bhi zaroori hai.
 
-**Clinical reference:** https://hign.org/consultgeri/resources/protocols/disorders-sleep-older-adult
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC11539677/
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Exact question-level coverage pending. Indexed searches on 20 December 2026: Nursing Wallah, Utkarsh Nursing Classes, NPrep, Adda247 Nursing, Vijay Education (geriatric pain assessment or restless legs nursing MCQs). No exact relevant clip or timestamp verified. No placement credited.
 
 </details>
 
@@ -472,61 +472,61 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q017. Which information is specifically sought when assessing pain interference in an older adult?
+### Q017. An older adult with chronic joint pain is completing a pain-interference assessment. Which information specifically measures interference rather than pain location, intensity or quality?
 
 **Candidate ID:** GER-M01-017 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The number of siblings in the family
-- **B.** The patient's blood group
-- **C.** The colour of the patient's prescription chart
-- **D.** The effect of pain on usual activities and sleep
+- **A.** Whether the discomfort is mainly in the knee or the hip
+- **B.** How severe the discomfort is on a numerical rating scale
+- **C.** Whether the discomfort feels burning or aching
+- **D.** How much discomfort limits usual walking and sleep
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. The effect of pain on usual activities and sleep**
+**Correct answer: D. How much discomfort limits usual walking and sleep**
 
-**A. Incorrect:** Family size social history mein relevant ho sakta hai, lekin yeh pain interference ka direct measure nahi hai.
+**A. Incorrect:** Pain ki location se nurse ko pata chalta hai ki discomfort body ke kis hisse mein hai. Lekin sirf location jaanne se daily life mein hone wali limitation measure nahi hoti.
 
-**B. Incorrect:** Blood group transfusion care mein important hota hai. Yeh pain ka daily life par effect measure nahi karta.
+**B. Incorrect:** Numerical rating scale patient ke bataye hue pain ki intensity measure karti hai. Do patients ka pain score same ho sakta hai, lekin unki walking aur sleep par effect alag ho sakta hai.
 
-**C. Incorrect:** Chart ka colour administrative information hai. Isse patient ki pain-related limitations assess nahi hoti.
+**C. Incorrect:** Burning aur aching pain ki quality describe karte hain. Yeh possible mechanism samajhne mein helpful hai, lekin pain ke kaaran daily activities kitni affect ho rahi hain, yeh alag se poochhna padta hai.
 
-**D. Correct:** Pain interference ka matlab pain ki wajah se daily kaam, sleep aur participation kitni affect ho rahi hai. Isse nurse treatment ke functional goals set kar sakti hai.
+**D. Correct:** Pain interference ka matlab hai ki pain patient ke daily kaam, mobility, sleep aur participation mein kitni rukawat daal raha hai. Nurse patient se specific activities ke baare mein poochhkar functional goals aur care plan banane mein madad kar sakti hai.
 
-**Exam clue:** Pain intensity aur pain ka function par effect alag assessment domains hain.
+**Exam clue:** Intensity batati hai pain kitna severe hai, interference batata hai pain daily life ko kitna affect kar raha hai.
 
 **Clinical reference:** https://hign.org/consultgeri/resources/protocols/pain-management-older-adults
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Exact question-level coverage pending. Indexed searches on 20 December 2026: Nursing Wallah, Utkarsh Nursing Classes, NPrep, Adda247 Nursing, Vijay Education (geriatric pain assessment or restless legs nursing MCQs). No exact relevant clip or timestamp verified. No placement credited.
 
 </details>
 
-### Q018. Which behavioural observation belongs to the PAINAD tool used for older adults unable to communicate pain reliably?
+### Q018. During a PAINAD observation of an older resident who cannot reliably describe pain, the nurse documents that gentle reassurance settles the resident's distress. Which PAINAD domain does this response specifically describe?
 
 **Candidate ID:** GER-M01-018 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Consolability
-- **B.** Pupil diameter
-- **C.** Serum creatinine
-- **D.** Capillary blood glucose
+- **B.** Negative vocalization
+- **C.** Facial expression
+- **D.** Body language
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
 **Correct answer: A. Consolability**
 
-**A. Correct:** Consolability ka matlab patient ko reassurance ya comfort se kitna shaant kiya ja sakta hai. PAINAD mein is behaviour ko baaki pain-related observations ke saath score kiya jaata hai.
+**A. Correct:** Consolability ka matlab hai ki patient ko voice, gentle touch ya reassurance se kitna shaant kiya ja sakta hai. Is observation mein nurse comfort dene ke baad response note kar rahi hai. Yeh PAINAD ka ek domain hai, lekin isse akela pain confirm ya exclude nahi hota.
 
-**B. Incorrect:** Pupil diameter neurological assessment ka part ho sakta hai. Yeh PAINAD ke standard behavioural items mein nahi aata.
+**B. Incorrect:** Negative vocalization mein nurse moaning, crying ya distressed sounds observe karti hai. Question mein main observation reassurance ke response ka hai, na ki sounds ke pattern ka.
 
-**C. Incorrect:** Creatinine kidney function assess karne mein help karta hai. PAINAD laboratory test nahi hai.
+**C. Incorrect:** Facial expression mein nurse face par frown, fear ya grimace jaise changes dekhti hai. Reassurance se distress kam hona specifically consolability domain mein record hota hai.
 
-**D. Incorrect:** Blood glucose metabolic status ke liye important hai, lekin PAINAD ka behavioural item nahi hai.
+**D. Incorrect:** Body language mein nurse tension, guarding ya restless movement jaise signs observe karti hai. Yeh pain assessment mein useful hai, lekin comfort dene par patient ka response consolability ke under aata hai.
 
-**Exam clue:** PAINAD mein breathing, vocalization, expression, body language aur consolability dekhe jaate hain.
+**Exam clue:** PAINAD mein ability to console ek separate domain hai. Saare observations aur clinical context ko saath mein interpret karo.
 
-**Clinical reference:** https://hign.org/consultgeri/try-this-series/assessing-pain-older-adults-dementia
+**Clinical reference:** https://hign.org/consultgeri/try-this-series/assessing-pain-older-adults-dementia and https://www.apta.org/patient-care/evidence-based-practice-resources/test-measures/pain-assessment-in-advanced-dementia-painad
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Exact question-level coverage pending. Indexed searches on 20 December 2026: Nursing Wallah, Utkarsh Nursing Classes, NPrep, Adda247 Nursing, Vijay Education (geriatric pain assessment or restless legs nursing MCQs). No exact relevant clip or timestamp verified. No placement credited.
 
 </details>
 
