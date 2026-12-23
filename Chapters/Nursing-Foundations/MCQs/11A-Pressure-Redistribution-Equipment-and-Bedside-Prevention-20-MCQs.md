@@ -179,7 +179,7 @@ Microclimate ka matlab skin aur support surface ke beech temperature aur moistur
 
 ## Q8. A patient has a sacral pressure injury and cannot tolerate prolonged side-lying because of respiratory distress. What is the best nursing approach?
 
-**Difficulty:** Medium · **Priority:** HIGH YIELD
+**Difficulty:** Difficult · **Priority:** HIGH YIELD
 
 - **A.** Force the patient into a fixed 90-degree lateral position
 - **B.** Individualize positioning with the clinical team, offload the injury as tolerated and reassess respiratory status and skin
