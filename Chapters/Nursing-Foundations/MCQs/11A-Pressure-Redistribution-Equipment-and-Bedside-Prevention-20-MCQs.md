@@ -2,29 +2,29 @@
 
 **20 original practice MCQs. Study-ready, not yet independently reviewed or published.** These questions are original practice, not official PYQs. Difficulty and priority are editorial labels. This custom 20-question topic increment is not an official exam paper.
 
-## Q1. A bedbound patient is placed on a high-specification foam mattress for pressure injury prevention. Which additional nursing action remains necessary?
+## Q1. A patient on a replacement mattress reports feeling the hard bed base beneath the pelvis when the head of the bed is raised. What should the nurse suspect?
 
 **Difficulty:** Easy · **Priority:** HIGH YIELD
 
-- **A.** Stop all scheduled repositioning because the mattress removes pressure completely
-- **B.** Continue an individualized repositioning plan and inspect pressure areas
-- **C.** Massage every bony prominence at each turn
-- **D.** Keep the patient in one position until redness appears
+- **A.** The mattress is providing ideal immersion
+- **B.** The patient may be bottoming out and the surface needs reassessment
+- **C.** The patient has developed stage 4 pressure injury automatically
+- **D.** The bed frame should be raised higher to increase pressure relief
 
 <details><summary>Answer aur option-wise explanation dekho</summary>
 
-**Correct: B. Continue an individualized repositioning plan and inspect pressure areas**
+**Correct: B. The patient may be bottoming out and the surface needs reassessment**
 
-Pressure redistribution mattress pressure ko spread karne mein madad karta hai, lekin body ke har point se pressure completely remove nahi karta. Isliye nurse ko patient ki skin, mobility, comfort, medical condition aur mattress response dekhkar repositioning plan continue karna chahiye. Har turn par sacrum, heels, hips aur doosre pressure points inspect karna useful hai.
+Bottoming out ka matlab hai support surface patient ka weight adequately support nahi kar paa rahi aur load bed base tak transfer ho raha hai. Jab patient ko hard bed base feel hota hai, nurse ko surface effectiveness reassess karni chahiye. Device-specific assessment method aur settings manufacturer instructions ke according verify karo. Agar surface adequate support nahi de rahi, toh approved alternative surface aur specialist review arrange karo.
 
-- **A (Galat):** Koi support surface repositioning ko completely replace nahi karti. Agar nurse turning band kar de, toh same area par sustained pressure reh sakta hai.
-- **B (Sahi):** Support surface aur individualized repositioning ek saath use hote hain. Skin response ke hisaab se plan adjust kiya jaata hai.
-- **C (Galat):** Bony prominences ko massage karna tissue injury ko aur worsen kar sakta hai. Pressure ko offload karo aur skin ko gently assess karo.
-- **D (Galat):** Redness aane ka wait karna prevention nahi hai. Risk assessment aur planned pressure relief pehle se karna hota hai.
+- **A (Galat):** Ideal immersion mein body surface ke andar supported hoti hai. Hard bed base feel hona adequate support ka sign nahi hai.
+- **B (Sahi):** Hard base feel hona possible bottoming out ka warning sign hai. Exact assessment method product-specific hota hai, isliye manufacturer instructions follow karni chahiye.
+- **C (Galat):** Bottoming out pressure exposure badha sakta hai, lekin isse stage 4 injury automatically diagnose nahi hoti. Stage wound assessment se determine hota hai.
+- **D (Galat):** Bed frame ko higher karna support surface ki failure solve nahi karta. Patient safety aur prescribed positioning maintain karte hue mattress review karo.
 
-**Exam clue:** Pressure redistribution mattress repositioning ka replacement nahi hai.
+**Exam clue:** Feeling the underlying bed base suggests inadequate support, not successful pressure redistribution.
 
-**Clinical references:** [International Guideline — Repositioning](https://www.internationalguideline.com/repositioning) · [NPIAP Prevention Points](https://npiap.com/page/PreventionPoints)
+**Clinical references:** [RCH Pressure Injury Prevention and Management](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Pressure_injury_prevention_and_management/) · [NSW Agency for Clinical Innovation — Mattress Upgrade and Selection](https://aci.health.nsw.gov.au/networks/spinal-cord-injury/pi-toolkit/management/address-causative-and-contributing-factors/mattress-upgrade-and-selection)
 </details>
 
 ## Q2. Which factor should the nurse consider first when selecting a pressure redistribution support surface for an individual patient?
@@ -52,27 +52,27 @@ Support surface patient ke according choose hoti hai. Nurse ko immobility, exist
 **Clinical references:** [2026 VA/DoD Pressure Injury CPG](https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf) · [NPIAP Prevention Points](https://npiap.com/page/PreventionPoints)
 </details>
 
-## Q3. A patient has a high risk of heel pressure injury. Which positioning action provides the most direct heel offloading?
+## Q3. An older adult at risk of heel pressure injury walks short distances with assistance. Which factor should guide the choice of a heel offloading device?
 
-**Difficulty:** Easy · **Priority:** HIGH YIELD
+**Difficulty:** Medium · **Priority:** HIGH YIELD
 
-- **A.** Place a small ring cushion directly under the heel
-- **B.** Support the lower leg along the calf so the heel is fully free of the bed
-- **C.** Place a tightly rolled towel under the Achilles tendon
-- **D.** Apply a tight bandage around the heel
+- **A.** Select the most rigid boot available without checking mobility
+- **B.** Consider mobility, activity level and fall risk when selecting the device
+- **C.** Use the same device for every patient regardless of cognition or edema
+- **D.** Choose a device that prevents the patient from standing even when walking is part of the care plan
 
 <details><summary>Answer aur option-wise explanation dekho</summary>
 
-**Correct: B. Support the lower leg along the calf so the heel is fully free of the bed**
+**Correct: B. Consider mobility, activity level and fall risk when selecting the device**
 
-Heel ka posterior part pressure injury ke liye vulnerable hota hai. Calf ko broad support dene se heel bed se lift ho sakti hai. Nurse ko ensure karna chahiye ki Achilles tendon, popliteal area aur peroneal nerve par unnecessary pressure na pade. Heel ko regularly inspect bhi karna chahiye.
+Heel offloading device ka selection sirf heel ko lift karne ke liye nahi hota. Patient ki mobility, walking ability, cognition, edema, skin condition aur fall risk bhi important hain. Jo device bed par useful hai, woh walking ke waqt unsafe ho sakta hai. Nurse ko team aur local policy ke saath appropriate device select karna chahiye.
 
-- **A (Galat):** Ring ya donut device pressure ko edge par concentrate kar sakta hai. Isliye isse routine heel offloading ke liye use nahi karna chahiye.
-- **B (Sahi):** Calf ke along weight distribute karke heel ko completely float karna direct offloading deta hai.
-- **C (Galat):** Rolled towel Achilles tendon par focused pressure daal sakta hai. Isse doosri tissue ya nerve injury ho sakti hai.
-- **D (Galat):** Tight bandage pressure aur circulation problems create kar sakta hai. Bandage heel ko offload nahi karta.
+- **A (Galat):** Rigid boot mobility aur transfer ko affect kar sakta hai. Device patient ke activity level ke according select hona chahiye.
+- **B (Sahi):** Mobility aur fall risk ko consider karne se pressure relief aur safe movement dono balance hote hain.
+- **C (Galat):** Cognition, edema aur skin condition har patient mein different ho sakte hain. Universal device choice unsafe hai.
+- **D (Galat):** Unnecessary mobility restriction deconditioning aur independence loss cause kar sakti hai. Walking plan ko clinical team ke saath balance karo.
 
-**Exam clue:** Floating heel means heel support surface ko touch nahi kar rahi.
+**Exam clue:** Heel offloading device selection must match mobility and activity level.
 
 **Clinical references:** [International Guideline — Heels](https://www.internationalguideline.com/heels) · [2025 Heel Pressure Injury Guideline](https://static1.squarespace.com/static/6479484083027f25a6246fcb/t/68cc11adada5e33234fff8d1/1758204333570/2025-Guideline-Heels-11%2BSept025.pdf)
 </details>
@@ -354,7 +354,7 @@ Heel offloading boot ka purpose heel ko support surface se free rakhna hai. Leki
 
 ## Q15. A patient cannot independently perform a weight shift while seated. Which nursing action is most appropriate?
 
-**Difficulty:** Medium · **Priority:** IMPORTANT
+**Difficulty:** Easy · **Priority:** IMPORTANT
 
 - **A.** Assess seating tolerance and arrange assisted repositioning or tilt/recline according to the care plan
 - **B.** Ask the patient to remain seated until the end of the shift
