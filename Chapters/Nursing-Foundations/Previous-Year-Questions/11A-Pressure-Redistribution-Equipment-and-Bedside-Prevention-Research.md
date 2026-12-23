@@ -25,6 +25,8 @@ Additional providers and exact question-level MCQ searches remain pending. No vi
 5. [NPIAP Prevention Points](https://npiap.com/page/PreventionPoints). Practical prevention points for repositioning, heel offloading, seating cushions and device-related risk.
 6. [CMS Hospital Harm — Pressure Injury](https://ecqi.healthit.gov/sites/default/files/ecqm/measures/CMS826-v4.0.000-QDM.html). Includes prevention guidance on moisture care, breathable products, low-friction textiles and repositioning.
 7. [RNAO Pressure Injury Guideline](https://rnao.ca/bpg/guidelines/pressure-injuries). Support-surface selection and preventive bundles. Its page notes that a 2024 systematic review was retracted in 2025 and replaced in the evidence basis. Do not rely on the retracted review.
+8. [NSW Agency for Clinical Innovation — Mattress Upgrade and Selection](https://aci.health.nsw.gov.au/networks/spinal-cord-injury/pi-toolkit/management/address-causative-and-contributing-factors/mattress-upgrade-and-selection). Supports review of static-surface effectiveness, bottoming out and manufacturer-recommended layers.
+9. [Royal Children's Hospital — Pressure Injury Prevention and Management](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Pressure_injury_prevention_and_management/). Supports individualized support-surface selection, minimal layering and checking for bottoming out.
 
 ## PYQ and exam provenance
 
