@@ -455,6 +455,8 @@ try:
         cards = page.locator("#chapters .chapter")
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
         verify_daily_palette(page)
+        expect(page.locator(".hero-library")).to_be_visible()
+        expect(page.locator(".hero-library")).to_have_attribute("href","./?library=1")
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "My Progress", "Library", "Metrics", "More"]

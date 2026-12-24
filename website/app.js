@@ -1,5 +1,5 @@
 'use strict';
-const repo='priyankaverma12-RN12/aiims-norcet-staff-nurse-resources',git='https://github.com/'+repo+'/blob/main/',index='Chapters/NORCET-Full-Chapter-Index.md';
+const repo='lazyinvestor1209/aiims-norcet-staff-nurse-resources',git='https://github.com/'+repo+'/blob/main/',index='Chapters/NORCET-Full-Chapter-Index.md';
 const $=id=>document.getElementById(id), params=new URLSearchParams(location.search), path=params.get('doc');
 // Preserve legacy Library bookmarks without scrolling the Home page.
 if(!path&&!params.has('progress')&&!params.has('metrics')&&location.hash==='#library'){params.set('library','1');const u=new URL(location.href);u.search=params.toString();u.hash='';history.replaceState(history.state,'',u.href)}

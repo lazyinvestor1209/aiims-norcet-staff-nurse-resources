@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    if: github.ref == 'refs/heads/main' && github.repository == 'priyankaverma12-RN12/aiims-norcet-staff-nurse-resources'
+    if: github.ref == 'refs/heads/main' && github.repository_id == '1471139370'
     runs-on: ubuntu-24.04
     permissions:
       contents: read
@@ -81,7 +81,7 @@ jobs:
 
   deploy:
     needs: build
-    if: github.ref == 'refs/heads/main' && github.repository == 'priyankaverma12-RN12/aiims-norcet-staff-nurse-resources'
+    if: github.ref == 'refs/heads/main' && github.repository_id == '1471139370'
     runs-on: ubuntu-24.04
     permissions:
       actions: read
@@ -99,7 +99,7 @@ jobs:
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
   verify:
     needs: deploy
-    if: github.ref == 'refs/heads/main' && github.repository == 'priyankaverma12-RN12/aiims-norcet-staff-nurse-resources'
+    if: github.ref == 'refs/heads/main' && github.repository_id == '1471139370'
     runs-on: ubuntu-24.04
     permissions:
       contents: read
