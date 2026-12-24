@@ -1,11 +1,11 @@
 # NORCET shared work claim
 
-State: CLAIMED
-Owner: automation11-run11-20261224T0917Z
-Scope: Fluids-Electrolytes-and-Acid-Base Mock 01 candidate evidence continuation only
-Planned files: Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Research-and-Validation-Register.md; Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Run11-Checkpoint.md
-Claimed UTC: 2026-12-24T09:17:00Z
-Expiry UTC: 2026-12-24T09:47:00Z
+State: FREE
+Owner: none
+Scope: none
+Planned files: none
+Claimed UTC: none
+Expiry UTC: none
 
 Released integration-pr48-navigation-prep-20261128T1311Z after exact readback of candidate-only navigation payload at `13f56f0bcffbbb3f0c2303546ff7f6bfe84b6aa1` (blob `e4b45a05a0c8889412892b162d221df968dfe914`). Eight current-main target blobs pinned, 16 package links checked against tree, 100 staged originals (0 Easy/72 Medium/28 Difficult), 400 prior rationales preserved. Prospective 1450 live slots only after valid integration, current 1350 unchanged. All fourteen known PR46/48/49 pairs allocated in prior runs, no repeats. PR46 CI 46144841455 and PR49 CI 46144156131 passed. PR48/PR8 explicit navigation handoff still pending, PR52 separate PR7 acknowledgment still pending, independent clinical/semantic and video/visual review remain. No shared navigation or clinical file edited, no merge or live credit. PR68 and other sessions and schedules preserved.
 
@@ -106,3 +106,11 @@ Recovered expired Group11A lease after exact-SHA review. Recent commit search fo
 - The claimed branch's expected `Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Original-Questions.md` returned GitHub 404. Q001–Q028 are distributed across other historical branches per the register, so no new questions were authored or committed rather than reconstructing potentially conflicting IDs without a complete source readback. Q006/Q020/Q026/Q027 remain held, Q025/Q028 provisional. Independent clinical review, exhaustive semantic uniqueness, question-level video mapping, parser/navigation and 14 production gates remain unmet. No count credit and no release attempted.
 - Current public AIIMS site search confirms NORCET-10 Notice 17/2026 and NORCET-11 Notice 103/2026 remain listed. No NORCET-12 notice was found in the official listings retrieved this run. This is not a reason to alter content provenance or exam claims.
 - Next checkpoint: enumerate and read every Q001–Q028 source branch/file, reconcile exact blob SHAs into one isolated candidate, resolve four holds, replace provisional candidates, then author the remaining mock-exclusive 48 Easy / 48 Medium / 24 Difficult questions. Do not create a mock PR until all 120 questions and four rationales per question pass required review.
+
+
+## Run 11 released checkpoint — 24 December 2026
+
+- Owner automation11-run11-20261224T0917Z released after exact remote readback. Isolated branch: `draft/fluids-mock01-run11-20261224`.
+- Research register commit `ca755e07b3fe1ee456cd10364d97f62c1e200805`, blob `2a4960b246051d35ee146dfd1c621d9d53f034ee`. Run checkpoint commit `cee4efbc827146fb986a1df79f7f9a2ad36f4c0b`, blob `1b06f7542857ae935ddcd82e05b0e7c376e6d79e`. Both exact readbacks passed.
+- No new MCQs, mocks, PYQs or live count credit. Existing Fluids Mock 01 remains incomplete at 20 retrieved candidates (8/8/4) with Q006 held and Q017–Q020 missing. Independent clinical/semantic review, question-level video mapping, 120-item completion, CI, PR and deployment remain pending.
+- Latest verified deployed inventory retained: 23,916 active slots and 23,150 scoreable occurrences. Draft branch excluded from live counts. No learner history, schedules, other claims or shared navigation changed.
