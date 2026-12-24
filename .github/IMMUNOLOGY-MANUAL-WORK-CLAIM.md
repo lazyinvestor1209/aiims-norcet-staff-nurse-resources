@@ -1,11 +1,11 @@
 # Immunology, Allergy and Rheumatology chapter claim
 
-State: CLAIMED
-Owner: automation11-immunology-mock01-correction-20261224
-Scope: Correct Q008 biologic combination specificity and Q014 infant live-vaccine interval, then verify checkpoint
-Planned files: Drafts/Immunology-Allergy-and-Rheumatology/Mock-01-Part-01-Q001-Q020.md; Drafts/Immunology-Allergy-and-Rheumatology/Mock-01-Run11-Checkpoint.md
-Claimed UTC: 2026-12-24T11:40:00Z
-Expiry UTC: 2026-12-24T12:10:00Z
+State: FREE
+Owner: none
+Scope: none
+Planned files: none
+Claimed UTC: none
+Expiry UTC: none
 
 Preflight: Main chapter README and MCQs directory contain four preserved starter questions, no full mocks and only a past-paper research register. No matching open PR, branch or chapter-specific claim was returned. Other existing scopes and learner history are protected. All candidate work is separate from production until required reviews and integration.
 
