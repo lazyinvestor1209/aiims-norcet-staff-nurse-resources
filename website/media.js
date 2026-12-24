@@ -1,6 +1,7 @@
 'use strict';
 // All navigation stays in the original repository. Only main-branch aliases are canonicalized.
-const MEDIA_REPO='priyankaverma12-RN12/aiims-norcet-staff-nurse-resources';
+const MEDIA_REPO='lazyinvestor1209/aiims-norcet-staff-nurse-resources';
+const MEDIA_REPO_ALIASES=[MEDIA_REPO,'priyankaverma12-RN12/aiims-norcet-staff-nurse-resources'];
 const MEDIA_RAW='https://raw.githubusercontent.com/'+MEDIA_REPO+'/main/';
 function encodeRepoPath(p){return p.split('/').map(encodeURIComponent).join('/')}
 function resolveResource(input,base){
@@ -8,17 +9,17 @@ function resolveResource(input,base){
  const root=/^(?:\/?Chapters\/|\/Assets\/)/i.test(value);
  let u;try{u=new URL(root?MEDIA_RAW+value.replace(/^\//,''):value,MEDIA_RAW+encodeRepoPath(base))}catch{return null}
  if(!['https:','http:'].includes(u.protocol))return null;
- const rawPrefix='/'+MEDIA_REPO.toLowerCase()+'/';
  const pathname=u.pathname;
+ const rawPrefix=MEDIA_REPO_ALIASES.map(repo=>'/'+repo.toLowerCase()+'/').find(prefix=>pathname.toLowerCase().startsWith(prefix));
  let target=null,kind='';
- if(u.hostname==='raw.githubusercontent.com'&&pathname.toLowerCase().startsWith(rawPrefix)){
+ if(u.hostname==='raw.githubusercontent.com'&&rawPrefix){
   const rest=pathname.slice(rawPrefix.length);const m=rest.match(/^(?:refs\/heads\/)?main\/(.*)$/);if(m)target=m[1];
  }
- if(u.hostname==='github.com'&&pathname.toLowerCase().startsWith(rawPrefix)){
+ if(u.hostname==='github.com'&&rawPrefix){
   const rest=pathname.slice(rawPrefix.length);const m=rest.match(/^(blob|tree|raw)\/(?:refs\/heads\/)?main\/(.*)$/);if(m){kind=m[1];target=m[2]}
  }
  // GitHub root-relative URLs sometimes appear in HTML image/link tags.
- if(value.startsWith('/')&&!value.startsWith('//')&&u.hostname==='raw.githubusercontent.com'&&pathname.toLowerCase().startsWith(rawPrefix)){
+ if(value.startsWith('/')&&!value.startsWith('//')&&u.hostname==='raw.githubusercontent.com'&&rawPrefix){
   const rest=pathname.slice(rawPrefix.length);const m=rest.match(/^(blob|tree|raw)\/(?:refs\/heads\/)?main\/(.*)$/);if(m){kind=m[1];target=m[2]}
  }
  if(target!==null){try{target=decodeURIComponent(target)}catch{return null}

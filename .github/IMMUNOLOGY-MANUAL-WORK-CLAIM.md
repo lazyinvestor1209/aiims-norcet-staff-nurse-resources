@@ -3,6 +3,7 @@
 State: FREE
 Owner: none
 Scope: none
+Planned files: none
 Claimed UTC: none
 Expiry UTC: none
 
