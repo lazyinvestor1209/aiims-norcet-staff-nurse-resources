@@ -50,3 +50,8 @@ Coaching discovery on 2 December 2026: Nursing Wallah by PW, Utkarsh Nursing Cla
 ## Kerala PSC 045/2024 — authenticated allocations
 
 29 April 2024, booklet A, printed pp13–14, original paper and final key column A visually inspected. [Official paper](https://www.keralapsc.gov.in/sites/default/files/2024-04/45-24%20%28Set-A%29.pdf) · [Final key](https://keralapsc.gov.in/sites/default/files/2024-06/045_2024.pdf) · [Three source-based adaptations](Kerala-PSC-045-2024-Education-and-Health-Economics-Source-Based-Practice.md) A83 D (eclecticism), A92 B (premium), A93 A (cost-benefit analysis). 454 related management, research, psychology, foundations, community and ethics files screened, no equivalent specific objective found. A81 final B but wording resembles symposium C, held; A85 remedial counselling requires further authoritative support, held; A96 lead time existing Bank05 Q8, no new credit. Five-provider coaching search yielded general study leads, no exact verified item/video timestamp. This register adds no scored items.
+
+
+## Kerala PSC 033/2023 — further authenticated allocations
+
+[Management skills and educational philosophy](Kerala-PSC-033-2023-Management-Skills-and-Educational-Philosophy-Source-Based-Practice.md) presents two independently worded adaptations, booklet A item 90 final A (conceptual skill) and item 98 final C (Froebel). Confirmed official paper printed pp13–14 and final key visually, academic references and five-provider search register linked. A89 horn effect overlaps supervision Q9; A99 ambiguous wording held. No extra credit from the source register itself.
