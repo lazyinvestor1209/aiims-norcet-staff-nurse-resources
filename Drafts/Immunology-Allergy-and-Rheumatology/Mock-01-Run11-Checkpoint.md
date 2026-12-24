@@ -24,6 +24,7 @@
 
 1. [Initial candidate commit](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/commit/74bf6589a1ca2f262cebdab278f811b6c0028d0e) — `Drafts/Immunology-Allergy-and-Rheumatology/Mock-01-Part-01-Q001-Q020.md`.
 2. [Verified source-link correction](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/commit/d1f353c616ba1260a1a93bddb46089757bdff555) — replaced a placeholder rituximab label URL with the verified DailyMed RITUXAN label.
+3. [Clinical wording correction](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/commit/cfe84e662f47b270303c564dfde1199652409a03) — narrowed the dual-biologic example to infliximab plus abatacept and added the label-supported six-month live-vaccine interval after in-utero infliximab exposure.
 3. Research register — `Drafts/Immunology-Allergy-and-Rheumatology/Mock-01-Research-and-Validation-Register.md`.
 4. This checkpoint — `Drafts/Immunology-Allergy-and-Rheumatology/Mock-01-Run11-Checkpoint.md`.
 
