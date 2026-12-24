@@ -16,6 +16,7 @@ Study expansion in progress; no learner completion or independent clinical certi
   - [Juvenile arthritis and autoinflammatory disorders — 24 MCQs](MCQs/09-Juvenile-Arthritis-and-Autoinflammatory-Disorders-24-MCQs.md)
   - [Gout and calcium pyrophosphate arthritis — 24 MCQs](MCQs/10-Gout-and-Calcium-Pyrophosphate-Arthritis-24-MCQs.md)
   - [Rheumatoid arthritis — 24 original MCQs](MCQs/11-Rheumatoid-Arthritis-24-MCQs.md)
+  - [Complement function and selected immunodeficiency disorders — 20 original MCQs](MCQs/12-Complement-and-Selected-Immunodeficiency-20-MCQs.md)
 - **Chapter-only mocks** — [Mock plan](Mock-Tests/Immunology-Allergy-and-Rheumatology-Mock-Test-Plan.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Immunology-Allergy-and-Rheumatology-Past-Paper-Research-Register.md)
   - [Kerala PSC Staff Nurse 2021 — rheumatoid arthritis source-based adaptation](Previous-Year-Questions/2021-Kerala-PSC-Rheumatoid-Arthritis-Source-Based-Adaptation.md)
