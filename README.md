@@ -8,7 +8,7 @@
 
 AIIMS NORCET, HP Staff Nurse aur desh bhar ke central, state aur institutional nursing recruitment exams ko barabar priority di jaati hai. Hum existing syllabus gaps aur verified study resources ke hisaab se preparation ko expand karte hain.
 
-**[🚀 Launch Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/)**
+**[🚀 Launch Nursing Study Hub](https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/)**
 
 </div>
 
@@ -27,7 +27,7 @@ AIIMS NORCET, HP Staff Nurse aur desh bhar ke central, state aur institutional n
 | Embedded MCQs | 80 |
 | **Total** | **23,891** |
 
-Verified snapshot: 1 December 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46659537403). The 240 unfinished Eye & ENT draft slots are preserved separately and excluded from the active inventory. Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/).
+Verified snapshot: 1 December 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46659537403). The 240 unfinished Eye & ENT draft slots are preserved separately and excluded from the active inventory. Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/).
 
 > Ye hamari step-by-step nursing preparation ka repo hai. **Study-ready material bhi publish kiya ja sakta hai jab learner explicitly poora syllabus taiyar karne ko bole.** Medical words English mein, explanation simple Hindi-English mein.
 
