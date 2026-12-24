@@ -62,3 +62,8 @@ Total cumulative bounded headings checked: 862 outside the initial Psychology re
 
 - [Chapter](../README.md)
 - [Original questions](../MCQs/Psychology-and-Sociology-Topic-Wise-Starter-MCQs.md)
+
+
+## Kerala PSC 045/2024 — authenticated allocations
+
+29 April 2024; Staff Nurse Grade II / Junior Male Nurse, booklet A, printed pages 4–5. [Official paper](https://www.keralapsc.gov.in/sites/default/files/2024-04/45-24%20%28Set-A%29.pdf) and [final key column A](https://keralapsc.gov.in/sites/default/files/2024-06/045_2024.pdf) visually inspected. [Two independently worded practice adaptations](Kerala-PSC-045-2024-Measurement-and-Social-Context-Source-Based-Practice.md) allocate A14 (original C, semantic differential) and A17 (original A, sociological imagination) once under Psychology and Sociology. 103 psychology, research, management and ethics files plus 377 adjacent Foundations, Community, Mental Health and aptitude files screened; no existing matching specific objective located. A96 lead time already covered in Management inventory Bank05 Q8; A10 is context-sensitive and A27 ambiguous, no new credit. Search Nursing Wallah by PW, Utkarsh Nursing Classes, NPrep, Adda247 and Vijay Education; general practice and course leads surfaced, but exact relevant item/playback/timestamp not established. No video or official frequency claim.
