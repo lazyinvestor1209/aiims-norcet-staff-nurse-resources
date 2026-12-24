@@ -2,8 +2,8 @@
 
 State: CLAIMED
 Owner: automation11-20261224T061702Z
-Scope: Nursing Foundations Group10A safe patient handling and transfers continuation Q027–Q040
-Planned files: Chapters/Nursing-Foundations/MCQs/10A-Safe-Patient-Handling-and-Transfers-26-MCQs.md; Chapters/Nursing-Foundations/Concepts/10A-Safe-Patient-Handling-and-Transfers.md; Chapters/Nursing-Foundations/Previous-Year-Questions/10A-Safe-Handling-Reported-Evidence.md
+Scope: Fluids, Electrolytes and Acid-Base Mock 01 Q029–Q048 plus recovery of existing Q017–Q028 candidates
+Planned files: Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Q017-Q020-Exclusive-Candidates.md; Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Q025-Q028-Exclusive-Candidates.md; Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Q029-Q048-Exclusive-Candidates.md; Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Research-and-Validation-Register.md
 Claimed UTC: 2026-12-24T06:17:02Z
 Expiry UTC: 2026-12-24T06:47:02Z
 
