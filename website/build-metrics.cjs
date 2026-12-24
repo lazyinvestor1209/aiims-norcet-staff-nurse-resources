@@ -83,6 +83,10 @@ assert.equal(resourceEditorialPriority('# Topic\n\nPriority: High yield'),'high'
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: Very important'),'high');
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: Basic'),'foundation');
 const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={},historicalRecords=[],draftRecords=[],conceptPracticeAudit=[];
+// Count scoreable active stems only; option order, draft records and superseded banks do not earn mission credit.
+const missionStems=new Set();
+function normalizeMissionStem(stem){return String(stem).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
+assert.equal(normalizeMissionStem('  ABC—１２! '),'abc 12');
 for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
  if(!ent.isDirectory()||!fs.existsSync(path.join(chapterRoot,ent.name,'README.md')))continue;
  const records=[],totals=blank(),banks=blank();let evidenceFiles=0;const evidencePaths=[];
@@ -103,6 +107,7 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
   const record={path:rel,title:meta.title,category:kind,slots,scoreable,questionKeys,signature};
   if(successorBankPath(rel)){historicalRecords.push({...record,successor:successorBankPath(rel)});continue}
   if(meta.draft||meta.type==='Draft question set'){draftRecords.push(record);continue}
+  for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem)missionStems.add(stem)}
   records.push(record);totals[kind]+=slots;banks[kind]++;
  }
  records.sort((a,b)=>a.path.localeCompare(b.path,undefined,{numeric:true}));
@@ -156,7 +161,18 @@ assert.deepEqual(new Set(categorizedVideos.map(v=>v.id)),originalVideoIds,'All v
 for(const list of Object.values(videoCatalog))list.sort((a,b)=>a.kind.localeCompare(b.kind)||a.source.localeCompare(b.source)||a.title.localeCompare(b.title));
 console.log('VIDEO CATALOG:',JSON.stringify({chapters:Object.values(videoCatalog).filter(v=>v.length).length,links:Object.values(videoCatalog).reduce((n,v)=>n+v.length,0),uniqueVideos:new Set(Object.values(videoCatalog).flat().map(v=>v.id)).size,byKind:Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,new Set(Object.values(videoCatalog).flat().filter(v=>v.kind===k).map(v=>v.id)).size]))}));
 for(const c of chapters){const list=videoCatalog[c.id]||[];console.log('VIDEO CHAPTER:',JSON.stringify({chapter:c.id,unique:new Set(list.map(v=>v.id)).size,links:list.length,byKind:Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,new Set(list.filter(v=>v.kind===k).map(v=>v.id)).size]))}));}
-const output={schema:1,videoCatalog,historicalRecords,draftRecords,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published study files, excluding unfinished draft question sets. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
+const missionTarget=40000;
+const activeRecords=chapters.flatMap(c=>c.records);
+const activeSlots=cats.reduce((sum,k)=>sum+totals[k],0);
+const scoreableOccurrences=activeRecords.reduce((sum,r)=>sum+r.scoreable,0);
+const distinctParserKeys=new Set(activeRecords.flatMap(r=>r.questionKeys)).size;
+function missionProgress(distinctStems){assert(Number.isSafeInteger(distinctStems)&&distinctStems>=0,'Invalid distinct stem count');return {targetQuestions:missionTarget,distinctStems,remainingQuestions:Math.max(0,missionTarget-distinctStems),completionPercent:Number((distinctStems*100/missionTarget).toFixed(2))}}
+assert.deepEqual(missionProgress(0),{targetQuestions:40000,distinctStems:0,remainingQuestions:40000,completionPercent:0});
+assert.equal(missionProgress(40001).remainingQuestions,0);
+assert(missionStems.size<=scoreableOccurrences&&distinctParserKeys<=scoreableOccurrences&&scoreableOccurrences<=activeSlots,'Mission and slot inventory consistency');
+const missionGoal={...missionProgress(missionStems.size),activeSlots,scoreableOccurrences,distinctParserKeys};
+console.log('MISSION GOAL:',JSON.stringify(missionGoal));
+const output={schema:1,missionGoal,videoCatalog,historicalRecords,draftRecords,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published study files, excluding unfinished draft question sets. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
 console.log('STUDY METRICS:',JSON.stringify({chapters:chapters.length,totals,banks}), 'all per-file sums verified.');
 console.log('RESOURCE TITLES:',Object.keys(resources).length,'Markdown documents indexed with consistent display metadata.');
