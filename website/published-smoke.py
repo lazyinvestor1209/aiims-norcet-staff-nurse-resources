@@ -372,16 +372,22 @@ def verify_video_folders(page):
 def verify_mission_goal(page, inventory):
     goal=inventory["missionGoal"]
     active=sum(inventory["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
-    assert goal["targetSlots"]==40000 and goal["activeSlots"]==active
-    assert goal["remainingSlots"]==max(0,40000-active)
-    assert abs(goal["completionPercent"]-active*100/40000)<=0.0050001
+    records=[r for c in inventory["chapters"] for r in c["records"]]
+    scoreable=sum(r["scoreable"] for r in records)
+    parser_keys=len(set(k for r in records for k in r["questionKeys"]))
+    distinct=goal["distinctStems"]
+    assert goal["targetQuestions"]==40000 and goal["activeSlots"]==active
+    assert goal["scoreableOccurrences"]==scoreable and goal["distinctParserKeys"]==parser_keys
+    assert 0<=distinct<=scoreable<=active
+    assert goal["remainingQuestions"]==max(0,40000-distinct)
+    assert abs(goal["completionPercent"]-distinct*100/40000)<=0.0050001
     section=page.locator("#mission-goal")
     expect(section).to_have_count(1)
     expect(section).to_be_visible()
-    expected_text=page.evaluate("(g)=>[g.activeSlots,g.targetSlots,g.completionPercent,g.remainingSlots].map(n=>n.toLocaleString('en-IN'))",goal)
-    expect(section.locator("p")).to_have_text(f"{expected_text[0]} / {expected_text[1]} active question slots · {expected_text[2]}% · {expected_text[3]} remaining")
+    expected_text=page.evaluate("(g)=>[g.distinctStems,g.targetQuestions,g.completionPercent,g.remainingQuestions].map(n=>n.toLocaleString('en-IN'))",goal)
+    expect(section.locator("p")).to_have_text(f"{expected_text[0]} / {expected_text[1]} distinct scoreable stems · {expected_text[2]}% · {expected_text[3]} remaining")
     meter=section.locator("progress")
-    assert meter.evaluate("e=>[e.max,e.value]")==[40000,min(active,40000)]
+    assert meter.evaluate("e=>[e.max,e.value]")==[40000,min(distinct,40000)]
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
 
 

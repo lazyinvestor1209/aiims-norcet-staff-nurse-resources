@@ -6,7 +6,7 @@ from xml.etree import ElementTree as ET
 from html import unescape
 root=Path(__file__).resolve().parent.parent
 site=root/"website"
-repo="priyankaverma12-RN12/aiims-norcet-staff-nurse-resources"
+repos=("lazyinvestor1209/aiims-norcet-staff-nurse-resources","priyankaverma12-RN12/aiims-norcet-staff-nurse-resources")
 extensions={".svg",".png",".jpg",".jpeg",".gif",".webp",".avif",".bmp"}
 files={p.relative_to(root).as_posix():p for p in (root/"Chapters").rglob("*") if p.is_file()}
 files.update({p.relative_to(root).as_posix():p for p in (root/"Assets").rglob("*") if p.is_file()})
@@ -35,8 +35,8 @@ def local_target(raw,doc):
     if not raw or raw.startswith("#"): return None
     u=urlsplit(raw); path=unquote(u.path)
     if u.netloc:
-        pre="/"+repo.lower()+"/"
-        if u.hostname not in ("github.com","raw.githubusercontent.com") or not path.lower().startswith(pre): return None
+        pre=next((p for repo in repos if path.lower().startswith(p:="/"+repo.lower()+"/")),None)
+        if u.hostname not in ("github.com","raw.githubusercontent.com") or pre is None: return None
         rest=path[len(pre):]
         m=re.match(r"(?:(?:blob|raw|tree)/)?(?:refs/heads/)?main/(.*)",rest)
         return posixpath.normpath(m.group(1)) if m else None

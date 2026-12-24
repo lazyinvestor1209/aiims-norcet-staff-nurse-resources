@@ -1,12 +1,11 @@
 # NORCET shared work claim
 
-State: CLAIMED
-Owner: forward-foundations-g11a-20261128T131350Z
-Scope: isolated new Nursing Foundations Group11A pressure redistribution equipment and bedside prevention bank only, disjoint from PR48 Group10, PR68 IPC, PR38 skin pathology and staging. New draft only, no live navigation or inventory updates. Preserve all other PRs and claims.
-Claimed UTC: 2026-11-28T13:13:50Z
-Expiry UTC: 2026-11-28T13:43:50Z
-
-## PR48 navigation handoff preparation — 28 November 2026
+State: FREE
+Owner: none
+Scope: none
+Planned files: none
+Claimed UTC: none
+Expiry UTC: none
 
 Released integration-pr48-navigation-prep-20261128T1311Z after exact readback of candidate-only navigation payload at `13f56f0bcffbbb3f0c2303546ff7f6bfe84b6aa1` (blob `e4b45a05a0c8889412892b162d221df968dfe914`). Eight current-main target blobs pinned, 16 package links checked against tree, 100 staged originals (0 Easy/72 Medium/28 Difficult), 400 prior rationales preserved. Prospective 1450 live slots only after valid integration, current 1350 unchanged. All fourteen known PR46/48/49 pairs allocated in prior runs, no repeats. PR46 CI 46144841455 and PR49 CI 46144156131 passed. PR48/PR8 explicit navigation handoff still pending, PR52 separate PR7 acknowledgment still pending, independent clinical/semantic and video/visual review remain. No shared navigation or clinical file edited, no merge or live credit. PR68 and other sessions and schedules preserved.
 
@@ -94,3 +93,24 @@ Verified forward chapter-local checkpoint e60a6cb71ffefa1889e815aad7c695f972a3df
 Verified forward chapter-local checkpoint 7b5686c327c1569c7fe2e0aec62fead14fc52c35. Nursing Foundations 1,175 indexed originals (488 Medium,687 Difficult), 600 initial +575 expansion. Group 07C completed numerical allocation: 24 newly authored original MCQs + six preserved Group 07 Q7–11 and Q20 = 30 allocated. MCQ 8bd1f6af81b2a790356313b012dda982fe34661d, theory 24ea111833b88754ce71f6b40bba49cf44a5daaf, original diagram f91879f3db660d2708c930bec3311a8c3c8c4117, reported evidence a86b65e13a8c2266240516a4b63126220d068cfe exact remote readbacks. 113 related prior stems checked, zero exact normalized duplicates. 24 arithmetic/decision checks and answer-option mappings passed, 96 option rationales, 24 closed answers. Three independently worded source-based reported adaptations (HPSSC 2021, NORCET 6 Prelims 2024, NORCET 9 Prelims 2025) with 12 individual option rationales. Existing HPSSC 2020 PYQ11 cross-linked, not recounted. Official keys and overlap unresolved, counted historical total remains 34. DSSSB 2019 directly retrieved related concept, PGIMER direct retrieval failed, HPRCA official key listings indexed without item authentication. Open RN and OpenStax directly retrieved, NCBI chapter CAPTCHA. Six flow description-level video leads, six supplementary Open RN-linked formula practice leads, 12 specific question video gaps, zero exact playback matches. No invented timestamps. All six chapter-local navigation files updated and exact readback: MCQ index f79c2abcc4bb1778d698669090d46f42ee027048, individual audit 563f090a327a4241956f2edf6d4020da53b2fc58, topic map 330806a067de83d76637383c47874ede391f45d3, PYQ index ebc335b80992a23601f17a1cf545b7e3a39d37c2, video guide 66555f3bf847931ad3e4a34856abe7b8dc8d7df8, README 7b5686c327c1569c7fe2e0aec62fead14fc52c35. Both skills read in bounded ranges, AGENTS and Copilot reviewed, latest audit-learning excerpt reviewed, complete fresh historical audit log reread not certified. Five claims and identified manual scopes checked, Job 5 Group21 narrow claim respected, subsequently released. No existing learner-question or mock files modified. Global index deliberately deferred while concurrent manual scopes remain active, last verified global row 1,124; reconcile to 1,175 when safe. Next: Group 08 subdivisions (peripheral IV access and maintenance, complications and central access); examine existing 20 legacy items and sibling IPC banks before allocation. Group 07 Q12 and Q13 reserved once for later fluid balance. Full independent clinical, comprehensive semantic, curriculum, official historical key, rendered UI and video audits pending. Ten new original-only 120-question mocks required after topic completion; five legacy compilations remain preserved, not credited as new mocks. Hourly jobs unchanged.
 
 ## Previous verified checkpoint (preserved)
+
+
+## Automation 11 checkpoint — 24 December 2026
+
+Recovered expired Group11A lease after exact-SHA review. Recent commit search for the old owner token returned no commits. Direct PR and branch checks found no Group11A work branch or active Group11A PR. Created isolated draft PR198 at head `5aea36283e3f7a117f0dda68cdc00ed089e18df6`. Exact remote readback: 20 original practice questions, 80 English options, 80 separate Roman Hinglish option rationales, 20 hidden answer blocks and 20 exam clues. Difficulty 7 Easy, 7 Medium, 6 Difficult. Two overlaps with existing Group11 pressure injury questions were replaced with distinct tasks. Provider/source register added. No PYQs, question-level videos or live count credit. CI run 51462957048 pending. Independent clinical and full semantic review, exact video mapping and shared navigation remain. PR198 and Issue72 checkpoint comment record next work. No learner history or other automation changed. Own claim released.
+
+## Automation11 checkpoint — 24 December 2026 08:20 UTC
+
+- Forward lease acquired by exact-blob-SHA update at commit 24b9a18d0098d60b7861385ce9a5dd3eaf1e9af1, owner token automation11-fluids-mock01-20261224T0815Z, scope Fluids Mock 01. The preceding release commit 2d3dbe0ecf478863cf8cae6da2ccc8c907a4dbbe and FREE claim were verified before acquisition. No competing Fluids PR was found. Existing Fluids PRs #100/#103/#175/#181 are closed. Open PR #198 is Nursing Foundations Group11A and was not touched.
+- Main baseline read from README and chapter index. Fluids has 124 topic-bank MCQs and zero published chapter mocks. Existing mock plan still lists all six tests pending. The draft register at `Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Research-and-Validation-Register.md` was read back at blob `b6d24d93ccc3e38e5cad7209d0154090af3542af`.
+- The claimed branch's expected `Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Original-Questions.md` returned GitHub 404. Q001–Q028 are distributed across other historical branches per the register, so no new questions were authored or committed rather than reconstructing potentially conflicting IDs without a complete source readback. Q006/Q020/Q026/Q027 remain held, Q025/Q028 provisional. Independent clinical review, exhaustive semantic uniqueness, question-level video mapping, parser/navigation and 14 production gates remain unmet. No count credit and no release attempted.
+- Current public AIIMS site search confirms NORCET-10 Notice 17/2026 and NORCET-11 Notice 103/2026 remain listed. No NORCET-12 notice was found in the official listings retrieved this run. This is not a reason to alter content provenance or exam claims.
+- Next checkpoint: enumerate and read every Q001–Q028 source branch/file, reconcile exact blob SHAs into one isolated candidate, resolve four holds, replace provisional candidates, then author the remaining mock-exclusive 48 Easy / 48 Medium / 24 Difficult questions. Do not create a mock PR until all 120 questions and four rationales per question pass required review.
+
+
+## Run 11 released checkpoint — 24 December 2026
+
+- Owner automation11-run11-20261224T0917Z released after exact remote readback. Isolated branch: `draft/fluids-mock01-run11-20261224`.
+- Research register commit `ca755e07b3fe1ee456cd10364d97f62c1e200805`, blob `2a4960b246051d35ee146dfd1c621d9d53f034ee`. Run checkpoint commit `cee4efbc827146fb986a1df79f7f9a2ad36f4c0b`, blob `1b06f7542857ae935ddcd82e05b0e7c376e6d79e`. Both exact readbacks passed.
+- No new MCQs, mocks, PYQs or live count credit. Existing Fluids Mock 01 remains incomplete at 20 retrieved candidates (8/8/4) with Q006 held and Q017–Q020 missing. Independent clinical/semantic review, question-level video mapping, 120-item completion, CI, PR and deployment remain pending.
+- Latest verified deployed inventory retained: 23,916 active slots and 23,150 scoreable occurrences. Draft branch excluded from live counts. No learner history, schedules, other claims or shared navigation changed.
