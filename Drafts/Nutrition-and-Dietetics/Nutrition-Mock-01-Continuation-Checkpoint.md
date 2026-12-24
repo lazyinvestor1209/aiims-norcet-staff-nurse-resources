@@ -1,0 +1,21 @@
+# Nutrition Mock 01 draft development checkpoint
+
+Pinned main afafd856ba9f95ee8b9955daf06ebc8b84ea466b. One original preserved 12-item draft and 24 newly authored candidates Q13–36. 36 staged slots, 16 Easy, 16 Medium, 4 Difficult, not a complete mock and not published. The first 12 file remains byte-identical. New questions have 96 option rationales, 24 source references and clues. Target 48/48/24, provisional gap 32 Easy, 32 Medium, 20 Difficult, plus genuine replacements for any held originals.
+
+## Original-draft review
+Hold Q1 (same vitamin C/scurvy recognition/collagen concept in published starter Q2) and Q2 (same pellagra identification in Nutrition India-Wide Additional Reported PYQs PYQ1) pending documented new exclusive learning objectives. Do not delete the original draft. Remaining original candidates require full targeted review, including chapter-adjacent material. With these two holds the current upper bound is 34 eligible slots, 14E/16M/4D. Actual remaining gap at least 34E/32M/20D. No unique live credit yet.
+
+## New item review
+Searched 76 Nutrition and adjacent bank/plan/source files at pinned main, extracted 1336 Q/PYQ headings under the bounded parser, 0 exact normalized matches for new items. Reviewed related vitamin/trace-mineral and biochemical objectives. Removed an initially proposed MMA/renal-confounding item because Hematology 04 B12/Folate Q10 already tests it. Replaced overlapping single-source RAE and repeated RAE old-label conversions with biotin absorption and vitamin E form-specific conversion. Original source files unchanged. Source-specific numeric conversions are explicitly US NIH conventions, not Indian RDA or individualized prescription. Current 24 new questions still require broader draft/mock semantic review and final clinical/source assessment.
+
+## Evidence and coaching search (24 Dec 2026)
+- Medical: NIH ODS direct fact sheet source text for Vitamin A, B12, B6, D, Thiamin, Riboflavin, Choline, Selenium, Copper, Biotin, Vitamin E and Niacin. All 24 have direct item-level fact sheet references.
+- Syllabus: [AIIMS BSc Nursing syllabus Nutrition units](https://www.nciindia.gov.in/aiims/academic/aiims-syllabus/BSC%20Hons_Nursing.PDF#page=18) covers vitamin/mineral classification, metabolism and functions. No official NORCET weight or past-paper claim.
+- Nursing Wallah by PW: vitamin theory [XZc7VOi2HCs](https://www.youtube.com/watch?v=XZc7VOi2HCs), title/channel and description found. Broad A/B/D vitamin context, not confirmed exact MCQs or timestamps. 
+- Utkarsh Nursing Classes: [8v2RiE-3rCQ](https://www.youtube.com/watch?v=8v2RiE-3rCQ) NORCET 10 nutrition one-shot MCQ/PYQ revision, title/channel/description verified. [yz16oLwFISM](https://www.youtube.com/watch?v=yz16oLwFISM) Nutrition Important Questions NORCET AIIMS. Broad chapter-level match only.
+- NPrep Nursing Classes: [Krg5lM5pGzA](https://www.youtube.com/watch?v=Krg5lM5pGzA) general NORCET mains mock, no verified nutrition segment, exclude for item mapping.
+- Adda247 Nursing: [dtE0Z6SCx9k](https://www.youtube.com/watch?v=dtE0Z6SCx9k) Nutrition Rapid Quiz 25 MCQs, title/channel/date verified, not item-level authenticated. [Zyu4mJZkULU](https://www.youtube.com/watch?v=Zyu4mJZkULU) mixed nutrition/management/microbiology, no exact item segment confirmed.
+- Vijay Education: [c_UmRkiiHzU](https://www.youtube.com/watch?v=c_UmRkiiHzU) vitamins deficiency science MCQ, entrance level only. [awf-fsFp-Vo](https://www.youtube.com/watch?v=awf-fsFp-Vo) nutrition aptitude entrance MCQs, not staff nurse-specific. Do not present as authenticated PYQ or exact question matches.
+- Additional Nursing Next Live search did not identify a suitable item-level vitamin/mineral practice video. No transcript or direct item timestamps inspected. Exact question-level links remain pending for all 24. No video link is proof of past-paper origin.
+
+Next extend from Q37, with broader macronutrients, nutrition assessment, food safety, clinical therapeutic diets and programme domains after targeted source and overlap checks. Do not disproportionately focus the final 120 on micronutrients. Preserve concurrent claims and stable learner history. Complete full 120 before scoring, actual eligible PR release only after current-base checks, guarded merge and live reader/inventory verification.
