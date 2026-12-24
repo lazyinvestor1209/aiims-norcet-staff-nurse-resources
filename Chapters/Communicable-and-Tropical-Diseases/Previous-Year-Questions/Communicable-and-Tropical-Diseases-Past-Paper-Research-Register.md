@@ -23,3 +23,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 - [Chapter](../README.md)
 - [Original questions](../MCQs/Communicable-and-Tropical-Diseases-Topic-Wise-Starter-MCQs.md)
+
+## Kerala PSC 222/2023, 9 November 2023
+
+- [Two source-based practice adaptations](Kerala-PSC-222-2023-TB-and-Pertussis-Source-Based-Practice.md). Final booklet A Q8 B and Q38 B confirmed from the official final key. Independent clinical scenarios, not verbatim historical questions. Q38 wording is reconciled with current CDC incubation guidance. Q9/A zoonosis and Q10/C endemic are reference-only pending canonical objective allocation, no added score. Printed pages 4 and 8 checked. [Paper](https://www.keralapsc.gov.in/sites/default/files/2023-11/222_2023_a.pdf) · [Final key](https://www.keralapsc.gov.in/sites/default/files/2023-12/222_2023_slsx.pdf).
