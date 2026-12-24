@@ -1,6 +1,6 @@
 # Psychology and Sociology
 
-**Verified published inventory (29 November 2026 IST): 244 topic MCQs · 0 mock slots · 0 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46253007471).
+**Historical verified inventory snapshot (29 November 2026 IST): 244 topic MCQs · 0 mock slots · 0 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46253007471).
 
 **Study resources, not attempted.** Four preserved starter questions and two completed 120-question original practice cycles. Cycle 02 adds 45 Easy, 45 Medium and 30 Difficult questions with 480 individual Roman Hinglish option rationales. Mock and authenticated PYQ coverage remain incomplete.
 
@@ -23,6 +23,8 @@
 - **Cycle 02 Notes & References** — [Academic references, examination evidence and videos](Concepts/Psychology-and-Sociology-Cycle-02-Notes-and-References.md)
 - **Chapter-only mocks** — [Mock 01 — 120 questions](Mock-Tests/Psychology-and-Sociology-Mock-01-120-Questions.md) · [Mock plan](Mock-Tests/Psychology-and-Sociology-Mock-Test-Plan.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Psychology-and-Sociology-Past-Paper-Research-Register.md)
+  - [Kerala PSC 087/2025 — two source-based practice items](Previous-Year-Questions/Kerala-PSC-087-2025-Culture-and-Reasoning-Source-Based-Practice.md)
+  - [Official cross-chapter reference index](Previous-Year-Questions/Kerala-PSC-087-2025-Cross-Chapter-Reference-Index.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
 
