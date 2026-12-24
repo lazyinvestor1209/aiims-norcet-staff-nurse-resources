@@ -2,11 +2,11 @@
 
 Learner direction, 24 December 2026: retain existing content, learner history, features and stable routes. Prioritize 4–5 complete, chapter-only, original-exclusive mock tests per chapter and verified historical practice across NORCET, Himachal Pradesh Staff Nurse/HPRCA and all-India Staff Nurse/Nursing Officer recruitment. Each NEW mock must contain exactly 120 distinct scoreable questions, 48 Easy, 48 Medium and 24 Difficult. The 120 length and 40/40/20 allocation are the requested practice standard, not a claim about the official NORCET paper. Preserve existing higher coverage.
 
-## Checkpoint: candidate build, not a live verification
+## Checkpoint: successful live verification, 24 December 2026
 
 Pinned starting main: `38ad8f2450a7ffbd71feb848bd2b8cddd17d9041`.
 
-| Metric | Starting main build | Candidate build |
+| Metric | Starting main build | Verified deployed build |
 |---|---:|---:|
 | Active detected question slots | 23,891 | 23,916 |
 | Scoreable question occurrences | 23,125 | 23,150 |
@@ -17,9 +17,9 @@ Pinned starting main: `38ad8f2450a7ffbd71feb848bd2b8cddd17d9041`.
 | Imported slots | 90 | 90 |
 | Embedded slots | 80 | 80 |
 
-Distinct parser keys are a conservative machine inventory proxy, not proof of semantic distinctness or historical authenticity. Count only published, scoreable, non-historical/non-draft records from the complete current build and independently screen new items for objective-level overlap. Do not count draft slots, repeated questions, old historical versions, or source-only notes toward the goal. Current candidate gap: **17,664 distinct keys**, subject to exact deployed reconciliation.
+Distinct parser keys are a conservative machine inventory proxy, not proof of semantic distinctness or historical authenticity. Count only published, scoreable, non-historical/non-draft records from the complete current build and independently screen new items for objective-level overlap. Do not count draft slots, repeated questions, old historical versions, or source-only notes toward the goal. Deployed source commit `df70147dbafdad31ce30123da307d1a0a4aa0389`, [build/deploy/published browser verification succeeded](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/actions/runs/51508805340). Exact published JSON readback: 23,916 slots, 23,150 scoreable occurrences and 22,336 distinct keys. Published ambient.css SHA-256 matched the candidate. The stronger NFKC lowercase punctuation-normalized stem screen on the exact candidate tree found 21,179 distinct stems (starting main 21,154), all 25 additions new under this screen. **18,821 additional distinct stems remain**; use this stricter target and semantic review, not option-order-sensitive key counts alone.
 
-24 original questions from the preserved rheumatoid arthritis draft (IDs IMR-B03-001–024) and one independently worded, officially sourced Kerala PSC 2021 practice adaptation are staged. The draft bytes are not removed or overwritten. Remaining draft candidates require eligibility and cross-scope review. 240 chapter-local Eye & ENT draft slots stay excluded until their documented holds are resolved.
+24 original questions from the preserved rheumatoid arthritis draft (IDs IMR-B03-001–024) and one independently worded, officially sourced Kerala PSC 2021 practice adaptation are published and scoreable. The draft bytes are not removed or overwritten. Remaining draft candidates require eligibility and cross-scope review. 240 chapter-local Eye & ENT draft slots stay excluded until their documented holds are resolved.
 
 ## Coverage plan
 
@@ -75,4 +75,4 @@ The minimum mechanical gap to four complete banks per chapter is **130 new or le
 5. Run actual script/parser tests, complete site source audit, browser integration and relevant question-level checks. Pin latest main and use non-force atomic ref updates only after validation. Preserve other scopes and all five existing automation jobs.
 6. Verify the exact Pages deployment, browser and generated inventory for that commit, then synchronize the README from the successful production snapshot. Log exact distinct scoreable and slot counts, release only own scope, and continue until the verified unique goal and coverage requirements are met.
 
-Next pending step: complete the exact candidate browser/release gate. After successful production, resume the unfinished Immunology draft cycle and claim the lowest eligible mock/PYQ coverage gap.
+Next pending step: prepare the first original-exclusive Immunology 120-question mock, then continue the remaining eligible draft cycle and lowest unclaimed mock/PYQ coverage gaps. The 24 RA items and 1 source-based adaptation are already published; do not reauthor them.
