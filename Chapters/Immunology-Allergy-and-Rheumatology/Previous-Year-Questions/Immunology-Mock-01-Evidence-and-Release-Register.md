@@ -1,0 +1,32 @@
+# Immunology Mock 01 — evidence and release register
+
+## Candidate scope and source history
+- 120 original-exclusive questions, 48 Easy, 48 Medium, 24 Difficult. Stable IDs IMR-M01-001 through IMR-M01-120. No official past-paper questions are claimed. 30 A, 30 B, 30 C, 30 D. All answer text, option order, 480 individual rationales, hidden answers and 120 source links checked for alignment.
+- Candidate source drafts remain intact on [draft checkpoint 3578e4f](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/commit/3578e4f566beced1e22904000ae211dadb18b3cb) with six authored parts and source logs. This release assembles the complete mock only, not a duplication of the preserved draft or topic banks. The source branch stays excluded from live totals.
+- Compared the final 120 normalized stems with 1,194 extracted chapter and cross-topic headings across 90 current-main files (all fetched). No exact stem matches there. Manual semantic screening focused on immunology, relevant renal/urinary, hematology, infection-control, pharmacology and rheumatic subject decisions. Specific earlier overlap risks corrected before release. Full library semantic certification and independent external clinical review are not asserted. The new draft checks and current-base CI are mandatory before merging.
+
+## Concrete corrections in assembled mock, preserved source originals
+| Unpublished slot | Reason | Final decision objective |
+|---|---|---|
+| 007 | Existing renal, ITP and autoimmune hepatobiliary pre-rituximab HBV screening | Abatacept costimulation target |
+| 026 | Existing glomerulonephritis pauci-immune definition | Predominant vessel sizes in AAV |
+| 029 | Existing renal pulmonary/ENT GPA scenario | Asymptomatic JIA ocular screening |
+| 031 | Generic nephritic urine sediment overlap | SSc gut dysmotility and suspected SIBO |
+| 032 | Existing RPGN pulmonary haemorrhage assessment | Risk-based rheumatic ILD screening |
+| 036 | Existing RPGN cyclophosphamide fertility counselling | Severe refractory SSc Raynaud treatment option |
+| 037 | Existing ANCA-negative renal biopsy question | Confirmed scleroderma renal crisis ACE inhibitor principle |
+| 038 | Existing double-positive ANCA and anti-GBM renal question | Avoid routine warfarin for SSc-PAH alone |
+| 067 | Internal overlap of symptom-based efficacy with slot 076 | Distinguish venom immunotherapy allergen exposure |
+| 005,012,015 | Narrow safety context to a clinical emergency visit, non-influenza routine vaccine, inflammatory arthritis respectively | Keep original decision while removing ambiguity |
+| 008–014,016 | Balance first-pass answer position distribution | Options and rationales reordered together, unchanged semantic key |
+
+## Clinical sources and learner context
+Primary sources are linked individually within the answer blocks, including [ACR vaccination guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC10291822/), [ACR/VF vasculitis guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC12327957/), [BSH APS guideline](https://b-s-h.org.uk/guidelines/guidelines/guidelines-on-the-investigation-and-management-of-antiphospholipid-syndrome), [inhalant immunotherapy guideline](https://pubmed.ncbi.nlm.nih.gov/38408152/), [AAAAI FPIES guideline](https://education.aaaai.org/sites/default/files/International%20FPIES%20Guidelines.pdf), [KDIGO lupus nephritis guideline](https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf) and FDA product-specific safety information. The replacement items are supported by [FDA abatacept label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/125118s255lbl.pdf), [CHCC vasculitis nomenclature](https://pmc.ncbi.nlm.nih.gov/articles/PMC4029362/), [ACR JIA uveitis guideline](https://pubmed.ncbi.nlm.nih.gov/31021540/), [ACR/CHEST rheumatic ILD guideline](https://rheumatology.org/api/asset/blt7e2cadfc7bc986fb), [EULAR systemic sclerosis update](https://ard.bmj.com/content/early/2024/10/10/ard-2024-226430) and [AAAAI sting hypersensitivity guideline](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Stinging-insect-hypersensitivity-2016.pdf). Clinical scenarios are for education, not an individual prescription or diagnosis. Where the question names a guideline or US label, the scenario is explicitly scoped to that source.
+
+## Coaching videos and genuine historical-evidence gaps
+All five named providers searched across the six source increments and assembly replacements: Nursing Wallah by PW, Utkarsh Nursing Classes, NPrep, Adda247 Nursing and Vijay Education. The specific per-part source and provider records are preserved in the draft branch. Latest searches for allergy syndromes, lupus nephritis, SSc, Raynaud and JIA returned generic mock-solving videos and related concept teaching. Utkarsh [anaphylaxis lesson](https://www.youtube.com/watch?v=4fmU0b5Kbyk), [Raynaud teaching](https://www.youtube.com/watch?v=-bTiOyrK51A), [arthritis MCQ session](https://www.youtube.com/watch?v=aEQj0MjItnQ) are related by title/description only, with exact item coverage unverified. PW's Aarogyam generic MSN sessions, Vijay Education general biology practice, Adda247 generic nursing practice and NPrep search results did not establish exact tested-item practice. No direct exact question-solving video or question timestamp is claimed anywhere. 120 items retain explicit question-level video verification gaps. Historic APS recall and Kerala PSC maternal IgG duplicate hold remain in prior research records. No exact historical item added in this mock.
+
+Next official historical review: [Kerala PSC 087/2025 cross-chapter index](../../Psychology-and-Sociology/Previous-Year-Questions/Kerala-PSC-087-2025-Cross-Chapter-Reference-Index.md), booklet A14 and A17 verified in official booklet/final key, current chapter claims and overlap checks required. No new historical count here. HPRCA post 25026/26004 notices remain unverified item-level leads.
+
+## Candidate publication gate
+Current base a5be162ac76b1f4eba84b1150c69ca59faf70b41. Release branch only changes the chapter-local mock, mock plan, evidence register and README. Preserve unpublished source drafts, all learner history, all prior banks, other owner claims and all workflows. Verify exact remote candidate, current-base CI, review comments and guarded merge. Count only after exact production snapshot and published reader verification.
