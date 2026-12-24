@@ -35,3 +35,7 @@ Kerala PSC Staff Nurse Grade II, Health Services, 23 April 2015, paper 6/2015/OL
 
 - [Chapter](../README.md)
 - [Original questions](../MCQs/Oncology-and-Palliative-Care-Topic-Wise-Starter-MCQs.md)
+
+## Kerala PSC 153/2025 new source-based practice allocation
+
+[KRAS locus and Wilms staging practice](Kerala-PSC-153-2025-Cancer-Genetics-and-Wilms-Staging-Source-Based-Practice.md). Official Nurse Grade II 20 November 2025 booklet A items 45 (original A), 69 (original B), printed pages 8 and 10, [paper](https://keralapsc.gov.in/sites/default/files/2025-11/153-2025-A.pdf) and [final key](https://www.keralapsc.gov.in/sites/default/files/2025-12/finalkeyforomr_153_25.pdf) visually verified. Two independently worded adaptations. Item 69 new scenario explicitly adds complete intact resection, clear margins, negative sampled nodes and absence of higher-stage features; original key is metadata, not standalone clinical staging instruction. Existing 2015 reference-only cases preserved. A41 087/2025 doxorubicin cardiac toxicity objective is related to existing oncology Q19 cumulative exposure and AML Q8 cardiac assessment, retained as research lead rather than duplicated score. All these source items allocated only once; no duplicate placement in Child Health, renal or pathology.
