@@ -102,12 +102,16 @@ def verify_month_outcomes(page):
 def verify_ambient_cards(page,selector,count,distinct=True):
     cards=page.locator(selector)
     expect(cards).to_have_count(count)
-    # Verify semantic background tints, quiet top edges, and no clipped horizontal layout.
+    # Verify neutral paper surfaces, a single accent for the continue action, and no clipped layout.
     for theme in ("light","dark"):
         previous=page.evaluate("document.documentElement.dataset.theme")
         try:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
-            assert cards.evaluate_all("""(els,distinct)=>{const styles=els.map(e=>getComputedStyle(e));return styles.every(s=>parseFloat(s.borderTopWidth)<=1&&s.backgroundImage.includes('gradient'))&&(!distinct||new Set(styles.map(s=>s.getPropertyValue('--surface-tint').trim())).size===els.length)}""",distinct),selector+" "+theme
+            # Read the settled styles; theme changes may be delivered across a render frame.
+            page.wait_for_timeout(200)
+            styles=cards.evaluate_all("""els=>{const probe=document.createElement('span');document.body.append(probe);probe.style.backgroundColor='var(--paper)';const paper=getComputedStyle(probe).backgroundColor;probe.style.backgroundColor='var(--accent-bg)';const accent=getComputedStyle(probe).backgroundColor;probe.remove();return els.map(e=>{const s=getComputedStyle(e);const primary=e.dataset.actionKind==='continue'||(e.classList.contains('primary-daily')&&!e.closest('.daily-actions').querySelector('[data-action-kind=continue]'));return {kind:e.dataset.actionKind||e.dataset.kind||e.dataset.category||e.dataset.period||'',border:parseFloat(s.borderTopWidth),image:s.backgroundImage,background:s.backgroundColor,expected:primary?accent:paper,tint:s.getPropertyValue('--surface-tint').trim()}})}""")
+            assert all(s["border"]<=1 and s["image"]=="none" and s["background"]==s["expected"] for s in styles), (selector,theme,styles)
+            assert not distinct or len({s["tint"] for s in styles})==len(styles), (selector,theme,styles)
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         finally:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
@@ -428,7 +432,7 @@ try:
         personal.route("**/app.js?*", lambda route: route.abort())
         personal.goto(base + "?saved=1")
         expect(personal.locator("html")).to_have_attribute("data-theme","light")
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(243, 246, 245)'")
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(247, 246, 242)'")
         personal.unroute("**/app.js?*")
         personal.goto(base + "?saved=1")
         expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
@@ -439,7 +443,7 @@ try:
         expect(personal.locator("html")).to_have_attribute("data-theme","dark")
         expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
         expect(personal.locator("#home")).to_be_hidden()
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(16, 30, 35)'")
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(23, 28, 25)'")
         personal.unroute("**/app.js?*")
         personal.evaluate("localStorage.removeItem('nursing-theme')")
         personal.emulate_media(color_scheme="light")
