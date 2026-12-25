@@ -5,7 +5,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 ## Practice block 1
 
 ### Q001. A clinician describes a smooth red spot that temporarily fades under transparent pressure and returns when pressure is released. What does this response support?
-**Question ID:** ISB-M01-012 | **Difficulty:** Medium | **Topic:** Skin morphology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-012
+**Difficulty:** Medium
+**Topic:** Skin morphology
+**Priority:** Important (editorial)
 - **A.** Blood within compressible superficial vessels
 - **B.** A layer of pus beneath the nail
 - **C.** Fixed extravascular pigment only
@@ -26,7 +29,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q002. Which term describes a visible lesion that contains purulent material?
-**Question ID:** ISB-M01-005 | **Difficulty:** Easy | **Topic:** Skin morphology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-005
+**Difficulty:** Easy
+**Topic:** Skin morphology
+**Priority:** Important (editorial)
 - **A.** Pustule
 - **B.** Patch
 - **C.** Nodule
@@ -47,7 +53,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q003. Which dermatological term refers to flakes of detached stratum corneum?
-**Question ID:** ISB-M01-006 | **Difficulty:** Easy | **Topic:** Skin morphology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-006
+**Difficulty:** Easy
+**Topic:** Skin morphology
+**Priority:** Important (editorial)
 - **A.** Telangiectasia
 - **B.** Papule
 - **C.** Crust
@@ -68,7 +77,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q004. A barrier study shows increased water loss across intact but dry skin after disruption of intercellular lipid layers. What does the measured increase indicate?
-**Question ID:** ISB-M01-009 | **Difficulty:** Medium | **Topic:** Skin barrier | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-009
+**Difficulty:** Medium
+**Topic:** Skin barrier
+**Priority:** Important (editorial)
 - **A.** Deep arterial obstruction
 - **B.** Increased transepidermal water loss
 - **C.** Increased melanin synthesis
@@ -89,7 +101,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q005. A genetic change reduces normal filaggrin function in the epidermis. Which barrier property is especially vulnerable?
-**Question ID:** ISB-M01-014 | **Difficulty:** Medium | **Topic:** Skin barrier | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-014
+**Difficulty:** Medium
+**Topic:** Skin barrier
+**Priority:** Important (editorial)
 - **A.** Corneocyte organization and hydration
 - **B.** Bone mineralization by osteoblasts
 - **C.** Formation of red blood cell nuclei
@@ -110,7 +125,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q006. After a serum-producing superficial rash settles, a dried yellow deposit remains on the surface. What morphological term describes this deposit?
-**Question ID:** ISB-M01-011 | **Difficulty:** Medium | **Topic:** Skin morphology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-011
+**Difficulty:** Medium
+**Topic:** Skin morphology
+**Priority:** Important (editorial)
 - **A.** Nodule
 - **B.** Lichenification
 - **C.** Crust
@@ -131,7 +149,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q007. What is a linear crack in the skin called?
-**Question ID:** ISB-M01-007 | **Difficulty:** Easy | **Topic:** Skin morphology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-007
+**Difficulty:** Easy
+**Topic:** Skin morphology
+**Priority:** Important (editorial)
 - **A.** Bulla
 - **B.** Fissure
 - **C.** Wheal
@@ -152,7 +173,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q008. A histology specimen from thick palmar skin contains eccrine ducts but no pilosebaceous units. Which clinical feature follows from this anatomy?
-**Question ID:** ISB-M01-013 | **Difficulty:** Medium | **Topic:** Skin anatomy | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-013
+**Difficulty:** Medium
+**Topic:** Skin anatomy
+**Priority:** Important (editorial)
 - **A.** Fine terminal hairs supplied by palmar sebaceous glands
 - **B.** Sweat secretion without pilosebaceous units
 - **C.** Sebum secretion without functional eccrine ducts
@@ -173,7 +197,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q009. Which epidermal layer shows a characteristic spiny appearance because adjacent cells remain connected at desmosomes?
-**Question ID:** ISB-M01-002 | **Difficulty:** Easy | **Topic:** Epidermal histology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-002
+**Difficulty:** Easy
+**Topic:** Epidermal histology
+**Priority:** Important (editorial)
 - **A.** Stratum corneum
 - **B.** Subcutaneous fat
 - **C.** Reticular dermis
@@ -194,7 +221,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q010. An inherited adhesion-protein defect disrupts the connection between basal keratinocytes and the underlying basement membrane while cell-to-cell adhesion remains intact. Which microscopic separation is expected?
-**Question ID:** ISB-M01-018 | **Difficulty:** Difficult | **Topic:** Skin anatomy | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-018
+**Difficulty:** Difficult
+**Topic:** Skin anatomy
+**Priority:** Important (editorial)
 - **A.** Separation of collagen bundles inside subcutaneous fat only
 - **B.** A split at the dermoepidermal junction
 - **C.** Loss of the entire hair shaft before epidermal change
@@ -215,7 +245,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q011. A clinician-directed plan requires four adult fingertip units of cream per application, twice daily. Using the supplied estimate of 0.5 g per unit, how many grams are required for seven days?
-**Question ID:** ISB-M01-017-R1 | **Difficulty:** Difficult | **Topic:** Topical formulation | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-017-R1
+**Difficulty:** Difficult
+**Topic:** Topical formulation
+**Priority:** Important (editorial)
 - **A.** 7 g
 - **B.** 56 g
 - **C.** 28 g
@@ -236,7 +269,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q012. What secretion method describes sebaceous cells breaking down to release their lipid-rich contents?
-**Question ID:** ISB-M01-008-R1 | **Difficulty:** Easy | **Topic:** Skin glands | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-008-R1
+**Difficulty:** Easy
+**Topic:** Skin glands
+**Priority:** Important (editorial)
 - **A.** Merocrine secretion
 - **B.** Endocrine secretion
 - **C.** Holocrine secretion
@@ -257,7 +293,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q013. A raised pale skin lesion yields clear fluid when clinically examined. Its diameter is 1.5 cm. Which morphological description is most appropriate?
-**Question ID:** ISB-M01-010 | **Difficulty:** Medium | **Topic:** Skin morphology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-010
+**Difficulty:** Medium
+**Topic:** Skin morphology
+**Priority:** Important (editorial)
 - **A.** Macule
 - **B.** Pustule
 - **C.** Papule
@@ -278,7 +317,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q014. A lesion measures 4 mm across and lies completely level with surrounding skin. A second similarly colored lesion measures 3 cm and is also flat. Which difference in standard terminology is most relevant?
-**Question ID:** ISB-M01-015-R1 | **Difficulty:** Medium | **Topic:** Skin morphology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-015-R1
+**Difficulty:** Medium
+**Topic:** Skin morphology
+**Priority:** Important (editorial)
 - **A.** Two ulcers of different surface areas
 - **B.** A macule and a patch
 - **C.** Two fluid-filled bullae of differing diameters
@@ -299,7 +341,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q015. What are the flattened terminally differentiated cells that make up the outer skin barrier called?
-**Question ID:** ISB-M01-003 | **Difficulty:** Easy | **Topic:** Epidermal histology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-003
+**Difficulty:** Easy
+**Topic:** Epidermal histology
+**Priority:** Important (editorial)
 - **A.** Melanocytes
 - **B.** Fibroblasts
 - **C.** Corneocytes
@@ -320,7 +365,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q016. A prescribed medicine is available in a cream and an ointment of the same active concentration. For very dry scaly skin, why might the clinician select the ointment vehicle if appropriate for the site?
-**Question ID:** ISB-M01-020-R1 | **Difficulty:** Difficult | **Topic:** Topical formulation | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-020-R1
+**Difficulty:** Difficult
+**Topic:** Topical formulation
+**Priority:** Important (editorial)
 - **A.** Higher active drug concentration in every ointment
 - **B.** All ointments contain topical antibiotics
 - **C.** Greater occlusion and reduced evaporation
@@ -341,7 +389,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q017. A clinician documents two superficially similar lesions: one is a solid palpable papule and the other is a fluid-containing vesicle. Which immediate descriptive difference is most relevant when selecting a sampling method?
-**Question ID:** ISB-M01-019-R1 | **Difficulty:** Difficult | **Topic:** Skin morphology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-019-R1
+**Difficulty:** Difficult
+**Topic:** Skin morphology
+**Priority:** Important (editorial)
 - **A.** The vesicle contains fluid, the papule is solid
 - **B.** The vesicle always contains purulent material
 - **C.** The papule always extends into subcutaneous fat
@@ -362,7 +413,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q018. Which term describes a solid raised superficial skin lesion with a broad flat top generally larger than one centimetre?
-**Question ID:** ISB-M01-004 | **Difficulty:** Easy | **Topic:** Skin morphology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-004
+**Difficulty:** Easy
+**Topic:** Skin morphology
+**Priority:** Important (editorial)
 - **A.** Macule
 - **B.** Fissure
 - **C.** Vesicle
@@ -383,7 +437,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q019. Which epidermal layer contains keratohyalin granules prominently during keratinocyte maturation?
-**Question ID:** ISB-M01-001 | **Difficulty:** Easy | **Topic:** Epidermal histology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-001
+**Difficulty:** Easy
+**Topic:** Epidermal histology
+**Priority:** Important (editorial)
 - **A.** Stratum basale
 - **B.** Papillary dermis
 - **C.** Stratum corneum
@@ -404,7 +461,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q020. In a biopsy the deeper dermis contains thick collagen bundles oriented in multiple directions. Which mechanical role is supported by this arrangement?
-**Question ID:** ISB-M01-016 | **Difficulty:** Medium | **Topic:** Skin anatomy | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-016
+**Difficulty:** Medium
+**Topic:** Skin anatomy
+**Priority:** Important (editorial)
 - **A.** Resistance to tensile stress from different directions
 - **B.** Production of sweat at the surface directly
 - **C.** Synthesis of epidermal melanin directly
@@ -427,7 +487,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 ## Practice block 2
 
 ### Q021. A patient with clinician-diagnosed facial eczema needs repeated anti-inflammatory therapy in a thin-skin area. Why might a specialist consider a topical calcineurin inhibitor as a steroid-sparing option?
-**Question ID:** ISB-M01-040-R1 | **Difficulty:** Difficult | **Topic:** Topical treatment | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-040-R1
+**Difficulty:** Difficult
+**Topic:** Topical treatment
+**Priority:** Important (editorial)
 - **A.** It is a permanent cure for every facial rash
 - **B.** It should be applied to every infected lesion independently
 - **C.** It avoids corticosteroid-related skin atrophy
@@ -448,7 +511,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q022. A patient with coin-shaped itchy plaques is being evaluated for discoid eczema. Why might the clinician also request fungal microscopy from a representative lesion?
-**Question ID:** ISB-M01-031 | **Difficulty:** Medium | **Topic:** Eczema | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-031
+**Difficulty:** Medium
+**Topic:** Eczema
+**Priority:** Important (editorial)
 - **A.** All discoid plaques contain fungal elements
 - **B.** Microscopy establishes IgE-mediated food allergy independently
 - **C.** Round morphology proves eczema without further testing
@@ -469,7 +535,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q023. Which term describes chronic pruritic disease with multiple firm scratch-associated nodules?
-**Question ID:** ISB-M01-027 | **Difficulty:** Easy | **Topic:** Inflammatory disease | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-027
+**Difficulty:** Easy
+**Topic:** Inflammatory disease
+**Priority:** Important (editorial)
 - **A.** Miliaria crystallina
 - **B.** Nodular prurigo
 - **C.** Melasma
@@ -490,7 +559,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q024. Which term describes an inherited tendency to develop widespread dry fish-like scales in its common vulgaris form?
-**Question ID:** ISB-M01-025 | **Difficulty:** Easy | **Topic:** Keratinization disorder | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-025
+**Difficulty:** Easy
+**Topic:** Keratinization disorder
+**Priority:** Important (editorial)
 - **A.** Erythrasma
 - **B.** Ichthyosis vulgaris
 - **C.** Urticaria
@@ -511,7 +583,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q025. Which underlying circulatory problem is most closely associated with venous eczema of the lower legs?
-**Question ID:** ISB-M01-026 | **Difficulty:** Easy | **Topic:** Eczema | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-026
+**Difficulty:** Easy
+**Topic:** Eczema
+**Priority:** Important (editorial)
 - **A.** Low intraocular pressure
 - **B.** Chronic venous hypertension
 - **C.** Pulmonary hyperinflation alone
@@ -532,7 +607,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q026. A patient with known plaque psoriasis develops abrupt widespread sterile pustules, high fever and malaise. The former topical regimen is no longer controlling symptoms. Which nursing action best addresses the change?
-**Question ID:** ISB-M01-037 | **Difficulty:** Difficult | **Topic:** Psoriasis | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-037
+**Difficulty:** Difficult
+**Topic:** Psoriasis
+**Priority:** Important (editorial)
 - **A.** Escalate for possible generalized pustular psoriasis
 - **B.** Continue only the usual localized plaque regimen pending routine follow-up
 - **C.** Manage as localized irritant dermatitis with barrier cream alone
@@ -553,7 +631,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q027. An adult with nodular prurigo describes an overwhelming urge to scratch even after nodules bleed. Which treatment goal is especially relevant?
-**Question ID:** ISB-M01-036 | **Difficulty:** Medium | **Topic:** Inflammatory disease | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-036
+**Difficulty:** Medium
+**Topic:** Inflammatory disease
+**Priority:** Important (editorial)
 - **A.** Treat every lesion as a contagious viral wart
 - **B.** Encourage deliberate scratching to empty nodules
 - **C.** Interrupt the itch-scratch cycle through coordinated itch management
@@ -574,7 +655,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q028. Which term describes eczema characterized by discrete coin-shaped patches?
-**Question ID:** ISB-M01-021 | **Difficulty:** Easy | **Topic:** Eczema | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-021
+**Difficulty:** Easy
+**Topic:** Eczema
+**Priority:** Important (editorial)
 - **A.** Dyshidrotic eczema
 - **B.** Rosacea
 - **C.** Flexural psoriasis
@@ -595,7 +679,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q029. A confirmed psoriatic plaque in the axilla is shiny and smoother than plaques on dry elbows. Why may typical scale be less conspicuous in this location?
-**Question ID:** ISB-M01-029 | **Difficulty:** Medium | **Topic:** Psoriasis | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-029
+**Difficulty:** Medium
+**Topic:** Psoriasis
+**Priority:** Important (editorial)
 - **A.** Smooth plaques show that all inflammation has resolved
 - **B.** Absence of scale excludes psoriasis in the axilla
 - **C.** Fold moisture and friction limit visible scale
@@ -616,7 +703,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q030. What is another descriptive name for psoriasis predominantly affecting intertriginous skin folds?
-**Question ID:** ISB-M01-024 | **Difficulty:** Easy | **Topic:** Psoriasis | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-024
+**Difficulty:** Easy
+**Topic:** Psoriasis
+**Priority:** Important (editorial)
 - **A.** Inverse psoriasis
 - **B.** Guttate psoriasis
 - **C.** Pityriasis versicolor
@@ -637,7 +727,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q031. Which skin sites are most typically affected by dyshidrotic eczema?
-**Question ID:** ISB-M01-022 | **Difficulty:** Easy | **Topic:** Eczema | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-022
+**Difficulty:** Easy
+**Topic:** Eczema
+**Priority:** Important (editorial)
 - **A.** Oral mucosa only
 - **B.** External ear canal only
 - **C.** Scalp and eyelashes only
@@ -658,7 +751,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q032. A child with atopic eczema has recurrent flares despite correct intermittent anti-inflammatory treatment. The family uses detergent-heavy cleansing every day. Which mechanism best justifies reviewing cleaning products?
-**Question ID:** ISB-M01-039 | **Difficulty:** Difficult | **Topic:** Atopic eczema | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-039
+**Difficulty:** Difficult
+**Topic:** Atopic eczema
+**Priority:** Important (editorial)
 - **A.** A stronger wash restores the stratum corneum lipid layer
 - **B.** Ongoing irritancy can perpetuate barrier dysfunction
 - **C.** Controlled inflammation eliminates the need for barrier care
@@ -679,7 +775,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q033. A patient with flexural psoriasis applies an irritating scented deodorant over the involved fold and develops new burning. Which nonpharmacologic change is reasonable pending review?
-**Question ID:** ISB-M01-030-R1 | **Difficulty:** Medium | **Topic:** Psoriasis | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-030-R1
+**Difficulty:** Medium
+**Topic:** Psoriasis
+**Priority:** Important (editorial)
 - **A.** Scrub the fold repeatedly with abrasive soap
 - **B.** Apply undiluted alcohol after every wash
 - **C.** Avoid the suspected irritant product
@@ -700,7 +799,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q034. A patient with eczema repeatedly bathes in very hot water because it feels temporarily soothing. Why might lukewarm bathing be preferred?
-**Question ID:** ISB-M01-035 | **Difficulty:** Medium | **Topic:** Atopic eczema | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-035
+**Difficulty:** Medium
+**Topic:** Atopic eczema
+**Priority:** Important (editorial)
 - **A.** Excess heat can aggravate dryness and barrier irritation
 - **B.** Hot water necessarily kills all allergens inside the skin
 - **C.** Heat increases epidermal pigmentation in every patient
@@ -721,7 +823,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q035. A patient with ichthyosis vulgaris has rough bumps around follicles on the upper arms and longstanding scaling. What related skin finding is being described?
-**Question ID:** ISB-M01-034 | **Difficulty:** Medium | **Topic:** Keratinization disorder | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-034
+**Difficulty:** Medium
+**Topic:** Keratinization disorder
+**Priority:** Important (editorial)
 - **A.** Cherry angiomas
 - **B.** Keratosis pilaris
 - **C.** Petechiae
@@ -742,7 +847,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q036. Which type of psoriasis commonly presents with numerous small drop-like scaly lesions?
-**Question ID:** ISB-M01-023 | **Difficulty:** Easy | **Topic:** Psoriasis | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-023
+**Difficulty:** Easy
+**Topic:** Psoriasis
+**Priority:** Important (editorial)
 - **A.** Guttate psoriasis
 - **B.** Nail psoriasis
 - **C.** Palmoplantar psoriasis
@@ -763,7 +871,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q037. A patient has recurrent tiny deeply seated itchy hand vesicles and no fever. A family member assumes blocked sweat glands are necessarily the cause. What is the appropriate explanation?
-**Question ID:** ISB-M01-032 | **Difficulty:** Medium | **Topic:** Eczema | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-032
+**Difficulty:** Medium
+**Topic:** Eczema
+**Priority:** Important (editorial)
 - **A.** Insufficient oral water intake is the sole cause
 - **B.** Deep hand vesicles invariably reflect blocked sweat ducts
 - **C.** This pattern always represents deep bacterial abscesses
@@ -784,7 +895,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q038. A patient has bilateral longstanding itchy lower-leg erythema, edema and hemosiderin staining. A new unilateral rapidly progressive painful area and fever appear. What is the most appropriate interpretation?
-**Question ID:** ISB-M01-038 | **Difficulty:** Difficult | **Topic:** Eczema | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-038
+**Difficulty:** Difficult
+**Topic:** Eczema
+**Priority:** Important (editorial)
 - **A.** Attribute the fever to stable bilateral venous hypertension
 - **B.** Treat as unchanged venous dermatitis without reassessing systemic signs
 - **C.** Suspect superimposed acute infection
@@ -805,7 +919,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q039. A patient with chronic venous eczema is being considered for therapeutic compression. Why should arterial supply be assessed first according to local protocol?
-**Question ID:** ISB-M01-033 | **Difficulty:** Medium | **Topic:** Eczema | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-033
+**Difficulty:** Medium
+**Topic:** Eczema
+**Priority:** Important (editorial)
 - **A.** Compression is intended only for facial rosacea
 - **B.** Compression always increases arterial flow regardless of disease
 - **C.** Arterial assessment diagnoses every skin allergy
@@ -826,7 +943,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q040. Which psoriasis variant has widespread sterile pustules and may cause significant systemic illness?
-**Question ID:** ISB-M01-028 | **Difficulty:** Easy | **Topic:** Inflammatory disease | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-028
+**Difficulty:** Easy
+**Topic:** Inflammatory disease
+**Priority:** Important (editorial)
 - **A.** Generalized pustular psoriasis
 - **B.** Localized nail psoriasis
 - **C.** Scalp dandruff
@@ -849,7 +969,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 ## Practice block 3
 
 ### Q041. What is the term for an inflammatory rash occurring in opposed skin surfaces where moisture and friction accumulate?
-**Question ID:** ISB-M01-045 | **Difficulty:** Easy | **Topic:** Fungal skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-045
+**Difficulty:** Easy
+**Topic:** Fungal skin infection
+**Priority:** Important (editorial)
 - **A.** Lentigo
 - **B.** Telangiectasia
 - **C.** Alopecia
@@ -870,7 +993,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q042. A patient has recurrent clinically confirmed candidal intertrigo despite repeated appropriate treatment. Which broader assessment is most pertinent to preventing recurrence?
-**Question ID:** ISB-M01-058 | **Difficulty:** Difficult | **Topic:** Fungal skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-058
+**Difficulty:** Difficult
+**Topic:** Fungal skin infection
+**Priority:** Important (editorial)
 - **A.** Maintain long-term steroid monotherapy without further evaluation
 - **B.** Repeat antibacterial treatment for each recurrence without reassessment
 - **C.** Assess moisture, friction and systemic risk factors
@@ -891,7 +1017,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q043. A longstanding plantar lesion has preserved skin lines over its surface and no typical punctate capillary dots on clinician examination. Why should the nurse avoid labeling it a wart solely because it is painful?
-**Question ID:** ISB-M01-059-R1 | **Difficulty:** Difficult | **Topic:** Viral skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-059-R1
+**Difficulty:** Difficult
+**Topic:** Viral skin infection
+**Priority:** Important (editorial)
 - **A.** A corn or callus can mimic a wart
 - **B.** Painful keratotic lesions always need immediate destructive therapy
 - **C.** Pain at a pressure site is specific for HPV
@@ -912,7 +1041,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q044. What is the name given to herpes simplex infection of a finger?
-**Question ID:** ISB-M01-047 | **Difficulty:** Easy | **Topic:** Viral skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-047
+**Difficulty:** Easy
+**Topic:** Viral skin infection
+**Priority:** Important (editorial)
 - **A.** Paronychia exclusively
 - **B.** Tinea unguium
 - **C.** Herpetic whitlow
@@ -933,7 +1065,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q045. A child with molluscum contagiosum attends school and has lesions on the arm. Which practical measure can reduce direct transmission without unnecessary exclusion?
-**Question ID:** ISB-M01-049 | **Difficulty:** Medium | **Topic:** Viral skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-049
+**Difficulty:** Medium
+**Topic:** Viral skin infection
+**Priority:** Important (editorial)
 - **A.** Cover exposed lesions and avoid sharing towels
 - **B.** Squeeze the central contents before class
 - **C.** Exclude the child until every lesion disappears regardless of policy
@@ -954,7 +1089,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q046. A patient with pitted keratolysis works in occlusive wet boots for long shifts. Which preventive advice addresses the promoting environment?
-**Question ID:** ISB-M01-052-R1 | **Difficulty:** Medium | **Topic:** Bacterial skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-052-R1
+**Difficulty:** Medium
+**Topic:** Bacterial skin infection
+**Priority:** Important (editorial)
 - **A.** Share occlusive work shoes to reduce footwear costs
 - **B.** Wear additional impermeable layers throughout the shift
 - **C.** Change damp socks and dry footwear
@@ -975,7 +1113,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q047. A patient with plantar warts asks why the lesions are sometimes covered before using a communal shower area. Which principle is relevant?
-**Question ID:** ISB-M01-055 | **Difficulty:** Medium | **Topic:** Viral skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-055
+**Difficulty:** Medium
+**Topic:** Viral skin infection
+**Priority:** Important (editorial)
 - **A.** Prevent airborne spread of respiratory viral particles
 - **B.** Reduce skin contact and shared-surface exposure
 - **C.** Replace all protective footwear with bare-foot exposure
@@ -996,7 +1137,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q048. What central surface feature is typical of a molluscum contagiosum papule?
-**Question ID:** ISB-M01-042 | **Difficulty:** Easy | **Topic:** Viral skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-042
+**Difficulty:** Easy
+**Topic:** Viral skin infection
+**Priority:** Important (editorial)
 - **A.** A thick silvery scale
 - **B.** Umbilication
 - **C.** A long linear fissure
@@ -1017,7 +1161,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q049. A patient successfully treated for pityriasis versicolor asks why lighter patches remain after the scale disappears. Which explanation is appropriate?
-**Question ID:** ISB-M01-053 | **Difficulty:** Medium | **Topic:** Fungal skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-053
+**Difficulty:** Medium
+**Topic:** Fungal skin infection
+**Priority:** Important (editorial)
 - **A.** Intentional ultraviolet burns are required for pigment recovery
 - **B.** Pigment recovery can lag behind clearance
 - **C.** Any remaining pigment difference establishes treatment failure
@@ -1038,7 +1185,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q050. A patient with persistent maceration at the corners of the mouth repeatedly licks the affected areas. Which contributing factor should assessment include?
-**Question ID:** ISB-M01-056-R1 | **Difficulty:** Medium | **Topic:** Fungal skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-056-R1
+**Difficulty:** Medium
+**Topic:** Fungal skin infection
+**Priority:** Important (editorial)
 - **A.** Prolonged saliva contact
 - **B.** Direct exposure to sunlight only
 - **C.** A wart on the opposite foot
@@ -1059,7 +1209,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q051. Which surface finding results from thrombosed tiny capillaries in some common warts?
-**Question ID:** ISB-M01-046-R1 | **Difficulty:** Easy | **Topic:** Viral skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-046-R1
+**Difficulty:** Easy
+**Topic:** Viral skin infection
+**Priority:** Important (editorial)
 - **A.** A clear central fluid pocket
 - **B.** Pinpoint dark dots
 - **C.** Uniform white nail plate
@@ -1080,7 +1233,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q052. A healthcare worker develops painful grouped vesicles on a finger after contact with oral secretions. A colleague suggests routine incision of the vesicles. Which response is safest?
-**Question ID:** ISB-M01-054 | **Difficulty:** Medium | **Topic:** Viral skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-054
+**Difficulty:** Medium
+**Topic:** Viral skin infection
+**Priority:** Important (editorial)
 - **A.** Exclude HSV solely because exposure occurred at work
 - **B.** Apply destructive wart treatment to active finger vesicles
 - **C.** Routinely incise grouped vesicles as bacterial abscesses
@@ -1101,7 +1257,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q053. A Wood lamp examination for suspected erythrasma is negative immediately after the affected fold was thoroughly washed. Why should a clinician avoid excluding the condition solely on this result?
-**Question ID:** ISB-M01-057 | **Difficulty:** Difficult | **Topic:** Bacterial skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-057
+**Difficulty:** Difficult
+**Topic:** Bacterial skin infection
+**Priority:** Important (editorial)
 - **A.** Water exposure permanently eliminates all corynebacterial infection
 - **B.** Fluorescence is unaffected by recent skin cleansing
 - **C.** Washing can remove fluorescent porphyrins
@@ -1122,7 +1281,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q054. A brown-red fold patch is suspected to be erythrasma. Which finding on Wood lamp examination can support the diagnosis?
-**Question ID:** ISB-M01-051 | **Difficulty:** Medium | **Topic:** Bacterial skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-051
+**Difficulty:** Medium
+**Topic:** Bacterial skin infection
+**Priority:** Important (editorial)
 - **A.** Only bright blue-white fluorescence of all skin
 - **B.** No visible light under any condition
 - **C.** Immediate green pus formation
@@ -1143,7 +1305,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q055. A patient develops seasonal recurrence of pityriasis versicolor even after complete clinical resolution with appropriate treatment. Which explanation best fits the organism's ecology?
-**Question ID:** ISB-M01-060-R1 | **Difficulty:** Difficult | **Topic:** Fungal skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-060-R1
+**Difficulty:** Difficult
+**Topic:** Fungal skin infection
+**Priority:** Important (editorial)
 - **A.** Persistent pigment always proves active yeast replication
 - **B.** Malassezia can overgrow from resident flora
 - **C.** Recurrence necessarily establishes resistance to every antifungal
@@ -1164,7 +1329,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q056. Which bacterial skin disorder produces multiple shallow pits on pressure-bearing areas of the sole and often unpleasant odor?
-**Question ID:** ISB-M01-048-R1 | **Difficulty:** Easy | **Topic:** Bacterial skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-048-R1
+**Difficulty:** Easy
+**Topic:** Bacterial skin infection
+**Priority:** Important (editorial)
 - **A.** Pitted keratolysis
 - **B.** Tinea capitis
 - **C.** Herpetic whitlow
@@ -1185,7 +1353,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q057. Which virus family causes molluscum contagiosum?
-**Question ID:** ISB-M01-041 | **Difficulty:** Easy | **Topic:** Viral skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-041
+**Difficulty:** Easy
+**Topic:** Viral skin infection
+**Priority:** Important (editorial)
 - **A.** Poxviridae
 - **B.** Papillomaviridae
 - **C.** Herpesviridae
@@ -1206,7 +1377,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q058. Which group of viruses causes ordinary cutaneous warts?
-**Question ID:** ISB-M01-043 | **Difficulty:** Easy | **Topic:** Viral skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-043
+**Difficulty:** Easy
+**Topic:** Viral skin infection
+**Priority:** Important (editorial)
 - **A.** Influenza viruses
 - **B.** Hepatitis A viruses
 - **C.** Human immunodeficiency viruses
@@ -1227,7 +1401,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q059. A patient with severe immune suppression develops numerous unusually large molluscum lesions across the face. What should the nurse recognize?
-**Question ID:** ISB-M01-050 | **Difficulty:** Medium | **Topic:** Viral skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-050
+**Difficulty:** Medium
+**Topic:** Viral skin infection
+**Priority:** Important (editorial)
 - **A.** Recommend home extraction of all lesions before clinical review
 - **B.** Classify any large facial molluscum lesion as bacterial sepsis
 - **C.** Large facial lesions exclude molluscum regardless of immune status
@@ -1248,7 +1425,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q060. Which bacterium is classically associated with erythrasma?
-**Question ID:** ISB-M01-044 | **Difficulty:** Easy | **Topic:** Bacterial skin infection | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-044
+**Difficulty:** Easy
+**Topic:** Bacterial skin infection
+**Priority:** Important (editorial)
 - **A.** Trichophyton rubrum
 - **B.** Candida albicans
 - **C.** Corynebacterium minutissimum
@@ -1271,7 +1451,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 ## Practice block 4
 
 ### Q061. A young adult has irregular patches of hair loss with hairs broken at differing lengths. The patient describes pulling hair during periods of tension. Which nursing approach is most appropriate?
-**Question ID:** ISB-M01-069 | **Difficulty:** Medium | **Topic:** Hair disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-069
+**Difficulty:** Medium
+**Topic:** Hair disorders
+**Priority:** Important (editorial)
 - **A.** Assess without judgment and arrange support
 - **B.** Recommend permanent removal of the remaining affected hair
 - **C.** Treat as scalp fungus without obtaining diagnostic assessment
@@ -1292,7 +1475,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q062. An older adult without a known metabolic history develops sudden extensive acanthosis nigricans with mucosal involvement and unexplained weight loss. What is the safest interpretation?
-**Question ID:** ISB-M01-080 | **Difficulty:** Difficult | **Topic:** Pigment disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-080
+**Difficulty:** Difficult
+**Topic:** Pigment disorders
+**Priority:** Important (editorial)
 - **A.** Assume uncomplicated insulin resistance regardless of rapid progression
 - **B.** Promptly evaluate for possible underlying malignancy
 - **C.** Use cosmetic treatment without evaluating the systemic symptoms
@@ -1313,7 +1499,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q063. A clinician compares obvious patchy hair pulling with spontaneous round patches of hair loss. Why can trichoscopy aid differentiation?
-**Question ID:** ISB-M01-078 | **Difficulty:** Difficult | **Topic:** Hair disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-078
+**Difficulty:** Difficult
+**Topic:** Hair disorders
+**Priority:** Important (editorial)
 - **A.** Identify distinctive hair-shaft and follicular features
 - **B.** Establish psychiatric diagnosis independently of clinical history
 - **C.** Confirm that follicular recovery will occur after any treatment
@@ -1334,7 +1523,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q064. A longstanding facial pigmented patch diagnosed as lentigo maligna develops a new raised firm area. What change is particularly important to communicate?
-**Question ID:** ISB-M01-075 | **Difficulty:** Medium | **Topic:** Skin tumors | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-075
+**Difficulty:** Medium
+**Topic:** Skin tumors
+**Priority:** Important (editorial)
 - **A.** Possible invasive transformation requiring specialist assessment
 - **B.** Pigment alone proves the lesion is a wart
 - **C.** The patch should be removed at home
@@ -1355,7 +1547,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q065. Which term describes melanoma in situ classically arising on chronically sun-damaged skin as a slowly enlarging irregular pigmented patch?
-**Question ID:** ISB-M01-068 | **Difficulty:** Easy | **Topic:** Skin tumors | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-068
+**Difficulty:** Easy
+**Topic:** Skin tumors
+**Priority:** Important (editorial)
 - **A.** Cherry angioma
 - **B.** Dermatofibroma
 - **C.** Miliaria rubra
@@ -1376,7 +1571,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q066. Which term describes a group of inherited conditions in which melanin synthesis is reduced in the skin and eyes?
-**Question ID:** ISB-M01-066 | **Difficulty:** Easy | **Topic:** Pigment disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-066
+**Difficulty:** Easy
+**Topic:** Pigment disorders
+**Priority:** Important (editorial)
 - **A.** Oculocutaneous albinism
 - **B.** Pityriasis rosea
 - **C.** Erythrasma
@@ -1397,7 +1595,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q067. Microscopy of a fragile hair shaft shows recurring constrictions with normal-thickness nodes between them. Which structural disorder is suggested?
-**Question ID:** ISB-M01-070-R1 | **Difficulty:** Medium | **Topic:** Hair disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-070-R1
+**Difficulty:** Medium
+**Topic:** Hair disorders
+**Priority:** Important (editorial)
 - **A.** Telogen effluvium
 - **B.** Trichotillomania
 - **C.** Alopecia totalis
@@ -1418,7 +1619,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q068. What is the descriptive term for a spoon-shaped concave nail plate?
-**Question ID:** ISB-M01-063 | **Difficulty:** Easy | **Topic:** Nail disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-063
+**Difficulty:** Easy
+**Topic:** Nail disorders
+**Priority:** Important (editorial)
 - **A.** Melanonychia
 - **B.** Koilonychia
 - **C.** Onychomadesis
@@ -1439,7 +1643,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q069. Which term refers to white discoloration of the nail plate?
-**Question ID:** ISB-M01-064 | **Difficulty:** Easy | **Topic:** Nail disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-064
+**Difficulty:** Easy
+**Topic:** Nail disorders
+**Priority:** Important (editorial)
 - **A.** Pachyonychia
 - **B.** Onycholysis
 - **C.** Leukonychia
@@ -1460,7 +1667,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q070. A melanoma pathology report mentions ulceration over the invasive tumor. Why should this information accompany Breslow thickness in clinical review?
-**Question ID:** ISB-M01-074-R1 | **Difficulty:** Medium | **Topic:** Skin tumors | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-074-R1
+**Difficulty:** Medium
+**Topic:** Skin tumors
+**Priority:** Important (editorial)
 - **A.** Ulceration proves all tumor cells have disappeared
 - **B.** Ulceration replaces all thickness measurements
 - **C.** Ulceration is a separate pathological staging feature
@@ -1481,7 +1691,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q071. Several nails develop superficial white longitudinal streaks that the clinician identifies as nail plate rather than nail bed changes. As the plates grow normally, what change helps support this localization?
-**Question ID:** ISB-M01-077-R1 | **Difficulty:** Difficult | **Topic:** Nail disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-077-R1
+**Difficulty:** Difficult
+**Topic:** Nail disorders
+**Priority:** Important (editorial)
 - **A.** The marks travel proximally into the matrix immediately
 - **B.** The marks progress distally with nail plate growth
 - **C.** Every mark disappears on raising the arm
@@ -1502,7 +1715,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q072. A student with oculocutaneous albinism experiences glare and difficulty seeing distant detail. Which supportive accommodation is appropriate?
-**Question ID:** ISB-M01-073 | **Difficulty:** Medium | **Topic:** Pigment disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-073
+**Difficulty:** Medium
+**Topic:** Pigment disorders
+**Priority:** Important (editorial)
 - **A.** Assume normal vision because eyes are clear looking
 - **B.** Avoid all education requiring reading
 - **C.** Coordinate low-vision assessment and visual accommodations
@@ -1523,7 +1739,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q073. A diagnostic melanoma specimen is transected at its deep margin and the report gives a minimum observed Breslow thickness. Why may that value underestimate true thickness?
-**Question ID:** ISB-M01-079 | **Difficulty:** Difficult | **Topic:** Skin tumors | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-079
+**Difficulty:** Difficult
+**Topic:** Skin tumors
+**Priority:** Important (editorial)
 - **A.** A positive deep margin excludes residual invasive tumor
 - **B.** The deepest invasive cells may not be sampled
 - **C.** Horizontal diameter gives the exact missing depth of invasion
@@ -1544,7 +1763,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q074. What is the term for proximal separation and shedding of a nail plate following interruption of nail matrix growth?
-**Question ID:** ISB-M01-065 | **Difficulty:** Easy | **Topic:** Nail disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-065
+**Difficulty:** Easy
+**Topic:** Nail disorders
+**Priority:** Important (editorial)
 - **A.** Paronychia
 - **B.** Onychophagia
 - **C.** Koilonychia
@@ -1565,7 +1787,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q075. What is the name of the vertical measurement from the epidermal granular layer to the deepest invasive melanoma cells in standard pathology reporting?
-**Question ID:** ISB-M01-067 | **Difficulty:** Easy | **Topic:** Skin tumors | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-067
+**Difficulty:** Easy
+**Topic:** Skin tumors
+**Priority:** Important (editorial)
 - **A.** Breslow thickness
 - **B.** Rule of Nines
 - **C.** Glasgow Coma Scale
@@ -1586,7 +1811,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q076. Which term describes hair pulling that repeatedly results in hair loss?
-**Question ID:** ISB-M01-061 | **Difficulty:** Easy | **Topic:** Hair disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-061
+**Difficulty:** Easy
+**Topic:** Hair disorders
+**Priority:** Important (editorial)
 - **A.** Trichomycosis
 - **B.** Hirsutism
 - **C.** Hypertrichosis
@@ -1607,7 +1835,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q077. Which term describes brittle hair with characteristic nodal fractures along the hair shaft?
-**Question ID:** ISB-M01-062 | **Difficulty:** Easy | **Topic:** Hair disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-062
+**Difficulty:** Easy
+**Topic:** Hair disorders
+**Priority:** Important (editorial)
 - **A.** Onycholysis
 - **B.** Poliosis
 - **C.** Trichorrhexis nodosa
@@ -1628,7 +1859,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q078. A patient has round white spots in several fingernails after repeated minor manicure trauma. Which interpretation is most reasonable?
-**Question ID:** ISB-M01-071 | **Difficulty:** Medium | **Topic:** Nail disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-071
+**Difficulty:** Medium
+**Topic:** Nail disorders
+**Priority:** Important (editorial)
 - **A.** White discoloration of any type confirms fungal nail disease
 - **B.** Minor matrix trauma can cause leukonychia
 - **C.** Multiple white spots establish malignant change in the nail
@@ -1649,7 +1883,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q079. A patient has a persistent split along the nail plate and reports picking at the proximal nail fold. Which examination focus is particularly relevant?
-**Question ID:** ISB-M01-072 | **Difficulty:** Medium | **Topic:** Nail disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-072
+**Difficulty:** Medium
+**Topic:** Nail disorders
+**Priority:** Important (editorial)
 - **A.** Assess only peripheral arterial pulses without inspecting the nail
 - **B.** Focus solely on the color of terminal scalp hairs
 - **C.** Assess trauma at the matrix and fold
@@ -1670,7 +1907,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q080. A patient has symmetrical dark velvety thickening of the posterior neck and axillae. Which associated health factor deserves review when acanthosis nigricans is suspected?
-**Question ID:** ISB-M01-076 | **Difficulty:** Medium | **Topic:** Pigment disorders | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-076
+**Difficulty:** Medium
+**Topic:** Pigment disorders
+**Priority:** Important (editorial)
 - **A.** Only airborne allergy
 - **B.** Routine bacterial culture in every case
 - **C.** Only the color of clothing
@@ -1693,7 +1933,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 ## Practice block 5
 
 ### Q081. A burn survivor can complete exercises during therapy but has difficulty maintaining the program on days of work. Which approach supports continuity?
-**Question ID:** ISB-M01-095-R1 | **Difficulty:** Medium | **Topic:** Burn rehabilitation | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-095-R1
+**Difficulty:** Medium
+**Topic:** Burn rehabilitation
+**Priority:** Important (editorial)
 - **A.** Double unsupervised weekend exercise to compensate for all missed activity
 - **B.** Require unchanged timing despite conflicting work demands
 - **C.** Stop structured rehabilitation on every working day
@@ -1714,7 +1957,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q082. Which type of electrical injury refers to heat exposure from an electrical discharge without necessarily having current pass through the person's body?
-**Question ID:** ISB-M01-088-R1 | **Difficulty:** Easy | **Topic:** Burn mechanism | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-088-R1
+**Difficulty:** Easy
+**Topic:** Burn mechanism
+**Priority:** Important (editorial)
 - **A.** Cold injury
 - **B.** Scald burn
 - **C.** Arc flash burn
@@ -1735,7 +1981,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q083. A nurse is preparing education for a household where a young child has suffered a hot-liquid spill. Which prevention strategy targets the mechanism?
-**Question ID:** ISB-M01-092 | **Difficulty:** Medium | **Topic:** Burn safety | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-092
+**Difficulty:** Medium
+**Topic:** Burn safety
+**Priority:** Important (editorial)
 - **A.** Leave hot cups at the edge of countertops
 - **B.** Keep hot liquids beyond children's reach
 - **C.** Store hot vessels next to the child's seating area
@@ -1756,7 +2005,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q084. Under the ABA burn referral framework, which age group may benefit from burn-center referral because of age-specific care needs even for comparatively small burns?
-**Question ID:** ISB-M01-084 | **Difficulty:** Easy | **Topic:** Burn referral | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-084
+**Difficulty:** Easy
+**Topic:** Burn referral
+**Priority:** Important (editorial)
 - **A.** Only adults with previous diabetes
 - **B.** Only adults older than 90 years
 - **C.** Children
@@ -1777,7 +2029,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q085. A severely burned patient has a positive cumulative fluid balance while serum hematocrit decreases after resuscitation. Which effect can contribute without proving hemorrhage?
-**Question ID:** ISB-M01-096-R1 | **Difficulty:** Medium | **Topic:** Burn physiology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-096-R1
+**Difficulty:** Medium
+**Topic:** Burn physiology
+**Priority:** Important (editorial)
 - **A.** Hemodilution from intravascular fluid replacement
 - **B.** Conversion of hemoglobin into skin melanin
 - **C.** A normal hematocrit excludes fluid shifts
@@ -1798,7 +2053,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q086. Which Jackson burn zone is characterized by increased blood flow and generally the least severe tissue injury?
-**Question ID:** ISB-M01-082 | **Difficulty:** Easy | **Topic:** Burn pathology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-082
+**Difficulty:** Easy
+**Topic:** Burn pathology
+**Priority:** Important (editorial)
 - **A.** Zone of coagulation
 - **B.** Zone of hyperemia
 - **C.** Zone of stasis
@@ -1819,7 +2077,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q087. A patient has a small burn plus a major associated traumatic injury that requires immediate stabilization. Which coordinated approach is consistent with referral guidance?
-**Question ID:** ISB-M01-098 | **Difficulty:** Difficult | **Topic:** Burn referral | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-098
+**Difficulty:** Difficult
+**Topic:** Burn referral
+**Priority:** Important (editorial)
 - **A.** Delay all trauma care until burn photographs are accepted
 - **B.** Ignore the burn entirely because trauma is present
 - **C.** Arrange transfer without any communication about the injuries
@@ -1840,7 +2101,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q088. Which zone in the traditional burn model is most described as potentially salvageable but vulnerable to progression?
-**Question ID:** ISB-M01-083 | **Difficulty:** Easy | **Topic:** Burn pathology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-083
+**Difficulty:** Easy
+**Topic:** Burn pathology
+**Priority:** Important (editorial)
 - **A.** Zone of stasis
 - **B.** Normal remote skin
 - **C.** Zone of coagulation
@@ -1861,7 +2125,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q089. A burn survivor reports that frequent nighttime awakenings began during hospitalization and are now impairing daytime therapy. Which assessment supports care planning?
-**Question ID:** ISB-M01-094-R1 | **Difficulty:** Medium | **Topic:** Burn rehabilitation | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-094-R1
+**Difficulty:** Medium
+**Topic:** Burn rehabilitation
+**Priority:** Important (editorial)
 - **A.** Only the number of hospital visitors
 - **B.** Review sleep timing, pain, itching and trauma-related symptoms
 - **C.** Only the total area of original burned skin
@@ -1882,7 +2149,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q090. What name describes the tissue response in severe burns in which skeletal muscle proteins are broken down to supply metabolic substrates?
-**Question ID:** ISB-M01-085-R1 | **Difficulty:** Easy | **Topic:** Burn pathology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-085-R1
+**Difficulty:** Easy
+**Topic:** Burn pathology
+**Priority:** Important (editorial)
 - **A.** Catabolism
 - **B.** Hemostasis
 - **C.** Erythropoiesis
@@ -1903,7 +2173,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q091. A patient with an apparently minor low-voltage electrical burn is being evaluated under the ABA referral guidance. Which principle is appropriate?
-**Question ID:** ISB-M01-091 | **Difficulty:** Medium | **Topic:** Burn mechanism | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-091
+**Difficulty:** Medium
+**Topic:** Burn mechanism
+**Priority:** Important (editorial)
 - **A.** Low voltage always eliminates delayed complications
 - **B.** Only visible skin damage matters
 - **C.** All low-voltage patients necessarily need immediate transfer regardless of context
@@ -1924,7 +2197,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q092. A major burn patient experiences persistent high blood glucose during the metabolic stress response despite no prior diabetes diagnosis. Which mechanism may contribute?
-**Question ID:** ISB-M01-093-R1 | **Difficulty:** Medium | **Topic:** Burn physiology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-093-R1
+**Difficulty:** Medium
+**Topic:** Burn physiology
+**Priority:** Important (editorial)
 - **A.** Complete absence of hepatic glucose production
 - **B.** Loss of all carbohydrate absorption necessarily
 - **C.** All high glucose proves pre-existing type 1 diabetes
@@ -1945,7 +2221,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q093. A patient recovering from a major burn has stable weight but measurable loss of muscle mass and increasing edema. Why may scale weight underestimate nutritional decline?
-**Question ID:** ISB-M01-100 | **Difficulty:** Difficult | **Topic:** Burn physiology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-100
+**Difficulty:** Difficult
+**Topic:** Burn physiology
+**Priority:** Important (editorial)
 - **A.** Unchanged body weight proves muscle mass is preserved
 - **B.** Edema is always additional muscle protein
 - **C.** Weight is unrelated to all fluid changes
@@ -1966,7 +2245,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q094. What is the surgical term for releasing constricting circumferential burn eschar by incising the rigid damaged skin layer?
-**Question ID:** ISB-M01-087-R1 | **Difficulty:** Easy | **Topic:** Burn procedures | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-087-R1
+**Difficulty:** Easy
+**Topic:** Burn procedures
+**Priority:** Important (editorial)
 - **A.** Dermabrasion
 - **B.** Fistulectomy
 - **C.** Escharotomy
@@ -1987,7 +2269,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q095. A burn patient in a later hypermetabolic phase has increased cardiac output and low systemic vascular resistance compared with preinjury status. Which interpretation fits the circulatory response described?
-**Question ID:** ISB-M01-099-R1 | **Difficulty:** Difficult | **Topic:** Burn physiology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-099-R1
+**Difficulty:** Difficult
+**Topic:** Burn physiology
+**Priority:** Important (editorial)
 - **A.** A pure isolated pulmonary valve obstruction necessarily
 - **B.** A hyperdynamic stress response
 - **C.** The initial hypovolemic phase is unchanged by time
@@ -2008,7 +2293,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q096. Which mechanism category applies to a tissue injury caused by a caustic alkali splash?
-**Question ID:** ISB-M01-086-R1 | **Difficulty:** Easy | **Topic:** Burn mechanism | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-086-R1
+**Difficulty:** Easy
+**Topic:** Burn mechanism
+**Priority:** Important (editorial)
 - **A.** Electrical burn
 - **B.** Scald
 - **C.** Chemical burn
@@ -2029,7 +2317,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q097. An adult with several relatively small burns has pain that remains poorly controlled despite initial clinician-directed care. Which ABA referral principle is relevant?
-**Question ID:** ISB-M01-090 | **Difficulty:** Medium | **Topic:** Burn referral | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-090
+**Difficulty:** Medium
+**Topic:** Burn referral
+**Priority:** Important (editorial)
 - **A.** Poor pain control supports burn-center consultation
 - **B.** Severe pain confirms superficial injury and excludes specialist care
 - **C.** Independently increase the opioid regimen before further assessment
@@ -2050,7 +2341,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q098. During early resuscitation of a major burn, why may a rising hematocrit coexist with reduced effective circulating volume?
-**Question ID:** ISB-M01-089-R1 | **Difficulty:** Medium | **Topic:** Burn physiology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-089-R1
+**Difficulty:** Medium
+**Topic:** Burn physiology
+**Priority:** Important (editorial)
 - **A.** Hemoconcentration always indicates fluid overload
 - **B.** New red blood cells are instantly made in large numbers
 - **C.** Plasma leakage can concentrate circulating red cells
@@ -2071,7 +2365,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q099. An adult with a large burn undergoes repeated operations and prolonged critical illness. Hemoglobin gradually falls despite no single massive hemorrhagic event. Which explanation should the nurse recognize?
-**Question ID:** ISB-M01-097-R1 | **Difficulty:** Difficult | **Topic:** Burn physiology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-097-R1
+**Difficulty:** Difficult
+**Topic:** Burn physiology
+**Priority:** Important (editorial)
 - **A.** Every gradual decline establishes one massive arterial hemorrhage
 - **B.** Cumulative losses and inflammation can contribute
 - **C.** Hemoglobin decline proves increased effective red-cell production
@@ -2092,7 +2389,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q100. In the traditional Jackson model, which region lies at the center of a thermal burn and contains the most irreversibly damaged tissue?
-**Question ID:** ISB-M01-081 | **Difficulty:** Easy | **Topic:** Burn pathology | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-081
+**Difficulty:** Easy
+**Topic:** Burn pathology
+**Priority:** Important (editorial)
 - **A.** Zone of coagulation
 - **B.** Zone of hyperemia
 - **C.** Unaffected distant skin
@@ -2115,7 +2415,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 ## Practice block 6
 
 ### Q101. A patient on prescribed dapsone reports new bluish discoloration and breathlessness despite no known prior cardiopulmonary disease. What medication-specific toxicity should be considered during urgent assessment?
-**Question ID:** ISB-M01-110-R1 | **Difficulty:** Medium | **Topic:** Autoimmune blistering disease | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-110-R1
+**Difficulty:** Medium
+**Topic:** Autoimmune blistering disease
+**Priority:** Important (editorial)
 - **A.** Methemoglobinemia
 - **B.** Onychomycosis
 - **C.** A harmless expected increase in melanin
@@ -2136,7 +2439,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q102. A patient reports that an identical round dusky patch recurs at one site after taking the same nonprescription drug and leaves dark discoloration. Which history should the nurse document?
-**Question ID:** ISB-M01-112 | **Difficulty:** Medium | **Topic:** Drug eruption | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-112
+**Difficulty:** Medium
+**Topic:** Drug eruption
+**Priority:** Important (editorial)
 - **A.** Record food intake without documenting the implicated medicine
 - **B.** Document the patient's clothing size rather than repeated site
 - **C.** Rule out medication exposure despite recurrence after the same agent
@@ -2157,7 +2463,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q103. A patient with suspected fixed drug eruption asks to take the implicated medicine once more at home to confirm the diagnosis. Which counseling is most appropriate?
-**Question ID:** ISB-M01-119 | **Difficulty:** Difficult | **Topic:** Drug eruption | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-119
+**Difficulty:** Difficult
+**Topic:** Drug eruption
+**Priority:** Important (editorial)
 - **A.** Re-expose at the same dose because recurrence is always mild
 - **B.** Remove prior reaction information from the medication record
 - **C.** Avoid unsupervised rechallenge and seek clinician review
@@ -2178,7 +2487,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q104. A patient has recurrent erythema multiforme episodes following herpes labialis. Which trigger association should be discussed with the clinician?
-**Question ID:** ISB-M01-113 | **Difficulty:** Medium | **Topic:** Reactive dermatosis | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-113
+**Difficulty:** Medium
+**Topic:** Reactive dermatosis
+**Priority:** Important (editorial)
 - **A.** Herpes simplex infection can precipitate erythema multiforme
 - **B.** Herpes simplex is always absent in erythema multiforme
 - **C.** Every target lesion is an insect bite
@@ -2199,7 +2511,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q105. Which autoimmune skin condition classically produces intensely itchy grouped vesicles associated with gluten-sensitive enteropathy?
-**Question ID:** ISB-M01-101 | **Difficulty:** Easy | **Topic:** Autoimmune blistering disease | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-101
+**Difficulty:** Easy
+**Topic:** Autoimmune blistering disease
+**Priority:** Important (editorial)
 - **A.** Dermatitis herpetiformis
 - **B.** Molluscum contagiosum
 - **C.** Erythrasma
@@ -2220,7 +2535,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q106. Which immunoglobulin class is characteristically deposited in a granular pattern in dermatitis herpetiformis?
-**Question ID:** ISB-M01-102 | **Difficulty:** Easy | **Topic:** Autoimmune blistering disease | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-102
+**Difficulty:** Easy
+**Topic:** Autoimmune blistering disease
+**Priority:** Important (editorial)
 - **A.** IgD alone
 - **B.** IgA
 - **C.** IgE only
@@ -2241,7 +2559,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q107. What is the name of the technique that uses fluorescent antibodies to demonstrate immune deposits already present in a skin biopsy?
-**Question ID:** ISB-M01-107 | **Difficulty:** Easy | **Topic:** Dermatological diagnostics | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-107
+**Difficulty:** Easy
+**Topic:** Dermatological diagnostics
+**Priority:** Important (editorial)
 - **A.** Patch testing
 - **B.** Wood lamp examination
 - **C.** Direct immunofluorescence
@@ -2262,7 +2583,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q108. Which lesion shape is classically described in erythema multiforme?
-**Question ID:** ISB-M01-106 | **Difficulty:** Easy | **Topic:** Reactive dermatosis | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-106
+**Difficulty:** Easy
+**Topic:** Reactive dermatosis
+**Priority:** Important (editorial)
 - **A.** Uniform brown facial patch
 - **B.** Linear nail groove
 - **C.** Target lesion
@@ -2283,7 +2607,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q109. Which term describes a drug-related skin lesion that characteristically recurs at the same site upon re-exposure?
-**Question ID:** ISB-M01-105 | **Difficulty:** Easy | **Topic:** Drug eruption | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-105
+**Difficulty:** Easy
+**Topic:** Drug eruption
+**Priority:** Important (editorial)
 - **A.** Miliaria
 - **B.** Contact urticaria
 - **C.** Erythema nodosum
@@ -2304,7 +2631,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q110. A clinician requests direct immunofluorescence for suspected dermatitis herpetiformis. Why may normal-appearing perilesional skin be preferred over the center of a heavily excoriated blister?
-**Question ID:** ISB-M01-117-R1 | **Difficulty:** Difficult | **Topic:** Autoimmune blistering disease | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-117-R1
+**Difficulty:** Difficult
+**Topic:** Autoimmune blistering disease
+**Priority:** Important (editorial)
 - **A.** Uninvolved-looking perilesional tissue cannot contain deposited antibodies
 - **B.** Biopsy site is chosen to maximize routine bacterial culture
 - **C.** The center of an excoriated blister is always optimal for DIF
@@ -2325,7 +2655,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q111. Which blood-cell abnormality is included in the name DRESS syndrome?
-**Question ID:** ISB-M01-104 | **Difficulty:** Easy | **Topic:** Drug eruption | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-104
+**Difficulty:** Easy
+**Topic:** Drug eruption
+**Priority:** Important (editorial)
 - **A.** Basophilia
 - **B.** Eosinophilia
 - **C.** Thrombocytosis
@@ -2346,7 +2679,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q112. For an autoimmune blistering disease, the dermatologist requests a separate specimen for direct immunofluorescence with specified transport medium. What should the collecting nurse do?
-**Question ID:** ISB-M01-114 | **Difficulty:** Medium | **Topic:** Dermatological diagnostics | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-114
+**Difficulty:** Medium
+**Topic:** Dermatological diagnostics
+**Priority:** Important (editorial)
 - **A.** Put every specimen into routine formalin regardless of DIF request
 - **B.** Combine specimen labels without preserving their separate test destinations
 - **C.** Follow the dedicated specimen transport protocol
@@ -2367,7 +2703,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q113. A clinician identifies raised typical three-zone targets in an acrally distributed eruption, whereas another eruption has flat atypical targets and widespread epidermal pain after medication exposure. Which distinction is appropriate?
-**Question ID:** ISB-M01-120-R1 | **Difficulty:** Difficult | **Topic:** Reactive dermatosis | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-120-R1
+**Difficulty:** Difficult
+**Topic:** Reactive dermatosis
+**Priority:** Important (editorial)
 - **A.** Use morphology, distribution and drug history
 - **B.** Treat the painful widespread eruption as benign localized contact irritation
 - **C.** Classify both as uncomplicated erythema multiforme regardless of symptoms
@@ -2388,7 +2727,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q114. A patient develops fever, widespread rash and facial edema several weeks after starting a new medication. Which associated assessment is particularly important if DRESS is suspected?
-**Question ID:** ISB-M01-111 | **Difficulty:** Medium | **Topic:** Drug eruption | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-111
+**Difficulty:** Medium
+**Topic:** Drug eruption
+**Priority:** Important (editorial)
 - **A.** Blood counts and evidence of internal organ involvement
 - **B.** Only measuring the size of one papule
 - **C.** Assuming no illness if there are no blisters
@@ -2409,7 +2751,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q115. A patient with suspected DRESS improves visibly after clinician-directed withdrawal of the suspected drug but develops new fatigue and abnormal liver tests during follow-up. Which interpretation is safest?
-**Question ID:** ISB-M01-118 | **Difficulty:** Difficult | **Topic:** Drug eruption | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-118
+**Difficulty:** Difficult
+**Topic:** Drug eruption
+**Priority:** Important (editorial)
 - **A.** Only cosmetic treatment is required now
 - **B.** Restart the suspected medication to test causation at home
 - **C.** Systemic organ involvement can evolve despite improving skin findings
@@ -2430,7 +2775,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q116. A patient with confirmed dermatitis herpetiformis asks whether a gluten-free dietary plan is relevant even without obvious diarrhea. Which explanation is appropriate?
-**Question ID:** ISB-M01-109 | **Difficulty:** Medium | **Topic:** Autoimmune blistering disease | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-109
+**Difficulty:** Medium
+**Topic:** Autoimmune blistering disease
+**Priority:** Important (editorial)
 - **A.** All dermatological conditions require a permanent grain-free diet
 - **B.** Gluten elimination treats every autoimmune blistering disorder
 - **C.** Absence of diarrhea excludes celiac-associated skin disease
@@ -2451,7 +2799,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q117. A patient with confirmed linear IgA bullous disease develops a new eruption shortly after starting vancomycin. Which aspect of the history is relevant?
-**Question ID:** ISB-M01-116 | **Difficulty:** Medium | **Topic:** Autoimmune blistering disease | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-116
+**Difficulty:** Medium
+**Topic:** Autoimmune blistering disease
+**Priority:** Important (editorial)
 - **A.** All blisters identify bacterial cellulitis
 - **B.** Vancomycin is a recognized drug trigger worth clinician review
 - **C.** The medicine must be restarted independently at higher dose
@@ -2472,7 +2823,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q118. Which immunofluorescence pattern is characteristic of linear IgA bullous disease?
-**Question ID:** ISB-M01-103 | **Difficulty:** Easy | **Topic:** Autoimmune blistering disease | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-103
+**Difficulty:** Easy
+**Topic:** Autoimmune blistering disease
+**Priority:** Important (editorial)
 - **A.** No immune deposits in all cases
 - **B.** Linear IgA along the basement membrane zone
 - **C.** Diffuse IgE inside red blood cells
@@ -2493,7 +2847,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q119. A clinician is deciding between a superficial shave and a deeper biopsy for an inflammatory disorder suspected to involve subcutaneous fat. Which factor is crucial to communicate?
-**Question ID:** ISB-M01-115-R1 | **Difficulty:** Medium | **Topic:** Dermatological diagnostics | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-115-R1
+**Difficulty:** Medium
+**Topic:** Dermatological diagnostics
+**Priority:** Important (editorial)
 - **A.** Assume all superficial shaves reliably include subcutaneous adipose tissue
 - **B.** Match specimen depth to suspected fat involvement
 - **C.** Determine depth only from the transport container color
@@ -2514,7 +2871,10 @@ Original-exclusive whole-chapter staff nurse preparation, study-ready and unatte
 </details>
 
 ### Q120. Which biopsy instrument removes a small cylindrical piece of skin?
-**Question ID:** ISB-M01-108 | **Difficulty:** Easy | **Topic:** Dermatological diagnostics | **Priority:** Important (editorial)
+**Question ID:** ISB-M01-108
+**Difficulty:** Easy
+**Topic:** Dermatological diagnostics
+**Priority:** Important (editorial)
 - **A.** Wood lamp
 - **B.** Dermatoscope
 - **C.** Tourniquet
