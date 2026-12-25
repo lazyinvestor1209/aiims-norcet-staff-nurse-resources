@@ -2303,23 +2303,23 @@ Study-ready, original-exclusive nursing exam-style practice for NORCET and staff
 **YouTube MCQ practice:** Exact item playback and timestamps not verified; see evidence and selection register.
 </details>
 
-### Q110. A village leader agrees to permit a low-risk nursing interview study in the community. Adult participants can decide for themselves, and no consent waiver has been approved. What is still needed before interviewing each participant?
-**Question ID:** NRS-M02-115 | **Difficulty:** Medium | **Topic:** Gatekeeper versus individual consent | **Priority:** Important (editorial)
-- **A.** Approval from another village leader only
-- **B.** A signature from the investigator on behalf of each resident
-- **C.** Automatic interview enrolment for every household
-- **D.** The individual's voluntary informed consent
+### Q110. A research ethics committee member helped design the proposal now being reviewed. Under ICMR 2017 ethical review procedures, how should the committee handle that member's conflict of interest?
+**Question ID:** NRS-M02-115-R1 | **Difficulty:** Medium | **Topic:** Ethics committee reviewer conflict | **Priority:** Important (editorial)
+- **A.** Allow the member to chair the discussion after disclosing the conflict
+- **B.** Count the member toward quorum even while absent from the deliberation
+- **C.** Permit participation in deliberation if the final vote is anonymous
+- **D.** Record the conflict, require withdrawal during review and recheck quorum
 <details><summary>Answer and explanation</summary>
 
-**Correct: D. The individual's voluntary informed consent**
-- **A.** Incorrect: Another gatekeeper's approval does not replace an individual's decision.
-- **B.** Incorrect: An investigator cannot sign as the participant merely because the community permits research.
-- **C.** Incorrect: Community permission does not make participation compulsory.
-- **D.** Correct: Gatekeeper permission supports access, while capable individuals still decide whether to participate.
+**Correct: D. Record the conflict, require withdrawal during review and recheck quorum**
+- **A.** Incorrect: Disclosure alone does not remove the conflict; a conflicted member should not lead the review.
+- **B.** Incorrect: Quorum must be checked again when the conflicted member leaves.
+- **C.** Incorrect: An anonymous vote does not justify participation in the conflicted deliberation.
+- **D.** Correct: The member's conflict and withdrawal should be documented, and quorum confirmed before proceeding.
 
-**Exam clue:** Community agreement is not a substitute for individual informed consent in this situation.
+**Exam clue:** An independent review requires both conflict disclosure and exclusion from deliberation on that proposal.
 
-**Academic reference:** [Direct methodology or guideline source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf#page=70)
+**Academic reference:** [Direct methodology or guideline source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf#page=56)
 
 **YouTube MCQ practice:** Exact item playback and timestamps not verified; see evidence and selection register.
 </details>
