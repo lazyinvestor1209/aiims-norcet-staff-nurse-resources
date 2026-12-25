@@ -1,5 +1,12 @@
 ---
 
+## Binding learner language override — 25 December 2026
+
+The learner now directs that all new explanations use simple, beginner-friendly **plain English, not Hinglish**. This immediately supersedes every earlier Roman Hindi/Hinglish language instruction in this file, the other canonical skill and repository teaching guidance. Use complete, natural English sentences as a friendly nursing teacher would speak. Define unfamiliar medical terms, explain clinical mechanisms and relevant precautions, and explain the correct answer and each of the three distractors individually. Preserve the established quality, priority, evidence, hidden-answer, no-semicolon, clinical-validation and publication rules. Do not change the existing English stems, answer options, answer keys, stable IDs, difficulty, source metadata or learner history merely to translate explanations.
+
+The learner also explicitly requests retrospective conversion of existing Hinglish explanations to simple English. Work systematically through active learner-facing content (including concepts, revisions and question rationales), in bounded owner-coordinated batches. Record exact reviewed file and question IDs and verify that translation-only changes preserve their clinical meaning and scoreable identity. Retain archived original draft bytes and unresolved clinical holds; translate selected publishable versions before release. Do not claim a chapter is fully converted until its active content has been reviewed. Translation-only changes add zero unique MCQs to the 40,000 target. Continue nursing mock and source-verified nursing practice publication and do not upload new General Knowledge and Aptitude content until nursing subjects are complete.
+
+
 **Binding learner rule (30 November 2026):** Before every nursing topic, MCQ, mock or PYQ batch, search all five named channels (Nursing Wallah by PW, Utkarsh Nursing Classes, NPrep Nursing Classes, Adda247 Nursing and Vijay Education) plus relevant additional institutes. Follow `.github/MANDATORY-COACHING-CHANNEL-RESEARCH.md` for mandatory provider-by-topic search logs, individual question mapping, verified direct video links and explicit gaps. Applies to all jobs and retrospective coverage. This does not change current work allocation or release gates.
 
 name: norcet-staff-nurse-github-publisher

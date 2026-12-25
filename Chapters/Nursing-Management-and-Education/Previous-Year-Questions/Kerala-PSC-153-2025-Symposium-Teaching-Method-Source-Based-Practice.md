@@ -11,13 +11,13 @@
 - **B.** Panel discussion organized mainly as a conversation
 - **C.** Return demonstration by individual learners
 - **D.** Role enactment exercise
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Symposium**
-- **A.** Sahi: Symposium mein planned speakers common theme ke distinct aspects prepared sequential presentations mein address karte hain; chair coordination and discussion may follow.
-- **B.** Galat: Panel discussion primarily panelists ke interactive exchange of views par based hoti hai, unlike mainly sequential prepared talks.
-- **C.** Galat: Return demonstration involves learners demonstrating an observed skill so performance can be assessed; this is expert presentation format.
-- **D.** Galat: Role enactment mein participants assigned roles portray karte hain; experts' prepared educational contributions alag method hain.
+- **A.** Correct: A symposium consists of prepared talks by speakers who each address a different part of a shared topic. A chair coordinates the talks, and a discussion may follow.
+- **B.** Incorrect: In a panel discussion, the main activity is an interactive exchange of views between panel members, rather than a sequence of prepared talks.
+- **C.** Incorrect: In a return demonstration, learners perform a skill they have been shown so that their performance can be assessed. The example describes presentations by experts instead.
+- **D.** Incorrect: In role enactment, participants act out assigned roles. Prepared educational presentations by experts are a different teaching method.
 
 **Exam clue:** Sequential prepared talks on complementary aspects of one subject indicate a symposium.
 
