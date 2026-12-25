@@ -5,14 +5,16 @@ const historicalBankVersions=Object.freeze({
  "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md":"Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs-v2.md",
  "Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120.md":"Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120-v2.md",
  "Chapters/Neurological-System/Mock-Tests/Neurological-System-Mock-01-120.md":"Chapters/Neurological-System/Mock-Tests/Neurological-System-Mock-01-120-v2.md",
- "Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-03-120.md":"Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-03-120-v2.md"
+ "Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-03-120.md":"Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-03-120-v2.md",
+ "Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-02-120.md":"Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-02-120-v2.md"
 });
 // Explicit preserved-objective count for each history-safe successor. Zero means wholly original replacement.
 const historicalBankExpectedOverlap=Object.freeze({
  "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md":13,
  "Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120.md":0,
  "Chapters/Neurological-System/Mock-Tests/Neurological-System-Mock-01-120.md":0,
- "Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-03-120.md":0
+ "Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-03-120.md":0,
+ "Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-02-120.md":0
 });
 function successorBankPath(p){return Object.hasOwn(historicalBankVersions,p)?historicalBankVersions[p]:null}
 function previousBankPath(p){return Object.keys(historicalBankVersions).find(k=>historicalBankVersions[k]===p)||null}
