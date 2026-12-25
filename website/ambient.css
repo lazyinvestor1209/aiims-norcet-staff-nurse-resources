@@ -120,3 +120,86 @@ footer { color:var(--muted);border-top:1px solid var(--line); }
 @media(prefers-reduced-motion:reduce) {
   .hero-library,.hero-secondary { transition:none!important; }
 }
+
+/* Exam workspace: distinct navigation, question and review surfaces.
+   Presentation only. No question controls, IDs or status semantics change. */
+#reader .quiz-panel[data-view=practice] .question-meta {
+  padding:.5rem .65rem;
+  border:1px solid var(--ambient-line);
+  border-radius:12px;
+  background:color-mix(in srgb,var(--accent-bg) 38%,var(--paper));
+}
+#reader .quiz-panel[data-view=practice] .question-meta h3 {
+  color:var(--ink);
+  font-weight:750;
+  font-variant-numeric:tabular-nums;
+}
+#reader .quiz-panel[data-view=practice] .question-map {
+  border:1px solid var(--ambient-line);
+  border-radius:12px;
+  padding:0 .7rem;
+  background:var(--paper);
+}
+#reader .quiz-panel[data-view=practice] .question-map summary {
+  color:var(--ink);
+  font-weight:650;
+  min-height:44px;
+  padding:.7rem 0;
+}
+#reader .quiz-panel[data-view=practice] .question-palette button {
+  border-radius:9px;
+  min-height:44px;
+}
+#reader .quiz-panel[data-view=practice] .practice-body>.question-stem {
+  margin:1rem 0 .85rem;
+  font-weight:680;
+  line-height:1.62;
+  text-wrap:pretty;
+}
+#reader .quiz-panel[data-view=practice] .quiz-option {
+  border-color:var(--ambient-line);
+  min-height:56px;
+  padding:.78rem .9rem;
+  background:var(--paper);
+}
+#reader .quiz-panel[data-view=practice] .quiz-option:has(input:checked) {
+  border-color:var(--accent);
+  background:var(--accent-bg);
+}
+#reader .quiz-panel[data-view=practice] .quiz-option.correct-choice {
+  border-color:var(--good);
+  background:var(--good-bg);
+}
+#reader .quiz-panel[data-view=practice] .quiz-option.wrong-choice {
+  border-color:var(--bad);
+  background:var(--bad-bg);
+}
+#reader .quiz-panel[data-view=practice] .quiz-option:focus-within {
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+#reader .quiz-panel[data-view=results] .result-stat {
+  border-color:var(--ambient-line);
+  background:var(--paper);
+  border-radius:12px;
+  padding:.85rem;
+}
+#reader .quiz-panel[data-view=results] .result-stat strong {
+  line-height:1.22;
+  margin-top:.2rem;
+}
+#reader .quiz-panel[data-view=results] .review-card {
+  border-color:var(--ambient-line);
+  box-shadow:0 2px 8px rgba(23,63,53,.045);
+}
+@media(hover:hover) {
+  #reader .quiz-panel[data-view=practice] .quiz-option:has(input:not(:disabled)):hover {
+    border-color:var(--accent);
+  }
+}
+@media(max-width:600px) {
+  #reader .quiz-panel[data-view=practice] .question-meta { padding:.35rem .5rem; }
+  #reader .quiz-panel[data-view=practice] .question-map { padding-inline:.5rem; }
+  #reader .quiz-panel[data-view=practice] .quiz-option { padding:.65rem .7rem; }
+  #reader .quiz-panel[data-view=results] .result-stat { padding:.65rem; }
+}
