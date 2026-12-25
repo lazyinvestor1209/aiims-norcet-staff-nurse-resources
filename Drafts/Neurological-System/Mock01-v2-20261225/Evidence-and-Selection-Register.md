@@ -16,3 +16,6 @@ Scope8069870284 through15:54 UTC or explicit release. Current exact base a9d93cc
 
 ### Block 4 (Q061–080): neuro-oncology and CSF shunt safety
 20 authored candidates, 8 Easy/8 Medium/4 Difficult, five correct answers per letter; four English option rationales each. Exact heading screen against 47,925 occurrences and first 60 candidates: zero collisions. One fuzzy spinal tumor stem reviewed: existing syrinx interpretation vs new anatomical definition, distinct. Direct NCI, NIDCD, IDSA, DailyMed, EANO and FDA refs inline. Clinical/educational claims only, no PYQ claim.
+
+### Block 5 (Q081–100): cognitive disorders and diagnostic procedure safety
+20 original candidates, 8E/8M/4D, 5 keys each, 80 plain-English option rationales. NIA, NICE NG97, ASHA, ACR/RSNA RadiologyInfo, MedlinePlus, FDA and DailyMed refs verified. A proposed contrast reaction question overlapped Foundations Q14, so replaced it with urgent new bilateral leg weakness after myelography. Final exact and fuzzy screen: 0 hits against 47,925 repository headings and 80 candidates. No PYQ claim.
