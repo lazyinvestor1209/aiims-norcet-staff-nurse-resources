@@ -1,6 +1,6 @@
 # Nursing Management and Education Mock 01 — 120 questions
 
-**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, suggested 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. This is a custom NORCET-style practice test, not an official paper or official exam distribution. All answer explanations in Roman Hinglish. [Evidence and source register](../Previous-Year-Questions/Nursing-Management-Mock-01-Evidence-and-Release-Register.md).
+**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, Suggested time: 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. This is a custom NORCET-style practice test, not an official paper or official exam distribution. All answer explanations in Roman Hinglish. [Evidence and source register](../Previous-Year-Questions/Nursing-Management-Mock-01-Evidence-and-Release-Register.md).
 
 ## Practice block 1 — 20 questions
 

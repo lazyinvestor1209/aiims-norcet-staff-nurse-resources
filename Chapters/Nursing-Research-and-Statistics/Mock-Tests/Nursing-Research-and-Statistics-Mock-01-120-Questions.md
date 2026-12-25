@@ -1,6 +1,6 @@
 # Nursing Research and Statistics Mock 01 — 120 questions
 
-**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six practice blocks of 20, suggested 135 minutes, +1 correct, −1/3 incorrect and 0 skipped. Yeh custom NORCET-style mock hai, official paper ya official marks distribution nahi hai. Detailed Roman Hinglish explanation har question ke hidden answer mein milegi. Research ethics aur study procedures mein applicable institutional approval aur protocol follow karna zaroori hai. [Evidence and source register](../Previous-Year-Questions/Nursing-Research-Statistics-Mock-01-Evidence-and-Release-Register.md).
+**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six practice blocks of 20, Suggested time: 135 minutes, +1 correct, −1/3 incorrect and 0 skipped. Yeh custom NORCET-style mock hai, official paper ya official marks distribution nahi hai. Detailed Roman Hinglish explanation har question ke hidden answer mein milegi. Research ethics aur study procedures mein applicable institutional approval aur protocol follow karna zaroori hai. [Evidence and source register](../Previous-Year-Questions/Nursing-Research-Statistics-Mock-01-Evidence-and-Release-Register.md).
 
 ## Practice block 1 — 20 questions
 

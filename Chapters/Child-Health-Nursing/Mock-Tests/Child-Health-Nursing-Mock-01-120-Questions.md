@@ -1,6 +1,6 @@
 # Child Health Nursing Mock 01 — 120 questions
 
-**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, suggested 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom NORCET-style practice, not an official paper or official exam distribution. All answer explanations in Roman Hinglish. Clinical guidelines cited by context, local approved pediatric protocols and treating-team direction remain applicable. [Evidence and source register](../Previous-Year-Questions/Child-Health-Mock-01-Evidence-and-Release-Register.md).
+**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, Suggested time: 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom NORCET-style practice, not an official paper or official exam distribution. All answer explanations in Roman Hinglish. Clinical guidelines cited by context, local approved pediatric protocols and treating-team direction remain applicable. [Evidence and source register](../Previous-Year-Questions/Child-Health-Mock-01-Evidence-and-Release-Register.md).
 
 ## Practice block 1 — 20 questions
 

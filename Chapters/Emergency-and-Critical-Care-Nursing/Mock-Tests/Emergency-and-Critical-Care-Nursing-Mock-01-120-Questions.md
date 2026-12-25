@@ -1,6 +1,6 @@
 # Emergency and Critical Care Nursing Mock 01 — 120 questions
 
-**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, suggested 135 minutes, +1 correct, −1/3 incorrect and 0 skipped. Yeh custom NORCET-style practice hai, official examination paper ya distribution nahi hai. Answers hidden hain aur detailed Roman Hinglish explanations ke saath milenge. Clinical actions local approved protocols, scope aur treating team ke direction mein perform honge. [Evidence and source register](../Previous-Year-Questions/Emergency-Critical-Care-Mock-01-Evidence-and-Release-Register.md).
+**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, Suggested time: 135 minutes, +1 correct, −1/3 incorrect and 0 skipped. Yeh custom NORCET-style practice hai, official examination paper ya distribution nahi hai. Answers hidden hain aur detailed Roman Hinglish explanations ke saath milenge. Clinical actions local approved protocols, scope aur treating team ke direction mein perform honge. [Evidence and source register](../Previous-Year-Questions/Emergency-Critical-Care-Mock-01-Evidence-and-Release-Register.md).
 
 ## Practice block 1 — 20 questions
 
