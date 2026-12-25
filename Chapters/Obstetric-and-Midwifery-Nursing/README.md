@@ -1,6 +1,6 @@
 # Obstetric and Midwifery Nursing
 
-**Study-ready, not studied.** Ab is chapter mein 920 indexed original questions hain. Inmein 4 preserved starters, 20 ANC, 20 Pregnancy Diagnosis, 20 physiology overview, 30 cardiovascular/hematological, 19 cardiorespiratory/hematological, 17 renal, 18 gastrointestinal, 19 endocrine, 19 breast, 19 musculoskeletal, 19 skin adaptation, 20 embryonic development, 20 fetal growth, 20 placental, 20 fetal membrane, 20 amniotic fluid, 20 umbilical cord aur 20 fetal movement assessment, 20 fetal heart rate, 20 NST, 20 CST, 20 CTG, 20 BPP, 20 ultrasound aur 20 Doppler aur 20 normal labour physiology aur 20 signs and onset of labour aur 20 stages of labour aur 20 powers of labour aur 20 passenger fetal factors aur 20 passage maternal pelvis aur 20 mechanism and cardinal movements aur 20 maternal-fetal intrapartum assessment aur 20 partograph aur 20 WHO Labour Care Guide aur 20 nursing management aur 20 hypertensive disorders classification aur 20 pre-eclampsia aur 20 eclampsia aur 20 HELLP syndrome aur 20 hypertensive treatment aur nursing management aur 20 placenta praevia aur low-lying placenta aur 20 APH assessment aur classification aur 20 placental abruption aur 17 additional vasa praevia aur 19 additional shoulder dystocia MCQs hain. Chapter abhi complete nahi hai.
+**Study-ready, not studied.** This chapter indexes 920 original topic-practice questions, including 4 preserved starters; 20 antenatal care; 20 pregnancy diagnosis; 20 physiology overview; 30 cardiovascular/hematological; 19 cardiorespiratory/hematological; 17 renal; 18 gastrointestinal; 19 endocrine; 19 breast; 19 musculoskeletal; 19 skin; 20 embryonic development; 20 fetal growth; 20 each for placental structure, fetal membranes, amniotic fluid, umbilical cord, fetal movements, fetal heart rate, NST, CST, CTG, BPP, ultrasound, Doppler, normal labour physiology, signs and onset of labour, stages, powers, passenger, passage, mechanism, intrapartum assessment, partograph, WHO Labour Care Guide, nursing management, hypertensive disorders, pre-eclampsia, eclampsia, HELLP, hypertensive treatment, placenta praevia, APH assessment and placental abruption; 17 additional vasa praevia; and 19 additional shoulder dystocia questions. The chapter also has separate full mocks. Further coverage is planned.
 
 | Section | Open |
 |---|---|
@@ -8,7 +8,7 @@
 | Topic-wise original questions | [4 starter MCQs](MCQs/Obstetric-and-Midwifery-Nursing-Topic-Wise-Starter-MCQs.md) |
 | Antenatal Care | [20 original MCQs — four parts](MCQs/01-Antenatal-Care-20-MCQs.md) · [2 reported PYQ adaptations](Previous-Year-Questions/01-Antenatal-Care-Reported-PYQs.md) |
 | Pregnancy Diagnosis | [20 original MCQs — four parts](MCQs/02-Pregnancy-Diagnosis-20-MCQs.md) |
-| Physiological Changes During Pregnancy | [Detailed Hinglish concepts](Concepts/03-Physiological-Changes-During-Pregnancy.md) · [20 original MCQs](MCQs/03-Physiological-Changes-During-Pregnancy-20-MCQs.md) · [1 new reported adaptation](Previous-Year-Questions/03-Physiological-Changes-Reported-Exam-Practice.md) · [Original diagram](Assets/maternal-circulation-and-hemodilution.svg) |
+| Physiological Changes During Pregnancy | [Detailed concepts (legacy Hinglish; translation pending)](Concepts/03-Physiological-Changes-During-Pregnancy.md) · [20 original MCQs](MCQs/03-Physiological-Changes-During-Pregnancy-20-MCQs.md) · [1 new reported adaptation](Previous-Year-Questions/03-Physiological-Changes-Reported-Exam-Practice.md) · [Original diagram](Assets/maternal-circulation-and-hemodilution.svg) |
 | Maternal cardiovascular and hematological changes | [30 original clinical MCQs](MCQs/03A-Maternal-Cardiovascular-and-Hematological-Changes-30-MCQs.md) · [1 reported exam adaptation and related evidence](Previous-Year-Questions/03A-Maternal-Cardiovascular-Hematology-Reported-Evidence.md) |
 | Individual cardiovascular, hematological and respiratory adaptations | [Expanded concepts and flowchart](Concepts/03B-Maternal-Cardiorespiratory-and-Hematological-Adaptations.md) · [19 additional original MCQs and allocation](MCQs/03B-Maternal-Cardiorespiratory-and-Hematological-19-MCQs.md) · [Rajasthan CHO reported adaptation](Previous-Year-Questions/03B-Maternal-Respiratory-Exam-Evidence.md) |
 | Maternal renal and gastrointestinal adaptations | [Detailed concepts and two flowcharts](Concepts/03C-Maternal-Renal-and-Gastrointestinal-Adaptations.md) · [17 renal MCQs](MCQs/03C-Maternal-Renal-Adaptations-17-MCQs.md) · [18 gastrointestinal MCQs](MCQs/03D-Maternal-Gastrointestinal-Adaptations-18-MCQs.md) · [Exam evidence and coaching practice](Previous-Year-Questions/03C-Maternal-Renal-GI-Exam-Evidence.md) |
@@ -47,7 +47,7 @@
 | Placental abruption | [Concepts and diagrams](Concepts/09C-Placental-Abruption.md) · [20 original MCQs](MCQs/09C-Placental-Abruption-20-MCQs.md) · [Evidence and gaps](Previous-Year-Questions/09C-Placental-Abruption-Evidence.md) |
 | Vasa praevia | [17 additional originals](MCQs/09D-Vasa-Praevia-17-MCQs.md) · [3 existing originals Q07–Q09](MCQs/05D-Umbilical-Cord-20-MCQs.md) · [Evidence and allocation](Previous-Year-Questions/09D-Vasa-Praevia-Evidence.md) |
 | Shoulder dystocia | [19 additional originals](MCQs/10A-Shoulder-Dystocia-19-MCQs.md) · [Existing 07G Q18](MCQs/07G-Mechanism-and-Cardinal-Movements-20-MCQs.md) · [Evidence and allocation](Previous-Year-Questions/10A-Shoulder-Dystocia-Evidence.md) |
-| Chapter-only mocks | [Mock plan](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-Plan.md) |
+| Chapter-only mocks | [Mock 01 — 120 questions](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-01-120-Original-MCQs.md) · [Mock 02 — 120 questions](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-02-120-Original-MCQs.md) · [Mock plan](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-Plan.md) |
 | Previous Year Questions | [Research register](Previous-Year-Questions/Obstetric-and-Midwifery-Nursing-Past-Paper-Research-Register.md) |
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
@@ -63,67 +63,67 @@
 
 ## Verified practice update — 28 November 2026
 
-Ab is chapter mein 94 original MCQs hain, jismein 30 naye cardiovascular aur hematological clinical practice questions hain. Naye bank mein 15 cardiovascular aur 15 hematological questions hain, aur purane overview questions bhi safe hain. Six reported exam adaptations alag se indexed hain. Har individual topic ka 30–40 question target abhi complete nahi hai. Aage maternal cardiovascular aur hematological subtopics ki remaining depth, respiratory, renal/GI, endocrine adaptations, fetal development, placenta, membranes, fetal assessment, labour, complications aur postpartum nursing ko cover karna hai. Topic banks ke baad ten original-only 120-question mocks banenge. Koi existing question mock mein reuse nahi hoga. Clinical, semantic, historical evidence aur video verification ki remaining gaps ko bhi review karna hai.
+This checkpoint recorded 94 original MCQs, including 30 new cardiovascular and hematological clinical practice questions (15 in each group). Earlier overview questions remain preserved. Six reported exam adaptations are separately indexed. The 30–40 question target per individual topic was not yet complete. Remaining work included maternal cardiovascular and hematological depth, respiratory, renal/GI, endocrine, fetal development, placenta, membranes, fetal assessment, labour, complications and postpartum nursing. Ten original-only 120-question mocks were planned after topic banks, with no reuse of existing questions. Clinical, semantic, historical evidence and video verification gaps remained.
 
 ## Latest verified individual-topic expansion — 28 November 2026
 
-Cardiovascular, hematological aur respiratory changes mein ab 20 original questions per system allocate kiye gaye hain. Purane questions ko dobara count nahi kiya gaya hai. Is batch mein 19 naye MCQs, 76 individual option explanations, detailed concepts aur ek original Mermaid flowchart publish hue hain. Seven reported adaptations alag se indexed hain. Ab next renal changes mein overview Q12–Q14 ke baad 17 genuinely distinct originals, phir gastrointestinal changes mein overview Q15–Q16 ke baad 18 new originals ki target allocation karni hai. Endocrine aur other individual topics ko bhi isi tarah reconcile karna hai. Full 30–40 repository target, official paper/key authentication, exact video playback aur independent semantic audit abhi pending hain. Koi full-length mock publish nahi hua hai.
+This checkpoint recorded 20 allocated original questions per cardiovascular, hematological and respiratory system without counting earlier questions again. The batch added 19 new MCQs, 76 option explanations, detailed concepts and an original Mermaid flowchart. Seven reported adaptations were indexed separately. Next planned allocation was 17 renal questions after overview Q12–Q14 and 18 gastrointestinal questions after Q15–Q16, followed by endocrine and other topics. The overall 30–40 repository target, official paper/key authentication, exact video playback and independent semantic audit remained pending. No full-length mock had yet been published at this checkpoint.
 
 ## Verified renal and gastrointestinal expansion — 28 November 2026
 
-Ab renal adaptations mein overview Q12–Q14 ke saath 17 naye originals aur gastrointestinal adaptations mein overview Q15–Q16 ke saath 18 naye originals allocate hue hain. Dono systems mein 20 original slots hain. Cardiovascular, hematological aur respiratory systems ki earlier 20-per-system allocation preserve hai. Is batch mein 35 naye original MCQs, 140 individual option rationales aur do original Mermaid flowcharts publish hue hain. Seven reported recruitment adaptations unchanged hain. Ek coaching-source practice item separately label kiya gaya hai aur original ya reported inventory mein dobara count nahi hua hai. Next endocrine, breast, musculoskeletal aur skin adaptations ki separate allocation karein. Exact video coverage, official historical keys, comprehensive semantic audit aur larger repository target abhi pending hain.
+Renal adaptations included 17 new originals plus overview Q12–Q14; gastrointestinal adaptations included 18 new originals plus Q15–Q16. Each system had 20 allocated slots. Earlier cardiovascular, hematological and respiratory allocations were preserved. This batch added 35 original MCQs, 140 option rationales and two original Mermaid flowcharts. Seven reported recruitment adaptations were unchanged. One separately labelled coaching-source practice item was not double-counted. Next were endocrine, breast, musculoskeletal and skin adaptations. Exact video coverage, official keys, comprehensive semantic audit and the larger target remained pending.
 
 ## Verified endocrine expansion — 28 November 2026
 
-Endocrine adaptations mein overview Q17 ke saath 19 naye originals allocate hue hain. Is topic ke 20 original slots hain. Is run mein 76 individual option rationales, detailed Roman Hinglish concepts aur original Mermaid flowchart publish hue hain. GMCH Nursing Officer 29 June 2025 ka ek source-linked reported adaptation alag se add hua hai. RMLIMS Lucknow 7 September 2025 ka related task dobara count nahi kiya gaya hai. Ab chapter mein 167 indexed originals aur eight reported adaptations hain. Breast, musculoskeletal aur skin adaptations ki individual expansion, exact video playback, official key authentication aur independent semantic audit pending hain.
+Endocrine adaptations included 19 new originals plus overview Q17, yielding 20 allocated slots. This batch published 76 option rationales, detailed concepts in Roman Hinglish and one original Mermaid flowchart. One source-linked reported GMCH Nursing Officer 29 June 2025 adaptation was added separately; related RMLIMS Lucknow 7 September 2025 content was not counted again. At this checkpoint the chapter had 167 indexed originals and eight reported adaptations. Breast, musculoskeletal and skin expansions, exact playback, official key authentication and independent semantic audit remained pending.
 
 ## Verified breast expansion — 28 November 2026
 
-Breast adaptations mein overview Q18 ke saath 19 naye original questions allocate hue hain. Is topic ke 20 original slots hain. Is batch mein 76 option rationales, detailed concepts, original flowchart aur ek RRB 20 July 2019 Shift II reported Montgomery gland location adaptation publish hui hai. Chapter mein ab 186 indexed original questions aur nine reported adaptations hain. Musculoskeletal aur skin topics, exact video playback, comprehensive semantic audit aur official paper/key authentication pending hain.
+Breast adaptations included 19 new originals plus overview Q18, yielding 20 slots. This batch added 76 option reasons, detailed concepts, one original flowchart and a separately indexed RRB 20 July 2019 Shift II reported Montgomery gland location adaptation. The chapter recorded 186 indexed originals and nine reported adaptations. Musculoskeletal and skin topics, exact playback, comprehensive semantic audit and official paper/key authentication remained pending.
 
 ## Verified musculoskeletal and skin expansion — 28 November 2026
 
-Overview Q19 aur Q20 ko respective topics mein ek-ek baar allocate karke 19 additional originals per topic publish hue. 20 allocated original slots per topic ka current target achieved hai. Is expansion mein 152 option explanations, shared concepts with two Mermaid flowcharts aur one AIIMS Raipur 2019 Shift II reported pigmentation adaptation add hua hai. Current Obstetrics inventory: 224 indexed originals and ten reported adaptations. Nine maternal physiological systems mein 20 allocated originals each hain, total 180 unique allocated slots (overview included, not counted again). Chapter total includes four preserved starters, 20 ANC and 20 pregnancy diagnosis questions. Comprehensive independent clinical/semantic audit, official paper/key authentication and specific video playback remain pending. Next curriculum work: fetal development, placenta and membranes. No full-length mock published.
+Overview Q19 and Q20 were allocated once to their respective topics with 19 additional originals each. The 20-slot topic allocation was reached. This batch added 152 option explanations, shared concepts with two Mermaid flowcharts and one separately indexed AIIMS Raipur 2019 Shift II reported pigmentation adaptation. Inventory was 224 indexed originals and ten reported adaptations. Nine maternal physiological systems had 20 allocated originals each (180 unique allocated slots, including overview questions without double counting); the total also included four preserved starters, 20 ANC and 20 pregnancy diagnosis questions. Independent audit, official authentication and specific playback remained pending. Next were fetal development, placenta and membranes. No full-length mock had been published at this checkpoint.
 
 ## Verified embryonic and fetal development expansion — 28 November 2026
 
-Ab 20 embryonic development aur 20 fetal growth and maturation ke naye original questions publish hue hain. Har option ka separate Roman Hinglish explanation diya gaya hai. Detailed concepts mein three original Mermaid flowcharts hain. DSSSB 2019 aur ESIC 2016 ki two reported adaptations alag se indexed hain. Ab chapter mein 264 original questions aur 12 reported adaptations hain. Next placenta, fetal membranes, amniotic fluid aur umbilical cord ki separate topic-wise practice hai. Independent clinical and semantic audit, official key authentication aur exact video playback pending hain.
+This batch published 20 embryonic development and 20 fetal growth and maturation originals, separate option explanations and three original Mermaid flowcharts. Two reported DSSSB 2019 and ESIC 2016 adaptations were indexed separately. Inventory: 264 originals and 12 reported adaptations. Placenta, membranes, amniotic fluid and umbilical cord were next. Independent clinical/semantic audit, official key authentication and exact playback remained pending.
 
 ## Verified placental expansion — 28 November 2026
 
-Placental structure and function ke 20 original MCQs, 80 individual option explanations, detailed concepts, two original Mermaid flowcharts aur one reported UPPSC 2022 adaptation publish hue. Current chapter inventory: 284 originals and 13 reported adaptations. Fetal membranes, amniotic fluid and umbilical cord next; independent audit, official keys and exact video coverage pending.
+This batch added 20 placental structure and function originals, 80 option explanations, detailed concepts, two original Mermaid flowcharts and one reported UPPSC 2022 adaptation. Inventory: 284 originals and 13 reported adaptations. Membranes, amniotic fluid and umbilical cord were next; independent audit, official keys and exact playback remained pending.
 
 ## Verified fetal membrane expansion — 28 November 2026
 
-Fetal membranes ke 20 original MCQs, 80 individual rationales, two original flowcharts aur one BHU 2019 reported adaptation publish hue. Current chapter inventory: 304 originals, 14 reported adaptations. Next amniotic fluid and umbilical cord; independent audit, official keys and exact video verification pending.
+This batch added 20 fetal membrane originals, 80 option rationales, two original flowcharts and one reported BHU 2019 adaptation. Inventory: 304 originals and 14 reported adaptations. Amniotic fluid and umbilical cord were next; independent audit, official keys and exact video verification remained pending.
 
 ## Verified amniotic fluid expansion — 28 November 2026
 
-Amniotic fluid ke 20 original MCQs, 80 individual rationales, two original flowcharts aur two reported adaptations publish hue. Current chapter inventory: 324 originals, 16 reported adaptations. Historical volume convention and current SMFM ultrasound thresholds separate rakhe gaye hain. Umbilical cord next; independent audit, official keys and exact video verification pending.
+This batch added 20 amniotic fluid originals, 80 option explanations, two original flowcharts and two reported adaptations. Inventory: 324 originals and 16 reported adaptations. Historical volume conventions were distinguished from current SMFM ultrasound thresholds. Umbilical cord was next; independent audit, official keys and exact playback remained pending.
 
 ## Verified umbilical cord expansion — 28 November 2026
 
-Umbilical cord ke 20 original MCQs, 80 option explanations, three original flowcharts aur two RRB 2019 reported adaptations publish hue. Current chapter inventory: 344 indexed originals and 18 reported adaptations. Six current topic targets (embryonic development, fetal growth, placenta, fetal membranes, amniotic fluid, umbilical cord) each have 20 new original questions. Next fetal assessment; independent clinical/semantic audits, official keys, exact video playback and diagram rendering remain pending.
+This batch added 20 umbilical cord originals, 80 option explanations, three original flowcharts and two RRB 2019 reported adaptations. Inventory: 344 originals and 18 reported adaptations. Each of the six fetal development, placenta, membranes, fluid and cord topic targets had 20 new questions. Fetal assessment was next; independent clinical/semantic audits, official keys, exact video playback and diagram rendering remained pending.
 
 ## Verified fetal movement assessment expansion — 28 November 2026
 
-Ab fetal movements aur reduced movements ke 20 naye original MCQs, 80 option explanations aur ek original triage flowchart publish hue hain. HSSC 2019 ki ek reported quickening-timing adaptation alag se indexed hai. Current Obstetrics inventory 364 originals aur 19 reported adaptations hai. Fetal heart rate aur other surveillance tests next hain. Independent clinical and semantic audit, official keys aur exact video playback abhi pending hain.
+This batch added 20 fetal movement and reduced movement originals, 80 explanations and one original triage flowchart. A reported HSSC 2019 quickening-timing adaptation was separately indexed. Inventory: 364 originals and 19 reported adaptations. Fetal heart rate and other surveillance tests were next. Independent review, official keys and video playback remained pending.
 
 ## Verified fetal heart rate expansion — 28 November 2026
 
-Ab fetal heart rate aur intermittent auscultation ke 20 naye originals, 80 option explanations, two original Mermaid diagrams aur ek ESIC 2019 reported historical-range adaptation publish hue hain. Current Obstetrics inventory 384 originals aur 20 reported adaptations hai. NST next hai. Independent clinical and semantic review, exact video playback aur official exam keys pending hain.
+This batch added 20 fetal heart rate and intermittent auscultation originals, 80 explanations, two original Mermaid diagrams and one ESIC 2019 reported historical-range adaptation. Inventory: 384 originals and 20 reported adaptations. NST was next. Independent review, exact playback and official key authentication remained pending.
 
 ## Verified NST expansion — 28 November 2026
 
-Ab 20 NST originals, 80 individual option explanations, two original diagrams aur ek AIIMS Bathinda 2019 reported adaptation publish hue hain. Current Obstetrics inventory 404 originals aur 21 reported adaptations hai. CST next hai. Independent clinical and semantic review, exact video playback aur official historical keys pending hain.
+This batch added 20 NST originals, 80 explanations, two original diagrams and one AIIMS Bathinda 2019 reported adaptation. Inventory: 404 originals and 21 reported adaptations. CST was next. Independent review, exact playback and official keys remained pending.
 
 ## Verified CST expansion — 28 November 2026
 
-Ab 20 CST originals, 80 individual option explanations, ek original flowchart aur ek official-paper/provisional-key-traced SKAU Staff Nurse 22 November 2026 Set C Q62 adaptation publish hue hain. Current Obstetrics inventory 424 originals aur 22 historical adaptations hai. CTG next hai. Final historical key status, independent clinical/semantic review aur exact video playback pending hain.
+This batch added 20 CST originals, 80 explanations, one original flowchart and one adaptation traced to the official paper and provisional key of SKAU Staff Nurse 22 November 2026, set C Q62. Inventory: 424 originals and 22 historical adaptations. CTG was next; final key status, independent review and exact playback remained pending.
 
 ## Verified CTG expansion — 28 November 2026
 
-Ab 20 CTG originals, 80 individual option explanations, two original flowcharts aur ek NORCET 6 Prelims 2024 reported adaptation publish hue hain. Current Obstetrics inventory 444 originals aur 23 historical adaptations hai. Biophysical profile next hai. Current NICE classifications named explicitly, independent review and exact playback pending.
+This batch added 20 CTG originals, 80 explanations, two original flowcharts and one NORCET 6 Prelims 2024 reported adaptation. Inventory: 444 originals and 23 historical adaptations. BPP was next. Current NICE classifications were explicitly named; independent review and exact playback remained pending.
 
 ## Verified BPP expansion — 28 November 2026
 
@@ -143,29 +143,29 @@ All eight fetal assessment topic banks published: 160 original questions, 640 op
 20 new original questions, 80 individual Roman Hinglish explanations, two original Mermaid flowcharts and evidence-gap register. Obstetrics now indexes 524 originals and 25 historical adaptations. All 33 prior Hard labels in 05B (8), 05C (11) and 05D (14) normalized to Difficult without other study-text changes. No new historical adaptation or mock counted. Next: signs of labour, stages, powers/passenger/passage, cardinal movements, maternal-fetal assessment, partograph/WHO Labour Care Guide and nursing care. Independent audit and exact video coverage pending.
 
 ## Signs and onset of labour — 28 November 2026
-Is topic mein 20 naye original MCQs aur 80 individual explanations hain. Ab Obstetrics mein 544 indexed originals hain. Clinical, semantic aur video verification ki remaining gaps evidence file mein track karenge.
+This topic added 20 original MCQs and 80 option explanations. The indexed obstetrics total was 544 originals. Remaining clinical, semantic and video verification gaps were recorded in the evidence file.
 
 ## Stages of labour — 28 November 2026
-Is topic mein 20 naye original MCQs aur 80 individual explanations hain. Ab Obstetrics mein 564 indexed originals hain. WHO, ACOG aur NICE ke alag thresholds ko clear kiya gaya hai. Remaining independent audit aur video gaps evidence file mein hain.
+This topic added 20 original MCQs and 80 explanations. The indexed total was 564 originals. WHO, ACOG and NICE thresholds were distinguished explicitly. Remaining independent review and video gaps were in the evidence file.
 
 
 ## Powers of labour — 28 November 2026
 
-Ab primary aur secondary powers, uterine activity assessment, MVU aur safe pushing support ke 20 naye original MCQs publish hue hain. Har option ka separate Roman Hinglish explanation hai. Concepts mein do original Mermaid diagrams hain. Obstetrics mein 584 original questions aur 25 historical adaptations hain. Koi new historical adaptation count nahi ki gayi hai. Passenger aur passage ke separate topic banks next hain. Independent clinical, comprehensive semantic, exact video aur rendered UI review pending hai.
+This batch added 20 original questions covering contractions, uterine activity, MVUs and safe pushing, with separate Roman Hinglish reasons and two original Mermaid diagrams. Inventory: 584 originals and 25 historical adaptations; no new historical item was counted. Passenger and passage were next. Independent clinical, semantic, video and rendered UI checks remained pending.
 
 ## Passenger — 28 November 2026
-Is topic mein 20 naye original MCQs aur 80 individual explanations hain. Ab Obstetrics mein 604 indexed originals hain. Remaining independent audit aur video gaps evidence file mein hain.
+This topic added 20 originals and 80 explanations. The indexed total was 604 originals. Remaining independent review and video gaps were in the evidence file.
 
 ## Passage — maternal pelvis — 28 November 2026
-Is topic mein 20 naye original MCQs aur 80 individual explanations hain. Ab Obstetrics mein 624 indexed originals hain. Pelvic anatomy, CPD aur routine pelvimetry ke current guidance ko separate samjhaya gaya hai. Remaining independent audit aur video gaps evidence file mein hain.
+This topic added 20 originals and 80 explanations. The indexed total was 624 originals. Pelvic anatomy, cephalopelvic disproportion and guidance on routine pelvimetry were distinguished. Remaining review and video gaps were recorded.
 
 
 ## Mechanism and cardinal movements — 28 November 2026
 
-Ab fetal adaptation, rotation, head birth, shoulder alignment aur normal versus concerning progress ke 20 original MCQs publish hue hain. Har option ka individual Roman Hinglish explanation hai aur concepts mein do original flowcharts hain. HPSSSB October 2020 ka ek independently worded third-party reported adaptation alag add hua hai. Obstetrics mein 644 originals aur 26 historical adaptations hain. Next maternal-fetal intrapartum assessment, partograph, WHO Labour Care Guide aur nursing management hain. Independent clinical, comprehensive semantic, historical official key aur exact video verification pending hain.
+This batch added 20 originals on fetal adaptation, rotation, head birth, shoulder alignment and normal versus concerning progress, with separate option reasons and two original Mermaid flowcharts. One independently worded third-party-reported HPSSSB October 2020 adaptation was included separately. Inventory: 644 originals and 26 historical adaptations. Intrapartum assessment, partograph, WHO Labour Care Guide and nursing management were next. Independent clinical, semantic, official key and exact playback checks remained pending.
 
 ## Maternal-fetal intrapartum assessment — 28 November 2026
-20 original MCQs aur 80 individual Roman Hinglish rationales publish hue hain. Obstetrics 664 originals aur 26 historical adaptations. NICE monitoring intervals aur escalation thresholds named guideline context mein samjhaye hain. Independent audit aur video gaps pending. Next partograph, WHO Labour Care Guide aur nursing management.
+This batch added 20 originals, 80 Roman Hinglish rationales, and two original diagrams. Inventory: 664 originals and 26 historical adaptations. Named NICE monitoring and escalation thresholds were distinguished. Independent audit and video gaps remained pending; partograph and the WHO Labour Care Guide were next.
 
 ## Partograph — 28 November 2026
 20 originals, 80 individual rationales, two original chart SVGs and one separate reported RRB adaptation with four reasons. Obstetrics 684 originals and 27 historical adaptations. Traditional plotting conventions distinguished from current WHO guidance. Next WHO Labour Care Guide and nursing management. Independent audit and exact practice gaps pending.
@@ -173,32 +173,32 @@ Ab fetal adaptation, rotation, head birth, shoulder alignment aur normal versus 
 
 ## WHO Labour Care Guide — 28 November 2026
 
-Ab WHO LCG ke supportive care, alert boundaries, cervical time references, second-stage documentation aur shared decision-making ke 20 original MCQs publish hue hain. Har option ka separate Roman Hinglish explanation hai aur concepts mein do original flowcharts aur worked examples hain. Obstetrics mein 704 originals aur 27 historical adaptations hain. Naya historical item count nahi kiya gaya hai. Nursing management next hai. Independent clinical, exhaustive semantic aur exact video review pending hain.
+This batch added 20 originals on WHO Labour Care Guide supportive care, alert limits, cervical time references, second-stage documentation and shared decisions, with separate option explanations, two flowcharts and worked examples. Inventory: 704 originals and 27 historical adaptations; no new historical item. Nursing management was next; independent clinical, semantic and video review remained pending.
 
 
 ## Nursing management in normal labour — 28 November 2026
 
-Ab birth preparation, infection prevention, respectful care, selective intervention aur immediate mother-newborn care ke 20 original MCQs publish hue hain. Har option ka separate Roman Hinglish explanation hai. Do original flowcharts hain. Obstetrics 724 originals aur 27 historical adaptations hain. 07A–K normal labour packages publish ho gaye hain, lekin independent review aur remaining curriculum abhi pending hain. Naya historical item count nahi kiya gaya hai.
+This batch added 20 original MCQs on birth preparation, infection prevention, respectful care, selective intervention and immediate mother-newborn care, with separate option explanations and two original flowcharts. Inventory: 724 originals and 27 historical adaptations. Normal labour 07A–K packages were published; independent review and remaining curriculum were pending. No new historical item.
 
 
 ## Hypertensive disorders — classification and recognition — 28 November 2026
 
-Ab BP measurement, chronic aur gestational hypertension, white-coat aur masked patterns, proteinuria aur pre-eclampsia classification ke 20 original MCQs available hain. Har option ka separate Roman Hinglish explanation aur concepts mein do original flowcharts hain. Obstetrics mein 744 indexed originals aur 27 historical adaptations hain. Independent clinical, semantic aur specific video review abhi pending hain. Agla topic pre-eclampsia hai.
+This batch added 20 originals covering BP measurement, chronic and gestational hypertension, white-coat and masked patterns, proteinuria and pre-eclampsia classification, with option explanations and two original flowcharts. Inventory: 744 originals and 27 historical adaptations. Independent clinical, semantic and video checks remained pending; pre-eclampsia was next.
 
 
 ## Pre-eclampsia — 28 November 2026
 
-Ab placental mechanism, risk assessment, prevention, maternal complications, birth timing aur postpartum monitoring ke 20 original MCQs available hain. Har option ka separate Roman Hinglish explanation aur concepts mein do original flowcharts hain. NORCET 7 Prelims 2024 ka independently worded reported adaptation separate add hua hai. Obstetrics mein 764 indexed originals aur 28 historical adaptations hain. Independent audit aur specific video verification abhi pending hain. Agla topic eclampsia hai.
+This batch added 20 originals covering placental mechanisms, risk assessment, prevention, complications, birth timing and postpartum monitoring, with option explanations and two original flowcharts. One separately labelled NORCET 7 Prelims 2024 reported adaptation was added. Inventory: 764 originals and 28 historical adaptations. Independent audit and exact video review remained pending; eclampsia was next.
 
 
 ## Eclampsia — 28 November 2026
 
-[Concepts and diagrams](Concepts/08C-Eclampsia.md) · [20 original MCQs](MCQs/08C-Eclampsia-20-MCQs.md) · [Historical evidence](Previous-Year-Questions/08C-Eclampsia-Evidence.md). Ab seizure response, named magnesium regimens, calculation, safety checks, transfer aur postpartum care ke 20 original questions available hain. Obstetrics mein 784 indexed originals aur 28 historical adaptations hain. Independent review aur specific video mapping abhi pending hain. Agla topic HELLP syndrome hai.
+[Concepts and diagrams](Concepts/08C-Eclampsia.md) · [20 original MCQs](MCQs/08C-Eclampsia-20-MCQs.md) · [Historical evidence](Previous-Year-Questions/08C-Eclampsia-Evidence.md). Twenty originals cover seizure response, named magnesium regimens, calculations, safety checks, transfer and postpartum care. Inventory: 784 originals and 28 historical adaptations. Independent review and video mapping were pending; HELLP was next.
 
 
 ## HELLP syndrome — 28 November 2026
 
-[Concepts and diagrams](Concepts/08D-HELLP-Syndrome.md) · [20 original MCQs](MCQs/08D-HELLP-Syndrome-20-MCQs.md) · [Reported adaptation and evidence](Previous-Year-Questions/08D-HELLP-Syndrome-Evidence.md). Ab hemolysis, laboratory classification, differential diagnoses, hepatic complications, hemorrhage readiness aur postpartum care ke 20 naye original questions available hain. RRB Staff Nurse 2019 Shift III ka ek reported adaptation separately include hua hai. Obstetrics mein 804 indexed originals aur 29 historical adaptations hain. Independent review aur video mapping pending hain. Agla topic hypertensive treatment aur monitoring hai.
+[Concepts and diagrams](Concepts/08D-HELLP-Syndrome.md) · [20 original MCQs](MCQs/08D-HELLP-Syndrome-20-MCQs.md) · [Reported adaptation and evidence](Previous-Year-Questions/08D-HELLP-Syndrome-Evidence.md). Twenty originals cover haemolysis, laboratory classification, differentials, hepatic complications, haemorrhage readiness and postpartum care. One RRB Staff Nurse 2019 Shift III reported adaptation was included separately. Inventory: 804 originals and 29 historical adaptations. Independent review and video mapping were pending; hypertensive treatment was next.
 
 
 ## Hypertensive treatment and nursing management — 28 November 2026
@@ -213,19 +213,23 @@ Ab placental mechanism, risk assessment, prevention, maternal complications, bir
 
 ## APH assessment and classification — 30 November 2026 candidate
 
-20 original MCQs aur 80 individual explanations ke saath chapter ka prospective indexed count 864 hai. Yeh count successful release ke baad live maana jayega. Existing 09A aur historical adaptations preserved. Placental abruption individual topic agla hai. Clinical, semantic aur exact video evidence limitations register mein hain.
+This candidate added 20 original MCQs and 80 explanations, for a prospective indexed total of 864 after verified release. Existing 09A and historical adaptations were preserved. Placental abruption was next; clinical, semantic and exact video limitations were recorded.
 
 
 ## Placental abruption — 30 November 2026
 
-Is bank mein 20 original questions, 80 individual explanations aur 20 exam clues hain. Chapter ka indexed total 884 original slots hai. Website count production verification ke baad confirm hoga. Koi naya historical adaptation ya mock count nahi hai. Clinical, source aur video limitations evidence register mein recorded hain.
+This bank added 20 original questions, 80 explanations and 20 exam clues, yielding 884 indexed original slots. Website counts required production verification. No new historical adaptation or mock was counted; clinical, source and video limitations were recorded.
 
 
 ## Vasa praevia — 30 November 2026
 
-17 additional originals, 68 individual Roman Hinglish explanations aur 17 clues. Existing 05D Q07–Q09 ko repeat nahi kiya gaya hai. Total direct coverage 20 original questions hai. Chapter ka prospective indexed total 901 hai, production verification ke baad live count confirm hoga. Reported RRB item pehle se allocated hai, no new PYQ or mock count.
+This bank added 17 original questions, 68 option explanations and 17 clues without repeating existing 05D Q07–Q09. Direct coverage totalled 20 original questions; the prospective indexed total was 901, subject to production verification. A reported RRB item was already allocated and no new PYQ or mock was counted.
 
 
 ## Shoulder dystocia — 30 November 2026 candidate
 
-19 additional originals aur 76 individual explanations. Existing 07G Q18 recognition question unchanged. Prospective indexed total 920, live only after successful deployment. No new PYQ or mock slots.
+19 additional originals and 76 individual explanations. Existing 07G Q18 recognition question unchanged. Prospective indexed total 920, live only after successful deployment. No new PYQ or mock slots.
+
+## 25 December 2026 — Mock 02
+
+Second full chapter mock: 120 independently authored questions, 48 Easy, 48 Medium, 24 Difficult, 480 plain-English option reasons, with induction, caesarean, maternal thrombosis, infections, hyperemesis, cardiac care, anaemia, sickle-cell pregnancy and assisted birth. Existing Mock 01 and topic banks are preserved. Historical checkpoints above retain their original dated counts; the site calculates unique live questions after deployment.
