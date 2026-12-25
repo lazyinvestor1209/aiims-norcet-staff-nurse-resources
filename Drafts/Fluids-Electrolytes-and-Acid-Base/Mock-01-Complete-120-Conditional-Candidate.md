@@ -17,6 +17,10 @@ Pinned main: 2429e4feee090fa4a531bf9fefc4b7463eb1261e. Existing source checkpoin
 
 Local checkout `786188849459ad116c6d2e1af6b8a8ead1904217` contains 23,593 matched question headings under MCQ/mock/PYQ directories. Exact punctuation-normalized matching found zero matches with the initial assembled 120, but targeted lexical and learning-objective review uncovered four confirmed semantic overlaps among new candidates: Q074 with Renal Hyperkalemia Q27, Q083 with Renal Hyperkalemia Q26, Q087 with Endocrine 10C Q11, Q112 with Renal Metabolic Acidosis Q9. Replaced all four same-ID/same-difficulty/same-answer-letter positions in this revision. Old versions remain in Git history. Newly identified priority review holds on preserved Q019 (Renal Hyperkalemia Q11 EDTA interference), Q030 (Biochemistry Acid-Base Diagnostic Biochemistry Q12 loop diuretic urinary chloride), Q044 (Renal 14D urinary diversion Q14), Q048 (Renal 16D sodium phosphate bowel-cleansing Q19), and Q062 (Renal 11D phosphate-free CRRT bank) must be adjudicated or replaced before publication. Other overlapping tasks may exist. These five slots remain conditional rather than scored. Stale checkout cannot stand in for latest-main corpus. No claim of global semantic clearance. Production baseline push run 51826605547 build/deploy/verify succeeded separately, not for this candidate.
 
+## Third corrective pass
+
+The five explicitly identified preserved-slot review holds Q019, Q030, Q044, Q048 and Q062 are replaced in this revision, with same IDs, difficulty and key letters. Clinical reference texts reviewed for clot-related blood gas specimen rejection, normal pregnancy physiology, electrolyte-free water input/output arithmetic, calcium gluconate formulation labeling and NICE routine maintenance timing. The earlier versions and all source evidence remain in Git history. Q044's integrated input-output task needs an independent distinction check against Q024's urine-only task; Q048's calcium formulation arithmetic needs review against other elemental mineral calculations. No unresolved known slot is treated as live. All 120 entries still require comprehensive current-corpus academic and clinical review and mandatory release gates. Candidate-only, not published.
+
 ## Questions
 
 ## Practice block 1 — Questions 1–20
@@ -539,30 +543,32 @@ Local checkout `786188849459ad116c6d2e1af6b8a8ead1904217` contains 23,593 matche
 
 </details>
 
-### Q019. A newly collected biochemical sample has unexpectedly high potassium and low calcium. The collector reports that blood was transferred from a potassium-EDTA hematology tube into the chemistry tube. Which response is safest?
+### Q019. An arterial blood-gas syringe contains a visible clot despite correct patient identification. A trainee proposes using a small apparently liquid portion of the sample for analysis. Which response is appropriate?
 
-**Candidate ID:** FEA-M01-019 | **Difficulty:** Medium | **Priority:** High | **Topic:** Electrolyte sample contamination | **Provenance:** Original mock candidate
+**Candidate ID:** FEA-M01-019 | **Difficulty:** Medium | **Priority:** High | **Topic:** Blood gas sample integrity | **Provenance:** Original mock candidate
 
-- **A.** Accept the two results as definitely accurate because they came from one sample
-- **B.** Ignore the potassium result without telling anyone
-- **C.** Alert the clinical and laboratory teams to possible contamination, arrange a correctly collected repeat sample and assess urgency without delaying indicated care
-- **D.** Add calcium to the collected tube to correct its result
+- **A.** Use only the liquid portion because the clot cannot affect dissolved analytes
+- **B.** Vigorously shake the syringe until the clot fragments disappear
+- **C.** Reject the compromised specimen and arrange an appropriate repeat according to local policy
+- **D.** Add more anticoagulant and report the result as reliable
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Alert the clinical and laboratory teams to possible contamination, arrange a correctly collected repeat sample and assess urgency without delaying indicated care**
+**Correct answer: C. Reject the compromised specimen and arrange an appropriate repeat according to local policy**
 
-**A. Incorrect:** Potassium-EDTA contamination ek hi sample mein potassium falsely high aur calcium falsely low dikha sakti hai. Dono results same tube se aane par bhi genuine hona prove nahi hota.
+**A. Incorrect:** Visible clot specimen ko nonhomogeneous bana sakta hai. Sirf liquid portion select karne se accuracy guarantee nahi hoti aur analyzer blockage ka risk rehta hai.
 
-**B. Incorrect:** High potassium potentially dangerous finding hai. Sample issue possible hone par bhi result silently ignore nahi karna chahiye; patient assessment aur urgent communication important hai.
+**B. Incorrect:** Vigorous shaking sample integrity ko further impair kar sakti hai. Clot fragments remove karne ke liye improvised mixing acceptable validation method nahi hai.
 
-**C. Correct:** EDTA calcium bind karta hai aur potassium salt contamination sample ka potassium badha sakti hai. Isliye collection error report karke correct technique se fresh sample arrange karo. Patient symptoms, ECG aur clinician-directed urgent assessment ko repeat result ke wait mein delay mat karo agar actual hyperkalemia ka concern hai.
+**C. Correct:** Blood gas sample mein visible clot unacceptable maana jaata hai. Nurse lab aur clinical team ko inform kare, appropriate recollection arrange kare aur urgent patient assessment ko delay na kare.
 
-**D. Incorrect:** Collected diagnostic sample mein calcium add karke report manipulate karna invalid hai. Fresh appropriate sample aur lab guidance chahiye.
+**D. Incorrect:** Additional anticoagulant already clotted sample ko reliable sample mein convert nahi karta. Extra liquid se dilution-related error bhi ho sakta hai.
 
-**Exam clue:** Potassium-EDTA contamination may produce falsely high K and low Ca; repeat safely and assess patient.
+**Exam clue:** Clotted blood gas specimen ka result reliable assume mat karo.
 
-**Clinical reference:** https://acutecaretesting.org/en/journal-scans/edta-contamination
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC5082214/ (indexed source text reviewed; independently authored item)
+
+**Video evidence:** Exact question-level coverage pending.
 
 </details>
 
@@ -858,32 +864,32 @@ Local checkout `786188849459ad116c6d2e1af6b8a8ead1904217` contains 23,593 matche
 
 </details>
 
-### Q030. A patient has hypokalemic metabolic alkalosis and clinical evidence of volume depletion. A spot urine chloride of 38 mmol/L was obtained shortly after a prescribed loop diuretic dose. Which interpretation is most appropriate?
+### Q030. A clinically well pregnant adult in routine assessment has arterial pH 7.44, PaCO2 30 mmHg and bicarbonate 20 mmol/L. Which physiological explanation should the nurse recognize while considering the maternity-specific reference context?
 
-**Candidate ID:** FEA-M01-030 | **Difficulty:** Medium | **Priority:** Moderate | **Topic:** Diuretic timing and urine chloride | **Provenance:** Original mock candidate — HP Staff Nurse / NORCET-oriented
+**Candidate ID:** FEA-M01-030 | **Difficulty:** Medium | **Priority:** High | **Topic:** Pregnancy acid-base physiology | **Provenance:** Original mock candidate
 
-- **A.** A urine chloride above 20 mmol/L excludes diuretic-associated alkalosis.
-- **B.** The result proves primary mineralocorticoid excess.
-- **C.** Recent diuretic activity can raise urine chloride, so medication timing and repeat testing as directed matter.
-- **D.** Urine chloride cannot be influenced by renal salt excretion.
+- **A.** The values prove severe renal acid-excretion failure
+- **B.** The low PaCO2 proves acute poisoning regardless of context
+- **C.** Pregnancy-associated increased ventilation with compensatory bicarbonate reduction can produce this pattern
+- **D.** Normal pregnancy consistently produces primary respiratory acidosis
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Recent diuretic activity can raise urine chloride, so medication timing and repeat testing as directed matter.**
+**Correct answer: C. Pregnancy-associated increased ventilation with compensatory bicarbonate reduction can produce this pattern**
 
-**A. Incorrect:** Loop diuretic active hone par kidney se chloride loss badh sakta hai. Isliye ek high urine chloride reading diuretic-related alkalosis ko exclude nahi karti.
+**A. Incorrect:** Low bicarbonate isolated dekhkar renal acid-excretion failure conclude nahi karte. PaCO2, pH aur clinical context combined assessment chahiye.
 
-**B. Incorrect:** Mineralocorticoid excess bhi kuch patients mein high urine chloride ke saath mil sakta hai, lekin ek sample se cause confirm nahi hota. BP, volume status aur drug history ko saath assess karna padta hai.
+**B. Incorrect:** Low PaCO2 ke multiple causes hain. Clinically well pregnancy context mein physiological ventilatory change possible hai, poisoning independently prove nahi hoti.
 
-**C. Correct:** Recent loop diuretic dose urinary salt excretion badha sakti hai. Isliye spot urine chloride ka result collection timing ke context mein interpret karna chahiye. Nurse medication administration time aur sample time document karegi aur clinician ke directed repeat testing aur electrolyte monitoring mein help karegi.
+**C. Correct:** Normal pregnancy mein maternal ventilation increase ho sakti hai aur PaCO2 fall hota hai. Renal compensation se bicarbonate bhi kam ho sakta hai. Yeh values physiological pregnancy pattern se compatible hain, lekin symptoms ya abnormal trends separately evaluate karne hain.
 
-**D. Incorrect:** Urine chloride kidney ke chloride handling ko reflect karta hai. Diuretic activity aur volume status is measurement ko influence kar sakte hain.
+**D. Incorrect:** Respiratory acidosis primary CO2 retention se related hai. Pregnancy ke usual increased ventilation mein PaCO2 decrease ki taraf hota hai.
 
-**Exam clue:** Urine chloride result ko diuretic administration timing se separate mat karo.
+**Exam clue:** Maternity-specific reference context ABG interpretation mein important hai.
 
-**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC11173655/ (indexed source checked)
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC4928162/ (indexed source text reviewed; independently authored item)
 
-**Video evidence:** Exact-question mapping and playback pending.
+**Video evidence:** Exact question-level coverage pending.
 
 </details>
 
@@ -1266,32 +1272,32 @@ Local checkout `786188849459ad116c6d2e1af6b8a8ead1904217` contains 23,593 matche
 
 </details>
 
-### Q044. An adult with a continent urinary reservoir constructed from an ileal segment has persistent low serum bicarbonate and elevated chloride. The anion gap is within the laboratory reference interval. No ongoing diarrhea is reported. Which reservoir-related mechanism can contribute to this pattern?
+### Q044. A teaching case assumes stable plasma sodium of 150 mmol/L. Over a short recorded interval, an adult receives 1.2 L containing sodium plus potassium of 75 mmol/L and produces 2 L of urine containing sodium plus potassium of 50 mmol/L. Assume no other inputs or losses. For each fluid, electrolyte-free water equivalent = volume × [1 − (sodium + potassium)/150]. What is the net electrolyte-free water balance (input minus output)?
 
-**Candidate ID:** FEA-M01-044 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Intestinal urinary diversion and acid-base balance | **Provenance:** Original mock candidate — HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
+**Candidate ID:** FEA-M01-044 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Net electrolyte-free water accounting | **Provenance:** Original mock candidate
 
-- **A.** Loss of gastric hydrochloric acid through the urinary reservoir
-- **B.** Excess pulmonary elimination of carbon dioxide as the primary disorder
-- **C.** Release of insulin from the isolated bowel segment
-- **D.** Intestinal exchange of electrolytes with stored urine, including absorption of ammonium and chloride and loss of bicarbonate
+- **A.** Positive 0.73 L
+- **B.** Negative 0.80 L based only on total volume difference
+- **C.** Positive 1.33 L because urine is hypotonic
+- **D.** Negative approximately 0.73 L
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Intestinal exchange of electrolytes with stored urine, including absorption of ammonium and chloride and loss of bicarbonate**
+**Correct answer: D. Negative approximately 0.73 L**
 
-**A. Incorrect:** Gastric hydrochloric acid loss se generally metabolic alkalosis ka risk badhta hai. Ileal urinary reservoir stomach nahi hai. Yeh option low bicarbonate aur elevated chloride ko explain nahi karta.
+**A. Incorrect:** Input electrolyte-free water 1.2 × (1 − 75/150) = 0.60 L aur output 2 × (1 − 50/150) = 1.33 L hai. Input smaller hai, isliye sign positive nahi ho sakta.
 
-**B. Incorrect:** Carbon dioxide elimination lungs ke through hota hai. Excess ventilation primary respiratory alkalosis cause kar sakti hai, lekin reservoir-specific electrolyte exchange explain nahi karti.
+**B. Incorrect:** Total water volume difference 1.2 − 2 = −0.8 L hai. Question specifically electrolyte-free equivalent poochta hai jisme solute concentrations bhi account karni hain.
 
-**C. Incorrect:** Insulin pancreatic beta cells se release hota hai. Urinary reservoir ka isolated ileal segment is mechanism se acid-base pattern produce nahi karta.
+**C. Incorrect:** Urine ka calculated electrolyte-free water component 1.33 L output hai. Isko net positive balance samajhna input-output direction reverse karta hai.
 
-**D. Correct:** Ileal segment jab urine ke contact mein rehta hai, uski lining electrolytes ka exchange kar sakti hai. Ammonium aur chloride absorption aur bicarbonate loss body par acid load badha sakte hain. Isse hyperchloremic normal-anion-gap metabolic acidosis ho sakti hai. Nurse renal function, hydration aur laboratory trends clinician ko report karti hai. Doosre causes bhi assess karna zaroori hai.
+**D. Correct:** Input equivalent 0.60 L aur urine output equivalent approximately 1.33 L hai. Net 0.60 − 1.33 = −0.73 L. Is simplified teaching case mein negative electrolyte-free water balance hai. Real clinical interpretation serial sodium aur all other sources/losses ke saath hota hai, direct fluid order nahi.
 
-**Exam clue:** Urine aur bowel mucosa ka prolonged contact acid load badha sakta hai. Diversion patient mein bicarbonate aur chloride trend dekho.
+**Exam clue:** Net electrolyte-free balance mein input aur output dono ki effective solute quantity include karo.
 
-**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC3113422/ (indexed evidence retrieved)
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC8116912/ (indexed source text reviewed; independently authored item)
 
-**Video evidence:** Exact question mapping and playback pending.
+**Video evidence:** Exact question-level coverage pending.
 
 </details>
 
@@ -1382,32 +1388,32 @@ Local checkout `786188849459ad116c6d2e1af6b8a8ead1904217` contains 23,593 matche
 
 </details>
 
-### Q048. An older adult with chronic kidney disease reports taking an oral sodium phosphate bowel-cleansing product and subsequently develops weakness and tingling. Which electrolyte pattern is especially consistent with the phosphate load?
+### Q048. In a medication-safety calculation, a calcium gluconate injection label states 100 mg calcium gluconate and 9.3 mg elemental calcium per mL. How much elemental calcium is represented by a 10 mL vial of this product?
 
-**Candidate ID:** FEA-M01-048 | **Difficulty:** Medium | **Priority:** High | **Topic:** Oral sodium phosphate bowel preparation risk | **Provenance:** Original mock candidate — HP Staff Nurse / HPRCA / AIIMS NORCET / PGIMER-oriented
+**Candidate ID:** FEA-M01-048 | **Difficulty:** Medium | **Priority:** High | **Topic:** Calcium injection label arithmetic | **Provenance:** Original mock candidate
 
-- **A.** Low phosphate with high calcium
-- **B.** Low phosphate with high magnesium
-- **C.** High calcium with low sodium as the characteristic pair
-- **D.** High phosphate with low calcium
+- **A.** 1,000 mg
+- **B.** 9.3 mg
+- **C.** 100 mg
+- **D.** 93 mg
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. High phosphate with low calcium**
+**Correct answer: D. 93 mg**
 
-**A. Incorrect:** Oral sodium phosphate se body ko phosphate ka load milta hai. Kidney function impaired ho toh phosphate clear karne mein dikkat ho sakti hai. Isliye low phosphate aur high calcium wala pair expected phosphate-load pattern nahi hai.
+**A. Incorrect:** 1,000 mg poore vial mein calcium gluconate compound ka labeled mass hai. Yeh elemental calcium ka mass nahi hai.
 
-**B. Incorrect:** Low phosphate aur high magnesium is specific product ke phosphate load ko explain nahi karte. Magnesium-containing bowel preparations ke apne alag electrolyte risks ho sakte hain.
+**B. Incorrect:** 9.3 mg elemental calcium per mL hai. Entire 10 mL vial ke liye volume se multiply karna zaroori hai.
 
-**C. Incorrect:** High calcium phosphate load ke typical calcium response ke opposite hai. Sodium bhi disturb ho sakta hai, lekin yahan phosphate aur calcium ka relationship sabse specific clue hai.
+**C. Incorrect:** 100 mg calcium gluconate salt per mL ka mass hai. Yeh elemental calcium content nahi hai.
 
-**D. Correct:** Phosphate blood mein badh sakta hai aur calcium kam ho sakta hai. Kidney disease aur older age mein renal injury aur electrolyte disturbances ka risk badh sakta hai. Weakness aur tingling ke saath nurse prompt clinical assessment, electrolyte tests aur renal function review arrange karegi. Further doses ke liye prescriber ka review zaroori hai.
+**D. Correct:** Elemental calcium 9.3 mg/mL × 10 mL = 93 mg hai. Nurse drug concentration aur ordered units separately verify kare. Yeh calculation dose ya administration direction nahi hai.
 
-**Exam clue:** Sodium phosphate bowel preparation ko hyperphosphatemia, hypocalcemia aur renal injury risk se yaad rakho.
+**Exam clue:** Calcium gluconate mass aur elemental calcium mass distinguish karo.
 
-**Clinical reference:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e2fcc382-6fac-4438-ad02-ebc8528dd59a | https://www.ncbi.nlm.nih.gov/books/NBK535368/ (indexed evidence retrieved)
+**Clinical reference:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=787603c6-3f50-473a-8e3b-71dcf6d86964 (indexed source text reviewed; independently authored item)
 
-**Video evidence:** Specific MCQ-practice video and timestamp pending.
+**Video evidence:** Exact question-level coverage pending.
 
 </details>
 
@@ -1792,32 +1798,32 @@ Local checkout `786188849459ad116c6d2e1af6b8a8ead1904217` contains 23,593 matche
 
 </details>
 
-### Q062. An adult is undergoing prolonged continuous kidney replacement therapy using a phosphate-free solution. Which electrolyte specifically deserves monitoring for depletion related to this solution choice?
+### Q062. For a stable adult requiring routine IV maintenance alone, which scheduling strategy does NICE CG174 suggest considering to promote sleep and well-being when clinically appropriate?
 
-**Candidate ID:** FEA-M01-062 | **Difficulty:** Easy | **Priority:** Important | **Topic:** Phosphate loss during continuous kidney replacement therapy | **Provenance:** Original mock candidate — HP Staff Nurse / NORCET-oriented
+**Candidate ID:** FEA-M01-062 | **Difficulty:** Easy | **Priority:** Important | **Topic:** Maintenance timing and sleep | **Provenance:** Original mock candidate
 
-- **A.** Chloride alone
-- **B.** Phosphate
-- **C.** Sodium alone
-- **D.** Bicarbonate alone
+- **A.** Always administer every maintenance fluid at midnight
+- **B.** Consider delivering routine maintenance during daytime hours
+- **C.** Stop required maintenance indefinitely at bedtime
+- **D.** Combine all prescribed fluids into one unsupervised rapid infusion
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Phosphate**
+**Correct answer: B. Consider delivering routine maintenance during daytime hours**
 
-**A. Incorrect:** Chloride bhi monitoring ka part hai, lekin phosphate-free therapy se phosphate loss ki specific concern ko yeh option address nahi karta.
+**A. Incorrect:** Midnight-only administration guideline ka goal nahi hai. Sleep disturbance aur patient-specific clinical needs consider ki jaati hain.
 
-**B. Correct:** Continuous kidney replacement therapy ke dauran phosphate extracorporeal clearance se remove ho sakta hai. Phosphate-free solution se hypophosphatemia ka risk badh sakta hai. Nurse serial phosphate result aur prescribed replacement plan monitor karegi, solution khud change nahi karegi.
+**B. Correct:** NICE recommendation 1.4.5 routine maintenance ke liye daytime delivery consider karne ko kehti hai, jab clinically appropriate ho. Timing prescriber aur nursing team patient needs ke according coordinate karte hain.
 
-**C. Incorrect:** Sodium monitoring important hai, lekin phosphate-free formulation ka specific risk phosphate depletion hai.
+**C. Incorrect:** Required fluid indefinitely stop karna recommendation nahi hai. Clinical necessity aur prescribed schedule continue ya safely review kiya jaata hai.
 
-**D. Incorrect:** Bicarbonate aur acid-base status monitor karna important hai. Is case mein solution composition se specifically phosphate depletion ka risk poochha gaya hai.
+**D. Incorrect:** Rapid unsupervised administration fluid overload aur other harm ka risk create kar sakti hai. Timing change ka matlab prescribed rate aur safety limits ignore karna nahi hai.
 
-**Exam clue:** Phosphate-free CKRT mein phosphate loss monitor karo.
+**Exam clue:** Routine-maintenance timing mein sleep aur patient needs bhi consider karo.
 
-**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC9989875/
+**Clinical reference:** https://www.nice.org.uk/guidance/cg174/chapter/Recommendations (indexed source text reviewed; independently authored item)
 
-**Video evidence:** Exact question mapping and playback pending.
+**Video evidence:** Exact question-level coverage pending.
 
 </details>
 
