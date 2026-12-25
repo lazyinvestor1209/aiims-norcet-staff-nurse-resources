@@ -146,3 +146,32 @@ NIOSH/CDC occupational disease, noise and heat guidance, ATSDR beryllium, WHO en
 | CHN-M02-098 | Occupational standard threshold shift | https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.10 |
 | CHN-M02-099 | Time-weighted chemical exposure | https://www.cdc.gov/niosh/hhe/reports/pdfs/72-21-91.pdf#page=42 |
 | CHN-M02-100 | Exposure schedule during acclimatisation | https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html |
+
+## Part 06 — 20 original health accounts and UHC monitoring candidates
+
+Primary National Health Accounts Estimates for India 2023–24 (November 2026 release) defining SHA 2011 categories, current versus capital health expenditure, provider/function/scheme classification, named-year THE ₹9,52,122 crore and OOPE ₹4,06,197 crore. WHO 2025 SDG 3.8.1 and 3.8.2 revised definition and official monitoring report. Exact Community topic/Mock01, options and rationales, global headings checked. Prior UHC generic concept, NHP 2017 catastrophic-spending thresholds, DALY/QALY, ICER and cost-utility economic evaluation excluded. New discretionary-budget 40%/100% thresholds explicitly attributed to 2025 revision. No exact normalized overlap. Arithmetic verified ₹880 crore, ~42.66%, 50% large non-impoverishing, 75% population weighted. Final current-main source/semantic audit pending.
+
+8E/8M/4D, five keys each, 80 reasons, signature 74e93bc-20.
+
+| ID | Objective | Source |
+| --- | --- | --- |
+| CHN-M02-101 | National Health Accounts | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=34 |
+| CHN-M02-102 | System of Health Accounts | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=65 |
+| CHN-M02-103 | Current health expenditure | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=65 |
+| CHN-M02-104 | Health expenditure by provider | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=36 |
+| CHN-M02-105 | Healthcare function classification | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=36 |
+| CHN-M02-106 | Health financing scheme | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=36 |
+| CHN-M02-107 | SDG service coverage indicator | https://cdn.who.int/media/docs/default-source/gho-documents/tracking-universal-health-coverage-global-report-2025.pdf?download=true#page=16 |
+| CHN-M02-108 | SDG financial hardship indicator | https://www.who.int/data/gho/indicator-metadata-registry/imr-details/376 |
+| CHN-M02-109 | Current versus capital health spending | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=66 |
+| CHN-M02-110 | Out-of-pocket payment | https://www.who.int/data/gho/indicator-metadata-registry/imr-details/376 |
+| CHN-M02-111 | Out-of-pocket denominator | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=65 |
+| CHN-M02-112 | Health accounts scope | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=66 |
+| CHN-M02-113 | Revised discretionary budget | https://www.who.int/data/gho/indicator-metadata-registry/imr-details/376 |
+| CHN-M02-114 | Impoverishing health spending | https://www.who.int/data/gho/indicator-metadata-registry/imr-details/376 |
+| CHN-M02-115 | UHC tracer domains | https://cdn.who.int/media/docs/default-source/gho-documents/tracking-universal-health-coverage-global-report-2025.pdf?download=true#page=16 |
+| CHN-M02-116 | Health expenditure and access interpretation | https://cdn.who.int/media/docs/default-source/gho-documents/tracking-universal-health-coverage-global-report-2025.pdf?download=true#page=16 |
+| CHN-M02-117 | Current expenditure calculation | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=65 |
+| CHN-M02-118 | India NHA OOP share | https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf#page=34 |
+| CHN-M02-119 | Revised financial hardship threshold | https://www.who.int/data/gho/indicator-metadata-registry/imr-details/376 |
+| CHN-M02-120 | Population-weighted hardship indicator | https://www.who.int/data/gho/indicator-metadata-registry/imr-details/376 |
