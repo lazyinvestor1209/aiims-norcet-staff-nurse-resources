@@ -43,7 +43,7 @@ function resultMetrics(items,selected,penalty){
 
 const HISTORY_PREFIX='nursing-test-history-v1:';
 function questionDifficulty(q){
- const labels=[...String(q.extra||'').matchAll(/^\s*(?:[-*]\s+)?(?:\*\*|__)?Difficulty(?:\*\*|__)?\s*:\s*(?:\*\*|__)?\s*(?:[🟢🟡🔴]\s*)?(Easy|Medium|Difficult|Hard)\b/gimu)].map(m=>m[1].toLowerCase().replace('hard','difficult'));
+ const labels=[...String(q.extra||'').matchAll(/(?:^|\|)\s*(?:[-*]\s+)?(?:\*\*|__)?Difficulty(?:\*\*|__)?\s*:\s*(?:\*\*|__)?\s*(?:[🟢🟡🔴]\s*)?(Easy|Medium|Difficult|Hard)\b/gimu)].map(m=>m[1].toLowerCase().replace('hard','difficult'));
  return labels.length&&new Set(labels).size===1?labels[0]:'unknown';
 }
 function difficultyCounts(items){const counts={all:items.length,easy:0,medium:0,difficult:0,unknown:0};for(const q of items)counts[questionDifficulty(q)]++;return counts}

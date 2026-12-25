@@ -1,6 +1,6 @@
 # Biochemistry and Pathology — Mock Test 01 (120 Questions)
 
-Original-exclusive whole-chapter staff nurse preparation. Study-ready, unattempted. This is not an official paper or exam simulation. Covers metabolism, biomolecules, organelle injury and repair, inflammation, hemodynamic pathology, neoplasia, histochemistry, clinical chemistry, specimen and molecular pathology. 48 Easy, 48 Medium, 24 Difficult. Suggested 135 minutes, +1 correct, −1/3 incorrect, 0 unattempted. Six balanced practice blocks. Hide all solutions and references until submission.
+Original-exclusive whole-chapter staff nurse preparation. Study-ready, unattempted. This is not an official paper or exam simulation. Covers metabolism, biomolecules, organelle injury and repair, inflammation, hemodynamic pathology, neoplasia, histochemistry, clinical chemistry, specimen and molecular pathology. 48 Easy, 48 Medium, 24 Difficult. Suggested time: 135 minutes, +1 correct, −1/3 incorrect, 0 unattempted. Six balanced practice blocks. Hide all solutions and references until submission.
 
 ## Practice block 1
 
