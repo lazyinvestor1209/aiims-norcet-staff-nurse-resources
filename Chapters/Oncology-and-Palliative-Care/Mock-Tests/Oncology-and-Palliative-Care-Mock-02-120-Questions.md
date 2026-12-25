@@ -20,20 +20,20 @@ Suggested time: 135 minutes
 - **C.** Epidermal keratinocytes of the nipple
 - **D.** Breast connective stromal tissue
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Breast connective stromal tissue**
 
-- **A.** Galat: Ductal epithelial cells origin of ductal carcinoma ho sakte hain. Phyllodes fibroepithelial tumor with stromal component hai.
-- **B.** Galat: Lobular epithelial malignancies separate group hain. Phyllodes stromal origin characteristic hai.
-- **C.** Galat: Nipple epidermal changes Paget disease or other skin pathology se related ho sakte hain, phyllodes stroma nahi.
-- **D.** Sahi: Phyllodes fibroepithelial tumor breast connective stroma se arises and benign, borderline or malignant behavior possible hai. Pathology diagnosis guide karti hai.
+- **A.** Incorrect: Ductal epithelial cells can give rise to ductal carcinoma. A phyllodes tumor is a fibroepithelial tumor with a stromal component.
+- **B.** Incorrect: Lobular epithelial malignancies are a separate group. Stromal origin is characteristic of phyllodes tumors.
+- **C.** Incorrect: Nipple epidermal changes may reflect Paget disease or another skin condition, rather than phyllodes tumor stroma.
+- **D.** Correct: A phyllodes tumor is a fibroepithelial tumor arising from breast connective stromal tissue. It may be benign, borderline or malignant. Pathology guides the diagnosis.
 
 **Exam clue:** Phyllodes tumors arise in breast connective tissue.
 
 **Academic references:** [NCI phyllodes tumor](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/phyllodes-tumor) · [NCI breast cancer types](https://www.cancer.gov/types/breast/breast-cancer-types).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -49,20 +49,20 @@ Suggested time: 135 minutes
 - **C.** It is always identical to invasive lobular carcinoma
 - **D.** It establishes that future breast surveillance is unnecessary
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. It is a marker of increased future breast cancer risk rather than documented distant cancer**
 
-- **A.** Galat: Distant metastasis LCIS finding se establish nahi hoti.
-- **B.** Sahi: Classic LCIS lobules mein abnormal cells ka finding hai and future invasive cancer risk both breasts mein increase ho sakta hai. Specialist risk management needed hai.
-- **C.** Galat: Invasive lobular carcinoma stroma invade karta hai, LCIS in situ lesion hai.
-- **D.** Galat: Risk marker hone par surveillance aur preventive choices discuss karna important hai.
+- **A.** Incorrect: The LCIS finding does not establish distant metastasis.
+- **B.** Correct: Classic lobular carcinoma in situ (LCIS) consists of abnormal cells within breast lobules and can increase future invasive cancer risk in both breasts. Specialist risk management is needed.
+- **C.** Incorrect: Invasive lobular carcinoma invades the stroma, whereas LCIS is an in situ lesion.
+- **D.** Incorrect: Because it is a risk marker, surveillance and preventive options are important to discuss.
 
 **Exam clue:** Classic LCIS indicates increased breast cancer risk.
 
 **Academic references:** [NCI benign and precancerous breast conditions](https://www.cancer.gov/types/breast/causes-risk-factors/benign-breast-lumps).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -78,20 +78,20 @@ Suggested time: 135 minutes
 - **C.** Total mastectomy followed by delayed reconstruction
 - **D.** Image-guided core biopsy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Oncoplastic surgery**
 
-- **A.** Sahi: Oncoplastic surgery oncologic resection and reshaping combine karti hai. Suitable patient mein breast shape preserve karne ki koshish hoti hai without compromising cancer clearance.
-- **B.** Galat: Standard lumpectomy tumor resection hai but reshaping techniques may not be included.
-- **C.** Galat: Delayed reconstruction after complete breast removal different approach hai, this stem breast conservation plus reshaping describes.
-- **D.** Galat: Core biopsy tissue diagnosis ke liye sample leta hai, cancer resection and reshaping combination nahi.
+- **A.** Correct: Oncoplastic surgery combines oncological tumor removal and breast reshaping. In suitable patients, it aims to preserve breast shape without compromising cancer clearance.
+- **B.** Incorrect: A standard lumpectomy removes the tumor but may not include reshaping techniques.
+- **C.** Incorrect: Delayed reconstruction after complete breast removal is a different approach. The question describes breast conservation with reshaping.
+- **D.** Incorrect: A core biopsy collects a tissue sample for diagnosis, rather than combining cancer resection with reshaping.
 
 **Exam clue:** Oncoplastic surgery combines cancer removal and tissue reshaping.
 
 **Academic references:** [NCI lumpectomy and oncoplastic surgery](https://www.cancer.gov/types/breast/treatment/surgery/lumpectomy) · [NCI breast-conserving surgery](https://www.cancer.gov/types/breast/treatment/surgery/lumpectomy).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -107,20 +107,20 @@ Suggested time: 135 minutes
 - **C.** Autologous flap reconstruction
 - **D.** External breast prosthesis only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Autologous flap reconstruction**
 
-- **A.** Galat: Implant-only synthetic prosthetic material use karta hai, patient's tissue transfer not required.
-- **B.** Galat: Expander tissue stretch karne ke liye temporary device hai, autologous flap itself not transferred.
-- **C.** Sahi: Autologous patient ka own tissue use karne ko kehte hain. Abdomen, back ya selected donor site se flap use ho sakta hai.
-- **D.** Galat: External prosthesis clothing or bra mein wear ki jaati hai, living tissue reconstruction nahi.
+- **A.** Incorrect: Implant-only reconstruction uses synthetic prosthetic material and does not require transfer of the patient's own tissue.
+- **B.** Incorrect: A tissue expander is a temporary device that stretches tissue. It is not itself a transferred autologous flap.
+- **C.** Correct: Autologous reconstruction uses the patient's own tissue, such as a flap from the abdomen, back or another selected donor site.
+- **D.** Incorrect: An external prosthesis is worn in clothing or a bra, rather than reconstructing the breast with living tissue.
 
 **Exam clue:** Autologous reconstruction uses the patient's own tissue.
 
 **Academic references:** [NCI breast reconstruction](https://www.cancer.gov/types/breast/treatment/surgery/breast-reconstruction).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -136,20 +136,20 @@ Suggested time: 135 minutes
 - **C.** Fulvestrant
 - **D.** Palbociclib
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Tamoxifen**
 
-- **A.** Sahi: Tamoxifen SERM hai. Breast tissue mein estrogen receptor signaling block karta hai, other tissues mein different effect ho sakta hai.
-- **B.** Galat: Letrozole aromatase inhibitor hai and estrogen synthesis reduce karta hai.
-- **C.** Galat: Fulvestrant estrogen receptor degrader class ka agent hai.
-- **D.** Galat: Palbociclib CDK4/6 inhibitor hai, SERM nahi.
+- **A.** Correct: Tamoxifen is a selective estrogen receptor modulator (SERM). It blocks estrogen receptor signaling in breast tissue but can have different effects in other tissues.
+- **B.** Incorrect: Letrozole is an aromatase inhibitor that reduces estrogen production.
+- **C.** Incorrect: Fulvestrant belongs to a class of estrogen receptor degraders.
+- **D.** Incorrect: Palbociclib is a CDK4/6 inhibitor, not a SERM.
 
 **Exam clue:** Tamoxifen is a SERM.
 
 **Academic references:** [NCI tamoxifen](https://www.cancer.gov/about-cancer/treatment/drugs/tamoxifencitrate) · [NCI breast cancer endocrine therapy](https://www.cancer.gov/types/breast/treatment/hormone-therapy).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -165,20 +165,20 @@ Suggested time: 135 minutes
 - **C.** Poly ADP-ribose polymerase
 - **D.** Aromatase enzyme involved in estrogen synthesis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Aromatase enzyme involved in estrogen synthesis**
 
-- **A.** Galat: HER2 receptor trastuzumab-type therapy ka target hai, letrozole ka nahi.
-- **B.** Galat: CDK4/6 inhibitors cell cycle progression target karte hain.
-- **C.** Galat: PARP inhibitors DNA repair pathway target karte hain, estrogen synthesis nahi.
-- **D.** Sahi: Letrozole aromatase enzyme inhibit karta hai, estrogen synthesis kam hoti hai. Suitable HR-positive breast cancer mein useful hai.
+- **A.** Incorrect: The HER2 receptor is a target of trastuzumab-type therapies, not letrozole.
+- **B.** Incorrect: CDK4/6 inhibitors target cell-cycle progression.
+- **C.** Incorrect: PARP inhibitors target a DNA repair pathway rather than estrogen synthesis.
+- **D.** Correct: Letrozole inhibits the aromatase enzyme, decreasing estrogen synthesis. It is useful in suitable hormone receptor-positive breast cancers.
 
 **Exam clue:** Letrozole inhibits aromatase.
 
 **Academic references:** [NCI breast cancer endocrine therapy](https://www.cancer.gov/types/breast/treatment/hormone-therapy).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -194,20 +194,20 @@ Suggested time: 135 minutes
 - **C.** Fulvestrant
 - **D.** Ribociclib
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Fulvestrant**
 
-- **A.** Galat: Anastrozole aromatase inhibit karta hai, estrogen receptor degradation not main mechanism.
-- **B.** Galat: Tamoxifen SERM hai, distinct receptor modulation class.
-- **C.** Sahi: Fulvestrant estrogen receptor bind karke receptor signaling block aur receptor degradation promote karta hai. Selected endocrine therapy mein use hota hai.
-- **D.** Galat: Ribociclib CDK4/6 inhibitor hai.
+- **A.** Incorrect: Anastrozole inhibits aromatase. Its main mechanism is not degradation of estrogen receptors.
+- **B.** Incorrect: Tamoxifen is a SERM, a different type of receptor-modulating medicine.
+- **C.** Correct: Fulvestrant binds the estrogen receptor, blocks receptor signaling and promotes receptor degradation. It is used in selected endocrine treatments.
+- **D.** Incorrect: Ribociclib is a CDK4/6 inhibitor.
 
 **Exam clue:** Fulvestrant is a selective estrogen receptor degrader.
 
 **Academic references:** [NCI breast cancer endocrine therapy](https://www.cancer.gov/types/breast/treatment/hormone-therapy).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -223,20 +223,20 @@ Suggested time: 135 minutes
 - **C.** No residual ductal carcinoma in situ but persistent invasive nodal tumor
 - **D.** No palpable lesion despite invasive tumor on histology
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. No residual invasive carcinoma in assessed breast and sampled regional nodes**
 
-- **A.** Galat: Imaging response helpful hai but pCR surgical pathology endpoint hai.
-- **B.** Sahi: Pathologic complete response surgical pathology se assessed hota hai. Common ypT0/is ypN0 definition mein breast aur nodes mein residual invasive cancer absent hota hai. Definition specified hona chahiye.
-- **C.** Galat: Persistent invasive nodal carcinoma pCR criterion fail karta hai even if DCIS absent.
-- **D.** Galat: Invasive tumor histology present ho toh pCR not established despite examination normal.
+- **A.** Incorrect: Imaging response is useful, but pathologic complete response is an endpoint assessed by surgical pathology.
+- **B.** Correct: Pathologic complete response is assessed on surgical pathology. In the commonly used ypT0/is ypN0 definition, there is no residual invasive cancer in the breast or lymph nodes. Specify the definition being used.
+- **C.** Incorrect: Persistent invasive carcinoma in lymph nodes does not meet the criterion for pathologic complete response, even if DCIS is absent.
+- **D.** Incorrect: Visible or microscopic invasive tumor tissue prevents a pathologic complete response even when physical examination is normal.
 
 **Exam clue:** pCR is confirmed on pathology, not imaging alone.
 
 **Academic references:** [FDA pathologic complete response guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pathological-complete-response-neoadjuvant-treatment-high-risk-early-stage-breast-cancer-use) · [NCI breast cancer treatment PDQ](https://www.cancer.gov/types/breast/hp/breast-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -252,20 +252,20 @@ Suggested time: 135 minutes
 - **C.** Ovarian function suppression as appropriate for this regimen
 - **D.** Routine tamoxifen and aromatase inhibitor combination without ovarian review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Ovarian function suppression as appropriate for this regimen**
 
-- **A.** Galat: Functioning ovaries maintain estrogen production. AI alone generally insufficient in premenopausal context without appropriate ovarian suppression.
-- **B.** Galat: HER2 therapy tumor biomarker based hai, ovarian status alone not indication.
-- **C.** Sahi: Functioning ovaries estrogen produce karti hain. Premenopausal breast cancer AI regimen usually ovarian suppression ke saath diya jaata hai. Prescriber se plan verify kare.
-- **D.** Galat: Tamoxifen plus AI without individualized indication is not a substitute for required ovarian suppression in an AI regimen.
+- **A.** Incorrect: Functioning ovaries continue producing estrogen. An aromatase inhibitor alone is generally insufficient in the premenopausal setting without appropriate ovarian suppression.
+- **B.** Incorrect: HER2-directed therapy depends on the tumor biomarker, not ovarian status alone.
+- **C.** Correct: Functioning ovaries produce estrogen. A premenopausal breast cancer aromatase inhibitor regimen usually includes ovarian suppression. Verify the intended plan with the prescriber.
+- **D.** Incorrect: Combining tamoxifen with an aromatase inhibitor without an individualized indication does not substitute for required ovarian suppression in an aromatase inhibitor regimen.
 
 **Exam clue:** In premenopausal patients, AIs require appropriate ovarian suppression.
 
 **Academic references:** [NCI breast cancer endocrine therapy](https://www.cancer.gov/types/breast/treatment/hormone-therapy).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -281,20 +281,20 @@ Suggested time: 135 minutes
 - **C.** Require immediate implant reconstruction for all radiation candidates
 - **D.** Assume reconstructive planning can be postponed without informing the radiation team
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Coordinate reconstruction method and timing with breast, plastic surgery and radiation specialists**
 
-- **A.** Sahi: Radiotherapy tissue healing, fibrosis and reconstructive outcome affect kar sakti hai. Timing and method individualized multidisciplinary planning se decide hote hain.
-- **B.** Galat: Age one factor hai but radiation plan, anatomy and risks also relevant hain.
-- **C.** Galat: Immediate implant some patients mein feasible but universal requirement nahi, complication risk varies.
-- **D.** Galat: Coordination early helps treatment sequence and surgical options plan karne mein.
+- **A.** Correct: Radiotherapy may affect tissue healing, fibrosis and reconstructive outcomes. Timing and technique are decided through individualized multidisciplinary planning.
+- **B.** Incorrect: Age is one factor, but the radiotherapy plan, anatomy and risks are also relevant.
+- **C.** Incorrect: An immediate implant may be feasible for some patients but is not universally required, and the complication risk varies.
+- **D.** Incorrect: Early coordination helps plan the treatment sequence and surgical options.
 
 **Exam clue:** Coordinate reconstruction decisions with the radiotherapy plan.
 
 **Academic references:** [NCI breast reconstruction](https://www.cancer.gov/types/breast/treatment/surgery/breast-reconstruction).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -310,20 +310,20 @@ Suggested time: 135 minutes
 - **C.** Chronic aromatase inhibitor-associated joint discomfort
 - **D.** Isolated treatment-related sensory neuropathy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Venous thromboembolism**
 
-- **A.** Galat: Hot flush transient generalized warmth/sweating hai, unilateral swollen calf pattern not typical.
-- **B.** Sahi: Tamoxifen venous clots ka risk badha sakta hai. New unilateral swelling/pain DVT evaluation warrant karti hai and should not be dismissed.
-- **C.** Galat: Arthralgia joint discomfort cause kar sakti hai. Acute unilateral swelling DVT concern hai.
-- **D.** Galat: Neuropathy sensory symptoms cause karti hai, painful swollen calf clot evaluation warrant karta hai.
+- **A.** Incorrect: Hot flushes cause transient generalized warmth or sweating, not typically unilateral calf swelling.
+- **B.** Correct: Tamoxifen can increase the risk of venous blood clots. New unilateral swelling or pain warrants assessment for deep vein thrombosis and should not be dismissed.
+- **C.** Incorrect: Arthralgia causes joint discomfort. Acute unilateral swelling raises concern for deep vein thrombosis.
+- **D.** Incorrect: Neuropathy causes sensory symptoms. A painful swollen calf warrants assessment for a clot.
 
 **Exam clue:** Tamoxifen increases thromboembolic risk.
 
 **Academic references:** [NCI tamoxifen](https://www.cancer.gov/about-cancer/treatment/drugs/tamoxifencitrate).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -339,20 +339,20 @@ Suggested time: 135 minutes
 - **C.** Arrange permanent discontinuation without reviewing recurrence risk or alternatives
 - **D.** Discuss symptom burden and arrange medication review and symptom management before any self-directed change
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Discuss symptom burden and arrange medication review and symptom management before any self-directed change**
 
-- **A.** Galat: Unsupervised interruptions adherence and efficacy affect kar sakte hain. Prescriber review required hai.
-- **B.** Galat: Side effects discuss kiye bina meaningful symptom support miss hoga.
-- **C.** Galat: Permanent discontinuation risk and benefit review ke baad patient/clinician decision hai.
-- **D.** Sahi: Endocrine side effects adherence affect karti hain. Team symptom management, alternative medicine ya adjusted strategy discuss kar sakti hai. Patient's concerns respect kare.
+- **A.** Incorrect: Unsupervised interruptions may affect adherence and effectiveness. The prescriber should review the situation.
+- **B.** Incorrect: Avoiding discussion of adverse effects would miss an opportunity to offer meaningful symptom support.
+- **C.** Incorrect: Permanent discontinuation is a patient and clinician decision after reviewing risks and benefits.
+- **D.** Correct: Endocrine treatment adverse effects can affect adherence. Respect the patient's concerns and involve the team to discuss symptom management, an alternative medicine or an adjusted treatment strategy.
 
 **Exam clue:** Address endocrine side effects to support adherence.
 
 **Academic references:** [NCI breast cancer endocrine therapy](https://www.cancer.gov/types/breast/treatment/hormone-therapy).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -368,20 +368,20 @@ Suggested time: 135 minutes
 - **C.** Prothrombin time as a substitute for neutrophil count
 - **D.** Complete blood count with absolute neutrophil count
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Complete blood count with absolute neutrophil count**
 
-- **A.** Galat: Liver tests can be relevant but neutropenia directly CBC/ANC assesses.
-- **B.** Galat: Glucose metabolic marker hai, palbociclib marrow toxicity monitor nahi karta.
-- **C.** Galat: PT clotting time assess karta hai, neutrophil count nahi.
-- **D.** Sahi: Palbociclib bone marrow proliferation affect kar sakta hai and neutropenia common hai. CBC and ANC protocol ke hisab se assess kiye jaate hain.
+- **A.** Incorrect: Liver tests can be relevant, but a complete blood count and absolute neutrophil count directly assess neutropenia.
+- **B.** Incorrect: Blood glucose is a metabolic marker, not a measure of palbociclib-related bone marrow toxicity.
+- **C.** Incorrect: Prothrombin time assesses blood clotting rather than neutrophil count.
+- **D.** Correct: Palbociclib can affect bone marrow cell proliferation, and neutropenia is common. Complete blood counts and absolute neutrophil counts are assessed according to the protocol.
 
 **Exam clue:** Palbociclib commonly lowers neutrophils.
 
 **Academic references:** [DailyMed palbociclib](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -397,20 +397,20 @@ Suggested time: 135 minutes
 - **C.** Use the prescribed early antidiarrheal plan, maintain appropriate fluids and promptly inform the treatment team
 - **D.** Independently omit every future dose without notifying the oncology team
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Use the prescribed early antidiarrheal plan, maintain appropriate fluids and promptly inform the treatment team**
 
-- **A.** Galat: Delayed review dehydration and severe toxicity risk increase karti hai.
-- **B.** Galat: Label early rescue therapy at first loose stool and prompt contact supports.
-- **C.** Sahi: Abemaciclib diarrhea early start ho sakti hai and dehydration/infection risk ho sakta hai. Prescribed antidiarrheal at first sign, fluids and oncology follow-up important hain.
-- **D.** Galat: Treatment interruptions may be needed, but dose decisions oncology team coordinate karti hai.
+- **A.** Incorrect: Delayed review increases the risk of dehydration and severe toxicity.
+- **B.** Incorrect: The drug label supports early use of prescribed rescue treatment at the first loose stool and prompt contact with the treating team.
+- **C.** Correct: Abemaciclib-related diarrhea may start early and carries risks including dehydration and infection. Use the prescribed antidiarrheal treatment at the first sign, maintain fluids as advised and seek oncology follow-up.
+- **D.** Incorrect: Treatment interruption may be needed, but dose decisions must be coordinated with the oncology team.
 
 **Exam clue:** Early diarrhea reporting and management are important with abemaciclib.
 
 **Academic references:** [DailyMed abemaciclib](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be4bc0de-0fdc-4d46-8d25-be43c79e6a06).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -426,20 +426,20 @@ Suggested time: 135 minutes
 - **C.** Holter monitoring only for rhythm frequency without QT review
 - **D.** Serial troponin alone as surrogate for QTc
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Electrocardiogram with QTc assessment**
 
-- **A.** Galat: Echo systolic function and structure assesses, QT repolarization interval directly nahi.
-- **B.** Sahi: Ribociclib QT interval prolongation risk rakhta hai. ECG with QTc, electrolyte review and interaction checks protocol-based hote hain.
-- **C.** Galat: Holter useful in selected arrhythmias but QT-specific assessment required in ribociclib protocol.
-- **D.** Galat: Troponin myocardial injury marker hai, corrected QT direct measure nahi.
+- **A.** Incorrect: Echocardiography evaluates cardiac structure and systolic function rather than directly measuring the QT repolarization interval.
+- **B.** Correct: Ribociclib can prolong the QT interval. ECG monitoring with corrected QT interval, electrolyte review and interaction checks follows the treatment protocol.
+- **C.** Incorrect: Holter monitoring can be useful for selected arrhythmias, but the ribociclib protocol requires QT-specific assessment.
+- **D.** Incorrect: Troponin is a marker of myocardial injury, not a direct measure of corrected QT interval.
 
 **Exam clue:** Ribociclib can prolong QTc.
 
 **Academic references:** [DailyMed ribociclib](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -455,20 +455,20 @@ Suggested time: 135 minutes
 - **C.** Attribute symptoms solely to diabetes insipidus without blood tests
 - **D.** Reduce dietary carbohydrate alone and defer oncology notification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Check blood glucose and promptly report suspected treatment-associated hyperglycemia**
 
-- **A.** Sahi: Alpelisib PI3K signaling inhibit karta hai and hyperglycemia important adverse effect hai. Glucose review aur prompt specialist notification needed hai.
-- **B.** Galat: Polyuria volume important hai but drug-related glucose elevation objective blood glucose se assess hoti hai.
-- **C.** Galat: DI differential thirst and polyuria cause kar sakta hai. Alpelisib hyperglycemia concern needs assessment.
-- **D.** Galat: Diet advice alone clinically significant treatment toxicity management replace nahi karta.
+- **A.** Correct: Alpelisib inhibits PI3K signaling, and hyperglycemia is an important adverse effect. Review blood glucose and promptly notify the specialist.
+- **B.** Incorrect: Urine volume is important, but a drug-related rise in blood glucose needs objective glucose assessment.
+- **C.** Incorrect: Diabetes insipidus can also cause thirst and excessive urination. Alpelisib-related hyperglycemia still requires assessment.
+- **D.** Incorrect: Dietary advice alone cannot replace management of clinically significant treatment toxicity.
 
 **Exam clue:** Alpelisib may cause clinically significant hyperglycemia.
 
 **Academic references:** [DailyMed alpelisib](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -484,20 +484,20 @@ Suggested time: 135 minutes
 - **C.** Replace clinicopathological stage and receptor results
 - **D.** Establish a hereditary BRCA pathogenic variant from any expression score
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The expected benefit of adding chemotherapy to endocrine treatment**
 
-- **A.** Galat: Assay selected chemotherapy benefit and recurrence risk decisions inform kar sakta hai, exact endocrine course independently not determined.
-- **B.** Sahi: Selected early HR-positive/HER2-negative cases mein validated tumor expression assays recurrence risk aur chemotherapy benefit discussion support karte hain. Stage, nodes and menopausal status matter.
-- **C.** Galat: Stage, nodal status and receptors remain important for valid assay interpretation.
-- **D.** Galat: Expression assay tumor test hai, germline BRCA testing separate hai.
+- **A.** Incorrect: A genomic assay may inform selected chemotherapy benefit and recurrence-risk decisions, but does not independently determine the precise endocrine treatment course.
+- **B.** Correct: In selected early hormone receptor-positive, HER2-negative cases, validated tumor expression assays support discussion of recurrence risk and chemotherapy benefit. Stage, nodal status and menopausal status matter.
+- **C.** Incorrect: Stage, nodal status and receptors remain important for a valid assay interpretation.
+- **D.** Incorrect: A tumor expression assay is different from inherited BRCA testing.
 
 **Exam clue:** Use validated tumor assays only in their eligible clinical context.
 
 **Academic references:** [NCI breast cancer treatment PDQ](https://www.cancer.gov/types/breast/hp/breast-treatment-pdq) · [NCI multigene breast cancer tests](https://www.cancer.gov/types/breast/diagnosis).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -513,20 +513,20 @@ Suggested time: 135 minutes
 - **C.** Determine that residual invasive disease is clinically identical to a complete response
 - **D.** Treat residual pathology as a reason to avoid all adjuvant systemic therapy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Residual invasive disease can influence the choice of postoperative HER2-directed systemic therapy**
 
-- **A.** Sahi: Residual invasive disease neoadjuvant response assess karta hai and adjuvant regimen choice influence kar sakta hai. Oncology team current evidence and prior regimen review karti hai.
-- **B.** Galat: Response status postoperative regimen selection influence kar sakta hai.
-- **C.** Galat: Residual invasive disease and pCR prognostically different findings hain.
-- **D.** Galat: Residual disease may support alternative adjuvant treatment rather than automatic omission.
+- **A.** Correct: Residual invasive disease measures response to neoadjuvant treatment and can influence the selection of adjuvant treatment. The oncology team reviews current evidence and the prior regimen.
+- **B.** Incorrect: Response status can affect the postoperative treatment selection.
+- **C.** Incorrect: Residual invasive disease and pathologic complete response have different prognostic meanings.
+- **D.** Incorrect: Residual disease may support a different adjuvant treatment rather than automatic omission of treatment.
 
 **Exam clue:** Residual invasive disease may change adjuvant treatment.
 
 **Academic references:** [NCI breast cancer treatment PDQ](https://www.cancer.gov/types/breast/hp/breast-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -542,20 +542,20 @@ Suggested time: 135 minutes
 - **C.** CYP2D6 inhibition has no effect on tamoxifen activation
 - **D.** Strong CYP2D6 inhibition may reduce formation of the active metabolite endoxifen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Strong CYP2D6 inhibition may reduce formation of the active metabolite endoxifen**
 
-- **A.** Galat: Paroxetine strong CYP2D6 inhibitor hai, inducer nahi. Endoxifen formation reduce ho sakti hai.
-- **B.** Galat: Primary concern metabolic conversion pathway hai, gastric absorption not main mechanism.
-- **C.** Galat: CYP2D6 participates in activation, so inhibition pharmacokinetic concern raises.
-- **D.** Sahi: Tamoxifen prodrug metabolism mein CYP2D6 endoxifen formation support karta hai. Strong CYP2D6 inhibitor paroxetine exposure to active metabolite reduce kar sakta hai. Prescriber and pharmacist review kare, antidepressant self-stop nahi.
+- **A.** Incorrect: Paroxetine is a strong CYP2D6 inhibitor, not an inducer, and may reduce endoxifen formation.
+- **B.** Incorrect: The main concern is the drug metabolism pathway rather than gastric absorption.
+- **C.** Incorrect: CYP2D6 participates in tamoxifen activation, so inhibiting it raises a pharmacokinetic concern.
+- **D.** Correct: Tamoxifen metabolism through CYP2D6 supports production of its active metabolite endoxifen. The strong CYP2D6 inhibitor paroxetine may reduce exposure to this metabolite. Ask the prescriber and pharmacist to review it rather than stopping the antidepressant independently.
 
 **Exam clue:** Review strong CYP2D6 inhibitors during tamoxifen treatment.
 
 **Academic references:** [NCI hot flashes and night sweats PDQ](https://www.cancer.gov/about-cancer/treatment/side-effects/hot-flashes-hp-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -571,20 +571,20 @@ Suggested time: 135 minutes
 - **C.** Inhibition of renal tubular creatinine secretion without a corresponding fall in measured glomerular filtration
 - **D.** The drug's effect is exclusively increased creatinine release from injured skeletal muscle
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Inhibition of renal tubular creatinine secretion without a corresponding fall in measured glomerular filtration**
 
-- **A.** Galat: Drug-related transporter inhibition creatinine rise without measured GFR decline produce kar sakta hai. Actual injury still evaluate kare.
-- **B.** Galat: Glomerulonephritis diagnosis urinalysis/clinical context requires, not isolated creatinine.
-- **C.** Sahi: Abemaciclib OCT2/MATE transporters inhibit kar sakta hai, tubular secretion reduced aur serum creatinine increase ho sakta hai without actual GFR decline. Clinician alternative markers and actual injury signs evaluate kare.
-- **D.** Galat: Tubular transporter effect is known mechanism. Skeletal injury exclusive cause not supported.
+- **A.** Incorrect: Drug-related transporter inhibition can increase serum creatinine without reducing measured glomerular filtration rate. Actual kidney injury must still be evaluated.
+- **B.** Incorrect: Glomerulonephritis diagnosis requires urinalysis and clinical context rather than an isolated creatinine rise.
+- **C.** Correct: Abemaciclib can inhibit OCT2 and MATE transporters, reducing creatinine secretion in the kidney tubules and increasing serum creatinine without an actual fall in glomerular filtration. The clinician reviews alternative markers and signs of true kidney injury.
+- **D.** Incorrect: The effect on tubular transporters is a known mechanism. An exclusively skeletal cause is not supported.
 
 **Exam clue:** Some abemaciclib-related creatinine rises reflect transporter inhibition.
 
 **Academic references:** [DailyMed abemaciclib](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be4bc0de-0fdc-4d46-8d25-be43c79e6a06).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -602,20 +602,20 @@ Suggested time: 135 minutes
 - **C.** Metastatic extrapulmonary non-small-cell cancer
 - **D.** Benign pulmonary carcinoid tumor
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Limited-stage small-cell lung cancer**
 
-- **A.** Galat: Extensive-stage disease limited field ke beyond extend karta hai.
-- **B.** Sahi: Limited-stage SCLC generally thoracic disease region tak confined hota hai that can be managed within tolerable radiation field. Full staging required hai.
-- **C.** Galat: NSCLC histologically different lung cancer category hai.
-- **D.** Galat: Carcinoid neuroendocrine tumor distinct diagnosis hai. SCLC benign tumor nahi.
+- **A.** Incorrect: Extensive-stage disease extends beyond what can be covered by a limited radiation field.
+- **B.** Correct: Limited-stage small-cell lung cancer (SCLC) is generally confined to an area of the chest that can be treated within a tolerable radiation field. Full staging is required.
+- **C.** Incorrect: Non-small-cell lung cancer (NSCLC) is a histologically different category of lung cancer.
+- **D.** Incorrect: A carcinoid is a distinct neuroendocrine tumor. SCLC is not a benign tumor.
 
 **Exam clue:** Limited-stage SCLC can fit within a tolerable thoracic treatment field.
 
 **Academic references:** [NCI small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -631,20 +631,20 @@ Suggested time: 135 minutes
 - **C.** EGFR tyrosine kinase inhibitors
 - **D.** CDK4/6 inhibitors as a direct EGFR therapy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. EGFR tyrosine kinase inhibitors**
 
-- **A.** Galat: Androgen signaling prostate cancer therapy mein relevant ho sakta hai, EGFR target nahi.
-- **B.** Galat: Estrogen receptor degradation endocrine breast therapy mein use hoti hai.
-- **C.** Sahi: EGFR TKI altered EGFR signaling inhibit karta hai in selected NSCLC. Exact mutation and stage treatment guide karte hain.
-- **D.** Galat: CDK4/6 inhibitors cell cycle regulate karte hain, EGFR-specific therapy nahi.
+- **A.** Incorrect: Androgen signaling may be relevant to prostate cancer treatment rather than EGFR-directed treatment.
+- **B.** Incorrect: Estrogen receptor degradation is used in endocrine breast cancer therapy.
+- **C.** Correct: An EGFR tyrosine kinase inhibitor (TKI) inhibits altered EGFR signaling in selected NSCLC. The exact mutation and stage guide treatment.
+- **D.** Incorrect: CDK4/6 inhibitors regulate the cell cycle, rather than being EGFR-specific therapies.
 
 **Exam clue:** Sensitizing EGFR alterations can be targeted with EGFR TKIs.
 
 **Academic references:** [NCI non-small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -660,20 +660,20 @@ Suggested time: 135 minutes
 - **C.** Erlotinib
 - **D.** Capmatinib
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Alectinib**
 
-- **A.** Sahi: Alectinib ALK kinase inhibit karta hai and selected ALK-positive NSCLC mein use hota hai.
-- **B.** Galat: Osimertinib EGFR-directed TKI hai, ALK inhibitor not primary target.
-- **C.** Galat: Erlotinib EGFR TKI hai, ALK-specific drug nahi.
-- **D.** Galat: Capmatinib MET inhibitor hai, ALK rearrangement target nahi.
+- **A.** Correct: Alectinib inhibits ALK kinase and is used in selected ALK-positive NSCLC.
+- **B.** Incorrect: Osimertinib is an EGFR-directed TKI, not primarily an ALK inhibitor.
+- **C.** Incorrect: Erlotinib is an EGFR TKI, not an ALK-specific medicine.
+- **D.** Incorrect: Capmatinib inhibits MET rather than targeting ALK rearrangement.
 
 **Exam clue:** Alectinib targets ALK in eligible NSCLC.
 
 **Academic references:** [NCI non-small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -689,20 +689,20 @@ Suggested time: 135 minutes
 - **C.** Pulmonary edema caused solely by left ventricular failure
 - **D.** Pleural fluid accumulation associated with malignant involvement of the pleura
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Pleural fluid accumulation associated with malignant involvement of the pleura**
 
-- **A.** Galat: Pericardial effusion heart ke surrounding sac mein fluid hai.
-- **B.** Galat: Pneumothorax pleural air accumulation hai, effusion fluid hai.
-- **C.** Galat: Pulmonary edema lung tissue or alveoli fluid hai, malignant pleural fluid distinct hai.
-- **D.** Sahi: Malignant pleural involvement se pleural space mein fluid accumulate ho sakta hai. Cytology or other specialist evidence diagnosis support karta hai.
+- **A.** Incorrect: A pericardial effusion is fluid in the sac surrounding the heart.
+- **B.** Incorrect: Pneumothorax is air in the pleural space, while an effusion is fluid.
+- **C.** Incorrect: Pulmonary edema involves fluid in lung tissue or alveoli and is distinct from malignant pleural fluid.
+- **D.** Correct: Malignant involvement of the pleura can cause fluid to accumulate in the pleural space. Cytology or other specialist evidence supports the diagnosis.
 
 **Exam clue:** Malignant pleural effusion involves cancer-associated pleural fluid.
 
 **Academic references:** [ATS/STS/STR malignant pleural effusion guideline](https://www.thoracic.org/statements/resources/lcod/mgmt-of-mpe-guideline.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -718,20 +718,20 @@ Suggested time: 135 minutes
 - **C.** Replace oxygen support whenever gas exchange is impaired
 - **D.** Allow repeated planned drainage to relieve fluid-related symptoms
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Allow repeated planned drainage to relieve fluid-related symptoms**
 
-- **A.** Galat: IPC drainage trained team prescribed individualized schedule or volume follows. Unrestricted drainage not aim.
-- **B.** Galat: Pleural drain systemic chemotherapy routine delivery route nahi.
-- **C.** Galat: Drainage fluid symptoms improve kar sakti hai but hypoxemia assessment and treatment still needed.
-- **D.** Sahi: IPC repeated drainage support karta hai without new puncture each time. Trained patient or caregiver institutional plan follow karte hain.
+- **A.** Incorrect: An indwelling pleural catheter (IPC) is drained according to an individualized schedule or volume prescribed by the trained team. Unrestricted drainage is not the goal.
+- **B.** Incorrect: A pleural drain is not a routine route for delivering systemic chemotherapy.
+- **C.** Incorrect: Fluid drainage may relieve symptoms, but hypoxemia still requires assessment and treatment.
+- **D.** Correct: An IPC allows repeated drainage without a new puncture each time. A trained patient or caregiver follows the institutional plan.
 
 **Exam clue:** IPC supports repeated symptom-relieving pleural fluid drainage.
 
 **Academic references:** [ATS/STS/STR malignant pleural effusion guideline](https://www.thoracic.org/statements/resources/lcod/mgmt-of-mpe-guideline.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -747,20 +747,20 @@ Suggested time: 135 minutes
 - **C.** Pneumonectomy
 - **D.** Wedge resection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Pneumonectomy**
 
-- **A.** Galat: Lobectomy one or more lobe resection refers to, not whole lung by definition.
-- **B.** Galat: Segmentectomy bronchopulmonary segment remove karta hai.
-- **C.** Sahi: Pneumonectomy ek lung entirely remove karta hai. Selected surgical cases mein remaining pulmonary reserve important hai.
-- **D.** Galat: Wedge resection smaller nonanatomic lung portion remove karta hai.
+- **A.** Incorrect: Lobectomy refers to removal of one or more lobes, rather than removal of the entire lung.
+- **B.** Incorrect: Segmentectomy removes a bronchopulmonary segment.
+- **C.** Correct: Pneumonectomy removes an entire lung. The patient's remaining lung function is important in suitable surgical cases.
+- **D.** Incorrect: Wedge resection removes a smaller, nonanatomical portion of the lung.
 
 **Exam clue:** Pneumonectomy removes a whole lung.
 
 **Academic references:** [NCI non-small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -776,20 +776,20 @@ Suggested time: 135 minutes
 - **C.** Anatomic lobectomy
 - **D.** Mediastinoscopy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Wedge resection**
 
-- **A.** Sahi: Wedge resection lesion ke around lung tissue ka limited nonanatomic piece remove karta hai. Suitability lesion and patient risk depend karta hai.
-- **B.** Galat: Pneumonectomy total lung removal hai.
-- **C.** Galat: Lobectomy defined anatomic lobe removal hai.
-- **D.** Galat: Mediastinoscopy mediastinal assessment or tissue sampling procedure hai, wedge lung resection nahi.
+- **A.** Correct: Wedge resection removes a limited, nonanatomical piece of lung tissue around the lesion. Suitability depends on the lesion and patient risk.
+- **B.** Incorrect: Pneumonectomy removes an entire lung.
+- **C.** Incorrect: Lobectomy removes a defined anatomical lobe.
+- **D.** Incorrect: Mediastinoscopy evaluates or samples tissue in the mediastinum, rather than removing a wedge of lung tissue.
 
 **Exam clue:** Wedge resection is a limited nonanatomic lung resection.
 
 **Academic references:** [NCI non-small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -805,20 +805,20 @@ Suggested time: 135 minutes
 - **C.** Obtain only bronchial secretions without targeting lymph nodes
 - **D.** Determine distant brain metastases without any separate imaging
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Sample selected mediastinal or hilar lymph nodes for pathological assessment**
 
-- **A.** Galat: Pulse oximetry oxygenation assess karti hai, nodal pathology not available.
-- **B.** Sahi: EBUS airway ke adjacent lymph nodes ultrasound se locate karke sample obtain karne mein help karta hai. Nodal involvement staging guide kar sakti hai.
-- **C.** Galat: EBUS-TBNA ultrasound-guided node sampling aims to obtain pathological material.
-- **D.** Galat: Thoracic node testing cannot replace brain staging when indicated.
+- **A.** Incorrect: Pulse oximetry measures oxygenation but does not provide lymph node pathology.
+- **B.** Correct: Endobronchial ultrasound (EBUS) helps locate lymph nodes adjacent to the airways and obtain samples. Nodal involvement can guide staging.
+- **C.** Incorrect: EBUS-guided transbronchial needle aspiration aims to obtain tissue or cells for pathological assessment.
+- **D.** Incorrect: Chest lymph node testing cannot replace brain staging when it is indicated.
 
 **Exam clue:** EBUS-TBNA helps sample thoracic lymph nodes.
 
 **Academic references:** [NCI non-small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -834,20 +834,20 @@ Suggested time: 135 minutes
 - **C.** Treat PD-L1 as confirmation of EGFR mutation
 - **D.** Start an ALK inhibitor solely because PD-L1 is high
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. PD-L1 can inform immunotherapy decisions, but molecular drivers and clinical context also matter**
 
-- **A.** Sahi: PD-L1 selected immune therapy indication guide kar sakta hai. EGFR, ALK aur other actionable drivers treatment sequence influence kar sakte hain. Complete team review important hai.
-- **B.** Galat: Driver alterations may change first-line plan. PD-L1 alone not complete eligibility.
-- **C.** Galat: PD-L1 expression and EGFR gene alterations distinct biomarker tests hain.
-- **D.** Galat: ALK inhibitor requires qualifying ALK alteration, not high PD-L1.
+- **A.** Correct: PD-L1 can help guide selected immunotherapy indications. EGFR, ALK and other actionable alterations can influence the treatment sequence. Complete team review is important.
+- **B.** Incorrect: Driver alterations may change the first-line plan, so PD-L1 alone is not sufficient to determine eligibility.
+- **C.** Incorrect: PD-L1 expression and EGFR gene alterations are different biomarker tests.
+- **D.** Incorrect: An ALK inhibitor requires a qualifying ALK alteration, not simply high PD-L1.
 
 **Exam clue:** Interpret PD-L1 alongside driver testing and treatment eligibility.
 
 **Academic references:** [NCI non-small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -863,20 +863,20 @@ Suggested time: 135 minutes
 - **C.** Spirometry and diffusing capacity assessment
 - **D.** A serum tumor marker trend as a measure of respiratory reserve
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Spirometry and diffusing capacity assessment**
 
-- **A.** Galat: Resting saturation may be normal despite limited reserve. Functional lung tests needed hain.
-- **B.** Galat: Radiograph anatomy provides but FEV1 and DLCO direct functional measurements are needed.
-- **C.** Sahi: FEV1 and DLCO respiratory mechanics and gas transfer assess karte hain. Predicted postoperative function can inform operative risk in selected patients.
-- **D.** Galat: Tumor markers disease response information can give, pulmonary mechanics not direct assessment.
+- **A.** Incorrect: Resting oxygen saturation may be normal despite limited lung reserve. Functional lung tests are needed.
+- **B.** Incorrect: A chest radiograph provides anatomical information, but direct functional measurements of FEV1 and DLCO are needed.
+- **C.** Correct: FEV1 and DLCO measure respiratory mechanics and gas transfer. Predicted postoperative function can inform surgical risk in selected patients.
+- **D.** Incorrect: Tumor markers may provide information about disease response, not direct assessment of lung mechanics.
 
 **Exam clue:** Spirometry and DLCO support lung resection risk assessment.
 
 **Academic references:** [NCI non-small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -892,20 +892,20 @@ Suggested time: 135 minutes
 - **C.** Assume tumor resection removes the potential value of adjuvant EGFR-directed therapy
 - **D.** Base targeted treatment solely on smoking history rather than confirmed mutation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Selected molecularly targeted postoperative therapy may reduce recurrence risk**
 
-- **A.** Galat: Targeted therapy indication depends on mutation and eligibility, not all patients same regimen.
-- **B.** Sahi: Adjuvant targeted treatment selected EGFR-mutated NSCLC mein evidence based ho sakta hai. Stage, mutation and eligibility oncology team evaluate karti hai.
-- **C.** Galat: Adjuvant options exist in appropriate resected EGFR-mutant disease despite complete macroscopic removal.
-- **D.** Galat: Smoking history alone cannot establish qualifying EGFR alteration.
+- **A.** Incorrect: The targeted therapy indication depends on the mutation and eligibility. Not every patient receives the same regimen.
+- **B.** Correct: Adjuvant targeted treatment may be evidence-based in selected EGFR-mutated NSCLC. The oncology team evaluates stage, mutation and eligibility.
+- **C.** Incorrect: Adjuvant treatment options exist in suitable resected EGFR-mutated disease despite complete removal of visible tumor.
+- **D.** Incorrect: Smoking history alone cannot establish a qualifying EGFR alteration.
 
 **Exam clue:** Postoperative targeted therapy is biomarker and stage dependent.
 
 **Academic references:** [NCI non-small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -921,20 +921,20 @@ Suggested time: 135 minutes
 - **C.** Replace vitamin B12 injections with an unapproved oral multivitamin
 - **D.** Clarify the prescribed supplementation plan before administering pemetrexed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Clarify the prescribed supplementation plan before administering pemetrexed**
 
-- **A.** Galat: Normal Hb does not eliminate pemetrexed-related hematologic/GI toxicity risk.
-- **B.** Galat: Required supplementation prophylactic hai, severe toxicity ka wait not recommended.
-- **C.** Galat: Prescribed IM B12 and oral folate regimen must be verified, unapproved substitution not appropriate.
-- **D.** Sahi: Pemetrexed ke with folic acid and IM B12 supplementation hematologic and GI toxicity reduce karne ke liye prescribed hoti hai. Before first dose protocol verify kare.
+- **A.** Incorrect: Normal hemoglobin does not remove the risk of pemetrexed-related blood or gastrointestinal toxicity.
+- **B.** Incorrect: The required supplements are preventive. Waiting for severe toxicity is not recommended.
+- **C.** Incorrect: Verify the prescribed intramuscular vitamin B12 and oral folate regimen. Unapproved substitution is inappropriate.
+- **D.** Correct: Folic acid and intramuscular vitamin B12 are prescribed with pemetrexed to reduce blood and gastrointestinal toxicity. Verify the protocol before the first dose.
 
 **Exam clue:** Verify folate and B12 support with pemetrexed.
 
 **Academic references:** [DailyMed pemetrexed](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ceacc3e-f555-489b-8b16-2baa58b2f5a5).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -950,20 +950,20 @@ Suggested time: 135 minutes
 - **C.** Creatine phosphokinase
 - **D.** Troponin as a substitute for total skeletal-muscle CPK assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Creatine phosphokinase**
 
-- **A.** Galat: Bilirubin liver or hemolysis assessment helps but new severe muscle pain CPK evaluation particularly relevant hai.
-- **B.** Galat: Creatinine kidney function measure hai, muscle injury directly quantify nahi karta.
-- **C.** Sahi: Alectinib myalgia and CPK elevation cause kar sakta hai. CPK muscle damage marker hai. Symptomatic patient oncology review require karta hai.
-- **D.** Galat: Troponin myocardial injury context assess karta hai, total muscle damage CPK specific concern hai.
+- **A.** Incorrect: Bilirubin helps assess liver function or hemolysis, but CPK evaluation is particularly relevant to new severe muscle pain.
+- **B.** Incorrect: Creatinine assesses kidney function and does not directly quantify muscle injury.
+- **C.** Correct: Alectinib can cause muscle pain and increased creatine phosphokinase (CPK), a marker of muscle damage. A symptomatic patient requires oncology review.
+- **D.** Incorrect: Troponin assesses myocardial injury, whereas CPK is particularly relevant to the stated muscle toxicity concern.
 
 **Exam clue:** Alectinib-related myalgia requires CPK assessment.
 
 **Academic references:** [DailyMed alectinib](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -979,20 +979,20 @@ Suggested time: 135 minutes
 - **C.** Adjust alectinib on the nurse's own initiative without reviewing the additional drug
 - **D.** Assume all heart rate reductions are benign if blood pressure is initially normal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Promptly assess the patient and coordinate review of both medication regimens**
 
-- **A.** Sahi: Alectinib bradycardia cause kar sakta hai, concomitant rate-slowing medicines contribution possible hai. Symptoms urgent assessment and prescriber review warrant karte hain.
-- **B.** Galat: Symptomatic bradycardia requires urgent assessment and review.
-- **C.** Galat: Both treatment contributors and clinician-directed dose decisions should be assessed.
-- **D.** Galat: Symptoms may be significant despite one normal BP reading. Bradycardia review still needed.
+- **A.** Correct: Alectinib can cause bradycardia, and concomitant heart rate-slowing medicines may contribute. Symptoms warrant urgent assessment and prescriber review.
+- **B.** Incorrect: Symptomatic bradycardia requires urgent assessment and review.
+- **C.** Incorrect: Assess both contributors to the symptoms and the clinician-directed dose decisions.
+- **D.** Incorrect: Symptoms can be significant despite one normal blood pressure reading. Bradycardia still requires review.
 
 **Exam clue:** Check interacting rate-slowing therapy with symptomatic alectinib bradycardia.
 
 **Academic references:** [DailyMed alectinib](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1008,20 +1008,20 @@ Suggested time: 135 minutes
 - **C.** Schedule serial therapeutic thoracenteses solely for fluid volume on imaging
 - **D.** Do not routinely perform a therapeutic pleural intervention solely for the asymptomatic effusion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Do not routinely perform a therapeutic pleural intervention solely for the asymptomatic effusion**
 
-- **A.** Galat: Asymptomatic fluid alone does not warrant routine therapeutic IPC.
-- **B.** Galat: Pleurodesis suitability involves symptoms, lung expandability and patient goals.
-- **C.** Galat: Serial drainage invasive risk without clear symptom benefit in asymptomatic patient not routine.
-- **D.** Sahi: Asymptomatic effusion mein routine therapeutic intervention recommend nahi. Treatment symptom and goals based hai, other cancer management continues.
+- **A.** Incorrect: Asymptomatic pleural fluid alone does not justify a routine therapeutic indwelling pleural catheter.
+- **B.** Incorrect: Suitability for pleurodesis depends on symptoms, lung expandability and patient goals.
+- **C.** Incorrect: Repeated drainage carries invasive risks without clear symptom benefit in an asymptomatic patient and is not routine.
+- **D.** Correct: Routine therapeutic intervention is not recommended for an asymptomatic effusion. Treatment is guided by symptoms and goals, while other cancer care continues.
 
 **Exam clue:** Asymptomatic malignant effusion generally needs no therapeutic pleural intervention.
 
 **Academic references:** [ATS/STS/STR malignant pleural effusion guideline](https://www.thoracic.org/statements/resources/lcod/mgmt-of-mpe-guideline.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1037,20 +1037,20 @@ Suggested time: 135 minutes
 - **C.** Prescribe a regular solid diet regardless of pain and swallowing safety
 - **D.** Wait until significant weight loss before dietitian and oncology review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assess swallowing and hydration and report possible radiation-related esophagitis**
 
-- **A.** Galat: Infection possible but thoracic radiation esophagitis also plausible. Assessment guides cause.
-- **B.** Sahi: Thoracic radiation esophagus mucosa inflame kar sakti hai, odynophagia aur poor intake possible hain. Hydration and nutrition review and team assessment appropriate hai.
-- **C.** Galat: Pain or swallowing difficulty may need texture modifications and individualized plan.
-- **D.** Galat: Early reduced intake warrants review before severe nutritional decline.
+- **A.** Incorrect: Infection is possible, but thoracic radiation esophagitis is also plausible. Assessment should guide the determination of cause.
+- **B.** Correct: Thoracic radiation can inflame the lining of the esophagus, causing painful swallowing and poor intake. Hydration, nutrition and team assessment are appropriate.
+- **C.** Incorrect: Pain or difficulty swallowing may require food texture changes and an individualized plan.
+- **D.** Incorrect: Reduced intake warrants early review before severe nutritional decline.
 
 **Exam clue:** Thoracic radiation can cause esophagitis affecting intake.
 
 **Academic references:** [NCI radiation therapy](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1066,20 +1066,20 @@ Suggested time: 135 minutes
 - **C.** Mandatory surgical decortication regardless of patient preference
 - **D.** Indwelling pleural catheter
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Indwelling pleural catheter**
 
-- **A.** Galat: Pleurodesis depends on pleural apposition. Guideline favors IPC when lung does not expand.
-- **B.** Galat: Repeated drainage may be selected but not the sole option, IPC preferred for specified scenario.
-- **C.** Galat: Surgery not universally appropriate in advanced cancer. Risks, benefit and goals reviewed.
-- **D.** Sahi: Nonexpandable lung mein pleural surfaces appose nahi ho paati, pleurodesis effectiveness reduce hoti hai. IPC symptomatic drainage support kar sakta hai, team individualized plan banati hai.
+- **A.** Incorrect: Pleurodesis depends on contact between the pleural surfaces. The guideline favors an indwelling pleural catheter when the lung cannot expand.
+- **B.** Incorrect: Repeated drainage may be chosen, but it is not the sole option. An indwelling pleural catheter is preferred in the stated scenario.
+- **C.** Incorrect: Surgery is not universally appropriate in advanced cancer. Review risks, benefits and goals.
+- **D.** Correct: With a nonexpandable lung, the pleural surfaces cannot come together, reducing pleurodesis effectiveness. An indwelling pleural catheter can support symptomatic drainage under an individualized team plan.
 
 **Exam clue:** IPC is favored when malignant effusion accompanies nonexpandable lung.
 
 **Academic references:** [ATS/STS/STR malignant pleural effusion guideline](https://www.thoracic.org/statements/resources/lcod/mgmt-of-mpe-guideline.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1095,20 +1095,20 @@ Suggested time: 135 minutes
 - **C.** Ignore renal clearance if the patient has tolerated earlier cycles
 - **D.** Give supplementation alone as justification to administer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Clarify the order because no recommended dose is established below 45 mL/min**
 
-- **A.** Sahi: Pemetrexed renal clearance important hai. Cited label CrCl below 45 mL/min mein recommended dose nahi deta. Prescriber and pharmacist clarify before administration.
-- **B.** Galat: Named pemetrexed labeling no recommended dose below 45 mL/min. A 30 mL/min threshold does not apply here.
-- **C.** Galat: Past tolerance does not override current kidney clearance.
-- **D.** Galat: Folate/B12 reduce selected toxicities but renal cutoff still relevant.
+- **A.** Correct: Renal clearance of pemetrexed is important. The cited label does not provide a recommended dose when creatinine clearance is below 45 mL/min. Clarify with the prescriber and pharmacist before administering it.
+- **B.** Incorrect: The specified pemetrexed labeling gives no recommended dose below 45 mL/min. A threshold of 30 mL/min does not apply here.
+- **C.** Incorrect: Past tolerance does not override the current renal clearance.
+- **D.** Incorrect: Folate and vitamin B12 reduce selected toxicities, but the renal clearance cutoff still matters.
 
 **Exam clue:** Pemetrexed label has a 45 mL/min creatinine-clearance boundary.
 
 **Academic references:** [DailyMed pemetrexed](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ceacc3e-f555-489b-8b16-2baa58b2f5a5).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1124,20 +1124,20 @@ Suggested time: 135 minutes
 - **C.** Fulvestrant
 - **D.** Radium-223
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Durvalumab**
 
-- **A.** Galat: Erdafitinib FGFR-targeted therapy selected urothelial cancers mein use hoti hai, PACIFIC consolidation agent nahi.
-- **B.** Sahi: Durvalumab PD-L1 checkpoint inhibitor hai. PACIFIC study and labeling selected unresectable stage III NSCLC without progression after concurrent platinum chemoradiation context support karte hain. Current molecular options and individual risks specialist review karta hai.
-- **C.** Galat: Fulvestrant estrogen receptor degradation therapy breast cancer context mein use hoti hai.
-- **D.** Galat: Radium-223 bone-seeking radiopharmaceutical selected prostate cancer bone metastases mein use hota hai.
+- **A.** Incorrect: Erdafitinib is an FGFR-directed therapy for selected urothelial cancers, not the PACIFIC consolidation agent.
+- **B.** Correct: Durvalumab is a PD-L1 checkpoint inhibitor. The PACIFIC study and labeling support selected unresectable stage III NSCLC without progression after concurrent platinum chemoradiation. The specialist considers current molecular options and individual risks.
+- **C.** Incorrect: Fulvestrant is an estrogen receptor degrader used in breast cancer treatment.
+- **D.** Incorrect: Radium-223 is a bone-seeking radiopharmaceutical used for selected patients with prostate cancer involving bone metastases.
 
 **Exam clue:** PACIFIC-style consolidation uses durvalumab in eligible NSCLC.
 
 **Academic references:** [DailyMed durvalumab PACIFIC indication](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3) · [NCI non-small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1153,20 +1153,20 @@ Suggested time: 135 minutes
 - **C.** Brain metastasis risk, potential neurocognitive effects, MRI availability and individual preferences guide the choice
 - **D.** Use routine repeated thoracic radiotherapy as a substitute for brain-directed decision
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Brain metastasis risk, potential neurocognitive effects, MRI availability and individual preferences guide the choice**
 
-- **A.** Galat: Patient selection and response, neurocognitive risks and preferences matter.
-- **B.** Galat: Future brain metastases may occur despite initially clear MRI. Surveillance options discuss kare.
-- **C.** Sahi: SCLC brain metastasis risk rakhta hai. PCI selected responding patients mein preventive benefit de sakti hai, but cognition, disease extent, age and MRI surveillance choices discuss hote hain.
-- **D.** Galat: Thoracic RT treats chest sites. Brain-directed preventive treatment and MRI discussion separate hai.
+- **A.** Incorrect: Patient selection, response, cognitive risks and patient preferences matter.
+- **B.** Incorrect: Brain metastases can develop despite a clear initial MRI. Discuss surveillance options.
+- **C.** Correct: SCLC carries a risk of brain metastases. Prophylactic cranial irradiation (PCI) may benefit selected responding patients, but cognition, disease extent, age and MRI surveillance choices are discussed.
+- **D.** Incorrect: Thoracic radiotherapy treats chest sites. Brain-directed prevention and MRI surveillance are separate considerations.
 
 **Exam clue:** Discuss PCI in context of brain risk, toxicity and surveillance.
 
 **Academic references:** [NCI small cell lung cancer treatment PDQ](https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1184,20 +1184,20 @@ Suggested time: 135 minutes
 - **C.** Stage III colon cancer
 - **D.** Stage IV colon cancer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Stage III colon cancer**
 
-- **A.** Galat: Stage 0 in situ lesion hai with no nodal spread.
-- **B.** Galat: Stage I generally limited primary tumor without regional nodes hai.
-- **C.** Sahi: Stage III colon cancer regional lymph nodes involved hone se defined hota hai without distant metastasis. T/N subgroups specific pathology par based hain.
-- **D.** Galat: Stage IV distant metastasis denotes karta hai, not just regional nodes.
+- **A.** Incorrect: Stage 0 is an in situ lesion without lymph node spread.
+- **B.** Incorrect: Stage I generally involves a localized primary tumor without regional lymph node involvement.
+- **C.** Correct: Stage III colon cancer is defined by regional lymph node involvement without distant metastasis. The specific tumor and nodal categories depend on pathology.
+- **D.** Incorrect: Stage IV denotes distant metastasis, not just regional lymph node involvement.
 
 **Exam clue:** Stage III colon cancer has regional nodal involvement without distant disease.
 
 **Academic references:** [NCI colon cancer treatment PDQ](https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1213,20 +1213,20 @@ Suggested time: 135 minutes
 - **C.** Capecitabine, cisplatin and etoposide
 - **D.** Doxorubicin, vincristine and prednisone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Fluorouracil, leucovorin and oxaliplatin**
 
-- **A.** Sahi: FOLFOX mein folinic acid (leucovorin), fluorouracil and oxaliplatin hote hain. Clinical schedule protocol-specific hai.
-- **B.** Galat: Fluorouracil, leucovorin and irinotecan FOLFIRI components hain.
-- **C.** Galat: These are different chemotherapy agents and not FOLFOX combination.
-- **D.** Galat: Doxorubicin, vincristine and prednisone different cancer regimens mein use hote hain.
+- **A.** Correct: FOLFOX contains folinic acid (leucovorin), fluorouracil and oxaliplatin. The treatment schedule is protocol-specific.
+- **B.** Incorrect: Fluorouracil, leucovorin and irinotecan are the components of FOLFIRI.
+- **C.** Incorrect: These are different chemotherapy agents, rather than the FOLFOX combination.
+- **D.** Incorrect: Doxorubicin, vincristine and prednisone are used in other cancer regimens.
 
 **Exam clue:** FOLFOX contains 5-FU, leucovorin and oxaliplatin.
 
 **Academic references:** [NCI colon cancer treatment PDQ](https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1242,20 +1242,20 @@ Suggested time: 135 minutes
 - **C.** Routine hematoxylin and eosin staining without protein-specific antibodies
 - **D.** Immunohistochemistry
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Immunohistochemistry**
 
-- **A.** Galat: Microsatellite analysis DNA instability assess karti hai, MMR protein expression direct stain nahi.
-- **B.** Galat: Germline sequencing inherited variants evaluate kar sakti hai, tumor tissue protein detection not direct.
-- **C.** Galat: H&E morphology assesses but specific MMR proteins IHC antibodies detect karte hain.
-- **D.** Sahi: IHC antibodies tissue mein specific proteins detect karne ke liye use hoti hai. MMR protein loss tumor testing mein clinically relevant hai.
+- **A.** Incorrect: Microsatellite analysis assesses DNA instability rather than directly staining mismatch repair proteins.
+- **B.** Incorrect: Germline sequencing can identify inherited variants, but it does not directly detect protein expression in tumor tissue.
+- **C.** Incorrect: Hematoxylin and eosin staining assesses tissue morphology, whereas immunohistochemistry uses antibodies to detect specific mismatch repair proteins.
+- **D.** Correct: Immunohistochemistry (IHC) uses antibodies to detect specific proteins in tissue. Loss of mismatch repair protein expression is clinically relevant in tumor testing.
 
 **Exam clue:** Immunohistochemistry evaluates tumor mismatch-repair protein expression.
 
 **Academic references:** [NCI colorectal cancer genetics PDQ](https://www.cancer.gov/types/colorectal/hp/colorectal-genetics-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1271,20 +1271,20 @@ Suggested time: 135 minutes
 - **C.** Transanal local tumor excision
 - **D.** Endoscopic submucosal dissection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Abdominoperineal resection**
 
-- **A.** Galat: Low anterior resection aims to retain anal sphincter when feasible with different reconstruction.
-- **B.** Sahi: APR rectum and anus removes, eliminating normal anal exit. Permanent colostomy generally needed hai.
-- **C.** Galat: Transanal excision selected local tumor removes, rectum/anus complete removal nahi.
-- **D.** Galat: Endoscopic dissection superficial lesion resection hai. Permanent colostomy usually not intended.
+- **A.** Incorrect: Low anterior resection aims to preserve the anal sphincter when feasible and uses a different reconstruction.
+- **B.** Correct: Abdominoperineal resection (APR) removes the rectum and anus, eliminating the normal anal route for stool. A permanent colostomy is generally necessary.
+- **C.** Incorrect: Transanal excision removes a selected local tumor rather than the entire rectum and anus.
+- **D.** Incorrect: Endoscopic dissection removes a superficial lesion. A permanent colostomy is not usually intended.
 
 **Exam clue:** APR usually requires permanent colostomy.
 
 **Academic references:** [NCI rectal cancer treatment PDQ](https://www.cancer.gov/types/colorectal/hp/rectal-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1300,20 +1300,20 @@ Suggested time: 135 minutes
 - **C.** The entire colon and small intestine regardless of tumor extent
 - **D.** Anal sphincters only without rectal mesentery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The enveloping mesorectal tissue containing lymphovascular structures**
 
-- **A.** Galat: TME aims oncologic rectal resection with mesorectal envelope, not mucosal excision only.
-- **B.** Sahi: TME rectum along with surrounding mesorectum remove karta hai, which contains regional lymphatics and vessels. Surgical extent stage and anatomy par depend karta hai.
-- **C.** Galat: Extent not indiscriminately entire intestine, surgery tailored to site and disease.
-- **D.** Galat: Anal sphincters may be preserved or removed depending operation. TME target mesorectum hai.
+- **A.** Incorrect: Total mesorectal excision (TME) involves cancer surgery removing the rectum and its mesorectal envelope, rather than excising only the mucosa.
+- **B.** Correct: TME removes the rectum with surrounding mesorectum, which contains regional lymphatic vessels and blood vessels. The extent of surgery depends on stage and anatomy.
+- **C.** Incorrect: The entire intestine is not removed indiscriminately. Surgery is tailored to disease extent and location.
+- **D.** Incorrect: The anal sphincters may be preserved or removed depending on the operation. TME specifically targets the mesorectum.
 
 **Exam clue:** TME removes rectal mesorectal envelope.
 
 **Academic references:** [NCI rectal cancer treatment PDQ](https://www.cancer.gov/types/colorectal/hp/rectal-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1329,20 +1329,20 @@ Suggested time: 135 minutes
 - **C.** Provide a permanent enteral feeding route through all downstream obstructions
 - **D.** Replace cancer-related dysphagia assessment without subsequent follow-up
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Improve the passage of swallowed material through the obstructed esophageal lumen**
 
-- **A.** Sahi: Expandable stent narrowed esophageal lumen open karke dysphagia improve kar sakta hai. Suitability and complications assess hote hain.
-- **B.** Galat: Local stent mechanical patency restore kar sakta hai, distant metastases not treated.
-- **C.** Galat: Esophageal stent helps transit at esophageal obstruction. Not guarantee downstream patency or complete nutritional needs.
-- **D.** Galat: Complications and nutrition follow-up still required hain.
+- **A.** Correct: An expandable stent opens the narrowed esophageal passage and can improve difficulty swallowing. Suitability and complications require assessment.
+- **B.** Incorrect: A stent can restore local mechanical patency but does not treat distant metastases.
+- **C.** Incorrect: An esophageal stent helps passage at the esophageal obstruction but does not guarantee downstream patency or adequate nutrition.
+- **D.** Incorrect: Complication monitoring and nutritional follow-up remain necessary.
 
 **Exam clue:** Esophageal stents may palliate malignant dysphagia.
 
 **Academic references:** [NCI esophageal cancer treatment PDQ](https://www.cancer.gov/types/esophageal/hp/esophageal-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1358,20 +1358,20 @@ Suggested time: 135 minutes
 - **C.** Anaplastic lymphoma kinase
 - **D.** Claudin 18.2
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Claudin 18.2**
 
-- **A.** Galat: CD20 B-cell lymphoma targeted drugs ka marker hai, this drug not CD20.
-- **B.** Galat: PSMA prostate cancer-related target hai, CLDN18.2 therapy nahi.
-- **C.** Galat: ALK kinase alterations different targeted therapy context hain.
-- **D.** Sahi: Zolbetuximab CLDN18.2 protein target karne wali monoclonal antibody hai. Specific eligible gastric/GEJ setting mein combination therapy use hoti hai.
+- **A.** Incorrect: CD20 is a marker targeted by medicines for B-cell lymphoma, rather than the target of this drug.
+- **B.** Incorrect: PSMA is a prostate cancer-related target, not the target of CLDN18.2 therapy.
+- **C.** Incorrect: ALK kinase alterations relate to a different targeted treatment context.
+- **D.** Correct: Zolbetuximab is a monoclonal antibody targeting CLDN18.2. It is used as part of combination therapy in a specific eligible gastric or gastroesophageal junction cancer setting.
 
 **Exam clue:** Zolbetuximab targets CLDN18.2.
 
 **Academic references:** [NCI zolbetuximab](https://www.cancer.gov/about-cancer/treatment/drugs/zolbetuximab-clzb).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1387,20 +1387,20 @@ Suggested time: 135 minutes
 - **C.** Where the esophagus meets the stomach
 - **D.** Where the sigmoid colon joins the rectum
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Where the esophagus meets the stomach**
 
-- **A.** Galat: Stomach-duodenum junction pyloric region hai.
-- **B.** Galat: Ileocecal junction distal small intestine aur colon connect karta hai.
-- **C.** Sahi: GEJ esophagus aur stomach ka transition region hai. Tumor location staging and treatment affect kar sakta hai.
-- **D.** Galat: Rectosigmoid junction lower large intestine region hai.
+- **A.** Incorrect: The stomach-to-duodenum junction is the pyloric region.
+- **B.** Incorrect: The ileocecal junction connects the distal small intestine and colon.
+- **C.** Correct: The gastroesophageal junction (GEJ) is the transition between the esophagus and stomach. Tumor location can affect staging and treatment.
+- **D.** Incorrect: The rectosigmoid junction is in the lower part of the large intestine.
 
 **Exam clue:** GEJ joins esophagus to stomach.
 
 **Academic references:** [NCI gastric cancer treatment PDQ](https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1416,20 +1416,20 @@ Suggested time: 135 minutes
 - **C.** It eliminates the need for pathology review and surveillance
 - **D.** Perforation is a high-risk feature that warrants individualized adjuvant treatment discussion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Perforation is a high-risk feature that warrants individualized adjuvant treatment discussion**
 
-- **A.** Galat: Perforation locally advanced disease feature ho sakti hai. Distant metastatic disease separately establish hoti hai.
-- **B.** Galat: High-risk stage II mein chemotherapy decision individualized evidence and patient factors par depend karta hai. Guaranteed benefit nahi.
-- **C.** Galat: Pathology, staging and surveillance treatment planning ke liye relevant remain hain.
-- **D.** Sahi: Tumor-associated perforation stage II colon cancer recurrence risk increase kar sakti hai. Adjuvant therapy benefit and risk individualized discussion required hai, not automatic chemotherapy.
+- **A.** Incorrect: Perforation may reflect locally advanced disease. Distant metastasis must be established separately.
+- **B.** Incorrect: Chemotherapy decisions in high-risk stage II disease depend on individual evidence and patient factors. Benefit is not guaranteed.
+- **C.** Incorrect: Pathology, staging and surveillance remain relevant to treatment planning.
+- **D.** Correct: Tumor-associated perforation may increase recurrence risk in stage II colon cancer. The risks and benefits of adjuvant treatment require individualized discussion rather than automatic chemotherapy.
 
 **Exam clue:** Perforation is a high-risk feature in stage II colon cancer.
 
 **Academic references:** [NCI colon cancer stage II high-risk features](https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1445,20 +1445,20 @@ Suggested time: 135 minutes
 - **C.** Ignore RAS status because EGFR is present on tumor cells
 - **D.** Assume the result excludes all other molecularly directed treatments
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Conventional anti-EGFR antibody therapy may not benefit this tumor in the usual RAS-mutant setting**
 
-- **A.** Sahi: RAS pathway activate rehne par upstream EGFR blocking often effective nahi hota in standard RAS-mutant contexts. Specific genotype/combination exceptions specialist review kare.
-- **B.** Galat: Activating RAS mutation downstream signaling can sustain despite EGFR inhibition, conventional approach generally not effective.
-- **C.** Galat: EGFR expression alone does not overcome RAS-related predictive information.
-- **D.** Galat: Other targets and combinations may be considered based on specific molecular context.
+- **A.** Correct: When RAS signaling remains activated, blocking the upstream EGFR is often ineffective in standard RAS-mutant contexts. The specialist reviews particular genotype or combination-treatment exceptions.
+- **B.** Incorrect: An activating RAS mutation can maintain downstream signaling despite EGFR inhibition, so the conventional approach is generally ineffective.
+- **C.** Incorrect: EGFR expression alone does not override the predictive information provided by RAS status.
+- **D.** Incorrect: Other targets and combinations may be considered according to the specific molecular context.
 
 **Exam clue:** RAS testing helps guide conventional colorectal anti-EGFR selection.
 
 **Academic references:** [NCI colon cancer treatment PDQ](https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1474,20 +1474,20 @@ Suggested time: 135 minutes
 - **C.** Eligibility for an immune checkpoint inhibitor may be considered
 - **D.** Assume all chemotherapy must stop in every disease stage with this biomarker
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Eligibility for an immune checkpoint inhibitor may be considered**
 
-- **A.** Galat: MSI-H/dMMR is a recognized predictive marker for selected immune therapy, not a universal exclusion.
-- **B.** Galat: Tumor result can prompt inherited-risk evaluation but not definitive germline diagnosis.
-- **C.** Sahi: dMMR/MSI-H cancers specific immune checkpoint therapy benefit predict kar sakte hain. Disease stage and indications guide regimen choice.
-- **D.** Galat: Disease stage, response, and regimen evidence still guide treatment.
+- **A.** Incorrect: High microsatellite instability (MSI-H) or deficient mismatch repair (dMMR) is a recognized predictive marker for selected immunotherapy, not a universal exclusion.
+- **B.** Incorrect: The tumor result may prompt assessment of inherited cancer risk but is not a definitive germline diagnosis.
+- **C.** Correct: dMMR/MSI-H cancers may respond to specific immune checkpoint therapies. Disease stage and approved indications guide regimen choice.
+- **D.** Incorrect: Stage, response and evidence supporting the regimen still guide treatment.
 
 **Exam clue:** MSI-H/dMMR can inform immunotherapy selection.
 
 **Academic references:** [NCI colon cancer treatment PDQ](https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq) · [NCI colorectal cancer genetics PDQ](https://www.cancer.gov/types/colorectal/hp/colorectal-genetics-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1503,20 +1503,20 @@ Suggested time: 135 minutes
 - **C.** Use preoperative radiation alone and call it total neoadjuvant therapy in every case
 - **D.** Replace planned cancer resection with unstructured postoperative surveillance automatically
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Deliver planned systemic chemotherapy and pelvic radiation-based treatment before definitive surgery when indicated**
 
-- **A.** Galat: Neoadjuvant refers to preoperative treatment, not after surgery.
-- **B.** Sahi: TNT systemic chemotherapy and radiotherapy or chemoradiation ko preoperative phase mein sequence karta hai in suitable rectal cancers. Exact sequence team decide karti hai.
-- **C.** Galat: TNT includes systemic chemotherapy as well as radiation-based component in typical selected protocols.
-- **D.** Galat: Watch-and-wait is a separately selected response-based strategy, not automatic in all TNT patients.
+- **A.** Incorrect: Neoadjuvant means treatment before surgery, rather than after surgery.
+- **B.** Correct: Total neoadjuvant therapy (TNT) places systemic chemotherapy and radiotherapy or chemoradiation in the preoperative phase for suitable rectal cancers. The team determines the exact sequence.
+- **C.** Incorrect: TNT includes systemic chemotherapy and a radiation-based component in typical selected protocols.
+- **D.** Incorrect: A watch-and-wait approach is a separate, selected, response-based strategy. It is not automatic after TNT.
 
 **Exam clue:** TNT brings systemic and radiation-based treatment before surgery.
 
 **Academic references:** [NCI rectal cancer treatment PDQ](https://www.cancer.gov/types/colorectal/hp/rectal-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1532,20 +1532,20 @@ Suggested time: 135 minutes
 - **C.** Short bowel syndrome from massive small-intestinal resection
 - **D.** Obstipation from a confirmed new complete mechanical obstruction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Low anterior resection syndrome**
 
-- **A.** Galat: Dumping syndrome postgastrectomy nutritional transit issue hai, rectal reservoir changes distinct.
-- **B.** Sahi: LARS rectal reservoir function and pelvic nerve changes ke baad bowel urgency, frequency, clustering and incontinence cause kar sakta hai. New alarming symptoms separate evaluate kare.
-- **C.** Galat: Short bowel syndrome absorption surface loss due to small bowel resection reflects different pathology.
-- **D.** Galat: Complete obstruction may present vomiting/distension and no stool/flatus. Chronic urgency/clustering without evidence of obstruction supports LARS.
+- **A.** Incorrect: Dumping syndrome is a problem of nutritional transit after gastrectomy. Changes in rectal reservoir function are different.
+- **B.** Correct: Low anterior resection syndrome (LARS) can cause bowel urgency, frequency, clustering and incontinence following changes in rectal reservoir function and pelvic nerves. Evaluate new alarming symptoms separately.
+- **C.** Incorrect: Short bowel syndrome reflects loss of absorptive surface after small bowel resection, which is a different condition.
+- **D.** Incorrect: Complete obstruction may cause vomiting, distension and absence of stool or flatus. Chronic urgency and clustering without evidence of obstruction support LARS.
 
 **Exam clue:** LARS causes altered frequency, urgency and bowel control.
 
 **Academic references:** [ASCRS low anterior resection syndrome](https://www.ascrsu.com/ascrs/view/Fundamentals-of-Rectal-Cancer-Surgery/2831030/all/Bowel%20Dysfunction%20Low%20Anterior%20Resection%20Syndrome) · [2025 BSG cancer-treatment GI symptoms guidance](https://gut.bmj.com/content/early/2025/03/26/gutjnl-2024-333812.full).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1561,20 +1561,20 @@ Suggested time: 135 minutes
 - **C.** Possible persistent changes in bowel urgency and frequency even with restored intestinal continuity
 - **D.** Wait until long-term dysfunction develops before explaining risk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Possible persistent changes in bowel urgency and frequency even with restored intestinal continuity**
 
-- **A.** Galat: Rectal reservoir and pelvic nerve changes may persist after continuity restoration.
-- **B.** Galat: Functional expectations important part of rectal cancer care alongside recurrence risk.
-- **C.** Sahi: Restoring continuity ka matlab identical bowel function guarantee nahi. LARS risk and support options preoperative discussion mein include karne chahiye.
-- **D.** Galat: Preoperative counseling helps informed choice and preparation.
+- **A.** Incorrect: Changes in rectal reservoir function and pelvic nerves can persist after bowel continuity is restored.
+- **B.** Incorrect: Functional expectations are important in rectal cancer care alongside recurrence risk.
+- **C.** Correct: Restoring bowel continuity does not guarantee normal bowel function identical to before surgery. Discuss LARS risk and support options before surgery.
+- **D.** Incorrect: Preoperative counseling helps the patient make an informed choice and prepare for possible changes.
 
 **Exam clue:** Counsel about function even when sphincter preservation is planned.
 
 **Academic references:** [2025 BSG cancer-treatment GI symptoms guidance](https://gut.bmj.com/content/early/2025/03/26/gutjnl-2024-333812.full) · [ASCRS low anterior resection syndrome](https://www.ascrsu.com/ascrs/view/Fundamentals-of-Rectal-Cancer-Surgery/2831030/all/Bowel%20Dysfunction%20Low%20Anterior%20Resection%20Syndrome).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1590,20 +1590,20 @@ Suggested time: 135 minutes
 - **C.** Automatically initiate parenteral nutrition despite potentially usable GI tract
 - **D.** Delay assessment until a fixed chemotherapy course has finished
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Prompt multidisciplinary swallowing and nutrition assessment for appropriate feeding support**
 
-- **A.** Sahi: Dysphagia intake and hydration compromise karti hai. Team dietitian, swallowing and feeding route feasibility assess kare to maintain treatment readiness.
-- **B.** Galat: Swallowing safety and intake need review to prevent aspiration and malnutrition.
-- **C.** Galat: Feeding route must be individualized and gut functionality assessed.
-- **D.** Galat: Early nutrition intervention may improve tolerance and quality of life.
+- **A.** Correct: Difficulty swallowing can compromise intake and hydration. The team should assess dietitian input, swallowing safety and feasible feeding routes to maintain readiness for treatment.
+- **B.** Incorrect: Swallowing safety and intake need review to prevent aspiration and malnutrition.
+- **C.** Incorrect: The feeding route must be individualized and gut function assessed.
+- **D.** Incorrect: Early nutritional intervention may improve treatment tolerance and quality of life.
 
 **Exam clue:** Early individualized nutrition support is important in esophageal cancer.
 
 **Academic references:** [NCI esophageal cancer treatment PDQ](https://www.cancer.gov/types/esophageal/hp/esophageal-treatment-pdq) · [NCI nutrition in cancer care PDQ](https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1619,20 +1619,20 @@ Suggested time: 135 minutes
 - **C.** Acute gastric outlet obstruction without glucose effect
 - **D.** Late dumping syndrome with reactive hypoglycemia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Late dumping syndrome with reactive hypoglycemia**
 
-- **A.** Galat: Early dumping generally within 15–60 minutes GI/vasomotor fluid shifts causes. One to three hour low glucose late pattern support karta hai.
-- **B.** Galat: Steroids hyperglycemia increase kar sakte hain, low postmeal glucose explanation nahi.
-- **C.** Galat: Outlet obstruction food passage impair karta hai, characteristic reactive hypoglycemia primary pattern nahi.
-- **D.** Sahi: Late dumping rapid carbohydrate absorption ke baad excessive insulin response se reactive hypoglycemia cause kar sakta hai. Symptoms confirm and clinician-directed plan needed hai.
+- **A.** Incorrect: Early dumping usually causes gastrointestinal or circulatory symptoms from fluid shifts within 15–60 minutes. Low glucose one to three hours after a meal supports the late pattern.
+- **B.** Incorrect: Steroids may raise blood glucose and do not explain low glucose after a meal.
+- **C.** Incorrect: Outlet obstruction impairs passage of food and does not primarily cause the characteristic reactive hypoglycemia pattern.
+- **D.** Correct: Late dumping can cause reactive hypoglycemia due to excessive insulin release after rapid carbohydrate absorption. The symptoms need confirmation and a clinician-directed plan.
 
 **Exam clue:** Late dumping can cause postmeal hypoglycemia.
 
 **Academic references:** [NCI nutrition after gastrectomy](https://ccr.cancer.gov/surgical-oncology-program/clinical-team/diet-and-nutrition-after-gastrectomy-what-you-should-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1648,20 +1648,20 @@ Suggested time: 135 minutes
 - **C.** Exclude inherited risk because the family reports no known cancer
 - **D.** Use mismatch-repair protein staining as the only required test for all relatives
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Tumor findings can prompt further risk assessment but do not by themselves prove a germline pathogenic variant**
 
-- **A.** Sahi: dMMR tumor sporadic or hereditary cause se ho sakta hai. Germline assessment and tumor-specific follow-up tests determine inherited risk. Genetic counseling helpful hai.
-- **B.** Galat: Tumor dMMR can be sporadic or inherited. Germline testing and other tumor tests may clarify.
-- **C.** Galat: Family history incomplete or small family can obscure hereditary risk.
-- **D.** Galat: Relatives need risk-appropriate genetic counseling and testing, not tumor staining alone.
+- **A.** Correct: Tumor mismatch repair deficiency may result from a sporadic or inherited cause. Germline assessment and tumor-specific follow-up tests help determine inherited risk. Genetic counseling is useful.
+- **B.** Incorrect: Tumor mismatch repair deficiency may be sporadic or inherited. Germline and other tumor tests may clarify the cause.
+- **C.** Incorrect: An incomplete family history or small family can obscure inherited risk.
+- **D.** Incorrect: Relatives require genetic counseling and testing appropriate to their risk, rather than relying on tumor staining alone.
 
 **Exam clue:** Tumor MMR abnormality is not itself a germline diagnosis.
 
 **Academic references:** [NCI colorectal cancer genetics PDQ](https://www.cancer.gov/types/colorectal/hp/colorectal-genetics-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1677,20 +1677,20 @@ Suggested time: 135 minutes
 - **C.** Avoid salvage surgical evaluation even if local regrowth is detected
 - **D.** Specialist confirmation of clinical response and intensive structured surveillance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Specialist confirmation of clinical response and intensive structured surveillance**
 
-- **A.** Galat: Structured surveillance important to detect asymptomatic regrowth.
-- **B.** Galat: Single marker cannot establish local complete response without appropriate exam/endoscopy/imaging.
-- **C.** Galat: Regrowth may require salvage options, specialist evaluation essential.
-- **D.** Sahi: Selected rectal patients with clinical complete response watch-and-wait consider kar sakte hain in expert program. Strict surveillance regrowth identify karne ke liye essential hai.
+- **A.** Incorrect: Structured surveillance is important for detecting asymptomatic tumor regrowth.
+- **B.** Incorrect: A single marker cannot establish a complete local response without appropriate examination, endoscopy and imaging.
+- **C.** Incorrect: Regrowth may require salvage treatment, so specialist evaluation is essential.
+- **D.** Correct: Selected rectal cancer patients with a clinical complete response may consider watch-and-wait in an expert programme. Strict surveillance is essential to detect regrowth.
 
 **Exam clue:** Nonoperative watch-and-wait requires expert surveillance.
 
 **Academic references:** [NCI rectal cancer treatment PDQ](https://www.cancer.gov/types/colorectal/hp/rectal-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1706,20 +1706,20 @@ Suggested time: 135 minutes
 - **C.** Assume bowel clustering proves recurrent cancer and bypass evaluation
 - **D.** Offer surgery automatically before specialist functional assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Refer for specialist evaluation and consider additional treatable causes such as bile acid diarrhea or bacterial overgrowth**
 
-- **A.** Galat: Persistent symptoms may have treatable contributors or altered function needing individualized management.
-- **B.** Sahi: LARS persistent symptoms after supported management specialist assessment warrant karte hain. BAD, pancreatic insufficiency ya SIBO may worsen symptoms and treatable causes should be assessed.
-- **C.** Galat: Recurrence possible in some settings but symptoms alone do not prove it.
-- **D.** Galat: Surgical interventions selected after specialist evaluation, less invasive options may help.
+- **A.** Incorrect: Persistent symptoms may have treatable contributing factors or altered function that needs individualized management.
+- **B.** Correct: LARS symptoms persisting after supported management warrant specialist assessment. Bile acid diarrhea, pancreatic insufficiency or small intestinal bacterial overgrowth may worsen symptoms, and treatable causes should be assessed.
+- **C.** Incorrect: Recurrence is possible in some settings, but symptoms alone do not prove it.
+- **D.** Incorrect: Surgical interventions are selected after specialist evaluation, and less invasive options may help.
 
 **Exam clue:** Persistent LARS needs reassessment for treatable contributors.
 
 **Academic references:** [2025 BSG cancer-treatment GI symptoms guidance](https://gut.bmj.com/content/early/2025/03/26/gutjnl-2024-333812.full) · [ASCRS low anterior resection syndrome](https://www.ascrsu.com/ascrs/view/Fundamentals-of-Rectal-Cancer-Surgery/2831030/all/Bowel%20Dysfunction%20Low%20Anterior%20Resection%20Syndrome).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1735,20 +1735,20 @@ Suggested time: 135 minutes
 - **C.** Clarify whether in situ hybridization is required to resolve the equivocal result before treatment selection
 - **D.** Substitute a serum tumor marker for tissue HER2 confirmation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Clarify whether in situ hybridization is required to resolve the equivocal result before treatment selection**
 
-- **A.** Galat: Protein score 2+ alone gene amplification prove nahi karta.
-- **B.** Galat: Equivocal result automatically negative bhi nahi hai. Gene testing resolve kar sakti hai.
-- **C.** Sahi: Gastroesophageal HER2 IHC 2+ equivocal result ko appropriate ISH confirmatory testing clarify kar sakti hai. Updated guideline algorithm follow karte hain before treatment selection.
-- **D.** Galat: Serum markers tissue HER2 expression or amplification confirm nahi karte.
+- **A.** Incorrect: An immunohistochemistry protein score of 2+ alone does not prove gene amplification.
+- **B.** Incorrect: An equivocal result is not automatically negative. Gene testing may clarify it.
+- **C.** Correct: An equivocal gastroesophageal HER2 IHC result of 2+ may be clarified by appropriate confirmatory in situ hybridization (ISH). Follow the updated guideline algorithm before selecting treatment.
+- **D.** Incorrect: Serum markers do not confirm tissue HER2 expression or amplification.
 
 **Exam clue:** Equivocal gastroesophageal HER2 IHC requires appropriate ISH assessment.
 
 **Academic references:** [2026 CAP gastroesophageal HER2 testing update](https://www.cap.org/cap-guidelines/her2-testing-and-clinical-decision-making-in-gastroesophageal-adenocarcinoma/) · [2026 CAP gastric HER2 algorithm supplement](https://www.cap.org/wp-content/uploads/2026/10/her2-gastric-2026-methodology-supplement.pdf?download=true#page=36) · [NCI gastric cancer treatment PDQ](https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1766,20 +1766,20 @@ Suggested time: 135 minutes
 - **C.** Block estrogen production as the sole mechanism
 - **D.** Restore normal urinary flow through a mechanical catheter alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Reduce androgen stimulation of tumor growth**
 
-- **A.** Sahi: ADT androgen levels or signaling reduce karta hai. Many prostate cancer cells androgen signaling par grow karte hain, so suppression disease control support karti hai.
-- **B.** Galat: Testosterone increase usually therapeutic objective ke opposite hai in hormone-sensitive prostate cancer.
-- **C.** Galat: Estrogen production suppression breast endocrine therapy context se related hai. ADT ka target androgens hai.
-- **D.** Galat: Catheter urinary drainage help karta hai, hormonal tumor growth stimulation change nahi karta.
+- **A.** Correct: Androgen deprivation therapy (ADT) reduces androgen levels or signaling. Many prostate cancer cells depend on androgen signaling for growth, so suppression helps control disease.
+- **B.** Incorrect: Increasing testosterone is generally the opposite of the treatment objective in hormone-sensitive prostate cancer.
+- **C.** Incorrect: Reducing estrogen production relates to breast cancer endocrine therapy. ADT targets androgens.
+- **D.** Incorrect: A catheter helps drain urine, but it does not change hormonal stimulation of tumor growth.
 
 **Exam clue:** ADT reduces androgen-driven cancer growth.
 
 **Academic references:** [NCI hormone therapy for prostate cancer](https://www.cancer.gov/types/prostate/prostate-hormone-therapy-fact-sheet).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1795,20 +1795,20 @@ Suggested time: 135 minutes
 - **C.** Docetaxel
 - **D.** Degarelix
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Degarelix**
 
-- **A.** Galat: Leuprolide GnRH agonist hai.
-- **B.** Galat: Bicalutamide androgen receptor blocker hai, GnRH receptor antagonist nahi.
-- **C.** Galat: Docetaxel cytotoxic taxane hai, hormonal antagonist nahi.
-- **D.** Sahi: Degarelix pituitary GnRH receptors block karta hai, LH and testosterone production reduce hoti hai without initial agonist flare.
+- **A.** Incorrect: Leuprolide is a gonadotropin-releasing hormone (GnRH) agonist.
+- **B.** Incorrect: Bicalutamide blocks androgen receptors and is not a GnRH receptor antagonist.
+- **C.** Incorrect: Docetaxel is a cytotoxic taxane, not a hormonal antagonist.
+- **D.** Correct: Degarelix blocks pituitary GnRH receptors, reducing luteinizing hormone (LH) and testosterone production without an initial agonist-related flare.
 
 **Exam clue:** Degarelix is a GnRH antagonist.
 
 **Academic references:** [NCI hormone therapy for prostate cancer](https://www.cancer.gov/types/prostate/prostate-hormone-therapy-fact-sheet).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1824,20 +1824,20 @@ Suggested time: 135 minutes
 - **C.** Triptorelin
 - **D.** Leuprolide
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Enzalutamide**
 
-- **A.** Galat: Goserelin GnRH agonist hai, repeated exposure gonadal androgen production suppress karta hai.
-- **B.** Sahi: Enzalutamide androgen receptor signaling inhibit karta hai. This is distinct from pituitary GnRH modulation.
-- **C.** Galat: Triptorelin GnRH agonist class ka agent hai.
-- **D.** Galat: Leuprolide bhi GnRH agonist hai, direct receptor blocker nahi.
+- **A.** Incorrect: Goserelin is a GnRH agonist that suppresses gonadal androgen production following repeated exposure.
+- **B.** Correct: Enzalutamide inhibits androgen receptor signaling. This differs from modulation of pituitary GnRH.
+- **C.** Incorrect: Triptorelin belongs to the GnRH agonist class.
+- **D.** Incorrect: Leuprolide is also a GnRH agonist, rather than a direct androgen receptor blocker.
 
 **Exam clue:** Enzalutamide inhibits androgen receptor signaling.
 
 **Academic references:** [DailyMed enzalutamide](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1853,20 +1853,20 @@ Suggested time: 135 minutes
 - **C.** Castration-resistant prostate cancer
 - **D.** Prostatitis by definition
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Castration-resistant prostate cancer**
 
-- **A.** Galat: Castration-sensitive cancer androgen deprivation se controlled ho sakta hai, described progression CRPC hai.
-- **B.** Galat: BPH benign enlargement hai, metastatic or recurrent malignancy behavior term nahi.
-- **C.** Sahi: CRPC low testosterone ke bawajood disease progression describe karta hai. Androgen signaling can still contribute, specialist combination treatments consider karta hai.
-- **D.** Galat: Prostatitis inflammation hai, tumor progression definition nahi.
+- **A.** Incorrect: Castration-sensitive cancer can be controlled by androgen deprivation. The described progression is castration-resistant prostate cancer (CRPC).
+- **B.** Incorrect: Benign prostatic hyperplasia is nonmalignant enlargement, not a term for metastatic or recurrent cancer behavior.
+- **C.** Correct: CRPC describes progression despite low testosterone. Androgen signaling can still contribute, and the specialist may consider combination treatments.
+- **D.** Incorrect: Prostatitis is inflammation, not a definition of tumor progression.
 
 **Exam clue:** CRPC progresses despite castrate testosterone.
 
 **Academic references:** [NCI hormone therapy for prostate cancer](https://www.cancer.gov/types/prostate/prostate-hormone-therapy-fact-sheet).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1882,20 +1882,20 @@ Suggested time: 135 minutes
 - **C.** Renal Doppler ultrasound
 - **D.** Routine noncontrast abdominal radiography alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. PSMA PET imaging**
 
-- **A.** Galat: Mammography breast imaging modality hai.
-- **B.** Sahi: PSMA PET radiotracer tumor-associated PSMA expression target karta hai and selected staging or recurrence evaluation support kar sakta hai.
-- **C.** Galat: Renal Doppler blood flow in kidney assess karta hai, PSMA binding measure nahi.
-- **D.** Galat: Plain X-ray PSMA tracer uptake detect nahi karta.
+- **A.** Incorrect: Mammography is an imaging method for the breast.
+- **B.** Correct: PSMA PET uses a radiotracer targeting tumor-associated prostate-specific membrane antigen expression and may support selected staging or recurrence assessments.
+- **C.** Incorrect: Renal Doppler measures blood flow in the kidney rather than PSMA binding.
+- **D.** Incorrect: A plain X-ray does not detect PSMA radiotracer uptake.
 
 **Exam clue:** PSMA PET can localize selected prostate cancer disease.
 
 **Academic references:** [NCI prostate cancer treatment PDQ](https://www.cancer.gov/types/prostate/hp/prostate-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1911,20 +1911,20 @@ Suggested time: 135 minutes
 - **C.** Areas of increased bone turnover
 - **D.** Only cerebrospinal fluid
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Areas of increased bone turnover**
 
-- **A.** Galat: It does not specifically concentrate solely in prostate gland.
-- **B.** Galat: Bladder mucosa not primary target of this bone-seeking therapy.
-- **C.** Sahi: Radium-223 calcium-like radiopharmaceutical hai, increased bone turnover areas mein localize kar sakta hai. Targeted alpha radiation bone metastasis sites ko affect karti hai.
-- **D.** Galat: CSF distribution not therapeutic target.
+- **A.** Incorrect: The therapy does not specifically concentrate only in the prostate gland.
+- **B.** Incorrect: Bladder lining is not the main target of this bone-seeking therapy.
+- **C.** Correct: Radium-223 is a calcium-like radiopharmaceutical that can localize in areas of increased bone turnover. Targeted alpha radiation affects sites of bone metastasis.
+- **D.** Incorrect: Distribution in cerebrospinal fluid is not the therapeutic target.
 
 **Exam clue:** Radium-223 localizes to high-turnover bone.
 
 **Academic references:** [NCI hormone therapy for prostate cancer](https://www.cancer.gov/types/prostate/prostate-hormone-therapy-fact-sheet).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1940,20 +1940,20 @@ Suggested time: 135 minutes
 - **C.** HER2
 - **D.** FGFR3
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. PD-L1**
 
-- **A.** Sahi: Avelumab PD-L1 inhibit karta hai, immune response against cancer cells enhance karne mein help mil sakti hai. Eligibility regimen-specific hai.
-- **B.** Galat: CD20 B-cell targeting antibody class ka marker hai.
-- **C.** Galat: HER2 breast and gastric targeted therapy biomarker hai, avelumab target nahi.
-- **D.** Galat: FGFR3 alterations targeted kinase therapy guide kar sakte hain, PD-L1 antibody mechanism nahi.
+- **A.** Correct: Avelumab inhibits PD-L1, which can help enhance the immune response against cancer cells. Eligibility is regimen-specific.
+- **B.** Incorrect: CD20 is a marker targeted by B-cell-directed antibodies.
+- **C.** Incorrect: HER2 is a breast and gastric cancer treatment biomarker, not the target of avelumab.
+- **D.** Incorrect: FGFR3 alterations may guide targeted kinase treatment, rather than the mechanism of a PD-L1 antibody.
 
 **Exam clue:** Avelumab targets PD-L1.
 
 **Academic references:** [NCI avelumab mechanism and maintenance indication](https://www.cancer.gov/about-cancer/treatment/drugs/avelumab).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1969,20 +1969,20 @@ Suggested time: 135 minutes
 - **C.** CD20 surface antigen binding
 - **D.** Fibroblast growth factor receptor signaling
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Fibroblast growth factor receptor signaling**
 
-- **A.** Galat: Androgen receptor inhibitors prostate cancer context mein relevant hain.
-- **B.** Galat: Aromatase inhibitors breast endocrine therapy hain.
-- **C.** Galat: CD20 antibodies target B cells, FGFR drug not CD20-directed.
-- **D.** Sahi: Erdafitinib FGFR kinase inhibitor hai. Susceptible FGFR alteration and disease setting documented eligibility guide karte hain.
+- **A.** Incorrect: Androgen receptor inhibitors are relevant in prostate cancer treatment.
+- **B.** Incorrect: Aromatase inhibitors are used in breast endocrine therapy.
+- **C.** Incorrect: CD20 antibodies target B cells, while an FGFR inhibitor is not CD20-directed.
+- **D.** Correct: Erdafitinib is an FGFR kinase inhibitor. A susceptible FGFR alteration and the disease setting determine documented eligibility.
 
 **Exam clue:** Erdafitinib inhibits FGFR signaling.
 
 **Academic references:** [DailyMed erdafitinib](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1998,20 +1998,20 @@ Suggested time: 135 minutes
 - **C.** Abandon PSA and clinical monitoring once surveillance is chosen
 - **D.** Regular specified monitoring with timely curative treatment considered if disease progresses
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Regular specified monitoring with timely curative treatment considered if disease progresses**
 
-- **A.** Galat: Watchful waiting often symptom-directed with palliative intent. Active surveillance monitors for progression with potential curative intervention.
-- **B.** Galat: Immediate treatment not mandatory for selected low-risk disease, surveillance evidence supports choice.
-- **C.** Galat: Structured monitoring is the defining component of active surveillance.
-- **D.** Sahi: Active surveillance curative treatment delay kar sakta hai while structured follow-up disease behavior detect karta hai. Progression par definitive therapy consider ho sakti hai.
+- **A.** Incorrect: Watchful waiting often involves symptom-directed care with palliative intent. Active surveillance monitors for progression with potential curative intervention.
+- **B.** Incorrect: Immediate treatment is not required for every selected low-risk patient. Evidence for surveillance supports the choice.
+- **C.** Incorrect: Structured monitoring is the defining component of active surveillance.
+- **D.** Correct: Active surveillance can delay curative treatment while structured follow-up detects disease behavior. Definitive treatment may be considered if progression occurs.
 
 **Exam clue:** Active surveillance is organized monitoring with potential curative intervention.
 
 **Academic references:** [NCI prostate cancer treatment PDQ](https://www.cancer.gov/types/prostate/hp/prostate-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2027,20 +2027,20 @@ Suggested time: 135 minutes
 - **C.** A transient testosterone flare may worsen disease-related symptoms
 - **D.** A testosterone fluctuation unrelated to symptoms in every metastatic patient
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A transient testosterone flare may worsen disease-related symptoms**
 
-- **A.** Galat: GnRH agonists can initially stimulate LH and testosterone before suppression.
-- **B.** Galat: Flare transient hai, permanent rise not expected mechanism.
-- **C.** Sahi: GnRH agonist initial LH stimulation se short-lived testosterone rise cause kar sakta hai. Bone pain, urinary obstruction or spinal risk team consider karti hai. Preventive plan individual hota hai.
-- **D.** Galat: Symptoms can worsen in selected patients, especially bone pain and obstructive complications. Team review matters.
+- **A.** Incorrect: GnRH agonists can initially stimulate luteinizing hormone and testosterone release before suppressing them.
+- **B.** Incorrect: The flare is transient rather than the mechanism of a permanent testosterone rise.
+- **C.** Correct: A GnRH agonist can briefly increase testosterone through initial LH stimulation. The team considers bone pain, urinary obstruction and spinal risks. The preventive plan is individualized.
+- **D.** Incorrect: Symptoms may worsen in selected patients, especially bone pain and obstruction-related complications. Team review matters.
 
 **Exam clue:** GnRH agonist initiation can briefly increase testosterone.
 
 **Academic references:** [NCI hormone therapy for prostate cancer](https://www.cancer.gov/types/prostate/prostate-hormone-therapy-fact-sheet) · [NCI prostate cancer treatment PDQ](https://www.cancer.gov/types/prostate/hp/prostate-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2056,20 +2056,20 @@ Suggested time: 135 minutes
 - **C.** Assume no relationship with the treatment is possible
 - **D.** Stop all systemic cancer therapy without consultation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Assess cardiometabolic risk and coordinate glucose, lipid and blood pressure management**
 
-- **A.** Sahi: ADT body composition and glucose metabolism affect kar sakti hai. Cardiometabolic monitoring and lifestyle support treatment plan ka part hai.
-- **B.** Galat: Weight gain and hyperglycemia testosterone normalization prove nahi karte.
-- **C.** Galat: ADT possible contributor hai. Other risk factors bhi assess karne chahiye.
-- **D.** Galat: Cancer therapy changes clinician and patient together decide kare, self stop unsafe hai.
+- **A.** Correct: ADT may affect body composition and glucose metabolism. Cardiometabolic monitoring and lifestyle support form part of the treatment plan.
+- **B.** Incorrect: Weight gain and hyperglycemia do not establish normalization of testosterone.
+- **C.** Incorrect: ADT may contribute, but other risk factors also need assessment.
+- **D.** Incorrect: Cancer treatment changes are decisions for the clinician and patient together. Stopping therapy independently is unsafe.
 
 **Exam clue:** Long-term ADT can affect metabolic health.
 
 **Academic references:** [NCI hormone therapy for prostate cancer](https://www.cancer.gov/types/prostate/prostate-hormone-therapy-fact-sheet).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2085,20 +2085,20 @@ Suggested time: 135 minutes
 - **C.** Direct natriuresis from increased aldosterone blockade
 - **D.** Androgen receptor activation causing reduced mineralocorticoid levels
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Mineralocorticoid excess resulting from CYP17 inhibition**
 
-- **A.** Galat: Insufficiency possible in specific contexts but hypertension, fluid retention and hypokalemia classic mineralocorticoid excess pattern hai.
-- **B.** Sahi: Abiraterone CYP17 inhibition se steroid pathway change hota hai. Increased mineralocorticoid effects hypertension, edema and hypokalemia produce kar sakte hain. Prompt monitoring and team review needed hai.
-- **C.** Galat: Aldosterone blockade normally reduces fluid retention and can increase potassium, opposite pattern.
-- **D.** Galat: Abiraterone CYP17 inhibition raises mineralocorticoid precursor effects, not the described androgen receptor activation.
+- **A.** Incorrect: Adrenal insufficiency is possible in certain contexts, but hypertension, fluid retention and hypokalemia are typical mineralocorticoid-excess findings.
+- **B.** Correct: Abiraterone inhibits CYP17, altering steroid synthesis. Increased mineralocorticoid effects can cause hypertension, edema and hypokalemia. Prompt monitoring and team review are necessary.
+- **C.** Incorrect: Blocking aldosterone normally reduces fluid retention and can increase potassium, which is the opposite pattern.
+- **D.** Incorrect: CYP17 inhibition by abiraterone increases mineralocorticoid precursor effects rather than causing the stated androgen receptor activation.
 
 **Exam clue:** Abiraterone can cause mineralocorticoid excess.
 
 **Academic references:** [DailyMed abiraterone acetate](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5108c2fe-9706-c976-e063-6294a90a796d).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2114,20 +2114,20 @@ Suggested time: 135 minutes
 - **C.** Continue the next dose automatically without clinical review
 - **D.** Advise the patient to drive home if consciousness returns
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Urgently inform the oncology team because seizure is a recognized treatment-related safety concern**
 
-- **A.** Galat: Seizure harmless side effect nahi hai.
-- **B.** Sahi: Enzalutamide seizure risk increase kar sakta hai. New seizure emergency care aur urgent prescribing-team review requires, with discontinuation decisions per label/protocol. Cited label seizure hone par permanent discontinuation recommends, but emergency stabilization and authorized clinician management first.
-- **C.** Galat: Continuing automatically after seizure may expose patient to harm. Prescriber decision needed.
-- **D.** Galat: Driving after seizure unsafe ho sakti hai and local restrictions apply.
+- **A.** Incorrect: A seizure is not a harmless adverse effect.
+- **B.** Correct: Enzalutamide can increase seizure risk. A new seizure requires emergency care and urgent review by the prescribing team. The cited label recommends permanent discontinuation after a seizure, but emergency stabilization and authorized management come first.
+- **C.** Incorrect: Automatically continuing treatment after a seizure may expose the patient to harm. The prescriber must decide.
+- **D.** Incorrect: Driving after a seizure may be unsafe and local restrictions apply.
 
 **Exam clue:** New seizure on enzalutamide requires urgent safety review.
 
 **Academic references:** [DailyMed enzalutamide](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2143,20 +2143,20 @@ Suggested time: 135 minutes
 - **C.** Start maintenance only after proven radiographic progression in this setting
 - **D.** Use surgery alone as the required maintenance for all prior platinum responders
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Continue disease control with an immune checkpoint inhibitor in an appropriate nonprogressing setting**
 
-- **A.** Sahi: Maintenance avelumab selected nonprogressing patients after platinum chemotherapy mein ongoing disease control improve kar sakta hai. Current treatment sequencing team consider karti hai.
-- **B.** Galat: Nonprogressing disease can include response or stable disease. Complete response not required for cited maintenance context.
-- **C.** Galat: Maintenance after nonprogression differs from therapy initiated upon progression.
-- **D.** Galat: Surgery not universal systemic maintenance in metastatic urothelial cancer.
+- **A.** Correct: Maintenance avelumab may improve ongoing disease control in selected patients without progression after platinum chemotherapy. The team considers current treatment sequencing.
+- **B.** Incorrect: Nonprogression includes either response or stable disease. A complete response is not required for the cited maintenance setting.
+- **C.** Incorrect: Maintenance after nonprogression differs from treatment initiated after disease progression.
+- **D.** Incorrect: Surgery is not a universal systemic maintenance treatment for metastatic urothelial cancer.
 
 **Exam clue:** Maintenance avelumab may follow nonprogressing platinum therapy.
 
 **Academic references:** [NCI avelumab mechanism and maintenance indication](https://www.cancer.gov/about-cancer/treatment/drugs/avelumab) · [NCI bladder cancer treatment PDQ](https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2172,20 +2172,20 @@ Suggested time: 135 minutes
 - **C.** Use a phosphate supplement to correct the increased concentration
 - **D.** Hyperphosphatemia is a recognized drug-related effect requiring protocol-based monitoring
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Hyperphosphatemia is a recognized drug-related effect requiring protocol-based monitoring**
 
-- **A.** Galat: Phosphate monitoring specifically required. calcium alone cannot substitute.
-- **B.** Galat: Dose adjustment depends on prescribed protocol and severity, not automatic escalation.
-- **C.** Galat: Additional phosphate may worsen hyperphosphatemia. Clinician-directed management needed.
-- **D.** Sahi: FGFR inhibition phosphate homeostasis affect karta hai and hyperphosphatemia common ho sakti hai. Dose review and phosphate control team-directed hain.
+- **A.** Incorrect: Phosphate monitoring is specifically required. Calcium alone cannot substitute for it.
+- **B.** Incorrect: Dose changes depend on the prescribed protocol and severity and are not automatic increases.
+- **C.** Incorrect: Additional phosphate may worsen hyperphosphatemia. Management requires clinician direction.
+- **D.** Correct: FGFR inhibition affects phosphate balance and can cause hyperphosphatemia. The treating team directs dose review and phosphate management.
 
 **Exam clue:** Monitor serum phosphate during erdafitinib.
 
 **Academic references:** [DailyMed erdafitinib](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2201,20 +2201,20 @@ Suggested time: 135 minutes
 - **C.** Arrange urgent ophthalmologic and oncology assessment for possible retinal toxicity
 - **D.** Arrange brain imaging as the only assessment without reviewing retinal toxicity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Arrange urgent ophthalmologic and oncology assessment for possible retinal toxicity**
 
-- **A.** Galat: Visual symptoms during erdafitinib warrant urgent ophthalmic assessment, not delayed routine visit.
-- **B.** Galat: Drops may help dry eye only. central distortion could be retinal toxicity. Must report.
-- **C.** Sahi: Erdafitinib central serous retinopathy or retinal pigment epithelial detachment cause kar sakta hai. New visual symptoms urgent ophthalmology review warrant karte hain.
-- **D.** Galat: Neurologic assessment may be indicated by context but drug-specific retinal evaluation remains important.
+- **A.** Incorrect: Visual symptoms during erdafitinib treatment warrant urgent ophthalmic assessment, rather than a delayed routine visit.
+- **B.** Incorrect: Eye drops may help dry eye only, while central visual distortion could reflect retinal toxicity and must be reported.
+- **C.** Correct: Erdafitinib can cause central serous retinopathy or retinal pigment epithelial detachment. New visual symptoms warrant urgent ophthalmology review.
+- **D.** Incorrect: Neurological assessment may be indicated by the circumstances, but evaluation for drug-specific retinal toxicity remains important.
 
 **Exam clue:** Erdafitinib requires eye monitoring and urgent evaluation of visual symptoms.
 
 **Academic references:** [DailyMed erdafitinib](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2230,20 +2230,20 @@ Suggested time: 135 minutes
 - **C.** Opioid withdrawal solely because the patient has weakness
 - **D.** Expected brief hypotension requiring no medical assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Adrenocortical insufficiency in the context of steroid interruption and stress**
 
-- **A.** Sahi: Abiraterone steroid synthesis pathways affect karta hai. Prescribed steroid withdrawal and acute stress adrenal insufficiency risk raise kar sakte hain. Hypotension urgent assessment and treatment-team intervention requires.
-- **B.** Galat: Mineralocorticoid excess does not exclude concurrent adrenal insufficiency. Steroid interruption and stress raise concern.
-- **C.** Galat: No opioid cessation described. Abiraterone and corticosteroid history relevant to acute presentation.
-- **D.** Galat: Weakness and hypotension during illness and steroid interruption are urgent symptoms.
+- **A.** Correct: Abiraterone affects steroid synthesis pathways. Interruption of prescribed corticosteroids and acute stress can increase adrenal insufficiency risk. Hypotension requires urgent assessment and intervention by the treatment team.
+- **B.** Incorrect: Mineralocorticoid excess does not exclude concurrent adrenal insufficiency. Steroid interruption and stress raise concern.
+- **C.** Incorrect: No opioid discontinuation is described. The abiraterone and steroid treatment history is relevant to the acute presentation.
+- **D.** Incorrect: Weakness and hypotension during illness with steroid interruption are urgent symptoms.
 
 **Exam clue:** Adrenal insufficiency risk rises when prescribed corticosteroids are interrupted.
 
 **Academic references:** [DailyMed abiraterone acetate](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5108c2fe-9706-c976-e063-6294a90a796d).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2259,20 +2259,20 @@ Suggested time: 135 minutes
 - **C.** Treat as a potentially severe cutaneous adverse reaction and escalate immediately
 - **D.** Uncomplicated alopecia with expected mucosal erosions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Treat as a potentially severe cutaneous adverse reaction and escalate immediately**
 
-- **A.** Galat: Widespread blisters, mucosal erosions and systemic illness suggest severe cutaneous adverse reaction, not localized irritation.
-- **B.** Galat: Some mild rashes managed conservatively but this severe pattern needs urgent evaluation.
-- **C.** Sahi: Enfortumab severe skin reactions including SJS/TEN cause kar sakta hai. Blisters and mucosal involvement urgent emergency assessment require karte hain. Further dose specialist clearance ke bina nahi.
-- **D.** Galat: Alopecia hair loss hai, blistering and mucosal involvement not expected simple toxicity.
+- **A.** Incorrect: Widespread blisters, mucosal erosions and systemic illness suggest a severe skin-related adverse reaction rather than localized irritation.
+- **B.** Incorrect: Some mild rashes can be managed conservatively, but this severe pattern needs urgent evaluation.
+- **C.** Correct: Enfortumab can cause severe skin reactions, including Stevens-Johnson syndrome or toxic epidermal necrolysis. Blisters and mucosal involvement require urgent emergency assessment. Do not give a further dose without specialist clearance.
+- **D.** Incorrect: Alopecia means hair loss. Blistering and mucosal involvement are not expected simple toxicity.
 
 **Exam clue:** Enfortumab blistering rash and mucosal lesions warrant urgent evaluation.
 
 **Academic references:** [DailyMed enfortumab vedotin](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5631d3e-4604-4363-8f20-11dfc5a4a8ed).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2288,20 +2288,20 @@ Suggested time: 135 minutes
 - **C.** Monitor only prostate size by palpation and omit blood tests
 - **D.** Follow individualized radiation-safety instructions and arrange prescribed marrow and renal function monitoring
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Follow individualized radiation-safety instructions and arrange prescribed marrow and renal function monitoring**
 
-- **A.** Galat: Systemic radionuclide biological clearance tak precautions necessary ho sakte hain.
-- **B.** Galat: External machine infused isotope remove nahi kar sakti.
-- **C.** Galat: Prostate palpation alone systemic marrow and kidney toxicity assess nahi karta.
-- **D.** Sahi: Lu-177 PSMA systemic radiopharmaceutical hai. Radiation safety instructions patient-specific hote hain and blood counts/renal function monitored as indicated. Trained nuclear medicine team provides plan.
+- **A.** Incorrect: Precautions may be necessary until biological clearance of the systemic radioactive medicine.
+- **B.** Incorrect: An external radiotherapy machine cannot remove an infused isotope.
+- **C.** Incorrect: Prostate palpation alone does not assess systemic bone marrow and kidney toxicity.
+- **D.** Correct: Lutetium-177 PSMA is a systemic radiopharmaceutical. Radiation safety instructions are individualized, and blood counts and renal function are monitored as indicated. The trained nuclear medicine team provides the plan.
 
 **Exam clue:** PSMA radioligand therapy needs radiation and systemic toxicity precautions.
 
 **Academic references:** [DailyMed lutetium-177 PSMA radioligand](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14908037-2892-4d98-a053-253ce35afb1a) · [NCI prostate cancer treatment PDQ](https://www.cancer.gov/types/prostate/hp/prostate-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2317,20 +2317,20 @@ Suggested time: 135 minutes
 - **C.** Serum thyroid hormone and magnesium only
 - **D.** Chest radiograph alone as a substitute for hemoglobin and oxygenation assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Pulse oximetry and hemoglobin**
 
-- **A.** Galat: ECG may be useful but cannot measure oxygen saturation or anemia.
-- **B.** Sahi: Belzutifan HIF-2α inhibit karta hai and severe anemia or hypoxia possible hain. Oxygen saturation, hemoglobin and urgent clinical evaluation guide specialist care.
-- **C.** Galat: Thyroid and magnesium tests can assess other causes, not key belzutifan toxicity pair.
-- **D.** Galat: Imaging may assess lung causes but Hb and oxygen saturation still specifically relevant.
+- **A.** Incorrect: An ECG may be useful but does not measure blood oxygen saturation or anemia.
+- **B.** Correct: Belzutifan inhibits HIF-2α and can cause severe anemia or hypoxia. Oxygen saturation, hemoglobin and urgent clinical assessment guide specialist care.
+- **C.** Incorrect: Thyroid and magnesium tests may assess other causes but do not address the key paired belzutifan toxicities.
+- **D.** Incorrect: Imaging may assess pulmonary causes, but hemoglobin and oxygen saturation remain specifically relevant.
 
 **Exam clue:** Belzutifan can produce substantial anemia and hypoxia.
 
 **Academic references:** [DailyMed belzutifan](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13e15ee0-d679-4fa9-9430-e2e2170474da).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2348,20 +2348,20 @@ Suggested time: 135 minutes
 - **C.** Beta-1 adrenergic receptor
 - **D.** Muscarinic M3 receptor
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Neurokinin-1 receptor**
 
-- **A.** Galat: H2 blockers gastric acid secretion reduce karte hain, aprepitant mechanism nahi.
-- **B.** Sahi: Aprepitant NK1 receptor block karta hai. Substance P-mediated emetic signaling reduce karne mein help karta hai especially delayed nausea prevention protocols mein.
-- **C.** Galat: Beta-1 blockers heart rate effects produce karte hain, NK1 signaling not target.
-- **D.** Galat: M3 antagonists different cholinergic pathways affect karte hain. Aprepitant NK1 antagonist hai.
+- **A.** Incorrect: H2 blockers reduce stomach acid secretion rather than targeting aprepitant's mechanism.
+- **B.** Correct: Aprepitant blocks the NK1 receptor. This helps reduce substance P-mediated vomiting signals, particularly in protocols preventing delayed nausea and vomiting.
+- **C.** Incorrect: Beta-1 blockers affect heart rate rather than targeting NK1 signaling.
+- **D.** Incorrect: M3 antagonists affect a different cholinergic pathway. Aprepitant is an NK1 antagonist.
 
 **Exam clue:** Aprepitant is an NK1 receptor antagonist.
 
 **Academic references:** [DailyMed aprepitant and antiemetic receptor mechanism](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af9b6086-4bf2-472c-8740-4134eaaebace).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2377,20 +2377,20 @@ Suggested time: 135 minutes
 - **C.** Histamine H1 receptor
 - **D.** Serotonin 5-HT3 receptor
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Serotonin 5-HT3 receptor**
 
-- **A.** Galat: D2 antagonists like metoclopramide different mechanism use karte hain.
-- **B.** Galat: NK1 antagonists like aprepitant another antiemetic class hain.
-- **C.** Galat: H1 antagonists motion sickness and other nausea settings mein use ho sakte hain, ondansetron target nahi.
-- **D.** Sahi: Ondansetron 5-HT3 receptor block karta hai. Serotonin-related vomiting pathway reduce hota hai.
+- **A.** Incorrect: D2 antagonists such as metoclopramide use a different mechanism.
+- **B.** Incorrect: NK1 antagonists such as aprepitant are another class of antiemetic.
+- **C.** Incorrect: H1 antagonists may be used for motion sickness and other nausea settings, but they do not represent ondansetron's target.
+- **D.** Correct: Ondansetron blocks the 5-HT3 receptor, reducing serotonin-related vomiting signals.
 
 **Exam clue:** Ondansetron blocks 5-HT3 receptors.
 
 **Academic references:** [DailyMed aprepitant and antiemetic receptor mechanism](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af9b6086-4bf2-472c-8740-4134eaaebace).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2406,20 +2406,20 @@ Suggested time: 135 minutes
 - **C.** Glucarpidase
 - **D.** Uridine triacetate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Dexrazoxane**
 
-- **A.** Sahi: Dexrazoxane anthracycline extravasation tissue injury reduce karne ke liye specialist protocol mein used antidote hai. Time-sensitive action required hai.
-- **B.** Galat: Mesna uroprotection for oxazaphosphorine chemotherapy hai, anthracycline tissue extravasation antidote nahi.
-- **C.** Galat: Glucarpidase high-dose methotrexate toxicity context mein use hota hai.
-- **D.** Galat: Uridine triacetate fluoropyrimidine overdose antidote hai, anthracycline extravasation nahi.
+- **A.** Correct: Dexrazoxane is an antidote used under specialist protocols to reduce tissue injury from anthracycline extravasation. Timely action is necessary.
+- **B.** Incorrect: Mesna protects the urinary tract during oxazaphosphorine chemotherapy. It is not an antidote for anthracycline extravasation.
+- **C.** Incorrect: Glucarpidase is used in selected high-dose methotrexate toxicity settings.
+- **D.** Incorrect: Uridine triacetate is an antidote for fluoropyrimidine overdose, rather than anthracycline extravasation.
 
 **Exam clue:** Dexrazoxane is used for anthracycline extravasation.
 
 **Academic references:** [2025 ONS/ASCO antineoplastic extravasation guideline](https://ascopubs.org/doi/full/10.1200/OP-25-00579) · [2025 ONS/ASCO extravasation algorithm](https://www.ons.org/sites/default/files/2025-09/ons-asco-algorithm-on-antineoplastic-extravasation_09.2025.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2435,20 +2435,20 @@ Suggested time: 135 minutes
 - **C.** Hyaluronidase
 - **D.** Naloxone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Hyaluronidase**
 
-- **A.** Galat: Vitamin K certain anticoagulant reversal context mein relevant hai, vinca tissue injury antidote nahi.
-- **B.** Galat: Protamine heparin reversal drug hai.
-- **C.** Sahi: Hyaluronidase tissue hyaluronic acid break karke fluid dispersion facilitate karta hai. Vinca extravasation specific guideline-supported option hai, trained team administer karti hai.
-- **D.** Galat: Naloxone opioid effect reverse karta hai, vinca extravasation not target.
+- **A.** Incorrect: Vitamin K is relevant to reversal of certain anticoagulants, not tissue injury from vinca extravasation.
+- **B.** Incorrect: Protamine reverses heparin.
+- **C.** Correct: Hyaluronidase breaks down tissue hyaluronic acid to help disperse fluid. It is a guideline-supported option for vinca extravasation administered by trained staff.
+- **D.** Incorrect: Naloxone reverses opioid effects and does not target vinca extravasation.
 
 **Exam clue:** Hyaluronidase is recommended for vinca extravasation.
 
 **Academic references:** [2025 ONS/ASCO antineoplastic extravasation guideline](https://ascopubs.org/doi/full/10.1200/OP-25-00579) · [2025 ONS/ASCO extravasation algorithm](https://www.ons.org/sites/default/files/2025-09/ons-asco-algorithm-on-antineoplastic-extravasation_09.2025.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2464,20 +2464,20 @@ Suggested time: 135 minutes
 - **C.** Increase air exchange between the vial and room
 - **D.** Measure the patient's plasma drug concentration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Limit escape of hazardous drug or vapor and entry of environmental contaminants**
 
-- **A.** Sahi: CSTD design hazardous drug escape and contaminant ingress reduce karne ka aim rakhta hai. Other required safety controls ke saath use hota hai.
-- **B.** Galat: CSTD additional engineering control hai, required PPE or compounding controls replace nahi karta.
-- **C.** Galat: Uncontrolled air exchange contamination/exposure risk increase kar sakti hai.
-- **D.** Galat: Plasma concentration laboratory pharmacokinetic test se measure hoti hai, transfer device nahi.
+- **A.** Correct: A closed-system drug-transfer device (CSTD) is designed to reduce escape of hazardous medicines and entry of contaminants. It is used with other required safety controls.
+- **B.** Incorrect: A CSTD is an additional engineering control, not a replacement for required personal protective equipment or compounding controls.
+- **C.** Incorrect: Uncontrolled air exchange can increase contamination and exposure risk.
+- **D.** Incorrect: Plasma drug concentration is measured with laboratory pharmacokinetic tests rather than a transfer device.
 
 **Exam clue:** CSTD helps contain hazardous drug transfer.
 
 **Academic references:** [OSHA hazardous drug occupational controls](https://www.osha.gov/hazardous-drugs/controlling-occex).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2493,20 +2493,20 @@ Suggested time: 135 minutes
 - **C.** Chemotherapy-tested disposable gloves meeting the applicable permeation standard
 - **D.** Reusable leather lifting gloves
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Chemotherapy-tested disposable gloves meeting the applicable permeation standard**
 
-- **A.** Galat: Fabric hazardous liquid absorb kar sakta hai and tested chemical protection nahi deta.
-- **B.** Galat: Sterility alone chemical resistance guarantee nahi karti. Appropriate chemo-tested glove needed hai.
-- **C.** Sahi: Chemo-tested gloves hazardous drug permeation resistance assess kiye jaate hain. Correct PPE, changing and disposal protocol follow kare.
-- **D.** Galat: Leather gloves hazardous drug handling/disposal ke liye validated PPE nahi.
+- **A.** Incorrect: Fabric can absorb hazardous liquid and does not provide tested chemical protection.
+- **B.** Incorrect: Sterility alone does not guarantee chemical resistance. Appropriate chemotherapy-tested gloves are needed.
+- **C.** Correct: Chemotherapy-tested gloves are assessed for resistance to hazardous drug permeation. Follow the correct personal protective equipment, replacement and disposal protocol.
+- **D.** Incorrect: Leather gloves are not validated protective equipment for hazardous drug handling or disposal.
 
 **Exam clue:** Choose gloves specifically tested for chemotherapy exposure.
 
 **Academic references:** [OSHA hazardous drug occupational controls](https://www.osha.gov/hazardous-drugs/controlling-occex).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2522,20 +2522,20 @@ Suggested time: 135 minutes
 - **C.** Isolated low serum calcium without blood count changes
 - **D.** Bone marrow suppression, particularly thrombocytopenia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Bone marrow suppression, particularly thrombocytopenia**
 
-- **A.** Galat: Platelet count usually fall ho sakta hai, elevation dose-limiting toxicity nahi.
-- **B.** Galat: Polycythemia excess RBCs hai, carboplatin marrow suppression opposite effect hai.
-- **C.** Galat: Calcium may be monitored but hematologic toxicity question asks blood cell suppression.
-- **D.** Sahi: Carboplatin marrow suppression cause kar sakta hai, thrombocytopenia prominent dose-limiting component hai. CBC monitor protocol-based hoti hai.
+- **A.** Incorrect: Platelet counts may decrease. Elevation is not the dose-limiting toxicity described.
+- **B.** Incorrect: Polycythemia means excess red cells, while carboplatin can suppress blood cell production.
+- **C.** Incorrect: Calcium may be monitored, but the question concerns blood cell suppression.
+- **D.** Correct: Carboplatin can cause bone marrow suppression, and thrombocytopenia is a prominent dose-limiting component. Complete blood counts are monitored according to protocol.
 
 **Exam clue:** Carboplatin commonly causes dose-limiting myelosuppression.
 
 **Academic references:** [DailyMed carboplatin Calvert formula and toxicity](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c275825-0275-4c73-b650-e4c1519f13b8).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2551,20 +2551,20 @@ Suggested time: 135 minutes
 - **C.** Amount of protein in a urine sample
 - **D.** Total physical tumor volume on imaging
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Area under the drug concentration-time curve**
 
-- **A.** Galat: Cycle count treatment scheduling measure hai, AUC exposure different hai.
-- **B.** Sahi: AUC drug concentration ko time ke against integrate karke systemic exposure estimate karta hai. Specific dosing protocols may target exposure.
-- **C.** Galat: Urine protein laboratory measurement hai, systemic concentration-time integral nahi.
-- **D.** Galat: Tumor volume imaging response assess karta hai, pharmacokinetic AUC not tumor size.
+- **A.** Incorrect: Cycle count describes treatment scheduling, which is different from area under the concentration-time curve (AUC).
+- **B.** Correct: AUC integrates drug concentration over time to estimate systemic exposure. Specific dosing protocols may target a particular exposure.
+- **C.** Incorrect: Urine protein is a laboratory measure, not the integral of systemic drug concentration over time.
+- **D.** Incorrect: Tumor volume on imaging assesses response. Pharmacokinetic AUC does not measure tumor size.
 
 **Exam clue:** AUC is drug exposure over time.
 
 **Academic references:** [DailyMed carboplatin Calvert formula and toxicity](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c275825-0275-4c73-b650-e4c1519f13b8).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2580,20 +2580,20 @@ Suggested time: 135 minutes
 - **C.** Reassure that high-frequency hearing changes are unrelated to cisplatin
 - **D.** Prompt audiologic and oncology assessment for possible ototoxicity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Prompt audiologic and oncology assessment for possible ototoxicity**
 
-- **A.** Galat: Dental imaging ear function assess nahi karta.
-- **B.** Galat: Visual fields vision test hain, hearing impairment direct assess nahi.
-- **C.** Galat: Cisplatin ototoxicity dose-related and potentially persistent ho sakti hai. Dismiss nahi karna.
-- **D.** Sahi: Cisplatin cochlear injury and hearing loss cause kar sakta hai, early tinnitus/high-frequency change report karna important hai. Audiology and treatment review needed hai.
+- **A.** Incorrect: Dental imaging does not assess ear function.
+- **B.** Incorrect: Visual field testing assesses vision, not hearing impairment directly.
+- **C.** Incorrect: Cisplatin-related ear toxicity can be dose-related and potentially persistent. Symptoms should not be dismissed.
+- **D.** Correct: Cisplatin can damage the cochlea and cause hearing loss. Early tinnitus or changes in high-frequency hearing should be reported, with audiology and treatment review.
 
 **Exam clue:** Cisplatin can damage hearing.
 
 **Academic references:** [DailyMed cisplatin toxicity](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=508496cb-3441-46b3-a4fe-e0d440e6adc6&type=display).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2609,20 +2609,20 @@ Suggested time: 135 minutes
 - **C.** Isolated phosphate excess
 - **D.** Calcium elevation as the obligatory finding
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Magnesium loss**
 
-- **A.** Galat: Sodium excess is not characteristic specific tubular magnesium-wasting pattern.
-- **B.** Sahi: Cisplatin renal tubular injury magnesium wasting cause kar sakta hai. Hypomagnesemia neuromuscular symptoms and arrhythmia risk increase karti hai. Other electrolytes bhi assess kare.
-- **C.** Galat: Phosphate excess may occur with other renal dysfunction but Mg loss specifically cisplatin associated hai.
-- **D.** Galat: Calcium high obligatory nahi. Hypomagnesemia calcium also lower kar sakti hai.
+- **A.** Incorrect: Sodium excess is not the characteristic specific pattern of renal tubular magnesium loss.
+- **B.** Correct: Cisplatin may damage renal tubules and cause magnesium loss. Low magnesium increases the risk of neuromuscular symptoms and arrhythmias. Assess other electrolytes as well.
+- **C.** Incorrect: Phosphate excess may occur with other kidney dysfunction, but magnesium loss is specifically associated with cisplatin.
+- **D.** Incorrect: High calcium is not obligatory. Low magnesium may also lower calcium.
 
 **Exam clue:** Cisplatin can cause renal magnesium wasting.
 
 **Academic references:** [DailyMed cisplatin toxicity](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=508496cb-3441-46b3-a4fe-e0d440e6adc6&type=display).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2638,20 +2638,20 @@ Suggested time: 135 minutes
 - **C.** Use a routine constipation laxative to accelerate stool transit
 - **D.** Delay reporting until the next planned infusion despite signs of dehydration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Recognize delayed diarrhea risk, follow the prescribed rescue plan and urgently seek review if severe or dehydrated**
 
-- **A.** Sahi: Irinotecan late diarrhea generally 24 hours ke baad occur hoti hai and can cause dehydration or sepsis. Written rescue instructions and prompt escalation important hain.
-- **B.** Galat: Early cholinergic reaction differs in timing and mechanism. Delayed diarrhea needs prescribed management.
-- **C.** Galat: Laxatives can worsen diarrhea and dehydration.
-- **D.** Galat: Significant delayed diarrhea can become life-threatening. Prompt clinical contact important.
+- **A.** Correct: Late diarrhea from irinotecan generally occurs after 24 hours and may cause dehydration or sepsis. Written rescue instructions and prompt escalation are important.
+- **B.** Incorrect: An early cholinergic reaction differs in timing and mechanism. Delayed diarrhea requires prescribed management.
+- **C.** Incorrect: Laxatives can worsen diarrhea and dehydration.
+- **D.** Incorrect: Significant delayed diarrhea can become life-threatening, so prompt clinical contact is important.
 
 **Exam clue:** Late irinotecan diarrhea can be serious.
 
 **Academic references:** [DailyMed irinotecan](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b66dbd6d-6ccb-ce9d-e053-2995a90a4c3c).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2667,20 +2667,20 @@ Suggested time: 135 minutes
 - **C.** Verify the prescribed product-specific premedication plan because formulation and reaction history affect the requirement
 - **D.** Discontinue all infusion observation because the albumin formulation is used
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Verify the prescribed product-specific premedication plan because formulation and reaction history affect the requirement**
 
-- **A.** Galat: Conventional solvent-containing medication has separate safety instructions. Automatic import without review appropriate nahi.
-- **B.** Galat: Albumin-bound formulation can still cause severe hypersensitivity. Clinical history matters.
-- **C.** Sahi: Albumin-bound paclitaxel and solvent-based paclitaxel formulations distinct hain. Label albumin-bound prior hypersensitivity patients mein premedication consideration describe karta hai. Exact prescribed protocol and allergy history verify kare.
-- **D.** Galat: Infusion reaction surveillance remains important despite formulation difference.
+- **A.** Incorrect: The conventional solvent-containing medicine has separate safety instructions. Applying those automatically without review is inappropriate.
+- **B.** Incorrect: Albumin-bound paclitaxel can still cause severe hypersensitivity. Clinical history matters.
+- **C.** Correct: Albumin-bound and solvent-based paclitaxel are distinct formulations. The albumin-bound product label discusses considering premedication in patients with prior hypersensitivity. Verify the specific prescribed protocol and allergy history.
+- **D.** Incorrect: Monitoring for infusion reactions remains important despite differences in formulation.
 
 **Exam clue:** Use formulation-specific paclitaxel premedication and monitoring.
 
 **Academic references:** [DailyMed albumin-bound paclitaxel premedication](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=135502ff-002c-4a29-ba93-60855cf44f31) · [DailyMed albumin-bound paclitaxel](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=31e893aa-8d9e-4576-8614-eb2fe772bde4).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2696,20 +2696,20 @@ Suggested time: 135 minutes
 - **C.** Escalate to the specialist team and consider surgical evaluation rather than conservative care alone
 - **D.** Restart infusion through the port after aspiration without confirming patency and protocol clearance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Escalate to the specialist team and consider surgical evaluation rather than conservative care alone**
 
-- **A.** Galat: Central extravasation high-risk and may need specialist/surgical evaluation in addition to local measures.
-- **B.** Galat: Extent may be deep or initially occult. External size does not exclude severity.
-- **C.** Sahi: Central line vesicant extravasation deep tissue damage risk rakhta hai. 2025 ONS/ASCO guideline escalation or surgical assessment in addition to conservative management support karti hai for indicated cases.
-- **D.** Galat: Do not resume until the cause, access device and plan are reviewed by authorized team.
+- **A.** Incorrect: Extravasation from a central line is high risk and may require specialist or surgical evaluation in addition to local management.
+- **B.** Incorrect: Injury may be deep or initially hidden. The visible external size does not rule out severity.
+- **C.** Correct: Vesicant extravasation from a central line can damage deep tissue. The 2025 ONS/ASCO guideline supports escalation or surgical assessment alongside conservative management in indicated cases.
+- **D.** Incorrect: Do not resume administration until the authorized team reviews the cause, access device and treatment plan.
 
 **Exam clue:** Central-line vesicant extravasation merits escalation.
 
 **Academic references:** [2025 ONS/ASCO antineoplastic extravasation guideline](https://ascopubs.org/doi/full/10.1200/OP-25-00579) · [2025 ONS/ASCO extravasation algorithm](https://www.ons.org/sites/default/files/2025-09/ons-asco-algorithm-on-antineoplastic-extravasation_09.2025.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2725,20 +2725,20 @@ Suggested time: 135 minutes
 - **C.** Monitor only for systemic hypersensitivity without local tissue reassessment
 - **D.** Schedule follow-up only if the patient elects to report severe necrosis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Continue arranged surveillance because DNA-binding vesicant tissue injury may appear later**
 
-- **A.** Sahi: DNA-binding vesicants delayed injury cause kar sakte hain. Guideline follow-up over weeks based on injury and drug properties supports. New pain/redness report kare.
-- **B.** Galat: Anthracyclines DNA-binding vesicants hain, delayed injury possible after reassuring early check.
-- **C.** Galat: Local tissue injury is the specific risk in extravasation, so local follow-up essential hai.
-- **D.** Galat: Proactive monitoring helps detect early progressive damage, not wait for severe necrosis.
+- **A.** Correct: DNA-binding vesicants can cause delayed tissue injury. Guidance supports follow-up over weeks according to injury and drug properties. Report new pain or redness.
+- **B.** Incorrect: Anthracyclines are DNA-binding vesicants, so delayed injury may occur despite a reassuring early check.
+- **C.** Incorrect: Local tissue injury is the specific risk of extravasation, making local follow-up essential.
+- **D.** Incorrect: Proactive monitoring helps identify early progressive damage instead of waiting for severe tissue necrosis.
 
 **Exam clue:** Anthracycline extravasation can have delayed tissue injury.
 
 **Academic references:** [2025 ONS/ASCO extravasation algorithm](https://www.ons.org/sites/default/files/2025-09/ons-asco-algorithm-on-antineoplastic-extravasation_09.2025.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2754,20 +2754,20 @@ Suggested time: 135 minutes
 - **C.** Rely entirely on the caregiver for monitoring severe reactions
 - **D.** Assume routine outpatient staffing and storage policies do not apply at home
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Trained staff, appropriate home assessment, emergency and hazardous-drug safety processes**
 
-- **A.** Galat: Home assessment, response capability and medication safety all required hain.
-- **B.** Sahi: ASCO/ONS home infusion safety requires appropriate patient selection, environment assessment, competent team, emergency response and hazardous drug handling. Home location safety requirements remove nahi karta.
-- **C.** Galat: Caregiver education helpful but trained emergency response and supervision necessary hai.
-- **D.** Galat: ASCO/ONS safety standards and policy apply across administration locations.
+- **A.** Incorrect: A home assessment, response capability and medicine safety measures are all necessary.
+- **B.** Correct: ASCO/ONS home infusion safety standards require appropriate patient selection, environmental assessment, a competent team, emergency response and safe handling of hazardous drugs. Care at home does not remove these requirements.
+- **C.** Incorrect: Caregiver education is helpful, but trained emergency response and supervision are still needed.
+- **D.** Incorrect: ASCO/ONS safety standards and applicable policy apply across administration locations.
 
 **Exam clue:** Home antineoplastic therapy requires structured safety readiness.
 
 **Academic references:** [ONS home antineoplastic administration](https://www.ons.org/network-advocacy/position-statements/administration-infusion-and-injection-antineoplastic-therapies-home) · [2024 ASCO-ONS antineoplastic therapy safety standards](https://www.ons.org/ascoons-chemotherapy-administration-safety-standards).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2783,20 +2783,20 @@ Suggested time: 135 minutes
 - **C.** Use prolonged unmonitored direct ice contact at home instead
 - **D.** Check the device's indication and contraindications with the oncology team before use
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Check the device's indication and contraindications with the oncology team before use**
 
-- **A.** Galat: All chemotherapy recipients eligible nahi hain. Disease and regimen matter.
-- **B.** Galat: Alopecia prevention guarantee nahi. Response varies.
-- **C.** Galat: Unmonitored ice contact skin injury risk create kar sakta hai and validated device care equivalent nahi.
-- **D.** Sahi: Scalp cooling systems selected solid tumor regimens mein hair loss reduce kar sakte hain. Hematologic malignancies and certain other conditions device-specific contraindications ho sakte hain. Eligibility confirm kare.
+- **A.** Incorrect: Not every chemotherapy recipient is eligible. Disease and treatment regimen matter.
+- **B.** Incorrect: Prevention of hair loss is not guaranteed, and individual responses vary.
+- **C.** Incorrect: Unmonitored ice contact can cause skin injury and is not equivalent to validated device care.
+- **D.** Correct: Scalp cooling systems can reduce hair loss in selected solid tumor regimens. Hematologic malignancies and certain other conditions may be contraindications specific to the device. Confirm eligibility.
 
 **Exam clue:** Scalp cooling requires device- and disease-specific eligibility review.
 
 **Academic references:** [FDA scalp cooling device indications and contraindications](https://www.accessdata.fda.gov/cdrh_docs/pdf17/k173032.pdf#page=6).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2812,20 +2812,20 @@ Suggested time: 135 minutes
 - **C.** 650 mg
 - **D.** 450 mg
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 450 mg**
 
-- **A.** Galat: 325 mg only 5 times 65 hai, constant 25 omit karta hai.
-- **B.** Galat: 350 mg provided formula se derive nahi hota.
-- **C.** Galat: 650 mg GFR ko ten se multiply karta hai, prescribed target AUC and constant ignore karta hai.
-- **D.** Sahi: Formula 5 times (65 plus 25) equals 5 times 90 = 450 mg. This is educational calculation. Actual dosing requires verified renal input and independent clinical check.
+- **A.** Incorrect: 325 mg is only 5 times 65 and omits the constant of 25.
+- **B.** Incorrect: 350 mg is not obtained using the provided formula.
+- **C.** Incorrect: 650 mg multiplies GFR by ten, ignoring the prescribed target AUC and constant.
+- **D.** Correct: The calculation is 5 times (65 plus 25), which equals 5 times 90 = 450 mg. This is an educational calculation. Actual dosing requires verified renal values and an independent clinical check.
 
 **Exam clue:** Calvert formula gives total mg, not mg per square meter.
 
 **Academic references:** [DailyMed carboplatin Calvert formula and toxicity](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c275825-0275-4c73-b650-e4c1519f13b8).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2841,20 +2841,20 @@ Suggested time: 135 minutes
 - **C.** Escalate immediately for overdose assessment and time-sensitive consideration of uridine triacetate even if symptoms are absent
 - **D.** Assume pump depletion means medication delivery should be repeated at regular rate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Escalate immediately for overdose assessment and time-sensitive consideration of uridine triacetate even if symptoms are absent**
 
-- **A.** Galat: Antidote emergency indication includes overdose without symptoms. Delay may miss effective time window.
-- **B.** Galat: Unexpected rapid infusion may mean total dose already delivered. Further administration unsafe until verified.
-- **C.** Sahi: Suspected significant overdose immediate oncology/toxicology consultation warrant karta hai. Uridine triacetate emergency indication overdose even without symptoms cover karti hai and treatment as soon as possible within labeled 96-hour time window ke andar administration as early as possible consider hoti hai.
-- **D.** Galat: Pump end time discrepancy needs immediate review, repeat medication not appropriate.
+- **A.** Incorrect: The emergency antidote indication includes overdose even when symptoms are absent. Delaying treatment may miss the effective time window.
+- **B.** Incorrect: Unexpectedly rapid infusion may mean the full dose has already been delivered. Further administration is unsafe until verified.
+- **C.** Correct: A suspected significant overdose warrants immediate oncology and toxicology consultation. The emergency indication for uridine triacetate covers overdose even without symptoms, and administration should be considered as soon as possible within the labeled 96-hour time window.
+- **D.** Incorrect: A discrepancy in the pump completion time requires immediate review, rather than repeating medication.
 
 **Exam clue:** Do not wait for symptoms after suspected major fluoropyrimidine overdose.
 
 **Academic references:** [DailyMed uridine triacetate rescue](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=269f7363-63ed-444e-85f1-f0009e44818b).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2870,20 +2870,20 @@ Suggested time: 135 minutes
 - **C.** Increased tolerance of all irinotecan doses
 - **D.** A requirement for prophylactic leucovorin rescue as the defining management
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Increased risk of severe neutropenia**
 
-- **A.** Sahi: UGT1A1 active irinotecan metabolite SN-38 glucuronidation mein important hai. Reduced activity exposure and severe neutropenia risk increase kar sakti hai. Dose plan specialist review karta hai.
-- **B.** Galat: Reduced glucuronidation can increase SN-38 exposure, not lower it. Neutropenia risk may be greater.
-- **C.** Galat: Poor-metabolizer genotype toxicity risk raise karta hai, not guarantees tolerance.
-- **D.** Galat: Leucovorin rescue is not specific management for irinotecan UGT1A1 risk. Regimen dosing review needed.
+- **A.** Correct: UGT1A1 is important in glucuronidation of SN-38, irinotecan's active metabolite. Reduced activity can increase exposure and the risk of severe neutropenia. The specialist reviews the dose plan.
+- **B.** Incorrect: Reduced glucuronidation can increase rather than decrease SN-38 exposure, with a potentially greater neutropenia risk.
+- **C.** Incorrect: A poor-metabolizer genotype increases toxicity risk rather than guaranteeing tolerance.
+- **D.** Incorrect: Leucovorin rescue is not the specific management for irinotecan-related UGT1A1 risk. The regimen dose needs review.
 
 **Exam clue:** Reduced UGT1A1 activity increases irinotecan neutropenia risk.
 
 **Academic references:** [DailyMed irinotecan UGT1A1 warnings](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e1fdcaa-918f-4cd8-9c7a-4c538d866198).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2899,20 +2899,20 @@ Suggested time: 135 minutes
 - **C.** Assume previously stable renal function rules out treatment-related injury
 - **D.** Delay communicating the renal change until tumor progression is documented
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Consider immune-mediated nephritis alongside dehydration, obstruction and other drug-related causes**
 
-- **A.** Galat: Nephritis possible hai but dehydration, obstruction and other medications differentiate karna zaroori hai.
-- **B.** Sahi: Checkpoint inhibition immune-related nephritis trigger kar sakti hai. Creatinine trend, urine findings, medications, hydration and other causes clinician assess karta hai, therapy decision protocol-based hota hai.
-- **C.** Galat: Stable baseline renal function does not eliminate new acute injury risk.
-- **D.** Galat: Toxicity can occur with stable disease. Early assessment needed.
+- **A.** Incorrect: Nephritis is possible, but dehydration, obstruction and other medicines must also be considered.
+- **B.** Correct: Immune checkpoint inhibition may trigger immune-related nephritis. The clinician assesses creatinine trends, urinary findings, medicines, hydration and other causes, then determines therapy according to the protocol.
+- **C.** Incorrect: Stable baseline kidney function does not exclude a new acute injury.
+- **D.** Incorrect: Toxicity may occur despite stable cancer. Early assessment is needed.
 
 **Exam clue:** New kidney injury during checkpoint therapy needs differential review.
 
 **Academic references:** [NCI immune checkpoint-related organ inflammation](https://www.cancer.gov/about-cancer/treatment/side-effects/organ-inflammation).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2930,20 +2930,20 @@ Suggested time: 135 minutes
 - **C.** During active cancer treatment, based on unmet needs
 - **D.** Only after the patient refuses all diagnostic tests
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. During active cancer treatment, based on unmet needs**
 
-- **A.** Galat: ASCO early referral recommend karti hai, anticancer treatment stop hona prerequisite nahi.
-- **B.** Galat: Caregiver bereavement support death ke baad ho sakta hai, but palliative care living patient needs ke liye bhi hai.
-- **C.** Sahi: Palliative care symptom relief and patient-family support provide karti hai throughout cancer care. Disease-directed therapy ke saath concurrently possible hai.
-- **D.** Galat: Diagnostic tests refuse karna palliative referral requirement nahi.
+- **A.** Incorrect: ASCO recommends early referral, and stopping anticancer treatment is not a prerequisite.
+- **B.** Incorrect: Caregiver bereavement support may continue after death, but palliative care also addresses the needs of living patients.
+- **C.** Correct: Palliative care offers symptom relief and patient and family support throughout cancer care. It can accompany disease-directed treatment.
+- **D.** Incorrect: Refusing diagnostic tests is not a requirement for referral to palliative care.
 
 **Exam clue:** Palliative care can accompany active treatment.
 
 **Academic references:** [2024 ASCO palliative care guideline](https://ascopubs.org/doi/full/10.1200/JCO.24.00542) · [NCI palliative care fact sheet](https://www.cancer.gov/about-cancer/advanced-cancer/care-choices/palliative-care-fact-sheet).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2959,20 +2959,20 @@ Suggested time: 135 minutes
 - **C.** An unsigned blank discharge form
 - **D.** Cancer treatment summary within a survivorship care plan
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Cancer treatment summary within a survivorship care plan**
 
-- **A.** Galat: New order current therapy describe karta hai, full previous treatment history not necessarily included.
-- **B.** Galat: Diet chart dietary intake support karta hai, cancer exposure record nahi.
-- **C.** Galat: Blank form continuity information provide nahi karta.
-- **D.** Sahi: Treatment summary prior cancer type, stage, surgeries, systemic agents and radiation exposure record karta hai. Late-effect risk and follow-up coordination useful hain.
+- **A.** Incorrect: A new order describes current treatment and may not include the full previous treatment history.
+- **B.** Incorrect: A diet chart supports nutritional intake rather than recording cancer treatment exposures.
+- **C.** Incorrect: A blank form does not provide continuity of information.
+- **D.** Correct: A treatment summary records the previous cancer type, stage, operations, systemic medicines and radiation exposure. These details help assess late-effect risks and coordinate follow-up.
 
 **Exam clue:** Survivorship history supports late-effect surveillance.
 
 **Academic references:** [NCI cancer survivorship follow-up care](https://www.cancer.gov/about-cancer/coping/survivorship/follow-up-care).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2988,20 +2988,20 @@ Suggested time: 135 minutes
 - **C.** Xerostomia
 - **D.** Aphonia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Trismus**
 
-- **A.** Sahi: Trismus jaw opening restriction hai. Surgery, radiation-related fibrosis or other causes possible hain. Functional and specialist assessment useful hai.
-- **B.** Galat: Dysgeusia altered taste refers to, jaw range restriction nahi.
-- **C.** Galat: Xerostomia dry mouth hai, opening limitation nahi.
-- **D.** Galat: Aphonia loss of voice hai, jaw opening problem not term.
+- **A.** Correct: Trismus means restricted jaw opening. Surgery, radiation-related fibrosis or other conditions may cause it. Functional and specialist assessment can help.
+- **B.** Incorrect: Dysgeusia means altered taste, rather than restriction of jaw movement.
+- **C.** Incorrect: Xerostomia means dry mouth, not restricted jaw opening.
+- **D.** Incorrect: Aphonia means loss of voice, not difficulty opening the jaw.
 
 **Exam clue:** Trismus means restricted mouth opening.
 
 **Academic references:** [NCI oral complications PDQ](https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3017,20 +3017,20 @@ Suggested time: 135 minutes
 - **C.** Osteoarthritis
 - **D.** Osteomalacia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Osteoradionecrosis**
 
-- **A.** Galat: Osteoporosis reduced bone strength hai, prior radiation-associated nonviable bone not specific term.
-- **B.** Sahi: Osteoradionecrosis radiation-related bone tissue injury and necrosis hai, particularly jaw region mein. Specialist evaluation recurrent tumor and infection distinguish karti hai.
-- **C.** Galat: Osteoarthritis degenerative joint disease hai, bone necrosis different process.
-- **D.** Galat: Osteomalacia mineralization defect hai, prior radiation injury not defining mechanism.
+- **A.** Incorrect: Osteoporosis reduces bone strength, but it is not the specific term for nonviable bone following radiation.
+- **B.** Correct: Osteoradionecrosis is radiation-related bone injury and tissue death, especially in the jaw. Specialist evaluation distinguishes it from infection and recurrent tumor.
+- **C.** Incorrect: Osteoarthritis is a degenerative joint disorder, different from bone tissue death.
+- **D.** Incorrect: Osteomalacia is defective bone mineralization, not specifically radiation injury.
 
 **Exam clue:** Osteoradionecrosis involves radiation-associated bone necrosis.
 
 **Academic references:** [NCI oral complications PDQ](https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3046,20 +3046,20 @@ Suggested time: 135 minutes
 - **C.** Saliva is the sole source of all tooth calcium throughout life
 - **D.** Dry mouth eliminates microbial growth in the oral cavity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Saliva normally buffers acids and supports protection of tooth surfaces**
 
-- **A.** Sahi: Saliva acid buffer, clearance and remineralization support karta hai. Reduced flow dental decay and infection risk increase kar sakta hai.
-- **B.** Galat: Salivary reduction generally protective buffering kam karti hai, enamel protection increase nahi.
-- **C.** Galat: Tooth minerals multiple biological and dietary factors depend karte hain, saliva alone entire source nahi.
-- **D.** Galat: Dry mouth microbes eliminate nahi karti. Oral health risk badh sakta hai.
+- **A.** Correct: Saliva buffers acid, clears substances and supports tooth remineralization. Reduced saliva increases the risk of decay and infection.
+- **B.** Incorrect: Reduced saliva generally decreases protective buffering rather than increasing enamel protection.
+- **C.** Incorrect: Tooth minerals depend on several biological and dietary factors. Saliva is not their sole source.
+- **D.** Incorrect: Dry mouth does not eliminate microorganisms and may increase oral health risks.
 
 **Exam clue:** Salivary loss increases oral and dental complications.
 
 **Academic references:** [NCI oral complications PDQ](https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3075,20 +3075,20 @@ Suggested time: 135 minutes
 - **C.** Decompress the stomach and relieve accumulation of secretions and vomiting
 - **D.** Restore normal bowel motility permanently
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Decompress the stomach and relieve accumulation of secretions and vomiting**
 
-- **A.** Galat: Venting tube drainage ke liye use ho sakti hai. Obstructed gut automatic enteral feeding route nahi.
-- **B.** Galat: Procedure tumor remove nahi karti, decompression provides relief.
-- **C.** Sahi: Venting gastrostomy stomach contents and gas decompress kar sakti hai. Palliative symptom relief aim hai, feeding role separate assessment par depend karta hai.
-- **D.** Galat: Motility or mechanical obstruction permanently cure guarantee nahi hai.
+- **A.** Incorrect: A venting tube may drain gastric contents. An obstructed intestine is not automatically a suitable route for enteral feeding.
+- **B.** Incorrect: The procedure provides decompression rather than removing the tumor.
+- **C.** Correct: A venting gastrostomy can decompress stomach contents and gas. Its goal is palliative symptom relief, while any feeding role needs separate assessment.
+- **D.** Incorrect: It does not guarantee a permanent cure for impaired movement or mechanical obstruction.
 
 **Exam clue:** Venting gastrostomy is a decompressive palliative intervention.
 
 **Academic references:** [2022 MASCC malignant bowel obstruction guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9046338/) · [2026 multidisciplinary MBO consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC13886115/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3104,20 +3104,20 @@ Suggested time: 135 minutes
 - **C.** Fentanyl
 - **D.** Tramadol
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Methylnaltrexone**
 
-- **A.** Galat: Morphine opioid agonist hai and constipation cause kar sakta hai.
-- **B.** Sahi: Methylnaltrexone peripheral opioid receptors oppose karta hai, gut opioid effect reduce karke selected constipation manage kar sakta hai. Obstruction exclusion important hai.
-- **C.** Galat: Fentanyl analgesic opioid agonist hai, gut receptor antagonist nahi.
-- **D.** Galat: Tramadol opioid-related analgesic hai, constipation antidote not intended mechanism.
+- **A.** Incorrect: Morphine is an opioid agonist and can cause constipation.
+- **B.** Correct: Methylnaltrexone blocks peripheral opioid receptors, which can reduce opioid effects on the gut and manage selected constipation cases. Exclude obstruction as appropriate.
+- **C.** Incorrect: Fentanyl is an opioid analgesic agonist, rather than a gut receptor antagonist.
+- **D.** Incorrect: Tramadol is an opioid-related analgesic and is not intended to reverse constipation.
 
 **Exam clue:** Methylnaltrexone is a peripheral opioid receptor antagonist.
 
 **Academic references:** [NCI methylnaltrexone mechanism](https://www.cancer.gov/publications/dictionaries/cancer-drug/def/methylnaltrexone) · [DailyMed methylnaltrexone obstruction warning](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c488fb7c-0a5b-487c-b452-996809d1cb99).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3133,20 +3133,20 @@ Suggested time: 135 minutes
 - **C.** Amoxicillin
 - **D.** Duloxetine
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Duloxetine**
 
-- **A.** Galat: Acetyl-L-carnitine routine evidence-supported treatment nahi hai, and prevention use discouraged hai.
-- **B.** Galat: Vitamin E universal proven CIPN treatment nahi hai.
-- **C.** Galat: Amoxicillin antibiotic hai, chemotherapy-related neuropathic pain treatment nahi.
-- **D.** Sahi: Duloxetine SNRI hai and established painful CIPN ke liye evidence-backed option hai under cited guidance. Benefit limited ho sakta hai and individualized suitability assess hoti hai.
+- **A.** Incorrect: Acetyl-L-carnitine is not a routinely evidence-supported treatment and is discouraged for prevention.
+- **B.** Incorrect: Vitamin E is not a universally proven treatment for chemotherapy-induced peripheral neuropathy (CIPN).
+- **C.** Incorrect: Amoxicillin is an antibiotic rather than a treatment for chemotherapy-related neuropathic pain.
+- **D.** Correct: Duloxetine is a serotonin-norepinephrine reuptake inhibitor (SNRI) and an evidence-supported option for established painful CIPN under the cited guidance. Benefits may be limited, and suitability is assessed individually.
 
 **Exam clue:** Duloxetine has evidence for established painful CIPN.
 
 **Academic references:** [ASCO chemotherapy-induced peripheral neuropathy guideline](https://ascopubs.org/doi/full/10.1200/JCO.20.01399).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3162,20 +3162,20 @@ Suggested time: 135 minutes
 - **C.** Refer for dental care only if a tooth becomes extensively painful
 - **D.** Arrange dental-led preventive fluoride and oral care guidance suited to the patient
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Arrange dental-led preventive fluoride and oral care guidance suited to the patient**
 
-- **A.** Galat: Salivary reduction increases caries risk. Preventive fluoride guidance useful hai.
-- **B.** Galat: Sugar-containing lozenges repeated exposure tooth decay risk increase kar sakti hain. Prefer appropriate oral comfort alternatives.
-- **C.** Galat: Preventive assessment early complication detection support karti hai.
-- **D.** Sahi: Radiation-related dry mouth caries risk increase karta hai. Dental professional fluoride, hygiene and tailored saliva support plan develop kar sakta hai.
+- **A.** Incorrect: Reduced saliva increases tooth decay risk, and professional preventive fluoride advice is useful.
+- **B.** Incorrect: Repeated exposure to sugar-containing lozenges may increase tooth decay. Prefer appropriate alternatives for oral comfort.
+- **C.** Incorrect: Preventive assessment supports early identification of complications.
+- **D.** Correct: Radiation-related dry mouth increases the risk of dental decay. A dental professional can develop an individualized plan for fluoride, hygiene and saliva support.
 
 **Exam clue:** Long-term oral prevention remains important after head-and-neck radiotherapy.
 
 **Academic references:** [NCI oral complications PDQ](https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3191,20 +3191,20 @@ Suggested time: 135 minutes
 - **C.** Use the same invasive dental plan for all survivors without specialist risk review
 - **D.** Assume one preventive antibiotic dose eliminates radiation-related jaw risks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Coordinate with dental and radiation specialists regarding dose history and osteoradionecrosis risk**
 
-- **A.** Galat: Mucosal appearance deep irradiated bone healing risk exclude nahi karti.
-- **B.** Sahi: Prior jaw radiation bone healing affect kar sakti hai. Radiation dose and site history dental specialist ko provide karna osteoradionecrosis risk planning support karta hai.
-- **C.** Galat: Radiation dose distribution and dental/surgical needs vary. Individualized planning needed.
-- **D.** Galat: Antibiotics may be considered in some settings but do not guarantee prevention of osteoradionecrosis.
+- **A.** Incorrect: The appearance of the oral lining does not exclude the risk of impaired healing in the deeper irradiated bone.
+- **B.** Correct: Previous radiation to the jaw can affect bone healing. Providing the dental specialist with radiation dose and site history helps assess and plan for osteoradionecrosis risk.
+- **C.** Incorrect: Radiation dose distribution and dental and surgical requirements vary, so individualized planning is needed.
+- **D.** Incorrect: Antibiotics may be considered in some settings, but they cannot guarantee prevention of osteoradionecrosis.
 
 **Exam clue:** Prior radiation matters for invasive dental planning.
 
 **Academic references:** [NCI oral complications PDQ](https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3220,20 +3220,20 @@ Suggested time: 135 minutes
 - **C.** Routine oral iron supplement
 - **D.** An antibiotic chosen solely to increase motility
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Somatostatin analog such as octreotide**
 
-- **A.** Sahi: Octreotide GI secretions reduce kar sakta hai and MBO vomiting mein evidence-supported option hai. Palliative protocol and patient goals guide use.
-- **B.** Galat: Complete obstruction mein osmotic laxative generally avoid hota hai, proximal accumulation worsen kar sakta hai.
-- **C.** Galat: Iron supplementation vomiting reduction mechanism nahi, GI side effects possible hain.
-- **D.** Galat: Antibiotics infection treat karte hain, secretion reduction standard indication nahi.
+- **A.** Correct: Octreotide may reduce gastrointestinal secretions and is an evidence-supported option for vomiting due to malignant bowel obstruction. The palliative plan follows the protocol and patient goals.
+- **B.** Incorrect: Osmotic laxatives are generally avoided in complete obstruction because accumulation above the blockage can worsen.
+- **C.** Incorrect: Iron supplementation does not reduce vomiting through the relevant mechanism and can cause gastrointestinal adverse effects.
+- **D.** Incorrect: Antibiotics treat infections, rather than being standard treatment to reduce bowel secretions.
 
 **Exam clue:** Somatostatin analogs can reduce vomiting in MBO.
 
 **Academic references:** [2022 MASCC malignant bowel obstruction guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9046338/) · [2026 multidisciplinary MBO consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC13886115/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3249,20 +3249,20 @@ Suggested time: 135 minutes
 - **C.** Remove accumulated gastric contents and relieve pressure while the plan is assessed
 - **D.** Guarantee absence of aspiration risk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Remove accumulated gastric contents and relieve pressure while the plan is assessed**
 
-- **A.** Galat: NG drainage is not forceful feeding through complete obstruction.
-- **B.** Galat: Tube does not eradicate malignancy.
-- **C.** Sahi: NG decompression proximal contents remove karke distension and vomiting relieve kar sakta hai. Temporary bridge to symptom or definitive management ho sakta hai.
-- **D.** Galat: Aspiration risk reduce may be possible but not guaranteed, monitoring needed hai.
+- **A.** Incorrect: Nasogastric drainage is not intended to force feeding through a complete obstruction.
+- **B.** Incorrect: A nasogastric tube does not eradicate the cancer.
+- **C.** Correct: Nasogastric decompression removes contents above the obstruction and may relieve distension and vomiting. It can be a temporary bridge to symptom-focused or definitive management.
+- **D.** Incorrect: Aspiration risk may be reduced but is not eliminated. Monitoring remains necessary.
 
 **Exam clue:** Temporary NG decompression can relieve acute MBO symptoms.
 
 **Academic references:** [2022 MASCC malignant bowel obstruction guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9046338/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3278,20 +3278,20 @@ Suggested time: 135 minutes
 - **C.** Supplemental oxygen automatically in everyone regardless of hypoxemia
 - **D.** Escalate anticancer treatment solely to treat dyspnea despite comfort goals
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A carefully titrated systemic opioid under clinical supervision**
 
-- **A.** Galat: Sedative alone not first routine pharmacologic choice for persistent dyspnea after other measures. Individual symptom and anxiety assessment matters.
-- **B.** Sahi: ASCO advanced cancer refractory dyspnea mein systemic opioids consider/support karta hai when nonpharmacologic interventions inadequate hain. Dose and sedation, respiration and constipation monitored hain.
-- **C.** Galat: Oxygen hypoxemia or selected clinical circumstances mein useful hai, universal strategy nahi.
-- **D.** Galat: Treatment needs prognosis, risks, symptom and patient goals aligned decision.
+- **A.** Incorrect: A sedative alone is not the routine first pharmacological option for persistent breathlessness after other measures. Assess symptoms and anxiety individually.
+- **B.** Correct: ASCO supports considering systemic opioids for refractory breathlessness in advanced cancer when nonpharmacological approaches are insufficient. Monitor dose, sedation, breathing and constipation.
+- **C.** Incorrect: Oxygen is useful for hypoxemia or selected circumstances, rather than being a universal strategy.
+- **D.** Incorrect: Treatment decisions should align with prognosis, risks, symptoms and the patient's goals.
 
 **Exam clue:** Systemic opioids may relieve refractory cancer-related dyspnea.
 
 **Academic references:** [ASCO advanced cancer dyspnea guideline](https://ascopubs.org/doi/full/10.1200/JCO.20.03465).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3307,20 +3307,20 @@ Suggested time: 135 minutes
 - **C.** Functional impairment, symptom severity and effect on daily tasks across cycles
 - **D.** Record only whether the patient has fallen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Functional impairment, symptom severity and effect on daily tasks across cycles**
 
-- **A.** Galat: Pain intensity alone nonpainful functional deficits capture nahi karti.
-- **B.** Galat: Antitumor response should be weighed against adverse function effects, not by itself.
-- **C.** Sahi: CIPN sensory/motor dysfunction fine tasks impair kar sakta hai. Functional change and severity document karna dose modification or substitution discussion help karta hai.
-- **D.** Galat: Falls important but fine motor and sensation decline also meaningful information hai.
+- **A.** Incorrect: Pain intensity alone does not capture nonpainful functional impairment.
+- **B.** Incorrect: The antitumor response must be weighed against adverse effects on function, rather than considered alone.
+- **C.** Correct: Sensory and motor problems from CIPN can impair fine tasks. Documenting functional change and severity helps discussions about dose modification or changing treatment.
+- **D.** Incorrect: Falls matter, but deterioration in fine motor function and sensation also provides important information.
 
 **Exam clue:** Track neuropathy-related function, not pain alone.
 
 **Academic references:** [ASCO chemotherapy-induced peripheral neuropathy guideline](https://ascopubs.org/doi/full/10.1200/JCO.20.01399).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3336,20 +3336,20 @@ Suggested time: 135 minutes
 - **C.** Routine antibiotic prophylaxis solely to improve appetite
 - **D.** Cisplatin as an appetite stimulant
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Olanzapine**
 
-- **A.** Sahi: ASCO update selected advanced cancer patients mein low-dose olanzapine appetite and weight gain improve karne ke liye offer karne ko support karti hai. Adverse effects and suitability review essential hai.
-- **B.** Galat: Insulin without glycemic indication hypoglycemia risk cause karta hai.
-- **C.** Galat: Antibiotics appetite-specific treatment nahi unless infection identified.
-- **D.** Galat: Cisplatin antineoplastic drug hai and can cause nausea, appetite stimulant nahi.
+- **A.** Correct: The ASCO update supports offering low-dose olanzapine to selected advanced cancer patients to improve appetite and weight gain. Review suitability and adverse effects.
+- **B.** Incorrect: Insulin without a glucose-related indication may cause hypoglycemia.
+- **C.** Incorrect: Antibiotics are not a specific treatment for poor appetite unless an infection is identified.
+- **D.** Incorrect: Cisplatin treats cancer and may cause nausea. It is not an appetite stimulant.
 
 **Exam clue:** Low-dose olanzapine may support appetite in selected advanced cancer.
 
 **Academic references:** [2023 ASCO cancer cachexia update](https://ascopubs.org/doi/full/10.1200/JCO.23.01280).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3365,20 +3365,20 @@ Suggested time: 135 minutes
 - **C.** Disclose the survivor's full treatment record to the employer without permission
 - **D.** Assess functional limitations and facilitate a gradual work plan or rehabilitation referral with the person's preferences
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assess functional limitations and facilitate a gradual work plan or rehabilitation referral with the person's preferences**
 
-- **A.** Galat: Immediate identical workload may worsen fatigue and limit successful return.
-- **B.** Galat: Persistent fatigue does not automatically mean permanent inability to work. Assess and support goals.
-- **C.** Galat: Health information private hai. Consent and appropriate scope ke bina employer disclosure nahi karni chahiye.
-- **D.** Sahi: Treatment effects work capacity influence kar sakte hain. Individualized return-to-work plan, appropriate rehab and discussion of accommodations help kar sakte hain. Patient controls private information sharing.
+- **A.** Incorrect: Returning immediately to an identical workload may worsen fatigue and make a successful return to work more difficult.
+- **B.** Incorrect: Persistent fatigue does not automatically mean permanent inability to work. Assess the patient's goals and opportunities for support.
+- **C.** Incorrect: Health information is private. Do not disclose it to an employer without the patient's consent and an appropriate scope of disclosure.
+- **D.** Correct: Treatment effects may influence work capacity. An individualized return-to-work plan, appropriate rehabilitation and discussion of workplace adjustments may help. The patient controls sharing of private information.
 
 **Exam clue:** Individualize return to work according to functional recovery.
 
 **Academic references:** [NCI returning to work after cancer](https://www.cancer.gov/about-cancer/coping/day-to-day/back-to-work).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3394,20 +3394,20 @@ Suggested time: 135 minutes
 - **C.** Administer a prokinetic without reviewing the type of obstruction once vomiting starts
 - **D.** Increase prokinetic frequency to overcome any fixed blockage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Clarify the order before administration because prokinetics may be unsafe in complete mechanical obstruction**
 
-- **A.** Sahi: MASCC guidance metoclopramide partial MBO may help, but complete mechanical obstruction mein perforation risk ke reason avoid karne ko suggests. Prescriber review needed hai.
-- **B.** Galat: Partial and complete mechanical obstruction distinction changes safety. Evidence for partial use does not establish complete safety.
-- **C.** Galat: Vomiting alone cannot identify mechanism or exclude complete obstruction. Review necessary hai.
-- **D.** Galat: Increased propulsion against fixed complete obstruction may raise harm/perforation risk.
+- **A.** Correct: MASCC guidance suggests metoclopramide may help in partial malignant bowel obstruction, but should be avoided in complete mechanical obstruction because of perforation risk. The prescriber must review the plan.
+- **B.** Incorrect: Distinguishing partial from complete mechanical obstruction affects medicine safety. Evidence for use in partial obstruction does not establish safety in complete obstruction.
+- **C.** Incorrect: Vomiting alone does not identify the mechanism or exclude a complete obstruction. Further review is needed.
+- **D.** Incorrect: Increasing bowel propulsion against a fixed complete obstruction may increase the risk of harm or perforation.
 
 **Exam clue:** Distinguish partial from complete obstruction before prokinetic use.
 
 **Academic references:** [2022 MASCC malignant bowel obstruction guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9046338/) · [2026 multidisciplinary MBO consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC13886115/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3423,20 +3423,20 @@ Suggested time: 135 minutes
 - **C.** Promise artificial nutrition will eliminate end-of-life symptoms
 - **D.** Discuss that initiation is generally not recommended at end of life because burdens may outweigh benefit, and focus on comfort needs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Discuss that initiation is generally not recommended at end of life because burdens may outweigh benefit, and focus on comfort needs**
 
-- **A.** Galat: Selected patients with longer expected benefit may be considered, but final days comfort-only context routine initiation discouraged.
-- **B.** Galat: Benefit and burden must be reviewed as patient's goals and condition change.
-- **C.** Galat: Artificial nutrition not reliable cure for thirst, weakness or other terminal symptoms.
-- **D.** Sahi: MASCC guidance end-of-life MBO mein routine HPN initiate or continue karna generally recommend nahi, because complications and suffering risk ho sakta hai. Benefits, burdens and patient goals discuss karte hain.
+- **A.** Incorrect: Parenteral nutrition may be considered for selected patients expected to benefit over a longer period, but routine initiation is discouraged in the final days of life when care is focused on comfort.
+- **B.** Incorrect: Review the benefits and burdens as the patient's condition and goals change.
+- **C.** Incorrect: Artificial nutrition is not a reliable cure for thirst, weakness or other terminal symptoms.
+- **D.** Correct: MASCC guidance generally discourages routine initiation or continuation of home parenteral nutrition in end-of-life malignant bowel obstruction because it may cause complications and suffering. Discuss potential benefits, burdens and goals.
 
 **Exam clue:** Parenteral nutrition in terminal MBO is not routinely appropriate.
 
 **Academic references:** [2022 MASCC malignant bowel obstruction guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9046338/) · [2026 multidisciplinary MBO consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC13886115/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3452,20 +3452,20 @@ Suggested time: 135 minutes
 - **C.** Withhold pending urgent evaluation and prescriber clarification of suspected mechanical obstruction
 - **D.** Use the drug if obstruction is suspected but no abdominal pain is reported
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Withhold pending urgent evaluation and prescriber clarification of suspected mechanical obstruction**
 
-- **A.** Galat: New possible mechanical obstruction changes medication safety even if OIC history known hai.
-- **B.** Galat: Additional drug may increase perforation risk in suspected obstruction.
-- **C.** Sahi: Methylnaltrexone known or suspected mechanical GI obstruction mein contraindicated hai under label, due to perforation risk. New obstructive symptoms urgent review require karte hain.
-- **D.** Galat: Absence of pain does not exclude obstruction. Label contraindication concern persists when suspected.
+- **A.** Incorrect: A possible new mechanical obstruction changes medication safety even in a patient with a history of opioid-induced constipation.
+- **B.** Incorrect: Additional medicine may increase the risk of perforation in the presence of suspected obstruction.
+- **C.** Correct: According to the label, methylnaltrexone is contraindicated in known or suspected mechanical gastrointestinal obstruction because of perforation risk. New obstructive symptoms require urgent review.
+- **D.** Incorrect: Absence of pain does not exclude obstruction. The label contraindication still applies when obstruction is suspected.
 
 **Exam clue:** Suspected mechanical obstruction requires PAMORA safety review.
 
 **Academic references:** [DailyMed methylnaltrexone obstruction warning](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c488fb7c-0a5b-487c-b452-996809d1cb99) · [NCI methylnaltrexone mechanism](https://www.cancer.gov/publications/dictionaries/cancer-drug/def/methylnaltrexone).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3481,19 +3481,19 @@ Suggested time: 135 minutes
 - **C.** Consider stenting only after documented colonic perforation
 - **D.** Use home parenteral nutrition as a direct means of opening the obstructed colon
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Self-expanding metallic colonic stent**
 
-- **A.** Galat: Palliative surgery can carry high complication risk. Suitable single-level obstruction can be considered for less invasive stenting.
-- **B.** Sahi: Suitable single-level large bowel obstruction and no perforation mein stent a less invasive alternative ho sakta hai. Expert assessment and patient goals required hain.
-- **C.** Galat: Perforation is a contraindication to this described stenting approach, not prerequisite.
-- **D.** Galat: Parenteral nutrition bypasses feeding route but cannot mechanically open colon.
+- **A.** Incorrect: Palliative surgery can carry a high complication risk. Less invasive stenting may be considered for a suitable single-level obstruction.
+- **B.** Correct: For suitable single-level large bowel obstruction without perforation, stenting can be a less invasive alternative. Expert assessment and the patient's goals guide the decision.
+- **C.** Incorrect: Perforation is a contraindication to the described stenting approach, rather than a prerequisite.
+- **D.** Incorrect: Parenteral nutrition bypasses the feeding route but cannot mechanically open the colon.
 
 **Exam clue:** Selected nonperforated single-level malignant colonic obstruction can be amenable to stenting.
 
 **Academic references:** [2022 MASCC malignant bowel obstruction guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9046338/) · [2026 multidisciplinary MBO consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC13886115/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and a timestamp for this exact question are still pending. See the evidence register for search coverage.
 
 </details>
