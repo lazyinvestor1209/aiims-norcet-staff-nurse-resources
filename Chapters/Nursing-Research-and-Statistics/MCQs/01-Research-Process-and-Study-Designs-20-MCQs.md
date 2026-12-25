@@ -1,6 +1,6 @@
 # Research Process and Study Designs — 20 Original MCQs
 
-**Study-ready candidate, unattempted.** NORCET/AIIMS/PGIMER-style original practice, not historical exam questions. Yeh questions research process, study design aur bias ko practical nursing situations mein samajhne ke liye hain.
+**Study-ready candidate, unattempted.** NORCET/AIIMS/PGIMER-style original practice, not historical exam questions. These questions explain the research process, study designs and bias through practical nursing situations.
 
 [Chapter](../README.md) · [Topic coverage map](../Concepts/Nursing-Research-and-Statistics-Topic-Coverage-Map.md)
 
@@ -13,19 +13,16 @@
 - **C.** Collect all available charts without an eligibility plan
 - **D.** Write the final conclusion from the ward impression
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Define the patient group, the reassessment outcome and the knowledge gap**
 
-**B.** Sabse pehle team ko yeh clear karna hai ki kis patient group mein kya problem study karni hai. Jab outcome aur knowledge gap specific hote hain, tab design aur data collection ko sahi direction milti hai.
+- **A.** Incorrect: A statistical test depends on the type of outcome and study design. Without a clear outcome, there is no sound basis for selecting a test.
+- **B.** Correct: First, define which patients have the problem, what outcome should be measured and what is not known. This provides a clear direction for the design and data collection.
+- **C.** Incorrect: Collecting records without eligibility criteria may include irrelevant cases and introduce selection bias. Define the problem and eligible patients first.
+- **D.** Incorrect: Ward observations can help identify a problem, but a conclusion should follow analysis of the evidence. Writing the conclusion first may encourage biased interpretation.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Statistical test outcome ki nature aur study design par depend karta hai. Agar outcome hi clear nahi hai, toh test select karne ka scientific basis nahi banta.
-- **C.** Charts ko bina criteria ke collect karne se irrelevant records aa sakte hain aur selection bias ho sakta hai. Pehle problem aur eligible population define karni chahiye.
-- **D.** Ward ka impression problem identify karne mein madad karta hai, lekin conclusion evidence analyze karne ke baad nikala jata hai. Pehle conclusion likhne se investigator apni expectation ke hisaab se data interpret kar sakta hai.
-
-**Exam clue:** Pehle answerable problem define karo, phir design choose karo.
+**Exam clue:** Define an answerable research problem before selecting the design.
 
 **Related concept reference:** [Nursing research question and FINER checklist](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/refining-the-research-topic/). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -42,19 +39,16 @@
 - **C.** Cross-sectional survey
 - **D.** Cluster randomized controlled trial
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Cluster randomized controlled trial**
 
-**D.** Yahan random allocation poore ward ka hua hai. Ek ward ke patients aur nurses ka care environment shared hota hai, isliye analysis mein ward ke andar responses ki similarity ka dhyan rakhna padta hai.
+- **A.** Incorrect: Individual randomisation assigns each participant independently. Here the whole ward is assigned to one condition.
+- **B.** Incorrect: Case-control studies select people according to outcome status and compare exposures. Here the intervention is assigned at ward level.
+- **C.** Incorrect: A cross-sectional survey gathers data at a defined time and usually does not assign an intervention. This study compares assigned protocols.
+- **D.** Correct: Whole wards are randomly assigned. Patients and nurses in one ward share a care environment, so the analysis should account for similarities within each ward.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Is design mein har participant ko independently group allocate kiya jata hai. Yahan poore ward ko ek condition mil rahi hai, isliye individual randomization nahi hui.
-- **B.** Case-control study mein participants ko outcome ke basis par select karke exposure compare kiya jata hai. Yahan investigator ne ward level par intervention allocate kiya hai.
-- **C.** Cross-sectional survey ek defined time par information collect karta hai aur generally intervention allocate nahi karta. Yahan assigned protocol ke effects ka comparison hai.
-
-**Exam clue:** Random assignment ka unit ward hai, patient nahi.
+**Exam clue:** The unit of randomisation is the ward, not the individual patient.
 
 **Related concept reference:** [Cochrane Handbook chapter 23](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -71,19 +65,16 @@
 - **C.** Randomized controlled trial
 - **D.** Grounded theory study
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Cross-sectional prevalence study**
 
-**A.** Ek specified din par eligible patients ka assessment existing pressure injuries ki proportion batata hai. Is approach se us din ka prevalence milta hai, naye cases develop hone ki rate nahi.
+- **A.** Correct: Assessing eligible patients on a specified day estimates the proportion with an existing pressure injury on that day, not the rate of new injuries.
+- **B.** Incorrect: To estimate incidence, a researcher must follow people at risk over time. A one-day snapshot cannot measure future new cases.
+- **C.** Incorrect: A randomised trial is useful for comparing intervention effects. This study only measures the current burden of a condition.
+- **D.** Incorrect: Grounded theory develops an explanation of a process from qualitative data. Estimating numerical prevalence is not its main purpose.
 
-**Baaki options kyun galat hain?**
-
-- **B.** Incidence estimate karne ke liye researcher ko at-risk patients ko time ke saath follow karna padta hai. Ek din ka snapshot future new cases ko measure nahi karta.
-- **C.** RCT intervention ke effects compare karne ke liye useful hota hai. Is question mein researcher sirf existing condition ka burden estimate kar raha hai.
-- **D.** Grounded theory qualitative data se kisi process ko explain karne wali theory develop karta hai. Numerical prevalence estimate iska main objective nahi hai.
-
-**Exam clue:** Ek din ke existing cases prevalence batate hain.
+**Exam clue:** Existing cases on a specified day measure prevalence.
 
 **Related concept reference:** [CDC analytic study designs](https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -100,19 +91,16 @@
 - **C.** Outcome-based recruitment makes a rare outcome more efficient to investigate
 - **D.** The researcher can randomly assign the past maternal exposure
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Outcome-based recruitment makes a rare outcome more efficient to investigate**
 
-**C.** Rare outcome ke liye bahut bade group ko follow karna inefficient ho sakta hai. Cases aur suitable controls se start karne par exposure association study karna practical ho jata hai, lekin direct incidence generally nahi milti.
+- **A.** Incorrect: The researcher selects the numbers of cases and controls. Their selected ratio does not represent the population's actual disease risk.
+- **B.** Incorrect: Parents may recall old exposures differently, especially when the outcome is known. Standardised sources can reduce bias but cannot guarantee its absence.
+- **C.** Correct: Following a very large population until a rare outcome occurs may be inefficient. Starting with cases and suitable controls makes associations with prior exposures easier to study, but generally does not directly estimate incidence.
+- **D.** Incorrect: Past exposure has already happened and cannot be assigned. This is observational research, not an experimental trial.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Researcher cases aur controls ki number khud select karta hai. Is selected ratio ko population mein actual disease risk samajhna galat hoga.
-- **B.** Parents ko purani exposure yaad karne mein difference ho sakta hai, especially jab outcome already known ho. Standardized information sources bias ko kam kar sakte hain, guarantee nahi dete.
-- **D.** Purani exposure already ho chuki hai, isliye investigator usko assign nahi kar sakta. Yeh observational design hai, experimental trial nahi.
-
-**Exam clue:** Rare outcome ke liye case-control recruitment efficient ho sakti hai.
+**Exam clue:** Case-control recruitment can be efficient for investigating rare outcomes.
 
 **Related concept reference:** [CDC analytic study designs](https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -129,19 +117,16 @@
 - **C.** One-group posttest-only design
 - **D.** Purely descriptive cross-sectional study
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Non-equivalent comparison-group pretest-posttest quasi-experiment**
 
-**A.** Researcher ne education intervention introduce kiya aur comparison unit rakha, lekin units randomly allocate nahi hue. Baseline measurement initial differences samajhne mein madad karti hai, phir bhi confounding ka risk rehta hai.
+- **A.** Correct: The researcher introduces an intervention and includes a comparison unit, but the units are not randomly assigned. Baseline measurements help identify initial differences, although confounding may remain.
+- **B.** Incorrect: A true randomised experiment requires random allocation. Having a comparison group and pretest does not replace randomisation.
+- **C.** Incorrect: A one-group posttest-only design usually measures one group after the intervention. Here two units are measured both before and after.
+- **D.** Incorrect: A descriptive cross-sectional snapshot does not involve a planned intervention and comparison over time. This scenario describes a pretest-posttest design.
 
-**Baaki options kyun galat hain?**
-
-- **B.** True randomized experiment mein allocation random hona chahiye. Sirf comparison group aur pretest hona random assignment ki kami ko poora nahi karta.
-- **C.** Is design mein normally sirf ek group ka intervention ke baad measurement hota hai. Yahan do units aur dono ke before-after observations available hain.
-- **D.** Descriptive snapshot mein researcher intervention introduce karke time ke saath comparison nahi karta. Is scenario mein planned program aur pre-post design hai.
-
-**Exam clue:** Before-after comparison aur nonrandom assignment ko ek saath dekho.
+**Exam clue:** Look for before-and-after comparison together with nonrandom allocation.
 
 **Related concept reference:** [CDC analytic study designs](https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -158,19 +143,16 @@
 - **C.** A paired comparison of only the first and last month
 - **D.** Interrupted time-series analysis
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Interrupted time-series analysis**
 
-**D.** Jab intervention se pehle aur baad mein kai observations hoti hain, toh researcher pehle ka trend aur policy ke baad ka level ya slope compare kar sakta hai. Saath mein seasonal pattern aur doosre changes bhi consider karne chahiye.
+- **A.** Incorrect: A single survey after the intervention shows no prior trend. It is difficult to distinguish the policy effect from changes already occurring.
+- **B.** Incorrect: A case report provides information about one individual, not changes in trends across repeated hospital rates.
+- **C.** Incorrect: Comparing only two months ignores the remaining time-series information. Short-term fluctuations might be mistaken for a policy effect.
+- **D.** Correct: With repeated measurements before and after an intervention, the earlier trend can be compared with a change in level or slope after the policy. Seasonal trends and other concurrent changes should also be considered.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Sirf intervention ke baad ka ek survey pehle ka trend nahi dikhata. Is wajah se policy ke effect aur already chal rahe trend ko alag karna mushkil hota hai.
-- **B.** Ek patient ka case report individual details de sakta hai. Yeh repeated hospital rates mein trend change evaluate nahi kar sakta.
-- **C.** Do months ka comparison baaki time-series information ignore kar deta hai. Short-term fluctuation ko policy ka effect samajhne ka risk badh jata hai.
-
-**Exam clue:** Intervention point ke dono taraf repeated observations dekho.
+**Exam clue:** Look for several observations on both sides of the intervention point.
 
 **Related concept reference:** [Cochrane EPOC study designs](https://epoc.cochrane.org/sites/epoc.cochrane.org/files/uploads/EPOC%20Study%20Designs%20About.pdf). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -187,19 +169,16 @@
 - **C.** Phenomenology
 - **D.** Experimental research
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Phenomenology**
 
-**C.** Phenomenology mein researcher participants ke lived experience ka meaning samajhta hai. Yahan isolation ko patient ne andar se kaise feel kiya, wahi research ka main focus hai.
+- **A.** Incorrect: Ethnography explores shared practices and beliefs of cultural or social groups. Here the focus is individuals' lived experience rather than group culture.
+- **B.** Incorrect: Grounded theory develops an explanatory theory about a process. Here the aim is to understand the experience of loneliness, not generate a theory.
+- **C.** Correct: Phenomenology aims to understand the meaning of people's lived experiences. This study explores how patients experienced isolation from their own perspectives.
+- **D.** Incorrect: Experimental research evaluates intervention effects. These interviews do not involve assigning patients to isolation conditions.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Ethnography mein kisi cultural ya social group ki shared practices aur beliefs samjhe jate hain. Yahan focus individual lived experience par hai, group culture par nahi.
-- **B.** Grounded theory kisi process ke baare mein explanatory theory banane ke liye data collect aur analyze karta hai. Yahan objective loneliness ke experience ko samajhna hai, theory generate karna nahi.
-- **D.** Experimental research intervention ka effect evaluate karta hai. Is interview study mein researcher patients ko isolation conditions assign nahi kar raha hai.
-
-**Exam clue:** Lived experience ka meaning phenomenology se relate karta hai.
+**Exam clue:** Phenomenology explores the meaning of lived experiences.
 
 **Related concept reference:** [Nursing qualitative methodologies](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/qua-research-methodologies/). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -216,19 +195,16 @@
 - **C.** Randomized crossover trial
 - **D.** Case-control study
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Ethnography**
 
-**B.** Jab researcher group ki daily practices, beliefs aur shared norms ko unke natural environment mein samajhta hai, toh ethnography useful hoti hai. Long observation se culture ka context samajh aata hai.
+- **A.** Incorrect: Phenomenology focuses on the meaning of individual lived experience. Here shared professional culture and group practices are the main interests.
+- **B.** Correct: Ethnography explores a group's daily practices, beliefs and shared norms in its natural setting. Extended observations help explain their cultural context.
+- **C.** Incorrect: A crossover trial assigns different conditions to participants. Observing midwives' practices does not require assigning experimental treatments.
+- **D.** Incorrect: Case-control designs select groups by outcomes and compare exposure histories. Studying cultural practices is not their primary aim.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Phenomenology individual lived experience ke meaning par focus karta hai. Yahan shared professional culture aur group practices main interest hain.
-- **C.** Crossover trial mein participants different assigned conditions experience karte hain. Midwives ki practices observe karne ke liye researcher koi experimental treatment assign nahi kar raha.
-- **D.** Case-control design outcome ke basis par groups select karta hai aur exposure compare karta hai. Cultural practices samajhna uska primary aim nahi hai.
-
-**Exam clue:** Shared group culture ethnography ka clue hai.
+**Exam clue:** Shared group culture is a key clue for ethnography.
 
 **Related concept reference:** [Nursing qualitative methodologies](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/qua-research-methodologies/). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -245,19 +221,16 @@
 - **C.** Ethnography
 - **D.** Historical research
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Grounded theory**
 
-**A.** Researcher data collect karte hue categories compare kar raha hai aur emerging explanation ko refine karne ke liye naye participants choose kar raha hai. Is iterative process se data mein grounded theory develop hoti hai.
+- **A.** Correct: The researcher continuously compares categories while collecting data and selects further participants to refine the developing explanation. This iterative process generates a theory grounded in the data.
+- **B.** Incorrect: A descriptive survey usually records defined variables at a particular time. Iterative sampling and category development are the important features here.
+- **C.** Incorrect: Ethnography explores group culture and social practices. The main aim here is to develop an explanatory theory of how confidence grows.
+- **D.** Incorrect: Historical research interprets past events using records and other evidence. Current interviews are being used to develop categories and explain a process.
 
-**Baaki options kyun galat hain?**
-
-- **B.** Survey usually defined variables ko ek time par describe karta hai. Emerging theory ke according iterative sampling aur category development is scenario ki main clue hai.
-- **C.** Ethnography group culture aur social practices ko samajhne ke liye suitable hoti hai. Yahan primary objective confidence develop hone ke process ki explanatory theory banana hai.
-- **D.** Historical research past records aur evidence se events interpret karta hai. Yahan current interviews ke through process aur categories develop ki ja rahi hain.
-
-**Exam clue:** Emerging theory aur constant comparison grounded theory ke clues hain.
+**Exam clue:** Constant comparison and an emerging theory are clues to grounded theory.
 
 **Related concept reference:** [Nursing qualitative methodologies](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/qua-research-methodologies/). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -274,19 +247,16 @@
 - **C.** Convergent parallel mixed methods
 - **D.** Purely quantitative correlational design
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Explanatory sequential mixed methods**
 
-**B.** Pehle quantitative phase se numerical pattern mila aur phir qualitative interviews se researcher us pattern ka reason samajh raha hai. Dono phases ka integration explanatory sequential approach ki khas baat hai.
+- **A.** Incorrect: Exploratory sequential designs usually begin with qualitative exploration and then use a quantitative phase to test or measure findings. The sequence here is the reverse.
+- **B.** Correct: The quantitative survey identifies a numerical pattern, and later qualitative interviews explore why that pattern occurred. Integration of both phases is characteristic of explanatory sequential mixed methods.
+- **C.** Incorrect: Convergent designs usually collect both qualitative and quantitative evidence in roughly the same period and then integrate it. Here the survey results guide the later interview phase.
+- **D.** Incorrect: A numerical survey alone might be correlational. In this study, interviews also help explain the findings, so the qualitative phase must not be ignored.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Exploratory sequential design generally qualitative exploration se start hota hai aur baad mein quantitative phase se findings ko test ya measure karta hai. Yahan sequence opposite hai.
-- **C.** Convergent design mein qualitative aur quantitative phases aksar roughly same period mein conduct karke results integrate kiye jate hain. Yahan survey ke result ne interview phase ko guide kiya.
-- **D.** Numerical survey alone correlational ho sakta hai, lekin is study mein qualitative interviews bhi findings explain kar rahe hain. Is integrated component ko ignore nahi karna chahiye.
-
-**Exam clue:** Quantitative results ko qualitative interviews se explain karna explanatory sequence hai.
+**Exam clue:** Quantitative results followed by explanatory qualitative interviews indicate an explanatory sequence.
 
 **Related concept reference:** [Mixed methods nursing research](https://pmc.ncbi.nlm.nih.gov/articles/PMC13091901/). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -303,19 +273,16 @@
 - **C.** Sample size calculation
 - **D.** Allocation concealment
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Allocation concealment**
 
-**D.** Recruiter ko next assignment pehle se pata ho toh woh consciously ya unknowingly particular patient ko enroll kar sakta hai. Allocation concealment enrollment ke waqt upcoming group ko hidden rakhkar selection bias kam karta hai.
+- **A.** Incorrect: Blinding outcome assessors reduces measurement bias at assessment. Here the next assignment is visible before enrolment, which is a different problem.
+- **B.** Incorrect: External validity concerns whether findings apply elsewhere. Revealing allocations in advance also threatens the internal validity of the group comparison.
+- **C.** Incorrect: Sample size estimation determines how many people are needed. It does not conceal upcoming allocations or directly resolve recruitment bias.
+- **D.** Correct: If recruiters know the next assignment, they may intentionally or unintentionally select particular patients. Concealment hides upcoming group assignments at enrolment and reduces selection bias.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Outcome assessors ki blinding measurement ke waqt observer bias kam karti hai. Yahan problem assignment reveal hone ki timing hai, jo enrollment ke pehle hai.
-- **B.** External validity batati hai ki results doosre settings ya populations mein kitne applicable hain. Upcoming allocation reveal hone se group comparison ki internal validity bhi threaten hoti hai.
-- **C.** Sample size calculation required participants ka estimate deti hai. Yeh upcoming allocation ko hide nahi karti aur recruitment bias ko directly solve nahi karti.
-
-**Exam clue:** Assignment se pehle concealment chahiye, assessment ke waqt blinding alag protection hai.
+**Exam clue:** Conceal assignment before enrolment; blinding at outcome assessment is a separate safeguard.
 
 **Related concept reference:** [Cochrane Handbook chapter 8, RoB 2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -332,19 +299,16 @@
 - **C.** Use an independent assessor unaware of group allocation
 - **D.** Exclude all control-group patients from the analysis
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Use an independent assessor unaware of group allocation**
 
-**C.** Jab assessor ko group nahi pata hota, toh treatment ke baare mein expectation rating ko kam influence kar sakti hai. Standardized rating criteria bhi outcome assessment ko consistent banate hain.
+- **A.** Incorrect: Revealing group allocation can increase the influence of an assessor's expectations. Repeated disclosure does not reduce detection bias for subjective outcomes.
+- **B.** Incorrect: A larger sample may reduce random uncertainty, but systematic rating bias can persist if assessment procedures do not change.
+- **C.** Correct: An assessor unaware of group allocation is less likely to rate patients according to expectations about treatment. Standardised scoring criteria also improve consistency.
+- **D.** Incorrect: Excluding controls would damage the valid comparison. Use comparable, blinded assessment rather than removing a study group.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Allocation reveal karne se expectations ka influence badh sakta hai. Isliye subjective outcome mein repeated disclosure detection bias ka solution nahi hai.
-- **B.** Bada sample random uncertainty kam kar sakta hai. Lekin systematic rating bias same process se continue ho sakta hai.
-- **D.** Control group hata dene se intervention ke effect ka valid comparison kharab ho jayega. Bias ka solution comparable blinded assessment hai, group removal nahi.
-
-**Exam clue:** Subjective outcome mein assessor ki expectations measurement bias create kar sakti hain.
+**Exam clue:** Assessor expectations can bias ratings of subjective outcomes.
 
 **Related concept reference:** [Cochrane Handbook chapter 8, RoB 2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -361,19 +325,16 @@
 - **C.** Move every participant to the method actually received as the sole primary analysis
 - **D.** Remove everyone with an unfavorable outcome
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Intention-to-treat analysis according to assigned group**
 
-**A.** Participants ko original assigned group ke hisaab se analyze karne par random allocation se bana comparison preserve karne mein madad milti hai. Missing outcome data ke liye bhi appropriate predefined handling zaroori hoti hai.
+- **A.** Correct: Analysing participants in their original assigned groups helps preserve the comparison created by randomisation. Missing outcome data still require appropriate, prespecified handling.
+- **B.** Incorrect: Per-protocol analysis focuses on participants who follow the protocol, but selecting only adherent people can weaken the protection of randomisation. Additional methods and assumptions are needed to estimate the causal effect of adherence.
+- **C.** Incorrect: As-treated comparisons change the original randomised groups. Reasons for switching may relate to outcomes and introduce confounding.
+- **D.** Incorrect: Removing unfavourable outcomes can make a treatment appear more beneficial and is inconsistent with unbiased reporting.
 
-**Baaki options kyun galat hain?**
-
-- **B.** Per-protocol analysis protocol follow karne wale participants par focus kar sakti hai. Lekin sirf adherent participants select karne se randomization ka protection weak ho sakta hai. Adherence ka causal effect estimate karne ke liye suitable additional methods aur assumptions chahiye.
-- **C.** As-treated comparison original random groups ko change karta hai. Method switch ka reason outcome se linked ho sakta hai, isliye confounding aa sakti hai.
-- **D.** Unfavorable outcomes hata dena result ko artificially favorable bana sakta hai. Yeh scientific analysis aur unbiased reporting ke against hai.
-
-**Exam clue:** Group switch ke baad bhi original assignment analysis mein preserve karo.
+**Exam clue:** Keep original treatment assignment in intention-to-treat analysis even when participants switch methods.
 
 **Related concept reference:** [Cochrane Handbook chapter 8, RoB 2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -390,19 +351,16 @@
 - **C.** Reduce carryover of the earlier intervention into the later measurement
 - **D.** Eliminate all differences caused by time or disease progression
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Reduce carryover of the earlier intervention into the later measurement**
 
-**C.** Agar pehle intervention ka effect doosre phase tak reh gaya, toh second condition ka outcome independently judge nahi ho payega. Washout ka duration intervention ke effect aur safety ke hisaab se plan hota hai.
+- **A.** Incorrect: A crossover design exposes the same participant to more than one condition. Permanent assignment to one group is a feature of parallel-group studies.
+- **B.** Incorrect: Washout reduces residual effects; it does not automatically stop participants identifying the intervention. Blinding needs separate safeguards.
+- **C.** Correct: If the effect of the first intervention continues into the next period, it becomes difficult to assess the second condition separately. Washout duration depends on the intervention's effects and safety.
+- **D.** Incorrect: Washout addresses carryover, but disease progression and period effects can remain. Stable conditions and randomised sequences are relevant safeguards.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Crossover mein same participant multiple conditions receive karta hai. Permanent single group allocation parallel design ki feature hai.
-- **B.** Washout residual effect kam karta hai, lekin patient ko condition identify karne se automatically nahi rokta. Blinding ke liye alag design measures chahiye.
-- **D.** Washout carryover address karta hai, lekin disease progression aur period effects phir bhi ho sakte hain. Isliye stable condition aur randomized sequence jaise safeguards relevant hain.
-
-**Exam clue:** Washout earlier effect ko reduce karta hai, period effect ko guarantee se remove nahi karta.
+**Exam clue:** Washout reduces carryover, not every possible period effect.
 
 **Related concept reference:** [Cochrane Handbook chapter 23](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -419,19 +377,16 @@
 - **C.** Whether qualitative interview saturation has occurred
 - **D.** Whether the entire hospital population was recruited by census
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Whether the effect of one reminder depends on the presence of the other**
 
-**B.** Factorial design mein interventions ke combinations study hote hain. Interaction se pata lagaya ja sakta hai ki ek reminder ka effect doosre reminder ke saath change hota hai ya nahi.
+- **A.** Incorrect: A factorial trial can assign groups to different combinations; each person need not receive every condition in sequence. A crossover design uses the sequence approach.
+- **B.** Correct: A factorial design tests combinations of interventions. An interaction analysis examines whether the effect of one reminder changes when the other is present.
+- **C.** Incorrect: Saturation concerns whether more qualitative data add useful information. This numerical factorial trial compares intervention effects and interactions.
+- **D.** Incorrect: Factorial allocation does not mean recruiting the entire population. Sampling and recruitment are separate from how intervention combinations are allocated.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Factorial trial mein groups ko combinations assign kiye ja sakte hain, har participant ko sab conditions receive karna zaroori nahi. Sequence wala feature crossover design se related hai.
-- **C.** Saturation qualitative inquiry mein new useful information milne se related concept hai. Is numerical factorial comparison ka objective intervention effects aur interaction evaluate karna hai.
-- **D.** Factorial allocation ka matlab complete population enroll karna nahi hota. Sampling aur recruitment ka decision design ke combination structure se alag hai.
-
-**Exam clue:** Factorial design mein combinations ke saath interaction assess kar sakte ho.
+**Exam clue:** A factorial design assesses interactions between interventions as well as main effects.
 
 **Related concept reference:** [Cochrane Handbook chapter 23](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -448,19 +403,16 @@
 - **C.** There cannot be any meaningful relationship because no intervention was assigned
 - **D.** Workload and satisfaction are associated, but causal direction is not established
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Workload and satisfaction are associated, but causal direction is not established**
 
-**D.** Dono variables ek saath change ho rahe hain, isliye association report ki ja sakti hai. Lekin doosre factors ya reverse direction possible hain, toh causation ka claim is design se alone justify nahi hota.
+- **A.** Incorrect: An observational association does not prove causation or establish the same effect in every person. Confounding and individual variation may matter.
+- **B.** Incorrect: Reverse causation is possible, but it is not proved either. Establishing direction requires adequate temporal and causal evidence.
+- **C.** Incorrect: Observational research can identify meaningful associations. Not assigning an intervention limits causal interpretation but does not make a relationship invalid.
+- **D.** Correct: The two variables are related, so an association can be reported. Other factors or reverse causation could explain it, so this design alone cannot establish a causal direction.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Observational association causal proof nahi hai aur har individual par same effect bhi establish nahi hota. Confounding aur individual variation consider karna zaroori hai.
-- **B.** Reverse causation ek possibility hai, lekin woh bhi prove nahi hui. Study mein direction establish karne ke liye adequate temporal aur causal evidence chahiye.
-- **C.** Observational research meaningful associations identify kar sakta hai. Intervention assign na karna relation ko invalid nahi banata, bas causal interpretation limited rehti hai.
-
-**Exam clue:** Association ko causal proof mat samjho.
+**Exam clue:** An association is not proof of causation.
 
 **Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -477,19 +429,16 @@
 - **C.** Pilot testing of study procedures
 - **D.** Elimination of the need for an eligibility plan
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Pilot testing of study procedures**
 
-**C.** Pilot study se researcher ko practical problems pehle identify karne ka chance milta hai. Recruitment aur follow-up difficult ho toh full study se pehle protocol improve kiya ja sakta hai.
+- **A.** Incorrect: A small feasibility study is usually not powered to establish definitive treatment effectiveness. Its aim is to test and improve study procedures.
+- **B.** Incorrect: Human participants in a pilot study still have rights and applicable approval requirements. A smaller study does not remove ethics safeguards.
+- **C.** Correct: A pilot allows researchers to identify practical problems early. If recruitment or follow-up is difficult, the full study protocol can be improved.
+- **D.** Incorrect: Eligibility criteria help guide recruitment in a pilot and full study. Pilot findings may refine them but do not eliminate the need for a plan.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Small feasibility study generally treatment effectiveness ka definitive conclusion dene ke liye powered nahi hoti. Main goal procedures ko test aur refine karna hai.
-- **B.** Pilot mein bhi human participants ke rights aur applicable approval requirements relevant hote hain. Small size ethics safeguards ko remove nahi karti.
-- **D.** Eligibility criteria pilot aur full study dono mein recruitment ko clear banate hain. Pilot ke findings se criteria refine ho sakte hain, lekin plan ki zaroorat khatam nahi hoti.
-
-**Exam clue:** Pilot se feasibility samajh aati hai, definitive efficacy nahi.
+**Exam clue:** A pilot study assesses feasibility, not definitive efficacy.
 
 **Related concept reference:** [Pilot trial progression criteria](https://pubmed.ncbi.nlm.nih.gov/37061720/). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -506,19 +455,16 @@
 - **C.** Novelty
 - **D.** Ethical acceptability
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Relevance**
 
-**B.** Relevance ka matlab hai ki research ka answer patients, nurses, practice ya scientific knowledge ke liye useful ho. Pehli study safer discharge ke ek important problem ko address karti hai, isliye uska practical value zyada clearly established hai.
+- **A.** Incorrect: Feasibility concerns whether time, staff and resources allow the study to be completed. Both studies are feasible, so it is not the difference described.
+- **B.** Correct: Relevance asks whether the findings will be useful for patients, nurses, practice or scientific knowledge. The first study clearly addresses a problem important for safer discharge.
+- **C.** Incorrect: Novelty concerns adding new knowledge. Both proposed questions are unanswered, so novelty does not distinguish them here.
+- **D.** Incorrect: Ethical acceptability concerns participant protection and justified risk. Both studies are ethical, so that does not explain the preference.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Feasibility yeh batati hai ki study available time, staff aur resources ke saath complete ho sakti hai ya nahi. Question mein dono studies feasible hain, isliye yeh unke beech main difference nahi hai.
-- **C.** Novelty yeh dekhti hai ki study existing knowledge mein kuch naya add karegi ya nahi. Dono questions unanswered hain, isliye question mein novelty ko difference ke roop mein nahi diya gaya hai.
-- **D.** Ethical acceptability participant protection aur justified risk se related hai. Dono studies ethical hain, isliye pehli study ko choose karne ka main reason relevance hai.
-
-**Exam clue:** FINER mein relevance practice aur policy ke liye usefulness se related hai.
+**Exam clue:** In FINER, relevance concerns the usefulness of research for practice or policy.
 
 **Related concept reference:** [Nursing research question and FINER checklist](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/refining-the-research-topic/). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -535,19 +481,16 @@
 - **C.** Randomized controlled trial
 - **D.** Case study research
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Case study research**
 
-**D.** Yahan ek clearly bounded program ko uske real setting mein deeply study kiya ja raha hai. Multiple data sources se implementation ki detailed understanding mil sakti hai.
+- **A.** Incorrect: Phenomenology explores the meaning of participants' experiences. Interviews are one source here, but the entire programme and its context are the unit of interest.
+- **B.** Incorrect: A prevalence survey estimates the proportion with a condition in a defined population. Here the researcher wants an in-depth understanding of one bounded programme.
+- **C.** Incorrect: A randomised trial assigns groups randomly to compare intervention effects. This study examines existing implementation from several sources without assigning groups.
+- **D.** Correct: Case study research examines a clearly bounded programme in its real setting. Multiple sources provide a detailed understanding of its implementation.
 
-**Baaki options kyun galat hain?**
-
-- **A.** Phenomenology participants ke experience ka meaning explore karti hai. Interviews yahan ek data source hain, lekin main unit of interest poora program aur uska context hai.
-- **B.** Prevalence survey defined population mein condition ki proportion estimate karta hai. Is question mein researcher one bounded program ka detailed process samajhna chahta hai.
-- **C.** RCT groups ko randomly allocate karke intervention effects compare karta hai. Yahan researcher existing implementation ko several sources se study kar raha hai, random allocation nahi kar raha.
-
-**Exam clue:** Bounded program aur uske context ko case study mein explore karte hain.
+**Exam clue:** A case study examines a bounded programme or case within its context.
 
 **Related concept reference:** [Nursing qualitative methodologies](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/qua-research-methodologies/). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -564,19 +507,16 @@
 - **C.** The separate bundle must have had no effect because staffing changed first
 - **D.** The decline proves that randomization occurred
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. The staffing effect cannot be isolated from the concurrent bundle without further evidence**
 
-**A.** Jab intervention ke saath doosra important change bhi hota hai, toh outcome improvement kisi ek change ko confidently assign karna difficult hai. Suitable comparison aur time-trend information alternative explanations evaluate karne mein madad kar sakti hai.
+- **A.** Correct: When another important change occurs alongside an intervention, it is difficult to attribute an improvement confidently to one cause. An appropriate comparison and information on time trends can help assess alternative explanations.
+- **B.** Incorrect: Falls declined, but the concurrent prevention bundle may also affect falls. Giving staffing all the credit is not justified without distinguishing their effects.
+- **C.** Incorrect: The timing of one intervention does not rule out an effect from the other. Compare timing, implementation and outcome information carefully.
+- **D.** Incorrect: An outcome change is not evidence of random assignment. Randomisation is an allocation procedure established by protocol and study records.
 
-**Baaki options kyun galat hain?**
-
-- **B.** Falls kam hue hain, lekin concurrent bundle bhi falls ko affect kar sakta hai. Dono effects separate establish kiye bina staffing ko poora credit dena justified nahi.
-- **C.** Temporal order alone doosre intervention ka effect rule out nahi karta. Researcher ko timing, implementation aur outcome data carefully compare karna chahiye.
-- **D.** Outcome change random assignment ka evidence nahi hai. Randomization study allocation method ka feature hai, jise protocol aur records se establish kiya jata hai.
-
-**Exam clue:** Concurrent change ko intervention ke effect se alag karna zaroori hai.
+**Exam clue:** Separate the effect of concurrent changes before attributing a result to one intervention.
 
 **Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
