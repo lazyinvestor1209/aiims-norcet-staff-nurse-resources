@@ -6,7 +6,8 @@
 
 | Mock | Questions | Status |
 |---|---:|---|
-| [Mock 01](Nervous-System-Mock-01-120.md) | 120 | Available, compilation of topic bank, unattempted |
-| Mock 02–05 | 480 | Pending distinct original questions |
+| [Mock 01 (Version 2)](Nervous-System-Mock-01-120-v2.md) | 120 | Original-exclusive practice, unattempted. 48 Easy / 48 Medium / 24 Difficult. |
+| Mock 02–08 | 840 | Pending genuinely distinct original questions |
+| **Total target** | **960** | **120 original-exclusive slots prepared** |
 
-Target 5–6 distinct 120-question mocks. Only 1 available at present. Do not count compiled items twice as unique questions.
+The [historical Mock 01 compilation](Nervous-System-Mock-01-120.md) is preserved byte-for-byte for prior saved attempts and excluded from the current counted question inventory. The new version contains 120 different questions. Before future publication, screen for exact and substantive duplicates across mocks, chapter practice, previous-year questions and drafts.
