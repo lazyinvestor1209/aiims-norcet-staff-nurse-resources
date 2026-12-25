@@ -59,3 +59,32 @@ Primary WHO drinking-water quality guidance including 2026 third addendum, WHO/U
 | CHN-M02-038 | Household hygiene coverage | https://washdata.org/topics/hygiene |
 | CHN-M02-039 | Chlorine contact time product | https://iris.who.int/bitstream/handle/10665/255145/9789290225362-eng.pdf#page=37 |
 | CHN-M02-040 | Nominal contact tank time | https://iris.who.int/bitstream/handle/10665/255145/9789290225362-eng.pdf#page=37 |
+
+## Part 03 — 20 original healthcare quality programme candidates
+
+Official Kayakalp 2024 guideline and NHSRC programme page, NHM MusQan official scope/targets, NQAS 2024 paediatric checklist co-location and official Swachh Swasth Sarvatra historical operational guideline. Exact Community bank stems/answers/explanations and global headings checked for Kayakalp, MusQan, SSS, Mera Aspataal. Prior NQAS generic framework and LaQshya objectives not reused. Kayakalp 2024 (8 themes, quarterly and annual assessment, differentiation of 70% nomination from winning, partial scoring, and multiple prerequisites) distinguished from older guidelines. MusQan department-level interpretation and PHC/FRU scope separated from co-location. Avoided repeating near-identical FRU scope query during authoring. No exact normalized stem overlap. No incentive amount or current award eligibility beyond explicitly named guideline claims. Final semantic audit pending.
+
+8E/8M/4D, five keys each, 80 option reasons, signature e6e868cd-20.
+
+| ID | Objective | Source |
+| --- | --- | --- |
+| CHN-M02-041 | Kayakalp quality initiative | https://qps.nhsrcindia.org/kayakalp-swachh-swasth-sarvatra |
+| CHN-M02-042 | Kayakalp historical launch | https://qps.nhsrcindia.org/kayakalp-swachh-swasth-sarvatra |
+| CHN-M02-043 | Kayakalp eco-friendly theme | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=17 |
+| CHN-M02-044 | Kayakalp thematic area count | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=17 |
+| CHN-M02-045 | MusQan child age range | https://www.nhm.gov.in/index4.php?lang=1&level=0&lid=764&linkid=496 |
+| CHN-M02-046 | MusQan purpose | https://www.nhm.gov.in/index4.php?lang=1&level=0&lid=764&linkid=496 |
+| CHN-M02-047 | Mera Aspataal | https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/01-SDH_DH_IPHS_Guidelines-2022.pdf#page=93 |
+| CHN-M02-048 | Swachh Swasth Sarvatra | https://qps.nhsrcindia.org/sites/default/files/2021-05/Swachh%20swasth%20sarvtra%2010%20April%202018.pdf#page=8 |
+| CHN-M02-049 | Kayakalp internal assessment | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=14 |
+| CHN-M02-050 | Kayakalp peer assessment frequency | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=14 |
+| CHN-M02-051 | Kayakalp peer qualification | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=14 |
+| CHN-M02-052 | Kayakalp beyond boundary | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=17 |
+| CHN-M02-053 | Kayakalp verification methods | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=19 |
+| CHN-M02-054 | Kayakalp prerequisite committee | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=25 |
+| CHN-M02-055 | MusQan paediatric OPD layout | https://qps.nhsrcindia.org/sites/default/files/2024-09/VOLUME-2.pdf#page=31 |
+| CHN-M02-056 | Swachh Swasth Sarvatra coordination | https://qps.nhsrcindia.org/sites/default/files/2021-05/Swachh%20swasth%20sarvtra%2010%20April%202018.pdf#page=8 |
+| CHN-M02-057 | Kayakalp partial compliance | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=19 |
+| CHN-M02-058 | Kayakalp competing prerequisites | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=25 |
+| CHN-M02-059 | MusQan department score interpretation | https://nhm.gov.in/index1.php?lang=1&level=0&lid=764&linkid=496 |
+| CHN-M02-060 | MusQan facility scope comparison | https://www.nhm.gov.in/index4.php?lang=1&level=0&lid=764&linkid=496 |
