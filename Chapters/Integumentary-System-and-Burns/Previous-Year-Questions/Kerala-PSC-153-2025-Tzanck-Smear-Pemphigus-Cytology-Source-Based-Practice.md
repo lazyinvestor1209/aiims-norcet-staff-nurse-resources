@@ -11,13 +11,13 @@
 - **B.** Slit-skin smear for acid-fast bacilli
 - **C.** Patch testing for delayed contact sensitization
 - **D.** Tzanck smear
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Tzanck smear**
-- **A.** Galat: KOH preparation fungal elements evaluate karne ke liye useful hai; suspected pemphigus ke acantholytic cytology test ko identify nahi karta.
-- **B.** Galat: Slit-skin smear selected Hansen disease assessment mein acid-fast bacilli detect kar sakta hai; yeh stated blister cytology nahi.
-- **C.** Galat: Patch test delayed contact hypersensitivity investigate karta hai, detached keratinocyte smear nahi.
-- **D.** Sahi: Tzanck cytology acantholytic keratinocytes show kar sakti hai and clinically suspected pemphigus mein rapid supportive working diagnosis provide kar sakti hai. Finding specific nahi hai; clinician-directed histopathology and direct immunofluorescence jaise confirmatory tests required according to diagnostic context.
+- **A.** Incorrect: A potassium hydroxide (KOH) preparation helps identify fungal elements. It does not identify the detached skin cells being assessed in suspected pemphigus.
+- **B.** Incorrect: A slit-skin smear can detect acid-fast bacteria in selected assessments for Hansen disease (leprosy). It is not the blister-cell examination described here.
+- **C.** Incorrect: Patch testing investigates delayed contact hypersensitivity, such as an allergic skin reaction to a substance. It does not examine detached skin cells.
+- **D.** Correct: A Tzanck smear can show acantholytic keratinocytes, which are skin cells that have lost their attachment to one another. This can quickly support a suspected diagnosis of pemphigus, but the finding is not specific to pemphigus. The clinician may need confirmatory tests such as histopathology and direct immunofluorescence, depending on the diagnostic context.
 
 **Exam clue:** Tzanck smear can support suspected pemphigus; it is not definitive alone.
 

@@ -11,13 +11,13 @@
 - **B.** Emmenagogues
 - **C.** Antitussives
 - **D.** Tocolytics
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Emmenagogues**
-- **A.** Galat: Mydriatic agents pupil dilatation ke liye pharmacologic category hain; menstruation induce karne ka definition nahi.
-- **B.** Sahi: Emmenagogue older pharmacologic term hai jo menstruation-inducing agents ko describe karta hai; NLM MeSH acknowledges this entry term. Yeh terminology question hai, clinical recommendation nahi. Amenorrhea ya delayed menses ki evaluation, pregnancy exclusion and qualified clinician review required ho sakte hain; self-treatment advise nahi karna.
-- **C.** Galat: Antitussive category cough suppression se linked hai, menstrual induction se nahi.
-- **D.** Galat: Tocolytics uterine contractions reduce karne ke liye used category hai in specific clinician-managed contexts; menstruation-inducing terminology nahi.
+- **A.** Incorrect: Mydriatics are medicines used to dilate, or widen, the pupil. The term does not refer to agents that induce menstruation.
+- **B.** Correct: Emmenagogue is an older pharmacological term for an agent described as inducing menstruation. The National Library of Medicine's MeSH vocabulary recognizes this term. This question tests terminology, not a treatment recommendation. Missing or delayed periods may require evaluation, including ruling out pregnancy and review by a qualified clinician. Do not advise self-treatment.
+- **C.** Incorrect: Antitussives are medicines used to suppress coughing. The term is unrelated to inducing menstruation.
+- **D.** Incorrect: Tocolytics are medicines used to reduce uterine contractions in specific situations under clinical supervision. They are not called menstruation-inducing agents.
 
 **Exam clue:** Emmenagogue is an older term for menstruation-inducing agents; not an indication for unsupervised use.
 

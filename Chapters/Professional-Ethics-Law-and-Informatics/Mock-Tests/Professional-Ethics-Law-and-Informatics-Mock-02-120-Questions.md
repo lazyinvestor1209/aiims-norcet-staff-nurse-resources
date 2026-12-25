@@ -1,6 +1,6 @@
 # Professional Ethics, Law and Informatics Mock 02 — 120 questions
 
-**Original-exclusive chapter practice.** 120 distinct nursing questions, 48 Easy, 48 Medium, 24 Difficult. Six blocks of 20, suggested duration 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom NORCET-style practice format, not official paper length. Focus: nursing professional ethics, patient rights, clinical safety and healthcare informatics only; no general computer aptitude or GK. Four English options and hidden detailed Roman Hinglish rationales. International guidance used as clinical/professional guidance, not Indian law. Where notified DPDP Rules have later commencement, questions expressly test future implementation under the notified schedule, not current legal obligations.
+**Original-exclusive chapter practice.** 120 distinct nursing questions, 48 Easy, 48 Medium, 24 Difficult. Six blocks of 20, suggested duration 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom NORCET-style practice format, not official paper length. Focus: nursing professional ethics, patient rights, clinical safety and healthcare informatics only; no general computer aptitude or GK. Four English options and hidden detailed plain English rationales. International guidance used as clinical/professional guidance, not Indian law. Where notified DPDP Rules have later commencement, questions expressly test future implementation under the notified schedule, not current legal obligations.
 
 ## Practice block 1 — 20 questions
 
@@ -13,14 +13,14 @@
 - **C.** Keep the relationship secret and independently make all sensitive care decisions
 - **D.** Disclose the potential conflict to the responsible supervisor and arrange appropriate assignment review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Disclose the potential conflict to the responsible supervisor and arrange appropriate assignment review**
 
-- **A.** Galat: Patient waiver professional accountability remove nahi karta.
-- **B.** Galat: Patient preference matters but does not remove the obligation to review potential conflict and continuity.
-- **C.** Galat: Concealment conflict assessment prevent karta hai.
-- **D.** Sahi: Existing personal/business relationship conflict risk create karta hai; disclose and appropriate assignment review protects patient and continuity.
+- **A.** Incorrect: A patient's waiver does not remove the nurse's professional accountability.
+- **B.** Incorrect: Patient preference matters, but the potential conflict and continuity of care still need review.
+- **C.** Incorrect: Concealing the relationship prevents assessment of the potential conflict.
+- **D.** Correct: An existing business or personal relationship creates a potential conflict of interest. Disclosure and appropriate review of the care assignment protect the patient and continuity of care.
 
 **Exam clue:** Disclose a dual relationship and seek an appropriate care arrangement.
 
@@ -39,14 +39,14 @@
 - **C.** Tell the colleague that seeking support is inconsistent with nursing professionalism
 - **D.** Listen without judgment and help the colleague access appropriate confidential professional support
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Listen without judgment and help the colleague access appropriate confidential professional support**
 
-- **A.** Galat: Distress alone unfitness prove nahi.
-- **B.** Galat: Support should respect private concerns; discussion without consent risks unnecessary disclosure.
-- **C.** Galat: Help-seeking positive practice environment support karta hai.
-- **D.** Sahi: Supportive confidential assistance self-care and colleagues' dignity preserve karta hai; if safety concern emerges use authorized assessment route.
+- **A.** Incorrect: Distress by itself does not prove that a colleague is unfit to practise.
+- **B.** Incorrect: Support should respect private concerns. Discussion without permission risks unnecessary disclosure.
+- **C.** Incorrect: Seeking help supports a healthy professional working environment.
+- **D.** Correct: Confidential, supportive assistance respects the colleague's dignity and supports self-care. If a patient safety concern arises, use the authorized assessment process.
 
 **Exam clue:** Professional well-being includes respectful support for colleagues.
 
@@ -65,14 +65,14 @@
 - **C.** Try to learn the required step independently during the assigned patient encounter
 - **D.** Assume the supervisor bears all responsibility so the student need not disclose the gap
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Inform the supervisor and obtain appropriate preparation and supervision before performing that step**
 
-- **A.** Sahi: Student and supervisor shared responsibility education level ke according; disclosure of limitations supports appropriate supervision.
-- **B.** Galat: Assignment competence evidence nahi.
-- **C.** Galat: Learning within approved supervision required before an untrained step; real patient not unsupervised practice setting.
-- **D.** Galat: Shared responsibility means learner's own ethical duty remains.
+- **A.** Correct: Students and supervisors share responsibility according to the student's level of training. Disclosing limitations helps ensure appropriate supervision.
+- **B.** Incorrect: Being assigned a task is not proof of competence.
+- **C.** Incorrect: The student needs approved learning and supervision before performing a step they have not been trained to do. A real patient is not a setting for unsupervised practice.
+- **D.** Incorrect: Shared responsibility does not remove the student's own ethical duty.
 
 **Exam clue:** A student must communicate limits even when supervised.
 
@@ -91,14 +91,14 @@
 - **C.** Do not capture or share it on an unapproved device; use only authorized clinical or educational processes and applicable consent
 - **D.** Use the student's personal phone temporarily and transfer the image later to approved storage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Do not capture or share it on an unapproved device; use only authorized clinical or educational processes and applicable consent**
 
-- **A.** Galat: Face absence de-identification guarantee nahi.
-- **B.** Galat: Private group unauthorized disclosure ho sakta hai.
-- **C.** Sahi: Unique tattoo and clinical context identify kar sakte hain; authorized system and specific permission needed as applicable. Personal phone not approved.
-- **D.** Galat: Temporary capture on an unapproved device creates unauthorized processing risk even if later transferred.
+- **A.** Incorrect: Leaving out the face does not guarantee that the patient cannot be identified.
+- **B.** Incorrect: Sharing with a private group may still be an unauthorized disclosure.
+- **C.** Correct: A distinctive tattoo and the clinical context could identify the patient. Use an approved system and obtain any required specific permission, not an unapproved personal phone.
+- **D.** Incorrect: Even temporary capture on an unapproved device creates a risk of unauthorized processing.
 
 **Exam clue:** Identifying details extend beyond a person's face.
 
@@ -117,14 +117,14 @@
 - **C.** Check institutional rules, disclose relevant interests and avoid unsupported clinical endorsement
 - **D.** Endorse the product using only a single vendor-funded claim without further evidence review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Check institutional rules, disclose relevant interests and avoid unsupported clinical endorsement**
 
-- **A.** Galat: Later disclosure does not repair unsupported claim.
-- **B.** Galat: Patient need should guide care, not commercial benefit.
-- **C.** Sahi: Commercial interest disclosure and evidence verification ethical integrity protect karte hain; unsupported endorsement should not be made.
-- **D.** Galat: Potential conflicts and lack of independent evidence require assessment; credentials alone do not validate claims.
+- **A.** Incorrect: Disclosure at a later time does not correct an unsupported clinical claim.
+- **B.** Incorrect: Patient needs should guide care rather than commercial benefit.
+- **C.** Correct: Disclosure of commercial interests and verification of evidence protect professional integrity. Do not make an endorsement that is not supported by evidence.
+- **D.** Incorrect: Potential conflicts and lack of independent evidence need assessment. Professional qualifications alone do not verify a claim.
 
 **Exam clue:** Professional titles must not be used to promote unsupported claims.
 
@@ -143,14 +143,14 @@
 - **C.** Relying indefinitely on the initial qualification
 - **D.** Completing only compulsory administrative paperwork
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Continuous professional development and lifelong learning**
 
-- **A.** Galat: Unverified duty patient safety compromise kar sakti hai.
-- **B.** Sahi: CPD and lifelong learning knowledge and skills current rakhne mein help karte hain, scope and safety support hoti hai.
-- **C.** Galat: Initial qualification alone ongoing competence guarantee nahi.
-- **D.** Galat: Administrative compliance alone does not demonstrate continuing clinical learning.
+- **A.** Incorrect: Taking on duties without confirming competence may jeopardize patient safety.
+- **B.** Correct: Continuing professional development (CPD) and lifelong learning keep knowledge and skills up to date so nurses can practise safely within their scope.
+- **C.** Incorrect: An initial qualification alone does not guarantee continuing competence.
+- **D.** Incorrect: Administrative compliance alone does not demonstrate ongoing clinical learning.
 
 **Exam clue:** Professional competence requires ongoing learning.
 
@@ -169,14 +169,14 @@
 - **C.** Confidentiality of a single clinical record
 - **D.** Advocacy for social justice in access to care
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Advocacy for social justice in access to care**
 
-- **A.** Galat: Fidelity to a particular patient commitment is different from addressing structural access inequity.
-- **B.** Galat: Personal selection may create unfair access.
-- **C.** Galat: Single record confidentiality separate individual privacy duty hai.
-- **D.** Sahi: ICN equity and social justice resource access and social needs advocate karne ko support karta hai.
+- **A.** Incorrect: Fidelity to an individual patient commitment is different from addressing unfair barriers to healthcare access.
+- **B.** Incorrect: Personal selection of patients may create unfair access to care.
+- **C.** Incorrect: Keeping a single record confidential is a separate duty to protect individual privacy.
+- **D.** Correct: The ICN supports equity and social justice, including advocacy for access to resources and attention to social needs.
 
 **Exam clue:** Social justice addresses structural barriers to care.
 
@@ -195,14 +195,14 @@
 - **C.** Sign immediately because recruitment intermediaries may change any term without notice
 - **D.** Obtain clear accurate terms before agreement and use legitimate advice or complaint routes if terms are inconsistent
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Obtain clear accurate terms before agreement and use legitimate advice or complaint routes if terms are inconsistent**
 
-- **A.** Galat: Resolve material contractual discrepancy before agreement through legitimate advice or clarified written terms.
-- **B.** Galat: Verbal and written inconsistency needs clarification, automatic override not assumed.
-- **C.** Galat: Pressure to sign informed choice undermine karta hai.
-- **D.** Sahi: Fair, transparent recruitment and contractual practices worker rights protect karte hain; unclear terms independently verify karein before agreement.
+- **A.** Incorrect: A significant difference in the contract should be resolved before agreement, through legitimate advice or clarified written terms.
+- **B.** Incorrect: A mismatch between spoken and written terms needs clarification. Neither automatically takes precedence.
+- **C.** Incorrect: Pressure to sign undermines the worker's ability to make an informed choice.
+- **D.** Correct: Fair and transparent recruitment and contract practices protect worker rights. Unclear terms should be independently verified before agreement.
 
 **Exam clue:** Ethical recruitment requires transparent employment terms.
 
@@ -221,14 +221,14 @@
 - **C.** Decline to share private health information and redirect any legitimate workplace concern to the authorized channel
 - **D.** Confirm the diagnosis verbally without making a written record
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Decline to share private health information and redirect any legitimate workplace concern to the authorized channel**
 
-- **A.** Galat: Diagnosis alone fitness impairment establish nahi karta.
-- **B.** Galat: Same workplace access permission nahi.
-- **C.** Sahi: ICN colleagues ki confidentiality aur dignity bhi protect karta hai; legitimate fitness concern authorized process se handle ho sakta hai.
-- **D.** Galat: Verbal disclosure still shares confidential information without authorization.
+- **A.** Incorrect: A diagnosis alone does not establish impaired fitness to practise.
+- **B.** Incorrect: Working in the same place does not give someone permission to access private information.
+- **C.** Correct: The ICN also protects colleagues' confidentiality and dignity. Legitimate concerns about fitness to practise should be handled through the authorized process.
+- **D.** Incorrect: Verbal disclosure still shares confidential information without authorization.
 
 **Exam clue:** Respect colleagues' confidentiality, not only patients'.
 
@@ -247,14 +247,14 @@
 - **C.** A therapeutic nursing relationship
 - **D.** Professional boundary violation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Professional boundary violation**
 
-- **A.** Galat: A crossing can be a brief departure from professional lines, not necessarily exploitation for personal gain.
-- **B.** Galat: Shared decisions patient preferences and evidence integrate karte hain.
-- **C.** Galat: Therapeutic relationship patient health needs focus karti hai.
-- **D.** Sahi: Violation patient vulnerability exploit karke personal benefit obtain karta hai, therapeutic purpose compromise hota hai.
+- **A.** Incorrect: A boundary crossing can be a brief departure from professional limits without exploitation for personal gain.
+- **B.** Incorrect: Shared decision-making combines patient preferences with evidence to guide care.
+- **C.** Incorrect: A therapeutic relationship focuses on the patient's health needs.
+- **D.** Correct: A boundary violation exploits the patient's vulnerability for personal gain and undermines the therapeutic purpose of nursing care.
 
 **Exam clue:** Exploitation for personal gain is a boundary violation.
 
@@ -273,14 +273,14 @@
 - **C.** Allow staff to invent an undisclosed policy for each equivalent case
 - **D.** Use the secret change without documenting its rationale
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Apply the transparent agreed allocation procedure consistently, documenting and reviewing genuine exceptions through authorized processes**
 
-- **A.** Galat: Relative's status clinically relevant difference nahi.
-- **B.** Sahi: Fair allocation consistent relevant criteria, transparency and accountable review require karta hai; preferential influence inappropriate.
-- **C.** Galat: Undisclosed variable criteria arbitrary process create karte hain.
-- **D.** Galat: Secret exception accountability undermine karta hai.
+- **A.** Incorrect: The relative's social status is not a clinically relevant difference in need.
+- **B.** Correct: Fair allocation requires consistent relevant criteria, transparency and accountable review of exceptions. Preferential influence is inappropriate.
+- **C.** Incorrect: Undisclosed criteria that change from case to case create an arbitrary process.
+- **D.** Incorrect: A secret exception undermines accountability.
 
 **Exam clue:** Fair process uses transparent relevant criteria, not personal influence.
 
@@ -299,14 +299,14 @@
 - **C.** Continue using the personal account indefinitely because the patient prefers it
 - **D.** Transfer the messaging responsibility to another nurse's personal account
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Discuss the concern with a supervisor, explain approved contact routes to the patient and arrange a safe transition without abandoning care**
 
-- **A.** Galat: Sudden block without safety route unmet needs create kar sakta hai.
-- **B.** Sahi: Boundary issue identify karke supervision, clear authorized contact and safe continuity plan restore therapeutic relationship without abandonment.
-- **C.** Galat: Patient preference alone unapproved therapeutic dependency justify nahi.
-- **D.** Galat: A different personal account does not establish an approved durable clinical pathway.
+- **A.** Incorrect: Suddenly blocking contact without a safe alternative may leave patient needs unmet.
+- **B.** Correct: Recognize the boundary problem, seek supervision, clarify approved contact routes and arrange safe continuity of care. This restores the therapeutic relationship without abandoning the patient.
+- **C.** Incorrect: Patient preference alone does not justify dependency on an unapproved personal account.
+- **D.** Incorrect: Another personal account does not establish an approved, sustainable clinical contact route.
 
 **Exam clue:** Repair boundary crossings while maintaining a safe care pathway.
 
@@ -325,14 +325,14 @@
 - **C.** A justified patient-led change in care goals
 - **D.** An appropriate short-term reassignment by the supervisor
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Underinvolvement**
 
-- **A.** Sahi: Underinvolvement mein appropriate therapeutic engagement se excessive withdrawal hota hai, patient needs neglected ho sakti hain.
-- **B.** Galat: Appropriate distance caring contact preserve karta hai without overinvolvement.
-- **C.** Galat: Patient-led goal change patient decision se hota hai, nurse discomfort se nahi.
-- **D.** Galat: Reassignment approved and coordinated to maintain continuity differs from persistent avoidance of assigned needs.
+- **A.** Correct: Underinvolvement means withdrawing too far from appropriate therapeutic contact, which may leave patient needs unmet.
+- **B.** Incorrect: Appropriate professional distance maintains caring contact without becoming overly involved.
+- **C.** Incorrect: A patient-led change in goals comes from the patient's decision, not from the nurse's discomfort.
+- **D.** Incorrect: An approved and coordinated reassignment maintains continuity of care, unlike repeatedly avoiding the needs of an assigned patient.
 
 **Exam clue:** Therapeutic boundaries protect against too little as well as too much involvement.
 
@@ -351,14 +351,14 @@
 - **C.** A replacement for each country's professional licensing requirements
 - **D.** A universal statute authorizing an individual nurse to practise in any country
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Voluntary international ethical principles for recruitment and health-system sustainability**
 
-- **A.** Sahi: WHO Code voluntary ethical guidance hai for fair recruitment, worker rights and sustainable systems; national law separate remains.
-- **B.** Galat: WHO document establishes voluntary principles, not a binding replacement for national requirements.
-- **C.** Galat: Jurisdiction-specific registration requirements continue apply.
-- **D.** Galat: Code automatic practice permission grant nahi karta.
+- **A.** Correct: The WHO Code gives voluntary ethical guidance for fair recruitment, worker rights and sustainable health systems. National law still applies separately.
+- **B.** Incorrect: The WHO document sets voluntary principles, not a binding replacement for national requirements.
+- **C.** Incorrect: Registration requirements in the applicable jurisdiction still apply.
+- **D.** Incorrect: The Code does not automatically grant permission to practise.
 
 **Exam clue:** WHO recruitment code is voluntary ethical guidance.
 
@@ -377,14 +377,14 @@
 - **C.** Mutually beneficial health-system cooperation and mitigation of workforce depletion while respecting workers' mobility rights
 - **D.** An obligation to prevent all individual nurses from seeking overseas employment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Mutually beneficial health-system cooperation and mitigation of workforce depletion while respecting workers' mobility rights**
 
-- **A.** Galat: Code encourages mutually beneficial cooperation and investment, not one-sided universal financing.
-- **B.** Galat: Fair contracts important but broader health system impact remains.
-- **C.** Sahi: Updated WHO voluntary code worker rights and source/destination sustainability balance karta hai; partnership and capacity investment important hain.
-- **D.** Galat: Code individual mobility ban nahi banata.
+- **A.** Incorrect: The Code encourages mutually beneficial cooperation and investment, not a universal requirement for one side to finance the other.
+- **B.** Incorrect: Fair contracts matter, but their wider impact on health systems also deserves attention.
+- **C.** Correct: The updated voluntary WHO Code balances workers' rights with sustainable health systems in source and destination countries. Partnerships and investment in health workforce capacity are important.
+- **D.** Incorrect: The Code does not prohibit individual workers from moving.
 
 **Exam clue:** Ethical mobility balances worker rights and health-system sustainability.
 
@@ -403,14 +403,14 @@
 - **C.** Use manufacturers' educational material as the sole evidence without independent verification
 - **D.** Cite a claim without checking its source or applicability
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Critically evaluate reliable current evidence and share relevant learning through approved channels**
 
-- **A.** Sahi: Current research-based evidence critically appraise and responsibly share karna professional knowledge improve karta hai.
-- **B.** Galat: Seniority expertise valuable but evidence assessment replace nahi.
-- **C.** Galat: Vendor material may be useful but potential bias and clinical applicability require independent assessment.
-- **D.** Galat: Unchecked citation evidence reliability establish nahi karti.
+- **A.** Correct: Critically evaluating and responsibly sharing current research evidence helps improve professional knowledge.
+- **B.** Incorrect: Experience and seniority are valuable, but they cannot replace an assessment of evidence.
+- **C.** Incorrect: Vendor material may be useful, but potential bias and clinical relevance require independent assessment.
+- **D.** Incorrect: An unchecked citation does not establish that the evidence is reliable.
 
 **Exam clue:** Professional knowledge develops through critical use of evidence.
 
@@ -429,14 +429,14 @@
 - **C.** Attribute the event to a named clinician before evidence is reviewed
 - **D.** Promise that no similar event can ever recur before analyzing system factors
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Communicate known facts compassionately, acknowledge uncertainty and arrange a further update as investigation proceeds**
 
-- **A.** Galat: Unnecessary delay timely information and support prevent karta hai.
-- **B.** Sahi: Timely compassionate factual disclosure and remaining uncertainty clearly explain karein with continuing contact under approved procedures.
-- **C.** Galat: Premature blame inaccurate and unfair ho sakta hai.
-- **D.** Galat: Absolute recurrence guarantee evidence establish nahi karta.
+- **A.** Incorrect: Unnecessary delay prevents timely information and support for the patient.
+- **B.** Correct: Give timely, compassionate and factual information, explain what remains uncertain, and maintain contact through approved procedures.
+- **C.** Incorrect: Premature blame may be inaccurate and unfair.
+- **D.** Incorrect: The evidence does not justify an absolute guarantee that the event will never recur.
 
 **Exam clue:** Disclose known facts and uncertainty with a planned follow-up.
 
@@ -455,14 +455,14 @@
 - **C.** Accept in private because the patient initiated it
 - **D.** Accept the gift as a ward donation without using the required acceptance process
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Respond respectfully, decline or manage the offer under policy, and disclose it through the required route**
 
-- **A.** Galat: Preferential care exchange exploitation hai.
-- **B.** Sahi: Respectful gratitude acknowledge karke applicable gifts policy follow karein; expensive gift conflict or dependence create kar sakta hai.
-- **C.** Galat: Patient initiative power imbalance and policy duties remove nahi.
-- **D.** Galat: A ward donation still requires approved handling; rerouting it informally does not meet the policy.
+- **A.** Incorrect: Exchanging preferential care for a gift is exploitation.
+- **B.** Correct: Acknowledge the patient's gratitude respectfully and follow the applicable gifts policy. An expensive gift may create a conflict of interest or dependency.
+- **C.** Incorrect: The patient offering the gift voluntarily does not remove the power imbalance or the nurse's policy obligations.
+- **D.** Incorrect: A donation to the ward still needs approved handling. Informally redirecting the gift does not satisfy the policy.
 
 **Exam clue:** Follow gift policy and preserve the therapeutic relationship.
 
@@ -481,14 +481,14 @@
 - **C.** Protect patient and colleague confidentiality and professional integrity
 - **D.** Treat the account as exempt from professional ethical duties
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Protect patient and colleague confidentiality and professional integrity**
 
-- **A.** Galat: A private follower group is not automatically a legitimate care-related audience.
-- **B.** Galat: Payment status privacy permission establish nahi karta.
-- **C.** Sahi: ICN ethical confidentiality and integrity in person aur all media apply; personal account exception nahi.
-- **D.** Galat: Account personal hone se ethical obligations remove nahi.
+- **A.** Incorrect: A private group of followers is not automatically an authorized care-related audience.
+- **B.** Incorrect: Receiving payment does not establish permission to disclose private information.
+- **C.** Correct: The ICN ethical duties of confidentiality and integrity apply in person and across all media. Personal accounts are not exempt.
+- **D.** Incorrect: Using a personal account does not remove professional ethical obligations.
 
 **Exam clue:** Professional integrity and confidentiality apply online and offline.
 
@@ -507,14 +507,14 @@
 - **C.** Veracity
 - **D.** Distributive justice
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Fidelity**
 
-- **A.** Sahi: Fidelity professional commitment aur agreed promise ko reliably fulfill karna hai; trust support hota hai.
-- **B.** Galat: Accountability is duty to answer for professional actions; specific keeping a promise is fidelity.
-- **C.** Galat: Veracity truth telling hai; yahan focus commitment fulfill karna hai.
-- **D.** Galat: Distributive justice resources fairly allocate karne se related hai.
+- **A.** Correct: Fidelity means reliably keeping a professional promise or agreed commitment. Doing so helps patients trust the nurse.
+- **B.** Incorrect: Accountability means being answerable for professional actions. The specific action here is keeping a promise.
+- **C.** Incorrect: Veracity means telling the truth. The focus here is fulfilling a commitment.
+- **D.** Incorrect: Distributive justice means allocating resources fairly.
 
 **Exam clue:** Keeping a professional commitment is fidelity.
 
@@ -535,14 +535,14 @@
 - **C.** Section 21, concerning the Complaints Officer
 - **D.** Section 11, concerning confidentiality of stored data
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Section 6(b), for specified human-body or material procurement/use including blood**
 
-- **A.** Galat: Section5(2) general HIV test counselling provision hai not this exception.
-- **B.** Sahi: Section6(b) blood and other specified human material for therapy/research exception provide karta hai; donor requests results then appropriate counselling requirements apply.
-- **C.** Galat: Section21 grievances address karta hai.
-- **D.** Galat: Section11 records safeguarding hai not testing authorization.
+- **A.** Incorrect: Section 5(2) covers counselling for HIV tests generally, not this specific exception.
+- **B.** Correct: Section 6(b) provides an exception for blood and other specified human material used for therapy or research. If the donor requests results, the appropriate counselling requirements apply.
+- **C.** Incorrect: Section 21 addresses grievances.
+- **D.** Incorrect: Section 11 addresses protection of records, not authorization to test.
 
 **Exam clue:** A defined donation-testing exception belongs to section 6(b).
 
@@ -561,14 +561,14 @@
 - **C.** Accessibility measures only in designated outpatient registration areas
 - **D.** Access restricted to government hospitals only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Barrier-free access throughout government and private hospitals and healthcare institutions**
 
-- **A.** Galat: Digital-only inaccessible process barrier create kar sakta hai.
-- **B.** Sahi: Section25(1)(b) both Government and private health institutions mein barrier-free access specify karta hai.
-- **C.** Galat: Section 25(1)(b) speaks of barrier-free access across hospitals/healthcare institutions, not one designated area alone.
-- **D.** Galat: Private institutions bhi wording mein included hain.
+- **A.** Incorrect: An inaccessible digital-only process may create a barrier to care.
+- **B.** Correct: Section 25(1)(b) specifies barrier-free access in both government and private health institutions.
+- **C.** Incorrect: Section 25(1)(b) requires barrier-free access across hospitals and healthcare institutions, not only one designated area.
+- **D.** Incorrect: Private institutions are included in the section.
 
 **Exam clue:** Healthcare accessibility includes both government and private facilities.
 
@@ -587,14 +587,14 @@
 - **C.** Right to qualified and competent healthcare workers
 - **D.** Unlimited access to all medicines without clinical review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Timely, effective and appropriate care**
 
-- **A.** Sahi: Charter timely effective appropriate care mein critical test results timely notification explicitly includes.
-- **B.** Galat: Staff personnel files other people's private data hai.
-- **C.** Galat: Competence is a related distinct right; prompt critical result notification belongs to timely effective appropriate care.
-- **D.** Galat: Medicines clinically appropriate indications and controls require karte hain.
+- **A.** Correct: The Charter explicitly includes timely notification of critical test results within the right to timely, effective and appropriate care.
+- **B.** Incorrect: Staff personnel files contain other people's private information.
+- **C.** Incorrect: Competence is a related but distinct right. Prompt notification of critical results belongs to timely, effective and appropriate care.
+- **D.** Incorrect: Medicines require clinically appropriate indications and controls.
 
 **Exam clue:** Timely safe care includes critical result communication.
 
@@ -613,14 +613,14 @@
 - **C.** Treat family relationship as unconditional permission to disclose
 - **D.** Notify the partner directly because any healthcare provider has the same section 9 authority
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Do not independently disclose under section 9; promptly involve the responsible physician or counsellor and follow the statutory safeguards**
 
-- **A.** Galat: Referral to another unauthorized role does not meet section 9 restriction.
-- **B.** Sahi: Section9(1) physician/counsellor ko defined disclosure role mein limit karta hai; nurse appropriate authorized pathway support karein and safeguards respected hon.
-- **C.** Galat: Relationship consent or statutory conditions automatically fulfill nahi karti.
-- **D.** Galat: All healthcare workers equally authorized under this section nahi.
+- **A.** Incorrect: Referral to a different unauthorized role does not meet section 9's restriction.
+- **B.** Correct: Section 9(1) limits the defined disclosure role to a physician or counsellor. The nurse should support the appropriate authorized pathway and ensure safeguards are respected.
+- **C.** Incorrect: The relationship alone does not establish consent or fulfil the statutory conditions.
+- **D.** Incorrect: Not all healthcare workers are authorized equally under this section.
 
 **Exam clue:** Section 9 partner disclosure has role-specific safeguards.
 
@@ -639,14 +639,14 @@
 - **C.** Contact details of the district registering authority for non-redressal of grievances to the patient's satisfaction
 - **D.** A requirement to give up future clinical services before submitting an unresolved grievance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Contact details of the district registering authority for non-redressal of grievances to the patient's satisfaction**
 
-- **A.** Galat: Private family contacts irrelevant and confidential.
-- **B.** Galat: Internal response alone escalation bar nahi.
-- **C.** Sahi: Charter district registering authority ka name/contact display karta hai for unsatisfactorily resolved complaints, applicable mechanism follow karein.
-- **D.** Galat: Care deprivation unjustified retaliation would undermine rights.
+- **A.** Incorrect: Private family contact details are irrelevant and confidential.
+- **B.** Incorrect: An internal response alone does not bar escalation.
+- **C.** Correct: The Charter calls for displaying the name and contact information of the district registering authority for complaints not resolved satisfactorily. Follow the applicable escalation process.
+- **D.** Incorrect: Depriving someone of necessary care as unjustified retaliation would undermine patient rights.
 
 **Exam clue:** The charter identifies the district registering authority as an escalation route.
 
@@ -665,14 +665,14 @@
 - **C.** The healthcare establishment meets the 20-person threshold and must designate the section 21 Complaints Officer; the non-healthcare entity does not meet the 100-person threshold on these facts
 - **D.** Neither establishment meets the applicable threshold until reaching 100 persons
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The healthcare establishment meets the 20-person threshold and must designate the section 21 Complaints Officer; the non-healthcare entity does not meet the 100-person threshold on these facts**
 
-- **A.** Galat: 20 threshold healthcare-specific proviso hai.
-- **B.** Galat: Section uses specified establishment persons, not only nurses or HIV-positive workers.
-- **C.** Sahi: Section20(1) healthcare establishment ke liye 20, other establishments ke liye100 persons threshold specify karta hai; section21 covered establishments' Complaints Officer duty. Other legal duties may separately apply.
-- **D.** Galat: 100 only general threshold, healthcare exception ignored.
+- **A.** Incorrect: The threshold of 20 is specifically for healthcare establishments.
+- **B.** Incorrect: The section refers to the specified number of persons in an establishment, not only nurses or HIV-positive staff.
+- **C.** Correct: Section 20(1) specifies a threshold of 20 persons for healthcare establishments and 100 persons for other establishments. Section 21 sets the Complaints Officer duty for covered establishments. Other legal duties may also apply separately.
+- **D.** Incorrect: A threshold of 100 alone ignores the healthcare-specific exception.
 
 **Exam clue:** Healthcare establishments have a specific lower threshold for this framework.
 
@@ -691,14 +691,14 @@
 - **C.** A record that can identify a person in connection with HIV-related care
 - **D.** A generic national testing-guideline publication containing no patient-specific information
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A record that can identify a person in connection with HIV-related care**
 
-- **A.** Galat: Blank template personal care data nahi.
-- **B.** Galat: Nonidentifying aggregate distinct confidentiality context hai.
-- **C.** Sahi: HIV-related information definition care/treatment, identity and information connected to testing/research include karti hai; positive result alone nahi.
-- **D.** Galat: Public testing guideline without personal HIV data does not identify a person in connection with care.
+- **A.** Incorrect: A blank template is not personal information about HIV care.
+- **B.** Incorrect: Aggregate data that does not identify individuals has a different confidentiality context.
+- **C.** Correct: HIV-related information includes identity, care and treatment, and information connected with testing or research. It is not limited to a positive test result.
+- **D.** Incorrect: A public testing guideline containing no personal HIV data does not identify an individual in connection with care.
 
 **Exam clue:** HIV-related information extends beyond the result itself.
 
@@ -717,14 +717,14 @@
 - **C.** Permit unrestricted internal access as long as the file is encrypted
 - **D.** Adopt prescribed information protection and controlled access measures
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Adopt prescribed information protection and controlled access measures**
 
-- **A.** Galat: Unrestricted dissemination confidentiality violate kar sakti hai.
-- **B.** Galat: Visitors authorized decision-makers automatically nahi.
-- **C.** Galat: Encryption alone does not justify unrestricted employee access; defined access procedures still required.
-- **D.** Sahi: Section11 information protection, access procedure, security and accountability require karta hai for stored information in any form.
+- **A.** Incorrect: Unrestricted dissemination can violate confidentiality.
+- **B.** Incorrect: Visitors are not automatically authorized decision-makers.
+- **C.** Incorrect: Encryption alone does not justify unrestricted employee access. Defined access procedures are still necessary.
+- **D.** Correct: Section 11 requires information protection, access procedures, security and accountability for stored information in any form.
 
 **Exam clue:** HIV-related records require organizational data protection.
 
@@ -743,14 +743,14 @@
 - **C.** Yes; any surveillance label removes the need for consent even with identifiable results
 - **D.** Yes; the exception applies whenever the project has ethics approval, even if individual status is determined
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. No; section 6(c) concerns anonymous testing not intended to identify an individual's HIV status, with notification safeguards**
 
-- **A.** Sahi: Identifiable individual result linkage anonymity requirement contradict karta hai. Section6(c) specifically anonymous testing not for determining person's individual status and notification proviso apply.
-- **B.** Galat: Confidential identifiable data anonymous data nahi.
-- **C.** Galat: Project label alone exception establish nahi karta.
-- **D.** Galat: Ethics approval alone does not satisfy the statutory anonymous nonindividual surveillance conditions.
+- **A.** Correct: Linking an identifiable person to their result contradicts anonymity. Section 6(c) specifically concerns anonymous testing not intended to determine individual HIV status, with the applicable notification proviso.
+- **B.** Incorrect: Confidential identifiable data is not anonymous data.
+- **C.** Incorrect: The project label alone does not establish that the exception applies.
+- **D.** Incorrect: Ethics approval alone does not satisfy the statutory conditions for anonymous, nonindividual surveillance.
 
 **Exam clue:** Surveillance exception requires actual anonymity and nonindividual status purpose.
 
@@ -769,14 +769,14 @@
 - **C.** Make the test mandatory because all patients enter the building
 - **D.** Use routine blanket admission consent without assessing the specific testing requirements
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Reject routine blanket prerequisite testing; arrange appropriate indicated testing with informed consent under law and guidelines**
 
-- **A.** Sahi: Section3(l) HIV test as healthcare prerequisite prohibits; section5 informed consent applies subject to specified exceptions.
-- **B.** Galat: Care refusal on such basis discriminatory ho sakti hai.
-- **C.** Galat: Facility entry testing legal permission nahi.
-- **D.** Galat: Blanket admission consent does not automatically meet HIV-specific informed consent and statutory requirements.
+- **A.** Correct: Section 3(l) prohibits HIV testing as a prerequisite for healthcare. Section 5 requires informed consent, subject to specified exceptions.
+- **B.** Incorrect: Refusing care on that basis may be discriminatory.
+- **C.** Incorrect: Testing at the entrance does not establish legal permission to test.
+- **D.** Incorrect: General admission consent does not automatically satisfy HIV-specific informed consent and legal requirements.
 
 **Exam clue:** Do not condition routine healthcare access on HIV testing.
 
@@ -795,14 +795,14 @@
 - **C.** It permits disclosure to any hospital employee regardless of involvement
 - **D.** It recognizes an informed-consent exception for necessary disclosure between involved healthcare providers; safeguard and limit information
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. It recognizes an informed-consent exception for necessary disclosure between involved healthcare providers; safeguard and limit information**
 
-- **A.** Galat: Professional qualification alone does not satisfy necessity and direct care involvement.
-- **B.** Galat: Absolute ban actual exception ignores.
-- **C.** Galat: Employment alone involvement/necessity prove nahi karta.
-- **D.** Sahi: Section8(2)(a) involved healthcare providers ke beech care-necessary disclosure exception recognize karta hai; confidentiality and authorized channel still required.
+- **A.** Incorrect: Professional qualification alone does not satisfy the requirements of necessity and direct involvement in care.
+- **B.** Incorrect: An absolute ban would ignore the actual statutory exception.
+- **C.** Incorrect: Employment alone does not establish involvement in care or the necessity of disclosure.
+- **D.** Correct: Section 8(2)(a) recognizes an exception for necessary disclosure between healthcare providers involved in the person's care. Confidentiality and authorized communication channels still matter.
 
 **Exam clue:** Disclosure must be necessary and linked to the patient's care.
 
@@ -821,14 +821,14 @@
 - **C.** Require only extra precautions for patients with known positive status
 - **D.** Require nurses to arrange all occupational safety provisions themselves
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Provide appropriate precautions training and PEP access and inform exposed-risk staff about availability**
 
-- **A.** Galat: Availability of equipment alone does not satisfy the stated training and PEP support duties.
-- **B.** Sahi: Section19 requires Universal Precautions, training and access to PEP as guideline-based, staff informed availability; actual clinical assessment needed after exposure.
-- **C.** Galat: Precautions generally risk-based, not known positive status only.
-- **D.** Galat: Obligation establishment ka bhi hai, individual solely responsible nahi.
+- **A.** Incorrect: Equipment alone does not satisfy the stated duties to provide training and support access to post-exposure prophylaxis (PEP).
+- **B.** Correct: Section 19 requires Universal Precautions, training, access to guideline-based PEP and informing staff about its availability. An actual exposure still requires clinical assessment.
+- **C.** Incorrect: Precautions are generally based on exposure risk, not only known HIV-positive status.
+- **D.** Incorrect: The establishment also has obligations. Responsibility does not rest solely with individual workers.
 
 **Exam clue:** Safe-worker duty includes training and indicated PEP availability.
 
@@ -847,14 +847,14 @@
 - **C.** Make the patient wait until all hearing patients are served
 - **D.** Provide an accessible communication pathway and confirm the patient can use it
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Provide an accessible communication pathway and confirm the patient can use it**
 
-- **A.** Galat: Written communication can help some people but access must fit actual communication needs and comprehension.
-- **B.** Galat: Companion presence authority or privacy permission establish nahi karta.
-- **C.** Galat: Delay due solely to disability access barrier violates equitable approach.
-- **D.** Sahi: Accessible communication patient independent access and participation support karta hai; consent with companion use when appropriate.
+- **A.** Incorrect: Writing may help some people, but communication must suit the patient's actual needs and ability to understand.
+- **B.** Incorrect: The presence of a companion does not establish decision-making authority or permission to share private information.
+- **C.** Incorrect: Delaying care solely because of an accessibility barrier undermines equitable access.
+- **D.** Correct: Accessible communication supports independent access to services and patient participation. Involve a companion with the patient's consent when appropriate.
 
 **Exam clue:** Remove communication barriers as part of accessible care.
 
@@ -873,14 +873,14 @@
 - **C.** Records of grievances received and remedial action taken
 - **D.** A list of complaints restricted to paying patients
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Records of grievances received and remedial action taken**
 
-- **A.** Galat: Roster grievance handling record nahi.
-- **B.** Galat: Promotion remediation evidence nahi.
-- **C.** Sahi: Charter grievances received and remedial actions ka record maintain karne ko kehta hai for accountable resolution.
-- **D.** Galat: Paying status complaint inclusion criterion nahi.
+- **A.** Incorrect: A duty roster is not a record of how grievances were handled.
+- **B.** Incorrect: A promotion does not document actions to resolve a grievance.
+- **C.** Correct: The Charter calls for maintaining records of grievances received and the remedial actions taken, so their resolution is accountable.
+- **D.** Incorrect: Payment status is not a criterion for including a complaint.
 
 **Exam clue:** Track complaints and actions taken, not only the contact officer.
 
@@ -899,14 +899,14 @@
 - **C.** Delegate disclosure to any nurse as a way to avoid the proviso
 - **D.** Disclose in person because prior counselling overrides violence risk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Do not disclose to the partner under this section in the specified risk situation; arrange appropriate safety and counselling support**
 
-- **A.** Galat: Counselling is required in ordinary section 9 pathway but does not override the protective violence proviso.
-- **B.** Sahi: Section9 proviso explicitly protects woman where disclosure may reasonably cause violence/abandonment/severe harm to her or specified others. Authorized team should address safety support and risk management.
-- **C.** Galat: Delegation cannot bypass role authority or safeguard.
-- **D.** Galat: Prior conditions do not remove violence proviso.
+- **A.** Incorrect: Counselling is required in the ordinary section 9 pathway, but it does not override the protection against violence or other serious harm.
+- **B.** Correct: Section 9's proviso protects a woman when disclosure may reasonably lead to violence, abandonment or severe harm to her or specified others. The authorized team should address safety support and manage the risk.
+- **C.** Incorrect: Delegation cannot bypass legal role restrictions or safeguards.
+- **D.** Incorrect: Meeting the earlier conditions does not remove the protection against violence or serious harm.
 
 **Exam clue:** The violence-risk proviso limits partner disclosure even if other conditions are met.
 
@@ -925,14 +925,14 @@
 - **C.** Delay arranging transfer until the patient withdraws their decision to leave
 - **D.** Offer no explanation of transfer risks because departure is voluntary
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Do not deny suitable transfer solely because departure is against medical advice; arrange safe transfer with applicable terms**
 
-- **A.** Sahi: Charter transfer provision includes LAMA situation, suitable safe transfer not refused solely for that reason; applicable reasonable charges and emergency safeguards separate.
-- **B.** Galat: Departure choice alone transport refusal justify nahi.
-- **C.** Galat: Transfer support should not be withheld solely because departure is against medical advice.
-- **D.** Galat: Voluntary departure also needs appropriate information and safe follow-through.
+- **A.** Correct: The Charter's transfer provision includes leaving against medical advice (LAMA). Do not refuse suitable, safe transfer solely for that reason. Applicable reasonable charges and emergency safeguards are separate considerations.
+- **B.** Incorrect: The patient's decision to leave alone does not justify refusing transport.
+- **C.** Incorrect: Transfer support should not be withheld solely because the patient is leaving against medical advice.
+- **D.** Incorrect: Voluntary departure also requires appropriate information and safe follow-through.
 
 **Exam clue:** The charter's transfer safeguard includes LAMA.
 
@@ -951,14 +951,14 @@
 - **C.** A person who ordinarily lives with an HIV-positive person
 - **D.** Only a physician who prescribes antiretroviral therapy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A person who ordinarily lives with an HIV-positive person**
 
-- **A.** Galat: Negative test alone statutory protected category establish nahi karta.
-- **B.** Galat: Routine occupational contact alone does not match the section 2(s) categories.
-- **C.** Sahi: Protected person includes those living/residing/cohabiting with a person who is or was HIV-positive; own positivity alone required nahi.
-- **D.** Galat: Physician occupation alone category determine nahi karti.
+- **A.** Incorrect: A negative test alone does not establish a legally protected category under the Act.
+- **B.** Incorrect: Routine occupational contact alone does not match the categories in section 2(s).
+- **C.** Correct: A protected person includes someone living, residing or cohabiting with a person who is or was HIV-positive. The protected person's own HIV-positive status is not required.
+- **D.** Incorrect: Being a physician does not by itself establish this legal category.
 
 **Exam clue:** Protection extends to specified persons associated with HIV-positive people.
 
@@ -977,14 +977,14 @@
 - **C.** Only counselling after a positive result
 - **D.** Pre-test and post-test counselling in accordance with guidelines
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Pre-test and post-test counselling in accordance with guidelines**
 
-- **A.** Galat: Section specifies both counselling stages; written-only approach is not the stated provision.
-- **B.** Galat: Admission orientation HIV-specific informed consent not same.
-- **C.** Galat: Post-positive-only excludes other essential counselling.
-- **D.** Sahi: Section5(2) test-related pre and post counselling specify karta hai, applicable guidelines follow hote hain.
+- **A.** Incorrect: The section specifies both stages of counselling, not a written-only approach.
+- **B.** Incorrect: General admission orientation is not the same as HIV-specific informed consent.
+- **C.** Incorrect: Counselling only after a positive result excludes other essential counselling.
+- **D.** Correct: Section 5(2) specifies pre-test and post-test counselling related to HIV testing, following applicable guidelines.
 
 **Exam clue:** HIV testing consent includes pre- and post-test counselling.
 
@@ -1003,14 +1003,14 @@
 - **C.** Offer every requested treatment even if clinically inappropriate
 - **D.** Facilitate informed consideration of available alternative treatments without compromising clinical appropriateness
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Facilitate informed consideration of available alternative treatments without compromising clinical appropriateness**
 
-- **A.** Galat: Informed decision needs adequate relevant information.
-- **B.** Galat: Convenience does not substitute for informed consideration of available clinically appropriate alternatives.
-- **C.** Galat: Clinical suitability and safety still matter.
-- **D.** Sahi: Charter alternative treatment choose karne ka right recognizes where options exist; competent clinician explains appropriate alternatives and patient wishes considered.
+- **A.** Incorrect: An informed choice requires adequate relevant information.
+- **B.** Incorrect: Convenience does not replace informed consideration of available clinically appropriate alternatives.
+- **C.** Incorrect: Clinical suitability and safety still matter when choosing treatment.
+- **D.** Correct: The Charter recognizes the right to choose alternative treatment where options exist. An appropriately qualified clinician should explain suitable alternatives and consider the patient's wishes.
 
 **Exam clue:** Patients may choose among clinically appropriate available alternatives.
 
@@ -1029,14 +1029,14 @@
 - **C.** The State Ombudsman as the designated establishment-level role
 - **D.** Hospital accounts cashier
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Complaints Officer**
 
-- **A.** Sahi: Section21 covered establishment ko Complaints Officer designate karne ko kehta hai, prescribed complaint disposal process follow hota hai.
-- **B.** Galat: Nursing register clerk professional registration matters handles.
-- **C.** Galat: Ombudsman is a distinct State-level grievance mechanism, not the section 21 establishment Complaints Officer.
-- **D.** Galat: Accounts cashier statutory HIV grievance role automatically nahi.
+- **A.** Correct: Section 21 requires covered establishments to designate a Complaints Officer and follow the prescribed complaint resolution process.
+- **B.** Incorrect: A nursing registration clerk handles professional registration matters.
+- **C.** Incorrect: The Ombudsman is a separate state-level grievance mechanism, not the establishment's Complaints Officer under section 21.
+- **D.** Incorrect: An accounts cashier does not automatically hold the statutory HIV grievance role.
 
 **Exam clue:** Covered establishments designate a Complaints Officer.
 
@@ -1057,14 +1057,14 @@
 - **C.** A new active patient identity
 - **D.** Accurately documented deceased status
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Accurately documented deceased status**
 
-- **A.** Galat: Appointment cancellation does not record death.
-- **B.** Galat: Preserve necessary historical clinical records and accurate status rather than obscuring death.
-- **C.** Galat: New identity creates fragmentation.
-- **D.** Sahi: Verified deceased status appropriate workflows and communication support karta hai, clinical history preserved rehti hai.
+- **A.** Incorrect: Cancelling an appointment does not record the patient's death.
+- **B.** Incorrect: Maintain necessary historical clinical records and mark the patient's status accurately rather than concealing the death.
+- **C.** Incorrect: Creating another identity fragments the clinical record.
+- **D.** Correct: A verified deceased status supports appropriate workflows and communication while preserving the patient's clinical history.
 
 **Exam clue:** Record verified death accurately; preserve clinical history.
 
@@ -1083,14 +1083,14 @@
 - **C.** 130/144, or about 90.3%
 - **D.** 152/160, or 95%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 130/160, or 81.25%**
 
-- **A.** Sahi: Specified denominator all 160 eligible results, numerator 130 with documented follow-up; 81.25%. Delivery and acknowledgement useful separate process measures.
-- **B.** Galat: Acknowledged among received measures intermediate stage only.
-- **C.** Galat: Follow-up among acknowledged excludes failed receipt/acknowledgement from denominator.
-- **D.** Galat: 95% measures receipt not completed action.
+- **A.** Correct: The denominator is all 160 eligible results, and the numerator is 130 with documented follow-up. Thus, 130/160 = 81.25%. Delivery and acknowledgement are separate useful process measures.
+- **B.** Incorrect: Acknowledged results among received results measure an intermediate process stage only.
+- **C.** Incorrect: Measuring follow-up among acknowledged results excludes failed receipt or acknowledgement from the denominator.
+- **D.** Incorrect: 95% measures receipt, not completion of action.
 
 **Exam clue:** Judge end-to-end follow-up using the full eligible denominator.
 
@@ -1109,14 +1109,14 @@
 - **C.** Replace all required identification checks
 - **D.** Establish legal authority for another person to access the patient's records
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Supplement identity verification and reduce wrong-record selection**
 
-- **A.** Galat: Display within system outside sharing permission nahi deta.
-- **B.** Sahi: Patient photograph additional visual identity cue hai, verified identifiers and local policy supplement karta hai.
-- **C.** Galat: Photo alone unreliable ho sakti hai and required checks replace nahi.
-- **D.** Galat: An identification photo does not establish proxy authority or consent.
+- **A.** Incorrect: Displaying a photo inside the system does not grant permission to share it outside.
+- **B.** Correct: A patient photograph provides an additional visual identification clue. It supplements verified identifiers and local policy.
+- **C.** Incorrect: A photograph alone may be unreliable and cannot replace required checks.
+- **D.** Incorrect: An identification photo does not establish a proxy's authority or consent.
 
 **Exam clue:** Use a patient photo as an additional identity cue.
 
@@ -1135,14 +1135,14 @@
 - **C.** Assume the last displayed delivery timestamp proves all prior queued reports were received correctly
 - **D.** Resend every report repeatedly and assume duplicate entries will be harmless
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Reconcile transmitted and pending reports using reliable order/specimen identifiers and confirmed receipt before controlled replay**
 
-- **A.** Sahi: Controlled reconciliation and unique transaction identifiers verify missing vs already received, replay only as appropriate and confirm clinical routing.
-- **B.** Galat: Ignoring interruption window unresolved results leave karta hai.
-- **C.** Galat: Timestamp alone cannot establish receipt and linkage of every individual report.
-- **D.** Galat: Blind repeated replay duplicate entries cause kar sakta hai.
+- **A.** Correct: Controlled reconciliation with unique transaction identifiers establishes which reports are missing and which have already arrived. Replay only as appropriate, and confirm correct clinical routing.
+- **B.** Incorrect: Ignoring the interruption period leaves potentially missing results unresolved.
+- **C.** Incorrect: A timestamp alone cannot establish receipt and correct linkage of each report.
+- **D.** Incorrect: Repeated replay without reconciliation can create duplicate entries.
 
 **Exam clue:** Recover interfaces using controlled reconciliation and confirmed receipt.
 
@@ -1161,14 +1161,14 @@
 - **C.** Rely on the previous dashboard selection without any persistent context
 - **D.** Keep sufficient verified patient-identification information visible throughout relevant charting screens
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Keep sufficient verified patient-identification information visible throughout relevant charting screens**
 
-- **A.** Galat: Missing identifiers increase wrong-record charting risk.
-- **B.** Galat: Ward is shared location, individual identifier nahi.
-- **C.** Galat: Context may change or be misunderstood after entry.
-- **D.** Sahi: Persistent context banner user ko correct record verify karne mein help karta hai throughout editing, not solely initial dashboard.
+- **A.** Incorrect: Missing identifiers increase the chance of documenting in the wrong record.
+- **B.** Incorrect: A ward is a shared location, not an individual patient identifier.
+- **C.** Incorrect: The record context may change or be misunderstood after initial entry.
+- **D.** Correct: A persistent context banner helps users verify the correct record throughout editing, not only on the initial dashboard.
 
 **Exam clue:** Maintain visible patient context wherever charting occurs.
 
@@ -1187,14 +1187,14 @@
 - **C.** Display a similar-name warning and distinct verified identifiers within the selection workflow
 - **D.** Use only first initial and surname for similar-name records
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Display a similar-name warning and distinct verified identifiers within the selection workflow**
 
-- **A.** Galat: Most recent record may be wrong person.
-- **B.** Galat: Adjacent indistinguishable options misselection risk increase karte hain.
-- **C.** Sahi: Similar-name warning and clearly differentiated identifiers selection error reduce karte hain; bedside confirmation continues.
-- **D.** Galat: Abbreviated names reduce distinction and do not provide verified additional identifiers.
+- **A.** Incorrect: The most recently opened record may belong to the wrong person.
+- **B.** Incorrect: Visually indistinguishable adjacent options increase the risk of choosing the wrong record.
+- **C.** Correct: A similar-name warning and clearly differentiated identifiers reduce selection errors. The patient must still be identified at the bedside.
+- **D.** Incorrect: Abbreviated names reduce distinction and do not provide another verified identifier.
 
 **Exam clue:** Make similar-name patients visibly distinguishable.
 
@@ -1213,14 +1213,14 @@
 - **C.** Establish that the value meets the patient's individualized treatment target
 - **D.** Confirm that the result has already been clinically acted upon
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Help clinicians recognize values or interpretations requiring attention**
 
-- **A.** Galat: Reference range/units interpretation ke liye necessary hain.
-- **B.** Sahi: Abnormal flag can draw attention to reported abnormality; clinical context, units, urgency and confirmation still needed.
-- **C.** Galat: An abnormal flag relative to specified interpretation is different from individualized treatment targets.
-- **D.** Galat: Flag status and action completion different facts hain.
+- **A.** Incorrect: Reference ranges and units are needed to interpret results.
+- **B.** Correct: An abnormal flag draws attention to a reported abnormality, but interpretation still requires clinical context, units, urgency and confirmation where needed.
+- **C.** Incorrect: An abnormal flag relative to a stated reference range is different from an individual patient's treatment target.
+- **D.** Incorrect: A flagged result and completion of clinical action are different facts.
 
 **Exam clue:** Abnormality flag directs attention, not diagnosis or closure.
 
@@ -1239,14 +1239,14 @@
 - **C.** Sort exclusively by patient name regardless of urgency
 - **D.** Allow sorting or filtering by clinically appropriate urgency and collection/result time
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Allow sorting or filtering by clinically appropriate urgency and collection/result time**
 
-- **A.** Galat: Display simplification must not hide unresolved tasks.
-- **B.** Galat: Older unresolved tasks still need review.
-- **C.** Galat: Name-only order may obscure clinical priority.
-- **D.** Sahi: Urgency and relevant time sorting help identify important pending items while keeping complete worklist accessible.
+- **A.** Incorrect: Simplifying a display must not hide unresolved tasks.
+- **B.** Incorrect: Older unresolved tasks still require review.
+- **C.** Incorrect: Sorting by name alone may hide clinical priorities.
+- **D.** Correct: Sorting by urgency and relevant time helps users find important pending items while keeping the full worklist accessible.
 
 **Exam clue:** Use clinical severity and timing to prioritize worklist review.
 
@@ -1265,14 +1265,14 @@
 - **C.** Completed downtime recovery
 - **D.** Routine scheduled maintenance regardless of effect
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Functional downtime**
 
-- **A.** Sahi: Functional downtime mein technically system reachable ho sakta hai but unacceptable latency safe workflow impair karti hai.
-- **B.** Galat: Functional downtime is clinically consequential unacceptable response delay, not harmless performance variation.
-- **C.** Galat: Recovery tab meaningful hai jab clinical functions reliably operate karein.
-- **D.** Galat: Maintenance scheduled hona necessary nahi; slow response can be unplanned.
+- **A.** Correct: During functional downtime, the system may technically be reachable, but delays can make clinical work unsafe.
+- **B.** Incorrect: Functional downtime means unacceptable delays that affect clinical work, not a harmless change in speed.
+- **C.** Incorrect: Recovery matters when clinical functions can reliably be performed again.
+- **D.** Incorrect: Maintenance does not have to be scheduled. Slow responses can be unexpected.
 
 **Exam clue:** Unacceptably slow clinical access can constitute functional downtime.
 
@@ -1291,14 +1291,14 @@
 - **C.** A single recent value with its earlier measurements removed
 - **D.** A chronological trend graph using comparable values and units
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A chronological trend graph using comparable values and units**
 
-- **A.** Galat: Alphabetical list time pattern hide karta hai.
-- **B.** Galat: Magnitude grouping might show distribution but does not establish chronological trends.
-- **C.** Galat: Earlier values removed then trajectory visible nahi.
-- **D.** Sahi: Trend graph time sequence and comparable units se pattern identify karna easy hota hai.
+- **A.** Incorrect: An alphabetical list hides the pattern over time.
+- **B.** Incorrect: Grouping results by size may show their distribution, but it does not show chronological trends.
+- **C.** Incorrect: Removing earlier results hides the patient's trajectory.
+- **D.** Correct: A trend graph makes it easier to identify patterns over time when the sequence and units are comparable.
 
 **Exam clue:** A trend graph supports time-related result review.
 
@@ -1317,14 +1317,14 @@
 - **C.** Review message routing and remove redundant notifications while protecting required clinical messages
 - **D.** Disable every clinical message during busy hours
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Review message routing and remove redundant notifications while protecting required clinical messages**
 
-- **A.** Galat: A common inbox without responsibility may reduce duplicates but create missed clinical actions.
-- **B.** Galat: Multiple redundant inboxes burden increase karte hain.
-- **C.** Sahi: Optimize routing and eliminate redundancy safely, preserving clinically required ownership and escalation.
-- **D.** Galat: Disabling clinical information can delay care.
+- **A.** Incorrect: A common inbox without clear responsibility may reduce duplicated messages but cause missed clinical actions.
+- **B.** Incorrect: Multiple redundant inboxes increase staff burden.
+- **C.** Correct: Improve routing and safely eliminate redundancy while preserving clinically required ownership and escalation.
+- **D.** Incorrect: Disabling clinical information can delay care.
 
 **Exam clue:** Reduce nonessential inbox burden without removing clinical signals.
 
@@ -1343,14 +1343,14 @@
 - **C.** Apply the local default reference range without checking the actual reporting laboratory
 - **D.** Assume every laboratory uses the same unit because the test name is identical
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Verify complete original result semantics and ensure units and relevant interpretation remain attached**
 
-- **A.** Galat: Magnitude cannot reliably establish original unit; verified report needed.
-- **B.** Sahi: Numerical result meaningful only with verified unit, test and reference context; consult authoritative report before use if incomplete.
-- **C.** Galat: Local default may not match lab method/patient context.
-- **D.** Galat: Same label can use different units.
+- **A.** Incorrect: The numerical size of a result cannot reliably establish its original unit. A verified report is needed.
+- **B.** Correct: A numerical result is meaningful only with a verified unit, test and reference context. Consult the authoritative report before using an incomplete result.
+- **C.** Incorrect: A local default may not match the laboratory method or the patient's context.
+- **D.** Incorrect: Tests with the same name can use different units.
 
 **Exam clue:** Preserve result values, units and relevant context together.
 
@@ -1369,14 +1369,14 @@
 - **C.** Present understandable context and a clear route for questions while maintaining clinician review and follow-up
 - **D.** Add a general educational disclaimer without a route for relevant clinical questions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Present understandable context and a clear route for questions while maintaining clinician review and follow-up**
 
-- **A.** Galat: Patient viewed result doesn't establish clinician review or action.
-- **B.** Galat: Blanket suppression unnecessary and conflicts engagement/access.
-- **C.** Sahi: Patient-accessible context plus contact pathway reduce misunderstanding; clinician accountability remains.
-- **D.** Galat: Disclaimer may provide context but no clear assistance or accountable follow-up pathway.
+- **A.** Incorrect: A patient seeing a result does not establish that a clinician reviewed it or acted on it.
+- **B.** Incorrect: Blanket suppression is unnecessary and undermines patient engagement and access.
+- **C.** Correct: Accessible context and a clear contact pathway help patients avoid misunderstanding. Clinician accountability for follow-up remains.
+- **D.** Incorrect: A disclaimer may offer context, but it does not provide a clear way to obtain assistance or accountable follow-up.
 
 **Exam clue:** Portal access complements, not replaces, accountable follow-up.
 
@@ -1395,14 +1395,14 @@
 - **C.** An approved communication channel that does not depend on the same failed infrastructure
 - **D.** Exclusive reliance on EHR inbox announcements
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. An approved communication channel that does not depend on the same failed infrastructure**
 
-- **A.** Galat: A second interface sharing the failed system does not provide independent communication.
-- **B.** Galat: Normal login restoration se pehle instructions required hain.
-- **C.** Sahi: Independent channel downtime instructions reliable manner mein deliver karta hai when main infrastructure unavailable.
-- **D.** Galat: EHR inbox outage mein inaccessible ho sakta hai.
+- **A.** Incorrect: A second interface relying on the failed system does not provide independent communication.
+- **B.** Incorrect: Staff need downtime instructions before normal log-in is restored.
+- **C.** Correct: An independent communication channel allows downtime instructions to reach staff reliably when the main infrastructure is unavailable.
+- **D.** Incorrect: The EHR inbox may be inaccessible during an outage.
 
 **Exam clue:** Downtime communications must not rely on the failed EHR system.
 
@@ -1421,14 +1421,14 @@
 - **C.** Remove all acknowledged results from every worklist even when action remains pending
 - **D.** Count message delivery alone as evidence of intervention
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Track acknowledgement separately from the documented clinical response and completion of required follow-up**
 
-- **A.** Sahi: Seen result and acted-upon result separate stages hain, required follow-up measurable and accountable hona chahiye.
-- **B.** Galat: Acknowledgement alone response proof nahi.
-- **C.** Galat: Removing outstanding items can cause missed treatment or review.
-- **D.** Galat: Delivery, review and action are separate workflow stages.
+- **A.** Correct: Seeing a result and acting on it are separate stages. Required follow-up should be measurable and assigned to an accountable person.
+- **B.** Incorrect: Acknowledgement alone is not proof that clinical action was taken.
+- **C.** Incorrect: Removing unfinished tasks can lead to missed treatment or review.
+- **D.** Incorrect: Delivery, review and action are separate workflow stages.
 
 **Exam clue:** Distinguish acknowledgement from clinical action and closure.
 
@@ -1447,14 +1447,14 @@
 - **C.** The nurse's shift schedule
 - **D.** The word count of the narrative
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Normal versus abnormal interpretation status**
 
-- **A.** Galat: Billing category clinical interpretation not indicate karti.
-- **B.** Sahi: Interpreting clinician normal/abnormal coded status provide kar sakta hai so findings easily prioritized; full report remains relevant.
-- **C.** Galat: Duty schedule result meaning nahi.
-- **D.** Galat: Word count abnormality establish nahi karta.
+- **A.** Incorrect: A billing category does not indicate the clinical interpretation of a finding.
+- **B.** Correct: The interpreting clinician can provide a coded normal or abnormal status so findings are easier to prioritize. The complete report remains relevant.
+- **C.** Incorrect: The work schedule does not indicate the meaning of a result.
+- **D.** Incorrect: The length of a report does not establish whether its findings are abnormal.
 
 **Exam clue:** Add clinician-assigned structured interpretation to narrative reports.
 
@@ -1473,14 +1473,14 @@
 - **C.** 33.3%
 - **D.** 87.5%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 66.7%**
 
-- **A.** Galat: 79.2% counts only slow25, unreachable15 ignored.
-- **B.** Sahi: Unusable time 15+25=40 minutes; usable 80/120=66.7%. This is a stipulated clinical drill measure, not vendor uptime.
-- **C.** Galat: 33.3% is the proportion of drill time unusable, not usable availability.
-- **D.** Galat: 87.5% counts only unreachable15 as downtime, slow25 ignored.
+- **A.** Incorrect: 79.2% counts only the 25 minutes of slow responses as unavailable and ignores the 15 unreachable minutes.
+- **B.** Correct: Unusable time is 15 + 25 = 40 minutes. Usable time is 80/120 = 66.7%. This is the stated clinical drill measure, not vendor-reported uptime.
+- **C.** Incorrect: 33.3% is the proportion of drill time unavailable, not usable availability.
+- **D.** Incorrect: 87.5% counts only the 15 unreachable minutes as downtime and ignores the 25 minutes of slow responses.
 
 **Exam clue:** Measure usable clinical access, including functional downtime.
 
@@ -1499,14 +1499,14 @@
 - **C.** Record the ordered investigation as fully completed
 - **D.** Mark the test status as completed but leave the measured value blank
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Track as an unfinished test with no available completed result**
 
-- **A.** Sahi: Collection one process milestone hai, test completion and result acknowledgement still pending; track according to care context.
-- **B.** Galat: No result is not normal result.
-- **C.** Galat: Specimen collected doesn't mean laboratory test finished.
-- **D.** Galat: Completed status misrepresents unfinished testing; no value and pending workflow should remain distinct.
+- **A.** Correct: Collection is one step in the process. Test completion and acknowledgement of the result are still pending and should be tracked according to the care context.
+- **B.** Incorrect: No result is not the same as a normal result.
+- **C.** Incorrect: Collecting a specimen does not mean that testing is complete.
+- **D.** Incorrect: Marking the process complete misrepresents unfinished testing. No value and a pending workflow should remain distinct.
 
 **Exam clue:** Collection is not completion; track open test stages.
 
@@ -1525,14 +1525,14 @@
 - **C.** Replace the need for distinct patient identifiers at the bedside
 - **D.** Help detect some identifier-entry errors
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Help detect some identifier-entry errors**
 
-- **A.** Galat: Checking digit arithmetic validates identifier format, not physical identity or photo match.
-- **B.** Galat: Identifier validation physical patient presence prove nahi karta.
-- **C.** Galat: Bedside policy-required identifiers still necessary hain.
-- **D.** Sahi: Check digit identifier entry mein selected errors detect karne ka built-in safeguard hai; physical identity confirmation separate required.
+- **A.** Incorrect: Check-digit arithmetic validates the identifier's format, not the person's physical identity or photograph.
+- **B.** Incorrect: Validating an identifier does not prove that the patient is physically present.
+- **C.** Incorrect: The bedside identification checks required by local policy are still necessary.
+- **D.** Correct: A check digit is a built-in safeguard that can detect certain errors when entering an identifier. Physical identity must still be confirmed separately.
 
 **Exam clue:** A check digit helps detect entry errors, not establish patient identity alone.
 
@@ -1551,14 +1551,14 @@
 - **C.** Match each eligible result to its intended accountable clinician or authorized coverage assignment, including wrong-destination cases
 - **D.** Exclude messages reaching an incorrect inbox because they were technically transmitted
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Match each eligible result to its intended accountable clinician or authorized coverage assignment, including wrong-destination cases**
 
-- **A.** Galat: Message count correct ownership prove nahi karta.
-- **B.** Galat: Any recipient may not be responsible.
-- **C.** Sahi: Correct routing requires verified responsible clinician/coverage assignment; wrong and absent routing both safety gaps.
-- **D.** Galat: Wrong-destination exclusion inflates reliability.
+- **A.** Incorrect: The number of messages does not establish correct ownership.
+- **B.** Incorrect: An arbitrary recipient may not be responsible for the result.
+- **C.** Correct: Correct routing requires confirmation of the responsible clinician or assigned coverage. Both wrong and missing routing are safety gaps.
+- **D.** Incorrect: Excluding wrong destinations would artificially inflate reliability.
 
 **Exam clue:** Audit correct clinical ownership, not just transport success.
 
@@ -1579,14 +1579,14 @@
 - **C.** Allow unapproved edits to active patient charts
 - **D.** Copy identifiable live records into the training environment without authorization
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Permit practice with authorized test data without changing actual clinical records**
 
-- **A.** Sahi: Separate visually distinguishable test environment safe practice and test-data use enable karta hai; real care impacted nahi.
-- **B.** Galat: Dummy exercises should not create patient-care orders.
-- **C.** Galat: Production changes not intended training function.
-- **D.** Galat: Training separation alone does not authorize real patient data use.
+- **A.** Correct: A separate, clearly distinguishable test environment enables safe practice using test data without affecting real patient care.
+- **B.** Incorrect: Practice exercises should not generate real patient-care orders.
+- **C.** Incorrect: Changing the production system is not the intended training activity.
+- **D.** Incorrect: Separating training environments does not automatically authorize the use of real patient data.
 
 **Exam clue:** Training belongs in a distinct nonproduction clinical environment.
 
@@ -1605,14 +1605,14 @@
 - **C.** Train nurses to leave the safety field blank until a later major upgrade
 - **D.** Permit unauthorized bedside configuration changes as a substitute for the approved correction process
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Contain the affected workflow using approved safe alternatives, alert the responsible support team and verify the fix in the affected role before normal use**
 
-- **A.** Galat: Prerelease pass doesn't override real safety defect.
-- **B.** Sahi: Postrelease evidence of role-specific safety defect requires containment, escalation, qualified correction and validation in affected workflow; approved alternative protects continuity.
-- **C.** Galat: Blank required field risk persists.
-- **D.** Galat: Unauthorized modification may cause further defects and loss of traceability.
+- **A.** Incorrect: Passing prerelease tests does not override an actual safety defect.
+- **B.** Correct: Evidence of a safety defect in a specific role after release requires containment, escalation, qualified correction and validation in the affected workflow. An approved alternative helps maintain continuity.
+- **C.** Incorrect: The risk from the missing required field remains.
+- **D.** Incorrect: Unauthorized modifications may cause additional defects and loss of traceability.
 
 **Exam clue:** Act on postrelease role-specific defects, then verify the affected workflow.
 
@@ -1631,14 +1631,14 @@
 - **C.** Make the same nurse enter the details twice in one session
 - **D.** Require independently attributed verification by the authorized second clinician and retain auditable evidence of completion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Require independently attributed verification by the authorized second clinician and retain auditable evidence of completion**
 
-- **A.** Galat: Ordering identity cannot prove an independently performed second verification.
-- **B.** Galat: Typed name can falsely attribute verification.
-- **C.** Galat: One nurse twice independent second review nahi hai.
-- **D.** Sahi: Attributed actual second clinician confirmation with independent workflow and audit evidence required; screen field alone actual performance prove nahi karta.
+- **A.** Incorrect: The orderer's identity cannot prove that an independent second check occurred.
+- **B.** Incorrect: A manually typed name can falsely attribute a verification.
+- **C.** Incorrect: One nurse performing the check twice is not an independent second clinician review.
+- **D.** Correct: Actual confirmation by a second clinician, with individual attribution, an independent workflow and audit evidence, is required. A screen field alone does not prove the check occurred.
 
 **Exam clue:** A documented independent check must correspond to an actual independent verifier.
 
@@ -1657,14 +1657,14 @@
 - **C.** A clinical order cancelled before submission
 - **D.** A corollary or consequent order
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A corollary or consequent order**
 
-- **A.** Galat: Replacement identifier registration issue hai.
-- **B.** Galat: A related corollary is linked to parent order; independent unrelated test lacks that relationship.
-- **C.** Galat: Cancelled order not active linked task.
-- **D.** Sahi: Consequent order related monitoring/task ko original intervention se logically connect karta hai, authorized decision and follow-up support karta hai.
+- **A.** Incorrect: Replacing an identifier is a registration issue.
+- **B.** Incorrect: A corollary order is linked to its parent order. An unrelated independent test lacks this relationship.
+- **C.** Incorrect: A cancelled order is not an active linked task.
+- **D.** Correct: A corollary order logically connects a related monitoring task with the original intervention, supporting authorized decisions and follow-up.
 
 **Exam clue:** Link necessary monitoring with the treatment order.
 
@@ -1683,14 +1683,14 @@
 - **C.** Recheck relevant existing active orders against the newly updated allergy information
 - **D.** Wait for each active medicine to be renewed before checking possible conflicts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Recheck relevant existing active orders against the newly updated allergy information**
 
-- **A.** Galat: Earlier approval then-known information par based thi.
-- **B.** Galat: Future-only checks existing exposure miss karte hain.
-- **C.** Sahi: Reverse checking new allergy ke against existing meds evaluate karta hai; existing orders before allergy update may pose risk.
-- **D.** Galat: Current active orders may cause exposure before renewal; review immediately as appropriate.
+- **A.** Incorrect: Earlier approval was based on information known at that time.
+- **B.** Incorrect: Checking future orders only misses possible exposure from existing orders.
+- **C.** Correct: Reverse allergy checking evaluates existing medicines against a newly documented allergy. Orders placed before the update may pose a risk.
+- **D.** Incorrect: Current active orders can cause exposure before renewal, so review them promptly as appropriate.
 
 **Exam clue:** New allergy information should trigger review of active orders.
 
@@ -1709,14 +1709,14 @@
 - **C.** The color of the allergy tab
 - **D.** The reported reaction and its severity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. The reported reaction and its severity**
 
-- **A.** Galat: Admission length doesn't describe adverse reaction.
-- **B.** Galat: Access timestamp does not identify reaction characteristics.
-- **C.** Galat: Tab color display cue is not reaction information.
-- **D.** Sahi: Reaction type and severity distinguish risk contexts and improve decision support; verify history and update appropriately.
+- **A.** Incorrect: Length of admission does not describe an adverse reaction.
+- **B.** Incorrect: The access timestamp does not identify the characteristics of a reaction.
+- **C.** Incorrect: The color of a tab is a display cue, not reaction information.
+- **D.** Correct: Recording reaction type and severity distinguishes risk contexts and improves decision support. Verify the history and update documentation appropriately.
 
 **Exam clue:** Capture substance, reaction and severity in allergy documentation.
 
@@ -1735,14 +1735,14 @@
 - **C.** The hospital equipment register
 - **D.** The clinical problem list or appropriate designated structured field
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. The clinical problem list or appropriate designated structured field**
 
-- **A.** Galat: Dose-strength field medication quantity hai.
-- **B.** Galat: Route field describes how medicine is given, not environmental allergen.
-- **C.** Galat: Asset register equipment information lists.
-- **D.** Sahi: Guide environmental allergens ko problem list mein capture karne ki recommendation deta hai; exact implementation local EHR policy follow kare.
+- **A.** Incorrect: The dose-strength field describes a medicine's quantity.
+- **B.** Incorrect: The route field describes how a medicine is given, not an environmental allergen.
+- **C.** Incorrect: The asset register lists equipment information.
+- **D.** Correct: The guide recommends capturing environmental allergens on the problem list. The exact implementation follows local EHR policy.
 
 **Exam clue:** Use the designated clinical field for environmental allergens.
 
@@ -1761,14 +1761,14 @@
 - **C.** Validate the drug names alone without checking population-specific limits and clinical context
 - **D.** Electronic ordering ensures adult settings are safe for every age group
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Its patient-specific parameters and safeguards may not be suitable for neonatal care; require specialist validation**
 
-- **A.** Galat: Routine overrides checks bypass karte hain.
-- **B.** Sahi: Age/weight and neonatal care needs specific validated CDS content and clinical governance require karte hain; do not reuse adult defaults blindly.
-- **C.** Galat: Drug names may match but age, dose constraints and context can differ.
-- **D.** Galat: EHR automation age suitability guarantee nahi karti.
+- **A.** Incorrect: Routine overrides bypass useful safety checks.
+- **B.** Correct: Age, weight and neonatal care needs require specific validated decision-support content and clinical oversight. Do not blindly reuse adult defaults.
+- **C.** Incorrect: Medicine names may be identical, but age, dose limits and clinical context can differ.
+- **D.** Incorrect: EHR automation does not automatically ensure the recommendation is appropriate for a patient's age.
 
 **Exam clue:** Validate orders and decision support for the specific clinical population.
 
@@ -1787,14 +1787,14 @@
 - **C.** A generic computer orientation without demonstrating role-specific clinical tasks
 - **D.** Access to the hospital's practice system under another person's login
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Role-appropriate training and demonstrated competence, with approved permissions**
 
-- **A.** Sahi: SAFER role-tailored education and competency assessment before production access recommends; permissions policy follow karein.
-- **B.** Galat: Photo identification alone skill verify nahi karti.
-- **C.** Galat: Generic orientation does not establish safe role-specific EHR competence.
-- **D.** Galat: Shared identity training and accountability break karta hai.
+- **A.** Correct: SAFER recommends role-specific education and assessment of competence before granting access to the production EHR. Follow applicable permissions policy.
+- **B.** Incorrect: Photographic identification does not verify skills.
+- **C.** Incorrect: General orientation does not establish competence in role-specific EHR tasks.
+- **D.** Incorrect: Sharing identities undermines training assessment and accountability.
 
 **Exam clue:** Complete role-specific EHR competency before live access.
 
@@ -1813,14 +1813,14 @@
 - **C.** Claim 25% of all 300 alerts were unjustifiably overridden based solely on the override sample
 - **D.** Change alert thresholds based on override frequency alone before assessing clinical justification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Report an overall override rate of 80%, a 25% unjustified rate among sampled overrides, and investigate clinical context and rule design before changing alerts**
 
-- **A.** Galat: Some overrides justified by clinical context; all errors unsupported.
-- **B.** Sahi: 240/300=80% overall overrides; sampled unjustified 25/100=25% conditional on sampled overrides. Review sample representativeness and alert usefulness before action.
-- **C.** Galat: 25% of sampled overrides different denominator than all alerts.
-- **D.** Galat: High override rate can flag issues, but clinical appropriateness and harms require review before modifying thresholds.
+- **A.** Incorrect: Some overrides are justified by clinical context. It is unsupported to classify all as errors.
+- **B.** Correct: The overall override rate is 240/300 = 80%. Among the sampled overrides, 25/100 = 25% were unjustified. Review whether the sample is representative and whether the alert is useful before taking action.
+- **C.** Incorrect: 25% of the sampled overrides has a different denominator from all alerts.
+- **D.** Incorrect: A high override rate can suggest a problem, but clinical appropriateness and harm require review before modifying thresholds.
 
 **Exam clue:** Separate frequency of overrides from clinical appropriateness.
 
@@ -1839,14 +1839,14 @@
 - **C.** Label the field 'reviewed and clear' despite incomplete history to avoid alerts
 - **D.** Enter 'no known allergies' because no history is available
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Record allergy status as unknown or unassessed according to the system's approved workflow and seek verification**
 
-- **A.** Sahi: Missing assessment and confirmed no known allergies different states hain; accurate unknown documentation and appropriate verification necessary.
-- **B.** Galat: Another patient's data unsafe and false hai.
-- **C.** Galat: Such a label misrepresents incomplete assessment as verified absence.
-- **D.** Galat: Blank history negative result establish nahi karta.
+- **A.** Correct: An incomplete allergy assessment and confirmed absence of known allergies are different states. Document unknown status accurately and verify appropriately.
+- **B.** Incorrect: Another patient's information is false and unsafe in this record.
+- **C.** Incorrect: This label misrepresents an incomplete assessment as a verified absence of allergies.
+- **D.** Incorrect: A blank history does not establish a negative result.
 
 **Exam clue:** Unknown allergy status is not the same as assessed absence of allergy.
 
@@ -1865,14 +1865,14 @@
 - **C.** Confirm and document the intentional change in the reconciliation process rather than automatically restoring the medicine
 - **D.** Keep the old medication on the active list as a precaution despite the authorized stop
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Confirm and document the intentional change in the reconciliation process rather than automatically restoring the medicine**
 
-- **A.** Galat: Keeping both active inappropriate exposure risk.
-- **B.** Galat: Not every difference error hai; reason verify karein.
-- **C.** Sahi: Medication reconciliation intentional vs unintended differences distinguish karta hai; documented clinical decision preserve and communicate ki jati hai.
-- **D.** Galat: Keeping stopped medicine active creates potential unintended administration; preserve past history separately.
+- **A.** Incorrect: Leaving both orders active creates a risk of inappropriate exposure.
+- **B.** Incorrect: Not every difference is an error. Verify the reason for the change.
+- **C.** Correct: Medication reconciliation distinguishes intentional from unintended differences. Preserve and communicate the documented clinical decision.
+- **D.** Incorrect: Leaving a discontinued medicine active may lead to unintended administration. Retain the previous history separately.
 
 **Exam clue:** Confirm whether a medication discrepancy is intentional.
 
@@ -1891,14 +1891,14 @@
 - **C.** Require review of dependent monitoring tasks when the parent treatment order changes, retaining needed tests and discontinuing only those no longer indicated through authorized decisions
 - **D.** Automatically continue all linked tests forever regardless of changed indication
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Require review of dependent monitoring tasks when the parent treatment order changes, retaining needed tests and discontinuing only those no longer indicated through authorized decisions**
 
-- **A.** Galat: Original schedule not clinical determination of whether monitoring remains required.
-- **B.** Galat: Some tests may remain clinically necessary after discontinuation.
-- **C.** Sahi: Parent change may alter consequent task indication; review and authorized reconciliation needed rather than blind automatic cancellation or continuation.
-- **D.** Galat: Unreviewed continuation may create unnecessary or incorrect workflow.
+- **A.** Incorrect: The original schedule does not determine whether monitoring is still clinically required.
+- **B.** Incorrect: Some tests may remain necessary after treatment is discontinued.
+- **C.** Correct: Changing the parent order may change the indication for a related task. Review and reconcile the orders through authorized processes rather than automatically cancelling or continuing them.
+- **D.** Incorrect: Continuing without review may create unnecessary or incorrect work.
 
 **Exam clue:** Dependent orders should be reconciled when their parent order changes.
 
@@ -1917,14 +1917,14 @@
 - **C.** It permits reliable computer-supported checking of coded medication details
 - **D.** It makes human review of medicine orders unnecessary
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. It permits reliable computer-supported checking of coded medication details**
 
-- **A.** Galat: Structured order clinically correct by itself guarantee nahi karta.
-- **B.** Galat: Some free-text instructions may be clinically necessary under approved exceptions; structured data should be maximized where appropriate.
-- **C.** Sahi: Coded medication elements decision support and interaction/dose checks facilitate karte hain; clinician verification remains.
-- **D.** Galat: Human safety checks essential hain.
+- **A.** Incorrect: A structured order is not automatically clinically correct.
+- **B.** Incorrect: Some free-text instructions may be clinically necessary under approved exceptions. Use structured data as much as appropriate.
+- **C.** Correct: Coded medication elements support decision tools and interaction or dose checking. Clinician verification is still needed.
+- **D.** Incorrect: Human safety checks are essential.
 
 **Exam clue:** Structured orders enable more reliable decision-support checks.
 
@@ -1943,14 +1943,14 @@
 - **C.** Hold the affected change and verify the specialty mapping, associated dose units and relevant downstream clinical workflow with authorized test data before release
 - **D.** Ask nurses to compensate for the unvalidated mapping during real medication rounds
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Hold the affected change and verify the specialty mapping, associated dose units and relevant downstream clinical workflow with authorized test data before release**
 
-- **A.** Galat: Removing unit semantics creates risk.
-- **B.** Galat: Standard tests don't prove specialty mapping.
-- **C.** Sahi: Affected specialty case was untested; validate entire relevant coded-unit and clinical flow with synthetic/approved test data and qualified review. Do not use patients for testing.
-- **D.** Galat: Real clinical rounds must not be unsafe testing environment.
+- **A.** Incorrect: Removing the meaning of the unit creates a risk of incorrect clinical interpretation.
+- **B.** Incorrect: Standard tests do not establish that specialty-specific data mappings are correct.
+- **C.** Correct: The affected specialty case was not tested. Validate the relevant coded units and entire clinical workflow using synthetic or approved test data and qualified review. Do not use patients for testing.
+- **D.** Incorrect: Real clinical rounds must not become an unsafe test environment.
 
 **Exam clue:** Validate the specific changed data mapping and downstream care workflow.
 
@@ -1969,14 +1969,14 @@
 - **C.** Share the ordering clinician's credentials to avoid recording who entered it
 - **D.** Treat delegated entry as proof the order is already approved
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Use the authorized delegation process and preserve the ordering clinician's required review or signoff**
 
-- **A.** Sahi: EHR delegation under rules and scope; entry attribution and order approval distinct; audit trail maintained.
-- **B.** Galat: Entry permission prescribing authority confer nahi karti.
-- **C.** Galat: Shared credentials accountability compromise karte hain.
-- **D.** Galat: Delegated entry not evidence of approval.
+- **A.** Correct: EHR delegation must follow rules and professional scope. The identity of the person entering the order and the approval of the order are distinct, and the audit trail must be maintained.
+- **B.** Incorrect: Permission to enter an order does not grant prescribing authority.
+- **C.** Incorrect: Shared credentials compromise accountability.
+- **D.** Incorrect: Delegated entry is not proof that an order has been approved.
 
 **Exam clue:** Keep delegated data entry separate from order authorization.
 
@@ -1995,14 +1995,14 @@
 - **C.** Delete the report because gastrointestinal reactions are not worth documenting
 - **D.** Document the described reaction accurately and seek appropriate clinical classification rather than labelling it automatically as an immune allergy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Document the described reaction accurately and seek appropriate clinical classification rather than labelling it automatically as an immune allergy**
 
-- **A.** Galat: Relevant clinical reaction should be recorded appropriately with assessment, not kept in unofficial notes.
-- **B.** Galat: Anaphylaxis unsupported and inaccurate label hai.
-- **C.** Galat: Relevant adverse effects clinical decisions affect karte hain.
-- **D.** Sahi: Exact history capture and authorized clinical allergy/intolerance classification decision support meaningful rakhti hai; nurse independent diagnosis assume nahi karein.
+- **A.** Incorrect: Document a relevant clinical reaction appropriately after assessment, rather than keeping it in unofficial notes.
+- **B.** Incorrect: Anaphylaxis is an unsupported and inaccurate label in this situation.
+- **C.** Incorrect: Relevant adverse effects influence clinical decisions.
+- **D.** Correct: Record the exact history and use the authorized clinical process to classify allergy or intolerance. This makes decision support meaningful without assuming the nurse independently diagnosed the reaction.
 
 **Exam clue:** Document the actual reaction and distinguish classification from inference.
 
@@ -2021,14 +2021,14 @@
 - **C.** A checkbox inherited from a previously verified unrelated medication
 - **D.** A pre-ticked box with no identifiable verifier
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A structured record of the authorized verifier and completed check**
 
-- **A.** Galat: Aggregate order volume individual check trace nahi karta.
-- **B.** Sahi: Documented completed check with authorized verifier accountability support karta hai; actual independent performance separately required.
-- **C.** Galat: Inherited completion cannot establish independent verification of the current event.
-- **D.** Galat: Pre-ticked anonymous field check evidence weak hai.
+- **A.** Incorrect: Total order volume cannot trace an individual safety check.
+- **B.** Correct: Documenting completion with the authorized verifier supports accountability. The independent check must actually be performed.
+- **C.** Incorrect: A previous completion cannot establish independent verification of the current event.
+- **D.** Incorrect: An anonymous, preselected field provides poor evidence that a check was performed.
 
 **Exam clue:** Record who performed the required verification and its completion.
 
@@ -2047,14 +2047,14 @@
 - **C.** Remove the alert permanently without assessing its potential clinical risk
 - **D.** Keep the message vague so users independently guess the reason
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. State the specific concern and direct the appropriate clinician to a relevant safe next step**
 
-- **A.** Galat: Universal severity inflation can increase alert fatigue without making the message actionable.
-- **B.** Sahi: Specific clear actionable alert user ko appropriate verification/escalation guide karta hai, signal relevance improve hoti hai.
-- **C.** Galat: Removing alert may lose essential safeguard; assess first.
-- **D.** Galat: Vague wording ambiguity and delay create karti hai.
+- **A.** Incorrect: Inflating all alert severity levels can increase alert fatigue without making alerts more actionable.
+- **B.** Correct: A specific, clear alert guides the user toward appropriate verification or escalation and improves the relevance of the warning.
+- **C.** Incorrect: Removing an alert may eliminate an essential safeguard. Assess it first.
+- **D.** Incorrect: Vague wording creates ambiguity and may delay action.
 
 **Exam clue:** Alerts should be specific, useful and actionable.
 
@@ -2073,14 +2073,14 @@
 - **C.** Only a technical configuration team with no bedside clinical input
 - **D.** Only the software sales team
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. A relevant multidisciplinary clinical governance team with informatics support**
 
-- **A.** Sahi: Relevant nurses, pharmacists, prescribers and informatics experts evidence and workflow risks evaluate kar sakte hain.
-- **B.** Galat: Billing clerks not clinical rule authority.
-- **C.** Galat: Technical expertise needed but clinical relevance and safe workflow must be assessed by qualified users.
-- **D.** Galat: Sales team alone clinical expertise and independent review inadequate.
+- **A.** Correct: Relevant nurses, pharmacists, prescribers and informatics experts can evaluate the evidence and clinical workflow risks.
+- **B.** Incorrect: Billing clerks do not have authority over clinical rules.
+- **C.** Incorrect: Technical expertise is important, but qualified clinicians must assess clinical relevance and safe workflow.
+- **D.** Incorrect: A sales team alone lacks the necessary independent clinical review and expertise.
 
 **Exam clue:** CDS content needs qualified multidisciplinary clinical oversight.
 
@@ -2101,14 +2101,14 @@
 - **C.** Maintain backups and encryption but record no access events for investigation
 - **D.** Controlled access with appropriate logging, monitoring and review for unauthorized access detection and remediation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Controlled access with appropriate logging, monitoring and review for unauthorized access detection and remediation**
 
-- **A.** Galat: Erasing logs investigation capability destroy karta hai.
-- **B.** Galat: Logs themselves can contain private information and require protection.
-- **C.** Galat: Backup/encryption complement but do not replace access visibility and remediation mechanisms.
-- **D.** Sahi: Rule6 content covers security measures and visibility of access, monitoring, investigation and remediation with appropriate access control. Rule6 effective under notified later schedule, not asserted current law.
+- **A.** Incorrect: Erasing logs destroys the ability to investigate events.
+- **B.** Incorrect: Logs may themselves contain private information and need protection.
+- **C.** Incorrect: Backups and encryption are complementary safeguards, but do not replace access visibility and remediation mechanisms.
+- **D.** Correct: Rule 6 covers security measures, visibility of access, monitoring, investigation and remediation with appropriate access controls. Rule 6 takes effect under the notified later schedule, rather than being asserted as current law here.
 
 **Exam clue:** Security readiness includes controlled, monitored access as well as encryption.
 
@@ -2127,14 +2127,14 @@
 - **C.** Treat a blanketed authorization as consent to every future unspecified use
 - **D.** Require users to infer processing purposes from unrelated lengthy policies
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Provide independently understandable plain-language details of the personal data and specific processing purposes, with relevant rights/contact routes**
 
-- **A.** Sahi: Notified Rule3 requires itemized data and specified purpose/use details in plain independent notice with means to exercise rights. This is a future-effective-rule readiness question.
-- **B.** Galat: Stated service alone misses required itemized data description.
-- **C.** Galat: Unspecified future purposes not specific informed consent.
-- **D.** Galat: Unrelated policy inference undermines usable notice.
+- **A.** Correct: Notified Rule 3 requires an independent plain-language notice specifying the data item by item, the purpose and use, and the means to exercise rights. This question tests readiness for a future effective rule.
+- **B.** Incorrect: Stating the service alone misses the required itemized description of data.
+- **C.** Incorrect: Unspecified future purposes do not provide specific informed consent.
+- **D.** Incorrect: Making a person infer details from an unrelated policy undermines the usefulness of the notice.
 
 **Exam clue:** Rule 3 readiness: specific understandable notice of data and purposes.
 
@@ -2153,14 +2153,14 @@
 - **C.** Delete all earlier records and their supporting clinical context
 - **D.** Silently mutate the old immutable document in place and leave recipients unaware
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Produce a properly identified corrected or replacement document under the authorized process and communicate it, preserving prior version provenance as applicable**
 
-- **A.** Galat: Attestation error correct na karne ka reason nahi.
-- **B.** Sahi: FHIR document frozen attested collection hai; revised document with appropriate version/relationship, authorized correction and recipient notification preserve history and clinical safety.
-- **C.** Galat: History and provenance should not be destroyed unnecessarily.
-- **D.** Galat: Silently mutate breaks document integrity and prior recipients may use old information.
+- **A.** Incorrect: Attestation does not justify leaving an error uncorrected.
+- **B.** Correct: A FHIR document is a fixed, attested collection. Create an appropriately versioned or related revised document through an authorized correction process, and notify recipients as appropriate to preserve history and safety.
+- **C.** Incorrect: Do not unnecessarily destroy history and provenance.
+- **D.** Incorrect: Silent alteration breaks document integrity, and earlier recipients may still rely on the old information.
 
 **Exam clue:** Create an identifiable corrected document, not a silent rewrite.
 
@@ -2179,14 +2179,14 @@
 - **C.** CareTeam
 - **D.** PractitionerRole
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. CareTeam**
 
-- **A.** Galat: DiagnosticReport findings/interpreted test reports represent karta hai.
-- **B.** Galat: MedicationDispense supplied medication event hai.
-- **C.** Sahi: CareTeam members and roles in patient care coordination represent karta hai.
-- **D.** Galat: PractitionerRole represents one clinician's role/context, not the complete coordinating care team.
+- **A.** Incorrect: DiagnosticReport represents findings and interpreted diagnostic test reports.
+- **B.** Incorrect: MedicationDispense represents an event in which medication was supplied.
+- **C.** Correct: CareTeam represents the members of a patient's care team and their roles in coordinating care.
+- **D.** Incorrect: PractitionerRole represents an individual practitioner's role or context, rather than the complete coordinating care team.
 
 **Exam clue:** Use CareTeam for coordinated care participants.
 
@@ -2205,14 +2205,14 @@
 - **C.** CarePlan
 - **D.** MedicationRequest
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Procedure**
 
-- **A.** Galat: ServiceRequest intended/order for service describe karta hai, performance event not itself.
-- **B.** Sahi: Procedure actual performed clinical action describe karta hai, documentation status as applicable.
-- **C.** Galat: CarePlan represents intended coordinated activities, rather than recording a specific already performed intervention.
-- **D.** Galat: MedicationRequest medicine order hai, actual wound intervention not.
+- **A.** Incorrect: ServiceRequest describes an intended or ordered service, not the actual performance of that service.
+- **B.** Correct: Procedure describes a clinical action that was performed, with its documented status as appropriate.
+- **C.** Incorrect: CarePlan represents intended coordinated activities, rather than a specific intervention that has already been performed.
+- **D.** Incorrect: MedicationRequest represents a medicine order, not the wound intervention that was performed.
 
 **Exam clue:** Use Procedure for an actually performed intervention.
 
@@ -2231,14 +2231,14 @@
 - **C.** Include Composition as the first entry and the referenced resources needed for the document
 - **D.** Assume the Bundle type alone establishes document conformance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Include Composition as the first entry and the referenced resources needed for the document**
 
-- **A.** Galat: Patient resource identity data hai, Composition structure different hai.
-- **B.** Galat: Composition alone is not a conformant complete FHIR document.
-- **C.** Sahi: FHIR document requires first Composition and referenced supporting resources in a document Bundle, preserving coherent clinical context.
-- **D.** Galat: Type declaration alone rules satisfy nahi.
+- **A.** Incorrect: Patient provides identity data. Composition has a different structural purpose.
+- **B.** Incorrect: Composition alone does not form a complete conformant FHIR document.
+- **C.** Correct: A FHIR document requires a Composition as the first entry and its supporting referenced resources in a document Bundle, preserving coherent clinical context.
+- **D.** Incorrect: Declaring a Bundle type alone does not fulfil the requirements.
 
 **Exam clue:** A FHIR document starts with Composition and its supporting resources.
 
@@ -2257,14 +2257,14 @@
 - **C.** QuestionnaireResponse
 - **D.** PractitionerRole
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. QuestionnaireResponse**
 
-- **A.** Galat: Observation represents measured findings rather than the structured answers to an entire defined questionnaire.
-- **B.** Galat: Questionnaire question template hai not recorded answers.
-- **C.** Sahi: QuestionnaireResponse completed or in-progress answers represent karta hai; Questionnaire defines structure and allowed responses.
-- **D.** Galat: PractitionerRole professional role and organization relationship describe karta hai.
+- **A.** Incorrect: Observation represents measured findings, rather than the structured answers to a complete defined questionnaire.
+- **B.** Incorrect: Questionnaire defines the questions, not the recorded answers.
+- **C.** Correct: QuestionnaireResponse represents completed or in-progress answers. Questionnaire defines their structure and permitted responses.
+- **D.** Incorrect: PractitionerRole describes a professional role and its relationship to an organization.
 
 **Exam clue:** QuestionnaireResponse contains answers, not the questionnaire definition.
 
@@ -2283,14 +2283,14 @@
 - **C.** Verify the claimed guardian's appointment under applicable guardianship law using appropriate due diligence
 - **D.** Accept the claimed authority solely on a shared surname or home address
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Verify the claimed guardian's appointment under applicable guardianship law using appropriate due diligence**
 
-- **A.** Galat: Unverified assertion does not meet due diligence.
-- **B.** Galat: Family relationship not necessarily lawful appointment.
-- **C.** Sahi: Rule11 specifically person with disability who has lawful guardian context mein due diligence to verify appointment requires, after effective date. Disability alone incapacity nahi; respect patient autonomy.
-- **D.** Galat: Family name/address does not establish legally appointed guardian status.
+- **A.** Incorrect: An unverified assertion does not satisfy due diligence.
+- **B.** Incorrect: A family relationship does not necessarily establish lawful appointment as a guardian.
+- **C.** Correct: After its effective date, Rule 11 requires due diligence to verify appointment in the specific context of a person with a disability who has a lawful guardian. Disability alone does not establish incapacity. Respect patient autonomy.
+- **D.** Incorrect: A family name or address does not establish legally appointed guardian status.
 
 **Exam clue:** Verify actual guardianship authority; do not assume incapacity.
 
@@ -2309,14 +2309,14 @@
 - **C.** Encounter
 - **D.** Device
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Consent**
 
-- **A.** Sahi: Consent patient choices and actors/purpose/time restrictions represent karta hai; actual authorization must be validated by applicable workflow.
-- **B.** Galat: Provenance describes origin or derivation information, not the patient's consent choices.
-- **C.** Galat: Encounter healthcare interaction describe karta hai.
-- **D.** Galat: Device equipment identity/info represent karta hai.
+- **A.** Correct: Consent represents patient choices and restrictions relating to actors, purposes and time. Actual authorization must still be validated through the applicable workflow.
+- **B.** Incorrect: Provenance describes the origin or derivation of information, not the patient's consent choices.
+- **C.** Incorrect: Encounter describes a healthcare interaction.
+- **D.** Incorrect: Device represents equipment identity and information.
 
 **Exam clue:** Consent represents recorded permission or restriction choices.
 
@@ -2335,14 +2335,14 @@
 - **C.** Treat the act of sharing as confirmation of current clinical validity
 - **D.** Retain its provenance as historical information, reconcile with current verified medication history and avoid treating it as an active order
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Retain its provenance as historical information, reconcile with current verified medication history and avoid treating it as an active order**
 
-- **A.** Galat: History may inform reconciliation but cannot establish present-day medicine use without verification.
-- **B.** Galat: Historical list active prescription not equivalent.
-- **C.** Galat: Consent to share doesn't confirm current clinical applicability.
-- **D.** Sahi: Historical record source and time context preserve karein; current meds independent reconciliation through authorized team, old record import cannot authorize administration.
+- **A.** Incorrect: A historical record may help reconciliation but cannot establish current medicine use without verification.
+- **B.** Incorrect: A historical medicine list is not equivalent to an active prescription.
+- **C.** Incorrect: Consent to share information does not confirm that it remains clinically applicable.
+- **D.** Correct: Preserve the historical record's source and time context. The authorized care team must independently reconcile current medicines, because importing an old record does not authorize administration.
 
 **Exam clue:** Historical shared documents support history, not automatic active orders.
 
@@ -2361,14 +2361,14 @@
 - **C.** Treat annual audit as a guarantee against all future algorithm changes
 - **D.** Rely only on the vendor's advertising rather than reviewing relevant rights risks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Carry out due diligence on algorithmic and other technical measures for risks to Data Principals' rights, alongside required periodic assessment and audit**
 
-- **A.** Galat: Automation no exemption itself.
-- **B.** Sahi: Notified Rule13 includes due diligence on algorithmic/technical measures and rights risks in addition to periodic DPIA/audit for notified SDF. Future rule exercise, not blanket hospital classification.
-- **C.** Galat: Audit doesn't remove ongoing review of evolving risks.
-- **D.** Galat: Vendor marketing evidence substitute nahi.
+- **A.** Incorrect: Using automation does not itself grant an exemption.
+- **B.** Correct: Notified Rule 13 includes due diligence on algorithmic and technical measures and risks to rights, in addition to periodic data protection impact assessments and audits for a notified Significant Data Fiduciary (SDF). This is a future-rule exercise, not a blanket classification of hospitals.
+- **C.** Incorrect: An audit does not remove the need to review changing risks.
+- **D.** Incorrect: Vendor marketing does not substitute for evidence.
 
 **Exam clue:** SDF readiness includes due diligence on algorithmic risks to rights.
 
@@ -2387,14 +2387,14 @@
 - **C.** MedicationRequest
 - **D.** Composition
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. DocumentReference**
 
-- **A.** Galat: Observation discrete finding or measurement describe karta hai.
-- **B.** Sahi: DocumentReference clinical document metadata and content reference provide karta hai; authorization remains separately enforced.
-- **C.** Galat: MedicationRequest order/request hai.
-- **D.** Galat: Composition organizes a coherent attested clinical statement, DocumentReference indexes an existing document for retrieval.
+- **A.** Incorrect: Observation describes an individual finding or measurement.
+- **B.** Correct: DocumentReference provides metadata and a reference to clinical document content. Authorization still needs to be enforced separately.
+- **C.** Incorrect: MedicationRequest represents a medicine order or request.
+- **D.** Incorrect: Composition organizes a coherent, attested clinical statement. DocumentReference indexes an existing document for retrieval.
 
 **Exam clue:** DocumentReference indexes a document for retrieval.
 
@@ -2413,14 +2413,14 @@
 - **C.** Treat the recorded relationship as equivalent to an authenticated portal proxy appointment
 - **D.** Every relative is legally treated as a healthcare provider
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. RelatedPerson records a relationship; disclosure authority must still be verified through applicable consent and policy**
 
-- **A.** Galat: Resource relationship unconditional access right nahi.
-- **B.** Sahi: RelatedPerson relationship and attribution information depict karta hai; proxy/legal authority and consent independently verify hote hain.
-- **C.** Galat: Relationship registration does not establish delegated digital proxy authority.
-- **D.** Galat: Relationship alone provider role create nahi karta.
+- **A.** Incorrect: A resource describing a relationship does not confer unrestricted access.
+- **B.** Correct: RelatedPerson represents relationship and attribution information. Legal or proxy authority and consent must be independently verified.
+- **C.** Incorrect: Registering a relationship does not establish delegated digital proxy authority.
+- **D.** Incorrect: A relationship alone does not give someone a healthcare provider role.
 
 **Exam clue:** A recorded relationship does not automatically authorize disclosure.
 
@@ -2439,14 +2439,14 @@
 - **C.** A statement advising patients not to seek further details
 - **D.** Provide the breach date and extent but omit relevant likely consequences and protective steps
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Plain-language relevant likely consequences, mitigation and protective steps, plus business contact for questions**
 
-- **A.** Sahi: Rule7(1) requires concise clear nature/extent/timing, likely relevant consequences, mitigation and protective steps, responder contact, without delay via registered channel. Prospective rule wording not present-day assertion.
-- **B.** Galat: No-harm guarantee unsupported before assessment.
-- **C.** Galat: Question route should be provided.
-- **D.** Galat: Basic description alone does not cover all affected-person notification content.
+- **A.** Correct: Rule 7(1) requires clear, concise information about the nature, extent and timing of the breach, likely relevant consequences, mitigation, protective steps and a contact for queries, without delay via a registered channel. This is prospective rule wording, not an assertion of current law.
+- **B.** Incorrect: A guarantee of no harm is unsupported before assessment.
+- **C.** Incorrect: Provide a way for affected people to raise questions.
+- **D.** Incorrect: A basic description alone does not supply all the required notification information.
 
 **Exam clue:** An affected-person notice should be actionable and understandable.
 
@@ -2465,14 +2465,14 @@
 - **C.** Wait 72 hours for the first notification in all cases
 - **D.** Provide the detailed update only at the next annual audit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Provide an initial description without delay and the specified detailed update within 72 hours of awareness unless a longer period is allowed on written request**
 
-- **A.** Sahi: Notified Rule7(2)(a) initial description without delay, then 7(2)(b) updated detail within72h of awareness or allowed written-request extension. Future-effective-rule exercise only.
-- **B.** Galat: Rule requires Board communication distinct from affected-person notice.
-- **C.** Galat: 72h window detailed follow-up ke liye hai, initial delay not allowed.
-- **D.** Galat: Annual audit timely update substitute nahi hai.
+- **A.** Correct: Notified Rule 7(2)(a) calls for an initial description without delay. Rule 7(2)(b) calls for updated detail within 72 hours of awareness or an extension allowed on written request. This is a future-effective-rule exercise.
+- **B.** Incorrect: Communication to the Board is distinct from notice to affected people.
+- **C.** Incorrect: The 72-hour window is for the detailed follow-up, not permission to delay initial notification.
+- **D.** Incorrect: An annual audit does not replace a timely breach update.
 
 **Exam clue:** Separate immediate Board intimation from the detailed follow-up deadline.
 
@@ -2491,14 +2491,14 @@
 - **C.** OPConsultRecord
 - **D.** ImmunizationRecord
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. OPConsultRecord**
 
-- **A.** Galat: DischargeSummaryRecord inpatient discharge summary context hai.
-- **B.** Galat: DiagnosticReportRecord diagnostic test report artifact represent karta hai.
-- **C.** Sahi: OPConsultRecord outpatient consultation-related clinical note describe karta hai.
-- **D.** Galat: ImmunizationRecord vaccination information document karta hai.
+- **A.** Incorrect: DischargeSummaryRecord represents the inpatient discharge summary context.
+- **B.** Incorrect: DiagnosticReportRecord represents a diagnostic test report.
+- **C.** Correct: OPConsultRecord describes a clinical note related to an outpatient consultation.
+- **D.** Incorrect: ImmunizationRecord documents vaccination information.
 
 **Exam clue:** OPConsultRecord is the outpatient consultation artifact.
 
@@ -2517,14 +2517,14 @@
 - **C.** PrescriptionRecord
 - **D.** HealthDocumentRecord
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. HealthDocumentRecord**
 
-- **A.** Galat: ImmunizationRecord vaccination artifact hai.
-- **B.** Galat: OPConsultRecord outpatient consultation clinical note hai.
-- **C.** Galat: PrescriptionRecord medication prescription document hai.
-- **D.** Sahi: HealthDocumentRecord unstructured prior health record documents represent karta hai; provenance and clinical verification still important.
+- **A.** Incorrect: ImmunizationRecord is a record of vaccination.
+- **B.** Incorrect: OPConsultRecord represents an outpatient consultation clinical note.
+- **C.** Incorrect: PrescriptionRecord represents a medication prescription document.
+- **D.** Correct: HealthDocumentRecord represents unstructured prior health record documents. Their provenance and clinical relevance still need verification.
 
 **Exam clue:** HealthDocumentRecord represents historical unstructured documents.
 
@@ -2543,14 +2543,14 @@
 - **C.** Infer diagnosis confirmation from the encounter's administrative completion status
 - **D.** Preserve the original verification status and clinical uncertainty rather than convert it to confirmed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Preserve the original verification status and clinical uncertainty rather than convert it to confirmed**
 
-- **A.** Galat: Differential reasoning may be clinically useful and should be preserved appropriately.
-- **B.** Galat: Import doesn't establish diagnostic certainty.
-- **C.** Galat: Encounter completion does not establish clinical verification of each diagnosis.
-- **D.** Sahi: Condition verificationStatus clinical confidence differentiate karta hai; provisional/differential to confirmed blindly map karna clinical meaning distort karta hai.
+- **A.** Incorrect: Differential diagnoses can be clinically useful and should be preserved appropriately.
+- **B.** Incorrect: Importing a record does not establish diagnostic certainty.
+- **C.** Incorrect: Completion of an encounter does not establish clinical verification of every diagnosis.
+- **D.** Correct: Condition verificationStatus distinguishes the level of diagnostic confidence. Blindly mapping provisional or differential diagnoses to confirmed diagnoses distorts clinical meaning.
 
 **Exam clue:** Preserve verification status when exchanging diagnostic information.
 
@@ -2569,14 +2569,14 @@
 - **C.** CommunicationRequest proves the later message has been read and acted upon
 - **D.** Communication refers only to medical device maintenance requests
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Communication records the event; CommunicationRequest records a request to convey information**
 
-- **A.** Sahi: Actual conveyed communication and prospective request different clinical workflow facts hain; receipt/follow-up evidence separately needed.
-- **B.** Galat: Not all requests are completed.
-- **C.** Galat: Request does not prove delivery or action.
-- **D.** Galat: Communication clinical information conveyance includes human interaction.
+- **A.** Correct: Communication that actually occurred and a request for future communication are different workflow facts. Evidence of receipt and follow-up may still be needed.
+- **B.** Incorrect: Not all communication requests are completed.
+- **C.** Incorrect: A request does not prove that the message was delivered or that action was taken.
+- **D.** Incorrect: Communication includes conveying clinical information, including by human interaction.
 
 **Exam clue:** Distinguish actual communication from a request to communicate.
 
@@ -2595,14 +2595,14 @@
 - **C.** Observation
 - **D.** MedicationDispense
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. MedicationDispense**
 
-- **A.** Galat: MedicationRequest ordering instructions describe karta hai.
-- **B.** Galat: MedicationAdministration actual dose administration event hai.
-- **C.** Galat: Observation measurement/finding ordinarily not dispensing event.
-- **D.** Sahi: MedicationDispense supply event records karta hai; patient use confirmed automatically nahi.
+- **A.** Incorrect: MedicationRequest describes instructions for a medicine order.
+- **B.** Incorrect: MedicationAdministration represents an actual dose administration event.
+- **C.** Incorrect: Observation generally records a measurement or finding rather than a dispensing event.
+- **D.** Correct: MedicationDispense records the supply of a medicine. It does not automatically confirm that the patient took it.
 
 **Exam clue:** Dispensing is supply, not proof of administration.
 
@@ -2623,14 +2623,14 @@
 - **C.** Specialist attendance always measures true clinical need equally
 - **D.** Compare only average predicted scores without independently examining clinical need
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The model may learn unequal historical access rather than underlying clinical need**
 
-- **A.** Sahi: Appointment count proxy historically constrained access encode kar sakta hai; clinical target validity and affected groups assess karein.
-- **B.** Galat: Numerical status bias prevent nahi karta.
-- **C.** Galat: Access barriers distort attendance as need measure.
-- **D.** Galat: Average model outputs do not establish fairness of the target proxy when access differs.
+- **A.** Correct: Using appointment counts as a proxy can encode historical limitations on access. Evaluate whether the proxy reflects clinical need and examine effects on affected groups.
+- **B.** Incorrect: Being numerical does not prevent bias.
+- **C.** Incorrect: Access barriers distort attendance as a measure of clinical need.
+- **D.** Incorrect: Average model outputs do not establish fairness of the target proxy when access differs.
 
 **Exam clue:** Historical service use may be a biased proxy for clinical need.
 
@@ -2649,14 +2649,14 @@
 - **C.** Only a test of user password complexity
 - **D.** A comparison of vendor marketing colors
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Data-protection and human-rights impact assessment**
 
-- **A.** Sahi: WHO LMM governance post-release impact assessments privacy and human rights including subgroup impacts recommends; context-specific evaluation essential.
-- **B.** Galat: Download counts not rights outcomes.
-- **C.** Galat: Password test narrow security measure hai.
-- **D.** Galat: Marketing aesthetics rights risk assessment nahi.
+- **A.** Correct: WHO governance guidance for large multimodal models recommends post-release impact assessments that consider privacy, human rights and subgroup impacts. Evaluate the particular context in which the model is used.
+- **B.** Incorrect: Download counts do not measure outcomes for people's rights.
+- **C.** Incorrect: Testing passwords assesses one narrow security issue.
+- **D.** Incorrect: Marketing appearance does not assess risks to rights.
 
 **Exam clue:** Assess privacy and human-rights impacts alongside technical results.
 
@@ -2675,14 +2675,14 @@
 - **C.** Exclude low-scoring patients from evaluation to make the training data consistent
 - **D.** A feedback loop may reinforce prior model selection through differential outcome ascertainment; use appropriate independent clinical evaluation and review label generation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A feedback loop may reinforce prior model selection through differential outcome ascertainment; use appropriate independent clinical evaluation and review label generation**
 
-- **A.** Galat: Recorded diagnoses depend on detection opportunities.
-- **B.** Galat: Unequal ascertainment must be investigated rather than coding untested individuals as comparable.
-- **C.** Galat: Excluding low scores hides ascertainment disparity.
-- **D.** Sahi: Prior AI allocation affects opportunity to observe labels. Differential testing may cause measured outcomes reflect previous model behavior, not equally ascertained true need. Assess feedback and independent references.
+- **A.** Incorrect: Recorded diagnoses depend on opportunities to detect them.
+- **B.** Incorrect: Investigate unequal detection rather than treating untested people as comparable without evidence.
+- **C.** Incorrect: Excluding people with low scores hides the disparity in opportunities to detect outcomes.
+- **D.** Correct: Prior AI-based allocation affects opportunities to observe outcome labels. Unequal testing can make measured outcomes reflect earlier model behavior rather than true need assessed equally. Investigate the feedback loop and use independent references.
 
 **Exam clue:** Model-driven clinical observation can reshape future training labels.
 
@@ -2701,14 +2701,14 @@
 - **C.** Only a count of published research papers
 - **D.** An assumption that no further evaluation is required after deployment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Independent post-release auditing and impact assessment including privacy and rights impacts**
 
-- **A.** Sahi: WHO recommends independent post-release audits and impact assessments for large-scale LMMs, privacy and rights impacts included.
-- **B.** Galat: Brochure not independent audit.
-- **C.** Galat: Paper count not equivalent to safety impact evidence.
-- **D.** Galat: Further scrutiny important after deployment.
+- **A.** Correct: WHO recommends independent post-release audits and impact assessments for large-scale large multimodal models (LMMs), including their privacy and human rights impacts.
+- **B.** Incorrect: A brochure is not an independent audit.
+- **C.** Incorrect: The number of papers does not establish evidence about safety or impact.
+- **D.** Incorrect: Further scrutiny remains important after deployment.
 
 **Exam clue:** WHO recommends independent post-release evaluation for large-scale health LMMs.
 
@@ -2727,14 +2727,14 @@
 - **C.** Expand use to additional untested settings because variability is expected
 - **D.** Assume changed outputs prove the wound itself changed each time
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Test robustness under relevant real-world capture conditions and restrict unsafe unsupported use pending validation**
 
-- **A.** Galat: Controlled-condition results cannot establish robustness in observed varying conditions.
-- **B.** Sahi: Input-condition variation can degrade output; evaluate relevant capture conditions, limitations and safe workflow with patient protection.
-- **C.** Galat: Expansion unvalidated risk increases.
-- **D.** Galat: Changed input appearance not necessarily true clinical change.
+- **A.** Incorrect: Results from controlled conditions do not establish robustness under the observed varying conditions.
+- **B.** Correct: Changes in input conditions can degrade output. Evaluate relevant capture conditions, limitations and safe workflows while protecting patients.
+- **C.** Incorrect: Expanding use without validation increases risk.
+- **D.** Incorrect: Changes in the appearance of an input do not necessarily represent real clinical change.
 
 **Exam clue:** Investigate sensitivity to realistic input variation.
 
@@ -2753,14 +2753,14 @@
 - **C.** AI-enabled ambient scribe
 - **D.** A bedside barcode identity reader
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. AI-enabled ambient scribe**
 
-- **A.** Galat: Physical exam device clinical measurements collect karta hai rather than conversation notes.
-- **B.** Galat: Dispensing robot medication supply support karta hai.
-- **C.** Sahi: Ambient scribe captured conversation se draft documentation create karta hai; human clinician review and approve karta hai.
-- **D.** Galat: Barcode reader patient/product IDs verify karne mein help karta hai.
+- **A.** Incorrect: A physical examination device collects clinical measurements rather than notes from a conversation.
+- **B.** Incorrect: A dispensing robot supports the supply of medicines.
+- **C.** Correct: An ambient scribe creates a draft clinical note from a captured conversation. A human clinician then reviews and approves it.
+- **D.** Incorrect: A barcode reader helps verify patient or product identifiers.
 
 **Exam clue:** Ambient scribing prepares drafts; it does not independently approve clinical documentation.
 
@@ -2779,14 +2779,14 @@
 - **C.** Change the verified allergy record to match AI output
 - **D.** Disable clinical allergy checks to avoid inconsistency
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Do not use the stale suggestion; verify current allergy information and investigate data refresh through approved safety governance**
 
-- **A.** Galat: Earlier output newly corrected source override nahi karta.
-- **B.** Sahi: Current verified clinical data authoritative hai; stale AI input unsafe ho sakta hai. Contain unsafe output and investigate synchronization.
-- **C.** Galat: Clinical source distort na karein to satisfy AI.
-- **D.** Galat: Disabling checks safety risk increase karta hai.
+- **A.** Incorrect: An earlier AI output does not override a newly corrected source record.
+- **B.** Correct: Current verified clinical data is authoritative. Stale AI input may be unsafe, so control the unsafe output and investigate synchronization.
+- **C.** Incorrect: Do not distort the clinical source record to satisfy the AI.
+- **D.** Incorrect: Disabling checks increases safety risks.
 
 **Exam clue:** AI output must remain aligned with current verified clinical information.
 
@@ -2805,14 +2805,14 @@
 - **C.** Validate only single-language encounters and assume the results extend to multilingual contexts
 - **D.** Restrict unsupported language-switching use, retain qualified language assistance when needed, verify final records and validate behavior across relevant languages before expansion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Restrict unsupported language-switching use, retain qualified language assistance when needed, verify final records and validate behavior across relevant languages before expansion**
 
-- **A.** Galat: Fluency factual correctness guarantee nahi.
-- **B.** Galat: AI draft suitable review and language assistance replace nahi.
-- **C.** Galat: Monolingual evidence multilingual safety establish nahi karta.
-- **D.** Sahi: Negation errors clinical meaning reverse karte hain; validation in intended languages and responsible clinician/qualified language assistance needed. Unsupported contexts restrict karein.
+- **A.** Incorrect: Fluent language does not guarantee factual correctness.
+- **B.** Incorrect: An AI draft does not replace appropriate review or language assistance.
+- **C.** Incorrect: Evidence from one language does not establish multilingual safety.
+- **D.** Correct: Negation errors can reverse clinical meaning. Validate the tool in intended languages and ensure review by the responsible clinician, using qualified language assistance when necessary. Restrict use in unsupported contexts.
 
 **Exam clue:** Validate multilingual documentation and independently verify its clinical meaning.
 
@@ -2831,14 +2831,14 @@
 - **C.** CARE for individual case report reporting
 - **D.** DECIDE-AI
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. DECIDE-AI**
 
-- **A.** Galat: PRISMA systematic review reporting hai.
-- **B.** Galat: STROBE general observational studies guide karta hai, this specific AI stage focus nahi.
-- **C.** Galat: CARE case reports guide karta hai.
-- **D.** Sahi: DECIDE-AI early live clinical AI decision support evaluation report guide karta hai, including human factors and clinical safety.
+- **A.** Incorrect: PRISMA is a reporting guideline for systematic reviews.
+- **B.** Incorrect: STROBE guides reporting of observational studies generally, rather than this specific stage of clinical AI evaluation.
+- **C.** Incorrect: CARE guides reporting of case reports.
+- **D.** Correct: DECIDE-AI guides reporting of early live clinical evaluations of AI decision support, including human factors and clinical safety.
 
 **Exam clue:** DECIDE-AI focuses on early live clinical decision-support evaluation.
 
@@ -2857,14 +2857,14 @@
 - **C.** Require bedside nurses individually to resolve software defects without an organizational response
 - **D.** Use technical evaluation to eliminate local incident reporting
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Recognize shared vendor and healthcare-organization responsibility, including local oversight and safety monitoring**
 
-- **A.** Galat: Vendor only bedside implementation context control nahi karta.
-- **B.** Sahi: SAFER guidance shared responsibility across developers/vendors and healthcare organization, appropriate local governance and monitoring require karta hai.
-- **C.** Galat: Frontline reporting complements, not replaces, vendor/institutional design and repair responsibilities.
-- **D.** Galat: Technical approval reporting needs remove nahi karta.
+- **A.** Incorrect: The vendor alone does not control the context of bedside implementation.
+- **B.** Correct: SAFER guidance emphasizes shared responsibilities across developers, vendors and healthcare organizations, with appropriate local governance and monitoring.
+- **C.** Incorrect: Frontline reporting complements vendor and institutional responsibilities for design and correction, rather than replacing them.
+- **D.** Incorrect: Technical approval does not remove the need to report problems.
 
 **Exam clue:** Clinical AI safety requires shared and local responsibility.
 
@@ -2883,14 +2883,14 @@
 - **C.** Count the number of explanations and assume usefulness increases with length
 - **D.** Assess whether explanations are clinically accurate, understandable and support safe decisions by intended users
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assess whether explanations are clinically accurate, understandable and support safe decisions by intended users**
 
-- **A.** Galat: Plausible explanation actual correctness proof nahi.
-- **B.** Galat: End-user understanding and ability to act safely should be assessed, not assumed from technical checks.
-- **C.** Galat: Longer explanations not necessarily useful or accurate.
-- **D.** Sahi: Explanation quality real decision support and clinical validity evaluate karein with intended users; plausibility alone reliability guarantee nahi.
+- **A.** Incorrect: A plausible explanation does not prove the output is correct.
+- **B.** Incorrect: Assess users' understanding and ability to act safely instead of assuming these from technical checks.
+- **C.** Incorrect: Longer explanations are not necessarily more useful or accurate.
+- **D.** Correct: Evaluate explanation quality in real decision support with the intended users, including clinical validity. Plausibility alone does not guarantee reliability.
 
 **Exam clue:** Evaluate explanation usefulness and fidelity with clinical end users.
 
@@ -2909,14 +2909,14 @@
 - **C.** Immediate deletion of the final authenticated clinical record
 - **D.** Retention decided informally by each device user without policy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Purpose-based approved retention and disposal, with necessary safety or legal preservation accounted for**
 
-- **A.** Galat: Indefinite raw retention without purpose privacy risk increase karti hai.
-- **B.** Sahi: Raw audio and reviewed clinical record different functions hain; approved purpose, legal and safety requirements apply, avoid unnecessary copies.
-- **C.** Galat: Final record retains own policy requirements.
-- **D.** Galat: Individual informal choice inconsistent governance create karti hai.
+- **A.** Incorrect: Keeping raw audio indefinitely without a defined purpose increases privacy risk.
+- **B.** Correct: Raw audio and the reviewed clinical record serve different functions. Follow the approved purpose, legal and safety requirements, and avoid unnecessary copies.
+- **C.** Incorrect: The final clinical record is subject to its own policy requirements.
+- **D.** Incorrect: Informal individual choices create inconsistent governance.
 
 **Exam clue:** Manage temporary source recordings under defined purpose-based retention.
 
@@ -2935,14 +2935,14 @@
 - **C.** A completed nursing intervention in the record
 - **D.** An unconditional instruction to initiate treatment outside scope
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A risk estimate to support appropriate review, not confirmation that deterioration has occurred**
 
-- **A.** Galat: Probability outcome guarantee nahi.
-- **B.** Sahi: Estimated risk assessment prioritize kar sakta hai, actual event confirm nahi. Clinical assessment and authorized decision required.
-- **C.** Galat: Prediction not actual intervention.
-- **D.** Galat: Score independent practice authority grant nahi karta.
+- **A.** Incorrect: A probability estimate is not a guarantee that an outcome will occur.
+- **B.** Correct: Estimated risk can help prioritize assessment, but it does not confirm an actual event. Clinical assessment and an authorized decision are still required.
+- **C.** Incorrect: A prediction is not an intervention.
+- **D.** Incorrect: A risk score does not grant independent practice authority.
 
 **Exam clue:** Predicted risk is not an established diagnosis.
 
@@ -2961,14 +2961,14 @@
 - **C.** Refuse clinically indicated care unless the patient agrees
 - **D.** Respect the choice, use the approved non-AI documentation route and maintain appropriate care
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Respect the choice, use the approved non-AI documentation route and maintain appropriate care**
 
-- **A.** Galat: Pressure to retract choice undermines patient-centered optional use.
-- **B.** Galat: Secret recording violates stated choice and trust.
-- **C.** Galat: Care denial coercion ho sakta hai.
-- **D.** Sahi: Stated optional setup and available alternative allow objection respected and usual care continues, applicable consent and policies follow karein.
+- **A.** Incorrect: Pressuring the patient to change their decision undermines patient-centred optional use.
+- **B.** Incorrect: Secret recording violates the patient's stated choice and trust.
+- **C.** Incorrect: Refusal of care can be coercive.
+- **D.** Correct: In the stated optional arrangement with an available alternative, respect the patient's objection and continue usual care. Follow applicable consent and policy requirements.
 
 **Exam clue:** Respect objection to optional AI recording while maintaining care.
 
@@ -2987,14 +2987,14 @@
 - **C.** Stop the erroneous export route, ensure only reviewed authorized documentation is shared and reconcile any affected referrals with preserved audit history
 - **D.** Add a general disclaimer to all referral documents without correcting the exported content
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Stop the erroneous export route, ensure only reviewed authorized documentation is shared and reconcile any affected referrals with preserved audit history**
 
-- **A.** Galat: Unreviewed draft false or missing data ho sakta hai.
-- **B.** Galat: False approval metadata traceability compromise karta hai.
-- **C.** Sahi: Draft and reviewed final records separate status and provenance carry karte hain; contain unsafe export and correct affected recipients under approved process.
-- **D.** Galat: Disclaimer does not repair inaccurate draft record transmission; reconcile actual sent documents.
+- **A.** Incorrect: An unreviewed draft may contain false or missing information.
+- **B.** Incorrect: False approval metadata undermines traceability.
+- **C.** Correct: Draft and reviewed final records have different status and provenance. Contain the unsafe export and correct information sent to affected recipients through approved procedures.
+- **D.** Incorrect: A disclaimer does not repair transmission of an inaccurate draft. Reconcile the actual documents sent.
 
 **Exam clue:** Transmit the authorized final clinical record, not an unchecked draft.
 
@@ -3013,14 +3013,14 @@
 - **C.** Assess clinical outcomes, false-alert burden, staff capacity, harms and whether the additional detections provide a meaningful net benefit
 - **D.** Scale immediately because additional true detections alone guarantee benefit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Assess clinical outcomes, false-alert burden, staff capacity, harms and whether the additional detections provide a meaningful net benefit**
 
-- **A.** Galat: Some false alerts may be acceptable if clinically justified; assess.
-- **B.** Galat: Response timing useful but clinical outcomes and false-alert burden also matter.
-- **C.** Sahi: Clinical utility true benefits and review burden, potential harms, missed cases and capacity in actual workflow balance karta hai; gain is not automatic net benefit.
-- **D.** Galat: Extra detections alone harms/workload ignore karte hain.
+- **A.** Incorrect: Some false alerts may be acceptable if clinically justified, but this must be assessed.
+- **B.** Incorrect: Response timing is useful, but clinical outcomes and the burden of false alerts also matter.
+- **C.** Correct: Clinical utility balances actual benefits, review burden, potential harm, missed cases and available capacity in the real workflow. More detections do not automatically produce net benefit.
+- **D.** Incorrect: Additional detections alone ignore potential harm and workload.
 
 **Exam clue:** Assess net clinical benefit in the intended workflow.
 
@@ -3039,14 +3039,14 @@
 - **C.** Ongoing post-deployment performance and safety monitoring
 - **D.** Review of the product logo and brochure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Ongoing post-deployment performance and safety monitoring**
 
-- **A.** Galat: Initial development results future performance guarantee nahi.
-- **B.** Galat: Marketing approval ongoing safety evidence nahi.
-- **C.** Sahi: Post-deployment monitoring actual practice effects, failures and changes track karta hai through life cycle.
-- **D.** Galat: Brochure visual and claims clinical outcome evaluation replace nahi.
+- **A.** Incorrect: Initial development results do not guarantee future performance.
+- **B.** Incorrect: Marketing approval is not evidence of continuing safety.
+- **C.** Correct: Post-deployment monitoring tracks actual clinical effects, failures and changes throughout the product's life cycle.
+- **D.** Incorrect: Brochure appearance and marketing claims do not replace evaluation of clinical outcomes.
 
 **Exam clue:** Clinical AI safety continues after deployment.
 
@@ -3065,14 +3065,14 @@
 - **C.** Number of alerts per defined number of patient-days
 - **D.** Average body temperature of admitted patients
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Number of alerts per defined number of patient-days**
 
-- **A.** Galat: Smartphone ownership not alert workload.
-- **B.** Galat: Coding breadth not alerts per exposure.
-- **C.** Sahi: Alert count/patient-days clinical exposure normalize karta hai, consistent alert/event definition needed.
-- **D.** Galat: Body temperature physiological measurement hai.
+- **A.** Incorrect: Smartphone ownership does not measure alert workload.
+- **B.** Incorrect: The number of diagnosis codes does not measure alerts per clinical exposure.
+- **C.** Correct: Alert count per patient-day adjusts for the amount of clinical exposure. Use consistent definitions of alerts and events.
+- **D.** Incorrect: Body temperature is a physiological measurement, not workload.
 
 **Exam clue:** Normalize alert burden by relevant care exposure.
 
@@ -3091,14 +3091,14 @@
 - **C.** The number of true alerts may rise but review workload can never increase
 - **D.** All alerted patients now necessarily have the target condition
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. More alerts may improve capture of true cases while increasing false alerts and review workload**
 
-- **A.** Sahi: Lower threshold on same monotonic risk score usually includes more patients; true positives can increase and false positives too. Assess clinical benefit and capacity.
-- **B.** Galat: Alert review workload changes with alert volume.
-- **C.** Galat: Larger alert volume may increase review workload; assess both benefits and false positives.
-- **D.** Galat: Prediction threshold not definitive diagnosis.
+- **A.** Correct: Lowering the threshold on the same monotonic risk score generally includes more patients. True positives can increase, but false positives can increase too. Assess clinical benefit and capacity.
+- **B.** Incorrect: Alert review workload changes with the number of alerts.
+- **C.** Incorrect: More alerts may increase review workload. Assess benefits and false positives.
+- **D.** Incorrect: A prediction threshold is not a definitive diagnosis.
 
 **Exam clue:** Thresholds alter sensitivity-alert burden trade-offs.
 
@@ -3117,14 +3117,14 @@
 - **C.** Approve first and plan to verify the omitted serious reaction at the next routine consultation
 - **D.** Assume the omitted reaction was clinically unimportant because the tool omitted it
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Verify the encounter details and add the reaction accurately in the appropriate approved fields before finalizing**
 
-- **A.** Sahi: AI draft may omit clinically significant facts; responsible clinician review and correct missing reaction in proper fields required.
-- **B.** Galat: Main concern accuracy doesn't ensure complete safe documentation.
-- **C.** Galat: Review essential safety-relevant documentation before approving the draft.
-- **D.** Galat: Omission not clinical importance judgment.
+- **A.** Correct: AI drafts can omit clinically significant facts. The responsible clinician must review the draft and correct the missing reaction in the appropriate fields.
+- **B.** Incorrect: Accuracy of the main complaint does not guarantee complete, safe documentation.
+- **C.** Incorrect: Review essential safety-related documentation before approving the draft.
+- **D.** Incorrect: An omission does not show that the information is clinically unimportant.
 
 **Exam clue:** Review both factual correctness and clinically important omissions.
 

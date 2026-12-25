@@ -1,6 +1,6 @@
 # Professional Ethics, Law and Nursing Informatics — Chapter-only mock plan
 
-**Mocks 01 and 02: each 120 original-exclusive questions.** The remaining goal is multiple distinct chapter-only tests, each with 120 four-option questions and hidden detailed solutions. Target timing is 135 minutes with six practice blocks of 20 questions. Suggested score is +1 correct, −1/3 wrong and 0 skipped. This is a custom NORCET-style practice format, not the official exam length.
+**Mocks 01 and 02: each 120 original-exclusive questions.** The remaining goal is multiple distinct chapter-only tests, each with 120 four-option questions and hidden detailed plain English solutions. Target timing is 135 minutes with six practice blocks of 20 questions. Suggested score is +1 correct, −1/3 wrong and 0 skipped. This is a custom NORCET-style practice format, not the official exam length.
 
 ## Test availability
 
