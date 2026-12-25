@@ -3,7 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process');
 const {parseBank,bankSignature}=require('./quiz.js');
-const {resourceMeta,historicalBankVersions,successorBankPath}=require('./titles.js');
+const {resourceMeta,historicalBankVersions,historicalBankExpectedOverlap,successorBankPath}=require('./titles.js');
 const root=path.resolve(__dirname,'..');
 const {countSlots}=require('./progress.js');
 const {practiceKey}=require('./routine.js');
@@ -87,6 +87,19 @@ const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={},historical
 const missionStems=new Set();
 function normalizeMissionStem(stem){return String(stem).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
 assert.equal(normalizeMissionStem('  ABC—１２! '),'abc 12');
+// Whole-replacement versions have a stronger exact-stem invariant: every stem must appear just once in active content.
+const exclusiveVersionedStemCounts=new Map();
+for(const [legacy,current] of Object.entries(historicalBankVersions)){
+ const expected=historicalBankExpectedOverlap[legacy];
+ assert(Number.isSafeInteger(expected)&&expected>=0,'Missing explicit successor overlap policy: '+legacy);
+ if(expected!==0)continue;
+ for(const item of parseBank(fs.readFileSync(path.join(root,current),'utf8')).items){
+  const stem=normalizeMissionStem(item.stem);
+  assert(stem&&!exclusiveVersionedStemCounts.has(stem),'Repeated stem within fully exclusive versioned successors: '+current);
+  exclusiveVersionedStemCounts.set(stem,0);
+ }
+}
+assert.deepEqual(Object.keys(historicalBankExpectedOverlap).sort(),Object.keys(historicalBankVersions).sort(),'Every version must have exactly one overlap policy');
 for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
  if(!ent.isDirectory()||!fs.existsSync(path.join(chapterRoot,ent.name,'README.md')))continue;
  const records=[],totals=blank(),banks=blank();let evidenceFiles=0;const evidencePaths=[];
@@ -107,7 +120,7 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
   const record={path:rel,title:meta.title,category:kind,slots,scoreable,questionKeys,signature};
   if(successorBankPath(rel)){historicalRecords.push({...record,successor:successorBankPath(rel)});continue}
   if(meta.draft||meta.type==='Draft question set'){draftRecords.push(record);continue}
-  for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem)missionStems.add(stem)}
+  for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem){missionStems.add(stem);if(exclusiveVersionedStemCounts.has(stem))exclusiveVersionedStemCounts.set(stem,exclusiveVersionedStemCounts.get(stem)+1)}}
   records.push(record);totals[kind]+=slots;banks[kind]++;
  }
  records.sort((a,b)=>a.path.localeCompare(b.path,undefined,{numeric:true}));
@@ -127,9 +140,10 @@ for(const [legacy,current] of Object.entries(historicalBankVersions)){
  assert(previous&&active,'Both historical and active bank must exist');
  assert.equal(previous.slots,active.slots);assert.equal(previous.scoreable,active.scoreable);
  assert.notEqual(previous.signature,active.signature);
- assert.equal(previous.questionKeys.filter(k=>active.questionKeys.includes(k)).length,13,'Exactly three question objectives replaced');
+ assert.equal(previous.questionKeys.filter(k=>active.questionKeys.includes(k)).length,historicalBankExpectedOverlap[legacy],'Expected preserved objective count: '+legacy);
  assert(!chapters.some(c=>c.records.some(x=>x.path===legacy)),'Historical bank must not inflate current inventory');
 }
+for(const [stem,count] of exclusiveVersionedStemCounts)assert.equal(count,1,'Fully exclusive successor stem repeats in active inventory: '+stem);
 const curatedVideos=[["Nursing-Foundations","td6n7bkBW1I","theory","Fundamentals of Nursing — complete lecture (Pari Ma'am)","Fundamentals of Nursing","Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Video-and-Research-Guide.md","Public title and description reviewed; full playback not reviewed"],["Anatomy-and-Physiology","XRu9B06VJgY","mcq","Important anatomy and physiology questions for NORCET — Sneha E Medical Classes","Anatomy and physiology revision","Chapters/Anatomy-and-Physiology/README.md","Public title and description reviewed; full playback not reviewed"],["Anatomy-and-Physiology","XRu9B06VJgY","pyq","Anatomy and physiology — reported NORCET previous-year questions","Anatomy and physiology revision","Chapters/Anatomy-and-Physiology/README.md","Publisher description advertises previous-year questions; exact original questions unverified"]];
 for(const [chapter,id,kind,title,topic,source,evidence] of curatedVideos){assert(resources[source],'Video source chapter missing: '+source);const list=videoCatalog[chapter]||=[];if(!list.some(v=>v.id===id&&v.kind===kind&&v.source===source))list.push({id,kind,title,topic,source,url:'https://www.youtube.com/watch?v='+id,evidence});}
 // A video explicitly classified as question practice anywhere must not be filed as theory.

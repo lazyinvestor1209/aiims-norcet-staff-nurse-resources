@@ -1,7 +1,15 @@
 'use strict';
 // Stable display metadata only. Never change original file names, Markdown, or question anchors.
 // Version registry: keep the original path and bytes for historical attempts.
-const historicalBankVersions=Object.freeze({"Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md":"Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs-v2.md"});
+const historicalBankVersions=Object.freeze({
+ "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md":"Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs-v2.md",
+ "Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120.md":"Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120-v2.md"
+});
+// Explicit preserved-objective count for each history-safe successor. Zero means wholly original replacement.
+const historicalBankExpectedOverlap=Object.freeze({
+ "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md":13,
+ "Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120.md":0
+});
 function successorBankPath(p){return Object.hasOwn(historicalBankVersions,p)?historicalBankVersions[p]:null}
 function previousBankPath(p){return Object.keys(historicalBankVersions).find(k=>historicalBankVersions[k]===p)||null}
 function cleanTitle(s){
@@ -45,4 +53,4 @@ function resourceMeta(p,sourceHeading='',slots=null){
  return {title,chapter,type,subtitle,sourceTitle:cleanTitle(sourceHeading),draft,historical,slots:Number.isInteger(slots)?slots:null};
 }
 function logicalResourceFolder(p,meta){return meta?.type==='Mixed theory and MCQ practice'?'MCQs':p.split('/')[2]||''}
-if(typeof module!=='undefined')module.exports={logicalResourceFolder,cleanTitle,resourceMeta,successorBankPath,previousBankPath,historicalBankVersions};
+if(typeof module!=='undefined')module.exports={logicalResourceFolder,cleanTitle,resourceMeta,successorBankPath,previousBankPath,historicalBankVersions,historicalBankExpectedOverlap};
