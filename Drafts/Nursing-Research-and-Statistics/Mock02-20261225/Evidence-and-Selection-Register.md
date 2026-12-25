@@ -1,0 +1,35 @@
+# Evidence and selection register — Nursing Research & Statistics Mock 02
+
+Base main: 355ed097685de708872fba1d254d9697c5b4c5e8. Source and authoring review: 25 December 2026.
+
+Existing chapter: 424 unique parsed questions (304 topic practice and 120 Mock 01). New scope: 120 original exclusive questions, 48 Easy / 48 Medium / 24 Difficult. No General Knowledge or Aptitude. Plain English explanations. Review all 4 answer options. Preserve existing Mock 01 and other owners' files. No live credit for draft staging.
+
+Topic research: Cochrane Handbook chapter 23/25, Cochrane EPOC study design and analysis, CONSORT stepped-wedge/N-of-1 extensions, FDA adaptive designs, original epidemiological methodology, ICH E6(R3), ICMR ethics and CONSORT 2025. Coaching searches covered the five mandatory channels and Nursing Next Live; broad research-course videos found, but no verified objective-specific playback timestamps. Never claim a coaching item as a verified PYQ. Use primary methodology sources, independently worded questions.
+
+## Part 01 — 20 questions
+
+- Current exact chapter parsed question scan and broad repository heading screening (48653 headings, historical and draft copies included). Existing design-effect item asks effective sample size with supplied effect; new question calculates effect itself. Existing noninferiority and crossover washout items have different objectives. No exact normalized overlap found in screened stems. Repeat current-main-wide exact and semantic checks before publication.
+- 8 Easy / 8 Medium / 4 Difficult, A/B/C/D keys 5 each, 80 option-specific reasons. Parser signature ea9318d1-20.
+
+| ID | Learning objective | Evidence |
+| --- | --- | --- |
+| NRS-M02-001 | Stepped-wedge design | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23 |
+| NRS-M02-002 | N-of-1 trial | https://www.bmj.com/content/350/bmj.h1738 |
+| NRS-M02-003 | Interrupted time series | https://epoc.cochrane.org/sites/epoc.cochrane.org/files/uploads/EPOC%20Study%20Designs%20About.pdf#page=2 |
+| NRS-M02-004 | Adaptive trial | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/adaptive-design-clinical-trials-drugs-and-biologics-guidance-industry |
+| NRS-M02-005 | Case-crossover design | https://pubmed.ncbi.nlm.nih.gov/1985444/ |
+| NRS-M02-006 | Target trial emulation | https://pmc.ncbi.nlm.nih.gov/articles/PMC4832051/ |
+| NRS-M02-007 | Regression discontinuity | https://pmc.ncbi.nlm.nih.gov/articles/PMC4162343/ |
+| NRS-M02-008 | Propensity score | https://dash.harvard.edu/entities/publication/73120378-852d-6bd4-e053-0100007fdf3b |
+| NRS-M02-009 | Stepped-wedge time effects | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23 |
+| NRS-M02-010 | Interrupted time series interpretation | https://epoc.cochrane.org/sites/epoc.cochrane.org/files/uploads/Resources-for-authors2017/analysis_in_epoc_reviews.pdf#page=1 |
+| NRS-M02-011 | Nested case-control sampling | https://pubmed.ncbi.nlm.nih.gov/3741972/ |
+| NRS-M02-012 | Case-cohort sampling | https://academic.oup.com/biomet/article-abstract/73/1/1/245875 |
+| NRS-M02-013 | Adaptive trial integrity | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/adaptive-design-clinical-trials-drugs-and-biologics-guidance-industry |
+| NRS-M02-014 | Unmeasured confounding | https://dash.harvard.edu/entities/publication/73120378-852d-6bd4-e053-0100007fdf3b |
+| NRS-M02-015 | Local causal effect | https://pmc.ncbi.nlm.nih.gov/articles/PMC4162343/ |
+| NRS-M02-016 | Crossover sequence and period effects | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23 |
+| NRS-M02-017 | Difference-in-differences estimate | https://www.publichealth.columbia.edu/research/population-health-methods/difference-difference-estimation |
+| NRS-M02-018 | Immortal time bias | https://pmc.ncbi.nlm.nih.gov/articles/PMC4832051/ |
+| NRS-M02-019 | Equivalence confidence interval | https://pubmed.ncbi.nlm.nih.gov/23268518/ |
+| NRS-M02-020 | Intracluster correlation design effect | https://cccrg.cochrane.org/sites/cccrg.cochrane.org/files/uploads/clusterrcts_revising_december_1st.pdf#page=2 |
