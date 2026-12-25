@@ -1,12 +1,12 @@
 # Gynecological and Reproductive Nursing — Chapter-only mock plan
 
-**Pending, no 120-question mock has been published for this new chapter yet.** The goal is 5 to 6 distinct chapter-only tests, each with 120 four-option questions and hidden detailed solutions. Target timing is 135 minutes with six practice blocks of 20 questions. Suggested score is +1 correct, −1/3 wrong and 0 skipped. This is a custom NORCET-style practice format, not the official exam length.
+**Mock 01:** [120 original-exclusive questions](./Gynecological-and-Reproductive-Nursing-Mock-Test-01-120-Original-MCQs.md), 48 Easy, 48 Medium and 24 Difficult. Study-ready, not marked studied. The goal is 5 to 6 distinct chapter-only tests, each with 120 four-option questions and hidden detailed solutions. Target timing is 135 minutes with six practice blocks of 20 questions. Suggested score is +1 correct, −1/3 wrong and 0 skipped. This is a custom NORCET-style practice format, not the official exam length.
 
 ## Test availability
 
 | Mock | Target | Published |
 |---|---:|---|
-| 1 | 120 | Pending |
+| 1 | 120 | [Mock 01](./Gynecological-and-Reproductive-Nursing-Mock-Test-01-120-Original-MCQs.md) |
 | 2 | 120 | Pending |
 | 3 | 120 | Pending |
 | 4 | 120 | Pending |
