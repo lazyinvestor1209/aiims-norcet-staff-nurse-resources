@@ -80,7 +80,7 @@ Total indexed reported adaptations: 5. These are not authenticated verbatim offi
 
 ## Contraction stress test — 28 November 2026
 
-[SKAU Staff Nurse 22 November 2026, Set C Q62 adaptation](06D-CST-Exam-Evidence.md). Official paper and provisional key matched directly. Final key not established, independently worded adaptation, not verbatim. Historical adaptation inventory 22. Safdarjung 2019 and other recruitment leads remain pending. CST MCQ-labelled video title indexed, exact playback pending.
+[SKAU Staff Nurse 22 November 2026, Set C Q62 adaptation](06D-CST-Exam-Evidence.md). Official paper and original provisional key matched directly. Revised final key issued 28 November 2026 confirms Set C Q62 = A and Set A Q60 = B for the same item. Independently worded adaptation, not verbatim; no additional score credit. Historical adaptation inventory 22. Safdarjung 2019 and other recruitment leads remain pending. CST MCQ-labelled video title indexed, exact playback pending.
 
 ## CTG — 28 November 2026
 

@@ -119,7 +119,7 @@ This batch added 20 NST originals, 80 explanations, two original diagrams and on
 
 ## Verified CST expansion — 28 November 2026
 
-This batch added 20 CST originals, 80 explanations, one original flowchart and one adaptation traced to the official paper and provisional key of SKAU Staff Nurse 22 November 2026, set C Q62. Inventory: 424 originals and 22 historical adaptations. CTG was next; final key status, independent review and exact playback remained pending.
+This batch added 20 CST originals, 80 explanations, one original flowchart and one adaptation traced to the official paper and provisional key of SKAU Staff Nurse 22 November 2026, set C Q62. Inventory: 424 originals and 22 historical adaptations. CTG was next; independent review and exact playback remained pending. Subsequent revised final key (28 November 2026) confirms the SKAU Set C Q62 answer. The corresponding Set A Q60 is the same item and carries no additional score credit.
 
 ## Verified CTG expansion — 28 November 2026
 
