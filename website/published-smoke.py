@@ -99,12 +99,12 @@ def verify_month_outcomes(page):
 def verify_ambient_cards(page,selector,count,distinct=True):
     cards=page.locator(selector)
     expect(cards).to_have_count(count)
-    # Verify semantic background tints, quiet top edges, and no clipped horizontal layout.
+    # Verify neutral paper surfaces, a single accent for the continue action, and no clipped layout.
     for theme in ("light","dark"):
         previous=page.evaluate("document.documentElement.dataset.theme")
         try:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
-            assert cards.evaluate_all("""(els,distinct)=>{const styles=els.map(e=>getComputedStyle(e));return styles.every(s=>parseFloat(s.borderTopWidth)<=1&&s.backgroundImage.includes('gradient'))&&(!distinct||new Set(styles.map(s=>s.getPropertyValue('--surface-tint').trim())).size===els.length)}""",distinct),selector+" "+theme
+            assert cards.evaluate_all("""(els,distinct)=>{const styles=els.map(e=>getComputedStyle(e));const probe=document.createElement('span');document.body.append(probe);probe.style.backgroundColor='var(--paper)';const paper=getComputedStyle(probe).backgroundColor;probe.style.backgroundColor='var(--accent-bg)';const accent=getComputedStyle(probe).backgroundColor;probe.remove();return styles.every((s,i)=>parseFloat(s.borderTopWidth)<=1&&s.backgroundImage==='none'&&s.backgroundColor===(els[i].dataset.actionKind==='continue'?accent:paper))&&(!distinct||new Set(styles.map(s=>s.getPropertyValue('--surface-tint').trim())).size===els.length)}""",distinct),selector+" "+theme
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         finally:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
@@ -456,7 +456,7 @@ with sync_playwright() as p:
         personal.route("**/app.js?*", lambda route: route.abort())
         personal.goto(base + "?saved=1")
         expect(personal.locator("html")).to_have_attribute("data-theme","light")
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(243, 246, 245)'")
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(247, 246, 242)'")
         personal.unroute("**/app.js?*")
         personal.goto(base + "?saved=1")
         expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
@@ -467,7 +467,7 @@ with sync_playwright() as p:
         expect(personal.locator("html")).to_have_attribute("data-theme","dark")
         expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
         expect(personal.locator("#home")).to_be_hidden()
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(16, 30, 35)'")
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(23, 28, 25)'")
         personal.unroute("**/app.js?*")
         personal.evaluate("localStorage.removeItem('nursing-theme')")
         personal.emulate_media(color_scheme="light")
@@ -547,7 +547,7 @@ with sync_playwright() as p:
                 page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
                 assert page.locator(".study-week .study-day, .daily-target, .daily-progress, .daily-week-total").evaluate_all("els=>els.every(e=>parseFloat(getComputedStyle(e).borderTopWidth)<=1)")
                 assert page.locator(".study-week .study-day").evaluate_all("els=>els.every(e=>getComputedStyle(e).backgroundImage==='none'&&getComputedStyle(e).boxShadow==='none')")
-                assert page.locator(".week-highlight").first.evaluate("e=>getComputedStyle(e).backgroundImage.includes('gradient')")
+                assert page.locator(".week-highlight").first.evaluate("e=>getComputedStyle(e).backgroundImage==='none'")
             finally:
                 page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
         expect(page.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
