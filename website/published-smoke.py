@@ -104,7 +104,11 @@ def verify_ambient_cards(page,selector,count,distinct=True):
         previous=page.evaluate("document.documentElement.dataset.theme")
         try:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
-            assert cards.evaluate_all("""(els,distinct)=>{const styles=els.map(e=>getComputedStyle(e));const probe=document.createElement('span');document.body.append(probe);probe.style.backgroundColor='var(--paper)';const paper=getComputedStyle(probe).backgroundColor;probe.style.backgroundColor='var(--accent-bg)';const accent=getComputedStyle(probe).backgroundColor;probe.remove();return styles.every((s,i)=>parseFloat(s.borderTopWidth)<=1&&s.backgroundImage==='none'&&s.backgroundColor===(els[i].dataset.actionKind==='continue'?accent:paper))&&(!distinct||new Set(styles.map(s=>s.getPropertyValue('--surface-tint').trim())).size===els.length)}""",distinct),selector+" "+theme
+            # Read the settled styles; theme changes may be delivered across a render frame.
+            page.wait_for_timeout(200)
+            styles=cards.evaluate_all("""els=>{const probe=document.createElement('span');document.body.append(probe);probe.style.backgroundColor='var(--paper)';const paper=getComputedStyle(probe).backgroundColor;probe.style.backgroundColor='var(--accent-bg)';const accent=getComputedStyle(probe).backgroundColor;probe.remove();return els.map(e=>{const s=getComputedStyle(e);const primary=e.dataset.actionKind==='continue'||(e.classList.contains('primary-daily')&&!e.closest('.daily-actions').querySelector('[data-action-kind=continue]'));return {kind:e.dataset.actionKind||e.dataset.kind||e.dataset.category||e.dataset.period||'',border:parseFloat(s.borderTopWidth),image:s.backgroundImage,background:s.backgroundColor,expected:primary?accent:paper,tint:s.getPropertyValue('--surface-tint').trim()}})}""")
+            assert all(s["border"]<=1 and s["image"]=="none" and s["background"]==s["expected"] for s in styles), (selector,theme,styles)
+            assert not distinct or len({s["tint"] for s in styles})==len(styles), (selector,theme,styles)
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         finally:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
