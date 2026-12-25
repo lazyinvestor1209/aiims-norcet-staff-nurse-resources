@@ -2,6 +2,24 @@
 
 Learner direction, 24 December 2026: retain existing content, learner history, features and stable routes. Prioritize 4–5 complete, chapter-only, original-exclusive mock tests per chapter and verified historical practice across NORCET, Himachal Pradesh Staff Nurse/HPRCA and all-India Staff Nurse/Nursing Officer recruitment. Each NEW mock must contain exactly 120 distinct scoreable questions, 48 Easy, 48 Medium and 24 Difficult. The 120 length and 40/40/20 allocation are the requested practice standard, not a claim about the official NORCET paper. Preserve existing higher coverage.
 
+## Current learner priority — 25 December 2026
+
+The 24 December coverage table below is a historical baseline, not today's inventory. The learner has now explicitly requested **7–8 full 120-question mocks per most important nursing subject** (840–960 questions per subject), with a high number of verified previous-year questions and enough topic practice MCQs. Prioritize the high-yield core subjects with the smallest combined coverage: Pharmacology, neurological nursing, emergency and critical care, child health, obstetric/midwifery, community health, infection prevention and other core medical-surgical and foundations subjects. Rank by curriculum/exam competency relevance and current unique scoreable coverage, not unsupported official weighting claims. Respect existing holds. Recover completed eligible draft items first. Do not upload General Knowledge and Aptitude before the nursing subjects are complete. Use simple plain English for all rationales and progressively convert existing Hinglish, preserving learner state and original drafts.
+
+**Whole-bank duplicate requirement.** Every new question must be distinct across all chapter topics, mocks, previous-year practice, imported questions, and active or unpublished candidates. Compare NFKC-normalized stems, fuzzy wording, answer choices and the tested learning objective. A mere paraphrase, changed option order or cosmetic scenario change is not new credit. Retain archive originals, source provenance and previous attempt history. Resolve existing repeats in owner-coordinated batches using new genuinely distinct replacement objectives or a history-safe canonical presentation. Do not silently delete scored questions, alter existing attempts, or bypass clinical/semantic holds. Previous-year adaptations require the official paper and final key and must remain honestly labeled.
+
+### Initial duplicate audit checkpoint (25 December 2026)
+
+Pinned main `18e637fa84fba1d70c799a5bc8b06f8c0f48a586`, [build 51795200757](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/actions/runs/51795200757): 26,243 scoreable occurrences and 24,272 normalized distinct stems, a difference of **1,971 repeated normalized occurrences**. This is a machine count of surplus occurrences, not a count of independently adjudicated semantic duplicates. The 40K metric already excludes those repeats. Further semantic review is required across the board.
+
+One exact current-main example was checked in three active files, with the same stem and correct concept despite shuffled options:
+
+- `Chapters/Anatomy-and-Physiology/MCQs/13-Special-Senses-Eye-Ear-Taste-and-Smell-20-MCQs.md`, Q8
+- `Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-02-120.md`, Q97 (explicit topic-bank link)
+- `Chapters/Eye-and-ENT-Nursing/MCQs/Eye-Anatomy-and-Physiology-30-MCQs.md`, Q14
+
+Keep these records untouched until a scoped review can retain historical quiz signatures. Subsequent duplicate audits should record paths, stable IDs, normalized matches, semantic decision, replacement or deduplication plan, and exact deployment evidence. Prioritize replacing repeated legacy mock slots with unique original objectives using history-safe versioning rather than counting existing repetitions as extra content.
+
 ## Checkpoint: successful live verification, 24 December 2026
 
 Pinned starting main: `38ad8f2450a7ffbd71feb848bd2b8cddd17d9041`.
