@@ -124,3 +124,32 @@ Original mixed-method integration article, JBI qualitative synthesis manual, COS
 | NRS-M02-078 | Observed-to-expected calibration | https://www.bmj.com/content/384/bmj-2023-074820 |
 | NRS-M02-079 | Pretest odds and likelihood ratio | https://www.bmj.com/content/329/7458/168 |
 | NRS-M02-080 | Interpretation of calibration slope | https://www.bmj.com/content/384/bmj-2023-074820 |
+
+## Part 05 — 20 candidates
+
+Cochrane Handbook chapters 10/11/13, original risk-of-bias tool developer sources and CERQual components, NLM PubMed Help. Exact chapter answer/option review shows existing generic GRADE inconsistency, indirectness, AMSTAR 2, funnel asymmetry, fixed-effect pooled weighted estimate, field [au], AND/OR/MeSH generic functions, etc. New objectives differ: tool selection at primary result level, qualitative confidence components, network assumptions and ratio comparison, I²/τ² distinctions, title/abstract and wildcard fields, nonindexed records, shared comparator and random-effects weight calculation. I² 75%, indirect RR .75, relative weight 2.5 independently confirmed. No normalized exact match against global heading proxy/earlier blocks; current-main final audit pending.
+
+8 Easy / 8 Medium / 4 Difficult, 5 keys each, 80 option-specific reasons, signature 57838d02-20.
+
+| ID | Learning objective | Evidence |
+| --- | --- | --- |
+| NRS-M02-081 | Trial risk of bias | https://www.riskofbias.info/welcome/rob-2-0-tool |
+| NRS-M02-082 | Nonrandomised intervention risk of bias | https://www.riskofbias.info/welcome/home |
+| NRS-M02-083 | Confidence in qualitative synthesis | https://www.cerqual.org/what-is-the-grade-cerqual-approach2/ |
+| NRS-M02-084 | Network meta-analysis | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-11 |
+| NRS-M02-085 | Between-study variance | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10 |
+| NRS-M02-086 | I-squared statistic | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10 |
+| NRS-M02-087 | PubMed title/abstract field | https://pubmed.ncbi.nlm.nih.gov/help/ |
+| NRS-M02-088 | Search truncation | https://pubmed.ncbi.nlm.nih.gov/help/ |
+| NRS-M02-089 | CERQual relevance | https://www.cerqual.org/glossary-of-grade-cerqual-terminology/ |
+| NRS-M02-090 | CERQual adequacy | https://www.cerqual.org/glossary-of-grade-cerqual-terminology/ |
+| NRS-M02-091 | CERQual coherence | https://www.cerqual.org/glossary-of-grade-cerqual-terminology/ |
+| NRS-M02-092 | Missing evidence and selective reporting | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13 |
+| NRS-M02-093 | Indirect-comparison transitivity | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-11 |
+| NRS-M02-094 | Network coherence | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-11 |
+| NRS-M02-095 | Treatment ranking uncertainty | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-11 |
+| NRS-M02-096 | Free text and indexing | https://pubmed.ncbi.nlm.nih.gov/help/ |
+| NRS-M02-097 | I-squared calculation | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10 |
+| NRS-M02-098 | Indirect risk ratio | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-11 |
+| NRS-M02-099 | Shared comparator unit-of-analysis | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10 |
+| NRS-M02-100 | Random-effects weight calculation | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10 |
