@@ -13,6 +13,10 @@ Pinned main: 2429e4feee090fa4a531bf9fefc4b7463eb1261e. Existing source checkpoin
 - Video search: previous five-provider register retained, PW and Utkarsh topic-level leads verified in prior checkpoint, fresh five-provider search attempted. No exact item video claims added. NPrep/Adda247/Vijay exact coverage not verified. Keep gaps explicit.
 - Release holds: independent clinical assessment of all 120, repository-wide semantic comparison including drafts/PRs (especially renal, endocrine, pharmacology, foundations and prior source-bank learning objectives), exam depth and video mapping, full latest-base candidate build and existing required CI, safe merge and exact production readback. A local remote query failed due to certificate validation, so complete current-tree build not performed. No claim of clinical independence or release eligibility. No live count credit. PR232 already merged independently, all five automations and learner history untouched.
 
+## Additional cross-bank review — second pass
+
+Local checkout `786188849459ad116c6d2e1af6b8a8ead1904217` contains 23,593 matched question headings under MCQ/mock/PYQ directories. Exact punctuation-normalized matching found zero matches with the initial assembled 120, but targeted lexical and learning-objective review uncovered four confirmed semantic overlaps among new candidates: Q074 with Renal Hyperkalemia Q27, Q083 with Renal Hyperkalemia Q26, Q087 with Endocrine 10C Q11, Q112 with Renal Metabolic Acidosis Q9. Replaced all four same-ID/same-difficulty/same-answer-letter positions in this revision. Old versions remain in Git history. Newly identified priority review holds on preserved Q019 (Renal Hyperkalemia Q11 EDTA interference), Q030 (Biochemistry Acid-Base Diagnostic Biochemistry Q12 loop diuretic urinary chloride), Q044 (Renal 14D urinary diversion Q14), Q048 (Renal 16D sodium phosphate bowel-cleansing Q19), and Q062 (Renal 11D phosphate-free CRRT bank) must be adjudicated or replaced before publication. Other overlapping tasks may exist. These five slots remain conditional rather than scored. Stale checkout cannot stand in for latest-main corpus. No claim of global semantic clearance. Production baseline push run 51826605547 build/deploy/verify succeeded separately, not for this candidate.
+
 ## Questions
 
 ## Practice block 1 — Questions 1–20
@@ -2136,30 +2140,30 @@ Pinned main: 2429e4feee090fa4a531bf9fefc4b7463eb1261e. Existing source checkpoin
 
 </details>
 
-### Q074. An adult with heart failure receives prescribed sodium zirconium cyclosilicate. Which product-specific factor supports surveillance for edema?
+### Q074. A medication review finds a prescribed two-tablet daily amount of a specific 650 mg sodium bicarbonate tablet. The label states 178 mg elemental sodium per tablet. What sodium amount should be included in the daily medication sodium inventory?
 
-**Candidate ID:** FEA-M01-074 | **Difficulty:** Medium | **Priority:** High | **Topic:** Potassium binder sodium burden | **Provenance:** Original mock candidate
+**Candidate ID:** FEA-M01-074 | **Difficulty:** Medium | **Priority:** High | **Topic:** Oral bicarbonate sodium accounting | **Provenance:** Original mock candidate
 
-- **A.** The drug contains sodium and its label advises edema monitoring in susceptible patients
-- **B.** Every gram is absorbed as elemental potassium
-- **C.** The drug invariably eliminates all sodium through kidneys
-- **D.** The drug directly causes permanent plasma albumin loss
+- **A.** 356 mg
+- **B.** 178 mg
+- **C.** 650 mg
+- **D.** 1,300 mg
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. The drug contains sodium and its label advises edema monitoring in susceptible patients**
+**Correct answer: A. 356 mg**
 
-**A. Correct:** Product mein sodium content hai aur label fluid overload risk wale patients mein edema monitoring advise karta hai. Sodium absorption ka extent fixed nahi hai. Nurse weight, edema aur clinical plan review kare.
+**A. Correct:** Label ke mutabik har tablet mein 178 mg sodium hai. Do tablets ka sodium contribution 178 × 2 = 356 mg hota hai. Yeh arithmetic medication review ke liye hai, dose change ka instruction nahi.
 
-**B. Incorrect:** Yeh gastrointestinal potassium binder hai. Isko elemental potassium supplement ya completely absorbed potassium source nahi samajhna chahiye.
+**B. Incorrect:** 178 mg sirf ek tablet ka sodium content hai. Do tablets ki planned intake estimate karne par isko double karna zaroori hai.
 
-**C. Incorrect:** Drug se total sodium excretion guarantee nahi hoti. Heart failure mein sodium aur fluid status individually review kiye jaate hain.
+**C. Incorrect:** 650 mg poore sodium bicarbonate compound ka mass hai, elemental sodium ka mass nahi hai. Dono measurements ko mix nahi karna chahiye.
 
-**D. Incorrect:** Irreversible albumin loss is label warning ka mechanism nahi hai. Edema concern sodium content aur patient susceptibility se related hai.
+**D. Incorrect:** 1,300 mg do tablets ke sodium bicarbonate compound ka total mass hai. Elemental sodium specifically label se calculate hota hai.
 
-**Exam clue:** Potassium binder ka sodium burden bhi monitor karo.
+**Exam clue:** Compound mass aur elemental sodium alag quantities hain.
 
-**Clinical reference:** https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7f7ed64d-8480-4143-a207-29c24a0b9363 (indexed source text reviewed; exact question independently authored)
+**Clinical reference:** https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e206c240-55c2-2d00-e053-2a95a90a1779&type=display (indexed source text reviewed; independently authored item)
 
 **Video evidence:** Exact question-level coverage pending.
 
@@ -2399,30 +2403,30 @@ Pinned main: 2429e4feee090fa4a531bf9fefc4b7463eb1261e. Existing source checkpoin
 
 </details>
 
-### Q083. An adult on prescribed patiromer has improving potassium but newly low serum magnesium. Which medication-specific concern should the nurse communicate?
+### Q083. After a transurethral procedure using 1.5% glycine irrigant, a patient has suspected systemic irrigant absorption and develops confusion with unexpectedly elevated ammonia. Which product-specific concern should the nurse communicate urgently?
 
-**Candidate ID:** FEA-M01-083 | **Difficulty:** Medium | **Priority:** High | **Topic:** Patiromer magnesium | **Provenance:** Original mock candidate
+**Candidate ID:** FEA-M01-083 | **Difficulty:** Medium | **Priority:** High | **Topic:** Glycine irrigant systemic absorption | **Provenance:** Original mock candidate
 
-- **A.** Patiromer causes only high magnesium
-- **B.** Normal potassium eliminates magnesium monitoring
-- **C.** Patiromer can bind magnesium in the colon and requires magnesium monitoring
-- **D.** Low magnesium proves the drug was a potassium supplement
+- **A.** The irrigant can only cause glucose depletion
+- **B.** Elevated ammonia excludes irrigant absorption
+- **C.** Glycine absorption can contribute to hyperammonemia and encephalopathy
+- **D.** All glycine is permanently retained as extracellular sodium
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Patiromer can bind magnesium in the colon and requires magnesium monitoring**
+**Correct answer: C. Glycine absorption can contribute to hyperammonemia and encephalopathy**
 
-**A. Incorrect:** Product warning hypomagnesemia ke baare mein hai. Low magnesium ko drug se unrelated declare karna sahi nahi hai.
+**A. Incorrect:** Glycine irrigant absorption se multiple fluid aur metabolic effects ho sakte hain. Sirf glucose depletion ka mechanism label describe nahi karta.
 
-**B. Incorrect:** Potassium control aur magnesium balance separate safety outcomes hain. Ek normal hone par doosra test automatically stop nahi hota.
+**B. Incorrect:** Hyperammonemia suspected glycine absorption ke saath possible finding hai. Isliye elevated ammonia se absorption rule out nahi karte.
 
-**C. Correct:** Patiromer gastrointestinal potassium binder hai jo colon mein magnesium bhi bind kar sakta hai. Label magnesium monitoring recommend karta hai. Nurse trend report kare, supplementation ya drug adjustment clinician decide kare.
+**C. Correct:** Product labeling systemic glycine irrigant absorption ke consequences mein hyperammonemia aur encephalopathy describe karta hai. Nurse confusion, electrolyte aur ammonia trend urgently team ko report kare aur other causes bhi evaluate hon.
 
-**D. Incorrect:** Low magnesium se medication identity prove nahi hoti. Drug record aur actual product verify karke adverse effect evaluate karo.
+**D. Incorrect:** Glycine sodium ion nahi hai. Isko extracellular sodium ke roop mein permanently retain hone ka mechanism galat hai.
 
-**Exam clue:** Patiromer mein magnesium bhi monitor karo.
+**Exam clue:** Glycine irrigant absorption mein ammonia-related neurological signs bhi possible hain.
 
-**Clinical reference:** https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=bf002984-d6c9-46df-aecb-a07733f763c1&type=display (indexed source text reviewed; exact question independently authored)
+**Clinical reference:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c10a4657-cf64-4a71-a247-363dd58993bc (indexed source text reviewed; independently authored item)
 
 **Video evidence:** Exact question-level coverage pending.
 
@@ -2515,30 +2519,30 @@ Pinned main: 2429e4feee090fa4a531bf9fefc4b7463eb1261e. Existing source checkpoin
 
 </details>
 
-### Q087. An adult with confirmed hypoparathyroidism and preserved renal function develops high serum phosphate. Which mechanism explains this finding?
+### Q087. During a prescribed mannitol course, an adult's renal clearance worsens and fluid accumulation develops despite the expected osmotic diuretic action. Which mechanism explains this paradox?
 
-**Candidate ID:** FEA-M01-087 | **Difficulty:** Medium | **Priority:** High | **Topic:** PTH-related phosphate retention | **Provenance:** Original mock candidate
+**Candidate ID:** FEA-M01-087 | **Difficulty:** Medium | **Priority:** High | **Topic:** Mannitol renal accumulation | **Provenance:** Original mock candidate
 
-- **A.** Increased PTH-driven urinary phosphate excretion
-- **B.** Reduced phosphate reabsorption from increased PTH
-- **C.** Inevitable laboratory error when calcium is low
-- **D.** Reduced renal phosphate excretion due to diminished PTH effect
+- **A.** Mannitol invariably increases urine output even with failed filtration
+- **B.** Accumulated mannitol directly removes all intravascular water
+- **C.** Kidneys convert mannitol entirely into sodium chloride
+- **D.** Insufficient renal elimination permits mannitol accumulation and increases hypervolemia risk
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Reduced renal phosphate excretion due to diminished PTH effect**
+**Correct answer: D. Insufficient renal elimination permits mannitol accumulation and increases hypervolemia risk**
 
-**A. Incorrect:** PTH renal phosphate excretion promote karta hai. Deficiency mein increased PTH-driven loss expected nahi hai.
+**A. Incorrect:** Osmotic diuretic action adequate renal filtration aur excretion par depend karta hai. Renal deterioration ke saath urine output guaranteed nahi hota.
 
-**B. Incorrect:** Increased PTH renal phosphate reabsorption reduce karta hai. Is patient mein hormone deficiency hai, excess activity nahi.
+**B. Incorrect:** Accumulated mannitol extracellular osmotic load badha sakta hai. Sab intravascular water remove hona expected nahi aur fluid retention possible hai.
 
-**C. Incorrect:** Low calcium aur high phosphate real physiological combination ho sakte hain. Lab error bina evidence assume nahi karte.
+**C. Incorrect:** Mannitol ek sugar alcohol hai. Kidney isko entirely sodium chloride mein convert nahi karti.
 
-**D. Correct:** PTH normally phosphate excretion promote karta hai. Deficient PTH effect mein renal phosphate retention ho sakti hai even with preserved filtration. Calcium, phosphate aur PTH ko saath interpret kare.
+**D. Correct:** Label insufficient renal excretion se mannitol accumulation aur hypervolemia risk describe karta hai. Nurse worsening renal function, respiratory signs aur fluid balance urgently report kare aur treatment continuation clinician review kare.
 
-**Exam clue:** PTH deficiency mein phosphate retention ho sakti hai.
+**Exam clue:** Mannitol ka osmotic action adequate elimination par depend karta hai.
 
-**Clinical reference:** https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperphosphatemia?media=full (indexed source text reviewed; exact question independently authored)
+**Clinical reference:** https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e2444db1-9dfe-451f-a33c-9b00786464d2 (indexed source text reviewed; independently authored item)
 
 **Video evidence:** Exact question-level coverage pending.
 
@@ -3230,30 +3234,30 @@ Pinned main: 2429e4feee090fa4a531bf9fefc4b7463eb1261e. Existing source checkpoin
 
 </details>
 
-### Q112. An adult with suspected acid-base disturbance has Na 142, chloride 98 and bicarbonate 20 mmol/L, and PaCO2 38 mmHg. Use normal anion gap 12 and normal bicarbonate 24 mmol/L. Winter's formula gives 38 ± 2 mmHg. Which interpretation follows from calculating the delta gap?
+### Q112. Two adults have similar markedly elevated serum sodium and no other established neurological disorder. One has a documented rapid rise and prominent neurological symptoms, whereas the other has had sustained hypernatremia for several days and comparatively fewer symptoms. Which cellular adaptation best explains the difference and why the chronic patient's apparently milder symptoms should not determine the correction plan?
 
-**Candidate ID:** FEA-M01-112 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Delta-gap analysis | **Provenance:** Original mock candidate
+**Candidate ID:** FEA-M01-112 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Chronic hypernatremia cerebral adaptation | **Provenance:** Original mock candidate
 
-- **A.** Normal anion gap and isolated respiratory acidosis
-- **B.** High anion gap with inappropriate respiratory alkalosis only
-- **C.** High anion gap with additional normal-gap metabolic acidosis
-- **D.** High anion gap metabolic acidosis with evidence of concurrent metabolic alkalosis
+- **A.** Chronic hypernatremia permanently closes all cerebral water channels
+- **B.** Chronic hypernatremia eliminates the osmotic gradient by exporting all brain sodium
+- **C.** Chronic hypernatremia prevents all water movement and makes rapid correction universally safe
+- **D.** Chronic exposure promotes accumulation of intracellular organic osmolytes, blunting cell shrinkage without eliminating correction-related osmotic risk
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. High anion gap metabolic acidosis with evidence of concurrent metabolic alkalosis**
+**Correct answer: D. Chronic exposure promotes accumulation of intracellular organic osmolytes, blunting cell shrinkage without eliminating correction-related osmotic risk**
 
-**A. Incorrect:** Anion gap 142 − (98 + 20) = 24 hai, jo normal 12 se elevated hai. Normal gap aur isolated respiratory acidosis correct conclusion nahi.
+**A. Incorrect:** Brain water movement permanently stop nahi hota. Osmotic balance cell adaptation se change ho sakta hai, lekin all water channels close hona described mechanism nahi hai.
 
-**B. Incorrect:** Actual PaCO2 38 expected 36–40 range ke andar hai. Inappropriate respiratory alkalosis ka calculation evidence nahi milta.
+**B. Incorrect:** Brain cells apna osmotic content adjust karte hain. All brain sodium export hona ya osmotic gradient universally disappear hona explanation nahi hai.
 
-**C. Incorrect:** Delta gap 24 − 12 = 12 hai. Measured bicarbonate mein add karne par 32 milta hai, normal 24 se higher. Additional normal-gap acidosis corrected bicarbonate ko lower taraf le jaati, higher nahi.
+**C. Incorrect:** Chronic adaptation symptoms ko comparatively reduce kar sakti hai, lekin water movement ab bhi possible hai. Apparently mild symptoms rapid correction ko automatically safe nahi banate.
 
-**D. Correct:** Anion gap 24 aur delta gap 12 hai. Corrected bicarbonate 20 + 12 = 32 mmol/L hai, jo stated normal se elevated hai. Yeh concurrent metabolic alkalosis suggest karta hai, jabki PaCO2 expected range mein hai. Clinical team albumin, lab methods aur context ke saath findings confirm kare.
+**D. Correct:** Chronic hypernatremia mein CNS cells osmotically active substances accumulate kar sakte hain, jisse intracellular osmolality badhti hai aur water loss se shrinkage partially reduce hoti hai. Yeh adaptation correction ke dauran important hai. Correction plan documented duration, serial sodium aur clinical assessment par clinician set kare.
 
-**Exam clue:** Delta gap se second metabolic process screen karo.
+**Exam clue:** Chronic osmolyte adaptation symptoms kam kar sakti hai, risk ko eliminate nahi karti.
 
-**Clinical reference:** https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders?autoredirectid=37399&media=print.html (indexed source text reviewed; exact question independently authored)
+**Clinical reference:** https://www.merckmanuals.com/en-ca/professional/nephrology/electrolyte-disorders/hypernatremia (indexed source text reviewed; independently authored item)
 
 **Video evidence:** Exact question-level coverage pending.
 
