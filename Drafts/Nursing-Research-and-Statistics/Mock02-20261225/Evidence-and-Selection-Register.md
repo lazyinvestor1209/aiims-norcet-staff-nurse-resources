@@ -66,3 +66,32 @@ FDA clinical research phases (different objectives for phases 1 through 4) and I
 | NRS-M02-038 | Risk escalation and prevention | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=37 |
 | NRS-M02-039 | Emergency unblinding | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=29 |
 | NRS-M02-040 | Audit-trail and post-unblinding data | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=51 |
+
+## Part 03 — 20 candidates
+
+NIST statistical distributions, R statistical-model documentation, Cochrane effect measures, National Academies missing-data report, original survival/competing-risk method studies. Current chapter exact stems/options/explanations reviewed for distributions, regression, missingness, survival methods; prior Kaplan–Meier step, right censoring, odds ratio computation, complete-case bias and simple cumulative incidence items have distinct objectives. Broad headings showed two crude cumulative incidence calculations and missing-chart compliance item in nursing management; neither assesses competing-risk incidence or conditional MAR, etc. New calculations independently recomputed (binomial .4096, Poisson .1353, OR .60, RMST 1.3 months). No normalized exact overlap found. Final semantic check against current main still mandatory.
+
+8 Easy / 8 Medium / 4 Difficult, 5 keys each, 80 option-specific reasons, signature db5e7ebd-20.
+
+| ID | Learning objective | Evidence |
+| --- | --- | --- |
+| NRS-M02-041 | Binomial distribution | https://itl.nist.gov/div898/handbook/eda/section3/eda366i.htm |
+| NRS-M02-042 | Poisson distribution | https://www.itl.nist.gov/div898/handbook/eda/section3/eda366j.htm |
+| NRS-M02-043 | Binary logistic regression | https://stat.ethz.ch/R-manual/R-devel/library/stats/html/family.html |
+| NRS-M02-044 | Log-rank test | https://pmc.ncbi.nlm.nih.gov/articles/PMC2654314/ |
+| NRS-M02-045 | Missing completely at random | https://www.nationalacademies.org/read/12955/chapter/6 |
+| NRS-M02-046 | Multiple imputation | https://www.nationalacademies.org/read/12955/chapter/6 |
+| NRS-M02-047 | Restricted mean survival time | https://pmc.ncbi.nlm.nih.gov/articles/PMC3922847/ |
+| NRS-M02-048 | Competing event | https://pmc.ncbi.nlm.nih.gov/articles/PMC2654314/ |
+| NRS-M02-049 | Poisson rate offset | https://stat.ethz.ch/R-manual/R-devel/library/stats/html/glm.html |
+| NRS-M02-050 | Count overdispersion | https://stat.ethz.ch/R-manual/R-devel/library/stats/html/family.html |
+| NRS-M02-051 | Hazard ratio interpretation | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06 |
+| NRS-M02-052 | Proportional hazards | https://pmc.ncbi.nlm.nih.gov/articles/PMC3922847/ |
+| NRS-M02-053 | Competing-risk probability | https://pmc.ncbi.nlm.nih.gov/articles/PMC3130669/ |
+| NRS-M02-054 | Missing at random | https://www.nationalacademies.org/read/12955/chapter/6 |
+| NRS-M02-055 | Missing-data sensitivity analysis | https://www.nationalacademies.org/read/12955/chapter/7 |
+| NRS-M02-056 | Uncertainty in imputed estimates | https://www.nationalacademies.org/read/12955/chapter/6 |
+| NRS-M02-057 | Binomial exact probability | https://itl.nist.gov/div898/handbook/eda/section3/eda366i.htm |
+| NRS-M02-058 | Poisson zero-event probability | https://www.itl.nist.gov/div898/handbook/eda/section3/eda366j.htm |
+| NRS-M02-059 | Logistic coefficient to odds ratio | https://stat.ethz.ch/R-manual/R-devel/library/stats/html/family.html |
+| NRS-M02-060 | Restricted mean survival difference | https://pmc.ncbi.nlm.nih.gov/articles/PMC3922847/ |
