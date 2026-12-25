@@ -1,6 +1,6 @@
 # Nursing Foundations — Fundamentals of Nursing
 
-**Topic-wise practice and five chapter-only mocks are study-ready, not yet studied.** Full detailed theory notes and exhaustive official PYQ authentication remain pending.
+**Topic-wise practice and five active chapter-only mocks are study-ready, not yet studied. Mock 1 v2 is original-exclusive and four remaining legacy mocks await history-safe replacement.** Full detailed theory notes and exhaustive official PYQ authentication remain pending.
 
 ## Study resources
 
@@ -14,7 +14,7 @@
 
 ### Full chapter mocks
 
-- [Five 120-question tests](Mock-Tests/Nursing-Foundations-Mock-Test-Plan.md)
+- [Five active 120-question tests, with original-exclusive Mock 1 v2](Mock-Tests/Nursing-Foundations-Mock-Test-Plan.md)
 
 ### Previous Year Questions
 
@@ -24,7 +24,7 @@
 
 - [Teaching and MCQ video guide](Concepts/Nursing-Foundations-Video-and-Research-Guide.md)
 
-577 Medium and 773 Difficult editorial labels. English stems and options with hidden conversational Hinglish explanations. All five mocks compile the same 600 bank questions exactly once by stem. Four earlier starter questions remain separately preserved. Clinical guidance follows the current authorized local protocol. Previous exam material is reported practice, not an authenticated official key.
+577 Medium and 773 Difficult editorial labels for the previously documented topic-wise allocation. Older banks contain explanations pending the requested plain-English retrofit. Mock 1 v2 contains 48 Easy, 48 Medium and 24 Difficult new original questions with four plain-English explanations each. The original five compiled versions reused 600 bank stems, and Mocks 2–5 still use retained source-bank questions. Mock 1’s historical bytes and attempt records remain available. Four earlier starter questions remain separately preserved. Clinical guidance follows the current authorized local protocol. Previous exam material is reported practice, not an authenticated official key.
 
 - [Full syllabus index](../NORCET-Full-Chapter-Index.md)
 - [Repository home](../../README.md)
@@ -32,7 +32,7 @@
 
 ## Revised individual-topic progress
 
-[Individual-topic audit](Concepts/Individual-Topic-Coverage-Audit.md) · [Nursing process and care planning](Concepts/01A-Nursing-Process-and-Care-Planning.md) · [Clinical judgment](Concepts/01B-Clinical-Judgment-and-Reasoning.md). Two initial individual allocations of 30 each. Five legacy compiled practice tests are preserved. Ten new original-only chapter mocks remain the distinct target, with full semantic audit pending. Ab Group 09A ka allocation poora hua hai. Group 09B bhi publish ho gaya hai. Group 09C bhi publish ho gaya hai. Group 09D bhi publish ho gaya hai. Agla topic Group10 mobility, positioning aur body mechanics hai.
+[Individual-topic audit](Concepts/Individual-Topic-Coverage-Audit.md) · [Nursing process and care planning](Concepts/01A-Nursing-Process-and-Care-Planning.md) · [Clinical judgment](Concepts/01B-Clinical-Judgment-and-Reasoning.md). Two initial individual allocations of 30 each. Five legacy compiled practice tests are preserved. Mock 1 v2 is the first original-exclusive replacement. The four remaining active legacy tests require history-safe replacement, with additional original-exclusive mocks to reach high-priority coverage goals. Group 09A allocation is complete, and Groups 09B, 09C and 09D are published. The next individual-topic allocation is Group 10, mobility, positioning and body mechanics.
 
 
 [Communication](Concepts/02A-Therapeutic-Communication.md) · [Documentation](Concepts/02B-Nursing-Documentation-and-Records.md) · [Handover](Concepts/02C-Clinical-Handover-and-Team-Communication.md). Group 02 three allocations of 30 each. Total five individual allocations met at initial numerical target.
