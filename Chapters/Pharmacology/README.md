@@ -8,7 +8,7 @@ Study expansion in progress; availability does not imply learner completion or f
 
 - **Concepts and topic coverage** — [Topic map](Concepts/Pharmacology-Topic-Coverage-Map.md)
 - **Topic-wise original questions** — [4 starter MCQs](MCQs/Pharmacology-Topic-Wise-Starter-MCQs.md)
-- **Chapter-only mocks** — [Mock plan](Mock-Tests/Pharmacology-Mock-Test-Plan.md)
+- **Chapter-only mocks** — [Mock plan](Mock-Tests/Pharmacology-Mock-Test-Plan.md) · [Mock 01 (120)](Mock-Tests/Pharmacology-Mock-01-120-Questions.md) · [Mock 02 (120)](Mock-Tests/Pharmacology-Mock-02-120-Questions.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Pharmacology-Past-Paper-Research-Register.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
