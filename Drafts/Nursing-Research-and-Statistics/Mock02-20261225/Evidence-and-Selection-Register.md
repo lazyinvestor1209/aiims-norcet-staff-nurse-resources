@@ -37,3 +37,32 @@ Topic research: Cochrane Handbook chapter 23/25, Cochrane EPOC study design and 
 ## Second-pass semantic review after draft staging
 
 Q003 is not eligible for publication: existing active exact chapter file 01-Research-Process-and-Study-Designs-20-MCQs.md contains the same ITS identification objective, missed by stem-only screening because it names ITS in the answer option. Preserve original draft bytes; select only NRS-M02-003-R1 (instrumental-variable relevance, https://pmc.ncbi.nlm.nih.gov/articles/PMC4201653/). Q010 tests distinct level vs slope interpretation. Selected pool remains 20, 8E/8M/4D; five of each key. Continue comparing stem AND answer/learning objective against exact files, not only headings.
+
+## Part 02 — 20 candidates
+
+FDA clinical research phases (different objectives for phases 1 through 4) and ICH E6(R3) consolidated 2026 guideline. Compared existing chapter exact stems, option answers and explanations for trial phases, trial documentation, delegation, quality, source records, emergency changes/unblinding and ongoing consent. Prior missed assessment documentation, ethics principles, adverse event escalation and data duplicate records are different objectives; new emergency deviation concerns protection from immediate hazard, not simply recording an unintended deviation. No exact match in broad heading proxy. No clinical/legal jurisdiction-specific regulatory deadlines assumed. Review analogue objectives across active and draft files again before final selection.
+
+8 Easy / 8 Medium / 4 Difficult, A/B/C/D five each, 80 option rationales, signature d74865da-20.
+
+| ID | Learning objective | Evidence |
+| --- | --- | --- |
+| NRS-M02-021 | Phase 1 | https://www.fda.gov/patients/drug-development-process/step-3-clinical-research |
+| NRS-M02-022 | Phase 2 | https://www.fda.gov/patients/drug-development-process/step-3-clinical-research |
+| NRS-M02-023 | Phase 3 | https://www.fda.gov/patients/drug-development-process/step-3-clinical-research |
+| NRS-M02-024 | Phase 4 | https://www.fda.gov/patients/drug-development-process/step-3-clinical-research |
+| NRS-M02-025 | Case report form | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=92 |
+| NRS-M02-026 | Certified copy | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=92 |
+| NRS-M02-027 | Investigator's brochure | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=45 |
+| NRS-M02-028 | Clinical study report | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=92 |
+| NRS-M02-029 | Source-record corrections | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=29 |
+| NRS-M02-030 | Source and CRF verification | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=29 |
+| NRS-M02-031 | Delegation and oversight | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=20 |
+| NRS-M02-032 | Investigator independence of audit | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=37 |
+| NRS-M02-033 | Emergency protocol deviation | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=21 |
+| NRS-M02-034 | Consent updates | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=24 |
+| NRS-M02-035 | Quality tolerance limits | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=36 |
+| NRS-M02-036 | Proportionate monitoring | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=39 |
+| NRS-M02-037 | Risk evaluation and detectability | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=36 |
+| NRS-M02-038 | Risk escalation and prevention | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=37 |
+| NRS-M02-039 | Emergency unblinding | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=29 |
+| NRS-M02-040 | Audit-trail and post-unblinding data | https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf#page=51 |
