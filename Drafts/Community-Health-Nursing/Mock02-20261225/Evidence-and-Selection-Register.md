@@ -88,3 +88,32 @@ Official Kayakalp 2024 guideline and NHSRC programme page, NHM MusQan official s
 | CHN-M02-058 | Kayakalp competing prerequisites | https://nhm.gov.in/pdf/2024/Kayakalp_Guidelines_2024.pdf#page=25 |
 | CHN-M02-059 | MusQan department score interpretation | https://nhm.gov.in/index1.php?lang=1&level=0&lid=764&linkid=496 |
 | CHN-M02-060 | MusQan facility scope comparison | https://www.nhm.gov.in/index4.php?lang=1&level=0&lid=764&linkid=496 |
+
+## Part 04 — 20 original epidemiology and surveillance candidates
+
+WHO EWAR indicator/event surveillance guidance, CDC surveillance evaluation and field epidemiology epidemic curves, WHO/CDC syndromic surveillance, infectious disease epidemiological methodology and Ontario public health immunity threshold model. Existing IPC outbreak investigation and Community epidemiology/IDSP chapters checked, including exact source options/explanations for existing point-source and propagated curves, sentinel/active/passive surveillance, incubation interval, outbreak case definitions, attack proportions, case fatality, incidence and timeliness. New objectives: structured versus signal/syndrome inputs, continuing/intermittent patterns, surveillance system attributes and system sensitivity/positive predictive value separate from clinical diagnostic testing, R₀/Rt/latent/serial/generation distinctions, homogeneous model calculations. Arithmetic verified 75%, 75%, 0.75 and ~88.9%. No exact normalized overlap. Formula-based items explicitly hypothetical with assumptions, not individual vaccine advice. Final semantic audit pending.
+
+8E/8M/4D, five keys each, 80 reasons, signature b9ac4cb6-20.
+
+| ID | Objective | Source |
+| --- | --- | --- |
+| CHN-M02-061 | Indicator-based surveillance | https://iris.who.int/bitstream/handle/10665/365730/9789240063587-eng.pdf?sequence=1#page=12 |
+| CHN-M02-062 | Event-based surveillance | https://iris.who.int/bitstream/handle/10665/365730/9789240063587-eng.pdf?sequence=1#page=12 |
+| CHN-M02-063 | Syndromic surveillance | https://www.cdc.gov/nerd-academy/about/glossary.html |
+| CHN-M02-064 | Basic reproduction number | https://pmc.ncbi.nlm.nih.gov/articles/PMC7151909/ |
+| CHN-M02-065 | Latent period | https://pmc.ncbi.nlm.nih.gov/articles/PMC7151909/ |
+| CHN-M02-066 | Clinical serial interval | https://nccid.ca/publications/review-of-terms-used-in-modelling-influenza-infection/ |
+| CHN-M02-067 | Generation interval | https://nccid.ca/publications/review-of-terms-used-in-modelling-influenza-infection/ |
+| CHN-M02-068 | Continuing common-source curve | https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson6/section2a.html |
+| CHN-M02-069 | Intermittent common-source curve | https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson6/section2a.html |
+| CHN-M02-070 | Surveillance flexibility | https://www.cdc.gov/MMWR/preview/MMWRhtml/rr5013a1.htm |
+| CHN-M02-071 | Surveillance stability | https://www.cdc.gov/MMWR/preview/MMWRhtml/rr5013a1.htm |
+| CHN-M02-072 | Surveillance acceptability | https://www.cdc.gov/MMWR/preview/MMWRhtml/rr5013a1.htm |
+| CHN-M02-073 | Surveillance representativeness | https://www.cdc.gov/MMWR/preview/MMWRhtml/rr5013a1.htm |
+| CHN-M02-074 | Surveillance simplicity | https://www.cdc.gov/MMWR/preview/MMWRhtml/rr5013a1.htm |
+| CHN-M02-075 | Infectiousness before symptoms | https://pmc.ncbi.nlm.nih.gov/articles/PMC7151909/ |
+| CHN-M02-076 | Effective reproduction number interpretation | https://pmc.ncbi.nlm.nih.gov/articles/PMC7151909/ |
+| CHN-M02-077 | Surveillance sensitivity | https://www.cdc.gov/MMWR/preview/MMWRhtml/rr5013a1.htm |
+| CHN-M02-078 | Predictive value positive of surveillance | https://www.cdc.gov/MMWR/preview/MMWRhtml/rr5013a1.htm |
+| CHN-M02-079 | Effective reproduction number calculation | https://pmc.ncbi.nlm.nih.gov/articles/PMC7151909/ |
+| CHN-M02-080 | Theoretical immunisation threshold | https://www.publichealthontario.ca/-/media/Documents/nCoV/Vaccines/2022/02/considerations-population-immunity-endemicity.pdf#page=6 |
