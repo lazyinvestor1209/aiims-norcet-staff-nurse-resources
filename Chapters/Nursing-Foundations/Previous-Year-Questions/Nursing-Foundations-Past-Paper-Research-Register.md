@@ -33,3 +33,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 ## New question-level expansion
 [34 source-linked reported question adaptations](Nursing-Foundations-Previous-Year-Questions-Index.md). Evidence includes numbered HPSSC transcriptions, NPrep and NextNurse indexed reported questions and a provisional HPRCA 2026 question lead. Full official HPRCA key matching remains pending. [Himexam HPRCA archive](https://himexam.com/hprca-hamirpur-staff-nurse-post-code-25026-question-paper-held-on-04-05-may-2026/) · [HPRCA official final-key listing](https://hprca.hp.gov.in/homepage?id=2) · [Raman Academy](https://ramanacademy.in/hp-staff-nurse-previous-year-question-papers/) · [Monika's Nursing Academy](https://www.nursingacademyhp.com/download.php). [Video and research guide](../Concepts/Nursing-Foundations-Video-and-Research-Guide.md).
+
+
+## SCTIMST Nursing Officer–A, 8 January 2023
+
+[Open 2 independent source-based nursing practice adaptation(s)](SCTIMST-Nursing-Officer-A-2023-Source-Based-Practice.md). Official signed paper and published answer key have the same date. [Source](https://rect.sctimst.ac.in/showPdf/eyJpdiI6IjBkMEw5aGJSU0JiKytDdmVzbm9mMGc9PSIsInZhbHVlIjoicy9pVm9LRXNUUnRUSkd2Ym1XODRHTjJNOXVLYm10RDIzMTJpR0cvaFNkQkxwWFRNaGppTVBxbWFrcjBEdmk5UHVXdHRFRDFUQUNjTDEyNXVkZUhVcWd6QkpQMWk3L1FObnVaYUNrZ0RYZFBaU2tiTmhuREdlTmZzREIwWHZkbGRqMGtKbUZZTjdRZW9wRXZMeElma3VnPT0iLCJtYWMiOiJkOTcyMDJlY2JmMDg1NjFhMWQ4ZmMxMDhjMDk4NTJhZWMxYmI4MGNjYWI3MzcwZTk4ODUxOTE4NDBjMWQyOGYxIiwidGFnIjoiIn0%3D#page=16). No verbatim wording or claim of a separately verified post-objection final key. [Evidence and duplicate screening](../../../Drafts/PYQ-Research/SCTIMST-Nursing-Officer-A-2023-Dec25-Evidence.md).
