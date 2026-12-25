@@ -1,0 +1,57 @@
+/* GovtPrep umbrella UI. Namespaced so the nursing/SSC study engines keep their own styles. */
+.gp-switch,.gp-footer-links,.gp-portal { --gp-ink:#203632; --gp-muted:#526661; --gp-accent:#285e50; --gp-surface:#fbfaf7; --gp-line:#dbe2da; --gp-wash:#edf2eb; font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--gp-ink); }
+[data-theme="dark"] :is(.gp-switch,.gp-footer-links,.gp-portal){--gp-ink:#ecf0e9;--gp-muted:#b4c5bb;--gp-accent:#b4d7c0;--gp-surface:#212c28;--gp-line:#405049;--gp-wash:#304039}
+.gp-switch {background:var(--gp-surface);border-bottom:1px solid var(--gp-line)}
+.gp-switch-inner {max-width:1180px;margin:auto;padding:5px 20px;display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px}
+.gp-switch-name {font-weight:750;font-size:13px;letter-spacing:-.02em;color:var(--gp-muted);margin-right:auto;white-space:nowrap}
+.gp-switch .gp-link,.gp-footer-links .gp-link {text-decoration:none;color:var(--gp-muted);font-size:13px;font-weight:650;line-height:1.4;min-height:44px;display:inline-flex;align-items:center;padding:9px 12px;border:1px solid transparent;border-radius:8px}
+.gp-switch .gp-link:hover,.gp-footer-links .gp-link:hover{background:var(--gp-wash);color:var(--gp-ink)}
+.gp-switch .gp-link[data-current="true"]{background:var(--gp-wash);border-color:var(--gp-line);color:var(--gp-accent);font-weight:750}
+.gp-switch .gp-link:focus-visible,.gp-footer-links .gp-link:focus-visible,.gp-portal a:focus-visible{outline:3px solid #b77b31;outline-offset:3px}
+.gp-footer-links {background:var(--gp-surface);border-top:1px solid var(--gp-line)}
+.gp-footer-links > div{max-width:1180px;margin:auto;display:flex;align-items:center;flex-wrap:wrap;gap:2px;padding:9px 16px}
+.gp-footer-links .gp-link{padding:8px 10px;font-size:12px}
+.gp-portal {margin:0;background:#f6f6f0;min-height:100vh;line-height:1.6;font-size:16px}
+.gp-portal *{box-sizing:border-box}
+.gp-portal a{color:var(--gp-accent);font-weight:650;text-underline-offset:3px}
+.gp-portal .gp-header{background:#fbfaf7;border-bottom:1px solid var(--gp-line)}
+.gp-portal .gp-header-inner{max-width:1120px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.gp-portal .gp-brand{display:inline-flex;align-items:center;gap:11px;font-weight:780;font-size:23px;line-height:1.15;letter-spacing:-.055em;color:var(--gp-ink);text-decoration:none}
+.gp-portal .gp-brand-icon{display:grid;place-items:center;width:35px;height:35px;border-radius:9px;background:#285e50;color:white;font-size:19px;line-height:1}
+.gp-portal .gp-top-links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.gp-portal .gp-top-links a{font-size:14px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.gp-portal .gp-main{max-width:1120px;padding:60px 24px 70px;margin:auto}
+.gp-portal .gp-hero{max-width:790px;margin-bottom:37px}
+.gp-portal h1,.gp-portal h2,.gp-portal h3{font-family:inherit;color:var(--gp-ink);line-height:1.14;margin:0 0 12px;letter-spacing:-.035em}
+.gp-portal h1{font-size:clamp(35px,5.5vw,63px);font-weight:740}
+.gp-portal h2{font-size:clamp(23px,3vw,30px);font-weight:730}
+.gp-portal h3{font-size:20px;font-weight:720}
+.gp-portal p{margin:0 0 16px;color:var(--gp-muted)}
+.gp-portal .gp-hero p{font-size:18px;max-width:640px}
+.gp-portal .gp-label{font-size:12px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--gp-accent)}
+.gp-portal .gp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.gp-portal .gp-card{background:var(--gp-surface);border:1px solid var(--gp-line);border-radius:18px;padding:26px;display:flex;flex-direction:column;align-items:flex-start;min-width:0;box-shadow:0 10px 24px #213a2c07}
+.gp-portal .gp-card-head{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+.gp-portal .gp-card-head h2{margin:0}
+.gp-portal .gp-card-icon{display:grid;place-items:center;border:1px solid #d6e2d7;border-radius:12px;width:54px;height:54px;background:#e7eee6;color:#285e50;font-weight:750;font-size:21px;flex:none}
+.gp-portal .gp-card p{max-width:480px}
+.gp-portal .gp-list{padding:0;margin:0 0 20px;list-style:none;display:flex;flex-wrap:wrap;gap:7px 8px}
+.gp-portal .gp-list li{font-size:13px;color:#405b51;border:1px solid var(--gp-line);border-radius:6px;background:#f1f4ed;padding:5px 10px}
+.gp-portal .gp-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;align-items:center}
+.gp-portal .gp-button{display:inline-flex;align-items:center;justify-content:center;padding:12px 17px;min-height:46px;background:#285e50;color:white;text-decoration:none;border-radius:8px;font-size:14px;font-weight:700;border:1px solid #285e50}
+.gp-portal .gp-button:hover{background:#1e4d40}
+.gp-portal .gp-secondary{display:inline-flex;align-items:center;min-height:44px;padding:7px 5px;font-size:14px}
+.gp-portal .gp-future{margin-top:40px;padding:24px 0;border-top:1px solid var(--gp-line)}
+.gp-portal .gp-future p{max-width:700px}
+.gp-portal .gp-footnote{font-size:12px;color:var(--gp-muted);max-width:1120px;padding:0 24px 18px;margin:auto}
+.gp-portal .gp-doc{max-width:780px}
+.gp-portal .gp-doc h1{font-size:clamp(34px,5vw,50px);margin-bottom:18px}
+.gp-portal .gp-doc h2{font-size:23px;margin-top:29px}
+.gp-portal .gp-doc li{color:var(--gp-muted);margin-bottom:9px}
+.gp-portal .gp-doc .gp-note{border-left:3px solid #628276;background:var(--gp-wash);padding:14px 18px;border-radius:0 9px 9px 0;margin:18px 0}
+.gp-portal .gp-doc .gp-back{display:inline-block;margin-bottom:22px}
+@media(max-width:650px){
+ .gp-switch-inner{padding:4px 9px;gap:3px 4px}.gp-switch-name{flex-basis:100%;font-size:12px;padding-left:9px;margin:0}.gp-switch .gp-link{padding:9px;font-size:12.5px;min-height:44px}
+ .gp-portal .gp-main{padding:32px 16px 44px}.gp-portal .gp-grid{grid-template-columns:1fr;gap:14px}.gp-portal .gp-card{padding:20px}.gp-portal .gp-header-inner{padding:13px 16px}.gp-portal .gp-top-links{gap:10px}.gp-portal .gp-top-links a{font-size:12px}
+ .gp-footer-links >div{padding:5px 8px}
+}
