@@ -32,3 +32,5 @@ jobs:
         run: python website/build-site-data.py
       - name: Browser integration at desktop and mobile widths
         run: python website/browser-smoke.py
+      - name: Unified exam navigation and policy smoke
+        run: python checks/govtprep-family-smoke.py
