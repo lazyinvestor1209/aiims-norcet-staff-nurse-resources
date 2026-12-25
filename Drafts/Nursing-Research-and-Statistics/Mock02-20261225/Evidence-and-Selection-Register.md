@@ -33,3 +33,7 @@ Topic research: Cochrane Handbook chapter 23/25, Cochrane EPOC study design and 
 | NRS-M02-018 | Immortal time bias | https://pmc.ncbi.nlm.nih.gov/articles/PMC4832051/ |
 | NRS-M02-019 | Equivalence confidence interval | https://pubmed.ncbi.nlm.nih.gov/23268518/ |
 | NRS-M02-020 | Intracluster correlation design effect | https://cccrg.cochrane.org/sites/cccrg.cochrane.org/files/uploads/clusterrcts_revising_december_1st.pdf#page=2 |
+
+## Second-pass semantic review after draft staging
+
+Q003 is not eligible for publication: existing active exact chapter file 01-Research-Process-and-Study-Designs-20-MCQs.md contains the same ITS identification objective, missed by stem-only screening because it names ITS in the answer option. Preserve original draft bytes; select only NRS-M02-003-R1 (instrumental-variable relevance, https://pmc.ncbi.nlm.nih.gov/articles/PMC4201653/). Q010 tests distinct level vs slope interpretation. Selected pool remains 20, 8E/8M/4D; five of each key. Continue comparing stem AND answer/learning objective against exact files, not only headings.
