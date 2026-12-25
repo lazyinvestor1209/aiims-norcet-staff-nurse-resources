@@ -19,3 +19,9 @@ Scope8069870284 through15:54 UTC or explicit release. Current exact base a9d93cc
 
 ### Block 5 (Q081–100): cognitive disorders and diagnostic procedure safety
 20 original candidates, 8E/8M/4D, 5 keys each, 80 plain-English option rationales. NIA, NICE NG97, ASHA, ACR/RSNA RadiologyInfo, MedlinePlus, FDA and DailyMed refs verified. A proposed contrast reaction question overlapped Foundations Q14, so replaced it with urgent new bilateral leg weakness after myelography. Final exact and fuzzy screen: 0 hits against 47,925 repository headings and 80 candidates. No PYQ claim.
+
+### Block 6 (Q101–120): movement disorders, sleep-related movement and nursing safety
+20 original candidates, 8E/8M/4D; four English option rationales per item. NINDS condition resources, 2025 AASM and German RLS guideline, DailyMed label. Existing core Tourette criteria, CBIT, stimulant decisions, FND symptom genuineness, and RLS recognition were excluded; these test distinct skills. Exact/fuzzy screen against 47,925 headings and previous 100 candidates: no hits. No official PYQ claim.
+
+### Additional coaching topic research (blocks 4–6, 25 December 2026)
+Search leads only; no playback or question-level match verified. GDC Nursing Hydrocephalus NORCET class (https://www.youtube.com/watch?v=bfsW0HEuYno) covers VP shunts and broad hydrocephalus care; way2nursingofficer NORCET11 memory-based discussion (https://www.youtube.com/watch?v=_qsf4N6A7zI) includes anisocoria/raised ICP only, not an official source and not used for wording. Searches for dementia/myelography and movement disorders did not surface reliable item-level coaching matches. Clinical references remain the basis for every answer.
