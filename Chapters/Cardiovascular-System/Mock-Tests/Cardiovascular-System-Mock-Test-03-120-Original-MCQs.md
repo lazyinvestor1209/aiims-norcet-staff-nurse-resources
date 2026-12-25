@@ -20,20 +20,20 @@ Suggested time: 135 minutes
 - **C.** Surgical axillary access as the default
 - **D.** Transradial access
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Transradial access**
 
-- **A.** Galat: Femoral artery selected cases mein suitable ho sakti hai, but cited ACS default lowers bleeding with radial approach.
-- **B.** Galat: Brachial approach routine ACS preferred access recommendation nahi hai.
-- **C.** Galat: Axillary access specialized cases mein ho sakti hai, ACS PCI default strategy nahi.
-- **D.** Sahi: Radial artery se PCI karne par bleeding aur vascular complications kam ho sakte hain. Suitable case mein guideline radial approach prefer karti hai.
+- **A.** Incorrect: The femoral artery may be suitable in selected cases, but the guideline prefers the radial approach in suitable ACS cases because it reduces bleeding.
+- **B.** Incorrect: The brachial approach is not the routinely preferred access route in the ACS guideline.
+- **C.** Incorrect: The axillary artery may be used in special circumstances, but it is not the usual first choice for ACS PCI.
+- **D.** Correct: Using the radial artery for PCI can reduce bleeding and complications at the access site. The guideline prefers this approach when feasible.
 
 **Exam clue:** For ACS PCI, radial access is preferred when feasible.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -49,20 +49,20 @@ Suggested time: 135 minutes
 - **C.** Nitrates
 - **D.** Calcium supplements
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Statins**
 
-- **A.** Galat: Loop diuretic extra fluid remove karta hai, LDL-lowering strategy nahi hai.
-- **B.** Sahi: Statin LDL cholesterol kam karta hai aur future atherosclerotic events ka risk reduce karta hai. ACS ke baad high-intensity therapy recommended hai, tolerability assess hoti hai.
-- **C.** Galat: Nitrate angina symptoms kam kar sakta hai, plaque risk ke liye statin ka substitute nahi hai.
-- **D.** Galat: Calcium supplement lipid lowering ke liye indicated class nahi hai.
+- **A.** Incorrect: A loop diuretic removes excess fluid. It is not a treatment for lowering LDL cholesterol.
+- **B.** Correct: A statin lowers LDL cholesterol and reduces the risk of future events caused by plaque in the arteries. High-intensity treatment is recommended after ACS when tolerated.
+- **C.** Incorrect: Nitrates can relieve angina symptoms, but they cannot replace a statin for reducing plaque-related risk.
+- **D.** Incorrect: Calcium supplements are not medicines used to lower cholesterol.
 
 **Exam clue:** Secondary prevention includes intensive lipid lowering.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -78,20 +78,20 @@ Suggested time: 135 minutes
 - **C.** Inhibition of PCSK9-mediated LDL receptor degradation
 - **D.** Binding of bile acids within the intestinal lumen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Reduced intestinal cholesterol absorption**
 
-- **A.** Sahi: Ezetimibe intestinal cholesterol uptake reduce karta hai. Statin hepatic cholesterol synthesis par kaam karta hai, isliye combination additional LDL lowering de sakta hai.
-- **B.** Galat: HMG-CoA reductase inhibition statin mechanism hai, ezetimibe mechanism nahi.
-- **C.** Galat: PCSK9 inhibitors LDL receptor recycling improve karte hain. Ezetimibe intestinal absorption target karta hai.
-- **D.** Galat: Bile acid sequestrants bile acids bind karte hain, ezetimibe NPC1L1-mediated cholesterol uptake inhibit karta hai.
+- **A.** Correct: Ezetimibe reduces cholesterol uptake in the intestine. A statin reduces cholesterol production in the liver, so using both can further reduce LDL cholesterol.
+- **B.** Incorrect: HMG-CoA reductase inhibition is how statins work, not how ezetimibe works.
+- **C.** Incorrect: PCSK9 inhibitors help LDL receptors recycle and remove LDL from the blood. Ezetimibe targets absorption of cholesterol in the intestine.
+- **D.** Incorrect: Bile acid sequestrants bind bile acids. Ezetimibe instead blocks cholesterol uptake through the NPC1L1 transport protein.
 
 **Exam clue:** Ezetimibe lowers cholesterol absorption.
 
 **Academic references:** [DailyMed ezetimibe prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=55b18d8f-40e0-48ba-baf1-79a0d1bb2ee2).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -107,20 +107,20 @@ Suggested time: 135 minutes
 - **C.** Intravascular ultrasound
 - **D.** Transthoracic echocardiography
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Intravascular ultrasound**
 
-- **A.** Galat: Angiography lumen silhouette depict karti hai. IVUS vessel wall aur stent ko inside se image karta hai.
-- **B.** Galat: FFR coronary lesion ki pressure-based functional significance assess karta hai, direct stent image nahi.
-- **C.** Sahi: IVUS catheter ke through coronary vessel ke andar se image banata hai. Operator lesion aur stent expansion assess kar sakta hai.
-- **D.** Galat: TTE chamber function evaluate karta hai, coronary stent expansion ko direct visualize nahi karta.
+- **A.** Incorrect: Coronary angiography shows the outline of the passage inside the artery. IVUS shows the vessel wall and stent from within the artery.
+- **B.** Incorrect: Fractional flow reserve estimates the effect of a narrowing on blood flow using pressure measurements. It does not produce a direct picture of the stent.
+- **C.** Correct: IVUS uses a catheter with ultrasound to create images from inside a coronary artery. The operator can examine a lesion and whether the stent has expanded properly.
+- **D.** Incorrect: Transthoracic echocardiography evaluates the heart chambers and their function. It does not directly show coronary stent expansion.
 
 **Exam clue:** IVUS is intravascular anatomical imaging.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -136,20 +136,20 @@ Suggested time: 135 minutes
 - **C.** An antianginal nitrate
 - **D.** An intestinal cholesterol absorption inhibitor
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Proton pump inhibitor**
 
-- **A.** Sahi: PPI stomach acid kam karta hai. DAPT par high GI bleeding risk mein clinician gastroprotection prescribe kar sakta hai.
-- **B.** Galat: H1 blocker allergy symptoms manage karta hai, DAPT-related gastric protection ke liye PPI recommendation ka substitute nahi.
-- **C.** Galat: Nitrate ischemic symptoms help kar sakta hai. Gastric acid suppression nahi karta.
-- **D.** Galat: Ezetimibe cholesterol absorption reduce karta hai, GI bleeding prophylaxis ka mechanism nahi.
+- **A.** Correct: A proton pump inhibitor reduces stomach acid. A clinician may prescribe one to protect the gastrointestinal tract when dual antiplatelet therapy is necessary and bleeding risk is increased.
+- **B.** Incorrect: An H1 blocker treats allergy symptoms. It is not a substitute for the recommended stomach protection in this setting.
+- **C.** Incorrect: Nitrates may relieve symptoms due to inadequate blood supply to the heart. They do not reduce stomach acid.
+- **D.** Incorrect: Ezetimibe reduces cholesterol absorption in the intestine. It does not prevent gastrointestinal bleeding by the mechanism in this question.
 
 **Exam clue:** Consider PPI when GI bleeding risk warrants it.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -165,20 +165,20 @@ Suggested time: 135 minutes
 - **C.** Centre attendance as the only permissible programme
 - **D.** An appropriate home-based cardiac rehabilitation programme
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. An appropriate home-based cardiac rehabilitation programme**
 
-- **A.** Galat: Structured home-based rehab includes individualized exercise and follow-up. Unstructured activity alone equivalent nahi.
-- **B.** Galat: Risk-factor management and education rehab ke important components hain. Exercise alone full programme nahi.
-- **C.** Galat: Guideline suitable patients unable to attend center ke liye home-based option allow karti hai.
-- **D.** Sahi: Home-based cardiac rehab selected patients ke liye structured alternative hai. Team exercise, education aur risk management plan karti hai.
+- **A.** Incorrect: Structured home rehabilitation includes exercise tailored to the patient's needs and follow-up. Unplanned activity alone is not equivalent.
+- **B.** Incorrect: Managing risk factors and providing education are important parts of rehabilitation. Exercise alone is not the full programme.
+- **C.** Incorrect: The guideline allows a home-based option for suitable patients who cannot attend a centre.
+- **D.** Correct: Home-based cardiac rehabilitation is a structured alternative for selected patients. The team plans exercise, education and risk-factor management.
 
 **Exam clue:** Home-based rehab can address access barriers.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -194,20 +194,20 @@ Suggested time: 135 minutes
 - **C.** Calcified coronary atherosclerotic plaque burden
 - **D.** Fractional coronary pressure loss under hyperemia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Calcified coronary atherosclerotic plaque burden**
 
-- **A.** Galat: CAC calcified plaque quantify karta hai. Noncalcified plaque burden equally measure nahi karta.
-- **B.** Galat: Inducible ischemia functional stress imaging se assess hoti hai, calcium score directly nahi.
-- **C.** Sahi: Calcium score CT par coronary arteries mein calcified plaque burden estimate karta hai. Isse risk assessment mein help ho sakti hai.
-- **D.** Galat: Pressure loss FFR measure karta hai, CAC anatomical calcification estimate hai.
+- **A.** Incorrect: A coronary artery calcium score measures calcified plaque. It does not measure noncalcified plaque in the same way.
+- **B.** Incorrect: Inducible ischemia is evaluated with functional stress tests, not directly with a calcium score.
+- **C.** Correct: The calcium score estimates how much calcified plaque is present in coronary arteries on CT. This can help assess cardiovascular risk.
+- **D.** Incorrect: Fractional flow reserve measures pressure loss associated with a coronary narrowing. A calcium score estimates calcification.
 
 **Exam clue:** Coronary calcium scoring measures calcified plaque.
 
 **Academic references:** [AHA coronary calcium test](https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/cac-test).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -223,20 +223,20 @@ Suggested time: 135 minutes
 - **C.** Exercise electrocardiography
 - **D.** Stress echocardiography
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Coronary CT angiography**
 
-- **A.** Galat: Stress CMR myocardial perfusion and tissue characterization use karta hai. Coronary contrast CT anatomy ka described test nahi.
-- **B.** Sahi: CCTA contrast aur CT se coronary arteries ka lumen aur plaque evaluate karta hai. Selected patients mein anatomical test hai.
-- **C.** Galat: Exercise ECG electrical ischemic changes detect kar sakta hai, lumen anatomy directly image nahi.
-- **D.** Galat: Stress echo regional wall motion compare karta hai, CT coronary anatomical image nahi.
+- **A.** Incorrect: Stress cardiac MRI evaluates blood flow to the heart muscle and tissue characteristics. It is not the contrast-enhanced CT test described here.
+- **B.** Correct: Coronary CT angiography uses CT and contrast to examine the coronary artery passages and plaque. It is an anatomical test for selected patients.
+- **C.** Incorrect: Exercise ECG can show electrical changes associated with ischemia, but it does not directly picture the inside of an artery.
+- **D.** Incorrect: Stress echocardiography compares movement of the heart wall. It does not produce a CT image of coronary artery anatomy.
 
 **Exam clue:** CCTA is an anatomical coronary test.
 
 **Academic references:** [AHA coronary CT angiography](https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/cardiac-computed-tomography).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -252,20 +252,20 @@ Suggested time: 135 minutes
 - **C.** At least 12 months
 - **D.** 6 months as an obligatory stopping point
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. At least 12 months**
 
-- **A.** Galat: Shorter antiplatelet course selected high bleeding risk situations mein possible hai. Stem default non-high bleeding risk ACS strategy poochta hai.
-- **B.** Galat: Three months universal default nahi for specified ACS patient.
-- **C.** Sahi: Aspirin plus P2Y12 therapy default ACS strategy mein at least 12 months hoti hai when bleeding risk high nahi hai. Individual changes cardiology team decide karti hai.
-- **D.** Galat: Six months automatic stopping point not the cited default. Specialist individualizes.
+- **A.** Incorrect: Shorter treatment may be appropriate for selected patients with a high bleeding risk. The question instead asks about the standard approach in ACS without high bleeding risk.
+- **B.** Incorrect: Three months is not the standard treatment duration in the specified ACS patient.
+- **C.** Correct: Aspirin plus a P2Y12 inhibitor is the usual ACS strategy for at least 12 months when bleeding risk is not high. The cardiology team may individualize the treatment.
+- **D.** Incorrect: Six months is not the automatic stopping point in the cited guideline. The specialist individualizes the duration.
 
 **Exam clue:** 2025 ACS default DAPT: at least 12 months without high bleeding risk.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -281,20 +281,20 @@ Suggested time: 135 minutes
 - **C.** 6 to 12 months as the first planned test
 - **D.** Only when new angina develops
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 4 to 8 weeks**
 
-- **A.** Sahi: 4–8 weeks lipid panel se treatment response aur adherence reassess ho sakte hain. Symptoms resolve hone ke baad bhi LDL risk important hai.
-- **B.** Galat: 24–48 hours long-term lipid therapy response evaluate karne ke liye usually too early hai.
-- **C.** Galat: Six to twelve months first reassessment delay guideline 4–8 weeks se zyada hai.
-- **D.** Galat: LDL goals symptoms ke absence mein bhi relevant hain. New angina ka wait nahi.
+- **A.** Correct: A lipid panel at 4 to 8 weeks helps reassess response to treatment and adherence. LDL cholesterol remains important even when symptoms have resolved.
+- **B.** Incorrect: Twenty-four to forty-eight hours is usually too early to assess the longer-term response to lipid-lowering treatment.
+- **C.** Incorrect: Waiting six to twelve months for the first reassessment is later than the guideline's 4-to-8-week interval.
+- **D.** Incorrect: LDL cholesterol goals remain relevant even if the patient has no symptoms. Do not wait for new angina.
 
 **Exam clue:** Recheck lipid panel 4–8 weeks after ACS therapy changes.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -310,20 +310,20 @@ Suggested time: 135 minutes
 - **C.** Stop all antianginal and preventive therapy together
 - **D.** Use beta blockade only on days with an elevated home BP
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Long-term beta blocker solely to improve outcomes is not routinely recommended in this setting**
 
-- **A.** Galat: Lifelong treatment solely remote MI ke basis par cited criteria support nahi karte.
-- **B.** Sahi: Guideline remote MI with EF above 50% aur other indication absent mein beta blocker solely for outcome benefit routinely recommend nahi karti. Existing prescription ko clinician review karega.
-- **C.** Galat: No beta-blocker outcome indication does not mean stop all other therapy. Risk care continues.
-- **D.** Galat: Intermittent self-dosing BP readings par based prescribed treatment ke liye appropriate nahi.
+- **A.** Incorrect: The cited criteria do not support lifelong beta-blocker treatment solely because the patient had an MI several years ago.
+- **B.** Correct: For a remote MI with an ejection fraction above 50% and no other indication, the guideline does not routinely recommend long-term beta blockade solely to improve outcomes. The clinician should review existing prescriptions.
+- **C.** Incorrect: Lack of a beta-blocker indication for outcome improvement does not mean stopping other treatments. Risk-factor management remains important.
+- **D.** Incorrect: Taking prescribed medicines intermittently on the basis of home blood pressure readings without clinician guidance is not appropriate.
 
 **Exam clue:** Reassess the indication for chronic beta blockade.
 
 **Academic references:** [2023 ACC/AHA chronic coronary disease guideline](https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/07/17/19/06/2023-guideline-for-chronic-coronary-disease-gl-ccd).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -339,20 +339,20 @@ Suggested time: 135 minutes
 - **C.** Ischemia without myocardial injury
 - **D.** Acute myocardial injury without proven MI
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Acute myocardial injury without proven MI**
 
-- **A.** Galat: Primary MI mein primary acute coronary pathology aur ischemia ka evidence chahiye. Troponin alone confirmation nahi hai.
-- **B.** Galat: Chronic injury generally stable elevation hai, stem rise batata hai.
-- **C.** Galat: Troponin rise above threshold myocardial injury support karta hai. Ischemia evidence absent hai.
-- **D.** Sahi: Troponin above assay-specific 99th percentile with rise/fall acute myocardial injury support karta hai. MI diagnose karne ke liye acute ischemia ka evidence bhi chahiye. Sepsis mein nonischemic injury possible hai.
+- **A.** Incorrect: A primary MI requires evidence of acute myocardial ischemia related to primary coronary pathology. A raised troponin alone does not confirm it.
+- **B.** Incorrect: Chronic myocardial injury generally causes a stable raised troponin level. This case describes a rising level.
+- **C.** Incorrect: The rising troponin above the threshold supports myocardial injury. There is no documented evidence of ischemia.
+- **D.** Correct: A rise or fall in troponin above the assay's 99th percentile supports acute myocardial injury. An MI also requires evidence of acute ischemia. Sepsis can cause nonischemic myocardial injury.
 
 **Exam clue:** Myocardial injury alone does not establish infarction.
 
 **Academic references:** [2026 Fifth Universal Definition of MI](https://professional.heart.org/en/science-news/fifth-universal-definition-of-myocardial-infarction-2026/top-things-to-know) · [2018 Fourth Universal Definition](https://www.jacc.org/doi/full/10.1016/j.jacc.2018.08.1038).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -368,20 +368,20 @@ Suggested time: 135 minutes
 - **C.** Nonischemic acute injury without clinical ischemia
 - **D.** Oxygen supply-demand mismatch
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Oxygen supply-demand mismatch**
 
-- **A.** Galat: Plaque disruption primary coronary pathology hai, assessment excludes it.
-- **B.** Galat: Chronic injury stable biomarker pattern hai. Acute rise and ischemia here reported hain.
-- **C.** Galat: Nonischemic injury category ischemic ECG evidence ke presence mein best fit nahi.
-- **D.** Sahi: Severe anemia oxygen delivery kam karti hai aur tachycardia demand badhata hai. Documented ischemia ke saath acute mismatch secondary myocardial infarction ka mechanism ho sakta hai (2018 framework mein type 2 MI).
+- **A.** Incorrect: Plaque disruption is a form of primary coronary pathology. The assessment in the question excludes acute coronary atherothrombosis.
+- **B.** Incorrect: Chronic injury is generally associated with a stable biomarker pattern. This case describes an acute rise and evidence of ischemia.
+- **C.** Incorrect: Nonischemic injury is not the best fit because the ECG shows ischemic changes.
+- **D.** Correct: Severe anemia reduces oxygen delivery, while tachycardia increases oxygen demand. With documented ischemia, this mismatch can cause type 2 MI under the 2018 framework.
 
 **Exam clue:** Secondary MI involves ischemic supply-demand imbalance.
 
 **Academic references:** [2026 Fifth Universal Definition of MI](https://professional.heart.org/en/science-news/fifth-universal-definition-of-myocardial-infarction-2026/top-things-to-know) · [2018 Fourth Universal Definition](https://www.jacc.org/doi/full/10.1016/j.jacc.2018.08.1038).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -397,20 +397,20 @@ Suggested time: 135 minutes
 - **C.** Withhold administration pending urgent prescriber clarification of the contraindication
 - **D.** Transfer the same ordered dose to a different P2Y12 agent without a new order
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Withhold administration pending urgent prescriber clarification of the contraindication**
 
-- **A.** Galat: Normal platelet count prior TIA contraindication remove nahi karta.
-- **B.** Galat: Clinical symptoms resolve hone par bhi prior TIA history contraindication remains.
-- **C.** Sahi: Previous TIA ya stroke prasugrel contraindication hai. Nurse order clarify kare aur unauthorized alternative na de.
-- **D.** Galat: Different P2Y12 drug and dose independently substitute nahi karna chahiye. Prescriber review required hai.
+- **A.** Incorrect: A normal platelet count does not remove the contraindication associated with a prior transient ischemic attack.
+- **B.** Incorrect: Even when symptoms have resolved, the history of a transient ischemic attack remains a contraindication.
+- **C.** Correct: Previous TIA or stroke is a contraindication to prasugrel. Withhold it pending prescriber clarification rather than giving an unauthorized alternative.
+- **D.** Incorrect: Do not independently substitute a different P2Y12 medicine or dose. The prescriber must review the order.
 
 **Exam clue:** Prior TIA or stroke is a prasugrel contraindication.
 
 **Academic references:** [DailyMed prasugrel contraindications](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f51e64e0-f556-65d0-a876-fb709aaeefea).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -426,20 +426,20 @@ Suggested time: 135 minutes
 - **C.** Elective angiography after several months regardless of worsening risk
 - **D.** Discharge on symptom relief alone without follow-up
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Invasive evaluation with intent to revascularize when indicated**
 
-- **A.** Galat: Intermediate-high risk NSTE-ACS in cited guideline inpatient invasive strategy support karta hai.
-- **B.** Sahi: Intermediate/high risk NSTE-ACS mein inpatient invasive strategy adverse ischemic events reduce karne ke liye recommended hai. Intervention anatomy aur risks par depend karta hai.
-- **C.** Galat: Several months delay acute risk ignore karta hai.
-- **D.** Galat: Relief alone recurrent ischemic risk eliminate nahi karti.
+- **A.** Incorrect: The cited guideline supports an inpatient invasive strategy in intermediate-to-high-risk non-ST elevation ACS.
+- **B.** Correct: An inpatient invasive strategy is recommended for intermediate-to-high-risk NSTE-ACS to reduce adverse ischemic events. Revascularization depends on the patient's anatomy and risks.
+- **C.** Incorrect: Delaying evaluation for several months ignores the acute risk associated with this presentation.
+- **D.** Incorrect: Relief of symptoms alone does not remove the risk of recurrent ischemia.
 
 **Exam clue:** Intermediate-high-risk NSTE-ACS merits inpatient invasive evaluation.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -455,20 +455,20 @@ Suggested time: 135 minutes
 - **C.** Noncardiac symptoms solely because angiography is nonobstructive
 - **D.** Atrial thrombus as the usual cause of stable exertional ischemia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Coronary microvascular dysfunction**
 
-- **A.** Sahi: Small coronary microvessels ki dilation impaired ho sakti hai. Large coronary arteries open dikhne par bhi ischemia possible hai.
-- **B.** Galat: Stem flow-limiting epicardial stenosis absent batata hai. Microvascular impairment possible hai.
-- **C.** Galat: Nonobstructive angiogram all cardiac ischemia exclude nahi karta.
-- **D.** Galat: Atrial thrombus systemic embolism contribute kar sakta hai, persistent same-pattern microvascular angina ka usual mechanism nahi.
+- **A.** Correct: Small coronary blood vessels may not widen properly. Ischemia can still occur even when the larger coronary arteries appear open.
+- **B.** Incorrect: The question says there is no flow-limiting narrowing in the large epicardial arteries. Microvascular dysfunction remains possible.
+- **C.** Incorrect: An angiogram showing no obstructive coronary disease does not rule out all forms of cardiac ischemia.
+- **D.** Incorrect: A thrombus in the atrium may cause systemic embolism. It is not the usual cause of persistent angina due to the small coronary vessels.
 
 **Exam clue:** Nonobstructive arteries do not exclude microvascular ischemia.
 
 **Academic references:** [2021 AHA/ACC chest pain guideline](https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2021/10/27/14/06/2021-guideline-for-chest-pain-gl_chestpain).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -484,20 +484,20 @@ Suggested time: 135 minutes
 - **C.** Determine stent apposition by direct cross-sectional vessel imaging
 - **D.** Measure global myocardial blood flow reserve without lesion-specific pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Whether the stenosis produces a physiologically significant pressure loss during maximal hyperemia**
 
-- **A.** Galat: Calcification imaging anatomical burden assess karta hai, FFR pressure-based ratio hai.
-- **B.** Sahi: FFR hyperemia mein distal coronary pressure ko aortic pressure se compare karta hai. Intermediate lesion ki functional significance assess hoti hai.
-- **C.** Galat: IVUS or OCT detailed stent cross section assess karte hain. FFR functional impact evaluate karta hai.
-- **D.** Galat: Global myocardial flow reserve broader microvascular/epicardial function hai. FFR lesion-specific distal to proximal pressure measure hai.
+- **A.** Incorrect: Imaging of calcification measures anatomical plaque burden. Fractional flow reserve is based on a pressure ratio.
+- **B.** Correct: Fractional flow reserve compares the pressure beyond a coronary narrowing with the aortic pressure when blood flow is maximally increased. This helps determine whether the narrowing is functionally significant.
+- **C.** Incorrect: IVUS or OCT can show the detailed cross-section of a stent. FFR evaluates functional impact rather than stent anatomy.
+- **D.** Incorrect: Overall myocardial flow reserve reflects broader microvascular and epicardial function. FFR examines pressure across a particular coronary narrowing.
 
 **Exam clue:** FFR assesses the functional impact of coronary stenosis.
 
 **Academic references:** [ACC coronary physiology reference](https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/Membership/Coronary-Interventions-Handbook/Chapter-5_Coronary-Physiology.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -513,20 +513,20 @@ Suggested time: 135 minutes
 - **C.** Maintain triple antithrombotic therapy indefinitely without bleeding review
 - **D.** Discontinue all antiplatelet therapy immediately after PCI regardless of risk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Stop aspirin after 1–4 weeks while continuing prescribed OAC and a P2Y12 inhibitor, preferably clopidogrel**
 
-- **A.** Sahi: Triple therapy bleeding risk badhati hai. Suitable ACS PCI patients requiring long-term OAC mein guideline aspirin 1–4 weeks mein discontinue aur prescribed OAC aur P2Y12, preferably clopidogrel, continue karne ki strategy support karti hai. Specialist decides.
-- **B.** Galat: OAC has a separate long-term indication, so aspirin alone sufficient substitute nahi.
-- **C.** Galat: Indefinite triple therapy bleeding risk badha sakti hai. Guideline suitable cases mein aspirin early discontinuation support karti hai.
-- **D.** Galat: Immediate withdrawal of all antiplatelet therapy after PCI typically not supported as blanket strategy.
+- **A.** Correct: Triple therapy increases bleeding risk. For suitable ACS patients who need long-term oral anticoagulation after PCI, the guideline supports stopping aspirin after 1 to 4 weeks while continuing the prescribed anticoagulant and a P2Y12 inhibitor, preferably clopidogrel. The specialist makes the decision.
+- **B.** Incorrect: Oral anticoagulation has a separate long-term indication in this patient. Aspirin alone is not an adequate replacement.
+- **C.** Incorrect: Continuing triple therapy indefinitely can increase bleeding risk. The guideline supports stopping aspirin early in suitable patients.
+- **D.** Incorrect: Stopping all antiplatelet treatment immediately after PCI is not supported as a general strategy.
 
 **Exam clue:** Select antithrombotic de-escalation with cardiology review.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -542,20 +542,20 @@ Suggested time: 135 minutes
 - **C.** Routine fibrinolysis after successful culprit PCI
 - **D.** Revascularize the culprit artery, avoiding routine same-session nonculprit PCI
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Revascularize the culprit artery, avoiding routine same-session nonculprit PCI**
 
-- **A.** Galat: Routine same-session multivessel PCI in shock adverse outcome risk badha sakta hai.
-- **B.** Galat: Nonculprit revascularization while delaying culprit treatment acute ischemic source address nahi karta.
-- **C.** Galat: Successful culprit PCI ke after routine fibrinolysis combined strategy indicated nahi, bleeding risk hai.
-- **D.** Sahi: Shock mein emergency culprit artery revascularization important hai. Routine same-session nonculprit PCI recommended nahi hai. Further decisions anatomy aur stability par depend karte hain.
+- **A.** Incorrect: Routine treatment of multiple coronary vessels during the same PCI session in cardiogenic shock may increase the risk of poor outcomes.
+- **B.** Incorrect: Treating other narrowed arteries while delaying treatment of the culprit artery does not address the acute source of ischemia.
+- **C.** Incorrect: Routine fibrinolysis after successful culprit-artery PCI is not indicated as a combined strategy and carries bleeding risk.
+- **D.** Correct: Emergency revascularization of the culprit artery is important during cardiogenic shock. Routine same-session PCI of other arteries is not recommended. Further decisions depend on anatomy and stability.
 
 **Exam clue:** In ACS shock, prioritize culprit revascularization.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
@@ -571,20 +571,20 @@ Suggested time: 135 minutes
 - **C.** Addition of an appropriate nonstatin LDL-lowering agent
 - **D.** Replace lipid-lowering therapy with antianginal therapy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Addition of an appropriate nonstatin LDL-lowering agent**
 
-- **A.** Galat: Cited ACS guideline in high-risk patients already on maximum tolerated statin at LDL at least 70 mg/dL supports nonstatin addition.
-- **B.** Galat: Lowering tolerated statin intensity without reason would reduce LDL benefit and is not advised solely to avoid combination.
-- **C.** Sahi: ACS high-risk patient ka LDL 70 mg/dL ya higher rehta hai despite maximally tolerated statin, so nonstatin agent add karna recommended hai. Nurse plan review facilitate kare.
-- **D.** Galat: Antianginal therapy symptoms target karti hai, lipid-associated risk management replace nahi karti.
+- **A.** Incorrect: The cited guideline supports adding a nonstatin medicine when LDL remains at least 70 mg/dL in a high-risk ACS patient already taking the maximum tolerated statin.
+- **B.** Incorrect: Reducing the tolerated statin dose without a reason would reduce lipid-lowering benefit. This is not advised merely to avoid using another medicine.
+- **C.** Correct: In a high-risk ACS patient whose LDL remains at least 70 mg/dL despite maximally tolerated statin treatment, an additional nonstatin medicine is recommended. The nurse can support review of the plan with the cardiology team.
+- **D.** Incorrect: Antianginal medicines target symptoms. They do not replace treatment of cholesterol-related risk.
 
 **Exam clue:** Post-ACS LDL ≥70 on max tolerated statin supports nonstatin addition.
 
 **Academic references:** [2025 ACC/AHA ACS guideline](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact video coverage and playback timestamp for this question are not verified. See the evidence register for search coverage.
 
 </details>
 
