@@ -1,0 +1,36 @@
+# Kerala PSC 048/2022 — Dec 25 publication selection and duplicate audit
+
+Research-only evidence register; no question headings or additional scoreable content. Claim Issue #72 comment 8076326750. Base main cec84d7fe8a570b5a9f62b8d0393afa5514eb680. Official English A booklet dated 5 May 2022 and final-key column A text rechecked 25 December 2026 UTC. [Paper](https://www.keralapsc.gov.in/sites/default/files/2022-05/qp_0.pdf) · [Final key](https://www.keralapsc.gov.in/sites/default/files/2022-05/fky-048_2022.pdf). Earlier complete visual inspection and 100-locator research is retained, not modified, in [original evidence branch](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/tree/044f55d38c6a9468fb7ba3e0cd1c57abf9b2e3c3/Drafts/PYQ-Research), including Q001–024 blob 8ba4448d1febf2b81dbbd45676ebc7c7a3f81845, Q025–100 blob 5c322dbb1482314a9cc0deb0406fd2689cb7296e and matching pass blob e665fe5e8c8b6d88e77d10fd3336645fb662bafc. Previously released reservation 7258553662. New items are NOT the original question wording. No new source authenticity or learner history claim for any unselected item.
+
+## Selection and semantic comparison
+
+Canonical baseline main adc51a2a5b1d71fc56d3468b9423e0ee47ee3781: 35,474 rows including 27,241 active scoreable occurrences / 25,630 normalized distinct stems, 6,977 drafts, 376 historical/archived and 880 unparsed headings, plus all 120 final PR286 successor candidates (already merged in new base). Candidate normalized stem exact collisions 0. Combined word bigram and character 3–5 gram TF-IDF comparison using stem + keyed answer, highest score 0.324; manually reviewed five nearest distinct-stem rows per candidate and checked targeted objective terminology. Also checked exact held PR165,198,276 content (260 held questions) for target objectives, PR275 separate SSC scope unaffected. Similarity is screening, not a guarantee against all semantic duplicates. Historical source keys are recorded separately from adapted answers. Sixteen selected items, nine chapters, 64 individual option rationales in plain English. Items 9 and 16 are excluded as obsolete or discriminatory, A19, 67, 69, 70, 74, 75, 77 remain ambiguous or unsafe, and already-mapped research questions A86,89,90 are reference-only. No automatic changes to older holds; four explicitly corrected adaptations noted below.
+
+| A item | Printed page | Official A key | New answer | Chapter | Nearest score | Nearby objective and disposition |
+|---:|---:|:---:|:---:|---|---:|---|
+| 10 | 4 | C | C | Infection-Control-and-Microbiology | 0.190 | Nearest item assesses Nonfat dry milk solids. Distinct assessed objective. |
+| 11 | 4 | B | D | Psychology-and-Sociology | 0.121 | Historical hold resolved only for newly worded theoretical definition. No inferred mechanism from alcohol use or observed behavior. |
+| 15 | 4 | A | A | Psychology-and-Sociology | 0.139 | Historical scenario was under-specified. New example explicitly pairs two stimuli, excludes consequences of an action. |
+| 18 | 5 | D | B | Psychology-and-Sociology | 0.172 | Nearest item assesses Wechsler Adult Intelligence Scale (WAIS). Distinct assessed objective. |
+| 24 | 5 | B | C | Psychology-and-Sociology | 0.157 | Existing family socialization item asks the agent, not acquisition of cultural meanings. Acculturation contact is a different objective. |
+| 41 | 8 | A | D | Cardiovascular-System | 0.191 | Existing AF PVI/catheter management questions do not assess the named surgical Maze procedure. |
+| 43 | 8 | C | A | Musculoskeletal-System | 0.166 | Nearest item assesses The patient reports burning pain on urination. Distinct assessed objective. |
+| 47 | 9 | D | B | Eye-and-ENT-Nursing | 0.165 | Historical stem lacked age/context. New stem specifies older adult, peripheral cornea and clear zone; notes younger patient evaluation. |
+| 61 | 10 | A | C | Child-Health-Nursing | 0.220 | Existing pediatric IV distress intervention asks what to do, not the named overarching principle. New item tests the concept and distinguishes family-centered care. |
+| 66 | 11 | C | D | Child-Health-Nursing | 0.162 | Existing hospital doll play question asks interpretation of behavior. New role-taking scenario assesses classification of dramatic play, not therapeutic purpose or social cooperation. |
+| 71 | 11 | C | A | Gynecological-and-Reproductive-Nursing | 0.221 | Nearest item assesses Stop instrumentation and assist urgent assessment for uterine perforation and bleeding. Distinct assessed objective. |
+| 72 | 12 | D | B | Anatomy-and-Physiology | 0.324 | Existing Sertoli barrier/support item asks cell function in spermatogenesis, not adult inhibin B secretion. General inhibin/FSH feedback items do not identify the secretion source. |
+| 80 | 12 | C | C | Gynecological-and-Reproductive-Nursing | 0.182 | Historical FSH-alone item was under-specified. New case combines repeated azoospermia, elevated FSH and reduced testicular volume; inference only. |
+| 83 | 13 | D | D | Nursing-Management-and-Education | 0.169 | Nearest item assesses Hidden curriculum. Distinct assessed objective. |
+| 95 | 14 | A | A | Nursing-Management-and-Education | 0.190 | Existing draft budget definition asks the name of a financial document. New question provides the budget and asks its planning category for one nonrecurring project. |
+| 99 | 15 | A | B | Nursing-Management-and-Education | 0.157 | Nearest item assesses Organization. Distinct assessed objective. |
+
+## Academic sources and coaching research
+
+Each independently written question carries direct academic sources (authoritative society, university, guideline, or indexed primary research) and all four explanations. NCBI standard URLs sometimes returned a browser check; indexed text and alternative accessible authoritative sources were checked. A80 uses AUA/ASRM 2024 amended guideline and algorithm; A47 AAO and EyeWiki; A61 indexed nursing text and RCH clinical guideline. A66 Boston Children's medical play advice and OpenStax role-based play definition.
+
+Provider searches: Nursing Wallah PW (psychology, development and child play, NORCET), Utkarsh Nursing Classes (management/budget/curriculum, [general official course](https://utkarsh.com/courses/norcet-12-online-coaching)), NPrep (medical-surgical and pediatric play, selected target topics, no verified item match), Adda247 Nursing ([pediatrics MCQ class](https://www.youtube.com/watch?v=Dg2z1Sfhsa0), broad lead), Vijay Education ([channel](https://www.youtube.com/channel/UC21CWNbgiZhbNhNP2E4C_JA), mostly BSc entrance lead) and Nursing Next Live ([general mental health class](https://www.youtube.com/watch?v=8CQlZJ7a9hw)). Searches showed topic-level/practice leads only. Exact playback, question-level matching and timestamps zero verified. No copied coaching questions, claims of historical recurrence or invented video timestamp. Official source and academic evidence, not coaching, establish provenance and correctness.
+
+## Counts
+
+16 distinct new practice items, 64 explanations. No GK, no duplicate score slot, no changed old question bytes, no other owner changes. Expected post-candidate distinct count 25,766 (+16), unless current main moves. Credit only after exact-head regression, guarded merge and verified production.
