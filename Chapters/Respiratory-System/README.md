@@ -1,8 +1,8 @@
-# 🫁 Respiratory System — Hamara Illustrated Complete Chapter
+# 🫁 Respiratory System — Complete Illustrated Chapter
 
 ## 🎯 New NORCET-level practice — 52 original questions
 
-Pehle concept padho, phir topic-wise questions solve karo. Mock mein pehle saare 20 questions attempt karo. Answers baad mein kholo. Ye naye questions hain aur abhi attempt nahi hue hain.
+Read the concepts first, then answer the topic-wise questions. Try all 20 mock questions before revealing the answers. These questions were new and unattempted at the time of publication.
 
 | Practice | Questions | Open file |
 |---|---:|---|
@@ -11,14 +11,14 @@ Pehle concept padho, phir topic-wise questions solve karo. Mock mein pehle saare
 
 **Earlier published original bank count 422 + 52 new = 474.** Imported 60-question test remains separate.
 
-**Dhyan de:** English questions aur options, Medium/Difficult level, hidden answers, simple Hinglish mein correct aur har wrong option ka reason. Ye original practice hai, official Previous Year Questions nahi. Purane questions preserve kiye gaye hain. Similar important concepts alag case mein revise ho sakte hain.
+**Note:** English questions and options, medium and difficult levels, hidden answers and explanations for each option. Older bilingual explanations will be converted to plain English. This is original practice, not an official previous-year paper. Earlier questions are preserved; repeated learning objectives are being reviewed.
 
 
 ![Respiratory anatomy — original diagram](Assets/respiratory-tract.svg)
 
-**AIIMS NORCET 12 + HP Staff Nurse (HPRCA) • Easy Roman Hinglish • Day 1, Day 2 aur Day 3 ke topics**
+**AIIMS NORCET 12 + HP Staff Nurse (HPRCA) • Day 1, Day 2 and Day 3 topics**
 
-Yaar, navigation simple rakhi hai: **Chapter → Concepts / MCQs / Previous Year Questions / Revision**. Har day ka ek **detailed notes file** aur ek **long MCQ bank** hai, taaki har chhote topic ke liye alag folder open na karna pade.
+Navigation is organized as **Chapter → Concepts / MCQs / Previous Year Questions / Revision**. Each day contains a detailed notes file and a question bank, so there is no need to open a separate folder for each small topic.
 
 ## External Practice Tests
 
@@ -37,11 +37,11 @@ Yaar, navigation simple rakhi hai: **Chapter → Concepts / MCQs / Previous Year
 | Bronchiectasis | 8 |
 | Mixed asthma/COPD | 1 |
 
-Original English questions/options, topic-wise clickable index, original test order, 38 Easy + 22 Medium labels, hidden suggested answers with Hinglish reasoning and exam tricks. PDF has no official answer key or exam provenance; this is an imported practice test, not verified Previous Year Questions. Existing bank remains unchanged; overlapping concepts may occur.
+Original English questions/options, topic-wise clickable index, original test order, 38 Easy + 22 Medium labels, hidden suggested answers with older bilingual explanations awaiting conversion to plain English and exam tips. PDF has no official answer key or exam provenance; this is an imported practice test, not verified Previous Year Questions. Existing bank remains unchanged; overlapping concepts may occur.
 
 ## Day 4 — Last 7 extra high-yield topics (Flail chest to Mantoux)
 
-Ye topics final audit mein padhe the. Alag-alag existing concept guides mein save hain. Neeche topic name par click karo — seedha relevant section khulega.
+These topics were reviewed in the final audit and are saved in the existing concept guides. Select a topic to open the relevant section.
 
 | Topic | Direct theory link |
 |---|---|
@@ -55,62 +55,62 @@ Ye topics final audit mein padhe the. Alag-alag existing concept guides mein sav
 
 [Day 4 topic-wise practice and grand mock](#day-4--completion-practice) · [Day 4 quick revision](Revision/Day-04-Quick-Revision.md)
 
-## 📖 Yahan se start karo — apna day select karo
+## 📖 Start here — select a day
 
 | Day | Full concept guide | MCQ practice | Extra |
 |---|---|---|---|
-| **Day 1 — Respiratory A&P** | [📚 Complete Day 1 Hinglish Notes](Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) | [📝 44 MCQs — detailed explanations](MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) | [⚡ Revision](Revision/Day-01-Quick-Revision.md) · [🎯 15-question Mock](MCQs/Day-01-Final-Mock-15.md) |
-| **Day 2 — Assessment & Diagnostics** | [📚 Complete Day 2 Hinglish Notes](Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | [📝 59 MCQs — detailed explanations](MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | [⚡ Revision](Revision/Day-02-Quick-Revision.md) |
+| **Day 1 — Respiratory A&P** | [📚 Complete Day 1 Notes](Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) | [📝 44 MCQs — detailed explanations](MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) | [⚡ Revision](Revision/Day-01-Quick-Revision.md) · [🎯 15-question Mock](MCQs/Day-01-Final-Mock-15.md) |
+| **Day 2 — Assessment & Diagnostics** | [📚 Complete Day 2 Notes](Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | [📝 59 MCQs — detailed explanations](MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | [⚡ Revision](Revision/Day-02-Quick-Revision.md) |
 
 | **Day 3 — Asthma, COPD & nursing care** | [Diseases](Concepts/Day-03-Asthma-COPD-Chronic-Bronchitis-Emphysema.md) · [Inhalers, oxygen, nebulization & care](Concepts/Day-03-Inhalers-Oxygen-Nebulization-Nursing-Management.md) | [55 disease MCQs](MCQs/Day-03-Asthma-COPD-55.md) · [45 care MCQs](MCQs/Day-03-Drugs-Oxygen-Nursing-45.md) · [30-question mock](MCQs/Day-03-Final-Mock-30.md) (unattempted) | [Revision](Revision/Day-03-Quick-Revision.md) · [Reported Previous Year Questions](Previous-Year-Questions/Day-03-Reported-Nursing-Exam-Questions.md) |
 
-### Practice ka level — base bank vs new exam-level practice
+### Practice levels — base bank vs new exam-level practice
 
-**Dhyan de:** Day 1–2 aur final mock ke **91 original English practice MCQs** pehle basics/revision ke liye banaye gaye the: **38 Easy, 45 Medium, 8 Difficult**. Inke original wording ko nahi badlenge. Agli actual study-push par naye high-yield angles ke liye **mainly Medium/Difficult clinical/numerical** unique questions add karenge—sirf label change karke easy questions ko difficult nahi bolenge. NORCET ke saath **PGIMER, SGPGI, ESIC, RRB, JIPMER, DSSSB aur state Staff Nurse** exams ke relevant sources bhi research honge.
+**Note:** The 91 original English practice MCQs in Days 1–2 and the final mock were created for basic learning and revision: **38 Easy, 45 Medium, 8 Difficult**. Their original stems remain preserved. New practice will cover distinct exam-relevant objectives with genuine clinical and numerical reasoning. Difficulty labels reflect actual complexity. Sources for NORCET, PGIMER, SGPGI, ESIC, RRB, JIPMER, DSSSB and state staff nurse exams will be researched where available.
 
-### 🏥 Previous Year Questions — alag folder
+### 🏥 Previous Year Questions — separate folder
 
-**[👉 Previous-Year Paper / Memory-Based Questions folder kholo](Previous-Year-Questions/README.md)**
+**[👉 Open the Previous-Year Paper / Memory-Based Questions folder](Previous-Year-Questions/README.md)**
 
-- **[HP Staff Nurse 2022 — 5 source-traced respiratory questions](Previous-Year-Questions/HP-Staff-Nurse-2022-Respiratory.md):** Post Code 933, Series A ke scanned paper se question numbers milte hain. Third-party hosted historic scan hai, **official govt-hosted PDF claim nahi**.
-- **[NORCET 10 (2026) — 1 memory-based topic](Previous-Year-Questions/NORCET-10-2026-Memory-Based.md):** Adult normal RR. **Candidate-recall / unofficial**, verified exact official question nahi.
+- **[HP Staff Nurse 2022 — 5 source-traced respiratory questions](Previous-Year-Questions/HP-Staff-Nurse-2022-Respiratory.md):** Question numbers can be traced to the scanned Post Code 933, Series A paper. The historical scan is hosted by a third party; it is not claimed to be an official government-hosted PDF.
+- **[NORCET 10 (2026) — 1 memory-based topic](Previous-Year-Questions/NORCET-10-2026-Memory-Based.md):** Adult normal RR. **Candidate-recall / unofficial**, not a verified exact official question.
 
-[🔎 Deep fact-check & medical references](References.md) mein OpenStax, Merck, MedlinePlus, ATS/ERS aur exam-source links milenge.
+[🔎 Medical references and fact-checking](References.md) includes OpenStax, Merck, MedlinePlus, ATS/ERS and exam-source links.
 
 ---
 
-## 🎬 YouTube se padho + MCQ practice karo
+## 🎬 YouTube lessons and MCQ practice
 
-Har **already studied** topic ka teaching video aur MCQ-practice link complete [Day 1 video table](Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) aur [Day 2 video table](Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) mein diya hai.
+Teaching and MCQ-practice links for studied topics are listed in the [Day 1 video table](Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) and [Day 2 video table](Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md).
 
 | Topic group | Concept lecture | MCQ-solving video |
 |---|---|---|
 | **Day 1 — Airway, alveoli, lungs, breathing, volumes** | [Bhushan Science Nursing — Respiratory full chapter](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiration Physiology MCQs](https://youtu.be/nLSz8qI5Pgo) |
-| **Day 2 — IPPA aur breath sounds** | [Alka Medical Education — Respiratory assessment](https://www.youtube.com/watch?v=PdbeHsh1OPM) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) |
+| **Day 2 — IPPA and breath sounds** | [Alka Medical Education — Respiratory assessment](https://www.youtube.com/watch?v=PdbeHsh1OPM) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) |
 | **Day 2 — ABG basics** | [Nursing Aura — ABG Hindi](https://www.youtube.com/watch?v=zDNYqK2epPs) | [Ambition Nursing Classes — ABG MCQs](https://www.youtube.com/watch?v=G_2-0P9EfAg) |
-| **Day 2 — Spirometry basics** | [Geeky Medics — FEV₁/FVC](https://www.youtube.com/watch?v=qW8ujyrLZxk) | [Hamare 36 studied-topic MCQs](MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) (separate video verify nahi hua) |
+| **Day 2 — Spirometry basics** | [Geeky Medics — FEV₁/FVC](https://www.youtube.com/watch?v=qW8ujyrLZxk) | [36 studied-topic MCQs](MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) (separate video not verified) |
 
-**Dhyan de:** Videos mein kuch advanced topics bhi ho sakte hain. Filhaal wahi dekho jo Day 1–2 mein padha hai. Links source metadata se check hue hain; sabhi video transcripts poore review nahi hue.
+**Note:** Videos may cover advanced material. Focus on the topics studied in Days 1–2. Links were checked using available source metadata; complete transcripts were not all reviewed.
 
-## 🖼️ 19 diagrams — ek jagah
+## 🖼️ 19 diagrams in one place
 
-Diagrams ko **full notes aur MCQ banks ke relevant sections ke andar bhi embed** kiya hai. Yahan sab ek jagah available hain.
+These diagrams are also embedded in relevant sections of the full notes and question banks. The gallery brings them together.
 
-| Day | Diagram | Study ka fayda |
+| Day | Diagram | Study benefit |
 |---|---|---|
 | Day 1 | [Respiratory tract anatomy](Assets/respiratory-tract.svg) | Nose → bronchi → alveoli |
 | Day 1 | [Conducting vs respiratory zones](Assets/airway-zones.svg) | Terminal/respiratory bronchiole confusion clear |
 | Day 1 | [Right vs left lung lobes](Assets/lung-lobes-comparison.svg) | Right 3, left 2, cardiac notch |
 | Day 1 | [Pulmonary blood circulation](Assets/pulmonary-blood-circulation.svg) | RV → lungs → LA |
 | Day 1 | [Alveolar cell roles](Assets/alveolar-cell-roles.svg) | Type I/II/macrophages |
-| Day 1 | [Surfactant comparison](Assets/surfactant-comparison.svg) | Tension aur alveolar collapse |
+| Day 1 | [Surfactant comparison](Assets/surfactant-comparison.svg) | Tension and alveolar collapse |
 | Day 1 | [Pleura layers](Assets/pleura-layers.svg) | Visceral / parietal / fluid |
 | Day 1 | [Inspiration vs expiration](Assets/breathing-mechanics.svg) | Diaphragm movement |
 | Day 1 | [Lung volumes](Assets/lung-volumes.svg) | TV, IRV, ERV, RV / capacities |
 | Day 1 | [Minute ventilation formula](Assets/minute-ventilation-calculation.svg) | RR × TV, percentage change |
 | Day 1 | [Normal-value chart](Assets/normal-values-study-chart.svg) | RR, TV, PaO₂, pH etc. |
 | Day 2 | [IPPA assessment sequence](Assets/assessment-map.svg) | Look → feel → tap → listen |
-| Day 2 | [IPPA findings](Assets/respiratory-exam-findings.svg) | Kis method se kya assess karna |
+| Day 2 | [IPPA findings](Assets/respiratory-exam-findings.svg) | What each assessment method evaluates |
 | Day 2 | [Breath-sounds summary](Assets/breath-sounds-revision.svg) | Wheeze, crackles, stridor etc. |
 | Day 2 | [ABG simple interpretation](Assets/abg-interpretation-grid.svg) | Four basic patterns |
 | Day 2 | [FEV₁/FVC spirometry graph](Assets/spirometry-ratio.svg) | First second vs full exhalation |
@@ -128,11 +128,11 @@ Diagrams ko **full notes aur MCQ banks ke relevant sections ke andar bhi embed**
 
 ---
 
-## 📁 Folder structure simple hi rahegi
+## 📁 Folder structure
 
 ~~~text
 Respiratory-System/
-├── README.md               ← Ye chapter index
+├── README.md               ← Chapter index
 ├── Concepts/               ← Day 1–3 long notes
 ├── MCQs/                   ← 40 + 36 questions, plus final mock
 ├── Previous-Year-Questions/                   ← Scanned historic paper / memory-based (labeled)
@@ -141,13 +141,13 @@ Respiratory-System/
 └── References.md           ← Research & medical sources
 ~~~
 
-### Padhne ka simple rule
+### Study guidelines
 
-- **Medical terms** English mein, **explanation** simple Hindi-English mein.
-- Har answer mein **correct reason + other options elimination + memory trick**.
-- Clinical and numeric examples **sirf studied topics se**.
-- **Day 2 diagnostic investigations = introductory only**; advanced topics nahi add hue.
-- **Verified historical scan, memory-based report aur original NORCET-style practice** alag-alag labeled hain. Exact official NORCET Previous Year Question ka false claim nahi.
+- **Medical terms and explanations:** plain, accessible English. Older bilingual content is being progressively translated.
+- Each answer should explain the correct option and why the other options are wrong, with a useful memory clue.
+- Clinical and numerical examples relate to the studied topics.
+- **Day 2 diagnostic investigations are introductory only**; advanced topics were not part of that initial bank.
+- **Verified historical scans, memory-based reports and original NORCET-style practice** are labeled separately. Do not present unverified material as an exact official NORCET question.
 
 [⬅ Nursing chapters home](../../README.md) · [📖 Day 1](Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [📖 Day 2](Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [🏥 Previous Year Questions](Previous-Year-Questions/README.md)
 
@@ -159,7 +159,7 @@ Respiratory-System/
 
 ## Day 4 — Pneumonia, TB and pleural disorders
 
-[Detailed Hinglish concepts and quick revision](Concepts/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md) · [45 original English MCQs (5 earlier attempted)](MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md) · [Original schematic](Assets/day-04-alveoli-pleura.svg)
+[Detailed concepts and quick revision](Concepts/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md) · [45 original English MCQs (5 earlier attempted)](MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md) · [Original schematic](Assets/day-04-alveoli-pleura.svg)
 
 Asthma and COPD revision stays in Day 3. Day 4 includes high-yield extensions within the studied diseases; respiratory failure, ARDS and pulmonary embolism theory is now presented in the linked Day 4 guide; additional practice is pending.
 
@@ -173,11 +173,11 @@ Asthma and COPD revision stays in Day 3. Day 4 includes high-yield extensions wi
 | Day 3 drugs, oxygen, nebulization, nursing | 45 | [Nursing MCQs](MCQs/Day-03-Drugs-Oxygen-Nursing-45.md) |
 | Day 3 final mock | 30 | [Mock](MCQs/Day-03-Final-Mock-30.md) |
 
-**Dhyan de:** Ye 170 original unattempted practice questions hain, solved scores nahi. 91 purane Day 1–2 questions preserve hain. [Research and reported Previous Year Question leads](MCQs/Research-and-Paper-Leads.md). Exact official papers/keys not all verified.
+**Note:** These 170 original practice questions were unattempted at publication; they are not completed scores. The original 91 Day 1–2 questions remain preserved. [Research and reported Previous Year Question leads](MCQs/Research-and-Paper-Leads.md). Exact official papers/keys not all verified.
 
 ## Day 4 — Completion practice
 
-**Theory presented, new practice unattempted. 106 new topic-wise MCQs + 50 grand mock = 156 new original questions.** Earlier 266 questions retained; respiratory bank was 422 at that update. Exact normalized stem audit: 422 distinct; semantic overlap in exam revision intentional, exhaustive conceptual duplicate audit not complete.
+**Theory presented, new practice unattempted. 106 new topic-wise MCQs + 50 grand mock = 156 new original questions.** Earlier 266 questions retained; respiratory bank was 422 at that update. Exact normalized stem audit: 422 distinct; earlier revision material included related learning objectives, and the full semantic duplicate audit is still in progress.
 
 | Topic | Concepts | New questions |
 |---|---|---:|
@@ -195,3 +195,5 @@ Asthma and COPD revision stays in Day 3. Day 4 includes high-yield extensions wi
 
 ## Chapter-only long mock tests
 [Mock-Tests directory and practice plan](Mock-Tests/Respiratory-System-Mock-Test-Plan.md). Existing short mocks remain available in MCQs.
+
+**[Respiratory Mock 03 v2](Mock-Tests/Respiratory-System-Mock-03-120-v2.md)** — 120 original exclusive questions, 48 Easy / 48 Medium / 24 Difficult, with plain English explanations for all four options. The old Mock 03 revision compilation remains available as [historical practice](Mock-Tests/Respiratory-System-Mock-03-120.md); saved attempts are preserved.
