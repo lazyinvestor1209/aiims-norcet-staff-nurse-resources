@@ -1,0 +1,124 @@
+# IPC Mock 01 — source and review register (25 December 2026 UTC)
+
+**Status:** 120 original-exclusive chapter questions, 48 Easy, 48 Medium, 24 Difficult, six 20-item blocks, 480 individual option rationales, 30 each correct letters A–D. Original six parts archived at 531099da737aa5689acc236b15c7a6ec0b153315. Pinned main 897b91c3894ba08bbc7530cf7d4850b8c4ff4fa5: 2,256 chapter Markdown files read, 26,913 recognized Q/PYQ/numbered headings; all 145 Infection Control and Microbiology chapter Markdown files directly read. Zero retrieval errors. Final NFKC lowercase normalized stems internally distinct with zero exact prior-heading matches. Targeted objective comparisons across IPC, neonatal, nursing foundations, management, communicable disease, previous-year questions and other related chapters. Bounded source/editorial review, not independent clinician certification. Actual quiz parser validation: {"total":120,"rejected":[],"counts":{"all":120,"easy":48,"medium":48,"difficult":24,"unknown":0},"allkeys":{"D":30,"B":30,"A":30,"C":30},"internal":120,"oldMatch":[],"alignment":true,"reasons":480,"semicolons":0,"signature":"7eea0f7f-120","size":192651}.
+
+## Selected revisions
+- Q007-R1: Replace generic employee health referral with CDC exposure scope including environmental services staff.
+- Q028-R1: Replace generic dwell-time terminology with distinct neonatal central line type selection by clinical need.
+- Q066-R1: Avoid existing IPC sharps near-miss and other general near-miss items, assess laboratory biosecurity purpose instead.
+- Q080-R1: Replace repeated generic near-miss investigation with verified authorized maintenance access and continuity in clinical laboratory.
+- Q100-R1: Avoid existing IPC30 Q26 molecular source-attribution objective, assess validated phenotypic MRSA evidence versus a limited negative genetic assay using current CDC guidance.
+- Q119-R1: Avoid existing IPC03 Q25 simultaneous protective-environment/airborne isolation task, assess ice supply during a boil-water advisory.
+- Named CHS morphology reserved separately for historical adaptation. Excluded existing handwashing/PPE fit checks, generic blood exposure PEP, Candida auris room disinfection/screening, isolation duration for norovirus patients, molecular profile/source attribution, generic near-miss response, dialysis-specific HBV surveillance, environmental dust/sink/surface cleaning basics, positive-pressure purpose and AIIR ACH minimum, basic Gram stain and MIC definition, existing de-escalation/IV-oral switch, routine stewardship and generic multimodal definition.
+- Further option/rationale calibration across 70 IDs: Q002, Q006, Q010, Q011, Q014, Q019, Q021, Q022, Q023, Q024, Q026, Q027, Q033, Q034, Q035, Q036, Q037, Q039, Q040, Q048, Q050, Q052, Q054, Q055, Q056, Q058, Q059, Q060, Q061, Q062, Q063, Q064, Q065, Q068, Q069, Q070, Q072, Q073, Q075, Q076, Q077, Q078, Q079, Q080, Q083, Q084, Q085, Q087, Q089, Q090, Q091, Q092, Q093, Q094, Q096, Q097, Q098, Q099, Q103, Q106, Q108, Q110, Q111, Q112, Q113, Q115, Q117, Q118, Q119, Q120. Correct strictly longest 25, strictly shortest 38, intermediate/tied otherwise, no correct length >1.5 or <0.5 times mean distractor length. Four options and complete reasons per item; key alignment revalidated after shuffling. Named guideline-specific timing and conditions, no newly authored learner-facing semicolons.
+
+## Academic source mapping
+
+| IDs | Source(s) |
+|---|---|
+| IPC-M01-001 | [CDC measles in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/measles.html) · [CDC selected infections in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/summary-recommendations.html) |
+| IPC-M01-002, IPC-M01-011, IPC-M01-015 | [CDC pertussis in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/pertussis.html) |
+| IPC-M01-003, IPC-M01-013 | [CDC mumps in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/mumps.html) |
+| IPC-M01-004, IPC-M01-010, IPC-M01-019 | [CDC diphtheria in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/diphtheria.html) |
+| IPC-M01-005, IPC-M01-008, IPC-M01-014, IPC-M01-018 | [CDC varicella zoster in healthcare personnel, current 2026 update](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/varicella.html) |
+| IPC-M01-006 | [CDC rubella in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/rubella.html) |
+| IPC-M01-007-R1 | [CDC interim healthcare measles IPC](https://www.cdc.gov/infection-control/hcp/measles/index.html) · [CDC selected infections in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/summary-recommendations.html) |
+| IPC-M01-009, IPC-M01-017 | [CDC measles in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/measles.html) |
+| IPC-M01-012, IPC-M01-020 | [CDC group A streptococcus in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/group-a-streptococcus.html) |
+| IPC-M01-016 | [CDC meningococcal disease in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/meningococcal-disease.html) |
+| IPC-M01-021, IPC-M01-022, IPC-M01-023, IPC-M01-029, IPC-M01-030, IPC-M01-031, IPC-M01-032, IPC-M01-037 | [CDC NICU S aureus 2020 recommendations, current summary](https://www.cdc.gov/infection-control/hcp/nicu-saureus/summary-recommendations.html) |
+| IPC-M01-024, IPC-M01-025, IPC-M01-026, IPC-M01-027, IPC-M01-028-R1, IPC-M01-033, IPC-M01-034, IPC-M01-035, IPC-M01-036, IPC-M01-038, IPC-M01-039, IPC-M01-040 | [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html) |
+| IPC-M01-041, IPC-M01-042, IPC-M01-043, IPC-M01-044, IPC-M01-049, IPC-M01-050, IPC-M01-052 | [CDC 2026 mpox infection prevention in healthcare](https://www.cdc.gov/monkeypox/hcp/infection-control/healthcare-settings.html) |
+| IPC-M01-045, IPC-M01-046, IPC-M01-053, IPC-M01-054, IPC-M01-058 | [CDC norovirus healthcare outbreak recommendations](https://www.cdc.gov/infection-control/hcp/norovirus-guidelines/summary-recommendations.html) |
+| IPC-M01-047, IPC-M01-048, IPC-M01-055, IPC-M01-056 | [CDC institutional scabies outbreak strategy](https://www.cdc.gov/scabies/php/public-health-strategy/) |
+| IPC-M01-051 | [CDC 2026 mpox infection prevention in healthcare](https://www.cdc.gov/monkeypox/hcp/infection-control/healthcare-settings.html) · [CDC 2026 mpox exposure assessment and monitoring](https://www.cdc.gov/monkeypox/hcp/infection-control/risk-assessment-monitoring.html) |
+| IPC-M01-057 | [CDC 2026 mpox exposure assessment and monitoring](https://www.cdc.gov/monkeypox/hcp/infection-control/risk-assessment-monitoring.html) |
+| IPC-M01-059 | [CDC institutional crusted scabies outbreak strategy](https://www.cdc.gov/scabies/php/public-health-strategy-crusted/index.html) |
+| IPC-M01-060 | [CDC interim healthcare measles IPC](https://www.cdc.gov/infection-control/hcp/measles/index.html) · [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html) |
+| IPC-M01-061 | [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311) · [CDC biological risk assessment](https://www.cdc.gov/safe-labs/php/biological-risk-assessment/process.html) |
+| IPC-M01-062 | [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335) · [CDC fundamentals of working safely in a BSC](https://reach.cdc.gov/course/fundamentals-working-safely-biological-safety-cabinet-bsc) |
+| IPC-M01-063 | [CDC fundamentals of working safely in a BSC](https://reach.cdc.gov/course/fundamentals-working-safely-biological-safety-cabinet-bsc) · [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335) |
+| IPC-M01-064, IPC-M01-070, IPC-M01-071, IPC-M01-072 | [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335) |
+| IPC-M01-065 | [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311) · [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335) |
+| IPC-M01-066-R1, IPC-M01-077, IPC-M01-080-R1 | [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311) · [WHO biosafety programme management](https://www.who.int/publications/i/item/9789240011434) |
+| IPC-M01-067 | [WHO biosafety programme management](https://www.who.int/publications/i/item/9789240011434) |
+| IPC-M01-068, IPC-M01-074, IPC-M01-075, IPC-M01-078 | [WHO transport of infectious substances 2025–2026](https://www.who.int/publications/i/item/9789240120822) |
+| IPC-M01-069 | [CDC biological risk assessment](https://www.cdc.gov/safe-labs/php/biological-risk-assessment/process.html) |
+| IPC-M01-073 | [CDC clinical specimen collection and handling](https://www.cdc.gov/covid/hcp/clinical-care/clinical-specimen-guidelines.html) · [CDC biological risk assessment](https://www.cdc.gov/safe-labs/php/biological-risk-assessment/process.html) |
+| IPC-M01-076, IPC-M01-079 | [CDC biological risk assessment](https://www.cdc.gov/safe-labs/php/biological-risk-assessment/process.html) · [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311) |
+| IPC-M01-081, IPC-M01-089 | [EUCAST definitions of S, I and R](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/definition-of-s-i-and-r/) |
+| IPC-M01-082, IPC-M01-097 | [EUCAST definitions of S, I and R](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/definition-of-s-i-and-r/) · [EUCAST clinical breakpoints and ECOFF](https://www.eucast.org/bacteria/development-of-clinical-breakpoints-and-ecoffs/about-clinical-breakpoints/) |
+| IPC-M01-083, IPC-M01-092 | [Clinical microbiology and MALDI-TOF reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC7303905/) · [IDSA/ASM 2024 clinical microbiology laboratory utilization guideline](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases/) |
+| IPC-M01-084 | [CDC laboratory RT-PCR interpretation guidance](https://stacks.cdc.gov/view/cdc/100305/cdc_100305_DS1.pdf#page=34) · [CDC field epidemiology laboratory collaboration](https://www.cdc.gov/field-epi-manual/php/chapters/epi-lab-collaboration.html) |
+| IPC-M01-085, IPC-M01-086, IPC-M01-093 | [IDSA/ASM 2024 clinical microbiology laboratory utilization guideline](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases/) |
+| IPC-M01-087, IPC-M01-090 | [EUCAST definitions of S, I and R](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/definition-of-s-i-and-r/) · [EUCAST current clinical breakpoint tables](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/) |
+| IPC-M01-088 | [CDC PulseNet whole genome sequencing](https://www.cdc.gov/pulsenet/php/wgs/index.html) |
+| IPC-M01-091 | [EUCAST clinical breakpoints and ECOFF](https://www.eucast.org/bacteria/development-of-clinical-breakpoints-and-ecoffs/about-clinical-breakpoints/) · [EUCAST current clinical breakpoint tables](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/) |
+| IPC-M01-094 | [CDC field epidemiology laboratory collaboration](https://www.cdc.gov/field-epi-manual/php/chapters/epi-lab-collaboration.html) · [CDC laboratory RT-PCR interpretation guidance](https://stacks.cdc.gov/view/cdc/100305/cdc_100305_DS1.pdf#page=34) |
+| IPC-M01-095 | [CDC laboratory RT-PCR interpretation guidance](https://stacks.cdc.gov/view/cdc/100305/cdc_100305_DS1.pdf#page=34) |
+| IPC-M01-096 | [EUCAST current clinical breakpoint tables](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/) |
+| IPC-M01-098, IPC-M01-099 | [IDSA infectious diarrhea guideline](https://www.idsociety.org/practice-guideline/infectious-diarrhea/) |
+| IPC-M01-100-R1 | [CDC clinical MRSA lab testing](https://www.cdc.gov/mrsa/php/laboratories/index.html) |
+| IPC-M01-101, IPC-M01-102 | [India NCDC national IPC guidelines](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf) |
+| IPC-M01-103, IPC-M01-116 | [WHO/UNICEF WASH FIT 2022](https://www.who.int/publications/i/item/9789240043237) |
+| IPC-M01-104, IPC-M01-110, IPC-M01-117, IPC-M01-120 | [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf) · [WHO IPC core components](https://iris.who.int/bitstream/handle/10665/251730/9789241549929-eng.pdf) |
+| IPC-M01-105 | [WHO IPC core components](https://iris.who.int/bitstream/handle/10665/251730/9789241549929-eng.pdf) · [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf) |
+| IPC-M01-106, IPC-M01-113 | [CDC protective environment components](https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-table-5.html) · [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html) |
+| IPC-M01-107, IPC-M01-118 | [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html) |
+| IPC-M01-108, IPC-M01-114 | [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf) |
+| IPC-M01-109, IPC-M01-115 | [India NCDC national IPC guidelines](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf) · [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf) |
+| IPC-M01-111, IPC-M01-112 | [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html) · [CDC water emergency repair and recovery](https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html) |
+| IPC-M01-119-R1 | [CDC drinking water advisory communication toolbox, healthcare facilities](https://www.cdc.gov/water-emergency/media/pdfs/2024/08/DWACT-2016.pdf#page=141) · [CDC water emergency repair and recovery](https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html) |
+
+## Mandatory provider research — 25 December 2026 UTC
+
+All six named providers searched for each of six meaningful question groups. Public result metadata reviewed, exact item coverage, relevant direct playback and timestamps not verified. These searches are discovery records and do not authenticate an exam appearance. Generic marathons and unrelated nursing topics were not credited as item evidence. No invented timestamp.
+
+| Mapped IDs | Provider | Search query | Status |
+|---|---|---|---|
+| 001–020 | Nursing Wallah PW | Nursing Wallah PW healthcare personnel exposure measles varicella pertussis diphtheria work restriction infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 001–020 | Utkarsh Nursing Classes | Utkarsh Nursing Classes healthcare personnel exposure measles varicella pertussis diphtheria work restriction infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 001–020 | NPrep Nursing Classes | NPrep Nursing Classes healthcare personnel exposure measles varicella pertussis diphtheria work restriction infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 001–020 | Adda247 Nursing | Adda247 Nursing healthcare personnel exposure measles varicella pertussis diphtheria work restriction infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 001–020 | Vijay Education | Vijay Education healthcare personnel exposure measles varicella pertussis diphtheria work restriction infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 001–020 | Nursing Next Live | Nursing Next Live healthcare personnel exposure measles varicella pertussis diphtheria work restriction infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 021–040 | Nursing Wallah PW | Nursing Wallah PW neonatal NICU Staphylococcus aureus screening CLABSI catheter infection prevention nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 021–040 | Utkarsh Nursing Classes | Utkarsh Nursing Classes neonatal NICU Staphylococcus aureus screening CLABSI catheter infection prevention nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 021–040 | NPrep Nursing Classes | NPrep Nursing Classes neonatal NICU Staphylococcus aureus screening CLABSI catheter infection prevention nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 021–040 | Adda247 Nursing | Adda247 Nursing neonatal NICU Staphylococcus aureus screening CLABSI catheter infection prevention nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 021–040 | Vijay Education | Vijay Education neonatal NICU Staphylococcus aureus screening CLABSI catheter infection prevention nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 021–040 | Nursing Next Live | Nursing Next Live neonatal NICU Staphylococcus aureus screening CLABSI catheter infection prevention nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 041–060 | Nursing Wallah PW | Nursing Wallah PW mpox norovirus hospital outbreak isolation environmental infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 041–060 | Utkarsh Nursing Classes | Utkarsh Nursing Classes mpox norovirus hospital outbreak isolation environmental infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 041–060 | NPrep Nursing Classes | NPrep Nursing Classes mpox norovirus hospital outbreak isolation environmental infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 041–060 | Adda247 Nursing | Adda247 Nursing mpox norovirus hospital outbreak isolation environmental infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 041–060 | Vijay Education | Vijay Education mpox norovirus hospital outbreak isolation environmental infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 041–060 | Nursing Next Live | Nursing Next Live mpox norovirus hospital outbreak isolation environmental infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 061–080 | Nursing Wallah PW | Nursing Wallah PW laboratory biosafety risk assessment biological safety cabinet clinical specimens infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 061–080 | Utkarsh Nursing Classes | Utkarsh Nursing Classes laboratory biosafety risk assessment biological safety cabinet clinical specimens infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 061–080 | NPrep Nursing Classes | NPrep Nursing Classes laboratory biosafety risk assessment biological safety cabinet clinical specimens infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 061–080 | Adda247 Nursing | Adda247 Nursing laboratory biosafety risk assessment biological safety cabinet clinical specimens infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 061–080 | Vijay Education | Vijay Education laboratory biosafety risk assessment biological safety cabinet clinical specimens infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 061–080 | Nursing Next Live | Nursing Next Live laboratory biosafety risk assessment biological safety cabinet clinical specimens infection control NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 081–100 | Nursing Wallah PW | Nursing Wallah PW diagnostic microbiology EUCAST susceptibility PCR MALDI TOF laboratory reporting nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 081–100 | Utkarsh Nursing Classes | Utkarsh Nursing Classes diagnostic microbiology EUCAST susceptibility PCR MALDI TOF laboratory reporting nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 081–100 | NPrep Nursing Classes | NPrep Nursing Classes diagnostic microbiology EUCAST susceptibility PCR MALDI TOF laboratory reporting nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 081–100 | Adda247 Nursing | Adda247 Nursing diagnostic microbiology EUCAST susceptibility PCR MALDI TOF laboratory reporting nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 081–100 | Vijay Education | Vijay Education diagnostic microbiology EUCAST susceptibility PCR MALDI TOF laboratory reporting nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 081–100 | Nursing Next Live | Nursing Next Live diagnostic microbiology EUCAST susceptibility PCR MALDI TOF laboratory reporting nursing NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 101–120 | Nursing Wallah PW | Nursing Wallah PW WHO IPC core components workload bed occupancy ventilation patient safety infection prevention NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 101–120 | Utkarsh Nursing Classes | Utkarsh Nursing Classes WHO IPC core components workload bed occupancy ventilation patient safety infection prevention NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 101–120 | NPrep Nursing Classes | NPrep Nursing Classes WHO IPC core components workload bed occupancy ventilation patient safety infection prevention NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 101–120 | Adda247 Nursing | Adda247 Nursing WHO IPC core components workload bed occupancy ventilation patient safety infection prevention NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 101–120 | Vijay Education | Vijay Education WHO IPC core components workload bed occupancy ventilation patient safety infection prevention NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+| 101–120 | Nursing Next Live | Nursing Next Live WHO IPC core components workload bed occupancy ventilation patient safety infection prevention NORCET Staff Nurse MCQ YouTube | Searched, exact item playback and timestamp unverified. |
+
+### Search metadata leads, not exact question matches
+- Q001–020: [general communicable disease class](https://www.youtube.com/watch?v=4AT9HrRpIsA). No specific healthcare-personnel work-exclusion coverage verified.
+- Q021–040: [general neonatology class](https://www.youtube.com/watch?v=1evHaibxU5U). No verified coverage of selected CDC NICU recommendations.
+- Q041–060: general communicable disease and FON results. No verified dedicated outbreak-specific practice match.
+- Q061–080: [specimen collection class](https://www.youtube.com/watch?v=rsNFrNgUeSA). No verified biosafety risk-assessment or shipment-specific exact match.
+- Q081–100: [general diagnostic test MCQs](https://www.youtube.com/watch?v=Cy1iC2f50og), [microbiology theory and MCQs](https://www.youtube.com/watch?v=QhNCLHV0X94). Exact EUCAST and interpretive tasks unresolved.
+- Q101–120: generic FON theory and MCQ results, no verified source-specific programme management matching. Gap recorded.
+
+All original questions remain unattempted and not marked studied. No change to existing published signatures or other owner scopes.

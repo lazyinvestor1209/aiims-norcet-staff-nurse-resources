@@ -1,17 +1,21 @@
 # Neonatal and Newborn Nursing — Chapter-only mock plan
 
-**Pending, no 120-question mock has been published for this new chapter yet.** The goal is 5 to 6 distinct chapter-only tests, each with 120 four-option questions and hidden detailed solutions. Target timing is 135 minutes with six practice blocks of 20 questions. Suggested score is +1 correct, −1/3 wrong and 0 skipped. This is a custom NORCET-style practice format, not the official exam length.
+**Mocks 01 and 02 are complete original-exclusive banks (120 questions each).** Prioritize seven to eight complete mocks for important nursing subjects while retaining the ten-test long-term plan. Each new bank has 48 Easy, 48 Medium and 24 Difficult questions with four options and detailed plain-English reasons. Target timing is 135 minutes with six practice blocks of 20 questions. Suggested score is +1 correct, −1/3 wrong and 0 skipped. This is a custom NORCET-style practice format, not the official exam length.
 
 ## Test availability
 
 | Mock | Target | Published |
 |---|---:|---|
-| 1 | 120 | Pending |
-| 2 | 120 | Pending |
+| 1 | 120 | [120 questions — Mock 01](Neonatal-Nursing-Mock-Test-01-120-Original-MCQs.md) |
+| 2 | 120 | [120 questions — Mock 02](Neonatal-Nursing-Mock-Test-02-120-Original-MCQs.md) |
 | 3 | 120 | Pending |
 | 4 | 120 | Pending |
 | 5 | 120 | Pending |
 | 6 | 120 | Pending |
+| 7 | 120 | Pending |
+| 8 | 120 | Pending |
+| 9 | 120 | Pending |
+| 10 | 120 | Pending |
 
 ## Continue studying
 

@@ -1,6 +1,6 @@
 # Nervous System — NORCET 12 / Staff Nurse / CHO
 
-**Study-ready theory, not marked studied. 240 original practice questions and one compiled 120-question mock available. Full expansion in progress.**
+**Study-ready theory, not marked studied. 240 original topic practice questions and one original-exclusive 120-question mock (version 2) available. Full expansion in progress.**
 
 **Verified published inventory (29 November 2026 IST): 240 topic MCQs · 120 compiled mock slots · 10 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46227781371).
 
@@ -49,7 +49,7 @@
   - **Priority:** High
 
 
-Priority study guidance hai, official exam weightage nahi. Concepts mein diagrams aur teaching/practice video links hain. New material unattempted hai. Pehle aath groups mein 15 topic-wise MCQs hain; Cycle 02 ke paanch naye banks mein 24 questions per bank hain. Individual topics ko 10–30 questions tak expand karna pending hai. Mock target 1/5 achieved, compilation only.
+These priorities are study guidance, not official exam weights. The concept notes contain diagrams and teaching and practice video links. The new content is unattempted. Each of the first eight groups contains 15 topic MCQs, and each of the five Cycle 02 banks contains 24 questions. Individual topic expansion remains in progress. The first original-exclusive chapter mock is available, and seven further mocks are planned.
 
 ## Cycle 02 — 120 additional topic MCQs
 
@@ -61,13 +61,13 @@ Priority study guidance hai, official exam weightage nahi. Concepts mein diagram
 | 12 | [Neuromuscular care](MCQs/12-Neuromuscular-Care-24-MCQs.md) | 24 | 9 / 9 / 6 |
 | 13 | [Headache and movement disorders](MCQs/13-Headache-and-Movement-Disorders-24-MCQs.md) | 24 | 9 / 9 / 6 |
 
-Original practice questions, not authenticated PYQs. [Cycle 02 clinical sources and evidence limits](References.md#cycle-02--notes--references). Existing questions and compiled mock remain unchanged.
+Original practice questions, not authenticated PYQs. [Cycle 02 clinical sources and evidence limits](References.md#cycle-02--notes--references). Existing topic questions and the original compiled mock remain unchanged. The older compiled version is kept for saved attempts and is excluded from the current inventory.
 
 ## Mock practice
 
-[120-question mock 01](Mock-Tests/Nervous-System-Mock-01-120.md) · [Mock plan and remaining work](Mock-Tests/Nervous-System-Mock-Test-Plan.md).
+[120-question mock 01 (Version 2)](Mock-Tests/Nervous-System-Mock-01-120-v2.md) · [Mock plan and remaining work](Mock-Tests/Nervous-System-Mock-Test-Plan.md).
 
-## Priority — pehle kya padhein?
+## Priority — what to study first
 
 | Priority | Topics |
 |---|---|
@@ -75,4 +75,4 @@ Original practice questions, not authenticated PYQs. [Cycle 02 clinical sources 
 | High | Neuroanatomy, synapse, reflexes, ANS, diagnostics, Parkinson, MS, hydrocephalus, dementia, rehabilitation, rabies/JE/AFP |
 | Medium | Headache subtypes, rare tumor types, peripheral entrapment details, detailed neurotransmitter comparisons |
 
-Ye editorial study priorities hain, actual exam frequency ka statistical proof nahi. **14 original schematic diagrams** and **10 source-linked reported question prompts** are available. More individual-topic videos and 4–5 separate full mocks remain pending.
+These are editorial study priorities, not statistical evidence of question frequency. **14 original schematic diagrams** and **10 source-linked reported question prompts** are available in the dated inventory. Additional topic videos and seven original-exclusive full mocks remain planned.
