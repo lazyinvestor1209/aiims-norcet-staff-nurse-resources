@@ -95,3 +95,32 @@ NIST statistical distributions, R statistical-model documentation, Cochrane effe
 | NRS-M02-058 | Poisson zero-event probability | https://www.itl.nist.gov/div898/handbook/eda/section3/eda366j.htm |
 | NRS-M02-059 | Logistic coefficient to odds ratio | https://stat.ethz.ch/R-manual/R-devel/library/stats/html/family.html |
 | NRS-M02-060 | Restricted mean survival difference | https://pmc.ncbi.nlm.nih.gov/articles/PMC3922847/ |
+
+## Part 04 — 20 candidates
+
+Original mixed-method integration article, JBI qualitative synthesis manual, COSMIN manual, University of Bristol QUADAS-3 (published Feb 2026), EQUATOR TRIPOD+AI, BMJ methods guidance on external validation and diagnostic likelihood ratios, decision curve methodological publications. Exact existing chapter options/stems/explanations and exact Community screening 20 questions checked. Existing explanatory sequential design, generic predictive validity, partial verification error, simple likelihood ratio calculation, and screening sensitivity/specificity/PPV/NPV/threshold questions excluded as repeated objectives. Distinct cross-cultural differential item functioning, structural validity, incorporation bias, spectrum applicability, odds-based post-test probability and actual model calibration/decision benefit selected. Net benefit in old Community mock is a different monetary cost-benefit measure. Calculations independently checked .15, .5, .05882. No exact normalized matches in broad headings or earlier blocks. Final current-main semantic review still required.
+
+8 Easy / 8 Medium / 4 Difficult, 5 keys each, 80 option-specific reasons, signature 68a3b7a6-20.
+
+| ID | Learning objective | Evidence |
+| --- | --- | --- |
+| NRS-M02-061 | Exploratory sequential mixed methods | https://pmc.ncbi.nlm.nih.gov/articles/PMC4097839/ |
+| NRS-M02-062 | Convergent mixed methods | https://pmc.ncbi.nlm.nih.gov/articles/PMC4097839/ |
+| NRS-M02-063 | Joint display | https://pmc.ncbi.nlm.nih.gov/articles/PMC4097839/ |
+| NRS-M02-064 | Meta-aggregation | https://jbi-global.atlassian.net/wiki/spaces/MANUAL/pages/355860547/3.3%2BJBI%2Bs%2Bapproach%2Bto%2Bqualitative%2Bevidence%2Bsynthesis |
+| NRS-M02-065 | Structural validity | https://www.cosmin.nl/wp-content/uploads/COSMIN-manual-V2_final.pdf#page=12 |
+| NRS-M02-066 | Diagnostic accuracy appraisal | https://www.bristol.ac.uk/population-health-sciences/projects/quadas/quadas-3/quadas-3-tool/ |
+| NRS-M02-067 | Clinical prediction reporting | https://equator-network.org/reporting-guidelines/tripod-ai/ |
+| NRS-M02-068 | Prediction calibration | https://www.bmj.com/content/384/bmj-2023-074820 |
+| NRS-M02-069 | Connecting mixed methods | https://pmc.ncbi.nlm.nih.gov/articles/PMC4097839/ |
+| NRS-M02-070 | Mixed-methods discordance | https://pmc.ncbi.nlm.nih.gov/articles/PMC4097839/ |
+| NRS-M02-071 | Cross-cultural validity | https://www.cosmin.nl/wp-content/uploads/COSMIN-manual-V2_final.pdf#page=12 |
+| NRS-M02-072 | External validation | https://www.bmj.com/content/384/bmj-2023-074820 |
+| NRS-M02-073 | Discrimination | https://www.bmj.com/content/384/bmj-2023-074820 |
+| NRS-M02-074 | Incorporation bias | https://www.bristol.ac.uk/population-health-sciences/projects/quadas/history/quadas-2/ |
+| NRS-M02-075 | Diagnostic spectrum | https://www.bristol.ac.uk/population-health-sciences/projects/quadas/quadas-3/quadas-3-tool/ |
+| NRS-M02-076 | Prediction model leakage | https://www.bmj.com/content/384/bmj-2023-074820 |
+| NRS-M02-077 | Decision curve net benefit | https://pmc.ncbi.nlm.nih.gov/articles/PMC6777022/ |
+| NRS-M02-078 | Observed-to-expected calibration | https://www.bmj.com/content/384/bmj-2023-074820 |
+| NRS-M02-079 | Pretest odds and likelihood ratio | https://www.bmj.com/content/329/7458/168 |
+| NRS-M02-080 | Interpretation of calibration slope | https://www.bmj.com/content/384/bmj-2023-074820 |
