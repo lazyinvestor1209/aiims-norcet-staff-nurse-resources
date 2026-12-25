@@ -117,3 +117,32 @@ WHO EWAR indicator/event surveillance guidance, CDC surveillance evaluation and 
 | CHN-M02-078 | Predictive value positive of surveillance | https://www.cdc.gov/MMWR/preview/MMWRhtml/rr5013a1.htm |
 | CHN-M02-079 | Effective reproduction number calculation | https://pmc.ncbi.nlm.nih.gov/articles/PMC7151909/ |
 | CHN-M02-080 | Theoretical immunisation threshold | https://www.publichealthontario.ca/-/media/Documents/nCoV/Vaccines/2022/02/considerations-population-immunity-endemicity.pdf#page=6 |
+
+## Part 05 — 20 original occupational health candidates
+
+NIOSH/CDC occupational disease, noise and heat guidance, ATSDR beryllium, WHO environmental toxicology, original government occupational health resources and named US OSHA audiometric definition. Exact Community chapter and broad global heads checked; excluded prior silicosis, asbestosis/byssinosis, sharps, existing lead testing/exposure and general hierarchy, heat stroke, PPE fit, and generic audiometry objectives. New specific bagassosis/farmer's lung, beryllium, coal dust, cadmium/mercury/manganese associations, metal fume fever, hearing-dose and threshold interpretation, reacclimatisation, take-home and breathing-zone sampling. Avoided reverse cadmium organ association while authoring. Calculations 100%, 11 dB, 3 mg/m³, 72 min verified. NIOSH and US OSHA criteria explicitly named, not represented as Indian legal limits or universal prescriptions. No exact normalized overlap. Final semantic and source check pending.
+
+8E/8M/4D, five keys each, 80 reasons, signature b41fab5f-20.
+
+| ID | Objective | Source |
+| --- | --- | --- |
+| CHN-M02-081 | Coal workers' pneumoconiosis | https://www.cdc.gov/niosh/mining/topics/black-lung.html |
+| CHN-M02-082 | Bagassosis | https://www.ncbi.nlm.nih.gov/sites/books/NBK554444/ |
+| CHN-M02-083 | Farmer's lung | https://stacks.cdc.gov/view/cdc/209190/cdc_209190_DS1.pdf#page=11 |
+| CHN-M02-084 | Chronic beryllium disease | https://archive.cdc.gov/www_atsdr_cdc_gov/csem/beryllium/patient_education.html |
+| CHN-M02-085 | Cadmium-associated Itai-itai disease | https://iris.who.int/bitstream/handle/10665/375606/WHO-EURO-2024-8983-48755-72523-eng.pdf?sequence=1#page=121 |
+| CHN-M02-086 | Manganism | https://www.cdc.gov/niosh/welding/about/ |
+| CHN-M02-087 | Methylmercury food chain | https://www.who.int/news-room/fact-sheets/detail/mercury-and-health |
+| CHN-M02-088 | Noise dosimeter | https://www.cdc.gov/niosh/noise/prevent/understand.html |
+| CHN-M02-089 | Coal dust disease prevention | https://www.cdc.gov/niosh/mining/topics/black-lung.html |
+| CHN-M02-090 | Beryllium risk after exposure cessation | https://archive.cdc.gov/www_atsdr_cdc_gov/csem/beryllium/patient_education.html |
+| CHN-M02-091 | Metal fume fever | https://www.cdc.gov/niosh/npg/npgd0675.html |
+| CHN-M02-092 | Noise exposure exchange rule | https://www.cdc.gov/niosh/bulletin/2016/noise.html |
+| CHN-M02-093 | Hearing surveillance after recent noise | https://www.cdc.gov/niosh/noise/prevent/understand.html |
+| CHN-M02-094 | Heat acclimatisation | https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html |
+| CHN-M02-095 | Take-home occupational contamination | https://www.cdc.gov/niosh/reproductive-health/about/take-home.html |
+| CHN-M02-096 | Personal breathing-zone sampling | https://www.cdc.gov/niosh/docs/88-110/pdfs/88-110.pdf#page=30 |
+| CHN-M02-097 | Combined occupational noise dose | https://www.cdc.gov/niosh/bulletin/2016/noise.html |
+| CHN-M02-098 | Occupational standard threshold shift | https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.10 |
+| CHN-M02-099 | Time-weighted chemical exposure | https://www.cdc.gov/niosh/hhe/reports/pdfs/72-21-91.pdf#page=42 |
+| CHN-M02-100 | Exposure schedule during acclimatisation | https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html |
