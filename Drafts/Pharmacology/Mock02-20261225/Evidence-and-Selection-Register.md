@@ -1,0 +1,24 @@
+# Pharmacology Mock 02 — candidate evidence and selection register
+
+Checkpoint 25 December 2026. Draft only. The first 20 independent medication-administration candidates Q001–020 are authored in simple English, with 80 individual reasoning statements. Actual quiz parser accepts 20/20 (8 Easy, 8 Medium, 4 Difficult provisional, 5 keys each A/B/C/D). Preserve the original draft bytes. No publication or unique-count credit yet. Complete the other 100, validate question-level evidence and difficulty, run full cross-category duplicate and semantic review against fresh main, active PR candidate stems, and relevant held drafts, replace any duplicate objectives using truly new objectives and archive changes. User prioritizes 7–8 complete mocks in high-yield core subjects and no duplicates across the board.
+
+Sources: item-level DailyMed product-specific prescribing information and instructions for use, and NIH MedlinePlus for liquid iron. Scope US label as educational evidence, not a substitute for India product instructions, local protocols or clinical judgment. Full sections and wording need final clinical review.
+
+### Initial overlap review
+
+- 39,373 normalized heading occurrences (24,835 unique heading strings, planning corpus including prior global snapshot and relevant full chapter/draft docs), zero exact matches for these 20 stems, 20/20 internally distinct. This is not a comprehensive current-main scoreable or semantic certification. Complete fresh main and all relevant PR/draft screening before selection.
+- Existing Endocrine U-40 syringe compatibility, Foundations concentrated product mismatch and pen sharing questions are distinct from Q001's specific hazardous transfer from a correctly supplied U-200 pen to a U-100 syringe. Verify objective-level distinction on full readback before selection. Q002 assesses suspension resuspension rather than recognition of cloudy insulin. Q003 uses the named insulin missed-dose interval, not pump backup dosing. Q004 assesses U-200 mixing prohibition rather than concentration mismatch.
+- Existing Respiratory MDI coordination, spacer technique, dry-powder inspiratory effort, acute-rescue and controller indications were reviewed. Q005 asks route of capsule-in-device. Q006 dose counter zero and Q007 re-priming after drop represent different device issues. Q008 revised before archive to prevention of ocular medicine exposure (not the same diagnostic objective as acute angle-closure recognition). Q009 tests milk-protein allergy in a named formulation, not lactose intolerance in food.
+- Existing nitrate acute use, hypotension and interaction questions distinct from Q010 nitrate tolerance. Existing nitrofurantoin urinary testing, kidney clearance, site-of-infection, treatment duration and adverse reactions distinct from Q011 food administration. Q012 drug-specific esophageal injury prevention, Q013 arithmetic of both antibiotic ingredients. Q014 tests new single-dose spray device, not naloxone's duration or recurrence mechanism. Q015 iron interaction distinct from high-protein meal redistribution. Q016 possible systemic absorption in severe colitis distinct from IV vancomycin AUC monitoring. Q017 chew-and-rest technique, Q018 brown epinephrine degradation rather than generic injectable foreign particles, Q019 liquid iron tooth contact rather than iron metabolism, Q020 milk/antacid timing with specific delayed-release bisacodyl. Revisit cross-chapter full options and answer concepts before publication.
+
+### Coaching research
+
+Searched Nursing Wallah by PW, Utkarsh Nursing Classes, NPrep, Adda247 Nursing, Vijay Education, and broader nursing exam pharmacology/insulin/inhalers/medication safety. Confirmed indexed topic leads (not exact question coverage or verified playback):
+
+- [Nursing Wallah by PW pharmacology NORCET 11](https://www.youtube.com/watch?v=Qqy0S1v8dsM), broad essential drug classifications/emergency applications.
+- [Utkarsh nursing OBG & Pharma one shot](https://www.youtube.com/watch?v=ZeG7VtwkjQ4), broad revision/MCQ topical lead.
+- [Nursing Wallah by PW NORCET 10 pharmacology](https://www.youtube.com/watch?v=OhP7mFWQ--U), indexed description mentions inhaled medications and long-acting insulins. Exact candidate drug/device rules not verified at any timestamp.
+- [VOOGLY general pharmacology](https://www.youtube.com/watch?v=93a-Wys3Qos), routes, classifications and nursing responsibilities. No exact-item timestamp or playback verified.
+- NPrep, Adda247 Nursing and Vijay Education targeted searches did not return verified exact-item mappings in these results. Do not claim exact coverage or PYQ origins. Continue narrower provider searches before release.
+
+Next: Q021–120, balancing common nursing-relevant medication classes, not overloading rare branded details. Calibrate difficulty before selecting. No General Knowledge or Aptitude. No changes to active question files or other scopes.
