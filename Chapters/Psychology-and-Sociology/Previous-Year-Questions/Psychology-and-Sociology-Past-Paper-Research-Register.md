@@ -72,3 +72,8 @@ Total cumulative bounded headings checked: 862 outside the initial Psychology re
 ## Kerala PSC 033/2023 — motivation and personality
 
 [Two independently worded source-based practice adaptations](Kerala-PSC-033-2023-Motivation-and-Personality-Source-Based-Practice.md) from official 4 May 2023 paper, printed p4, A11 final C (McClelland) and A16 final C (Eysenck). [Paper](https://keralapsc.gov.in/sites/default/files/2023-05/qp.pdf) · [Final key](https://www.keralapsc.gov.in/sites/default/files/2023-06/033_2023.pdf), visual verification and academic IGNOU/OpenStax references recorded. Existing individual motive questions remain separate from theory attribution. A13, A15, A17 and A97 canonical, no double score. Five-provider specific searches recorded without unverified video placements. This register itself adds no scored credit.
+
+
+## Kerala PSC 021/2021 — marriage pattern and methods of psychology
+
+[Two source-based adaptations](Kerala-PSC-021-2021-Marriage-and-Psychology-Methods-Source-Based-Practice.md) of A14 final B (serial monogamy), A17 final C (introspection). Paper printed page 5 and final key visually checked. Academic IGNOU/OpenStax references and five-provider searches recorded in file. No duplicated historical or original scoring, no new count from this register.
