@@ -153,3 +153,32 @@ Cochrane Handbook chapters 10/11/13, original risk-of-bias tool developer source
 | NRS-M02-098 | Indirect risk ratio | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-11 |
 | NRS-M02-099 | Shared comparator unit-of-analysis | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10 |
 | NRS-M02-100 | Random-effects weight calculation | https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10 |
+
+## Part 06 — 20 candidates
+
+Implementation outcome taxonomy by Proctor et al., original hybrid design paper by Curran et al., RE-AIM and CFIR developer guidance, CIOMS/WHO consent waiver guideline and ICMR special situations. Searched all-bank headings for implementation reach, adoption, CFIR, RE-AIM, hybrid designs, implementation research, gatekeeper consent and ethics waiver, and checked full exact current chapter options/rationales. Existing fidelity, acceptability, balancing measure, pragmatic design, barrier tailoring, PDSA and control-chart objectives excluded rather than repeating Nursing Management/Foundation content. New adoption/penetration distinctions and RE-AIM specific dimensions focus on design/evaluation not existing generic QI process. Waiver is not ethics-review exemption and gatekeeper authorization does not replace personal consent under the stated conditions. No exact normalized overlap; arithmetic ₹20,000, 80% and 30%, and 30% vs 9% checked. Final audit pending.
+
+8 Easy / 8 Medium / 4 Difficult, 5 keys each, 80 option-specific reasons, signature fe50c5c2-20.
+
+| ID | Learning objective | Evidence |
+| --- | --- | --- |
+| NRS-M02-101 | Implementation research | https://pmc.ncbi.nlm.nih.gov/articles/PMC3068522/ |
+| NRS-M02-102 | Implementation appropriateness | https://pmc.ncbi.nlm.nih.gov/articles/PMC3068522/ |
+| NRS-M02-103 | Implementation cost | https://pmc.ncbi.nlm.nih.gov/articles/PMC3068522/ |
+| NRS-M02-104 | CFIR framework | https://cfirguide.org/constructs |
+| NRS-M02-105 | Hybrid type 1 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3731143/ |
+| NRS-M02-106 | Hybrid type 2 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3731143/ |
+| NRS-M02-107 | Hybrid type 3 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3731143/ |
+| NRS-M02-108 | Implementation strategy versus clinical intervention | https://pmc.ncbi.nlm.nih.gov/articles/PMC3068522/ |
+| NRS-M02-109 | RE-AIM reach | https://re-aim.org/learn/what-is-re-aim/ |
+| NRS-M02-110 | RE-AIM adoption | https://re-aim.org/learn/what-is-re-aim/ |
+| NRS-M02-111 | Implementation penetration | https://pmc.ncbi.nlm.nih.gov/articles/PMC3068522/ |
+| NRS-M02-112 | CFIR outer setting | https://cfirguide.org/constructs |
+| NRS-M02-113 | CFIR inner setting | https://cfirguide.org/constructs |
+| NRS-M02-114 | Ethics-approved waiver | https://www.ncbi.nlm.nih.gov/books/NBK614433/ |
+| NRS-M02-115 | Gatekeeper versus individual consent | https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf#page=70 |
+| NRS-M02-116 | Intervention and implementation outcomes | https://pmc.ncbi.nlm.nih.gov/articles/PMC3068522/ |
+| NRS-M02-117 | Implementation cost per additional adopting site | https://pmc.ncbi.nlm.nih.gov/articles/PMC3068522/ |
+| NRS-M02-118 | Reach representativeness | https://re-aim.org/learn/what-is-re-aim/ |
+| NRS-M02-119 | RE-AIM maintenance | https://re-aim.org/learn/what-is-re-aim/ |
+| NRS-M02-120 | RE-AIM population impact | https://re-aim.org/learn/what-is-re-aim/ |
