@@ -1,6 +1,6 @@
 # Variables, Measurement Levels and Hypotheses — 20 Original MCQs
 
-**Study-ready candidate, unattempted.** NORCET/AIIMS/PGIMER-style original practice. Yeh historical PYQs nahi hain. Is set mein variables aur hypothesis ko nursing research examples se samjhaya gaya hai.
+**Study-ready candidate, unattempted.** NORCET/AIIMS/PGIMER-style original practice. These are not historical previous-year questions. This set explains variables and hypotheses through nursing research examples.
 
 [Chapter](../README.md) · [Study designs](01-Research-Process-and-Study-Designs-20-MCQs.md)
 
@@ -13,19 +13,19 @@
 - **C.** Selection bias from conditioning on a common effect
 - **D.** Random measurement error in a continuous variable
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Selection bias from conditioning on a common effect**
 
-**C.** Clinic attendance dono factors se influence hoti hai, isliye yeh common effect hai, jise collider bhi kehte hain. Jab researcher sirf attendees ko select karta hai, toh selection ke kaaran distance aur severity ke beech artificial association aa sakti hai. Is association ko direct causal effect mat samjho.
+- **A. Incorrect:** Confounding can occur when a third factor is a common cause of the exposure and outcome. Here, clinic attendance is an effect of both factors, not their common cause.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** A mediator lies between an exposure and an outcome in a causal pathway. The question assumes distance and severity are unrelated in the source population, so such a pathway is not established.
 
-- **A.** Confounding tab ho sakti hai jab koi third factor exposure aur outcome dono ka common cause ho. Yahan question mein clinic attendance ko distance aur severity dono ka result bataya gaya hai, common cause nahi.
-- **B.** Mediator exposure se outcome tak ke causal pathway ka intermediate factor hota hai. Question assume karta hai ki distance aur severity source population mein unrelated hain, isliye mediation ka pathway establish nahi hua hai.
-- **D.** Random measurement error reading ya recording ki uncertainty se related hai. Is scenario mein problem clinic attendance ke basis par selection ki hai, measurement error ka evidence nahi diya gaya hai.
+- **C. Correct:** Clinic attendance is influenced by both factors, making it a common effect, also called a collider. Selecting only attendees can create an artificial association between distance and severity. This does not establish a direct causal effect.
 
-**Exam clue:** Common effect par restriction se artificial association ban sakti hai.
+- **D. Incorrect:** Random measurement error concerns uncertainty in readings or recording. Here the problem comes from selection based on clinic attendance, not evidence of measurement error.
+
+**Exam clue:** Restricting a study to a common effect can create an artificial association.
 
 **Related concept reference:** [Cole et al., conditioning on a collider](https://pmc.ncbi.nlm.nih.gov/articles/PMC2846442/). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.
 
@@ -42,19 +42,19 @@
 - **C.** Random allocation procedure
 - **D.** The hospital's study registration number
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Medication adherence after counseling**
 
-**A.** Dependent variable woh outcome hai jisme researcher change assess karta hai. Yahan adherence ka level program ke baad measure hota hai.
+- **A. Correct:** The dependent variable is the outcome the researcher measures. Here, medication adherence is assessed after counseling.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** Counseling assignment is the independent variable or predictor. Its effect on adherence is being evaluated.
 
-- **B.** Counseling assignment predictor ya independent variable hai. Iska effect adherence par assess ho raha hai.
-- **C.** Allocation ek study method hai jo groups banata hai. Yeh patient ka measured outcome nahi hai.
-- **D.** Registration number study ko identify karta hai. Yeh intervention ka clinical ya behavioral response nahi hai.
+- **C. Incorrect:** Allocation is a study method for forming groups, not the patient's measured outcome.
 
-**Exam clue:** Outcome woh variable hai jisme response measure hota hai.
+- **D. Incorrect:** The registration number identifies the study; it is not a clinical or behavioral response to the intervention.
+
+**Exam clue:** The dependent variable is the measured response.
 
 **Related concept reference:** [Nursing research question and FINER checklist](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/refining-the-research-topic/). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -71,19 +71,19 @@
 - **C.** It creates a conceptual theory of adherence
 - **D.** It proves the measurement has perfect validity
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. It specifies an operational definition of the measured event**
 
-**B.** Operational definition batati hai ki abstract idea ko data mein kaise identify aur count kiya jayega. Authorized hold ko exclude karne se study outcome ki boundaries clear hoti hain. Lekin dose documented na hona aur dose sach mein na diya jana ek hi baat nahi hai. Isliye outcome ko documentation-based event ke roop mein interpret karo.
+- **A. Incorrect:** Defining a missed dose does not establish causation. The relationship between staffing and the outcome needs a suitable design and analysis.
 
-**Baaki options kyun galat hain?**
+- **B. Correct:** An operational definition explains how an abstract idea will be identified and counted in data. Excluding authorized holds clarifies the boundaries of the outcome. However, an undocumented dose is not necessarily an unadministered dose, so interpret this as a documentation-based event.
 
-- **A.** Missed dose ko define karna causation prove nahi karta. Staffing aur outcome ka relation appropriate design aur analysis se evaluate karna padega.
-- **C.** Conceptual theory broader mechanism ya meaning samjha sakti hai. Yahan specific event count karne ka measurable rule diya gaya hai.
-- **D.** Clear definition measurement improve kar sakti hai, lekin validity ko evidence se evaluate karna hota hai. Documentation error ya misclassification phir bhi possible hai.
+- **C. Incorrect:** A conceptual theory explains broader mechanisms or meanings. The question gives a specific measurement rule for counting events.
 
-**Exam clue:** Operational definition exact measurement rule batati hai.
+- **D. Incorrect:** A clearer definition can improve measurement, but validity requires evidence. Documentation error and misclassification remain possible.
+
+**Exam clue:** An operational definition specifies the exact measurement rule.
 
 **Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -100,19 +100,19 @@
 - **C.** A randomly assigned treatment
 - **D.** A potential confounding variable
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. A potential confounding variable**
 
-**D.** Age exposure aur outcome dono se associated hai aur unit placement ke causal pathway ka result nahi hai. Isliye unadjusted comparison mein age difference actual unit effect ko distort kar sakta hai.
+- **A. Incorrect:** A mediator occurs after the exposure within the causal pathway. Age is not caused by unit placement.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** The outcome is the pressure injury rate. Age is a separate patient characteristic.
 
-- **A.** Mediator exposure ke baad pathway mein aata hai. Yahan age unit placement se produce nahi hoti.
-- **B.** Study ka outcome pressure injury rate hai. Age ek separate patient characteristic hai.
-- **C.** Researcher ne age assign nahi ki. Natural baseline characteristic ko random treatment kehna sahi nahi hai.
+- **C. Incorrect:** The researchers did not assign age; it is a natural baseline characteristic, not a randomized treatment.
 
-**Exam clue:** Exposure aur outcome ke common cause ko confounder ke roop mein consider karo.
+- **D. Correct:** Age is associated with both the exposure and the outcome and is not a result of unit placement. Age differences could therefore distort an unadjusted comparison of the units.
+
+**Exam clue:** Consider a common cause of exposure and outcome as a potential confounder.
 
 **Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -129,19 +129,19 @@
 - **C.** Sampling frame
 - **D.** Randomization sequence
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Mediator**
 
-**B.** Walking frequency intervention aur final outcome ke beech ka possible mechanism hai. Mediation analysis ke liye additional causal assumptions zaroori hote hain.
+- **A. Incorrect:** A confounder may be a common cause present before the exposure. Walking frequency may instead change as a result of the program.
 
-**Baaki options kyun galat hain?**
+- **B. Correct:** Walking frequency is a possible intermediate mechanism between the mobility program and functional independence. Mediation analysis requires additional causal assumptions.
 
-- **A.** Confounder exposure se pehle common cause ho sakta hai. Yahan walking frequency program se change hone wali intermediate variable hai.
-- **C.** Sampling frame eligible units ki list hoti hai. Walking frequency behavior measure hai, participant list nahi.
-- **D.** Randomization sequence group assignment decide karti hai. Walking frequency intervention ke baad observe ho rahi hai.
+- **C. Incorrect:** A sampling frame lists eligible study units. Walking frequency is a behavioral measure, not a participant list.
 
-**Exam clue:** Mediator causal pathway ke beech mein hota hai.
+- **D. Incorrect:** A randomization sequence determines group assignment; walking frequency is observed after the intervention.
+
+**Exam clue:** A mediator lies in the causal pathway between the exposure and the outcome.
 
 **Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -158,19 +158,19 @@
 - **C.** A universal treatment effect
 - **D.** A dependent variable without subgroup information
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Effect modification by health literacy**
 
-**A.** Effect modification mein intervention ka effect subgroup ke hisaab se different hota hai. Yahan literacy level treatment response ko modify kar sakta hai. Effect modification ko interpret karte waqt chosen effect scale aur interaction ki uncertainty bhi check karni chahiye.
+- **A. Correct:** Effect modification means an intervention effect differs across subgroups. Here, literacy may modify the effect on adherence. Interpretation depends on the chosen effect scale and uncertainty around the interaction.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** Precision concerns uncertainty in estimates. A difference in effects across subgroups is not simply precision.
 
-- **B.** Precision repeated estimates ki uncertainty se related hai. Subgroup-specific effect difference ko sirf precision ka naam nahi diya ja sakta.
-- **C.** Universal effect ka claim subgroup differences ko ignore karta hai. Interaction evidence indicate karti hai ki effect magnitude same nahi hai.
-- **D.** Adherence outcome hai, lekin literacy ke according effect compare karna additional interaction question hai. Is distinction ko ignore karne se important finding miss hogi.
+- **C. Incorrect:** A universal effect would ignore differences among subgroups. Interaction evidence suggests that the effect magnitude may differ.
 
-**Exam clue:** Effect modification chosen effect scale par depend kar sakti hai.
+- **D. Incorrect:** Adherence is the outcome, but comparing intervention effects by literacy adds an interaction question. Ignoring that distinction can miss an important finding.
+
+**Exam clue:** Effect modification can depend on the chosen effect scale.
 
 **Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -187,19 +187,19 @@
 - **C.** Patients receiving interactive information will have lower anxiety scores than those receiving standard information
 - **D.** Preoperative anxiety will be measured using a questionnaire
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Patients receiving interactive information will have lower anxiety scores than those receiving standard information**
 
-**C.** Directional hypothesis expected difference ki direction batati hai. Lower anxiety ka statement pehle se specified direction deta hai.
+- **A. Incorrect:** This alternative hypothesis predicts a difference but does not say whether anxiety will be higher or lower.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** This is a null hypothesis because it predicts no difference.
 
-- **A.** Yeh alternative hypothesis difference predict karti hai, lekin higher ya lower nahi batati. Isliye yeh nondirectional hai.
-- **B.** Yeh no-difference statement null hypothesis ki example hai. Expected reduction specify nahi ki gayi hai.
-- **D.** Yeh measurement procedure describe karta hai. Do groups ke relation ke baare mein testable prediction nahi deta.
+- **C. Correct:** A directional hypothesis specifies the expected direction of a difference. Predicting lower anxiety after interactive information gives that direction.
 
-**Exam clue:** Higher ya lower jaise direction words ko identify karo.
+- **D. Incorrect:** This describes a measurement procedure, not a testable prediction about the relationship between both groups.
+
+**Exam clue:** Look for terms such as higher or lower in a directional hypothesis.
 
 **Related concept reference:** [OpenStax hypothesis testing, section 9.1](https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -216,19 +216,19 @@
 - **C.** Both groups will complete the same questionnaire
 - **D.** The population mean knowledge scores are equal for the two methods
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. The population mean knowledge scores are equal for the two methods**
 
-**D.** Null hypothesis generally comparison mein no difference specify karti hai. Statistical analysis data ke basis par is assumption ke against evidence evaluate karta hai.
+- **A. Incorrect:** This is a directional alternative hypothesis predicting a higher mean for one method.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** This is a two-sided alternative hypothesis because it predicts a difference rather than equality.
 
-- **A.** Yeh directional alternative hai kyunki ek method ka higher score predict kiya gaya hai. Null hypothesis nahi hai.
-- **B.** Yeh two-sided alternative hypothesis hai. Ismein no-difference assumption ke opposite claim diya gaya hai.
-- **C.** Yeh protocol ka part hai jo comparable measurement mein madad karta hai. Population means ka hypothesis nahi batata.
+- **C. Incorrect:** Using the same questionnaire is a study procedure that supports comparable measurement, not a hypothesis about population means.
 
-**Exam clue:** Equal population means two-sided no-difference null ko represent karte hain.
+- **D. Correct:** The null hypothesis in this comparison specifies no difference between the population means. The statistical test assesses evidence against this statement.
+
+**Exam clue:** Equal population means represent a two-sided no-difference null hypothesis.
 
 **Related concept reference:** [OpenStax hypothesis testing, section 9.1](https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -245,19 +245,19 @@
 - **C.** A one-sided hypothesis always has a lower risk of bias
 - **D.** The intervention becomes randomized after the change
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. The post hoc change can invalidate the planned error-rate interpretation**
 
-**A.** Test direction data dekhne se pehle justify honi chahiye. Favorable result ke baad direction choose karne se chance findings ko significant declare karne ka risk badh sakta hai.
+- **A. Correct:** The test direction should be justified before examining the data. Choosing it after seeing a favorable result can increase the chance of declaring a chance result significant and undermine the planned error rate.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** External validity concerns applicability to populations and settings. Changing test direction does not improve representativeness.
 
-- **B.** External validity population aur settings mein applicability se linked hai. Test direction change karna representativeness improve nahi karta.
-- **C.** One-sided test appropriate ho sakta hai jab direction pehle justified ho. Post hoc selection bias aur error control ki problem create kar sakta hai.
-- **D.** Hypothesis change karne se group allocation process change nahi hota. Randomization actual study procedure se decide hoti hai.
+- **C. Incorrect:** A one-sided test can be appropriate when its direction is justified in advance. Choosing the direction after examining data can introduce bias.
 
-**Exam clue:** Test direction result dekhne ke baad choose mat karo.
+- **D. Incorrect:** Changing the hypothesis does not alter the actual allocation process or make a study randomized.
+
+**Exam clue:** Choose the test direction before seeing study results.
 
 **Related concept reference:** [OpenStax hypothesis testing, section 9.1](https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -274,19 +274,19 @@
 - **C.** The alternative hypothesis is certainly false
 - **D.** The study did not provide sufficient evidence to reject the specified null hypothesis
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. The study did not provide sufficient evidence to reject the specified null hypothesis**
 
-**D.** Nonsignificant result ka matlab hai ki chosen test aur data ke basis par null reject karne ke liye sufficient evidence nahi mila. Effect ki estimate, confidence interval aur power bhi dekhni chahiye.
+- **A. Incorrect:** Equivalence requires a predefined equivalence margin and suitable analysis. A conventional nonsignificant test does not establish equivalence.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** A result from one study cannot prove that the effect is exactly zero in every setting. A small or imprecisely estimated effect remains possible.
 
-- **A.** Equivalence establish karne ke liye predefined equivalence margin aur appropriate analysis chahiye. Ordinary nonsignificant result equivalence prove nahi karta.
-- **B.** Study population ka result har setting mein exact zero effect establish nahi karta. Small ya imprecise effect possible rehta hai.
-- **C.** Statistical test uncertainty ke saath evidence evaluate karta hai. Null reject na karne se alternative ko certainly false nahi kaha ja sakta.
+- **C. Incorrect:** A statistical test assesses evidence with uncertainty. Failure to reject the null does not prove the alternative is false.
 
-**Exam clue:** Null reject na karna equivalence establish nahi karta.
+- **D. Correct:** A nonsignificant result means the data and chosen test did not provide sufficient evidence to reject the specified null. Consider the effect estimate, confidence interval, and study power as well.
+
+**Exam clue:** Failure to reject a null hypothesis does not establish equivalence.
 
 **Related concept reference:** [OpenStax hypothesis testing, section 9.1](https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -303,19 +303,19 @@
 - **C.** Interval
 - **D.** Ratio
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Nominal**
 
-**B.** Blood group categories hain jinka natural rank order nahi hai. Labels ko numbers se code karne par bhi category nominal hi rehti hai.
+- **A. Incorrect:** Ordinal categories have an intrinsic order, such as mild, moderate and severe. Blood groups do not have this order.
 
-**Baaki options kyun galat hain?**
+- **B. Correct:** Blood groups are categories without a natural rank. Assigning numbers as labels does not change the measurement level.
 
-- **A.** Ordinal categories ka meaningful order hota hai, jaise mild, moderate aur severe. Blood groups ka aisa order nahi hai.
-- **C.** Interval scale mein equal numerical distances meaningful hoti hain. Blood group labels ke beech numerical distance nahi hoti.
-- **D.** Ratio scale mein true zero aur meaningful ratios hote hain. Blood group ke category labels mein yeh property nahi hai.
+- **C. Incorrect:** An interval scale has meaningful, equal numerical distances. Blood group categories have no numerical spacing.
 
-**Exam clue:** Unordered category nominal hoti hai.
+- **D. Incorrect:** A ratio scale has a meaningful zero and meaningful ratios between values. Blood group labels lack these features.
+
+**Exam clue:** An unordered category is nominal.
 
 **Related concept reference:** [OpenStax levels of measurement, section 1.3](https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -332,19 +332,19 @@
 - **C.** Ordinal
 - **D.** Ratio
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Ordinal**
 
-**C.** Options ka clear order hai, lekin ek category se next category tak distance equal hona established nahi hai. Isliye single item ko ordinal treat karna appropriate hai.
+- **A. Incorrect:** Nominal categories have no meaningful order, whereas these responses run from dissatisfied to satisfied.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** An interval scale requires equal spacing between values. A single ordered item does not establish that spacing.
 
-- **A.** Nominal categories mein meaningful order nahi hota. Yahan dissatisfaction se satisfaction tak order present hai.
-- **B.** Interval measurement mein equal distances assume ya establish ki jati hain. Single ordered response item se equal spacing automatically prove nahi hoti.
-- **D.** Ratio scale mein true zero aur meaningful multiplication hoti hai. Satisfaction categories mein zero ka aisa measurement meaning nahi hai.
+- **C. Correct:** The response options have a meaningful order, but distances between adjoining categories are not established as equal. Treat the single item as ordinal.
 
-**Exam clue:** Single ordered satisfaction item ordinal hota hai.
+- **D. Incorrect:** A ratio scale requires a meaningful zero and meaningful ratios. Satisfaction categories do not meet those requirements.
+
+**Exam clue:** A single ordered satisfaction response item is ordinal.
 
 **Related concept reference:** [OpenStax levels of measurement, section 1.3](https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -361,19 +361,19 @@
 - **C.** Number of clinic visits
 - **D.** Body temperature in degrees Celsius
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Body temperature in degrees Celsius**
 
-**D.** Celsius scale mein degree differences equal hote hain, lekin zero Celsius temperature ki absence nahi hai. Isliye 40 degrees Celsius ko 20 degrees ka double temperature nahi keh sakte.
+- **A. Incorrect:** Body weight has a meaningful zero and supports ratio comparisons.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** Duration has a meaningful zero representing no elapsed time, with equal units and meaningful ratios.
 
-- **A.** Weight ka meaningful zero aur ratio interpretation hota hai. Isliye yeh ratio scale hai.
-- **B.** Duration ka zero no elapsed time ko represent karta hai. Equal units aur meaningful ratios ki wajah se yeh ratio scale hai.
-- **C.** Visit count ka meaningful zero hai aur counts compare kiye ja sakte hain. Yeh discrete ratio-level variable hai.
+- **C. Incorrect:** A count of clinic visits has a meaningful zero and supports ratios; it is a discrete ratio variable.
 
-**Exam clue:** Celsius mein zero absolute absence nahi hai.
+- **D. Correct:** The Celsius scale has equal numerical intervals, but zero Celsius is not the absence of temperature. Thus, 40 degrees Celsius is not twice the temperature of 20 degrees Celsius on an absolute scale.
+
+**Exam clue:** Zero Celsius does not represent an absolute absence of temperature.
 
 **Related concept reference:** [OpenStax levels of measurement, section 1.3](https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -390,19 +390,19 @@
 - **C.** Number of dressing changes in seven days
 - **D.** Serum sodium concentration
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Number of dressing changes in seven days**
 
-**C.** Dressing changes count kiye jate hain aur possible values whole numbers hoti hain. Isliye yeh discrete quantitative variable hai.
+- **A. Incorrect:** Body mass can theoretically take fractional values. The underlying variable is continuous even if a device rounds the measurements.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** Elapsed time can be measured in fractional units and is continuous.
 
-- **A.** Body mass measurement theoretically fractional values le sakta hai. Device rounding ke bawajood underlying variable continuous hai.
-- **B.** Time fractional units mein measure ho sakta hai. Isliye underlying variable continuous hai.
-- **D.** Concentration numerical continuum par measure hoti hai, chahe lab rounding kare. Yeh count variable nahi hai.
+- **C. Correct:** Dressing changes are counted as whole numbers, so the variable is discrete quantitative.
 
-**Exam clue:** Counts discrete hote hain, measured quantities continuous ho sakti hain.
+- **D. Incorrect:** Concentration is measured along a numerical continuum even when a laboratory rounds the result.
+
+**Exam clue:** Counts are discrete; measured quantities may be continuous.
 
 **Related concept reference:** [OpenStax levels of measurement, section 1.3](https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -419,19 +419,19 @@
 - **C.** They prove an ordered ranking among categories
 - **D.** They make every category equally frequent
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. They are category labels and their arithmetic mean has no intrinsic interpretation**
 
-**A.** Numerical codes sirf categories identify karte hain. Code 3 ko code 1 ka triple kehna ya mean ko meaningful gender category samajhna sahi nahi hai.
+- **A. Correct:** Numerical codes identify categories only. Code 3 is not three times code 1, and the arithmetic mean does not represent a meaningful gender category.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** Assigning numbers does not change the underlying category variable into a ratio scale. A meaningful zero and ratios are still absent.
 
-- **B.** Numeric coding variable ki underlying nature change nahi karti. True zero aur meaningful ratios ab bhi present nahi hain.
-- **C.** Order coding se automatically establish nahi hota. Researcher ko categories ki actual meaning ke according analysis karna chahiye.
-- **D.** Code assign karne se participant counts change nahi hote. Category frequency observed data se calculate hoti hai.
+- **C. Incorrect:** Codes do not establish a meaningful order automatically. The category meaning determines the correct analysis.
 
-**Exam clue:** Numeric category codes arithmetic measurement nahi ban jate.
+- **D. Incorrect:** Coding changes labels, not the number of participants in each category. Frequencies are calculated from observations.
+
+**Exam clue:** Numeric category codes are labels, not arithmetic measurements.
 
 **Related concept reference:** [OpenStax levels of measurement, section 1.3](https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -448,19 +448,19 @@
 - **C.** It removes the need to consider confounding
 - **D.** It automatically converts an observational study into an experiment
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. It preserves variation that may be lost through arbitrary categorization**
 
-**B.** Actual hours retain karne se exposure mein small aur large differences analyze kiye ja sakte hain. Arbitrary cutoffs information loss aur reduced statistical power ka reason ban sakte hain.
+- **A. Incorrect:** A continuous variable does not ensure a linear relationship. Researchers must assess the relationship and choose a suitable model.
 
-**Baaki options kyun galat hain?**
+- **B. Correct:** Keeping actual overtime hours retains small and large exposure differences. Arbitrary cutoffs can lose information and reduce statistical power.
 
-- **A.** Continuous variable relation ko linear prove nahi karta. Researcher ko pattern assess karke suitable model choose karna padta hai.
-- **C.** Measurement scale change se confounding eliminate nahi hoti. Staffing level aur other factors ka relation ab bhi consider karna hoga.
-- **D.** Exposure ko continuous measure karna intervention assign karne ke barabar nahi hai. Observational design observational hi rehta hai.
+- **C. Incorrect:** Changing a measurement scale does not remove confounding. Staffing and other relevant factors may still need consideration.
 
-**Exam clue:** Arbitrary grouping se measured variation lose ho sakti hai.
+- **D. Incorrect:** Measuring the exposure continuously is not equivalent to assigning an intervention. The study remains observational.
+
+**Exam clue:** Arbitrary grouping can discard measured variation.
 
 **Related concept reference:** [OpenStax levels of measurement, section 1.3](https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -477,19 +477,19 @@
 - **C.** Adjustment guarantees all confounding is removed
 - **D.** The final outcome no longer needs measurement
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Baseline adjustment can account for initial knowledge variation and improve precision when appropriately specified**
 
-**B.** Patients ya students ka starting knowledge different ho sakta hai. Prespecified appropriate adjustment initial variation account kar sakta hai aur comparison ko more precise bana sakta hai.
+- **A. Incorrect:** Baseline knowledge is a measured characteristic, not the assigned teaching method. Including it in a model does not change its causal role automatically.
 
-**Baaki options kyun galat hain?**
+- **B. Correct:** Participants may have different starting knowledge. Appropriate, prespecified adjustment can account for that variation and improve the precision of the comparison.
 
-- **A.** Baseline knowledge measured characteristic hai, assigned teaching method nahi. Model mein include karne se iska causal role automatically change nahi hota.
-- **C.** Sirf measured covariate adjust karne se unmeasured confounding eliminate nahi hoti. Model assumptions aur study design important rehte hain.
-- **D.** Baseline score final learning response ka replacement nahi hai. Intervention outcome assess karne ke liye planned follow-up measurement chahiye.
+- **C. Incorrect:** Adjustment for measured variables cannot guarantee that unmeasured confounding is removed. Study design and model assumptions still matter.
 
-**Exam clue:** Baseline adjustment appropriate model mein precision improve kar sakta hai.
+- **D. Incorrect:** A baseline measure cannot replace the final learning outcome. The planned follow-up measurement is necessary.
+
+**Exam clue:** Appropriate baseline adjustment may improve precision.
 
 **Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -506,19 +506,19 @@
 - **C.** It guarantees that every primary result is statistically significant
 - **D.** It clarifies the main confirmatory question and helps interpret multiple-testing risk
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. It clarifies the main confirmatory question and helps interpret multiple-testing risk**
 
-**D.** Primary outcome pehle identify karne se trial ka main objective clear rehta hai. Multiple exploratory tests chance findings de sakte hain, isliye unko appropriate caution se interpret karna chahiye.
+- **A. Incorrect:** Exploratory findings may generate useful hypotheses. They are not automatically invalid, but may require confirmation.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** Prespecification supports transparent reporting. Hiding unfavorable or unexpected relevant results undermines scientific integrity.
 
-- **A.** Exploratory findings useful hypotheses generate kar sakti hain. Unhe automatically invalid nahi kehna chahiye, lekin confirmation ki zaroorat ho sakti hai.
-- **B.** Prespecification transparent reporting ko support karti hai. Unfavorable ya unexpected relevant results selectively hide karna scientific integrity ke against hai.
-- **C.** Primary label significance guarantee nahi karta. Result actual effect, variability aur study data par depend karta hai.
+- **C. Incorrect:** A primary label cannot guarantee significance. Results depend on the effect, variability, and actual data.
 
-**Exam clue:** Primary outcome aur exploratory findings alag identify karo.
+- **D. Correct:** Prespecifying a primary outcome clarifies the main confirmatory objective. Repeated exploratory tests can generate chance findings and need cautious interpretation.
+
+**Exam clue:** Distinguish primary outcomes from exploratory findings.
 
 **Related concept reference:** [Cochrane Handbook chapter 8, RoB 2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -535,19 +535,19 @@
 - **C.** Describe the intervention materials without evaluating anxiety
 - **D.** Compare anxiety scores only among participants selected after observing their improvement
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Compare anxiety scores at a specified follow-up between intervention and usual-care groups**
 
-**A.** Yeh objective comparison groups, measurable outcome aur follow-up time define karta hai. Isse researcher pehle se suitable measurement aur analysis plan bana sakta hai, bina favorable result assume kiye.
+- **A. Correct:** The objective specifies groups, a measurable outcome, and a follow-up time. This supports a prespecified measurement and analysis plan without assuming a favorable result.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** The phrase generally good does not identify a measurable anxiety outcome. A relevant indicator and assessment time are needed.
 
-- **B.** Communication generally good hai ya nahi, yeh phrase clear measurable outcome nahi batata. Is study ka focus anxiety par hai, isliye relevant indicator aur assessment time define karna hoga.
-- **C.** Intervention materials describe karna methods ke liye useful hai. Lekin sirf materials ka description anxiety change ke study objective ko answer nahi karta.
-- **D.** Improvement dekhne ke baad participants select karne se result biased ho sakta hai. Isliye eligibility aur comparison plan outcome observe karne se pehle define karo.
+- **C. Incorrect:** Describing intervention materials is useful for methods, but it does not answer the research question about anxiety.
 
-**Exam clue:** Measurable comparison ko expected favorable result se alag rakho.
+- **D. Incorrect:** Selecting participants after observing improvement can bias the result. Eligibility and the comparison plan should be defined beforehand.
+
+**Exam clue:** Keep measurable comparisons separate from assumptions about favorable results.
 
 **Related concept reference:** [Nursing research question and FINER checklist](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/refining-the-research-topic/). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
@@ -564,19 +564,19 @@
 - **C.** Specify the population, measurable support and stress indicators, and the proposed relationship
 - **D.** Write a conclusion before collecting data
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Specify the population, measurable support and stress indicators, and the proposed relationship**
 
-**C.** Jab constructs ko clear indicators aur population se link kiya jata hai, toh researcher data collect karke relationship evaluate kar sakta hai. Vague terms ko measurable banane se hypothesis practical ho jati hai.
+- **A. Incorrect:** Good nursing is too vague to identify constructs or their expected relationship, making data collection and analysis difficult.
 
-**Baaki options kyun galat hain?**
+- **B. Incorrect:** Listing variables is not enough for a hypothesis. It must specify a testable relationship or difference.
 
-- **A.** Is phrase mein clear constructs aur expected relationship nahi hai. Isse data collection aur analysis aur difficult ho jayega.
-- **B.** Variables ko list karna hypothesis ka substitute nahi hai. Hypothesis mein testable relation ya difference specify hona chahiye.
-- **D.** Conclusion study evidence ke baad aana chahiye. Pehle conclusion fix karne se confirmation bias ka risk badhta hai.
+- **C. Correct:** Linking constructs to clear indicators and a defined population enables data collection and evaluation of the proposed relationship. This makes the hypothesis practical to test.
 
-**Exam clue:** Testability ke liye population, variables aur relationship clear rakho.
+- **D. Incorrect:** Conclusions should follow evidence. Deciding the conclusion in advance increases the risk of confirmation bias.
+
+**Exam clue:** Define the population, variables, and proposed relationship for a testable hypothesis.
 
 **Related concept reference:** [Nursing research question and FINER checklist](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/refining-the-research-topic/). Direct HTML retrieved. Exact item-specific source depth remains subject to review.
 
