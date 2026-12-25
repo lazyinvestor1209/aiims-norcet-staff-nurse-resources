@@ -1,6 +1,6 @@
 # Nursing Management and Education Mock 02 — 120 questions
 
-**Original-exclusive chapter practice.** 120 questions, 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, suggested duration 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom NORCET-style format, not an official paper. Four English options and detailed hidden Roman Hinglish explanations, with academic references. Existing Mock01 stays unchanged.
+**Original-exclusive chapter practice.** 120 questions, 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, suggested duration 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom NORCET-style format, not an official paper. Four English options and detailed hidden plain English explanations, with academic references. Existing Mock01 stays unchanged.
 
 ## Practice block 1 — 20 questions
 
@@ -13,14 +13,14 @@
 - **C.** 9.6 nurses
 - **D.** 14.4 nurses
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 15 nurses**
 
-- **A.** Sahi: Service capacity remaining 80% hai; category factor 1/0.80=1.25; 12×1.25=15.
-- **B.** Galat: 12+0.2 proportion ko staff units mein add karta hai.
-- **C.** Galat: 12×0.8 coverage ko aur reduce karta hai.
-- **D.** Galat: 12×1.20 simply adds 20% baseline, not 20% of total available time.
+- **A.** Correct: 80% of working time remains for service activities. The category allowance factor is 1/0.80 = 1.25, so 12 × 1.25 = 15 nurses.
+- **B.** Incorrect: Adding 0.2 to 12 adds a proportion directly to the number of staff.
+- **C.** Incorrect: Multiplying 12 by 0.8 further reduces staffing coverage.
+- **D.** Incorrect: Multiplying 12 by 1.20 adds 20% of the baseline, not 20% of total available working time.
 
 **Exam clue:** Adjust service-only staffing by 1/(1−support-time fraction).
 
@@ -39,14 +39,14 @@
 - **C.** Staggering qualified shifts to cover the observed peak
 - **D.** Using monthly patient totals without considering time of day
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Staggering qualified shifts to cover the observed peak**
 
-- **A.** Galat: Flat roster acute peaks miss kar sakta hai.
-- **B.** Galat: Headcount alone peak complexity and appropriate skill mix ensure nahi karta.
-- **C.** Sahi: Qualified staff hours peak demand ke saath align karke safe baseline staffing preserve karna chahiye.
-- **D.** Galat: Monthly total within-day fluctuation hide karta hai.
+- **A.** Incorrect: A constant roster may miss sudden peaks in workload.
+- **B.** Incorrect: Headcount alone does not ensure enough staff with the right skills for peak workload complexity.
+- **C.** Correct: Match qualified staff hours to peak demand while maintaining safe baseline staffing.
+- **D.** Incorrect: Monthly totals hide fluctuations within individual days.
 
 **Exam clue:** Match staff coverage to recurring demand patterns.
 
@@ -65,14 +65,14 @@
 - **C.** Evening to day to evening
 - **D.** Night duty throughout the month
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Day to evening to night**
 
-- **A.** Sahi: Forward rotation shift start time progressively later le jaati hai: day, evening, night.
-- **B.** Galat: Ye backward sequence hai.
-- **C.** Galat: Is pattern mein evening se earlier day return hota hai.
-- **D.** Galat: Permanent night schedule rotation hi nahi hai.
+- **A.** Correct: Forward rotation moves shift start times progressively later: day, evening, then night.
+- **B.** Incorrect: This is a backward shift sequence.
+- **C.** Incorrect: This pattern returns from an evening shift to an earlier day shift.
+- **D.** Incorrect: A permanent night schedule is not a rotation.
 
 **Exam clue:** Forward rotation moves to later shift start times.
 
@@ -91,14 +91,14 @@
 - **C.** Additional activity of selected cadre members
 - **D.** Recorded service workload for patient consultation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Additional activity of selected cadre members**
 
-- **A.** Galat: Common support activity sab cadre members perform karte hain.
-- **B.** Galat: Service activity direct service output statistic se assess hoti hai.
-- **C.** Sahi: Selected nurse administrative duty karti hai jo sab employees ke liye common nahi hai; individual additional workload mein include hoga.
-- **D.** Galat: Patient consultation output service statistic hai, selected reporting duty nahi.
+- **A.** Incorrect: Common support activities are performed by all staff in the cadre.
+- **B.** Incorrect: A service activity is assessed using direct service output statistics.
+- **C.** Correct: The selected nurse performs an administrative duty that is not common to all staff. Include it as an individual additional workload.
+- **D.** Incorrect: The number of patient consultations is a service statistic, not the selected nurse's reporting duty.
 
 **Exam clue:** A duty assigned to selected members is additional workload.
 
@@ -117,14 +117,14 @@
 - **C.** The shortest observed time regardless of quality
 - **D.** Mean elapsed time without considering whether care met the standard
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. An activity standard, validated by experienced practitioners**
 
-- **A.** Galat: Budget constraint supply of staff reflect karta hai, appropriate activity standard independently estimate hona chahiye.
-- **B.** Sahi: WISN standard competent practice aur defined quality conditions par based time expectation hai, expert review essential hai.
-- **C.** Galat: Fastest time safety or quality compromise kar sakta hai.
-- **D.** Galat: Observed mean useful data ho sakta hai, but quality and competent practice verify karna still necessary hai.
+- **A.** Incorrect: Budget constraints reflect staff supply. An appropriate activity standard should be estimated independently.
+- **B.** Correct: A WISN standard is the time expected for competent performance under defined quality conditions. Expert review is essential.
+- **C.** Incorrect: The fastest time may compromise safety or quality.
+- **D.** Incorrect: An observed average can provide useful data, but quality and competent performance still need verification.
 
 **Exam clue:** Activity standard is competent, quality-assured work time.
 
@@ -143,14 +143,14 @@
 - **C.** Approved annual leave
 - **D.** Time spent in required shift handover
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Approved annual leave**
 
-- **A.** Galat: Coordination available time ke andar performed activity hai.
-- **B.** Galat: Documentation duty ka workload component ho sakta hai, absence nahi.
-- **C.** Sahi: Annual leave mein nurse duty ke liye available nahi hoti; annual working time se isko subtract karte hain.
-- **D.** Galat: Required handover work activity hai, leave absence nahi.
+- **A.** Incorrect: Coordination is a work activity performed during available time.
+- **B.** Incorrect: Documentation may be a workload component, not an absence.
+- **C.** Correct: During annual leave the nurse is not available for duty, so subtract it from annual working time.
+- **D.** Incorrect: Required handover is work, not time absent on leave.
 
 **Exam clue:** Remove absence, not duties, from available work time.
 
@@ -169,14 +169,14 @@
 - **C.** Clinic X must have greater relative pressure because it has only eight nurses
 - **D.** Both clinics have identical relative pressure because both are understaffed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Clinic Y has the lower current-to-needed ratio, 0.60 versus 0.80**
 
-- **A.** Sahi: Current/required X=8/10=.80, Y=12/20=.60; lower proportion means relatively larger workload shortage.
-- **B.** Galat: 1.67 inverse hai, WISN ratio nahi; actual staff required se kam hai.
-- **C.** Galat: Absolute headcount alone relative need ignore karta hai.
-- **D.** Galat: Dono shortage mein hain but proportional gap different hai.
+- **A.** Correct: The current-to-required staffing ratios are X = 8/10 = 0.80 and Y = 12/20 = 0.60. The lower ratio indicates a relatively larger staffing shortage.
+- **B.** Incorrect: 1.67 is the inverse ratio, not the WISN ratio. Actual staffing is below the requirement.
+- **C.** Incorrect: Absolute headcount alone ignores relative staffing need.
+- **D.** Incorrect: Both have shortages, but the proportional gaps differ.
 
 **Exam clue:** Compare actual staffing with workload-calculated need.
 
@@ -195,14 +195,14 @@
 - **C.** 576 encounters
 - **D.** 34,560 encounters
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 3,600 encounters**
 
-- **A.** Galat: 1440 ÷ 24 mixed units use karta hai.
-- **B.** Sahi: 1440 hours = 86400 minutes; 86400 ÷ 24 = 3600 encounters, other duties abhi excluded hain.
-- **C.** Galat: 576 calculation available time aur encounter time ko correctly divide nahi karta.
-- **D.** Galat: 1440 × 24 units ka product hai, annual capacity nahi.
+- **A.** Incorrect: 1440 divided by 24 mixes hours and minutes.
+- **B.** Correct: 1440 hours equals 86,400 minutes. Dividing by 24 gives 3,600 encounters, before accounting for other duties.
+- **C.** Incorrect: 576 does not correctly divide available time by the time per encounter.
+- **D.** Incorrect: Multiplying 1440 by 24 produces a product of units, not annual capacity.
 
 **Exam clue:** Convert hours to minutes before dividing by time per encounter.
 
@@ -221,14 +221,14 @@
 - **C.** Split shift with an unpaid midday interval
 - **D.** Compressed workweek
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Compressed workweek**
 
-- **A.** Galat: Job sharing mein role do employees share karte hain.
-- **B.** Galat: 12 hours per week nahi, 36 hours scheduled hain.
-- **C.** Galat: Split shift ek duty day ko separate periods mein divide karta hai.
-- **D.** Sahi: Same weekly hours fewer working days mein compress hote hain; fatigue aur recovery separately assess honge.
+- **A.** Incorrect: Job sharing means two employees share one role.
+- **B.** Incorrect: The schedule is 36 hours per week, not 12 hours.
+- **C.** Incorrect: A split shift divides a single workday into separate duty periods.
+- **D.** Correct: A compressed workweek places the same weekly hours into fewer working days. Assess fatigue and recovery separately.
 
 **Exam clue:** Fewer days with longer shifts is a compressed schedule.
 
@@ -247,14 +247,14 @@
 - **C.** Cancel the update for nurses who work nights
 - **D.** Offer recorded material but omit the required opportunity to demonstrate competence
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Provide equivalent sessions at sleep-compatible times**
 
-- **A.** Galat: Repeated post-night attendance fatigue worsen kar sakti hai.
-- **B.** Sahi: Equivalent alternative session knowledge access preserve karke sleep disruption reduce karta hai.
-- **C.** Galat: Night staff ko bhi required learning chahiye.
-- **D.** Galat: Equivalent access requires necessary learning and assessment objectives, recording alone may not cover practical evidence.
+- **A.** Incorrect: Repeated attendance immediately after night duty may worsen fatigue.
+- **B.** Correct: An equivalent alternative session allows access to learning while reducing sleep disruption.
+- **C.** Incorrect: Night staff also need the required learning.
+- **D.** Incorrect: Equivalent access must cover the learning and assessment objectives. A recording alone may not demonstrate practical competence.
 
 **Exam clue:** Schedule education around recovery and equitable access.
 
@@ -273,14 +273,14 @@
 - **C.** 9.5 full-time equivalents
 - **D.** 10.1 full-time equivalents
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 10.1 full-time equivalents**
 
-- **A.** Galat: Subtracting extra workload direction wrong hai.
-- **B.** Galat: 15.2 inappropriate multiplier use karta hai.
-- **C.** Galat: 9.5 ignores additional duty.
-- **D.** Sahi: Additional individual allowance 960/1600=0.6 FTE; 9.5+0.6=10.1, rounding later according to method.
+- **A.** Incorrect: Subtracting additional workload is the wrong direction.
+- **B.** Incorrect: 15.2 uses an inappropriate multiplier.
+- **C.** Incorrect: 9.5 ignores the additional duty.
+- **D.** Correct: The individual additional allowance is 960/1600 = 0.6 full-time equivalents (FTE). Add this to 9.5 to get 10.1, then round at the appropriate stage.
 
 **Exam clue:** Additional individual activity allowance is added to the adjusted requirement.
 
@@ -299,14 +299,14 @@
 - **C.** Nurses per occupied bed
 - **D.** Nurses per annual outpatient attendance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Nurses per specified population size**
 
-- **A.** Sahi: Population denominator districts of different sizes ke nurse availability compare karta hai.
-- **B.** Galat: Occupancy inpatient beds ka use hai.
-- **C.** Galat: Bed-based staffing measure inpatient workload context deta hai, population availability compare nahi karta.
-- **D.** Galat: Encounter denominator service workload describe karta hai, resident population denominator nahi.
+- **A.** Correct: Using the population as the denominator allows comparison of nurse availability across districts of different sizes.
+- **B.** Incorrect: Occupancy measures the use of inpatient beds.
+- **C.** Incorrect: A bed-based staffing measure describes inpatient workload rather than availability across populations.
+- **D.** Incorrect: An encounter denominator describes service workload, not resident population.
 
 **Exam clue:** Workforce density requires the population denominator.
 
@@ -325,14 +325,14 @@
 - **C.** Patient-facing service encounter
 - **D.** Support activity for the cadre
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Support activity for the cadre**
 
-- **A.** Galat: Additional duty usually selected workers tak limited hoti hai; yahan sab attend karte hain.
-- **B.** Galat: Meeting authorized duty hai, leave nahi.
-- **C.** Galat: Patient encounter ka count nahi hai.
-- **D.** Sahi: Sab cadre members meeting karte hain, routine service count nahi milta; support-work time separately account karte hain.
+- **A.** Incorrect: Additional duties are usually limited to selected workers, but everyone attends this meeting.
+- **B.** Incorrect: The meeting is authorized work, not leave.
+- **C.** Incorrect: It is not a count of patient encounters.
+- **D.** Correct: All members of the cadre attend the meeting, which is not included in routine service counts. Account for its time separately as support work.
 
 **Exam clue:** All staff, no service statistic: support activity.
 
@@ -351,14 +351,14 @@
 - **C.** Sanctioned post establishment review
 - **D.** Workload Indicators of Staffing Need
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Workload Indicators of Staffing Need**
 
-- **A.** Galat: Bed-to-population norm broad infrastructure allocation measure hai, individual activity-time standards use nahi karta.
-- **B.** Galat: Experience survey patient-reported interactions assess karta hai, staff calculation nahi.
-- **C.** Galat: Sanctioned posts authorized headcount describe karte hain; measured workload-based requirement alag hai.
-- **D.** Sahi: WISN actual service volume aur har activity ka appropriate time standard combine karke workforce need estimate karta hai.
+- **A.** Incorrect: A bed-to-population norm is a broad infrastructure allocation measure. It does not use time standards for individual activities.
+- **B.** Incorrect: A patient experience survey measures reported interactions, not staffing requirements.
+- **C.** Incorrect: Sanctioned posts describe authorized staffing. Measured workload-based requirements are different.
+- **D.** Correct: WISN combines actual service volume with appropriate time standards for each activity to estimate workforce needs.
 
 **Exam clue:** WISN uses workload and time standards.
 
@@ -377,14 +377,14 @@
 - **C.** Support mentorship, ongoing education and professional networks locally
 - **D.** Evaluate the programme only by the number of appointments made
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Support mentorship, ongoing education and professional networks locally**
 
-- **A.** Galat: One-time attraction incentive ongoing isolation and professional growth barriers directly resolve nahi karta.
-- **B.** Galat: Advertisement attraction improve kar sakta hai, stay reasons nahi.
-- **C.** Sahi: Mentorship, CPD aur professional connection identified ongoing isolation and development gaps address karte hain.
-- **D.** Galat: Appointments retention outcome nahi hain.
+- **A.** Incorrect: A one-time attraction incentive does not directly address ongoing isolation or barriers to professional growth.
+- **B.** Incorrect: Advertising may attract applicants, but it does not address the reasons nurses stay.
+- **C.** Correct: Mentorship, continuing professional development (CPD) and professional connections address the identified isolation and development gaps.
+- **D.** Incorrect: Appointments are not a retention outcome.
 
 **Exam clue:** Retention needs sustained support after recruitment.
 
@@ -403,14 +403,14 @@
 - **C.** Treat the report only as a future performance appraisal issue
 - **D.** Offer a brief break without reassessing ability or relieving the complex duty
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Activate the agreed fatigue escalation and qualified relief plan**
 
-- **A.** Sahi: Fatigue report ko safety signal maan kar agreed relief plan, secure handover aur competent coverage arrange karein.
-- **B.** Galat: Unqualified relief new safety risk create karta hai.
-- **C.** Galat: Immediate risk appraisal se pehle address hota hai.
-- **D.** Galat: Break useful ho sakta hai lekin reported unsafe fatigue mein fitness review and qualified relief assess karna zaroori hai.
+- **A.** Correct: Treat the fatigue report as a safety signal and arrange agreed relief, a safe handover and competent coverage.
+- **B.** Incorrect: Unqualified relief creates another safety risk.
+- **C.** Incorrect: The immediate risk needs assessment and timely action first.
+- **D.** Incorrect: A break may help, but reported unsafe fatigue also requires assessment of fitness for duty and qualified relief.
 
 **Exam clue:** Use a planned fitness-to-work escalation.
 
@@ -429,14 +429,14 @@
 - **C.** Ask nurses to arrange informal cover without named transfer of responsibility
 - **D.** Allow breaks only when the last patient leaves the ward
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Arrange explicitly assigned qualified coverage for each break**
 
-- **A.** Galat: Continuous calls protected break nahi hain.
-- **B.** Sahi: Named qualified temporary coverage responsibilities clear karti hai aur real break allow karti hai.
-- **C.** Galat: Informal unassigned coverage patient tasks miss hone ka risk create kar sakti hai.
-- **D.** Galat: Busy ward mein indefinite waiting recovery fail karti hai.
+- **A.** Incorrect: Continuous calls do not constitute a protected rest break.
+- **B.** Correct: Named, qualified temporary coverage clarifies responsibilities and allows a genuine break.
+- **C.** Incorrect: Informal, unassigned coverage creates a risk that patient tasks will be missed.
+- **D.** Incorrect: Waiting indefinitely in a busy ward prevents recovery.
 
 **Exam clue:** Plan relief coverage, not just break entries.
 
@@ -455,14 +455,14 @@
 - **C.** Validate and complete the service-activity workload data
 - **D.** Use scheduled clinic appointments as the sole activity record
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Validate and complete the service-activity workload data**
 
-- **A.** Galat: Real duty remove karne se biased estimate rahega.
-- **B.** Galat: Unrelated time inflation data gap correct nahi karta.
-- **C.** Sahi: Missing services workload underestimate kar sakti hain; actual volume reliable data se complete karna zaroori hai.
-- **D.** Galat: Appointment counts missed home visit workload include nahi karte, actual activity data incomplete rahega.
+- **A.** Incorrect: Omitting real duties leaves the estimate biased.
+- **B.** Incorrect: Inflating unrelated time does not correct the missing data.
+- **C.** Correct: Missing services may underestimate workload. Complete actual service volumes using reliable data.
+- **D.** Incorrect: Appointment counts do not include missed home-visit workload, so the activity data remains incomplete.
 
 **Exam clue:** Missing service volume biases workload estimates.
 
@@ -481,14 +481,14 @@
 - **C.** Additional routine shift overtime
 - **D.** A defined off-duty recovery interval
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A defined off-duty recovery interval**
 
-- **A.** Galat: Immediate meeting sleep time reduce kar sakti hai.
-- **B.** Galat: On-call responsibilities uninterrupted recovery ko restrict kar sakti hain.
-- **C.** Galat: Overtime recovery postpone karta hai.
-- **D.** Sahi: Protected off-duty interval rest aur sleep ka real chance deta hai.
+- **A.** Incorrect: An immediate meeting may reduce sleep time.
+- **B.** Incorrect: On-call responsibilities may interrupt recovery.
+- **C.** Incorrect: Overtime delays recovery.
+- **D.** Correct: A protected off-duty interval provides a genuine opportunity for rest and sleep.
 
 **Exam clue:** Protected off-duty time supports recovery.
 
@@ -507,14 +507,14 @@
 - **C.** Number of newly appointed nurses in the first quarter
 - **D.** Count of enrolment enquiries during the launch month
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Proportion of the starting cohort still serving at a defined follow-up**
 
-- **A.** Galat: Applicants service persistence nahi dikhate.
-- **B.** Sahi: Same starting cohort ka defined time par remaining proportion retention measure karta hai; transfer/leave definitions clear honi chahiye.
-- **C.** Galat: Appointments recruitment outcome hai, duration of service not measured.
-- **D.** Galat: Enquiries interest measure hain.
+- **A.** Incorrect: Applicant numbers do not show how long employees remain in service.
+- **B.** Correct: Retention measures the proportion of the original cohort remaining after a defined time. Specify how transfers and leave are treated.
+- **C.** Incorrect: Appointments measure recruitment, not duration of service.
+- **D.** Incorrect: Enquiries measure interest.
 
 **Exam clue:** Track cohort persistence at a specified follow-up.
 
@@ -535,14 +535,14 @@
 - **C.** Project D, with a weighted score of 16
 - **D.** Project B, with a weighted score of 20
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Project B, with a weighted score of 20**
 
-- **A.** Galat: A=15+4=19, second tied.
-- **B.** Galat: C=9+10=19, tied with A.
-- **C.** Galat: D=6+10=16, lower than B.
-- **D.** Sahi: B=4×3+4×2=20, highest. Scoring informs choice, not override of urgent safety duties.
+- **A.** Incorrect: A scores 15 + 4 = 19, tied for second.
+- **B.** Incorrect: C scores 9 + 10 = 19, tied with A.
+- **C.** Incorrect: D scores 6 + 10 = 16, below B.
+- **D.** Correct: B scores 4 × 3 + 4 × 2 = 20, the highest. Scoring informs the choice but does not override urgent safety duties.
 
 **Exam clue:** Apply each agreed priority weight before comparing totals.
 
@@ -561,14 +561,14 @@
 - **C.** Declare the hospital-wide change fully complete from the pilot alone
 - **D.** Spread the pilot immediately to every unit without checking local readiness
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Share the documented pilot result and recognize the contributors**
 
-- **A.** Galat: Withholding useful progress reduces engagement.
-- **B.** Sahi: Credible short-term win evidence aur recognition momentum build karte hain; further tests and spread remain necessary.
-- **C.** Galat: Pilot result whole system guarantee nahi karta.
-- **D.** Galat: Early gain sustain/spread guide karta hai, but local feasibility and implementation readiness still require review.
+- **A.** Incorrect: Withholding useful progress information reduces engagement.
+- **B.** Correct: Credible evidence of a short-term success and recognition of contributors build momentum. Further testing and spread are still needed.
+- **C.** Incorrect: A pilot result does not guarantee success across the whole system.
+- **D.** Incorrect: An early gain guides sustainment and spread, but local feasibility and readiness still need review.
 
 **Exam clue:** Recognize verified early gains without declaring completion.
 
@@ -587,14 +587,14 @@
 - **C.** Ad hoc committee
 - **D.** Continuous quality surveillance service
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Ad hoc committee**
 
-- **A.** Galat: Standing committee continuing responsibility rakhti hai.
-- **B.** Galat: Permanent board long-term governance body hota hai.
-- **C.** Sahi: Ad hoc group specific time-limited assignment complete hone par dissolve hota hai.
-- **D.** Galat: Surveillance ongoing activity hai, one-time planning committee nahi.
+- **A.** Incorrect: A standing committee has continuing responsibilities.
+- **B.** Incorrect: A permanent board is a long-term governance body.
+- **C.** Correct: An ad hoc committee is formed for a specific, time-limited assignment and dissolves once it is completed.
+- **D.** Incorrect: Surveillance is an ongoing activity rather than a one-time planning committee.
 
 **Exam clue:** A temporary task-specific committee is ad hoc.
 
@@ -613,14 +613,14 @@
 - **C.** Robert House
 - **D.** Max Weber
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Fred Fiedler**
 
-- **A.** Sahi: Fiedler contingency model LPC scale aur leader situation favorableness ke alignment ko assess karta hai.
-- **B.** Galat: McGregor worker motivation assumptions X/Y ke liye jana jata hai.
-- **C.** Galat: House path-goal model ke liye known hain, LPC measure Fiedler ka hai.
-- **D.** Galat: Weber bureaucratic rational-legal authority explain karte hain.
+- **A.** Correct: Fiedler's contingency model assesses how the leader's least preferred coworker (LPC) score fits the favorableness of the leadership situation.
+- **B.** Incorrect: McGregor is known for Theory X and Theory Y assumptions about worker motivation.
+- **C.** Incorrect: House developed the path-goal model, whereas the LPC measure is Fiedler's.
+- **D.** Incorrect: Weber described bureaucratic, rational-legal authority.
 
 **Exam clue:** LPC and situational favorableness identify Fiedler.
 
@@ -639,14 +639,14 @@
 - **C.** Distribute the pilot's slides again and leave conflicting instructions in place
 - **D.** Extend temporary project funding for another six months without revising the underlying policy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Integrate the validated process into approved standards, onboarding and routine performance monitoring**
 
-- **A.** Sahi: Approved policy, orientation and monitoring new behavior ko standard operations mein anchor karte hain; conflict remove hoga.
-- **B.** Galat: Champion alone long-term routine sustain nahi karta.
-- **C.** Galat: Conflicting old instructions relapse risk create karte hain.
-- **D.** Galat: Funding useful but old formal standards unchanged remain, institutionalization incomplete.
+- **A.** Correct: Approved policy, orientation and monitoring establish new behavior in standard operations and resolve conflicting instructions.
+- **B.** Incorrect: A champion alone cannot sustain a routine over the long term.
+- **C.** Incorrect: Conflicting old instructions create a risk of returning to earlier practice.
+- **D.** Incorrect: Funding may help, but leaving formal standards unchanged means institutionalization is incomplete.
 
 **Exam clue:** Anchor a proven change in policy and operating routines.
 
@@ -665,14 +665,14 @@
 - **C.** Downward
 - **D.** Diagonal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Upward**
 
-- **A.** Galat: Horizontal similar hierarchical level par hoti hai.
-- **B.** Sahi: Lower organizational level se higher authority ko message ja raha hai, upward communication hai.
-- **C.** Galat: Downward higher to lower level hoti hai.
-- **D.** Galat: Diagonal communication different departments and levels cross karti hai; yahan direct higher leadership ko upward message hai.
+- **A.** Incorrect: Horizontal communication occurs between people at similar hierarchical levels.
+- **B.** Correct: The message goes from a lower organizational level to a higher authority. This is upward communication.
+- **C.** Incorrect: Downward communication travels from a higher to a lower level.
+- **D.** Incorrect: Diagonal communication crosses departments and levels. The message here goes directly upward to leadership.
 
 **Exam clue:** Staff to senior management is upward communication.
 
@@ -691,14 +691,14 @@
 - **C.** Individual performance appraisal
 - **D.** Completed policy archive
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Guiding coalition**
 
-- **A.** Sahi: Guiding coalition change lead aur coordinate karne wala trusted committed group hai.
-- **B.** Galat: Equipment audit stock/safety review hai.
-- **C.** Galat: Appraisal individual performance assessment hai.
-- **D.** Galat: Archived policy implementation leadership group nahi hai.
+- **A.** Correct: A guiding coalition is a trusted, committed group that leads and coordinates change.
+- **B.** Incorrect: An equipment audit reviews stock or safety.
+- **C.** Incorrect: Appraisal assesses an individual's performance.
+- **D.** Incorrect: An archived policy is not a group that leads implementation.
 
 **Exam clue:** Mobilize a guiding coalition for change.
 
@@ -717,14 +717,14 @@
 - **C.** Ouchi's Theory Z
 - **D.** Fayol's administrative management
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Ouchi's Theory Z**
 
-- **A.** Galat: Bureaucracy formal hierarchy, rules and authority focus karti hai.
-- **B.** Galat: Expectancy theory effort, performance aur desired outcomes link karta hai.
-- **C.** Sahi: Theory Z long-term relations, participative decisions aur employee welfare par emphasis karta hai.
-- **D.** Galat: Fayol formal administrative principles describe karte hain, Theory Z collective employment approach not same.
+- **A.** Incorrect: Bureaucracy focuses on formal hierarchy, rules and authority.
+- **B.** Incorrect: Expectancy theory links effort, performance and desired outcomes.
+- **C.** Correct: Theory Z emphasizes long-term relationships, participative decisions and employee welfare.
+- **D.** Incorrect: Fayol described formal administrative principles, not the collective employment approach of Theory Z.
 
 **Exam clue:** Theory Z emphasizes long-term collective workplace relationships.
 
@@ -743,14 +743,14 @@
 - **C.** Nominal group technique
 - **D.** Individual performance appraisal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Nominal group technique**
 
-- **A.** Galat: Open brainstorming outspoken speakers dominate kar sakte hain.
-- **B.** Galat: Immediate vote alternative generation miss karta hai.
-- **C.** Sahi: NGT silent ideas, equitable sharing, clarification and ranking structured manner mein karta hai, domination reduce hoti hai.
-- **D.** Galat: Appraisal individual job performance review hai.
+- **A.** Incorrect: In open brainstorming, outspoken participants may dominate.
+- **B.** Incorrect: Voting immediately misses the opportunity to generate alternatives.
+- **C.** Correct: The nominal group technique uses silent idea generation, equitable sharing, clarification and ranking in a structured way. This reduces domination.
+- **D.** Incorrect: Appraisal reviews individual job performance.
 
 **Exam clue:** Silent generation then structured sharing and ranking = nominal group technique.
 
@@ -769,14 +769,14 @@
 - **C.** Appoint more committee members without addressing responsibility for the existing decisions
 - **D.** Count every approved decision as fully implemented on the date it was agreed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Record a named accountable owner, completion date and evidence of closure for every approved action, then review an action-taken report**
 
-- **A.** Galat: Detailed minutes without owner accountability gap persists.
-- **B.** Sahi: Approved decision ko action owner, deadline, closure evidence and follow-up se execution mein convert karte hain.
-- **C.** Galat: Larger committee doesn't assign action responsibility.
-- **D.** Galat: Decision approval completion evidence nahi.
+- **A.** Incorrect: Detailed minutes without an assigned owner still leave a gap in accountability.
+- **B.** Correct: An approved decision becomes action through a named owner, a deadline, evidence of completion and follow-up.
+- **C.** Incorrect: Increasing the committee's size does not assign responsibility.
+- **D.** Incorrect: Approving a decision is not evidence it has been completed.
 
 **Exam clue:** Track action ownership and verified implementation, not meeting decisions alone.
 
@@ -795,14 +795,14 @@
 - **C.** End the conversation with a threat unrelated to the problem
 - **D.** Repeat only the complaint without proposing a different action
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Suggest a specific alternative, such as allowing the report to finish before questions**
 
-- **A.** Galat: Supervisor support can be needed but this step of DESC seeks a constructive suggested action first when safe.
-- **B.** Sahi: Describe and express concern ke baad practical alternative suggest karna DESC structure ka next step hai.
-- **C.** Galat: Unrelated threat collaboration and safety undermine karti hai.
-- **D.** Galat: Complaint repeat karne se alternative clear nahi.
+- **A.** Incorrect: Supervisor support may be needed, but this step of DESC first seeks a constructive suggestion when it is safe to do so.
+- **B.** Correct: After describing the situation and expressing concern, the next DESC step is suggesting a practical alternative.
+- **C.** Incorrect: An unrelated threat harms collaboration and safety.
+- **D.** Incorrect: Repeating the complaint does not make an alternative clear.
 
 **Exam clue:** After description and concern, suggest an alternative.
 
@@ -821,14 +821,14 @@
 - **C.** Use participative decision-making as the primary solution
 - **D.** Set tougher achievement targets without addressing morale
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Show supportive concern and improve the team's work experience**
 
-- **A.** Sahi: Supportive leadership repetitive or stressful work mein staff welfare and morale address karti hai; task instructions already clear hain.
-- **B.** Galat: Directive style ambiguity resolve karta hai, here instructions not the issue.
-- **C.** Galat: Participation useful ho sakti hai, but stated task clear and morale problem direct supportive behavior se address hota hai.
-- **D.** Galat: Achievement pressure alone morale problem miss karta hai.
+- **A.** Correct: Supportive leadership addresses wellbeing and morale during stressful or repetitive work. Task instructions are already clear.
+- **B.** Incorrect: Directive leadership resolves ambiguity, but confusing instructions are not the problem here.
+- **C.** Incorrect: Participation may be useful, but the task is clear and the problem is morale, which direct support addresses.
+- **D.** Incorrect: Pressure to achieve more alone misses the morale problem.
 
 **Exam clue:** Match supportive leadership to an unpleasant well-structured task.
 
@@ -847,14 +847,14 @@
 - **C.** Ask ward staff to solve the centralized contract issue only through local workarounds
 - **D.** Treat the issue as purely a personal performance problem
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Help resolve the cross-departmental resource and policy barrier**
 
-- **A.** Galat: Executive-only review local context lose karta hai.
-- **B.** Sahi: Executive partner higher-level authority and resources connect karta hai while frontline expertise remains central.
-- **C.** Galat: Local workaround authority gap solve nahi karta; executive facilitation relevant hai.
-- **D.** Galat: System barrier ko individual fault label karna inadequate hai.
+- **A.** Incorrect: Executive-only review loses frontline context.
+- **B.** Correct: An executive partner connects the team to higher-level authority and resources while keeping frontline expertise central.
+- **C.** Incorrect: A local workaround does not solve the gap in authority. Executive support is relevant.
+- **D.** Incorrect: Blaming an individual for a system barrier is inadequate.
 
 **Exam clue:** Executive partnership bridges local and organizational authority.
 
@@ -873,14 +873,14 @@
 - **C.** Herzberg's motivator factors
 - **D.** McGregor's Theory Y
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. McGregor's Theory X**
 
-- **A.** Sahi: Theory X managerial assumption mein workers ko direction and control ki zaroorat maana jata hai; this is assumption, universal fact nahi.
-- **B.** Galat: Task structure work clarity ka situational dimension hai.
-- **C.** Galat: Motivators work achievement etc. se linked hain.
-- **D.** Galat: Theory Y self-direction aur responsibility potential recognize karta hai.
+- **A.** Correct: Theory X assumes that workers need managerial direction and control. This is an assumption, not a universal fact.
+- **B.** Incorrect: Task structure is the clarity of work requirements, a situational dimension.
+- **C.** Incorrect: Motivators are linked to factors such as achievement.
+- **D.** Incorrect: Theory Y recognizes the potential for self-direction and responsibility.
 
 **Exam clue:** Close-control assumption is Theory X.
 
@@ -899,14 +899,14 @@
 - **C.** Repeat the same survey at more afternoon visiting sessions but still omit people affected in the morning
 - **D.** Seek perspectives of patients and caregivers affected by early restrictions, alongside staff and safety data
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Seek perspectives of patients and caregivers affected by early restrictions, alongside staff and safety data**
 
-- **A.** Galat: Workload important hai but patients/families and safety need balance.
-- **B.** Galat: Convenience sample relevant groups omit karta hai.
-- **C.** Galat: Larger convenience sample same affected-group coverage gap preserve karta hai.
-- **D.** Sahi: Affected group absent hai, purposive inclusive input and safety evidence needed before decision; no automatic policy outcome.
+- **A.** Incorrect: Workload matters, but it must be balanced with patient and family needs and safety.
+- **B.** Incorrect: A convenience sample excludes relevant groups.
+- **C.** Incorrect: A larger convenience sample can preserve the same gap in representation.
+- **D.** Correct: An affected group is absent. Seek purposeful, inclusive input and safety evidence before deciding, without assuming an automatic policy outcome.
 
 **Exam clue:** Consult those affected, not only those convenient to reach.
 
@@ -925,14 +925,14 @@
 - **C.** Repeat the motivational launch presentation without fixing access
 - **D.** Work with the responsible service to restore authorized access and test the workflow
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Work with the responsible service to restore authorized access and test the workflow**
 
-- **A.** Galat: Unapproved accounts confidentiality and security risk hain.
-- **B.** Galat: Target accountability useful only if necessary authorized access exists; obstacle remains.
-- **C.** Galat: Presentation technical barrier solve nahi karti.
-- **D.** Sahi: Actual structural obstacle remove karke safe workflow validate karein; motivation already hai.
+- **A.** Incorrect: Unapproved accounts create confidentiality and security risks.
+- **B.** Incorrect: Target accountability is useful only when the necessary authorized access exists. The obstacle remains.
+- **C.** Incorrect: A presentation does not solve a technical barrier.
+- **D.** Correct: Remove the actual structural obstacle and validate the safe workflow. Motivation is already present.
 
 **Exam clue:** Remove a concrete barrier rather than blaming staff.
 
@@ -951,14 +951,14 @@
 - **C.** Disciplinary review board
 - **D.** Patient and family advisory council
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Patient and family advisory council**
 
-- **A.** Galat: Grievance committee individual complaints review kar sakti hai; ongoing co-design advisory forum ka different objective hai.
-- **B.** Galat: Selection panel staff recruitment evaluate karta hai.
-- **C.** Galat: Discipline board conduct matters handle karta hai.
-- **D.** Sahi: Patient-family advisory council policy and programme improvement mein lived experience integrate karta hai.
+- **A.** Incorrect: A grievance committee may review individual complaints, which is different from ongoing shared design and advisory work.
+- **B.** Incorrect: A selection panel evaluates candidates for recruitment.
+- **C.** Incorrect: A discipline board addresses conduct matters.
+- **D.** Correct: A patient and family advisory council integrates lived experience into policy and programme improvement.
 
 **Exam clue:** Advisory council integrates patient-family perspectives in governance.
 
@@ -977,14 +977,14 @@
 - **C.** Assume one participant speaks for every patient without further engagement
 - **D.** Include them early enough to influence alternatives and explain how feedback was used
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Include them early enough to influence alternatives and explain how feedback was used**
 
-- **A.** Galat: Postimplementation evaluation useful hai but current policy alternatives influence karne ka opportunity late hoga.
-- **B.** Galat: Final decision ke baad input effect nahi hoga.
-- **C.** Galat: One voice diverse patient experience represent guaranteed nahi.
-- **D.** Sahi: Early, accessible participation and feedback loop lived experience ko decision mein real influence dete hain.
+- **A.** Incorrect: Postimplementation evaluation is useful, but it comes too late to influence the current policy alternatives.
+- **B.** Incorrect: Input after a final decision cannot meaningfully influence that decision.
+- **C.** Incorrect: One person is not guaranteed to represent diverse patient experiences.
+- **D.** Correct: Early, accessible participation and a feedback loop give lived experience real influence over the decision.
 
 **Exam clue:** Meaningful engagement allows influence and feedback.
 
@@ -1003,14 +1003,14 @@
 - **C.** Position power
 - **D.** LPC score
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Position power**
 
-- **A.** Galat: Task structure clarity of work requirements hai.
-- **B.** Galat: Leader-member relations trust and relations reflect karte hain, authority not necessarily.
-- **C.** Sahi: Formal approval authority position power hai; role authority change hui hai.
-- **D.** Galat: LPC leader orientation measure hai, job power change se directly fixed nahi hota.
+- **A.** Incorrect: Task structure is how clearly work requirements are defined.
+- **B.** Incorrect: Leader-member relations reflect trust and relationships, not necessarily formal authority.
+- **C.** Correct: Formal approval authority is position power. The authority of the role has changed.
+- **D.** Incorrect: LPC measures leader orientation and does not automatically change with job authority.
 
 **Exam clue:** Formal authority to decide is position power.
 
@@ -1029,14 +1029,14 @@
 - **C.** Meeting agenda
 - **D.** Attendance register for a previous meeting
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Meeting agenda**
 
-- **A.** Galat: Minutes actual meeting ke decisions record karte hain, pehle available nahi.
-- **B.** Galat: Action-taken report already assigned work status shows.
-- **C.** Sahi: Agenda planned discussion items advance distribute karta hai so members prepare kar sakein.
-- **D.** Galat: Old attendance record planned discussion topics nahi batata.
+- **A.** Incorrect: Minutes record actual meeting decisions and are not available beforehand.
+- **B.** Incorrect: An action-taken report describes progress on previously assigned work.
+- **C.** Correct: An agenda shares planned discussion items in advance so members can prepare.
+- **D.** Incorrect: An old attendance record does not describe planned discussion topics.
 
 **Exam clue:** An agenda prepares members for the meeting.
 
@@ -1057,14 +1057,14 @@
 - **C.** 88%
 - **D.** 62.5%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 55%**
 
-- **A.** Sahi: Complete returned 150−18=132; 132/240×100=55%.
-- **B.** Galat: 18/240=7.5% excluded share, not valid response.
-- **C.** Galat: 132/150=88% completion among returned, not response among invited.
-- **D.** Galat: 150/240=62.5% includes incomplete returns.
+- **A.** Correct: There are 150 − 18 = 132 complete responses. The response rate is 132/240 × 100 = 55%.
+- **B.** Incorrect: 18/240 = 7.5% is the excluded share, not the valid response rate.
+- **C.** Incorrect: 132/150 = 88% is the completion rate among returned surveys, not the response rate among invited staff.
+- **D.** Incorrect: 150/240 = 62.5% includes incomplete returns.
 
 **Exam clue:** Use eligible invitees as denominator and valid returns as numerator.
 
@@ -1083,14 +1083,14 @@
 - **C.** Asset service history
 - **D.** SOPS Hospital Survey
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. SOPS Hospital Survey**
 
-- **A.** Galat: Patient satisfaction patient experience capture karti hai, staff safety culture nahi.
-- **B.** Galat: Staffing census actual staffing counts deta hai, staff perceptions of wider safety culture not directly.
-- **C.** Galat: Asset history equipment maintenance record karta hai.
-- **D.** Sahi: SOPS Hospital Survey teamwork, communication openness aur response to error jaise staff perceptions assess karti hai.
+- **A.** Incorrect: Patient satisfaction captures the patient experience, not staff perceptions of safety culture.
+- **B.** Incorrect: A staffing census provides staffing counts, not direct measures of staff perceptions of wider safety culture.
+- **C.** Incorrect: Asset history records equipment maintenance.
+- **D.** Correct: The SOPS Hospital Survey measures staff perceptions of areas including teamwork, communication openness and response to error.
 
 **Exam clue:** SOPS is a staff-perception safety-culture instrument.
 
@@ -1109,14 +1109,14 @@
 - **C.** Ignore the value because it is only one observation
 - **D.** Treat the point as a confirmed signal that the new system caused the entire problem
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Investigate the unusual signal and its context before changing the entire baseline**
 
-- **A.** Sahi: Outside-limit point special-cause signal hai; known context and data reliability examine karein before baseline changes.
-- **B.** Galat: Recalculating prematurely unusual signal hide karta hai.
-- **C.** Galat: Single qualifying signal investigation justify karta hai.
-- **D.** Galat: Chart signal causal investigation justify karta hai but cause proof alone nahi.
+- **A.** Correct: A point outside the control limits is a signal of a possible special cause. Examine the context and reliability of the data before changing the baseline.
+- **B.** Incorrect: Recalculating too soon may hide an unusual signal.
+- **C.** Incorrect: One qualifying signal justifies investigation.
+- **D.** Incorrect: A chart signal justifies investigating causes but does not prove a particular cause.
 
 **Exam clue:** Investigate special-cause evidence, not automatically blame.
 
@@ -1135,14 +1135,14 @@
 - **C.** Rates can never be used for improvement if some values are zero
 - **D.** Both zero estimates necessarily have the same statistical precision once rates are expressed as percentages
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Different exposure volumes create different uncertainty around zero observed events**
 
-- **A.** Galat: Zero harm does not establish case-mix equivalence.
-- **B.** Sahi: Zero events small sample mein especially uncertain estimate hai; volume and case mix consider karein.
-- **C.** Galat: Zero observations useful but uncertainty interpret karni chahiye.
-- **D.** Galat: Equal observed percentages do not imply equal precision when exposure sizes differ.
+- **A.** Incorrect: Zero harm does not establish that the case mix is equivalent.
+- **B.** Correct: An estimate of zero events is especially uncertain with a small sample. Consider volume and case mix.
+- **C.** Incorrect: Observing zero events is useful, but uncertainty must be considered.
+- **D.** Incorrect: Equal observed proportions do not imply equal precision when exposure sizes differ.
 
 **Exam clue:** Consider sample size even if observed events are zero.
 
@@ -1161,14 +1161,14 @@
 - **C.** To collect every possible clinical data element regardless of relevance
 - **D.** To capture necessary consistent information from incidents for learning
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. To capture necessary consistent information from incidents for learning**
 
-- **A.** Galat: Clinical record patient care purpose ke liye separate essential hai.
-- **B.** Galat: Voluntary report counts incomplete and influenced by reporting behavior hain.
-- **C.** Galat: MIM focuses minimum useful consistent data, not exhaustive clinical dataset.
-- **D.** Sahi: Minimal standardized data capture analysis and learning support karta hai across reporting settings.
+- **A.** Incorrect: The clinical record remains essential for a separate purpose of patient care.
+- **B.** Incorrect: Voluntary report counts are incomplete and affected by reporting behavior.
+- **C.** Incorrect: MIM focuses on useful, consistent minimum data rather than an exhaustive clinical dataset.
+- **D.** Correct: Capturing minimum standardized data supports analysis and learning across reporting settings.
 
 **Exam clue:** A minimal incident model supports practical learning from data.
 
@@ -1187,14 +1187,14 @@
 - **C.** Declare performance acceptable just because all observations are within limits
 - **D.** Increase the target value without changing the process or its tested interventions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Improve the underlying routine system rather than investigate each ordinary fluctuation as a unique incident**
 
-- **A.** Galat: Reacting to ordinary noise tampering create kar sakta hai.
-- **B.** Sahi: Stable but inadequate process common-cause pattern hai; system redesign needed, variation within limits target achievement nahi.
-- **C.** Galat: Statistical stability quality adequacy prove nahi karti.
-- **D.** Galat: More ambitious target desired performance set karta hai, existing stable inadequate system improve nahi karta.
+- **A.** Incorrect: Reacting to ordinary variation may lead to unnecessary tampering with the process.
+- **B.** Correct: A stable but inadequate process shows common-cause variation. System redesign is needed because variation within limits does not mean the target is achieved.
+- **C.** Incorrect: Statistical stability does not prove adequate quality.
+- **D.** Incorrect: A more ambitious target sets desired performance but does not improve the stable, inadequate system by itself.
 
 **Exam clue:** A stable poor process needs system-level improvement.
 
@@ -1213,14 +1213,14 @@
 - **C.** To eliminate all variation caused by measurement error
 - **D.** To account for relevant differences in patients' baseline risk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. To account for relevant differences in patients' baseline risk**
 
-- **A.** Galat: Accurate source data essential rehta hai.
-- **B.** Galat: Preventable harm automatically remove nahi hota.
-- **C.** Galat: Risk adjustment baseline risk differences account karta hai; random error or coding quality automatically fix nahi karta.
-- **D.** Sahi: Risk adjustment baseline case mix differences account karne ke liye hota hai; perfect comparability guaranteed nahi.
+- **A.** Incorrect: Accurate source data remain essential.
+- **B.** Incorrect: Preventable harm is not automatically removed.
+- **C.** Incorrect: Risk adjustment accounts for differences in baseline risk, but does not automatically fix random error or coding quality.
+- **D.** Correct: Risk adjustment accounts for baseline case-mix differences. Perfect comparability is not guaranteed.
 
 **Exam clue:** Risk adjustment supports case-mix-aware comparison.
 
@@ -1239,14 +1239,14 @@
 - **C.** 125 eligible encounters
 - **D.** 150 total encounters
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 125 eligible encounters**
 
-- **A.** Galat: 135 calculation protocol's 25 stated exclusions fully apply nahi karta.
-- **B.** Galat: 110 numerator hai, eligible pool nahi.
-- **C.** Sahi: Eligible denominator 150−25=125 hai; compliant 110 numerator hai.
-- **D.** Galat: 150 includes cases explicitly excluded.
+- **A.** Incorrect: 135 does not fully apply the protocol's 25 exclusions.
+- **B.** Incorrect: 110 is the numerator, not the eligible group.
+- **C.** Correct: The eligible denominator is 150 − 25 = 125. The compliant 110 form the numerator.
+- **D.** Incorrect: 150 includes the explicitly excluded cases.
 
 **Exam clue:** Apply prespecified exclusions before calculating compliance.
 
@@ -1265,14 +1265,14 @@
 - **C.** The highest and lowest values selected by the ward manager
 - **D.** Statistical bounds estimated from the process's variation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Statistical bounds estimated from the process's variation**
 
-- **A.** Galat: Target management expectation hai, statistical variation se different.
-- **B.** Galat: Single mean confidence interval estimate precision measure karta hai, control chart limits individual process variation patterns assess karte hain.
-- **C.** Galat: Arbitrary extrema control limits nahi banate.
-- **D.** Sahi: Control limits process data and chart model se variation estimate karte hain, performance standards nahi.
+- **A.** Incorrect: A target is a management expectation, which is different from statistical variation.
+- **B.** Incorrect: A confidence interval for a mean measures estimate precision. Control chart limits assess patterns of individual process variation.
+- **C.** Incorrect: Arbitrarily selected extreme values do not form control limits.
+- **D.** Correct: Control limits estimate variation from process data and the chart model. They are not performance standards.
 
 **Exam clue:** Control limits describe process variation, not desired targets.
 
@@ -1291,14 +1291,14 @@
 - **C.** Driver diagram
 - **D.** Organizational chart
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Check sheet**
 
-- **A.** Sahi: Check sheet real-time tally marks se frequency data standard format mein capture karti hai.
-- **B.** Galat: Scatter diagram two numeric variables' association display karta hai.
-- **C.** Galat: Driver diagram change theory relationships show karta hai.
-- **D.** Galat: Organizational chart reporting relationships depict karta hai.
+- **A.** Correct: A check sheet uses real-time tally marks to capture frequency data in a standardized format.
+- **B.** Incorrect: A scatter diagram displays the association between two numerical variables.
+- **C.** Incorrect: A driver diagram shows relationships in a theory of change.
+- **D.** Incorrect: An organizational chart depicts reporting relationships.
 
 **Exam clue:** Use a check sheet for standardized event tallies.
 
@@ -1317,14 +1317,14 @@
 - **C.** Anonymous staff satisfaction survey
 - **D.** Random allocation of patients to treatment groups
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Individual patient tracer**
 
-- **A.** Galat: Stock valuation materials financial value assess karta hai.
-- **B.** Sahi: Individual tracer patient care journey follow karke processes and interfaces evaluate karta hai.
-- **C.** Galat: Staff survey perceptions collect karta hai, care journey trace nahi.
-- **D.** Galat: Random allocation research design hai not accreditation review.
+- **A.** Incorrect: Stock valuation assesses the financial value of materials.
+- **B.** Correct: An individual tracer follows a patient's care journey to evaluate processes and how they connect.
+- **C.** Incorrect: A staff survey collects perceptions rather than tracing a patient's care journey.
+- **D.** Incorrect: Random allocation is a research design method, not an accreditation review method.
 
 **Exam clue:** Tracer methodology follows a patient's care journey.
 
@@ -1343,14 +1343,14 @@
 - **C.** Report counts become valid incidence rates if they are sorted by severity alone
 - **D.** Every report necessarily corresponds to a unique injured patient
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Reporting is incomplete and lacks a reliable population-at-risk denominator**
 
-- **A.** Galat: Exposure count routinely included nahi hota.
-- **B.** Sahi: Voluntary reporting selection/underreporting and no exposure denominator incidence estimate unreliable banate hain.
-- **C.** Galat: Severity stratification doesn't supply reliable exposure denominator or capture all events.
-- **D.** Galat: Reports near misses and unsafe conditions bhi include kar sakte hain; duplicates possible.
+- **A.** Incorrect: The number of exposures is not routinely included in voluntary incident reporting.
+- **B.** Correct: Selective or incomplete voluntary reporting and the lack of an exposure denominator make incidence estimates unreliable.
+- **C.** Incorrect: Breaking reports down by severity does not supply a reliable exposure denominator or capture all events.
+- **D.** Incorrect: Reports may include near misses and unsafe conditions, and duplicates are possible.
 
 **Exam clue:** Voluntary reports support learning, not complete incidence estimates.
 
@@ -1369,14 +1369,14 @@
 - **C.** 210%
 - **D.** 70%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 70%**
 
-- **A.** Galat: 72% is one item and median, not average.
-- **B.** Galat: 66% first two item mean hai, third excluded.
-- **C.** Galat: 210% summed item rates without averaging.
-- **D.** Sahi: (72+60+78)/3=210/3=70%. Each item already correctly scored hai.
+- **A.** Incorrect: 72% is one item score and the median, not the average.
+- **B.** Incorrect: 66% is the mean of the first two items and excludes the third.
+- **C.** Incorrect: 210% adds the item rates without averaging them.
+- **D.** Correct: The average is (72 + 60 + 78)/3 = 210/3 = 70%. Each item has already been scored correctly.
 
 **Exam clue:** Average item-level percentages for the composite.
 
@@ -1395,14 +1395,14 @@
 - **C.** Expand the intervention unchanged to all departments before understanding the disparity
 - **D.** Conclude interpreter services caused deterioration without reviewing the data
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Investigate the subgroup disparity and redesign interpreter-supported workflow before declaring success**
 
-- **A.** Sahi: Aggregate gain equity gap hide kar sakta hai; subgroup workflow and patient needs investigate karein.
-- **B.** Galat: Overall-only result uneven impact miss karta hai.
-- **C.** Galat: Scaling unchanged may widen gap; first assess language-access workflow and corrective modifications.
-- **D.** Galat: Causality data comparison se alone prove nahi hoti.
+- **A.** Correct: The overall improvement may hide an equity gap. Investigate subgroup workflows and patient needs.
+- **B.** Incorrect: Looking only at the overall result misses unequal effects.
+- **C.** Incorrect: Spreading the change without modification may widen the gap. First assess the language-access workflow and necessary corrections.
+- **D.** Incorrect: The data comparison alone does not establish causation.
 
 **Exam clue:** Overall improvement must not conceal worsening subgroup outcomes.
 
@@ -1421,14 +1421,14 @@
 - **C.** Plot only postintervention data on a different chart
 - **D.** A new scale for every individual observation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. An annotation marking when the procedure was tested**
 
-- **A.** Galat: Baseline removal comparison lose karta hai.
-- **B.** Sahi: Intervention timing annotation temporal relationship understand karne mein help karta hai; causality alone establish nahi hoti.
-- **C.** Galat: Separate post-only plot baseline relation and timing interpretation limit karta hai.
-- **D.** Galat: Repeated axis scale changes pattern misleading bana sakte hain.
+- **A.** Incorrect: Removing the baseline loses the comparison.
+- **B.** Correct: Marking the intervention time helps interpret the timing of changes. Timing alone does not establish causation.
+- **C.** Incorrect: A separate plot showing only the period after the change limits interpretation of the baseline and timing.
+- **D.** Incorrect: Repeatedly changing axis scales may make patterns misleading.
 
 **Exam clue:** Mark intervention dates on the time-ordered chart.
 
@@ -1447,14 +1447,14 @@
 - **C.** A relevant reference performance level to strive toward
 - **D.** A guarantee that every comparison facility has identical case mix
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A relevant reference performance level to strive toward**
 
-- **A.** Galat: Single latest record benchmark nahi usually.
-- **B.** Galat: Budget ceiling expenditure constraint hai.
-- **C.** Sahi: Benchmark achievable or desirable reference performance level hai, comparable conditions and indicator definitions important hain.
-- **D.** Galat: Benchmark identical case mix guarantee nahi karta.
+- **A.** Incorrect: The most recent single record is not usually a benchmark.
+- **B.** Incorrect: A budget ceiling is an expenditure constraint.
+- **C.** Correct: A benchmark is an achievable or desirable reference level of performance. Comparable conditions and indicator definitions are important.
+- **D.** Incorrect: A benchmark does not guarantee an identical case mix.
 
 **Exam clue:** Benchmark is a meaningful reference performance level.
 
@@ -1473,14 +1473,14 @@
 - **C.** Use a consistent sampling method that includes different days and duty periods
 - **D.** Audit only encounters in which staff say discharge went smoothly
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Use a consistent sampling method that includes different days and duty periods**
 
-- **A.** Galat: May sample some services well but repeated weekly monitoring across relevant duty patterns is stronger under the stated context.
-- **B.** Galat: Convenience morning-only sample other patterns miss karta hai.
-- **C.** Sahi: Consistent representative cross-shift/day sampling stable data provide karta hai; limitations document karein.
-- **D.** Galat: Selecting smooth cases favorable bias create karta hai.
+- **A.** Incorrect: This may sample some services well, but repeated weekly monitoring across relevant duty patterns is stronger in the stated context.
+- **B.** Incorrect: A convenient morning-only sample misses other duty patterns.
+- **C.** Correct: Consistent, representative sampling across shifts and days provides more useful data. Document its limitations.
+- **D.** Incorrect: Selecting only easy cases creates favorable bias.
 
 **Exam clue:** Sample consistently across relevant workflow conditions.
 
@@ -1499,14 +1499,14 @@
 - **C.** Agree or strongly agree
 - **D.** Do not know responses included as positive
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Disagree or strongly disagree**
 
-- **A.** Sahi: Negative statement ko disagree karna favorable culture perception indicate karta hai; reverse direction scoring correct hai.
-- **B.** Galat: Both extremes opposite meanings rakhte hain.
-- **C.** Galat: Agreement negative culture perception dikhata hai.
-- **D.** Galat: Does not apply/don't know excluded hote hain according to scoring.
+- **A.** Correct: Disagreeing with a negative statement indicates a favorable safety culture perception. Reverse-direction scoring is correct.
+- **B.** Incorrect: The two extremes have opposite meanings.
+- **C.** Incorrect: Agreement with the negative statement indicates an unfavorable perception.
+- **D.** Incorrect: Exclude 'does not apply' or 'don't know' responses according to the scoring method.
 
 **Exam clue:** Reverse the direction for negatively worded items.
 
@@ -1525,14 +1525,14 @@
 - **C.** Reviewed-chart completion is 93.3%, but missing charts mean overall after-change compliance is uncertain
 - **D.** Randomly exclude 30 earlier charts simply to equalize the number of unavailable after-change charts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Reviewed-chart completion is 93.3%, but missing charts mean overall after-change compliance is uncertain**
 
-- **A.** Galat: 84/120=70% worst-case if all missing fail, not established fact.
-- **B.** Galat: 93.3% whole eligible population automatically nahi.
-- **C.** Sahi: 84/90=93.3% among reviewed. All120 ke true result missing30 status par depend karta hai; ascertain data or sensitivity analysis needed.
-- **D.** Galat: Arbitrary removal baseline evidence lose karta hai and after-change missingness mechanism solve nahi karta.
+- **A.** Incorrect: 84/120 = 70% is a worst-case estimate if all missing cases failed, not an established fact.
+- **B.** Incorrect: 93.3% does not automatically apply to the entire eligible population.
+- **C.** Correct: 84/90 = 93.3% among reviewed cases. The actual result among all 120 depends on the 30 missing cases, so obtain their data or use sensitivity analysis.
+- **D.** Incorrect: Arbitrarily removing the baseline loses evidence and does not resolve the cause of missing data after the change.
 
 **Exam clue:** Distinguish observed-sample rate from all-eligible completion.
 
@@ -1551,14 +1551,14 @@
 - **C.** There is a six-point downward shift before the final above-median observation
 - **D.** There is an uninterrupted trend of eight decreasing values
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. There is a six-point downward shift before the final above-median observation**
 
-- **A.** Galat: Median point neither counts nor breaks under stated rule.
-- **B.** Galat: 30 median equal hai, below nahi.
-- **C.** Sahi: 27,29,26,28,25,29 six below median; 30 ignored; 32 breaks sequence later. Signal investigate and sustain, not automatic causality.
-- **D.** Galat: Sequence strictly decreasing nahi, last 32 increases.
+- **A.** Incorrect: Under the stated rule, a point on the median neither counts toward nor breaks the shift.
+- **B.** Incorrect: 30 equals the median, so it is not below it.
+- **C.** Correct: 27, 29, 26, 28, 25 and 29 are six points below the median. Ignore 30, and 32 later breaks the sequence. Investigate and sustain the signal rather than assuming causation.
+- **D.** Incorrect: The sequence is not strictly decreasing, because the final 32 increases.
 
 **Exam clue:** Exclude median-equal points while counting a shift under the stated rule.
 
@@ -1579,14 +1579,14 @@
 - **C.** The training resources are themselves evidence of achieved clinical behaviour change
 - **D.** The logic model should reclassify every workshop attendance as a prevented missed referral
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The measured activity output was achieved, but the intended short- and long-term changes require separate evidence**
 
-- **A.** Galat: Attendee count referral outcome automatically establish nahi.
-- **B.** Sahi: Attendance output delivery volume show karta hai but effect on skills or referrals outcome data require karta hai. Logic model proposed pathway hai, proof nahi.
-- **C.** Galat: Resources inputs hain, behavior change evidence nahi.
-- **D.** Galat: Reclassification inflates benefit without actual evidence.
+- **A.** Incorrect: Attendance counts do not automatically establish referral outcomes.
+- **B.** Correct: Attendance is an output describing programme delivery. Effects on skills or referrals require outcome data. A logic model proposes a pathway, rather than proving it.
+- **C.** Incorrect: Resources are inputs, not evidence of changes in behavior.
+- **D.** Incorrect: Reclassifying the data would inflate benefits without actual evidence.
 
 **Exam clue:** Distinguish programme outputs from measured changes in outcomes.
 
@@ -1605,14 +1605,14 @@
 - **C.** Grade every home group solely on the first presentation despite the shared resource problem
 - **D.** Validate each expert group's source understanding, add corrective teaching and verify all learners' individual comprehension
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Validate each expert group's source understanding, add corrective teaching and verify all learners' individual comprehension**
 
-- **A.** Galat: Omitting required competency unfair gap leave karta hai.
-- **B.** Galat: Repeating inaccurate or incomplete expert teaching persists the shared knowledge gap.
-- **C.** Galat: First presentation shared instructional defect penalize karega.
-- **D.** Sahi: Expert content quality affects all home groups; correction and individual checks learning and fairness protect karte hain.
+- **A.** Incorrect: Omitting a required competency leaves an unfair learning gap.
+- **B.** Incorrect: Repeating inaccurate or incomplete expert teaching perpetuates the knowledge gap in all groups.
+- **C.** Incorrect: Grading only the first presentation would penalize learners for a shared instructional defect.
+- **D.** Correct: Expert teaching quality affects all home groups. Correction and checks of individual learning protect both understanding and fairness.
 
 **Exam clue:** Check expert content and every learner's understanding.
 
@@ -1631,14 +1631,14 @@
 - **C.** The largest possible number of textbook chapters
 - **D.** Evidence that will demonstrate achievement of the competency
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Evidence that will demonstrate achievement of the competency**
 
-- **A.** Galat: Attendance evidence of presence hai, competence nahi.
-- **B.** Galat: Backward design puts acceptable evidence before selecting the learning activity sequence.
-- **C.** Galat: Content amount alignment guarantee nahi.
-- **D.** Sahi: Desired result clear hone ke baad acceptable assessment evidence decide karna, then learning activities design karna backward design hai.
+- **A.** Incorrect: Attendance shows presence rather than competence.
+- **B.** Incorrect: Backward design specifies acceptable evidence before choosing learning activities.
+- **C.** Incorrect: The amount of content does not guarantee alignment.
+- **D.** Correct: Backward design starts with desired results, determines acceptable assessment evidence, and then plans learning activities.
 
 **Exam clue:** Define evidence of attainment before planning activity.
 
@@ -1657,14 +1657,14 @@
 - **C.** Microteaching
 - **D.** One-time teaching demonstration graded without revision
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Microteaching**
 
-- **A.** Galat: Audit clinical practice standards assess karta hai.
-- **B.** Galat: Independent study mein peer feedback and reteaching required nahi.
-- **C.** Sahi: Microteaching teach-critique-reteach cycle mein selected teaching skill short focused session se refine hoti hai.
-- **D.** Galat: One-time demonstration lacks iterative feedback-and-reteach cycle.
+- **A.** Incorrect: An audit assesses clinical practice against standards.
+- **B.** Incorrect: Independent study does not necessarily involve peer feedback and teaching the same material again.
+- **C.** Correct: Microteaching develops a selected teaching skill through a short session followed by feedback and reteaching.
+- **D.** Incorrect: A one-time demonstration lacks the repeated feedback-and-reteaching cycle.
 
 **Exam clue:** Teach, receive feedback, revise and reteach = microteaching.
 
@@ -1683,14 +1683,14 @@
 - **C.** Use successive open-ended questions about the evidence and reasoning behind the plan
 - **D.** Use a choral repetition of the plan without examining assumptions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Use successive open-ended questions about the evidence and reasoning behind the plan**
 
-- **A.** Galat: Answer first student reasoning obscure karta hai.
-- **B.** Galat: Vote alone justification assess nahi karta.
-- **C.** Sahi: Socratic questioning evidence, assumptions and implications probe karta hai, deeper reasoned discussion foster hoti hai.
-- **D.** Galat: Choral recall analysis nahi.
+- **A.** Incorrect: Giving the answer first obscures student reasoning.
+- **B.** Incorrect: Voting alone does not assess the reasons behind a choice.
+- **C.** Correct: Socratic questioning probes evidence, assumptions and implications to encourage deeper reasoning and discussion.
+- **D.** Incorrect: Repeating an answer together tests recall, not analysis.
 
 **Exam clue:** Use open probing questions to examine clinical reasoning.
 
@@ -1709,14 +1709,14 @@
 - **C.** Ask each team to rank a different list of priorities that prevents direct comparison
 - **D.** Assign unrelated cases with no common comparison and announce one answer before teams decide
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Give all teams the same significant problem, require a specific decision and have teams report choices simultaneously**
 
-- **A.** Galat: Early reveal other teams independently commit nahi kar pate.
-- **B.** Sahi: TBL application same significant problem, specific choice, simultaneous report comparison and debate foster karta hai.
-- **C.** Galat: Different option lists reduce shared problem comparison and debate.
-- **D.** Galat: Unrelated cases shared decision contrast reduce karte hain.
+- **A.** Incorrect: Revealing answers early prevents other teams from committing to their independent decisions.
+- **B.** Correct: Team-based learning (TBL) uses the same significant problem, a specific choice and simultaneous reporting to encourage comparison and debate.
+- **C.** Incorrect: Different option lists reduce the ability to compare responses to the same problem.
+- **D.** Incorrect: Unrelated cases reduce shared decision comparison.
 
 **Exam clue:** A structured common problem, committed choice and simultaneous report support TBL.
 
@@ -1735,14 +1735,14 @@
 - **C.** Curriculum map
 - **D.** Clinical incident chronology
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Curriculum map**
 
-- **A.** Galat: Duty roster work timing assign karta hai.
-- **B.** Galat: Timetable dates/locations schedule karta hai; competencies and assessments mapping not necessarily.
-- **C.** Sahi: Curriculum map outcomes-to-courses and assessment opportunities connect karke gaps and sequence reveal karta hai.
-- **D.** Galat: Incident chronology event time sequence record karti hai.
+- **A.** Incorrect: A duty roster assigns work times.
+- **B.** Incorrect: A timetable schedules dates and locations but does not necessarily map competencies and assessment.
+- **C.** Correct: A curriculum map connects learning outcomes to courses and assessment opportunities, revealing gaps and sequence.
+- **D.** Incorrect: An incident chronology records the sequence of events.
 
 **Exam clue:** Map programme outcomes to curriculum and assessments.
 
@@ -1761,14 +1761,14 @@
 - **C.** Process evaluation of actual delivery
 - **D.** Product evaluation of achieved outcomes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Input evaluation**
 
-- **A.** Galat: Context primarily needs, environment and problems clarify karta hai.
-- **B.** Sahi: Input evaluation proposed strategies and resource feasibility assess karta hai before implementation.
-- **C.** Galat: Process actual implementation monitor karta hai.
-- **D.** Galat: Product achieved intended/unintended outcomes review karta hai.
+- **A.** Incorrect: Context evaluation primarily clarifies needs, the environment and problems.
+- **B.** Correct: Input evaluation assesses proposed strategies and available resources before implementation.
+- **C.** Incorrect: Process evaluation monitors actual implementation.
+- **D.** Incorrect: Product evaluation reviews intended and unintended outcomes.
 
 **Exam clue:** Input evaluation examines alternative plans and resources.
 
@@ -1787,14 +1787,14 @@
 - **C.** One-time blocked curriculum
 - **D.** A fixed single-session orientation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Spiral curriculum**
 
-- **A.** Galat: Unsequenced learning progression deliberately set nahi karta.
-- **B.** Sahi: Spiral approach earlier concepts revisit karke complexity and integration badhata hai.
-- **C.** Galat: Blocked pattern one discrete learning segment mein complete ho sakta hai.
-- **D.** Galat: Orientation single session revisit progression nahi hai.
+- **A.** Incorrect: Unsequenced learning does not deliberately establish progression.
+- **B.** Correct: A spiral curriculum revisits earlier concepts with increasing complexity and integration.
+- **C.** Incorrect: A blocked approach may complete learning in a single discrete segment.
+- **D.** Incorrect: A single orientation session does not provide repeated, progressively advanced learning.
 
 **Exam clue:** Spiral means revisiting material with increasing complexity.
 
@@ -1813,14 +1813,14 @@
 - **C.** Mark the competency achieved from the original placement's attendance alone
 - **D.** Ask the learner to seek unauthorized exposure at another facility without faculty approval
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Arrange an approved alternative placement or validated alternative activity with equivalent evidence requirements and qualified supervision**
 
-- **A.** Sahi: Site limitation ko approved equivalent learning opportunity and evidence standard se manage karein; regulatory course requirements and patient safety preserve karna zaroori hai.
-- **B.** Galat: Unapproved lowered standard unfair and unsafe ho sakta hai.
-- **C.** Galat: Attendance not competence.
-- **D.** Galat: Unauthorized practice supervision and permission bypass karta hai.
+- **A.** Correct: Address the site limitation with an approved equivalent learning opportunity and evidence standard. Preserve regulatory course requirements and patient safety.
+- **B.** Incorrect: An unapproved reduction in standards may be unfair and unsafe.
+- **C.** Incorrect: Attendance is not competence.
+- **D.** Incorrect: Unauthorized practice bypasses supervision and permission.
 
 **Exam clue:** Adjust the placement pathway while protecting the required competency.
 
@@ -1839,14 +1839,14 @@
 - **C.** Individual oral viva
 - **D.** Bedside case documentation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Fishbowl discussion**
 
-- **A.** Sahi: Fishbowl inner discussion plus outer active observation and feedback organize karta hai.
-- **B.** Galat: Brainwriting written independent ideas create karta hai, two-circle discussion nahi.
-- **C.** Galat: Viva one learner-examiner oral test hai.
-- **D.** Galat: Case documentation patient record activity hai.
+- **A.** Correct: Fishbowl teaching organizes an inner group discussion with active observation and feedback by an outer group.
+- **B.** Incorrect: Brainwriting generates ideas independently in writing, not through a two-circle discussion.
+- **C.** Incorrect: A viva is an oral assessment between a learner and examiner.
+- **D.** Incorrect: Case documentation is a patient record activity.
 
 **Exam clue:** Inner discussion and outer observation identify fishbowl.
 
@@ -1865,14 +1865,14 @@
 - **C.** Add progressively complex practice and explicit assessment in later placements
 - **D.** Count course attendance as mastery of coordination
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Add progressively complex practice and explicit assessment in later placements**
 
-- **A.** Galat: Introductory exposure sufficient mastery nahi.
-- **B.** Galat: More introduction alone doesn't close reinforcement/mastery gap.
-- **C.** Sahi: Map developmental gap show karta hai; reinforce then demonstrate mastery using progressively demanding relevant practice.
-- **D.** Galat: Attendance competence directly assess nahi karti.
+- **A.** Incorrect: Introductory exposure is not sufficient evidence of mastery.
+- **B.** Incorrect: More introductory exposure alone does not close a gap in reinforcement or mastery.
+- **C.** Correct: The map shows a developmental learning gap. Reinforce the learning and then demonstrate mastery through progressively more demanding practice.
+- **D.** Incorrect: Attendance does not directly assess competence.
 
 **Exam clue:** Use mapping to locate developmental and assessment gaps.
 
@@ -1891,14 +1891,14 @@
 - **C.** Peer reasoning, consensus and feedback before application activities
 - **D.** A method for hiding misunderstandings until final grading
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Peer reasoning, consensus and feedback before application activities**
 
-- **A.** Galat: Individual preparation still essential hai.
-- **B.** Galat: Team consensus task doesn't independently measure individual attainment; separate evidence needed.
-- **C.** Sahi: Team readiness test discussion and immediate feedback se reasoning strengthen karta hai before application; individual test remains accountability.
-- **D.** Galat: Misunderstanding reveal and correct karna purpose hai.
+- **A.** Incorrect: Individual preparation remains essential.
+- **B.** Incorrect: Team consensus does not independently measure an individual's learning. Separate evidence is needed.
+- **C.** Correct: A team readiness test strengthens reasoning through discussion and immediate feedback before the application exercise. The individual test still provides accountability.
+- **D.** Incorrect: The purpose is to identify and correct misunderstanding.
 
 **Exam clue:** Team readiness builds on individual preparation, not replaces it.
 
@@ -1917,14 +1917,14 @@
 - **C.** Think-pair-share
 - **D.** Unstructured lecture
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Jigsaw cooperative learning**
 
-- **A.** Sahi: Jigsaw mein expert group learning home group teaching se combine hoti hai; members complementary knowledge share karte hain.
-- **B.** Galat: Viva oral assessment hai not interdependent collaboration.
-- **C.** Galat: Think-pair-share involves individual thinking, paired discussion and group sharing, not expert/home groups.
-- **D.** Galat: Lecture primarily one-direction presentation hai.
+- **A.** Correct: Jigsaw learning combines expert-group learning with teaching in the home group. Members share complementary knowledge.
+- **B.** Incorrect: A viva is oral assessment rather than interdependent collaboration.
+- **C.** Incorrect: Think-pair-share uses individual thinking, paired discussion and group sharing, not expert and home groups.
+- **D.** Incorrect: A lecture is primarily a one-direction presentation.
 
 **Exam clue:** Expert groups teach their home groups in a jigsaw.
 
@@ -1943,14 +1943,14 @@
 - **C.** It identifies the overall grade without requiring performance criteria
 - **D.** It prevents any need to discuss further improvement
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. It specifies an effective observable behavior that the student can deliberately repeat**
 
-- **A.** Galat: Comment itself final grade nahi.
-- **B.** Sahi: Specific reinforcement observed behavior and impact clear karti hai, repeatable learning support karti hai.
-- **C.** Galat: Feedback identifies an observed behavior, not an automatic summative grade.
-- **D.** Galat: Improvement discussion still useful ho sakti hai.
+- **A.** Incorrect: A comment alone is not a final grade.
+- **B.** Correct: Specific reinforcement explains the observed behavior and its impact, helping the learner repeat effective practice.
+- **C.** Incorrect: Feedback identifies an observed behavior. It does not automatically produce a summative grade.
+- **D.** Incorrect: Discussion of improvements may still be useful.
 
 **Exam clue:** Reinforce the precise action that worked.
 
@@ -1969,14 +1969,14 @@
 - **C.** Exempt affected learners from mastering the preparatory concepts
 - **D.** Provide equivalent downloadable text or low-bandwidth content before class
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Provide equivalent downloadable text or low-bandwidth content before class**
 
-- **A.** Galat: Receiving preparation after class begins reduces time available for intended in-class application.
-- **B.** Galat: High-bandwidth requirement barrier worsen karta hai.
-- **C.** Galat: Exemption competency opportunity reduce karta hai.
-- **D.** Sahi: Accessible pre-class materials same content objective preserve karte hain; class applied learning continue rahegi.
+- **A.** Incorrect: Receiving preparation material after class starts reduces time for the intended in-class application.
+- **B.** Incorrect: A high-bandwidth requirement worsens the access barrier.
+- **C.** Incorrect: Exempting learners reduces their opportunity to develop the competency.
+- **D.** Correct: Accessible preparation materials preserve the content objective while allowing applied learning to continue in class.
 
 **Exam clue:** Provide equivalent accessible preparation options.
 
@@ -1995,14 +1995,14 @@
 - **C.** Repeat the correct case-specific plan without explaining the underlying transferable principle
 - **D.** Teach one applicable general principle after probing the reasoning
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Teach one applicable general principle after probing the reasoning**
 
-- **A.** Galat: Unrelated overload learning focus reduce karta hai.
-- **B.** Galat: Personal criticism corrective specific teaching nahi.
-- **C.** Galat: Case-specific explanation helps present task, but general rules support transfer to future cases.
-- **D.** Sahi: General rule identified learning gap ko address karke future similar contexts mein transfer support karta hai.
+- **A.** Incorrect: Overloading the learner with unrelated information reduces focus.
+- **B.** Incorrect: Personal criticism is not specific corrective teaching.
+- **C.** Incorrect: A case-specific explanation helps with the immediate task, but a general rule supports transfer to future cases.
+- **D.** Correct: A general rule addresses the identified learning gap and supports application in similar situations later.
 
 **Exam clue:** Extract a transferable principle from a specific encounter.
 
@@ -2021,14 +2021,14 @@
 - **C.** Final assessment marksheet
 - **D.** Clinical learning contract
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Clinical learning contract**
 
-- **A.** Galat: Purchase contract goods acquire karta hai.
-- **B.** Galat: Attendance register hours/presence records.
-- **C.** Galat: Final marksheet completed assessment results documents after evaluation.
-- **D.** Sahi: Clinical learning contract individualized goals, planned activities and evaluation expectations agree karta hai; programme requirements still apply.
+- **A.** Incorrect: A purchase contract acquires goods.
+- **B.** Incorrect: An attendance register records presence or hours.
+- **C.** Incorrect: A final marksheet records completed assessment results after evaluation.
+- **D.** Correct: A clinical learning contract establishes agreed individual goals, planned activities and assessment expectations. Programme requirements still apply.
 
 **Exam clue:** A learning contract formalizes shared learning expectations.
 
@@ -2047,14 +2047,14 @@
 - **C.** Postpone all educational interaction until the end-of-term grade
 - **D.** Give the final clinical explanation before any student response
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Ask the student what they think is happening and why**
 
-- **A.** Sahi: Get a commitment learner ki provisional reasoning reveal karta hai; patient safety and scope always maintained.
-- **B.** Galat: History recall can be relevant, but does not elicit a commitment to the student's reasoning.
-- **C.** Galat: Delayed grade immediate teaching opportunity miss karta hai.
-- **D.** Galat: Answer first learner reasoning assess nahi hone deta.
+- **A.** Correct: Getting a commitment reveals the learner's provisional reasoning while maintaining patient safety and professional scope.
+- **B.** Incorrect: Recalling a history may be relevant, but it does not reveal a commitment to the student's reasoning.
+- **C.** Incorrect: A delayed grade misses the opportunity to teach immediately.
+- **D.** Incorrect: Giving the answer first prevents assessment of the learner's reasoning.
 
 **Exam clue:** Elicit a learner's own clinical judgment under supervision.
 
@@ -2073,14 +2073,14 @@
 - **C.** Use class exclusively for silent independent reading of the entire textbook
 - **D.** Introduce every new concept only in class and give individual homework afterwards
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Study basic instructional content before class and use class time for guided application**
 
-- **A.** Sahi: Pre-class preparation basic content cover karti hai; class application discussion and support par focused hoti hai.
-- **B.** Galat: This retains conventional content-first lecture, not flipped active application.
-- **C.** Galat: Only silent reading interactive class component nahi.
-- **D.** Galat: This conventional lecture-homework sequence hai.
+- **A.** Correct: Preparation before class covers basic content. Class time focuses on practical application, discussion and support.
+- **B.** Incorrect: This retains a conventional content-first lecture rather than flipped active application.
+- **C.** Incorrect: Silent reading alone does not provide the interactive class component.
+- **D.** Incorrect: This is the conventional lecture-then-homework sequence.
 
 **Exam clue:** Flipped learning moves first exposure before active class time.
 
@@ -2101,14 +2101,14 @@
 - **C.** Extended matching items
 - **D.** A true-false test with independent binary statements
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Extended matching items**
 
-- **A.** Galat: Essay response open-ended prose hoti hai, shared option list nahi.
-- **B.** Galat: Checklist specific performance steps observe karti hai.
-- **C.** Sahi: Extended matching set common theme, lead-in, option list aur multiple independent stems combine karta hai; each stem best option choose karwata hai.
-- **D.** Galat: True-false binary response hoti hai, larger shared list nahi.
+- **A.** Incorrect: An essay requires an open-ended written response, not a shared list of options.
+- **B.** Incorrect: A checklist observes specific performance steps.
+- **C.** Correct: An extended matching set combines a common theme, lead-in, option list and multiple independent stems. Each stem requires selecting the best option.
+- **D.** Incorrect: True-false questions use a binary response rather than a larger shared option list.
 
 **Exam clue:** One themed option list across several independent vignettes identifies extended matching.
 
@@ -2127,14 +2127,14 @@
 - **C.** Request ratings of classroom comfort instead of reviewing a plan
 - **D.** Assess individual completed plans against explicit clinical education criteria
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assess individual completed plans against explicit clinical education criteria**
 
-- **A.** Galat: More detailed self-report still indirect evidence hai.
-- **B.** Galat: Attendance actual plan quality assess nahi karta.
-- **C.** Galat: Comfort satisfaction learning outcome nahi.
-- **D.** Sahi: Actual learner work evaluated with relevant criteria direct evidence of producing a plan deta hai; confidence complements but cannot substitute.
+- **A.** Incorrect: More detailed self-reporting is still indirect evidence.
+- **B.** Incorrect: Attendance does not assess the quality of a plan.
+- **C.** Incorrect: Comfort or satisfaction is not the intended learning outcome.
+- **D.** Correct: Evaluating the learner's actual work using relevant criteria directly demonstrates their ability to produce a plan. Confidence can complement but not replace that evidence.
 
 **Exam clue:** Use a direct sample of the specified work.
 
@@ -2153,14 +2153,14 @@
 - **C.** Knows how without demonstration
 - **D.** Shows how only in a simulated setting
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Does**
 
-- **A.** Galat: Written factual test supports knows, not actual authentic observation.
-- **B.** Sahi: Actual workplace performance, within supervision and scope, Miller does level ka evidence hai. One observation sufficient for mastery nahi necessarily.
-- **C.** Galat: Knows how application knowledge test kar sakta hai, observed practice not required.
-- **D.** Galat: Shows how competence demonstration controlled simulated situation hai.
+- **A.** Incorrect: A written factual test supports the 'knows' level, not authentic observed clinical performance.
+- **B.** Correct: Actual workplace performance within approved scope and supervision provides evidence for Miller's 'does' level. One observation is not necessarily sufficient to establish mastery.
+- **C.** Incorrect: 'Knows how' can test applied knowledge without requiring observed clinical practice.
+- **D.** Incorrect: 'Shows how' requires demonstration of competence in a controlled or simulated situation.
 
 **Exam clue:** Authentic workplace observation supports the does level.
 
@@ -2179,14 +2179,14 @@
 - **C.** Give both items double weight because they cover the same material
 - **D.** Keep the clue but change the letter order of the correct answer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Rewrite one objective or item so that learners must solve each question independently**
 
-- **A.** Galat: Distance clue access ko remove nahi karta.
-- **B.** Sahi: Cross-item clue remove karne ke liye item content or objective genuinely revise karein; independent scoring intended reasoning evaluate karega.
-- **C.** Galat: Double weighting duplication and cue problem worsen karta hai.
-- **D.** Galat: Letter order content-level clue fix nahi karta.
+- **A.** Incorrect: Increasing the distance between items does not remove access to a clue.
+- **B.** Correct: Genuinely revise item content or the objective to remove cross-item clues so independent scoring evaluates the intended reasoning.
+- **C.** Incorrect: Giving both questions extra weight worsens duplication and the clue problem.
+- **D.** Incorrect: Changing the letter order does not remove the content-level clue.
 
 **Exam clue:** Independent test items must not supply each other's answers.
 
@@ -2205,14 +2205,14 @@
 - **C.** Review of syllabus coverage
 - **D.** Panel consensus on passing marks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Test-retest reliability**
 
-- **A.** Galat: Same station raters compare interrater reliability hai.
-- **B.** Sahi: Same test or defined stable assessment repeated over time se score consistency estimate hoti hai; learning/memory effects account karein.
-- **C.** Galat: Syllabus review content evidence deta hai.
-- **D.** Galat: Panel consensus pass mark process hai.
+- **A.** Incorrect: Comparing different raters at the same station evaluates interrater reliability.
+- **B.** Correct: Repeating the same test or a defined stable assessment over time estimates score consistency. Consider learning and memory effects.
+- **C.** Incorrect: Reviewing the syllabus provides content-related evidence.
+- **D.** Incorrect: Panel consensus is part of establishing a pass mark.
 
 **Exam clue:** Repeat over time under stable conditions to assess test-retest.
 
@@ -2231,14 +2231,14 @@
 - **C.** Count of question papers printed
 - **D.** The institution's teaching-room seating capacity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Evidence based on response processes**
 
-- **A.** Galat: Start time administrative detail hai, alone response interpretation evidence nahi.
-- **B.** Sahi: Response process evidence learner interpretation and cognitive approach intended construct se match evaluate karta hai.
-- **C.** Galat: Printing count logistical quantity hai.
-- **D.** Galat: Room capacity does not test reasoning process.
+- **A.** Incorrect: The start time is an administrative detail and does not by itself provide evidence about how responses are interpreted.
+- **B.** Correct: Response-process evidence examines whether learners' interpretation and mental approach match the intended ability being assessed.
+- **C.** Incorrect: Printing count is a logistical quantity.
+- **D.** Incorrect: Room capacity does not test the reasoning process.
 
 **Exam clue:** Response-process evidence examines how answers are produced.
 
@@ -2257,14 +2257,14 @@
 - **C.** Unobserved retrospective self-rating
 - **D.** Written essay alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Mini-Clinical Evaluation Exercise (mini-CEX)**
 
-- **A.** Galat: Case discussion examines reasoning retrospectively, unlike focused observed encounter of mini-CEX.
-- **B.** Sahi: Mini-CEX focused workplace clinical encounter observe karke structured feedback provide karta hai.
-- **C.** Galat: Unobserved self-rating direct observation substitute nahi.
-- **D.** Galat: Essay written reasoning evidence hai, direct encounter observation nahi.
+- **A.** Incorrect: Case discussion examines reasoning retrospectively, unlike a focused observed mini-CEX encounter.
+- **B.** Correct: The mini-clinical evaluation exercise (mini-CEX) involves observing a focused workplace encounter and providing structured feedback.
+- **C.** Incorrect: Unobserved self-rating cannot replace direct observation.
+- **D.** Incorrect: An essay provides evidence of written reasoning rather than direct observation of a clinical encounter.
 
 **Exam clue:** Mini-CEX uses a focused observed encounter.
 
@@ -2283,14 +2283,14 @@
 - **C.** Mean percentage correct
 - **D.** Kuder-Richardson KR-20
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Kuder-Richardson KR-20**
 
-- **A.** Galat: Chi-square fit test by itself internal consistency estimate nahi.
-- **B.** Galat: ICC may quantify rater agreement/consistency but KR-20 targets dichotomous item internal consistency.
-- **C.** Galat: Mean percentage difficulty/achievement summarize karta hai, reliability coefficient nahi.
-- **D.** Sahi: KR-20 dichotomous items ke internal consistency estimate karta hai, assumptions and intended construct evaluate karein.
+- **A.** Incorrect: A chi-square fit test is not by itself an estimate of internal consistency.
+- **B.** Incorrect: An intraclass correlation coefficient (ICC) may measure rater agreement or consistency, whereas KR-20 targets internal consistency for dichotomous items.
+- **C.** Incorrect: The mean percentage summarizes performance or difficulty, not reliability.
+- **D.** Correct: KR-20 estimates internal consistency for dichotomously scored items. Consider the assumptions and intended skill or knowledge being assessed.
 
 **Exam clue:** KR-20 is an internal-consistency estimate for dichotomous items.
 
@@ -2309,14 +2309,14 @@
 - **C.** Criterion-referenced standard setting
 - **D.** Alternate-form reliability
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Alternate-form reliability**
 
-- **A.** Galat: Content validity evidence intended domain coverage se related hai.
-- **B.** Galat: Interrater different raters compare karte hain.
-- **C.** Galat: Standard setting pass score establish karta hai.
-- **D.** Sahi: Alternate forms reliability different equivalent forms ka agreement assess karti hai.
+- **A.** Incorrect: Content validity evidence relates to coverage of the intended domain.
+- **B.** Incorrect: Interrater reliability compares different raters.
+- **C.** Incorrect: Standard setting establishes a passing score.
+- **D.** Correct: Alternate-form reliability measures agreement or consistency between different equivalent forms.
 
 **Exam clue:** Different equivalent forms: alternate-form reliability.
 
@@ -2335,14 +2335,14 @@
 - **C.** Construct-irrelevant variance
 - **D.** Competency coverage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Construct-irrelevant variance**
 
-- **A.** Galat: Criterion standard performance requirement define karta hai.
-- **B.** Galat: Blueprint content plan hai.
-- **C.** Sahi: Unintended factors like unnecessary linguistic complexity target ability se unrelated score variation generate kar sakte hain.
-- **D.** Galat: Coverage intended domain represent karta hai.
+- **A.** Incorrect: A criterion standard defines a performance requirement.
+- **B.** Incorrect: A blueprint is a content plan.
+- **C.** Correct: Unintended factors, such as unnecessary language complexity, can cause score variation unrelated to the ability being assessed.
+- **D.** Incorrect: Content coverage represents the intended domain.
 
 **Exam clue:** Unrelated influences on scores are construct-irrelevant variance.
 
@@ -2361,14 +2361,14 @@
 - **C.** Miller's pyramid
 - **D.** Lewin's change model
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Miller's pyramid**
 
-- **A.** Galat: Donabedian structure, process, outcome quality assess karta hai.
-- **B.** Galat: Bloom categorizes learning domains/cognitive processes; Miller specifically organizes clinical competence assessment.
-- **C.** Sahi: Miller pyramid factual knowledge se actual clinical performance tak assessment levels describe karta hai.
-- **D.** Galat: Lewin organizational change explain karte hain.
+- **A.** Incorrect: Donabedian assesses quality using structure, process and outcome.
+- **B.** Incorrect: Bloom categorizes learning domains and cognitive processes. Miller specifically organizes clinical competence assessment.
+- **C.** Correct: Miller's pyramid describes assessment levels from factual knowledge to actual clinical performance.
+- **D.** Incorrect: Lewin describes organizational change.
 
 **Exam clue:** Knows to does is Miller's pyramid.
 
@@ -2387,14 +2387,14 @@
 - **C.** Score consistency is not sufficient evidence that the intended content domain is represented
 - **D.** Content coverage is irrelevant if the coefficient exceeds the desired value
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Score consistency is not sufficient evidence that the intended content domain is represented**
 
-- **A.** Galat: Reliability validity guarantee nahi.
-- **B.** Galat: Broad intended interpretation requires adequate coverage, consistency alone insufficient.
-- **C.** Sahi: Internal consistency item relationships reflect karti hai; narrow sampling intended breadth miss kar sakta hai.
-- **D.** Galat: Content coverage central validity concern hai.
+- **A.** Incorrect: Reliability does not guarantee validity.
+- **B.** Incorrect: A broad intended interpretation requires adequate content coverage. Consistency alone is insufficient.
+- **C.** Correct: Internal consistency reflects relationships between items. Narrow sampling may miss the intended breadth of knowledge or skills.
+- **D.** Incorrect: Content coverage is a central validity concern.
 
 **Exam clue:** High reliability cannot repair underrepresentation of the construct.
 
@@ -2413,14 +2413,14 @@
 - **C.** Infer routine workplace competence solely from one simulation
 - **D.** Require repeat evidence only in the same simulation station without workplace sampling
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Collect additional supervised workplace observations before concluding routine practice competence**
 
-- **A.** Sahi: Simulation shows controlled context competence; multiple workplace samples needed for authentic performance judgments under approved scope.
-- **B.** Galat: Confidence alone direct evidence replace nahi karta.
-- **C.** Galat: One simulated performance cannot guarantee transfer or consistency.
-- **D.** Galat: Repeated simulation helps controlled performance reliability but not authentic workplace transfer by itself.
+- **A.** Correct: Simulation demonstrates competence under controlled conditions. Multiple workplace samples are needed to judge authentic performance within approved scope.
+- **B.** Incorrect: Confidence alone cannot replace direct evidence.
+- **C.** Incorrect: One simulated performance does not guarantee transfer to clinical practice or consistent performance.
+- **D.** Incorrect: Repeated simulation can improve the reliability of controlled performance assessment, but cannot by itself establish workplace transfer.
 
 **Exam clue:** Combine controlled demonstration with authentic practice evidence.
 
@@ -2439,14 +2439,14 @@
 - **C.** 0.60
 - **D.** 0.375
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 0.75**
 
-- **A.** Sahi: 2×0.60/(1+0.60)=1.20/1.60=0.75; assumptions of comparable halves matter.
-- **B.** Galat: 1.20 numerator only, impossible as ordinary reliability coefficient.
-- **C.** Galat: 0.60 raw half correlation hai, corrected estimate nahi.
-- **D.** Galat: 0.375 uses r/(1+r), factor two missing.
+- **A.** Correct: The correction is 2 × 0.60/(1 + 0.60) = 1.20/1.60 = 0.75. The assumption of comparable halves matters.
+- **B.** Incorrect: 1.20 is only the numerator and is not possible as an ordinary reliability coefficient.
+- **C.** Incorrect: 0.60 is the uncorrected correlation between halves.
+- **D.** Incorrect: 0.375 uses r/(1 + r), omitting the factor of two.
 
 **Exam clue:** Correct comparable split halves for full-test length.
 
@@ -2465,14 +2465,14 @@
 - **C.** Replace the remaining relevant clinical items with similar phrase-matching tasks
 - **D.** Revise the item to remove the phrase-matching shortcut and re-evaluate its intended reasoning demand
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Revise the item to remove the phrase-matching shortcut and re-evaluate its intended reasoning demand**
 
-- **A.** Galat: High score via shortcut intended competence establish nahi.
-- **B.** Galat: More obvious cue bias worsen karta hai.
-- **C.** Galat: Similar flawed tasks construct underrepresent karte hain.
-- **D.** Sahi: Response process shows unintended shortcut; rewrite and pilot to require target prioritization reasoning, then evaluate score validity.
+- **A.** Incorrect: A high score achieved through a shortcut does not establish the intended competence.
+- **B.** Incorrect: Making the clue more obvious worsens bias.
+- **C.** Incorrect: Similar flawed tasks underrepresent the ability being assessed.
+- **D.** Correct: Response-process evidence shows an unintended shortcut. Rewrite and pilot the item so it requires the intended prioritization reasoning, then evaluate score validity.
 
 **Exam clue:** Remove a response shortcut that bypasses the target reasoning.
 
@@ -2491,14 +2491,14 @@
 - **C.** Triangulation of evidence
 - **D.** Single examiner impression
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Triangulation of evidence**
 
-- **A.** Galat: Item writing one assessment component hai.
-- **B.** Galat: Attendance competence evidence alone nahi.
-- **C.** Sahi: Diverse evidence sources integrate karke high-stakes decision stronger banta hai; conflicts investigate hote hain.
-- **D.** Galat: Single impression sampling limited rakhta hai.
+- **A.** Incorrect: Item writing is only one component of assessment.
+- **B.** Incorrect: Attendance alone is not evidence of competence.
+- **C.** Correct: Integrating diverse sources of evidence strengthens a high-stakes decision. Investigate any conflicting evidence.
+- **D.** Incorrect: A single impression provides limited sampling.
 
 **Exam clue:** Triangulate several data sources for consequential decisions.
 
@@ -2517,14 +2517,14 @@
 - **C.** Delete every item showing any raw group difference, without proficiency matching
 - **D.** Accept the item without review because the overall test is reliable
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Flag possible differential item functioning, then investigate item content and matching assumptions before deciding whether it is unfair**
 
-- **A.** Sahi: Matched group item-performance difference possible DIF flag hai; statistical finding alone definitive bias proof nahi. Content and match quality review karein.
-- **B.** Galat: Matching relevant proficiency makes blanket incompetence inference unsupported.
-- **C.** Galat: Raw group differences can reflect real proficiency, blind deletion wrong.
-- **D.** Galat: Overall reliability does not resolve differential fairness.
+- **A.** Correct: A difference in item performance between groups matched on proficiency can flag differential item functioning (DIF). The statistical result alone does not prove bias, so review content and matching quality.
+- **B.** Incorrect: Matching relevant proficiency makes a blanket claim of incompetence unsupported.
+- **C.** Incorrect: Raw group differences may reflect genuine proficiency. Blind deletion is inappropriate.
+- **D.** Incorrect: Overall reliability does not resolve differential fairness.
 
 **Exam clue:** DIF flags unexplained item performance differences among comparable examinees.
 
@@ -2543,14 +2543,14 @@
 - **C.** Average all scores so the safety omission is automatically cancelled out by high theory marks
 - **D.** Discard all documented workplace observations because written scores are quantitative
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Review the complete evidence, investigate the safety discrepancy and arrange targeted remediation and further authorized observation before progression**
 
-- **A.** Sahi: Triangulated evidence includes safety-critical concern; contextual review, fair remediation and verified performance required per programme rules.
-- **B.** Galat: Additional written test doesn't resolve observed repeated safety omission in clinical performance.
-- **C.** Galat: Averaging can conceal essential safety requirement.
-- **D.** Galat: Workplace evidence relevant to actual performance hai.
+- **A.** Correct: Triangulated evidence includes a safety-critical concern. Review the context, provide fair remediation and verify performance according to programme rules.
+- **B.** Incorrect: Another written test does not resolve repeatedly observed safety omissions in clinical practice.
+- **C.** Incorrect: Averaging scores can hide an essential safety requirement.
+- **D.** Incorrect: Workplace evidence is relevant to actual clinical performance.
 
 **Exam clue:** High-stakes progression uses the complete record and addresses safety gaps.
 
@@ -2569,14 +2569,14 @@
 - **C.** Using identical raw cut scores despite demonstrated non-equivalence
 - **D.** Replacing every score by the course attendance percentage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Test equating using suitable linking data**
 
-- **A.** Sahi: Equating appropriate design and data se minor form difficulty differences adjust karke comparable score interpretations support karta hai.
-- **B.** Galat: Alphabetical sorting proficiency measure nahi.
-- **C.** Galat: Same raw threshold across different difficulty not automatically fair.
-- **D.** Galat: Attendance test competence score replacement nahi.
+- **A.** Correct: Equating can use appropriate design and data to adjust for minor differences in form difficulty and support comparable score interpretations.
+- **B.** Incorrect: Sorting names alphabetically does not measure proficiency.
+- **C.** Incorrect: The same raw threshold on forms of different difficulty is not automatically fair.
+- **D.** Incorrect: Attendance cannot replace a test of competence.
 
 **Exam clue:** Equating adjusts comparable forms for difficulty differences.
 
@@ -2595,14 +2595,14 @@
 - **C.** The 71-point learner is conclusively more competent in all settings by exactly two points
 - **D.** The scores differ by only two points relative to measurement error; apply the predefined decision and review policy rather than infer a large true-competence gap
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. The scores differ by only two points relative to measurement error; apply the predefined decision and review policy rather than infer a large true-competence gap**
 
-- **A.** Galat: SEM automatic fail rule bhi nahi.
-- **B.** Galat: SEM automatic pass rule nahi.
-- **C.** Galat: Observed difference exact true gap guarantee nahi.
-- **D.** Sahi: Observed scores include error; small gap around cut needs cautious interpretation and predetermined policy, not ad hoc result change.
+- **A.** Incorrect: The standard error of measurement (SEM) is not an automatic failure rule.
+- **B.** Incorrect: SEM is not an automatic passing rule.
+- **C.** Incorrect: The observed difference does not guarantee the same difference in true ability.
+- **D.** Correct: Observed scores contain measurement error. A small difference around the cut score needs cautious interpretation and predetermined policy rather than changing results ad hoc.
 
 **Exam clue:** Recognize uncertainty near high-stakes cut scores.
 
@@ -2623,14 +2623,14 @@
 - **C.** Apply a flat historical monthly average without considering the predictable peak
 - **D.** Use last year's peak consumption without checking current caseload or confirmed receipts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Use verified seasonal workload patterns and account for expected stock and delivery timing**
 
-- **A.** Sahi: Predictable peak service demand and actual usable stock/lead time forecast mein include karte hain.
-- **B.** Galat: Stock zero hone tak wait interruption create kar sakta hai.
-- **C.** Galat: Flat average peak underestimation risk.
-- **D.** Galat: Historical peaks useful but current demand and supply position must be assessed.
+- **A.** Correct: Include predictable peak service demand, actual usable stock and lead time in the forecast.
+- **B.** Incorrect: Waiting until stock reaches zero can interrupt service.
+- **C.** Incorrect: Using a flat average risks underestimating peak demand.
+- **D.** Incorrect: Historical peaks are useful, but current demand and the supply situation must also be assessed.
 
 **Exam clue:** Include predictable seasonal demand in supply planning.
 
@@ -2649,14 +2649,14 @@
 - **C.** Systematic allocation of the asset's depreciable cost over its useful life
 - **D.** A guarantee of the asset's current market selling price
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Systematic allocation of the asset's depreciable cost over its useful life**
 
-- **A.** Galat: Accounting expense itself future replacement cash ensure nahi karta.
-- **B.** Galat: Stock issues consumable transactions hain.
-- **C.** Sahi: Depreciation capitalized depreciable cost ko useful life periods mein allocate karta hai; cash reserve automatically create nahi hota.
-- **D.** Galat: Depreciation book allocation hai, exact market value not guaranteed.
+- **A.** Incorrect: An accounting expense does not itself ensure cash will be available for replacement.
+- **B.** Incorrect: Stock issues are transactions involving consumable supplies.
+- **C.** Correct: Depreciation allocates the depreciable cost of a capital asset over periods of its useful life. It does not automatically create a cash reserve.
+- **D.** Incorrect: Depreciation is an allocation in accounting records, not a guarantee of actual market value.
 
 **Exam clue:** Depreciation allocates asset cost over useful life.
 
@@ -2675,14 +2675,14 @@
 - **C.** Number of purchase orders issued by procurement
 - **D.** Percent of deliveries with correct invoice details
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Percentage of deliveries received on or before the contracted due date**
 
-- **A.** Galat: Price compliance alone late service miss karta hai.
-- **B.** Sahi: On-time delivery proportion contractual schedule performance trend capture karta hai; quality acceptance separately monitor karein.
-- **C.** Galat: Purchase-order count reflects activity not actual on-time fulfillment.
-- **D.** Galat: Invoice accuracy is useful but measures a different supplier performance dimension.
+- **A.** Incorrect: Price compliance alone does not identify late deliveries.
+- **B.** Correct: The proportion of on-time deliveries tracks performance against the contractual schedule. Monitor acceptance quality separately.
+- **C.** Incorrect: The purchase-order count reflects activity, not actual on-time fulfillment.
+- **D.** Incorrect: Invoice accuracy is useful but measures a different aspect of supplier performance.
 
 **Exam clue:** Track actual delivery timeliness against the contract.
 
@@ -2701,14 +2701,14 @@
 - **C.** A patient's nursing assessment sheet
 - **D.** The ward's staff leave register
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The executed purchase contract or order**
 
-- **A.** Galat: Meeting agenda discussion items list karta hai, supplier obligation not established.
-- **B.** Sahi: Contract/order agreed quantities, delivery, quality and terms define karta hai for enforceable performance subject to rules.
-- **C.** Galat: Assessment chart care data records.
-- **D.** Galat: Leave register staffing availability record karta hai.
+- **A.** Incorrect: A meeting agenda lists planned discussion items, not supplier obligations.
+- **B.** Correct: The contract or order defines agreed quantities, delivery, quality and terms for enforceable performance, subject to applicable rules.
+- **C.** Incorrect: An assessment chart records patient care information.
+- **D.** Incorrect: A leave register records staff availability.
 
 **Exam clue:** Executed procurement documents specify supplier obligations.
 
@@ -2727,14 +2727,14 @@
 - **C.** Discounted cash-flow evaluation across comparable useful lives
 - **D.** Comparison of purchase cost alone without future savings
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Discounted cash-flow evaluation across comparable useful lives**
 
-- **A.** Galat: First-year expense ignores later relevant net cash flows and time value.
-- **B.** Galat: Short payback always overall best nahi.
-- **C.** Sahi: Discounted cash flows benefits/costs over useful life and time value include karte hain, payback post-recovery flows ignore karta hai.
-- **D.** Galat: Initial cost only lifecycle effects ignore karta hai.
+- **A.** Incorrect: First-year expense ignores relevant later net cash flows and the time value of money.
+- **B.** Incorrect: A short payback period does not always identify the best overall investment.
+- **C.** Correct: Discounted cash flows include benefits, costs and the time value of money over useful life. Payback ignores flows after the investment is recovered.
+- **D.** Incorrect: Initial cost alone ignores life-cycle effects.
 
 **Exam clue:** Review full-life discounted value when payback omits later effects.
 
@@ -2753,14 +2753,14 @@
 - **C.** One-time spot purchase
 - **D.** Cash reimbursement voucher
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Rate contract or framework agreement**
 
-- **A.** Sahi: Framework/rate contract defined period mein agreed terms se later call-off purchase allow karta hai.
-- **B.** Galat: Condemnation unusable goods disposal decision record karta hai.
-- **C.** Galat: Single spot purchase meets immediate particular need rather than setting terms over an agreed period.
-- **D.** Galat: Voucher payment reimbursement evidence hai.
+- **A.** Correct: A framework or rate contract allows later purchases against agreed terms during a defined period.
+- **B.** Incorrect: Condemnation records the decision to dispose of unusable goods.
+- **C.** Incorrect: A single spot purchase meets a specific immediate need rather than establishing terms over an agreed period.
+- **D.** Incorrect: A voucher provides evidence of payment or reimbursement.
 
 **Exam clue:** Framework agreement sets terms for purchases over time.
 
@@ -2779,14 +2779,14 @@
 - **C.** Bid security
 - **D.** Goods received note
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Bid security**
 
-- **A.** Galat: Warranty addresses product performance/defects after supply, not bid validity withdrawal.
-- **B.** Galat: Performance security post-award contract fulfillment protect karti hai.
-- **C.** Sahi: Bid security valid bidding commitment protect karti hai, conditions applicable tender mein defined hoti hain.
-- **D.** Galat: GRN receipt quantity/status record hai.
+- **A.** Incorrect: A warranty addresses product performance or defects after supply, not withdrawal of a valid bid.
+- **B.** Incorrect: Performance security protects fulfillment of the contract after award.
+- **C.** Correct: Bid security protects the bidding commitment during validity, according to the conditions of the tender.
+- **D.** Incorrect: A goods receipt note (GRN) records receipt quantity and status.
 
 **Exam clue:** Bid security concerns bidding obligations.
 
@@ -2805,14 +2805,14 @@
 - **C.** 1.5 years
 - **D.** 2 years
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 2.5 years**
 
-- **A.** Galat: 3 years exceeds exact recovery under even inflow assumption.
-- **B.** Sahi: Two years savings 30k+40k=70k, remaining20k; year3 40k evenly attained, 20/40=.5 year; total 2.5.
-- **C.** Galat: 1.5 years completes much less than90k.
-- **D.** Galat: 2 years covers only70k.
+- **A.** Incorrect: Three years exceeds the exact recovery time under the assumption of even inflow.
+- **B.** Correct: Savings over two years are 30,000 + 40,000 = 70,000, leaving 20,000. Year 3 provides 40,000 evenly, so 20,000/40,000 is half a year. Total payback is 2.5 years.
+- **C.** Incorrect: After 1.5 years, savings are well below 90,000.
+- **D.** Incorrect: Two years cover only 70,000.
 
 **Exam clue:** Accumulate uneven net flows and interpolate remaining recovery.
 
@@ -2831,14 +2831,14 @@
 - **C.** 860 packs
 - **D.** 710 packs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 710 packs**
 
-- **A.** Galat: 510 excludes desired 200 closing stock.
-- **B.** Galat: 1160 gross requirement before available supply adjustment.
-- **C.** Galat: 860 subtracts only 300 on hand and ignores confirmed incoming 150.
-- **D.** Sahi: Total demand+closing target 960+200=1160; existing plus due stock=450; net 710 required.
+- **A.** Incorrect: 510 excludes the desired closing stock of 200.
+- **B.** Incorrect: 1160 is the gross requirement before adjusting for available and incoming stock.
+- **C.** Incorrect: 860 subtracts only the 300 on hand and ignores the 150 confirmed to arrive.
+- **D.** Correct: Demand plus target closing stock is 960 + 200 = 1160. Existing and due stock total 450, so net procurement is 710.
 
 **Exam clue:** Net forecast = consumption plus closing stock minus reliable available supply.
 
@@ -2857,14 +2857,14 @@
 - **C.** Equipment disposal record
 - **D.** Store issue voucher
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Purchase indent or requisition**
 
-- **A.** Sahi: Indent user department ki assessed need/specification and quantity formal procurement process ko communicate karta hai.
-- **B.** Galat: Payment receipt already paid transaction evidence hai.
-- **C.** Galat: Disposal record removed stock document karta hai.
-- **D.** Galat: Issue voucher internal distribution of existing material documents, not new procurement initiation.
+- **A.** Correct: An indent formally communicates the user department's assessed need, specifications and quantity to procurement.
+- **B.** Incorrect: A payment receipt documents a transaction that has already been paid.
+- **C.** Incorrect: A disposal record documents removed stock.
+- **D.** Incorrect: An issue voucher documents internal distribution of existing material, not initiation of new procurement.
 
 **Exam clue:** Indent starts a justified procurement requirement.
 
@@ -2883,14 +2883,14 @@
 - **C.** Supplier B costs ₹23.00 per pack even after allocating its delivery charge
 - **D.** Supplier B costs ₹24.00 per pack versus ₹24.60 from supplier A
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Supplier B costs ₹24.00 per pack versus ₹24.60 from supplier A**
 
-- **A.** Galat: 24 and 23 are product-only per pack, omit charges.
-- **B.** Galat: Box pricing not comparable when box quantities differ.
-- **C.** Galat: 23 excludes 200 delivery allocated to 200 packs.
-- **D.** Sahi: A (10×480+120)/200=4920/200=24.60; B (8×575+200)/200=4800/200=24.00. Comparable confirmed specs required.
+- **A.** Incorrect: 24 and 23 are product-only costs per pack and omit charges.
+- **B.** Incorrect: Box prices are not directly comparable when box quantities differ.
+- **C.** Incorrect: 23 excludes the 200 delivery charge allocated across 200 packs.
+- **D.** Correct: A costs (10 × 480 + 120)/200 = 4920/200 = 24.60 per pack. B costs (8 × 575 + 200)/200 = 4800/200 = 24.00. Confirm that the specifications are comparable.
 
 **Exam clue:** Compare delivered cost per equal usable unit, including relevant logistics.
 
@@ -2909,14 +2909,14 @@
 - **C.** Confirm a sustainable authorized consumable-supply pathway or reconsider the donation
 - **D.** Retire existing usable monitors before testing the donated unit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Confirm a sustainable authorized consumable-supply pathway or reconsider the donation**
 
-- **A.** Galat: Future uncertain supply risks unusable device.
-- **B.** Galat: Compatibility and approval need documented verification before clinical use.
-- **C.** Sahi: Long-term approved consumable access device utility and safe operation ke liye essential hai; resolve or reconsider donation.
-- **D.** Galat: Working backup remove before acceptance risky hai.
+- **A.** Incorrect: Uncertain future supply risks leaving the device unusable.
+- **B.** Incorrect: Verify and document compatibility and approval before clinical use.
+- **C.** Correct: Long-term access to approved consumables is essential for device usefulness and safe operation. Resolve the issue or reconsider the donation.
+- **D.** Incorrect: Removing a working backup before acceptance is risky.
 
 **Exam clue:** Donation viability includes recurrent consumables.
 
@@ -2935,14 +2935,14 @@
 - **C.** Select the manufacturer before identifying the clinical need
 - **D.** Specify one preferred brand without justification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. State the required functional and safety performance**
 
-- **A.** Sahi: Functional performance requirements clinical safety and competitive comparison support karte hain; brand restriction only justified when rules permit.
-- **B.** Galat: Price ceiling can constrain cost but doesn't define clinically acceptable performance.
-- **C.** Galat: Manufacturer first choose karna needs-based procurement not appropriate.
-- **D.** Galat: Unjustified brand specification competition narrow karti hai.
+- **A.** Correct: Functional performance requirements support clinical safety and competitive comparison. Restrict a brand only when justified and permitted by the rules.
+- **B.** Incorrect: A price ceiling constrains cost but does not define clinically acceptable performance.
+- **C.** Incorrect: Choosing the manufacturer first is not needs-based procurement.
+- **D.** Incorrect: An unjustified brand specification narrows competition.
 
 **Exam clue:** Define verified needs and objective specifications.
 
@@ -2961,14 +2961,14 @@
 - **C.** Approve clinical use without installation verification because the equipment is new
 - **D.** Connect it to whatever existing supply is available without technical assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assess and secure compatible infrastructure, technical support and budget before commissioning**
 
-- **A.** Galat: Warranty doesn't establish recipient power and water infrastructure compatibility.
-- **B.** Sahi: Infrastructure compatibility and qualified installation resources confirm hone chahiye prior to use; donation support negotiate karein.
-- **C.** Galat: New equipment bhi verified commissioning requires.
-- **D.** Galat: Improvised connections safety risk hain.
+- **A.** Incorrect: A warranty does not establish that the recipient's power and water infrastructure is compatible.
+- **B.** Correct: Confirm infrastructure compatibility and qualified installation resources before use, and negotiate donation support as needed.
+- **C.** Incorrect: New equipment also requires verified commissioning.
+- **D.** Incorrect: Improvised connections are unsafe.
 
 **Exam clue:** Check infrastructure and installation readiness before use.
 
@@ -2987,14 +2987,14 @@
 - **C.** Ignore the service register and copy the stockout month's issue quantity
 - **D.** Use the lower actual dispensing quantity without estimating unmet cases
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Estimate unmet demand using reliable availability and service data rather than treating the stockout as low demand**
 
-- **A.** Sahi: Low recorded issues stockout constraint reflect kar sakte hain; unmet demand estimate using valid service data and document assumptions.
-- **B.** Galat: Stockout means consumption not actual demand, permanent decrease unsupported.
-- **C.** Galat: Stockout month copy karne se shortage repeat ho sakti hai.
-- **D.** Galat: Actual issue data suppressed by lack of supply, not demand estimate in isolation.
+- **A.** Correct: Low recorded issues may reflect a lack of stock. Estimate unmet demand using valid service data and document the assumptions.
+- **B.** Incorrect: During a stockout, consumption does not reflect actual demand. A permanent decrease is unsupported.
+- **C.** Incorrect: Copying stockout-month consumption may repeat the shortage.
+- **D.** Incorrect: The absence of supply suppresses actual issue data, so it cannot be used alone to estimate demand.
 
 **Exam clue:** Correct the demand estimate for constrained consumption.
 
@@ -3013,14 +3013,14 @@
 - **C.** Morbidity-based forecasting
 - **D.** Consumption-based forecasting
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Morbidity-based forecasting**
 
-- **A.** Galat: Filing orders records manage karta hai, demand forecast nahi.
-- **B.** Galat: FIFO stock issue order set karta hai.
-- **C.** Sahi: Morbidity method disease burden and standard appropriate treatment use se expected demand estimate karta hai.
-- **D.** Galat: Consumption-based method uses historical consumption; morbidity uses expected cases and treatment quantities.
+- **A.** Incorrect: Filing orders manages records rather than forecasting demand.
+- **B.** Incorrect: First-in, first-out (FIFO) determines the order in which stock is issued.
+- **C.** Correct: The morbidity method estimates demand from disease burden and appropriate standard treatment requirements.
+- **D.** Incorrect: The consumption-based method uses past consumption, while the morbidity method uses expected cases and treatment quantities.
 
 **Exam clue:** Morbidity-based forecasting derives demand from anticipated clinical cases.
 
@@ -3039,14 +3039,14 @@
 - **C.** Adjust scoring only for the supplier previously used by the ward
 - **D.** Apply the published evaluation criteria and address any material specification issue through the authorized procedure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Apply the published evaluation criteria and address any material specification issue through the authorized procedure**
 
-- **A.** Galat: Unpublished tie-break criterion still alters terms after bids and undermines fairness.
-- **B.** Galat: Private new criterion bidders ko unequal treat karta hai.
-- **C.** Galat: Familiar supplier preferential adjustment bias hai.
-- **D.** Sahi: Tender fairness published criteria uniformly apply karne par depend karti hai; real specification issue rules-based process se handle karein.
+- **A.** Incorrect: An unpublished tie-break criterion changes the terms after bids and undermines fairness.
+- **B.** Incorrect: A private new criterion treats bidders unequally.
+- **C.** Incorrect: Preferential adjustment for a familiar supplier is biased.
+- **D.** Correct: Tender fairness depends on applying published criteria uniformly. Address genuine specification problems through a rules-based process.
 
 **Exam clue:** Use predetermined, disclosed evaluation criteria.
 
@@ -3065,14 +3065,14 @@
 - **C.** The supplier's advertising brochure
 - **D.** The authorized annual staff establishment list
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Goods receipt or receiving record**
 
-- **A.** Galat: Indent required quantity batata hai not received amount.
-- **B.** Sahi: Receiving record actual receipt quantity, status and variances capture karta hai; final acceptance depends on required checks.
-- **C.** Galat: Advertising delivery evidence nahi.
-- **D.** Galat: Staff establishment worker posts describes.
+- **A.** Incorrect: An indent states the required quantity, not the quantity actually received.
+- **B.** Correct: A receiving record captures actual receipt quantity, condition and discrepancies. Final acceptance depends on completing required checks.
+- **C.** Incorrect: Advertising is not evidence of delivery.
+- **D.** Incorrect: A staff establishment record describes workforce posts.
 
 **Exam clue:** Record actual receipt separately from purchase intent.
 
@@ -3091,14 +3091,14 @@
 - **C.** Choose supplier X because its price is the lowest
 - **D.** Exclude the technically noncompliant bid from financial ranking
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Exclude the technically noncompliant bid from financial ranking**
 
-- **A.** Galat: Essential compliance requirement cannot be compensated by price after published criteria.
-- **B.** Galat: Post-bid criteria change unfairness and safety risk.
-- **C.** Galat: Lowest price safety compliance override nahi karta.
-- **D.** Sahi: Essential technical eligibility predeclared hai; only responsive technically compliant bids financial comparison mein aayengi.
+- **A.** Incorrect: Price cannot compensate for failure to meet an essential published requirement.
+- **B.** Incorrect: Changing criteria after bidding creates unfairness and safety risks.
+- **C.** Incorrect: The lowest price does not override safety compliance.
+- **D.** Correct: Essential technical eligibility is declared in advance. Only responsive, technically compliant bids proceed to financial comparison.
 
 **Exam clue:** Evaluate compliance before price ranking.
 
@@ -3117,14 +3117,14 @@
 - **C.** Positive ₹104,100
 - **D.** Positive ₹4,100
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Positive ₹4,100**
 
-- **A.** Galat: 20000 undiscounted total savings minus investment hai.
-- **B.** Galat: Sign incorrect, inflows PV exceeds investment.
-- **C.** Galat: 104100 PV inflows only, investment subtract nahi.
-- **D.** Sahi: PV savings 60000×(0.909+0.826)=104100; minus 100000=+4100; safety/feasibility not established by NPV alone.
+- **A.** Incorrect: 20,000 represents undiscounted total savings minus investment.
+- **B.** Incorrect: The sign is incorrect because the present value of inflows exceeds the investment.
+- **C.** Incorrect: 104,100 is only the present value of inflows. It does not subtract the investment.
+- **D.** Correct: Present value of savings is 60,000 × (0.909 + 0.826) = 104,100. Subtract 100,000 to obtain +4,100. Net present value alone does not establish safety or feasibility.
 
 **Exam clue:** Calculate discounted savings minus initial cash outlay.
 
