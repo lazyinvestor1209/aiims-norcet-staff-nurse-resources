@@ -1,14 +1,14 @@
 # Respiratory System — Chapter mock index
 
-Three 120-question revision compilations are published. All 360 stems are distinct across these three sets by exact normalization. The questions were selected from existing original banks, not authored as new questions. Older explanations remain preserved. Ten distinct chapter-only mocks are the current target. Three compilations exist and seven additional tests remain pending. Full question-level and semantic audit pending.
+Two 120-question revision compilations remain active pending duplicate remediation. Mock 3 v2 is the first fully original exclusive 120-question chapter mock; its previous revision compilation remains historical and is not counted a second time. Priority is seven to eight new exclusive full-length mocks for core nursing chapters; the ten-test index remains an aspirational expansion plan. Reused compilation stems must not inflate unique coverage.
 
 ## Test availability
 
 | Mock | Questions | Status |
 |---|---:|---|
-| [Mock 1](Respiratory-System-Mock-01-120.md) | 120 | Published revision compilation |
-| [Mock 2](Respiratory-System-Mock-02-120.md) | 120 | Published revision compilation |
-| [Mock 3](Respiratory-System-Mock-03-120.md) | 120 | Published revision compilation |
+| [Mock 1](Respiratory-System-Mock-01-120.md) | 120 | Published revision compilation; duplicate remediation pending |
+| [Mock 2](Respiratory-System-Mock-02-120.md) | 120 | Published revision compilation; duplicate remediation pending |
+| [Mock 3 v2](Respiratory-System-Mock-03-120-v2.md) | 120 | Original exclusive; 48 Easy, 48 Medium, 24 Difficult; [historical version](Respiratory-System-Mock-03-120.md) preserved |
 | Mock 4 | 120 | Pending |
 | Mock 5 | 120 | Pending |
 | Mock 6 | 120 | Pending |
