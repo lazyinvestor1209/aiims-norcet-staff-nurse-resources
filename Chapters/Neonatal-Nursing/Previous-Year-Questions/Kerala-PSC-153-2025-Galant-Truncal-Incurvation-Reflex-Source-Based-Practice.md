@@ -11,13 +11,13 @@
 - **B.** Moro reflex
 - **C.** Galant reflex
 - **D.** Plantar grasp reflex
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Galant reflex**
-- **A.** Galat: Asymmetric tonic neck reflex head turn ke saath ipsilateral limb extension and contralateral flexion pattern se related hai; truncal lateral incurvation nahi.
-- **B.** Galat: Moro reflex sudden stimulus ke response mein upper-limb abduction/extension then adduction/flexion pattern deta hai, unilateral paraspinal trigger nahi.
-- **C.** Sahi: Galant, ya truncal incurvation, unilateral paraspinal skin stimulation se trunk stimulated side ki taraf laterally flex hota hai. Reflexes ko complete neurological assessment aur age/context ke saath trained examiner interpret karta hai.
-- **D.** Galat: Plantar grasp toe flexion response hai jab expected plantar stimulus applied hota hai; trunk movement nahi.
+- **A.** Incorrect: In the asymmetric tonic neck reflex, turning the head causes the limbs on the same side to extend and those on the opposite side to flex. It does not cause the trunk to curve sideways.
+- **B.** Incorrect: The Moro reflex involves the arms moving outward and extending, then moving inward and bending in response to a sudden stimulus. The response described here follows one-sided stimulation of the skin beside the spine.
+- **C.** Correct: The Galant reflex, also called truncal incurvation, involves the trunk bending sideways toward the side where the skin beside the spine is stimulated. A trained examiner interprets this reflex as part of a complete neurological assessment, taking the infant's age and clinical context into account.
+- **D.** Incorrect: The plantar grasp reflex causes the toes to curl when the appropriate area of the sole is stimulated. It does not cause the trunk to move.
 
 **Exam clue:** Unilateral paraspinal stimulus followed by lateral truncal flexion = Galant.
 
