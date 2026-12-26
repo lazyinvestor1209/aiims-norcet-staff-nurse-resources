@@ -15,14 +15,14 @@
 - **C.** Variable acceleration
 - **D.** Baseline variability
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Correct answer and explanation</summary>
 
 **Correct answer: B. Late deceleration**
 
-- **A (Incorrect):** Early deceleration usually contraction ko mirror karti hai, isliye nadir peak ke around hota hai. Yahan nadir clearly delayed hai.
-- **B (Correct):** Gradual dip ka nadir peak se 18 seconds baad hai aur recovery contraction ke baad hoti hai. Ye late timing suggest karti hai. Current NICE is finding ko red feature classify karta hai aur clinical review chahiye.
-- **C (Incorrect):** Acceleration rate ka temporary rise hai. Yahan rate fall describe hua hai.
-- **D (Incorrect):** Baseline variability small ongoing fluctuations hai. Ye contraction-associated gradual dip ka label nahi hai.
+- **A (Incorrect):** An early deceleration usually mirrors a contraction, so its lowest point occurs near the contraction peak. In this tracing, the lowest point is clearly delayed.
+- **B (Correct):** The gradual dip reaches its lowest point 18 seconds after the contraction peak and recovers after the contraction ends. This suggests late timing. Current NICE guidance classifies this finding as a red feature requiring clinical review.
+- **C (Incorrect):** An acceleration is a temporary rise in the fetal heart rate. This tracing describes a fall.
+- **D (Incorrect):** Baseline variability refers to small ongoing fluctuations in the rate. It is not the name for a gradual contraction-related dip.
 
 **Clinical reference:** [NICE NG229](https://www.nice.org.uk/guidance/ng229/resources/fetal-monitoring-in-labour-pdf-66143844065221).
 

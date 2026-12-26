@@ -15,14 +15,14 @@
 - **C.** 8 weeks
 - **D.** 39 weeks as the first planned routine anatomy scan
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Correct answer and explanation</summary>
 
 **Correct answer: A. 19 weeks**
 
-- **A (Correct):** 19 weeks reported 18–20 range aur broader ISUOG mid-trimester window dono mein aata hai.
-- **B (Incorrect):** 5 weeks detailed fetal organ survey ke liye too early hai. Early pregnancy location assessment different purpose hai.
-- **C (Incorrect):** 8 weeks embryonic development ongoing hai. Standard comprehensive mid-trimester survey later hota hai.
-- **D (Incorrect):** Term imaging specific indications par useful hai but routine planned mid-trimester anatomical survey postpone karna appropriate nahi.
+- **A (Correct):** 19 weeks falls within both the reported 18–20-week range and the broader ISUOG mid-trimester window.
+- **B (Incorrect):** Five weeks is too early for a detailed fetal organ survey. An early scan to assess pregnancy location has a different purpose.
+- **C (Incorrect):** At eight weeks, embryonic development continues. The standard comprehensive mid-trimester survey is performed later.
+- **D (Incorrect):** Imaging at term can help with specific clinical indications, but it is not appropriate to postpone a planned routine mid-trimester anatomy survey until term.
 
 **Clinical reference:** [ISUOG](https://www.isuog.org/static/4e2ed89e-fa8a-42c2-9c0929cd89cb58ff/ISUOG-Practice-Guidelines-routine-mid-trimester-fetal-ultrasound.pdf).
 

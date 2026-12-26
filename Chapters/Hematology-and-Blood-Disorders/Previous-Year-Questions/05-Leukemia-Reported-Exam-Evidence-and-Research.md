@@ -17,10 +17,10 @@
 
 **Correct answer: B. Leukemic blasts**
 
-- **A (Incorrect):** Reticulocytes immature erythroid cells hain, leukemic white-cell precursors nahi. Reticulocyte count erythropoietic response assess karta hai.
-- **B (Correct):** Acute leukemias mein abnormal immature hematopoietic blast populations accumulate karti hain. Exact lymphoid ya myeloid lineage morphology, immunophenotype aur genetics se establish hoti hai.
-- **C (Incorrect):** Mature erythrocytes oxygen transport karte hain aur normally nucleus absent hota hai. Yeh immature leukemic white-cell population nahi.
-- **D (Incorrect):** Platelets megakaryocytes ke cytoplasmic fragments hain aur primary hemostasis mein participate karte hain. Yeh leukemic blasts nahi.
+- **A (Incorrect):** Reticulocytes are immature red blood cells rather than leukemic white cell precursors. The reticulocyte count helps assess the bone marrow's red blood cell production response.
+- **B (Correct):** Acute leukemias involve accumulation of abnormal immature blood-forming blast cells. The exact lymphoid or myeloid lineage is established by morphology, immunophenotyping and genetic findings.
+- **C (Incorrect):** Mature red blood cells carry oxygen and normally lack nuclei. They are not immature leukemic white cell populations.
+- **D (Incorrect):** Platelets are cytoplasmic fragments of megakaryocytes and participate in primary hemostasis. They are not leukemic blasts.
 
 **Reported source:** [Testbook, AIIMS NORCET 2020 memory-based paper, reported 1 September 2020](https://testbook.com/question-answer/acute-leukemia-the-blood-cells--6177b7f98d130f22861961b8). Retrieved question and third-party answer (immature leukocytes). Official paper question number and official key not authenticated. Adaptation assesses lineage distinction rather than duplicating the original wording.
 
