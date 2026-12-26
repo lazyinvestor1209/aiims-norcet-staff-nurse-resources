@@ -434,3 +434,46 @@ body{background-image:none}
 .studio-react #progress-summary .video-library-tile small{word-break:normal;overflow-wrap:normal}
 /* A thin edge retains the visual hierarchy of an expanded resource category. */
 .studio-react #progress-page .completion-category[open]{border-inline-start:3px solid color-mix(in srgb,var(--surface-edge) 65%,var(--line))}
+
+/* Direct chapter destinations and compact completion actions. */
+.studio-react #library .chapter-card { display:flex;flex-direction:column; }
+.studio-react #library .chapter-card .chapter { min-height:0; padding:.65rem .75rem; }
+.studio-react #library .chapter-card .chapter-arrow { display:inline; }
+.studio-react #library .primary-chapter-links { grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem;padding:.4rem .65rem;border-top:1px solid var(--line); }
+.studio-react #library .primary-chapter-links>a { min-height:44px;justify-content:center;padding:.35rem .5rem;border-radius:8px;font-weight:650; }
+.studio-react #library .chapter-card-details { margin-top:auto;border-top:1px solid var(--line)!important;border-inline-start:0!important; }
+.studio-react #library .chapter-card-details[open] { border-top:1px solid var(--line)!important; }
+.studio-react #library .chapter-card-details>summary { position:static;display:flex;align-items:center;justify-content:space-between;gap:.35rem;width:100%;height:auto;min-height:44px;padding:.4rem .65rem;border:0;border-radius:0;font-size:.78rem; }
+.studio-react #library .chapter-card-details>summary::after { margin-inline-start:auto; }
+.studio-react #library .chapter-card-details .chapter-links { padding:.35rem .65rem; }
+.studio-react #progress-page .completion-chapter-actions { display:flex;justify-content:space-between;gap:.35rem;flex-wrap:wrap;margin:.35rem 0; }
+.studio-react #progress-page .completion-chapter-actions>a,.studio-react #progress-page .completion-chapter-actions>button,
+.studio-react #progress-page .progress-chapter-shortcuts>a { display:inline-flex;align-items:center;justify-content:center;width:auto;flex:none;min-height:44px;padding:.3rem .6rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:.78rem;text-decoration:none; }
+.studio-react #progress-page .completion-chapter-actions>button { color:var(--muted); }
+.studio-react #progress-page .progress-chapter-shortcuts { display:flex;gap:.3rem;flex-wrap:wrap;margin:0 0 .45rem; }
+.studio-react #progress-page .progress-chapter-shortcuts>a { flex:1 0 auto;color:var(--link); }
+.studio-react #progress-page .completion-resource { display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:.3rem .6rem; }
+.studio-react #progress-page .completion-resource> :not(.completion-control) { grid-column:1;min-width:0; }
+.studio-react #progress-page .completion-resource>.completion-control { grid-column:2;grid-row:1 / span 2;align-self:start;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:.25rem;margin:0;max-width:9rem; }
+.studio-react #progress-page .completion-resource .completion-check { flex:0 1 auto;gap:.3rem;line-height:1.2;max-width:6rem; }
+.studio-react #progress-page .completion-resource .completion-check>span { overflow-wrap:anywhere; }
+.studio-react #progress-page .completion-resource .completion-error:not(:empty) { flex-basis:100%;text-align:right; }
+.studio-react #progress-page .completion-resource>.completion-meter { grid-column:1/-1; }
+.studio-react #progress-page .completion-resource .completion-resource-title { align-items:flex-start;flex-wrap:wrap; }
+.studio-react #progress-page .completion-resource .completion-resource-title strong { flex:1 1 100%; }
+.studio-react #progress-page .completion-resource .completion-resource-title .progress-inventory-label { max-width:none;text-align:left; }
+.studio-react #library .library-toolbar .panel-icon,.studio-react #progress-page #progress-filter-toggle { flex:0 0 44px;min-width:44px;min-height:44px; }
+@media(min-width:901px) {
+  .studio-react #library .primary-chapter-links { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@media(max-width:600px) {
+  .studio-react #library .chapter-card .chapter { padding:.55rem .65rem; }
+  .studio-react #library .primary-chapter-links { padding:.3rem .5rem;gap:.3rem; }
+  .studio-react #library .chapter-card-details>summary { padding:.3rem .5rem; }
+  .studio-react #progress-page .completion-resource { gap:.25rem .35rem; }
+  .studio-react #progress-page .completion-resource>.completion-control { max-width:8rem;gap:.15rem; }
+  .studio-react #progress-page .completion-resource .completion-check { max-width:4.75rem; }
+}
+@media(hover:hover) {
+  .studio-react #progress-page .completion-chapter-actions>a:hover,.studio-react #progress-page .progress-chapter-shortcuts>a:hover { border-color:var(--accent);background:var(--accent-bg); }
+}

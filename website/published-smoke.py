@@ -611,6 +611,8 @@ with sync_playwright() as p:
         # Library entry point: counts and controls must be reachable without using Progress first.
         respiratory=page.locator(".chapter-card").filter(has=page.locator(".chapter strong",has_text="Respiratory System"))
         expect(respiratory.locator(".chapter .resource-question-count")).to_contain_text("MCQs")
+        for section in ("MCQs","Concepts","Mock-Tests","Previous-Year-Questions"):
+            expect(respiratory.locator(f".primary-chapter-links a[data-study-section='{section}']")).to_be_visible()
         if respiratory.locator(".chapter-card-details").get_attribute("open") is None:
             respiratory.locator(".chapter-card-details > summary").click()
         expect(respiratory.locator(".chapter-card-progress")).to_be_visible()
