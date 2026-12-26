@@ -17,7 +17,7 @@
 
 ## Research and evidence requirements
 
-Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete conversational Hinglish explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
+Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete plain-English explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
 
 ## Authenticated examination evidence — Kerala PSC 153/2025
 
@@ -25,17 +25,17 @@ Nurse Grade II (Government Homoeopathic Medical Colleges), category 018/2025, 20
 
 **Reference evidence and allocation register.** Four listed source objectives now link to separately worded scoreable practice adaptations. The register itself adds zero scored questions. Topic summaries below are independently worded; original questions and options remain in the linked official booklet. Do not infer that similar original practice questions are historical reproductions.
 
-| Booklet A item | Final key | Revision clue (Roman Hinglish) | Allocation / overlap |
+| Booklet A item | Final key | Revision clue (plain English) | Allocation / overlap |
 |---|---|---|---|
-| 12 | B | Habit ke liye trigger, repeated action aur milne wala benefit yaad rakho. | [Source-based practice Q01](Kerala-PSC-153-2025-Habit-and-Family-Source-Based-Practice.md), allocated once. |
-| 13 | D | Gradual exposure ke saath relaxation ka historical learning model classical conditioning se related hai. | Reference only; cross-check Mental Health behavior therapy. |
-| 14 | A | Nayi problem ko reason karke solve karna fluid ability hai; stored knowledge alag construct hai. | Existing [Cognition Bank08 item 16](../MCQs/08-Cognition-Language-and-Problem-Solving-16-MCQs.md); no new slot. |
-| 15 | D | Bahar se milne wali consequence ki wajah se action karna extrinsic motivation hai. | Existing [Motivation Bank05 item 2](../MCQs/05-Applied-Psychology-Motivation-and-Emotion-16-MCQs.md); no new slot. |
-| 16 | D | ABC yaad rakho: feelings, actions aur beliefs attitude ke teen aspects hain. | Existing [Attitudes Bank11 items 8–10](../MCQs/11-Stress-Adaptation-Attitudes-and-Persuasion-24-MCQs.md); no new slot. |
-| 17 | C | Early social learning mein family central role nibhati hai; other agents bhi later ya context ke hisab se important hain. | [Source-based practice Q02](Kerala-PSC-153-2025-Habit-and-Family-Source-Based-Practice.md), allocated once. |
-| 18 | B | Sociology ka focus society aur social relationships hain; nursing mein social context samajhna useful hai. | [Source-based practice Q01](Kerala-PSC-153-2025-Sociology-and-Belonging-Source-Based-Practice.md), allocated once. |
-| 19 | D | Official key D hai; kinship ke cultural rules society ke hisab se vary karte hain, isliye exam wording ko universal rule mat samjho. | Hold for context-specific academic review; related [Family Bank07 item 2](../MCQs/07-Applied-Sociology-Family-Institutions-and-Health-Equity-20-MCQs.md). |
-| 20 | A | Family se group identity aur belonging mil sakti hai; har family ka experience same hona zaroori nahi. | [Source-based practice Q02](Kerala-PSC-153-2025-Sociology-and-Belonging-Source-Based-Practice.md), allocated once. |
+| 12 | B | Remember the trigger, repeated action and resulting reward or benefit in habit formation. | [Source-based practice Q01](Kerala-PSC-153-2025-Habit-and-Family-Source-Based-Practice.md), allocated once. |
+| 13 | D | The historical learning model involving gradual exposure with relaxation is related to classical conditioning. | Reference only; cross-check Mental Health behavior therapy. |
+| 14 | A | Fluid ability is reasoning to solve a new problem; stored knowledge is a separate construct. | Existing [Cognition Bank08 item 16](../MCQs/08-Cognition-Language-and-Problem-Solving-16-MCQs.md); no new slot. |
+| 15 | D | Extrinsic motivation means acting because of an external consequence. | Existing [Motivation Bank05 item 2](../MCQs/05-Applied-Psychology-Motivation-and-Emotion-16-MCQs.md); no new slot. |
+| 16 | D | Remember ABC: feelings, actions and beliefs are three aspects of an attitude. | Existing [Attitudes Bank11 items 8–10](../MCQs/11-Stress-Adaptation-Attitudes-and-Persuasion-24-MCQs.md); no new slot. |
+| 17 | C | Family plays a central role in early social learning; other influences also matter later or depending on context. | [Source-based practice Q02](Kerala-PSC-153-2025-Habit-and-Family-Source-Based-Practice.md), allocated once. |
+| 18 | B | Sociology focuses on society and social relationships; understanding social context is useful in nursing. | [Source-based practice Q01](Kerala-PSC-153-2025-Sociology-and-Belonging-Source-Based-Practice.md), allocated once. |
+| 19 | D | The official key is D; cultural rules of kinship vary by society, so do not treat the exam wording as a universal rule. | Hold for context-specific academic review; related [Family Bank07 item 2](../MCQs/07-Applied-Sociology-Family-Institutions-and-Health-Equity-20-MCQs.md). |
+| 20 | A | Family may provide group identity and belonging; not every family has the same experience. | [Source-based practice Q02](Kerala-PSC-153-2025-Sociology-and-Belonging-Source-Based-Practice.md), allocated once. |
 
 The evidence table remains non-scoring; the separate linked adaptation banks contain the allocated practice items. Exact video mapping and HPRCA original booklet/key verification remain pending.
 
@@ -92,3 +92,8 @@ Total cumulative bounded headings checked: 862 outside the initial Psychology re
 ## DSSSB Nursing Officer, 30 August 2019 Shift 1
 
 [Open 2 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-30-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_august_2019_s1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-30-S1-Dec26-Evidence.md).
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 3
+
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s3_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S3-Dec26-Evidence.md).
