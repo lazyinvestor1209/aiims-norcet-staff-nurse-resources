@@ -15,14 +15,14 @@
 - **C.** The test directly measures fetal arterial blood pH.
 - **D.** False-positive findings never occur.
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Correct answer and explanation</summary>
 
 **Correct answer: A. A reassuring result reduces concern but cannot guarantee that a later acute event will not occur.**
 
-- **A (Correct):** BPP current wellbeing ka indirect assessment hai. New acute event predict nahi ho sakta, isliye new symptoms par reassessment chahiye.
-- **B (Incorrect):** Normal surveillance future adverse event ko completely rule out nahi karti.
-- **C (Incorrect):** BPP observed behaviors, fluid aur heart rate assess karta hai, direct arterial pH nahi.
-- **D (Incorrect):** False-positive results possible hain aur unnecessary intervention ka risk bhi consider hota hai.
+- **A (Correct):** A BPP is an indirect assessment of current fetal well-being. It cannot predict every new acute event, so new symptoms require reassessment.
+- **B (Incorrect):** A normal surveillance result cannot completely rule out future adverse events.
+- **C (Incorrect):** A BPP assesses observed behaviors, amniotic fluid and heart rate rather than directly measuring arterial pH.
+- **D (Incorrect):** False-positive results are possible, and the risk of unnecessary intervention must also be considered.
 
 **Clinical reference:** [NCBI Antenatal Fetal Surveillance](https://www.ncbi.nlm.nih.gov/sites/books/NBK537123/) · [ACOG patient guidance](https://www.acog.org/womens-health/faqs/special-tests-for-monitoring-fetal-well-being).
 

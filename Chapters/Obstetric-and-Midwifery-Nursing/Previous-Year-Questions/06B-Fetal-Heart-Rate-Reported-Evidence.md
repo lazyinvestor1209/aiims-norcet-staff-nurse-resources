@@ -15,14 +15,14 @@
 - **C.** 170–200 beats/min
 - **D.** 40–80 beats/min
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Correct answer and explanation</summary>
 
 **Correct answer: B. 120–160 beats/min**
 
-- **A (Incorrect):** Ye rate range cited reported key nahi hai. Current labor assessment mein is range ka sustained fetal rate concern raise kar sakta hai.
-- **B (Correct):** Retrieved ESIC report mein 120–160 option expected answer diya gaya tha. Lekin current NICE normal baseline 110–160 hai. Isliye historical exam key ko current clinical definition nahi banana chahiye.
-- **C (Incorrect):** Ye range modern normal baseline se upar hai aur retrieved historical answer bhi nahi hai. Persistent high rate ko clinical context ke saath evaluate karna chahiye.
-- **D (Incorrect):** Ye fetal heart rate ke usual baseline se kaafi neeche hai. Fetal aur maternal signal differentiation aur urgent assessment zaroori ho sakti hai.
+- **A (Incorrect):** This rate range is not the cited reported answer. In current labor assessment, a sustained fetal rate in this range may raise concern.
+- **B (Correct):** The retrieved ESIC report gave 120–160 as the expected answer. Current NICE guidance gives a normal baseline of 110–160, so the historical exam answer should not be used as the current clinical definition.
+- **C (Incorrect):** This is above the modern normal baseline and is not the retrieved historical answer. A sustained high rate requires assessment in its clinical context.
+- **D (Incorrect):** This is far below the usual fetal heart rate baseline. It may be necessary to distinguish the fetal and maternal signals and arrange urgent assessment.
 
 **Clinical reference:** [NICE NG229](https://www.nice.org.uk/guidance/ng229/chapter/Recommendations).
 

@@ -15,14 +15,14 @@ The source labels this HSSC Staff Nurse 2019. Official booklet, sitting date for
 - **C.** 16–20 weeks
 - **D.** 34–36 weeks
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Correct answer and explanation</summary>
 
 **Correct answer: C. 16–20 weeks**
 
-- **A (Incorrect):** Pregnancy ke 2–4 weeks par conceptus bahut early developmental stage mein hota hai. Mother ko fetal kicks is interval mein feel hone ki expectation nahi hoti.
-- **B (Incorrect):** Fetal movements ultrasound par pehle identify ho sakti hain, lekin mother ko unka sensation recognize hone mein aur time lagta hai. Isliye 8–10 weeks conventional quickening interval nahi hai.
-- **C (Correct):** Retrieved exam report 16–20 weeks ko conventional answer batata hai. Clinical counseling mein NHS 16–24 weeks ka broader range use karta hai. First pregnancy mein 20 weeks ke baad bhi first movement feel ho sakti hai. Agar 24 weeks tak kabhi movement feel nahi hui, toh maternity assessment arrange karni chahiye.
-- **D (Incorrect):** 34–36 weeks usual first perception se kaafi late hai. Agar movement kabhi feel nahi hui, toh assessment ko is gestation tak delay nahi karna chahiye.
+- **A (Incorrect):** At 2–4 weeks of pregnancy, development is still very early. The pregnant woman would not be expected to feel fetal kicks at this time.
+- **B (Incorrect):** Fetal movements may be detectable on ultrasound earlier, but the pregnant woman needs more time before she can feel them. Thus, 8–10 weeks is not the conventional quickening interval.
+- **C (Correct):** The retrieved exam report gives 16–20 weeks as its conventional answer. In clinical counseling, the NHS gives a broader range of 16–24 weeks. In a first pregnancy, movement may first be felt after 20 weeks. If no movement has ever been felt by 24 weeks, arrange maternity assessment.
+- **D (Incorrect):** 34–36 weeks is much later than usual for a first perception of movement. If fetal movement has never been felt, assessment should not be delayed until this gestation.
 
 **Reported source:** [HSSC Staff Nurse 2019 — retrieved Testbook report](https://testbook.com/question-answer/quickening-in-pregnant-woman-takes-place--698d71ad598457974991d57f). Official key not authenticated.
 

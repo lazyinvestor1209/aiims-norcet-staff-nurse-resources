@@ -113,6 +113,23 @@ def verify_ambient_cards(page,selector,count,distinct=True):
         finally:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
 
+def verify_compact_theory_card(page):
+    card=page.locator("#content .tracked-resource-card[data-resource-kind=theory]").filter(has=page.locator('a[href*="Day-01-Complete-Respiratory-Anatomy-Physiology.md"]'))
+    expect(card).to_have_count(1)
+    expect(card.locator(".resource-question-count [data-role=theory-count]")).to_have_text("1 theory topic")
+    expect(card.locator(".resource-question-count [data-kind=video-theory]")).to_be_visible()
+    expect(card.locator(".resource-question-count [data-kind=video-mcq]")).to_be_visible()
+    expect(card.locator(".tracked-resource-status [data-role=status]")).to_have_text("Not started")
+    expect(card.locator(".tracked-resource-line")).to_contain_text("0 / 1 topic done")
+    expect(card.locator(".tracked-resource-line strong")).to_have_text("0%")
+    expect(card.locator("progress")).to_have_attribute("value","0")
+    expect(card.locator(".completion-reset")).to_have_attribute("title","Reset topic completion")
+    expect(card.locator(".completion-reset")).to_be_disabled()
+    assert card.locator(".completion-check").bounding_box()["height"]>=44
+    assert card.locator(".completion-reset").bounding_box()["height"]>=44
+    assert card.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
+    print(f"Compact theory card at {page.viewport_size['width']}px: {card.bounding_box()['height']:.1f}px, one inventory count and one progress status",flush=True)
+
 def verify_compact_challenges(page):
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
@@ -976,6 +993,10 @@ with sync_playwright() as p:
         go({"metrics":"1","chapter":chapter["id"]})
         expect(page.locator(".theory-metric-completed")).to_contain_text("0 completed")
         print(f"Theory inventory, exact topic destinations and live completion count passed at {width}x{height}.",flush=True)
+        go({"doc":"Chapters/Respiratory-System/Concepts/"})
+        ready()
+        verify_compact_theory_card(page)
+        fit()
 
         assert page.locator(".metric-tile").first.evaluate("(e)=>getComputedStyle(e).animationName==='none'")
         fit()
