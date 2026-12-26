@@ -8,7 +8,7 @@ Study expansion in progress; availability does not imply learner completion or f
 
 - **Concepts and topic coverage** — [Topic map](Concepts/Pharmacology-Topic-Coverage-Map.md)
 - **Topic-wise original questions** — [4 starter MCQs](MCQs/Pharmacology-Topic-Wise-Starter-MCQs.md)
-- **Chapter-only mocks** — [Mock plan](Mock-Tests/Pharmacology-Mock-Test-Plan.md) · [Mock 01 (120)](Mock-Tests/Pharmacology-Mock-01-120-Questions.md) · [Mock 02 (120)](Mock-Tests/Pharmacology-Mock-02-120-Questions.md) · [Mock 03 (120)](Mock-Tests/Pharmacology-Mock-03-120-Questions.md)
+- **Chapter-only mocks** — [Mock plan](Mock-Tests/Pharmacology-Mock-Test-Plan.md) · [Mock 01 (120)](Mock-Tests/Pharmacology-Mock-01-120-Questions.md) · [Mock 02 (120)](Mock-Tests/Pharmacology-Mock-02-120-Questions.md) · [Mock 03 (120)](Mock-Tests/Pharmacology-Mock-03-120-Questions.md) · [Mock 04 (120)](Mock-Tests/Pharmacology-Mock-04-120-Questions.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Pharmacology-Past-Paper-Research-Register.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
@@ -43,3 +43,5 @@ Study expansion in progress; availability does not imply learner completion or f
 - [Gastrointestinal Medicines — 24 MCQs](MCQs/12-Gastrointestinal-Medicines-24-MCQs.md)
 
 - [Notes & References — source coverage, videos and evidence gaps](References.md)
+
+**Mock 04:** 120 additional original medication practice questions, 48 Easy, 48 Medium and 24 Difficult. Six mixed blocks cover antimicrobial, cardiovascular, endocrine, CNS, anticoagulant, analgesic and respiratory medicine safety, with plain-English explanations for every option.
