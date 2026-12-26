@@ -16,29 +16,29 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### IV calculation
 
-Total fluid 750 mL hai aur time 6 ghante hai. 750 ko 6 se divide karne par 125 mL/h aata hai. Pump setting se pehle order aur units verify karo.
+The total fluid volume is 750 mL and the time is 6 hours. Divide 750 by 6 to get 125 mL/hour. Verify the prescription and units before setting the infusion pump.
 
 ### Potassium
 
-Potassium heart ki electrical activity ko affect karta hai. Concentrated potassium jaldi dene se dangerous arrhythmia ho sakti hai. Nurse prescribed dilution, rate aur monitoring follow karti hai.
+Potassium affects the heart's electrical activity. Rapid administration of concentrated potassium can cause a dangerous abnormal heart rhythm. Follow the prescribed dilution, rate and monitoring requirements.
 
 ### Sodium
 
-Sodium bahut kam ho toh water brain cells mein ja sakta hai aur swelling ho sakti hai. Seizure ke time airway safety aur urgent treatment chahiye. Sodium correction carefully monitor hoti hai.
+When blood sodium is very low, water may enter brain cells and cause swelling. A seizure requires urgent treatment and airway protection. Sodium correction must be carefully monitored.
 
 ### Acid-base
 
-Agar blood ka pH kam hai aur bicarbonate (HCO3) bhi kam hai, toh metabolic acidosis ko consider karo. Lungs zyada carbon dioxide nikaalkar pH ko normal ki taraf laane ki koshish karte hain. Lekin PaCO2 kam hone se akele yeh confirm nahi hota ki respiratory compensation appropriate hai.
+If blood pH and bicarbonate (HCO3) are both low, consider metabolic acidosis. The lungs may remove more carbon dioxide to help return pH toward its normal range. A low PaCO2 alone does not prove that this respiratory compensation is appropriate.
 
-**Expected compensation kaise check karein:** Metabolic acidosis mein Winter's formula se expected arterial PaCO2 estimate karte hain: 1.5 × HCO3 (mmol/L) + 8 ± 2 mmHg. Maan lo HCO3 16 mmol/L hai. Expected PaCO2 32 ± 2 mmHg, yaani 30–34 mmHg hai.
+**How to check expected compensation:** In metabolic acidosis, Winter's formula estimates expected arterial PaCO2: 1.5 × HCO3 (mmol/L) + 8 ± 2 mmHg. If HCO3 is 16 mmol/L, expected PaCO2 is 32 ± 2 mmHg, or 30–34 mmHg.
 
-- Measured PaCO2 32 mmHg ho toh respiratory response expected range mein hai. Isse doosra metabolic disorder exclude nahi hota.
-- Measured PaCO2 38 mmHg ho toh expected range se zyada hai. Saath mein respiratory acidosis ya inadequate ventilation ka concern hota hai.
-- Measured PaCO2 25 mmHg ho toh expected range se kam hai. Saath mein respiratory alkalosis ka concern hota hai.
+- A measured PaCO2 of 32 mmHg is within the expected respiratory compensation range. This does not rule out another metabolic disorder.
+- A measured PaCO2 of 38 mmHg is above the expected range. Consider an additional respiratory acidosis or inadequate ventilation.
+- A measured PaCO2 of 25 mmHg is below the expected range. Consider an additional respiratory alkalosis.
 
-Nurse ABG (arterial blood gas), breathing pattern, oxygenation, clinical condition aur electrolyte results ko saath dekhkar abnormal findings promptly report karti hai. Formula clinical assessment ya cause-specific treatment ka substitute nahi hai.
+Review the arterial blood gas (ABG), breathing pattern, oxygenation, clinical condition and electrolyte results together. Report concerning findings promptly. The formula does not replace clinical assessment or treatment of the underlying cause.
 
-**Clinical reading:** [Merck Manual — expected compensation table](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders) and [Mixed Acid-Base Disturbances: Core Curriculum 2025](https://www.sciencedirect.com/science/article/pii/S0272638625009072). [Existing ABG practice](../MCQs/03-ABG-Sampling-and-Interpretation-32-MCQs.md) aur [fluid therapy practice](../MCQs/04-Fluid-Therapy-and-Acid-Base-Application-32-MCQs.md) se revise karo. Specific question-solving video verification pending hai.
+**Clinical reading:** [Merck Manual — expected compensation table](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders) and [Mixed Acid-Base Disturbances: Core Curriculum 2025](https://www.sciencedirect.com/science/article/pii/S0272638625009072). Revise with [existing ABG practice](../MCQs/03-ABG-Sampling-and-Interpretation-32-MCQs.md) and [fluid therapy practice](../MCQs/04-Fluid-Therapy-and-Acid-Base-Application-32-MCQs.md). Exact question-solving video verification is pending.
 
 ## Sources
 
@@ -88,19 +88,19 @@ Actual examination source evidence is distinguished from concept/practice resour
 | ABG sampling and interpretation | 32 originals | [Practice](../MCQs/03-ABG-Sampling-and-Interpretation-32-MCQs.md) |
 | Fluid therapy and acid-base application | 32 originals | [Practice](../MCQs/04-Fluid-Therapy-and-Acid-Base-Application-32-MCQs.md) |
 | Starter practice | 4 existing | [Practice](../MCQs/Fluids-Electrolytes-and-Acid-Base-Topic-Wise-Starter-MCQs.md) |
-| Chapter mock plan | Planned, no new completed mock | [Read plan](../Mock-Tests/Fluids-Electrolytes-and-Acid-Base-Mock-Test-Plan.md) |
+| Chapter mock plan | Mock 01 available, 120 original practice questions | [Read plan](../Mock-Tests/Fluids-Electrolytes-and-Acid-Base-Mock-Test-Plan.md) · [Start Mock 01](../Mock-Tests/Fluids-Electrolytes-and-Acid-Base-Mock-01-120-Questions.md) · [Research and coverage](Fluids-Mock-01-Research-and-Coverage.md) |
 | Past-paper research register | No authenticated additions | [Research](../Previous-Year-Questions/Fluids-Electrolytes-and-Acid-Base-Past-Paper-Research-Register.md) |
 | The Nursing Key electrolyte quiz | External practice, not copied into originals | [Practice](https://www.thenursingkey.in/2021/07/topic-wise-quiz-1-electrolytes.html) |
 
 ### Quick revision
 
-| Concept | Simple Roman Hinglish explanation | Exam clue |
+| Concept | Simple English explanation | Exam clue |
 |---|---|---|
-| Osmolality and tonicity | Osmolality water ke kilogram ke hisab se particles count karti hai. Tonicity membrane ke across effective water shift ko describe karti hai. | Particle count aur cell-volume effect alag ho sakte hain. |
-| Sodium and volume | Serum sodium ek concentration hai. Normal sodium hone par bhi water aur salt dono lose ho sakte hain. | Normal Na does not exclude volume depletion. |
-| Potassium safety | High aur low potassium dono heart rhythm ko affect kar sakte hain. Lab result, ECG aur renal function ko saath interpret karo. | Critical results promptly escalate karo. |
-| ABG | pH, bicarbonate aur PaCO2 ko ek saath interpret karo. Oxygenation aur ventilation alag concepts hain. | Normal pH mixed disorder ko exclude nahi karta. |
-| Compensation | Expected compensation ka range primary disturbance ke according calculate karo; mismatch second process suggest kar sakta hai. | Formula teaching guide hai, clinical assessment replace nahi karti. |
+| Osmolality and tonicity | Osmolality measures dissolved particles per kilogram of water. Tonicity describes how solutes affect the movement of water across a cell membrane. | Particle concentration and the effect on cell volume can differ. |
+| Sodium and volume | Serum sodium is a concentration. Both water and salt can be lost even when serum sodium remains normal. | Normal sodium does not exclude volume depletion. |
+| Potassium safety | Both high and low potassium can affect heart rhythm. Interpret the laboratory result, ECG and kidney function together. | Report critical results promptly. |
+| ABG | Interpret pH, bicarbonate and PaCO2 together. Oxygenation and ventilation are different concepts. | A normal pH does not rule out a mixed acid-base disorder. |
+| Compensation | Calculate the expected compensation range for the primary disturbance. A result outside that range may indicate a second acid-base process. | The formula helps learning but does not replace clinical assessment. |
 
 <details><summary>Academic and clinical references</summary>
 
