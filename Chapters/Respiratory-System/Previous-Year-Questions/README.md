@@ -1,36 +1,36 @@
 # 📚 Previous Year Questions — Respiratory System
 
-**Respiratory chapter ke syllabus-relevant questions. Source evidence aur independent adaptations alag label hain.**
+**Respiratory questions relevant to the syllabus. Source evidence and independent practice adaptations are labeled separately.**
 
 [🏠 Chapter](../README.md) · [📖 Day 1 Concepts](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [📝 Day 1 MCQs](../MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [📖 Day 2 Concepts](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [📝 Day 2 MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md)
 
-## Kaunsa paper available hai?
+## Available papers
 
 - **HP Staff Nurse 2022 — Post Code 933**
-  - **Kya mila?:** Purane scanned paper ke **5 respiratory questions**
+  - **Available:** **5 respiratory questions** traced to a historical scanned paper
   - **Original English question:** Five self-contained independently worded adaptations with hidden answers, exact wording and key pending
-  - **Open karo:** [2022 paper ke 5 questions](HP-Staff-Nurse-2022-Respiratory.md)
+  - **Open:** [5 questions from the 2022 paper](HP-Staff-Nurse-2022-Respiratory.md)
 
 - **NORCET 10 (2026)**
-  - **Kya mila?:** **1 memory-based reported question**
-  - **Original English question:** English question online source ke according; official paper se verify nahi hua
-  - **Open karo:** [Memory-based question](NORCET-10-2026-Memory-Based.md)
+  - **Available:** **1 memory-based reported question**
+  - **Original English question:** English question according to an online source; not verified against the official paper
+  - **Open:** [Memory-based question](NORCET-10-2026-Memory-Based.md)
 
 
-> **Dhyan de:** Scanned paper aur memory-based sawaal alag hain. Har paper ka source link diya hai. Bina proof question ko official nahi kahenge.
+> **Important:** Scanned and memory-based questions are separate categories. Each paper has a source link. Questions are described as official only when supported by evidence.
 
-## India-wide Staff Nurse papers bhi cover honge
+## India-wide Staff Nurse paper coverage
 
-**Sirf HP nahi.** Agli research mein **PGIMER, SGPGI, ESIC, RRB Nursing Superintendent, JIPMER, KGMU, DSSSB, AIIMS CRE** aur other state Staff Nurse exams ke *studied-topic* questions bhi check karenge. Original paper, third-party scan aur memory-based questions alag label honge.
+Coverage is not limited to Himachal Pradesh. Further research includes **PGIMER, SGPGI, ESIC, RRB Nursing Superintendent, JIPMER, KGMU, DSSSB, AIIMS CRE** and other state staff nurse exams, focusing on studied topics. Original papers, third-party scans and memory-based questions are labeled separately.
 
-Research lead: [SGPGI Staff Nurse 2024 Shift 1 paper (third-party PDF)](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2025/06/16124443/SGPGI-Staff-Nurse-Official-Paper-Held-On_-28-Feb-2024-Shift-1.pdf) aur [NORCET memory-based previous-paper collection](https://nextnurse.in/pyq/norcet). **Inke naye questions abhi verified question-by-question add nahi hue; jab matching topic padhenge tab source number aur answer cross-check hoga.**
+Research lead: [SGPGI Staff Nurse 2024 Shift 1 paper (third-party PDF)](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2025/06/16124443/SGPGI-Staff-Nurse-Official-Paper-Held-On_-28-Feb-2024-Shift-1.pdf) and [NORCET memory-based previous-paper collection](https://nextnurse.in/pyq/norcet). **New questions from these leads have not yet been added or verified individually; source question numbers and answers require cross-checking before publication.**
 
-## Kaise padhna hai?
+## How to study
 
-1. Pehle file mein question aur four options padho. Original source link se historical wording verify karo.
-2. Khud answer choose karo, phir **Hinglish explanation** kholo.
-3. Galat options ka reason aur exam trick samjho.
-4. Related **Concepts** aur **MCQs** ke links se revision karo.
+1. Read the question and all four options. Use the source link to verify historical wording.
+2. Choose an answer before opening the explanation. New explanations use plain English; older explanations are being translated.
+3. Review the reasons for incorrect options and the exam clue.
+4. Revise using the related **Concepts** and **MCQs** links.
 
 [🏠 Respiratory chapter](../README.md) · [🔎 Sources](../References.md)
 
@@ -40,13 +40,18 @@ Research lead: [SGPGI Staff Nurse 2024 Shift 1 paper (third-party PDF)](https://
 
 ## Day 2–3 practice research
 
-[Research and paper leads](../MCQs/Research-and-Paper-Leads.md) — original practice and reported past-exam themes alag hain; official keys not independently confirmed.
+[Research and paper leads](../MCQs/Research-and-Paper-Leads.md) — original practice and reported past-exam themes are separate; official keys not independently confirmed.
 
 ## Day 4 reported exam leads
 
-[📝 Four source-traced corrective practice questions and remaining exam leads](Day-04-Reported-Exam-Leads.md) — ESIC 2019, JIPMER 2013, JSSC 2022 and RRB 2025 retrieved reports. Four independently worded adaptations with hidden Hinglish solutions, not authenticated exact PYQs. Remaining NORCET, HPRCA and PGIMER collection-level leads await question-level verification. All four specific MCQ-video mappings pending. [Grand mock](../MCQs/Respiratory-System-Grand-Mock-50.md).
+[📝 Four source-traced corrective practice questions and remaining exam leads](Day-04-Reported-Exam-Leads.md) — ESIC 2019, JIPMER 2013, JSSC 2022 and RRB 2025 retrieved reports. Four independently worded adaptations with hidden explanations (older bilingual wording awaiting plain-English migration), not authenticated exact PYQs. Remaining NORCET, HPRCA and PGIMER collection-level leads await question-level verification. All four specific MCQ-video mappings pending. [Grand mock](../MCQs/Respiratory-System-Grand-Mock-50.md).
 
 
 ## DSSSB Nursing Officer, 29 August 2019 Shift 1
 
 [Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S1-Dec26-Evidence.md).
+
+
+## Kerala PSC Staff Nurse Grade II, 3 February 2018, 018/2018 — additional nursing practice
+
+[Open 1 distinct independently worded source-based practice adaptation(s)](Kerala-PSC-018-2018-Dec26-Source-Based-Practice.md). [Official alpha A paper](https://www.keralapsc.gov.in/pscnew/sites/default/files/inline-files/018_2018_english_set_a.pdf) and [final answer key](https://keralapsc.gov.in/sites/default/files/2018-09/18_2018_0.pdf). [Evidence and screening register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-018-2018-Dec26-Evidence.md). No general knowledge or aptitude.
