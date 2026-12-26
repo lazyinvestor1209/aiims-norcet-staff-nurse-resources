@@ -1,0 +1,478 @@
+/*
+ * Study Studio design system: semantic action tokens and compact resource layouts.
+ * Reference: https://www.w3.org/TR/WCAG22/ (1.4.3, 2.4.11, 2.5.8);
+ * https://designsystem.digital.gov/design-tokens/ (consistent color and spacing tokens).
+ * Keep existing chapter, provenance, difficulty, success/error and progress semantics.
+ * The content, routes, exam keys, and learner storage are not changed by this layer.
+ */
+:root {
+  --ds-action:var(--accent);
+  --ds-on-action:#fff;
+  --ds-action-hover:#34466e;
+  --ds-action-border:#a1b1d8;
+  --ds-action-subtle:var(--accent-bg);
+  --ds-focus:var(--accent);
+  --ds-control:44px;
+  --ds-radius:9px;
+  --ds-gap:8px;
+  --ds-card-pad:10px;
+}
+html[data-theme=dark]{
+  --ds-on-action:#111827;
+  --ds-action-hover:#ccd6fb;
+  --ds-action-border:#b9c7f3;
+}
+.studio-react :is(button,a,input,select,summary):focus-visible {
+  outline:2px solid var(--ds-focus);
+  outline-offset:3px;
+}
+.studio-react #home .hero-actions .cta:focus-visible {
+  outline-color:var(--ds-action-border);
+}
+.studio-react #home .hero-actions .cta,
+.studio-react #reader .quiz-panel .primary-action,
+.studio-react .unified-pyq .unified-pyq-check {
+  background:var(--ds-action);
+  color:var(--ds-on-action);
+  border:1px solid var(--ds-action);
+  border-radius:var(--ds-radius);
+  font-weight:700;
+  min-height:var(--ds-control);
+  padding:6px 12px;
+  box-shadow:none;
+  text-decoration:none;
+}
+.studio-react #home .hero-actions .cta {border-color:var(--ds-action-border)}
+.studio-react :is(#reader,#progress-page,#library,#metrics,#resume-page,#saved-page) :is(
+  .studio-action,.reader-progress-link,.completion-chapter-actions>a,.completion-chapter-actions>button,
+  .progress-chapter-shortcuts>a,.chapter-card-progress>a,.panel-text-link,.personal-heading>a,.inline-search-toggle,
+  .metric-tile>a,.metrics-progress-link>a,.chapter-video-row>a
+) {
+  border-radius:var(--ds-radius);
+  min-height:var(--ds-control);
+  width:max-content;
+  max-width:100%;
+  padding:5px 10px;
+  box-shadow:none;
+  font-size:12px;
+  line-height:1.25;
+}
+.studio-react #reader .reader-progress-link {
+  color:var(--link);
+  align-self:start;
+  justify-self:start;
+  margin:2px 0;
+}
+.studio-react :is(#reader,#progress-page,#resume-page,#saved-page) .completion-control {
+  justify-content:flex-end;
+  gap:4px;
+  min-width:0;
+}
+.studio-react :is(#reader,#progress-page,#resume-page,#saved-page) .completion-check {
+  min-height:var(--ds-control);
+  flex:0 1 auto;
+  font-size:12px;
+  line-height:1.2;
+  padding:0 3px;
+  gap:5px;
+}
+.studio-react :is(#reader,#progress-page,#resume-page,#saved-page) .completion-reset {
+  width:var(--ds-control);
+  min-width:var(--ds-control);
+  min-height:var(--ds-control);
+  height:var(--ds-control);
+  padding:0;
+  border-radius:var(--ds-radius);
+  box-shadow:none;
+}
+.studio-react .panel-text-link[data-pending-videos] {
+  align-self:start;
+  justify-self:start;
+  width:max-content;
+  max-width:100%;
+  min-height:var(--ds-control);
+  margin:2px 0;
+  padding:5px 10px;
+  font-size:12px;
+  line-height:1.25;
+  border:1px solid var(--line);
+  border-radius:var(--ds-radius);
+  background:var(--paper);
+  color:var(--link);
+  box-shadow:none;
+}
+/* Consistent compact chapter destinations; keep full inventory text accessible. */
+.studio-react #library .primary-chapter-links {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:5px;
+  padding:5px 8px;
+}
+.studio-react #library .primary-chapter-links>a {
+  align-items:flex-start;
+  justify-content:center;
+  min-height:var(--ds-control);
+  padding:5px 7px;
+  gap:2px;
+  font-size:12px;
+  line-height:1.2;
+}
+.studio-react :is(#library .chapter-links,#reader #sections) a>.resource-question-count {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:flex-start;
+  column-gap:4px;
+  row-gap:1px;
+  margin:0;
+  padding:0;
+  min-width:0;
+}
+.studio-react :is(#library .chapter-links,#reader #sections) a .resource-question-count .study-tag {
+  display:inline;
+  border:0;
+  margin:0;
+  padding:0;
+  background:transparent;
+  color:var(--muted);
+  font-size:10px;
+  line-height:1.2;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+.studio-react :is(#library .chapter-links,#reader #sections) a .resource-question-count .study-tag+.study-tag::before {
+  content:" · ";
+  color:var(--muted);
+}
+.studio-react :is(#library .chapter-links,#reader #sections) a>.folder-progress-status {
+  margin:0;
+  font-size:10px;
+  line-height:1.25;
+  color:var(--muted);
+}
+.studio-react #library .chapter-card-progress > a {
+  grid-column:2;
+  grid-row:1 / 3;
+  min-height:var(--ds-control);
+  padding:4px 8px;
+  font-size:11px;
+}
+/* Folder title is already in the reader header; preserve the visible heading semantics
+ * while removing the trailing default Markdown block margin on directory pages. */
+.studio-react #reader #content:has(>.folder-summary) > h1:first-child {
+  font-size:clamp(19px,2vw,25px);
+  line-height:1.25;
+  margin:0 0 4px;
+}
+.studio-react #reader #content > .inline-search-bar {
+  justify-content:flex-end;
+  align-items:center;
+  margin:0;
+}
+.studio-react #reader #content:has(>.folder-summary):not([hidden]) {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:start;
+  gap:0 8px;
+}
+.studio-react #reader #content:has(>.folder-summary) > * {
+  grid-column:1/-1;
+  min-width:0;
+}
+.studio-react #reader #content:has(>.folder-summary) > h1:first-child {
+  grid-column:1;
+  grid-row:1;
+  align-self:center;
+  margin:0;
+}
+.studio-react #reader #content:has(>.folder-summary) > .inline-search-bar {
+  grid-column:2;
+  grid-row:1;
+  align-self:center;
+  margin:0;
+}
+@media(max-width:375px){
+  .studio-react #reader #content:has(>.folder-summary) > h1:first-child {
+    grid-column:1/-1;
+  }
+  .studio-react #reader #content:has(>.folder-summary) > .inline-search-bar {
+    grid-row:2;
+    grid-column:1/-1;
+  }
+}
+.studio-react #reader #content > .folder-summary {
+  margin:3px 0 7px;
+  font-size:12px;
+  line-height:1.35;
+}
+.studio-react #reader #content .pyq-directory-heading {
+  margin:10px 0 4px;
+  padding:0;
+  font-size:15px;
+  line-height:1.3;
+}
+.studio-react #reader #content:has(>.folder-summary) .file-card {
+  min-height:var(--ds-control);
+  padding:6px 8px;
+  gap:6px;
+}
+.studio-react #reader #content:has(>.folder-summary) .tracked-resource-card {
+  margin:4px 0;
+  border-radius:var(--ds-radius);
+}
+/* Resource status and manual controls are one compact unit on directory/Resume rows.
+ * Each control keeps its own 44px target. A changed status remains readable.
+ */
+.studio-react #reader #content:has(>.folder-summary) .tracked-resource-status,
+.studio-react #resume-page .tracked-resource-status {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  grid-template-rows:auto auto;
+  align-items:center;
+  gap:2px 7px;
+  min-width:0;
+  padding:4px 8px;
+}
+.studio-react #reader #content:has(>.folder-summary) .tracked-resource-status > .study-tag,
+.studio-react #resume-page .tracked-resource-status > .study-tag {
+  grid-column:1;
+  grid-row:1;
+  margin:0;
+  font-size:10px;
+}
+.studio-react #reader #content:has(>.folder-summary) .tracked-resource-line,
+.studio-react #resume-page .tracked-resource-line {
+  grid-column:2;
+  grid-row:1;
+  gap:4px;
+  align-items:center;
+  min-width:0;
+  font-size:11px;
+  line-height:1.3;
+}
+.studio-react #reader #content:has(>.folder-summary) .tracked-resource-status > .completion-meter,
+.studio-react #resume-page .tracked-resource-status > .completion-meter {
+  grid-column:1 / 3;
+  grid-row:2;
+  height:3px;
+  margin:0 0 3px;
+}
+.studio-react #reader #content:has(>.folder-summary) .tracked-resource-status > .completion-control,
+.studio-react #resume-page .tracked-resource-status > .completion-control {
+  grid-column:3;
+  grid-row:1 / 3;
+  min-width:0;
+  max-width:11rem;
+  min-height:var(--ds-control);
+  justify-content:flex-end;
+  flex-wrap:wrap;
+}
+.studio-react #reader #content:has(>.folder-summary) .completion-error:not(:empty),
+.studio-react #resume-page .completion-error:not(:empty) {flex-basis:100%}
+.studio-react #resume-page .personal-heading {padding:12px 16px;margin-bottom:8px}
+.studio-react #resume-page .personal-heading h1 {margin:3px 0;font-size:clamp(24px,2.8vw,32px);line-height:1.2}
+.studio-react #resume-page .personal-heading p {margin:3px 0;font-size:13px}
+.studio-react #resume-page .recent-grid {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  grid-auto-rows:min-content;
+  align-items:start;
+  gap:7px;
+}
+.studio-react #resume-page .recent-entry {
+  height:auto;
+  min-height:0;
+  border-radius:10px;
+}
+.studio-react #resume-page .recent-card {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  align-content:start;
+  height:auto;
+  min-height:var(--ds-control);
+  padding:8px 10px;
+  gap:2px 9px;
+  line-height:1.3;
+}
+.studio-react #resume-page .recent-card > :not(.recent-continue) {grid-column:1;min-width:0}
+.studio-react #resume-page .recent-card .recent-labels {display:flex;flex-wrap:wrap;gap:2px 5px;margin:0}
+.studio-react #resume-page .recent-labels .study-tag {margin:0;font-size:10px;line-height:1.2}
+.studio-react #resume-page .recent-card .recent-continue {
+  grid-column:2;
+  grid-row:1 / span 4;
+  align-self:center;
+  margin:0;
+  padding:0;
+  font-size:12px;
+  font-weight:700;
+  white-space:normal;
+  color:var(--link);
+}
+@media(min-width:1000px){
+  .studio-react #resume-page .recent-entry.tracked-resource-card {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(270px, .65fr);
+    align-items:center;
+  }
+  .studio-react #resume-page .tracked-resource-status {
+    border:0;
+    border-inline-start:1px solid var(--line);
+    border-radius:0 10px 10px 0;
+    align-self:stretch;
+    grid-template-columns:minmax(0,1fr) auto;
+  }
+  .studio-react #resume-page .tracked-resource-status > .study-tag {grid-column:1;grid-row:1;justify-self:start}
+  .studio-react #resume-page .tracked-resource-line {grid-column:1;grid-row:2}
+  .studio-react #resume-page .tracked-resource-status > .completion-meter {grid-column:1;grid-row:3}
+  .studio-react #resume-page .tracked-resource-status > .completion-control {grid-column:2;grid-row:1/4}
+}
+@media(max-width:600px){
+  .studio-react #resume-page .personal-heading {padding:9px 10px}
+  .studio-react #resume-page .recent-card {padding:7px 8px;grid-template-columns:minmax(0,1fr)}
+  .studio-react #resume-page .recent-card .recent-continue {grid-column:1;grid-row:auto;justify-self:end}
+  .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status,
+  .studio-react #resume-page .tracked-resource-status {
+    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-rows:auto auto auto;
+  }
+  .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status > .study-tag,
+  .studio-react #resume-page .tracked-resource-status > .study-tag {grid-column:1;grid-row:1;justify-self:start}
+  .studio-react #reader #content:has(>.folder-summary) .tracked-resource-line,
+  .studio-react #resume-page .tracked-resource-line {grid-column:1;grid-row:2}
+  .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status > .completion-meter,
+  .studio-react #resume-page .tracked-resource-status > .completion-meter {grid-column:1;grid-row:3}
+  .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status > .completion-control,
+  .studio-react #resume-page .tracked-resource-status > .completion-control {grid-column:2;grid-row:1/4;max-width:8rem}
+}
+/* A consistent self-contained layout for the new unified PYQ study section. */
+.studio-react .unified-pyq {
+  min-width:0;
+  display:grid;
+  gap:var(--ds-gap);
+  color:var(--ink);
+}
+.studio-react .unified-pyq h2,.studio-react .unified-pyq h3 {
+  margin:0;
+  line-height:1.3;
+}
+.studio-react .unified-pyq-filters {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,136px),1fr));
+  align-items:end;
+  gap:6px;
+  background:var(--ambient-raised);
+  padding:8px;
+  border:1px solid var(--line);
+  border-radius:var(--ds-radius);
+}
+.studio-react .unified-pyq-filters > label {
+  display:grid;
+  gap:3px;
+  min-width:0;
+  font-size:12px;
+  font-weight:650;
+  color:var(--muted);
+}
+.studio-react .unified-pyq-filters :is(input[type=search],select) {
+  width:100%;
+  min-width:0;
+  min-height:var(--ds-control);
+  padding:5px 8px;
+  font-size:13px;
+  line-height:1.25;
+  border:1px solid var(--line);
+  border-radius:var(--ds-radius);
+  background:var(--paper);
+  color:var(--ink);
+}
+.studio-react .unified-pyq-summary {font-size:12px;color:var(--muted);margin:0}
+.studio-react .unified-pyq-list {display:grid;gap:8px;min-width:0}
+.studio-react .unified-pyq-card {
+  min-width:0;
+  padding:var(--ds-card-pad);
+  display:grid;
+  gap:7px;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:12px;
+  box-shadow:none;
+}
+.studio-react .unified-pyq-card-head {display:grid;gap:4px;min-width:0}
+.studio-react .unified-pyq-card-head :is(h2,h3,h4) {font-size:16px;line-height:1.45;overflow-wrap:anywhere}
+.studio-react .unified-pyq-meta {display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:11px;color:var(--muted);line-height:1.3}
+.studio-react .unified-pyq-meta > :is(span,strong) {margin:0;max-width:100%;overflow-wrap:anywhere}
+.studio-react .unified-pyq-options {display:grid;gap:5px;margin:0;padding:0;min-width:0;border:0}
+.studio-react .unified-pyq-choice {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:7px 9px;
+  min-height:var(--ds-control);
+  border:1px solid var(--line);
+  border-radius:var(--ds-radius);
+  background:var(--paper);
+  cursor:pointer;
+  line-height:1.45;
+  font-size:14px;
+  overflow-wrap:anywhere;
+}
+.studio-react .unified-pyq-choice > input[type=radio] {margin:0;flex:0 0 auto;width:17px;height:17px;min-height:0;accent-color:var(--ds-action)}
+.studio-react .unified-pyq-choice:has(input:checked) {border-color:var(--ds-action);background:var(--ds-action-subtle)}
+.studio-react .unified-pyq-choice:focus-within {outline:2px solid var(--ds-focus);outline-offset:2px}
+.studio-react .unified-pyq-actions {display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.studio-react .unified-pyq-actions :is(button,a),
+.studio-react .unified-pyq-resources > summary,.studio-react .unified-pyq-explanation > summary,
+.studio-react .unified-pyq-source {
+  min-height:var(--ds-control);
+  max-width:100%;
+  padding:6px 10px;
+  font-size:12px;
+  line-height:1.3;
+  border-radius:var(--ds-radius);
+}
+.studio-react .unified-pyq-feedback:not(:empty) {padding:6px 9px;border:1px solid var(--line);border-radius:var(--ds-radius);font-size:13px;line-height:1.45}
+.studio-react :is(.unified-pyq-explanation,.unified-pyq-resources){margin:0;border:1px solid var(--line);border-radius:var(--ds-radius);padding:0 7px;background:var(--paper)}
+.studio-react :is(.unified-pyq-explanation,.unified-pyq-resources)>summary {display:list-item;cursor:pointer;font-weight:650;color:var(--link)}
+.studio-react .unified-pyq-source {display:flex;align-items:center;text-decoration:none;overflow-wrap:anywhere;gap:6px;margin:2px 0;color:var(--link)}
+@media(max-width:600px){
+  .studio-react .unified-pyq-filters {grid-template-columns:repeat(2,minmax(0,1fr));padding:6px}
+  .studio-react .unified-pyq-filters > label:has(input[type=search]),
+  .studio-react .unified-pyq-filters > input[type=search] {grid-column:1/-1}
+  .studio-react .unified-pyq-filters :is(input[type=search],select) {font-size:16px}
+  .studio-react .unified-pyq-card {padding:8px}
+  .studio-react .unified-pyq-choice {font-size:14px}
+}
+@media(hover:hover){
+  .studio-react :is(.chapter-card,.recent-entry,.tracked-resource-card,.unified-pyq-card):hover {
+    border-color:var(--ds-action);
+  }
+  .studio-react :is(.chapter-links a,.reader-progress-link,.completion-chapter-actions>a,.progress-chapter-shortcuts>a,.chapter-card-progress>a,.panel-text-link[data-pending-videos],.inline-search-toggle,.unified-pyq-source,.unified-pyq-choice):hover {
+    border-color:var(--ds-action);
+    background:var(--ds-action-subtle);
+    color:var(--link);
+    text-decoration:none;
+  }
+  .studio-react #home .hero-actions .cta:hover,
+  .studio-react #reader .quiz-panel .primary-action:not(:disabled):hover,
+  .studio-react .unified-pyq .unified-pyq-check:not(:disabled):hover {
+    background:var(--ds-action-hover);
+    color:var(--ds-on-action);
+    border-color:var(--ds-action-border);
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  .studio-react :is(.chapter-card,.recent-entry,.tracked-resource-card,.unified-pyq-card,.unified-pyq-choice,
+    .chapter-links a,.reader-progress-link,.completion-chapter-actions>a,.chapter-card-progress>a,.panel-text-link[data-pending-videos],
+    .inline-search-toggle,.unified-pyq-source,.unified-pyq-check) {
+    transition:background-color .15s ease,border-color .15s ease,color .15s ease;
+  }
+}
+
+.studio-react .unified-pyq-stem {font-size:15px;line-height:1.45;font-weight:700;margin:0 0 4px;padding:0;overflow-wrap:anywhere;max-width:100%}
+.studio-react .unified-pyq-prompt {font-size:13px;margin:0;line-height:1.45}
+.studio-react .unified-pyq-choice-copy {min-width:0;overflow-wrap:anywhere}
+.studio-react .unified-pyq-choice[data-outcome=correct] {border-color:var(--good);background:var(--good-bg)}
+.studio-react .unified-pyq-choice[data-outcome=incorrect] {border-color:var(--bad);background:var(--bad-bg)}
+.studio-react .unified-pyq-resources-list {display:grid;gap:3px}
+.studio-react :is(.unified-pyq-source-link,.unified-pyq-index-link,.unified-pyq-document-link) {display:inline-flex;min-height:var(--ds-control);align-items:center;justify-self:start;line-height:1.3;max-width:100%;overflow-wrap:anywhere;padding:4px 6px;font-size:12px}
+.studio-react .unified-pyq-index-sources {display:flex;gap:4px;flex-wrap:wrap}
+.studio-react .unified-pyq-more {min-height:var(--ds-control);justify-self:start;padding:5px 12px}

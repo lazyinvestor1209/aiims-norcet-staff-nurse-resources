@@ -282,6 +282,25 @@ if(typeof window!=='undefined'){
  window.addEventListener('pageshow',()=>{refreshVideoDone();drawVideoResume()});
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)drawVideoResume()});
 }
+// Shared watch row: one verified catalog video, independent completion and resume state.
+function studyVideoItem(v,chapterId){
+ const item=node('div',undefined,'progress-video-item'),watch=node('a',undefined,'video-watch-link');
+ watch.href='https://www.youtube.com/watch?v='+v.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.append(youtubeIcon(),node('span',v.title));watch.onclick=()=>rememberVideo(v,chapterId);
+ const labels=node('div',undefined,'video-item-labels');labels.append(studyTag(videoLabels[v.kind],'video-'+v.kind));const provider=videoProvider(v);if(provider)labels.append(studyTag(provider,'video-coaching'));
+ item.append(watch,labels,videoDoneButton(v));return item;
+}
+// A Concepts folder opens its catalog videos in one disclosure; a topic shows its own videos immediately.
+function readerConceptVideoPanel(p){
+ const parts=p.split('/').filter(Boolean);if(parts[2]!=='Concepts'||getResourceMeta(p).type==='Mixed theory and MCQ practice')return null;
+ const directory=parts.length===3&&(p.endsWith('/')||parts[2]==='Concepts'),unique=new Map();
+ for(const v of studyInventory?.videoCatalog?.[parts[1]]||[]){if(v.kind==='theory'&&validVideoId(v.id)&&(directory||v.source===p)&&!unique.has(v.id))unique.set(v.id,v)}
+ const videos=[...unique.values()].sort((a,b)=>Number(Boolean(videoProvider(b)))-Number(Boolean(videoProvider(a))));if(!videos.length)return null;
+ const panel=node('details',undefined,'reader-concept-videos study-panel');panel.id='reader-concept-videos';
+ const summary=node('summary');summary.append(youtubeIcon(),node('strong',directory?'Watch concept videos':'Watch this topic'),bindVideoProgress(node('small'),videos),videoChevron());panel.append(summary);
+ const body=node('div',undefined,'progress-video-links');panel.append(body);
+ function populate(){if(!body.children.length)body.append(...videos.map(v=>studyVideoItem(v,parts[1])))}
+ panel.open=!directory;if(panel.open)populate();panel.addEventListener('toggle',()=>{if(panel.open)populate()});return panel;
+}
 function youtubeVideoFolder(chapter,type,videos,records,search='',expanded=new Set()){
  const section=node('details',undefined,'progress-video-folder');section.dataset.videoKind=type;section.dataset.videoDisclosure=JSON.stringify([chapter.id,type]);
  const selected=videos.filter(v=>v.kind===type&&(!search||(v.title+' '+v.topic+' '+v.source+' '+chapter.name).toLowerCase().includes(search))).sort((a,b)=>Number(Boolean(videoProvider(b)))-Number(Boolean(videoProvider(a))));
@@ -293,7 +312,7 @@ function youtubeVideoFolder(chapter,type,videos,records,search='',expanded=new S
   for(const [source,links] of topics){
    const group=node('details',undefined,'progress-video-topic');group.dataset.videoDisclosure=JSON.stringify([chapter.id,type,source]);group.open=expanded.has(group.dataset.videoDisclosure);const title=getResourceMeta(source).title||links[0].topic,summary=node('summary');summary.append(youtubeIcon(),node('strong',title),bindVideoProgress(node('small'),links),videoChevron());group.append(summary);
    const list=node('div',undefined,'progress-video-links');const used=new Set();
-   for(const v of links){if(used.has(v.id)||! /^[A-Za-z0-9_-]{11}$/.test(v.id))continue;used.add(v.id);const item=node('div',undefined,'progress-video-item'),watch=node('a',undefined,'video-watch-link');watch.href='https://www.youtube.com/watch?v='+v.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.append(youtubeIcon(),node('span',v.title));watch.onclick=()=>rememberVideo(v,chapter.id);const labels=node('div',undefined,'video-item-labels');labels.append(studyTag(videoLabels[type],'video-'+type));const provider=videoProvider(v);if(provider)labels.append(studyTag(provider,'video-coaching'));item.append(watch,labels,videoDoneButton(v));list.append(item)}
+   for(const v of links){if(used.has(v.id)||! /^[A-Za-z0-9_-]{11}$/.test(v.id))continue;used.add(v.id);list.append(studyVideoItem(v,chapter.id))}
    group.append(list);body.append(group);
   }
   if(!selected.length)body.append(node('p','No videos added yet.','muted completion-empty'));

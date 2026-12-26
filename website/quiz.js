@@ -35,6 +35,11 @@ function validateAttempt(saved,items){
  for(const [id,a] of Object.entries(saved.selected)){if(!allowed.has(id)||!['A','B','C','D'].includes(a))return null;selected[id]=a}
  return {...saved,selected};
 }
+// Render from the immutable attempt deadline; the duration affects only the ring fill.
+function timedClock(deadline,durationMs,now=Date.now()){
+ const remainingMs=Math.max(0,Number.isFinite(deadline)&&Number.isFinite(now)?deadline-now:0),seconds=Math.ceil(remainingMs/1000),total=Number.isFinite(durationMs)&&durationMs>0?durationMs:Math.max(1,remainingMs);
+ return {seconds,text:Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'),percent:Math.min(100,Math.max(0,remainingMs/total*100)),urgency:seconds<=60?'critical':seconds<=300?'urgent':'normal'};
+}
 function resultMetrics(items,selected,penalty){
  const s=scoreBank(items,selected,penalty),answered=s.correct+s.wrong;
  return {...s,answered,percentage:s.total?100*s.score/s.total:0,accuracy:answered?100*s.correct/answered:null};
@@ -143,29 +148,31 @@ function mountQuiz(md,path,content,render,route){
  const neg=el('input');neg.type='checkbox';neg.checked=true;const negLabel=el('label',' Deduct ⅓ for incorrect answers');negLabel.prepend(neg);config.append(timeLabel,negLabel);root.append(config);
  const actions=el('div',undefined,'practice-start-actions');root.append(actions);
  const state=el('p');state.setAttribute('role','status');state.setAttribute('aria-live','off');root.append(state);
+ const clockRing=el('span',undefined,'quiz-timer-ring'),clockDigits=el('strong','0:00','quiz-timer-digits'),clockInfo=el('span',undefined,'quiz-timer-info'),clockLabel=el('strong','Time remaining','quiz-timer-label'),clockAnswered=el('small',undefined,'quiz-timer-answered'),clockWarning=el('small',undefined,'quiz-timer-warning');
+ clockRing.setAttribute('role','timer');clockRing.setAttribute('aria-live','off');clockRing.append(clockDigits);clockInfo.append(clockLabel,clockAnswered,clockWarning);
  const body=el('div',undefined,'practice-body');root.append(body);
  const controls=el('div',undefined,'quiz-controls');root.append(controls);
- let selected={},started=false,finished=false,timer=null,deadline=0,penalty=0,at=0,reviewFilter='all',reviewPage=0,submitReason='submitted',palette=null,progress=null,milestone=null,highestMilestone=0;
+ let selected={},started=false,finished=false,timer=null,deadline=0,durationMs=0,penalty=0,at=0,reviewFilter='all',reviewPage=0,submitReason='submitted',palette=null,questionMap=null,progress=null,milestone=null,highestMilestone=0;
  const attemptKey='nursing-attempt-v1:'+path;
  const signature=bankSignature(bank.items);
  let difficulty='all',completedAt=null;
  const difficultyLabel=el('label','Learning difficulty '),difficultySelect=el('select');const counts=difficultyCounts(bank.items);
  for(const [level,label] of [['all','All'],['easy','Easy'],['medium','Medium'],['difficult','Difficult'],['unknown','Unlabelled']]){const option=el('option',label+' ('+counts[level]+')');option.value=level;option.disabled=counts[level]===0;difficultySelect.append(option)}difficultyLabel.append(difficultySelect);difficultyLabel.className='learning-difficulty';difficultySelect.setAttribute('aria-label','Learning difficulty');difficultySelect.title='Learning and quick practice only. Timed tests use the full bank.';config.append(difficultyLabel);intro.append(el('p','Difficulty applies to learning and quick practice. Timed tests always retain the original full bank.','muted'));difficultySelect.onchange=()=>{difficulty=difficultySelect.value;drawStartActions()};
  if(typeof attachBankProgress==='function')attachBankProgress(root,path);
- function persist(){try{localStorage.setItem(attemptKey,JSON.stringify({signature,selected,finished,deadline,penalty,at,submitReason,completedAt}));return true}catch{return false}}
+ function persist(){try{localStorage.setItem(attemptKey,JSON.stringify({signature,selected,finished,deadline,penalty,at,submitReason,completedAt,...(durationMs>0?{durationMs}:{})}));return true}catch{return false}}
  function getSaved(){try{return validateAttempt(JSON.parse(localStorage.getItem(attemptKey)||'null'),bank.items)}catch{return null}}
  function archiveTimed(saved){if(!saved?.finished)return true;return saveHistoryRow(historyRow(path,'timed-'+signature+'-'+saved.deadline,'timed',bank.items,saved.selected,saved.penalty,Number.isFinite(saved.completedAt)?saved.completedAt:null))}
  function clearSaved(){try{if(!archiveTimed(getSaved())){state.textContent='Could not archive your previous result. Free some browser storage before replacing it.';return false}localStorage.removeItem(attemptKey);return true}catch{state.textContent='Could not remove saved attempt.';return false}}
  function loadMarks(){try{const v=JSON.parse(localStorage.getItem('nursing-marks-v1')||'[]');return Array.isArray(v)?v.filter(m=>m&&typeof m.path==='string'&&typeof m.stem==='string'):[]}catch{return []}}
  function toggleMark(q,b){let marks=loadMarks();const exists=marks.some(m=>m.path===path&&m.stem===q.stem);marks=exists?marks.filter(m=>!(m.path===path&&m.stem===q.stem)):[...marks,{path,stem:q.stem}];try{localStorage.setItem('nursing-marks-v1',JSON.stringify(marks));b.textContent=exists?'☆ Bookmark':'★ Bookmarked';b.setAttribute('aria-pressed',String(!exists));document.dispatchEvent(new CustomEvent('study-bookmarks-change'))}catch{b.textContent='Bookmark unavailable'}}
  function markButton(q){const saved=loadMarks().some(m=>m.path===path&&m.stem===q.stem);const b=btn(saved?'★ Bookmarked':'☆ Bookmark',()=>toggleMark(q,b));b.setAttribute('aria-pressed',String(saved));b.dataset.bookmarkStem=q.stem;return b}
- function setView(view){root.dataset.view=view;const locationText=document.getElementById('reading-position');if(locationText)locationText.textContent=view==='results'?'Test results & answer review':view==='practice'?(root.dataset.learning==='true'?'Learning mode':'Interactive practice'):'Document introduction';const u=new URL(location.href);if(view==='results')u.searchParams.set('view','results');else u.searchParams.delete('view');if(view!=='setup')u.hash='';u.searchParams.delete('session');history.replaceState(history.state,'',u.href)}
+ function setView(view){if(view!=='practice'||root.dataset.learning==='true'){state.classList.remove('timed-status');delete state.dataset.timerUrgency}root.dataset.view=view;const locationText=document.getElementById('reading-position');if(locationText)locationText.textContent=view==='results'?'Test results & answer review':view==='practice'?(root.dataset.learning==='true'?'Learning mode':'Interactive practice'):'Document introduction';const u=new URL(location.href);if(view==='results')u.searchParams.set('view','results');else u.searchParams.delete('view');if(view!=='setup')u.hash='';u.searchParams.delete('session');history.replaceState(history.state,'',u.href)}
  function focusHeading(h){h.tabIndex=-1;h.focus({preventScroll:true});
   if(document.body.classList.contains('focus-study')&&root.dataset.view==='practice'&&h.matches('.question-meta h3')){window.scrollTo({top:0,behavior:'instant'});return}
   h.scrollIntoView({block:'start',behavior:'instant'})
  }
  function stopTimer(){clearInterval(timer);timer=null}
- function showSetup(){delete root.dataset.learning;stopTimer();started=false;finished=false;selected={};at=0;body.replaceChildren();controls.replaceChildren();state.textContent='';state.classList.remove('result-announcement');state.setAttribute('aria-live','off');intro.hidden=false;config.hidden=false;actions.hidden=false;content.hidden=false;setView('setup');drawStartActions()}
+ function showSetup(){delete root.dataset.learning;stopTimer();started=false;finished=false;selected={};at=0;questionMap=null;palette=null;body.replaceChildren();controls.replaceChildren();state.textContent='';state.classList.remove('result-announcement');state.setAttribute('aria-live','off');intro.hidden=false;config.hidden=false;actions.hidden=false;content.hidden=false;setView('setup');drawStartActions()}
  function showResults(reason='submitted',focus=true,celebrate=false){
   stopTimer();for(const dialog of root.querySelectorAll('dialog[open]'))dialog.close();started=true;finished=true;submitReason=reason;intro.hidden=true;config.hidden=true;actions.hidden=true;content.hidden=true;body.replaceChildren();controls.replaceChildren();setView('results');
   if(celebrate)completedAt=Date.now();const s=resultMetrics(bank.items,selected,penalty);const archived=archiveTimed({finished:true,selected,deadline,penalty,completedAt});const saved=persist();const daily=celebrate&&typeof recordRoutine==='function'?recordRoutine(path,bank.items,selected,true):null;
@@ -204,7 +211,15 @@ function mountQuiz(md,path,content,render,route){
   drawReview();if(focus)focusHeading(h);
  }
  function finish(reason='submitted'){if(!started||finished)return;showResults(reason,true,true)}
- function tick(){if(!started||finished)return;const remain=Math.max(0,Math.ceil((deadline-Date.now())/1000));const text='Time remaining: '+Math.floor(remain/60)+':'+String(remain%60).padStart(2,'0')+' · '+Object.keys(selected).length+'/'+bank.items.length+' answered';if(state.textContent!==text)state.textContent=text;if(!remain)finish('expired')}
+ function tick(){
+  if(!started||finished)return;const clock=timedClock(deadline,durationMs);
+  if(!state.contains(clockRing)){state.replaceChildren(clockRing,clockInfo);state.classList.add('timed-status')}
+  if(clockDigits.textContent!==clock.text){clockDigits.textContent=clock.text;clockRing.setAttribute('aria-label','Time remaining '+clock.text)}
+  clockRing.style.setProperty('--timer-fill',clock.percent.toFixed(2)+'%');clockRing.dataset.urgency=clock.urgency;state.dataset.timerUrgency=clock.urgency;
+  const answered=Object.keys(selected).length+'/'+bank.items.length+' answered';if(clockAnswered.textContent!==answered)clockAnswered.textContent=answered;
+  clockWarning.hidden=clock.urgency==='normal';const warning=clock.urgency==='critical'?'Final minute':clock.urgency==='urgent'?'Final 5 minutes':'';if(clockWarning.textContent!==warning)clockWarning.textContent=warning;
+  if(!clock.seconds)finish('expired')
+ }
  function syncProgress(announce=false){const answered=Object.keys(selected).length;if(progress)progress.value=answered;if(announce&&milestone){const reached=Math.floor(4*answered/bank.items.length);if(reached>highestMilestone){highestMilestone=reached;milestone.textContent=reached>=4?'All questions answered. Review your selections before submitting.':reached>=2?'Good progress — '+answered+' questions answered.':'Nice start — keep going.';milestone.hidden=false;milestone.classList.remove('celebrate-once');void milestone.offsetWidth;milestone.classList.add('celebrate-once')}}if(palette){for(const b of palette.querySelectorAll('button[data-index]')){const i=Number(b.dataset.index),yes=!!selected[bank.items[i].id];b.classList.toggle('answered',yes);b.setAttribute('aria-label','Question '+(i+1)+(yes?', answered':', unanswered'));if(i===at)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')}}}
  function confirmSubmit(){const answered=Object.keys(selected).length,skipped=bank.items.length-answered;
   if(typeof HTMLDialogElement==='undefined'||typeof HTMLDialogElement.prototype.showModal!=='function'){if(confirm('Submit '+answered+' answered and '+skipped+' unanswered questions?'))finish();return}
@@ -214,17 +229,17 @@ function mountQuiz(md,path,content,render,route){
  function drawPractice(focus=false){
   state.setAttribute('aria-live','off');body.replaceChildren();controls.replaceChildren();state.classList.remove('result-announcement');if(!started||finished)return;persist();const q=bank.items[at];const meta=el('div',undefined,'question-meta'),h=el('h3','Question '+(at+1)+' / '+bank.items.length);meta.append(h,markButton(q));body.append(meta);
   progress=el('progress',undefined,'quiz-progress');progress.max=bank.items.length;progress.setAttribute('aria-label','Questions answered');body.append(progress);milestone=el('p',undefined,'practice-milestone');milestone.setAttribute('aria-live','polite');milestone.hidden=true;body.append(milestone);
-  const questionMap=el('details',undefined,'question-map');questionMap.append(el('summary','Question navigator'));palette=el('div',undefined,'question-palette');for(let i=0;i<bank.items.length;i++){const b=btn(String(i+1),()=>{at=i;drawPractice(true)});b.dataset.index=String(i);palette.append(b)}questionMap.append(palette);body.append(questionMap);syncProgress();
+  if(!questionMap){questionMap=el('details',undefined,'question-map');questionMap.append(el('summary','Question navigator'));palette=el('div',undefined,'question-palette');for(let i=0;i<bank.items.length;i++){const b=btn(String(i+1),()=>{at=i;drawPractice(true)});b.dataset.index=String(i);palette.append(b)}questionMap.append(palette)}body.append(questionMap);syncProgress();
   const stem=el('div',undefined,'question-stem');render(stem,q.stem+'\n\n'+q.extra,path);body.append(stem);
   const field=el('fieldset');field.append(el('legend','Select one answer'));
-  for(let i=0;i<4;i++){const letter='ABCD'[i],label=el('label',undefined,'quiz-option'),input=el('input');input.type='radio';input.name='quiz-choice';input.value=letter;input.checked=selected[q.id]===letter;input.onchange=()=>{selected[q.id]=letter;syncProgress(true);persist();tick()};const text=el('div');render(text,letter+'. '+q.options[i],path);label.append(input,text);field.append(label)}body.append(field);
-  const prev=btn('← Previous',()=>{at--;drawPractice(true)});prev.disabled=at===0;const next=btn('Next →',()=>{at++;drawPractice(true)},'primary-action');next.disabled=at===bank.items.length-1;const jump=el('select');jump.setAttribute('aria-label','Jump to question');bank.items.forEach((x,i)=>{const op=el('option',String(i+1)+(selected[x.id]?' ✓':''));op.value=String(i);op.selected=i===at;jump.append(op)});jump.onchange=()=>{at=Number(jump.value);drawPractice(true)};controls.append(prev,jump,next,btn('Clear answer',()=>{delete selected[q.id];drawPractice();tick()}),btn('Submit test',confirmSubmit,'primary-action'));
+  for(let i=0;i<4;i++){const letter='ABCD'[i],label=el('label',undefined,'quiz-option'),input=el('input');input.type='radio';input.name='quiz-choice';input.value=letter;input.checked=selected[q.id]===letter;input.onchange=()=>{selected[q.id]=letter;jump.options[at].textContent=String(at+1)+' ✓';syncProgress(true);persist();tick()};const text=el('div');render(text,letter+'. '+q.options[i],path);label.append(input,text);field.append(label)}body.append(field);
+  const prev=btn('← Previous',()=>{at--;drawPractice(true)});prev.disabled=at===0;const next=btn('Next →',()=>{at++;drawPractice(true)},'primary-action');next.disabled=at===bank.items.length-1;const jump=el('select');jump.setAttribute('aria-label','Jump to question');bank.items.forEach((x,i)=>{const op=el('option',String(i+1)+(selected[x.id]?' ✓':''));op.value=String(i);op.selected=i===at;jump.append(op)});jump.onchange=()=>{at=Number(jump.value);drawPractice(true)};controls.append(prev,jump,next,btn('Clear answer',()=>{delete selected[q.id];for(const input of field.querySelectorAll('input[type=radio]'))input.checked=false;jump.options[at].textContent=String(at+1);if(milestone){milestone.hidden=true;milestone.textContent='';milestone.classList.remove('celebrate-once')}syncProgress();persist();tick()}),btn('Submit test',confirmSubmit,'primary-action'));
   controls.append(btn('Save & exit',()=>{persist();showSetup();focusHeading(matchMedia('(max-width:600px)').matches?minutes:intro.querySelector('h2'))}));if(focus)focusHeading(h)
  }
  function begin(saved){
-  stopTimer();started=true;finished=false;intro.hidden=true;config.hidden=true;actions.hidden=true;content.hidden=true;setView('practice');
-  if(saved){({selected,finished,deadline,penalty,at}=saved);completedAt=Number.isFinite(saved.completedAt)?saved.completedAt:null;submitReason=saved.submitReason||'submitted';if(finished){showResults(submitReason);return}}
-  else{completedAt=null;selected={};at=0;penalty=neg.checked?1/3:0;deadline=Date.now()+Number(minutes.value)*60000;submitReason='submitted'}
+  stopTimer();questionMap=null;palette=null;started=true;finished=false;intro.hidden=true;config.hidden=true;actions.hidden=true;content.hidden=true;setView('practice');
+  if(saved){({selected,finished,deadline,penalty,at}=saved);durationMs=Number.isFinite(saved.durationMs)&&saved.durationMs>0?saved.durationMs:finished?0:Math.max(1,deadline-Date.now());completedAt=Number.isFinite(saved.completedAt)?saved.completedAt:null;submitReason=saved.submitReason||'submitted';if(finished){showResults(submitReason);return}}
+  else{completedAt=null;selected={};at=0;penalty=neg.checked?1/3:0;durationMs=Number(minutes.value)*60000;deadline=Date.now()+durationMs;submitReason='submitted'}
   highestMilestone=Math.floor(4*Object.keys(selected).length/bank.items.length);drawPractice(true);tick();if(!finished)timer=setInterval(tick,250)
  }
 
@@ -284,4 +299,4 @@ function mountQuiz(md,path,content,render,route){
  }
  drawStartActions();const saved=getSaved(),session=new URLSearchParams(location.search).get('session');if(session==='saved'){const stem=new URLSearchParams(location.search).get('question'),matches=bank.items.filter(q=>q.stem===stem);if(matches.length===1)startLearning('saved',matches);else{setView('setup');state.textContent='This saved question has changed or could not be found. Choose a practice mode or read the original notes.'}}else if(['quick','review','remaining','mistakes','weak'].includes(session)){startLearning(session)}else if(new URLSearchParams(location.search).get('view')==='results'){if(saved?.finished)begin(saved);else{setView('setup');state.textContent='No saved result is available for this question bank.'}}
 }
-if(typeof module!=='undefined')module.exports={parseBank,scoreBank,bankSignature,validateAttempt,resultMetrics,answerStatus,performanceFeedback,questionDifficulty,difficultyCounts,filterDifficulty,historyRow,saveHistoryRow,readHistoryRows,weakTopicRows,latestTopicOutcomes};
+if(typeof module!=='undefined')module.exports={parseBank,scoreBank,bankSignature,validateAttempt,timedClock,resultMetrics,answerStatus,performanceFeedback,questionDifficulty,difficultyCounts,filterDifficulty,historyRow,saveHistoryRow,readHistoryRows,weakTopicRows,latestTopicOutcomes};
