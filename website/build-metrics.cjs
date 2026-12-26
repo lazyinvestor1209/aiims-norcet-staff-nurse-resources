@@ -141,6 +141,8 @@ for(const [legacy,current] of Object.entries(historicalBankVersions)){
  assert.equal(previous.slots,active.slots);
  // The legacy cardiovascular compilation has 32 pre-existing unscoreable slots. Preserve its exact history while requiring a fully scoreable successor.
  if(legacy==='Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-02-120.md'){assert.equal(previous.scoreable,88);assert.equal(active.scoreable,120)}
+ // Respiratory Mock 01 has 18 pre-existing unscoreable legacy slots; keep the historical parser count and require 120 scoreable successor items.
+ else if(legacy==='Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-01-120.md'){assert.equal(previous.scoreable,102);assert.equal(active.scoreable,120)}
  else assert.equal(previous.scoreable,active.scoreable);
  assert.notEqual(previous.signature,active.signature);
  assert.equal(previous.questionKeys.filter(k=>active.questionKeys.includes(k)).length,historicalBankExpectedOverlap[legacy],'Expected preserved objective count: '+legacy);
