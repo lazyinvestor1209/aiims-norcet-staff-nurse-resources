@@ -2,7 +2,7 @@
 
 Original-exclusive NORCET and India-wide staff nurse practice. Not official previous-year questions. 48 Easy, 48 Medium, 24 Difficult. Six mixed blocks of 20. Suggested timing 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Attempt before opening answers. Clinical practice follows local protocols, prescribing clinicians and the treating team.
 
-[Chapter](../README.md) · [Mock index](Neurological-System-Mock-Test-Plan.md) · [Question-level evidence](../../../Drafts/Neurological-System/Mock02-20261226/Evidence-and-Selection-Register.md)
+[Chapter](../README.md) · [Mock index](Neurological-System-Mock-Test-Plan.md) · [Question-level evidence](../../../Evidence/Neurological-System/Mock02-20261226/Evidence-and-Selection-Register.md)
 
 ## Block 1
 

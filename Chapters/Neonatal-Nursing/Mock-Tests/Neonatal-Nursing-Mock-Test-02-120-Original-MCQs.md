@@ -2,7 +2,7 @@
 
 Original-exclusive chapter practice, not an official examination or recalled paper. 48 Easy, 48 Medium and 24 Difficult. Suggested time 135 minutes; +1 correct, −1/3 incorrect, 0 skipped. All questions, four-option reasons and exam clues use plain English. The clinical recommendations are tied to their named guidelines and populations. Try all questions before revealing the answers.
 
-[Mock 01](Neonatal-Nursing-Mock-Test-01-120-Original-MCQs.md) and learner attempts remain unchanged. [Evidence and selection register](../../../Drafts/Neonatal-Nursing/Mock02-20261225/Evidence-and-Selection-Register.md). Exact coaching-item playback has not been independently verified.
+[Mock 01](Neonatal-Nursing-Mock-Test-01-120-Original-MCQs.md) and learner attempts remain unchanged. [Evidence and selection register](../../../Evidence/Neonatal-Nursing/Mock02-20261225/Evidence-and-Selection-Register.md). Exact coaching-item playback has not been independently verified.
 
 ### Q001. At which postmenstrual age does the 2019 Jensen evidence-based bronchopulmonary dysplasia classification assess the type of ongoing respiratory support in very preterm infants?
 **Question ID:** NEO-M02-001

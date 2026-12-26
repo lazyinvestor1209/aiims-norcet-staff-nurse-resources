@@ -2,7 +2,7 @@
 
 Chapter-only original nursing practice, not an official examination or recalled paper. 48 Easy, 48 Medium, 24 Difficult. Try all 120 first; reveal answers afterward. Suggested 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Questions, explanations and distractor reasons use plain English.
 
-This is a new active replacement for [the historical Mock 03 revision compilation](Respiratory-System-Mock-03-120.md). The old file, question order, attempt identity and saved responses remain preserved. [Evidence and selection register](../../../Drafts/Respiratory-System/Mock03-v2-20261225/Evidence-and-Selection-Register.md). Clinical sources are linked per question. References are not verified official examination claims.
+This is a new active replacement for [the historical Mock 03 revision compilation](Respiratory-System-Mock-03-120.md). The old file, question order, attempt identity and saved responses remain preserved. [Evidence and selection register](../../../Evidence/Respiratory-System/Mock03-v2-20261225/Evidence-and-Selection-Register.md). Clinical sources are linked per question. References are not verified official examination claims.
 
 ### Q001. An adult with newly diagnosed non-cystic-fibrosis bronchiectasis is being investigated for an underlying antibody deficiency. Which blood test set is recommended by ERS 2025?
 **Question ID:** RSP-M03-V2-001
