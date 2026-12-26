@@ -8,7 +8,7 @@ Study expansion in progress; four original starter questions remain included in 
 
 - **Concepts and topic coverage** — [Topic map](Concepts/Hepatobiliary-and-Pancreatic-System-Topic-Coverage-Map.md)
 - **Topic-wise original questions** — [4 starter MCQs](MCQs/Hepatobiliary-and-Pancreatic-System-Topic-Wise-Starter-MCQs.md)
-- **Chapter-only mocks** — [Mock 01](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-Test-01-120-Original-MCQs.md) · [Mock 02 (120 original-exclusive questions, plain English)](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-02-120-Questions.md) · [Mock plan](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-Test-Plan.md)
+- **Chapter-only mocks** — [Mock 01](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-Test-01-120-Original-MCQs.md) · [Mock 02 (120 original-exclusive questions, plain English)](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-02-120-Questions.md) · [Mock 03 (120 original questions)](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-Test-03-120-Original-MCQs.md) · [Mock plan](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-Test-Plan.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Hepatobiliary-and-Pancreatic-System-Past-Paper-Research-Register.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)

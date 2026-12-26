@@ -15,11 +15,11 @@
 - **C.** Uncontrolled diabetes mellitus with glycosuria
 - **D.** Excessive water intake
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Severe oliguric acute kidney injury**
 
-Oliguric AKI mein urine output kam hota hai. DI water loss, glycosuria osmotic diuresis aur excess water intake dilute urine increase kar sakte hain. Original reported EXCEPT concept ko clearly word kiya gaya hai.
+In oliguric acute kidney injury, urine output is reduced. Diabetes insipidus causes water loss, glycosuria can cause osmotic diuresis, and excessive water intake can increase dilute urine. The reported 'EXCEPT' concept has been worded clearly.
 
 </details>
 
@@ -34,11 +34,11 @@ Oliguric AKI mein urine output kam hota hai. DI water loss, glycosuria osmotic d
 - **C.** Pituitary gland
 - **D.** Parietal lobe
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Parietal lobe**
 
-Parietal networks body aur surrounding space ki sensory information integrate karti hain. Occipital lobe visual processing mein role rakhta hai, medulla autonomic reflexes mein aur pituitary hormones mein.
+Parietal networks integrate sensory information about the body and surrounding space. The occipital lobe supports visual processing, the medulla controls autonomic reflexes, and the pituitary gland produces or releases hormones.
 
 </details>
 
@@ -53,11 +53,11 @@ Parietal networks body aur surrounding space ki sensory information integrate ka
 - **C.** Diastolic filling time and stroke volume may fall
 - **D.** Ventricular filling becomes unlimited
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Diastolic filling time and stroke volume may fall**
 
-Bahut fast rate par diastole short ho sakti hai. Ventricles less fill hoti hain aur stroke volume gir sakta hai. Filling unlimited nahi hoti, venous return necessarily stop nahi hoti aur myocardial oxygen demand often badhti hai.
+At a very fast heart rate, diastole may become shorter. Less ventricular filling can reduce stroke volume. Filling is not unlimited, venous return does not necessarily stop, and myocardial oxygen demand often increases.
 
 </details>
 
@@ -72,11 +72,11 @@ Bahut fast rate par diastole short ho sakti hai. Ventricles less fill hoti hain 
 - **C.** Pronation
 - **D.** Dorsiflexion
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Opposition**
 
-Opposition thumb ki combined movement hai jo finger pad ke against pinch possible banati hai. Pronation forearm rotation hai. Dorsiflexion ankle movement aur eversion sole outward turning hai.
+Opposition is a combined movement of the thumb that permits pinching against a finger pad. Pronation rotates the forearm. Dorsiflexion moves the foot at the ankle, and eversion turns the sole outward.
 
 </details>
 
@@ -91,11 +91,11 @@ Opposition thumb ki combined movement hai jo finger pad ke against pinch possibl
 - **C.** AV bundle
 - **D.** Purkinje fibers
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Sinoatrial node**
 
-SA node spontaneous impulses generate karti hai. AV bundle aur Purkinje network ventricular conduction mein help karte hain. Papillary muscles valves support karti hain, pacemaker nahi hain.
+The sinoatrial node generates spontaneous impulses. The atrioventricular bundle and Purkinje network help conduct impulses through the ventricles. Papillary muscles support the valves and are not pacemakers.
 
 </details>
 
@@ -110,11 +110,11 @@ SA node spontaneous impulses generate karti hai. AV bundle aur Purkinje network 
 - **C.** 500 mL/min/1.73 m²
 - **D.** 1.25 mL/min/1.73 m²
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 125 mL/min/1.73 m²**
 
-Healthy young adult ka textbook GFR around 120–125 mL/min/1.73 m² ho sakta hai. Age, body size aur clinical condition se actual value vary karti hai. 12.5 aur 1.25 markedly low hain, 500 typical GFR se bahut high hai.
+The textbook GFR for a healthy young adult may be about 120–125 mL/min/1.73 m². Actual values vary with age, body size and clinical condition. Values of 12.5 and 1.25 are markedly low, while 500 is far above a typical GFR.
 
 </details>
 
@@ -129,11 +129,11 @@ Healthy young adult ka textbook GFR around 120–125 mL/min/1.73 m² ho sakta ha
 - **C.** Pituitary stalk
 - **D.** Pons
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Pons**
 
-Pontine micturition center bladder aur outlet ko coordinate karta hai. Basic spinal reflex S2–S4 mein integrate hota hai, isliye original broad wording ko clarify kiya hai. Occipital cortex vision, vermis balance aur pituitary stalk hormones se related hain.
+The pontine micturition center coordinates the bladder and its outlet. The basic spinal reflex is integrated in S2–S4, so the original broad wording has been clarified. The occipital cortex relates to vision, the vermis to balance, and the pituitary stalk to hormonal regulation.
 
 </details>
 
