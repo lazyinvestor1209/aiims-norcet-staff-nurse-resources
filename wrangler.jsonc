@@ -1,7 +1,7 @@
 {
   "name": "aiims-norcet-staff-nurse-resources",
   "compatibility_date": "2026-12-26",
-  "workers_dev": false,
+  "workers_dev": true,
   "preview_urls": true,
   "build": {
     "command": "python3 deployment/cloudflare/build.py"

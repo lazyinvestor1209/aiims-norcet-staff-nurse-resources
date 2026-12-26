@@ -38,7 +38,7 @@ def wait_until_ready():
 
 def main():
     config = json.loads((ROOT / "wrangler.jsonc").read_text())
-    assert config["workers_dev"] is False and config["preview_urls"] is True
+    assert config["workers_dev"] is True and config["preview_urls"] is True
     assert not {"route", "routes", "main", "account_id", "vars", "triggers"}.intersection(config)
     assert config["assets"]["directory"] == "./deployment/cloudflare/public"
     wait_until_ready()
