@@ -515,14 +515,25 @@ try:
         page.locator(".studio-rail-toggle").click()
         expect(page.locator("body")).to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
         assert page.locator(".studio-nav").bounding_box()["width"] <= 80
+        page.reload()
+        expect(page.locator("body")).to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
+        assert page.locator(".studio-nav").bounding_box()["width"] <= 80
         page.locator(".studio-rail-toggle").click()
         expect(page.locator("body")).not_to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
         page.locator(".studio-find").click()
         expect(page.locator(".studio-search-dialog")).to_be_visible()
         page.locator(".studio-search-box input").fill("respiratory")
+        expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FREADME.md']")).to_be_visible()
+        expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FMCQs%2F']")).to_be_visible()
         expect(page.locator(".studio-search-results a").last).to_have_attribute("href","./?library=1&q=respiratory")
         page.keyboard.press("Escape")
         expect(page.locator(".studio-search-dialog")).to_be_hidden()
+        expect(page.locator(".studio-find")).to_be_focused()
+        page.locator(".hero-library").focus()
+        page.keyboard.press("Control+k")
+        expect(page.locator(".studio-search-dialog")).to_be_visible()
+        page.keyboard.press("Escape")
+        expect(page.locator(".hero-library")).to_be_focused()
 
         # V11.2: actual computed layout, keyboard focus and daily milestone grid.
         expect(page.locator("#home #library-overview")).to_have_count(0)
