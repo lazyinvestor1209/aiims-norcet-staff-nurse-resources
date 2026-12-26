@@ -27,6 +27,9 @@ const {mockSummary,mockCountText,inventoryLabelParts,progressTagInfo}=require('.
 assert.deepEqual(mockSummary(data,data.chapters[0].records),{tests:1,questions:120,drafts:1,draftQuestions:10,otherQuestions:0});
 assert.equal(mockCountText(mockSummary(data,data.chapters[0].records)),'1 mock test · 120 questions');
 assert.deepEqual(inventoryLabelParts('Chapters/X/Mock-Tests/',data).map(x=>x.text),['1 mock test · 120 questions']);
+const miniPath='Chapters/X/MCQs/Mini-Mock.md',miniData={...data,resources:{...data.resources,[miniPath]:{type:'Mock test'}},chapters:[{...data.chapters[0],records:[...data.chapters[0].records,{path:miniPath,category:'mock',slots:20}]}]};
+assert.deepEqual(inventoryLabelParts('Chapters/X/MCQs/',miniData).filter(x=>x.text.includes('mock')).map(x=>x.text),['1 mini mock · 20 questions']);
+assert.deepEqual(inventoryLabelParts('Chapters/X/Mock-Tests/',miniData).map(x=>x.text),['1 mock test · 120 questions']);
 assert.equal(mockCountText(mockSummary(data,[])),'0 mock tests · 0 questions');
 assert.deepEqual(progressTagInfo({done:false,checked:1}),['In progress','active']);
 assert.deepEqual(progressTagInfo({done:true}),['Completed','done']);
