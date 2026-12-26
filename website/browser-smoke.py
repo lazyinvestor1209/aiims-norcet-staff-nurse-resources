@@ -1215,6 +1215,12 @@ try:
         for folder in ("MCQs","Mock-Tests"):
             page.goto(base + "?" + urlencode({"doc":"Chapters/Anatomy-and-Physiology/"+folder+"/"}))
             ready(page)
+            if folder=="MCQs":
+                collection=page.locator("#unified-mcq")
+                expect(collection.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible()
+                assert collection.locator(".unified-pyq-card").count()<=12
+                expect(collection.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
+                collection.locator(".unified-mcq-resources > summary").click()
             expect(page.locator(".file-card").first).to_be_visible()
             assert page.locator(".reader-head").bounding_box()["height"]<265
             assert page.locator("#resource-subtitle").evaluate("e=>!e.textContent.includes('Resource collection')")
