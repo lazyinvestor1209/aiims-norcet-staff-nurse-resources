@@ -25,7 +25,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 - [Original questions](../MCQs/Nursing-Research-and-Statistics-Topic-Wise-Starter-MCQs.md)
 
 ## Question-level evidence added
-[1 source-linked reported questions with English options and legacy bilingual explanations](Nursing-Research-and-Statistics-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
+[1 source-linked reported questions with English options and plain-English explanations](Nursing-Research-and-Statistics-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
 
 ## Official Kerala PSC 038/2021 reference — non-scored
 
@@ -74,3 +74,8 @@ Coaching search: Nursing Wallah by PW, Utkarsh, NPrep, Adda247 and Vijay Educati
 ## DSSSB Nursing Officer, 27 August 2019 Shift 3
 
 [Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-27-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_27th_august_2019_s3.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-27-S3-Dec26-Evidence.md).
+
+
+## DSSSB Nursing Officer, 28 August 2019 Shift 2
+
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S2-Source-Based-Practice.md). Official index item 62 direct paper cover (Shift 2) and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s2_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S2-Dec26-Evidence.md).
