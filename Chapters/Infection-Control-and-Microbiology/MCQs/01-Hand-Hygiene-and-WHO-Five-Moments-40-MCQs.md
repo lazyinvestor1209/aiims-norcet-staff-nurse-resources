@@ -27,13 +27,13 @@ Supplementary examination and skills practice. All 40 original MCQs remain uncha
 - **C.** Wear gloves over the unclean hands
 - **D.** Clean hands only at the end of rounds
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Perform hand hygiene**
 
-Pehle patient ke skin se germs nurse ke hands par aa sakte hain. Doosre patient ko touch karne se pehle hands clean karne se transfer ka risk kam hota hai.
+Germs can spread from the first patient's skin to the nurse's hands. Cleaning hands before touching the next patient reduces transfer.
 
-**Baaki options kyun sahi nahi hain?** Equipment cleaning bhi zaroori ho sakti hai, lekin hand hygiene replace nahi hoti. Gloves aur end-of-round cleaning immediate transfer nahi rokti.
+**Why are the other options incorrect?** Equipment cleaning matters but does not replace hand hygiene. Gloves and end-of-round cleaning do not prevent immediate transfer.
 
 </details>
 
@@ -46,13 +46,13 @@ Pehle patient ke skin se germs nurse ke hands par aa sakte hain. Doosre patient 
 - **C.** No new moment because the patient is unchanged
 - **D.** Before a clean or aseptic procedure
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Before a clean or aseptic procedure**
 
-Bed rail touch karne se hands dobara contaminate ho sakte hain. IV connector access se pehle clean hands chahiye taaki germs bloodstream mein na jaayein.
+Touching the bed rail can contaminate hands again. Clean hands before accessing the IV connector to reduce entry of germs into the bloodstream.
 
-**Baaki options kyun sahi nahi hain?** Same patient hone par bhi clean task ke pehle hygiene required hai. Body fluid exposure hua nahi hai.
+**Why are the other options incorrect?** The clean task requires hand hygiene even for the same patient. No body fluid exposure occurred.
 
 </details>
 
@@ -65,13 +65,13 @@ Bed rail touch karne se hands dobara contaminate ho sakte hain. IV connector acc
 - **C.** After touching patient surroundings
 - **D.** Before touching a patient only
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. After touching patient surroundings**
 
-Patient ke aas-paas ka furniture germs carry kar sakta hai. Sirf bedside table touch karne ke baad bhi patient zone chhodte waqt hands clean karne hain.
+Furniture near a patient may carry germs. Clean hands when leaving the patient zone even if you touched only the bedside table.
 
-**Baaki options kyun sahi nahi hain?** Patient touch ya body fluid exposure describe nahi hua. Aseptic procedure bhi nahi hua.
+**Why are the other options incorrect?** No patient touch, body fluid exposure or aseptic procedure is described.
 
 </details>
 
@@ -84,13 +84,13 @@ Patient ke aas-paas ka furniture germs carry kar sakta hai. Sirf bedside table t
 - **C.** Continue with the same gloves because it is the same patient
 - **D.** Put a second pair over the soiled gloves
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Remove gloves, perform hand hygiene and use fresh appropriate gloves**
 
-Perineal area ke germs mouth tak transfer ho sakte hain. Nurse dirty gloves remove karke hands clean karti hai aur oral care ke liye suitable fresh gloves use karti hai.
+Germs from the perineal area can spread to the mouth. Remove dirty gloves, clean hands and use suitable fresh gloves for oral care.
 
-**Baaki options kyun sahi nahi hain?** Same patient mein dirty-to-clean transfer possible hai. Double gloving ya glove removal alone hand hygiene replace nahi karta.
+**Why are the other options incorrect?** Dirty-to-clean transfer can occur in the same patient. Double gloving or glove removal alone does not replace hand hygiene.
 
 </details>
 
@@ -103,13 +103,13 @@ Perineal area ke germs mouth tak transfer ho sakte hain. Nurse dirty gloves remo
 - **C.** Hands not visibly soiled before measuring BP
 - **D.** Routine hand hygiene before a clean contact
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Hands visibly contaminated with blood**
 
-Visible blood aur dirt ko physically remove karna hota hai. Soap aur water se hands wash karne chahiye.
+Visible blood and dirt need physical removal. Wash hands with soap and water.
 
-**Baaki options kyun sahi nahi hain?** Baaki situations mein alcohol rub generally suitable ho sakta hai, unless specific infection or local policy requires washing.
+**Why are the other options incorrect?** Alcohol rub is generally suitable in the other situations unless specific infection or local policy requires washing.
 
 </details>
 
@@ -122,13 +122,13 @@ Visible blood aur dirt ko physically remove karna hota hai. Soap aur water se ha
 - **C.** Double gloves remove the need for hand cleaning
 - **D.** Only wash hands before entering the room
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Soap-and-water washing following outbreak guidance, alongside gloves and environmental measures**
 
-C. difficile spores alcohol se reliably destroy nahi hote. Outbreak mein soap-water washing spores remove karne mein help karti hai. Gloves aur sporicidal environmental cleaning bhi important hain.
+Alcohol does not reliably destroy C. difficile spores. During an outbreak, washing with soap and water helps remove spores. Gloves and sporicidal environmental cleaning are also important.
 
-**Baaki options kyun sahi nahi hain?** Alcohol alone spores eliminate nahi karta. Gloves hand hygiene replace nahi karte. Patient contact ke baad bhi cleaning chahiye.
+**Why are the other options incorrect?** Alcohol alone does not eliminate spores. Gloves do not replace hand hygiene, which is needed after patient contact.
 
 </details>
 
@@ -141,13 +141,13 @@ C. difficile spores alcohol se reliably destroy nahi hote. Outbreak mein soap-wa
 - **C.** 90–120 seconds
 - **D.** 20–30 seconds
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 20–30 seconds**
 
-WHO technique mein alcohol rub ko sab hand surfaces par spread karke dry hone tak rub karte hain. Entire procedure normally 20–30 seconds ka hota hai.
+The WHO technique spreads alcohol rub over all hand surfaces and rubs until dry. The entire procedure normally takes 20–30 seconds.
 
-**Baaki options kyun sahi nahi hain?** 5–10 seconds inadequate ho sakte hain. 40–60 seconds WHO soap-water procedure ke liye taught duration hai. 90–120 routine rub standard nahi hai.
+**Why are the other options incorrect?** 5–10 seconds may be inadequate. 40–60 seconds is the WHO soap-and-water procedure; 90–120 seconds is not standard routine rub duration.
 
 </details>
 
@@ -160,13 +160,13 @@ WHO technique mein alcohol rub ko sab hand surfaces par spread karke dry hone ta
 - **C.** 40–60 seconds
 - **D.** 10–15 seconds
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 40–60 seconds**
 
-WHO routine clinical handwashing mein wetting, lathering, rinsing aur drying mila kar 40–60 seconds ka procedure sikhata hai.
+The WHO routine clinical handwashing technique takes 40–60 seconds, including wetting, lathering, rinsing and drying.
 
-**Baaki options kyun sahi nahi hain?** 20–30 seconds hand rub ka typical duration hai. 10–15 complete wash ke liye short hai. 3–5 minutes routine wash nahi hai.
+**Why are the other options incorrect?** 20–30 seconds is typical for hand rub. 10–15 seconds is short for complete washing, and 3–5 minutes is not routine washing.
 
 </details>
 
@@ -179,13 +179,13 @@ WHO routine clinical handwashing mein wetting, lathering, rinsing aur drying mil
 - **C.** Rub all surfaces until the product dries before donning gloves
 - **D.** Wipe off the rub immediately with a towel
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Rub all surfaces until the product dries before donning gloves**
 
-Alcohol product ko hands ke sab surfaces par enough contact time milna chahiye. Gloves pehenne se pehle hands dry hone chahiye.
+The alcohol product needs sufficient contact time over all hand surfaces. Hands should be dry before wearing gloves.
 
-**Baaki options kyun sahi nahi hain?** Wiping, rinsing ya insufficient volume effective contact reduce kar sakte hain.
+**Why are the other options incorrect?** Wiping, rinsing or using insufficient volume can reduce effective contact.
 
 </details>
 
@@ -198,13 +198,13 @@ Alcohol product ko hands ke sab surfaces par enough contact time milna chahiye. 
 - **C.** Only the center of each palm
 - **D.** Forearm muscle belly only
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Thumbs, fingertips and interdigital spaces**
 
-Palm-to-palm rubbing se thumbs, finger tips aur fingers ke beech ke spaces miss ho sakte hain. In areas ko separately rub karna chahiye.
+Rubbing palms together can miss thumbs, fingertips and spaces between fingers. Rub these areas separately.
 
-**Baaki options kyun sahi nahi hain?** Palm already contact mein hoti hai. Forearm aur elbow routine hand hygiene ke main missed hand surfaces nahi hain.
+**Why are the other options incorrect?** Palms are already in contact. Forearms and elbows are not the main missed hand surfaces during routine hand hygiene.
 
 </details>
 
@@ -217,13 +217,13 @@ Palm-to-palm rubbing se thumbs, finger tips aur fingers ke beech ke spaces miss 
 - **C.** Only community-acquired infection before admission
 - **D.** No increased risk because after-contact compliance is high
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Introducing organisms into a vulnerable patient site**
 
-Aseptic procedure mein catheter ya wound jaise vulnerable sites par germs introduce ho sakte hain. Before-task hand hygiene directly patient ko protect karti hai.
+Germs may enter vulnerable sites such as catheters or wounds during aseptic tasks. Hand hygiene before the task protects the patient directly.
 
-**Baaki options kyun sahi nahi hain?** After-contact cleaning important hai lekin missed preprocedure moment compensate nahi karti. Risk hospital care se related hai.
+**Why are the other options incorrect?** Cleaning after contact matters but does not make up for a missed preprocedure moment. The risk relates to hospital care.
 
 </details>
 
@@ -236,13 +236,13 @@ Aseptic procedure mein catheter ya wound jaise vulnerable sites par germs introd
 - **C.** They remove the need to change gloves between tasks
 - **D.** They reduce exposure but do not replace hand hygiene
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. They reduce exposure but do not replace hand hygiene**
 
-Gloves barrier ki tarah protect karti hain, lekin tiny defects ya removal ke waqt contamination possible hai. Hands clean karne aur indicated glove change ki need rehti hai.
+Gloves are a barrier, but contamination may occur through tiny defects or during removal. Clean hands and change gloves when indicated.
 
-**Baaki options kyun sahi nahi hain?** Gloves hands sterile nahi banati. Routine reuse aur dirty-to-clean transfer unsafe hain.
+**Why are the other options incorrect?** Gloves do not make hands sterile. Routine reuse and dirty-to-clean transfer are unsafe.
 
 </details>
 
@@ -255,13 +255,13 @@ Gloves barrier ki tarah protect karti hain, lekin tiny defects ya removal ke waq
 - **C.** Wipe the drug label instead of cleaning hands
 - **D.** Clean hands immediately before preparation and maintain aseptic technique
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Clean hands immediately before preparation and maintain aseptic technique**
 
-Computer keyboard se hands contaminate ho sakte hain. Injection preparation se pehle hand hygiene aur aseptic handling drug contamination risk reduce karti hai.
+A computer keyboard can contaminate hands. Hand hygiene and aseptic handling before preparing injections reduce the risk of drug contamination.
 
-**Baaki options kyun sahi nahi hain?** Administration tak wait karna preparation ko unsafe bana sakta hai. Gloves aur label cleaning hand hygiene replace nahi karte.
+**Why are the other options incorrect?** Waiting until administration can make preparation unsafe. Gloves and cleaning labels do not replace hand hygiene.
 
 </details>
 
@@ -274,13 +274,13 @@ Computer keyboard se hands contaminate ho sakte hain. Injection preparation se p
 - **C.** Transient flora
 - **D.** Permanent intestinal flora only
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Transient flora**
 
-Transient flora temporary organisms hote hain jo contact se hands par aate hain. Routine hand hygiene inke transfer ko reduce karti hai.
+Transient flora are temporary organisms acquired on hands through contact. Routine hand hygiene reduces their transfer.
 
-**Baaki options kyun sahi nahi hain?** Resident flora relatively stable skin organisms hain. Intestinal aur intracellular flora hand contamination ki usual classification nahi hain.
+**Why are the other options incorrect?** Resident flora are relatively stable skin organisms. Intestinal and intracellular flora are not the usual classifications for hand contamination.
 
 </details>
 
@@ -293,13 +293,13 @@ Transient flora temporary organisms hote hain jo contact se hands par aate hain.
 - **C.** It sterilizes all deeper living tissues permanently
 - **D.** It is needed only after surgery
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. It aims to reduce transient and resident hand flora and suppress regrowth during the operation**
 
-Surgery mein prolonged glove use aur possible microperforation ke dauran hand organisms ka risk reduce karna hota hai. Surgical preparation resident flora ko bhi reduce karti hai.
+Surgical preparation reduces risk from hand organisms during prolonged glove use and possible tiny perforations. It also reduces resident flora.
 
-**Baaki options kyun sahi nahi hain?** Living hands permanently sterile nahi hote. Preparation surgery se pehle hoti hai. Sterile gloves still required hain.
+**Why are the other options incorrect?** Living hands cannot become permanently sterile. Preparation is done before surgery; sterile gloves are still required.
 
 </details>
 
@@ -312,13 +312,13 @@ Surgery mein prolonged glove use aur possible microperforation ke dauran hand or
 - **C.** Cover visibly dirty nails with gloves only
 - **D.** Use chipped nail coatings as a protective barrier
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Keep natural nails short and follow artificial-nail restrictions**
 
-Long ya artificial nails ke neeche organisms accumulate ho sakte hain. Short nails aur facility policy cleaning effective rakhne mein help karti hain.
+Organisms can accumulate under long or artificial nails. Short nails and facility policy help keep cleaning effective.
 
-**Baaki options kyun sahi nahi hain?** Gloves dirty nails ko clean nahi karti. Chipped coating protective barrier nahi hai. High-risk care mein artificial nails avoid kiye jaate hain.
+**Why are the other options incorrect?** Gloves do not clean dirty nails. Chipped coating is not a protective barrier. Artificial nails are avoided in high-risk care.
 
 </details>
 
@@ -331,13 +331,13 @@ Long ya artificial nails ke neeche organisms accumulate ho sakte hain. Short nai
 - **C.** Use a stronger disinfectant repeatedly
 - **D.** Wear the same gloves continuously throughout the shift
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Report the problem and use approved skin-compatible products and moisturizers while maintaining required hygiene**
 
-Damaged skin discomfort aur compliance problem create kar sakti hai. Occupational health aur approved moisturizing products se skin protect karke safe hand hygiene maintain ki ja sakti hai.
+Damaged skin can cause discomfort and reduce compliance. Occupational health and approved moisturizing products help protect skin while maintaining safe hand hygiene.
 
-**Baaki options kyun sahi nahi hain?** Hygiene stop karna transmission risk badhata hai. Strong chemicals aur continuous same gloves damage ya contamination badha sakte hain.
+**Why are the other options incorrect?** Stopping hygiene increases transmission risk. Strong chemicals and continuous use of the same gloves may worsen damage or contamination.
 
 </details>
 
@@ -350,13 +350,13 @@ Damaged skin discomfort aur compliance problem create kar sakti hai. Occupationa
 - **C.** Only inside locked storage
 - **D.** At or near the point of care as safely appropriate
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. At or near the point of care as safely appropriate**
 
-Point-of-care dispenser nurse ko required moment par quickly hands clean karne deta hai. Placement fire aur patient safety rules ke according hoti hai.
+A point-of-care dispenser lets the nurse quickly clean hands at the required moment. Placement follows fire and patient safety rules.
 
-**Baaki options kyun sahi nahi hain?** Distant ya locked supply access reduce karti hai aur missed hygiene moments badha sakti hai.
+**Why are the other options incorrect?** Distant or locked supplies reduce access and may increase missed hygiene moments.
 
 </details>
 
@@ -369,13 +369,13 @@ Point-of-care dispenser nurse ko required moment par quickly hands clean karne d
 - **C.** Follow the approved refill or replacement process and product instructions
 - **D.** Top up without cleaning or checking compatibility
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Follow the approved refill or replacement process and product instructions**
 
-Improper refilling se contamination aur product concentration change ho sakti hai. Nurse manufacturer aur infection-control policy follow karti hai.
+Improper refilling can cause contamination or alter the concentration of the product. Follow manufacturer and infection control policies.
 
-**Baaki options kyun sahi nahi hain?** Unverified mixing, dilution aur topping up efficacy aur safety compromise kar sakte hain.
+**Why are the other options incorrect?** Unverified mixing, dilution and topping up may compromise effectiveness and safety.
 
 </details>
 
@@ -388,13 +388,13 @@ Improper refilling se contamination aur product concentration change ho sakti ha
 - **C.** Alcohol rub physically rinses away all dirt
 - **D.** Soap and water are never needed in hospitals
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Washing physically removes soil with water, while rub reduces susceptible organisms on hands**
 
-Soap-water visible soil remove karta hai. Alcohol rub clean-looking hands par susceptible germs ko reduce karne mein useful hai.
+Soap and water removes visible soil. Alcohol rub helps reduce susceptible organisms on visibly clean hands.
 
-**Baaki options kyun sahi nahi hain?** Rub dirt rinse nahi karta. Soap-water indicated cases mein needed hai. Neither method makes hands completely sterile.
+**Why are the other options incorrect?** Rub does not rinse away dirt. Soap and water is needed when indicated. Neither method makes hands completely sterile.
 
 </details>
 
@@ -407,13 +407,13 @@ Soap-water visible soil remove karta hai. Alcohol rub clean-looking hands par su
 - **C.** Close the contaminated tap with bare freshly washed fingers
 - **D.** Dry hands on a shared damp cloth
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Use the approved hands-free method or a clean disposable towel to close the tap**
 
-Tap handles contaminated ho sakte hain. Clean towel ya hands-free control se freshly washed hands ko recontamination se protect kar sakte hain.
+Tap handles may be contaminated. A clean towel or hands-free control can protect freshly washed hands from contamination.
 
-**Baaki options kyun sahi nahi hain?** Bare tap contact, shared damp cloth aur basin touch germs dobara transfer kar sakte hain.
+**Why are the other options incorrect?** Bare tap contact, shared damp cloths and touching the basin may transfer germs back to hands.
 
 </details>
 
@@ -426,13 +426,13 @@ Tap handles contaminated ho sakte hain. Clean towel ya hands-free control se fre
 - **C.** Drying is required only after surgery
 - **D.** Wet hands prevent all microbial transfer
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Wet hands can transfer microorganisms more readily and may irritate skin under gloves**
 
-Moist hands se contact transfer easier ho sakta hai. Suitable drying comfort aur skin barrier support karti hai.
+Germs may transfer more easily through contact with moist hands. Suitable drying supports comfort and the skin barrier.
 
-**Baaki options kyun sahi nahi hain?** Wetness sterility nahi deti. Routine washing ke baad bhi drying required hai.
+**Why are the other options incorrect?** Wetness does not establish sterility. Drying is needed after routine washing.
 
 </details>
 
@@ -445,13 +445,13 @@ Moist hands se contact transfer easier ho sakta hai. Suitable drying comfort aur
 - **C.** Proceed if the phone screen looks clean
 - **D.** Repeat hand hygiene before donning sterile gloves
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Repeat hand hygiene before donning sterile gloves**
 
-Phone contaminated ho sakta hai. Sterile gloves pehenne se pehle hands clean karna glove handling aur patient safety support karta hai.
+A phone may be contaminated. Cleaning hands before putting on sterile gloves supports safe handling and patient safety.
 
-**Baaki options kyun sahi nahi hain?** Ownership ya clean appearance sterility prove nahi karte. Glove surface wipe aseptic donning replace nahi karta.
+**Why are the other options incorrect?** Ownership or clean appearance does not prove sterility. Wiping the glove surface does not replace aseptic donning.
 
 </details>
 
@@ -464,13 +464,13 @@ Phone contaminated ho sakta hai. Sterile gloves pehenne se pehle hands clean kar
 - **C.** An indicated moment when hand hygiene should be performed
 - **D.** Every second that a nurse is inside a hospital
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. An indicated moment when hand hygiene should be performed**
 
-Opportunity woh situation hai jahan guideline ke according hand hygiene karni chahiye. Observer performed actions ko opportunities ke against compare karta hai.
+An opportunity is a situation in which hand hygiene is required by the guideline. The observer compares actions performed against opportunities.
 
-**Baaki options kyun sahi nahi hain?** Hospital presence, sink count aur infection events compliance denominator nahi hain.
+**Why are the other options incorrect?** Hospital presence, number of sinks and infection events are not the compliance denominator.
 
 </details>
 
@@ -483,13 +483,13 @@ Opportunity woh situation hai jahan guideline ke according hand hygiene karni ch
 - **C.** 80%
 - **D.** 72%
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 80%**
 
-Compliance = completed actions divided by opportunities x 100. 72/90 x 100 = 80%.
+Compliance = completed actions divided by opportunities × 100. 72/90 × 100 = 80%.
 
-**Baaki options kyun sahi nahi hain?** 72 actions ka count hai. 90 opportunities hain. 125% denominator reverse karne se milta hai.
+**Why are the other options incorrect?** 72 is the number of actions and 90 is the number of opportunities. 125% comes from reversing the denominator.
 
 </details>
 
@@ -502,13 +502,13 @@ Compliance = completed actions divided by opportunities x 100. 72/90 x 100 = 80%
 - **C.** High consumption proves perfect compliance
 - **D.** Observed missed moments are irrelevant
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Product use alone cannot confirm correct timing or technique**
 
-Consumption overall usage ka indirect marker hai. Ye nahi batata ki right moment aur correct technique use hui ya nahi.
+Product consumption is an indirect measure of overall use. It does not show whether the correct moment and technique were used.
 
-**Baaki options kyun sahi nahi hain?** Perfect compliance ya prevented infection count directly infer nahi kar sakte. Observation timing gaps reveal kar sakti hai.
+**Why are the other options incorrect?** Perfect compliance or numbers of prevented infections cannot be inferred directly. Observation can reveal timing gaps.
 
 </details>
 
@@ -521,13 +521,13 @@ Consumption overall usage ka indirect marker hai. Ye nahi batata ki right moment
 - **C.** Punish staff without investigating access
 - **D.** Collect infection statistics without fixing supply
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Restore reliable point-of-care availability**
 
-Supplies unavailable hon toh nurse indicated moment par easily clean nahi kar sakti. Reliable access system barrier ko address karta hai.
+When supplies are unavailable, the nurse cannot easily clean hands at the indicated moment. Reliable access addresses this system barrier.
 
-**Baaki options kyun sahi nahi hain?** Poster, punishment aur statistics alone missing product solve nahi karte.
+**Why are the other options incorrect?** Posters, punishment and statistics alone do not solve missing supplies.
 
 </details>
 
@@ -540,13 +540,13 @@ Supplies unavailable hon toh nurse indicated moment par easily clean nahi kar sa
 - **C.** No indication if gloves were worn
 - **D.** After body fluid exposure risk
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. After body fluid exposure risk**
 
-Used dressing blood ya body fluid contamination carry kar sakti hai. Gloves removal ke baad hands clean karna staff aur environment protect karta hai.
+A used dressing may carry blood or body fluid contamination. Cleaning hands after taking off gloves protects staff and the environment.
 
-**Baaki options kyun sahi nahi hain?** Before contact moment already perform hua tha. Surgical preparation unrelated hai. Gloves exposure risk eliminate nahi karti.
+**Why are the other options incorrect?** The before-contact moment was already performed. Surgical preparation is unrelated. Gloves do not eliminate exposure risk.
 
 </details>
 
@@ -559,13 +559,13 @@ Used dressing blood ya body fluid contamination carry kar sakti hai. Gloves remo
 - **C.** After touching surroundings only
 - **D.** After touching a patient
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. After touching a patient**
 
-Patient ko support karne ke baad hands par skin organisms aa sakte hain. Patient touch ke baad hand hygiene required hai.
+Organisms from the patient's skin can transfer to hands after supporting the patient. Perform hand hygiene after patient contact.
 
-**Baaki options kyun sahi nahi hain?** Before-contact moment separate hai. Aseptic procedure nahi hua. Direct patient touch hua hai, sirf environment nahi.
+**Why are the other options incorrect?** The before-contact moment is separate. No aseptic procedure occurred. There was direct patient touch, not only contact with the surroundings.
 
 </details>
 
@@ -578,13 +578,13 @@ Patient ko support karne ke baad hands par skin organisms aa sakte hain. Patient
 - **C.** Wash hands with soap and water according to outbreak guidance and use indicated PPE
 - **D.** Rely only on alcohol rub to eliminate all viral particles
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Wash hands with soap and water according to outbreak guidance and use indicated PPE**
 
-Norovirus outbreaks mein soap-water washing important hai, especially after patient care. PPE aur environmental cleaning bhi transmission reduce karte hain.
+Soap-and-water washing is important during norovirus outbreaks, especially after patient care. PPE and environmental cleaning also reduce transmission.
 
-**Baaki options kyun sahi nahi hain?** Alcohol alone reliable removal guarantee nahi karta. Gloves substitute nahi hain. Surface disinfectants skin ke liye harmful ho sakte hain.
+**Why are the other options incorrect?** Alcohol alone does not guarantee reliable removal. Gloves are not a substitute. Surface disinfectants may damage skin.
 
 </details>
 
@@ -597,13 +597,13 @@ Norovirus outbreaks mein soap-water washing important hai, especially after pati
 - **C.** Transfer all infection-prevention responsibility away from staff
 - **D.** Replace environmental cleaning
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Reduce transmission by helping them clean hands at appropriate times**
 
-Patients aur visitors bhi surfaces aur hands se germs transfer kar sakte hain. Teaching unhe safe participation mein help karti hai.
+Patients and visitors may also transfer germs through hands and surfaces. Teaching helps them participate safely.
 
-**Baaki options kyun sahi nahi hain?** Staff responsibility, environmental cleaning aur isolation requirements continue hote hain.
+**Why are the other options incorrect?** Staff responsibilities, environmental cleaning and isolation requirements continue.
 
 </details>
 
@@ -616,13 +616,13 @@ Patients aur visitors bhi surfaces aur hands se germs transfer kar sakte hain. T
 - **C.** Apply rub only to the ring surface
 - **D.** Replace hand hygiene with a larger glove
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Follow facility jewelry policy and ensure all hand surfaces can be effectively cleaned**
 
-Jewelry ke neeche areas clean karna difficult ho sakta hai. Facility policy aur effective surface coverage follow karna chahiye.
+Cleaning under jewelry may be difficult. Follow facility policy and ensure effective coverage of hand surfaces.
 
-**Baaki options kyun sahi nahi hain?** Ring surface cleaning underlying skin clean nahi karti. Larger glove hand hygiene replace nahi karta.
+**Why are the other options incorrect?** Cleaning the ring surface does not clean underlying skin. A larger glove does not replace hand hygiene.
 
 </details>
 
@@ -635,13 +635,13 @@ Jewelry ke neeche areas clean karna difficult ho sakta hai. Facility policy aur 
 - **C.** Surface-only disinfectant concentrate
 - **D.** Unverified industrial solvent
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. An approved alcohol-based hand-rub formulation**
 
-Healthcare-approved hand rub skin par use ke liye formulated hota hai. Product instructions aur facility policy follow karni chahiye.
+Healthcare-approved hand rub is formulated for skin use. Follow product instructions and facility policy.
 
-**Baaki options kyun sahi nahi hain?** Bleach, surface concentrates aur industrial solvents skin damage ya toxicity cause kar sakte hain.
+**Why are the other options incorrect?** Bleach, surface disinfectant concentrates and industrial solvents may cause skin damage or toxicity.
 
 </details>
 
@@ -654,13 +654,13 @@ Healthcare-approved hand rub skin par use ke liye formulated hota hai. Product i
 - **C.** Add a fresh glove over each used glove
 - **D.** Remove the gloves, clean hands and use new gloves only if indicated for the next task
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Remove the gloves, clean hands and use new gloves only if indicated for the next task**
 
-Bed surfaces organisms carry kar sakti hain. Used gloves next patient tak germs le ja sakti hain, isliye remove aur hand hygiene karni chahiye.
+Bed surfaces may carry organisms. Used gloves can transfer germs to the next patient; remove them and clean hands.
 
-**Baaki options kyun sahi nahi hain?** Visible blood absence contamination exclude nahi karti. Glove disinfection ya layering routine cross-patient reuse safe nahi banati.
+**Why are the other options incorrect?** No visible blood does not rule out contamination. Disinfecting or layering gloves does not make routine reuse between patients safe.
 
 </details>
 
@@ -673,13 +673,13 @@ Bed surfaces organisms carry kar sakti hain. Used gloves next patient tak germs 
 - **C.** Staff clean hands at indicated moments with complete surface coverage
 - **D.** Staff can recite the five moments but frequently miss them
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Staff clean hands at indicated moments with complete surface coverage**
 
-Training ka aim actual safe behavior hai. Correct timing aur technique dono needed hain.
+The aim of training is actual safe behavior. Both correct timing and technique are needed.
 
-**Baaki options kyun sahi nahi hain?** Recall, posters aur supervisor-only behavior consistent practice prove nahi karte.
+**Why are the other options incorrect?** Recall, posters and behavior only when supervised do not establish consistent practice.
 
 </details>
 
@@ -692,13 +692,13 @@ Training ka aim actual safe behavior hai. Correct timing aur technique dono need
 - **C.** After touching surroundings only
 - **D.** After body fluid exposure risk only
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Before a clean or aseptic procedure**
 
-Aseptic task se pehle hands clean karne se susceptible site mein germs introduce hone ka risk kam hota hai.
+Cleaning hands before an aseptic task reduces the risk of introducing germs into a vulnerable site.
 
-**Baaki options kyun sahi nahi hain?** After moments staff, environment aur other patients ko bhi protect karte hain, lekin preprocedure indication replace nahi karte.
+**Why are the other options incorrect?** After-contact moments also protect staff, the environment and other patients, but do not replace preprocedure hygiene.
 
 </details>
 
@@ -711,13 +711,13 @@ Aseptic task se pehle hands clean karne se susceptible site mein germs introduce
 - **C.** Apply another layer of rub without washing
 - **D.** Wear sterile gloves over the dirt
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Wash with soap and water to remove the visible contamination**
 
-Visible soil alcohol rub ki effectiveness interfere kar sakti hai aur physically remove karni hoti hai. Soap-water suitable method hai.
+Visible soil can interfere with alcohol rub effectiveness and needs physical removal. Soap and water is suitable.
 
-**Baaki options kyun sahi nahi hain?** Extra rub dirt remove nahi karta. Gloves contamination cover karti hain, clean nahi karti. Delay transmission risk badhati hai.
+**Why are the other options incorrect?** Extra rub does not remove dirt. Gloves cover contamination rather than cleaning it. Delay increases transmission risk.
 
 </details>
 
@@ -730,13 +730,13 @@ Visible soil alcohol rub ki effectiveness interfere kar sakti hai aur physically
 - **C.** Dry hands always ignite spontaneously
 - **D.** Hand rub is electrically conductive enough to cause arrest in every user
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Alcohol formulations are flammable before evaporation**
 
-Alcohol wet state mein flammable ho sakta hai. Hands dry hone tak ignition source se door rehna fire safety support karta hai.
+Wet alcohol can be flammable. Stay away from ignition sources until hands are dry.
 
-**Baaki options kyun sahi nahi hain?** Oxygen production, spontaneous ignition aur universal cardiac arrest claims incorrect hain.
+**Why are the other options incorrect?** Claims about oxygen production, spontaneous ignition and universal cardiac arrest are incorrect.
 
 </details>
 
@@ -749,13 +749,13 @@ Alcohol wet state mein flammable ho sakta hai. Hands dry hone tak ignition sourc
 - **C.** A single-product procurement audit only
 - **D.** A multimodal hand hygiene improvement strategy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A multimodal hand hygiene improvement strategy**
 
-Hand hygiene improve karne ke liye supply, knowledge, reminders, feedback aur safety culture together address karna useful hai. WHO multimodal strategy isi approach ko support karti hai.
+Improving hand hygiene involves supplies, knowledge, reminders, feedback and safety culture. WHO's multimodal strategy supports this combined approach.
 
-**Baaki options kyun sahi nahi hain?** Ye sterilization ya antibiotic program nahi hai. Sirf product procurement se zyada components present hain.
+**Why are the other options incorrect?** It is not a sterilization or antibiotic program. It involves more than product purchasing.
 
 </details>
 
@@ -768,13 +768,13 @@ Hand hygiene improve karne ke liye supply, knowledge, reminders, feedback aur sa
 - **C.** Avoid contaminating the clean field, repeat hand hygiene and replace contaminated supplies as needed
 - **D.** Count the initial and final hand hygiene as sufficient
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Avoid contaminating the clean field, repeat hand hygiene and replace contaminated supplies as needed**
 
-Aseptic task ke beech contamination ho toh immediate correction chahiye. Nurse hands, gloves aur sterile supplies ki integrity restore karti hai.
+Contamination during an aseptic task requires immediate correction. Restore the cleanliness and integrity of hands, gloves and sterile equipment.
 
-**Baaki options kyun sahi nahi hain?** Start-end compliance alone midprocedure contamination prevent nahi karti. Delayed equipment cleaning bhi insufficient hai.
+**Why are the other options incorrect?** Compliance only at the start and end does not prevent midprocedure contamination. Delayed equipment cleaning is insufficient.
 
 </details>
 

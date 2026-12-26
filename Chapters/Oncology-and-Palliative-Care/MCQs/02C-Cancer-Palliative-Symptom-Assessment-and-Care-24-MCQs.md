@@ -13,17 +13,17 @@
 - **C.** Diagnostic surveillance alone
 - **D.** Hospice care
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Hospice care**
 
-- **A (Incorrect).** Simulation radiation treatment planning appointment hai.
+- **A (Incorrect).** Simulation is a radiation treatment-planning appointment.
 
-- **B (Incorrect).** Screening asymptomatic eligible population mein disease detect karne ka process hai, comfort care model nahi.
+- **B (Incorrect).** Screening detects disease in eligible people without symptoms; it is not a comfort care model.
 
-- **C (Incorrect).** Surveillance disease changes monitor karti hai; hospice comprehensive care and support provide karta hai.
+- **C (Incorrect).** Surveillance monitors disease changes. Hospice offers comprehensive care and support.
 
-- **D (Correct).** Hospice advanced serious illness ke stage mein comfort, symptom relief aur patient-family support par focus karta hai. Local service eligibility aur availability vary kar sakti hai.
+- **D (Correct).** Hospice focuses on comfort, symptom relief and support for patients and families in advanced serious illness. Local eligibility and availability may vary.
 
 **Exam clue:** Hospice is comfort-focused care; eligibility varies locally.
 
@@ -44,17 +44,17 @@
 - **C.** Phantom sensation only
 - **D.** Anticipatory nausea
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Incident pain**
 
-- **A (Correct).** Incident pain identifiable activity ya movement se precipitate hone wala episodic pain hai. Nurse trigger, duration and impact document karke safe individualized plan review karati hai.
+- **A (Correct).** Incident pain is episodic pain triggered by an identifiable activity or movement. Record the trigger, duration and impact and arrange review of a safe individual plan.
 
-- **B (Incorrect).** Remission disease response describe karti hai; painful movement ko painless remission nahi keh sakte.
+- **B (Incorrect).** Remission describes disease response. Movement-related pain is not painless remission.
 
-- **C (Incorrect).** Phantom sensation absent body part ke sensation se related hai. Known bone lesion movement pain ko yeh label fit nahi.
+- **C (Incorrect).** Phantom sensation concerns sensation in a body part that is absent. This label does not fit movement-related pain from a known bone lesion.
 
-- **D (Incorrect).** Anticipatory nausea treatment cues se associated ho sakti hai; yahan pain trigger physical movement hai.
+- **D (Incorrect).** Anticipatory nausea may be associated with treatment cues. Here the pain is triggered by physical movement.
 
 **Exam clue:** Incident pain has an identifiable trigger.
 
@@ -75,17 +75,17 @@
 - **C.** Cancer cachexia
 - **D.** Localized radiation dermatitis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Cancer cachexia**
 
-- **A (Incorrect).** Anasarca generalized edema hai; fluid accumulation weight increase ya masked tissue loss cause kar sakti hai.
+- **A (Incorrect).** Anasarca is generalized swelling from fluid. Fluid retention may increase weight or hide tissue loss.
 
-- **B (Incorrect).** Polycythemia increased red cell concentration or mass se related hai, muscle wasting nahi.
+- **B (Incorrect).** Polycythemia relates to increased red cell concentration or mass, not muscle wasting.
 
-- **C (Correct).** Cachexia complex wasting syndrome hai jisme muscle mass loss aur metabolic/inflammatory changes contribute karte hain. Nutrition and symptom support important hain, but calories alone syndrome fully reverse nahi kar sakte.
+- **C (Correct).** Cachexia is a complex wasting syndrome involving muscle loss and metabolic or inflammatory changes. Nutrition and symptom support matter, but calories alone cannot fully reverse the syndrome.
 
-- **D (Incorrect).** Radiation dermatitis local skin toxicity hai, whole-body wasting syndrome nahi.
+- **D (Incorrect).** Radiation dermatitis is a local skin toxicity, not a whole-body wasting syndrome.
 
 **Exam clue:** Cachexia includes metabolic muscle wasting, not only low intake.
 
@@ -106,17 +106,17 @@
 - **C.** Hemoptysis
 - **D.** Photophobia
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Early satiety**
 
-- **A (Incorrect).** Dysuria urination ke waqt discomfort hai, eating-related fullness nahi.
+- **A (Incorrect).** Dysuria is discomfort during urination, not fullness associated with eating.
 
-- **B (Correct).** Early satiety ka matlab small amount food ke baad unusually jaldi fullness feel hona. Nurse intake, weight trend and possible causes assess karti hai; individualized nutrition review helpful ho sakta hai.
+- **B (Correct).** Early satiety means feeling unusually full after a small amount of food. Assess intake, weight changes and possible causes; individualized nutrition review may help.
 
-- **C (Incorrect).** Hemoptysis respiratory tract se blood cough karna hai.
+- **C (Incorrect).** Hemoptysis means coughing up blood from the respiratory tract.
 
-- **D (Incorrect).** Photophobia light sensitivity ko describe karti hai, meal fullness nahi.
+- **D (Incorrect).** Photophobia describes light sensitivity, not fullness during meals.
 
 **Exam clue:** Early satiety = feeling full too soon.
 
@@ -137,17 +137,17 @@
 - **C.** Dysgeusia
 - **D.** Dysuria
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Dysgeusia**
 
-- **A (Incorrect).** Dysphonia voice quality change hai, taste perception nahi.
+- **A (Incorrect).** Dysphonia is a change in voice quality, not taste perception.
 
-- **B (Incorrect).** Dysphagia swallowing difficulty hai; metallic taste without described swallowing problem uska definition nahi.
+- **B (Incorrect).** Dysphagia is difficulty swallowing. A metallic taste without swallowing difficulty does not fit this definition.
 
-- **C (Correct).** Dysgeusia altered taste perception hai. Food preferences, mouth condition, medication effects and nutrition impact assess karna helpful hai; taste change ko patient ki choice ki galti na samjhein.
+- **C (Correct).** Dysgeusia is altered taste perception. Assess food preferences, mouth condition, medicine effects and impact on nutrition. Do not blame the patient for changes in taste.
 
-- **D (Incorrect).** Dysuria painful or difficult urination hai.
+- **D (Incorrect).** Dysuria is painful or difficult urination.
 
 **Exam clue:** Gustation means taste; dysgeusia means altered taste.
 
@@ -168,17 +168,17 @@
 - **C.** Serum electrolyte concentration
 - **D.** Histological tumor type
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. An individual's functional activity and self-care ability**
 
-- **A (Incorrect).** Molecular testing DNA sequence ya variants identify kar sakti hai. ECOG genetic test nahi.
+- **A (Incorrect).** Molecular testing can identify DNA sequences or variants. ECOG is not a genetic test.
 
-- **B (Correct).** ECOG activity, work capability, mobility and self-care limitations summarize karta hai. Treatment planning mein functional status useful information hai, but score alone complete clinical assessment replace nahi karta.
+- **B (Correct).** ECOG summarizes activity, ability to work, mobility and limitations in self-care. Functional status helps treatment planning, but the score alone cannot replace a complete clinical assessment.
 
-- **C (Incorrect).** Electrolyte concentration laboratory assays se measure hoti hai.
+- **C (Incorrect).** Electrolyte concentrations are measured by laboratory tests.
 
-- **D (Incorrect).** Histological type pathology se identify hota hai, functional scale se nahi.
+- **D (Incorrect).** Histological type is identified through pathology, not a functional scale.
 
 **Exam clue:** ECOG describes function, not tumor stage.
 
@@ -199,17 +199,17 @@
 - **C.** Glasgow Coma Scale
 - **D.** Bishop score
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Edmonton Symptom Assessment System–revised**
 
-- **A (Correct).** ESAS-r multiple common symptoms ki severity patient perspective se record karne mein help karta hai. Scores clinical interview and response planning ke saath interpret karte hain.
+- **A (Correct).** ESAS-r helps record the severity of several common symptoms from the patient's perspective. Interpret scores alongside the clinical interview and response planning.
 
-- **B (Incorrect).** Apgar newborn transition ka assessment hai.
+- **B (Incorrect).** Apgar assesses a newborn's transition after birth.
 
-- **C (Incorrect).** GCS consciousness response assess karta hai, broad patient-reported symptom profile nahi.
+- **C (Incorrect).** GCS assesses responses related to consciousness, not a broad patient-reported symptom profile.
 
-- **D (Incorrect).** Bishop score cervix ki labor induction readiness assess karta hai.
+- **D (Incorrect).** The Bishop score assesses cervical readiness for induction of labor.
 
 **Exam clue:** ESAS-r = multiple symptom ratings.
 
@@ -230,17 +230,17 @@
 - **C.** Increased bone marrow production
 - **D.** Retained airway secretions that the person can no longer clear effectively
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Retained airway secretions that the person can no longer clear effectively**
 
-- **A (Incorrect).** Sound fluid/secretions ke presence se associated ho sakta hai; complete absence opposite explanation hai.
+- **A (Incorrect).** The sound may be associated with retained fluid or secretions; their complete absence is the opposite explanation.
 
-- **B (Incorrect).** Heart conditions breathlessness cause kar sakti hain, but death rattle ka common mechanism retained secretions hai.
+- **B (Incorrect).** Heart conditions may cause breathlessness, but retained secretions are a common mechanism of the death rattle.
 
-- **C (Incorrect).** Marrow blood cells produce karta hai; retained secretions ka direct mechanism nahi.
+- **C (Incorrect).** Bone marrow produces blood cells. It does not directly explain retained airway secretions.
 
-- **D (Correct).** Swallow aur cough effectiveness decline hone par saliva ya mucus accumulate ho sakta hai. Airflow secretions se sound produce karti hai. Sound alone patient distress prove nahi karta.
+- **D (Correct).** As swallowing and coughing become less effective, saliva or mucus may accumulate. Air passing through these secretions creates sound. Sound alone does not establish patient distress.
 
 **Exam clue:** Noisy secretions are not automatically evidence of suffering.
 
@@ -261,17 +261,17 @@
 - **C.** Withdrawing all symptom relief
 - **D.** Replacing assessment with a fixed medication schedule
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Prescribing suitable symptom-relief medicines in advance for possible later use when indicated**
 
-- **A (Correct).** Anticipatory prescribing potential distressing symptoms ke liye medicines beforehand plan karta hai. Drug, route and indication person-specific hote hain; administration only when clinically indicated and authorized.
+- **A (Correct).** Anticipatory prescribing plans medicines in advance for potentially distressing symptoms. The drug, route and indication depend on the individual; give them only when clinically indicated and authorized.
 
-- **B (Incorrect).** Medicine available hona automatic administration indication nahi hai. Actual symptom, order and safety assessment still required hain.
+- **B (Incorrect).** Having a medicine available does not automatically indicate administration. The actual symptom, order and safety assessment still matter.
 
-- **C (Incorrect).** Purpose timely symptom relief hai, withdrawal nahi.
+- **C (Incorrect).** The goal is timely symptom relief, not withdrawal of care.
 
-- **D (Incorrect).** Individual symptom assessment essential hai. Universal fixed administration without need inappropriate hai.
+- **D (Incorrect).** Individual symptom assessment is essential. A universal fixed administration without clinical need is inappropriate.
 
 **Exam clue:** Anticipatory prescription = ready if needed, not automatic dosing.
 
@@ -292,17 +292,17 @@
 - **C.** The pain proves medication dependence
 - **D.** All future doses should be stopped
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. End-of-dose failure is possible and the timing should be documented for analgesic review**
 
-- **A (Incorrect).** Timing relationship possible medication duration problem suggest karti hai, new malignancy prove nahi. New pain features also assess karein.
+- **A (Incorrect).** This timing suggests a possible problem with how long the medicine works, not proof of a new malignancy. Assess new pain features as well.
 
-- **B (Correct).** Repeated pain near next dose suggests prescribed effect may not last whole interval. Nurse timing, severity, rescue use and adverse effects record karke clinician review karati hai; independently interval alter nahi.
+- **B (Correct).** Repeated pain near the next dose suggests the prescribed effect may not last through the interval. Record timing, severity, rescue use and adverse effects and arrange clinician review. Do not independently alter the interval.
 
-- **C (Incorrect).** Medication dependence ka diagnosis pain timing alone se nahi hota. Patient report ko clinically assess karna chahiye.
+- **C (Incorrect).** Medication dependence is not diagnosed from pain timing alone. Assess the patient's report clinically.
 
-- **D (Incorrect).** Stopping pain therapy without review severe uncontrolled symptoms cause kar sakta hai.
+- **D (Incorrect).** Stopping pain treatment without review may cause severe uncontrolled symptoms.
 
 **Exam clue:** Pain returning predictably before next dose: review duration of effect.
 
@@ -323,17 +323,17 @@
 - **C.** A prescribed bowel regimen and ongoing bowel-function monitoring
 - **D.** Constipation never occurs if analgesia is effective
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. A prescribed bowel regimen and ongoing bowel-function monitoring**
 
-- **A (Incorrect).** Urinary symptoms possible ho sakte hain, but universal obstruction prediction incorrect hai.
+- **A (Incorrect).** Urinary symptoms may occur, but predicting obstruction in every patient is incorrect.
 
-- **B (Incorrect).** Fluid restriction routine constipation prevention nahi hai. Individual intake plan clinical condition ke according hota hai.
+- **B (Incorrect).** Fluid restriction is not routine constipation prevention. The individual intake plan depends on the clinical condition.
 
-- **C (Correct).** Opioid-induced constipation common hai. Appropriate bowel prevention plan and stool frequency monitoring early arrange karein; contraindications and obstruction symptoms review karein.
+- **C (Correct).** Opioid-induced constipation is common. Arrange an appropriate bowel prevention plan and stool frequency monitoring early; review contraindications and symptoms of obstruction.
 
-- **D (Incorrect).** Pain relief and bowel adverse effects coexist kar sakte hain. Opioids motility slow karte hain.
+- **D (Incorrect).** Pain relief and bowel adverse effects can occur together. Opioids slow bowel movement.
 
 **Exam clue:** Plan constipation prevention when regular opioids begin.
 
@@ -354,17 +354,17 @@
 - **C.** 4
 - **D.** 2
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. 2**
 
-- **A (Incorrect).** ECOG 0 unrestricted usual activity describe karta hai, which is inconsistent with inability to work.
+- **A (Incorrect).** ECOG 0 describes unrestricted usual activity, which is inconsistent with inability to work.
 
-- **B (Incorrect).** ECOG 1 mein strenuous activity restricted hoti hai but light or sedentary work possible hota hai. Here no work duties possible.
+- **B (Incorrect).** ECOG 1 means strenuous activity is restricted but light or sedentary work is possible. Here the person cannot do any work duties.
 
-- **C (Incorrect).** ECOG 4 total bed/chair confinement and inability to self-care describe karta hai, not this functional status.
+- **C (Incorrect).** ECOG 4 describes total confinement to a bed or chair and inability to provide self-care, unlike the status described.
 
-- **D (Correct).** ECOG 2 mein person ambulatory aur all self-care capable hota hai, but work activities unable, waking time ka more than half up and about. Clinical team complete assessment verify kare.
+- **D (Correct).** With ECOG 2, a person is ambulatory and capable of all self-care but unable to work and is up and about for more than half of waking hours. The clinical team verifies the complete assessment.
 
 **Exam clue:** Independent self-care, no work, up most of day = ECOG 2.
 
@@ -385,17 +385,17 @@
 - **C.** Encourage individualized tolerated foods and discuss practical taste-management options with the nutrition team
 - **D.** Advise stopping all cancer treatment without discussion
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Encourage individualized tolerated foods and discuss practical taste-management options with the nutrition team**
 
-- **A (Incorrect).** Fixed menu symptoms and preference ignore kar sakta hai. Individual tolerated choices intake support kar sakte hain.
+- **A (Incorrect).** A fixed menu may overlook symptoms and preferences. Individual tolerated choices may support intake.
 
-- **B (Incorrect).** Taste changes recognized treatment effect ho sakte hain. Refusal label karne se actual nutrition barrier miss ho sakta hai.
+- **B (Incorrect).** Taste changes can be a recognized treatment effect. Labeling the patient as refusing food may miss the actual barrier to nutrition.
 
-- **C (Correct).** Nurse specific taste changes, food preferences, oral symptoms and nutrition intake explore karti hai. Dietitian can suggest individualized alternatives; maintain safe prescribed dietary restrictions.
+- **C (Correct).** Explore specific taste changes, food preferences, oral symptoms and nutritional intake. A dietitian can suggest individual alternatives while maintaining safe prescribed dietary restrictions.
 
-- **D (Incorrect).** Treatment changes oncology decision hain. Supportive care options first assess karna appropriate hai.
+- **D (Incorrect).** Treatment changes are oncology decisions. Assess supportive care options first.
 
 **Exam clue:** Adapt food choices to the symptom, not the patient's blame.
 
@@ -416,17 +416,17 @@
 - **C.** The sound is meaningless and must never be assessed
 - **D.** The sound proves the person is in unbearable pain
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Secretions may cause disturbing sounds without necessarily causing patient distress; assess comfort and use the individualized plan**
 
-- **A (Correct).** Nurse explanation de sakti hai ki retained secretions noisy breathing cause karte hain and this does not necessarily mean suffering. Patient's distress signs, positioning and prescribed measures assess karein.
+- **A (Correct).** The nurse can explain that retained secretions cause noisy breathing and do not necessarily mean suffering. Assess signs of patient distress, positioning and prescribed measures.
 
 - **B (Incorrect).** Aggressive deep suction may be uncomfortable and is not automatically indicated. Repositioning and other care options depend on assessment.
 
-- **C (Incorrect).** Sound family anxiety cause kar sakta hai aur patient condition change indicate kar sakta hai. Ignore karna appropriate nahi.
+- **C (Incorrect).** The sound can cause family anxiety and may indicate a change in the patient's condition. It should not be ignored.
 
-- **D (Incorrect).** Sound intensity pain severity ka reliable measurement nahi. Patient comfort assess karein.
+- **D (Incorrect).** Sound intensity is not a reliable measure of pain severity. Assess patient comfort.
 
 **Exam clue:** Treat observed distress and support family understanding.
 
@@ -447,17 +447,17 @@
 - **C.** Withhold all symptom-relief treatment because oxygen is not indicated
 - **D.** Use oxygen only if the family requests it, regardless of clinical assessment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Assess causes and comfort needs rather than automatically starting oxygen solely for breathlessness**
 
-- **A (Incorrect).** Routine high-flow oxygen every patient ko benefit nahi karta and burden ho sakta hai. Clinical indication important hai.
+- **A (Incorrect).** Routine high-flow oxygen does not benefit every patient and may be burdensome. Clinical indication matters.
 
-- **B (Correct).** Breathlessness subjective symptom hai. Reversible causes, positioning, other comfort measures and appropriate prescribed therapy assess karein; oxygen routinely only when symptomatic hypoxaemia known/suspected according to guideline.
+- **B (Correct).** Breathlessness is subjective. Assess reversible causes, positioning, other comfort measures and appropriate prescribed therapy. According to the guideline, oxygen is routinely used only for known or suspected symptomatic hypoxaemia.
 
-- **C (Incorrect).** Oxygen na dena symptom relief withdraw karna nahi. Other appropriate approaches available ho sakte hain.
+- **C (Incorrect).** Not giving oxygen is not the same as withdrawing symptom relief. Other appropriate approaches may be available.
 
-- **D (Incorrect).** Family preferences discussion mein important ho sakti hain, but oxygen indication patient assessment and goals se guided honi chahiye.
+- **D (Incorrect).** Family preferences may be important in discussion, but patient assessment and goals should guide the indication for oxygen.
 
 **Exam clue:** Breathlessness does not automatically equal hypoxaemia.
 
@@ -478,17 +478,17 @@
 - **C.** Stop all comfort medicines permanently
 - **D.** Request individualized review of a suitable alternative prescribed route
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Request individualized review of a suitable alternative prescribed route**
 
-- **A (Incorrect).** Unsafe swallow mein aspiration risk hai. Force karna distress and injury cause kar sakta hai.
+- **A (Incorrect).** An unsafe swallow creates aspiration risk. Forcing intake may cause distress and injury.
 
-- **B (Incorrect).** Crushing formulation safety, compatibility and dose delivery affect kar sakti hai. Every product suitable nahi.
+- **B (Incorrect).** Crushing can affect formulation safety, compatibility and dose delivery. Not every product is suitable.
 
-- **C (Incorrect).** Route unavailable hone par symptom relief automatically end nahi honi chahiye. Appropriate alternative plan assess karein.
+- **C (Incorrect).** Symptom relief should not automatically stop when a route becomes unavailable. Assess an appropriate alternative plan.
 
-- **D (Correct).** Nurse swallowing change report kare and medication team se alternate route review arrange kare. Choice condition, patient preference, available formulation and prescription par depend karti hai.
+- **D (Correct).** Report changes in swallowing and arrange review with the medication team for an alternative route. The choice depends on condition, patient preference, available formulation and prescription.
 
 **Exam clue:** Unable to swallow: review route, preserve comfort.
 
@@ -509,17 +509,17 @@
 - **C.** Whether all family members agree with a fixed fluid volume
 - **D.** Whether thirst or comfort improves and whether burdens such as fluid overload emerge
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Whether thirst or comfort improves and whether burdens such as fluid overload emerge**
 
-- **A (Incorrect).** Bag count delivered treatment describe kar sakta hai but benefit or harm establish nahi karta.
+- **A (Incorrect).** The bag count can describe treatment delivered, but cannot establish benefit or harm.
 
-- **B (Incorrect).** Age alone hydration decision determine nahi karti. Actual symptoms, goals, comorbidity and response important hain.
+- **B (Incorrect).** Age alone does not determine hydration decisions. Actual symptoms, goals, other conditions and response matter.
 
-- **C (Incorrect).** Family input relevant ho sakta hai, but fixed volume consensus patient-specific benefit and harm assessment replace nahi.
+- **C (Incorrect).** Family input can be relevant, but agreement on a fixed volume does not replace individualized benefit and harm assessment.
 
-- **D (Correct).** Trial ka purpose symptom benefit assess karna hai. Nurse thirst, comfort, edema, breathlessness and other signs monitor kare; team findings ke basis par continue/reduce/stop review karti hai.
+- **D (Correct).** The trial aims to assess symptom benefit. Monitor thirst, comfort, edema, breathlessness and other signs. The team reviews whether to continue, reduce or stop according to findings.
 
 **Exam clue:** Evaluate both benefit and harm during hydration trials.
 
@@ -540,17 +540,17 @@
 - **C.** Treat the scoring tool as a diagnosis of the cause
 - **D.** Delete the worsening symptom because nausea improved
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Record individual symptom changes and escalate the worsening symptom according to clinical severity**
 
-- **A (Correct).** Each score and associated clinical findings review karein. Worsening breathlessness ki severity, cause and urgent needs assess/escalate karein, while noting nausea benefit.
+- **A (Correct).** Review each score and related clinical findings. Assess and escalate severity, cause and urgent needs for worsening breathlessness while noting improvement in nausea.
 
-- **B (Incorrect).** Global resolution inaccurate hai. Individual symptom trend different direction mein change ho sakta hai.
+- **B (Incorrect).** Overall resolution is inaccurate. Individual symptoms may change in different directions.
 
-- **C (Incorrect).** ESAS-r symptom severity measure karta hai; breathlessness cause identify karne ke liye clinical assessment needed hai.
+- **C (Incorrect).** ESAS-r measures symptom severity. Clinical assessment is needed to identify the cause of breathlessness.
 
-- **D (Incorrect).** Improvement in one symptom doosre worsening symptom ko erase nahi karta. Both documented rehna chahiye.
+- **D (Incorrect).** Improvement in one symptom does not erase worsening in another. Document both.
 
 **Exam clue:** Symptom profiles guide reassessment; one improved item is not total improvement.
 
@@ -571,17 +571,17 @@
 - **C.** The patient must be deliberately hiding food
 - **D.** Nutrition support has no role in any cancer care
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Muscle loss may reflect cancer-associated metabolic changes; arrange individualized nutrition and symptom review without coercive feeding**
 
-- **A (Incorrect).** Cancer cachexia simple calorie shortage se more complex hai. Guaranteed reversal promise inaccurate hai.
+- **A (Incorrect).** Cancer cachexia is more complex than a simple calorie shortage. Promising guaranteed reversal is inaccurate.
 
-- **B (Correct).** Cachexia inflammation and altered nutrient metabolism se related ho sakti hai. Nutrition support still useful ho sakta hai but syndrome alone calories se fully reverse nahi. Patient preference, goals, intake barriers and dietitian review guide plan; force-feeding distress badha sakti hai.
+- **B (Correct).** Cachexia may relate to inflammation and altered nutrient metabolism. Nutrition support may still help, but calories alone cannot fully reverse the syndrome. Patient preferences, goals, intake barriers and dietitian review guide the plan; forced feeding may increase distress.
 
-- **C (Incorrect).** Clinical syndrome and treatment effects intake/weight influence karte hain. Accusation without evidence patient-family distress worsen kar sakti hai.
+- **C (Incorrect).** The clinical syndrome and treatment effects influence intake and weight. An accusation without evidence may increase distress for the patient and family.
 
-- **D (Incorrect).** Nutrition care malnutrition and reversible barriers address kar sakti hai. Actual benefit disease trajectory and goals par depend karta hai.
+- **D (Incorrect).** Nutrition care may address malnutrition and reversible barriers. Actual benefit depends on disease course and goals.
 
 **Exam clue:** Support nutrition without promising reversal of cachexia.
 
@@ -602,17 +602,17 @@
 - **C.** Arrange urgent clinical assessment for possible bowel obstruction and symptom management
 - **D.** Reassure the patient that no review is required in palliative care
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Arrange urgent clinical assessment for possible bowel obstruction and symptom management**
 
-- **A (Incorrect).** Possible obstruction mein food intake worsen symptoms or aspiration risk kar sakti hai. Clinical advice before feeding changes essential hai.
+- **A (Incorrect).** In possible obstruction, food intake may worsen symptoms or aspiration risk. Obtain clinical advice before changing feeding.
 
-- **B (Incorrect).** Simple constipation and obstruction differentiate karna important hai. Unreviewed laxative in suspected obstruction can be inappropriate.
+- **B (Incorrect).** Distinguish simple constipation from obstruction. Giving an unreviewed laxative in suspected obstruction may be inappropriate.
 
-- **C (Correct).** Symptoms malignant or other bowel obstruction suggest karte hain and require prompt assessment. Goals of care and symptom burden guide diagnostics and treatment options. Palliative status urgent comfort care ko exclude nahi karta.
+- **C (Correct).** Symptoms may suggest malignant or another type of bowel obstruction and require prompt assessment. Goals of care and symptom burden guide investigation and treatment. Palliative care does not exclude urgent comfort care.
 
-- **D (Incorrect).** Palliative care active symptom assessment and relief provide karta hai, serious new symptoms ignore nahi karta.
+- **D (Incorrect).** Palliative care provides active symptom assessment and relief; it does not mean ignoring serious new symptoms.
 
 **Exam clue:** Colicky pain + distention + vomiting + no flatus needs urgent review.
 
@@ -633,17 +633,17 @@
 - **C.** Assess current indications and give only medicines supported by the authorized individualized plan
 - **D.** Choose doses based on a nearby patient's chart
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Assess current indications and give only medicines supported by the authorized individualized plan**
 
-- **A (Incorrect).** Availability automatic indication nahi. Unnecessary medicines sedation or other adverse effects create kar sakti hain.
+- **A (Incorrect).** Availability is not an automatic indication. Unnecessary medicines may cause sedation or other adverse effects.
 
-- **B (Incorrect).** Anticipatory medicines timely treatment facilitate karte hain; discard without plan symptom access delay kar sakta hai.
+- **B (Incorrect).** Anticipatory medicines help provide timely treatment. Discarding them without a plan may delay access to symptom control.
 
-- **C (Correct).** Assess current comfort, specific symptoms, prescription conditions and contraindications. Give only indicated authorized treatment, then reassess effect. Escalate uncertainty to prescriber.
+- **C (Correct).** Assess current comfort, the specific symptom, prescription conditions and contraindications. Give only indicated authorized treatment, then reassess the effect. Escalate uncertainty to the prescriber.
 
-- **D (Incorrect).** Other patient ki medicines and doses individualized hote hain; copying dangerous hai.
+- **D (Incorrect).** Medicines and doses are individualized. Copying another patient's medication is dangerous.
 
 **Exam clue:** Available anticipatory medicine still needs an indication.
 
@@ -664,17 +664,17 @@
 - **C.** Withdraw all symptom support because alertness improved
 - **D.** Keep the prior prediction fixed and omit the changes
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Document the improvement and request reassessment of trajectory and individualized care needs**
 
-- **A (Correct).** Improvement or stabilization possible hai. Nurse new intake, function and symptoms share kare; multiprofessional team prognosis and current plan reassess karegi.
+- **A (Correct).** Improvement or stabilization is possible. Share changes in intake, function and symptoms. The multiprofessional team reassesses prognosis and the current care plan.
 
-- **B (Incorrect).** Short-term improvement sustained recovery guarantee nahi. Clinical reassessment required hai.
+- **B (Incorrect).** Short-term improvement does not guarantee sustained recovery. Clinical reassessment is needed.
 
-- **C (Incorrect).** Improved alertness se all symptom needs resolve hona prove nahi. Ongoing supportive care continue as indicated.
+- **C (Incorrect).** Improved alertness does not prove all symptom needs have resolved. Continue supportive care as indicated.
 
-- **D (Incorrect).** Dying trajectory uncertain ho sakti hai. New observations record karna essential hai, even if they differ from prior assessment.
+- **D (Incorrect).** The dying process may be uncertain. Document new observations even when they differ from the earlier assessment.
 
 **Exam clue:** Recognizing dying is an ongoing assessment, not an irreversible label.
 
@@ -695,17 +695,17 @@
 - **C.** Drowsiness proves pain is adequately treated and needs no review
 - **D.** Morphine and metabolite accumulation may contribute; obtain prompt medication and clinical review
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Morphine and metabolite accumulation may contribute; obtain prompt medication and clinical review**
 
-- **A (Incorrect).** Independent dose increase accumulation and respiratory risk worsen kar sakti hai. Individual prescriber review essential hai.
+- **A (Incorrect).** Independently increasing the dose may worsen accumulation and breathing risk. Individual prescriber review is essential.
 
-- **B (Incorrect).** Renal clearance reduced hone par accumulation risk may increase, not automatically improve.
+- **B (Incorrect).** Reduced kidney clearance can increase the risk of accumulation, not automatically improve it.
 
-- **C (Incorrect).** Sedation pain control ka sufficient evidence nahi and potentially dangerous sign ho sakti hai.
+- **C (Incorrect).** Sedation is not sufficient evidence of pain control and may be a dangerous sign.
 
-- **D (Correct).** Kidney impairment morphine metabolites ki elimination affect kar sakti hai. New drowsiness potentially toxicity or other illness indicate karti hai; breathing, alertness and clinical status assess and promptly escalate. Dose or drug review authorized clinician karega.
+- **D (Correct).** Kidney impairment can affect elimination of morphine metabolites. New drowsiness may indicate toxicity or another illness. Assess breathing, alertness and clinical status and escalate promptly. The authorized clinician reviews dose or drug choice.
 
 **Exam clue:** New kidney dysfunction can change opioid safety.
 
@@ -726,17 +726,17 @@
 - **C.** State that assisted hydration always hastens death
 - **D.** Ignore documented preferences because hydration is never a decision
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Explain uncertainty about survival benefit and discuss individualized comfort benefits, burdens and preferences with the care team**
 
-- **A (Incorrect).** Evidence survival prolongation ko guarantee nahi karti. Such promise misleading ho sakta hai.
+- **A (Incorrect).** The evidence does not guarantee prolonged survival. Such a promise may be misleading.
 
-- **B (Correct).** NICE last-days guidance hydration benefit/harm and survival effects mein uncertainty acknowledge karti hai. Patient's wishes, thirst, aspiration/overload risk and overall goals consider karke shared review karein.
+- **B (Correct).** NICE guidance for the last days of life acknowledges uncertainty about hydration benefits, harms and survival effects. Consider patient wishes, thirst, aspiration or overload risk and overall goals in shared review.
 
-- **C (Incorrect).** Assisted hydration always death hasten karti hai aisa evidence nahi. Effects individualized hote hain.
+- **C (Incorrect).** There is no evidence that assisted hydration always hastens death. Effects vary between individuals.
 
-- **D (Incorrect).** Patient preferences and clinical indications central hain. Decisions reassessed based on comfort and burdens.
+- **D (Incorrect).** Patient preferences and clinical indications are central. Reassess decisions according to comfort and treatment burdens.
 
 **Exam clue:** Hydration at end of life is individualized; avoid absolute survival claims.
 
