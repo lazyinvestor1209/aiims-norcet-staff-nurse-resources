@@ -2,7 +2,7 @@
 
 ## 🎯 New NORCET-level practice — 52 original questions
 
-Pehle concept padho, phir topic-wise questions solve karo. Mock mein pehle saare 20 questions attempt karo. Answers baad mein kholo. Ye naye questions hain aur abhi attempt nahi hue hain.
+Read the concepts first, then solve the topic-wise questions. Attempt all 20 mock questions before opening the answers. These questions were new when added and were not marked attempted.
 
 | Practice | Questions | Open file |
 |---|---:|---|
@@ -11,12 +11,12 @@ Pehle concept padho, phir topic-wise questions solve karo. Mock mein pehle saare
 
 **52 questions added to the earlier indexed practice.** Earlier supplementary material is retained separately, so no new exhaustive chapter-wide total is claimed.
 
-**Dhyan de:** English questions aur options, Medium/Difficult level, hidden answers, simple Hinglish mein correct aur har wrong option ka reason. Ye original practice hai, official Previous Year Questions nahi. Purane questions preserve kiye gaye hain. Similar important concepts alag case mein revise ho sakte hain.
+**Note:** English questions and options, Medium/Difficult level, hidden answers, and explanations for the correct and each incorrect option. Some older linked explanations are bilingual and will be updated separately. These are original practice questions, not official previous-year questions. Existing materials and learner history are preserved.
 
 
 [Repository home](../../README.md) | [Concepts](Concepts/Day-04-Heart-Anatomy-Pericardium-Cardiac-Muscle.md) | [MCQs](MCQs/Day-04-Heart-Anatomy-Pericardium-Cardiac-Muscle.md) | [Previous Year Questions](Previous-Year-Questions/README.md) | [Revision](Revision/Day-04-Heart-Anatomy-Quick-Revision.md) | [References](References.md)
 
-Heart aur blood circulation ka chapter. Day 4 mein external heart anatomy, pericardium aur cardiac muscle basics padhe hain. Chambers, valves, septum, great vessels aur auscultation basics bhi cover hue hain. Practice in progress hai.
+This chapter covers the heart and circulation. Day 4 introduces external heart anatomy, the pericardium and cardiac muscle. It also covers chambers, valves, the septum, great vessels and basic auscultation. Practice is in progress.
 
 ![Heart external anatomy overview](Assets/heart-anatomy-overview.svg)
 
@@ -54,7 +54,7 @@ Heart aur blood circulation ka chapter. Day 4 mein external heart anatomy, peric
 
 ## Additional topic-wise practice — 40 MCQs
 
-[Open 40 MCQs with hidden Hinglish answers and topic priorities](Concepts/Extra-High-Yield-Concepts-and-MCQs.md). Includes embryology, surfaces, coverings, nerves, sinuses, histology, junctions, muscle properties and clinical basics. 9 Easy, 22 Medium, 9 Difficult. Priorities are study guidance, not official weights.
+[Open 40 MCQs with hidden answers and topic priorities](Concepts/Extra-High-Yield-Concepts-and-MCQs.md). Includes embryology, surfaces, coverings, nerves, sinuses, histology, junctions, muscle properties and clinical basics. 9 Easy, 22 Medium, 9 Difficult. Priorities are study guidance, not official weights.
 
 ## Topic 2 — Chambers and valves (Very High priority)
 
@@ -108,4 +108,4 @@ Five reconstructed diagrams embedded; complete lesson includes final gap audit. 
 [Mock-Tests directory and practice plan](Mock-Tests/Cardiovascular-System-Mock-Test-Plan.md). Existing short mocks remain available in MCQs.
 
 
-[56 additional clinical MCQs](MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md). [120-question Mock 02 — Version 2, original questions](Mock-Tests/Cardiovascular-System-Mock-02-120-v2.md). [Historical Mock 02 and saved history](Mock-Tests/Cardiovascular-System-Mock-02-120.md).
+[56 additional clinical MCQs](MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md). [120-question Mock 01 — Version 2, original plain-English questions](Mock-Tests/Cardiovascular-System-Mock-01-120-v2.md). [Historical Mock 01 and saved history](Mock-Tests/Cardiovascular-System-Mock-01-120.md). [120-question Mock 02 — Version 2, original questions](Mock-Tests/Cardiovascular-System-Mock-02-120-v2.md). [Historical Mock 02 and saved history](Mock-Tests/Cardiovascular-System-Mock-02-120.md).
