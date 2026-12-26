@@ -2,7 +2,7 @@
 
 [🏠 Chapter](../README.md) · [Concepts](../Concepts/Endocrine-System-Master-Guide.md) · [MCQs](../MCQs/Endocrine-Topic-Wise.md) · [Previous Year Questions](Endocrine-Previous-Year-Questions-Index.md) · [Revision](../Revision/Endocrine-Quick-Revision.md)
 
-> **Dhyan de:** Source-linked adaptations: English questions/options newly worded for practice, NOT verbatim official questions or official keys. Reported exam/year only where source supports it. Answers clinically reasoned; attempt before opening. No invented shifts or repetition counts.
+> **Important:** Source-linked adaptations: English questions/options newly worded for practice, NOT verbatim official questions or official keys. Reported exam/year only where source supports it. Answers clinically reasoned; attempt before opening. No invented shifts or repetition counts.
 
 ### Q1. A patient develops carpal spasm after thyroid removal. Which electrolyte disturbance should be suspected?
 
@@ -15,11 +15,11 @@
 - **C.** Hyperkalemia
 - **D.** Hyperglycemia
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: B. Hypocalcemia** — Parathyroid function surgery ke baad affected ho sakta hai, Ca kam hone se tetany.
+**Correct: B. Hypocalcemia** — Parathyroid function can be affected after surgery. Low calcium can cause tetany (involuntary muscle spasms).
 
-**Baaki options kyun nahi?** A sodium, C potassium aur D glucose disturbance classic carpal spasm pattern nahi.
+**Why the other options are incorrect:** A, high sodium; C, high potassium; and D, high glucose do not typically explain carpal spasm after thyroid surgery.
 
 **Exam trick:** Thyroid surgery + tetany = check calcium.
 
@@ -36,13 +36,13 @@
 - **C.** 11 AM–1 PM
 - **D.** Next morning
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: C. 11 AM–1 PM** — Regular SC insulin peak approx 2–4 h; 9 + 2–4 = 11–1.
+**Correct: C. 11 AM–1 PM** — Regular insulin given under the skin usually peaks in about 2–4 hours. A 9 AM injection would peak at about 11 AM–1 PM.
 
-**Baaki options kyun nahi?** A/B too early for usual peak; D too late.
+**Why the other options are incorrect:** A and B are too early for the usual peak; D is too late.
 
-**Exam trick:** Peak vs onset alag hain; product varies.
+**Exam trick:** Peak and onset are different; timing varies by product.
 
 </details>
 
@@ -57,11 +57,11 @@
 - **C.** Follow-up glucose testing is needed
 - **D.** Medication adherence matters
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: A. Complications are impossible if insulin is not prescribed** — Tablets use hone ka matlab complications impossible nahi. Long-term glucose and risk factor control important.
+**Correct: A. Complications are impossible if insulin is not prescribed** — Taking tablets does not make complications impossible. Long-term blood glucose and risk factor control remain important.
 
-**Baaki options kyun nahi?** B/C/D correct education points.
+**Why the other options are incorrect:** B, C and D are all appropriate education points.
 
 **Exam trick:** Treatment type does not define disease severity.
 
@@ -78,13 +78,13 @@
 - **C.** Urine ketones
 - **D.** Serum troponin
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: B. TSH** — TSH primary thyroid axis ka sensitive screening test; FT4 and context se interpret.
+**Correct: B. TSH** — TSH is a sensitive initial test for primary thyroid dysfunction. Interpret it with free T4 and the clinical context.
 
-**Baaki options kyun nahi?** A pancreatic enzyme; C ketosis; D cardiac injury.
+**Why the other options are incorrect:** A is a pancreatic enzyme test, C assesses ketosis and D assesses myocardial injury.
 
-**Exam trick:** Central hypothyroid mein TSH alone enough nahi.
+**Exam trick:** TSH alone is not enough when central hypothyroidism is suspected.
 
 </details>
 
@@ -99,11 +99,11 @@
 - **C.** Large dilute urine volume and excessive thirst
 - **D.** Jaundice and itching
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: C. Large dilute urine volume and excessive thirst** — ADH effect kam se kidney water retain nahi karti; thirst compensates.
+**Correct: C. Large dilute urine volume and excessive thirst** — Reduced antidiuretic hormone (ADH) effect makes it harder for the kidneys to retain water. Thirst helps compensate for this water loss.
 
-**Baaki options kyun nahi?** A hypothyroid; B low Ca; D liver/biliary possibilities.
+**Why the other options are incorrect:** A suggests hypothyroidism, B low calcium, and D a possible liver or biliary problem.
 
 **Exam trick:** DI is water balance, not glucose diabetes.
 
@@ -120,11 +120,11 @@
 - **C.** Hyperlipidemia
 - **D.** Falling calcium
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: D. Falling calcium** — Perioral twitching low calcium ka warning; airway, calcium and ECG assess as appropriate.
+**Correct: D. Falling calcium** — Twitching around the mouth can warn of low calcium. Assess the airway, calcium level and ECG as appropriate.
 
-**Baaki options kyun nahi?** A chronic glucose; B gout; C lipid risk do not explain acute tetany.
+**Why the other options are incorrect:** A reflects long-term glucose control, B relates to gout, and C to lipid risk. None explains acute tetany.
 
 **Exam trick:** Reported repeat concept with 2022 recall, not identical question.
 
@@ -141,11 +141,11 @@
 - **C.** Adrenal medulla
 - **D.** Pancreas
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: A. Parathyroid** — PTH renal calcium retention, phosphate excretion and vitamin D activation support karta hai.
+**Correct: A. Parathyroid** — Parathyroid hormone (PTH) helps the kidneys retain calcium and excrete phosphate and supports vitamin D activation.
 
-**Baaki options kyun nahi?** B melatonin; C catecholamines; D insulin/glucagon.
+**Why the other options are incorrect:** B produces melatonin, C produces catecholamines, and D produces insulin and glucagon.
 
 **Exam trick:** PTH raises calcium.
 
@@ -162,11 +162,11 @@
 - **C.** Fluid restriction
 - **D.** Vigorous activity
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: B. Rapid oral carbohydrate** — Glucose 48 level 2 hypoglycemia; safely swallowing adult ko fast carbohydrate then recheck 15 min.
+**Correct: B. Rapid oral carbohydrate** — A glucose level of 48 mg/dL is level 2 hypoglycemia. Give a safely swallowing adult rapid carbohydrate and recheck glucose after 15 minutes.
 
-**Baaki options kyun nahi?** A/D glucose aur kam kar sakte; C treatment nahi.
+**Why the other options are incorrect:** A and D can lower glucose further; C does not treat hypoglycemia.
 
 **Exam trick:** Unsafe swallow = no oral carbohydrate.
 
@@ -183,11 +183,11 @@
 - **C.** Begin prescribed fluid resuscitation and check potassium before insulin
 - **D.** Give a high-sugar meal
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: C. Begin prescribed fluid resuscitation and check potassium before insulin** — Osmotic diuresis fluid loss karti hai; resuscitation and K safety before/with insulin.
+**Correct: C. Begin prescribed fluid resuscitation and check potassium before insulin** — Excess glucose in the urine causes fluid loss. Fluid resuscitation and safe potassium management are important before or during insulin treatment.
 
-**Baaki options kyun nahi?** A arrhythmia risk; B worsens perfusion; D not initial crisis treatment.
+**Why the other options are incorrect:** A risks arrhythmia, B can worsen tissue perfusion, and D is not an initial crisis treatment.
 
 **Exam trick:** DKA fluids + K + insulin per protocol.
 
@@ -204,11 +204,11 @@
 - **C.** Glargine
 - **D.** NPH
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: D. NPH** — NPH protamine suspension hai with peak several hours later.
+**Correct: D. NPH** — NPH contains insulin in a protamine suspension and has a peak several hours after injection.
 
-**Baaki options kyun nahi?** A rapid; B short; C long, clear solution.
+**Why the other options are incorrect:** A is rapid acting, B short acting and C long acting. They are clear solutions in the listed formulations.
 
 **Exam trick:** Clear before cloudy only prescribed compatible regular/NPH.
 
@@ -225,13 +225,13 @@
 - **C.** 100 mg/dL or higher
 - **D.** 70 mg/dL or higher
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: A. 126 mg/dL or higher** — Fasting ≥126 diagnostic threshold; asymptomatic case confirm with repeat/second abnormal test.
+**Correct: A. 126 mg/dL or higher** — A fasting plasma glucose of at least 126 mg/dL meets the diagnostic threshold. In an asymptomatic patient, confirm with a repeat or another abnormal diagnostic test.
 
-**Baaki options kyun nahi?** B normal; C prediabetes lower limit ADA; D low-normal boundary.
+**Why the other options are incorrect:** B is within the normal range, C is the ADA lower threshold for prediabetes, and D is a low-normal value.
 
-**Exam trick:** Diagnosis threshold vs treatment target alag.
+**Exam trick:** A diagnostic threshold is different from a treatment target.
 
 </details>
 
@@ -246,11 +246,11 @@
 - **C.** Give an oral potassium-free snack only
 - **D.** Stop all monitoring
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: B. Escalate low potassium and replace it before insulin per protocol** — Insulin K cells mein shift karta hai; 3.0 already low. Current adult consensus insulin delay if K <3.5 until >3.5.
+**Correct: B. Escalate low potassium and replace it before insulin per protocol** — Insulin shifts potassium into cells, and 3.0 mmol/L is already low. Current adult consensus recommends delaying insulin if potassium is below 3.5 mmol/L until it rises above 3.5 mmol/L.
 
-**Baaki options kyun nahi?** A dangerous arrhythmia; C insufficient; D unsafe.
+**Why the other options are incorrect:** A risks dangerous arrhythmia; C is insufficient; D is unsafe.
 
 **Exam trick:** Older threshold 3.3, newer adult consensus 3.5; at 3.0 both require correction.
 
@@ -267,11 +267,11 @@
 - **C.** Protocol-based IV fluid and electrolyte assessment
 - **D.** Fluid restriction
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: C. Protocol-based IV fluid and electrolyte assessment** — Deep Kussmaul respirations DKA clue; restore perfusion with ordered fluids and assess potassium.
+**Correct: C. Protocol-based IV fluid and electrolyte assessment** — Deep Kussmaul breathing is a clue to DKA. Restore circulation with prescribed fluids and assess potassium.
 
-**Baaki options kyun nahi?** A/D dangerous; B ignores K.
+**Why the other options are incorrect:** A and D are dangerous, and B overlooks potassium assessment.
 
 **Exam trick:** Kussmaul compensates metabolic acidosis.
 
@@ -288,11 +288,11 @@
 - **C.** Encourage vigorous exercise
 - **D.** Give rapid carbohydrate according to pediatric plan
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: D. Give rapid carbohydrate according to pediatric plan** — Shaky/sweaty with low glucose suggests hypoglycemia; child-specific carbohydrate plan and recheck.
+**Correct: D. Give rapid carbohydrate according to pediatric plan** — Shakiness and sweating with a low glucose reading suggest hypoglycemia. Follow the child's specific carbohydrate treatment plan and recheck glucose.
 
-**Baaki options kyun nahi?** A/C worsen low; B delays treatment.
+**Why the other options are incorrect:** A and C can worsen low glucose, and B delays treatment.
 
 **Exam trick:** Pediatric dose individual, do not blindly apply adult 15 g.
 

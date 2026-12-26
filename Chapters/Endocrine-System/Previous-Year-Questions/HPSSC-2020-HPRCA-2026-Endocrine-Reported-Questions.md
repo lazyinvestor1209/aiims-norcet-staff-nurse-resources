@@ -2,7 +2,7 @@
 
 [🏠 Chapter](../README.md) · [Concepts](../Concepts/Endocrine-System-Master-Guide.md) · [MCQs](../MCQs/Endocrine-Topic-Wise.md) · [Previous Year Questions](Endocrine-Previous-Year-Questions-Index.md) · [Revision](../Revision/Endocrine-Quick-Revision.md)
 
-> **Dhyan de:** Source-linked adaptations: English questions/options newly worded for practice, NOT verbatim official questions or official keys. Reported exam/year only where source supports it. Answers clinically reasoned; attempt before opening. No invented shifts or repetition counts.
+> **Important:** Source-linked adaptations: English questions/options newly worded for practice, NOT verbatim official questions or official keys. Reported exam/year only where source supports it. Answers clinically reasoned; attempt before opening. No invented shifts or repetition counts.
 
 ### Q1. Which prescribed substance may be used short term in selected patients with hyperthyroidism?
 
@@ -15,11 +15,11 @@
 - **C.** Lugol iodine solution
 - **D.** Insulin glargine
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: C. Lugol iodine solution** — Lugol iodine can reduce hormone release and gland vascularity in selected settings, e.g. pre-op/storm sequence.
+**Correct: C. Lugol iodine solution** — Lugol iodine can reduce hormone release and gland vascularity in selected settings, such as preoperative preparation or the prescribed thyroid storm treatment sequence.
 
-**Baaki options kyun nahi?** A thyroid replacement; B not standard treatment; D glucose drug.
+**Why the other options are incorrect:** A replaces thyroid hormone; B is not a standard treatment; D treats diabetes.
 
 **Exam trick:** Old paper option is not first-line universal therapy.
 
@@ -36,11 +36,11 @@
 - **C.** Isolated hypocalcemia
 - **D.** Stable goiter
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: B. Diabetic ketoacidosis** — Ketones metabolic acidosis cause karte hain; lungs CO2 blow off with Kussmaul breathing.
+**Correct: B. Diabetic ketoacidosis** — Ketones cause metabolic acidosis. Kussmaul breathing helps remove carbon dioxide as compensation.
 
-**Baaki options kyun nahi?** A severe hypo may hypoventilate; C tetany; D neck enlargement alone.
+**Why the other options are incorrect:** Severe hypothyroidism may reduce ventilation; C can cause tetany; D describes thyroid enlargement alone.
 
 **Exam trick:** Kussmaul = metabolic acidosis compensation.
 
@@ -57,11 +57,11 @@
 - **C.** Pancreatic beta cells
 - **D.** Adrenal medulla
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: D. Adrenal medulla** — Chromaffin cells catecholamines produce karte hain; pheochromocytoma typically medulla.
+**Correct: D. Adrenal medulla** — Chromaffin cells produce catecholamines. Pheochromocytoma typically arises in the adrenal medulla.
 
-**Baaki options kyun nahi?** A aldosterone; B pituitary hormones; C insulin.
+**Why the other options are incorrect:** A produces aldosterone, B produces pituitary hormones, and C produces insulin.
 
 **Exam trick:** Medulla = catecholamines.
 
@@ -78,11 +78,11 @@
 - **C.** Avoid carbohydrate for several days
 - **D.** Eat immediately before the test
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: A. Fast for at least 8 hours as instructed** — Standard OGTT fasting ≥8 h and adequate usual carbohydrate intake beforehand; follow lab instructions.
+**Correct: A. Fast for at least 8 hours as instructed** — A standard oral glucose tolerance test requires fasting for at least 8 hours and adequate usual carbohydrate intake beforehand. Follow the laboratory instructions.
 
-**Baaki options kyun nahi?** B unsafe; C inadequate carbohydrate may affect result; D invalid fasting sample.
+**Why the other options are incorrect:** B is unsafe; C may affect the result through inadequate carbohydrate intake; D invalidates fasting.
 
 **Exam trick:** Historical wording can be ambiguous because adequate carbohydrate preparation also matters.
 
@@ -99,13 +99,13 @@
 - **C.** ACTH and prolactin
 - **D.** FSH and LH
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: B. ADH and oxytocin** — ADH and oxytocin hypothalamus mein synthesize hote hain, posterior pituitary releases.
+**Correct: B. ADH and oxytocin** — ADH and oxytocin are made in the hypothalamus and released from the posterior pituitary.
 
-**Baaki options kyun nahi?** A/C/D anterior pituitary hormones.
+**Why the other options are incorrect:** A, C and D list anterior pituitary hormones.
 
-**Exam trick:** Made vs released important.
+**Exam trick:** Distinguish where hormones are made from where they are released.
 
 </details>
 
