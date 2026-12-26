@@ -8,6 +8,7 @@ Study expansion in progress; four original starter questions remain included in 
 
 - **Concepts and topic coverage** — [Topic map](Concepts/Neonatal-Nursing-Topic-Coverage-Map.md)
 - **Topic-wise original questions** — [4 starter MCQs](MCQs/Neonatal-Nursing-Topic-Wise-Starter-MCQs.md)
+  - [Perinatal dengue exposure — recovered original MCQ](MCQs/08-Perinatal-Dengue-Recovered-Original-Practice.md)
 - **Chapter-only mocks** — [Mock plan](Mock-Tests/Neonatal-Nursing-Mock-Test-Plan.md) · [Mock 01 (120)](Mock-Tests/Neonatal-Nursing-Mock-Test-01-120-Original-MCQs.md) · [Mock 02 (120)](Mock-Tests/Neonatal-Nursing-Mock-Test-02-120-Original-MCQs.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Neonatal-Nursing-Past-Paper-Research-Register.md)
 
