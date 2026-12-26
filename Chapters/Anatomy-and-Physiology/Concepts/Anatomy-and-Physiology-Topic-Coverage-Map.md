@@ -58,7 +58,7 @@ When more blood enters the heart, the heart muscle fibers stretch slightly. With
 | [Digestive system and liver physiology](../MCQs/10-Digestive-System-and-Liver-20-MCQs.md) | 20 |
 | [Renal and urinary anatomy and physiology](../MCQs/11-Renal-and-Urinary-Physiology-20-MCQs.md) | 20 |
 | [Nervous system structure and function](../MCQs/12-Nervous-System-Structure-and-Function-20-MCQs.md) | 20 |
-| [Special senses](../MCQs/13-Special-Senses-Eye-Ear-Taste-and-Smell-20-MCQs.md) | 20 |
+| [Special senses](../MCQs/13-Special-Senses-Eye-Ear-Taste-and-Smell-20-MCQs-v2.md) | 20 |
 | [Endocrine anatomy and physiology](../MCQs/14-Endocrine-Anatomy-and-Physiology-20-MCQs.md) | 20 |
 | [Reproductive anatomy, physiology and early development](../MCQs/15-Reproductive-Physiology-and-Development-20-MCQs.md) | 20 |
 | [Cranial nerves and peripheral plexuses](../MCQs/16-Cranial-Nerves-and-Peripheral-Plexuses-20-MCQs.md) | 20 |

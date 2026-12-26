@@ -18,7 +18,7 @@
 | [Digestive system and liver physiology](10-Digestive-System-and-Liver-20-MCQs.md) | 20 |
 | [Renal and urinary anatomy and physiology](11-Renal-and-Urinary-Physiology-20-MCQs.md) | 20 |
 | [Nervous system structure and function](12-Nervous-System-Structure-and-Function-20-MCQs.md) | 20 |
-| [Special senses](13-Special-Senses-Eye-Ear-Taste-and-Smell-20-MCQs.md) | 20 |
+| [Special senses](13-Special-Senses-Eye-Ear-Taste-and-Smell-20-MCQs-v2.md) | 20 |
 | [Endocrine anatomy and physiology](14-Endocrine-Anatomy-and-Physiology-20-MCQs.md) | 20 |
 | [Reproductive anatomy, physiology and early development](15-Reproductive-Physiology-and-Development-20-MCQs.md) | 20 |
 | [Cranial nerves and peripheral plexuses](16-Cranial-Nerves-and-Peripheral-Plexuses-20-MCQs.md) | 20 |

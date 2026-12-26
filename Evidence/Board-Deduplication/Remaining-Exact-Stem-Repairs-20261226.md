@@ -1,0 +1,14 @@
+# Remaining exact-stem duplicate repairs — review, 26 December 2026
+
+Claims issue #72 comments 8097598724 (Anatomy) and 8097599649 (Communicable Diseases). Exact live Pages artifact17919020911 source595bcbed27b0dd7099a35294fa963c940aba9912 identified 242 duplicate surplus occurrences among 28,626 active parser items and 28,384 unique stems, with zero parser/metrics mismatches. 240 repetitions were the two legacy 120-question mocks addressed separately in the parent rollup. The remaining two exact normalized groups were each present in two live active banks.
+
+| Legacy active bank | Immutable blob / signature | Existing duplicate elsewhere | Successor signature | Preserved practice keys |
+|---|---|---|---|---:|
+| Anatomy Special Senses 20, Q8 | 84f873db30c99b2ce65c6715c5d1fbe92f11f3a8 / 4432fa82-20 | Eye and ENT Nursing Eye Anatomy and Physiology Q14, aqueous humor production | a0b328fc-20 | 19 |
+| CTD Hookworm 20, Q5 | 81201beb10a4ae054be87e2ee6ccc8b7ae5f7d46 / 391033a2-20 | Infection Control and Microbiology Helminths and Intestinal Parasites Q9, ground itch | 15aca1cc-20 | 19 |
+
+Each successor retains exactly 19 original scored stems, same option text/order/key/anchor, plus one distinct new original question at the replaced item's original position/key/difficulty. Anatomy Q8 now assesses lacrimal canaliculi anatomy ([reference](https://www.ncbi.nlm.nih.gov/books/NBK531487/)); Hookworm Q5 now assesses the difference between Necator cutting plates and Ancylostoma teeth ([CDC DPDx](https://www.cdc.gov/dpdx/hookworm/)). Neither new normalized stem appeared in the 32,084-row known active/historical/held/concurrent corpus; keyword/answer objective review found no counterpart. Canonical parser 20/20 each, zero rejects, same exact difficulty distribution, and routine practice-key overlap 19/20 for each. New active successors contain 80 simple-English option rationales each, including translation of the 38 retained old questions only; immutable historical source files remain byte-identical. No claim of a complete independent clinical audit of all preserved old questions; the earlier source and review qualifications are retained. Existing case-specific treatment instructions were not changed.
+
+Current study index links point to the active successors; the CTD batch index clearly preserves historical checkpoint context and earlier explanation provenance rather than implying earlier content was already plain English. Historical compiled mocks and their existing links remain unchanged.
+
+Expected impact relative to identical active inventory: +2 distinct, unchanged active scoreable occurrences, -2 exact duplicate surplus. These are not new chapter test slots or PYQs. Recompute current exact ledger after production rather than assuming all previously identified exact groups are gone.

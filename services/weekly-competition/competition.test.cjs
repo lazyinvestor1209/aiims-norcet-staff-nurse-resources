@@ -45,3 +45,34 @@ try{let at=schedule[0].opensAt;oldApi=createCompetition({storagePath:dbPath,sche
  inspect=new DatabaseSync(dbPath);assert.equal(inspect.prepare('SELECT count(*) n FROM verified_attempt').get().n,1);assert.equal(inspect.prepare('SELECT count(*) n FROM entry').get().n,0);inspect.close();inspect=null;
  at=schedule[0].closesAt+1;newApi=createCompetition({storagePath:dbPath,schedule:[],now:()=>at,verifiedIdentitySecret:'b'.repeat(32)});newApi.prune(at);newApi.close();newApi=null;inspect=new DatabaseSync(dbPath);assert.equal(inspect.prepare('SELECT count(*) n FROM verified_attempt').get().n,0);console.log('Expired verified identity retention passed after schedule removal');
 }finally{if(inspect)inspect.close();if(oldApi)oldApi.close();if(newApi)newApi.close();fs.rmSync(tmp,{recursive:true,force:true})}
+
+const recoveryTmp=fs.mkdtempSync(path.join(os.tmpdir(),'weekly-verified-withdraw-')),recoveryPath=path.join(recoveryTmp,'weekly.sqlite');let recoveryApi=null,inspection=null;
+try{
+ let at=schedule[0].opensAt;const secret='withdraw-recovery-secret-'.repeat(2);
+ recoveryApi=createCompetition({storagePath:recoveryPath,schedule,now:()=>at,verifiedIdentitySecret:secret});
+ const owned=recoveryApi.start({consent:true,shareScore:true},'verified-owner');const other=recoveryApi.start({consent:true,shareScore:true},'verified-other');
+ recoveryApi.answer(owned.token,{questionId:'Q1',option:'A'});recoveryApi.submit(owned.token);recoveryApi.submit(other.token);
+ assert.equal(recoveryApi.leaderboard('fixture-week').participants,2);
+ assert.deepEqual(recoveryApi.verifiedEntries('unrelated-account').entries,[]);
+ assert.throws(()=>recoveryApi.verifiedEntries(null),/Verified participant required/);
+ assert.deepEqual(recoveryApi.verifiedEntries('verified-owner').entries,[{examId:'fixture-week',alias:owned.alias,shared:true,submitted:true}]);
+ assert.equal(recoveryApi.removeVerifiedEntry('fixture-week','unrelated-account').removed,true);
+ assert.equal(recoveryApi.leaderboard('fixture-week').participants,2);
+ recoveryApi.close();recoveryApi=null;
+ // Fresh process and authenticated session, no bearer token or browser state needed.
+ recoveryApi=createCompetition({storagePath:recoveryPath,schedule,now:()=>at,verifiedIdentitySecret:secret});
+ assert.equal(recoveryApi.removeVerifiedEntry('fixture-week','verified-owner').removed,true);
+ assert.equal(recoveryApi.leaderboard('fixture-week').participants,1);
+ assert.equal(recoveryApi.removeVerifiedEntry('fixture-week','verified-owner').removed,true);
+ assert.equal(recoveryApi.verifiedEntries('verified-owner').entries.length,0);
+ assert.throws(()=>recoveryApi.state(owned.token),/unavailable/);
+ assert.throws(()=>recoveryApi.start({consent:true,shareScore:true},'verified-owner'),/already entered/);
+ recoveryApi.close();recoveryApi=null;at=schedule[0].closesAt+1;
+ recoveryApi=createCompetition({storagePath:recoveryPath,schedule:[],now:()=>at,verifiedIdentitySecret:secret});
+ assert.equal(recoveryApi.verifiedEntries('verified-other').entries.length,1);
+ assert.equal(recoveryApi.removeVerifiedEntry('fixture-week','verified-other').removed,true);
+ recoveryApi.close();recoveryApi=null;inspection=new DatabaseSync(recoveryPath);
+ assert.equal(inspection.prepare('SELECT count(*) n FROM verified_entry_link').get().n,0);assert.equal(inspection.prepare('SELECT count(*) n FROM entry').get().n,0);
+ assert.equal(inspection.prepare('SELECT count(*) n FROM verified_attempt').get().n,0);
+ console.log('Authenticated recovery, account isolation, cross-session withdrawal and expired identity deletion passed');
+}finally{if(inspection)inspection.close();if(recoveryApi)recoveryApi.close();fs.rmSync(recoveryTmp,{recursive:true,force:true})}
