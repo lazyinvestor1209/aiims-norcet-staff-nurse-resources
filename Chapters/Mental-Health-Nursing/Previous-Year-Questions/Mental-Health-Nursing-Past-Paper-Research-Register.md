@@ -69,3 +69,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## AIIMS NORCET 11 (2026) — national recall-linked practice, batch 02
 
 [Open 1 independently written practice question(s)](AIIMS-NORCET-11-2026-Reported-Recall-Linked-Practice-Batch-02.md). [NPrep Prelims recall](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/nprep_assets/norcet11/NORCET-11-NPrep-GOLD-proof.pdf) and [Adda247 Mains recall](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf) are third-party reported memory-based material, not official AIIMS questions or keys. [Evidence register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/NORCET-11-2026-Recall-Linked-Evidence-Batch-02.md). Answers independently checked; nursing only.
+
+
+## AIIMS NORCET 11 (2026) Prelims — national exam related practice (batch 03)
+
+[Open one independently written practice adaptation](AIIMS-NORCET-11-2026-Reported-Recall-Linked-Practice-Batch-03.md). [Reported source](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/nprep_assets/norcet11/NORCET-11-NPrep-GOLD-proof.pdf) and [clinical/provenance evidence](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/NORCET-National-Recall-Linked-Evidence-Batch-03.md). The source is third-party, not an authenticated official AIIMS paper or key. Nursing only.
