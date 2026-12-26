@@ -11,13 +11,13 @@
 - **C.** Standard precautions
 - **D.** Airborne precautions for every patient
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Standard precautions**
 
-Har patient mein blood, secretions aur contaminated surfaces se exposure possible hai. Standard precautions risk assessment ke according sab par apply hoti hain.
+Exposure to blood, secretions and contaminated surfaces is possible for every patient. Standard precautions apply to all patients according to risk assessment.
 
-**Baaki options kyun sahi nahi hain?** Airborne, contact aur protective measures specific indications ke liye hote hain, har patient ke liye automatically nahi.
+**Why are the other options incorrect?** Airborne, contact and protective measures are for specific indications, not automatically for every patient.
 
 </details>
 
@@ -30,13 +30,13 @@ Har patient mein blood, secretions aur contaminated surfaces se exposure possibl
 - **C.** Wait for culture confirmation before starting precautions
 - **D.** Use contact precautions alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Initiate indicated airborne precautions without waiting for confirmation**
 
-Suspected infectious TB mein diagnosis confirm hone tak bhi airborne spread ho sakta hai. Nurse suitable room aur respiratory protection arrange karti hai.
+Suspected infectious TB may spread through the air even before diagnosis is confirmed. Arrange a suitable room and respiratory protection.
 
-**Baaki options kyun sahi nahi hain?** Culture wait exposure badha sakta hai. Contact alone airborne particles address nahi karti. Surgical mask respirator ka equivalent nahi hai.
+**Why are the other options incorrect?** Waiting for culture may increase exposure. Contact alone does not address airborne particles. A surgical mask is not equivalent to a respirator.
 
 </details>
 
@@ -49,13 +49,13 @@ Suspected infectious TB mein diagnosis confirm hone tak bhi airborne spread ho s
 - **C.** Equal pressure as the defining requirement
 - **D.** Alternating positive and negative every hour
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Negative pressure**
 
-Negative pressure mein adjacent area se air room ki taraf flow karti hai. Isse contaminated air bahar escape hone ka risk kam hota hai.
+Negative pressure draws air from adjacent areas into the room, reducing the risk of contaminated air escaping.
 
-**Baaki options kyun sahi nahi hain?** Positive pressure air bahar push karti hai. Equal ya alternating pressure standard airborne isolation principle nahi hai.
+**Why are the other options incorrect?** Positive pressure pushes air outward. Equal or alternating pressure is not the standard airborne isolation principle.
 
 </details>
 
@@ -68,13 +68,13 @@ Negative pressure mein adjacent area se air room ki taraf flow karti hai. Isse c
 - **C.** Remove respiratory protection because air can circulate
 - **D.** Close the door and verify room function according to policy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Close the door and verify room function according to policy**
 
-Door open hone se designed pressure relationship disturb ho sakta hai. Nurse door close karke monitoring aur engineering protocol follow karti hai.
+Opening the door may disrupt the designed pressure relationship. Close it and follow monitoring and engineering protocols.
 
-**Baaki options kyun sahi nahi hain?** Open corridor air spread kar sakti hai. Positive pressure airborne containment ke opposite hai. Respirator still indicated hai.
+**Why are the other options incorrect?** An open corridor may allow spread. Positive pressure is the opposite of airborne containment. A respirator is still indicated.
 
 </details>
 
@@ -87,13 +87,13 @@ Door open hone se designed pressure relationship disturb ho sakta hai. Nurse doo
 - **C.** Sterile gloves alone
 - **D.** A fit-tested N95 or equivalent approved respirator
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A fit-tested N95 or equivalent approved respirator**
 
-TB small airborne particles se spread ho sakti hai. Suitable fit-tested respirator inhalation exposure reduce karta hai.
+TB can spread through small airborne particles. A suitable fit-tested respirator reduces inhalation exposure.
 
-**Baaki options kyun sahi nahi hain?** Cloth covering, shield aur gloves alone airborne respiratory protection provide nahi karte.
+**Why are the other options incorrect?** A cloth covering, shield or gloves alone do not provide airborne respiratory protection.
 
 </details>
 
@@ -106,13 +106,13 @@ TB small airborne particles se spread ho sakti hai. Suitable fit-tested respirat
 - **C.** Obtain fit testing for the new model according to the respiratory protection program
 - **D.** Assume all N95 models fit identically
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Obtain fit testing for the new model according to the respiratory protection program**
 
-Different models ka shape aur seal different ho sakta hai. Fit test confirm karta hai ki specific model wearer ke face par properly seal hota hai.
+Different models may have different shapes and seals. Fit testing checks if a specific model fits the wearer's face properly.
 
-**Baaki options kyun sahi nahi hain?** Visual inspection ya extra mask fit test replace nahi karte. N95 label filter performance batata hai, individual fit guarantee nahi.
+**Why are the other options incorrect?** Visual inspection or an extra mask does not replace fit testing. The N95 label indicates filter performance, not individual fit.
 
 </details>
 
@@ -125,13 +125,13 @@ Different models ka shape aur seal different ho sakta hai. Fit test confirm kart
 - **C.** Assume a previous fit test removes the need for a seal check
 - **D.** Loosen the straps for comfort even if a gap forms
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Perform the user seal check according to manufacturer instructions**
 
-Seal check current wearing position mein leakage identify karne mein help karti hai. Fit test aur each-use seal check different requirements hain.
+A seal check helps identify leakage in the current wearing position. Fit testing and a check at each use are separate requirements.
 
-**Baaki options kyun sahi nahi hain?** Previous fit test current donning error exclude nahi karta. Loose straps aur new package adequate seal prove nahi karte.
+**Why are the other options incorrect?** Previous fit testing does not rule out current donning errors. Loose straps or a new package do not prove an adequate seal.
 
 </details>
 
@@ -144,13 +144,13 @@ Seal check current wearing position mein leakage identify karne mein help karti 
 - **C.** Droplet precautions only
 - **D.** Standard precautions alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Airborne precautions**
 
-Measles airborne transmission kar sakta hai. Appropriate isolation aur staff immunity-respiratory protection policy follow karni chahiye.
+Measles can spread through the air. Follow suitable isolation, staff immunity and respiratory protection policies.
 
-**Baaki options kyun sahi nahi hain?** Contact ya droplet alone measles ke airborne risk ko adequately address nahi karte. Standard precautions baseline hain.
+**Why are the other options incorrect?** Contact or droplet precautions alone do not address airborne measles risk adequately. Standard precautions are the baseline.
 
 </details>
 
@@ -163,13 +163,13 @@ Measles airborne transmission kar sakta hai. Appropriate isolation aur staff imm
 - **C.** Contact only for every disseminated case
 - **D.** No additional precautions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Airborne and contact**
 
-Disseminated zoster mein airborne aur lesion-contact spread possible hai. Dono routes address karne ke liye additional precautions apply hoti hain.
+Disseminated zoster may spread through the air and contact with lesions. Additional precautions address both routes.
 
-**Baaki options kyun sahi nahi hain?** Droplet alone suitable nahi hai. Contact alone airborne risk miss karti hai. Standard alone inadequate ho sakti hai.
+**Why are the other options incorrect?** Droplet precautions alone are unsuitable. Contact alone misses airborne risk. Standard precautions alone may be inadequate.
 
 </details>
 
@@ -182,13 +182,13 @@ Disseminated zoster mein airborne aur lesion-contact spread possible hai. Dono r
 - **C.** No precautions beyond hand hygiene
 - **D.** Droplet precautions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Droplet precautions**
 
-Meningococcal infection respiratory droplets se transmit ho sakti hai. Appropriate medical mask aur droplet measures standard precautions ke saath use hote hain.
+Meningococcal infection may spread through respiratory droplets. Use a suitable medical mask and droplet measures with standard precautions.
 
-**Baaki options kyun sahi nahi hain?** Airborne usually routine requirement nahi hai. Protective isolation patient ko environmental exposure se protect karti hai. Hand hygiene alone insufficient hai.
+**Why are the other options incorrect?** Airborne precautions are not usually required. Protective isolation protects patients from environmental exposure. Hand hygiene alone is insufficient.
 
 </details>
 
@@ -201,13 +201,13 @@ Meningococcal infection respiratory droplets se transmit ho sakti hai. Appropria
 - **C.** The organism-specific recommendation and confirmed effective treatment with infection-control review as needed
 - **D.** Stop precautions immediately after the first dose
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The organism-specific recommendation and confirmed effective treatment with infection-control review as needed**
 
-Meningococcal disease mein droplet precautions usually effective therapy ke first 24 hours tak indicated hoti hain. Nurse effective treatment aur policy confirm karti hai.
+Droplet precautions are usually indicated for the first 24 hours of effective treatment in meningococcal disease. Confirm effective treatment and local policy.
 
-**Baaki options kyun sahi nahi hain?** First dose ke turant baad infectiousness necessarily end nahi hoti. Fever alone endpoint nahi hai. Indefinite isolation routine requirement nahi.
+**Why are the other options incorrect?** Infectiousness may not end at the first dose. Fever alone is not the endpoint. Indefinite isolation is not routinely required.
 
 </details>
 
@@ -220,13 +220,13 @@ Meningococcal disease mein droplet precautions usually effective therapy ke firs
 - **C.** Droplet precautions only
 - **D.** Airborne precautions only
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Contact precautions**
 
-C. difficile spores contaminated hands aur surfaces se spread ho sakte hain. Gown, gloves aur suitable contact measures important hain.
+C. difficile spores may spread through hands and surfaces. Gowns, gloves and appropriate contact measures matter.
 
-**Baaki options kyun sahi nahi hain?** Droplet ya airborne alone primary contact transmission address nahi karti. Positive-pressure room routine requirement nahi hai.
+**Why are the other options incorrect?** Droplet or airborne precautions alone do not address the main contact route. Positive-pressure rooms are not routinely required.
 
 </details>
 
@@ -239,13 +239,13 @@ C. difficile spores contaminated hands aur surfaces se spread ho sakte hain. Gow
 - **C.** Move it directly between patients without cleaning
 - **D.** Cover the cuff with the same disposable sheet for every patient
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Use dedicated equipment when feasible or clean and disinfect it before use on another patient**
 
-Shared equipment germs carry kar sakta hai. Dedicated device ya appropriate between-patient disinfection cross-transmission reduce karti hai.
+Shared equipment can carry organisms. Dedicated equipment or suitable disinfection between patients reduces cross-transmission.
 
-**Baaki options kyun sahi nahi hain?** Direct reuse, reused cover aur delayed cleaning contamination spread kar sakte hain.
+**Why are the other options incorrect?** Direct reuse, reused covers and delayed cleaning can spread contamination.
 
 </details>
 
@@ -258,13 +258,13 @@ Shared equipment germs carry kar sakta hai. Dedicated device ya appropriate betw
 - **C.** Shoe covers alone
 - **D.** An apron without facial protection
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Suitable eye and face protection**
 
-Eyes, nose aur mouth mucosa se bloodborne exposure possible hai. Splash risk par appropriate goggles or face shield aur mask as indicated use karne chahiye.
+Bloodborne exposure may occur through mucous membranes of eyes, nose and mouth. Use suitable goggles or face shield and mask as indicated for splashes.
 
-**Baaki options kyun sahi nahi hain?** Cap, shoe covers aur apron face ki mucous membranes protect nahi karte.
+**Why are the other options incorrect?** Caps, shoe covers and aprons do not protect facial mucous membranes.
 
 </details>
 
@@ -277,13 +277,13 @@ Eyes, nose aur mouth mucosa se bloodborne exposure possible hai. Splash risk par
 - **C.** Wear used PPE into the next patient room
 - **D.** Avoid contact with contaminated outer surfaces and perform indicated hand hygiene
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Avoid contact with contaminated outer surfaces and perform indicated hand hygiene**
 
-PPE outer surface contaminated ho sakti hai. Controlled doffing aur hand hygiene se self-contamination aur environmental spread reduce hota hai.
+Outer surfaces of PPE may be contaminated. Controlled doffing and hand hygiene reduce self-contamination and environmental spread.
 
-**Baaki options kyun sahi nahi hain?** Bare touching, shaking aur PPE reuse between patients contamination spread kar sakte hain.
+**Why are the other options incorrect?** Bare touching, shaking or reusing PPE between patients can spread contamination.
 
 </details>
 
@@ -296,13 +296,13 @@ PPE outer surface contaminated ho sakti hai. Controlled doffing aur hand hygiene
 - **C.** Perform hand hygiene
 - **D.** Put on contaminated gloves
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Perform hand hygiene**
 
-Clean hands se PPE handling aur clean surfaces ko contaminate karne ka risk kam hota hai. Uske baad facility-specific donning sequence follow karo.
+Clean hands reduce contamination of PPE and clean surfaces during handling. Follow the facility-specific donning sequence afterward.
 
-**Baaki options kyun sahi nahi hain?** Contaminated gloves aur unclean contact preparation ko unsafe banate hain.
+**Why are the other options incorrect?** Contaminated gloves and unclean contact make preparation unsafe.
 
 </details>
 
@@ -315,13 +315,13 @@ Clean hands se PPE handling aur clean surfaces ko contaminate karne ka risk kam 
 - **C.** Remove it after leaving the isolation room and closing the door, according to policy
 - **D.** Remove it while still exposed to the infectious air in the room
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Remove it after leaving the isolation room and closing the door, according to policy**
 
-Respirator inhalation exposure se protect karta hai. Contaminated air se bahar aane ke baad approved technique se removal important hai.
+A respirator protects against inhalation exposure. Use the approved removal technique after leaving contaminated air.
 
-**Baaki options kyun sahi nahi hain?** Room ke andar removal exposure badha sakta hai. Front touch aur loose neck placement protection compromise karte hain.
+**Why are the other options incorrect?** Removing it inside the room may increase exposure. Front touching or loose neck placement compromises protection.
 
 </details>
 
@@ -334,13 +334,13 @@ Respirator inhalation exposure se protect karta hai. Contaminated air se bahar a
 - **C.** Gown
 - **D.** Mask or respirator
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Gloves**
 
-Conventional PPE sequence mein gown, mask ya respirator, eye protection aur last mein gloves pehni jaati hain. Local procedure ke according variations ho sakti hain.
+The conventional sequence is gown, mask or respirator, eye protection and finally gloves. Local procedures may vary.
 
-**Baaki options kyun sahi nahi hain?** Gown, mask aur eye protection generally gloves se pehle hote hain in this specified sequence.
+**Why are the other options incorrect?** Gown, mask and eye protection generally come before gloves in this sequence.
 
 </details>
 
@@ -353,13 +353,13 @@ Conventional PPE sequence mein gown, mask ya respirator, eye protection aur last
 - **C.** Use a respirator only on the patient and no staff precautions
 - **D.** Allow the patient to wait in a crowded common area
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Limit transport, apply patient source control if tolerated and inform the receiving department**
 
-Essential transport mein spread kam karna important hai. Patient ko suitable mask if tolerated aur receiving team ko advance information dekar precautions maintain karte hain.
+Reduce spread during essential transport. Apply a suitable mask if tolerated, notify receiving staff and maintain precautions.
 
-**Baaki options kyun sahi nahi hain?** Unannounced transport aur crowded waiting exposure badhate hain. Staff protection risk ke according still needed hai.
+**Why are the other options incorrect?** Unannounced transport and crowded waiting increase exposure. Staff protection is still needed according to risk.
 
 </details>
 
@@ -372,13 +372,13 @@ Essential transport mein spread kam karna important hai. Patient ko suitable mas
 - **C.** Droplets directly land on a nearby person's mucosa
 - **D.** A contaminated stethoscope transfers organisms to another patient
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A contaminated stethoscope transfers organisms to another patient**
 
-Indirect contact mein contaminated object ya surface organisms transfer kar sakti hai. Stethoscope fomite ka example hai.
+Indirect contact transfers organisms through contaminated objects or surfaces. A stethoscope is a fomite.
 
-**Baaki options kyun sahi nahi hain?** Mosquito vector transmission hai. Airborne inhalation aur direct droplet deposition different modes hain.
+**Why are the other options incorrect?** Mosquitoes are vectors. Airborne inhalation and direct droplet deposition are different modes.
 
 </details>
 
@@ -391,13 +391,13 @@ Indirect contact mein contaminated object ya surface organisms transfer kar sakt
 - **C.** Use a shared unclean nebulizer for all waiting patients
 - **D.** Provide source control if tolerated, separate the patient and implement appropriate precautions promptly
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Provide source control if tolerated, separate the patient and implement appropriate precautions promptly**
 
-Triage par respiratory symptoms identify karke spread reduce karna important hai. Suitable masking, separation aur droplet measures clinical suspicion par start ho sakte hain.
+Identify respiratory symptoms during triage and reduce spread. Suitable masks, separation and droplet measures may begin based on clinical suspicion.
 
-**Baaki options kyun sahi nahi hain?** Lab wait, unmasked coughing aur shared contaminated equipment exposure badhate hain.
+**Why are the other options incorrect?** Waiting for lab results, unmasked coughing and shared contaminated equipment increase exposure.
 
 </details>
 
@@ -410,13 +410,13 @@ Triage par respiratory symptoms identify karke spread reduce karna important hai
 - **C.** Fomite
 - **D.** Vector
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Fomite**
 
-Fomite ek nonliving contaminated object hai, jaise bed rail ya shared equipment, jo germs transfer kar sakta hai.
+A fomite is a contaminated nonliving object such as a bed rail or shared equipment that may transfer germs.
 
-**Baaki options kyun sahi nahi hain?** Vector living carrier jaise mosquito hota hai. Reservoir pathogen ka natural habitat ho sakta hai. Antibody immune protein hai.
+**Why are the other options incorrect?** A vector is a living carrier like a mosquito. A reservoir may be a natural pathogen habitat. Antibodies are immune proteins.
 
 </details>
 
@@ -429,13 +429,13 @@ Fomite ek nonliving contaminated object hai, jaise bed rail ya shared equipment,
 - **C.** Use airborne isolation solely because MRSA is antibiotic resistant
 - **D.** Use no precautions because colonization is not infection
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Apply indicated contact measures in addition to standard precautions and contain drainage**
 
-MRSA colonization bhi contact transmission source ho sakti hai. Uncontained drainage environmental contamination risk badhati hai. Contact measures aur wound containment useful hain.
+MRSA colonization can also spread through contact. Uncontained drainage increases environmental contamination risk. Contact measures and wound containment help.
 
-**Baaki options kyun sahi nahi hain?** Antibiotic resistance airborne spread automatically imply nahi karti. Colonization se transmission possible hai. Uncovered drainage risk badhati hai.
+**Why are the other options incorrect?** Resistance does not automatically imply airborne spread. Colonization can cause transmission. Uncovered drainage raises risk.
 
 </details>
 
@@ -448,13 +448,13 @@ MRSA colonization bhi contact transmission source ho sakti hai. Uncontained drai
 - **C.** Replace hand hygiene and visitor screening
 - **D.** Treat the patient's infection directly
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Reduce entry of contaminated air from adjacent spaces**
 
-Positive pressure clean filtered air ko room se outward flow karne mein help karti hai. Selected high-risk patients ko environmental pathogens se protection mil sakti hai.
+Positive pressure helps clean filtered air flow outward, protecting selected high-risk patients from environmental organisms.
 
-**Baaki options kyun sahi nahi hain?** Airborne containment generally negative pressure use karti hai. Hand hygiene continue hoti hai. Room pressure treatment drug nahi hai.
+**Why are the other options incorrect?** Airborne containment usually uses negative pressure. Hand hygiene continues. Room pressure is not a drug.
 
 </details>
 
@@ -467,13 +467,13 @@ Positive pressure clean filtered air ko room se outward flow karne mein help kar
 - **C.** Switch pressure settings independently
 - **D.** Ignore suspected TB because the patient is immunocompromised
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Consult infection prevention and engineering teams for a plan addressing both protective and airborne needs**
 
-Patient ko environmental infection se protect karna hai aur suspected TB ko others tak spread hone se bhi rokna hai. Specialized room arrangement aur expert review required ho sakta hai.
+Protect the patient from environmental infection while containing suspected TB to protect others. Specialized room arrangements and expert review may be needed.
 
-**Baaki options kyun sahi nahi hain?** Positive pressure alone containment compromise kar sakti hai. Independent settings change unsafe hai. TB suspicion ignore nahi karni chahiye.
+**Why are the other options incorrect?** Positive pressure alone may compromise containment. Independent setting changes are unsafe. Do not ignore suspected TB.
 
 </details>
 
@@ -486,13 +486,13 @@ Patient ko environmental infection se protect karna hai aur suspected TB ko othe
 - **C.** Remove all masks when coughing near others
 - **D.** Cover coughs with tissue or elbow and perform hand hygiene after handling secretions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Cover coughs with tissue or elbow and perform hand hygiene after handling secretions**
 
-Cough etiquette respiratory secretions ko contain karne aur hands se spread reduce karne mein help karti hai.
+Cough etiquette helps contain secretions and reduce spread via hands.
 
-**Baaki options kyun sahi nahi hain?** Bare hands aur reused tissue contamination spread karte hain. Mask removal source control reduce kar sakta hai.
+**Why are the other options incorrect?** Bare hands and reused tissues spread contamination. Removing masks may reduce source control.
 
 </details>
 
@@ -505,13 +505,13 @@ Cough etiquette respiratory secretions ko contain karne aur hands se spread redu
 - **C.** Stop safely, remove the damaged glove, clean hands and replace PPE as indicated
 - **D.** Continue until the procedure ends regardless of exposure
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Stop safely, remove the damaged glove, clean hands and replace PPE as indicated**
 
-Torn glove barrier compromise karti hai. Nurse safe pause karke glove replace karti hai aur actual exposure hua ho toh report-assessment karti hai.
+A torn glove compromises the barrier. Pause safely, replace it and report and assess any actual exposure.
 
-**Baaki options kyun sahi nahi hain?** Continued use, tape aur clean equipment touch contamination risk badhate hain.
+**Why are the other options incorrect?** Continued use, tape and touching clean equipment increase contamination risk.
 
 </details>
 
@@ -524,13 +524,13 @@ Torn glove barrier compromise karti hai. Nurse safe pause karke glove replace ka
 - **C.** Store it unprocessed with clean supplies
 - **D.** Share it immediately between staff
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Clean and disinfect it using the approved compatible procedure before reuse**
 
-Reusable shield contaminated ho sakti hai. Manufacturer-compatible cleaning-disinfection aur storage next use safe banane mein help karte hain.
+A reusable shield may be contaminated. Manufacturer-compatible cleaning, disinfection and storage help make the next use safe.
 
-**Baaki options kyun sahi nahi hain?** Unprocessed storage, sharing aur inappropriate container contamination spread kar sakte hain.
+**Why are the other options incorrect?** Unprocessed storage, sharing and inappropriate containers may spread contamination.
 
 </details>
 
@@ -543,13 +543,13 @@ Reusable shield contaminated ho sakti hai. Manufacturer-compatible cleaning-disi
 - **C.** Use contaminated gloves to operate the keyboard
 - **D.** Keep the gown and gloves on for the next room
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Remove contaminated PPE and clean hands before using the shared computer**
 
-Isolation PPE patient zone contamination carry kar sakti hai. Doffing aur hygiene shared keyboard aur other staff ko protect karti hain.
+Isolation PPE can carry contamination from the patient zone. Removing it and cleaning hands protects shared keyboards and staff.
 
-**Baaki options kyun sahi nahi hain?** Contaminated gloves ya gown ko shared areas mein le jaana transmission risk badhata hai.
+**Why are the other options incorrect?** Taking contaminated gloves or gowns into shared spaces raises transmission risk.
 
 </details>
 
@@ -562,13 +562,13 @@ Isolation PPE patient zone contamination carry kar sakti hai. Doffing aur hygien
 - **C.** Standard precautions apply only to confirmed infection
 - **D.** The two approaches cannot be used together
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Transmission-based precautions supplement standard precautions**
 
-Standard precautions har patient ke liye baseline hain. Specific transmission risk par contact, droplet ya airborne measures add kiye jaate hain.
+Standard precautions apply to all patients. Add contact, droplet or airborne measures for specific transmission risks.
 
-**Baaki options kyun sahi nahi hain?** Additional measures baseline hygiene aur exposure safety ko replace nahi karte. Confirmed infection ka wait standard precautions ke liye needed nahi.
+**Why are the other options incorrect?** Additional precautions do not replace baseline hygiene and exposure safety. Standard precautions do not wait for confirmation.
 
 </details>
 
@@ -581,13 +581,13 @@ Standard precautions har patient ke liye baseline hain. Specific transmission ri
 - **C.** Allow unrestricted sharing of toilet facilities without cleaning
 - **D.** Implement syndrome-based precautions and assess likely infectious causes while awaiting results
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Implement syndrome-based precautions and assess likely infectious causes while awaiting results**
 
-Uncontained diarrhea contaminated hands aur environment se spread ho sakti hai. Early contact measures aur clinical assessment transmission reduce kar sakte hain.
+Uncontained diarrhea can spread through hands and contaminated surroundings. Early contact precautions and clinical assessment can reduce spread.
 
-**Baaki options kyun sahi nahi hain?** Lab confirmation delay exposure badha sakti hai. Airborne alone usual fecal-contact risk address nahi karti. Shared toilets cleaning require karte hain.
+**Why are the other options incorrect?** Waiting for laboratory confirmation may increase exposure. Airborne precautions alone do not address usual fecal-contact risk. Shared toilets require cleaning.
 
 </details>
 
@@ -600,13 +600,13 @@ Uncontained diarrhea contaminated hands aur environment se spread ho sakti hai. 
 - **C.** Source control of emitted respiratory particles when tolerated
 - **D.** Create a fit-tested respiratory seal equivalent to every respirator
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Source control of emitted respiratory particles when tolerated**
 
-Patient mask emitted particles reduce karne mein help karta hai. Source control other precautions ka supplement hai.
+A patient's mask helps reduce emitted particles. Source control supplements other precautions.
 
-**Baaki options kyun sahi nahi hain?** Medical mask tight-fitting respirator equivalent nahi hai. Mask airway sterilize nahi karta aur ventilation replace nahi karta.
+**Why are the other options incorrect?** A medical mask is not equivalent to a tight-fitting respirator. Masks do not sterilize the airway or replace ventilation.
 
 </details>
 
@@ -619,13 +619,13 @@ Patient mask emitted particles reduce karne mein help karta hai. Source control 
 - **C.** Review pathogen- and procedure-specific respiratory protection, room and PPE requirements
 - **D.** Use only gloves regardless of respiratory risk
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Review pathogen- and procedure-specific respiratory protection, room and PPE requirements**
 
-Aerosol-generating procedure staff exposure increase kar sakti hai. Specific organism, procedure aur current guideline se appropriate respirator, ventilation aur PPE choose karte hain.
+Aerosol-generating procedures can increase staff exposure. Choose appropriate respirator, ventilation and PPE based on organism, procedure and current guidance.
 
-**Baaki options kyun sahi nahi hain?** Gloves inhalation protect nahi karti. Risk procedure ke according vary karta hai. Ventilation controls remove karna unsafe ho sakta hai.
+**Why are the other options incorrect?** Gloves do not protect against inhalation. Risk varies by procedure. Removing ventilation controls may be unsafe.
 
 </details>
 
@@ -638,13 +638,13 @@ Aerosol-generating procedure staff exposure increase kar sakti hai. Specific org
 - **C.** Routine standard precautions alone
 - **D.** Contact precautions in every situation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Airborne infection isolation**
 
-Airborne room ka pressure differential door closure par depend kar sakta hai. Nurse specified room design aur policy follow karti hai.
+Pressure in an airborne isolation room may depend on a closed door. Follow the specified room design and policy.
 
-**Baaki options kyun sahi nahi hain?** Standard, contact aur droplet precautions mein closed door universally defining requirement nahi hai.
+**Why are the other options incorrect?** A closed door is not a universally defining requirement of standard, contact or droplet precautions.
 
 </details>
 
@@ -657,13 +657,13 @@ Airborne room ka pressure differential door closure par depend kar sakta hai. Nu
 - **C.** Give every visitor identical PPE regardless of pathogen
 - **D.** Ask the visitor to learn the instructions only after leaving
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Explain the specific precautions and demonstrate required PPE and hand hygiene before entry**
 
-Visitor bhi transmission chain ka part ho sakta hai. Clear instructions aur demonstration safe entry-exit mein help karti hain.
+Visitors may be part of the infection transmission chain. Clear instructions and demonstration support safe entry and exit.
 
-**Baaki options kyun sahi nahi hain?** No instruction aur late teaching exposure risk badhate hain. PPE requirements pathogen aur task-specific ho sakti hain.
+**Why are the other options incorrect?** No instruction or delayed teaching increases exposure. PPE needs may depend on pathogen and task.
 
 </details>
 
@@ -676,13 +676,13 @@ Visitor bhi transmission chain ka part ho sakta hai. Clear instructions aur demo
 - **C.** Keeping all devices in the patient's room without processing
 - **D.** Appropriate cleaning and disinfection or sterilization based on device risk
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Appropriate cleaning and disinfection or sterilization based on device risk**
 
-Device processing microorganisms reduce ya eliminate karti hai according to risk. Isse contaminated equipment se transmission kam hoti hai.
+Device processing reduces or eliminates microorganisms according to risk, limiting transmission from contaminated equipment.
 
-**Baaki options kyun sahi nahi hain?** Antibiotics routine exposure prevention substitute nahi hain. Label change aur storage alone device clean nahi karte.
+**Why are the other options incorrect?** Antibiotics do not replace routine exposure prevention. Changing labels or storing devices does not clean them.
 
 </details>
 
@@ -695,13 +695,13 @@ Device processing microorganisms reduce ya eliminate karti hai according to risk
 - **C.** Place the most immunocompromised patient with any infectious roommate
 - **D.** Group compatible patients with the same confirmed pathogen when appropriate after infection-control assessment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Group compatible patients with the same confirmed pathogen when appropriate after infection-control assessment**
 
-Cohorting limited rooms mein exposure manage kar sakti hai, lekin pathogen, resistance pattern aur patient risk check karna zaroori hai.
+Cohorting may manage exposure when rooms are limited, but review pathogen, resistance and patient risk first.
 
-**Baaki options kyun sahi nahi hain?** Age alone infection compatibility nahi batati. Different infections aur high-risk roommates cross-infection risk badha sakte hain.
+**Why are the other options incorrect?** Age alone does not establish infection compatibility. Different infections and high-risk roommates may increase cross-infection.
 
 </details>
 
@@ -714,13 +714,13 @@ Cohorting limited rooms mein exposure manage kar sakti hai, lekin pathogen, resi
 - **C.** Clarify current precaution requirements with the infection-prevention team before changing them
 - **D.** Remove the sign independently based on one result
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Clarify current precaution requirements with the infection-prevention team before changing them**
 
-Lab result organism aur transmission risk clarify kar sakta hai, lekin clinical condition aur treatment bhi relevant hain. Nurse team se current precautions reconcile karti hai.
+Laboratory results may clarify the organism and transmission risk, but clinical condition and treatment matter too. Review current precautions with the team.
 
-**Baaki options kyun sahi nahi hain?** One result alone discontinuation criteria prove nahi karta. Indefinite precautions aur discrepancy ignore karna appropriate nahi.
+**Why are the other options incorrect?** One result alone does not prove discontinuation criteria. Indefinite precautions or ignoring discrepancies are inappropriate.
 
 </details>
 
@@ -733,13 +733,13 @@ Lab result organism aur transmission risk clarify kar sakta hai, lekin clinical 
 - **C.** Reuse a syringe if the needle is changed
 - **D.** Recap used needles routinely with both hands
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Use sterile single-use needles and syringes as indicated and dispose of sharps safely**
 
-Safe injection bloodborne pathogen transmission aur sharps injury reduce karti hai. New sterile equipment aur appropriate disposal important hain.
+Safe injections reduce bloodborne transmission and sharps injury. New sterile equipment and appropriate disposal are important.
 
-**Baaki options kyun sahi nahi hain?** Needle change syringe contamination eliminate nahi karta. Two-handed recapping aur open tray injuries badha sakte hain.
+**Why are the other options incorrect?** Changing only the needle does not eliminate syringe contamination. Two-handed recapping and open trays may increase injuries.
 
 </details>
 
@@ -752,13 +752,13 @@ Safe injection bloodborne pathogen transmission aur sharps injury reduce karti h
 - **C.** Abandon all infection-control measures routinely
 - **D.** Wait for the isolation period to end
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Activate emergency response promptly while using indicated infection-control measures as rapidly and safely as possible**
 
-Emergency mein patient ki immediate care priority hai, lekin staff protection bhi important hai. Trained response aur rapidly available PPE dono support karte hain.
+Immediate patient care is a priority in emergencies, and staff protection also matters. Trained response and readily available PPE support both.
 
-**Baaki options kyun sahi nahi hain?** Administrative delay aur isolation end ka wait unsafe hai. Unnecessary exposure bhi avoid karna chahiye.
+**Why are the other options incorrect?** Administrative delay or waiting until isolation ends is unsafe. Avoid unnecessary exposure too.
 
 </details>
 
