@@ -622,6 +622,9 @@ try:
         page.locator("#library-search-toggle").click()
         page.locator("#search").fill("Respiratory")
         expect(cards).to_have_count(1)
+        primary=page.locator(".primary-chapter-links")
+        for section in ("MCQs","Concepts","Mock-Tests","Previous-Year-Questions"):
+            expect(primary.locator(f"a[data-study-section='{section}']")).to_be_visible()
         page.locator("#clear-library").click()
         expect(cards).to_have_count(count)
         expect(page.locator("#clear-library")).not_to_be_visible()
@@ -701,6 +704,8 @@ try:
         expect(page.locator("#progress-summary")).not_to_contain_text("completion excludes drafts")
         expect(page.locator(".completion-chapter > summary .progress-inventory-label")).to_contain_text("available question")
         expand_folders(page,"progress","mcq")
+        expect(page.locator(".progress-chapter-shortcuts a")).to_have_count(4)
+        assert page.locator(".completion-resource").first.evaluate("e=>{const a=e.querySelector('.completion-resource-link').getBoundingClientRect(),c=e.querySelector('.completion-control').getBoundingClientRect();return c.left>=a.right-1&&Math.abs(c.top-a.top)<=1}")
         expect(page.locator(".completion-category[data-kind=mcq] > summary .progress-inventory-label")).to_contain_text("available question")
         expect(page.locator(".completion-resource-link .progress-inventory-label").first).to_be_visible()
         no_overflow(page)
@@ -1141,6 +1146,11 @@ try:
             expect(group.locator(".chapter-grid")).to_be_hidden()
             group.locator(":scope > summary").tap()
             card=mobile.locator(".chapter-card-details").first
+            shortcuts=mobile.locator(".primary-chapter-links a")
+            expect(shortcuts).to_have_count(4)
+            for shortcut in shortcuts.all():
+                expect(shortcut).to_be_visible()
+                assert shortcut.bounding_box()["height"]>=43
             expect(card.locator(".chapter-links")).to_be_hidden()
             card.locator(":scope > summary").tap()
             expect(card.locator(".chapter-links")).to_be_visible()
@@ -1329,6 +1339,7 @@ try:
                     if group.get_attribute("open") is None:
                         group.locator(":scope > summary").tap()
                     expect(group.locator(".completion-resource").first).to_be_visible()
+                    assert group.locator(".completion-resource").first.evaluate("e=>{const a=e.querySelector('.completion-resource-link').getBoundingClientRect(),c=e.querySelector('.completion-control').getBoundingClientRect();return c.left>=a.right-1&&Math.abs(c.top-a.top)<=1}")
                     assert group.locator(".completion-resource input").evaluate_all("(els,k)=>els.every(e=>studyFolderKind(progressCatalog.find(r=>r.path===e.dataset.progressPath)?.kind)===k)",section)
                     if width==360:
                         checkbox=group.locator(".completion-resource input").first

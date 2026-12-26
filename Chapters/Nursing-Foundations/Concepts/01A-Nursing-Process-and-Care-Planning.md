@@ -6,7 +6,7 @@
 
 <a name="adpie-ka-simple-meaning"></a>
 
-## 🔹 ADPIE ka simple meaning
+## 🔹 ADPIE in simple terms
 
 <!-- job4-metadata -->
 **Section priority:** 🔴 MOST IMPORTANT (editorial)
@@ -22,9 +22,9 @@
 **▶️ [YouTube MCQ practice — Nursing process, ADPIE scenarios](https://www.youtube.com/watch?v=Nczi2xT76QA)** · ADAPT NCLEX REVIEW, description and published topic chapters verified, supplementary practice not Indian exam evidence; exact question coverage pending.
 <!-- /job4-metadata -->
 
-Nursing process ko aap patient ki dekhbhaal karne ka ek systematic tareeka samjho. Nurse pehle patient ki zaroorat samajhti hai. Phir woh uske hisaab se care ka plan banati hai, care deti hai aur dekhti hai ki patient ko kitna fayda hua. Ye cycle baar-baar chalti hai, kyunki patient ki condition badal sakti hai.
+Think of the nursing process as a systematic way to care for a patient. The nurse first understands what the patient needs. Then the nurse plans care, provides it and checks how much it helped the patient. The cycle repeats because a patient’s condition can change.
 
-Maan lo operation ke baad patient kehta hai ki use chalne mein dikkat ho rahi hai. Nurse pehle poochti hai ki dard kitna hai aur operation se pehle patient kitna chal paata tha. Woh patient ki movement, vital signs aur safety bhi check karti hai. Is information se nurse samajhti hai ki patient ko kis tarah ki madad chahiye. Phir woh ek achievable goal banati hai. Safe assistance dene ke baad nurse dobara check karti hai ki patient ki movement mein improvement hua ya nahi.
+Imagine that a patient reports difficulty walking after an operation. The nurse first asks how much pain the patient has and how well the patient could walk before surgery. The nurse also checks movement, vital signs and safety. This information helps identify the assistance the patient needs. The nurse then sets an achievable goal. After providing safe assistance, the nurse checks again to see whether the patient’s movement has improved.
 
 ```mermaid
 flowchart TD
@@ -38,13 +38,13 @@ flowchart TD
 
 | Step | Meaning | Example |
 |---|---|---|
-| Assessment | Nurse patient ki batayi hui aur khud observe ya measure ki hui information collect karti hai aur zaroorat par use verify karti hai. | Patient chakkar aane ki baat batata hai aur nurse uski observations check karti hai. |
-| Diagnosis | Nurse evidence ke basis par patient ki health problem se judi response ya risk ko identify karti hai. | Findings ke hisaab se nurse activity intolerance ya fall risk identify kar sakti hai. |
-| Planning | Nurse patient ke saath measurable goal aur safe care plan banati hai. | Patient agreed review time tak safe transfer ka tareeka dikha sakega. |
-| Implementation | Nurse apni competence aur scope ke andar planned care deti hai aur patient ki condition badalne par care adjust karti hai. | Nurse suitable equipment aur staff ki madad se patient ko safely transfer karwati hai. |
-| Evaluation | Nurse actual result ko planned goal ke saath compare karti hai. | Nurse record karti hai ki patient ko kitni madad chahiye thi aur zaroorat par plan revise karti hai. |
+| Assessment | The nurse collects information reported by the patient and information observed or measured directly, then verifies it when needed. | The patient reports dizziness and the nurse checks their observations. |
+| Diagnosis | The nurse uses evidence to identify the patient’s response to a health problem or a risk. | The findings may indicate activity intolerance or risk of a fall. |
+| Planning | The nurse agrees on a measurable goal and safe care plan with the patient. | The patient will demonstrate a safe transfer technique by the agreed review time. |
+| Implementation | The nurse provides planned care within their competence and scope and adjusts it if the patient’s condition changes. | The nurse helps the patient transfer safely using suitable equipment and staff assistance. |
+| Evaluation | The nurse compares the actual result with the planned goal. | The nurse records how much help the patient needed and revises the plan if necessary. |
 
-Kuch professional standards mein outcome identification, yaani patient mein kya result chahiye, planning se alag step hota hai. Isliye unmein chhe phases hote hain. ADPIE nursing process ke paanch steps yaad rakhne ka valid teaching mnemonic hai. Exam mein dekho ki question kis framework ke hisaab se poochha gaya hai. Ye steps har situation mein fixed order mein karna zaroori nahi hai. Agar patient ki jaan ko turant khatra hai, toh nurse assessment ke saath-saath zaroori safety action bhi leti hai.
+Some professional standards identify outcomes, meaning the desired results for the patient, as a separate step from planning. Those standards therefore describe six phases. ADPIE is a valid teaching mnemonic for remembering the five steps of the nursing process. In an exam, check which framework the question uses. These stages do not always have to occur in a fixed order. If the patient is in immediate danger, the nurse takes essential safety actions while assessing the patient.
 
 <a name="assessment-and-data-validation"></a>
 
@@ -64,13 +64,13 @@ Kuch professional standards mein outcome identification, yaani patient mein kya 
 **▶️ [YouTube MCQ practice — Nursing process, ADPIE scenarios](https://www.youtube.com/watch?v=Nczi2xT76QA)** · ADAPT NCLEX REVIEW, description and published topic chapters verified, supplementary practice not Indian exam evidence; exact question coverage pending.
 <!-- /job4-metadata -->
 
-Subjective data woh information hai jo patient apne experience ke baare mein batata hai. Jaise patient kehta hai ki use ulti jaisa lag raha hai. Objective data woh information hai jo nurse observe ya measure kar sakti hai, jaise thermometer se measure kiya hua temperature.
+Subjective data is information the patient reports about their own experience, such as feeling nauseated. Objective data is information the nurse can observe or measure, such as a temperature measured with a thermometer.
 
-Aam taur par patient khud information ka primary source hota hai. Caregiver, purane records aur healthcare team ki observations secondary sources ho sakti hain. Nurse ko record mein batana chahiye ki information kahan se mili.
+The patient is usually the primary source of information. Caregivers, previous records and observations from the healthcare team may be secondary sources. The nurse should record where each piece of information came from.
 
-Initial comprehensive assessment mein nurse patient ki overall condition ka baseline samajhti hai, taaki baad mein changes pehchaan sake. Focused assessment mein nurse kisi ek specific nayi problem ko detail mein check karti hai. Emergency assessment mein nurse jaan ko turant khatra pahunchane wali problems pehle dhoondhti hai. Ongoing reassessment se nurse ko pata chalta hai ki patient ki condition badal rahi hai ya nahi.
+A comprehensive initial assessment establishes a baseline of the patient’s overall condition so later changes can be recognized. A focused assessment examines one specific new problem in detail. An emergency assessment identifies immediate life-threatening problems first. Ongoing reassessment helps the nurse recognize whether the patient’s condition is changing.
 
-Agar patient ki baat aur recorded measurement match nahi karte, toh nurse ko measurement ka time, tareeka aur situation check karni chahiye. Woh patient se bhi clarification leti hai. Sirf isliye patient ki takleef ko galat nahi maana ja sakta ki abhi objective evidence nahi mila hai.
+If the patient’s report and a recorded measurement disagree, the nurse should check the time, method and circumstances of the measurement and ask the patient for clarification. The patient’s discomfort should not be dismissed simply because objective evidence has not yet been found.
 
 <a name="diagnosis-planning-and-implementation"></a>
 
@@ -90,19 +90,19 @@ Agar patient ki baat aur recorded measurement match nahi karte, toh nurse ko mea
 **▶️ [YouTube MCQ practice — Nursing process, ADPIE scenarios](https://www.youtube.com/watch?v=Nczi2xT76QA)** · ADAPT NCLEX REVIEW, description and published topic chapters verified, supplementary practice not Indian exam evidence; exact question coverage pending.
 <!-- /job4-metadata -->
 
-Medical diagnosis se pata chalta hai ki patient ko kaunsi disease hai. Nursing diagnosis mein nurse samajhti hai ki health condition ki wajah se patient ko kya problem ho rahi hai ya kis problem ka risk hai.
+A medical diagnosis identifies the patient’s disease. A nursing diagnosis identifies a problem or risk the patient experiences in response to their health condition.
 
-Problem-focused nursing diagnosis mein PES teaching structure use kiya ja sakta hai. P ka matlab problem, E ka matlab etiology ya related factor, aur S ka matlab signs aur symptoms hai jo problem ko support karte hain. Risk diagnosis tab use hota hai jab problem ka risk maujood hai, lekin us specific problem ke defining signs abhi nahi hain. Health promotion diagnosis patient ki health-related habits improve karne ki readiness se related hota hai. Nurse ko apne institution mein approved terminology use karni chahiye.
+For a problem-focused nursing diagnosis, the PES teaching structure can be used. P stands for problem, E for etiology or a related factor, and S for the signs and symptoms that support the problem. A risk diagnosis is used when the patient is at risk of a specific problem but does not yet have its defining signs. A health promotion diagnosis relates to the patient’s readiness to improve health-related habits. The nurse should use terminology approved by the institution.
 
-Nurse related findings ko ek saath dekhti hai, taaki diagnosis evidence par based ho. Bina information ke assumptions banana ya patient ko stigmatizing label dena sahi nahi hai. Priority decide karte waqt nurse dekhti hai ki kaunsi problem urgent hai aur delay se kitna nuksaan ho sakta hai. Sirf ek fixed rule har patient par apply nahi karna chahiye.
+The nurse brings related findings together so the diagnosis is based on evidence. Making assumptions without information or giving a patient a stigmatizing label is inappropriate. When setting priorities, the nurse considers which problem is urgent and what harm could result from a delay. One fixed rule should not be applied to every patient.
 
-Goal ka matlab hai ki care ke baad patient mein hum kya result dekhna chahte hain. SMART goal specific, measurable, achievable, relevant aur time-bound hota hai. Iska matlab hai ki goal clear ho, result check kiya ja sake, patient use achieve kar sake, woh patient ki zaroorat se related ho aur uska ek review time ho.
+A goal describes the result we want to see in the patient after care. A SMART goal is specific, measurable, achievable, relevant and time-bound. The goal should be clear, the result should be measurable, the patient should be able to achieve it, it should meet the patient’s needs and it should have a review time.
 
-Goal aur intervention alag hote hain. Maan lo goal ye hai ki patient shift ke end tak agreed transfer technique safely dikha sake. Intervention ye hai ki nurse patient ko correct technique sikhaye aur transfer mein zaroori madad de. Fluid aur movement ke targets patient ki ability aur restrictions ko dhyan mein rakhkar banane chahiye. Nurse ko patient ki preferences aur information samajhne ke baad care se mana karne ke decision ka respect karna chahiye.
+A goal and an intervention are different. For example, a goal could be for the patient to demonstrate an agreed transfer technique safely by the end of the shift. The intervention is for the nurse to teach the correct technique and provide the necessary assistance. Fluid and movement targets should reflect the patient’s abilities and restrictions. The nurse should respect the patient’s preferences and their informed decision to decline care.
 
-Kuch interventions nurse apne approved scope mein independently kar sakti hai. Kuch ke liye prescription ya order chahiye hota hai aur kuch healthcare team ke saath milkar kiye jaate hain. Inka distinction local policy aur professional scope se samajhna chahiye.
+Some interventions can be performed independently within the nurse’s approved scope of practice. Others require a prescription or order, or collaboration with the healthcare team. Local policy and professional scope determine which approach applies.
 
-Care dene se pehle nurse patient ki current condition check karti hai aur dekhti hai ki koi contraindication toh nahi hai. Contraindication ka matlab hai aisi condition jismein woh intervention unsafe ya inappropriate ho sakta hai. Agar zaroori equipment nahi mil raha hai, toh nurse ko safe aur validated alternative arrange karna chahiye. Nurse wahi care aur patient ka response record kare jo actually hua hai. Jo care nahi di gayi, use complete dikhana sahi nahi hai.
+Before providing care, the nurse checks the patient’s current condition and looks for contraindications. A contraindication is a condition that makes an intervention unsafe or inappropriate. If essential equipment is unavailable, the nurse should arrange a safe, validated alternative. The nurse should record only the care actually provided and the patient’s actual response. Care that was not provided must not be marked as completed.
 
 <a name="evaluation-and-clinical-example"></a>
 
@@ -122,9 +122,9 @@ Care dene se pehle nurse patient ki current condition check karti hai aur dekhti
 **▶️ [YouTube MCQ practice — Nursing process, ADPIE scenarios](https://www.youtube.com/watch?v=Nczi2xT76QA)** · ADAPT NCLEX REVIEW, description and published topic chapters verified, supplementary practice not Indian exam evidence; exact question coverage pending.
 <!-- /job4-metadata -->
 
-Maan lo goal tha ki patient bina kisi ki madad ke transfer kar paaye. Ab patient ek person ki assistance se transfer kar paa raha hai. Iska matlab hai ki improvement hua hai, lekin goal abhi poori tarah achieve nahi hua. Nurse ko check karna chahiye ki dard, thakaan ya weakness ki wajah se patient ko abhi madad toh nahi chahiye. Phir woh findings ke hisaab se care plan safely adjust karti hai.
+Suppose the goal was for the patient to transfer without help. The patient can now transfer with one person’s assistance. This shows improvement, but the goal has not been fully achieved. The nurse should assess whether pain, fatigue or weakness is causing the ongoing need for help. The nurse then adjusts the care plan safely based on the findings.
 
-Agar goal achieve ho gaya hai, toh nurse dekhti hai ki care jaari rakhni hai, band karni hai ya kisi nayi zaroorat ke liye plan banana hai. Agar patient ki condition kharab ho rahi hai, toh urgent assessment aur zaroori escalation pehle honi chahiye. Routine paperwork baad mein kiya ja sakta hai. Isi wajah se nursing process ek continuous cycle hai.
+When a goal is achieved, the nurse considers whether to continue care, stop it or plan for a new need. If the patient’s condition is deteriorating, urgent assessment and appropriate escalation come first. Routine paperwork can wait. This is why the nursing process is a continuous cycle.
 
 <a name="references-and-practice"></a>
 
