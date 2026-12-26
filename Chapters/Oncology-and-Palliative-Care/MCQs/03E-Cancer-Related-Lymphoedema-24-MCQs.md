@@ -1,6 +1,6 @@
 # Cancer-related lymphoedema — 24 MCQs
 
-**Study-ready original practice. Not attempted.** 24 original English MCQs, 9 Easy/9 Medium/6 Difficult, 96 Roman Hinglish option rationales. References retrieved/indexed from NCI, NICE NG101, APTA diagnosis/intervention guidelines, BIS guidance and American Head & Neck Society. [India Lymphedema Foundation exercise video](https://www.youtube.com/watch?v=zskXCSKijhQ) corroborated on [foundation resources page](https://ilf.org.in/resources-support/education-resources/); exact timestamps/playback not verified. Historical lead: Kerala PSC Staff Nurse Grade II 038/2014 (5 April 2014), [reported mastectomy-related question](https://pscnet.in/kerala-psc-staff-nurse-grade-ii-previous-question-paper-038-2014/), official [provisional key](https://www.keralapsc.gov.in/sites/default/files/2018-08/38_2014.pdf) indexed, official question and final booklet-specific key pairing not verified; no authenticated PYQ credit. Apply modern guidance rather than uncritically reproducing historical absolute restrictions.
+**Study-ready original practice. Not attempted.** 24 original English MCQs, 9 Easy/9 Medium/6 Difficult, 96 plain-English option rationales. References retrieved/indexed from NCI, NICE NG101, APTA diagnosis/intervention guidelines, BIS guidance and American Head & Neck Society. [India Lymphedema Foundation exercise video](https://www.youtube.com/watch?v=zskXCSKijhQ) corroborated on [foundation resources page](https://ilf.org.in/resources-support/education-resources/); exact timestamps/playback not verified. Historical lead: Kerala PSC Staff Nurse Grade II 038/2014 (5 April 2014), [reported mastectomy-related question](https://pscnet.in/kerala-psc-staff-nurse-grade-ii-previous-question-paper-038-2014/), official [provisional key](https://www.keralapsc.gov.in/sites/default/files/2018-08/38_2014.pdf) indexed, official question and final booklet-specific key pairing not verified; no authenticated PYQ credit. Apply modern guidance rather than uncritically reproducing historical absolute restrictions.
 
 ### Q73. Under the ISL staging framework, which stage describes impaired lymph transport without visible swelling?
 
@@ -11,17 +11,17 @@
 - **C.** Stage III
 - **D.** Stage IV
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Stage 0**
 
-**A. Correct:** Stage 0 mein lymph transport impaired ho sakta hai jab visible swelling abhi nahi aayi ho. Risk-based surveillance early changes detect karne mein useful hai.
+**A. Correct:** In stage 0, lymph transport may be impaired before visible swelling appears. Risk-based surveillance helps detect early changes.
 
-**B. Incorrect:** Stage II mein persistent swelling aur tissue changes ho sakte hain; yeh latent stage nahi hai.
+**B. Incorrect:** Stage II may involve persistent swelling and tissue changes; it is not the latent stage.
 
-**C. Incorrect:** Stage III advanced tissue aur skin changes ka stage hai, invisible transport impairment nahi.
+**C. Incorrect:** Stage III involves advanced tissue and skin changes rather than invisible transport impairment.
 
-**D. Incorrect:** Standard ISL limb staging mein stage 0 se III tak categories hain. Stage IV latent disease ka label nahi.
+**D. Incorrect:** Standard ISL limb staging has categories from stage 0 to III. Stage IV is not a label for latent disease.
 
 **Exam clue:** Subclinical stage — Stage 0.
 
@@ -40,17 +40,17 @@
 - **C.** A peak flow meter
 - **D.** A nasogastric tube
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. A compression garment donning aid**
 
-**A. Incorrect:** Cervical collar neck support ke liye hota hai. Yeh arm sleeve apply karne mein designed assistance nahi deta.
+**A. Incorrect:** A cervical collar supports the neck. It is not designed to help apply an arm sleeve.
 
-**B. Correct:** Donning aid sleeve ko correctly position karne mein help kar sakta hai, especially jab hand strength ya movement limited ho. Nurse specialist-approved aid ki training arrange karti hai taaki patient safe self-care kar sake.
+**B. Correct:** A donning aid can help position the sleeve correctly, especially with limited hand strength or movement. Arrange training with a specialist-approved aid so the patient can manage care safely.
 
-**C. Incorrect:** Peak flow meter breathing airflow measure karta hai. Compression garment apply karne ki difficulty address nahi karta.
+**C. Incorrect:** A peak flow meter measures breathing airflow. It does not address difficulty applying a compression garment.
 
-**D. Incorrect:** Nasogastric tube feeding ya gastric drainage ke selected indications ke liye hai. Sleeve donning ka accessory nahi hai.
+**D. Incorrect:** A nasogastric tube is used for selected feeding or stomach drainage needs. It is not a sleeve application aid.
 
 **Exam clue:** Garment donning aids — A compression garment donning aid.
 
@@ -69,17 +69,17 @@
 - **C.** Bioimpedance spectroscopy
 - **D.** Electrocardiography
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Bioimpedance spectroscopy**
 
-**A. Incorrect:** Pulse oximetry oxygen saturation estimate karti hai. Regional extracellular fluid monitor karne ke liye specific nahi hai.
+**A. Incorrect:** Pulse oximetry estimates oxygen saturation. It is not specific to monitoring regional extracellular fluid.
 
-**B. Incorrect:** Spirometry breathing volumes aur airflow measure karti hai, lymphatic fluid changes nahi.
+**B. Incorrect:** Spirometry measures breathing volumes and airflow rather than changes in lymphatic fluid.
 
-**C. Correct:** Bioimpedance spectroscopy electrical properties se extracellular fluid changes estimate kar sakti hai. Trained staff standardized device protocol aur baseline values use karte hain.
+**C. Correct:** Bioimpedance spectroscopy estimates extracellular fluid changes using electrical properties. Trained staff follow standardized device protocols and baseline values.
 
-**D. Incorrect:** ECG cardiac electrical activity record karta hai. Limb fluid estimate karne ke liye BIS ka role alag hai.
+**D. Incorrect:** ECG records the heart's electrical activity. BIS has a separate role in estimating limb fluid.
 
 **Exam clue:** Bioimpedance method — Bioimpedance spectroscopy.
 
@@ -98,17 +98,17 @@
 - **C.** Tonometry
 - **D.** Infrared perometry
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Infrared perometry**
 
-**A. Incorrect:** Doppler blood flow assess karne mein use hota hai, optical limb volume calculation ka naam nahi.
+**A. Incorrect:** Doppler is used to assess blood flow; it is not optical limb volume calculation.
 
-**B. Incorrect:** Capnography exhaled carbon dioxide measure karti hai. Limb size measure nahi karti.
+**B. Incorrect:** Capnography measures exhaled carbon dioxide, not limb size.
 
-**C. Incorrect:** Tonometry pressure measurement se associated hai. Infrared limb profile measure karne ki technique alag hai.
+**C. Incorrect:** Tonometry relates to pressure measurement. Measuring a limb profile using infrared technology is a separate technique.
 
-**D. Correct:** Perometry optical scanning se limb dimensions aur volume estimate karti hai. Repeat assessments same validated technique se compare kiye ja sakte hain.
+**D. Correct:** Perometry estimates limb dimensions and volume using optical scanning. Repeat assessments can be compared using the same validated technique.
 
 **Exam clue:** Perometry — Infrared perometry.
 
@@ -127,17 +127,17 @@
 - **C.** Percussion drainage of the lungs
 - **D.** Skeletal traction
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Manual lymphatic drainage**
 
-**A. Correct:** Manual lymphatic drainage trained therapist ki specialized gentle technique hai. Patient-specific suitability aur instructions follow karna important hai.
+**A. Correct:** Manual lymphatic drainage is a specialized gentle technique used by trained therapists. Follow patient-specific suitability assessments and instructions.
 
-**B. Incorrect:** Deep friction technique tendon ya soft tissue treatment mein use ho sakti hai, lekin MLD ke gentle specialized approach se different hai.
+**B. Incorrect:** Deep friction can be used for tendon or soft tissue treatment, but differs from the gentle specialized approach of manual lymphatic drainage.
 
-**C. Incorrect:** Chest percussion respiratory secretions mobilize karne ke liye hoti hai, lymphoedema technique nahi.
+**C. Incorrect:** Chest percussion mobilizes respiratory secretions; it is not a lymphoedema technique.
 
-**D. Incorrect:** Traction bones aur joints par controlled pulling force use karti hai; lymph drainage treatment nahi.
+**D. Incorrect:** Traction applies controlled pulling force to bones and joints, not treatment for lymph drainage.
 
 **Exam clue:** Manual lymphatic drainage — Manual lymphatic drainage.
 
@@ -156,17 +156,17 @@
 - **C.** Abdominal binder
 - **D.** Cervical collar
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Compression glove**
 
-**A. Incorrect:** Surgical cap hair cover karta hai. Hand tissue ko prescribed compression nahi deta.
+**A. Incorrect:** A surgical cap covers hair; it does not give prescribed compression to the hand.
 
-**B. Correct:** Fitted compression glove hand oedema management mein use ho sakta hai. Correct size aur pressure specialist assessment ke according choose hote hain.
+**B. Correct:** A fitted compression glove may help manage hand swelling. A specialist assesses the correct size and pressure.
 
-**C. Incorrect:** Abdominal binder abdomen support karta hai. Hand-specific compression ka substitute nahi.
+**C. Incorrect:** An abdominal binder supports the abdomen, not compression specifically for the hand.
 
-**D. Incorrect:** Cervical collar neck support ya immobilization ke liye hai. Hand oedema treatment se unrelated hai.
+**D. Incorrect:** A cervical collar supports or immobilizes the neck. It is unrelated to hand swelling treatment.
 
 **Exam clue:** Maintenance garment — Compression glove.
 
@@ -185,17 +185,17 @@
 - **C.** Intermittent pneumatic compression pump
 - **D.** Phototherapy lamp
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Intermittent pneumatic compression pump**
 
-**A. Incorrect:** Incentive spirometer inspiration encourage karta hai. Inflatable compression chambers nahi use karta.
+**A. Incorrect:** An incentive spirometer encourages inhalation, not the use of inflatable compression chambers.
 
-**B. Incorrect:** Nebulizer liquid medicine aerosol banata hai. Lymphoedema compression equipment nahi hai.
+**B. Incorrect:** A nebulizer turns liquid medicine into an aerosol. It is not lymphoedema compression equipment.
 
-**C. Correct:** Intermittent pneumatic compression system sleeve ke inflatable chambers ko prescribed pattern mein inflate aur deflate karta hai. Use trained assessment aur device instructions ke under hota hai.
+**C. Correct:** An intermittent pneumatic compression system inflates and deflates sleeve chambers in a prescribed pattern. Use it under trained assessment and according to device instructions.
 
-**D. Incorrect:** Phototherapy lamp specific light exposure provide karta hai; pneumatic compression nahi.
+**D. Incorrect:** A phototherapy lamp provides specific light exposure, not pneumatic compression.
 
 **Exam clue:** Pneumatic device — Intermittent pneumatic compression pump.
 
@@ -214,17 +214,17 @@
 - **C.** Renal pelvis
 - **D.** Submental soft tissues
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Submental soft tissues**
 
-**A. Incorrect:** Middle ear ossicles external head-neck soft tissue swelling ka typical visible site nahi hain.
+**A. Incorrect:** The middle ear bones are not a typical visible site of external head and neck soft tissue swelling.
 
-**B. Incorrect:** Alveolar fluid respiratory pathology se related hai, external facial swelling nahi.
+**B. Incorrect:** Fluid in the alveoli relates to respiratory disease, not external facial swelling.
 
-**C. Incorrect:** Renal pelvis urinary collecting structure hai, head-neck lymphoedema region nahi.
+**C. Incorrect:** The renal pelvis collects urine and is not a head and neck lymphoedema region.
 
-**D. Correct:** Chin ke neeche submental tissue aur neck mein visible swelling ho sakti hai. Specialist examination internal involvement bhi assess kar sakta hai.
+**D. Correct:** Swelling may be visible under the chin and in the neck. Specialist examination may also assess internal involvement.
 
 **Exam clue:** External head neck oedema — Submental soft tissues.
 
@@ -243,17 +243,17 @@
 - **C.** Total mastectomy
 - **D.** Laparoscopic cholecystectomy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Lymphovenous anastomosis**
 
-**A. Correct:** Lymphovenous anastomosis mein specialist surgeon lymphatic vessel aur suitable small vein ke beech connection bana sakta hai, taaki lymph drainage ke liye alternate route mile. Har patient suitable nahi hota aur ongoing specialist care zaroori hai.
+**A. Correct:** In lymphovenous anastomosis, a specialist surgeon may connect a lymphatic vessel to a suitable small vein to provide an alternative drainage route. Not every patient is suitable, and ongoing specialist care matters.
 
-**B. Incorrect:** Dialysis fistula artery aur vein ko connect karta hai, blood access ke liye. Lymphatic drainage operation ka goal alag hai.
+**B. Incorrect:** A dialysis fistula connects an artery and vein for blood access. The goal of lymph drainage surgery differs.
 
-**C. Incorrect:** Mastectomy breast tissue remove karti hai. Yeh lymphatic vessel se vein tak drainage connection banane ka naam nahi hai.
+**C. Incorrect:** Mastectomy removes breast tissue. It is not the creation of a drainage connection from a lymphatic vessel to a vein.
 
-**D. Incorrect:** Cholecystectomy gallbladder remove karti hai. Cancer-related lymphoedema drainage reconstruction se iska direct relation nahi.
+**D. Incorrect:** Cholecystectomy removes the gallbladder. It is not directly related to drainage reconstruction for cancer-related lymphoedema.
 
 **Exam clue:** Lymphovenous anastomosis — Lymphovenous anastomosis.
 
@@ -272,17 +272,17 @@
 - **C.** Discard the larger arm's measurement
 - **D.** Measure only the dominant hand after surgery
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Record pre-treatment measurements of both arms and interpret later changes against the baseline**
 
-**A. Incorrect:** Natural side-to-side difference possible hai. Equal baseline assume karne se false classification ho sakti hai.
+**A. Incorrect:** Natural differences between sides are possible. Assuming equal baselines can lead to incorrect classification.
 
-**B. Correct:** Pretreatment bilateral measurements natural asymmetry document karte hain. Later trends ko original size aur contralateral change ke context mein interpret karna useful hai.
+**B. Correct:** Pretreatment measurements of both sides document natural asymmetry. Interpret later trends in the context of original size and changes in the opposite limb.
 
-**C. Incorrect:** Larger measurement discard karne se relevant baseline information lost ho sakti hai. Both limbs accurately document karo.
+**C. Incorrect:** Discarding the larger measurement may lose relevant baseline information. Accurately document both limbs.
 
-**D. Incorrect:** Dominant hand ka single postoperative measurement whole-arm baseline comparison nahi de sakta.
+**D. Incorrect:** A single postoperative measurement of the dominant hand cannot provide a whole-arm baseline comparison.
 
 **Exam clue:** Baseline asymmetry — Record pre-treatment measurements of both arms and interpret later changes against the baseline.
 
@@ -301,17 +301,17 @@
 - **C.** Routine preventive compression is not recommended solely on the basis of risk; discuss individual surveillance and assessment
 - **D.** Compression can never be used after cancer treatment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Routine preventive compression is not recommended solely on the basis of risk; discuss individual surveillance and assessment**
 
-**A. Incorrect:** Universal lifelong sleeve recommendation NICE guidance se supported nahi. Patient ki assessment aur symptoms matter karte hain.
+**A. Incorrect:** NICE guidance does not support universal lifelong sleeves. Patient assessment and symptoms matter.
 
-**B. Incorrect:** Risk reduction aur established lymphoedema treatment separate clinical situations hain. Treatment indication ko confirm karo.
+**B. Incorrect:** Risk reduction and treatment of established lymphoedema are separate clinical situations. Confirm the treatment indication.
 
-**C. Correct:** NICE risk-only compression routinely offer nahi karne ko kehta hai. Agar early measured changes ya diagnosed disease ho, specialist appropriate management decide kar sakta hai.
+**C. Correct:** NICE advises against routinely offering compression for risk alone. If early measured changes or diagnosed disease are present, specialist assessment can guide management.
 
-**D. Incorrect:** Established lymphoedema mein compression important treatment ho sakti hai. Complete prohibition incorrect hai.
+**D. Incorrect:** Compression may be an important treatment for established lymphoedema. A complete prohibition is incorrect.
 
 **Exam clue:** Preventive compression distinction — Routine preventive compression is not recommended solely on the basis of risk; discuss individual surveillance and assessment.
 
@@ -330,17 +330,17 @@
 - **C.** Exercise only the unaffected arm indefinitely
 - **D.** Begin a gradual individualized programme and monitor symptoms with rehabilitation guidance
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Begin a gradual individualized programme and monitor symptoms with rehabilitation guidance**
 
-**A. Incorrect:** Permanent exercise prohibition function aur quality of life ko negatively affect kar sakta hai. Evidence appropriate exercise ko support karta hai.
+**A. Incorrect:** Permanently forbidding exercise can harm function and quality of life. Evidence supports appropriate exercise.
 
-**B. Incorrect:** Sudden high load unnecessary strain create kar sakta hai. Progressive approach tolerance ke according hona chahiye.
+**B. Incorrect:** A sudden high load may create unnecessary strain. Progress according to tolerance.
 
-**C. Incorrect:** Affected arm ko permanently ignore karna functional rehabilitation limit kar sakta hai. Individual contraindications assess hote hain.
+**C. Incorrect:** Permanently avoiding the affected arm may limit functional rehabilitation. Assess individual contraindications.
 
-**D. Correct:** Trained professional ke guidance mein low starting load aur gradual progression reasonable hai. New heaviness, pain ya swelling changes report karo.
+**D. Correct:** A low starting load and gradual progression under trained professional guidance are reasonable. Report new heaviness, pain or swelling changes.
 
 **Exam clue:** Graduated exercise — Begin a gradual individualized programme and monitor symptoms with rehabilitation guidance.
 
@@ -359,17 +359,17 @@
 - **C.** Continue wearing it until numbness becomes permanent
 - **D.** Add another tight sleeve over it
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Remove the problematic garment, assess distal circulation and obtain prompt clinical review**
 
-**A. Correct:** New sensory ya colour change inappropriate pressure ya circulation concern indicate kar sakta hai. Garment remove karke neurovascular status assess karo aur persistent/severe symptoms urgent report karo.
+**A. Correct:** New sensory or color changes may indicate inappropriate pressure or circulation problems. Remove the garment, assess neurovascular status and urgently report persistent or severe symptoms.
 
-**B. Incorrect:** Folded edge focal pressure increase kar sakta hai. Fit concern ko folding se manage karna unsafe ho sakta hai.
+**B. Incorrect:** A folded edge may increase localized pressure. Managing fit by folding can be unsafe.
 
-**C. Incorrect:** Numbness ko expected benefit maan kar continue nahi karte. Early review injury prevent karne mein help karta hai.
+**C. Incorrect:** Do not treat numbness as an expected benefit and continue. Early review can prevent injury.
 
-**D. Incorrect:** Extra compression pressure aur symptoms worsen kar sakti hai. Correct fit reassessment chahiye.
+**D. Incorrect:** Extra compression can worsen pressure and symptoms. Reassess the correct fit.
 
 **Exam clue:** Compression fit — Remove the problematic garment, assess distal circulation and obtain prompt clinical review.
 
@@ -388,17 +388,17 @@
 - **C.** Delay essential treatment indefinitely
 - **D.** Use the treated arm without discussing patient preferences or current swelling
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Explain that evidence does not consistently establish increased risk, and make an individualized shared decision with the clinical team**
 
-**A. Incorrect:** Absolute prohibition har situation ke liye evidence-based nahi hai. Current limb status aur available alternatives review karo.
+**A. Incorrect:** An absolute prohibition is not evidence-based for every situation. Review current limb status and available alternatives.
 
-**B. Correct:** NICE ke mutabik ipsilateral blood tests, injections aur similar procedures se risk consistently establish nahi hua. Patient preference, existing disease aur treatment urgency ke hisaab se shared decision lena appropriate hai.
+**B. Correct:** NICE notes that risk from blood tests, injections and similar procedures on the same side has not been consistently established. Shared decisions should consider patient preference, established disease and treatment urgency.
 
-**C. Incorrect:** Essential therapy ko indefinitely delay karna harm cause kar sakta hai. Safe access plan timely decide karo.
+**C. Incorrect:** Delaying essential therapy indefinitely may cause harm. Decide a safe access plan in good time.
 
-**D. Incorrect:** Evidence uncertainty ka matlab patient preference ignore karna nahi. Individual circumstances aur local access policy consider karo.
+**D. Incorrect:** Uncertainty in the evidence does not mean ignoring patient preferences. Consider individual circumstances and local access policy.
 
 **Exam clue:** Access procedures — Explain that evidence does not consistently establish increased risk, and make an individualized shared decision with the clinical team.
 
@@ -417,17 +417,17 @@
 - **C.** Arrange specialist evaluation for possible internal lymphoedema and other causes
 - **D.** Recommend vigorous self-massage inside the throat
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Arrange specialist evaluation for possible internal lymphoedema and other causes**
 
-**A. Incorrect:** Internal mucosal swelling externally visible nahi bhi ho sakti. External appearance alone se exclude mat karo.
+**A. Incorrect:** Internal mucosal swelling may not be visible externally. Do not rule it out on appearance alone.
 
-**B. Incorrect:** Recurrence important differential hai, lekin symptoms alone proof nahi. Specialist assessment required hai.
+**B. Incorrect:** Recurrence is an important possibility, but symptoms alone do not prove it. Specialist assessment is required.
 
-**C. Correct:** Internal lymphoedema voice aur swallowing structures affect kar sakti hai. Oncology/ENT review aur appropriate examination se causes differentiate hote hain; breathing difficulty urgent escalation maangti hai.
+**C. Correct:** Internal lymphoedema can affect voice and swallowing structures. Oncology or ENT review and appropriate examination distinguish causes. Breathing difficulty requires urgent escalation.
 
-**D. Incorrect:** Untrained internal massage unsafe hai. Airway aur mucosal structures ki specialist assessment chahiye.
+**D. Incorrect:** Untrained internal massage is unsafe. Specialist assessment of airway and mucosal structures is needed.
 
 **Exam clue:** Internal lymphoedema — Arrange specialist evaluation for possible internal lymphoedema and other causes.
 
@@ -446,17 +446,17 @@
 - **C.** Apply extra layers of ordinary adhesive tape around the arm
 - **D.** Arrange review of garment condition and fit according to the supplier and specialist plan
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Arrange review of garment condition and fit according to the supplier and specialist plan**
 
-**A. Incorrect:** Rubber band focal constriction create kar sakta hai. Prescribed pressure distribution disturb ho sakti hai.
+**A. Incorrect:** A rubber band may cause localized constriction and disrupt prescribed pressure distribution.
 
-**B. Incorrect:** Garment elastic properties change ho sakti hain. Loose fit disease resolution prove nahi karta.
+**B. Incorrect:** A garment's elasticity may change. A loose fit does not prove disease resolution.
 
-**C. Incorrect:** Circumferential adhesive tape skin injury aur uneven pressure create kar sakta hai. Approved fixation aur garment assessment better hai.
+**C. Incorrect:** Adhesive tape wrapped around the limb may cause skin injury and uneven pressure. Approved fixation and garment assessment are better.
 
-**D. Correct:** Compression garment ki elasticity aur fit regular review karni chahiye. Specialist replacement timing aur pressure needs confirm karta hai.
+**D. Correct:** Review compression garment elasticity and fit regularly. Specialists confirm replacement timing and pressure needs.
 
 **Exam clue:** Garment maintenance — Arrange review of garment condition and fit according to the supplier and specialist plan.
 
@@ -475,17 +475,17 @@
 - **C.** Repeat intensive treatment daily without review forever
 - **D.** Replace limb assessment with annual body temperature checks
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Continue an individualized maintenance programme with prescribed compression and self-management**
 
-**A. Correct:** Intensive phase ke baad maintenance phase reduced volume aur function preserve karne mein help karta hai. Patient education, prescribed compression aur ongoing review include ho sakte hain.
+**A. Correct:** After the intensive phase, maintenance helps preserve reduced volume and function. This may include patient education, prescribed compression and ongoing review.
 
-**B. Incorrect:** Initial reduction cure ka proof nahi. Measures stop karne se swelling recur ho sakti hai.
+**B. Incorrect:** Initial reduction is not proof of cure. Swelling may return when measures stop.
 
-**C. Incorrect:** Intensive treatment duration individualized hai. Maintenance strategy aur reassessment se unnecessary burden kam hota hai.
+**C. Incorrect:** Intensive treatment duration is individualized. Maintenance and reassessment reduce unnecessary burden.
 
-**D. Incorrect:** Temperature alone limb volume aur functional changes measure nahi karti. Relevant symptoms aur limb trends review chahiye.
+**D. Incorrect:** Temperature alone does not measure limb volume and functional changes. Review relevant symptoms and limb trends.
 
 **Exam clue:** Maintenance after intensive treatment — Continue an individualized maintenance programme with prescribed compression and self-management.
 
@@ -504,17 +504,17 @@
 - **C.** Delay assessment until the next annual review
 - **D.** Perform forceful massage to disperse a possible clot
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Arrange prompt assessment for alternative acute causes, including venous thrombosis, rather than assuming routine lymphoedema fluctuation**
 
-**A. Incorrect:** Acute change mein cause clarify kiye bina pressure increase karna unsafe ho sakta hai. New pain aur swelling urgent assessment maang sakte hain.
+**A. Incorrect:** Increasing pressure during an acute change before clarifying the cause may be unsafe. New pain and swelling may need urgent assessment.
 
-**B. Correct:** Cancer history aur sudden unilateral symptoms venous thrombosis, infection ya other causes ki evaluation warrant karte hain. Existing lymphoedema diagnosis acute alternative exclude nahi karta.
+**B. Correct:** Cancer history and sudden symptoms on one side warrant assessment for venous thrombosis, infection or other causes. Existing lymphoedema does not exclude another acute problem.
 
-**C. Incorrect:** Annual review tak delay serious acute pathology miss kar sakta hai.
+**C. Incorrect:** Waiting for an annual review may miss serious acute disease.
 
-**D. Incorrect:** Suspected thrombosis mein forceful massage appropriate nahi. Prompt clinical evaluation arrange karo.
+**D. Incorrect:** Forceful massage is inappropriate if thrombosis is suspected. Arrange prompt clinical evaluation.
 
 **Exam clue:** New unilateral swelling differential — Arrange prompt assessment for alternative acute causes, including venous thrombosis, rather than assuming routine lymphoedema fluctuation.
 
@@ -533,17 +533,17 @@
 - **C.** 4.8%
 - **D.** 20.0%
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. 4.8%**
 
-**A. Incorrect:** 10% affected arm ka simple increase hai. Formula other arm ki concurrent 5% increase bhi account karta hai.
+**A. Incorrect:** 10% is the simple increase in the affected arm. The formula also accounts for the concurrent 5% increase in the other arm.
 
-**B. Incorrect:** Difference 10 minus 5 approximately 5 percentage points hai, lekin specified ratio formula ka exact output 5% nahi.
+**B. Incorrect:** Subtracting 5 from 10 gives about 5 percentage points, but the stated ratio formula does not give exactly 5%.
 
-**C. Correct:** 2200×2000 divided by 2100×2000 =1.047619. Ismein se 1 subtract karne par 0.047619, yani approximately 4.8% milta hai. Clinical threshold specialist protocol se interpret karo.
+**C. Correct:** 2200×2000 divided by 2100×2000 = 1.047619. Subtracting 1 gives 0.047619, or about 4.8%. Interpret any clinical threshold with the specialist protocol.
 
-**D. Incorrect:** 20% calculation given ratio se nahi milta. Both arms aur both time points include karna zaroori hai.
+**D. Incorrect:** 20% is not obtained from the given ratio. Include both arms and both time points.
 
 **Exam clue:** Relative volume change — 4.8%.
 
@@ -562,17 +562,17 @@
 - **C.** The lower fluid estimate proves complete resolution
 - **D.** Fibrosis and increased adipose tissue may contribute to volume beyond excess extracellular fluid; interpret tests together
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Fibrosis and increased adipose tissue may contribute to volume beyond excess extracellular fluid; interpret tests together**
 
-**A. Incorrect:** Different measurement methods different tissue properties assess karte hain. Disagreement automatic fabrication proof nahi.
+**A. Incorrect:** Different measurement methods assess different tissue properties. Disagreement is not automatic proof of fabricated data.
 
-**B. Incorrect:** Bioimpedance fluid-related electrical properties assess karti hai. Fat aur fibrosis volume contribution ko same tarah represent nahi kar sakti.
+**B. Incorrect:** Bioimpedance measures fluid-related electrical properties. It may not reflect the volume contribution of fat and fibrosis in the same way.
 
-**C. Incorrect:** Lower fluid estimate ke bawajood abnormal tissue volume aur functional symptoms persist kar sakte hain. Resolution prove nahi hota.
+**C. Incorrect:** Abnormal tissue volume and functional symptoms may persist despite a lower fluid estimate. This does not prove resolution.
 
-**D. Correct:** Late lymphoedema mein tissue remodeling, fibrosis aur fat deposition contribute kar sakte hain. Volume, clinical examination aur fluid estimate ko jointly interpret karna appropriate hai.
+**D. Correct:** Tissue remodeling, fibrosis and fat deposition may contribute to late lymphoedema. Interpret volume, clinical examination and fluid estimates together.
 
 **Exam clue:** Late tissue composition — Fibrosis and increased adipose tissue may contribute to volume beyond excess extracellular fluid; interpret tests together.
 
@@ -591,17 +591,17 @@
 - **C.** Assign a fabricated pretreatment value
 - **D.** Diagnose stage III solely because a baseline is missing
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. A suitable post-treatment baseline may be established under the surveillance protocol**
 
-**A. Correct:** Published BIS guidance ke mutabik pretreatment baseline absent hone se surveillance impossible nahi hoti. Clinical signs absent hon toh appropriate first visit baseline specialist protocol ke according establish ho sakti hai.
+**A. Correct:** Published BIS guidance says surveillance is not impossible without a pretreatment baseline. If clinical signs are absent, an appropriate first-visit baseline may be established according to specialist protocol.
 
-**B. Incorrect:** Permanent exclusion early detection ka chance reduce kar sakta hai. Available clinical measurements use karo.
+**B. Incorrect:** Permanent exclusion may reduce the chance of early detection. Use available clinical measurements.
 
-**C. Incorrect:** Fabricated number future trend ko invalid bana dega. Actual assessment clearly document karo.
+**C. Incorrect:** A fabricated number would invalidate future trend assessment. Document actual findings clearly.
 
-**D. Incorrect:** Missing measurement disease severity establish nahi karti. Stage examination aur appropriate findings se decide hota hai.
+**D. Incorrect:** A missing measurement does not establish disease severity. Stage is determined by examination and appropriate findings.
 
 **Exam clue:** Absent pretreatment BIS — A suitable post-treatment baseline may be established under the surveillance protocol.
 
@@ -620,17 +620,17 @@
 - **C.** Rise is 3.0 units
 - **D.** The reading alone establishes irreversible stage III disease
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Rise is 7.0 units, meeting the stated review trigger**
 
-**A. Incorrect:** Given rule absolute current value nahi, baseline se change use karta hai. Negative baseline ko calculation mein include karo.
+**A. Incorrect:** The stated rule uses change from baseline, not the absolute current value. Include the negative baseline in the calculation.
 
-**B. Correct:** 5.0 minus negative 2.0 = 7.0 units. Stated threshold 6.5 meet hoti hai, isliye specialist review appropriate hai. Trigger diagnosis ka substitute nahi hai.
+**B. Correct:** 5.0 minus negative 2.0 = 7.0 units. This meets the stated threshold of 6.5, so specialist review is appropriate. A trigger does not replace diagnosis.
 
-**C. Incorrect:** 3.0 tab milta hai jab negative sign galat handle ho. Baseline subtract karte waqt sign preserve karo.
+**C. Incorrect:** 3.0 results from handling the negative sign incorrectly. Preserve the sign when subtracting the baseline.
 
-**D. Incorrect:** BIS change early surveillance trigger ho sakta hai. Irreversible advanced stage ka conclusion clinical assessment ke bina nahi karte.
+**D. Incorrect:** A BIS change can trigger early surveillance. Do not conclude irreversible advanced disease without clinical assessment.
 
 **Exam clue:** BIS trigger arithmetic — Rise is 7.0 units, meeting the stated review trigger.
 
@@ -649,17 +649,17 @@
 - **C.** Neither arm may provide a truly unaffected comparator, so prior bilateral trends and specialist assessment become important
 - **D.** Equal current arm volumes prove the lymphatic systems are normal
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Neither arm may provide a truly unaffected comparator, so prior bilateral trends and specialist assessment become important**
 
-**A. Incorrect:** Unilateral cases mein appropriately interpreted ratios useful ho sakte hain. Bilateral risk mein comparator limitation specific issue hai.
+**A. Incorrect:** Ratios may be useful in unilateral cases when interpreted appropriately. Comparing both sides has a specific limitation when both are at risk.
 
-**B. Incorrect:** Bilateral swelling unequal bhi ho sakti hai. Same change assume karna incorrect hai.
+**B. Incorrect:** Bilateral swelling can be unequal. Assuming the same change is incorrect.
 
-**C. Correct:** Agar both arms affected hon toh current ratio shared abnormality conceal kar sakta hai. Prior bilateral measurements, symptoms aur other validated methods specialist ko useful context dete hain.
+**C. Correct:** When both arms are affected, their current ratio can conceal a shared abnormality. Prior bilateral measurements, symptoms and other validated methods help specialists interpret findings.
 
-**D. Incorrect:** Equal volumes normal function prove nahi karte. Both arms equally enlarged ho sakte hain.
+**D. Incorrect:** Equal volumes do not prove normal function. Both arms could be equally enlarged.
 
 **Exam clue:** Bilateral measurement limitation — Neither arm may provide a truly unaffected comparator, so prior bilateral trends and specialist assessment become important.
 
@@ -678,17 +678,17 @@
 - **C.** Delete the previous baseline from the record
 - **D.** Check method-related differences and obtain comparable repeat measurements before assigning progression
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Check method-related differences and obtain comparable repeat measurements before assigning progression**
 
-**A. Incorrect:** Different methods systematic measurement differences rakh sakte hain. Interchangeability without validation assume nahi karte.
+**A. Incorrect:** Different methods may have systematic measurement differences. Do not assume interchangeability without validation.
 
-**B. Incorrect:** Apparent increase actual change ya technique effect ho sakta hai. Clinical findings aur reproducible measures chahiye.
+**B. Incorrect:** An apparent increase may reflect a real change or the measurement technique. Clinical findings and reproducible measurements are needed.
 
-**C. Incorrect:** Previous baseline valuable history hai. Method change document karo, purani information erase mat karo.
+**C. Incorrect:** The previous baseline is valuable history. Document the method change without erasing earlier information.
 
-**D. Correct:** Same validated technique aur standardized conditions se repeat measurement trend clarify kar sakti hai. Symptoms aur specialist criteria ke saath result review karo.
+**D. Correct:** Repeat measurement with the same validated technique and standardized conditions can clarify the trend. Review findings alongside symptoms and specialist criteria.
 
 **Exam clue:** Measurement method consistency — Check method-related differences and obtain comparable repeat measurements before assigning progression.
 
