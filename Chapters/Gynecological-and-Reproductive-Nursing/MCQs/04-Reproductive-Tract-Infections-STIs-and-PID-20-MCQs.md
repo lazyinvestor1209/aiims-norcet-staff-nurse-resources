@@ -15,22 +15,22 @@
 - **C.** Genital herpes
 - **D.** Primary syphilis
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: A. Bacterial vaginosis**
 
-**Sahi kyun?** Clue cells, elevated vaginal pH aur fishy odor bacterial vaginosis ke characteristic findings hain.
+**Why is this correct?** Clue cells, raised vaginal pH and a fishy odor are characteristic findings of bacterial vaginosis.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Bacterial vaginosis:** Clue cells, elevated vaginal pH aur fishy odor bacterial vaginosis ke characteristic findings hain.
-- **B. Vulvovaginal candidiasis:** Candida mein usually itching aur thick curdy discharge hota hai, clue cells nahi.
-- **C. Genital herpes:** Herpes painful vesicles/ulcers ke saath present hota hai.
-- **D. Primary syphilis:** Primary syphilis usually painless chancre se present hota hai.
+- **A. Bacterial vaginosis:** Clue cells, raised vaginal pH and a fishy odor are characteristic findings of bacterial vaginosis.
+- **B. Vulvovaginal candidiasis:** Candidiasis commonly causes itching and thick, curd-like discharge, rather than clue cells.
+- **C. Genital herpes:** Genital herpes typically presents with painful vesicles or ulcers.
+- **D. Primary syphilis:** Primary syphilis typically presents with a painless chancre.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -43,22 +43,22 @@
 - **C.** Bacterial vaginosis
 - **D.** Cervicitis due to gonorrhea
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: B. Vulvovaginal candidiasis**
 
-**Sahi kyun?** Candida itching, erythema aur thick curdy discharge ka typical cause hai, pH usually normal rehta hai.
+**Why is this correct?** Candidiasis typically causes itching, redness and thick, curd-like discharge. Vaginal pH usually remains normal.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Trichomoniasis:** Trichomoniasis mein pH often high aur frothy discharge ho sakta hai.
-- **B. Vulvovaginal candidiasis:** Candida itching, erythema aur thick curdy discharge ka typical cause hai, pH usually normal rehta hai.
-- **C. Bacterial vaginosis:** BV mein thin discharge aur clue cells common hain.
-- **D. Cervicitis due to gonorrhea:** Gonococcal cervicitis mucopurulent cervical discharge se related hai.
+- **A. Trichomoniasis:** Trichomoniasis may cause frothy discharge and a raised vaginal pH.
+- **B. Vulvovaginal candidiasis:** Candidiasis typically causes itching, redness and thick, curd-like discharge. Vaginal pH usually remains normal.
+- **C. Bacterial vaginosis:** Thin discharge and clue cells are common in bacterial vaginosis.
+- **D. Cervicitis due to gonorrhea:** Gonococcal cervicitis is associated with mucopurulent cervical discharge.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -71,22 +71,22 @@
 - **C.** Trichomonas vaginalis
 - **D.** Treponema pallidum
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: C. Trichomonas vaginalis**
 
-**Sahi kyun?** Trichomonas vaginalis sexually transmitted protozoan hai.
+**Why is this correct?** Trichomonas vaginalis is a sexually transmitted protozoan.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Candida albicans:** Candida fungal vulvovaginitis ka common cause hai.
-- **B. Gardnerella vaginalis:** Gardnerella BV-associated dysbiosis mein involved ho sakta hai.
-- **C. Trichomonas vaginalis:** Trichomonas vaginalis sexually transmitted protozoan hai.
-- **D. Treponema pallidum:** Treponema pallidum syphilis cause karta hai.
+- **A. Candida albicans:** Candida albicans is a common cause of fungal vulvovaginitis.
+- **B. Gardnerella vaginalis:** Gardnerella vaginalis can be involved in the microbial imbalance associated with bacterial vaginosis.
+- **C. Trichomonas vaginalis:** Trichomonas vaginalis is a sexually transmitted protozoan.
+- **D. Treponema pallidum:** Treponema pallidum causes syphilis.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -99,22 +99,22 @@
 - **C.** Exclude PID solely because fever is absent
 - **D.** Promptly evaluate and start empiric PID treatment when clinical criteria are met
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: D. Promptly evaluate and start empiric PID treatment when clinical criteria are met**
 
-**Sahi kyun?** PID clinical diagnosis hai, minimum tenderness criteria aur risk context mein early empiric therapy recommended hai.
+**Why is this correct?** PID is a clinical diagnosis. Early empiric treatment is recommended when the minimum tenderness criteria and clinical risk assessment support it.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Wait for a positive culture before acting:** Waiting for microbiology PID treatment delay kar sakta hai aur complications badha sakta hai.
-- **B. Treat only for a urinary tract infection:** UTI alone pelvic organ tenderness ko fully explain nahi karta.
-- **C. Exclude PID solely because fever is absent:** PID fever ke bina bhi ho sakta hai.
-- **D. Promptly evaluate and start empiric PID treatment when clinical criteria are met:** PID clinical diagnosis hai, minimum tenderness criteria aur risk context mein early empiric therapy recommended hai.
+- **A. Wait for a positive culture before acting:** Waiting for microbiology results may delay PID treatment and increase the risk of complications.
+- **B. Treat only for a urinary tract infection:** A urinary tract infection alone does not fully explain tenderness of pelvic reproductive organs.
+- **C. Exclude PID solely because fever is absent:** PID can occur without fever.
+- **D. Promptly evaluate and start empiric PID treatment when clinical criteria are met:** PID is a clinical diagnosis. Early empiric treatment is recommended when the minimum tenderness criteria and clinical risk assessment support it.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -127,22 +127,22 @@
 - **C.** Guaranteed future fertility
 - **D.** Permanent prevention of ovarian cysts
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: A. Tubal infertility and ectopic pregnancy**
 
-**Sahi kyun?** PID se tubal scarring, infertility aur ectopic pregnancy ka risk badh sakta hai.
+**Why is this correct?** PID may cause tubal scarring and increase the risks of infertility and ectopic pregnancy.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Tubal infertility and ectopic pregnancy:** PID se tubal scarring, infertility aur ectopic pregnancy ka risk badh sakta hai.
-- **B. Improved tubal patency:** Inflammation tubal patency improve nahi karti.
-- **C. Guaranteed future fertility:** Future fertility guarantee nahi hoti.
-- **D. Permanent prevention of ovarian cysts:** PID ovarian cyst prevention nahi karta.
+- **A. Tubal infertility and ectopic pregnancy:** PID may cause tubal scarring and increase the risks of infertility and ectopic pregnancy.
+- **B. Improved tubal patency:** Inflammation does not improve tubal patency.
+- **C. Guaranteed future fertility:** Future fertility cannot be guaranteed.
+- **D. Permanent prevention of ovarian cysts:** PID does not prevent ovarian cysts.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -157,22 +157,22 @@
 - **C.** Random blood glucose only
 - **D.** Sputum microscopy
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: B. NAAT on appropriate vaginal/cervical swab or urine sample**
 
-**Sahi kyun?** NAAT sensitive diagnostic test hai, specimen patient anatomy aur local protocol ke hisaab se select hota hai.
+**Why is this correct?** NAAT is a sensitive diagnostic test. Select an appropriate specimen according to the patient’s anatomy and local testing protocol.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Serum troponin:** Troponin cardiac injury marker hai.
-- **B. NAAT on appropriate vaginal/cervical swab or urine sample:** NAAT sensitive diagnostic test hai, specimen patient anatomy aur local protocol ke hisaab se select hota hai.
-- **C. Random blood glucose only:** Glucose STI pathogen identify nahi karta.
-- **D. Sputum microscopy:** Sputum microscopy genital chlamydia/gonorrhea ke routine diagnosis ke liye nahi.
+- **A. Serum troponin:** Serum troponin is a marker of cardiac injury.
+- **B. NAAT on appropriate vaginal/cervical swab or urine sample:** NAAT is a sensitive diagnostic test. Select an appropriate specimen according to the patient’s anatomy and local testing protocol.
+- **C. Random blood glucose only:** Blood glucose testing does not identify sexually transmitted pathogens.
+- **D. Sputum microscopy:** Sputum microscopy is not routinely used to diagnose genital chlamydia or gonorrhea.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -185,22 +185,22 @@
 - **C.** Treponema pallidum
 - **D.** Haemophilus influenzae
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: C. Treponema pallidum**
 
-**Sahi kyun?** Treponema pallidum spirochete syphilis ka cause hai.
+**Why is this correct?** Treponema pallidum is the spirochete that causes syphilis.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Neisseria gonorrhoeae:** N. gonorrhoeae gonorrhea cause karta hai.
-- **B. Chlamydia trachomatis:** C. trachomatis chlamydial infection cause karta hai.
-- **C. Treponema pallidum:** Treponema pallidum spirochete syphilis ka cause hai.
-- **D. Haemophilus influenzae:** H. influenzae respiratory and invasive infections se related hai.
+- **A. Neisseria gonorrhoeae:** Neisseria gonorrhoeae causes gonorrhea.
+- **B. Chlamydia trachomatis:** Chlamydia trachomatis causes chlamydial infection.
+- **C. Treponema pallidum:** Treponema pallidum is the spirochete that causes syphilis.
+- **D. Haemophilus influenzae:** Haemophilus influenzae is associated with respiratory and invasive infections.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -213,22 +213,22 @@
 - **C.** Oral acyclovir alone
 - **D.** Stage-appropriate penicillin G therapy
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: D. Stage-appropriate penicillin G therapy**
 
-**Sahi kyun?** Penicillin G pregnancy syphilis mein effective fetal treatment ke liye required therapy hai, allergy ho toh desensitization considered hota hai.
+**Why is this correct?** Stage-appropriate penicillin G is required for effective treatment of syphilis in pregnancy and its fetal consequences. If there is a penicillin allergy, the treating team considers desensitization.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Oral fluconazole alone:** Fluconazole fungal infection drug hai, syphilis therapy nahi.
-- **B. Topical clotrimazole alone:** Clotrimazole fungal therapy hai.
-- **C. Oral acyclovir alone:** Acyclovir herpes antiviral hai.
-- **D. Stage-appropriate penicillin G therapy:** Penicillin G pregnancy syphilis mein effective fetal treatment ke liye required therapy hai, allergy ho toh desensitization considered hota hai.
+- **A. Oral fluconazole alone:** Fluconazole is an antifungal, not a treatment for syphilis.
+- **B. Topical clotrimazole alone:** Clotrimazole is an antifungal medicine.
+- **C. Oral acyclovir alone:** Acyclovir is an antiviral used for herpes infections.
+- **D. Stage-appropriate penicillin G therapy:** Stage-appropriate penicillin G is required for effective treatment of syphilis in pregnancy and its fetal consequences. If there is a penicillin allergy, the treating team considers desensitization.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -241,22 +241,22 @@
 - **C.** Primary painless syphilitic chancre
 - **D.** Vaginal candidiasis alone
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: A. Genital herpes simplex virus infection**
 
-**Sahi kyun?** HSV painful grouped vesicles aur ulcers ka typical cause hai.
+**Why is this correct?** Herpes simplex virus commonly causes painful grouped vesicles and ulcers.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Genital herpes simplex virus infection:** HSV painful grouped vesicles aur ulcers ka typical cause hai.
-- **B. Bacterial vaginosis:** BV usually vesicular ulcers nahi banata.
-- **C. Primary painless syphilitic chancre:** Primary syphilitic chancre classically painless hota hai.
-- **D. Vaginal candidiasis alone:** Candida mainly itching/discharge cause karta hai, grouped vesicles nahi.
+- **A. Genital herpes simplex virus infection:** Herpes simplex virus commonly causes painful grouped vesicles and ulcers.
+- **B. Bacterial vaginosis:** Bacterial vaginosis usually does not cause vesicular ulcers.
+- **C. Primary painless syphilitic chancre:** The primary syphilis chancre is classically painless.
+- **D. Vaginal candidiasis alone:** Vaginal candidiasis mainly causes itching and discharge, not grouped vesicles.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -269,22 +269,22 @@
 - **C.** Prophylactic antifungal tablets for everyone
 - **D.** Avoiding all gynecologic visits
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: B. HPV vaccination and recommended cervical screening**
 
-**Sahi kyun?** HPV vaccination high-risk types se protection aur screening precancer detect karne mein help karti hai.
+**Why is this correct?** HPV vaccination protects against targeted high-risk types, and recommended cervical screening helps detect precancerous changes.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Routine broad-spectrum antibiotics:** Antibiotics HPV virus ko prevent nahi karti.
-- **B. HPV vaccination and recommended cervical screening:** HPV vaccination high-risk types se protection aur screening precancer detect karne mein help karti hai.
-- **C. Prophylactic antifungal tablets for everyone:** Antifungal tablets HPV prevention nahi.
-- **D. Avoiding all gynecologic visits:** Screening avoid karna prevention ke against hai.
+- **A. Routine broad-spectrum antibiotics:** Antibiotics do not prevent HPV infection.
+- **B. HPV vaccination and recommended cervical screening:** HPV vaccination protects against targeted high-risk types, and recommended cervical screening helps detect precancerous changes.
+- **C. Prophylactic antifungal tablets for everyone:** Antifungal tablets do not prevent HPV infection.
+- **D. Avoiding all gynecologic visits:** Avoiding recommended screening works against cervical cancer prevention.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -299,22 +299,22 @@
 - **C.** Urgent evaluation for ectopic pregnancy and severe pelvic infection
 - **D.** Reassurance that pregnancy excludes PID
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: C. Urgent evaluation for ectopic pregnancy and severe pelvic infection**
 
-**Sahi kyun?** Ectopic pregnancy aur severe PID emergencies ho sakte hain, prompt assessment zaroori hai.
+**Why is this correct?** Ectopic pregnancy and severe pelvic infection can be emergencies and require prompt assessment.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Routine outpatient follow-up in six months:** Six months delay potentially dangerous hai.
-- **B. Empiric antifungal cream only:** Antifungal cream severe pelvic pain ka appropriate sole management nahi.
-- **C. Urgent evaluation for ectopic pregnancy and severe pelvic infection:** Ectopic pregnancy aur severe PID emergencies ho sakte hain, prompt assessment zaroori hai.
-- **D. Reassurance that pregnancy excludes PID:** Pregnancy PID ko impossible nahi banati, aur ectopic rule out karna critical hai.
+- **A. Routine outpatient follow-up in six months:** A delay of six months could be dangerous.
+- **B. Empiric antifungal cream only:** Antifungal cream alone is not appropriate management for severe pelvic pain.
+- **C. Urgent evaluation for ectopic pregnancy and severe pelvic infection:** Ectopic pregnancy and severe pelvic infection can be emergencies and require prompt assessment.
+- **D. Reassurance that pregnancy excludes PID:** Pregnancy does not rule out PID, and assessing for ectopic pregnancy is critical.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -327,22 +327,22 @@
 - **C.** Plasmodium vivax
 - **D.** Chlamydia trachomatis
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: D. Chlamydia trachomatis**
 
-**Sahi kyun?** Chlamydia cervicitis aur ascending upper genital tract infection ka important cause hai.
+**Why is this correct?** Chlamydia trachomatis is an important cause of cervicitis and ascending infection of the upper genital tract.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Staphylococcus epidermidis as the only cause:** S. epidermidis typical main STI cervicitis agent nahi.
-- **B. Candida albicans as the usual PID pathogen:** Candida vulvovaginitis cause karta hai, usual PID pathogen nahi.
-- **C. Plasmodium vivax:** Plasmodium malaria cause karta hai.
-- **D. Chlamydia trachomatis:** Chlamydia cervicitis aur ascending upper genital tract infection ka important cause hai.
+- **A. Staphylococcus epidermidis as the only cause:** Staphylococcus epidermidis is not a typical major sexually transmitted cause of cervicitis.
+- **B. Candida albicans as the usual PID pathogen:** Candida albicans causes vulvovaginitis but is not a usual PID pathogen.
+- **C. Plasmodium vivax:** Plasmodium vivax causes malaria.
+- **D. Chlamydia trachomatis:** Chlamydia trachomatis is an important cause of cervicitis and ascending infection of the upper genital tract.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -355,22 +355,22 @@
 - **C.** Use antibiotics only if fever develops
 - **D.** Assume the infection is never sexually transmitted
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: A. Treat sexual partners and avoid sex until treatment is completed and symptoms resolve**
 
-**Sahi kyun?** Trichomoniasis STI hai, partner treatment aur abstinence until both treated reinfection reduce karte hain.
+**Why is this correct?** Trichomoniasis is sexually transmitted. Treating partners and avoiding sex until all have completed treatment and symptoms resolve reduces reinfection risk.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Treat sexual partners and avoid sex until treatment is completed and symptoms resolve:** Trichomoniasis STI hai, partner treatment aur abstinence until both treated reinfection reduce karte hain.
-- **B. Treat only the patient, never partners:** Untreated partner se reinfection ho sakta hai.
-- **C. Use antibiotics only if fever develops:** Fever treatment ka necessary criterion nahi.
-- **D. Assume the infection is never sexually transmitted:** Trichomonas sexually transmitted hota hai.
+- **A. Treat sexual partners and avoid sex until treatment is completed and symptoms resolve:** Trichomoniasis is sexually transmitted. Treating partners and avoiding sex until all have completed treatment and symptoms resolve reduces reinfection risk.
+- **B. Treat only the patient, never partners:** An untreated partner can transmit the infection again.
+- **C. Use antibiotics only if fever develops:** Fever is not a required criterion for treating this infection.
+- **D. Assume the infection is never sexually transmitted:** Trichomonas vaginalis can be sexually transmitted.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -383,22 +383,22 @@
 - **C.** Frothy discharge with motile protozoa
 - **D.** Clue cells on wet mount
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: B. Usually painless chancre at the inoculation site**
 
-**Sahi kyun?** Primary syphilis mein classically painless ulcer/chancre ho sakta hai, atypical presentations possible hain.
+**Why is this correct?** Primary syphilis classically causes a painless chancre, although atypical presentations are possible.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Thick curd-like discharge:** Curdy discharge Candida se related hai.
-- **B. Usually painless chancre at the inoculation site:** Primary syphilis mein classically painless ulcer/chancre ho sakta hai, atypical presentations possible hain.
-- **C. Frothy discharge with motile protozoa:** Motile protozoa trichomoniasis mein milte hain.
-- **D. Clue cells on wet mount:** Clue cells BV mein milte hain.
+- **A. Thick curd-like discharge:** Thick curd-like discharge is associated with candidiasis.
+- **B. Usually painless chancre at the inoculation site:** Primary syphilis classically causes a painless chancre, although atypical presentations are possible.
+- **C. Frothy discharge with motile protozoa:** Motile protozoa are seen in trichomoniasis.
+- **D. Clue cells on wet mount:** Clue cells are associated with bacterial vaginosis.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -411,22 +411,22 @@
 - **C.** Arrange urgent specialist assessment and inpatient management as indicated
 - **D.** Wait for spontaneous resolution without follow-up
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: C. Arrange urgent specialist assessment and inpatient management as indicated**
 
-**Sahi kyun?** TOA complicated PID hai, hospitalization and parenteral antibiotics often indicated, drainage may be needed.
+**Why is this correct?** A tubo-ovarian abscess is a complication of PID. Hospitalization and intravenous antibiotics are often needed, and specialist drainage may be required.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Treat only with over-the-counter analgesics:** Analgesics alone abscess manage nahi karte.
-- **B. Advise exercise and discharge without review:** Without specialist evaluation discharge unsafe ho sakta hai.
-- **C. Arrange urgent specialist assessment and inpatient management as indicated:** TOA complicated PID hai, hospitalization and parenteral antibiotics often indicated, drainage may be needed.
-- **D. Wait for spontaneous resolution without follow-up:** Untreated abscess rupture/sepsis risk carry karta hai.
+- **A. Treat only with over-the-counter analgesics:** Pain relievers alone do not treat an abscess.
+- **B. Advise exercise and discharge without review:** Discharge without specialist evaluation may be unsafe.
+- **C. Arrange urgent specialist assessment and inpatient management as indicated:** A tubo-ovarian abscess is a complication of PID. Hospitalization and intravenous antibiotics are often needed, and specialist drainage may be required.
+- **D. Wait for spontaneous resolution without follow-up:** An untreated abscess carries a risk of rupture and sepsis.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -441,22 +441,22 @@
 - **C.** Pap smear
 - **D.** RPR or VDRL titer
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: D. RPR or VDRL titer**
 
-**Sahi kyun?** RPR/VDRL nontreponemal titers follow-up response monitor karne mein use hote hain.
+**Why is this correct?** Quantitative nontreponemal RPR or VDRL titers are used to monitor response to syphilis treatment.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Urine pregnancy test:** Pregnancy test hCG detect karta hai.
-- **B. Vaginal pH strip:** pH vaginal conditions assess karta hai, syphilis titer nahi.
-- **C. Pap smear:** Pap smear cervical cytology hai.
-- **D. RPR or VDRL titer:** RPR/VDRL nontreponemal titers follow-up response monitor karne mein use hote hain.
+- **A. Urine pregnancy test:** A urine pregnancy test detects hCG.
+- **B. Vaginal pH strip:** Vaginal pH assessment helps evaluate vaginal conditions, not syphilis antibody titers.
+- **C. Pap smear:** A Pap smear assesses cervical cells.
+- **D. RPR or VDRL titer:** Quantitative nontreponemal RPR or VDRL titers are used to monitor response to syphilis treatment.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -469,22 +469,22 @@
 - **C.** Severe wheezing without genital symptoms
 - **D.** Painful ear canal
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: A. Mucopurulent endocervical discharge and easily induced cervical bleeding**
 
-**Sahi kyun?** Mucopurulent discharge aur friability cervicitis ke clinical signs hain.
+**Why is this correct?** Mucopurulent endocervical discharge and cervical friability are clinical signs of cervicitis.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Mucopurulent endocervical discharge and easily induced cervical bleeding:** Mucopurulent discharge aur friability cervicitis ke clinical signs hain.
-- **B. Isolated ankle swelling:** Ankle swelling cervicitis sign nahi.
-- **C. Severe wheezing without genital symptoms:** Wheezing respiratory finding hai.
-- **D. Painful ear canal:** Ear pain genital inflammation nahi.
+- **A. Mucopurulent endocervical discharge and easily induced cervical bleeding:** Mucopurulent endocervical discharge and cervical friability are clinical signs of cervicitis.
+- **B. Isolated ankle swelling:** Ankle swelling is not a characteristic sign of cervicitis.
+- **C. Severe wheezing without genital symptoms:** Wheezing is a respiratory finding.
+- **D. Painful ear canal:** Ear pain does not indicate genital inflammation.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -497,22 +497,22 @@
 - **C.** It cannot affect fertility
 - **D.** It is prevented by HPV vaccine
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: B. It can be asymptomatic and still lead to reproductive complications**
 
-**Sahi kyun?** Silent infection ascending PID aur infertility risk create kar sakti hai.
+**Why is this correct?** Asymptomatic infection can ascend, cause PID and increase the risk of infertility.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. It always causes visible genital ulcers:** Chlamydia often asymptomatic hota hai, ulcers typical nahi.
-- **B. It can be asymptomatic and still lead to reproductive complications:** Silent infection ascending PID aur infertility risk create kar sakti hai.
-- **C. It cannot affect fertility:** Tubal fertility affect ho sakti hai.
-- **D. It is prevented by HPV vaccine:** HPV vaccine chlamydia protect nahi karti.
+- **A. It always causes visible genital ulcers:** Chlamydial infection is often asymptomatic, and ulcers are not typical.
+- **B. It can be asymptomatic and still lead to reproductive complications:** Asymptomatic infection can ascend, cause PID and increase the risk of infertility.
+- **C. It cannot affect fertility:** Tubal fertility can be affected.
+- **D. It is prevented by HPV vaccine:** HPV vaccination does not protect against chlamydia.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -525,22 +525,22 @@
 - **C.** Hypotension, confusion or signs of sepsis
 - **D.** Mild odor alone
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: C. Hypotension, confusion or signs of sepsis**
 
-**Sahi kyun?** Hypotension aur altered mentation systemic infection/shock red flags hain.
+**Why is this correct?** Low blood pressure and altered mental status are warning signs of systemic infection and shock.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Mild itching without systemic symptoms:** Mild itching alone sepsis sign nahi.
-- **B. Stable vitals with minimal discharge:** Stable patient mein assessment zaroori ho sakta hai, but shock indicator nahi.
-- **C. Hypotension, confusion or signs of sepsis:** Hypotension aur altered mentation systemic infection/shock red flags hain.
-- **D. Mild odor alone:** Odor alone urgent resuscitation sign nahi.
+- **A. Mild itching without systemic symptoms:** Mild itching alone is not a sign of sepsis.
+- **B. Stable vitals with minimal discharge:** A stable patient may still need assessment, but these findings do not themselves indicate shock.
+- **C. Hypotension, confusion or signs of sepsis:** Low blood pressure and altered mental status are warning signs of systemic infection and shock.
+- **D. Mild odor alone:** Vaginal odor alone does not indicate a need for emergency resuscitation.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 
@@ -553,22 +553,22 @@
 - **C.** Use only vaginal douching
 - **D.** Ensure partner evaluation/treatment, follow recommended abstinence guidance and use condoms
 
-<details><summary>Answer aur har option ki detailed Hinglish explanation</summary>
+<details><summary>Answer and detailed explanation of each option</summary>
 
 **Correct: D. Ensure partner evaluation/treatment, follow recommended abstinence guidance and use condoms**
 
-**Sahi kyun?** Partner management, abstinence until treated aur barrier protection reinfection risk reduce karte hain.
+**Why is this correct?** Partner evaluation and treatment, abstinence according to recommended guidance, and condom use help reduce reinfection risk.
 
-**A–D options samjho:**
+**Option-wise explanation:**
 
-- **A. Avoid telling partners about exposure:** Partner notification avoid karna reinfection risk badhata hai.
-- **B. Stop treatment once discharge decreases:** Treatment complete karna important hai.
-- **C. Use only vaginal douching:** Douching STI prevention nahi.
-- **D. Ensure partner evaluation/treatment, follow recommended abstinence guidance and use condoms:** Partner management, abstinence until treated aur barrier protection reinfection risk reduce karte hain.
+- **A. Avoid telling partners about exposure:** Avoiding partner notification can increase the risk of reinfection.
+- **B. Stop treatment once discharge decreases:** It is important to complete the prescribed treatment.
+- **C. Use only vaginal douching:** Vaginal douching does not prevent sexually transmitted infections.
+- **D. Ensure partner evaluation/treatment, follow recommended abstinence guidance and use condoms:** Partner evaluation and treatment, abstinence according to recommended guidance, and condom use help reduce reinfection risk.
 
-**Nursing exam tip:** Infection ka typical clue, diagnostic method, partner management aur emergency red flags distinguish karo.
+**Nursing exam tip:** Distinguish infection clues, diagnostic methods, partner management and urgent warning signs.
 
-**Verified YouTube MCQ solving:** Pending, koi fabricated video/timestamp nahi.
+**Verified YouTube MCQ solving:** Specific video coverage and timestamp verification pending.
 
 </details>
 

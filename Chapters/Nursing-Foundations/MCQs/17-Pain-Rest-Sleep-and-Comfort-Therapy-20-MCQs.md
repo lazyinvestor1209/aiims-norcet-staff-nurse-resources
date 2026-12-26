@@ -11,17 +11,17 @@
 - **C.** The nurse's estimate based on facial expression alone
 - **D.** Blood pressure alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The patient's self-report using a suitable scale**
 
-Pain ek personal experience hai. Agar patient communicate kar sakta hai toh intensity ka sabse useful starting point uska apna report hai. Suitable scale patient ki language aur understanding ke hisaab se choose karo. Nurse location, onset, quality, function, associated symptoms aur possible cause bhi assess karti hai. Patient ka report respect karne ka matlab serious causes ki assessment skip karna nahi hai.
+Pain is a personal experience. If the patient can communicate, their own report is the most useful starting point for assessing pain intensity. Choose a scale suited to the patient's language and understanding. Assess location, onset, quality, function, associated symptoms and possible cause. Respecting a patient's report does not replace assessment for serious causes.
 
 **Option-wise explanation:**
-- **A (Galat):** Bed ki location pain intensity ke baare mein reliable information nahi deti.
-- **B (Sahi):** Patient apne experience ko suitable scale se bata sakta hai, isliye yeh best starting point hai.
-- **C (Galat):** Facial expression useful additional clue hai, lekin kuch patients severe pain mein bhi grimace nahi karte.
-- **D (Galat):** BP pain, medicines aur bahut saare doosre factors se change ho sakta hai. Isse intensity alone establish nahi hoti.
+- **A (Incorrect):** Bed location does not reliably indicate pain intensity.
+- **B (Correct):** The patient can describe their own pain with a suitable scale, making this the best starting point.
+- **C (Incorrect):** Facial expression is an additional clue, but some people do not grimace even with severe pain.
+- **D (Incorrect):** Blood pressure can change because of pain, medicines and many other factors. It cannot establish pain intensity alone.
 
 **Exam clue:** Self-report first when possible, clinical assessment alongside.
 
@@ -44,17 +44,17 @@ Pain ek personal experience hai. Agar patient communicate kar sakta hai toh inte
 - **C.** Normal absence of pain sensation
 - **D.** Referred pain proven by the description alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Neuropathic pain**
 
-Neuropathic pain tab ho sakti hai jab somatosensory nervous system, yani sensation carry karne wala system, disease ya injury se affected ho. Damaged nerves abnormal signals bhej sakti hain. Burning, shooting aur electric-shock jaisi sensations is mechanism ka clue hain. Nurse sensory changes aur injury history assess karti hai. Sirf description se diagnosis final nahi hota.
+Neuropathic pain may occur when disease or injury affects the nerves that carry sensation. Damaged nerves can send abnormal signals. Burning, shooting and electric-shock sensations suggest this mechanism. Assess sensory changes and the injury history. A description alone does not establish the diagnosis.
 
 **Option-wise explanation:**
-- **A (Sahi):** Nerve injury ke saath burning aur electric-shock pain neuropathic mechanism suggest karti hai.
-- **B (Galat):** Visceral nociceptive pain internal organs ke pain receptors se arise hoti hai. Nerve injury ke context ko purely visceral kehna appropriate nahi hai.
-- **C (Galat):** Patient painful sensation report kar raha hai, isliye absence of pain iska meaning nahi hai.
-- **D (Galat):** Referred pain ka matlab source se different location par pain feel hona hai. Diye gaye descriptors alone referred pain prove nahi karte.
+- **A (Correct):** Burning and electric-shock pain after a nerve injury suggest neuropathic pain.
+- **B (Incorrect):** Visceral nociceptive pain comes from pain receptors in internal organs. The nerve injury context does not support describing the pain as purely visceral.
+- **C (Incorrect):** The patient describes painful sensations, not an absence of pain.
+- **D (Incorrect):** Referred pain is felt away from its source. These descriptions alone do not prove referred pain.
 
 **Exam clue:** Burning and electric shocks after nerve injury suggest neuropathic pain.
 
@@ -75,17 +75,17 @@ Neuropathic pain tab ho sakti hai jab somatosensory nervous system, yani sensati
 - **C.** Recovery score
 - **D.** Region and radiation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Region and radiation**
 
-PQRST ek structured symptom assessment mnemonic hai. P provocation/palliation, Q quality, R region/radiation, S severity aur T timing ko refer karta hai. Region se pata chalta hai pain kahan hai. Radiation batata hai kya pain kisi aur area tak ja raha hai. In findings ko associated symptoms aur examination ke saath interpret karo.
+PQRST is a structured symptom assessment mnemonic: provocation or palliation, quality, region or radiation, severity and timing. Region describes the pain location. Radiation describes spread to another area. Interpret these findings with associated symptoms and examination.
 
 **Option-wise explanation:**
-- **A (Galat):** Respiratory rate vital sign hai, lekin PQRST ka R usually respiratory rate nahi hai.
-- **B (Galat):** Renal function relevant investigation ho sakti hai, par mnemonic ka R yeh nahi batata.
-- **C (Galat):** Recovery score recovery assessment ka tool ho sakta hai, lekin PQRST ka R nahi hai.
-- **D (Sahi):** Region aur radiation pain ki location aur spread ko describe karte hain. Yeh correct mnemonic expansion hai.
+- **A (Incorrect):** Respiratory rate is a vital sign but is not the usual meaning of R in PQRST.
+- **B (Incorrect):** Renal function may be a relevant investigation but is not the meaning of R in this mnemonic.
+- **C (Incorrect):** A recovery score can help assess recovery, but is not the R in PQRST.
+- **D (Correct):** Region and radiation describe the location and spread of pain.
 
 **Exam clue:** R = Region and Radiation.
 
@@ -108,17 +108,17 @@ PQRST ek structured symptom assessment mnemonic hai. P provocation/palliation, Q
 - **C.** Accept the pain report and assess possible serious causes
 - **D.** Dismiss pain because vital signs are normal
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Accept the pain report and assess possible serious causes**
 
-New severe abdominal pain serious illness ka symptom ho sakta hai, even jab heart rate aur BP normal hon. Physiological response patient, timing aur medicines se vary karta hai. Nurse pain report accept karke onset, site, character, abdominal findings, vomiting, bleeding aur other red flags assess karti hai. Urgent clinical review arrange karo aur deterioration monitor karo.
+New severe abdominal pain may reflect serious illness even with a normal pulse and blood pressure. Physiological responses vary by patient, timing and medications. Accept the pain report, assess onset, site, character, abdominal findings, vomiting, bleeding and other warning signs. Arrange urgent clinical review and monitor for deterioration.
 
 **Option-wise explanation:**
-- **A (Galat):** Attention-seeking assume karne se real illness miss ho sakti hai. Patient report ko objectively assess karo.
-- **B (Galat):** Tachycardia aane tak wait karne se important diagnosis delay ho sakti hai.
-- **C (Sahi):** Pain ko accept karke serious causes evaluate karna patient-centered aur safe response hai.
-- **D (Galat):** Normal vital signs severe pain ya dangerous abdominal condition ko rule out nahi karte.
+- **A (Incorrect):** Assuming the patient is seeking attention may lead to missed illness. Assess the report objectively.
+- **B (Incorrect):** Waiting for tachycardia may delay recognition of an important condition.
+- **C (Correct):** Accept the pain report and evaluate serious causes; this is patient-centered and safe.
+- **D (Incorrect):** Normal vital signs cannot rule out severe pain or a dangerous abdominal condition.
 
 **Exam clue:** Normal vital signs do not rule out severe pain or serious disease.
 
@@ -139,17 +139,17 @@ New severe abdominal pain serious illness ka symptom ho sakta hai, even jab hear
 - **C.** Numeric rating scale
 - **D.** Glasgow Coma Scale
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Numeric rating scale**
 
-Numeric rating scale ya NRS patient ko number se intensity express karne deti hai. Common 0–10 scale mein 0 no pain aur 10 worst imaginable pain ko represent karta hai. Patient se scale ka meaning confirm karo. Reassessment mein same appropriate scale aur functional goal use karne se response compare kar sakte hain.
+The numeric rating scale allows the patient to express pain intensity as a number. A common scale runs from 0 for no pain to 10 for the worst imaginable pain. Confirm that the patient understands the scale. Using the same suitable scale and functional goals at reassessment helps track response.
 
 **Option-wise explanation:**
-- **A (Galat):** Braden Scale pressure injury risk assess karti hai, pain intensity nahi.
-- **B (Galat):** Apgar score newborn ki immediate adaptation assess karta hai, adult pain rating nahi.
-- **C (Sahi):** Numeric rating scale 0–10 numbers use karti hai aur suitable communicative patients ke liye appropriate hai.
-- **D (Galat):** Glasgow Coma Scale consciousness ko assess karti hai. Yeh pain intensity score nahi hai.
+- **A (Incorrect):** The Braden Scale measures pressure injury risk, not pain intensity.
+- **B (Incorrect):** The Apgar score assesses a newborn's early adaptation, not adult pain intensity.
+- **C (Correct):** A numeric rating scale uses numbers from 0 to 10 and is suitable for patients who can communicate and understand it.
+- **D (Incorrect):** The Glasgow Coma Scale measures consciousness, not pain intensity.
 
 **Exam clue:** NRS = pain 0–10, not GCS or Braden.
 
@@ -174,17 +174,17 @@ Numeric rating scale ya NRS patient ko number se intensity express karne deti ha
 - **C.** Family should press the button whenever the patient sleeps
 - **D.** Press repeatedly on behalf of an unresponsive patient
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Only the patient should activate the dose button unless a specifically authorized protocol applies**
 
-Patient-controlled analgesia ya PCA ek programmed pump hai jisme patient prescribed bolus request karta hai. Lockout ka matlab dose ke baad set interval tak next bolus automatically nahi milti. Patient ka alert enough hona ek safety protection hai. Unauthorized proxy dosing is protection ko bypass kar sakti hai. Nurse pump settings, pain, sedation aur breathing monitor karti hai. Special clinician-controlled analgesia sirf explicitly authorized separate protocol ke under hoti hai.
+Patient-controlled analgesia uses a programmed pump that lets the patient request a prescribed bolus. The lockout prevents another bolus during a defined interval. The patient's ability to remain alert is a safety protection. Unauthorized proxy dosing can bypass that protection. Monitor pump settings, pain, sedation and breathing. Separate clinician-controlled analgesia requires a specifically authorized protocol.
 
 **Option-wise explanation:**
-- **A (Galat):** Prescribed lockout disable karne se repeated doses aur overdose ka risk badhta hai.
-- **B (Sahi):** Routine PCA button sirf patient press kare. Special authorized protocol ko routine family dosing se confuse mat karo.
-- **C (Galat):** Sleeping patient ke behalf par family ka button press karna sedation aur respiratory depression ka risk badha sakta hai.
-- **D (Galat):** Unresponsive patient ko proxy bolus dene ki jagah urgent airway, breathing aur sedation assessment chahiye.
+- **A (Incorrect):** Disabling the prescribed lockout increases the risk of repeated dosing and overdose.
+- **B (Correct):** Only the patient should press a standard PCA button. A specifically authorized clinician-controlled protocol is different from routine family dosing.
+- **C (Incorrect):** Pressing the button for a sleeping patient can increase sedation and respiratory depression risk.
+- **D (Incorrect):** An unresponsive patient requires urgent assessment of airway, breathing and sedation, not a proxy bolus.
 
 **Exam clue:** PCA: patient presses, lockout stays enabled.
 
@@ -205,17 +205,17 @@ Patient-controlled analgesia ya PCA ek programmed pump hai jisme patient prescri
 - **C.** Give another opioid because the patient is quiet
 - **D.** Stop all monitoring once pain improves
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Assess respiratory status and sedation urgently and follow the opioid safety protocol**
 
-Opioids brain ke breathing drive ko suppress kar sakte hain. Increasing sedation, yani patient ka progressively zyada drowsy ya difficult to arouse hona, respiratory depression se pehle warning ho sakti hai. Nurse responsiveness, breathing rate, depth, oxygenation aur appropriate ventilation monitoring urgently assess karti hai. Further opioid safety protocol ke hisaab se hold/review karo aur urgent help ya naloxone as indicated arrange karo.
+Opioids can suppress the brain's drive to breathe. Increasing drowsiness or difficulty waking the patient can warn of respiratory depression. Promptly assess responsiveness, breathing rate and depth, oxygenation and indicated ventilation monitoring. Review or hold further opioid under the safety protocol and arrange urgent help or naloxone as indicated.
 
 **Option-wise explanation:**
-- **A (Sahi):** Urgent assessment aur opioid safety protocol preventable deterioration ko identify aur treat karne mein help karte hain.
-- **B (Galat):** Sedation adequate analgesia ka reliable proof nahi hai. Excessive sedation unsafe ho sakti hai.
-- **C (Galat):** Quiet patient oversedated ho sakta hai. Additional opioid breathing ko aur depress kar sakti hai.
-- **D (Galat):** Pain improve hone par bhi adverse effects develop ho sakte hain. Monitoring continue honi chahiye.
+- **A (Correct):** Urgent assessment and the opioid safety protocol help identify and treat preventable deterioration.
+- **B (Incorrect):** Sedation does not reliably prove adequate analgesia. Excessive sedation can be unsafe.
+- **C (Incorrect):** A quiet patient may be oversedated; another opioid dose could further depress breathing.
+- **D (Incorrect):** Adverse effects may develop even after pain improves. Continue monitoring.
 
 **Exam clue:** Increasing sedation after opioid = respiratory safety check, not extra opioid.
 
@@ -238,17 +238,17 @@ Opioids brain ke breathing drive ko suppress kar sakte hain. Increasing sedation
 - **C.** Apply uncontrolled heat to an insensate area
 - **D.** Positioning, relaxation and suitable incision support
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Positioning, relaxation and suitable incision support**
 
-Postoperative pain incision aur tissue inflammation se ho sakti hai. Positioning uncomfortable tension kam kar sakti hai. Gentle relaxation anxiety aur muscle tension kam karne mein help karti hai. Coached incision support movement ya coughing ko easier bana sakti hai. Ye measures individualized analgesic plan ko supplement karte hain, replace nahi.
+Postoperative pain can arise from the incision and tissue inflammation. Positioning may reduce uncomfortable tension. Gentle relaxation can reduce anxiety and muscle tension. Coaching the patient to support the incision may make movement or coughing easier. These measures supplement rather than replace an individualized analgesic plan.
 
 **Option-wise explanation:**
-- **A (Galat):** Prescribed analgesia automatically withhold karna unnecessary pain aur poor function ka risk badha sakta hai.
-- **B (Galat):** Painful exercise force karne se patient injure ho sakta hai. Activity plan assessment-based hona chahiye.
-- **C (Galat):** Insensate skin temperature injury notice nahi kar paati. Uncontrolled heat burn kar sakti hai.
-- **D (Sahi):** Safe positioning, relaxation aur suitable incision support multimodal comfort plan ke useful components hain.
+- **A (Incorrect):** Automatically withholding prescribed analgesia can cause unnecessary pain and impaired function.
+- **B (Incorrect):** Forcing painful exercises can injure the patient. Base activity on assessment and the agreed plan.
+- **C (Incorrect):** Skin with reduced sensation may not detect excessive temperature. Uncontrolled heat can cause burns.
+- **D (Correct):** Safe positioning, relaxation and suitable incision support are useful elements of multimodal comfort care.
 
 **Exam clue:** Combine non-drug measures with indicated analgesia.
 
@@ -269,17 +269,17 @@ Postoperative pain incision aur tissue inflammation se ho sakti hai. Positioning
 - **C.** Skip reassessment because pain is anticipated
 - **D.** Coordinate analgesic timing with expected onset before the procedure
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Coordinate analgesic timing with expected onset before the procedure**
 
-Analgesic onset ka matlab dose dene ke baad effect start hone ka expected time hai. Painful dressing change plan karte waqt route, medication onset, prescribed dose, patient risk aur previous response consider karo. Procedure se pehle sufficient time par authorized analgesia dene se avoidable pain kam ho sakta hai. Procedure ke dauran aur baad response aur adverse effects reassess karo.
+Analgesic onset is the expected time from administration until an effect begins. For a painful dressing change, consider the medication route, expected onset, prescribed dose, patient risks and prior response. Giving authorized analgesia sufficiently in advance may reduce avoidable pain. Reassess comfort and adverse effects during and after the procedure.
 
 **Option-wise explanation:**
-- **A (Galat):** Har baar procedure ke baad hi analgesia dene se procedure-related pain prevent karne ka chance miss hota hai.
-- **B (Galat):** Unauthorized dose doubling overdose aur adverse effects ka risk create karti hai.
-- **C (Galat):** Expected pain hone se reassessment ki zaroorat khatam nahi hoti. Effectiveness aur safety dono check karo.
-- **D (Sahi):** Expected onset ke saath prescribed analgesic timing coordinate karna proactive pain management hai.
+- **A (Incorrect):** Waiting until after every procedure loses the opportunity to prevent procedure-related pain.
+- **B (Incorrect):** Unauthorized doubling of a dose creates overdose and adverse-effect risks.
+- **C (Incorrect):** Expected pain does not remove the need to reassess effectiveness and safety.
+- **D (Correct):** Coordinating the timing of prescribed analgesia with its onset is proactive pain care.
 
 **Exam clue:** Premedicate according to authorized dose and onset, then reassess.
 
@@ -300,17 +300,17 @@ Analgesic onset ka matlab dose dene ke baad effect start hone ka expected time h
 - **C.** Rapid eye movements and markedly reduced skeletal muscle tone
 - **D.** Continuous high skeletal muscle tone in every person
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Rapid eye movements and markedly reduced skeletal muscle tone**
 
-REM ka full form rapid eye movement hai. Is stage mein eyes rapidly move kar sakti hain aur brain activity relatively active hoti hai. Most skeletal muscles ka tone markedly reduced hota hai, jise atonia kehte hain. Breathing aur essential muscle activity continue rehti hai. Dreaming REM mein common hai, lekin dreams sirf REM tak limited nahi hain.
+REM means rapid eye movement. During REM sleep, the eyes may move rapidly and brain activity can be relatively active. Most skeletal muscles have markedly reduced tone, called atonia. Breathing and essential muscle activity continue. Dreaming is common during REM but is not restricted to that stage.
 
 **Option-wise explanation:**
-- **A (Galat):** REM mein cerebral activity absent nahi hoti. Brain active reh sakta hai.
-- **B (Galat):** Respiration continue rehti hai, although pattern variable ho sakta hai. Complete cessation normal REM feature nahi hai.
-- **C (Sahi):** Rapid eye movements aur reduced skeletal muscle tone REM ki characteristic findings hain.
-- **D (Galat):** Most skeletal muscles mein tone reduce hota hai. Universal sustained high tone typical REM nahi hai.
+- **A (Incorrect):** Brain activity is not absent during REM sleep.
+- **B (Incorrect):** Breathing continues, although its pattern can vary. Complete cessation is not a normal REM feature.
+- **C (Correct):** Rapid eye movements and markedly reduced skeletal muscle tone are characteristic of REM.
+- **D (Incorrect):** Most skeletal muscle tone decreases; universal sustained high tone is not typical REM sleep.
 
 **Exam clue:** REM = active brain, rapid eye movements, reduced skeletal tone.
 
@@ -335,17 +335,17 @@ REM ka full form rapid eye movement hai. Is stage mein eyes rapidly move kar sak
 - **C.** Provide stimulating activities at midnight
 - **D.** Increase overhead lighting throughout the night
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Reduce nonessential noise and coordinate routine care around rest periods**
 
-Hospital mein alarms, conversations, lights aur unnecessary interruptions sleep ko fragment kar sakte hain. Patient se specific causes poochho. Nonessential noise kam karo, lights suitable rakho aur routine care ko coordinate karo. Essential observations, time-critical medicines aur safety monitoring postpone nahi karni chahiye. Pain aur breathing problems bhi assess karo.
+Hospital alarms, conversations, lighting and unnecessary interruptions can fragment sleep. Ask what disrupts the patient's rest. Reduce nonessential noise, adjust lighting and coordinate routine care. Do not defer essential observations, time-critical medicines or safety monitoring. Assess pain and breathing problems as well.
 
 **Option-wise explanation:**
-- **A (Galat):** Bina assessment sedative prescription appropriate nahi hai aur nursing authorization limits apply hoti hain.
-- **B (Sahi):** Noise reduction aur safe care coordination stated modifiable environmental cause ko address karti hai.
-- **C (Galat):** Midnight stimulation sleep onset ko delay kar sakti hai.
-- **D (Galat):** Bright light biological sleep-wake cues disturb kar sakti hai. Safety ke liye suitable low lighting preferable ho sakti hai.
+- **A (Incorrect):** Sedative prescribing requires assessment and appropriate clinical authorization.
+- **B (Correct):** Reducing noise and coordinating safe care addresses the stated modifiable environmental causes.
+- **C (Incorrect):** Late-night stimulation can delay sleep onset.
+- **D (Incorrect):** Bright lights may disrupt normal sleep-wake cues. Safe low lighting may be more suitable.
 
 **Exam clue:** Protect sleep without omitting essential clinical care.
 
@@ -368,17 +368,17 @@ Hospital mein alarms, conversations, lights aur unnecessary interruptions sleep 
 - **C.** Use the bed primarily for stimulating activities
 - **D.** Change sleep time by several hours every day
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Maintain a regular sleep-wake schedule and limit late caffeine**
 
-Circadian rhythm body ki internal clock hai jo sleep aur wakefulness timing regulate karti hai. Consistent sleep-wake schedule is rhythm ko stable rakhne mein help karta hai. Caffeine ek stimulant hai jo alertness maintain kar sakti hai. Isliye late caffeine aur bedtime stimulation limit karna generally useful hai.
+Circadian rhythm is the body's internal clock that regulates when we sleep and wake. A consistent schedule helps stabilize it. Caffeine is a stimulant that can maintain alertness. Limiting late caffeine and bedtime stimulation is generally helpful.
 
 **Option-wise explanation:**
-- **A (Sahi):** Regular schedule aur late caffeine restriction healthy sleep habits ke consistent hain.
-- **B (Galat):** Bedtime par strong coffee alertness badha kar sleep onset delay kar sakti hai.
-- **C (Galat):** Stimulating activities bed ko wakefulness se associate kar sakti hain. Bed ko rest ke liye use karna helpful hota hai.
-- **D (Galat):** Roz several hours timing change karne se regular body-clock cues disturb ho sakte hain.
+- **A (Correct):** Regular sleeping times and limiting late caffeine support healthy sleep habits.
+- **B (Incorrect):** Strong coffee at bedtime can increase alertness and delay sleep.
+- **C (Incorrect):** Stimulating activities can associate the bed with wakefulness rather than rest.
+- **D (Incorrect):** Changing the schedule by several hours every day may disrupt stable body-clock cues.
 
 **Exam clue:** Consistent timing, quiet environment, limit late caffeine.
 
@@ -401,17 +401,17 @@ Circadian rhythm body ki internal clock hai jo sleep aur wakefulness timing regu
 - **C.** Proof of complete airway patency
 - **D.** An indication to increase sedatives without review
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Possible sleep-disordered breathing with increased respiratory depression risk**
 
-Witnessed apnea ka matlab kisi ne breathing pause observe kiya hai. Loud snoring aur pauses obstructive sleep apnea ya doosri sleep-disordered breathing ka clue ho sakte hain. Postoperative sedatives aur opioids airway tone ya breathing drive ko affect kar sakte hain. Nurse breathing, responsiveness, oxygenation aur appropriate ventilation monitoring assess karti hai aur prompt clinical review leti hai. Diagnosis sirf snoring se confirm nahi hota.
+Witnessed apnea means someone observed pauses in breathing. Loud snoring and pauses may suggest obstructive sleep apnea or another sleep-related breathing problem. Postoperative sedatives and opioids can affect airway tone and respiratory drive. Assess breathing, responsiveness, oxygenation and appropriate ventilation monitoring, and arrange prompt clinical review. Snoring alone cannot establish the diagnosis.
 
 **Option-wise explanation:**
-- **A (Sahi):** Observed pauses aur sedating medicines respiratory risk ko justify karte hain. Assessment aur monitoring appropriate hain.
-- **B (Galat):** Witnessed pauses ko routine harmless sleep assume karna deterioration miss kar sakta hai.
-- **C (Galat):** Snoring narrowed airway ka sign bhi ho sakti hai. Complete patency prove nahi karti.
-- **D (Galat):** Additional sedative bina respiratory review risk badha sakti hai.
+- **A (Correct):** Observed pauses combined with sedating medicines justify respiratory assessment and monitoring.
+- **B (Incorrect):** Assuming witnessed pauses are harmless may miss deterioration.
+- **C (Incorrect):** Snoring can be a sign of a narrowed airway; it does not prove full airway patency.
+- **D (Incorrect):** Additional sedation without respiratory assessment can increase risk.
 
 **Exam clue:** Snoring + witnessed pauses + sedatives = assess respiratory risk.
 
@@ -432,17 +432,17 @@ Witnessed apnea ka matlab kisi ne breathing pause observe kiya hai. Loud snoring
 - **C.** Apply an unapproved irritating chemical
 - **D.** Provide approved lip and oral care while maintaining aspiration precautions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Provide approved lip and oral care while maintaining aspiration precautions**
 
-NPO ka matlab nil per os, yani oral intake restricted hai. Patient ko dry lips aur mouth discomfort ho sakta hai. Approved oral hygiene aur lip care comfort maintain kar sakti hai bina NPO order violate kiye. Patient ki swallowing ability, consciousness, aspiration risk aur specific preprocedure instructions check karo. Suitable suction-assisted care trained staff kar sakta hai if indicated.
+NPO means nothing by mouth, so oral intake is restricted. The patient may experience dry lips and mouth discomfort. Approved lip and oral hygiene can support comfort while maintaining the restriction. Assess swallowing, consciousness, aspiration risk and specific procedural instructions. Trained staff may provide suitable suction-assisted care when indicated.
 
 **Option-wise explanation:**
-- **A (Galat):** Unrestricted water NPO restriction violate kar sakta hai aur aspiration ya procedure safety risk la sakta hai.
-- **B (Galat):** Oral care avoid karne se dryness, discomfort aur hygiene worsen ho sakte hain.
-- **C (Galat):** Unapproved irritating chemical mucosa damage kar sakta hai.
-- **D (Sahi):** Approved oral and lip care with aspiration precautions comfort aur safety ko balance karti hai.
+- **A (Incorrect):** Unrestricted water can violate the NPO instruction and increase aspiration or procedure-related risk.
+- **B (Incorrect):** Avoiding oral care may worsen dryness, discomfort and hygiene.
+- **C (Incorrect):** An unapproved irritating chemical may damage the oral mucosa.
+- **D (Correct):** Approved oral and lip care with aspiration precautions balances comfort and safety.
 
 **Exam clue:** NPO does not automatically mean no mouth care.
 
@@ -463,17 +463,17 @@ NPO ka matlab nil per os, yani oral intake restricted hai. Patient ko dry lips a
 - **C.** Verify suitability, use protective measures and reassess skin and circulation
 - **D.** Apply ice directly for an unlimited time
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Verify suitability, use protective measures and reassess skin and circulation**
 
-Cold application tissue temperature kam karti hai aur local blood vessels narrow kar sakti hai. Poor peripheral circulation mein tissue ko already limited blood supply mil sakti hai. Reduced sensation ho toh patient excessive cold notice bhi nahi kar paata. Suitability aur contraindications verify karo, approved protective barrier aur duration follow karo aur skin/circulation reassess karo. Concern ho toh application stop karke review lo.
+Cold application lowers tissue temperature and may narrow local blood vessels. Poor circulation may already limit tissue blood supply. A patient with reduced sensation may not notice excessive cold. Verify suitability and contraindications, use the approved barrier and duration, and reassess skin and circulation. Stop and seek review if there are concerns.
 
 **Option-wise explanation:**
-- **A (Galat):** Reduced sensation injury detect karna mushkil banati hai. Yeh protection nahi hai.
-- **B (Galat):** Tight wrapping circulation aur compromise kar sakti hai. Unobserved therapy unsafe hai.
-- **C (Sahi):** Patient-specific suitability, protection aur ongoing assessment correct safety approach hai.
-- **D (Galat):** Unlimited direct ice cold injury aur tissue damage ka risk badhati hai.
+- **A (Incorrect):** Reduced sensation makes injury harder to detect; it is not protective.
+- **B (Incorrect):** Tight wrapping can further impair circulation. Unobserved therapy is unsafe.
+- **C (Correct):** Individual assessment, protective measures and repeated reassessment provide the correct safety approach.
+- **D (Incorrect):** Unlimited direct ice exposure increases the risk of cold injury and tissue damage.
 
 **Exam clue:** Cold therapy: assess perfusion and sensation first.
 
@@ -494,17 +494,17 @@ Cold application tissue temperature kam karti hai aur local blood vessels narrow
 - **C.** Immediate sustained vasodilation in every case
 - **D.** Increased local metabolism without limit
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Vasoconstriction and reduced local metabolic activity**
 
-Local controlled cold se blood vessels commonly narrow hoti hain. Is process ko vasoconstriction kehte hain. Tissue metabolic activity aur nerve conduction temporarily slow ho sakti hain, jisse pain aur swelling selected conditions mein kam ho sakte hain. Response exposure, tissue condition aur duration par depend karta hai. Excessive cold harmful hai.
+Controlled local cooling commonly narrows blood vessels, a process called vasoconstriction. Tissue metabolism and nerve conduction may temporarily slow down, which can reduce pain and swelling in selected conditions. The response depends on exposure, tissue health and duration. Excessive cold is harmful.
 
 **Option-wise explanation:**
-- **A (Galat):** Permanent sensation loss desired therapeutic outcome nahi hai. Yeh tissue ya nerve injury indicate kar sakta hai.
-- **B (Sahi):** Vasoconstriction aur reduced local metabolic activity controlled cooling ke common physiological effects hain.
-- **C (Galat):** Immediate sustained vasodilation universal cold response nahi hai. Prolonged exposure mein vascular response change ho sakta hai.
-- **D (Galat):** Cold usually metabolism slow karti hai, unlimited increase expected nahi hai.
+- **A (Incorrect):** Permanent loss of sensation is not an intended therapeutic outcome and may indicate tissue or nerve injury.
+- **B (Correct):** Vasoconstriction and reduced local metabolic activity are common effects of controlled cooling.
+- **C (Incorrect):** Immediate sustained vasodilation is not a universal cold response. Vascular responses may change during prolonged exposure.
+- **D (Incorrect):** Cold usually slows metabolism rather than increasing it indefinitely.
 
 **Exam clue:** Cold = vasoconstriction and slower local activity.
 
@@ -525,17 +525,17 @@ Local controlled cold se blood vessels commonly narrow hoti hain. Is process ko 
 - **C.** Complete cessation of circulation
 - **D.** Permanent destruction of sensory nerves
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Vasodilation and improved local blood flow**
 
-Suitable superficial heat local blood vessels ko widen kar sakti hai. Isse vasodilation kehte hain aur local blood flow increase ho sakta hai. Heat selected muscle stiffness aur discomfort mein relaxation support kar sakti hai. Acute unexplained swelling, impaired sensation ya poor circulation mein suitability verify karo. Approved temperature, barrier aur reassessment follow karo.
+Suitable superficial heat may widen local blood vessels, a process called vasodilation, which can increase blood flow. Heat may also help relieve selected muscle stiffness and discomfort. Assess suitability in acute unexplained swelling, poor sensation or circulation problems. Follow approved temperature, protective barriers and reassessment.
 
 **Option-wise explanation:**
-- **A (Galat):** Freezing tissue cold exposure ka effect hai, controlled heat ka nahi.
-- **B (Sahi):** Vasodilation aur improved local blood flow suitable heat ke expected effects hain.
-- **C (Galat):** Complete circulation cessation therapeutic goal nahi hai aur tissue ischemia cause kar sakti hai.
-- **D (Galat):** Sensory nerve destruction serious injury hai, normal heat effect nahi.
+- **A (Incorrect):** Tissue freezing is caused by cold exposure, not controlled heat.
+- **B (Correct):** Vasodilation and increased local blood flow are expected effects of suitable controlled heat.
+- **C (Incorrect):** Stopping circulation is not a treatment goal and can cause tissue ischemia.
+- **D (Incorrect):** Destruction of sensory nerves is a serious injury, not a normal effect of heat.
 
 **Exam clue:** Heat = vasodilation, but assess safety first.
 
@@ -556,17 +556,17 @@ Suitable superficial heat local blood vessels ko widen kar sakti hai. Isse vasod
 - **C.** Apply intense heat without assessment
 - **D.** Assume swelling is harmless if skin is intact
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Avoid the requested treatment until possible thrombosis and other causes are assessed**
 
-DVT ya deep vein thrombosis mein deep vein ke andar clot ban sakta hai. New unilateral calf swelling aur pain is condition ke possible clues hain, although doosre causes bhi ho sakte hain. Nurse massage aur heat defer karke urgent clinical assessment arrange karti hai. Sudden dyspnea, chest pain ya collapse emergency escalation maangta hai kyunki pulmonary embolism possible hai. Diagnosis clinical evaluation aur indicated tests se hota hai.
+Deep vein thrombosis is a clot in a deep vein. New pain and swelling in one calf can suggest DVT, although other causes are possible. Defer massage and heat and arrange urgent clinical assessment. Sudden breathlessness, chest pain or collapse requires emergency escalation because pulmonary embolism is possible. Diagnosis depends on clinical assessment and appropriate testing.
 
 **Option-wise explanation:**
-- **A (Sahi):** Possible thrombosis aur other causes assess hone tak treatment defer karna safest listed approach hai.
-- **B (Galat):** Deep massage unexplained painful swelling mein inappropriate hai aur assessment ko delay kar sakti hai.
-- **C (Galat):** Intense heat cause ko treat nahi karti aur tissue harm ka risk la sakti hai.
-- **D (Galat):** Intact skin se deep vein clot exclude nahi hota.
+- **A (Correct):** Deferring treatment until possible thrombosis and other causes are assessed is the safest listed action.
+- **B (Incorrect):** Deep massage is inappropriate with unexplained painful swelling and can delay necessary assessment.
+- **C (Incorrect):** Intense heat does not treat the cause and may damage tissue.
+- **D (Incorrect):** Intact skin does not exclude a clot in a deep vein.
 
 **Exam clue:** New unilateral calf swelling: urgent assessment before massage or heat.
 
@@ -587,17 +587,17 @@ DVT ya deep vein thrombosis mein deep vein ke andar clot ban sakta hai. New unil
 - **C.** Automatically repeat every medication dose early
 - **D.** Assess both pain relief and functional goal achievement and revise the plan if needed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assess both pain relief and functional goal achievement and revise the plan if needed**
 
-Pain evaluation ka goal sirf number ko kam karna nahi hai. Patient 8/10 se 4/10 tak improve hua, lekin deep breath abhi bhi nahi le paa raha. Nurse functional goal, respiratory status, incision support, sedation aur treatment adverse effects reassess karti hai. Possible serious respiratory problem ho toh prompt review lo. Authorized plan ko response ke according adjust karne ke liye team ke saath communicate karo.
+Pain evaluation should consider more than a lower numerical score. Although the patient's reported pain decreased from 8/10 to 4/10, deep breathing remains difficult. Reassess function, breathing, incision support, sedation and adverse effects. Seek prompt review for a possible serious respiratory problem. Communicate findings to the team so the authorized care plan can be adjusted.
 
 **Option-wise explanation:**
-- **A (Galat):** Score improve hona partial benefit batata hai, complete functional success nahi.
-- **B (Galat):** Deep breathing limitation postoperative recovery aur respiratory safety ke liye relevant hai.
-- **C (Galat):** Medication early repeat karne se dose stacking aur adverse effects ho sakte hain. Authorization aur assessment zaroori hain.
-- **D (Sahi):** Pain relief aur function dono evaluate karke plan revise karna comprehensive outcome assessment hai.
+- **A (Incorrect):** A lower score indicates some relief, not necessarily achievement of functional goals.
+- **B (Incorrect):** Difficulty breathing deeply is relevant to postoperative recovery and respiratory safety.
+- **C (Incorrect):** Repeating medication early can cause dose stacking and adverse effects; reassessment and authorization are necessary.
+- **D (Correct):** Assessing pain relief and function together, and revising the plan as necessary, provides a comprehensive outcome evaluation.
 
 **Exam clue:** Pain score plus function plus safety, not score alone.
 
@@ -618,17 +618,17 @@ Pain evaluation ka goal sirf number ko kam karna nahi hai. Patient 8/10 se 4/10 
 - **C.** Offer relaxation breathing and discuss concerns while assessing underlying causes
 - **D.** Dismiss the patient's concerns
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Offer relaxation breathing and discuss concerns while assessing underlying causes**
 
-Anxiety-related tension sleep onset difficult bana sakti hai. Gentle slow breathing aur supportive conversation patient ko relax karne mein help kar sakti hain. Nurse patient ki concerns sunti hai aur pain, breathing symptoms, medicines, environment aur persistent anxiety jaise possible causes assess karti hai. Severe or persistent symptoms par suitable clinical support arrange karo. Sleep immediately aane ka guarantee nahi diya ja sakta.
+Anxiety and tension may make it hard to fall asleep. Gentle slow breathing and supportive conversation may help the patient relax. Listen to concerns and assess pain, breathing symptoms, medicines, environmental factors and persistent anxiety. Arrange suitable clinical support if symptoms are severe or persistent. Do not guarantee immediate sleep.
 
 **Option-wise explanation:**
-- **A (Galat):** Rapid hyperventilation se dizziness aur discomfort badh sakta hai. Gentle controlled breathing preferable hai.
-- **B (Galat):** Immediate sleep guarantee unrealistic hai aur underlying cause miss kar sakti hai.
-- **C (Sahi):** Relaxation, supportive listening aur cause assessment patient-centered comfort approach hai.
-- **D (Galat):** Concerns dismiss karne se trust aur assessment quality reduce ho sakti hai.
+- **A (Incorrect):** Rapid hyperventilation may cause dizziness and discomfort. Gentle controlled breathing is preferable.
+- **B (Incorrect):** Guaranteeing immediate sleep is unrealistic and may overlook underlying causes.
+- **C (Correct):** Relaxation, supportive listening and assessment of possible causes offer a patient-centered comfort approach.
+- **D (Incorrect):** Dismissing concerns can reduce trust and the quality of assessment.
 
 **Exam clue:** Support relaxation and assess causes instead of dismissing anxiety.
 
