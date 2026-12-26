@@ -55,3 +55,8 @@ Research lead: [SGPGI Staff Nurse 2024 Shift 1 paper (third-party PDF)](https://
 ## Kerala PSC Staff Nurse Grade II, 3 February 2018, 018/2018 — additional nursing practice
 
 [Open 1 distinct independently worded source-based practice adaptation(s)](Kerala-PSC-018-2018-Dec26-Source-Based-Practice.md). [Official alpha A paper](https://www.keralapsc.gov.in/pscnew/sites/default/files/inline-files/018_2018_english_set_a.pdf) and [final answer key](https://keralapsc.gov.in/sites/default/files/2018-09/18_2018_0.pdf). [Evidence and screening register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-018-2018-Dec26-Evidence.md). No general knowledge or aptitude.
+
+
+## SCTIMST Staff Nurse-A, 15 November 2015 — additional nursing practice
+
+[Open source-based adaptation](SCTIMST-Staff-Nurse-A-2015-11-15-Source-Based-Practice.md). [Official recruitment archive](https://rect.sctimst.ac.in/previousQuestions) (dated paper and key). [Evidence register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/SCTIMST-Staff-Nurse-A-2015-11-15-Evidence.md). No general knowledge or aptitude.

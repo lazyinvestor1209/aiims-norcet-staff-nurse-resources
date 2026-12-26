@@ -1,7 +1,7 @@
 # Previous Year Questions — Heart Anatomy
 [Chapter](../README.md) | [Concepts](../Concepts/Day-04-Heart-Anatomy-Pericardium-Cardiac-Muscle.md) | [MCQs](../MCQs/Day-04-Heart-Anatomy-Pericardium-Cardiac-Muscle.md) | [Previous Year Questions](../Previous-Year-Questions/README.md) | [Revision](../Revision/Day-04-Heart-Anatomy-Quick-Revision.md) | [References](../References.md)
 
-Checked 26 November 2026. One scanned historical question visually verified; official answer key not independently located. Neeche reported leads hain, verified official paper nahi. Full wording copyrighted source se bulk copy nahi kiya.
+Checked 26 November 2026. One scanned historical question visually verified; official answer key not independently located. The entries below are reported research leads, not verified official papers. Full wording has not been copied in bulk from copyrighted material.
 
 - AIIMS Patna Nursing Officer
   - **Year/session:** 2020, reported
@@ -125,3 +125,8 @@ Checked 26 November 2026. One scanned historical question visually verified; off
 ## DSSSB Nursing Officer, 30 September 2019 Shift 1
 
 [Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-09-30-S1-Source-Based-Practice.md). Official index item 159 direct paper cover (Shift 1) and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_september_2019_s1.pdf#page=1). [Evidence and duplicate screening](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-09-30-S1-Dec26-Evidence.md).
+
+
+## SCTIMST Staff Nurse-A, 15 November 2015 — additional nursing practice
+
+[Open source-based adaptation](SCTIMST-Staff-Nurse-A-2015-11-15-Source-Based-Practice.md). [Official recruitment archive](https://rect.sctimst.ac.in/previousQuestions) (dated paper and key). [Evidence register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/SCTIMST-Staff-Nurse-A-2015-11-15-Evidence.md). No general knowledge or aptitude.
