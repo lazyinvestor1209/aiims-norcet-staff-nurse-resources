@@ -1,6 +1,7 @@
 # NORCET Mains — Full Mock 001 (incomplete candidate)
 
-**Unreleased authoring checkpoint.** 111 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+**Unreleased authoring checkpoint.** 121 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+
 
 
 
@@ -2672,5 +2673,245 @@ Correct answer: A
 - D. An informal sanction is a social response to behaviour rather than the use of education to improve standing.
 
 Clinical reference: [Source](https://openstax.org/books/introduction-sociology-3e/pages/16-key-terms)
+
+</details>
+
+
+## Q112. During an adult arrest the team selects standard anterolateral defibrillator pad placement. The lateral pad has been positioned too far toward the front of the chest. Which site should the trained nurse aim for when promptly correcting placement?
+Chapter: Emergency-and-Critical-Care-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. Left midaxillary region
+- B. Centre of the anterior neck
+- C. Right upper abdominal quadrant
+- D. Over the left clavicle
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. AHA guidance emphasises placing the lateral pad in the midaxillary region, not too anteriorly. Correct positioning must not unnecessarily delay shock delivery.
+- B. The neck is not the designated lateral pad site.
+- C. The right upper abdomen is not the left lateral chest location.
+- D. The clavicle is not the intended lateral electrode location.
+
+Clinical reference: [Source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
+
+</details>
+
+
+## Q113. A trauma patient is unresponsive, has a pulse and needs immediate ventilation. Trained rescuers suspect cervical injury, but jaw thrust with an appropriate airway adjunct has not opened the airway adequately. Under AHA BLS guidance, what is the next airway-opening action?
+Chapter: Emergency-and-Critical-Care-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. Use head tilt–chin lift as necessary while prioritising oxygenation and minimising cervical movement
+- B. Do not attempt further airway opening until radiographs are available
+- C. Continue ineffective ventilation because the neck must never be moved under any circumstances
+- D. Apply a tight cervical collar as the only airway-opening intervention
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. AHA recommends head tilt–chin lift when jaw thrust and an airway adjunct fail to open the airway. Maintaining oxygenation and ventilation is critical while limiting movement as possible.
+- B. Waiting for imaging delays ventilation in a potentially life-threatening situation.
+- C. Ineffective ventilation cannot be accepted solely to avoid all neck movement.
+- D. A collar supports spinal precautions but does not open an obstructed airway.
+
+Clinical reference: [Source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
+
+</details>
+
+
+## Q114. An adult in septic shock has prolonged broad-spectrum antibiotic exposure, immunosuppression and a suspected intra-abdominal infectious source. Blood cultures are being evaluated. What is the nurse's appropriate understanding of empirical antifungal therapy under 2026 Surviving Sepsis Campaign guidance?
+Chapter: Emergency-and-Critical-Care-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. The treating team may consider empirical antifungals case by case because this patient has important fungal risk factors
+- B. Every person with sepsis should automatically receive an antifungal regardless of risk
+- C. Fungal infection can be excluded whenever bacterial cultures are pending
+- D. Empirical antifungals must replace all indicated antibacterial treatment
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The guideline supports individualised consideration of empirical antifungal therapy in high-risk patients. Antibiotics, diagnostic testing and source control still require clinical assessment.
+- B. Routine antifungal treatment for all sepsis cases is not recommended.
+- C. Pending bacterial cultures do not exclude a fungal source or mixed infection.
+- D. Antifungal therapy does not automatically replace antimicrobial coverage needed for bacteria.
+
+Clinical reference: [Source](https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
+
+</details>
+
+
+## Q115. Under NICE complex-fracture guidance, what is the maximum intended duration for a temporary pelvic binder in major trauma before it must be removed under a coordinated plan? An unstable fracture requires pelvic-surgeon advice before removal.
+Chapter: Emergency-and-Critical-Care-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Within 24 hours
+- B. Within seven days
+- C. Only at the next outpatient appointment
+- D. No defined maximum duration after initial stabilisation
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE recommends removal of all pelvic binders within 24 hours. When there is an unstable pelvic fracture, consult the pelvic surgeon first to agree safe management and minimise movement.
+- B. Seven days is beyond the recommended temporary-binder duration and may increase pressure injury risk.
+- C. Outpatient follow-up is not an appropriate time for an acute stabilisation device removal plan.
+- D. A time limit is specified because prolonged use can cause harm; reassess earlier whenever appropriate.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng37/chapter/recommendations)
+
+</details>
+
+
+## Q116. An adult undergoing CPR already has a functioning arterial catheter. During chest compressions, the team examines invasive diastolic arterial pressure as a physiological feedback measure. Which perfusion variable can it help approximate?
+Chapter: Emergency-and-Critical-Care-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. Coronary perfusion pressure during CPR
+- B. Intracranial pressure without a cerebral monitor
+- C. Central venous oxygen saturation directly
+- D. Pulmonary capillary wedge pressure directly
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. AHA 2025 notes that arterial diastolic pressure during CPR can approximate coronary perfusion pressure and inform myocardial perfusion. It is considered alongside CPR quality and the wider clinical situation.
+- B. Intracranial pressure requires an appropriate separate assessment or monitor.
+- C. Diastolic arterial pressure does not directly measure venous oxygen saturation.
+- D. Pulmonary capillary wedge pressure is a different haemodynamic measurement.
+
+Clinical reference: [Source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
+
+</details>
+
+
+## Q117. An ASHA and ANM are assessing a 4-month-old under the 2026 Samagra Shishu Bal Swasthya Karyakram risk-stratification pathway. Which anthropometric indicator does the operational guideline identify as particularly reliable for detecting at-risk infants under six months?
+Chapter: Community-Health-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Weight-for-age
+- B. Adult body mass index threshold
+- C. Waist-to-hip ratio
+- D. Standing height compared with adult reference ranges
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The SSBSK risk-stratification guidance identifies weight-for-age as the most reliable anthropometric parameter for identifying infants under six months who may be at risk. Interpret measurements and growth with the clinical assessment.
+- B. Adult BMI thresholds are not appropriate for an infant risk assessment.
+- C. Waist-to-hip ratio is not the recommended infant indicator.
+- D. An infant is measured lying down where length is needed, not by adult standing-height references.
+
+Clinical reference: [Source](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
+
+</details>
+
+
+## Q118. An ASHA carries out a scheduled SSBSK home visit in an area with intermittent mobile internet. Which functionality of the Shaishav digital application supports recording under these conditions?
+Chapter: Community-Health-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. Offline-enabled data capture for later synchronisation
+- B. Requirement to cancel every visit without a live connection
+- C. Use only for private outpatient billing
+- D. Automatic replacement of all clinical assessment with internet search
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The programme describes Shaishav as an offline-enabled mobile tool for recording and tracking visits. Follow the programme's synchronisation and data protection procedures.
+- B. The application supports visits even when connectivity is intermittent.
+- C. Its purpose is care tracking rather than private billing.
+- D. Digital decision support guides providers; it does not replace the clinical assessment.
+
+Clinical reference: [Source](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
+
+</details>
+
+
+## Q119. A risk-stratified child in the young-child period has recurrent illness and delayed growth. Under the 2026 SSBSK pathway, which two age-based visits are specifically planned as joint follow-up by ASHA with ANM and CHO or medical officer?
+Chapter: Community-Health-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Third and sixth months
+- B. First and seventh days only
+- C. Twelfth and twenty-fourth months only
+- D. Thirtieth and thirty-sixth months only
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The programme specifies joint follow-up for at-risk young children during the third and sixth months. Routine home visits and monthly Shishu Shivir follow-up also continue.
+- B. Early neonatal joint visits are a different schedule from this young-child pathway.
+- C. These are routine age-based contact points but are not the two specified joint visits in this pathway.
+- D. Later contact points are not the particular third- and sixth-month joint assessment requirement.
+
+Clinical reference: [Source](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
+
+</details>
+
+
+## Q120. A TB elimination team is planning outreach to a remote tribal community with migration-related treatment interruptions and language barriers. Which planning approach is emphasised in India's 2026 TB Mukt Bharat Abhiyan guidance?
+Chapter: Community-Health-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Develop context-specific strategies with tribal leadership and indigenous community influencers
+- B. Use only a standard urban clinic schedule without local consultation
+- C. Exclude people who migrate from follow-up records
+- D. Require patients to travel to a distant hospital for every basic counselling contact
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The campaign guidance stresses adapting TB activities to tribal needs and involving trusted indigenous leaders and influencers to improve access and continuity.
+- B. An unchanged urban-only schedule may not address geography, language or migration.
+- C. People who migrate may need additional support for treatment continuity, not exclusion.
+- D. Distant travel requirements can create barriers; decentralised linkage and practical follow-up are important where suitable.
+
+Clinical reference: [Source](https://tbcindia.mohfw.gov.in/wp-content/uploads/2026/03/TB-Mukt-Bharat-Abhiyan-Campaign-2026-v6.pdf)
+
+</details>
+
+
+## Q121. For the global Immunization Agenda 2030 zero-dose indicator, what specific missing vaccine dose is used as the operational measure of children not reached by routine immunisation?
+Chapter: Community-Health-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. First dose of a diphtheria–tetanus–pertussis-containing vaccine (DTP1)
+- B. Third booster dose of tetanus vaccine in adulthood
+- C. First influenza vaccine in adults over 65
+- D. Second dose of measles-containing vaccine alone
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. WHO operationally measures zero-dose children for IA2030 as those who did not receive the first DTP-containing vaccine dose. This proxy supports monitoring access gaps.
+- B. Adult tetanus boosters are not the specified infant access indicator.
+- C. Older-adult influenza vaccination is a separate coverage measure.
+- D. Measles dose two is important, but is not the chosen zero-dose operational measure.
+
+Clinical reference: [Source](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/7792)
 
 </details>

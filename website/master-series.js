@@ -3,7 +3,7 @@
  const byId=id=>document.getElementById(id);
  const catalog=byId('catalog'),exam=byId('exam'),results=byId('results'),status=byId('status');
  const prefix='nursing-master-series-v1:',labels='ABCD';
- let series=null,bank=null,record=null,profile=null,attempt=null,current=0,timer=null,shownSection=-1,visit=null,lastTimingSave=0;
+ let series=null,bank=null,record=null,profile=null,attempt=null,current=0,timer=null,shownSection=-1,visit=null,lastTimingSave=0,linkedPaper=new URLSearchParams(location.search).get('paper');
  function node(tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
  function btn(txt,cb,cls){const b=node('button',txt,cls);b.type='button';b.addEventListener('click',cb);return b}
  function say(msg,bad=false){status.textContent=msg;status.className=bad?'status-error':''}
@@ -36,6 +36,15 @@
  function updateAttempt(){attempt.lastSeen=elapsed(attempt);attempt.current=current;put(liveKey(record),attempt);lastTimingSave=Date.now()}
  function timeInExam(a,p){return Math.max(0,Math.min(p.minutes*60000,elapsed(a)-a.start))}
  function sectionElapsed(duration,p,index){return Math.max(0,Math.min(p.sectionMinutes*60000,duration-index*p.sectionMinutes*60000))}
+ function subjectResults(items,a){
+  const totals=new Map(),times=a.timing?.questionMs;
+  for(const q of items){const chapter=q.extra?.match(/^\s*(?:\*\*)?Chapter(?:\*\*)?\s*:\s*(?:\*\*)?\s*([A-Za-z0-9-]+)\s*$/m)?.[1];if(!chapter)return null;
+   if(!totals.has(chapter))totals.set(chapter,{chapter,attempted:0,correct:0,wrong:0,skipped:0,activeMs:times&&!a.timing.partial?0:null,activeMsPartial:!!a.timing?.partial});
+   const r=totals.get(chapter),answer=a.answers[q.id];if(!answer)r.skipped++;else{r.attempted++;if(answer===q.key)r.correct++;else r.wrong++}
+   if(Number.isFinite(times?.[q.id]))r.activeMs=(r.activeMs||0)+times[q.id]
+  }
+  return [...totals.values()].sort((a,b)=>a.chapter.localeCompare(b.chapter))
+ }
  function historyDuration(row){return Number.isFinite(row.timing?.durationMs)?durationLabel(row.timing.durationMs):'time not recorded'}
  function getHistory(r){const rows=get(historyKey(r),[]);return Array.isArray(rows)?rows.filter(a=>a&&typeof a.id==='string'&&a.finishedAt&&a.outcome):[]}
  async function loadPaper(r){if(!safePath(r.path))throw Error('Invalid catalog path');const p=series.profiles[r.profile];if(!p||p.questions!==r.scoreable||p.questions!==p.sections*p.sectionQuestions||p.minutes!==p.sections*p.sectionMinutes)throw Error('Invalid exam profile');
@@ -51,13 +60,13 @@
   const intro=node('p','Each test follows its stated examination profile. You can navigate within the active section only. At the section deadline, answers are locked and the next section opens. Correct answers earn 1 mark, incorrect answers lose one-third mark, and unanswered items earn 0.','muted');catalog.append(intro);
   const grid=node('div',undefined,'cards');catalog.append(grid);
   for(const r of list){
-   const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.append(node('h3',r.title),node('p',format(r),'muted'),node('p',p.general?'80 nursing + 20 general knowledge/aptitude':'160 nursing questions • full Mains simulation'));
+   const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.dataset.paper=r.path;card.append(node('h3',r.title),node('p',format(r),'muted'),node('p',p.general?'80 nursing + 20 general knowledge/aptitude':'160 nursing questions • full Mains simulation'));
    const buttons=node('div',undefined,'buttons'),saved=get(liveKey(r),null);card.append(buttons);
    const start=btn('Start new test',()=>open(r,'new'),'primary');buttons.append(start);
    if(validState(saved,r)&&!saved.finishedAt)buttons.append(btn('Resume timed attempt',()=>open(r,'resume')));
    if(saved&&!validState(saved,r))card.append(node('p','A saved attempt belongs to an older paper version. Existing saved history will remain available.','muted'));
    const hist=getHistory(r);if(hist.length){const h=node('div',undefined,'history');h.append(node('strong','Saved results'));for(const row of hist){const score=row.outcome.score.toFixed(2);h.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row)))}card.append(h)}
-   grid.append(card)
+   grid.append(card);if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'center'});linkedPaper=null}
   }
  }
  async function open(r,mode,row){
@@ -104,7 +113,7 @@
   const foot=node('div',undefined,'buttons');foot.append(btn('Finish entire exam',()=>{if(confirm('Submit the whole exam now? You cannot return to it. Unanswered questions receive zero.')&&sync())finish()},'primary'));exam.append(foot)
  }
  function finish(){
-  if(!attempt.finishedAt){endVisit(elapsed(attempt),true);if(attempt.timing){attempt.timing.durationMs=timeInExam(attempt,profile);attempt.timing.sectionElapsedMs=Object.fromEntries(Array.from({length:profile.sections},(_,i)=>[i,sectionElapsed(attempt.timing.durationMs,profile,i)]))}attempt.finishedAt=Math.min(elapsed(attempt),attempt.start+profile.minutes*60000);attempt.lastSeen=Math.max(attempt.lastSeen,attempt.finishedAt);attempt.outcome=scoreBank(bank,attempt.answers,profile.penalty);const rows=getHistory(record).filter(a=>a.id!==attempt.id);put(historyKey(record),[{...attempt},...rows]);put(liveKey(record),attempt)}
+  if(!attempt.finishedAt){endVisit(elapsed(attempt),true);if(attempt.timing){attempt.timing.durationMs=timeInExam(attempt,profile);attempt.timing.sectionElapsedMs=Object.fromEntries(Array.from({length:profile.sections},(_,i)=>[i,sectionElapsed(attempt.timing.durationMs,profile,i)]))}attempt.finishedAt=Math.min(elapsed(attempt),attempt.start+profile.minutes*60000);attempt.lastSeen=Math.max(attempt.lastSeen,attempt.finishedAt);attempt.outcome=scoreBank(bank,attempt.answers,profile.penalty);const subjects=subjectResults(bank,attempt);if(subjects)attempt.subjects=subjects;const rows=getHistory(record).filter(a=>a.id!==attempt.id);put(historyKey(record),[{...attempt},...rows]);put(liveKey(record),attempt)}
   showSummary(attempt)
  }
  function showSummary(row,old=false){
@@ -117,6 +126,7 @@
    for(let i=0;i<profile.sections;i++)timePanel.append(node('p','Section '+(i+1)+': '+durationLabel(t.sectionElapsedMs?.[i])+' elapsed · '+(t.sectionMs?.[i]===undefined?(t.partial?'Question time not recorded':'No recorded question visits'):durationLabel(t.sectionMs[i])+' on questions')));
    results.append(timePanel)
   }else results.append(node('p','Timing is not recorded for this older attempt.','muted'));
+  if(Array.isArray(row.subjects)&&row.subjects.length){const details=node('details',undefined,'result-card');details.append(node('summary','Subject performance'));for(const r of row.subjects){details.append(node('p',r.chapter.replaceAll('-',' ')+' · '+r.correct+' correct / '+r.wrong+' wrong / '+r.skipped+' unanswered · '+(r.activeMs===null?'Time not recorded':durationLabel(r.activeMs)+(r.activeMsPartial?' (partial)':''))))}results.append(details)}
   if(old){results.append(node('p','This result is saved from an older version. Individual answer review is unavailable because the question source changed.'));return}
   const list=node('div',undefined,'result-list');results.append(node('h2','Answer review'),list);
   for(let i=0;i<bank.length;i++){const q=bank[i],a=row.answers[q.id],d=node('details',undefined,'result-card');d.append(node('summary','Q'+(i+1)+'. '+q.stem+' · '+(a===q.key?'Correct':a?'Incorrect':'Unanswered'),a===q.key?'good':a?'bad':'muted'));d.append(node('p','Your answer: '+(a||'Unanswered')+' · Correct answer: '+q.key));d.append(node('p','Time on this question: '+(Number.isFinite(row.timing?.questionMs?.[q.id])?durationLabel(row.timing.questionMs[q.id]):row.timing&&!row.timing.partial?'Not visited':'Not recorded'),'muted'));for(let j=0;j<4;j++)d.append(node('p',labels[j]+'. '+q.options[j]));d.append(node('p',q.explanation,'rationale'));list.append(d)}
