@@ -2,7 +2,7 @@
 
 [🏠 Chapter](../README.md) · [Concepts](../Concepts/Endocrine-System-Master-Guide.md) · [MCQs](../MCQs/Endocrine-Topic-Wise.md) · [Previous Year Questions](Endocrine-Previous-Year-Questions-Index.md) · [Revision](../Revision/Endocrine-Quick-Revision.md)
 
-> **Dhyan de:** Source-linked adaptations: English questions/options newly worded for practice, NOT verbatim official questions or official keys. Reported exam/year only where source supports it. Answers clinically reasoned; attempt before opening. No invented shifts or repetition counts.
+> **Important:** Source-linked adaptations: English questions/options newly worded for practice, NOT verbatim official questions or official keys. Reported exam/year only where source supports it. Answers clinically reasoned; attempt before opening. No invented shifts or repetition counts.
 
 ### Q1. Which listed endocrine gland lies at the base of the brain?
 
@@ -15,11 +15,11 @@
 - **C.** Pituitary
 - **D.** Parathyroid
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: C. Pituitary** — Pituitary sella turcica mein brain ke base par.
+**Correct: C. Pituitary** — The pituitary lies in the sella turcica at the base of the brain.
 
-**Baaki options kyun nahi?** A/D neck; B kidneys ke upar.
+**Why the other options are incorrect:** A and D are in the neck; B lies above the kidneys.
 
 **Exam trick:** Pituitary location near optic chiasm.
 
@@ -36,11 +36,11 @@
 - **C.** Adrenal
 - **D.** Pancreas
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: D. Pancreas** — Pancreatic beta cells autoimmune destruction se insulin deficiency.
+**Correct: D. Pancreas** — Autoimmune destruction of pancreatic beta cells causes insulin deficiency.
 
-**Baaki options kyun nahi?** A kidney EPO/renin; B T3/T4; C steroids/catecholamines.
+**Why the other options are incorrect:** A makes erythropoietin and renin, B makes T3 and T4, and C makes steroids and catecholamines.
 
 **Exam trick:** Beta = insulin.
 
@@ -57,11 +57,11 @@
 - **C.** ADH
 - **D.** Aldosterone
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: A. Thyroid hormones T3/T4** — Iodine T3/T4 synthesis ke liye; low hormone feedback TSH increase kar sakta hai.
+**Correct: A. Thyroid hormones T3/T4** — Iodine is required to make T3 and T4. When thyroid hormone levels fall, feedback can increase TSH.
 
-**Baaki options kyun nahi?** B glucose; C water; D salt regulation.
+**Why the other options are incorrect:** B regulates glucose, C regulates water balance, and D regulates salt and water balance.
 
 **Exam trick:** Goiter itself can be euthyroid, hypo or hyper; not all caused by hormone deficiency.
 
