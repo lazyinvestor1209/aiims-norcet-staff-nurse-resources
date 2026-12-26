@@ -11,20 +11,20 @@
 - **C.** Routine convenience for every ambulatory patient
 - **D.** Replacing all toilet assistance in independent patients
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Acute urinary retention when catheterization is clinically indicated**
 
-Urinary retention ka matlab hai ki bladder mein urine jama hai, lekin patient usse theek se bahar nahi nikaal pa raha. Jab acute retention clinically confirm ho aur catheter ki zarurat ho, drainage se bladder ka pressure aur discomfort kam hota hai. Nurse indication aur alternatives assess karti hai aur authorized protocol follow karti hai.
+Urinary retention means urine is collecting in the bladder but the patient cannot empty it properly. When acute retention is confirmed and a catheter is clinically needed, drainage can reduce bladder pressure and discomfort. Assess the indication and alternatives and follow the authorized protocol.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Raat ko baar-baar urine aana nocturia hai. Is symptom ki wajah assess karni chahiye, routine catheter lagana zaroori nahi hai.
-- **B (Sahi):** Acute retention mein indicated catheter bladder ko drain kar sakti hai. Iski zarurat roz review karni chahiye.
-- **C (Galat):** Chal sakne wale patient ki convenience catheter-related infection aur trauma ka extra risk justify nahi karti.
-- **D (Galat):** Independent patient ko toilet access dena behtar hai. Catheter toileting assistance ka routine substitute nahi hai.
+- **A (Incorrect):** Nocturia means frequent urination at night. Assess its cause rather than inserting a catheter routinely.
+- **B (Correct):** A catheter can drain the bladder when indicated for acute retention. Review the need daily.
+- **C (Incorrect):** Convenience for a mobile patient does not justify additional infection and injury risks.
+- **D (Incorrect):** Provide access to a toilet for an independent patient. A catheter is not a routine substitute for toileting assistance.
 
-**Exam clue:** Retention aur incontinence alag problems hain. Catheter sirf appropriate indication ke liye lagti hai.
+**Exam clue:** Retention and incontinence are different. Insert a catheter only for an appropriate indication.
 
 **Clinical reference:** [Topic reference](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html).
 
@@ -45,20 +45,20 @@ Urinary retention ka matlab hai ki bladder mein urine jama hai, lekin patient us
 - **C.** Disconnect the catheter to drain the bag
 - **D.** Place the bag directly on the floor
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Reposition the bag below bladder level and assess drainage**
 
-Bladder urine ka storage organ hai aur drainage bag tak urine gravity se jaata hai. Jab bag bladder se upar hota hai, drainage ruk sakti hai aur contaminated urine ke wapas jaane ka risk badh sakta hai. Bag ko bladder ke neeche, floor se upar, aur tubing ko kink-free rakho.
+Urine normally drains from the bladder to the bag by gravity. If the bag is above the bladder, flow may stop and contaminated urine may flow back. Keep the bag below the bladder, off the floor, with no kinks in the tubing.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Sahi):** Bag neeche rakhne se gravity drainage restore ho sakti hai. Nurse urine flow aur patient ke symptoms bhi check karti hai.
-- **B (Galat):** Bag upar karne se gravity drainage behtar nahi hoti aur reverse flow ka risk ho sakta hai.
-- **C (Galat):** Connection kholna unnecessary hai aur germs ko andar aane ka rasta de sakta hai.
-- **D (Galat):** Floor se bag contaminate ho sakta hai. Use suitable support par rakhna chahiye.
+- **A (Correct):** Lowering the bag can restore gravity drainage. Also check urine flow and the patient's symptoms.
+- **B (Incorrect):** Raising the bag does not improve gravity drainage and may allow backflow.
+- **C (Incorrect):** Unnecessary disconnection gives microorganisms an entry route.
+- **D (Incorrect):** A bag on the floor may become contaminated. Use suitable support.
 
-**Exam clue:** Bag below bladder, off floor, no kinks.
+**Exam clue:** Keep the bag below the bladder, off the floor, and tubing free of kinks.
 
 **Clinical reference:** [Topic reference](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html).
 
@@ -79,20 +79,20 @@ Bladder urine ka storage organ hai aur drainage bag tak urine gravity se jaata h
 - **C.** The system is used to measure arterial pressure
 - **D.** Opening connections can introduce microorganisms into the urinary tract
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Opening connections can introduce microorganisms into the urinary tract**
 
-Closed system ka matlab hai ki catheter aur collecting tubing ka connection unnecessary khola nahi jaata. Microorganisms connection se enter karke urinary tract tak pahunch sakte hain. Bag ka approved outlet emptying ke liye use hota hai aur usko clean rakha jaata hai.
+A closed drainage system means the catheter and collecting tubing stay connected unless disconnection is clinically necessary. Microorganisms can enter through open connections and reach the urinary tract. Empty the bag through its designated outlet and keep the outlet clean.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Closed system mein urine freely drain ho sakta hai. Closed ka matlab blocked nahi hota.
-- **B (Galat):** Bag bharne se pehle usse designated outlet se safely empty karna zaroori hai.
-- **C (Galat):** Arterial pressure blood pressure hai aur uske liye alag monitoring equipment use hota hai.
-- **D (Sahi):** Unnecessary disconnection se contamination ka rasta banta hai. Isliye aseptic closed drainage maintain karte hain.
+- **A (Incorrect):** A closed system allows urine to flow freely. Closed does not mean blocked.
+- **B (Incorrect):** Safely empty the bag through the designated outlet before it becomes too full.
+- **C (Incorrect):** Arterial pressure is measured with separate blood pressure equipment.
+- **D (Correct):** Unnecessary disconnection creates a route for contamination. Maintain aseptic closed drainage.
 
-**Exam clue:** Drainage outlet use karo, catheter-tubing junction ko routine mein mat kholo.
+**Exam clue:** Use the drainage outlet; do not routinely open the catheter-tubing connection.
 
 **Clinical reference:** [Topic reference](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html).
 
@@ -117,20 +117,20 @@ Closed system ka matlab hai ki catheter aur collecting tubing ka connection unne
 - **C.** Assess the patient and check for kinks, obstruction and bladder distension
 - **D.** Forcefully irrigate the catheter without an order
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Assess the patient and check for kinks, obstruction and bladder distension**
 
-Suprapubic discomfort ka matlab lower abdomen mein bladder ke upar dard ya pressure hai. Urine bag khaali ho aur discomfort ho toh pehle patient ki condition, tubing ki position aur bladder distension check karo. Kink hatane par bhi flow na aaye toh timely escalation aur protocol ke hisaab se bladder assessment chahiye.
+Suprapubic discomfort means pain or pressure in the lower abdomen over the bladder. With no urine in the drainage bag and discomfort, assess the patient, tubing position and bladder distension first. If removing a kink does not restore flow, escalate promptly and assess the bladder according to protocol.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Bina fluid status jaane fluids badhane se retention solve nahi hoti aur overload ho sakta hai.
-- **B (Galat):** Do ghante ki absent drainage se permanent renal failure prove nahi hota. Mechanical blockage bhi ho sakta hai.
-- **C (Sahi):** Patient aur drainage pathway dono check karne se blockage aur low production ke beech farq samajhne mein madad milti hai.
-- **D (Galat):** Forceful irrigation mucosa ko damage kar sakti hai. Irrigation sirf specific indication aur authorized protocol ke mutabik honi chahiye.
+- **A (Incorrect):** More fluids without assessing fluid status may not relieve retention and could cause overload.
+- **B (Incorrect):** Two hours without drainage do not prove permanent kidney failure. A mechanical obstruction is possible.
+- **C (Correct):** Checking the patient and drainage pathway helps distinguish blockage from low urine production.
+- **D (Incorrect):** Forceful irrigation can injure mucosa. Irrigate only for an indicated reason under an authorized protocol.
 
-**Exam clue:** No drainage plus bladder discomfort suggests possible obstruction. Assess first, escalate promptly.
+**Exam clue:** No drainage plus bladder discomfort suggests obstruction. Assess first and escalate promptly.
 
 **Clinical reference:** [Topic reference](https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination).
 
@@ -151,20 +151,20 @@ Suprapubic discomfort ka matlab lower abdomen mein bladder ke upar dard ya press
 - **C.** Use an appropriate securement device and allow adequate slack
 - **D.** Attach the tubing tightly so the catheter pulls during movement
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Use an appropriate securement device and allow adequate slack**
 
-Traction ka matlab catheter se urethra par khinchav padna hai. Jab patient hilta hai ya bag heavy hota hai, tube kheench sakti hai aur dard, bleeding ya tissue damage ho sakta hai. Appropriate securement aur enough slack movement ke dauran is khinchav ko kam karte hain.
+Traction is pulling on the urethra from the catheter. Movement or a heavy drainage bag can cause pain, bleeding or tissue damage. Appropriate securement and enough tubing slack reduce pulling during movement.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Bag ka weight catheter par padne se urethra par pull badhta hai.
-- **B (Galat):** Moving rail se tube bandhne par rail upar-neeche hone se catheter khinch sakta hai.
-- **C (Sahi):** Suitable securement catheter ko stable rakhta hai aur slack patient movement allow karta hai. Site anatomy aur policy par depend karti hai.
-- **D (Galat):** Tube tight rakhna movement ko catheter par transfer karta hai aur trauma ka risk badhata hai.
+- **A (Incorrect):** A heavy bag pulling on the catheter increases urethral traction.
+- **B (Incorrect):** A moving bed rail can pull the catheter when raised or lowered.
+- **C (Correct):** A suitable device stabilizes the catheter and slack allows movement. The securement site depends on anatomy and policy.
+- **D (Incorrect):** Tight tubing transfers movement to the catheter and increases injury risk.
 
-**Exam clue:** Secure catheter and support bag separately.
+**Exam clue:** Secure the catheter and support the drainage bag separately.
 
 **Clinical reference:** [Topic reference](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html).
 
@@ -185,20 +185,20 @@ Traction ka matlab catheter se urethra par khinchav padna hai. Jab patient hilta
 - **C.** From urine that has been in the drainage bag all day
 - **D.** By disconnecting the tubing at any point
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. From the designated sampling port using aseptic technique**
 
-Urine culture lab mein microorganisms ki growth check karta hai. Purana bag urine patient ke fresh bladder urine ko accurately represent nahi kar sakta. Fresh sample ke liye designated needleless sampling port ko disinfect karke sterile syringe ya compatible adaptor se aseptic collection karo. Arbitrary tubing puncture mat karo.
+A urine culture checks for microbial growth. Old urine in the bag may not represent fresh bladder urine. Disinfect the designated needleless sampling port and collect aseptically using a sterile syringe or compatible adapter. Do not puncture tubing at arbitrary sites.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Skin wash fluid mein urine sample nahi hota aur contamination misleading result de sakti hai.
-- **B (Sahi):** Designated port fresh sample lene deta hai aur closed connection preserve karta hai. Sample ko label karke lab instructions follow karo.
-- **C (Galat):** Din bhar bag mein pada urine contaminated ya colonized ho sakta hai, isliye culture ke liye appropriate nahi hai.
-- **D (Galat):** Tubing disconnect karna unnecessary contamination aur CAUTI risk badhata hai.
+- **A (Incorrect):** Skin wash fluid is not a urine specimen and contamination may mislead.
+- **B (Correct):** The designated port allows fresh sampling while preserving the closed system. Label the specimen and follow laboratory instructions.
+- **C (Incorrect):** Urine left in the bag may be contaminated or colonized; it is not suitable for a fresh culture.
+- **D (Incorrect):** Disconnecting tubing unnecessarily increases contamination and catheter-associated infection risk.
 
-**Exam clue:** Culture = fresh aseptic sampling port. Old bag urine ya arbitrary puncture nahi.
+**Exam clue:** Collect fresh urine aseptically from the sampling port, not old bag urine or arbitrary tube punctures.
 
 **Clinical reference:** [Topic reference](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html).
 
@@ -218,20 +218,20 @@ Urine culture lab mein microorganisms ki growth check karta hai. Purana bag urin
 - **C.** Avoid all perineal cleaning
 - **D.** Use abrasive brushes on the urethral opening
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Provide routine hygiene and clean after soiling according to policy**
 
-Meatus urethra ka external opening hai. Catheter ke around routine gentle cleaning se stool, sweat aur secretions remove hote hain. CAUTI rokne ke liye catheter in place hone par baar-baar antiseptic lagana recommended routine substitute nahi hai. Insertion ke waqt aseptic preparation ek alag baat hai.
+The meatus is the external opening of the urethra. Gentle routine cleaning around the catheter removes stool, sweat and secretions. Repeated antiseptic application while the catheter is in place is not a recommended routine substitute for hygiene. Aseptic preparation at insertion is different.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Sahi):** Gentle routine hygiene aur soiling ke baad cleaning skin ko clean aur comfortable rakhte hain.
-- **B (Galat):** Strong antiseptics routine preventive benefit establish nahi karte aur tissue irritation kar sakte hain.
-- **C (Galat):** Cleaning avoid karne se stool aur secretions jama ho sakte hain aur discomfort badhta hai.
-- **D (Galat):** Abrasive brush delicate mucosa ko injure kar sakta hai.
+- **A (Correct):** Gentle hygiene and cleaning after soiling promote skin cleanliness and comfort.
+- **B (Incorrect):** Strong antiseptics have no established routine preventive advantage here and may irritate tissue.
+- **C (Incorrect):** Avoiding cleaning allows stool and secretions to accumulate and may increase discomfort.
+- **D (Incorrect):** Abrasive brushes may injure delicate mucosa.
 
-**Exam clue:** Routine hygiene during catheter care, sterile technique during acute-care insertion.
+**Exam clue:** Routine hygiene during catheter care; sterile technique for acute-care insertion.
 
 **Clinical reference:** [Topic reference](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html).
 
@@ -252,20 +252,20 @@ Meatus urethra ka external opening hai. Catheter ke around routine gentle cleani
 - **C.** Replace it with a larger catheter regardless of need
 - **D.** Review removal eligibility and remove promptly according to authorized protocol
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Review removal eligibility and remove promptly according to authorized protocol**
 
-Catheter jitne din bladder mein rehti hai, bacteria ko device par settle hone aur infection develop karne ka zyada mauka milta hai. Jab initial indication resolve ho jaaye, removal eligibility check karke authorized nurse-led protocol ya order ke under prompt removal karo. Baad mein voiding aur retention ke signs monitor karo.
+Longer catheter use gives bacteria more opportunity to settle on the device and cause infection. When the initial indication resolves, check removal eligibility and remove promptly under an authorized nurse-led protocol or order. Monitor voiding and signs of retention afterward.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Rest of admission tak automatically rakhne se unnecessary catheter-days badhte hain.
-- **B (Galat):** Indefinite clamping bladder distension kar sakti hai. Routine clamping before removal required nahi hai.
-- **C (Galat):** Larger size lagana resolved indication ko solve nahi karta aur trauma badha sakta hai.
-- **D (Sahi):** Indication resolve hone par safe removal assess karna infection prevention ka important step hai.
+- **A (Incorrect):** Automatically keeping the catheter throughout admission increases unnecessary catheter days.
+- **B (Incorrect):** Indefinite clamping can distend the bladder. Routine clamping before removal is unnecessary.
+- **C (Incorrect):** Using a larger catheter does not address the resolved indication and may increase trauma.
+- **D (Correct):** Reviewing safe removal when the indication resolves is important for infection prevention.
 
-**Exam clue:** Daily review and prompt removal. Routine clamping nahi.
+**Exam clue:** Review daily and remove promptly when indicated. Routine clamping is unnecessary.
 
 **Clinical reference:** [Topic reference](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html).
 
@@ -286,20 +286,20 @@ Catheter jitne din bladder mein rehti hai, bacteria ko device par settle hone au
 - **C.** Peak flow meter
 - **D.** Bladder ultrasound scanner
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Bladder ultrasound scanner**
 
-Postvoid residual ya PVR urine pass karne ke baad bladder mein bachi quantity hai. Bladder scanner ultrasound waves se volume ka estimate deta hai aur invasive catheterization ke bina retention screen karne mein help karta hai. Result ko symptoms aur clinical context ke saath interpret karo.
+Postvoid residual (PVR) is the urine left in the bladder after voiding. A bladder scanner uses ultrasound to estimate the volume without an invasive catheter and may help screen for retention. Interpret results with symptoms and clinical context.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Pulse oximeter blood oxygen saturation estimate karta hai, bladder volume nahi.
-- **B (Galat):** Glucometer blood glucose measure karta hai.
-- **C (Galat):** Peak flow meter saans bahar nikaalne ki maximum flow rate measure karta hai.
-- **D (Sahi):** Bladder ultrasound scanner urine ke bache volume ka noninvasive estimate deta hai.
+- **A (Incorrect):** A pulse oximeter estimates blood oxygen saturation, not bladder volume.
+- **B (Incorrect):** A glucometer measures blood glucose.
+- **C (Incorrect):** A peak flow meter measures the maximum rate of exhaled airflow.
+- **D (Correct):** A bladder ultrasound scanner estimates the urine remaining noninvasively.
 
-**Exam clue:** PVR = bladder volume after voiding, not urine production.
+**Exam clue:** PVR measures bladder volume after voiding, not urine production.
 
 **Clinical reference:** [Topic reference](https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination).
 
@@ -317,20 +317,20 @@ Postvoid residual ya PVR urine pass karne ke baad bladder mein bachi quantity ha
 - **C.** Incomplete bladder emptying
 - **D.** Normal complete emptying established by the voided volume alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Incomplete bladder emptying**
 
-Patient ne 100 mL urine pass kiya, lekin baar-baar scan par large PVR mil raha hai. Iska matlab hai ki urine nikalne ke baad bhi bladder poori tarah empty nahi ho raha. Obstruction, bladder muscle weakness ya medicines jaise causes assess kiye ja sakte hain. Ek universal PVR cutoff har patient par apply mat karo.
+The patient voided 100 mL but repeated scans show a large residual volume. This suggests the bladder is not fully emptying. Assess possible obstruction, weak bladder muscle or medicines. Do not apply a single universal residual-volume threshold to every patient.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Anuria mein urine production bahut kam ya absent hoti hai. Patient ne urine pass kiya aur bladder mein urine bacha hai, isliye is finding se anuria prove nahi hoti.
-- **B (Galat):** Residual volume bladder emptying ka measure hai, glomerular filtration ka direct measure nahi hai.
-- **C (Sahi):** Repeated large residual incomplete bladder emptying suggest karta hai aur further assessment chahiye.
-- **D (Galat):** Sirf 100 mL voided volume se complete emptying establish nahi hoti, kyunki residual bhi important hai.
+- **A (Incorrect):** Anuria means very little or absent urine production. This patient passed urine and has urine remaining, so anuria is not established.
+- **B (Incorrect):** Residual volume measures bladder emptying, not glomerular filtration directly.
+- **C (Correct):** A repeatedly large residual suggests incomplete bladder emptying and requires further assessment.
+- **D (Incorrect):** Voided volume alone does not establish complete emptying; residual volume also matters.
 
-**Exam clue:** Voided volume plus PVR tells how well the bladder empties.
+**Exam clue:** Consider both voided volume and PVR to assess emptying.
 
 **Clinical reference:** [Topic reference](https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination).
 
@@ -348,20 +348,20 @@ Patient ne 100 mL urine pass kiya, lekin baar-baar scan par large PVR mil raha h
 - **C.** Collect only the first drops in an unclean cup
 - **D.** Touch the container interior to stabilize it
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Begin voiding, then collect the middle portion without touching the inside of the container**
 
-Clean-catch sample ka goal urine mein surrounding skin ke germs milne ka risk kam karna hai. Patient ko facility instructions ke mutabik genital hygiene samjhao, first portion toilet mein jaane do aur middle portion sterile container mein collect karvao. Container ke andar ya lid ke inner surface ko touch nahi karna chahiye.
+A clean-catch specimen reduces contamination from surrounding skin organisms. Explain genital hygiene according to facility instructions, let the first urine pass into the toilet, then collect the middle portion in a sterile container. Avoid touching its inside or the inner surface of the lid.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Toilet bowl ka water aur microorganisms sample contaminate kar sakte hain.
-- **B (Sahi):** Midstream collection aur container interior untouched rakhne se contamination kam hoti hai.
-- **C (Galat):** First drops mein urethral surface ke contaminants aa sakte hain aur unclean cup result ko unreliable banata hai.
-- **D (Galat):** Container ka andar touch karne se skin organisms specimen mein aa sakte hain.
+- **A (Incorrect):** Toilet water and microorganisms can contaminate the sample.
+- **B (Correct):** Midstream collection without touching the interior reduces contamination.
+- **C (Incorrect):** The first drops may contain surface contaminants; an unclean cup makes results unreliable.
+- **D (Incorrect):** Touching the container interior can introduce skin microorganisms.
 
-**Exam clue:** Midstream clean-catch = middle stream, sterile cup, no interior touch.
+**Exam clue:** Collect the middle stream in a sterile container without touching its inside.
 
 **Clinical reference:** [Topic reference](https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen).
 
@@ -379,20 +379,20 @@ Clean-catch sample ka goal urine mein surrounding skin ke germs milne ka risk ka
 - **C.** Collect only nighttime urine
 - **D.** Discard any specimen with a large volume
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Discard the initial 7 AM void, then collect all urine including the final 7 AM void next day**
 
-Timed collection ka purpose ek fixed 24-hour interval mein excreted substance measure karna hai. Day 1 par 7 AM ka urine discard karke bladder empty karte hain, taaki collection exactly us waqt se start ho. Iske baad har void collect hota hai aur day 2 par 7 AM ka final void bhi include hota hai. Storage, preservative aur missed sample ke liye laboratory instructions follow karo.
+A timed collection measures the amount excreted over a defined 24-hour interval. Discard the 7 AM urine on day one to begin with an empty bladder. Collect every subsequent void, including the 7 AM final void the next day. Follow laboratory instructions for storage, preservative and missed specimens.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Sahi):** Start-time void discard aur end-time void include karne se poore 24 ghante ka urine milta hai.
-- **B (Galat):** Initial urine mein start se pehle ka urine bhi hota hai aur last void omit karne se measured interval galat ho jaata hai.
-- **C (Galat):** Sirf raat ka urine collect karna poore din ki excretion nahi batata.
-- **D (Galat):** Large volume bhi total ka part hai. Use discard karne se measured excretion falsely low ho sakti hai.
+- **A (Correct):** Discarding the first void and including the final void captures the intended 24 hours.
+- **B (Incorrect):** The initial urine includes urine made before the start time; omitting the final void gives an incorrect interval.
+- **C (Incorrect):** Collecting only nighttime urine misses daytime excretion.
+- **D (Incorrect):** A large void contributes to the total. Discarding it may falsely lower the measured excretion.
 
-**Exam clue:** Start empty, collect all, finish empty at exact end time.
+**Exam clue:** Begin with an empty bladder, collect all urine, and finish at the exact end time.
 
 **Clinical reference:** [Topic reference](https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen).
 
@@ -410,20 +410,20 @@ Timed collection ka purpose ek fixed 24-hour interval mein excreted substance me
 - **C.** Use the same unclean jug for every patient
 - **D.** Place the outlet on the floor while measuring
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Use a separate clean collection container and avoid outlet contact with the container**
 
-Bag empty karte waqt outlet aur collection container ke beech direct contact se microorganisms transfer ho sakte hain. Har patient ke liye separate clean measuring container use karo, splash avoid karo, outlet ko container se touch na hone do aur hand hygiene follow karo. Measured output accurately document karo.
+Contact between the outlet and collection container can transfer microorganisms. Use a separate clean measuring container for each patient, avoid splashes, keep the outlet from touching the container and perform hand hygiene. Document the measured urine output accurately.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Sahi):** Separate container aur no-touch drainage se cross-contamination kam hoti hai.
-- **B (Galat):** Shared jug ko outlet touch karne se germs ek patient se doosre ke equipment tak ja sakte hain.
-- **C (Galat):** Unclean shared jug microorganisms carry kar sakta hai.
-- **D (Galat):** Floor contaminated surface ho sakta hai. Outlet ko floor par rakhne se drainage system contaminate ho sakta hai.
+- **A (Correct):** A separate container and no-touch drainage reduce cross-contamination.
+- **B (Incorrect):** Contact with a shared jug can transfer organisms between patients' equipment.
+- **C (Incorrect):** An unclean shared jug can carry organisms.
+- **D (Incorrect):** The floor may be contaminated and placing the outlet there can contaminate the drainage system.
 
-**Exam clue:** Dedicated clean jug, no outlet contact, measure and record.
+**Exam clue:** Use a dedicated clean jug, avoid outlet contact, and measure and record output.
 
 **Clinical reference:** [Topic reference](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html).
 
@@ -444,20 +444,20 @@ Bag empty karte waqt outlet aur collection container ke beech direct contact se 
 - **C.** Ignore symptoms because a catheter is present
 - **D.** Assess for infection and other causes, escalate and collect specimens only as indicated
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assess for infection and other causes, escalate and collect specimens only as indicated**
 
-Flank pain side ya back mein kidney ke area ka dard hai. Catheterized patient mein fever aur new flank pain upper urinary tract infection ya kisi aur serious problem ka signal ho sakta hai. Nurse vital signs, pain, urine output aur overall condition assess karti hai, sepsis ke signs par urgent escalation karti hai aur indicated specimens protocol ke hisaab se collect karti hai.
+Flank pain is pain over the kidney area in the side or back. Fever with new flank pain in a catheterized patient may indicate an upper urinary tract infection or another serious problem. Assess vital signs, pain, output and overall condition, urgently escalate signs of sepsis, and collect specimens when indicated under protocol.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Cloudy urine alone se symptomatic infection diagnose nahi hoti. Colonization ya sediment bhi ho sakta hai.
-- **B (Galat):** Unprescribed antibiotics dena unsafe hai aur culture interpretation aur antimicrobial resistance par asar daal sakta hai. Urgent prescribed treatment ko delay bhi nahi karna chahiye.
-- **C (Galat):** Catheter infection risk ko eliminate nahi karti. New fever aur pain ignore karna unsafe hai.
-- **D (Sahi):** Assessment, timely escalation aur clinically indicated culture appropriate response hai.
+- **A (Incorrect):** Cloudy urine alone does not diagnose symptomatic infection. Colonization or sediment may cause this appearance.
+- **B (Incorrect):** Unprescribed antibiotics are unsafe and may affect cultures and resistance. Do not delay urgent prescribed treatment.
+- **C (Incorrect):** A catheter does not eliminate infection risk. New fever and pain must not be ignored.
+- **D (Correct):** Assessment, prompt escalation and clinically indicated culture are the appropriate response.
 
-**Exam clue:** Symptoms and systemic assessment matter more than urine appearance alone.
+**Exam clue:** Symptoms and overall clinical assessment matter more than urine appearance alone.
 
 **Clinical reference:** [Topic reference](https://www.cdc.gov/uti/hcp/clinical-guidance/index.html).
 
@@ -475,20 +475,20 @@ Flank pain side ya back mein kidney ke area ka dard hai. Catheterized patient me
 - **C.** A catheter is inserted to drain the bladder and then removed at scheduled or indicated times
 - **D.** A catheter remains continuously in the bladder for weeks
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A catheter is inserted to drain the bladder and then removed at scheduled or indicated times**
 
-Intermittent catheterization mein catheter ko required interval par bladder drain karne ke liye insert kiya jaata hai aur drainage ke baad nikaal diya jaata hai. Isse continuously indwelling device ki zarurat kuch patients mein kam ho sakti hai. Frequency, technique aur training patient aur setting par depend karte hain.
+Intermittent catheterization involves inserting a catheter at the required interval to empty the bladder and removing it afterward. This can reduce the need for an indwelling device in some patients. Frequency, technique and training depend on the patient and care setting.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Skin se ureter ya kidney tak drainage access ek alag procedure hai, routine intermittent bladder catheterization nahi.
-- **B (Galat):** Is technique ka purpose bladder empty karna hai, emptying rokna nahi.
-- **C (Sahi):** Required interval par insertion, drainage aur removal is method ki defining feature hai.
-- **D (Galat):** Weeks tak continuously rehne wali catheter indwelling catheter hoti hai.
+- **A (Incorrect):** Drainage access through the skin into the urinary tract is a separate procedure, not routine intermittent bladder catheterization.
+- **B (Incorrect):** This technique empties the bladder rather than preventing emptying.
+- **C (Correct):** Insertion, drainage and removal at indicated intervals define the method.
+- **D (Incorrect):** A catheter remaining continuously for weeks is indwelling.
 
-**Exam clue:** Intermittent = insert, drain, remove. Indwelling = stays in place.
+**Exam clue:** Intermittent means insert, drain, remove. Indwelling means stays in place.
 
 **Clinical reference:** [Topic reference](https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination).
 
@@ -509,20 +509,20 @@ Intermittent catheterization mein catheter ko required interval par bladder drai
 - **C.** Push the catheter forcefully past resistance
 - **D.** Inflate the balloon immediately despite uncertain placement
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Stop advancing and seek appropriate clinical assistance**
 
-Marked resistance aur severe pain catheter ka wrong path, obstruction ya urethral injury ka warning sign ho sakte hain. Force lagane se false passage, bleeding aur further trauma ho sakta hai. Nurse advancement stop karke patient assess karti hai aur appropriate experienced clinician ki help leti hai.
+Marked resistance and severe pain may indicate a wrong passage, obstruction or urethral injury. Forcing the catheter can cause a false passage, bleeding and further trauma. Stop advancement, assess the patient and seek help from an appropriate experienced clinician.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Bina assessment larger catheter try karne se obstruction aur tissue injury worse ho sakte hain.
-- **B (Sahi):** Stop aur seek assistance se further trauma avoid hota hai aur cause safely evaluate ho sakta hai.
-- **C (Galat):** Forceful advancement urethral wall ko damage kar sakti hai.
-- **D (Galat):** Uncertain placement mein balloon inflate karne se urethra stretch ya tear ho sakti hai.
+- **A (Incorrect):** Attempting a larger catheter without assessment may worsen obstruction or injury.
+- **B (Correct):** Stopping and seeking assistance helps avoid further trauma and enables safe evaluation.
+- **C (Incorrect):** Forceful advancement can damage the urethral wall.
+- **D (Incorrect):** Inflating a balloon when placement is uncertain may stretch or tear the urethra.
 
-**Exam clue:** Resistance or severe pain means stop, never force.
+**Exam clue:** Resistance or severe pain means stop; never force.
 
 **Clinical reference:** [Topic reference](https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination).
 
@@ -543,20 +543,20 @@ Marked resistance aur severe pain catheter ka wrong path, obstruction ya urethra
 - **C.** That the patient feels severe urethral pain
 - **D.** That the balloon is positioned in the urethra
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Correct bladder placement according to the insertion protocol**
 
-Foley balloon ek chhota retaining balloon hai jo bladder ke andar inflated rehkar catheter ko place par rakhta hai. Urethra mein balloon inflate karne se serious trauma ho sakta hai. Urine return aur protocol ke mutabik sufficient advancement se bladder placement confirm karo. Agar placement uncertain ho toh balloon inflate na karo aur assistance lo.
+A Foley catheter's retaining balloon holds it in place when correctly inflated within the bladder. Inflating it in the urethra can cause serious injury. Confirm bladder placement through urine return and sufficient advancement according to protocol. If placement is uncertain, do not inflate; seek assistance.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Bag disconnect karna bladder placement prove nahi karta aur infection risk badhata hai.
-- **B (Sahi):** Correct bladder placement confirm karna balloon inflation ki necessary safety condition hai.
-- **C (Galat):** Severe pain warning sign hai, correct placement ka proof nahi.
-- **D (Galat):** Urethra mein balloon inflate karna tissue injury aur bleeding cause kar sakta hai.
+- **A (Incorrect):** Disconnecting the bag does not prove bladder placement and increases infection risk.
+- **B (Correct):** Correct bladder placement is a necessary safety condition before inflation.
+- **C (Incorrect):** Severe pain is a warning sign, not proof of correct placement.
+- **D (Incorrect):** Inflation within the urethra can cause tissue injury and bleeding.
 
-**Exam clue:** Urine return alone may not establish balloon position. Follow device-specific insertion protocol.
+**Exam clue:** Urine return alone may not establish balloon position. Follow the device-specific protocol.
 
 **Clinical reference:** [Topic reference](https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination).
 
@@ -577,18 +577,18 @@ Foley balloon ek chhota retaining balloon hai jo bladder ke andar inflated rehka
 - **C.** Discuss the patient's elimination loudly in the corridor
 - **D.** Delay assistance until the patient becomes incontinent
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Provide privacy, explain the procedure and ensure timely assistance**
 
-Bedpan ki zarurat patient ki personal elimination need hai. Nurse privacy provide karti hai, procedure explain karti hai aur patient ko safe position mein timely help deti hai. Call bell accessible rakho aur skin hygiene aur comfort ka dhyan rakho. Patient ki dignity care ka essential part hai.
+A bedpan addresses a private elimination need. Provide privacy, explain the procedure and help promptly with safe positioning. Keep the call bell accessible and address skin hygiene and comfort. Dignity is essential nursing care.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Sahi):** Privacy, explanation aur timely assistance patient ki comfort, autonomy aur trust protect karte hain.
-- **B (Galat):** Bina consent door khula rakhne se personal privacy compromise ho sakti hai.
-- **C (Galat):** Corridor mein personal information loudly discuss karna confidentiality breach hai.
-- **D (Galat):** Help delay karne se discomfort, incontinence, skin exposure aur unsafe independent movement ho sakte hain.
+- **A (Correct):** Privacy, explanation and timely assistance support comfort, autonomy and trust.
+- **B (Incorrect):** Leaving the door open without consent can compromise privacy.
+- **C (Incorrect):** Discussing personal information loudly in a corridor breaches confidentiality.
+- **D (Incorrect):** Delayed help can cause discomfort, incontinence, skin exposure and unsafe independent movement.
 
 **Exam clue:** Privacy and timely assistance are core nursing care.
 
@@ -608,20 +608,20 @@ Bedpan ki zarurat patient ki personal elimination need hai. Nurse privacy provid
 - **C.** Restrict all fluid intake throughout the day
 - **D.** Provide accessible toileting, scheduled assistance and suitable mobility support
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Provide accessible toileting, scheduled assistance and suitable mobility support**
 
-Functional incontinence mein patient ko bladder fullness ka pata ho sakta hai, lekin mobility, cognition ya environment ki wajah se toilet tak time par nahi pahunch pata. Is case mein limited mobility main barrier hai. Accessible commode, scheduled assistance, call bell aur safe mobility support se main problem address hoti hai.
+With functional incontinence, a patient may sense bladder fullness but be unable to reach the toilet because of mobility, cognition or environmental barriers. Here limited mobility is the main problem. An accessible commode, scheduled help, call bell and safe mobility support address this barrier.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Stem mein bladder sensation present hai. Permanent sensation loss assume karna evidence ke against hai.
-- **B (Galat):** Routine indwelling catheter se infection aur injury risk badhta hai aur mobility barrier solve nahi hota.
-- **C (Galat):** Complete fluid restriction se dehydration ho sakti hai. Fluids individualized clinical plan ke mutabik dene chahiye.
-- **D (Sahi):** Accessible toilet aur scheduled safe help patient ko time par bladder empty karne mein support karte hain.
+- **A (Incorrect):** The patient has bladder sensation, so permanent loss should not be assumed.
+- **B (Incorrect):** A routine indwelling catheter increases infection and injury risk without addressing the mobility barrier.
+- **C (Incorrect):** Complete fluid restriction may cause dehydration. Follow the individualized clinical fluid plan.
+- **D (Correct):** Accessible toileting and scheduled safe help support timely bladder emptying.
 
-**Exam clue:** Functional incontinence = access barrier. Improve access rather than routine catheter.
+**Exam clue:** Functional incontinence is an access problem. Improve access rather than routinely using a catheter.
 
 **Clinical reference:** [Topic reference](https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination).
 
@@ -639,20 +639,20 @@ Functional incontinence mein patient ko bladder fullness ka pata ho sakta hai, l
 - **C.** Assess fluid balance, perfusion, vital signs and possible renal causes and escalate as indicated
 - **D.** Assume catheter replacement alone will restore urine production
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Assess fluid balance, perfusion, vital signs and possible renal causes and escalate as indicated**
 
-Patent catheter ka matlab hai drainage pathway open hai. Phir bhi low urine output ho toh low circulating volume, bleeding, poor perfusion, acute kidney injury ya postoperative factors assess karo. Vitals, intake-output trend, fluid status aur relevant labs review karo. At-risk adults mein 0.5 mL/kg/hour se kam output ek important warning threshold hai, lekin urgent clinical response ke liye diagnostic duration ka wait mat karo.
+A patent catheter has an open drainage pathway. If urine output remains low, assess circulating volume, bleeding, poor perfusion, acute kidney injury and postoperative factors. Review vital signs, intake and output trends, fluid status and relevant laboratory results. In at-risk adults, output below 0.5 mL/kg/hour is a warning threshold; do not wait for a diagnostic duration before responding to urgent deterioration.
 
-**Har option ka reason**
+**Reason for each option**
 
-- **A (Galat):** Har patient ko large unprescribed bolus dene se heart ya kidney problem mein overload ho sakta hai.
-- **B (Galat):** Measurement ke bina normal output document karna inaccurate aur unsafe hai.
-- **C (Sahi):** Whole-patient assessment low urine production ki possible cause identify karta hai aur timely treatment guide karta hai.
-- **D (Galat):** Patent catheter replace karna kidney perfusion ya urine production problem ka direct treatment nahi hai.
+- **A (Incorrect):** A large unprescribed fluid bolus can cause overload, especially in patients with heart or kidney problems.
+- **B (Incorrect):** Documenting normal output without measuring is inaccurate and unsafe.
+- **C (Correct):** A whole-patient assessment helps identify causes of low urine production and guides timely treatment.
+- **D (Incorrect):** Replacing a patent catheter does not directly correct renal perfusion or urine production.
 
-**Exam clue:** Patent catheter plus oliguria = assess perfusion and renal causes, not automatic fluids.
+**Exam clue:** With a patent catheter and oliguria, assess perfusion and renal causes rather than giving fluids automatically.
 
 **Clinical reference:** [Topic reference](https://www.nice.org.uk/guidance/ng148/chapter/Recommendations).
 
