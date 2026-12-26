@@ -109,3 +109,5 @@ Five reconstructed diagrams embedded; complete lesson includes final gap audit. 
 
 
 [56 additional clinical MCQs](MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md). [120-question Mock 01 — Version 2, original plain-English questions](Mock-Tests/Cardiovascular-System-Mock-01-120-v2.md). [Historical Mock 01 and saved history](Mock-Tests/Cardiovascular-System-Mock-01-120.md). [120-question Mock 02 — Version 2, original questions](Mock-Tests/Cardiovascular-System-Mock-02-120-v2.md). [Historical Mock 02 and saved history](Mock-Tests/Cardiovascular-System-Mock-02-120.md).
+
+[120-question Mock 04 — original-exclusive, plain-English questions](Mock-Tests/Cardiovascular-System-Mock-Test-04-120-Original-MCQs.md).
