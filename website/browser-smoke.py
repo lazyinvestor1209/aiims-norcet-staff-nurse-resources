@@ -1157,6 +1157,18 @@ try:
             mobile = ctx.new_page()
             mobile.goto(base)
             expect(mobile.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+            if width==390:
+                # Exact mobile Resume geometry that failed on deployed 12/26 build.
+                restore_last=mobile.evaluate("()=>localStorage.getItem('nursing-last')")
+                mobile.evaluate("()=>localStorage.setItem('nursing-last','Chapters/Respiratory-System/README.md')")
+                mobile.goto(base+"?resume=1")
+                expect(mobile.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
+                assert mobile.locator("#recent .recent-card").first.evaluate("e=>e.getBoundingClientRect().height<=170 && e.scrollWidth<=e.clientWidth+2"), "Mobile Resume card should fit its compact row"
+                expect(mobile.locator("#recent .resource-question-count")).to_have_count(0)
+                no_overflow(mobile)
+                mobile.evaluate("v=>{if(v===null)localStorage.removeItem('nursing-last');else localStorage.setItem('nursing-last',v)}",restore_last)
+                mobile.goto(base)
+                expect(mobile.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
             verify_daily_palette(mobile)
             assert mobile.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName==='none'")
             assert mobile.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
