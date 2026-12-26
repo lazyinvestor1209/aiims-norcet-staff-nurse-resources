@@ -1,6 +1,6 @@
 # Hematopoietic stem cell transplant nursing — 16 MCQs
 
-**Study-ready original practice. Not attempted.** 16 original English MCQs: 6 Easy, 6 Medium, 4 Difficult; 64 separate Roman Hinglish rationales. Original practice, not verified PYQs. Use local transplant protocols and specialist direction. Related concept video: [Bone Marrow Transplant Nursing Care | Nursing Education Webinar](https://www.youtube.com/watch?v=__gkdagza2k), indexed publisher description identifies Yashoda Hospitals; exact-question mapping, channel display name and timestamps not independently confirmed. HP Staff Nurse post 25026 shift 25 (4 May 2026) [third-party reported paper](https://rojgarbee.com/himachal-pradesh/staff-nurse/old-question-papers/25026-shift-25-04-may-2026) indexes a marrow-transplant cell-type objective; item number/key not authenticated, no scored PYQ credit. Existing transplant immunology autograft/allograft, HLA acronym, GVHD immune direction and acute rash/diarrhea objectives intentionally excluded. Remaining cycle 104 (39 Easy/39 Medium/26 Difficult), 416 rationales. Global cross-category screen and required candidate-tree build remain pending.
+**Study-ready original practice. Not attempted.** 16 original English MCQs: 6 Easy, 6 Medium, 4 Difficult; 64 separate plain-English rationales. Original practice, not verified PYQs. Use local transplant protocols and specialist direction. Related concept video: [Bone Marrow Transplant Nursing Care | Nursing Education Webinar](https://www.youtube.com/watch?v=__gkdagza2k), indexed publisher description identifies Yashoda Hospitals; exact-question mapping, channel display name and timestamps not independently confirmed. HP Staff Nurse post 25026 shift 25 (4 May 2026) [third-party reported paper](https://rojgarbee.com/himachal-pradesh/staff-nurse/old-question-papers/25026-shift-25-04-may-2026) indexes a marrow-transplant cell-type objective; item number/key not authenticated, no scored PYQ credit. Existing transplant immunology autograft/allograft, HLA acronym, GVHD immune direction and acute rash/diarrhea objectives intentionally excluded. Remaining cycle 104 (39 Easy/39 Medium/26 Difficult), 416 rationales. Global cross-category screen and required candidate-tree build remain pending.
 
 ### Q1. Which term describes the establishment of transplanted hematopoietic stem cells and their production of new blood cells?
 
@@ -11,17 +11,17 @@
 - **C.** Hemolysis
 - **D.** Extravasation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Engraftment**
 
-**A. Correct:** Transplanted stem cells marrow mein settle karke naye blood cells banana shuru karte hain. Is process ko engraftment kehte hain; nurse blood count trends aur transplant team ke defined recovery criteria follow karti hai.
+**A. Correct:** Transplanted stem cells settle in the marrow and start producing new blood cells. This is engraftment. Follow blood count trends and the transplant team's recovery criteria.
 
-**B. Incorrect:** Metastasis cancer ka doosri jagah spread hona hai. Naye healthy blood cells ki recovery ko metastasis nahi bolte.
+**B. Incorrect:** Metastasis means cancer spreads to another site. Recovery of healthy blood cell production is not metastasis.
 
-**C. Incorrect:** Hemolysis red blood cells ka tootna hai, jabki engraftment mein blood formation recover hoti hai.
+**C. Incorrect:** Hemolysis is the breakdown of red blood cells, while engraftment restores blood cell formation.
 
-**D. Incorrect:** Extravasation infused fluid ya medicine ka vessel ke bahar leak hona hai. Yeh cell recovery ka naam nahi hai.
+**D. Incorrect:** Extravasation means infused fluid or medicine leaks outside a vessel. It is not the name of cell recovery.
 
 **Exam clue:** Marrow recovery after cell infusion = engraftment.
 
@@ -40,17 +40,17 @@
 - **C.** Apheresis
 - **D.** Surveillance biopsy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Conditioning**
 
-**A. Incorrect:** Vaccination infection protection ke liye hoti hai. Yeh high-dose pretransplant regimen ka naam nahi hai.
+**A. Incorrect:** Vaccination provides protection against infection. It is not the name of the high-dose pretransplant regimen.
 
-**B. Correct:** Conditioning transplant se pehle diya gaya regimen hai. Disease burden aur recipient immunity par effect regimen ke type ke hisaab se alag ho sakta hai; nurse prescribed schedule aur supportive care verify karti hai.
+**B. Correct:** Conditioning is a regimen given before transplant. Effects on disease burden and the recipient's immunity vary with the regimen. The nurse verifies the prescribed schedule and supportive care.
 
-**C. Incorrect:** Apheresis machine se blood components collect karne ki process hai, pretransplant chemotherapy ka naam nahi.
+**C. Incorrect:** Apheresis is machine-based collection of blood components, not pretransplant chemotherapy.
 
-**D. Incorrect:** Surveillance biopsy tissue sample se follow-up assessment hai. Isse conditioning regimen replace nahi hota.
+**D. Incorrect:** A surveillance biopsy takes a tissue sample for follow-up assessment. It does not replace conditioning.
 
 **Exam clue:** Conditioning precedes cell infusion.
 
@@ -69,17 +69,17 @@
 - **C.** Mobilization
 - **D.** Blood grouping
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Mobilization**
 
-**A. Incorrect:** Staging disease ki extent assess karti hai. Isse directly circulating stem cells collect karne layak nahi badhte.
+**A. Incorrect:** Staging assesses the extent of disease. It does not directly increase circulating stem cells for collection.
 
-**B. Incorrect:** Irradiation blood products ke specific safety purposes ke liye ho sakti hai. Yeh marrow se stem cells mobilize karne ka process nahi hai.
+**B. Incorrect:** Blood product irradiation has specific safety purposes. It does not mobilize stem cells from the marrow.
 
-**C. Correct:** Mobilization mein prescribed medicines stem cells ko marrow se blood mein aane mein help karti hain. Collection team suitable timing aur cell count decide karti hai.
+**C. Correct:** In mobilization, prescribed medicines help stem cells move from marrow into the blood. The collection team determines suitable timing and cell counts.
 
-**D. Incorrect:** Blood grouping ABO/Rh identity batati hai, peripheral stem cell quantity nahi badhati.
+**D. Incorrect:** Blood grouping establishes ABO and Rh type; it does not increase peripheral stem cell numbers.
 
 **Exam clue:** Mobilize first, collect next.
 
@@ -98,17 +98,17 @@
 - **C.** Hemodialysis
 - **D.** Apheresis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Apheresis**
 
-**A. Incorrect:** Thoracentesis pleural space se fluid nikalne ke liye hai. Blood stem cell collection is procedure se nahi hoti.
+**A. Incorrect:** Thoracentesis removes fluid from the pleural space. It does not collect blood stem cells.
 
-**B. Incorrect:** Lumbar puncture se cerebrospinal fluid collect hota hai. Yeh peripheral blood stem cells collect nahi karta.
+**B. Incorrect:** Lumbar puncture collects cerebrospinal fluid, not peripheral blood stem cells.
 
-**C. Incorrect:** Hemodialysis kidney filtration support karti hai aur dissolved waste remove karti hai. Stem cell collection ka purpose alag hai.
+**C. Incorrect:** Hemodialysis supports kidney filtration and removes dissolved waste. Stem cell collection has a different purpose.
 
-**D. Correct:** Apheresis mein blood machine ke through circulate hota hai, required cell fraction collect hota hai aur baaki components return kiye jaate hain. Procedure trained team perform karti hai.
+**D. Correct:** During apheresis, blood circulates through a machine, the required cell fraction is collected and other components are returned. A trained team performs the procedure.
 
 **Exam clue:** Apheresis separates a chosen blood component.
 
@@ -127,17 +127,17 @@
 - **C.** The day all immune functions become normal
 - **D.** The date of the first lifetime cancer screening
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. The scheduled stem cell infusion day**
 
-**A. Correct:** Day 0 stem cell infusion ki reference date hai. Isse pehle conditioning ke days negative aur baad ke days positive numbering se record ho sakte hain.
+**A. Correct:** Day 0 is the reference date for stem cell infusion. Conditioning days before it may be numbered negatively, and days afterward positively.
 
-**B. Incorrect:** Conditioning Day 0 se pehle hoti hai. Uski starting date regimen ke hisaab se vary karti hai.
+**B. Incorrect:** Conditioning occurs before Day 0. Its start date varies by regimen.
 
-**C. Incorrect:** Immune recovery infusion ke din complete nahi hoti. Ismein prolonged follow-up lag sakta hai.
+**C. Incorrect:** Immune recovery is not complete on the infusion day and may require prolonged follow-up.
 
-**D. Incorrect:** Cancer screening ki old date transplant timeline ka Day 0 nahi hoti.
+**D. Incorrect:** The old cancer screening date is not Day 0 of the transplant timeline.
 
 **Exam clue:** Day zero = graft infusion reference date.
 
@@ -156,17 +156,17 @@
 - **C.** Activated charcoal
 - **D.** Povidone-iodine
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Dimethyl sulfoxide (DMSO)**
 
-**A. Incorrect:** Barium sulfate contrast imaging mein use hota hai. Yeh stem cell freezing protectant nahi hai.
+**A. Incorrect:** Barium sulfate is a contrast agent for imaging, not a stem cell freezing protectant.
 
-**B. Correct:** DMSO cryopreservation mein freezing-related cellular injury kam karne ke liye use hota hai. Infusion ke time special handling aur monitoring required ho sakti hai.
+**B. Correct:** DMSO is used in cryopreservation to reduce freezing-related cell injury. Special handling and monitoring may be needed during infusion.
 
-**C. Incorrect:** Activated charcoal selected ingested toxins adsorb karta hai. Iska stem cell cryoprotection mein routine role nahi.
+**C. Incorrect:** Activated charcoal adsorbs selected swallowed toxins. It has no routine role in stem cell cryoprotection.
 
-**D. Incorrect:** Povidone-iodine skin antisepsis ke liye hai. Cellular graft mein antiseptic ko cryoprotectant samajhna unsafe hai.
+**D. Incorrect:** Povidone-iodine is a skin antiseptic. It is unsafe to mistake it for a protectant in a cellular graft.
 
 **Exam clue:** DMSO protects cells during freezing.
 
@@ -185,17 +185,17 @@
 - **C.** The collection team may plan further mobilization or collection after reviewing the measured yield
 - **D.** The remaining cells should be replaced with ordinary saline
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. The collection team may plan further mobilization or collection after reviewing the measured yield**
 
-**A. Incorrect:** Bag volume se cell number ya viability establish nahi hoti. Laboratory measurement chahiye.
+**A. Incorrect:** Bag volume does not establish cell number or viability. Laboratory measurement is needed.
 
-**B. Incorrect:** Low yield ke bawajood guaranteed engraftment claim nahi kar sakte. Outcome multiple factors par depend karta hai.
+**B. Incorrect:** Engraftment cannot be guaranteed despite a low yield. Outcomes depend on multiple factors.
 
-**C. Correct:** CD34-positive cell yield collection planning mein important hai. Team prescribed target, patient condition aur mobilization response dekhkar next collection ya revised plan decide karti hai.
+**C. Correct:** The yield of CD34-positive cells matters for collection planning. The team considers the prescribed target, patient condition and mobilization response to decide further collection or a revised plan.
 
-**D. Incorrect:** Saline fluid hai, living stem cells ka substitute nahi. Volume badhane se required cellular dose nahi badhti.
+**D. Incorrect:** Saline is a fluid, not a substitute for living stem cells. Increasing the volume does not increase the required cellular dose.
 
 **Exam clue:** Cell yield matters more than bag volume.
 
@@ -214,17 +214,17 @@
 - **C.** The stored cells are used only for diagnostic imaging
 - **D.** Previously harvested cells can be returned to help restore blood formation after marrow-toxic treatment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Previously harvested cells can be returned to help restore blood formation after marrow-toxic treatment**
 
-**A. Incorrect:** Cell storage ka aim radiation dose increase karna nahi. Conditioning dose oncologist prescribe karta hai.
+**A. Incorrect:** Cell storage is not intended to increase radiation dose. The oncologist prescribes conditioning doses.
 
-**B. Incorrect:** Collection se infection risk completely eliminate nahi hota. Recovery phase mein immunity low reh sakti hai.
+**B. Incorrect:** Collection does not eliminate infection risk. Immunity may remain low during recovery.
 
-**C. Incorrect:** Cells diagnostic contrast agent nahi hain; planned transplant mein inka therapeutic role hai.
+**C. Incorrect:** These cells are not a diagnostic contrast agent; they have a therapeutic role in planned transplantation.
 
-**D. Correct:** Intensive treatment marrow ki blood-forming capacity damage kar sakta hai. Pehle collected patient-specific cells ko baad mein infuse karke blood production recover karne mein help milti hai.
+**D. Correct:** Intensive treatment may damage the marrow's blood-forming capacity. Infusing previously collected patient-specific cells can help restore blood production.
 
 **Exam clue:** Autologous rescue requires collection before marrow-toxic conditioning.
 
@@ -243,17 +243,17 @@
 - **C.** Live vaccines are always safe immediately after transplantation
 - **D.** Vaccination is permanently unnecessary after marrow recovery
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Previous vaccine-derived immunity may be lost or weakened, requiring planned revaccination**
 
-**A. Correct:** Conditioning aur immune reconstitution ke kaaran pehle wali vaccine protection kam ho sakti hai. Transplant team recovery stage aur vaccine type dekhkar revaccination plan banati hai.
+**A. Correct:** Previous vaccine protection may decrease because of conditioning and immune reconstitution. The transplant team plans revaccination based on recovery stage and vaccine type.
 
-**B. Incorrect:** Purani vaccinations galat thi aisa conclude nahi karte. Transplant ke baad immune memory change ho sakti hai.
+**B. Incorrect:** This does not mean previous vaccinations were incorrect. Immune memory may change after transplant.
 
-**C. Incorrect:** Live vaccines immunocompromised recipient mein harmful ho sakti hain. Timing specialist criteria se decide hoti hai.
+**C. Incorrect:** Live vaccines may harm an immunocompromised recipient. Specialists determine timing using appropriate criteria.
 
-**D. Incorrect:** Blood count recovery ke baad bhi vaccine protection automatically complete nahi hoti. Follow-up schedule important hai.
+**D. Incorrect:** Vaccine protection is not automatically complete after blood count recovery. Follow-up scheduling is important.
 
 **Exam clue:** HSCT can reset vaccine protection; verify specialist schedule.
 
@@ -272,17 +272,17 @@
 - **C.** An inevitable normal effect requiring no assessment
 - **D.** Acute hemorrhagic cystitis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Ocular involvement in chronic graft-versus-host disease**
 
-**A. Incorrect:** Neutrophil recovery achhi ho sakti hai, lekin gritty eyes ka cause sirf isse prove nahi hota.
+**A. Incorrect:** Neutrophil recovery may be good, but this does not by itself establish the cause of gritty eyes.
 
-**B. Correct:** Chronic GVHD eyes ke tissues aur tear function ko affect kar sakti hai. Nurse symptoms report karti hai aur ophthalmic assessment coordinate karti hai; infection aur other causes bhi consider hote hain.
+**B. Correct:** Chronic graft-versus-host disease can affect eye tissues and tear function. Report symptoms and coordinate eye assessment; consider infection and other causes too.
 
-**C. Incorrect:** Persistent dryness ko automatically normal maan kar ignore nahi karna chahiye, kyunki ocular surface damage ho sakta hai.
+**C. Incorrect:** Do not automatically dismiss persistent dryness as normal, because the surface of the eye may be damaged.
 
-**D. Incorrect:** Hemorrhagic cystitis bladder bleeding se related hai, persistent gritty eyes ka direct explanation nahi.
+**D. Incorrect:** Hemorrhagic cystitis involves bladder bleeding; it does not directly explain persistent gritty eyes.
 
 **Exam clue:** Late dry eyes after donor transplant deserve GVHD assessment.
 
@@ -301,17 +301,17 @@
 - **C.** Neutrophil recovery is only one part of immune recovery; follow the individualized precautions until reviewed
 - **D.** Precautions are determined solely by the patient's age
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Neutrophil recovery is only one part of immune recovery; follow the individualized precautions until reviewed**
 
-**A. Incorrect:** Neutrophils immune system ka ek part hain. T-cell aur antibody recovery same speed se hona zaroori nahi.
+**A. Incorrect:** Neutrophils are one part of the immune system. T-cell and antibody recovery may occur at different rates.
 
-**B. Incorrect:** Prescribed prophylaxis independent stop karna infection risk badha sakta hai. Team duration decide karti hai.
+**B. Incorrect:** Stopping prescribed prevention medicines independently may increase infection risk. The team determines their duration.
 
-**C. Correct:** Engraftment important milestone hai, lekin immune reconstitution prolonged ho sakti hai. Nurse current medicines, GVHD aur transplant team ki guidance ke hisaab se individualized precautions reinforce karti hai.
+**C. Correct:** Engraftment is an important milestone, but rebuilding the immune system may take a long time. Reinforce precautions based on current medicines, graft-versus-host disease and transplant-team guidance.
 
-**D. Incorrect:** Age relevant ho sakti hai, lekin transplant type, complications aur immunity bhi precautions decide karte hain.
+**D. Incorrect:** Age may be relevant, but transplant type, complications and immunity also determine precautions.
 
 **Exam clue:** Blood count recovery is not the same as full immune recovery.
 
@@ -330,17 +330,17 @@
 - **C.** The number of outpatient parking visits
 - **D.** The actual stem cell infusion date and transplant type
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. The actual stem cell infusion date and transplant type**
 
-**A. Incorrect:** Personal preferences comfort care mein helpful ho sakti hain, lekin urgent transplant phase identify nahi karti.
+**A. Incorrect:** Personal preferences can help comfort care but do not identify an urgent transplant phase.
 
-**B. Incorrect:** Diagnosis month se transplant ke baad kitna time hua, yeh clear nahi hota.
+**B. Incorrect:** The month of diagnosis does not establish how much time has passed since transplant.
 
-**C. Incorrect:** Parking visits medical treatment stage nahi batate.
+**C. Incorrect:** Parking visits do not indicate the stage of medical treatment.
 
-**D. Correct:** Infusion date aur transplant type se Day +18 ka context confirm hota hai. Team expected recovery, medication aur complication risks assess kar sakti hai. Current symptoms, observations aur medicines bhi handover mein include honi chahiye.
+**D. Correct:** The infusion date and transplant type confirm the Day +18 context. The team can assess expected recovery, medicines and complication risks. Include current symptoms, observations and medicines in handover.
 
 **Exam clue:** Report actual infusion date plus transplant type in handover.
 
@@ -359,17 +359,17 @@
 - **C.** Matching HLA eliminates every blood compatibility concern
 - **D.** Use the donor's blood group immediately for every component without blood-bank approval
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. ABO mismatch may be managed with a transplant-specific graft and transfusion plan; verify the approved instructions**
 
-**A. Correct:** HLA aur ABO separate compatibility systems hain. Selected ABO-mismatched transplant specialist plan ke under ho sakte hain. Nurse graft handling aur blood-bank approved component selection verify karti hai.
+**A. Correct:** HLA and ABO are separate compatibility systems. Selected ABO-mismatched transplants may be performed under a specialist plan. Verify graft handling and blood-bank-approved component selection.
 
-**B. Incorrect:** ABO mismatch automatic absolute prohibition nahi hai. Specialist team risks aur required processing consider karti hai.
+**B. Incorrect:** ABO mismatch is not an automatic absolute prohibition. The specialist team considers risks and required processing.
 
-**C. Incorrect:** HLA match hone par bhi ABO antibodies aur transfusion-related problems possible hain. Blood component compatibility independently check karni hoti hai.
+**C. Incorrect:** ABO antibodies and transfusion problems remain possible with an HLA match. Blood component compatibility must be checked independently.
 
-**D. Incorrect:** Donor group ko turant all components par apply karna unsafe ho sakta hai. Transplant phase aur recipient antibodies ke hisaab se blood bank selection karta hai.
+**D. Incorrect:** Immediately applying the donor blood group to all components may be unsafe. The blood bank considers transplant phase and recipient antibodies.
 
 **Exam clue:** HLA match does not eliminate ABO-specific transfusion planning.
 
@@ -388,17 +388,17 @@
 - **C.** The target is 60 million cells, so the first bag is sufficient
 - **D.** The required dose can be calculated from bag color alone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Combined yield is 10 million cells below the stated target; communicate the verified count**
 
-**A. Incorrect:** Target 120 million hai aur available 110 million. Excess nahi, shortfall hai.
+**A. Incorrect:** The target is 120 million and 110 million are available. There is a shortfall, not an excess.
 
-**B. Correct:** 2 million per kg ko 60 kg se multiply karne par 120 million required hote hain. Dono bags ka sum 110 million hai, isliye 10 million kam hain. Real clinical target regimen aur specialist plan se confirm hota hai.
+**B. Correct:** 2 million per kg × 60 kg = 120 million required. The two bags total 110 million, so the shortfall is 10 million. Actual clinical targets are confirmed from the regimen and specialist plan.
 
-**C. Incorrect:** 60 million calculation mein per kg factor 2 miss ho gaya. First bag 70 million target se kam hai.
+**C. Incorrect:** The calculation of 60 million misses the factor of 2 per kg. The first bag contains 70 million, which is below target.
 
-**D. Incorrect:** Bag color se viable cell count nahi pata chalta. Laboratory confirmed count aur recipient weight chahiye.
+**D. Incorrect:** Bag color does not show viable cell count. Laboratory-confirmed cell counts and recipient weight are needed.
 
 **Exam clue:** Multiply stated cell target by recipient weight, then sum viable yield.
 
@@ -417,17 +417,17 @@
 - **C.** Notify the cell-processing laboratory and transplant team before thawing so the validated timing and readiness plan can be revised
 - **D.** Discard the product immediately without contacting the team
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Notify the cell-processing laboratory and transplant team before thawing so the validated timing and readiness plan can be revised**
 
-**A. Incorrect:** Thawed cells ko unnecessary delay tak rakhne se viability affect ho sakti hai. Validated handling time follow karna zaroori hai.
+**A. Incorrect:** Unnecessarily delaying thawed cells may affect viability. Follow the validated handling time.
 
-**B. Incorrect:** Refreezing independent action nahi hai. Cell product quality aur safety ke liye laboratory-approved process chahiye.
+**B. Incorrect:** Refreezing is not an independent nursing action. A laboratory-approved process is needed for cellular product quality and safety.
 
-**C. Correct:** Thawing se pehle recipient readiness confirm karna important hai. Nurse urgent clinical problem escalate karti hai aur cell laboratory se coordinate karti hai, taaki graft validated conditions mein rahe aur infusion safe time par ho.
+**C. Correct:** Confirm recipient readiness before thawing. Escalate an urgent clinical problem and coordinate with the cell laboratory so the graft stays under validated conditions and is infused safely.
 
-**D. Incorrect:** Valuable cellular product ko bina specialist decision discard nahi karna chahiye. Product integrity aur patient safety dono protect karne hain.
+**D. Incorrect:** Do not discard a valuable cellular product without a specialist decision. Protect both product integrity and patient safety.
 
 **Exam clue:** Coordinate readiness before thawing a time-sensitive graft.
 
@@ -446,17 +446,17 @@
 - **C.** Cancel all transfusions permanently
 - **D.** Clarify the transplant-specific component requirements with the blood bank and treating team before administration
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Clarify the transplant-specific component requirements with the blood bank and treating team before administration**
 
-**A. Incorrect:** Ward change se special blood requirement automatically khatam nahi hoti. Duration transplant protocol aur patient factors par depend karti hai.
+**A. Incorrect:** A ward transfer does not automatically end a special blood component requirement. Duration depends on transplant protocol and patient factors.
 
-**B. Incorrect:** Leukocyte reduction aur irradiation separate processes hain. Leukoreduction transfusion-associated GVHD prevention ke liye irradiation ka reliable substitute nahi.
+**B. Incorrect:** Leukocyte reduction and irradiation are separate processes. Leukoreduction is not a reliable substitute for irradiation to prevent transfusion-associated graft-versus-host disease.
 
-**C. Incorrect:** Transfusion clinically needed ho sakta hai. Permanent cancellation ke bajay urgent blood-bank coordination chahiye.
+**C. Incorrect:** A transfusion may be clinically needed. Arrange urgent blood-bank coordination rather than permanently cancelling it.
 
-**D. Correct:** Irradiation susceptible patients mein donor lymphocytes ke proliferation ko prevent karne ke liye use hoti hai. Nurse prior instruction communicate karke approved component confirm karti hai; emergency mein specialist-led risk decision follow hota hai.
+**D. Correct:** Irradiation prevents donor lymphocyte proliferation in susceptible patients. Communicate earlier instructions and confirm the approved component. Follow a specialist-led risk decision in emergencies.
 
 **Exam clue:** Transplant-related component requirements must travel with the patient.
 

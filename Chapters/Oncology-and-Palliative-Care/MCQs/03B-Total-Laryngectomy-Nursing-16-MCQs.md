@@ -1,6 +1,6 @@
 # Total laryngectomy nursing — 16 MCQs
 
-**Study-ready original practice. Not attempted.** 16 original English MCQs (6 Easy/6 Medium/4 Difficult), 64 distinct Roman Hinglish option rationales. IDs ONC-B03-017–032. Clinical references are related evidence, not exact historical question sources. Follow local specialist and emergency protocols. Prior Bank01 remains unchanged.
+**Study-ready original practice. Not attempted.** 16 original English MCQs (6 Easy/6 Medium/4 Difficult), 64 distinct plain-English option rationales. IDs ONC-B03-017–032. Clinical references are related evidence, not exact historical question sources. Follow local specialist and emergency protocols. Prior Bank01 remains unchanged.
 
 ## Learning and examination evidence
 
@@ -18,17 +18,17 @@
 - **C.** Both main bronchi
 - **D.** The entire tongue
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. The entire larynx**
 
-**A. Correct:** Total laryngectomy mein poora voice box remove hota hai. Trachea ko neck ki skin se connect karke permanent breathing stoma banaya jaata hai. Yeh partial laryngectomy se different hai.
+**A. Correct:** Total laryngectomy removes the entire voice box. The trachea is connected to the neck skin to form a permanent breathing opening, or stoma. This differs from partial laryngectomy.
 
-**B. Incorrect:** Esophagus food transport ka passage hai. Total laryngectomy ka defining removal esophagus nahi hai, although extensive cancer mein additional surgery ho sakti hai.
+**B. Incorrect:** The esophagus carries food. Removing it is not the defining feature of total laryngectomy, although extensive cancer may require additional surgery.
 
-**C. Incorrect:** Bronchi lungs tak air pahunchate hain. Dono main bronchi remove karna laryngectomy ka routine part nahi hai.
+**C. Incorrect:** The bronchi carry air to the lungs. Removing both main bronchi is not a routine part of laryngectomy.
 
-**D. Incorrect:** Tongue ka removal glossectomy se related hai. Laryngectomy aur glossectomy alag operations hain.
+**D. Incorrect:** Removal of the tongue is associated with glossectomy. Laryngectomy and glossectomy are different operations.
 
 **Exam clue:** Total laryngectomy removes the voice box.
 
@@ -47,17 +47,17 @@
 - **C.** An incentive spirometer
 - **D.** A hearing aid
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. An electrolarynx**
 
-**A. Incorrect:** Pulse oximeter oxygen saturation estimate karta hai. Speech ke liye sound vibration generate karna iska function nahi hai.
+**A. Incorrect:** A pulse oximeter estimates oxygen saturation. It does not generate vibrations for speech.
 
-**B. Correct:** Electrolarynx battery-operated device hai jo vibration create karta hai. Patient lips aur tongue ki movement se is sound ko words mein convert karta hai. Speech therapist device placement aur practice sikhata hai.
+**B. Correct:** An electrolarynx is a battery-powered device that creates vibration. The patient uses lip and tongue movements to turn the sound into words. A speech therapist teaches placement and practice.
 
-**C. Incorrect:** Incentive spirometer breathing exercise device hai. Yeh lost laryngeal voice ka sound source nahi hai.
+**C. Incorrect:** An incentive spirometer is a breathing exercise device, not a source of sound to replace the lost laryngeal voice.
 
-**D. Incorrect:** Hearing aid sound ko sunne mein help karta hai. Electrolarynx ki tarah speech sound produce karna iska main purpose nahi.
+**D. Incorrect:** A hearing aid helps a person hear sound. Its main purpose is not producing speech sound like an electrolarynx.
 
 **Exam clue:** Electrolarynx supplies the sound source for speech.
 
@@ -76,17 +76,17 @@
 - **C.** Esophageal speech
 - **D.** Whispering through the removed larynx
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Esophageal speech**
 
-**A. Incorrect:** Total laryngectomy ke baad vocal folds remove ho chuke hote hain. Isliye normal vocal-fold vibration possible nahi hoti.
+**A. Incorrect:** The vocal folds have been removed after total laryngectomy. Normal vocal-fold vibration is therefore not possible.
 
-**B. Incorrect:** Electrolarynx external mechanical vibration use karta hai. Esophageal air se independently sound generate karna is device ka mechanism nahi.
+**B. Incorrect:** An electrolarynx uses external mechanical vibration. It does not independently generate sound from air in the esophagus.
 
-**C. Correct:** Esophageal speech mein patient air ko food pipe ki taraf introduce karke controlled release karta hai. Reconstructed throat ke tissues vibrate karte hain aur articulation se speech banti hai. Training aur regular practice useful hote hain.
+**C. Correct:** In esophageal speech, patients introduce air toward the food pipe and release it in a controlled way. The reconstructed throat tissues vibrate, and articulation produces speech. Training and regular practice are useful.
 
-**D. Incorrect:** Removed larynx se whisper generate nahi ho sakta. Rehabilitation mein alternative sound source ki zaroorat hoti hai.
+**D. Incorrect:** Whispering cannot come from a removed larynx. Rehabilitation needs an alternative sound source.
 
 **Exam clue:** Esophageal speech uses released air and tissue vibration.
 
@@ -105,17 +105,17 @@
 - **C.** Oral cavity and external ear
 - **D.** Trachea and esophagus
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Trachea and esophagus**
 
-**A. Incorrect:** Nasal cavity aur sinus ka connection voice prosthesis ke liye create nahi hota.
+**A. Incorrect:** The nasal cavity and sinus are not connected for a voice prosthesis.
 
-**B. Incorrect:** Pleural cavity normally lung ko surround karti hai. Tracheoesophageal puncture ka route pleural space se nahi jaata.
+**B. Incorrect:** The pleural cavity surrounds the lung. A tracheoesophageal puncture does not pass through the pleural space.
 
-**C. Incorrect:** External ear hearing pathway ka part hai. Iska tracheoesophageal voice restoration se anatomical connection nahi.
+**C. Incorrect:** The external ear is part of hearing. It has no anatomical connection with tracheoesophageal voice restoration.
 
-**D. Correct:** Tracheoesophageal puncture trachea aur esophagus ke beech controlled tract banata hai. Suitable prosthesis pulmonary air ko speech production ke liye redirect karne mein help karta hai. Specialist fit aur care zaroori hain.
+**D. Correct:** A tracheoesophageal puncture creates a controlled tract between the trachea and esophagus. A suitable prosthesis helps redirect air from the lungs for speech. Specialist fitting and care are needed.
 
 **Exam clue:** TEP connects trachea and esophagus.
 
@@ -134,17 +134,17 @@
 - **C.** Restore removed vocal folds
 - **D.** Deliver food into the stomach
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Maintain the size and openness of the stoma**
 
-**A. Correct:** Laryngectomy tube prescribed ho toh stoma ko narrow hone se bachane mein help kar sakta hai. Har patient ko same duration tak tube chahiye aisa nahi; specialist plan follow karna hota hai.
+**A. Correct:** A prescribed laryngectomy tube can help prevent the stoma from narrowing. Not all patients require it for the same duration; follow the specialist plan.
 
-**B. Incorrect:** Tube nose aur lungs ka surgically separated connection restore nahi karta. Breathing neck stoma se hi hoti hai.
+**B. Incorrect:** The tube does not restore the surgically separated connection between nose and lungs. Breathing is through the neck stoma.
 
-**C. Incorrect:** Removed vocal folds dobara tube se nahi ban sakte. Voice rehabilitation ke methods alag hain.
+**C. Incorrect:** A tube cannot recreate removed vocal folds. Voice rehabilitation uses other methods.
 
-**D. Incorrect:** Food stomach tak enteral feeding route se jaata hai. Laryngectomy tube airway device hai, feeding tube nahi.
+**D. Incorrect:** Food reaches the stomach by an enteral feeding route. A laryngectomy tube is an airway device, not a feeding tube.
 
 **Exam clue:** Laryngectomy tube may help maintain stomal patency.
 
@@ -163,17 +163,17 @@
 - **C.** High mobility electrode
 - **D.** Hemoglobin measurement estimate
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Heat and moisture exchanger**
 
-**A. Incorrect:** HME medical equipment ka abbreviation hai, medicine storage box ka nahi.
+**A. Incorrect:** HME refers to medical equipment, not a medicine storage box.
 
-**B. Correct:** Heat and moisture exchanger inspired air ko condition karne mein help karta hai. Laryngectomy ke baad nasal humidification bypass hoti hai, isliye prescribed HME respiratory comfort aur secretion management mein useful ho sakta hai.
+**B. Correct:** A heat and moisture exchanger helps condition inhaled air. Nasal humidification is bypassed after laryngectomy, so a prescribed HME may help respiratory comfort and secretion management.
 
-**C. Incorrect:** Mobility electrode is abbreviation ka correct meaning nahi. HME airway accessory hai.
+**C. Incorrect:** Mobility electrode is not the correct expansion. An HME is an airway accessory.
 
-**D. Incorrect:** Hemoglobin measurement laboratory ya selected monitoring devices se hoti hai. HME blood hemoglobin measure nahi karta.
+**D. Incorrect:** Hemoglobin is measured by laboratory tests or selected monitoring devices. An HME does not measure blood hemoglobin.
 
 **Exam clue:** HME means heat and moisture exchanger.
 
@@ -192,17 +192,17 @@
 - **C.** Use a waterproof seal that completely blocks all breathing through the stoma
 - **D.** Submerge the neck during bathing if the mouth remains above water
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Use an approved shower shield and keep water out of the neck airway**
 
-**A. Incorrect:** Stoma lungs tak direct airway hai. Shower jet andar jaane se coughing, breathing compromise ya drowning ka risk ho sakta hai. Secretion care trained method se karni chahiye.
+**A. Incorrect:** The stoma is a direct airway to the lungs. Water entering from a shower jet may cause coughing, breathing problems or drowning. Manage secretions using the taught method.
 
-**B. Correct:** Approved shower shield water entry reduce karne ke liye use hota hai, breathing ko obstruct kiye bina. Patient ko shower clearance, correct device use aur emergency advice samajhna chahiye.
+**B. Correct:** An approved shower shield reduces water entering without obstructing breathing. The patient should understand clearance to shower, correct device use and emergency advice.
 
-**C. Incorrect:** Complete airtight seal se patient breathe nahi kar payega. Protective device airway ko block nahi karna chahiye.
+**C. Incorrect:** A completely airtight seal prevents the patient from breathing. A protective device must not block the airway.
 
-**D. Incorrect:** Mouth upar rakhna safety guarantee nahi hai, kyunki patient neck se breathe karta hai. Stoma ko water mein submerge karna dangerous hai.
+**D. Incorrect:** Keeping the mouth above water does not guarantee safety, because breathing is through the neck. Submerging the stoma is dangerous.
 
 **Exam clue:** Protect the neck airway from water without blocking airflow.
 
@@ -221,17 +221,17 @@
 - **C.** Replace the soiled cassette according to the prescribed device instructions
 - **D.** Remove all humidification permanently
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Replace the soiled cassette according to the prescribed device instructions**
 
-**A. Incorrect:** Single-use cassette ko boil karne se material aur function affect ho sakta hai. Device-specific instructions ke against reuse nahi karna chahiye.
+**A. Incorrect:** Boiling a single-use cassette may damage its material and function. Do not reuse it against device instructions.
 
-**B. Incorrect:** Sharp object filter ko damage kar sakta hai aur fragments airway mein ja sakte hain. Safe replacement better hai.
+**B. Incorrect:** A sharp object can damage the filter, and fragments may enter the airway. Safe replacement is better.
 
-**C. Correct:** Soiled disposable HME airflow ko interfere kar sakta hai. Prescribed replacement schedule aur manufacturer guidance follow karke fresh cassette lagani chahiye. Agar breathing difficult hai toh immediate airway assessment zaroori hai.
+**C. Correct:** A soiled disposable HME can interfere with airflow. Follow the prescribed replacement schedule and manufacturer guidance and fit a fresh cassette. Difficulty breathing requires immediate airway assessment.
 
-**D. Incorrect:** HME dirty hone ka matlab future humidification unnecessary nahi hai. Patient ke liye suitable prescribed alternative aur replacement plan maintain karo.
+**D. Incorrect:** A dirty HME does not mean future humidification is unnecessary. Maintain the suitable prescribed alternative and replacement plan.
 
 **Exam clue:** Replace a soiled single-use HME; do not improvise reuse.
 
@@ -250,17 +250,17 @@
 - **C.** Assume the operation protects against inhaled smoke
 - **D.** Check functioning smoke alarms and arrange additional household safety precautions
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Check functioning smoke alarms and arrange additional household safety precautions**
 
-**A. Incorrect:** Air ka usual nose se passage change ho gaya hai. Isliye smell reliable warning na rahe; complete recovery guaranteed nahi.
+**A. Incorrect:** The usual route of air through the nose has changed. Smell may no longer give a reliable warning; complete recovery is not guaranteed.
 
-**B. Incorrect:** Smoke alarm disable karne se early warning ka important source chala jaata hai. Alarm regularly test karna better hai.
+**B. Incorrect:** Disabling a smoke alarm removes an important early warning. Regular testing is better.
 
-**C. Incorrect:** Neck stoma se smoke lungs mein enter kar sakta hai. Operation inhaled smoke se protection nahi deta.
+**C. Incorrect:** Smoke may enter the lungs through the neck stoma. Surgery does not protect against inhaled smoke.
 
-**D. Correct:** Reduced nasal airflow se smoke smell detect karna difficult ho sakta hai. Functional alarms aur household safety planning is risk ko reduce karne mein help karte hain. Speech therapist smell rehabilitation options bhi explain kar sakta hai.
+**D. Correct:** Reduced nasal airflow can make smoke difficult to smell. Working alarms and household safety planning help reduce this risk. A speech therapist may also explain smell rehabilitation options.
 
 **Exam clue:** Reduced smell requires reliable smoke detection.
 
@@ -279,17 +279,17 @@
 - **C.** Isolated obstruction of the enteral feeding tube
 - **D.** A superficial adhesive-related skin injury
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Cervical chyle leak due to disruption of lymphatic drainage**
 
-**A. Correct:** Neck dissection ke dauran thoracic duct ya uski lymphatic branches ko injury ho sakti hai. Chyle mein absorbed dietary fat hota hai, isliye feeds resume hone ke baad drain ka output milky ho sakta hai aur badh sakta hai. Nurse output ka amount aur appearance document karke surgical team ko promptly report karti hai. Drain fluid ki laboratory testing se suspicion confirm karne mein help mil sakti hai.
+**A. Correct:** Neck dissection may injure the thoracic duct or its lymphatic branches. Chyle contains absorbed dietary fat, so drain output may become milky and increase after feeding resumes. Record the amount and appearance and promptly report to the surgical team. Laboratory testing of drainage may help confirm the suspicion.
 
-**B. Incorrect:** Serosanguineous drainage mein serum aur thoda blood mix hota hai, isliye woh usually pink ya reddish dikhta hai. Feeding ke baad naya milky output lymphatic leak ka concern raise karta hai, jise normal healing maan kar ignore nahi karna chahiye.
+**B. Incorrect:** Serosanguineous drainage contains serum and a small amount of blood, so it is usually pink or reddish. New milky output after feeding raises concern about a lymph leak and should not be dismissed as normal healing.
 
-**C. Incorrect:** Feeding tube blockage mein feed ya flush pass karne mein difficulty aa sakti hai. Sirf tube blockage se neck drain mein milky lymphatic fluid ka output badhna explain nahi hota.
+**C. Incorrect:** A feeding tube blockage can make it hard to pass feed or flushes. A blocked tube alone does not explain increased milky lymphatic fluid in a neck drain.
 
-**D. Incorrect:** Adhesive-related skin injury surface par redness, blister ya skin damage cause kar sakti hai. Deep surgical drain ke milky output aur feeding se uske relation ko yeh explain nahi karti.
+**D. Incorrect:** Adhesive-related injury may cause redness, blisters or damage on the skin surface. It does not explain milky output from a deep surgical drain linked with feeding.
 
 **Exam clue:** Neck dissection plus milky drainage after feeding suggests a chyle leak.
 
@@ -308,17 +308,17 @@
 - **C.** Give only a telephone number on paper without checking how it will be used
 - **D.** Defer emergency communication planning until speech fully returns
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Arrange an accessible emergency communication method that the patient can use without ordinary voice**
 
-**A. Incorrect:** Normal laryngeal voice surgery ke baad available nahi ho sakti. Voice call par hi depend karna emergency help delay kar sakta hai.
+**A. Incorrect:** The usual laryngeal voice may not be available after surgery. Relying entirely on voice calls may delay emergency assistance.
 
-**B. Correct:** Patient ko accessible text-based ya locally available emergency communication option, trained contact aur backup plan chahiye. Nurse actual device use aur local service access verify karti hai, sirf option suggest karke nahi rukti.
+**B. Correct:** The patient needs an accessible text-based or locally available emergency communication method, a trained contact and a backup plan. Verify actual device use and local access, not simply suggest options.
 
-**C. Incorrect:** Number likhna useful ho sakta hai lekin patient ka communication method workable hona bhi zaroori hai. Teach-back aur practice se barriers identify hote hain.
+**C. Incorrect:** Writing a number may help, but the communication method must work for the patient. Teach-back and practice identify barriers.
 
-**D. Incorrect:** Emergency kab hogi predict nahi kar sakte. Speech rehabilitation complete hone se pehle bhi patient ko safe help-access plan chahiye.
+**D. Incorrect:** Emergencies cannot be predicted. The patient needs a safe means of reaching help even before speech rehabilitation is complete.
 
 **Exam clue:** Discharge communication must work without ordinary voice.
 
@@ -337,17 +337,17 @@
 - **C.** Use the device-specific cleaning method taught by the speech and language team
 - **D.** Apply household adhesive to seal the valve
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Use the device-specific cleaning method taught by the speech and language team**
 
-**A. Incorrect:** Unapproved probe device ya surrounding tissues ko damage kar sakta hai. Correct cleaning accessory aur trained technique use karo.
+**A. Incorrect:** An unapproved probe could damage the device or surrounding tissues. Use the approved cleaning accessory and taught technique.
 
-**B. Incorrect:** Indwelling prosthesis routine self-removal ke liye nahi hoti. Replacement qualified team ke direction mein hota hai.
+**B. Incorrect:** An indwelling prosthesis is not intended for routine self-removal. Replacement is directed by the qualified team.
 
-**C. Correct:** Mucus sound production aur valve function affect kar sakta hai. Patient ko prescribed cleaning brush aur technique sikhayi jaati hai. Persistent voice change, leakage ya breathing problem specialist assessment demand karte hain.
+**C. Correct:** Mucus can affect sound production and valve function. Teach the prescribed brush and cleaning technique. Persistent voice change, leakage or breathing trouble requires specialist assessment.
 
-**D. Incorrect:** Household adhesive airway aur tissue safety risk create karta hai. Valve problem ko improvised sealing se treat nahi karna chahiye.
+**D. Incorrect:** Household adhesive creates airway and tissue risks. Do not manage valve problems with improvised sealing.
 
 **Exam clue:** Clean a TEP only using its taught, device-specific technique.
 
@@ -366,17 +366,17 @@
 - **C.** The maneuver restores sound production by recreating the vocal folds
 - **D.** The maneuver creates nasal airflow that carries odor molecules toward functioning olfactory receptors
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. The maneuver creates nasal airflow that carries odor molecules toward functioning olfactory receptors**
 
-**A. Incorrect:** Total laryngectomy ke baad lungs ka airway permanent neck stoma se connect hota hai. Mouth aur nose se airflow lungs tak nahi jaata. Smell rehabilitation technique surgically separated respiratory passage ko reconnect nahi karti.
+**A. Incorrect:** After total laryngectomy the airway to the lungs connects to a permanent neck stoma. Air does not enter the lungs through the mouth or nose. Smell rehabilitation does not reconnect the surgically separated respiratory passage.
 
-**B. Incorrect:** Technique ke dauran smell improve hona immediate nerve regeneration ka proof nahi hai. Agar olfactory receptors functioning hain lekin un tak odor molecules nahi pahunch rahe, toh nasal airflow restore karne se smell perception improve ho sakti hai.
+**B. Incorrect:** Improved smell during the technique does not prove immediate nerve regeneration. If the smell receptors work but odor molecules cannot reach them, restoring nasal airflow can improve smell perception.
 
-**C. Incorrect:** Vocal folds total laryngectomy mein remove ho jaate hain. Nasal airflow-inducing maneuver smell rehabilitation ke liye hai, voice prosthesis ya speech rehabilitation ka replacement nahi hai.
+**C. Incorrect:** The vocal folds are removed in total laryngectomy. A nasal airflow-inducing technique is for smell rehabilitation, not a substitute for a voice prosthesis or speech rehabilitation.
 
-**D. Correct:** Normal sniff mein hawa odor molecules ko nose ke olfactory region tak le jaati hai. Total laryngectomy ke baad pulmonary breathing neck stoma se hoti hai, isliye normal nasal airflow kam ho jaata hai. Speech and language therapist se seekhi nasal airflow-inducing technique mouth aur pharynx mein pressure change karke nose mein airflow generate kar sakti hai. Agar smell pathway functional hai toh odor recognition improve ho sakta hai, lekin har patient mein recovery guaranteed nahi hoti.
+**D. Correct:** A normal sniff carries odor molecules to the smell region of the nose. After total laryngectomy, breathing through the stoma reduces normal nasal airflow. A technique taught by a speech and language therapist changes mouth and throat pressure to create nasal airflow. If the smell pathway works, odor recognition may improve, but recovery is not guaranteed.
 
 **Exam clue:** Smell returns during induced nasal airflow because odor delivery improves, not because the respiratory tract reconnects.
 
@@ -395,17 +395,17 @@
 - **C.** Assume cleaning the central valve always corrects an external leak
 - **D.** Seal the stoma completely and continue drinking
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Pause oral intake and seek prompt specialist review for leakage around the prosthesis**
 
-**A. Correct:** Device ke around leakage se liquid airway mein pahunch sakta hai. Oral intake pause karke ENT ya speech-language team se prompt assessment lena chahiye. Breathing symptoms ho toh urgent emergency assessment chahiye.
+**A. Correct:** Leakage around the device can allow fluid to enter the airway. Pause oral intake and seek prompt ENT or speech-language assessment. Breathing symptoms require urgent emergency assessment.
 
-**B. Incorrect:** Fast drinking leak ka cause solve nahi karta aur aspirated liquid badha sakta hai. Oral intake ki safety first hai.
+**B. Incorrect:** Drinking quickly does not correct the leak and may increase aspirated fluid. Safe oral intake comes first.
 
-**C. Incorrect:** Central valve leakage aur prosthesis ke around leakage different problems ho sakte hain. Sirf central cleaning se outer tract ka fit automatically correct nahi hota.
+**C. Incorrect:** Leakage through the central valve and around the prosthesis may be different problems. Cleaning the central valve alone does not correct the outer tract fit.
 
-**D. Incorrect:** Stoma patient ki breathing route hai. Ise completely seal karna dangerous hai aur leak management ka solution nahi.
+**D. Incorrect:** The stoma is the patient's breathing route. Sealing it completely is dangerous and does not solve leakage.
 
 **Exam clue:** Leak around a TEP needs specialist assessment, not routine central cleaning alone.
 
@@ -424,17 +424,17 @@
 - **C.** Its absence proves that the tracheoesophageal tract is permanently healed
 - **D.** The device can be replaced with any available solid object
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. It may have entered the airway as a foreign body**
 
-**A. Incorrect:** Prosthesis manufactured device hai; missing hone par harmless dissolution assume nahi kar sakte. Patient ki airway safety assess karni chahiye.
+**A. Incorrect:** A prosthesis is a manufactured device. Do not assume it dissolved harmlessly if it is missing. Assess airway safety.
 
-**B. Correct:** Missing prosthesis airway mein aspirate ho sakti hai, particularly coughing ke saath. Emergency assessment aur specialist evaluation arrange karo. Patient ka taught dislodgement plan follow ho, lekin untrained replacement attempts nahi.
+**B. Correct:** A missing prosthesis may have entered the airway, especially with coughing. Arrange emergency assessment and specialist evaluation. Follow the patient's taught dislodgement plan; avoid untrained replacement attempts.
 
-**C. Incorrect:** Tract closure time variable hai aur open tract se leakage bhi ho sakti hai. Missing device ko healed tract ka proof mat samjho.
+**C. Incorrect:** Tract closure time varies, and leakage may occur through an open tract. A missing device does not prove healing.
 
-**D. Incorrect:** Improvised object airway obstruction, tissue injury ya infection kar sakta hai. Replacement qualified team aur suitable device se hi hona chahiye.
+**D. Incorrect:** An improvised object may obstruct the airway, injure tissue or cause infection. Replacement requires the qualified team and a suitable device.
 
 **Exam clue:** Missing TEP plus cough: consider an airway foreign body.
 
@@ -453,17 +453,17 @@
 - **C.** Possible pharyngocutaneous fistula from leakage of pharyngeal contents
 - **D.** Normal maturation of the breathing stoma
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Possible pharyngocutaneous fistula from leakage of pharyngeal contents**
 
-**A. Incorrect:** Smell change altered airflow se related hai. Neck wound se saliva-like drainage ko smell change explain nahi karta.
+**A. Incorrect:** Changes in smell relate to altered airflow. They do not explain saliva-like drainage from a neck wound.
 
-**B. Incorrect:** Simple skin dryness surface irritation ho sakti hai, lekin new wet salivary drainage aur swelling deeper wound problem ka concern raise karte hain.
+**B. Incorrect:** Simple skin dryness may irritate the surface. New wet salivary drainage and swelling raise concern about a deeper wound problem.
 
-**C. Correct:** Pharyngocutaneous fistula mein pharyngeal closure se saliva neck tissues ya skin tak leak kar sakti hai. Nurse finding, drainage, pain, observations aur feeding status report karti hai aur surgical review arrange karti hai. Oral feeding plan independently advance nahi karna chahiye.
+**C. Correct:** A pharyngocutaneous fistula allows saliva to leak from the pharyngeal closure into neck tissues or onto skin. Report the finding, drainage, pain, observations and feeding status and arrange surgical review. Do not independently advance oral feeding.
 
-**D. Incorrect:** Breathing stoma maturation expected process ho sakta hai. New salivary wound drainage ko normal kehkar ignore karna healing complication delay kar sakta hai.
+**D. Incorrect:** Breathing stoma maturation may be expected. Calling new salivary wound drainage normal could delay recognition of a healing complication.
 
 **Exam clue:** Salivary neck drainage after pharyngeal closure needs urgent surgical review.
 
