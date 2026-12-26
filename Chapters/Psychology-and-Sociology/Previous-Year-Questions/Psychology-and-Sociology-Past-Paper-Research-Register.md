@@ -82,3 +82,8 @@ Total cumulative bounded headings checked: 862 outside the initial Psychology re
 ## DSSSB Nursing Officer, 28 August 2019 Shift 1
 
 [Open 3 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S1-Dec26-Evidence.md).
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 2
+
+[Open 4 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S2-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s2_3.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S2-Dec26-Evidence.md).
