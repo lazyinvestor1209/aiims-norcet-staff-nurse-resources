@@ -18,4 +18,4 @@ Suggested 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom practice,
 
 ## Original-exclusive test
 
-[Mock 3: 120 original questions](Cardiovascular-System-Mock-Test-03-120-Original-MCQs.md). Six 20-question blocks, 48 Easy, 48 Medium, 24 Difficult, 135 minutes. No reused scoreable questions. Historical revision compilations remain byte-for-byte unchanged. Mock 02 has a separate original-exclusive active successor. [Question-level evidence](../../../Drafts/Cardiovascular-System/Mock03-20261225/Selected-Evidence-and-Review.md).
+[Mock 3: 120 original questions](Cardiovascular-System-Mock-Test-03-120-Original-MCQs.md). Six 20-question blocks, 48 Easy, 48 Medium, 24 Difficult, 135 minutes. No reused scoreable questions. Historical revision compilations remain byte-for-byte unchanged. Mock 02 has a separate original-exclusive active successor. [Question-level evidence](../../../Evidence/Cardiovascular-System/Mock03-20261225/Selected-Evidence-and-Review.md).

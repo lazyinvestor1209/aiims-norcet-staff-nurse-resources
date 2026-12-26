@@ -175,3 +175,8 @@ No new verified video placement; search results and generic marathons are not pr
 | 118 | 083 | CHN-M01-083 | Medium | B | Foreign body ingestion | [Source](https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_ingestion/) | Pending five-provider item verification |
 | 119 | 061 | CHN-M01-061 | Medium | D | Pediatric puberty | [Source](https://pedsendo.org/patient-resource/premature-thelarche/) | Pending five-provider item verification |
 | 120 | 040 | CHN-M01-040 | Medium | C | Pulled elbow | [Source](https://www.rch.org.au/clinicalguide/guideline_index/Pulled_elbow/) | Pending five-provider item verification |
+
+
+## Historical archive location update — 26 December 2026
+
+The released mock's original provisional parts remain byte-for-byte in [non-scoring original evidence](../../../Evidence/Child-Health-Nursing/Mock-01/), with immutable [original Drafts snapshot](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/tree/2b9f419d40a5767f6bbc2a44f8952004e9ff85d8/Drafts/Child-Health-Nursing/Mock-01). The 25 prior R1 replacements and all original duplicate/selection dispositions are preserved; no earlier rejected original re-published. The [prior selected-only duplicate cleanup audit](../../../.github/audits/2026-12-26-selected-question-only-draft-duplicates.md) retains the immutable references for exact selected-only copies removed from the current tree. This provenance update does not change any learner questions, attempt history, keys or scoring.
