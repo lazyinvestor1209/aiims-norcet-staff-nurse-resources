@@ -228,17 +228,17 @@ Source: https://www.cosmin.nl/wp-content/uploads/COSMIN-manual-V2_final.pdf
 
 ## Candidate NRS-M03-037 — Difficult
 
-Stem: A nurse researcher estimates the standard error of measurement (SEM) using SD × √(1 − ICC). SD and ICC are from the same appropriate reliability study. If SD is 10 and ICC is 0.84, what is the estimated SEM?
+Stem: A nursing research instrument has two independent standard uncertainty components, 3 and 4 units. When all other components are negligible, what is the combined standard uncertainty using the root-sum-of-squares rule?
 
-Correct candidate: 4 points — √(1 − 0.84) = √0.16 = 0.4. Multiplying by SD 10 gives SEM 4 points.
+Correct candidate: 5 units — The combined standard uncertainty is √(3² + 4²) = √25 = 5 units.
 
-Alternative 1: 1.6 points — 1.6 results from leaving out the square-root calculation.
+Alternative 1: 7 units — Direct addition is not the independent-components quadrature rule.
 
-Alternative 2: 8.4 points — 8.4 is SD multiplied by ICC rather than the stated formula.
+Alternative 2: 12 units — Multiplication is not the stated rule.
 
-Alternative 3: 16 points — 16 is not the calculated SEM.
+Alternative 3: 25 units — 25 is the combined squared quantity before taking its square root.
 
-Source: https://www.cosmin.nl/wp-content/uploads/COSMIN-manual-V2_final.pdf
+Source: https://itl.nist.gov/div898/handbook/mpc/section5/mpc52.htm
 
 ## Candidate NRS-M03-038 — Difficult
 
