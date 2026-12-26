@@ -17,14 +17,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** One diagnostic marrow aspirate
 - **D.** Single donor platelet transfusion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Tandem autologous transplantation**
 
-- **A.** Sahi: Tandem transplant selected cases mein two sequential autologous stem cell rescue courses ko describe karta hai.
-- **B.** Galat: Syngeneic donor genetically identical relative hota hai, described cells patient's own hain.
-- **C.** Galat: Marrow aspirate diagnostic sample hai, double treatment protocol nahi.
-- **D.** Galat: Platelet transfusion temporary platelet support hai, hematopoietic rescue sequence nahi.
+- **A.** Correct: Tandem transplant describes two planned sequential autologous stem cell rescue courses in selected cases.
+- **B.** Incorrect: A syngeneic donor is a genetically identical relative; the cells described belong to the patient.
+- **C.** Incorrect: A marrow aspirate is a diagnostic sample, not a double-treatment protocol.
+- **D.** Incorrect: A platelet transfusion provides temporary platelet support rather than a hematopoietic rescue sequence.
 
 **Exam clue / memory trick:** Tandem means two planned autologous transplant courses.
 
@@ -43,14 +43,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Recommend an unprescribed growth hormone immediately
 - **D.** Assume reduced growth always reflects inadequate parenting
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Evaluation for possible hypothalamic-pituitary or other treatment-related endocrine late effects**
 
-- **A.** Sahi: Cranial radiation hypothalamic-pituitary function affect kar sakti hai. Serial growth measurements and pediatric endocrine assessment appropriate hain.
-- **B.** Galat: Delayed review treatable endocrine causes recognize karne mein problem create kar sakta hai.
-- **C.** Galat: Growth hormone specialist assessment and prescription requires karta hai.
-- **D.** Galat: Parenting alone cause presume karna inaccurate hai.
+- **A.** Correct: Cranial radiation can affect hypothalamic-pituitary function. Serial growth measurements and pediatric endocrine assessment are appropriate.
+- **B.** Incorrect: Delayed review may make treatable endocrine causes harder to recognize.
+- **C.** Incorrect: Growth hormone requires specialist assessment and prescription.
+- **D.** Incorrect: Assuming parenting alone is the cause is inaccurate.
 
 **Exam clue / memory trick:** Growth velocity is important after cranial irradiation.
 
@@ -69,14 +69,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Encourage vigorous standing balance exercises before assessment
 - **D.** Assume the symptoms are always a normal chemotherapy effect
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Arrange prompt neurological assessment for possible raised intracranial pressure and hydrocephalus**
 
-- **A.** Galat: Annual delay dangerous deterioration miss kar sakta hai.
-- **B.** Sahi: Posterior fossa lesion CSF pathway obstruct kar sakta hai, raised ICP symptoms require prompt evaluation. Progression emergency ho sakti hai.
-- **C.** Galat: Unsteady child mein vigorous exercise fall risk badha sakta hai.
-- **D.** Galat: New headache and vomiting tumor complications ya other causes se ho sakte hain, automatically chemo effect nahi.
+- **A.** Incorrect: Waiting for the annual appointment could miss dangerous deterioration.
+- **B.** Correct: A posterior fossa lesion can obstruct cerebrospinal fluid flow. Signs of raised intracranial pressure need prompt evaluation, and progression can become an emergency.
+- **C.** Incorrect: Vigorous exercise in an unsteady child can increase fall risk.
+- **D.** Incorrect: New headache and vomiting may result from tumor complications or other causes; they are not automatically chemotherapy effects.
 
 **Exam clue / memory trick:** Posterior fossa symptoms can indicate CSF obstruction.
 
@@ -95,14 +95,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Routine diagnostic chest CT
 - **D.** Whole-body external beam therapy in every case
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Stereotactic body radiation therapy**
 
-- **A.** Sahi: SBRT precise extracranial target ko few high-dose fractions deliver karta hai in selected patients while respecting normal tissue constraints.
-- **B.** Galat: Oral chemotherapy systemic medication hai, focused radiotherapy nahi.
-- **C.** Galat: CT diagnostic imaging procedure hai.
-- **D.** Galat: Whole-body therapy localized stereotactic method ko describe nahi karti.
+- **A.** Correct: SBRT delivers a few high-dose fractions to a precisely defined extracranial target in selected patients while respecting normal tissue limits.
+- **B.** Incorrect: Oral chemotherapy is systemic medication, not focused radiation.
+- **C.** Incorrect: CT is a diagnostic imaging procedure.
+- **D.** Incorrect: Whole-body treatment does not describe a localized stereotactic method.
 
 **Exam clue / memory trick:** SBRT refers to stereotactic treatment outside the brain.
 
@@ -121,14 +121,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Normal expected recovery from every opioid dose
 - **D.** A definitive diagnosis of a new brain tumor
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Opioid-induced neurotoxicity**
 
-- **A.** Galat: Independent opioid increase suspected toxicity worsen kar sakta hai.
-- **B.** Sahi: Myoclonus and hallucinations opioid neurotoxicity se associated ho sakte hain. Dehydration and other causes clinical assessment need karte hain.
-- **C.** Galat: New neurological changes normal assume nahi karne chahiye.
-- **D.** Galat: Symptoms alone brain tumor confirm nahi karte.
+- **A.** Incorrect: Independently increasing opioid dosage can worsen suspected toxicity.
+- **B.** Correct: Myoclonus and hallucinations may be associated with opioid neurotoxicity. Dehydration and other possible causes need clinical assessment.
+- **C.** Incorrect: Do not assume new neurological changes are normal.
+- **D.** Incorrect: Symptoms alone do not confirm a brain tumor.
 
 **Exam clue / memory trick:** New myoclonus and hallucinations can indicate opioid neurotoxicity.
 
@@ -147,14 +147,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Only the patient's verbal recollection of the report
 - **D.** Original pathology slides and, if requested, the tissue block released through authorized channels
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Original pathology slides and, if requested, the tissue block released through authorized channels**
 
-- **A.** Galat: Booking slip visit details batata hai, diagnostic evidence nahi.
-- **B.** Galat: Bed occupancy individual specimen information nahi deta.
-- **C.** Galat: Verbal recollection actual tissue findings replace nahi karti.
-- **D.** Sahi: Original slides aur block reviewer ko morphology and additional tests evaluate karne mein help karte hain. Authorized transfer and chain of custody follow karo.
+- **A.** Incorrect: A booking slip describes the visit, not diagnostic evidence.
+- **B.** Incorrect: Bed occupancy figures do not provide information about an individual specimen.
+- **C.** Incorrect: A verbal recollection cannot replace actual tissue findings.
+- **D.** Correct: Original slides and tissue block help the reviewer evaluate morphology and additional tests. Follow the authorized transfer process and chain of custody.
 
 **Exam clue / memory trick:** Second pathology opinion needs actual diagnostic material.
 
@@ -173,14 +173,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Discontinue all blood counts because the infusion is finished
 - **D.** Assume tumor response means the patient cannot experience treatment-related cytopenia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Delayed or prolonged hematologic toxicity remains possible; arrange timely cellular therapy review, infection assessment and indicated supportive care**
 
-- **A.** Sahi: CAR T-cell products prolonged cytopenias and infection risks cause kar sakte hain. Tumor response marrow safety establish nahi karta. Count trends and clinical symptoms review urgently as indicated.
-- **B.** Galat: Treatment causes and risks individualized authorized assessment need karte hain.
-- **C.** Galat: Ongoing blood count monitoring delayed toxicity detect karta hai.
-- **D.** Galat: Tumor response and hematologic toxicity distinct outcomes hain.
+- **A.** Correct: CAR T-cell products may cause prolonged cytopenias and infection risks. Tumor response does not establish marrow safety. Review count trends and symptoms urgently as indicated.
+- **B.** Incorrect: The cause of toxicity and its risks need individual authorized assessment.
+- **C.** Incorrect: Ongoing blood count monitoring detects delayed toxicity.
+- **D.** Incorrect: Tumor response and hematologic toxicity are different outcomes.
 
 **Exam clue / memory trick:** Response does not exclude later cytopenias.
 
@@ -199,14 +199,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Uninterrupted strenuous exercise
 - **D.** Complete avoidance of daily goals
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Energy conservation and pacing**
 
-- **A.** Sahi: Pacing tasks prioritize karke energy expenditure manage karta hai. Suitable activity and rest individual tolerance ke according plan hote hain.
-- **B.** Galat: Universal strict bed rest deconditioning promote kar sakta hai.
-- **C.** Galat: Uninterrupted strenuous effort exhaustion worsen kar sakta hai.
-- **D.** Galat: Goals entirely abandon karna independence and quality of life reduce kar sakta hai.
+- **A.** Correct: Pacing manages energy use by prioritizing tasks. Plan suitable activity and rest according to individual tolerance.
+- **B.** Incorrect: Universal strict bed rest can promote loss of conditioning.
+- **C.** Incorrect: Uninterrupted strenuous effort may worsen exhaustion.
+- **D.** Incorrect: Abandoning goals entirely can reduce independence and quality of life.
 
 **Exam clue / memory trick:** Balance activity with planned recovery.
 
@@ -225,14 +225,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Tumor board
 - **D.** Routine shift attendance meeting
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Tumor board**
 
-- **A.** Galat: Payroll finance process hai.
-- **B.** Galat: Maintenance round instruments ki function verify karti hai.
-- **C.** Sahi: Tumor board different specialties ko integrate karke patient-specific cancer management plan discuss karta hai.
-- **D.** Galat: Attendance meeting staff presence manage karti hai, cancer treatment deliberation nahi.
+- **A.** Incorrect: Payroll is a finance process.
+- **B.** Incorrect: A maintenance round checks whether equipment functions properly.
+- **C.** Correct: A tumor board brings together different specialties to discuss an individual cancer management plan.
+- **D.** Incorrect: An attendance meeting manages staff presence, not cancer treatment decisions.
 
 **Exam clue / memory trick:** Tumor board integrates specialist cancer decisions.
 
@@ -251,14 +251,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Declare progression solely from any numerical rise regardless of assay
 - **D.** Ignore both tests because markers have no role during follow-up
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Review assay comparability and serial results with the oncology team before concluding progression**
 
-- **A.** Galat: Average incompatible measurements reliable trend establish nahi karta.
-- **B.** Sahi: Assay differences numerical comparison influence kar sakti hain. Clinical team should review method, baseline, trends and other evidence before deciding progression.
-- **C.** Galat: Any rise automatically progression nahi, method and biological variation possible hai.
-- **D.** Galat: Markers suitable cancers mein supporting role rakhte hain, completely disregard nahi karna chahiye.
+- **A.** Incorrect: Averaging incompatible measurements does not establish a reliable trend.
+- **B.** Correct: Assay differences can affect numerical comparisons. Review the method, baseline, trends and other evidence before concluding progression.
+- **C.** Incorrect: An increase does not automatically mean progression; method and biological variation are possible.
+- **D.** Incorrect: Markers can play a supporting role in suitable cancers and should not be entirely disregarded.
 
 **Exam clue / memory trick:** Compare like with like and interpret a trend in clinical context.
 
@@ -277,14 +277,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Enalapril
 - **D.** Halothane
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Olanzapine**
 
-- **A.** Galat: Furosemide loop diuretic hai.
-- **B.** Sahi: Olanzapine selected antiemetic combination mein efficacy show karta hai, with sedation and other effects monitored.
-- **C.** Galat: Enalapril ACE inhibitor hai.
-- **D.** Galat: Halothane inhaled anesthesia medicine hai, routine antiemetic prophylaxis nahi.
+- **A.** Incorrect: Furosemide is a loop diuretic.
+- **B.** Correct: Olanzapine has shown effectiveness in selected antiemetic combinations. Monitor sedation and other effects.
+- **C.** Incorrect: Enalapril is an ACE inhibitor.
+- **D.** Incorrect: Halothane is an inhaled anesthetic, not routine nausea and vomiting prevention.
 
 **Exam clue / memory trick:** Olanzapine can serve as a selected adjunct antiemetic.
 
@@ -303,14 +303,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Simple nail brittleness only
 - **D.** Splenic enlargement or rupture
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Splenic enlargement or rupture**
 
-- **A.** Galat: Minor resolved bruise sudden abdominal pain ka reliable explanation nahi.
-- **B.** Galat: Dry mouth severe localized abdominal/shoulder pain explain nahi karta.
-- **C.** Galat: Nail change referred left shoulder pain explain nahi karta.
-- **D.** Sahi: Pegfilgrastim ke saath splenic rupture reported hai. Left upper abdominal or shoulder pain urgent clinical assessment maangta hai, cause confirm karna clinician ki responsibility hai.
+- **A.** Incorrect: A minor resolved bruise does not reliably explain sudden abdominal pain.
+- **B.** Incorrect: Dry mouth does not explain severe localized abdominal or shoulder pain.
+- **C.** Incorrect: A nail change does not explain referred left shoulder pain.
+- **D.** Correct: Splenic rupture has been reported with pegfilgrastim. Left upper abdominal or shoulder pain requires urgent clinical assessment; the clinician confirms the cause.
 
 **Exam clue / memory trick:** Left upper abdominal or shoulder pain after G-CSF raises splenic concern.
 
@@ -329,14 +329,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Recommend strenuous activity without assessing symptoms
 - **D.** Assess for reversible or urgent contributors, including anemia and other clinical causes, rather than attributing it automatically to treatment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assess for reversible or urgent contributors, including anemia and other clinical causes, rather than attributing it automatically to treatment**
 
-- **A.** Galat: Delay cause recognition and treatment postpone kar sakta hai.
-- **B.** Galat: Fatigue purely psychological assume karna clinical contributors miss karta hai.
-- **C.** Galat: Strenuous activity before assessing symptoms unsafe ho sakti hai.
-- **D.** Sahi: Cancer fatigue multifactorial hai. Sudden change with dizziness and breathlessness anemia or other potentially important cause suggest kar sakta hai, prompt clinical assessment appropriate hai.
+- **A.** Incorrect: Delay may postpone recognition and treatment of the cause.
+- **B.** Incorrect: Assuming fatigue is purely psychological can miss clinical contributors.
+- **C.** Incorrect: Strenuous activity before evaluating symptoms may be unsafe.
+- **D.** Correct: Cancer fatigue has multiple causes. Sudden changes with dizziness and breathlessness may suggest anemia or another important cause, so prompt assessment is appropriate.
 
 **Exam clue / memory trick:** New or worsening fatigue needs cause assessment.
 
@@ -355,14 +355,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Exclude the therapy because a single infusion cannot affect future assessment
 - **D.** Communicate the exact cellular therapy product, infusion date and prior toxicity history alongside current symptoms
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Communicate the exact cellular therapy product, infusion date and prior toxicity history alongside current symptoms**
 
-- **A.** Galat: Daily medicine list single infusion history omit kar sakti hai.
-- **B.** Galat: Infection and treatment toxicities overlap ho sakte hain, diagnosis assessment se establish hoti hai.
-- **C.** Galat: One-time cell product effects subsequent period mein continue ho sakte hain.
-- **D.** Sahi: Prior cellular product and time since infusion new neurological symptoms, infection risk and toxicities ke differential mein important hain. Exact date and previous events specialist contact facilitate karte hain.
+- **A.** Incorrect: A daily medicine list may omit a single infusion from the past.
+- **B.** Incorrect: Infection and treatment toxicities can overlap. Assessment establishes the diagnosis.
+- **C.** Incorrect: Effects of a one-time cellular product may continue afterward.
+- **D.** Correct: The prior cellular product and time since infusion matter when considering new neurological symptoms, infection risk and toxicity. The exact date and earlier events help when contacting specialists.
 
 **Exam clue / memory trick:** Cell therapy exposure remains relevant after single administration.
 
@@ -381,14 +381,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Palliative Performance Scale
 - **D.** Glasgow Coma Scale alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Palliative Performance Scale**
 
-- **A.** Galat: Braden pressure injury risk tool hai.
-- **B.** Galat: Apgar newborn transition assessment hai.
-- **C.** Sahi: PPS palliative functional status ke multiple dimensions assess karta hai, one isolated symptom nahi.
-- **D.** Galat: GCS consciousness response assess karta hai, intake and self-care domains include nahi.
+- **A.** Incorrect: Braden is a pressure injury risk tool.
+- **B.** Incorrect: Apgar assesses newborn transition.
+- **C.** Correct: The Palliative Performance Scale assesses several aspects of palliative functional status, rather than one isolated symptom.
+- **D.** Incorrect: The Glasgow Coma Scale assesses consciousness responses, not intake and self-care domains.
 
 **Exam clue / memory trick:** PPS addresses multiple functional domains.
 
@@ -407,14 +407,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Perineural invasion
 - **D.** Epithelial metaplasia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Perineural invasion**
 
-- **A.** Galat: Thrombosis blood vessel mein clot formation hai, nerve invasion nahi.
-- **B.** Galat: Granulation tissue healing process mein develop hota hai, malignant infiltration ke equal nahi.
-- **C.** Sahi: Perineural invasion tumor cells ka nerve around ya along nerve pathway infiltrate karna describe karta hai. Prognostic meaning tumor-specific context mein assess hota hai.
-- **D.** Galat: Metaplasia mature cell type ka adaptive replacement hai.
+- **A.** Incorrect: Thrombosis is clot formation in a blood vessel, not nerve invasion.
+- **B.** Incorrect: Granulation tissue develops during healing and is not equivalent to malignant infiltration.
+- **C.** Correct: Perineural invasion describes tumor cells infiltrating around or along a nerve. Its prognostic meaning depends on tumor-specific context.
+- **D.** Incorrect: Metaplasia is adaptive replacement of one mature cell type by another.
 
 **Exam clue / memory trick:** Perineural = association with nerves.
 
@@ -433,14 +433,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Hepatic sinusoidal obstruction syndrome (veno-occlusive disease)
 - **D.** Proof of physiologic nutritional recovery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Hepatic sinusoidal obstruction syndrome (veno-occlusive disease)**
 
-- **A.** Galat: Peripheral neuropathy hepatic symptoms explain nahi karti.
-- **B.** Galat: Skin allergy hepatic fluid findings ka adequate explanation nahi.
-- **C.** Sahi: Hepatic SOS/VOD endothelial and sinusoidal injury ke baad fluid retention, painful hepatomegaly and bilirubin change contribute kar sakta hai. Diagnosis formal criteria and other causes review se hota hai, urgent assessment needed hai.
-- **D.** Galat: Rapid fluid accumulation nutritional recovery ka proof nahi.
+- **A.** Incorrect: Peripheral neuropathy does not explain hepatic symptoms.
+- **B.** Incorrect: Skin allergy does not adequately explain hepatic fluid findings.
+- **C.** Correct: Hepatic sinusoidal obstruction syndrome or veno-occlusive disease may cause fluid retention, painful liver enlargement and bilirubin changes after injury to endothelial and sinusoidal structures. Diagnosis requires formal criteria and review of other causes; urgent assessment is needed.
+- **D.** Incorrect: Rapid fluid accumulation does not prove nutritional recovery.
 
 **Exam clue / memory trick:** Post-HCT weight gain, hepatomegaly and bilirubin elevation raise SOS concern.
 
@@ -459,14 +459,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Primary kidney stone formation
 - **D.** Graft-versus-host disease
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Graft-versus-host disease**
 
-- **A.** Galat: Graft-versus-leukemia desirable antileukemic effect describe karta hai, healthy tissue attack nahi.
-- **B.** Galat: Iron deficiency hemoglobin synthesis issue hai.
-- **C.** Galat: Kidney stones urinary crystallization se related hain.
-- **D.** Sahi: GVHD donor immune cells ko host healthy tissue foreign lagne par inflammatory injury cause kar sakta hai.
+- **A.** Incorrect: Graft-versus-leukemia describes a desirable anti-leukemia effect, not attack on healthy tissue.
+- **B.** Incorrect: Iron deficiency affects hemoglobin synthesis.
+- **C.** Incorrect: Kidney stones relate to crystallization in the urinary tract.
+- **D.** Correct: Graft-versus-host disease can cause inflammatory injury when donor immune cells recognize healthy recipient tissues as foreign.
 
 **Exam clue / memory trick:** Graft attacks host = GVHD.
 
@@ -485,14 +485,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Manual compression therapy
 - **D.** Conventional open biopsy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Stereotactic radiosurgery**
 
-- **A.** Galat: Endoscopy internal visualization procedure hai.
-- **B.** Sahi: Stereotactic radiosurgery focused radiation precisely defined intracranial target ko deliver karti hai. Name ke bawajood conventional incision surgery nahi hoti.
-- **C.** Galat: Compression therapy edema or circulation management context mein hoti hai.
-- **D.** Galat: Open biopsy tissue sample removal hai.
+- **A.** Incorrect: Endoscopy is a procedure for looking inside the body.
+- **B.** Correct: Stereotactic radiosurgery delivers focused radiation to a precisely defined intracranial target. Despite its name, it is not conventional surgery with an incision.
+- **C.** Incorrect: Compression therapy is used in contexts such as managing edema or circulation.
+- **D.** Incorrect: An open biopsy removes a tissue sample.
 
 **Exam clue / memory trick:** Radiosurgery is precisely focused radiation, not open surgery.
 
@@ -511,14 +511,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Olaparib
 - **D.** Docetaxel
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Olaparib**
 
-- **A.** Galat: Aprepitant NK1-blocking antiemetic hai.
-- **B.** Galat: Granisetron 5-HT3 receptor antagonist antiemetic hai.
-- **C.** Sahi: Olaparib PARP inhibitor hai, selected cancers mein DNA repair vulnerability exploit karta hai.
-- **D.** Galat: Docetaxel microtubules stabilize karta hai.
+- **A.** Incorrect: Aprepitant is an NK1-blocking antiemetic.
+- **B.** Incorrect: Granisetron is a 5-HT3 receptor antagonist antiemetic.
+- **C.** Correct: Olaparib is a PARP inhibitor that exploits a DNA repair vulnerability in selected cancers.
+- **D.** Incorrect: Docetaxel stabilizes microtubules.
 
 **Exam clue / memory trick:** Olaparib is a PARP inhibitor.
 
@@ -539,14 +539,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Seasonal influenza vaccine
 - **D.** Cancer treatment vaccine
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Cancer treatment vaccine**
 
-- **A.** Galat: Tetanus prophylaxis specific infectious disease prevention hai.
-- **B.** Galat: Dressing local wound care product hai, immune-directed cancer vaccine nahi.
-- **C.** Galat: Influenza vaccine influenza infection risk or severity reduce karne aimed hai, existing cancer target nahi.
-- **D.** Sahi: Cancer treatment vaccine selected circumstances mein immune system ko existing cancer ke against target response develop karne mein help karti hai.
+- **A.** Incorrect: Tetanus prevention targets a specific infectious disease.
+- **B.** Incorrect: A dressing is a local wound care product, not an immune-directed cancer vaccine.
+- **C.** Incorrect: Influenza vaccination aims to reduce the risk or severity of influenza infection, not target an existing cancer.
+- **D.** Correct: In selected circumstances, a cancer treatment vaccine helps the immune system develop a targeted response against an existing cancer.
 
 **Exam clue / memory trick:** Therapeutic cancer vaccines target existing disease.
 
@@ -565,14 +565,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Proceed solely because the target dose is adequate
 - **D.** Hold the unapproved plan and facilitate specialist review of target coverage and organ-at-risk constraints
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Hold the unapproved plan and facilitate specialist review of target coverage and organ-at-risk constraints**
 
-- **A.** Galat: Radiation nearby healthy tissue bhi affect kar sakti hai.
-- **B.** Galat: All beams increase karna normal-organ dose worsen kar sakta hai.
-- **C.** Galat: Target coverage alone acceptable toxicity establish nahi karta.
-- **D.** Sahi: Radiotherapy plan efficacy and normal tissue safety dono address karta hai. Organs-at-risk constraints specialist planning team review kare before approved delivery.
+- **A.** Incorrect: Radiation may also affect nearby healthy tissue.
+- **B.** Incorrect: Increasing all beams may worsen the dose received by normal organs.
+- **C.** Incorrect: Target coverage alone does not establish acceptable toxicity.
+- **D.** Correct: A radiation plan addresses treatment effectiveness and normal tissue safety. The specialist planning team reviews organ-at-risk limits before approving delivery.
 
 **Exam clue / memory trick:** Plan safety depends on target dose plus organ-at-risk exposure.
 
@@ -591,14 +591,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Pegfilgrastim
 - **D.** Epoetin alfa
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Pegfilgrastim**
 
-- **A.** Galat: Vitamin K clotting factor synthesis support karta hai.
-- **B.** Galat: Desmopressin water balance or specific bleeding mechanisms mein use hota hai.
-- **C.** Sahi: Pegfilgrastim granulocyte production stimulate karta hai, selected regimen mein febrile neutropenia risk reduce karne ke liye prescribed ho sakta hai.
-- **D.** Galat: Epoetin erythropoiesis support karta hai, neutrophil recovery primarily nahi.
+- **A.** Incorrect: Vitamin K supports clotting factor synthesis.
+- **B.** Incorrect: Desmopressin is used for water balance or specific bleeding mechanisms.
+- **C.** Correct: Pegfilgrastim stimulates granulocyte production and may be prescribed in selected regimens to reduce febrile neutropenia risk.
+- **D.** Incorrect: Epoetin supports red blood cell production, not primarily neutrophil recovery.
 
 **Exam clue / memory trick:** G-CSF stimulates neutrophil lineage.
 
@@ -617,14 +617,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Tell the patient sedation is impossible with olanzapine
 - **D.** Automatically add another sedating medicine without authorization
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Assess functional and fall risk and contact the prescriber if sedation interferes with safe activity**
 
-- **A.** Sahi: Olanzapine sedation cause kar sakta hai. Alertness, falls and functional impact review karna and prescribed plan clarify karna helpful hai.
-- **B.** Galat: Driving while impaired accident risk increase karta hai.
-- **C.** Galat: Known adverse effect deny karna accurate counseling nahi.
-- **D.** Galat: Additional sedative additive impairment cause kar sakta hai.
+- **A.** Correct: Olanzapine may cause sedation. Review alertness, falls and effects on function and clarify the prescribed plan.
+- **B.** Incorrect: Driving while impaired increases accident risk.
+- **C.** Incorrect: Denying a known adverse effect is not accurate counseling.
+- **D.** Incorrect: An additional sedative can cause additive impairment.
 
 **Exam clue / memory trick:** Monitor olanzapine-related drowsiness.
 
@@ -643,14 +643,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Tell the patient spiritual care is available only to people with a named religion
 - **D.** Dismiss the concern as unrelated to cancer care
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Explore the patient's own sources of meaning and support rather than assuming spiritual needs require religion**
 
-- **A.** Galat: Nurse ki beliefs impose karna autonomy and respect undermine karta hai.
-- **B.** Sahi: Spiritual or existential distress meaning, identity, connection and hope se related ho sakta hai, organized religion mandatory nahi.
-- **C.** Galat: Spiritual support individual beliefs and values ke hisab se adapt hota hai.
-- **D.** Galat: Existential distress quality of life affect kar sakta hai and palliative care mein relevant hai.
+- **A.** Incorrect: Imposing the nurse's beliefs undermines autonomy and respect.
+- **B.** Correct: Spiritual or existential distress may concern meaning, identity, connection and hope; organized religion is not required.
+- **C.** Incorrect: Spiritual support is adapted to the person's beliefs and values.
+- **D.** Incorrect: Existential distress can affect quality of life and is relevant in palliative care.
 
 **Exam clue / memory trick:** Spiritual care is patient-defined, not necessarily religious.
 
@@ -669,14 +669,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Drug allergy testing
 - **D.** Tumor grading
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Opioid rotation**
 
-- **A.** Sahi: Opioid rotation different opioid select karne ki specialist-led strategy hai when response or adverse effects warrant review. Conversion careful individualized adjustment requires karta hai.
-- **B.** Galat: Fluid cycling IV administration schedule ka issue hai.
-- **C.** Galat: Allergy testing hypersensitivity assessment hai.
-- **D.** Galat: Grade tumor cell differentiation describe karta hai.
+- **A.** Correct: Opioid rotation is a specialist-led strategy of selecting a different opioid when response or adverse effects require review. Conversion requires careful individual adjustment.
+- **B.** Incorrect: Fluid cycling concerns IV administration schedules.
+- **C.** Incorrect: Allergy testing assesses hypersensitivity.
+- **D.** Incorrect: Grade describes tumor cell differentiation.
 
 **Exam clue / memory trick:** Opioid rotation is a supervised medication switch.
 
@@ -695,14 +695,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** A definitive diagnosis of an isolated minor allergy
 - **D.** A universal harmless side effect of all childhood tumors
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Possible orbital involvement by metastatic neuroblastoma, requiring clinical evaluation**
 
-- **A.** Galat: Orbital findings localized adrenal disease prove nahi karti.
-- **B.** Sahi: Neuroblastoma orbital metastasis periorbital ecchymosis contribute kar sakti hai. Other causes bhi possible hain, findings prompt specialist assessment chahiye.
-- **C.** Galat: Allergy alone unexplained bruising definitively diagnose nahi karti.
-- **D.** Galat: Unexplained bruising always harmless nahi hai.
+- **A.** Incorrect: Orbital findings do not prove localized adrenal disease.
+- **B.** Correct: Orbital metastasis from neuroblastoma can contribute to bruising around the eyes. Other causes are possible, so prompt specialist assessment is needed.
+- **C.** Incorrect: Allergy alone cannot definitively diagnose unexplained bruising.
+- **D.** Incorrect: Unexplained bruising is not always harmless.
 
 **Exam clue / memory trick:** Periorbital bruising can be a neuroblastoma metastatic clue.
 
@@ -721,14 +721,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Diagnose delayed radiation injury without further evaluation
 - **D.** Assume bleeding cannot be related to previous treatment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Facilitate timely clinical evaluation and provide prior radiation information rather than assigning a single cause from history alone**
 
-- **A.** Sahi: Pelvic radiation late bowel injury cause kar sakti hai, but recurrence and unrelated causes also possible hain. New bleeding clinical review and relevant treatment history need karta hai.
-- **B.** Galat: Delay potentially serious bleeding cause recognize karne mein risk create karta hai.
-- **C.** Galat: History alone cause confirm nahi karti.
-- **D.** Galat: Prior radiation can contribute to late effects even years later.
+- **A.** Correct: Pelvic radiation may cause late bowel injury, but recurrence and unrelated causes are also possible. New bleeding needs clinical review and relevant treatment history.
+- **B.** Incorrect: Delay may prevent timely recognition of a serious cause of bleeding.
+- **C.** Incorrect: History alone does not confirm the cause.
+- **D.** Incorrect: Past radiation may contribute to late effects even years later.
 
 **Exam clue / memory trick:** Late effects are possible, but symptoms need diagnostic evaluation.
 
@@ -747,14 +747,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Serum lipase alone
 - **D.** Thyroid-stimulating hormone with appropriate thyroid hormone assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Thyroid-stimulating hormone with appropriate thyroid hormone assessment**
 
-- **A.** Galat: Urine creatinine thyroid status establish nahi karta.
-- **B.** Galat: Prothrombin time clotting pathway measure karta hai.
-- **C.** Galat: Lipase pancreatic injury context mein relevant hai.
-- **D.** Sahi: TSH aur appropriate thyroid hormone tests new thyroid dysfunction recognize karne mein help karte hain.
+- **A.** Incorrect: Urine creatinine does not establish thyroid status.
+- **B.** Incorrect: Prothrombin time measures a clotting pathway.
+- **C.** Incorrect: Lipase is relevant when assessing pancreatic injury.
+- **D.** Correct: TSH and appropriate thyroid hormone tests help identify new thyroid dysfunction.
 
 **Exam clue / memory trick:** TSH and thyroid hormones assess thyroid function.
 
@@ -773,14 +773,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Serum electrolyte assessment
 - **D.** Cytogenetic analysis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Cytogenetic analysis**
 
-- **A.** Galat: Urine specific gravity concentration assess karti hai.
-- **B.** Galat: Pulse oximetry hemoglobin oxygen saturation estimate karti hai.
-- **C.** Galat: Electrolytes organ and metabolic status batate hain, chromosome structure nahi.
-- **D.** Sahi: Cytogenetic analysis chromosome number aur structure mein abnormalities evaluate karta hai.
+- **A.** Incorrect: Urine specific gravity assesses concentration.
+- **B.** Incorrect: Pulse oximetry estimates arterial hemoglobin oxygen saturation.
+- **C.** Incorrect: Electrolytes provide information on organ and metabolic status, not chromosome structure.
+- **D.** Correct: Cytogenetic analysis evaluates abnormalities in chromosome number and structure.
 
 **Exam clue / memory trick:** Cyto-genetics concerns chromosomes.
 
@@ -799,14 +799,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Low immunoglobulins exclude infection risk
 - **D.** The finding proves the patient's immune system is fully recovered
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. On-target effects on normal B cells may contribute to humoral immune deficiency**
 
-- **A.** Sahi: CD19 normal B cells par bhi expressed hota hai, so CAR T effect normal B cells reduce kar sakta hai. Low Ig levels and infection risk assess karna specialist follow-up ka part hai.
-- **B.** Galat: Finding alone new cancer prove nahi karta.
-- **C.** Galat: Reduced antibodies infection susceptibility badha sakte hain.
-- **D.** Galat: Low B cells immune recovery establish nahi karte.
+- **A.** Correct: CD19 is also expressed on normal B cells, so CAR T-cell effects may reduce normal B cells. Assessing low immunoglobulins and infection risk is part of specialist follow-up.
+- **B.** Incorrect: This finding alone does not prove a new cancer.
+- **C.** Incorrect: Reduced antibodies may increase susceptibility to infection.
+- **D.** Incorrect: Low B-cell numbers do not establish immune recovery.
 
 **Exam clue / memory trick:** B-cell aplasia can be an on-target, off-tumor effect.
 
@@ -825,14 +825,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Notify the nuclear medicine team before tracer administration so preparation and eligibility can be reviewed
 - **D.** Administer an unprescribed insulin dose solely to meet the appointment time
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Notify the nuclear medicine team before tracer administration so preparation and eligibility can be reviewed**
 
-- **A.** Galat: Blood glucose relevance ko ignore karna inappropriate hai.
-- **B.** Galat: Concealment safe preparation decision compromise karta hai.
-- **C.** Sahi: FDG glucose analogue hai aur glucose/insulin conditions imaging quality affect kar sakti hain. Local nuclear medicine protocol and prescriber instructions follow karo.
-- **D.** Galat: Unprescribed insulin hypoglycemia risk create kar sakta hai and timing imaging affect kar sakti hai.
+- **A.** Incorrect: Ignoring the relevance of blood glucose is inappropriate.
+- **B.** Incorrect: Concealing information compromises safe decisions about preparation.
+- **C.** Correct: FDG is a glucose analogue, and blood glucose and insulin conditions may affect imaging quality. Follow the local nuclear medicine protocol and prescriber instructions.
+- **D.** Incorrect: Unprescribed insulin may cause low blood sugar and its timing may affect imaging.
 
 **Exam clue / memory trick:** Report abnormal preparation parameters before the scan.
 
@@ -851,14 +851,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Docetaxel
 - **D.** Aprepitant
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Docetaxel**
 
-- **A.** Galat: Mesna selected urotoxic chemotherapy ke metabolites se bladder protect karne mein use hota hai.
-- **B.** Galat: Olaparib PARP-mediated DNA repair inhibit karta hai.
-- **C.** Sahi: Docetaxel taxane hai jo microtubule dynamics disrupt karke mitosis arrest mein contribute karta hai.
-- **D.** Galat: Aprepitant antiemetic hai, microtubule mechanism nahi.
+- **A.** Incorrect: Mesna protects the bladder against metabolites of selected urotoxic chemotherapy medicines.
+- **B.** Incorrect: Olaparib inhibits PARP-mediated DNA repair.
+- **C.** Correct: Docetaxel is a taxane that disrupts microtubule dynamics, contributing to mitotic arrest.
+- **D.** Incorrect: Aprepitant is an antiemetic, not a medicine acting through the microtubule mechanism.
 
 **Exam clue / memory trick:** Taxanes stabilize microtubules.
 
@@ -877,14 +877,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Provide a permanent substitute for follow-up monitoring
 - **D.** Create conditions that can support expansion and persistence of the transferred immune cells
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Create conditions that can support expansion and persistence of the transferred immune cells**
 
-- **A.** Galat: Lymphodepletion infection vulnerability increase kar sakti hai, prevention guarantee nahi.
-- **B.** Galat: Preparative medicine engineered cell infusion ka substitute nahi.
-- **C.** Galat: Post-infusion toxicity and response monitoring still essential hai.
-- **D.** Sahi: Lymphodepleting chemotherapy endogenous immune cell populations influence karke transferred cells ke expansion and persistence ke liye environment support kar sakti hai. Protocol-specific risks remain.
+- **A.** Incorrect: Lymphodepletion may increase vulnerability to infection and does not guarantee prevention.
+- **B.** Incorrect: Preparatory medicines do not replace infusion of engineered cells.
+- **C.** Incorrect: Monitoring for toxicity and treatment response remains essential after infusion.
+- **D.** Correct: Lymphodepleting chemotherapy may alter the body's immune cell populations and support an environment for expansion and persistence of transferred cells. Protocol-specific risks remain.
 
 **Exam clue / memory trick:** Lymphodepletion is pre-infusion preparation for cell therapy.
 
@@ -903,14 +903,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Use honest age-appropriate information, invite questions and provide reassurance about continuing care and support
 - **D.** Give every complex clinical detail at once regardless of the child's understanding
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Use honest age-appropriate information, invite questions and provide reassurance about continuing care and support**
 
-- **A.** Galat: Uncertain outcome ka guarantee misleading hai.
-- **B.** Galat: Untrue explanation confusion and trust problems create kar sakti hai.
-- **C.** Sahi: Age-appropriate honesty child ki understanding and trust support karti hai. Questions encourage karo and care arrangements clearly reassure karo without false outcome promises.
-- **D.** Galat: Excess technical details child's developmental capacity exceed kar sakte hain.
+- **A.** Incorrect: Guaranteeing an uncertain outcome is misleading.
+- **B.** Incorrect: An untrue explanation can create confusion and undermine trust.
+- **C.** Correct: Age-appropriate honesty supports the child's understanding and trust. Encourage questions and clearly reassure about care arrangements without false promises of an outcome.
+- **D.** Incorrect: Excessive technical details may exceed the child's developmental capacity.
 
 **Exam clue / memory trick:** Honest developmentally appropriate communication supports children.
 
@@ -929,14 +929,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Remove the recurrence from the clinical history because stage is fixed
 - **D.** Replace both stage entries with histological grade alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Retain the original stage at diagnosis and separately document the subsequent recurrence and current disease extent**
 
-- **A.** Galat: Initial stage overwrite chronology falsely alter karta hai.
-- **B.** Sahi: Stage at diagnosis historical information hai. Later recurrence or progression ko separately record karna accurate longitudinal clinical picture preserve karta hai.
-- **C.** Galat: Stage history fixed hone se later spread ignore nahi hota.
-- **D.** Galat: Grade cells ki morphology describe karta hai, extent or chronology nahi.
+- **A.** Incorrect: Overwriting the initial stage falsely changes the chronology.
+- **B.** Correct: The stage at diagnosis is historical information. Recording later recurrence or progression separately preserves an accurate clinical history.
+- **C.** Incorrect: A fixed historical stage does not mean later spread should be ignored.
+- **D.** Incorrect: Grade describes cell morphology, not extent or chronology.
 
 **Exam clue / memory trick:** Original stage and later progression are distinct.
 
@@ -955,14 +955,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Conventional external-beam radiotherapy
 - **D.** Oral electrolyte therapy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Tumor-infiltrating lymphocyte therapy**
 
-- **A.** Sahi: TIL therapy tumor infiltrating cells obtain, expand, then reinfuse karke cancer-directed immune response support karti hai.
-- **B.** Galat: Plasma exchange plasma constituents remove or replace karta hai, expanded TIL treatment nahi.
-- **C.** Galat: External radiation cell beam treatment hai, lymphocyte expansion procedure nahi.
-- **D.** Galat: Electrolyte therapy metabolic replacement hai.
+- **A.** Correct: TIL therapy obtains, expands and reinfuses tumor-infiltrating lymphocytes to support an immune response against cancer.
+- **B.** Incorrect: Plasma exchange removes or replaces plasma constituents; it is not expanded TIL treatment.
+- **C.** Incorrect: External radiation delivers treatment using a beam, not lymphocyte expansion.
+- **D.** Incorrect: Electrolyte treatment provides metabolic replacement.
 
 **Exam clue / memory trick:** TIL starts with immune cells from tumor tissue.
 
@@ -981,14 +981,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Oral barium alone
 - **D.** Standard spirometry gas
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Iodine-labelled MIBG**
 
-- **A.** Galat: Vitamin B12 nutrient therapy hai, MIBG imaging tracer nahi.
-- **B.** Sahi: MIBG norepinephrine analogue hai aur many neuroblastoma cells uptake karte hain, staging and response imaging mein selected use hota hai.
-- **C.** Galat: Barium digestive tract contrast imaging ke liye use ho sakta hai, neuroblastoma tracer nahi.
-- **D.** Galat: Spirometry gas testing breathing function ka context hai, tumor tracer nahi.
+- **A.** Incorrect: Vitamin B12 is nutrient therapy, not an MIBG imaging tracer.
+- **B.** Correct: MIBG is a norepinephrine analogue taken up by many neuroblastoma cells. It has selected uses in staging and response imaging.
+- **C.** Incorrect: Barium may be used in digestive tract contrast imaging; it is not a neuroblastoma tracer.
+- **D.** Incorrect: Spirometry assesses breathing function, not tumor tracer uptake.
 
 **Exam clue / memory trick:** MIBG targets uptake in many neuroblastoma cells.
 
@@ -1007,14 +1007,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Treat sedation as a replacement for all ongoing nursing comfort care
 - **D.** Use sedation primarily to hasten death
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Ensure the goal is relief of refractory distress, with proportional intervention, appropriate consent or decision process and ongoing comfort assessment**
 
-- **A.** Galat: Routine automatic deep sedation individualized indication ignore karti hai.
-- **B.** Sahi: Palliative sedation selected refractory distress mein symptom relief ke goal se used ho sakti hai. Proportional approach, applicable decision process and repeated comfort assessment important hain.
-- **C.** Galat: Sedation ke bawajood comfort care, monitoring and family communication continue hoti hain.
-- **D.** Galat: Hastening death palliative sedation ka therapeutic intent nahi.
+- **A.** Incorrect: Routine automatic deep sedation ignores individualized clinical indications.
+- **B.** Correct: Palliative sedation may be used for selected refractory distress with the goal of symptom relief. A proportional approach, applicable decision process and repeated comfort assessment matter.
+- **C.** Incorrect: Comfort care, monitoring and family communication continue despite sedation.
+- **D.** Incorrect: Hastening death is not the therapeutic intention of palliative sedation.
 
 **Exam clue / memory trick:** Refractory distress, proportionality and comfort define the clinical intent.
 
@@ -1033,14 +1033,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Fluorescence in situ hybridization
 - **D.** Gram staining for bacteria
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Fluorescence in situ hybridization**
 
-- **A.** Galat: Serum sodium electrolyte balance assess karta hai.
-- **B.** Galat: Urine glucose screening metabolic information deta hai.
-- **C.** Sahi: FISH fluorescent probes se selected DNA regions locate karke chromosomal changes evaluate kar sakta hai.
-- **D.** Galat: Gram stain bacteria ka staining pattern examine karta hai.
+- **A.** Incorrect: Serum sodium assesses electrolyte balance.
+- **B.** Incorrect: Urine glucose screening provides metabolic information.
+- **C.** Correct: FISH uses fluorescent probes to locate selected DNA regions and evaluate chromosome changes.
+- **D.** Incorrect: Gram stain examines bacterial staining patterns.
 
 **Exam clue / memory trick:** FISH probes locate specific chromosome or gene regions.
 
@@ -1061,14 +1061,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Only temporary irritation from the previous eye examination
 - **D.** Inability to develop any unrelated disease
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Development of subsequent malignancies associated with hereditary predisposition**
 
-- **A.** Galat: Treatment existing tumor address karta hai but inherited risk eliminate nahi karta.
-- **B.** Sahi: Germline RB1 pathogenic variant inherited predisposition indicate kar sakta hai and subsequent malignancy risks elevated ho sakte hain. Long-term surveillance specialist plan based hoti hai.
-- **C.** Galat: Long-term genetic risk temporary eye irritation se different hai.
-- **D.** Galat: Unrelated illnesses still possible hain.
+- **A.** Incorrect: Treatment addresses the existing tumor but does not eliminate inherited risk.
+- **B.** Correct: A pathogenic germline RB1 variant can indicate inherited susceptibility and increased risk of subsequent cancers. Long-term surveillance follows the specialist plan.
+- **C.** Incorrect: Long-term genetic risk is different from temporary eye irritation.
+- **D.** Incorrect: Unrelated illnesses are still possible.
 
 **Exam clue / memory trick:** Hereditary retinoblastoma has implications beyond ocular treatment.
 
@@ -1087,14 +1087,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Intensity-modulated radiation therapy
 - **D.** Manual lymphatic drainage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Intensity-modulated radiation therapy**
 
-- **A.** Galat: Diagnostic radiograph imaging ke liye hota hai, therapeutic beam modulation nahi.
-- **B.** Galat: Chemotherapy cycle systemic drug schedule hai.
-- **C.** Sahi: IMRT beam intensity modulation use karke planned target coverage and normal tissue dose constraints optimize karne ki technique hai.
-- **D.** Galat: Manual lymphatic drainage edema care technique hai.
+- **A.** Incorrect: A diagnostic radiograph is used for imaging, not modulation of a therapeutic beam.
+- **B.** Incorrect: A chemotherapy cycle is a systemic drug schedule.
+- **C.** Correct: IMRT modulates beam intensity to optimize planned target coverage and normal tissue dose limits.
+- **D.** Incorrect: Manual lymphatic drainage is a technique for managing swelling.
 
 **Exam clue / memory trick:** IMRT means intensity-modulated radiation therapy.
 
@@ -1113,14 +1113,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Assume symptoms are caused only by increased water consumption
 - **D.** Treat the symptoms as proof of cancer remission
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Arrange prompt medical assessment including evaluation for acute insulin deficiency and ketoacidosis as appropriate**
 
-- **A.** Sahi: Immune therapy rare insulin-producing pancreatic cells affect kar sakti hai and acute diabetes or ketoacidosis possible hai. Hyperglycemia symptoms urgent assessment need karte hain.
-- **B.** Galat: Monitoring stop karna progression miss kar sakta hai.
-- **C.** Galat: Increased water consumption high glucose ka cause assume karna unsafe hai.
-- **D.** Galat: Diabetes symptoms remission marker nahi.
+- **A.** Correct: Immune therapy may rarely affect insulin-producing pancreatic cells, causing acute diabetes or ketoacidosis. Symptoms of high blood glucose need urgent assessment.
+- **B.** Incorrect: Stopping monitoring may miss progression.
+- **C.** Incorrect: Assuming increased water consumption causes high blood glucose is unsafe.
+- **D.** Incorrect: Diabetes symptoms are not a marker of remission.
 
 **Exam clue / memory trick:** New symptomatic hyperglycemia during checkpoint therapy can be an emergency.
 
@@ -1139,14 +1139,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Visitor guidance depends only on the patient's age
 - **D.** All radiation treatments require identical visitor restrictions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The source remains in the body and decays over time, so precautions depend on isotope, implant and specialist instructions**
 
-- **A.** Galat: Radioactive activity physical decay se reduce hoti hai.
-- **B.** Sahi: Permanent seed implant mein radioactive source retained hota hai aur activity time ke saath decay karti hai. Specific instructions isotope and dose context par depend karte hain.
-- **C.** Galat: Age alone source-related precaution define nahi karta.
-- **D.** Galat: External, temporary and permanent modalities different exposure rules rakh sakti hain.
+- **A.** Incorrect: Radioactivity decreases through physical decay.
+- **B.** Correct: A permanent seed implant retains a radioactive source whose activity decays over time. Specific instructions depend on isotope and dose.
+- **C.** Incorrect: Age alone does not determine precautions related to the source.
+- **D.** Incorrect: External, temporary and permanent treatment methods may have different exposure precautions.
 
 **Exam clue / memory trick:** Retained source and radioactive decay determine precautions.
 
@@ -1165,14 +1165,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Routine screening result
 - **D.** Refractory symptom
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Refractory symptom**
 
-- **A.** Galat: Expected measurement refractory distress establish nahi karti.
-- **B.** Galat: Asymptomatic means no reported symptom.
-- **C.** Galat: Screening result disease risk indicate kar sakta hai, uncontrolled symptom nahi.
-- **D.** Sahi: Refractory symptom reasonable and acceptable treatments ke bawajood relief na milne ki clinical description hai. Specialist assessment necessary hai.
+- **A.** Incorrect: An expected measurement does not establish refractory distress.
+- **B.** Incorrect: Asymptomatic means no symptoms are reported.
+- **C.** Incorrect: A screening result may indicate disease risk, not an uncontrolled symptom.
+- **D.** Correct: A refractory symptom is one that is not relieved despite reasonable and acceptable treatments. Specialist assessment is necessary.
 
 **Exam clue / memory trick:** Refractory does not mean simply untreated.
 
@@ -1191,14 +1191,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Assume every persistent cytopenia is clinically insignificant
 - **D.** Escalate to the oncology team for protocol-directed evaluation of persistent marrow toxicity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Escalate to the oncology team for protocol-directed evaluation of persistent marrow toxicity**
 
-- **A.** Galat: CBC monitoring marrow-related toxicity detect karne mein important hai.
-- **B.** Galat: Iron only selected deficiency context mein appropriate hai, cytopenia cause varied ho sakta hai.
-- **C.** Galat: Persistent changes ignore karna unsafe hai.
-- **D.** Sahi: Olaparib hematologic toxicity and rare MDS/AML concerns associated hain. Persistent multiple cytopenias clinical review and specified blood monitoring need karte hain.
+- **A.** Incorrect: Monitoring the complete blood count helps detect marrow-related toxicity.
+- **B.** Incorrect: Iron is appropriate only in selected deficiency settings; cytopenia can have different causes.
+- **C.** Incorrect: Ignoring persistent changes is unsafe.
+- **D.** Correct: Olaparib is associated with hematologic toxicity and rare concerns about MDS or AML. Persistent multiple cytopenias need clinical review and specified blood monitoring.
 
 **Exam clue / memory trick:** Persistent cytopenias during PARP inhibition warrant review.
 
@@ -1217,14 +1217,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Frozen section examination
 - **D.** Standard chest radiograph
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Frozen section examination**
 
-- **A.** Galat: Urine culture microorganisms grow karke identify karta hai.
-- **B.** Galat: Blood film blood cells evaluate karta hai, operative tissue margin assessment nahi.
-- **C.** Sahi: Frozen section mein selected tissue rapidly freeze aur section karke pathologist intraoperative information de sakta hai.
-- **D.** Galat: Radiograph internal anatomy image deta hai, tissue microscopic diagnosis nahi.
+- **A.** Incorrect: A urine culture grows and identifies microorganisms.
+- **B.** Incorrect: A blood film assesses blood cells, not tissue margins during surgery.
+- **C.** Correct: In frozen section testing, selected tissue is quickly frozen and sectioned so the pathologist can provide information during surgery.
+- **D.** Incorrect: A radiograph provides an image of internal anatomy, not microscopic tissue diagnosis.
 
 **Exam clue / memory trick:** Frozen section gives rapid intraoperative pathology information.
 
@@ -1243,14 +1243,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Treat every fever solely as normal marrow recovery
 - **D.** Escalate urgently for possible engraftment syndrome while evaluating infection, fluid overload and other competing causes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Escalate urgently for possible engraftment syndrome while evaluating infection, fluid overload and other competing causes**
 
-- **A.** Galat: Autologous transplant patient's own cells use karta hai, classic donor GVHD assumption inappropriate hai.
-- **B.** Galat: Neutrophil recovery complication risk eliminate nahi karti.
-- **C.** Galat: Fever after transplantation multiple serious causes indicate kar sakta hai.
-- **D.** Sahi: Engraftment syndrome peri-engraftment inflammatory complication ho sakta hai, with fever rash and pulmonary fluid signs. Infection and other dangerous causes must be evaluated promptly.
+- **A.** Incorrect: Autologous transplant uses the patient's own cells; assuming classic donor graft-versus-host disease is inappropriate.
+- **B.** Incorrect: Neutrophil recovery does not eliminate the risk of complications.
+- **C.** Incorrect: Fever after transplantation may indicate several serious causes.
+- **D.** Correct: Engraftment syndrome may occur as an inflammatory complication around engraftment, with fever, rash and signs of lung fluid. Infection and other dangerous causes require prompt assessment.
 
 **Exam clue / memory trick:** Peri-engraftment fever rash pulmonary edema needs urgent evaluation.
 
@@ -1269,14 +1269,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Liquid glucose
 - **D.** Paraffin wax
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Paraffin wax**
 
-- **A.** Galat: Gauze dressing material hai, embedding medium nahi.
-- **B.** Galat: Saline routine paraffin embedding medium nahi.
-- **C.** Galat: Glucose tissue sectioning support block nahi.
-- **D.** Sahi: Paraffin tissue ko support karta hai jisse microtome se thin sections cut ho sakte hain.
+- **A.** Incorrect: Gauze is a dressing material, not an embedding medium.
+- **B.** Incorrect: Saline is not a routine paraffin embedding medium.
+- **C.** Incorrect: Glucose is not used as a block to support tissue sectioning.
+- **D.** Correct: Paraffin supports tissue so thin sections can be cut with a microtome.
 
 **Exam clue / memory trick:** Fixed tissue often becomes a paraffin block.
 
@@ -1295,14 +1295,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Follow the facility radiation emergency procedure, keep exposure as low as practicable and urgently contact the radiation safety team; do not manipulate the source without training
 - **D.** Invite unnecessary visitors to observe the device
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Follow the facility radiation emergency procedure, keep exposure as low as practicable and urgently contact the radiation safety team; do not manipulate the source without training**
 
-- **A.** Galat: Patient symptoms source status verify nahi karte.
-- **B.** Galat: Unauthorized manipulation exposure or treatment injury risk create kar sakti hai.
-- **C.** Sahi: Uncertain source status radiation safety concern hai. Emergency protocol and radiation safety personnel guide safe action, patient clinical needs addressed within authorized procedure.
-- **D.** Galat: Unnecessary visitors exposure risk increase kar sakte hain.
+- **A.** Incorrect: Patient symptoms do not verify the status of a radiation source.
+- **B.** Incorrect: Unauthorized manipulation may create exposure or treatment injury risks.
+- **C.** Correct: Uncertain source status is a radiation safety concern. The emergency protocol and radiation safety personnel guide safe action, addressing clinical needs through authorized procedures.
+- **D.** Incorrect: Unnecessary visitors may increase exposure risk.
 
 **Exam clue / memory trick:** Escalate source uncertainty using specific radiation safety procedures.
 
@@ -1321,14 +1321,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Albendazole
 - **D.** Amoxicillin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Letermovir**
 
-- **A.** Sahi: Letermovir CMV prophylaxis ke liye selected eligible transplant recipients mein use hota hai. Exact indication and duration treating protocol define karta hai.
-- **B.** Galat: Fluconazole antifungal hai.
-- **C.** Galat: Albendazole antihelminthic hai.
-- **D.** Galat: Amoxicillin antibacterial medicine hai.
+- **A.** Correct: Letermovir is used for CMV prevention in selected eligible transplant recipients. The treatment protocol defines the exact indication and duration.
+- **B.** Incorrect: Fluconazole is an antifungal.
+- **C.** Incorrect: Albendazole is an antihelminthic.
+- **D.** Incorrect: Amoxicillin is an antibacterial medicine.
 
 **Exam clue / memory trick:** Letermovir specifically helps prevent CMV infection in selected patients.
 
@@ -1347,14 +1347,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Ankle-brachial pressure index only
 - **D.** Intraocular pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Left ventricular ejection fraction**
 
-- **A.** Sahi: Trastuzumab cardiac dysfunction cause kar sakta hai, LVEF baseline aur interval monitoring therapy safety mein important hai.
-- **B.** Galat: Peak flow respiratory airflow estimate karta hai.
-- **C.** Galat: Ankle-brachial index peripheral arterial circulation assess karta hai.
-- **D.** Galat: Intraocular pressure eye-related assessment hai.
+- **A.** Correct: Trastuzumab can cause cardiac dysfunction. Baseline and interval LVEF monitoring is important for treatment safety.
+- **B.** Incorrect: Peak flow estimates respiratory airflow.
+- **C.** Incorrect: An ankle-brachial index assesses peripheral arterial circulation.
+- **D.** Incorrect: Intraocular pressure is an assessment related to the eye.
 
 **Exam clue / memory trick:** Trastuzumab requires cardiac function surveillance.
 
@@ -1373,14 +1373,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Breakthrough nausea or vomiting
 - **D.** A confirmed bowel obstruction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Breakthrough nausea or vomiting**
 
-- **A.** Galat: Anticipatory nausea treatment se pehle conditioning response ke context mein hoti hai.
-- **B.** Galat: Motion sickness vestibular triggers se related hai, described pattern necessarily motion related nahi.
-- **C.** Sahi: Breakthrough symptoms prophylaxis ke bawajood occur hote hain. Other causes and prescribed rescue therapy assess karni chahiye.
-- **D.** Galat: Bowel obstruction nausea cause kar sakta hai, lekin prophylaxis failure alone confirm nahi karta.
+- **A.** Incorrect: Anticipatory nausea occurs before treatment in the context of a conditioned response.
+- **B.** Incorrect: Motion sickness relates to vestibular triggers; the described pattern is not necessarily motion-related.
+- **C.** Correct: Breakthrough symptoms occur despite preventive treatment. Review other causes and prescribed rescue therapy.
+- **D.** Incorrect: Bowel obstruction may cause nausea, but failure of prevention alone does not confirm it.
 
 **Exam clue / memory trick:** Breakthrough = despite prevention.
 
@@ -1399,14 +1399,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Microscopic diagnosis
 - **D.** Medication administration history
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Gross description**
 
-- **A.** Galat: Sequencing DNA or molecular changes ka result de sakti hai, gross appearance nahi.
-- **B.** Sahi: Gross description naked eye se specimen ki physical characteristics report karta hai.
-- **C.** Galat: Microscopic diagnosis thin sections mein cellular findings assess karta hai.
-- **D.** Galat: Medication history tissue appearance ka section nahi hai.
+- **A.** Incorrect: Sequencing may identify DNA or molecular changes, not describe gross appearance.
+- **B.** Correct: A gross description reports the physical features of the specimen visible to the naked eye.
+- **C.** Incorrect: Microscopic diagnosis examines cellular findings in thin sections.
+- **D.** Incorrect: Medication history is not a section describing tissue appearance.
 
 **Exam clue / memory trick:** Gross means macroscopic appearance.
 
@@ -1425,14 +1425,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** No radiation emission from the removed source remains in the patient, although other treatment-specific instructions may apply
 - **D.** The patient emits radiation whenever surgical pain returns
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. No radiation emission from the removed source remains in the patient, although other treatment-specific instructions may apply**
 
-- **A.** Galat: Treating team confirmation source presence ke assumption ko resolve karti hai.
-- **B.** Galat: Source remove hone par indefinite emission from that source nahi hota.
-- **C.** Sahi: Temporary HDR source removal ke baad woh source patient ke andar nahi rehta. Other administered radioisotopes or instructions are separate considerations.
-- **D.** Galat: Pain radioactive emission ka indicator nahi.
+- **A.** Incorrect: Confirmation from the treating team resolves assumptions about the presence of the source.
+- **B.** Incorrect: Once the source is removed, it does not emit from within the patient indefinitely.
+- **C.** Correct: After removal of a temporary HDR source, that source is no longer inside the patient. Other administered radioisotopes or instructions are separate considerations.
+- **D.** Incorrect: Pain is not an indicator of radioactive emission.
 
 **Exam clue / memory trick:** Temporary brachytherapy precautions depend on whether the source remains.
 
@@ -1451,14 +1451,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Simple tissue grading
 - **D.** Routine population screening
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Umbrella trial**
 
-- **A.** Galat: Blood donor cohort specified molecular treatment assignments represent nahi karta.
-- **B.** Sahi: Umbrella trial ek tumor type ke within multiple molecular subgroups and matched treatment arms evaluate karta hai.
-- **C.** Galat: Tissue grading histological differentiation assess karta hai.
-- **D.** Galat: Population screening asymptomatic disease detection process hai.
+- **A.** Incorrect: A blood donor cohort does not represent specified molecular treatment assignments.
+- **B.** Correct: An umbrella trial examines multiple molecular subgroups and matched treatment arms within one tumor type.
+- **C.** Incorrect: Tissue grading assesses histological differentiation.
+- **D.** Incorrect: Population screening detects disease in people without symptoms.
 
 **Exam clue / memory trick:** One cancer, different biomarker-directed arms suggests umbrella trial.
 
@@ -1477,14 +1477,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Microscopic resemblance to tissue of origin
 - **D.** Presence or absence of distant metastasis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Presence or absence of distant metastasis**
 
-- **A.** Galat: Treatment sessions fraction or cycle planning se related hain.
-- **B.** Galat: Activity ability performance status assess karta hai.
-- **C.** Galat: Microscopic resemblance histological grade se related hai.
-- **D.** Sahi: M TNM staging mein distant metastasis ka status indicate karta hai, tumor-specific system details apply hoti hain.
+- **A.** Incorrect: Treatment sessions relate to fraction or cycle planning.
+- **B.** Incorrect: Performance status assesses the ability to carry out activities.
+- **C.** Incorrect: Microscopic resemblance relates to histological grade.
+- **D.** Correct: M in TNM staging indicates distant metastasis status. Tumor-specific staging details apply.
 
 **Exam clue / memory trick:** M means distant metastasis, not microscopic grade.
 
@@ -1503,14 +1503,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** MS
 - **D.** L1
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. L2**
 
-- **A.** Sahi: INRGSS L2 locoregional tumor with at least one image-defined risk factor classify karta hai. Major vessel encasement specified criterion meet kare and distant metastasis absent ho toh L2 fit karta hai.
-- **B.** Galat: M distant metastatic disease ko describe karta hai, which stem excludes.
-- **C.** Galat: MS special metastatic pattern of young children hai, locoregional-only case nahi.
-- **D.** Galat: L1 mein image-defined risk factors absent hote hain and disease localized hoti hai.
+- **A.** Correct: INRGSS L2 classifies locoregional tumors with at least one image-defined risk factor. If major vessel encasement meets the specified criterion and distant metastasis is absent, L2 fits.
+- **B.** Incorrect: M indicates distant metastatic disease, which the stem excludes.
+- **C.** Incorrect: MS describes a special metastatic pattern in young children, not a locoregional-only case.
+- **D.** Incorrect: In L1, image-defined risk factors are absent and disease is localized.
 
 **Exam clue / memory trick:** INRGSS L2 means locoregional with IDRF present.
 
@@ -1529,14 +1529,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Physiological reduction of blood pressure
 - **D.** Isolated stable iron deficiency as the only cause
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Transplant-associated thrombotic microangiopathy**
 
-- **A.** Sahi: TA-TMA endothelial injury and microvascular process se related syndrome hai. Hemolysis, thrombocytopenia, hypertension and proteinuria together specialist screening concern create karte hain, diagnostic criteria and alternative causes apply karna important hai.
-- **B.** Galat: Skin GVHD alone hemolysis plus renal/vascular findings explain nahi karti.
-- **C.** Galat: Hypertension reduction nahi hai.
-- **D.** Galat: Iron deficiency alone this pattern of hemolysis and platelet decline establish nahi karti.
+- **A.** Correct: Transplant-associated thrombotic microangiopathy is related to endothelial injury and small-vessel changes. Hemolysis, low platelets, high blood pressure and proteinuria together warrant specialist screening. Apply diagnostic criteria and consider alternative causes.
+- **B.** Incorrect: Skin graft-versus-host disease alone does not explain hemolysis with kidney and vascular findings.
+- **C.** Incorrect: High blood pressure is not a reduction.
+- **D.** Incorrect: Iron deficiency alone does not establish this pattern of hemolysis and platelet decline.
 
 **Exam clue / memory trick:** Hemolysis with hypertension and proteinuria after HCT raises TA-TMA concern.
 
@@ -1555,14 +1555,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Only the patient's cancer stage
 - **D.** Only the number of visits scheduled
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Pain interference with function and sleep in addition to intensity**
 
-- **A.** Galat: Intensity alone functional burden capture nahi karta.
-- **B.** Sahi: Pain impact on tasks, rest and quality of life assess karne se meaningful management goals guide hote hain.
-- **C.** Galat: Cancer stage pain interference directly predict nahi karti.
-- **D.** Galat: Appointment count symptom effect measure nahi.
+- **A.** Incorrect: Pain intensity alone does not capture the burden of impaired function.
+- **B.** Correct: Assessing the effect of pain on tasks, rest and quality of life guides meaningful management goals.
+- **C.** Incorrect: Cancer stage does not directly predict how pain interferes with life.
+- **D.** Incorrect: The number of appointments is not a measurement of symptom impact.
 
 **Exam clue / memory trick:** Pain assessment includes severity and interference.
 
@@ -1583,14 +1583,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Gray (Gy)
 - **D.** Millimole per litre
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Gray (Gy)**
 
-- **A.** Galat: Beats/min heart or pulse frequency unit hai.
-- **B.** Galat: Kilopascal pressure unit hai.
-- **C.** Sahi: Gray absorbed ionizing radiation energy per unit tissue mass ki unit hai. Treatment prescription commonly Gy mein express hota hai.
-- **D.** Galat: mmol/L concentration unit hai.
+- **A.** Incorrect: Beats per minute measures heart or pulse frequency.
+- **B.** Incorrect: Kilopascal is a unit of pressure.
+- **C.** Correct: Gray is the unit of absorbed ionizing radiation energy per unit tissue mass. Radiation prescriptions are commonly expressed in Gy.
+- **D.** Incorrect: mmol/L is a concentration unit.
 
 **Exam clue / memory trick:** Gy measures absorbed radiation dose.
 
@@ -1609,14 +1609,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Wilms tumor
 - **D.** Hepatoblastoma
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Medulloblastoma**
 
-- **A.** Sahi: Medulloblastoma commonly cerebellum or posterior fossa region mein arise hota hai and pediatric CNS embryonal tumor hai.
-- **B.** Galat: Retinoblastoma retina malignancy hai.
-- **C.** Galat: Wilms renal tumor hai.
-- **D.** Galat: Hepatoblastoma liver malignancy hai.
+- **A.** Correct: Medulloblastoma commonly arises in the cerebellum or posterior fossa and is a pediatric CNS embryonal tumor.
+- **B.** Incorrect: Retinoblastoma is a malignancy of the retina.
+- **C.** Incorrect: Wilms tumor is a kidney tumor.
+- **D.** Incorrect: Hepatoblastoma is a liver malignancy.
 
 **Exam clue / memory trick:** Medulloblastoma is a cerebellar embryonal tumor.
 
@@ -1635,14 +1635,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Normal nonpainful touch
 - **D.** Neuropathic pain
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Neuropathic pain**
 
-- **A.** Galat: Muscle stretch without nerve involvement somatic mechanical sensation ya nociception ho sakti hai.
-- **B.** Galat: Visceral distension pain internal organ receptors ke activation se related ho sakta hai.
-- **C.** Galat: Normal nonpainful touch pain syndrome nahi.
-- **D.** Sahi: Neuropathic pain somatosensory nervous system ke injury or disease se related hai aur burning/electric features ho sakte hain.
+- **A.** Incorrect: Muscle stretching without nerve involvement may produce a somatic mechanical sensation or nociception.
+- **B.** Incorrect: Pain from internal organ distension may relate to activation of visceral receptors.
+- **C.** Incorrect: Normal nonpainful touch is not a pain syndrome.
+- **D.** Correct: Neuropathic pain relates to disease or injury of the somatosensory nervous system and may have burning or electric features.
 
 **Exam clue / memory trick:** Neuropathic pain involves the somatosensory pathway.
 
@@ -1661,14 +1661,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Unfractionated heparin
 - **D.** Antibody-drug conjugate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Antibody-drug conjugate**
 
-- **A.** Galat: External beam body ke bahar se radiation deliver karta hai, conjugated drug nahi.
-- **B.** Galat: Electrolyte solution fluid or electrolyte replacement ke liye hoti hai.
-- **C.** Galat: Heparin anticoagulant hai, antibody payload product nahi.
-- **D.** Sahi: Antibody-drug conjugate mein antibody target recognition ke liye hoti hai aur attached drug antitumor effect deliver karne mein help karta hai. Off-target toxicities possible hain.
+- **A.** Incorrect: External beam delivers radiation from outside the body, not a conjugated medicine.
+- **B.** Incorrect: Electrolyte solutions replace fluid or electrolytes.
+- **C.** Incorrect: Heparin is an anticoagulant, not a product carrying a drug attached to an antibody.
+- **D.** Correct: An antibody-drug conjugate uses an antibody for target recognition and an attached medicine to help produce an antitumor effect. Off-target toxicity is possible.
 
 **Exam clue / memory trick:** ADC combines target recognition with attached payload.
 
@@ -1687,14 +1687,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Acute allergy
 - **D.** Unrelated infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Tolerance**
 
-- **A.** Galat: Anemia reduced hemoglobin or red cells se related hai.
-- **B.** Sahi: Tolerance repeated exposure ke baad same dose ka effect reduce hone ko describe karta hai. Pain progression and other causes must also be considered clinically.
-- **C.** Galat: Allergy hypersensitivity reaction hai, reduced therapeutic response ka definition nahi.
-- **D.** Galat: Infection pathogen-related illness hai.
+- **A.** Incorrect: Anemia involves reduced hemoglobin or red cells.
+- **B.** Correct: Tolerance means a reduced effect from the same dose after repeated exposure. Disease-related pain progression and other causes must also be considered.
+- **C.** Incorrect: Allergy is hypersensitivity, not the definition of reduced treatment response.
+- **D.** Incorrect: Infection is illness caused by a pathogen.
 
 **Exam clue / memory trick:** Tolerance means reduced response to a previously effective dose.
 
@@ -1713,14 +1713,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Wait for another immunotherapy dose before reporting the symptoms
 - **D.** Immune-mediated toxicity can occur after treatment ends, so include prior exposure in the urgent assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Immune-mediated toxicity can occur after treatment ends, so include prior exposure in the urgent assessment**
 
-- **A.** Galat: Unrelated classify karne se treatable toxicity miss ho sakti hai.
-- **B.** Galat: Treatment cessation immune adverse event possibility eliminate nahi karta.
-- **C.** Galat: Repeat exposure before assessment unsafe ho sakti hai.
-- **D.** Sahi: Immune checkpoint adverse events treatment ke baad bhi develop ho sakte hain. Prior exposure, timing and symptom severity clinical team ko communicate karo.
+- **A.** Incorrect: Labeling the symptom unrelated may lead to missed treatable toxicity.
+- **B.** Incorrect: Stopping treatment does not eliminate the possibility of immune-related adverse effects.
+- **C.** Incorrect: Repeating exposure before assessment may be unsafe.
+- **D.** Correct: Immune checkpoint adverse events may develop after treatment. Inform the clinical team of previous exposure, timing and severity.
 
 **Exam clue / memory trick:** Document past immunotherapy in new symptom evaluations.
 
@@ -1739,14 +1739,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** An automatic increase in all pancreatic enzyme activity
 - **D.** A confirmed unrelated neurological disorder
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Inflammation and injury of intestinal lining within the exposed region**
 
-- **A.** Sahi: Radiation enteritis abdominal or pelvic exposed small bowel lining ko affect karke diarrhea and cramping contribute kar sakti hai. Severity and other causes evaluate karo.
-- **B.** Galat: Hearing injury pelvic field ka expected local effect nahi.
-- **C.** Galat: Automatic pancreatic enzyme rise described mechanism nahi.
-- **D.** Galat: Neurologic disorder symptoms alone confirm nahi hota.
+- **A.** Correct: Radiation enteritis may affect the lining of the small bowel exposed during abdominal or pelvic radiation, contributing to diarrhea and cramps. Assess severity and other causes.
+- **B.** Incorrect: Hearing injury is not an expected local effect of pelvic radiation.
+- **C.** Incorrect: An automatic increase in pancreatic enzymes is not the described mechanism.
+- **D.** Incorrect: Symptoms alone do not confirm a neurological disorder.
 
 **Exam clue / memory trick:** Radiation enteritis affects bowel within the field.
 
@@ -1765,14 +1765,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Mixed chimerism needs trend-, lineage- and disease-specific specialist interpretation and does not alone diagnose relapse
 - **D.** The test measures only the patient's platelet count
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Mixed chimerism needs trend-, lineage- and disease-specific specialist interpretation and does not alone diagnose relapse**
 
-- **A.** Galat: Mixed results complete remission bhi automatically establish nahi karte.
-- **B.** Galat: Recipient-derived cells alone relapse confirm nahi karte.
-- **C.** Sahi: Mixed chimerism donor and recipient cells coexist karna indicate karta hai. Clinical significance disease, lineage, conditioning and trend se differ kar sakti hai.
-- **D.** Galat: Chimerism cell origin assess karta hai, platelet count test nahi.
+- **A.** Incorrect: Mixed results do not automatically establish complete remission.
+- **B.** Incorrect: Recipient-derived cells alone do not confirm relapse.
+- **C.** Correct: Mixed chimerism indicates coexistence of donor and recipient cells. Significance varies with the disease, lineage, conditioning and trends.
+- **D.** Incorrect: Chimerism assesses cell origin, not platelet count.
 
 **Exam clue / memory trick:** Interpret mixed chimerism in disease and lineage context.
 
@@ -1791,14 +1791,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Allodynia
 - **D.** Hemiplegia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Allodynia**
 
-- **A.** Galat: Anorexia appetite reduction hai.
-- **B.** Galat: Anesthesia sensation reduced or absent ho sakti hai rather than pain response.
-- **C.** Sahi: Allodynia mein normally nonpainful touch painful perceive hota hai, neuropathic pain assessment mein relevant sign hai.
-- **D.** Galat: Hemiplegia body ke one side paralysis ko kehte hain.
+- **A.** Incorrect: Anorexia means reduced appetite.
+- **B.** Incorrect: Anesthesia is reduced or absent sensation rather than a pain response.
+- **C.** Correct: Allodynia means that normally nonpainful touch is perceived as painful, relevant to neuropathic pain assessment.
+- **D.** Incorrect: Hemiplegia is paralysis of one side of the body.
 
 **Exam clue / memory trick:** Allodynia means pain from ordinarily nonpainful stimulus.
 
@@ -1817,14 +1817,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Quarantine the product and resolve identity through the authorized cellular therapy process before infusion
 - **D.** Use the product for the next patient if the scheduled appointment is delayed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Quarantine the product and resolve identity through the authorized cellular therapy process before infusion**
 
-- **A.** Galat: Independent relabeling chain-of-identity and traceability compromise karta hai.
-- **B.** Galat: Similar name verified identity prove nahi karta.
-- **C.** Sahi: Autologous cells patient-specific hain. Chain-of-identity mismatch wrong-patient infusion danger create karta hai, product hold and formal verification essential hai.
-- **D.** Galat: Product alternate patient ko transfer karna unsafe and unauthorized hai.
+- **A.** Incorrect: Independent relabeling compromises the chain of identity and traceability.
+- **B.** Incorrect: A similar name is not proof of verified identity.
+- **C.** Correct: Autologous cells are patient-specific. A mismatch in identity risks infusion into the wrong patient; hold the product and formally verify it.
+- **D.** Incorrect: Transferring the product to another patient is unsafe and unauthorized.
 
 **Exam clue / memory trick:** Cellular products require uninterrupted patient-specific identity verification.
 
@@ -1843,14 +1843,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Engraftment
 - **D.** Myelosuppression
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Debulking**
 
-- **A.** Sahi: Debulking selected situations mein tumor ka kuch portion remove karta hai, planned care goals aur further therapy support karne ke liye.
-- **B.** Galat: Fractionation radiation dose ko separate sessions mein divide karti hai.
-- **C.** Galat: Engraftment transplanted stem cells establish hone ko kehte hain.
-- **D.** Galat: Myelosuppression blood-cell production reduce hone ko kehte hain.
+- **A.** Correct: Debulking removes part of a tumor in selected situations to support planned care goals and further treatment.
+- **B.** Incorrect: Fractionation divides a radiation dose into separate sessions.
+- **C.** Incorrect: Engraftment means transplanted stem cells become established.
+- **D.** Incorrect: Myelosuppression means reduced production of blood cells.
 
 **Exam clue / memory trick:** Debulking removes part rather than all of a tumor.
 
@@ -1869,14 +1869,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Diagnose a specific psychiatric disorder solely from the number
 - **D.** Tell the patient emotional distress is never relevant to cancer treatment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Explore the underlying concerns and arrange appropriate psychosocial or clinical assessment**
 
-- **A.** Sahi: Elevated distress screen further assessment ke liye signal hai. Physical, psychological, practical and social contributors identify karna helpful hai.
-- **B.** Galat: Repeated measurement with no follow-up useful support delay karta hai.
-- **C.** Galat: Single screening score specific psychiatric diagnosis establish nahi karta.
-- **D.** Galat: Distress care participation and quality of life influence kar sakta hai.
+- **A.** Correct: A high distress screening score signals the need for further assessment. Identify physical, psychological, practical and social contributors.
+- **B.** Incorrect: Repeating measurement without follow-up delays useful support.
+- **C.** Incorrect: A single screening score does not establish a specific psychiatric diagnosis.
+- **D.** Incorrect: Distress may affect participation in care and quality of life.
 
 **Exam clue / memory trick:** Screen-positive means assess and support, not automatic diagnosis.
 
@@ -1895,14 +1895,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Ignore leakage if the patient's current temperature is normal
 - **D.** Treat delivery as unconfirmed and contact the oncology team or device-support pathway for product-specific replacement instructions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Treat delivery as unconfirmed and contact the oncology team or device-support pathway for product-specific replacement instructions**
 
-- **A.** Galat: Device attachment full delivery establish nahi karta.
-- **B.** Galat: Unverified additional dose overexposure risk ho sakta hai.
-- **C.** Galat: Normal temperature current delivery or future neutropenia risk prove nahi karta.
-- **D.** Sahi: Device fault or leakage se dose incomplete ho sakta hai. Product-specific instructions and team dose reconciliation required hain, independently repeat dose unsafe hai.
+- **A.** Incorrect: Device attachment does not establish full delivery.
+- **B.** Incorrect: An unverified extra dose can cause overexposure.
+- **C.** Incorrect: Normal temperature does not establish correct delivery or future neutropenia risk.
+- **D.** Correct: A device fault or leak may cause incomplete dosing. Product-specific instructions and team dose reconciliation are needed. Independently repeating a dose is unsafe.
 
 **Exam clue / memory trick:** On-body device warning means verify actual delivery.
 
@@ -1921,14 +1921,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** An isolated hearing disturbance
 - **D.** Somatic pain exclusively from a superficial cut
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Visceral nociceptive pain**
 
-- **A.** Galat: Allodynia nonpainful stimulus par pain response hai, described deep discomfort different hai.
-- **B.** Sahi: Internal organ stretch or inflammation visceral nociceptive pain cause kar sakti hai, often poorly localized. Further cause assessment necessary hai.
-- **C.** Galat: Hearing disturbance abdominal pain mechanism nahi.
-- **D.** Galat: Superficial cut typically more localized somatic pain produce karta hai.
+- **A.** Incorrect: Allodynia is pain caused by a normally nonpainful stimulus; the described deep discomfort differs.
+- **B.** Correct: Internal organ stretch or inflammation may cause visceral nociceptive pain, which is often poorly localized. Further assessment of the cause is necessary.
+- **C.** Incorrect: Hearing disturbance is not a mechanism for abdominal pain.
+- **D.** Incorrect: A superficial cut typically causes more localized somatic pain.
 
 **Exam clue / memory trick:** Visceral pain originates from internal organs.
 
@@ -1947,14 +1947,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Trial eligibility requires protocol-specific biomarker and other criteria to be verified by the trial team
 - **D.** A pending test result is equivalent to a confirmed qualifying biomarker
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Trial eligibility requires protocol-specific biomarker and other criteria to be verified by the trial team**
 
-- **A.** Galat: Cancer origin alone complete eligibility prove nahi karta.
-- **B.** Galat: Enrollment independent authorized research screening and consent requires karta hai.
-- **C.** Sahi: Matching histology ek criterion ho sakta hai, lekin protocol specific biomarker, clinical status and safety criteria bhi verify karne padte hain. Enrollment trial team and informed consent process par depend karta hai.
-- **D.** Galat: Pending result se presence of required alteration establish nahi hoti.
+- **A.** Incorrect: Cancer origin alone does not establish complete eligibility.
+- **B.** Incorrect: Enrollment requires authorized research screening and consent.
+- **C.** Correct: Matching histology may be one criterion, but protocol-specific biomarkers, clinical status and safety requirements must also be verified. Enrollment depends on the trial team and informed consent.
+- **D.** Incorrect: A pending result does not establish that a required alteration is present.
 
 **Exam clue / memory trick:** Clinical trial eligibility depends on all protocol conditions.
 
@@ -1973,14 +1973,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Assume all urinary symptoms are harmless radiation effects
 - **D.** Diagnose recurrent cancer solely from urinary urgency
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assess symptoms and arrange appropriate evaluation for radiation-related bladder irritation and urinary infection or retention**
 
-- **A.** Galat: Fluid restriction independently recommend karna dehydration risk create kar sakta hai.
-- **B.** Sahi: Pelvic radiation bladder mucosa irritate kar sakti hai, but infection, bleeding or retention bhi assess karna important hai. Symptom severity and care team review guide management.
-- **C.** Galat: Every symptom harmless assume karna avoidable complication miss kar sakta hai.
-- **D.** Galat: Urgency alone cancer recurrence diagnose nahi karta.
+- **A.** Incorrect: Independently recommending fluid restriction may cause dehydration.
+- **B.** Correct: Pelvic radiation can irritate the bladder lining, but infection, bleeding and retention also need consideration. Symptom severity and care team review guide management.
+- **C.** Incorrect: Assuming every symptom is harmless may miss avoidable complications.
+- **D.** Incorrect: Urgency alone does not diagnose cancer recurrence.
 
 **Exam clue / memory trick:** Pelvic radiotherapy can affect bladder, but consider alternative causes.
 
@@ -1999,14 +1999,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Adult plasma protein concentrate
 - **D.** Umbilical cord blood
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Umbilical cord blood**
 
-- **A.** Galat: Platelet-poor plasma hematopoietic graft source nahi.
-- **B.** Galat: Blood gas sample diagnostic test ke liye small arterial blood collect karta hai.
-- **C.** Galat: Plasma protein concentrate blood-forming stem cell graft nahi.
-- **D.** Sahi: Cord blood hematopoietic stem cells ka recognized source hai jo birth ke baad collect and bank kiya ja sakta hai.
+- **A.** Incorrect: Platelet-poor plasma is not a hematopoietic graft source.
+- **B.** Incorrect: A blood gas sample collects a small amount of arterial blood for diagnosis.
+- **C.** Incorrect: A plasma protein concentrate is not a blood-forming stem cell graft.
+- **D.** Correct: Cord blood is a recognized source of hematopoietic stem cells and may be collected and stored after birth.
 
 **Exam clue / memory trick:** Cord blood is one source of transplantable stem cells.
 
@@ -2025,14 +2025,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Choose an unprescribed sleep medicine based on family preference
 - **D.** Ignore pain because the main complaint is poor sleep
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assess symptom-related sleep disruption and coordinate management of contributing symptoms before sedative decisions**
 
-- **A.** Galat: Unnecessary interruption sleep quality worsen kar sakta hai.
-- **B.** Sahi: Sleep disruption pain or cough and other causes se linked ho sakta hai. Prescribed symptom management and medication risks review karna important hai.
-- **C.** Galat: Unprescribed sedatives unsafe interactions or respiratory effects cause kar sakte hain.
-- **D.** Galat: Underlying symptoms ignore karna sleep issue unresolved chhodta hai.
+- **A.** Incorrect: Unnecessary interruptions may worsen sleep quality.
+- **B.** Correct: Sleep disruption may be related to pain, cough or other causes. Review prescribed symptom management and medication risks.
+- **C.** Incorrect: Unprescribed sedatives may cause unsafe interactions or respiratory effects.
+- **D.** Incorrect: Ignoring underlying symptoms leaves the sleep problem unresolved.
 
 **Exam clue / memory trick:** Assess reversible contributors to insomnia in cancer care.
 
@@ -2051,14 +2051,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Every CAR T-cell recipient will inevitably develop a new cancer
 - **D.** Remission guarantees that a second malignancy is impossible
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Rare subsequent malignancies, including reported T-cell malignancies, and other delayed adverse events require continued clinical follow-up**
 
-- **A.** Sahi: Reported subsequent T-cell malignancies and other delayed adverse effects long-term follow-up justify karte hain. Risk varies and occurrence is not inevitable; team individual surveillance guide karegi.
-- **B.** Galat: One normal count delayed toxicity ya new malignancy exclude nahi karta.
-- **C.** Galat: Rare risk ko inevitable outcome kehna inaccurate and unnecessarily frightening hai.
-- **D.** Galat: Remission existing cancer response describe karta hai, all subsequent malignancy risk eliminate nahi karta.
+- **A.** Correct: Reported subsequent T-cell malignancies and other delayed adverse effects justify long-term follow-up. Risk varies and occurrence is not inevitable; the team guides individual surveillance.
+- **B.** Incorrect: One normal blood count does not rule out delayed toxicity or a new malignancy.
+- **C.** Incorrect: Calling a rare risk inevitable is inaccurate and unnecessarily frightening.
+- **D.** Incorrect: Remission describes the existing cancer's response; it does not eliminate all risk of later malignancy.
 
 **Exam clue / memory trick:** Long-term cellular therapy surveillance remains important even after response.
 
@@ -2077,14 +2077,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** An early positive result always establishes dissemination without consideration of timing
 - **D.** Collect another sample immediately without medical authorization regardless of neurological status
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The timing can affect interpretation, so confirmatory sampling may be needed under the specialist staging protocol**
 
-- **A.** Galat: Positive cytology clinically relevant evidence hai, ignore nahi karna chahiye.
-- **B.** Sahi: Early postoperative CSF tumor cells interpretation setting mein possible timing-related concern ho sakta hai. NCI discusses confirmation of early positive results by later spinal tap in most staging systems. Specialist determines safe timing.
-- **C.** Galat: Early result alone may need confirmation depending on staging system.
-- **D.** Galat: Lumbar puncture timing and safety authorized specialist decision hai.
+- **A.** Incorrect: Positive cytology is clinically relevant evidence and should not be ignored.
+- **B.** Correct: Early postoperative CSF tumor cell results can raise a timing-related interpretation concern. NCI discusses confirmation of early positive results by later spinal tap in most staging systems. Specialists determine safe timing.
+- **C.** Incorrect: An early result alone may require confirmation depending on staging system.
+- **D.** Incorrect: The timing and safety of a lumbar puncture are authorized specialist decisions.
 
 **Exam clue / memory trick:** Timing matters when interpreting early postoperative CSF cytology.
 
@@ -2105,14 +2105,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Immune-mediated myocarditis
 - **D.** Nephrolithiasis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Immune-mediated myocarditis**
 
-- **A.** Galat: Ototoxicity hearing or vestibular toxicity hai.
-- **B.** Galat: Myelofibrosis marrow fibrosis hai.
-- **C.** Sahi: Myocarditis heart muscle inflammation hai. Checkpoint inhibitor context mein serious immune-mediated adverse event possible hai.
-- **D.** Galat: Nephrolithiasis urinary stones hai.
+- **A.** Incorrect: Ototoxicity is toxicity affecting hearing or balance.
+- **B.** Incorrect: Myelofibrosis means marrow fibrosis.
+- **C.** Correct: Myocarditis is inflammation of the heart muscle. It may be a serious immune-mediated adverse event in the checkpoint inhibitor setting.
+- **D.** Incorrect: Nephrolithiasis means urinary stones.
 
 **Exam clue / memory trick:** Myo-carditis means heart muscle inflammation.
 
@@ -2131,14 +2131,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Routine post-treatment surveillance
 - **D.** Single-site anatomical staging
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Basket trial**
 
-- **A.** Galat: Case-control study participants disease status se compare karta hai, targeted treatment trial ka described design nahi.
-- **B.** Sahi: Basket trial different cancer types ko shared biomarker ke basis par group kar sakta hai for target-directed investigation.
-- **C.** Galat: Surveillance response or recurrence monitor karta hai.
-- **D.** Galat: Anatomical staging disease extent classify karti hai, trial design nahi.
+- **A.** Incorrect: A case-control study compares participants by disease status, not the targeted treatment trial design described.
+- **B.** Correct: A basket trial can group different cancer types based on a shared biomarker to investigate target-directed treatment.
+- **C.** Incorrect: Surveillance monitors response or recurrence.
+- **D.** Incorrect: Anatomical staging classifies disease extent rather than trial design.
 
 **Exam clue / memory trick:** One biomarker across multiple tumor types suggests a basket trial.
 
@@ -2157,14 +2157,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Follow the drug-specific exposure period and local instructions for protective gloves, hygiene and safe laundering
 - **D.** Store contaminated material together with food utensils
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Follow the drug-specific exposure period and local instructions for protective gloves, hygiene and safe laundering**
 
-- **A.** Galat: Bare-handed handling unnecessary exposure risk hai.
-- **B.** Galat: Shaking contaminated items droplets or particles spread kar sakta hai.
-- **C.** Sahi: Some drugs or metabolites excreta mein remain kar sakte hain. Exposure timeframe and protective instructions drug and local protocol specific hain, so use them.
-- **D.** Galat: Food utensils separate rakhna contamination prevent karta hai.
+- **A.** Incorrect: Handling contaminated material with bare hands creates unnecessary exposure risk.
+- **B.** Incorrect: Shaking contaminated items may spread droplets or particles.
+- **C.** Correct: Some medicines or metabolites may remain in excreta. The exposure timeframe and protective instructions depend on the medicine and local protocol; follow them.
+- **D.** Incorrect: Keeping food utensils separate helps prevent contamination.
 
 **Exam clue / memory trick:** Hazardous excreta precautions are regimen and protocol dependent.
 
@@ -2183,14 +2183,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** 120 mg
 - **D.** 96 mg
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 96 mg**
 
-- **A.** Galat: 60 mg incorrectly applies reduction to 75 without BSA multiplication.
-- **B.** Galat: 150 mg stated parameters se calculate nahi hota.
-- **C.** Galat: 120 mg unreduced dose hai.
-- **D.** Sahi: 75 x 1.60 = 120 mg before reduction. Twenty percent reduction means 120 x 0.80 = 96 mg. Real dose must always be verified against authorized protocol and prescriber order.
+- **A.** Incorrect: 60 mg incorrectly applies the reduction to 75 without multiplying by body surface area.
+- **B.** Incorrect: 150 mg cannot be calculated from the stated parameters.
+- **C.** Incorrect: 120 mg is the unreduced dose.
+- **D.** Correct: 75 × 1.60 = 120 mg before reduction. A 20% reduction gives 120 × 0.80 = 96 mg. Verify actual dosing against the authorized protocol and prescriber's order.
 
 **Exam clue / memory trick:** First compute BSA dose, then apply stated reduction.
 
@@ -2209,14 +2209,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Serum troponin
 - **D.** D-dimer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. CA 19-9**
 
-- **A.** Sahi: CA 19-9 selected pancreatic cancer monitoring mein use ho sakta hai, with other assessment. Elevation specific nahi aur some patients marker produce nahi karte.
-- **B.** Galat: Amylase pancreatic enzyme hai, but alone validated tumor response marker nahi.
-- **C.** Galat: Troponin myocardial injury assess karta hai.
-- **D.** Galat: D-dimer fibrin degradation ka marker hai, blood-clot assessment context mein used hota hai.
+- **A.** Correct: CA 19-9 may support monitoring of selected pancreatic cancers alongside other assessment. Elevation is not specific, and some patients do not produce the marker.
+- **B.** Incorrect: Amylase is a pancreatic enzyme but is not alone a validated marker of tumor response.
+- **C.** Incorrect: Troponin assesses myocardial injury.
+- **D.** Incorrect: D-dimer is a marker of fibrin degradation used in the context of clot assessment.
 
 **Exam clue / memory trick:** CA 19-9 may support pancreatic cancer monitoring, not independent diagnosis.
 
@@ -2235,14 +2235,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Cryosurgery
 - **D.** Hormonal blockade
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Cryosurgery**
 
-- **A.** Galat: Hyperthermia heat use karti hai, cold nahi.
-- **B.** Galat: Photodynamic therapy light activated drug se cells ko affect karti hai.
-- **C.** Sahi: Cryosurgery controlled extreme cold se selected abnormal cells destroy karti hai.
-- **D.** Galat: Hormonal blockade hormone-dependent growth influence karta hai.
+- **A.** Incorrect: Hyperthermia uses heat, not cold.
+- **B.** Incorrect: Photodynamic therapy affects cells using a light-activated medicine.
+- **C.** Correct: Cryosurgery destroys selected abnormal cells with controlled extreme cold.
+- **D.** Incorrect: Hormonal blockade influences hormone-dependent growth.
 
 **Exam clue / memory trick:** Cryo means cold.
 
@@ -2261,14 +2261,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** It guarantees that the child has a benign growth
 - **D.** It contributes to biologic risk stratification along with stage, age and other factors
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. It contributes to biologic risk stratification along with stage, age and other factors**
 
-- **A.** Galat: Biological risk imaging extent information replace nahi karta.
-- **B.** Galat: Remission assessment treatment context mein relevant hai, baseline biomarker alone remission nahi.
-- **C.** Galat: Amplification benign diagnosis guarantee nahi karti.
-- **D.** Sahi: MYCN amplification neuroblastoma risk assessment mein important biomarker hai. Other clinical and biological features ke saath treatment group decide hota hai.
+- **A.** Incorrect: Biological risk does not replace imaging information about disease extent.
+- **B.** Incorrect: Remission is assessed in a treatment context; a baseline biomarker alone does not establish remission.
+- **C.** Incorrect: Amplification does not guarantee a benign diagnosis.
+- **D.** Correct: MYCN amplification is an important biomarker in neuroblastoma risk assessment. Other clinical and biological features help determine the treatment group.
 
 **Exam clue / memory trick:** Neuroblastoma risk includes MYCN status.
 
@@ -2287,14 +2287,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Discontinue all medical follow-up because the child attends school
 - **D.** Assume stable tumor imaging excludes neurocognitive late effects
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Coordinate neurocognitive and educational assessment, using the treatment history to guide individualized support**
 
-- **A.** Galat: Punishment possible treatment-related learning needs ignore karta hai.
-- **B.** Sahi: Brain tumor and its treatments cognitive development affect kar sakte hain even with stable cancer imaging. Neuropsychological and school support individualized needs address karte hain.
-- **C.** Galat: School attendance clinical surveillance replace nahi karti.
-- **D.** Galat: Stable imaging recurrence concern reduce kar sakti hai, but neurocognitive effects exclude nahi karti.
+- **A.** Incorrect: Punishment ignores possible treatment-related learning needs.
+- **B.** Correct: Brain tumors and their treatments may affect cognitive development even when cancer imaging is stable. Neuropsychological and school support address individual needs.
+- **C.** Incorrect: School attendance does not replace clinical surveillance.
+- **D.** Incorrect: Stable imaging may reduce concern about recurrence but does not rule out neurocognitive effects.
 
 **Exam clue / memory trick:** Survivorship includes function and development, not only recurrence scans.
 
@@ -2313,14 +2313,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Increase the rate further to finish treatment sooner
 - **D.** Stop or interrupt the infusion according to emergency protocol, assess urgently and notify the responsible team
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Stop or interrupt the infusion according to emergency protocol, assess urgently and notify the responsible team**
 
-- **A.** Galat: Standing hypotensive patient ko fall risk mein daal sakta hai.
-- **B.** Galat: Hypotension emergency risk carry karti hai and other causes including reaction assess karne chahiye.
-- **C.** Galat: Rate badhane se hypotension worsen ho sakta hai.
-- **D.** Sahi: Rapid etoposide infusion hypotension cause kar sakta hai. Infusion interrupt karke urgent hemodynamic assessment aur escalation appropriate hai.
+- **A.** Incorrect: Having a patient with low blood pressure stand may increase the risk of falling.
+- **B.** Incorrect: Low blood pressure carries emergency risk; assess other causes, including a reaction.
+- **C.** Incorrect: Increasing the rate can worsen low blood pressure.
+- **D.** Correct: Rapid etoposide infusion can cause hypotension. Interrupt the infusion, assess circulation urgently and escalate appropriately.
 
 **Exam clue / memory trick:** Etoposide rate and BP require attention.
 
@@ -2339,14 +2339,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Determine the exact bowel segment of origin without imaging or pathology
 - **D.** Establish cure from a single normal result
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Support assessment of treatment response or recurrence alongside other clinical evidence**
 
-- **A.** Galat: Marker testing alone full follow-up substitute nahi.
-- **B.** Sahi: CEA serial trends selected colorectal cancer follow-up mein support kar sakte hain. Isko symptoms, examination and imaging ke saath interpret karna chahiye.
-- **C.** Galat: CEA exact anatomic origin localize nahi kar sakta.
-- **D.** Galat: Single normal value complete cure establish nahi karta.
+- **A.** Incorrect: Marker testing alone does not substitute for full follow-up.
+- **B.** Correct: Serial CEA trends may support selected colorectal cancer follow-up. Interpret them with symptoms, examination and imaging.
+- **C.** Incorrect: CEA cannot locate the exact anatomical origin of disease.
+- **D.** Incorrect: A single normal value does not establish complete cure.
 
 **Exam clue / memory trick:** CEA is useful as a trend in selected colorectal cancer follow-up.
 
@@ -2365,14 +2365,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Cellular arterial resistance
 - **D.** Clinical assessment result
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Chimeric antigen receptor**
 
-- **A.** Sahi: CAR engineered receptor hai jo T cells ko defined surface antigen recognize karne ke liye design kiya jata hai.
-- **B.** Galat: Cytotoxic antibody reduction accepted term nahi.
-- **C.** Galat: Cellular arterial resistance cardiovascular concept jaisa lagta hai but CAR acronym nahi.
-- **D.** Galat: Clinical assessment result treatment abbreviation ka meaning nahi.
+- **A.** Correct: A CAR is an engineered receptor designed to let T cells recognize a defined surface antigen.
+- **B.** Incorrect: Cytotoxic antibody reduction is not the accepted term.
+- **C.** Incorrect: Cellular arterial resistance sounds like a cardiovascular concept but is not the expansion of CAR.
+- **D.** Incorrect: Clinical assessment result is not the meaning of the treatment abbreviation.
 
 **Exam clue / memory trick:** CAR = chimeric antigen receptor.
 
@@ -2391,14 +2391,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Letrozole
 - **D.** Pegfilgrastim
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Etoposide**
 
-- **A.** Galat: Ondansetron antiemetic serotonin receptor pathway target karta hai.
-- **B.** Sahi: Etoposide DNA topoisomerase II function interfere karta hai aur DNA strand breaks accumulate kar sakte hain.
-- **C.** Galat: Letrozole aromatase inhibitor hai, estrogen production reduce karta hai.
-- **D.** Galat: Pegfilgrastim neutrophil production support karta hai.
+- **A.** Incorrect: Ondansetron is an antiemetic targeting a serotonin receptor pathway.
+- **B.** Correct: Etoposide interferes with DNA topoisomerase II function and may cause DNA strand breaks to accumulate.
+- **C.** Incorrect: Letrozole is an aromatase inhibitor that reduces estrogen production.
+- **D.** Incorrect: Pegfilgrastim supports neutrophil production.
 
 **Exam clue / memory trick:** Etoposide targets topoisomerase II.
 
@@ -2417,14 +2417,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Actionability depends on the specific alteration, tumor context and clinical evidence, not the mutation name alone
 - **D.** A mutation associated with a drug in any cancer guarantees benefit in every cancer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Actionability depends on the specific alteration, tumor context and clinical evidence, not the mutation name alone**
 
-- **A.** Galat: Organ function, prior treatments, stage and preferences still relevant hain.
-- **B.** Galat: Independent regimen change unsafe hai.
-- **C.** Sahi: Same molecular alteration different cancers mein treatment response evidence alag ho sakta hai. Specialist approved indication, evidence and patient clinical context review karega.
-- **D.** Galat: Universal benefit guarantee valid nahi.
+- **A.** Incorrect: Organ function, previous treatments, stage and preferences remain relevant.
+- **B.** Incorrect: Changing a regimen independently is unsafe.
+- **C.** Correct: The same molecular alteration may have different treatment-response evidence in different cancers. Specialists review approved indications, evidence and the patient's clinical context.
+- **D.** Incorrect: A guarantee of universal benefit is not valid.
 
 **Exam clue / memory trick:** A biomarker match must be interpreted in context.
 
@@ -2443,14 +2443,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Double the amount to compensate for the early appointment
 - **D.** Combine it with the chemotherapy in the same infusion bag
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Clarify the timing against the specific product and protocol before administration**
 
-- **A.** Sahi: Conventional pegfilgrastim timing chemo ke immediately after use ke against product instructions specify kar sakti hai. Scheduled timing confirm karo, device-specific arrangements alag ho sakte hain.
-- **B.** Galat: Timing safety issue ignore karna appropriate nahi.
-- **C.** Galat: Dose independently double karna unsafe hai.
-- **D.** Galat: Same bag mixing authorized instructions ke bina unsafe hai.
+- **A.** Correct: Conventional pegfilgrastim product instructions may advise against use immediately after chemotherapy. Confirm the scheduled timing; arrangements may differ for specific devices.
+- **B.** Incorrect: It is inappropriate to ignore a timing safety issue.
+- **C.** Incorrect: Independently doubling a dose is unsafe.
+- **D.** Incorrect: Mixing medicines in the same bag without authorized instructions is unsafe.
 
 **Exam clue / memory trick:** Check chemo-to-pegfilgrastim timing and product route.
 
@@ -2469,14 +2469,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Independently double olaparib to counter the inhibitor
 - **D.** Continue both without review because CYP3A inhibition cannot affect olaparib
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Arrange prompt pharmacy and oncology review before coadministration because olaparib exposure may increase and the regimen may require adjustment**
 
-- **A.** Sahi: Strong CYP3A inhibition olaparib exposure increase kar sakti hai. Product-specific prescriber/pharmacy review required hai before coadministration.
-- **B.** Galat: Different anticancer drugs different metabolism and label instructions rakhte hain.
-- **C.** Galat: Dose double karna exposure further increase kar sakta hai.
-- **D.** Galat: Known metabolic interaction ignore karna toxicity risk badhata hai.
+- **A.** Correct: Strong CYP3A inhibition can increase olaparib exposure. Product-specific review by the prescriber and pharmacist is required before giving the medicines together.
+- **B.** Incorrect: Different anticancer medicines have different metabolism and labeling instructions.
+- **C.** Incorrect: Doubling the dose can further increase exposure.
+- **D.** Incorrect: Ignoring a known metabolic interaction increases toxicity risk.
 
 **Exam clue / memory trick:** Olaparib plus strong CYP3A inhibitor requires coordinated review.
 
@@ -2495,14 +2495,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Neuroblastoma
 - **D.** Nephroblastoma
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Neuroblastoma**
 
-- **A.** Galat: Osteosarcoma malignant bone-forming tumor hai.
-- **B.** Galat: Retinoblastoma retinal cells ka malignancy hai.
-- **C.** Sahi: Neuroblastoma immature nerve cells se develop hota hai, adrenal and sympathetic chain sites common hain.
-- **D.** Galat: Nephroblastoma childhood renal tumor hai.
+- **A.** Incorrect: Osteosarcoma is a malignant bone-forming tumor.
+- **B.** Incorrect: Retinoblastoma is a malignancy of retinal cells.
+- **C.** Correct: Neuroblastoma develops from immature nerve cells; common sites include the adrenal gland and sympathetic chain.
+- **D.** Incorrect: Nephroblastoma is a childhood kidney tumor.
 
 **Exam clue / memory trick:** Neuroblastoma commonly starts in adrenal or sympathetic tissue.
 
@@ -2521,14 +2521,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Only uncomplicated seasonal allergy
 - **D.** Acute graft-versus-host disease
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Acute graft-versus-host disease**
 
-- **A.** Galat: Dehydration diarrhea ka consequence ho sakti hai but all findings alone explain nahi karti.
-- **B.** Galat: GVL beneficial cancer-directed effect hai, rash diarrhea liver injury se success prove nahi hoti.
-- **C.** Galat: Seasonal allergy usually described multi-organ changes explain nahi karti.
-- **D.** Sahi: Acute GVHD skin, gut and liver ko commonly involve kar sakti hai. Infection, medicine toxicity and other causes differential mein include karo, urgent specialist notification important hai.
+- **A.** Incorrect: Dehydration may result from diarrhea but does not by itself explain all findings.
+- **B.** Incorrect: Graft-versus-leukemia is a beneficial cancer-directed effect. Rash, diarrhea and liver injury do not prove its success.
+- **C.** Incorrect: Seasonal allergy does not usually explain the described changes in multiple organs.
+- **D.** Correct: Acute graft-versus-host disease may commonly affect skin, gut and liver. Consider infection, medicine toxicity and other causes; urgently notify specialists.
 
 **Exam clue / memory trick:** Skin, gut and liver symptoms can signal acute GVHD.
 
@@ -2547,14 +2547,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Pure emotional distress by definition
 - **D.** Somatic nociceptive pain
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Somatic nociceptive pain**
 
-- **A.** Galat: Anosmia smell loss hai.
-- **B.** Galat: Neuropathic pain nervous-system lesion or disease se related hai.
-- **C.** Galat: Emotional distress pain ko influence kar sakta hai but tissue nociception definition nahi.
-- **D.** Sahi: Somatic nociceptive pain skin, musculoskeletal tissues ke nociceptors activation se related ho sakta hai and location relatively defined ho sakti hai.
+- **A.** Incorrect: Anosmia is loss of smell.
+- **B.** Incorrect: Neuropathic pain relates to a lesion or disease of the nervous system.
+- **C.** Incorrect: Emotional distress can influence pain but does not define tissue nociception.
+- **D.** Correct: Somatic nociceptive pain may result from activation of pain receptors in the skin or musculoskeletal tissues, and may be relatively well localized.
 
 **Exam clue / memory trick:** Somatic refers to body tissues such as skin and bone.
 
@@ -2573,14 +2573,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Urinary ketones as a specific tumor marker
 - **D.** Serum troponin as a urinary metabolite
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Vanillylmandelic acid (VMA)**
 
-- **A.** Galat: HbA1c glycemic exposure ka blood test hai.
-- **B.** Sahi: VMA catecholamine breakdown product hai aur neuroblastoma workup mein HVA ke saath measure ho sakta hai. Alone diagnosis confirm nahi karta.
-- **C.** Galat: Urinary ketones metabolic state assess karte hain, neuroblastoma specific marker nahi.
-- **D.** Galat: Troponin cardiac injury marker hai, urinary catecholamine metabolite nahi.
+- **A.** Incorrect: HbA1c is a blood test for glycemic exposure.
+- **B.** Correct: VMA is a catecholamine breakdown product that may be measured with HVA in a neuroblastoma investigation. It does not confirm diagnosis by itself.
+- **C.** Incorrect: Urinary ketones assess metabolic status; they are not specific neuroblastoma markers.
+- **D.** Incorrect: Troponin is a marker of cardiac injury, not a urinary catecholamine metabolite.
 
 **Exam clue / memory trick:** Neuroblastoma may produce raised VMA and HVA.
 
@@ -2599,14 +2599,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Conventional small-molecule generic by definition
 - **D.** Radiation fraction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Biosimilar**
 
-- **A.** Sahi: Biosimilar biologic reference product se highly similar hota hai aur relevant quality, safety and efficacy standards demonstrate karta hai.
-- **B.** Galat: Spill kit hazardous exposure response supplies hai.
-- **C.** Galat: Small molecule generic aur biologic biosimilar regulatory concepts same definition nahi hain.
-- **D.** Galat: Radiation fraction prescribed dose ka individual session hai.
+- **A.** Correct: A biosimilar is highly similar to a reference biological product and demonstrates relevant quality, safety and effectiveness standards.
+- **B.** Incorrect: A spill kit contains supplies for responding to hazardous exposure.
+- **C.** Incorrect: A small molecule generic and a biologic biosimilar are different regulatory concepts.
+- **D.** Incorrect: A radiation fraction is one session's portion of a prescribed dose.
 
 **Exam clue / memory trick:** Bio-similar refers to a reference biologic.
 
@@ -2627,14 +2627,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Proof of a normal hydration state
 - **D.** A guaranteed sign of tumor eradication
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Docetaxel-associated fluid retention**
 
-- **A.** Galat: Drug treatment lymph nodes permanently remove nahi karta.
-- **B.** Sahi: Docetaxel fluid retention cause kar sakta hai. Edema and weight trend assess karo and alternative cardiac, renal or venous causes bhi consider honi chahiye.
-- **C.** Galat: Edema hydration and circulation issue indicate kar sakta hai, normal state proof nahi.
-- **D.** Galat: Weight increase cancer eradication proof nahi.
+- **A.** Incorrect: Drug treatment does not permanently remove lymph nodes.
+- **B.** Correct: Docetaxel can cause fluid retention. Assess swelling and weight trends, and consider alternative cardiac, kidney or venous causes.
+- **C.** Incorrect: Swelling may indicate a hydration or circulation problem; it does not prove a normal state.
+- **D.** Incorrect: Weight gain does not prove cancer eradication.
 
 **Exam clue / memory trick:** Docetaxel can cause cumulative fluid retention.
 
@@ -2653,14 +2653,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Notify the transplant team for protocol-directed assessment of reactivation and possible preemptive management
 - **D.** Prescribe an antiviral independently based on a single unverified threshold
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Notify the transplant team for protocol-directed assessment of reactivation and possible preemptive management**
 
-- **A.** Galat: DNA detection rash presence par depend nahi karti.
-- **B.** Galat: Organ symptoms ka wait early action delay kar sakta hai.
-- **C.** Sahi: CMV DNA trend preemptive strategy guide kar sakta hai before organ disease occurs. Threshold depends on assay, risk and institutional protocol.
-- **D.** Galat: Independent prescription or universal threshold use unsafe hai.
+- **A.** Incorrect: DNA detection does not depend on whether a rash is present.
+- **B.** Incorrect: Waiting for organ symptoms may delay early action.
+- **C.** Correct: CMV DNA trends can guide preemptive treatment before organ disease occurs. The threshold depends on the assay, risk and institutional protocol.
+- **D.** Incorrect: Independent prescribing or using a universal threshold is unsafe.
 
 **Exam clue / memory trick:** PCR surveillance may detect reactivation before organ disease.
 
@@ -2679,14 +2679,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Every post-transplant cytopenia indicates permanent relapse
 - **D.** Possible secondary graft failure or other causes of impaired graft function require specialist review of counts, donor chimerism, medication and disease status
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Possible secondary graft failure or other causes of impaired graft function require specialist review of counts, donor chimerism, medication and disease status**
 
-- **A.** Galat: Previous recovery later graft problems exclude nahi karti.
-- **B.** Galat: Primary failure initial recovery absent context se linked hai; stem mein recovery occurred.
-- **C.** Galat: Cytopenias multiple reasons se ho sakti hain, relapse not automatic.
-- **D.** Sahi: Initial recovery ke baad sustained deterioration secondary graft failure or poor graft function differential mein aa sakta hai. Formal definition, chimerism and other explanations assess karna specialist team ka role hai.
+- **A.** Incorrect: Previous recovery does not rule out later graft problems.
+- **B.** Incorrect: Primary failure is related to absence of initial recovery; the stem states that recovery occurred.
+- **C.** Incorrect: Cytopenias can have several causes. Relapse is not automatic.
+- **D.** Correct: Sustained deterioration after initial recovery raises the possibility of secondary graft failure or poor graft function. Specialists assess formal definitions, chimerism and other possible causes.
 
 **Exam clue / memory trick:** Initial recovery and later decline are important timeline distinctions.
 
@@ -2705,14 +2705,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Record pain distribution, medication changes and adverse neurological symptoms and facilitate specialist review rather than independently escalating
 - **D.** Assume hyperalgesia is impossible in a patient with cancer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Record pain distribution, medication changes and adverse neurological symptoms and facilitate specialist review rather than independently escalating**
 
-- **A.** Galat: Independent escalation suspected hyperalgesia or toxicity worsen kar sakti hai.
-- **B.** Galat: Patient ko dismiss karna symptoms ka assessment undermine karta hai.
-- **C.** Sahi: Opioid-induced hyperalgesia increased pain sensitivity mein contribute kar sakti hai, but disease progression and other causes differentiate karna specialist evaluation maangta hai. Timeline and distribution helpful evidence hain.
-- **D.** Galat: Cancer diagnosis hyperalgesia possibility exclude nahi karta.
+- **A.** Incorrect: Independently escalating opioids may worsen suspected hyperalgesia or toxicity.
+- **B.** Incorrect: Dismissing the patient undermines symptom assessment.
+- **C.** Correct: Opioid-induced hyperalgesia may contribute to increased pain sensitivity, but specialist evaluation is needed to distinguish disease progression and other causes. Timing and distribution are helpful evidence.
+- **D.** Incorrect: A cancer diagnosis does not rule out hyperalgesia.
 
 **Exam clue / memory trick:** Worsening diffuse sensitivity after escalation deserves careful reassessment.
 
@@ -2731,14 +2731,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Xenogeneic transplantation
 - **D.** Syngeneic transplantation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Syngeneic transplantation**
 
-- **A.** Galat: Unrelated donor recipient ka identical twin nahi hota.
-- **B.** Galat: Autologous mein patient ke apne cells return hote hain.
-- **C.** Galat: Xenogeneic different species ke donor material se related concept hai.
-- **D.** Sahi: Syngeneic transplant genetically identical twin se stem cells receive karne ko describe karta hai.
+- **A.** Incorrect: An unrelated donor is not the recipient's identical twin.
+- **B.** Incorrect: Autologous means the patient's own cells are returned.
+- **C.** Incorrect: Xenogeneic refers to donor material from another species.
+- **D.** Correct: A syngeneic transplant means receiving stem cells from a genetically identical twin.
 
 **Exam clue / memory trick:** Syngeneic means genetically identical donor.
 
@@ -2757,14 +2757,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Require maximal exertion every day regardless of capacity
 - **D.** Consider individualized gradually progressed activity within clinical recommendations and tolerance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Consider individualized gradually progressed activity within clinical recommendations and tolerance**
 
-- **A.** Galat: Indefinite inactivity deconditioning worsen kar sakti hai.
-- **B.** Galat: Functional limitations discuss karna safe activity plan ka part hai.
-- **C.** Galat: Maximal exertion individual tolerance ignore karta hai.
-- **D.** Sahi: Appropriately tailored physical activity some patients mein fatigue and functional capacity improve karne mein help kar sakti hai. Clinical limitations and safety assess karo.
+- **A.** Incorrect: Indefinite inactivity may worsen deconditioning.
+- **B.** Incorrect: Discussing functional limitations is part of a safe activity plan.
+- **C.** Incorrect: Maximal exertion ignores individual tolerance.
+- **D.** Correct: Appropriately tailored physical activity may improve fatigue and function in some patients. Assess clinical limitations and safety.
 
 **Exam clue / memory trick:** Tailored activity can support fatigue management.
 
@@ -2783,14 +2783,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** An expected harmless indicator of drug absorption
 - **D.** A guaranteed sign of improved lung function
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Interstitial lung disease or pneumonitis**
 
-- **A.** Galat: Delay potentially serious lung toxicity ki care postpone kar sakta hai.
-- **B.** Sahi: Trastuzumab deruxtecan ILD or pneumonitis risk associated hai. New respiratory symptoms urgent oncology assessment need karte hain with other causes considered.
-- **C.** Galat: Cough drug absorption ka harmless proof nahi.
-- **D.** Galat: Breathlessness improved function establish nahi karti.
+- **A.** Incorrect: Delay may postpone treatment of potentially serious lung toxicity.
+- **B.** Correct: Trastuzumab deruxtecan is associated with interstitial lung disease or pneumonitis. New respiratory symptoms require urgent oncology assessment with other causes considered.
+- **C.** Incorrect: Cough is not harmless proof of drug absorption.
+- **D.** Incorrect: Breathlessness does not establish improved function.
 
 **Exam clue / memory trick:** New respiratory symptoms on this conjugate require timely assessment.
 
@@ -2809,14 +2809,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Peak flow meter
 - **D.** Visual acuity chart
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Distress Thermometer**
 
-- **A.** Sahi: Distress Thermometer patient-reported distress score capture kar sakta hai and further supportive assessment guide karta hai.
-- **B.** Galat: Glucose test metabolic status measure karta hai.
-- **C.** Galat: Peak flow respiratory measurement hai.
-- **D.** Galat: Visual acuity chart eyesight assess karta hai.
+- **A.** Correct: The Distress Thermometer can capture a patient-reported distress score and guide further supportive assessment.
+- **B.** Incorrect: Glucose testing measures metabolic status.
+- **C.** Incorrect: Peak flow is a respiratory measurement.
+- **D.** Incorrect: A visual acuity chart assesses eyesight.
 
 **Exam clue / memory trick:** Distress screening guides further assessment, not psychiatric diagnosis alone.
 
@@ -2835,14 +2835,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Recommend unchanged treatment solely because tumor size is stable
 - **D.** Tell the patient quality of life is irrelevant once therapy has started
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Facilitate a shared review of treatment benefits, burdens and the patient's current goals before the next cycle**
 
-- **A.** Galat: Function important evidence hai but decision benefits, alternative options and informed preferences ke saath hona chahiye.
-- **B.** Sahi: Stable tumor size disease control ka ek indicator hai. Significant functional decline agreed goal ko directly affect karta hai. Treatment benefit, burden and updated patient preferences shared clinical review mein integrate karna chahiye.
-- **C.** Galat: Imaging stability alone patient-centered goal achievement prove nahi karti.
-- **D.** Galat: Quality of life noncurative treatment decisions ka important domain hai.
+- **A.** Incorrect: Function is important evidence, but decisions also require consideration of benefits, alternatives and informed preferences.
+- **B.** Correct: Stable tumor size is one indicator of disease control. Significant functional decline directly affects the agreed goal. Integrate treatment benefits and burdens and updated preferences in shared clinical review.
+- **C.** Incorrect: Stable imaging alone does not prove achievement of patient-centered goals.
+- **D.** Incorrect: Quality of life is important in decisions about noncurative treatment.
 
 **Exam clue / memory trick:** Reassess disease control and patient-defined goals together.
 
@@ -2861,14 +2861,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Hemoglobin A1c
 - **D.** Sodium ion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. CD19**
 
-- **A.** Galat: Albumin circulating plasma protein hai.
-- **B.** Sahi: CD19 B-cell-associated surface marker hai and selected B-lineage cancer CAR T products is target ko recognize karte hain.
-- **C.** Galat: HbA1c glycemic exposure indicator hai, B-cell antigen target nahi.
-- **D.** Galat: Sodium ion electrolyte hai, antigen target nahi.
+- **A.** Incorrect: Albumin is a circulating plasma protein.
+- **B.** Correct: CD19 is a B-cell-associated surface marker recognized by selected CAR T-cell products for B-lineage cancers.
+- **C.** Incorrect: HbA1c indicates glycemic exposure, not a B-cell antigen target.
+- **D.** Incorrect: Sodium is an electrolyte ion, not an antigen target.
 
 **Exam clue / memory trick:** CD19 is a common B-cell CAR T target.
 
@@ -2887,14 +2887,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** The report means the patient has no genetic changes
 - **D.** Available evidence is insufficient to establish whether that variant has clinical significance for treatment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Available evidence is insufficient to establish whether that variant has clinical significance for treatment**
 
-- **A.** Galat: Uncertain result ko proven pathogenic classify karna galat hai.
-- **B.** Galat: Actionable therapeutic evidence VUS se automatically establish nahi hoti.
-- **C.** Galat: Variant listed hai, yeh no genetic changes ka statement nahi.
-- **D.** Sahi: VUS ke clinical significance ke liye evidence insufficient hai. Specialist interpretation and updated evidence needed ho sakta hai.
+- **A.** Incorrect: Classifying an uncertain result as proven pathogenic is incorrect.
+- **B.** Incorrect: A variant of uncertain significance does not automatically establish an actionable treatment target.
+- **C.** Incorrect: A variant is listed; this does not mean there are no genetic changes.
+- **D.** Correct: Evidence is insufficient to establish the clinical significance of a VUS. Specialist interpretation and updated evidence may be needed.
 
 **Exam clue / memory trick:** Uncertain significance is not confirmed actionability.
 
@@ -2913,14 +2913,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Routine harsh alcohol-containing mouth rinses to cause mucosal injury
 - **D.** Oral cryotherapy using ice chips at the protocol-specified period when tolerated
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Oral cryotherapy using ice chips at the protocol-specified period when tolerated**
 
-- **A.** Galat: Preventive oral care avoid karna mucositis support opportunity miss karta hai.
-- **B.** Galat: Abrasive products fragile mucosa damage kar sakte hain.
-- **C.** Galat: Harsh irritating rinses mucosal discomfort and injury worsen kar sakte hain.
-- **D.** Sahi: MASCC/ISOO high-dose melphalan autologous transplant setting mein oral cryotherapy oral mucositis prevention ke liye recommend karta hai. Suitability and timing transplant protocol decide karta hai.
+- **A.** Incorrect: Avoiding preventive mouth care misses an opportunity to support mucositis prevention.
+- **B.** Incorrect: Abrasive products can damage fragile mucosa.
+- **C.** Incorrect: Harsh irritating rinses can worsen mucosal discomfort and injury.
+- **D.** Correct: MASCC/ISOO recommends oral cryotherapy to prevent oral mucositis in the high-dose melphalan autologous transplant setting. The transplant protocol determines suitability and timing.
 
 **Exam clue / memory trick:** Cryotherapy evidence is regimen-specific, not for every anticancer medicine.
 
@@ -2939,14 +2939,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Acute syncope
 - **D.** Primary anosmia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Cancer-related fatigue**
 
-- **A.** Sahi: Cancer-related fatigue activity se disproportionate ho sakti hai and functioning interrupt karti hai. Causes and treatment context assess karna important hai.
-- **B.** Galat: Fracture bone break hai.
-- **C.** Galat: Syncope transient loss of consciousness hai.
-- **D.** Galat: Anosmia smell loss hai.
+- **A.** Correct: Cancer-related fatigue may be disproportionate to activity and interfere with functioning. Assess causes and treatment context.
+- **B.** Incorrect: A fracture is a break in a bone.
+- **C.** Incorrect: Syncope is a temporary loss of consciousness.
+- **D.** Incorrect: Anosmia is loss of smell.
 
 **Exam clue / memory trick:** Cancer fatigue is not merely ordinary tiredness.
 
@@ -2965,14 +2965,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Palliative functional deterioration can change support needs even if symptom intensity scores are unchanged
 - **D.** A stable symptom score proves function cannot decline
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Palliative functional deterioration can change support needs even if symptom intensity scores are unchanged**
 
-- **A.** Galat: Stage alone individual care requirements establish nahi karti.
-- **B.** Galat: Functional assessment living patient care planning ke liye useful hai.
-- **C.** Sahi: Functional measures mobility, assistance and intake jaise domains detect karte hain. Symptom intensity unchanged hone par bhi caregiver and care equipment needs increase ho sakti hain.
-- **D.** Galat: Symptom score and function different dimensions hain.
+- **A.** Incorrect: Stage alone does not establish individual care requirements.
+- **B.** Incorrect: Functional assessment is useful in planning care for a living patient.
+- **C.** Correct: Functional measures identify areas such as mobility, assistance and intake. Caregiver and equipment needs may increase even if symptom intensity is unchanged.
+- **D.** Incorrect: Symptom scores and function are separate dimensions.
 
 **Exam clue / memory trick:** Assess function separately from symptom severity.
 
@@ -2991,14 +2991,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Photodynamic therapy
 - **D.** Stem cell mobilization
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Photodynamic therapy**
 
-- **A.** Galat: Proton radiation ionizing particle beam use karti hai, photosensitizer mechanism nahi.
-- **B.** Galat: Cryotherapy freezing use karti hai.
-- **C.** Sahi: Photodynamic therapy mein photosensitizer suitable light ke baad nearby targeted cells damage kar sakta hai.
-- **D.** Galat: Stem cell mobilization harvestable cells bloodstream mein increase karta hai.
+- **A.** Incorrect: Proton radiation uses an ionizing particle beam, not a photosensitizer mechanism.
+- **B.** Incorrect: Cryotherapy uses freezing.
+- **C.** Correct: In photodynamic therapy, a photosensitizer activated by suitable light may damage nearby target cells.
+- **D.** Incorrect: Stem cell mobilization increases harvestable cells in the bloodstream.
 
 **Exam clue / memory trick:** Photo plus sensitizing drug identifies photodynamic therapy.
 
@@ -3017,14 +3017,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Remove the label to avoid confusing the patient
 - **D.** Treat both products as automatically interchangeable because the names share trastuzumab
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Hold administration and independently verify the exact intended product with oncology pharmacy**
 
-- **A.** Sahi: Antibody-drug conjugate ado-trastuzumab emtansine aur unconjugated trastuzumab different products with different dosing and toxicity profiles hain. Clarification before infusion essential hai.
-- **B.** Galat: Volume change independently correct product create nahi kar sakta.
-- **C.** Galat: Label removal traceability and verification compromise karti hai.
-- **D.** Galat: Similar name interchangeability prove nahi karta.
+- **A.** Correct: The antibody-drug conjugate ado-trastuzumab emtansine and unconjugated trastuzumab are different products with different dosing and toxicity profiles. Clarification before infusion is essential.
+- **B.** Incorrect: Changing volume independently cannot produce the correct product.
+- **C.** Incorrect: Removing labels compromises traceability and verification.
+- **D.** Incorrect: A similar name does not prove interchangeability.
 
 **Exam clue / memory trick:** Read the entire biologic drug name, including conjugate.
 
@@ -3043,14 +3043,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** External-beam fractionation
 - **D.** Autologous platelet donation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Donor lymphocyte infusion**
 
-- **A.** Sahi: Donor lymphocyte infusion selected post-allogeneic transplant situations mein original donor immune cells give karne ko describe karta hai. Clinical indication and risks team assess karti hai.
-- **B.** Galat: Plasma exchange circulating plasma constituents remove or replace karta hai.
-- **C.** Galat: Radiation fractionation external radiation schedule division hai.
-- **D.** Galat: Autologous platelet donation patient ki own platelets se related hai, donor lymphocytes nahi.
+- **A.** Correct: Donor lymphocyte infusion means giving immune cells from the original donor in selected situations after allogeneic transplant. The team assesses indications and risks.
+- **B.** Incorrect: Plasma exchange removes or replaces circulating plasma constituents.
+- **C.** Incorrect: Radiation fractionation divides the external radiation schedule.
+- **D.** Incorrect: Autologous platelet donation involves the patient's own platelets, not donor lymphocytes.
 
 **Exam clue / memory trick:** DLI uses lymphocytes from the original transplant donor.
 
@@ -3069,14 +3069,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Oral hormone therapy
 - **D.** Ultrasound screening
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Proton beam therapy**
 
-- **A.** Galat: Retinal photography eye imaging hai, therapeutic radiation nahi.
-- **B.** Sahi: Proton beam therapy charged protons deliver karti hai jinke depth-dose properties treatment planning mein use hote hain.
-- **C.** Galat: Oral hormone therapy systemic endocrine mechanism target karti hai.
-- **D.** Galat: Ultrasound sound waves se diagnostic image banata hai.
+- **A.** Incorrect: Retinal photography is eye imaging, not therapeutic radiation.
+- **B.** Correct: Proton beam therapy delivers charged protons whose depth-dose properties are used in treatment planning.
+- **C.** Incorrect: Oral hormone therapy targets a systemic endocrine mechanism.
+- **D.** Incorrect: Ultrasound uses sound waves to produce a diagnostic image.
 
 **Exam clue / memory trick:** Protons are charged particle beams.
 
@@ -3095,14 +3095,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** Cytomegalovirus (CMV)
 - **D.** Rabies virus as a routine latent human infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Cytomegalovirus (CMV)**
 
-- **A.** Galat: Rhinovirus respiratory infection cause karta hai, routine latent reactivation target nahi.
-- **B.** Galat: Hepatitis A typically acute infection cause karta hai, chronic latent CMV-like pattern nahi.
-- **C.** Sahi: CMV latent infection immune suppression during transplantation mein reactivate ho sakti hai. Testing and prevention specialist protocol-based hoti hain.
-- **D.** Galat: Rabies usual latent transplant surveillance virus nahi.
+- **A.** Incorrect: Rhinovirus causes respiratory infections; it is not a routine target of latent infection reactivation surveillance.
+- **B.** Incorrect: Hepatitis A typically causes acute infection rather than the chronic latent pattern seen with CMV.
+- **C.** Correct: Latent CMV may reactivate during transplant-related immunosuppression. Specialist protocols guide testing and prevention.
+- **D.** Incorrect: Rabies is not a usual latent virus monitored after transplant.
 
 **Exam clue / memory trick:** CMV is a major post-transplant reactivation concern.
 
@@ -3121,14 +3121,14 @@ Independent originals supported by academic and clinical references. Medication 
 - **C.** The hospital equipment repair department
 - **D.** A radiation treatment planner acting outside their role
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. A medical social worker or relevant patient-support navigator**
 
-- **A.** Sahi: Social worker ya patient-support navigator financial resources, transport and social support pathways identify karne mein help kar sakte hain.
-- **B.** Galat: Lab technician diagnostic specimen work karta hai, social resources navigation ka direct role nahi.
-- **C.** Galat: Equipment repair practical medical hardware handle karta hai, patient financial needs nahi.
-- **D.** Galat: Radiation planner technical treatment planning karta hai, stated social problem ka appropriate direct referral nahi.
+- **A.** Correct: A social worker or patient-support navigator can help identify financial resources, transport and social support pathways.
+- **B.** Incorrect: A laboratory technician works with diagnostic specimens, not direct navigation of social resources.
+- **C.** Incorrect: Equipment repair deals with medical hardware, not patients' financial needs.
+- **D.** Incorrect: A radiation planner handles technical treatment planning and is not the appropriate direct referral for this social concern.
 
 **Exam clue / memory trick:** Practical barriers are part of holistic palliative care.
 
