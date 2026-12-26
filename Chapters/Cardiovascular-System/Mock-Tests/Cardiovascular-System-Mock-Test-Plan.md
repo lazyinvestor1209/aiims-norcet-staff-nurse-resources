@@ -2,7 +2,7 @@
 
 ## Published tests
 
-[Mock 1: 120 questions](Cardiovascular-System-Mock-01-120.md) is a published revision compilation of existing original questions. No exact duplicate stem within the test. Older explanations remain preserved. Mock 3 is an exclusive original bank. Mocks 4 to 6 remain pending. Existing shorter mocks remain in MCQs.
+[Mock 1 — Version 2: 120 original-exclusive questions](Cardiovascular-System-Mock-01-120-v2.md). Six mixed blocks, 48 Easy, 48 Medium, 24 Difficult, with all options explained in plain English. The [historical Mock 1](Cardiovascular-System-Mock-01-120.md) remains available with unchanged bytes and saved-attempt history; its 60 scoreable repeated stems and 60 other legacy slots are excluded from current scoring inventory. Mock 2 Version 2 and Mock 3 are also original-exclusive banks. Mocks 4 to 6 remain pending. Existing shorter mocks remain available in MCQs.
 
 Suggested 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom practice, not official NORCET length.
 
