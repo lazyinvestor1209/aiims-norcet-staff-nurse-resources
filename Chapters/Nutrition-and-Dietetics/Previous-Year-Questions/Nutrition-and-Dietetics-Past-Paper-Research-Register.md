@@ -27,7 +27,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 ## DSSSB Nursing Officer, 28 August 2019 Shift 2
 
-[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S2-Source-Based-Practice.md). Official index item 62 direct paper cover (Shift 2) and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s2_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S2-Dec26-Evidence.md).
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S2-Source-Based-Practice.md). Official index item 62 direct paper cover (Shift 2) and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s2_1.pdf#page=1). [Evidence and duplicate screening](../../../Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S2-Dec26-Evidence.md).
 
 
 ## DSSSB Nursing Officer, 30 September 2019 Shift 1
