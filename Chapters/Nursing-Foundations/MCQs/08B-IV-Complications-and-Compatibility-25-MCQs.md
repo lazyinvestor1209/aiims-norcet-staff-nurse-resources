@@ -12,16 +12,16 @@ C. Local tissue leakage remains possible and requires immediate assessment
 D. A silent pump excludes infiltration
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Local tissue leakage remains possible and requires immediate assessment**
 
-- **A (Incorrect):** Alarm threshold badhane se underlying problem hide ho sakti hai. Pehle patient ko assess karna zaroori hai.
-- **B (Incorrect):** Transparent dressing site dekhne mein madad karti hai, lekin tip position prove nahi karti.
-- **C (Correct):** Pump pressure monitor karta hai, catheter tip ki exact location nahi. Tissue mein fluid leak ho sakta hai bina alarm ke, isliye infusion rok kar site assess karo.
-- **D (Incorrect):** Pump silent hone se infiltration exclude nahi hoti.
+- **A (Incorrect):** Increasing the alarm threshold may hide the underlying problem. Assess the patient first.
+- **B (Incorrect):** A transparent dressing helps visualize the site but does not prove tip position.
+- **C (Correct):** The pump monitors pressure, not the precise catheter tip location. Fluid can leak into tissue without an alarm, so stop the infusion and assess the site.
+- **D (Incorrect):** A silent pump does not exclude infiltration.
 
-**Exam clue:** Pump alarm aur local assessment alag cheezein hain.
+**Exam clue:** Pump alarms and local assessment are distinct.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#recognition) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -39,16 +39,16 @@ C. Wait for the infant to verbalize burning
 D. Use the total daily urine output as the sole site assessment
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Compare the affected limb with the opposite limb for swelling, temperature and colour**
 
-- **A (Incorrect):** Bag empty ho sakta hai chahe fluid tissue mein ja raha ho. Bag observation alone insufficient hai.
-- **B (Correct):** Infant pain verbally nahi bata sakta. Dono limbs compare karne se early swelling, colour aur temperature change identify kar sakte hain.
-- **C (Incorrect):** Infant verbal complaint nahi kar sakta, isliye wait karna unsafe hai.
-- **D (Incorrect):** Urine output systemic fluid status ka clue hai, local IV leak ka reliable test nahi.
+- **A (Incorrect):** The bag can empty while fluid enters tissue. Observing the bag alone is insufficient.
+- **B (Correct):** An infant cannot describe pain verbally. Comparing limbs helps identify early swelling, colour and temperature changes.
+- **C (Incorrect):** Waiting for a verbal complaint from an infant is unsafe.
+- **D (Incorrect):** Urine output indicates systemic fluid status, not local IV leakage reliably.
 
-**Exam clue:** Pump alarm aur local assessment alag cheezein hain.
+**Exam clue:** Pump alarms and local assessment are distinct.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#recognition) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -66,16 +66,16 @@ C. Cover the entire swollen area tightly
 D. Restart the infusion through the affected catheter when pain decreases
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Repeat local swelling, pain and distal neurovascular assessments until stable**
 
-- **A (Correct):** Initial normal circulation reassuring hai, lekin swelling baad mein badh sakti hai. Repeat assessment se tissue pressure aur perfusion change jaldi pata chalta hai.
-- **B (Incorrect):** Ek normal assessment future deterioration exclude nahi karti.
-- **C (Incorrect):** Tight covering swelling ke saath circulation compromise kar sakti hai.
-- **D (Incorrect):** Affected catheter ki position uncertain hai. Pain kam hona safe patency prove nahi karta.
+- **A (Correct):** Initially normal circulation is reassuring, but swelling may increase later. Repeated assessment can identify changes in tissue pressure or perfusion early.
+- **B (Incorrect):** One normal assessment does not exclude later deterioration.
+- **C (Incorrect):** A tight covering may compromise circulation as swelling increases.
+- **D (Incorrect):** The affected catheter's position is uncertain. Reduced pain does not prove safe patency.
 
-**Exam clue:** Pump alarm aur local assessment alag cheezein hain.
+**Exam clue:** Pump alarms and local assessment are distinct.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#recognition) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -93,16 +93,16 @@ C. The device must be flushed to prove it remains functional
 D. The device may be needed for aspiration or an agent-specific intervention
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The device may be needed for aspiration or an agent-specific intervention**
 
-- **A (Incorrect):** Injured site se routine infusion resume nahi karte. Catheter sirf initial management ke liye temporarily retain hota hai.
-- **B (Incorrect):** Device removal prescribed dose change nahi karta. Main concern residual leaked drug ka management hai.
-- **C (Incorrect):** Flush se additional drug tissue mein push ho sakti hai. Suspected extravasation mein flush nahi karna hai.
-- **D (Correct):** Extravasation mein initially catheter retain karna residual drug aspirate karne ya agent-specific intervention ke liye useful ho sakta hai. Removal ka timing protocol decide karta hai.
+- **A (Incorrect):** Do not resume routine infusion through the injured site. The catheter is retained temporarily only for initial management.
+- **B (Incorrect):** Device removal does not change the prescribed dose. The key concern is management of the leaked residual drug.
+- **C (Incorrect):** Flushing may push additional drug into tissue. Do not flush suspected extravasation.
+- **D (Correct):** Initially retaining the catheter may allow aspiration of residual drug or an agent-specific intervention. Follow protocol for timing of removal.
 
-**Exam clue:** Suspected damaging drug leakage mein stop, no flush, agent-specific plan.
+**Exam clue:** For suspected damaging drug leakage: stop, do not flush, and follow the agent-specific plan.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#extravasation) · [Clinical reference](https://www.eviq.org.au/clinical-resources/extravasation/4156-extravasation-management-clinical-procedure) · [RCH extravasation guideline](https://www.rch.org.au/clinicalguide/guideline_index/Peripheral_Extravasation_Injuries/)
 
@@ -120,16 +120,16 @@ C. Reject flushing and follow the aspiration and escalation protocol
 D. Flush rapidly to dilute the drug inside the surrounding tissue
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Reject flushing and follow the aspiration and escalation protocol**
 
-- **A (Incorrect):** Swelling badhna injury ka clue hai, treatment goal nahi.
-- **B (Incorrect):** Resistance se injury severity accurately estimate nahi hoti aur flushing harm badha sakti hai.
-- **C (Correct):** Suspected extravasation mein residual medication ko patient tissue mein aur push nahi karna hai. Trained protocol ke according aspiration aur urgent help arrange karo.
-- **D (Incorrect):** Saline flush leaked medicine ko aur tissue mein distribute kar sakta hai. Dilution ke naam par flush safe nahi hai.
+- **A (Incorrect):** Increasing swelling is a sign of injury, not a treatment goal.
+- **B (Incorrect):** Resistance does not reliably show injury severity, and flushing may cause more harm.
+- **C (Correct):** Do not push residual medication further into tissue during suspected extravasation. Arrange aspiration under a trained protocol and obtain urgent assistance.
+- **D (Incorrect):** A saline flush may distribute the leaked medicine farther into tissue. Flushing to dilute it is unsafe.
 
-**Exam clue:** Suspected damaging drug leakage mein stop, no flush, agent-specific plan.
+**Exam clue:** For suspected damaging drug leakage: stop, do not flush, and follow the agent-specific plan.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#extravasation) · [Clinical reference](https://www.eviq.org.au/clinical-resources/extravasation/4156-extravasation-management-clinical-procedure) · [RCH extravasation guideline](https://www.rch.org.au/clinicalguide/guideline_index/Peripheral_Extravasation_Injuries/)
 
@@ -147,16 +147,16 @@ C. Assessing distal capillary refill and sensation
 D. Identifying the exact medication and concentration
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Applying an ice pack without checking the drug-specific protocol**
 
-- **A (Incorrect):** Indicated antidote trained team ke prescribed protocol ke according prepare kiya ja sakta hai.
-- **B (Correct):** Vasoconstrictor blood vessels ko narrow karta hai. Cold se aur vasoconstriction ho sakti hai, isliye ice blindly use nahi karte. Drug-specific protocol follow karo.
-- **C (Incorrect):** Distal refill aur sensation se perfusion aur nerve function ka assessment hota hai.
-- **D (Incorrect):** Drug identity aur concentration management decide karne ke liye important hai.
+- **A (Incorrect):** An indicated antidote can be prepared by the trained team according to prescribed protocol.
+- **B (Correct):** Vasoconstrictors narrow blood vessels. Cold may worsen vasoconstriction, so do not blindly apply ice. Follow the drug-specific protocol.
+- **C (Incorrect):** Distal capillary refill and sensation help assess perfusion and nerve function.
+- **D (Incorrect):** The drug identity and concentration are important for management decisions.
 
-**Exam clue:** Suspected damaging drug leakage mein stop, no flush, agent-specific plan.
+**Exam clue:** For suspected damaging drug leakage: stop, do not flush, and follow the agent-specific plan.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#extravasation) · [Clinical reference](https://www.eviq.org.au/clinical-resources/extravasation/4156-extravasation-management-clinical-procedure) · [RCH extravasation guideline](https://www.rch.org.au/clinicalguide/guideline_index/Peripheral_Extravasation_Injuries/)
 
@@ -174,16 +174,16 @@ C. Warming is always correct for every cytotoxic drug
 D. The same thermal treatment is required whenever swelling is equal
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Thermal management depends on the agent and its tissue effects**
 
-- **A (Correct):** Alag drugs ka tissue mein effect aur spread alag hota hai. Kuch mein cold drug spread limit karta hai, kuch mein warm dispersal support karta hai. Specific protocol follow karo.
-- **B (Incorrect):** All vesicants ke liye cold universal rule nahi hai.
-- **C (Incorrect):** Cytotoxic drug category alone se warm therapy decide nahi hoti.
-- **D (Incorrect):** Swelling severity important hai, lekin drug identity thermal decision ka bhi key factor hai.
+- **A (Correct):** Different drugs have different effects and patterns of spread in tissue. Cold may limit spread for some drugs, whereas warmth may support dispersal for others. Follow the specific protocol.
+- **B (Incorrect):** Cold is not a universal rule for all vesicants.
+- **C (Incorrect):** The cytotoxic drug category alone does not determine warm treatment.
+- **D (Incorrect):** Swelling severity is important, but drug identity is also central to the thermal treatment decision.
 
-**Exam clue:** Suspected damaging drug leakage mein stop, no flush, agent-specific plan.
+**Exam clue:** For suspected damaging drug leakage: stop, do not flush, and follow the agent-specific plan.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#extravasation) · [Clinical reference](https://www.eviq.org.au/clinical-resources/extravasation/4156-extravasation-management-clinical-procedure) · [RCH extravasation guideline](https://www.rch.org.au/clinicalguide/guideline_index/Peripheral_Extravasation_Injuries/)
 
@@ -201,16 +201,16 @@ C. Omit the medication name until tissue damage is visible
 D. Record drug identity, concentration, estimated volume with uncertainty, timing, site findings and actions
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Record drug identity, concentration, estimated volume with uncertainty, timing, site findings and actions**
 
-- **A (Incorrect):** Prescribed dose aur actual leaked amount same hona zaroori nahi. Invented volume misleading hai.
-- **B (Incorrect):** Sirf removal note se tissue risk aur response ka assessment incomplete rahega.
-- **C (Incorrect):** Drug name se early treatment decide hota hai. Visible damage ka wait karna unsafe hai.
-- **D (Correct):** Drug, concentration, approximate amount aur event timing risk assessment mein help karte hain. Jo amount uncertain hai usko estimate ke taur par clearly document karo.
+- **A (Incorrect):** The prescribed dose and actual leaked amount need not be identical. Inventing a volume is misleading.
+- **B (Incorrect):** A removal note alone leaves assessment of tissue risk and response incomplete.
+- **C (Incorrect):** Drug identity informs early treatment. Waiting for visible damage is unsafe.
+- **D (Correct):** Drug, concentration, approximate amount and event timing help assess risk. Clearly document uncertain amounts as estimates.
 
-**Exam clue:** Suspected damaging drug leakage mein stop, no flush, agent-specific plan.
+**Exam clue:** For suspected damaging drug leakage: stop, do not flush, and follow the agent-specific plan.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#extravasation) · [Clinical reference](https://www.eviq.org.au/clinical-resources/extravasation/4156-extravasation-management-clinical-procedure) · [RCH extravasation guideline](https://www.rch.org.au/clinicalguide/guideline_index/Peripheral_Extravasation_Injuries/)
 
@@ -228,16 +228,16 @@ C. Tissue injury can evolve after the infusion has stopped and requires urgent r
 D. Extravasation cannot worsen once the catheter is removed
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Tissue injury can evolve after the infusion has stopped and requires urgent reassessment**
 
-- **A (Incorrect):** Blistering tissue damage ka sign ho sakti hai, harmless event ka proof nahi.
-- **B (Incorrect):** Massage drug spread ya tissue injury badha sakta hai. Specialist review ko replace nahi karna chahiye.
-- **C (Correct):** Leaked medicine tissue mein reh kar delayed injury cause kar sakti hai. New blistering aur pain urgent review ki need batate hain.
-- **D (Incorrect):** Catheter remove hone se already leaked drug tissue se automatically remove nahi hoti.
+- **A (Incorrect):** Blistering may indicate tissue damage, not harmlessness.
+- **B (Incorrect):** Massage may increase drug spread or tissue injury. It does not replace specialist review.
+- **C (Correct):** Leaked medicine may remain in tissue and cause delayed injury. New blistering and pain require urgent review.
+- **D (Incorrect):** Catheter removal does not automatically remove medicine already leaked into tissue.
 
-**Exam clue:** Suspected damaging drug leakage mein stop, no flush, agent-specific plan.
+**Exam clue:** For suspected damaging drug leakage: stop, do not flush, and follow the agent-specific plan.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#extravasation) · [Clinical reference](https://www.eviq.org.au/clinical-resources/extravasation/4156-extravasation-management-clinical-procedure) · [RCH extravasation guideline](https://www.rch.org.au/clinicalguide/guideline_index/Peripheral_Extravasation_Injuries/)
 
@@ -255,16 +255,16 @@ C. Expected harmless edema requiring routine next-day review
 D. Simple dressing allergy confirmed by the pain pattern
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Possible compartment syndrome requiring emergency assessment**
 
-- **A (Incorrect):** Severe pain aur tense swelling perfusion threat ke signs hain, normal circulation ka proof nahi.
-- **B (Correct):** Tense swelling aur passive movement par severe pain compartment pressure badhne ka warning sign ho sakta hai. Isse nerve aur muscle blood supply compromise ho sakti hai. Emergency escalation karo.
-- **C (Incorrect):** Ye routine swelling se zyada serious pattern hai. Next day tak wait unsafe hai.
-- **D (Incorrect):** Dressing allergy usually skin irritation deti hai, ye pain pattern usko confirm nahi karta.
+- **A (Incorrect):** Severe pain and tense swelling suggest threatened perfusion rather than proving normal circulation.
+- **B (Correct):** Tense swelling and severe pain with passive movement may warn of increasing compartment pressure. Nerve and muscle blood supply can be compromised. Activate emergency escalation.
+- **C (Incorrect):** This pattern is more serious than routine swelling. Waiting until the next day is unsafe.
+- **D (Incorrect):** Dressing allergy often causes skin irritation, but this pain pattern does not establish an allergy.
 
-**Exam clue:** Suspected damaging drug leakage mein stop, no flush, agent-specific plan.
+**Exam clue:** For suspected damaging drug leakage: stop, do not flush, and follow the agent-specific plan.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#extravasation) · [Clinical reference](https://www.eviq.org.au/clinical-resources/extravasation/4156-extravasation-management-clinical-procedure) · [RCH extravasation guideline](https://www.rch.org.au/clinicalguide/guideline_index/Peripheral_Extravasation_Injuries/)
 
@@ -282,16 +282,16 @@ C. The number of unused cannulas in the ward
 D. The fact that the patient is due for discharge
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Evidence of impaired distal neurovascular function**
 
-- **A (Correct):** Numbness nerve function aur delayed refill blood flow compromise indicate kar sakte hain. Urgent assessment aur escalation zaroori hai.
-- **B (Incorrect):** Bag colour distal circulation ka assessment nahi hai.
-- **C (Incorrect):** Supply count patient ki perfusion se related nahi hai.
-- **D (Incorrect):** Discharge timing emergency signs ko override nahi kar sakti.
+- **A (Correct):** Numbness and delayed capillary refill can indicate compromised nerve function and blood flow. Urgent assessment and escalation are needed.
+- **B (Incorrect):** Bag colour does not assess distal circulation.
+- **C (Incorrect):** Supply counts do not measure the patient's perfusion.
+- **D (Incorrect):** Discharge timing must not override emergency signs.
 
-**Exam clue:** Suspected damaging drug leakage mein stop, no flush, agent-specific plan.
+**Exam clue:** For suspected damaging drug leakage: stop, do not flush, and follow the agent-specific plan.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#extravasation) · [Clinical reference](https://www.eviq.org.au/clinical-resources/extravasation/4156-extravasation-management-clinical-procedure) · [RCH extravasation guideline](https://www.rch.org.au/clinicalguide/guideline_index/Peripheral_Extravasation_Injuries/)
 
@@ -309,16 +309,16 @@ C. An allergic reaction established by linear tenderness alone
 D. Chemical irritation of the venous endothelium
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Chemical irritation of the venous endothelium**
 
-- **A (Incorrect):** Localized tenderness alone bloodstream infection establish nahi karti.
-- **B (Incorrect):** Fever absent hone se extravasation confirm nahi hoti. Fluid leakage ke signs assess karne hote hain.
-- **C (Incorrect):** Linear tenderness alone allergy prove nahi karti. Allergy ke other clinical clues evaluate karo.
-- **D (Correct):** Endothelium vein ki inner lining hai. Irritant medication us lining ko inflame kar sakti hai. Linear tenderness chemical phlebitis suggest kar sakti hai, lekin complete assessment zaroori hai.
+- **A (Incorrect):** Localized tenderness alone does not establish bloodstream infection.
+- **B (Incorrect):** Absence of fever does not confirm extravasation. Assess signs of fluid leakage.
+- **C (Incorrect):** Linear tenderness alone does not prove allergy. Evaluate other clinical clues.
+- **D (Correct):** The endothelium is the inner lining of the vein. Irritant medication can inflame it. Linear tenderness may suggest chemical phlebitis, but complete assessment is needed.
 
-**Exam clue:** Vein inflammation aur proven infection ya thrombosis ko alag samjho.
+**Exam clue:** Distinguish vein inflammation from proven infection or thrombosis.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#phlebitis) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -336,16 +336,16 @@ C. Review approved concentration, diluent, administration rate and device suitab
 D. Independently dilute the medication with any available fluid
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Review approved concentration, diluent, administration rate and device suitability with pharmacy and the team**
 
-- **A (Incorrect):** Rate badhane se irritation ya systemic toxicity badh sakti hai. Drug instructions follow karna zaroori hai.
-- **B (Incorrect):** Repeated symptoms indicate karte hain ki therapy plan reassess karna useful hai.
-- **C (Correct):** Chemical irritation concentration, drug properties aur administration rate se related ho sakti hai. Pharmacy aur team approved regimen aur access suitability review kar sakte hain.
-- **D (Incorrect):** Har fluid compatible nahi hota. Unauthorized dilution drug stability aur prescribed dose affect kar sakti hai.
+- **A (Incorrect):** Increasing the rate may worsen irritation or systemic toxicity. Follow drug instructions.
+- **B (Incorrect):** Repeated symptoms suggest that the therapy plan should be reviewed.
+- **C (Correct):** Chemical irritation may relate to concentration, drug properties and administration rate. Pharmacy and the team can review the approved regimen and suitability of access.
+- **D (Incorrect):** Not every fluid is compatible. Unauthorized dilution may affect drug stability and the prescribed dose.
 
-**Exam clue:** Vein inflammation aur proven infection ya thrombosis ko alag samjho.
+**Exam clue:** Distinguish vein inflammation from proven infection or thrombosis.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#phlebitis) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -363,16 +363,16 @@ C. A palpable cord always proves deep vein thrombosis
 D. Phlebitis is impossible without a positive blood culture
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. The finding supports phlebitis but does not independently establish an imaging-confirmed thrombus**
 
-- **A (Incorrect):** Tender cord normal patent site ka expected finding nahi hai. Site use aur management reassess karo.
-- **B (Correct):** Palpable tender cord inflamed vein ka clue hai. Thrombus ka extent aur diagnosis clinical assessment aur indicated testing se decide hota hai.
-- **C (Incorrect):** Superficial vein inflammation aur deep vein thrombosis alag entities hain. Cord alone deep thrombosis prove nahi karta.
-- **D (Incorrect):** Phlebitis mechanical ya chemical bhi ho sakti hai. Blood culture positive hona zaroori nahi.
+- **A (Incorrect):** A tender cord is not an expected finding at a normal patent site. Reassess site use and management.
+- **B (Correct):** A palpable tender cord suggests vein inflammation. Clinical assessment and indicated testing determine thrombus extent and diagnosis.
+- **C (Incorrect):** Superficial vein inflammation and deep vein thrombosis are distinct conditions. A cord alone does not prove deep thrombosis.
+- **D (Incorrect):** Phlebitis can be mechanical or chemical. A positive blood culture is not required.
 
-**Exam clue:** Vein inflammation aur proven infection ya thrombosis ko alag samjho.
+**Exam clue:** Distinguish vein inflammation from proven infection or thrombosis.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#phlebitis) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -390,16 +390,16 @@ C. Delay escalation until a scheduled dressing change
 D. Use a routine warm pack as the sole treatment
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Activate urgent systemic infection and deterioration assessment while stopping use of the suspect access**
 
-- **A (Correct):** Purulence ke saath rigors aur hypotension serious infection ya sepsis concern raise karte hain. Immediate patient assessment, urgent help aur suspect access management zaroori hai.
-- **B (Incorrect):** Systemic signs local irritation se explain karna unsafe hai.
-- **C (Incorrect):** Hypotension ke saath delay patient ko harm kar sakta hai.
-- **D (Incorrect):** Warm pack systemic deterioration ka treatment nahi hai.
+- **A (Correct):** Purulence with rigors and hypotension raises concern for serious infection or sepsis. Immediate assessment, urgent help and management of the suspect access are needed.
+- **B (Incorrect):** It is unsafe to explain systemic signs as local irritation alone.
+- **C (Incorrect):** Delay with hypotension may harm the patient.
+- **D (Incorrect):** A warm pack is not a treatment for systemic deterioration.
 
-**Exam clue:** Vein inflammation aur proven infection ya thrombosis ko alag samjho.
+**Exam clue:** Distinguish vein inflammation from proven infection or thrombosis.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#phlebitis) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -417,16 +417,16 @@ C. Assume the catheter contains a clot and administer an unprescribed thrombolyt
 D. Resolve the external mechanical problem safely and reassess device function before resuming
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Resolve the external mechanical problem safely and reassess device function before resuming**
 
-- **A (Incorrect):** Pressure limit badhana obstruction ko resolve nahi karta aur safety alarm bypass ho sakta hai.
-- **B (Incorrect):** Forceful flush device ya tissue injury ka risk badha sakta hai.
-- **C (Incorrect):** Visible kink mechanical explanation hai. Thrombolytic bina diagnosis aur prescription unsafe hai.
-- **D (Correct):** External kink flow ko block kar sakta hai. Tubing positioning correct karke site aur function reassess karo. Patency doubtful rahe toh device use mat karo.
+- **A (Incorrect):** Raising the pressure limit does not resolve obstruction and may bypass a safety alarm.
+- **B (Incorrect):** Forceful flushing may injure tissue or damage the device.
+- **C (Incorrect):** A visible kink provides a mechanical explanation. A thrombolytic without diagnosis and prescription is unsafe.
+- **D (Correct):** An external kink can block flow. Correct the tubing position and reassess site and function. Do not use the device if patency remains doubtful.
 
-**Exam clue:** Resistance ka cause assess karo, force mat karo.
+**Exam clue:** Assess the cause of resistance; do not use force.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#occlusion) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -444,16 +444,16 @@ C. Position-dependent dysfunction warrants assessment rather than proof of relia
 D. Intermittent resistance proves the device is always safe
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Position-dependent dysfunction warrants assessment rather than proof of reliable patency**
 
-- **A (Incorrect):** Forced painful position patient aur tissue ko injure kar sakti hai.
-- **B (Incorrect):** Resistance ke against pressure badhana safe troubleshooting nahi hai.
-- **C (Correct):** Position ke saath resistance badalna mechanical issue suggest karta hai. Device site aur function assess karo aur safe access plan decide karo.
-- **D (Incorrect):** Kabhi easy flush hona har position mein safe function prove nahi karta.
+- **A (Incorrect):** Forcing the patient into a painful position may injure tissue.
+- **B (Incorrect):** Increasing pressure against resistance is not safe troubleshooting.
+- **C (Correct):** Position-dependent resistance suggests a mechanical problem. Assess the device site and function and choose a safe access plan.
+- **D (Incorrect):** Occasional easy flushing does not prove safe function in every position.
 
-**Exam clue:** Resistance ka cause assess karo, force mat karo.
+**Exam clue:** Assess the cause of resistance; do not use force.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#occlusion) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -471,16 +471,16 @@ C. Insert a wire through the cannula at the bedside to clear the obstruction
 D. Inject a large volume under increasing pressure
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Stop using the nonfunctional device and arrange appropriate replacement if access is still required**
 
-- **A (Incorrect):** Nonfunctional access time-critical treatment deliver nahi kar sakta. Alternative plan zaroori hai.
-- **B (Correct):** Agar mechanical assessment ke baad patency restore nahi hoti toh peripheral device use nahi karna chahiye. Therapy need ke according safe replacement arrange karo.
-- **C (Incorrect):** Blind wire insertion device aur vein injury cause kar sakta hai.
-- **D (Incorrect):** High pressure obstruction ya leaked fluid ko worsen kar sakta hai.
+- **A (Incorrect):** Nonfunctional access cannot deliver time-critical treatment. Arrange an alternative.
+- **B (Correct):** If patency cannot be restored after mechanical assessment, do not use the peripheral device. Arrange safe replacement according to therapy needs.
+- **C (Incorrect):** Blind wire insertion may damage the device or vein.
+- **D (Incorrect):** High pressure may worsen obstruction or fluid leakage.
 
-**Exam clue:** Resistance ka cause assess karo, force mat karo.
+**Exam clue:** Assess the cause of resistance; do not use force.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#occlusion) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -498,16 +498,16 @@ C. Checking whether ongoing therapy requires replacement access
 D. Documenting the event and device condition
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Advancing the exposed catheter segment back into the vein**
 
-- **A (Correct):** Exposed catheter portion sterile nahi maana ja sakta. Usko blindly vein mein wapas advance karne se contamination aur injury ka risk hai.
-- **B (Incorrect):** Bleeding aur swelling assessment dislodgement ke baad appropriate hai.
-- **C (Incorrect):** Ongoing treatment ke liye new access ki need decide karna necessary hai.
-- **D (Incorrect):** Documentation future assessment aur event review support karti hai.
+- **A (Correct):** An exposed catheter portion cannot be assumed sterile. Advancing it blindly into the vein creates contamination and injury risk.
+- **B (Incorrect):** Assessing bleeding and swelling after dislodgement is appropriate.
+- **C (Incorrect):** Determine whether new access is needed for ongoing therapy.
+- **D (Incorrect):** Documentation supports future assessment and incident review.
 
-**Exam clue:** Exposed catheter ko blindly advance mat karo.
+**Exam clue:** Do not blindly advance an exposed catheter.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#dislodgement) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -525,16 +525,16 @@ C. Apply prolonged tight circumferential compression to the entire limb
 D. Apply suitable clean sterile gauze pressure until bleeding stops and reassess
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Apply suitable clean sterile gauze pressure until bleeding stops and reassess**
 
-- **A (Incorrect):** Removed catheter contaminated ho sakta hai. Same device reinsert nahi karte.
-- **B (Incorrect):** Dressing ke neeche active bleeding continue ho sakti hai. Hemostasis verify karo.
-- **C (Incorrect):** Whole limb tight compression circulation restrict kar sakti hai. Local pressure sufficient ho sakta hai.
-- **D (Correct):** Puncture site par appropriate direct pressure se bleeding control hoti hai. Hemostasis aur distal circulation assess karo.
+- **A (Incorrect):** A removed catheter may be contaminated. Do not reinsert it.
+- **B (Incorrect):** Active bleeding may continue beneath a dressing. Verify haemostasis.
+- **C (Incorrect):** Tight compression of the whole limb may restrict circulation. Local pressure may be sufficient.
+- **D (Correct):** Appropriate direct pressure at the puncture site helps control bleeding. Assess haemostasis and distal circulation.
 
-**Exam clue:** Exposed catheter ko blindly advance mat karo.
+**Exam clue:** Do not blindly advance an exposed catheter.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#dislodgement) · [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Peripheral_Intravenous_IV_Device_Management/)
 
@@ -552,16 +552,16 @@ C. Stop affected administration and prevent the precipitate from entering the pa
 D. Flush the visible particles into the patient with saline
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Stop affected administration and prevent the precipitate from entering the patient, then seek pharmacy guidance**
 
-- **A (Incorrect):** Shake karne se compatibility ya potency restore hone ka proof nahi milta.
-- **B (Incorrect):** Flow badhane se particles patient tak jaldi pahunch sakte hain.
-- **C (Correct):** Precipitate solid particles banne ka sign hai. Affected infusion stop karo, patient assess karo aur contaminated tubing ya solution ke safe management ke liye pharmacy aur team se guidance lo.
-- **D (Incorrect):** Visible particles bloodstream mein push karna harmful ho sakta hai.
+- **A (Incorrect):** Shaking does not prove that compatibility or potency has been restored.
+- **B (Incorrect):** Increasing flow may deliver particles to the patient faster.
+- **C (Correct):** Precipitate indicates solid particles. Stop the affected infusion, assess the patient, and seek pharmacy and team guidance for safe management of the contaminated tubing or solution.
+- **D (Incorrect):** Pushing visible particles into the bloodstream may cause harm.
 
-**Exam clue:** Exact drug, concentration, diluent aur mixing condition verify karo.
+**Exam clue:** Verify the exact drug, concentration, diluent and mixing conditions.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#compatibility) · [Clinical reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK594489/)
 
@@ -579,16 +579,16 @@ C. Compatibility is a permanent property independent of concentration
 D. The drugs are compatible because their generic names are unchanged
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. The published result cannot automatically be applied to the changed conditions**
 
-- **A (Incorrect):** Different diluent compatibility improve bhi kar sakta hai ya worsen bhi. Verify karna zaroori hai.
-- **B (Correct):** Compatibility concentration, diluent, mixing condition aur contact time par depend kar sakti hai. Exact conditions ke liye approved reference ya pharmacy confirmation chahiye.
-- **C (Incorrect):** Concentration change chemical interaction ko affect kar sakta hai.
-- **D (Incorrect):** Same generic drug names different concentrations aur fluids ko automatically safe nahi banate.
+- **A (Incorrect):** Changing diluent may improve or worsen compatibility. Verification is essential.
+- **B (Correct):** Compatibility may depend on concentration, diluent, mixing conditions and contact time. Verify the exact conditions in an approved reference or with pharmacy.
+- **C (Incorrect):** Changes in concentration can affect chemical interactions.
+- **D (Incorrect):** The same generic medicine names do not automatically make different concentrations and fluids safe.
 
-**Exam clue:** Exact drug, concentration, diluent aur mixing condition verify karo.
+**Exam clue:** Verify the exact drug, concentration, diluent and mixing conditions.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#compatibility) · [Clinical reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK594489/)
 
@@ -606,16 +606,16 @@ C. Both drugs must remain stable because the bag is transparent
 D. The nurse can extend the contact time if no precipitate is visible
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Y-site compatibility does not establish prolonged admixture stability**
 
-- **A (Correct):** Y-site mein short contact hota hai. Ek bag mein prolonged mixing alag condition hai. Stability aur compatibility specific admixture data se verify karo.
-- **B (Incorrect):** Short contact data long duration ke liye automatically valid nahi hota.
-- **C (Incorrect):** Transparent bag chemical degradation detect nahi kar sakta.
-- **D (Incorrect):** Visible precipitate absent hone se potency aur stability prove nahi hoti.
+- **A (Correct):** Y-site contact is brief. Prolonged mixing in one bag is a different condition. Verify stability and compatibility using specific admixture data.
+- **B (Incorrect):** Short-contact data are not automatically valid over longer durations.
+- **C (Incorrect):** A transparent bag cannot reveal chemical degradation.
+- **D (Incorrect):** Absence of visible precipitation does not prove potency or stability.
 
-**Exam clue:** Exact drug, concentration, diluent aur mixing condition verify karo.
+**Exam clue:** Verify the exact drug, concentration, diluent and mixing conditions.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#compatibility) · [Clinical reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK594489/)
 
@@ -633,16 +633,16 @@ C. Flush the continuous medicine rapidly into the patient to free the lumen
 D. Coordinate a separate suitable access or an authorized alternative with the prescriber and pharmacist
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Coordinate a separate suitable access or an authorized alternative with the prescriber and pharmacist**
 
-- **A (Incorrect):** Independent interruption prescribed therapy ko disrupt kar sakti hai.
-- **B (Incorrect):** Individual drug orders simultaneous Y-site compatibility establish nahi karte.
-- **C (Incorrect):** Rapid flush residual drug ko bolus mein deliver kar sakta hai. Ye unsafe hai.
-- **D (Correct):** Continuous therapy interruption patient ki condition affect kar sakta hai. Separate compatible access ya authorized alternate plan arrange karo.
+- **A (Incorrect):** Independent interruption may disrupt prescribed treatment.
+- **B (Incorrect):** Individual medication orders do not establish simultaneous Y-site compatibility.
+- **C (Incorrect):** A rapid flush may deliver residual drug as a bolus. This is unsafe.
+- **D (Correct):** Interrupting continuous therapy may affect the patient's condition. Arrange separate compatible access or an authorized alternative.
 
-**Exam clue:** Exact drug, concentration, diluent aur mixing condition verify karo.
+**Exam clue:** Verify the exact drug, concentration, diluent and mixing conditions.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#compatibility) · [Clinical reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK594489/)
 
@@ -660,16 +660,16 @@ C. Follow drug-specific administration and device instructions so residual medic
 D. Use the fastest possible flush for every medication
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Follow drug-specific administration and device instructions so residual medication is not delivered as an unintended rapid bolus**
 
-- **A (Incorrect):** Syringe empty hone par bhi extension tubing mein drug remain kar sakti hai.
-- **B (Incorrect):** Unverified diluent chemical incompatibility cause kar sakta hai.
-- **C (Correct):** Tubing ke internal space mein kuch medicine reh sakti hai. Subsequent flush usko patient tak le jaata hai. Authorized compatible solution, volume aur rate follow karo taaki unintended bolus na ho.
-- **D (Incorrect):** Fast flush residual drug ko unsafe speed se deliver kar sakta hai.
+- **A (Incorrect):** Medicine may remain in extension tubing even when the syringe is empty.
+- **B (Incorrect):** An unverified diluent may cause chemical incompatibility.
+- **C (Correct):** Some medicine may remain in the internal tubing space. A subsequent flush delivers it to the patient. Follow the authorized compatible solution, volume and rate to avoid an unintended bolus.
+- **D (Incorrect):** A fast flush may deliver residual drug at an unsafe rate.
 
-**Exam clue:** Exact drug, concentration, diluent aur mixing condition verify karo.
+**Exam clue:** Verify the exact drug, concentration, diluent and mixing conditions.
 
 [Related concept](../Concepts/08B-IV-Complications-and-Compatibility.md#compatibility) · [Clinical reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK594489/)
 
