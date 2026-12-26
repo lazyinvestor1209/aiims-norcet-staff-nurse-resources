@@ -2,7 +2,7 @@
 
 Version 2, original-exclusive NORCET and staff nurse practice, unattempted and not official previous-year questions. Replaces the active revision compilation with distinct, scoreable questions, preserving the historical file and all learner attempt records. 48 Easy, 48 Medium, 24 Difficult. Six mixed blocks of 20. Suggested timing 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Read answers after attempting. Clinical practice follows current local protocols and the treating team.
 
-[Chapter](../README.md) · [Mock index](Cardiovascular-System-Mock-Test-Plan.md) · [Historical version](Cardiovascular-System-Mock-02-120.md) · [Question-level evidence](../../../Drafts/Cardiovascular-System/Mock02-V2-20261225/Evidence-and-Selection-Register.md)
+[Chapter](../README.md) · [Mock index](Cardiovascular-System-Mock-Test-Plan.md) · [Historical version](Cardiovascular-System-Mock-02-120.md) · [Question-level evidence](../../../Evidence/Cardiovascular-System/Mock02-V2-20261225/Evidence-and-Selection-Register.md)
 
 ## Block 1
 

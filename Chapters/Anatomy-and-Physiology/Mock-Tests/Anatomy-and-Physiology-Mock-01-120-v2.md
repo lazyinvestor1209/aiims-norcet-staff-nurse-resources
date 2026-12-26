@@ -2,7 +2,7 @@
 
 Version 2, original-exclusive NORCET and India-wide staff nurse practice, unattempted and not official previous-year questions. Replaces the active topic-bank revision compilation with distinct scoreable questions while preserving the archived historical file and learner attempt records. 48 Easy, 48 Medium, 24 Difficult. Six mixed blocks of 20. Suggested timing 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Attempt before opening answers. Clinical practice follows current local protocols and the treating team.
 
-[Chapter](../README.md) · [Mock index](Anatomy-and-Physiology-Mock-Test-Plan.md) · [Historical version](Anatomy-and-Physiology-Mock-01-120.md) · [Question-level evidence](../../../Drafts/Anatomy-and-Physiology/Mock01-V2-20261225/Evidence-and-Selection-Register.md)
+[Chapter](../README.md) · [Mock index](Anatomy-and-Physiology-Mock-Test-Plan.md) · [Historical version](Anatomy-and-Physiology-Mock-01-120.md) · [Question-level evidence](../../../Evidence/Anatomy-and-Physiology/Mock01-V2-20261225/Evidence-and-Selection-Register.md)
 
 ## Block 1
 
