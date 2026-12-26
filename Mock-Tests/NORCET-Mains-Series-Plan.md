@@ -26,6 +26,7 @@ Only independently authored, clinically sourced, fully reviewed and duplicate-sc
 |---|---:|---|
 | [NORCET-Mains-Test-Series-001-160.md](NORCET-Mains-Test-Series-001-160.md) | 160 | Published |
 | [NORCET-Mains-Test-Series-002-160.md](NORCET-Mains-Test-Series-002-160.md) | 160 | Published |
-| [NORCET-Mains-Test-Series-003-160.md](NORCET-Mains-Test-Series-003-160.md) | 160 | Complete; exact review digest pinned, production verification pending |
-| NORCET-Mains-Test-Series-004–050 | 160 each | Planned, unassigned |
+| [NORCET-Mains-Test-Series-003-160.md](NORCET-Mains-Test-Series-003-160.md) | 160 | Published |
+| [NORCET-Mains-Test-Series-004-160.md](NORCET-Mains-Test-Series-004-160.md) | 160 | Complete; exact review digest pinned, production verification pending |
+| NORCET-Mains-Test-Series-005–050 | 160 each | Planned, unassigned |
 | NORCET-Mains-Test-Series-051–100 | 160 each | Stretch goal, unassigned |
