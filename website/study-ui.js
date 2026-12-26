@@ -131,6 +131,8 @@ function compactIndex(content,p,catalog){
   }
  }
  const isChapterHub=overview&&destinations.childElementCount>0;
+ const extraDestinations=node('nav',undefined,'chapter-topic-shortcuts index-link-list');extraDestinations.setAttribute('aria-label','Other chapter sections');
+ if(isChapterHub){const id=p.split('/')[1];for(const [label,folder] of availableSections(catalog,id)){if(folder==='README.md'||primaryStudyFolders.includes(folder))continue;const a=node('a',label);a.href=route('Chapters/'+id+'/'+folder);a.dataset.studySection=folder.split('/')[0];extraDestinations.append(a)}}
  const panel=node('section',undefined,'compact-index');
  if(scope){panel.dataset.scope=scope;const guide=node('p','Showing '+indexKindLabel(scope).toLowerCase()+' resources only. Use the chapter tabs for other study sections. Original notes and cross-references are preserved below.','muted');panel.append(guide)}
  const filter=node('input');filter.type='search';filter.placeholder='Find a topic or study resource…';filter.setAttribute('aria-label','Find a topic in this index');panel.append(filter);mountInlineSearch(filter);const groupList=node('div',undefined,'index-resource-groups');panel.append(groupList);
@@ -138,7 +140,10 @@ function compactIndex(content,p,catalog){
  filter.oninput=draw;draw();
  const original=node('details',undefined,'original-index');original.id='original-index';original.append(node('summary',scope?'Original study notes and cross-references':'Full original index and study notes'));const nodes=[...content.childNodes];for(const n of nodes)if(n!==title||isChapterHub)original.append(n);
  if(isChapterHub){
-  const topics=node('details',undefined,'chapter-topic-disclosure');topics.append(node('summary','Browse individual topics and resources'),panel);content.append(destinations,topics,original);
+  const topics=node('details',undefined,'chapter-topic-disclosure');topics.append(node('summary','Browse individual topics and resources'));if(extraDestinations.childElementCount)topics.append(extraDestinations);topics.append(panel);content.append(destinations,topics,original);
+  // The direct study cards are the chapter overview navigation. Retain the
+  // full tab rail only in folders and individual readers, where it aids movement.
+  $('reader-sections-panel').hidden=true;
  }else content.append(panel,original);
 }
 function openAnchor(hash){

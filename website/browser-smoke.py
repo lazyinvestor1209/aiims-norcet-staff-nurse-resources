@@ -25,6 +25,7 @@ def ready(page):
         expect(page.locator(".bank-support-table a").first).to_be_attached()
     elif page.locator(".chapter-destination-list").count():
         expect(page.locator(".chapter-destination-list")).to_be_visible(timeout=10000)
+        expect(page.locator("#reader-sections-panel")).to_be_hidden()
         expect(page.locator("#content h1:visible")).to_have_count(0)
     elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
@@ -43,6 +44,11 @@ def verify_chapter_folders(page):
     topics=page.locator(".chapter-topic-disclosure")
     expect(topics).not_to_have_attribute("open","")
     topics.locator(":scope > summary").click()
+    for folder in ("External-Practice-MCQs","Revision"):
+        extra=topics.locator(f".chapter-topic-shortcuts [data-study-section='{folder}']")
+        if extra.count():
+            expect(extra).to_be_visible()
+            assert extra.evaluate("(a,f)=>new URL(a.href).searchParams.get('doc').endsWith('/'+f+'/')",folder)
     expect(page.locator(".index-resource-group").first).to_be_visible()
     expect(page.locator(".index-resource-group[open]")).to_have_count(0)
     expect(page.locator("#original-index")).not_to_have_attribute("open","")
