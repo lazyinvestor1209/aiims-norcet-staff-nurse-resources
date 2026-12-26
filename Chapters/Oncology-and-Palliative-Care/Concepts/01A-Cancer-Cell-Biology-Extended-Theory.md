@@ -1,14 +1,14 @@
 # Cancer Cell Biology — extended theory and clinical application
 
-**Study-ready candidate.** Pehle [20 original questions](../MCQs/01A-Cancer-Cell-Biology-20-MCQs.md) aur [basic theory](01A-Cancer-Cell-Biology.md) padho. Phir [10 supplemental questions](../MCQs/01A-Cancer-Cell-Biology-Supplement-10-MCQs.md) practice karo. Yeh original practice hai, official previous-year questions nahi.
+**Study-ready candidate.** First read the [20 original questions](../MCQs/01A-Cancer-Cell-Biology-20-MCQs.md) and [basic theory](01A-Cancer-Cell-Biology.md). Then practice the [10 supplemental questions](../MCQs/01A-Cancer-Cell-Biology-Supplement-10-MCQs.md). These are original practice questions, not official previous-year questions.
 
 ## Metaplasia
 
 **🟠 HIGH YIELD**
 
-Jab tissue ko baar-baar irritation milti hai, toh kabhi-kabhi ek mature cell type ki jagah doosra mature cell type develop hota hai. Is change ko metaplasia kehte hain. Misaal ke liye chronic tobacco smoke exposure mein bronchial lining ki ciliated columnar cells ki jagah squamous-type lining develop ho sakti hai. Cilia normally mucus aur trapped particles ko airway se bahar le jaane mein help karti hain. Lining change hone se yeh protective function affect ho sakta hai.
+When tissue is irritated repeatedly, one mature cell type may sometimes be replaced by another. This is called metaplasia. For example, chronic tobacco smoke exposure may cause the ciliated columnar cells of the bronchial lining to be replaced by a squamous-type lining. Cilia normally help clear mucus and trapped particles from the airway. This protective function may be affected when the lining changes.
 
-Metaplasia ko hyperplasia, dysplasia aur carcinoma in situ se alag samjho. Hyperplasia mein cell number badhta hai. Dysplasia mein cells ki appearance aur organisation abnormal ho sakti hai. Carcinoma in situ mein neoplastic epithelial cells boundary ke andar confined hoti hain. Metaplasia alone invasive cancer ka proof nahi hai aur iska progression inevitable nahi hai. Nurse tobacco cessation support aur prescribed follow-up ki importance samjhayegi.
+Distinguish metaplasia from hyperplasia, dysplasia and carcinoma in situ. Hyperplasia means an increase in the number of cells. In dysplasia, cell appearance and organization may be abnormal. In carcinoma in situ, abnormal tumor-forming epithelial cells remain within their boundary. Metaplasia alone does not prove invasive cancer, and progression is not inevitable. The nurse explains tobacco cessation support and the importance of prescribed follow-up.
 
 [Clinical reference: SEER Cancer Terms](https://training.seer.cancer.gov/disease/cancer/terms.html) · [Supplement Q1](../MCQs/01A-Cancer-Cell-Biology-Supplement-10-MCQs.md)
 
@@ -16,15 +16,15 @@ Metaplasia ko hyperplasia, dysplasia aur carcinoma in situ se alag samjho. Hyper
 
 **🔴 MOST IMPORTANT**
 
-Ek cell ko divide hone se pehle apni genetic information copy karni padti hai. Cell cycle woh process hai jisme cell growth, DNA copying aur division ke stages se guzarti hai. Har cell har waqt divide nahi karti hai.
+Before dividing, a cell needs to copy its genetic information. The cell cycle is the process of growth, DNA copying and division. Not every cell divides all the time.
 
-| Phase | Easy Roman Hinglish explanation |
+| Phase | Plain English explanation |
 |---|---|
-| G1 | Cell grow karti hai aur DNA copying ke liye zaruri molecules prepare karti hai. |
-| S | Cell apna DNA duplicate karti hai, taaki daughter cells ko genetic material mil sake. |
-| G2 | DNA copying ke baad cell division ki preparation karti hai. |
-| M | Duplicated chromosomes separate hote hain aur cell division complete ho sakti hai. |
-| G0 | Cell active division cycle ke bahar hoti hai. Kuch cells dobara cycle mein enter kar sakti hain, jabki doosri cells long-term nondividing reh sakti hain. |
+| G1 | The cell grows and prepares molecules needed to copy DNA. |
+| S | The cell copies its DNA so the daughter cells can receive genetic material. |
+| G2 | After copying DNA, the cell prepares for division. |
+| M | The copied chromosomes separate and cell division may be completed. |
+| G0 | The cell is outside the active division cycle. Some cells can re-enter the cycle, while others can remain nondividing for a long time. |
 
 ```mermaid
 flowchart LR
@@ -36,9 +36,9 @@ flowchart LR
     G0 -. possible re-entry .-> G1
 ```
 
-Mitosis mein prophase ke dauran chromosomes condense hote hain. Metaphase mein woh middle plane par align karte hain. Anaphase mein sister chromatids opposite poles ki taraf separate hoti hain. Telophase mein naye nuclei form hone lagte hain. Cytokinesis mein cytoplasm divide hota hai.
+During prophase of mitosis, chromosomes condense. In metaphase they line up at the middle of the cell. In anaphase sister chromatids separate toward opposite poles. In telophase new nuclei begin to form. During cytokinesis the cytoplasm divides.
 
-Ab clinical link samjho. Kai cytotoxic chemotherapy medicines dividing cells ko damage karti hain. Healthy mouth lining bhi rapidly renew hoti hai. Jab renewal disturb hoti hai, toh mouth sores aur painful swallowing ho sakti hai. Har sore ko metastasis nahi maanenge. Nurse oral cavity, pain, hydration, nutritional intake aur infection signs assess karegi, prescribed oral care follow karegi aur significant symptoms escalate karegi. Drug-specific mechanisms aur dose management chemotherapy section mein separately cover honge.
+Many cytotoxic chemotherapy medicines damage dividing cells. The healthy lining of the mouth also renews rapidly. When this renewal is disrupted, mouth sores and painful swallowing may develop. Not every sore indicates metastasis. The nurse assesses the mouth, pain, hydration, nutritional intake and signs of infection, follows prescribed mouth care and escalates significant symptoms. Drug-specific mechanisms and dose management are covered separately in the chemotherapy section.
 
 [SEER Cell Cycle](https://training.seer.cancer.gov/disease/cancer/biology/cycle.html) · [NCI Chemotherapy](https://www.cancer.gov/about-cancer/treatment/types/chemotherapy) · [NCI oral complications](https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq) · [Supplement Q2–5](../MCQs/01A-Cancer-Cell-Biology-Supplement-10-MCQs.md)
 
@@ -46,11 +46,11 @@ Ab clinical link samjho. Kai cytotoxic chemotherapy medicines dividing cells ko 
 
 **🟠 HIGH YIELD**
 
-DNA ki sequence change hona mutation ka ek type hai. Epigenetic change mein gene ki activity change ho sakti hai bina DNA letters badle. Socho ek hi instruction book hai, lekin kuch pages tightly band ho gaye hain aur kuch pages easily readable hain. Cell mein DNA packaging aur chemical marks gene expression ko influence kar sakte hain. Yeh analogy sirf concept samjhane ke liye hai.
+A change in the DNA sequence is a type of mutation. Epigenetic changes may alter gene activity without changing the DNA letters. Imagine the same instruction book, but some pages are tightly closed while others are easier to read. In a cell, DNA packaging and chemical marks can influence gene activity. This analogy only helps explain the concept.
 
-Inherited cancer-predisposing variant ka matlab cancer guaranteed hona nahi hai. Risk gene aur individual circumstances ke according change hota hai. Patient ko blame nahi karna chahiye aur false certainty nahi deni chahiye. Confirmed inherited susceptibility mein appropriate genetic counseling aur clinical surveillance discuss karna important hai.
+Inheriting a cancer-predisposing variant does not mean cancer is guaranteed. Risk varies with the gene and the person's circumstances. Avoid blaming the patient or giving false certainty. With confirmed inherited susceptibility, discuss appropriate genetic counseling and clinical surveillance.
 
-Biomarker cancer ke genes, proteins ya doosri measurable characteristics ke baare mein information de sakta hai. Do patients ki histological diagnosis same hone par bhi unke actionable biomarkers different ho sakte hain. Is wajah se treatment options different ho sakte hain. Biomarker result alone successful treatment guarantee nahi karta. Clinical team cancer type, disease extent, treatment availability aur patient ki overall condition ko saath mein dekhti hai.
+A biomarker can provide information about a cancer's genes, proteins or other measurable characteristics. Two patients with the same histological diagnosis may have different actionable biomarkers, so their treatment options may differ. A biomarker alone does not guarantee successful treatment. The clinical team considers the cancer type, extent, treatment availability and the patient's overall condition together.
 
 [NCI Genetics](https://www.cancer.gov/about-cancer/causes-prevention/genetics) · [NCI Biomarker Testing](https://www.cancer.gov/about-cancer/treatment/types/biomarker-testing-cancer-treatment) · [Supplement Q6–8](../MCQs/01A-Cancer-Cell-Biology-Supplement-10-MCQs.md)
 
@@ -58,16 +58,16 @@ Biomarker cancer ke genes, proteins ya doosri measurable characteristics ke baar
 
 **🔴 MOST IMPORTANT**
 
-Jab treatment ke baad disease ke signs kam hote hain, toh usse remission kaha ja sakta hai. Complete remission mein currently assessed signs disappear ho jaate hain. Lekin available tests ki detection limit hoti hai. Isliye no detectable disease ka matlab har case mein permanent cure guaranteed nahi hai.
+When signs of disease decrease after treatment, this may be called remission. In complete remission, the signs currently being assessed disappear. However, tests have limits to what they can detect. No detectable disease does not guarantee a permanent cure in every case.
 
-Measurable residual disease, ya MRD, bahut small remaining malignant cell population ko sensitive laboratory methods se identify karne ka concept hai. Yeh particularly blood cancers mein useful ho sakta hai. Har leukemia patient ke liye same test, threshold ya timing apply nahi hoti hai. Nurse report ko independently reinterpret nahi karegi, balki specialist ke plan ke according follow-up support karegi.
+Measurable residual disease (MRD) means identifying a very small number of remaining malignant cells with sensitive laboratory methods. This can be particularly useful in blood cancers. The same test, threshold or timing does not apply to every patient with leukemia. The nurse supports follow-up according to the specialist's plan rather than independently reinterpreting reports.
 
-Patient ko balanced information do. Achhi response encouraging hai, lekin follow-up visits recurrence aur late treatment effects monitor karne mein important hain. Har negative scan ke baad surveillance band karna sahi nahi hai.
+Give patients balanced information. A good response is encouraging, but follow-up visits are important for monitoring recurrence and late treatment effects. Surveillance should not be stopped simply because a scan is negative.
 
 [NCI Prognosis](https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis) · [NCI MRD definition](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/mrd) · [Supplement Q9–10](../MCQs/01A-Cancer-Cell-Biology-Supplement-10-MCQs.md)
 
 ## Practice and evidence
 
-[General oncology nursing MCQ video candidate](https://www.youtube.com/watch?v=HNV8IlEtJfY) search index mein oncology quiz ke roop mein mila. Direct video retrieval failed. Channel, exact question coverage, timestamps aur playback verify nahi hue hain. [Cancer biology teaching candidate](https://www.youtube.com/watch?v=82GcOQ_fJ8I) ka indexed title relevant hai, full playback pending hai. In links ko exact PYQ evidence mat samjho.
+The [general oncology nursing MCQ video candidate](https://www.youtube.com/watch?v=HNV8IlEtJfY) appeared in the search index as an oncology quiz. Direct video retrieval failed. Its channel, exact question coverage, timestamps and playback have not been verified. The indexed title of the [cancer biology teaching candidate](https://www.youtube.com/watch?v=82GcOQ_fJ8I) is relevant, but full playback remains pending. These links are not exact previous-year question evidence.
 
 [Historical evidence and gaps](../Previous-Year-Questions/01A-Cancer-Biology-Evidence-Gaps.md) · [First 20 MCQs](../MCQs/01A-Cancer-Cell-Biology-20-MCQs.md) · [Supplement 10 MCQs](../MCQs/01A-Cancer-Cell-Biology-Supplement-10-MCQs.md) · [Chapter](../README.md)
