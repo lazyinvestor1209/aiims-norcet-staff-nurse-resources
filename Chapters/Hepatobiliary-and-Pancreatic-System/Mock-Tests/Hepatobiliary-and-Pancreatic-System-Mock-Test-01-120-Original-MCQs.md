@@ -4,7 +4,7 @@ Study-ready, original-exclusive chapter practice for AIIMS NORCET, HP Staff Nurs
 
 Suggested time: 135 minutes
 
-120 questions • Easy 48 • Medium 48 • Difficult 24 • +1 correct, −1/3 wrong, 0 skipped. Six blocks of 20. Answers and complete option explanations are hidden. [Question-level evidence and review register](../../../Drafts/Hepatobiliary-and-Pancreatic-System/Mock01-20261225/Selected-Evidence-and-Review.md).
+120 questions • Easy 48 • Medium 48 • Difficult 24 • +1 correct, −1/3 wrong, 0 skipped. Six blocks of 20. Answers and complete option explanations are hidden. [Question-level evidence and review register](../../../Evidence/Hepatobiliary-and-Pancreatic-System/Mock01-20261225/Selected-Evidence-and-Review.md).
 
 ## Practice block 1
 

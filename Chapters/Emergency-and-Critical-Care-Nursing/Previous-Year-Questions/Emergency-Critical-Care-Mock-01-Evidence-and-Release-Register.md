@@ -164,3 +164,8 @@ All five mandated channels plus Nursing Next Live searched individually across a
 ## Release status
 
 Candidate only until exact-head regression, guarded merge and exact production readback. Official previous-year source leads are maintained separately. No exam-frequency or official-paper attribution inferred from coaching material.
+
+
+## Historical archive location update — 26 December 2026
+
+The released mock's original provisional parts remain byte-for-byte in [non-scoring original evidence](../../../Evidence/Emergency-and-Critical-Care-Nursing/Mock-01/), with immutable [original Drafts snapshot](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/tree/2b9f419d40a5767f6bbc2a44f8952004e9ff85d8/Drafts/Emergency-and-Critical-Care-Nursing/Mock-01). The 37 prior R1 replacements and all original duplicate/selection dispositions are preserved; no earlier rejected original re-published. The [prior selected-only duplicate cleanup audit](../../../.github/audits/2026-12-26-selected-question-only-draft-duplicates.md) retains the immutable references for exact selected-only copies removed from the current tree. This provenance update does not change any learner questions, attempt history, keys or scoring.
