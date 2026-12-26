@@ -185,3 +185,8 @@ Total indexed reported adaptations: 5. These are not authenticated verbatim offi
 ## Shoulder dystocia — 30 November 2026
 
 [10A evidence and allocation](10A-Shoulder-Dystocia-Evidence.md). Reported NORCET 9 recognition lead overlaps 07G Q18. No newly authenticated historical or mock credit. Coaching lead and verification gaps documented.
+
+
+## DSSSB Nursing Officer, 28 August 2019 Shift 1
+
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S1-Dec26-Evidence.md).

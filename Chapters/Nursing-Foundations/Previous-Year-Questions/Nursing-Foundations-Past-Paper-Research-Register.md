@@ -38,3 +38,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## SCTIMST Nursing Officer–A, 8 January 2023
 
 [Open 2 independent source-based nursing practice adaptation(s)](SCTIMST-Nursing-Officer-A-2023-Source-Based-Practice.md). Official signed paper and published answer key have the same date. [Source](https://rect.sctimst.ac.in/showPdf/eyJpdiI6IjBkMEw5aGJSU0JiKytDdmVzbm9mMGc9PSIsInZhbHVlIjoicy9pVm9LRXNUUnRUSkd2Ym1XODRHTjJNOXVLYm10RDIzMTJpR0cvaFNkQkxwWFRNaGppTVBxbWFrcjBEdmk5UHVXdHRFRDFUQUNjTDEyNXVkZUhVcWd6QkpQMWk3L1FObnVaYUNrZ0RYZFBaU2tiTmhuREdlTmZzREIwWHZkbGRqMGtKbUZZTjdRZW9wRXZMeElma3VnPT0iLCJtYWMiOiJkOTcyMDJlY2JmMDg1NjFhMWQ4ZmMxMDhjMDk4NTJhZWMxYmI4MGNjYWI3MzcwZTk4ODUxOTE4NDBjMWQyOGYxIiwidGFnIjoiIn0%3D#page=16). No verbatim wording or claim of a separately verified post-objection final key. [Evidence and duplicate screening](../../../Drafts/PYQ-Research/SCTIMST-Nursing-Officer-A-2023-Dec25-Evidence.md).
+
+
+## DSSSB Nursing Officer, 28 August 2019 Shift 1
+
+[Open 3 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S1-Dec26-Evidence.md).

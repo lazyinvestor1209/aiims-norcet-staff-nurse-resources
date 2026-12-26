@@ -55,3 +55,8 @@ Coaching discovery on 2 December 2026: Nursing Wallah by PW, Utkarsh Nursing Cla
 ## Kerala PSC 033/2023 — further authenticated allocations
 
 [Management skills and educational philosophy](Kerala-PSC-033-2023-Management-Skills-and-Educational-Philosophy-Source-Based-Practice.md) presents two independently worded adaptations, booklet A item 90 final A (conceptual skill) and item 98 final C (Froebel). Confirmed official paper printed pp13–14 and final key visually, academic references and five-provider search register linked. A89 horn effect overlaps supervision Q9; A99 ambiguous wording held. No extra credit from the source register itself.
+
+
+## DSSSB Nursing Officer, 28 August 2019 Shift 1
+
+[Open 2 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S1-Dec26-Evidence.md).
