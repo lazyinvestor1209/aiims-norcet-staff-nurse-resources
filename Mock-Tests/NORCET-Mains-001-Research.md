@@ -1,6 +1,6 @@
 # Mains mock 001 research and candidate review checkpoint
 
-26 Dec 2026, candidate only: 100/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
+26 Dec 2026, candidate only: 111/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
 
 Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing maternal from fetal pulse, vaccine excursion data, catheter hub contamination, catheter infection risk compared to fistula, pulse oximeter poor signal, chlorhexidine intolerance, transducer repositioning, catheter/ointment compatibility, disinfectant wet contact time, Ballard maturity, sensory aid for delirium, lymphatic overlapping endothelium, prolonged neonatal indirect bilirubin fraction measurement, developmental regression, nutritional oedema hiding weight loss, generic weight-based dose calculation, otic/ophthalmic route mismatch, amiodarone persistence and abrupt antiepileptic discontinuation. Later exclusions: factor XIII cross-linking, chloride shift reversal overlap, cupula deflection, hepatic dual blood supply, C. difficile transfer handover and sporicidal cleaning, assigning dedicated cohort personnel, consent interpretation, nodding language barrier and rabies saliva-to-eye category. Additional exclusions: osilodrostat precursor-related hypertension/hypokalaemia (same objective for metyrapone), routine seven-day backup after prolonged vomiting too close to missed-pill backup, and symptomatic visitor restriction overlap. Further exclusions: underfilled boric-acid urine culture tube, microwave hot spots, and car-seat-to-flat-sleep-surface counselling, all already represented by existing questions. They are excluded because related existing objectives were found. Keep a fresh batch moving without sacrificing distinctness.
 
@@ -11,7 +11,7 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Anatomy-and-Physiology | 2 | 2 |
 | Biochemistry-and-Pathology | 2 | 2 |
 | Cardiovascular-System | 6 | 6 |
-| Child-Health-Nursing | 13 | 7 |
+| Child-Health-Nursing | 13 | 13 |
 | Communicable-and-Tropical-Diseases | 4 | 2 |
 | Community-Health-Nursing | 10 | 5 |
 | Emergency-and-Critical-Care-Nursing | 8 | 3 |
@@ -28,7 +28,7 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Integumentary-System-and-Burns | 2 | 2 |
 | Mental-Health-Nursing | 7 | 3 |
 | Musculoskeletal-System | 3 | 2 |
-| Neonatal-Nursing | 7 | 4 |
+| Neonatal-Nursing | 7 | 7 |
 | Nervous-System | 2 | 2 |
 | Neurological-System | 4 | 4 |
 | Nursing-Foundations | 9 | 9 |
@@ -40,10 +40,10 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Perioperative-Nursing | 3 | 2 |
 | Pharmacology | 6 | 3 |
 | Professional-Ethics-Law-and-Informatics | 2 | 0 |
-| Psychology-and-Sociology | 2 | 0 |
+| Psychology-and-Sociology | 2 | 2 |
 | Renal-and-Urinary-System | 5 | 3 |
 | Respiratory-System | 5 | 5 |
-| Total | 160 | 100 |
+| Total | 160 | 111 |
 
 ## Five-provider research log for this preliminary group
 
@@ -82,3 +82,6 @@ Checkpoint 92: Foundations allocation complete after oral-liquid label protectio
 
 
 Checkpoint 100: Biochemistry (5-HIAA food interference and pre-creatinine diet), Nervous System (spinal trigeminal nucleus, superior colliculus function), Neurological Nursing (2026 AHA/ASA no adjuvant eptifibatide solely for thrombolysis outcome, NICE MS relapse timing, Parkinson modafinil prerequisite, post-stroke shoulder taping). Strong semantic rejections: LDH hemolysis, saltatory conduction, ependymal lining, CSF exits, rami communicantes, VOR directional compensation, stroke low NIHSS disabling deficit, MS supervised exercise, Parkinson sudden sleep driving. Current difficulty {"Easy":26,"Medium":57,"Difficult":17}. No approved release; final clinical, whole-board, held and active claims checks remain mandatory.
+
+
+Checkpoint 111: child and neonatal allocations completed using India NHM IMNCI/F-IMNCI and sickle-cell DBS manuals, NICE bronchiolitis, UTI and jaundice guidance, AHA neonatal thermal precautions and CDC milestones. Rejected bimanual container opening as exact learning objective already active; retained pneumonia persistent follow-up, capillary gas escalation, story anticipation, five-year counting, hypothermia/SAM overnight feeds, delayed urine culture preservation, near-threshold bilirubin repeat, DCC thermal protection and DBS saturation. Psychology/Sociology includes representativeness bias and education social placement, not available prior cognitive bias/role topics. Difficulty {"Easy":30,"Medium":62,"Difficult":19}. Final review remains pending; no publication credit.

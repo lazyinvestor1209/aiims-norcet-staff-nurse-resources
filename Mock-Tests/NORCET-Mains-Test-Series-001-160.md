@@ -1,6 +1,7 @@
 # NORCET Mains — Full Mock 001 (incomplete candidate)
 
-**Unreleased authoring checkpoint.** 100 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+**Unreleased authoring checkpoint.** 111 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+
 
 
 
@@ -2407,5 +2408,269 @@ Correct answer: A
 - D. An unsupported weak shoulder may be vulnerable to painful traction; positioning and support need individual review.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations)
+
+</details>
+
+
+## Q101. At a two-day follow-up under India's 2023 IMNCI health-worker pathway, a child treated for pneumonia is still breathing fast despite the caregiver correctly giving the medicines. There is no chest indrawing or general danger sign. What is the prescribed next action?
+Chapter: Child-Health-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Refer the child to a doctor for assessment
+- B. Stop the antibiotic because the child has completed two days
+- C. Classify as recovered and postpone follow-up for a month
+- D. Give a cough suppressant in place of further assessment
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The health-worker follow-up pathway specifies referral to a doctor if fast breathing persists despite appropriate medicine administration. New danger signs or chest indrawing require urgent hospital referral.
+- B. Persistent fast breathing means the child needs further assessment; it is not a reason to stop the course independently.
+- C. Recovery cannot be assumed when fast breathing continues.
+- D. A cough suppressant does not address persistent pneumonia signs.
+
+Clinical reference: [Source](https://www.nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-health-worker/IMNCI-Participants-Module-Health-Workers-2023.pdf)
+
+</details>
+
+
+## Q102. An infant admitted with bronchiolitis has severe worsening respiratory distress despite supplemental oxygen at a concentration above 50%. Alongside urgent clinical escalation, which investigation may the team consider under NICE guidance?
+Chapter: Child-Health-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. Capillary blood gas testing
+- B. Routine sputum culture as the sole severity assessment
+- C. Routine allergy skin testing
+- D. Routine serum vitamin D measurement
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE advises considering capillary blood gas testing in severe worsening distress requiring oxygen above 50% or suspected impending respiratory failure. It may help assess ventilation and acid-base status.
+- B. A sputum culture does not determine acute ventilatory failure in typical bronchiolitis.
+- C. Allergy testing cannot address urgent assessment of respiratory failure.
+- D. Vitamin D measurement does not help assess acute ventilation.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng9/chapter/Recommendations)
+
+</details>
+
+
+## Q103. When reading a familiar picture story with a four-year-old, the nurse pauses before an event and asks what happens next. Which developmental skill is this intended to observe?
+Chapter: Child-Health-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. Remembering and predicting the next event in a familiar story
+- B. Understanding advanced written arithmetic
+- C. Reading unfamiliar sentences independently
+- D. Identifying the time on an analogue clock
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The CDC includes telling what comes next in a well-known story among cognitive milestones by four years. The child need not read the text.
+- B. Advanced arithmetic is not assessed by this activity.
+- C. The story is familiar and the nurse is reading; independent reading is not being assessed.
+- D. Predicting the narrative is different from recognising clock time.
+
+Clinical reference: [Source](https://www.cdc.gov/act-early/milestones/4-years.html)
+
+</details>
+
+
+## Q104. An admitted child with severe acute malnutrition is hypothermic and undergoing protocol-directed warming. The nurse is checking the overnight feeding plan while the child's temperature remains unstable. Under India's 2023 F-IMNCI module, which planned measure is appropriate if feeding is clinically safe?
+Chapter: Child-Health-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Continue two-hourly feeds through the night until temperature is stable
+- B. Withhold all feeds overnight to allow uninterrupted sleep
+- C. Offer only one large feed at bedtime
+- D. Stop nutritional support during warming because it delays heat production
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. F-IMNCI recommends two-hourly feeds through the night while temperature remains unstable, alongside warming and assessment for associated hypoglycaemia or infection. Feeding route depends on safety.
+- B. Prolonged fasting in severe malnutrition increases hypoglycaemia risk.
+- C. Small frequent feeds are intended to support safe stabilisation.
+- D. Nutrition and safe warming are complementary; withholding feeds may worsen metabolic instability.
+
+Clinical reference: [Source](https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf)
+
+</details>
+
+
+## Q105. A clean-catch urine sample from a child with suspected urinary tract infection cannot reach culture processing for more than four hours. Under NICE guidance, which preservation plan should the nurse arrange?
+Chapter: Child-Health-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Immediate refrigeration or an appropriate boric-acid culture container according to laboratory instructions
+- B. Leave the specimen at room temperature until the next morning
+- C. Add tap water to prevent bacterial overgrowth
+- D. Transfer the urine into the child's feeding bottle for transport
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE recommends refrigerating immediately or using boric acid if urine culture cannot be performed within four hours. Correct specimen volume and local laboratory instructions are essential.
+- B. A delay at room temperature can allow bacterial overgrowth and distort the result.
+- C. Dilution with tap water may introduce organisms and change bacterial counts.
+- D. A feeding bottle is not an appropriate clinical specimen container and poses contamination risk.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng224/chapter/Recommendations)
+
+</details>
+
+
+## Q106. Under the CDC developmental surveillance checklist, counting to ten is specifically listed as a cognitive milestone by which age?
+Chapter: Child-Health-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. 5 years
+- B. 9 months
+- C. 18 months
+- D. 2 years
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. Counting to ten is included among cognitive indicators by age five. Milestones are surveillance guides, not rigid diagnostic deadlines.
+- B. At nine months the tracked cognitive tasks are much earlier, such as exploring objects.
+- C. At 18 months cognitive milestones focus on simple functional play and actions.
+- D. At two years common cognitive milestones include simple problem-solving and coordinated manipulation; counting to ten is not listed for that age.
+
+Clinical reference: [Source](https://www.cdc.gov/act-early/milestones/5-years.html)
+
+</details>
+
+
+## Q107. A 38-week newborn at 36 hours of age is clinically well and serum bilirubin is 35 micromol/L below the relevant phototherapy threshold. A sibling previously required phototherapy for neonatal jaundice. Under NICE CG98, when should the next bilirubin check be arranged?
+Chapter: Neonatal-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. Within 18 hours
+- B. Only after discharge if jaundice is noticed again
+- C. After seven days regardless of change in appearance
+- D. No repeat is required because bilirubin is currently below the threshold
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. For clinically well infants at least 38 weeks and older than 24 hours whose bilirubin is within 50 micromol/L below the treatment threshold, NICE advises repeat measurement within 18 hours if specified risk factors are present, including a sibling who needed phototherapy.
+- B. A planned repeat should not depend only on visual detection after discharge.
+- C. A week is too long for this near-threshold risk situation.
+- D. A below-threshold value can rise; this particular risk profile requires scheduled reassessment.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/cg98/chapter/recommendations)
+
+</details>
+
+
+## Q108. A very preterm infant is born at 29 weeks, is breathing spontaneously and does not require immediate resuscitation. The clinical team plans deferred cord clamping. Which additional nursing precaution is particularly relevant during this period?
+Chapter: Neonatal-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Prepare appropriate thermal protection and monitor temperature because hypothermia risk is increased in very preterm infants
+- B. Deliberately remove all warming measures until the cord is clamped
+- C. Begin routine chest compressions despite satisfactory breathing and circulation
+- D. Use a cold wet sheet as the primary thermal measure
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. AHA neonatal resuscitation guidance notes hypothermia risk in infants under 32 weeks receiving deferred cord clamping. Use appropriate thermal care throughout planned cord management.
+- B. Removing warming measures increases heat loss.
+- C. Chest compressions are not routinely indicated for a newborn with satisfactory breathing and circulation.
+- D. Wet cold material increases evaporative and conductive heat loss.
+
+Clinical reference: [Source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation)
+
+</details>
+
+
+## Q109. During newborn dried blood spot collection for sickle-cell screening, the nurse applies capillary blood to the marked filter-paper circle. Which appearance on checking the reverse side supports adequate absorption?
+Chapter: Neonatal-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. A blood circle of a similar size visible on the rear of the card
+- B. A completely unstained rear surface despite a dark spot on the front
+- C. Visible water added to the reverse to spread the sample
+- D. A thick layer of clotted blood sitting only on the front
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. India's NHM sickle-cell training manual says the spot should absorb through the filter paper to be visible as a similarly sized circle on the rear.
+- B. A front-only stain may indicate inadequate saturation of the filter paper.
+- C. Adding water contaminates and dilutes the specimen.
+- D. Surface clotting or layering does not provide a uniform dried blood spot.
+
+Clinical reference: [Source](https://sickle.nhm.gov.in/uploads/english/SN%20-%20SCD%20Training%20Manual%20%20finalpdf.pdf)
+
+</details>
+
+
+## Q110. In a classroom exercise, a student assumes an applicant must be a librarian because the applicant is quiet and enjoys reading, although reliable data show that another occupation is much more frequent. Which cognitive bias is illustrated?
+Chapter: Psychology-and-Sociology
+Difficulty: Medium
+Priority: High yield
+
+- A. Representativeness bias
+- B. Recency effect
+- C. Retroactive interference
+- D. Habituation
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. Representativeness involves judging likelihood by similarity to a typical image or stereotype rather than considering actual probabilities.
+- B. The recency effect involves greater recall of recent items; no memory sequence is being tested.
+- C. Retroactive interference occurs when new learning obstructs older memories.
+- D. Habituation means a reduced response to repeated stimulation.
+
+Clinical reference: [Source](https://openstax.org/books/psychology-2e/pages/7-3-problem-solving)
+
+</details>
+
+
+## Q111. A student from a low-income family completes higher education and gains access to a professional role that improves the person's social standing. Which sociological function of education is best illustrated?
+Chapter: Psychology-and-Sociology
+Difficulty: Easy
+Priority: High yield
+
+- A. Social placement
+- B. Primary deviance
+- C. Social isolation
+- D. Informal sanction
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. Social placement refers to education's role in creating opportunities for people to change their social position.
+- B. Primary deviance refers to a norm violation without a lasting change in identity.
+- C. Social isolation describes limited social connection, not employment-related mobility.
+- D. An informal sanction is a social response to behaviour rather than the use of education to improve standing.
+
+Clinical reference: [Source](https://openstax.org/books/introduction-sociology-3e/pages/16-key-terms)
 
 </details>
