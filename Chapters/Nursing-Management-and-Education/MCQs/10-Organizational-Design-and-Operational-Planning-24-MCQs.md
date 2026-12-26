@@ -11,17 +11,17 @@
 - **C.** A cash-flow forecast
 - **D.** A clinical audit checklist
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. An organization chart**
 
-**A. Incorrect:** Care pathway patient care activities ka expected sequence dikhata hai. Staff positions ke reporting relationships iska main purpose nahi hain.
+**A. Incorrect:** A care pathway shows the expected sequence of patient care activities. It does not mainly show reporting lines between staff positions.
 
-**B. Correct:** Organization chart se roles, levels aur formal reporting lines visible hote hain. Nurse samajh sakti hai ki administrative responsibility kis position ke through flow karti hai. Chart informal relationships ka complete record nahi hota.
+**B. Correct:** An organization chart shows roles, levels and formal reporting lines. It helps a nurse see which position has administrative responsibility. It does not show every informal relationship.
 
-**C. Incorrect:** Cash-flow forecast expected receipt aur payment timing dikhata hai. Organizational hierarchy ka graphical representation nahi hai.
+**C. Incorrect:** A cash-flow forecast shows when money is expected to come in and go out. It is not a diagram of the organizational hierarchy.
 
-**D. Incorrect:** Audit checklist defined care standard ke against evidence collect karti hai. Reporting structure describe karna iska defining function nahi hai.
+**D. Incorrect:** An audit checklist gathers evidence against a defined care standard. Its main purpose is not to describe reporting structures.
 
 **Exam clue:** Organization chart = formal hierarchy and reporting.
 
@@ -40,17 +40,17 @@
 - **C.** All employees in the hospital
 - **D.** The number of annual audits
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Five**
 
-**A. Correct:** Span of control direct reports ki number hai. Is example mein manager ke directly under five ward in-charges hain, chahe unke under aur staff bhi ho.
+**A. Correct:** Span of control means the number of people reporting directly to a manager. Here there are five direct reports, even if those ward in-charges supervise other staff.
 
-**B. Incorrect:** Bed count service capacity batata hai. Directly supervised employees ki number automatically equal nahi hoti.
+**B. Incorrect:** Bed count measures service capacity. It does not automatically equal the number of staff directly supervised.
 
-**C. Incorrect:** All hospital employees direct reports nahi hote. Indirect reports hierarchy ke through supervised ho sakte hain.
+**C. Incorrect:** Not every hospital employee reports directly to this manager. Other staff may report through intermediate supervisors.
 
-**D. Incorrect:** Annual audit count quality activity measure karta hai. Span of control people aur direct supervision relationship se related hai.
+**D. Incorrect:** An annual audit count measures quality activity. Span of control relates to the number of direct reporting relationships.
 
 **Exam clue:** Count direct reports, not all indirect reports.
 
@@ -69,17 +69,17 @@
 - **C.** Unity of command
 - **D.** Decentralization
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Unity of command**
 
-**A. Incorrect:** Unity of direction common objective wale activities ke liye one coordinated plan se related hai. Employee ke immediate superior ka principle alag hai.
+**A. Incorrect:** Unity of direction means coordinating activities with a common objective under one plan. The principle about the employee’s immediate supervisor is different.
 
-**B. Incorrect:** Division of work roles aur tasks specialize karta hai. Reporting superior ki number specify karna iska main meaning nahi hai.
+**B. Incorrect:** Division of work assigns specialized roles and tasks. It does not define the number of reporting supervisors.
 
-**C. Correct:** Unity of command classical structure mein one immediate reporting superior establish karta hai, taaki conflicting routine instructions kam hon. Matrix structures mein formally defined exceptions ho sakti hain.
+**C. Correct:** Unity of command, in a classical structure, establishes one immediate reporting supervisor to reduce conflicting routine instructions. A matrix structure may have formally defined exceptions.
 
-**D. Incorrect:** Decentralization decision authority lower levels tak distribute karti hai. Yeh necessarily each employee ke reporting bosses ki number define nahi karti.
+**D. Incorrect:** Decentralization distributes decision-making authority to lower levels. It does not necessarily determine how many supervisors an employee reports to.
 
 **Exam clue:** Unity of command concerns reporting, not common plans.
 
@@ -98,17 +98,17 @@
 - **C.** Matrix with dual authority
 - **D.** Functional organization
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Functional organization**
 
-**A. Incorrect:** Geographic divisional structure service location ke basis par group banati hai. Given example expertise-based departments describe karta hai.
+**A. Incorrect:** A geographic divisional structure groups services by location. The example groups departments by professional expertise instead.
 
-**B. Incorrect:** Project-only organization temporary ya defined project outcomes ke around arrange hoti hai. Nursing aur pharmacy routine professional functions hain.
+**B. Incorrect:** A project-based organization is arranged around temporary or defined project outcomes. Nursing and pharmacy are regular professional functions.
 
-**C. Incorrect:** Matrix functional reporting ke saath project reporting combine kar sakti hai. Yahan dual authority ka evidence nahi diya gaya.
+**C. Incorrect:** A matrix can combine functional reporting and project reporting. The example does not describe dual authority.
 
-**D. Correct:** Functional organization similar specialized work ko departments mein group karta hai. Expertise development aur resource sharing benefit ho sakte hain, lekin departments ke beech coordination zaroori hai.
+**D. Correct:** A functional organization groups similar specialized work into departments. It can support expertise and shared resources, while requiring coordination between departments.
 
 **Exam clue:** Functional structure groups similar work.
 
@@ -127,17 +127,17 @@
 - **C.** Only among external suppliers
 - **D.** Entirely outside the organization
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. At senior management levels**
 
-**A. Correct:** Centralization mein major decision authority senior levels par concentrated hoti hai. Lower managers approved policies aur limits ke andar implement karte hain. Har routine action top level decide kare, yeh zaroori nahi.
+**A. Correct:** Centralization means major decision-making authority is concentrated at senior management levels. Lower managers implement decisions within approved limits; senior managers need not decide every routine action.
 
-**B. Incorrect:** Authority equal distribution centralized structure ka definition nahi hai. More distributed decision rights decentralization se related hote hain.
+**B. Incorrect:** Equal distribution of authority is not centralization. More widely distributed decision rights relate to decentralization.
 
-**C. Incorrect:** Suppliers external transactions mein role play kar sakte hain. Internal organizational decision authority unke paas automatically nahi hoti.
+**C. Incorrect:** Suppliers participate in external transactions. They do not automatically have internal decision-making authority.
 
-**D. Incorrect:** Authority outside organization hone se centralization define nahi hoti. Centralization internal decision concentration describe karti hai.
+**D. Incorrect:** Centralization describes the concentration of authority inside an organization, not transferring authority outside it.
 
 **Exam clue:** Centralized = major decisions concentrated at the top.
 
@@ -156,17 +156,17 @@
 - **C.** Reference information
 - **D.** External accreditation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Line authority**
 
-**A. Incorrect:** Informal advice experience ya relationship par based influence ho sakta hai. Formal work directions issue karne ka authorized relationship isse different hai.
+**A. Incorrect:** Informal advice may be influential because of experience or relationships. That differs from authorized formal work directions.
 
-**B. Correct:** Line authority direct reporting chain mein formal direction aur accountability establish karti hai. Ward in-charge apni defined authority aur applicable scope ke andar instructions de sakta hai.
+**B. Correct:** Line authority establishes formal direction and accountability along the direct reporting chain. The ward in-charge may issue instructions within defined authority and applicable scope.
 
-**C. Incorrect:** Reference information decision ko support kar sakti hai lekin khud formal supervisory authority confer nahi karti.
+**C. Incorrect:** Reference information can support a decision, but does not itself grant formal supervisory authority.
 
-**D. Incorrect:** Accreditation organization ke standards review se related hai. Individual ward manager ki routine line authority directly define nahi karti.
+**D. Incorrect:** Accreditation evaluates organizational standards. It does not directly define an individual manager’s routine line authority.
 
 **Exam clue:** Line authority follows the direct reporting chain.
 
@@ -185,17 +185,17 @@
 - **C.** A strategic plan
 - **D.** A daily stock count
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. A strategic plan**
 
-**A. Incorrect:** Shift task list immediate operational activities organize karti hai. Long-term direction determine nahi karti.
+**A. Incorrect:** A shift task list organizes immediate work. It does not set long-term direction.
 
-**B. Incorrect:** Transport schedule specific daily service coordination hai. Organization-wide priorities ka strategic statement nahi hai.
+**B. Incorrect:** A transport schedule coordinates a specific daily service, rather than setting organization-wide priorities.
 
-**C. Correct:** Strategic plan hospital ki long-term direction, priorities aur major objectives set karta hai. Unit plans in priorities ko local actions mein translate karte hain.
+**C. Correct:** The strategic plan sets long-term direction, priorities and major objectives. Unit plans turn those priorities into local actions.
 
-**D. Incorrect:** Daily stock count current resource position batata hai. Strategic direction ke liye useful data ho sakta hai lekin strategy khud nahi hai.
+**D. Incorrect:** A daily stock count describes the current resource position. It may inform a strategy but is not a strategy by itself.
 
 **Exam clue:** Strategic plan establishes long-term direction.
 
@@ -214,17 +214,17 @@
 - **C.** A staff contact list
 - **D.** A standard operating procedure
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. A standard operating procedure**
 
-**A. Incorrect:** Mission statement organization ka broad purpose explain karti hai. Recurring task ke detailed approved steps nahi deti.
+**A. Incorrect:** A mission statement describes the organization’s broad purpose. It does not provide detailed steps for recurring work.
 
-**B. Incorrect:** Financial statement financial position ya performance summarize karti hai. Work process ka sequence specify nahi karti.
+**B. Incorrect:** A financial statement summarizes financial position or performance. It does not specify work steps.
 
-**C. Incorrect:** Contact list roles tak reach karne mein help karti hai. Process ka approved method define nahi karti.
+**C. Incorrect:** A contact list helps staff reach the appropriate people. It does not define an approved process.
 
-**D. Correct:** Standard operating procedure task ke approved steps, sequence aur relevant responsibilities clarify karti hai. Staff current version aur applicable safety requirements follow karte hain.
+**D. Correct:** A standard operating procedure clarifies the approved steps, sequence and relevant roles in a recurring task. Staff follow the current approved version and safety requirements.
 
 **Exam clue:** SOP specifies the approved method.
 
@@ -243,17 +243,17 @@
 - **C.** Completed balance sheet
 - **D.** Routine discharge summary
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Contingency plan**
 
-**A. Correct:** Contingency plan alternate actions pehle se identify karta hai. Disruption aane par team predefined arrangements use kar sakti hai, with current situation and authorization considered.
+**A. Correct:** A contingency plan identifies alternative actions in advance. If a disruption occurs, the team can use those arrangements after considering the current situation and authorization.
 
-**B. Incorrect:** Attendance register past presence record karta hai. Unexpected operational disruption ke alternate steps nahi deta.
+**B. Incorrect:** An attendance register records who was present. It does not give alternative steps for operational disruptions.
 
-**C. Incorrect:** Balance sheet financial position at a point in time batati hai. Disruption response ka alternative action plan nahi hai.
+**C. Incorrect:** A balance sheet reports financial position at a particular time. It is not a backup action plan.
 
-**D. Incorrect:** Discharge summary patient care transition record hai. Organization ke normal operations fail hone par backup arrangement iska purpose nahi hai.
+**D. Incorrect:** A discharge summary documents the patient’s care transition. It does not plan alternatives if normal organizational operations fail.
 
 **Exam clue:** Contingency plan = alternative when assumptions fail.
 
@@ -272,17 +272,17 @@
 - **C.** Centralized filing of all reports
 - **D.** Grouping by employee seniority
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Divisional grouping by geography**
 
-**A. Incorrect:** Profession-based grouping nursing, finance aur other functions ke around hoti hai. Here main grouping location ke according hai.
+**A. Incorrect:** A profession-based structure groups staff by functions such as nursing or finance. The example groups management by location.
 
-**B. Correct:** Geographic divisional grouping mein regions ke around local responsibility organize hoti hai. Har division defined local operations handle kar sakta hai while network-wide standards remain applicable.
+**B. Correct:** Geographic divisional grouping organizes local responsibility by region. Each division can manage defined local operations while following network-wide standards.
 
-**C. Incorrect:** Report filing location administrative process hai. Separate regional management teams ka main organizing basis nahi hai.
+**C. Incorrect:** Report storage is an administrative process, not the main basis for organizing separate regional management teams.
 
-**D. Incorrect:** Seniority employee experience ya service duration batati hai. Regional division location aur service responsibilities se defined hai.
+**D. Incorrect:** Seniority reflects experience or length of service. Regional divisions are defined by location and service responsibilities.
 
 **Exam clue:** Geographic divisions organize responsibility by location.
 
@@ -301,17 +301,17 @@
 - **C.** Matrix structure
 - **D.** Completely informal organization
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Matrix structure**
 
-**A. Incorrect:** Pure line design mein single routine reporting chain emphasized hoti hai. Given example formally defined project reporting bhi include karta hai.
+**A. Incorrect:** A pure line structure emphasizes a single routine reporting chain. The example also includes formally defined project reporting.
 
-**B. Incorrect:** Geographic division location-based grouping hai. Yahan location change nahi hua, functional aur project reporting combine hui hai.
+**B. Incorrect:** A geographic division groups work by location. Here functional and project reporting are combined, with no change in location.
 
-**C. Correct:** Matrix structure functional department aur cross-functional project authority combine karti hai. Staff ko roles, priorities aur decision rights clear hone chahiye taaki dual reporting confusion create na kare.
+**C. Correct:** A matrix structure combines departmental authority with cross-functional project authority. Staff need clear roles, priorities and decision rights so dual reporting does not cause confusion.
 
-**D. Incorrect:** Project leader aur department manager dono formal roles hain. Isliye relationship completely informal nahi hai.
+**D. Incorrect:** Both the project leader and departmental manager are formal roles, so the relationship is not completely informal.
 
 **Exam clue:** Matrix combines functional and project reporting.
 
@@ -330,17 +330,17 @@
 - **C.** A minute-by-minute clinical observation
 - **D.** Tactical planning
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Tactical planning**
 
-**A. Incorrect:** National statutory review applicable law aur standards evaluate kar sakta hai. Department ka annual implementation plan different purpose serve karta hai.
+**A. Incorrect:** A statutory review examines applicable laws and standards. A departmental annual implementation plan serves a different purpose.
 
-**B. Incorrect:** Incident investigation past event analyze karti hai. Yahan future strategic objective implement karne ka plan ban raha hai.
+**B. Incorrect:** An incident investigation analyzes a past event. Here the department is planning how to implement a future objective.
 
-**C. Incorrect:** Minute-by-minute observation direct clinical monitoring hai. Annual departmental planning broader coordination task hai.
+**C. Incorrect:** Minute-by-minute observation is direct clinical monitoring, not annual departmental coordination.
 
-**D. Correct:** Tactical planning strategic goal ko division ya department ke resource and activity plans mein translate karti hai. Specific daily tasks operational planning se further detail ho sakte hain.
+**D. Correct:** Tactical planning translates a strategic goal into departmental resource and activity plans. Operational planning can then specify daily tasks.
 
 **Exam clue:** Tactical plans bridge strategy and daily operations.
 
@@ -359,17 +359,17 @@
 - **C.** The patient's diet chart
 - **D.** The equipment depreciation schedule
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. The approved job description**
 
-**A. Correct:** Job description role purpose, major duties aur reporting responsibilities clarify karti hai. Manager current approved description explain kare aur additional authorization ya training needs separately review kare.
+**A. Correct:** A job description clarifies the purpose, major duties and reporting responsibilities of a role. Review the approved version and separately address any training or authorization needs.
 
-**B. Incorrect:** Profit figure financial performance batata hai. Coordinator ki particular duties define nahi karta.
+**B. Incorrect:** Profit measures financial performance. It does not define the coordinator’s duties.
 
-**C. Incorrect:** Patient diet chart individualized care plan ka part hai. Administrative role responsibilities identify nahi karta.
+**C. Incorrect:** A patient diet chart is part of an individual care plan, not an administrative role description.
 
-**D. Incorrect:** Depreciation schedule asset cost allocation se related hai. Ward coordinator ki expected functions ka source nahi hai.
+**D. Incorrect:** A depreciation schedule allocates asset costs. It is not a source for the role’s expected functions.
 
 **Exam clue:** Job description clarifies the role's expected duties.
 
@@ -388,17 +388,17 @@
 - **C.** The staff members' birthdays
 - **D.** The hospital cafeteria menu
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. The committee's terms of reference**
 
-**A. Incorrect:** Linen count material resources track karta hai. Committee ke authority boundaries clarify nahi karta.
+**A. Incorrect:** A linen count tracks supplies. It does not specify a committee’s authority.
 
-**B. Correct:** Terms of reference committee ka purpose, scope, membership aur decision or recommendation authority define kar sakte hain. Isko review karke members shared expectations establish karte hain.
+**B. Correct:** Terms of reference can define the committee’s purpose, scope, membership, and decision or recommendation authority. Reviewing them helps establish shared expectations.
 
-**C. Incorrect:** Birthdays personal information hain aur committee jurisdiction se unrelated hain.
+**C. Incorrect:** Birthdays are personal information unrelated to committee responsibilities.
 
-**D. Incorrect:** Cafeteria menu service information hai. Committee's formal remit ya powers determine nahi karta.
+**D. Incorrect:** A cafeteria menu provides service information, not the committee’s formal remit or powers.
 
 **Exam clue:** Terms of reference define committee scope and authority.
 
@@ -417,17 +417,17 @@
 - **C.** Unity of direction
 - **D.** Division of work alone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Unity of direction**
 
-**A. Incorrect:** Unity of command individual employee ke routine reporting relationship ko address karta hai. Yahan issue common goal ke liye multiple inconsistent plans hai.
+**A. Incorrect:** Unity of command concerns an employee’s routine reporting relationship. The issue here is inconsistent plans for a common goal.
 
-**B. Incorrect:** Scalar chain formal authority levels describe karti hai. Shared objective ke plans align karna is scenario ka central issue hai.
+**B. Incorrect:** The scalar chain describes levels of formal authority. The main issue here is aligning plans for a shared objective.
 
-**C. Correct:** Unity of direction common objective ke liye coordinated direction aur plan emphasize karta hai. Departments apne specific expertise retain karke common service plan align kar sakte hain.
+**C. Correct:** Unity of direction emphasizes a coordinated plan for a common objective. Departments can retain their expertise while aligning their service plans.
 
-**D. Incorrect:** Division of work activities specialize karti hai. Specialization alone contradictory plans resolve nahi karti.
+**D. Incorrect:** Division of work specializes activities. Specialization alone does not resolve conflicting plans.
 
 **Exam clue:** Unity of direction aligns activities toward a common objective.
 
@@ -446,17 +446,17 @@
 - **C.** Remove formal notices entirely
 - **D.** Use constructive peer communication while verifying official messages through authorized channels
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Use constructive peer communication while verifying official messages through authorized channels**
 
-**A. Incorrect:** Informal message inaccurate ya outdated ho sakta hai. Approved policy ke status ko verified formal channel se confirm karna chahiye.
+**A. Incorrect:** An informal message may be inaccurate or outdated. Confirm approved policy through the verified official channel.
 
-**B. Incorrect:** Peer interaction support aur collaboration provide kar sakti hai. Blanket prohibition useful relationships damage kar sakti hai.
+**B. Incorrect:** Peer interactions can provide support and collaboration. A blanket ban could damage useful relationships.
 
-**C. Incorrect:** Formal notices reliable official communication aur version reference provide karte hain. Informal network unko replace nahi karna chahiye.
+**C. Incorrect:** Formal notices provide reliable official communication and version information. Informal networks should not replace them.
 
-**D. Correct:** Manager informal network ki reach recognize karke accurate official information reinforce kar sakta hai. Feedback aur clarification encourage karna useful hai, while formal policy source authoritative remains.
+**D. Correct:** A manager can recognize the reach of informal networks and use them to reinforce accurate official information. Encourage feedback and clarification while keeping formal policy authoritative.
 
 **Exam clue:** Informal communication can support, not replace, formal channels.
 
@@ -475,17 +475,17 @@
 - **C.** Recording agreed local actions
 - **D.** Preparing a suggestion for management review
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. A change to a binding hospital-wide clinical policy**
 
-**A. Correct:** Binding hospital-wide policy change local nonclinical meeting authority se outside hai. Authorized review aur approval required hai so standards consistently maintained rahein.
+**A. Correct:** A binding hospital-wide policy change exceeds the unit’s delegated authority over nonclinical meetings. Authorized review and approval keep standards consistent.
 
-**B. Incorrect:** Meeting time choose karna expressly delegated scope mein hai. Har such routine adjustment higher approval maangna unnecessary delay create kar sakta hai.
+**B. Incorrect:** Choosing a meeting time falls within the expressly delegated scope. Requiring higher approval for every such adjustment can create unnecessary delays.
 
-**C. Incorrect:** Agreed actions record karna routine local coordination hai. Provided scope mein allowed ho sakta hai.
+**C. Incorrect:** Recording agreed actions is routine local coordination and may be allowed within the stated scope.
 
-**D. Incorrect:** Suggestion prepare karna policy independently change karna nahi hai. Manager recommendation higher authority ko submit kar sakta hai.
+**D. Incorrect:** Preparing a suggestion does not independently change policy. A manager can submit a recommendation to higher authority.
 
 **Exam clue:** Decentralization operates within defined decision limits.
 
@@ -504,17 +504,17 @@
 - **C.** A statement that every future policy is perfect
 - **D.** The previous year's audited revenue total alone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Reserve the skills laboratory for specified dates and assign an authorized coordinator to prepare equipment**
 
-**A. Incorrect:** Broad aspiration vision ya strategic direction ka element ho sakti hai. Immediate implementation steps assign nahi karti.
+**A. Incorrect:** A broad aspiration may be part of the vision or strategy. It does not assign immediate implementation steps.
 
-**B. Correct:** Operational plan concrete tasks, responsible roles aur timing specify karta hai. Lab booking aur equipment preparation programme ko actual execution tak le jaate hain.
+**B. Correct:** An operational plan specifies concrete tasks, responsible roles and timing. Booking the laboratory and preparing equipment help put the programme into practice.
 
-**C. Incorrect:** Every future policy perfect hona unsupported claim hai. Isse implementable action ya accountable role define nahi hota.
+**C. Incorrect:** Claiming that every future policy will be perfect is unsupported. It does not define an action or an accountable role.
 
-**D. Incorrect:** Past revenue total planning input ho sakta hai. Education programme implement karne ka action plan nahi hai.
+**D. Incorrect:** Past revenue may be useful planning information, but it is not an action plan for implementing an education programme.
 
 **Exam clue:** Operational plans specify who does what and when.
 
@@ -533,17 +533,17 @@
 - **C.** Whether the wider span permits timely competent supervision given work complexity, support and staff needs
 - **D.** Whether the organization can eliminate all communication
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Whether the wider span permits timely competent supervision given work complexity, support and staff needs**
 
-**A. Incorrect:** Shorter chart fewer levels dikhata hai lekin supervision adequate hone ka proof nahi hai. Design decision actual workload aur responsibilities se assess hona chahiye.
+**A. Incorrect:** A shorter chart shows fewer levels, but does not prove supervision is adequate. Assess workload and responsibilities before changing the design.
 
-**B. Incorrect:** Job title same hone se managerial workload ya specialty competence equal nahi hoti. Role expectations and support important hain.
+**B. Incorrect:** Matching job titles do not guarantee equal workloads or specialty competence. Role expectations and support matter.
 
-**C. Correct:** Wider span communication layers reduce kar sakta hai, lekin complex work mein supervisor overload aur delayed support ka risk hai. Leadership staff experience, geographic spread, work variability aur support systems assess karke feasible design choose kare.
+**C. Correct:** Widening the span of control may reduce communication layers, but complex work can overload supervisors and delay support. Assess staff experience, geographic spread, work variation and support systems.
 
-**D. Incorrect:** Communication eliminate karna safe coordination ke against hai. Organizational layers change hone par communication requirements carefully plan karni chahiye.
+**D. Incorrect:** Eliminating communication undermines safe coordination. Communication needs must be planned carefully when organizational levels change.
 
 **Exam clue:** Flat structures must retain effective supervision capacity.
 
@@ -562,17 +562,17 @@
 - **C.** Allow each department to optimize its own timing without informing others
 - **D.** Transfer all professional decisions to one department irrespective of scope
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Create a shared end-to-end coordination arrangement with explicit interface responsibilities and agreed transfer points**
 
-**A. Incorrect:** Internal counts local performance show karte hain. Delays departments ke interface par occur ho rahe hain, so separate counts whole process problem miss kar sakte hain.
+**A. Incorrect:** Internal counts show local performance. Delays arise at boundaries between departments, so separate counts can miss the whole-process problem.
 
-**B. Correct:** Cross-functional coordination mein next department ko kya information ya resource kab receive hona chahiye aur kaun responsibility leta hai, clear hota hai. Shared arrangements boundaries par waiting reduce karne mein help kar sakte hain without changing authorized clinical roles.
+**B. Correct:** Cross-functional coordination clarifies what information or resources each receiving department needs, when it needs them and who is responsible. Shared arrangements can reduce waiting without changing authorized clinical roles.
 
-**C. Incorrect:** Independent local optimization whole pathway delay worsen kar sakti hai. Departments ke interdependent tasks coordinate karne chahiye.
+**C. Incorrect:** Independent local optimization may worsen delays across the entire pathway. Coordinate interdependent tasks.
 
-**D. Incorrect:** Professional scope ignore karke decisions ek department ko dena unsafe ho sakta hai. Coordination ka matlab all specialist authority remove karna nahi hai.
+**D. Incorrect:** Assigning all decisions to one department regardless of professional scope can be unsafe. Coordination does not require removing specialist authority.
 
 **Exam clue:** Optimize the interfaces, not only individual departments.
 
@@ -591,17 +591,17 @@
 - **C.** Abandon all project duties permanently
 - **D.** Escalate the conflicting commitments through the agreed matrix coordination process to establish safe priorities and revised responsibilities
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Escalate the conflicting commitments through the agreed matrix coordination process to establish safe priorities and revised responsibilities**
 
-**A. Incorrect:** Title se project decision priority automatically determine nahi hoti. Formal authority boundaries aur clinical safety requirements verify karni chahiye.
+**A. Incorrect:** A job title does not automatically determine which project task takes priority. Verify formal authority boundaries and clinical safety requirements.
 
-**B. Incorrect:** Both deadlines promise karne se actual capacity problem hide hoti hai. Clinical duties compromise ho sakti hain aur delay unexpected ban sakta hai.
+**B. Incorrect:** Promising both deadlines hides the real capacity problem. It can compromise patient care and cause unexpected delays.
 
-**C. Incorrect:** Permanent withdrawal without review unnecessary ho sakta hai. Legitimate project work aur care requirements coordinate karna possible hai.
+**C. Incorrect:** Permanently withdrawing without review may be unnecessary. Legitimate project work and care requirements may be coordinated.
 
-**D. Correct:** Matrix mein dual reporting intentional ho sakti hai. Conflict ko authorized managers ke saath communicate karke priorities, workload aur safe revised deadlines agree karo. Essential patient care ko unaddressed chhodna appropriate nahi hai.
+**D. Correct:** Dual reporting may be intentional in a matrix. Discuss the conflict with authorized managers, agree priorities and workloads, and set safe revised deadlines. Essential patient care must not be left unaddressed.
 
 **Exam clue:** Resolve dual-authority conflicts through agreed coordination.
 
@@ -620,17 +620,17 @@
 - **C.** Require identical room numbers and equipment in every unit regardless of feasibility
 - **D.** Replace the policy with verbal instructions that vary by supervisor
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Define mandatory escalation outcomes and safety requirements centrally, with approved unit-specific implementation details**
 
-**A. Correct:** Central standards essential safety outcome aur escalation responsibilities consistent rakh sakte hain. Approved unit-specific details actual layout aur equipment address karte hain. Local adaptation formally review aur communicate karni chahiye.
+**A. Correct:** Central standards can keep essential safety outcomes and escalation responsibilities consistent. Approved unit-specific details address differences in layout and equipment. Local adaptations should be formally reviewed and communicated.
 
-**B. Incorrect:** Mandatory safety steps omit karna policy purpose compromise kar sakta hai. Flexibility defined requirements ke andar honi chahiye.
+**B. Incorrect:** Omitting mandatory steps can undermine the safety policy. Flexibility must stay within defined requirements.
 
-**C. Incorrect:** Identical physical arrangements feasible nahi bhi ho sakte hain. Consistency ka focus safety outcome aur critical process requirements par hona chahiye.
+**C. Incorrect:** Identical physical arrangements may not be feasible. Consistency should focus on safety outcomes and critical process requirements.
 
-**D. Incorrect:** Variable verbal instructions ambiguity aur outdated practice ka risk badhate hain. Current written authorized procedure important reference hai.
+**D. Incorrect:** Variable verbal instructions risk ambiguity and outdated practice. The current authorized written procedure remains an important reference.
 
 **Exam clue:** Standardize safety requirements while adapting approved local implementation.
 
@@ -649,17 +649,17 @@
 - **C.** An unrelated patient satisfaction questionnaire
 - **D.** An instruction to wait indefinitely for normal service
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. The documented activation criteria, responsible role and communication steps**
 
-**A. Incorrect:** Historical description context de sakti hai lekin switch decision clear nahi karti. Disruption response actionable hona chahiye.
+**A. Incorrect:** Historical information can provide context but does not clarify when to switch systems. Disruption response needs clear actions.
 
-**B. Correct:** Activation criteria staff ko batate hain ki normal system kis condition mein unsuitable hai. Responsible role aur communication steps clear karne se delay aur conflicting activation reduce ho sakte hain. Plan periodically test aur update karna useful hai.
+**B. Correct:** Activation criteria explain when the normal system is unsuitable. Naming the responsible role and communication steps can reduce delays and conflicting decisions. The plan should be tested and updated periodically.
 
-**C. Incorrect:** Patient satisfaction data service planning mein relevant ho sakta hai. Backup system activation authority specify nahi karta.
+**C. Incorrect:** Patient satisfaction information may support service planning, but does not specify backup-system activation authority.
 
-**D. Incorrect:** Indefinite wait se communication disruption ke risks increase ho sakte hain. Predefined alternative timely activate karne ka purpose hi contingency plan hai.
+**D. Incorrect:** Waiting indefinitely can worsen the risks of communication disruption. The purpose of contingency planning is to activate a predefined alternative promptly.
 
 **Exam clue:** A backup plan needs a clear trigger and owner.
 
@@ -678,17 +678,17 @@
 - **C.** Review the dependent tasks, revise the schedule and communicate the impact with responsible owners
 - **D.** Delete the room approval requirement independently
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Review the dependent tasks, revise the schedule and communicate the impact with responsible owners**
 
-**A. Incorrect:** Orientation intended equipment ke use par dependent hai. Equipment available nahi hai toh planned orientation objective compromise ho sakta hai. Alternative valid arrangements review kiye ja sakte hain.
+**A. Incorrect:** Orientation depends on using the intended equipment. If it is unavailable, the learning objective may be compromised. Review valid alternative arrangements.
 
-**B. Incorrect:** Dependent tasks delayed predecessor se affected ho sakte hain. Actual schedule float aur available alternatives check kiye bina unaffected assume karna unsafe planning hai.
+**B. Incorrect:** Tasks that depend on an earlier task may be affected by its delay. Check schedule flexibility and alternatives rather than assuming no impact.
 
-**C. Correct:** Dependency-aware planning mein earlier task ki delay se affected later activities identify karte hain. Manager responsible owners ke saath feasible sequence, alternative resources aur revised deadlines communicate karta hai.
+**C. Correct:** Dependency-aware planning identifies later tasks affected by an earlier delay. The manager coordinates a feasible sequence, alternative resources and revised deadlines with responsible staff.
 
-**D. Incorrect:** Room approval applicable requirements protect kar sakti hai. Manager ko authorized approval process bypass nahi karna chahiye.
+**D. Incorrect:** Room approval may protect important requirements. The manager should not bypass an authorized approval process.
 
 **Exam clue:** Identify predecessor dependencies before revising deadlines.
 
