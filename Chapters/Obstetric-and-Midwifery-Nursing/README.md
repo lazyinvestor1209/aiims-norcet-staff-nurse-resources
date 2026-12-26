@@ -47,7 +47,7 @@
 | Placental abruption | [Concepts and diagrams](Concepts/09C-Placental-Abruption.md) · [20 original MCQs](MCQs/09C-Placental-Abruption-20-MCQs.md) · [Evidence and gaps](Previous-Year-Questions/09C-Placental-Abruption-Evidence.md) |
 | Vasa praevia | [17 additional originals](MCQs/09D-Vasa-Praevia-17-MCQs.md) · [3 existing originals Q07–Q09](MCQs/05D-Umbilical-Cord-20-MCQs.md) · [Evidence and allocation](Previous-Year-Questions/09D-Vasa-Praevia-Evidence.md) |
 | Shoulder dystocia | [19 additional originals](MCQs/10A-Shoulder-Dystocia-19-MCQs.md) · [Existing 07G Q18](MCQs/07G-Mechanism-and-Cardinal-Movements-20-MCQs.md) · [Evidence and allocation](Previous-Year-Questions/10A-Shoulder-Dystocia-Evidence.md) |
-| Chapter-only mocks | [Mock 01 — 120 questions](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-01-120-Original-MCQs.md) · [Mock 02 — 120 questions](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-02-120-Original-MCQs.md) · [Mock plan](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-Plan.md) |
+| Chapter-only mocks | [Mock 01 — 120 questions](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-01-120-Original-MCQs.md) · [Mock 02 — 120 questions](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-02-120-Original-MCQs.md) · [Mock 03 — 120 questions](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-03-120-Original-MCQs.md) · [Mock plan](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-Plan.md) |
 | Previous Year Questions | [Research register](Previous-Year-Questions/Obstetric-and-Midwifery-Nursing-Past-Paper-Research-Register.md) |
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
@@ -233,3 +233,7 @@ This bank added 17 original questions, 68 option explanations and 17 clues witho
 ## 25 December 2026 — Mock 02
 
 Second full chapter mock: 120 independently authored questions, 48 Easy, 48 Medium, 24 Difficult, 480 plain-English option reasons, with induction, caesarean, maternal thrombosis, infections, hyperemesis, cardiac care, anaemia, sickle-cell pregnancy and assisted birth. Existing Mock 01 and topic banks are preserved. Historical checkpoints above retain their original dated counts; the site calculates unique live questions after deployment.
+
+## 26 December 2026 — Mock 03
+
+Third full chapter mock with 120 original questions, 48 Easy, 48 Medium, 24 Difficult, four plain-English explanations per item, maternal bleeding, intrapartum and postpartum care, hypertension, diabetes, antenatal surveillance and caesarean recovery. Historical checkpoints and earlier bank signatures remain unchanged; the site counts only verified distinct questions at publication.
