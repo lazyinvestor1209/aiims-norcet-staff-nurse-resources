@@ -45,3 +45,8 @@ Research lead: [SGPGI Staff Nurse 2024 Shift 1 paper (third-party PDF)](https://
 ## Day 4 reported exam leads
 
 [📝 Four source-traced corrective practice questions and remaining exam leads](Day-04-Reported-Exam-Leads.md) — ESIC 2019, JIPMER 2013, JSSC 2022 and RRB 2025 retrieved reports. Four independently worded adaptations with hidden Hinglish solutions, not authenticated exact PYQs. Remaining NORCET, HPRCA and PGIMER collection-level leads await question-level verification. All four specific MCQ-video mappings pending. [Grand mock](../MCQs/Respiratory-System-Grand-Mock-50.md).
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 1
+
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S1-Dec26-Evidence.md).

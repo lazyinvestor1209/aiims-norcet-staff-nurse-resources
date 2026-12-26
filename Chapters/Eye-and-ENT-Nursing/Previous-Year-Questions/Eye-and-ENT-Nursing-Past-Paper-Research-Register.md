@@ -191,3 +191,8 @@ Resumed from the latest reconciled 434-original checkpoint, AMD and retinal arte
 ## Dacryoadenitis — 27 November 2026
 
 [30 original MCQs](../MCQs/Dacryoadenitis-30-MCQs.md) · [Roman Hinglish theory and diagram](../Concepts/Dacryoadenitis-Concepts.md) · [Exam and video evidence](Dacryoadenitis-Exam-Evidence.md). Three Easy, 15 Medium, 12 Difficult. Thirty unique normalized stems, zero exact matches against 150 related prior topic stems and 120 assembled mock questions. Four options per question, 120 rationales, correct answer mappings, closed details and local links checked. StatPearls and AAO EyeWiki directly retrieved. LV Prasad review indexed, direct page CAPTCHA. JIPMER rare TB case indexed. No authenticated historical question found in bounded search. Two description-verified teaching videos, no dedicated nursing MCQ mapping for Q1–30. Whole-chapter semantic, independent clinical and official paper audits pending. Current skills fetched in bounded ranges and AGENTS/audit prevention excerpts reviewed, complete fresh line-by-line review not certified. All main and manual scopes checked, topic-only scope preserved. Next canaliculitis.
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 1
+
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S1-Dec26-Evidence.md).
