@@ -12,16 +12,16 @@ C. Run, Alert, Call, Examine
 D. Recover, Arrange, Check, Escape
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Rescue, Alarm, Contain, Extinguish or Evacuate**
 
-- **A (Incorrect):** Report aur assessment useful clinical actions hain, par RACE mnemonic mein R rescue aur A alarm ko refer karte hain. Yeh proposed expansion recognized fire-response sequence nahi hai.
-- **B (Correct):** RACE ka commonly used expansion Rescue, Alarm, Contain ya Confine, Extinguish ya Evacuate hai. Immediate danger mein person ko sirf safe route available hone par assist karo, alarm promptly activate karo, aur safe ho toh doors close karke smoke spread limit karo. Fire extinguisher sirf trained person appropriate circumstances mein use kare. Indian hospital fire policy aur immediate alarm instructions follow karo. Rescue ke naam par alarm delay ya unsafe entry nahi karni hai.
-- **C (Incorrect):** Run panic movement ko imply karta hai, jo coordinated evacuation mein injury risk badha sakta hai. Call aur examine bhi mnemonic ke recognized terms nahi hain. Designated emergency route aur staff instructions follow karo.
-- **D (Incorrect):** Recover, arrange aur check standard RACE expansion ke components nahi hain. Fire response mein alarm, safe assistance aur containment ko explicitly identify karna zaroori hai.
+- **A (Incorrect):** Reporting and assessment are useful clinical actions, but in RACE, R refers to rescue and A to alarm. This proposed expansion is not the recognized fire-response mnemonic.
+- **B (Correct):** RACE commonly means Rescue, Alarm, Contain or Confine, and Extinguish or Evacuate. Assist a person in immediate danger only when a safe route is available; activate the alarm promptly and close doors when safe to limit smoke spread. Only trained staff should use extinguishers in appropriate circumstances. Follow Indian hospital fire policy and immediate alarm instructions. Do not delay the alarm or enter an unsafe area in the name of rescue.
+- **C (Incorrect):** Running suggests panicked movement, which can increase injury risk during coordinated evacuation. Call and examine are also not recognized terms in the mnemonic. Follow designated emergency routes and staff instructions.
+- **D (Incorrect):** Recover, arrange and check are not standard components of RACE. Clearly identify the alarm, safe assistance and containment during fire response.
 
-**Exam clue:** RACE mnemonic recall karo, lekin emergency mein safe rescue aur prompt alarm ko practical circumstances ke hisaab se coordinate karo.
+**Exam clue:** Remember RACE, but coordinate safe rescue and prompt alarm activation according to the practical circumstances.
 
 [Reported JIPMER question](https://testbook.com/question-answer/in-terms-of-response-to-fire-accidents-in-hospital--625ebae9a8cbd66c4743e94c) · [Reported RRB question](https://testbook.com/question-answer/what-does-the-acronym-race-stand-for-in-the-conte--69df4781c951cbb7b9e0d515) · [MoHFW 2026 guidance](https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/62dc36c7ac9aeedefb0e969de50686d1.pdf) · [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#fire-response-and-evacuation).
 
@@ -45,14 +45,14 @@ C. Enter an unsafe smoke-filled area alone to search for the source
 D. Assist the person to safety if possible without endangering yourself, promptly activate the alarm and coordinate the emergency response
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Assist the person to safety if possible without endangering yourself, promptly activate the alarm and coordinate the emergency response**
 
-- **A (Incorrect):** Medical record later handover aur documentation ke liye useful hai. Usko collect karne ke liye immediate life-saving response delay karna unsafe hai.
-- **B (Incorrect):** Fire extinguishing pehle attempt karne se endangered person smoke ya heat ke exposure mein reh sakta hai. Fire-fighting sirf trained staff ke liye safe exit aur appropriate equipment ke saath consider hoti hai.
-- **C (Incorrect):** Smoke-filled area mein unsafe entry se nurse khud casualty ban sakti hai. Untrained rescue attempt ki jagah alarm activate karke trained responders ko location batana chahiye.
-- **D (Correct):** Question mein immediate danger aur safe assistance route dono specified hain. Isliye person ko safe area mein assist karna, alarm promptly activate karna ya kisi colleague se karwana aur emergency response coordinate karna best hai. Electrical source ko unsafe tareeke se touch mat karo. Safe rescue possible na ho toh withdraw karke emergency responders ko alert karo.
+- **A (Incorrect):** The medical record is useful for later handover and documentation. Delaying an immediate life-saving response to collect it is unsafe.
+- **B (Incorrect):** Attempting extinguishment first may leave an endangered person exposed to smoke or heat. Firefighting is considered only by trained staff with a safe exit and appropriate equipment.
+- **C (Incorrect):** Unsafe entry into a smoke-filled area may turn the nurse into another casualty. Activate the alarm and tell trained responders the location instead of making an untrained rescue attempt.
+- **D (Correct):** The question specifies immediate danger and a safe route for assistance. Assist the person to safety, activate the alarm promptly or ask a colleague to do so, and coordinate the emergency response. Do not touch an electrical source unsafely. If rescue cannot be performed safely, withdraw and alert emergency responders.
 
 **Exam clue:** Immediate life safety first, but never enter an unsafe area or delay the alarm.
 

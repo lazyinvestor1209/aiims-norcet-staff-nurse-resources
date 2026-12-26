@@ -12,21 +12,21 @@ C. Auscultation
 D. Palpation
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Percussion**
 
 <!-- job5-rationale -->
-Percussion mein nurse body surface par gently tap karti hai aur resulting sound aur vibration interpret karti hai. Maan lo nurse lung ke upar tap karti hai. Normally aerated lung mein resonance mil sakti hai. Agar underlying tissue dense hai ya fluid present hai, toh dullness mil sakti hai. Gas-filled stomach par tympany commonly sunai deti hai. In sounds se underlying air, fluid aur tissue density ka indirect clue milta hai. Nurse findings ko symptoms aur doosre examination results ke saath interpret karti hai. Percussion alone exact disease confirm nahi karti.
+In percussion, the nurse gently taps the body surface and interprets the resulting sounds and vibrations. When tapping over normally aerated lungs, resonance may be heard. Dense tissue or underlying fluid can produce dullness. Tympany is commonly heard over a gas-filled stomach. These sounds give indirect clues about underlying air, fluid and tissue density. Interpret findings together with symptoms and other examination results. Percussion alone does not confirm an exact disease.
 
 **Option-by-option reasoning**
 
-- **A:** Inspection mein nurse appearance, symmetry aur movement ko aankhon se observe karti hai. Ismein tapping karke sound produce nahi ki jaati.
-- **B:** Percussion mein nurse tapping karke sound produce aur interpret karti hai. Isliye B sahi hai.
-- **C:** Auscultation mein nurse body ke andar naturally generate hone wali sounds sunti hai, usually stethoscope se. Ye percussion se alag technique hai.
-- **D:** Palpation mein touch se tenderness, warmth, texture aur size jaise findings assess ki jaati hain. Ye tapping se sound interpret karne ki technique nahi hai.
+- **A:** Inspection uses the eyes to observe appearance, symmetry and movement. It does not create sounds by tapping.
+- **B:** Percussion uses tapping to produce and interpret sounds, so B is correct.
+- **C:** Auscultation involves listening to sounds produced naturally inside the body, usually with a stethoscope. It is different from percussion.
+- **D:** Palpation uses touch to assess tenderness, warmth, texture and size. It does not interpret sounds produced by tapping.
 
-**Exam clue:** IPPA mein inspection, palpation, percussion aur auscultation aate hain. Routine abdomen assessment mein conventional order inspection, auscultation, percussion aur palpation hota hai.
+**Exam clue:** IPPA means inspection, palpation, percussion and auscultation. The conventional sequence for routine abdominal assessment is inspection, auscultation, percussion and palpation.
 
 [Clinical concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 

@@ -1,6 +1,6 @@
 # 📝 Central venous access — 28 additional original MCQs
 
-**Study-ready, unattempted.** Is bank mein 28 new original questions hain. Purane Group 08 Q11 aur Q12 ko isi topic mein ek baar allocate kiya gaya hai. Total 30 allocated hain. Ye official Previous Year Questions nahi hain. Clinical procedures trained clinicians aur local policy ke according hoti hain.
+**Study-ready, unattempted.** This bank contains 28 new original questions. Existing Group 08 Q11 and Q12 are allocated once to this topic, giving 30 total allocations. These are not official previous-year questions. Trained clinicians perform clinical procedures according to local policy.
 
 [Chapter](../README.md) · [Concepts](../Concepts/08C-Central-Venous-Access.md) · [Previous Year Questions](../Previous-Year-Questions/08C-Central-Access-Reported-Evidence.md) · [MCQ index](Nursing-Foundations-Topic-Wise-MCQ-Index.md)
 
@@ -14,20 +14,20 @@ C. Its insertion site is in the upper arm
 D. Its dressing is transparent
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Its tip terminates in a high-flow central vein**
 
-- **A (Incorrect):** Tubing ka colour manufacturer ke design se related ho sakta hai. Colour se actual tip ki location establish nahi hoti, isliye nurse tip confirmation aur prescribed route check karti hai.
-- **B (Correct):** Central vein mein blood flow zyada hota hai. Jab suitable concentrated medicine verified central tip se di jaati hai, toh flowing blood mein jaldi dilute ho sakti hai. Upper arm se insert hone wali PICC ki tip central vein tak jaati hai. Nurse tip position, device suitability aur medicine compatibility verify karti hai.
-- **C (Incorrect):** Midline bhi upper arm mein insert hoti hai, lekin uski tip peripheral vein mein rehti hai. Isliye insertion site alone central access ka proof nahi hai.
-- **D (Incorrect):** Transparent dressing se skin ki redness ya leakage assess kar sakte hain. Lekin body ke andar ki catheter tip dressing se nahi dikh sakti.
+- **A (Incorrect):** Tubing colour may reflect manufacturer design, not actual tip location. Verify tip confirmation and the prescribed route.
+- **B (Correct):** A central vein has higher blood flow. When an appropriate concentrated medicine is delivered through a verified central tip, flowing blood can dilute it quickly. A PICC inserted through the upper arm reaches a central vein. Verify tip position, device suitability and medication compatibility.
+- **C (Incorrect):** A midline may also enter through the upper arm, but its tip stays in a peripheral vein. The entry site alone does not prove central access.
+- **D (Incorrect):** A transparent dressing helps identify skin redness or leakage, but does not show the catheter tip inside the body.
 
-**Exam clue:** PICC ki central delivery ability ko confirmed tip position se pehchano, entry site se nahi.
+**Exam clue:** Identify the ability of a PICC to deliver centrally from confirmed tip position, not its insertion site.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#devices) · [Clinical reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519924/)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -41,20 +41,20 @@ C. Reduce the rate to bypass the central-route restriction
 D. Relabel the midline as a PICC
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Arrange an authorized suitable central access plan before administration**
 
-- **A (Correct):** Midline ki tip peripheral vein mein hoti hai. Central-only medicine wahan dene se vein irritation aur tissue injury ho sakti hai. Nurse dose se pehle prescribing aur vascular access team se suitable confirmed central access arrange karwati hai.
-- **B (Incorrect):** Midline short cannula se lambi ho sakti hai, lekin length alone tip ko central nahi banati. Prescribed route ke according device choose karna chahiye.
-- **C (Incorrect):** Infusion slow karne se medicine ka approved route, concentration ya pH automatically nahi badalta. Bina authorized review route restriction bypass karna unsafe hai.
-- **D (Incorrect):** Label badalne se catheter ki anatomical tip position nahi badalti. Galat label future staff ko unsafe route use karne ke liye mislead kar sakta hai.
+- **A (Correct):** A midline tip is in a peripheral vein. Giving central-only medicine there can cause vein irritation or tissue injury. Before the dose, coordinate with the prescriber and vascular access team to arrange appropriate confirmed central access.
+- **B (Incorrect):** A midline may be longer than a short cannula, but length alone does not make its tip central. Choose the device according to the prescribed route.
+- **C (Incorrect):** Slowing an infusion does not automatically change the medicine's approved route, concentration or pH. Bypassing route restrictions without authorized review is unsafe.
+- **D (Incorrect):** Changing a label does not change the anatomical tip position. A wrong label could mislead later staff into using an unsafe route.
 
-**Exam clue:** Midline peripheral access hai. Central-only prescription ko verified central access chahiye.
+**Exam clue:** A midline is peripheral access. A central-only prescription requires verified central access.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#devices) · [Clinical reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519924/)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -68,20 +68,20 @@ C. The device connects directly to an artery
 D. The reservoir and catheter are beneath the skin when the port is not accessed
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The reservoir and catheter are beneath the skin when the port is not accessed**
 
-- **A (Incorrect):** Implanted catheter multiple treatments ke liye body ke andar rehta hai. Infusion khatam hone par woh dissolve nahi hota. Maintenance device instructions ke according hoti hai.
-- **B (Incorrect):** Port repeated venous access ke liye banaya jaata hai. Har dose se pehle new implantation unnecessary invasive procedure aur complication risk create karega.
-- **C (Incorrect):** Venous port ki catheter tip vein mein hoti hai. Arterial access alag indication aur device plan maangta hai.
-- **D (Correct):** Implanted port mein skin ke neeche ek reservoir hota hai jo central catheter se connected rehta hai. Trained clinician special non-coring needle se reservoir access karta hai. Needle remove hone par port aur catheter skin ke neeche hi rehte hain, isliye external tubing nahi hoti.
+- **A (Incorrect):** An implanted catheter remains inside the body for multiple treatments. It does not dissolve when an infusion finishes. Follow device maintenance instructions.
+- **B (Incorrect):** A port is intended for repeated venous access. New implantation before every dose would cause unnecessary invasive procedures and complication risk.
+- **C (Incorrect):** A venous port has a tip in a vein. Arterial access requires a separate indication and device plan.
+- **D (Correct):** An implanted port contains a reservoir beneath the skin connected to a central catheter. A trained clinician accesses the reservoir with a special non-coring needle. After needle removal, the port and catheter remain under the skin without external tubing.
 
-**Exam clue:** Unaccessed implanted port ka reservoir aur catheter skin ke neeche rehte hain.
+**Exam clue:** An unaccessed implanted port has its reservoir and catheter beneath the skin.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#devices) · [Clinical reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519924/)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -95,20 +95,20 @@ C. Part of the catheter travels beneath the skin before entering the vein
 D. The catheter crosses the skin twice to enter an artery
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Part of the catheter travels beneath the skin before entering the vein**
 
-- **A (Incorrect):** Exit-site dressing skin se catheter ke bahar aane wali jagah cover karti hai. Actual tip body ke andar central vein mein hoti hai.
-- **B (Incorrect):** External aur internal segments ek continuous catheter ke parts hain. Isi connection se prescribed fluid central vein tak pahunchta hai.
-- **C (Correct):** Tunneled catheter ka kuch portion skin ke neeche pathway se guzarta hai aur phir vein mein enter karta hai. Isliye skin exit site aur venous entry site alag ho sakte hain. Nurse dressing aur tunnel-related symptoms assess karti hai.
-- **D (Incorrect):** Tunnel venous catheter ka route aur securement manage karne mein help karta hai. Iska purpose catheter ko artery mein pahunchana nahi hai.
+- **A (Incorrect):** The exit-site dressing covers where the catheter emerges through the skin. The actual tip lies inside the body in a central vein.
+- **B (Incorrect):** External and internal segments are parts of one continuous catheter. This connection carries prescribed fluid to the central vein.
+- **C (Correct):** Part of a tunneled catheter passes through a pathway beneath the skin before entering the vein. The skin exit and venous entry sites may therefore differ. Assess the dressing and tunnel-related symptoms.
+- **D (Incorrect):** The tunnel helps manage the route and securement of a venous catheter. It does not bring the catheter into an artery.
 
-**Exam clue:** Tunneled line mein skin exit aur vein entry alag ho sakte hain, lekin tip central vein mein hoti hai.
+**Exam clue:** In a tunneled line, skin exit and vein entry may differ, but its tip is in a central vein.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#devices) · [Clinical reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519924/)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -122,20 +122,20 @@ C. Use the conventional needle because both enter the skin
 D. Choose the largest conventional needle
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Obtain the appropriate non-coring needle before accessing the port**
 
-- **A (Incorrect):** Peripheral cannula vein puncture ke liye bani hoti hai. Port reservoir ki seal safely access karne ke liye specified needle chahiye.
-- **B (Correct):** Septum port ki self-sealing layer hoti hai. Non-coring needle us layer ka tukda cut out hone ka risk kam karti hai. Nurse appropriate compatible needle available hone tak access defer karti hai.
-- **C (Incorrect):** Conventional cutting needle skin puncture kar sakti hai, lekin port septum damage kar sakti hai. Isse leakage ya device failure ho sakta hai.
-- **D (Incorrect):** Needle ka size badhane se cutting design non-coring nahi banti. Inappropriate needle septum aur tissue ko damage kar sakti hai.
+- **A (Incorrect):** A peripheral cannula is designed to puncture a vein. A specified needle is required to access the port reservoir seal safely.
+- **B (Correct):** The septum is the port's self-sealing layer. A non-coring needle reduces the risk of cutting out part of that layer. Defer access until an appropriate compatible needle is available.
+- **C (Incorrect):** A standard cutting needle can puncture the skin but may damage the port septum, causing leakage or device failure.
+- **D (Incorrect):** Increasing needle size does not change a cutting design into a non-coring design. An inappropriate needle may damage the septum and tissue.
 
-**Exam clue:** Port ko manufacturer-compatible non-coring needle se access karna chahiye.
+**Exam clue:** Access a port using a manufacturer-compatible non-coring needle.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#devices) · [Clinical reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519924/)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -149,20 +149,20 @@ C. Use maximum injector pressure to test it
 D. Treat blood return as proof of pressure compatibility
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Verify the exact device and compatible needle pressure rating before use**
 
-- **A (Correct):** Power injector contrast high flow aur pressure se deliver karta hai. Har port aur needle itna pressure tolerate nahi kar sakte. Nurse exact device aur needle ki compatibility aur manufacturer limits confirm karti hai. Confirmation na mile toh radiology team se alternative access arrange karwati hai.
-- **B (Incorrect):** Ports alag designs mein aate hain. Kuch power-injectable hain aur kuch nahi, isliye har port ko automatically suitable maanna unsafe hai.
-- **C (Incorrect):** Maximum pressure laga kar testing se catheter rupture, disconnection ya leakage ho sakti hai. Safe rating documentation se verify hoti hai, patient par pressure test se nahi.
-- **D (Incorrect):** Blood return lumen ki aspiration ability ka clue hai. Isse maximum pressure rating prove nahi hoti, jo separately verify karni hoti hai.
+- **A (Correct):** A power injector delivers contrast at high flow and pressure. Not every port or needle tolerates that pressure. Verify the exact device and needle compatibility and manufacturer limits. If confirmation is unavailable, arrange alternate access with the radiology team.
+- **B (Incorrect):** Ports come in different designs. Some allow power injection and some do not. Assuming that all ports are suitable is unsafe.
+- **C (Incorrect):** Testing by applying maximum pressure may cause catheter rupture, disconnection or leakage. Verify safe ratings from documentation, not a pressure test on the patient.
+- **D (Incorrect):** Blood return suggests the lumen can aspirate. It does not prove a maximum pressure rating, which must be verified separately.
 
-**Exam clue:** Power injection se pehle port, needle aur system ki documented pressure compatibility verify karo.
+**Exam clue:** Before power injection, confirm documented pressure compatibility of the port, needle and system.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#devices) · [Clinical reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519924/)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -176,20 +176,20 @@ C. A functioning lumen excludes any tip problem
 D. The second lumen functions but the malfunctioning lumen requires its own assessment
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The second lumen functions but the malfunctioning lumen requires its own assessment**
 
-- **A (Incorrect):** Outer catheter body common hone par bhi andar separate channels ho sakte hain. Ek channel open aur doosra blocked ho sakta hai.
-- **B (Incorrect):** Functioning lumen mein injection blocked lumen ka obstruction reliably clear nahi karta. Har channel ka cause separately assess hota hai.
-- **C (Incorrect):** Ek functioning lumen se tip migration ya doosri problems completely exclude nahi hoti. Device ki actual condition assess karni chahiye.
-- **D (Correct):** Lumen catheter ke andar ka channel hai jisse fluid diya ya blood aspirate kiya jaata hai. Multilumen device mein channels separately function karte hain. Nurse affected lumen ka routine use rok kar patency concern authorized protocol se evaluate karwati hai.
+- **A (Incorrect):** Even when the external catheter body is shared, it can have separate internal channels. One channel may remain open while another is blocked.
+- **B (Incorrect):** Injecting into a functioning lumen does not reliably clear an obstructed lumen. Assess the cause separately for each channel.
+- **C (Incorrect):** One functioning lumen does not completely exclude tip migration or other problems. Assess the actual device condition.
+- **D (Correct):** A lumen is the internal channel for delivering fluid or aspirating blood. The channels in a multilumen device function separately. Stop routine use of the affected lumen and arrange authorized evaluation of the patency concern.
 
-**Exam clue:** Ek lumen ki patency doosre lumen ki patency confirm nahi karti.
+**Exam clue:** Patency in one lumen does not confirm patency in another.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#patency) · [Clinical reference](https://www.cnsa.org.au/implement/vascular-access-devices/section-1-patency-occlusion-prevention/occlusion-assessment-management.html)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -203,20 +203,20 @@ C. Confirm authorized use and acceptable tip position before routine infusion
 D. Start because the catheter has a central-line label
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Confirm authorized use and acceptable tip position before routine infusion**
 
-- **A (Incorrect):** Agar tip wrong position mein hai toh first medicine dose tissue ya vessel injury kar sakti hai. Medicine ko placement test ke roop mein use nahi karte.
-- **B (Incorrect):** Intact dressing external site protect karti hai, lekin internal tip position confirm nahi karti.
-- **C (Correct):** PICC ka intended endpoint central vein hai, lekin actual placement confirm karna zaroori hai. Stable patient mein unresolved report ke saath central-only infusion start nahi karte. Nurse documented tip confirmation aur authorized use verify karti hai.
-- **D (Incorrect):** Central-line label intended device type batata hai. Actual tip malposition ho sakti hai, isliye label confirmation report ka substitute nahi hai.
+- **A (Incorrect):** A first medicine dose through a wrongly positioned tip can injure tissue or vessels. Do not test placement with medication.
+- **B (Incorrect):** An intact dressing protects the external site but does not establish internal tip position.
+- **C (Correct):** A PICC is intended to end in a central vein, but actual placement must be confirmed. For a stable patient, do not begin central-only infusion while the report is unresolved. Verify documented tip confirmation and authorized use.
+- **D (Incorrect):** A central-line label identifies the intended device type. A tip may be malpositioned, so the label cannot replace a confirmation report.
 
-**Exam clue:** Unresolved PICC tip report clarify kiye bina routine central-only infusion start mat karo.
+**Exam clue:** Do not begin routine central-only infusion without clarifying an unresolved PICC tip report.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#position) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -230,20 +230,20 @@ C. A harmless change confirming central advancement
 D. Proof that the catheter became longer inside the vein
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Possible migration requiring assessment and tip verification as indicated**
 
-- **A (Incorrect):** Exposed segment contaminated ho sakta hai. Usko independently vein mein push karne se infection aur injury ka risk hai. Nurse line secure karke trained team se review leti hai.
-- **B (Correct):** External length 3 cm se 6 cm ho gayi, yaani bahar ka segment 3 cm badha hai. Yeh possible outward migration ka clue hai, chahe pain na ho. Nurse routine use hold karti hai aur position aur function ko approved protocol ke according verify karwati hai.
-- **C (Incorrect):** Bahar zyada catheter dikhne se tip heart ki taraf advance hui hai, yeh conclude nahi kar sakte. Outward migration ka concern hai.
-- **D (Incorrect):** Catheter material ki length normally 3 cm nahi badhti. Measured change ko possible movement ya measurement discrepancy ke roop mein assess karna chahiye.
+- **A (Incorrect):** An exposed segment may be contaminated. Independently pushing it back into a vein risks infection and injury. Secure the line and seek review from a trained team.
+- **B (Correct):** External length has increased from 3 cm to 6 cm, so the exposed segment is 3 cm longer. This may indicate outward migration even without pain. Hold routine use and arrange verification of position and function under the approved protocol.
+- **C (Incorrect):** More catheter visible outside does not indicate that the tip advanced toward the heart. Outward migration is a concern.
+- **D (Incorrect):** Catheter material does not normally elongate by 3 cm. Assess the change as possible movement or measurement discrepancy.
 
-**Exam clue:** External length badle toh migration assess karo aur exposed segment independently andar mat push karo.
+**Exam clue:** If external length changes, assess for migration and do not independently push the exposed segment back in.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#position) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -257,20 +257,20 @@ C. The port septum has necessarily leaked
 D. The line proves normal left ventricular function
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. The tip may be irritating the heart**
 
-- **A (Correct):** Ectopic beat ka matlab usual cardiac electrical origin ke bahar se aane wala beat hai. Agar tip heart ke andar zyada advance ho toh cardiac tissue irritate ho sakta hai. Nurse rhythm, vital signs aur symptoms assess karti hai aur urgent tip review arrange karti hai.
-- **B (Incorrect):** Nayi ectopy normal function ka proof nahi hai. Catheter irritation ya doosri cardiac problem possible hai.
-- **C (Incorrect):** Septum leakage mein reservoir ke paas fluid leakage ya swelling ho sakti hai. Ectopy alone septum damage diagnose nahi karti.
-- **D (Incorrect):** Rhythm change left ventricular pumping ability establish nahi karta. Cardiac function ki appropriate clinical assessment chahiye.
+- **A (Correct):** An ectopic beat originates outside the usual cardiac electrical focus. A catheter tip advanced too far into the heart may irritate cardiac tissue. Assess rhythm, vital signs and symptoms and arrange urgent tip review.
+- **B (Incorrect):** New ectopy does not prove normal function. Catheter irritation or another cardiac problem is possible.
+- **C (Incorrect):** Septum leakage may cause leakage or swelling around the reservoir. Ectopy alone does not diagnose septum damage.
+- **D (Incorrect):** A rhythm change does not establish left ventricular pumping ability. Assess cardiac function appropriately.
 
-**Exam clue:** New arrhythmia after central placement mein tip-related cardiac irritation consider karo.
+**Exam clue:** Consider tip-related cardiac irritation when a new arrhythmia occurs after central placement.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#position) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -284,20 +284,20 @@ C. A normal effect of saline flushing
 D. Possible procedure-related pneumothorax
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Possible procedure-related pneumothorax**
 
-- **A (Incorrect):** Central insertion ke baad oxygenation worsen hona normal adaptation nahi hai. New respiratory deterioration immediate assessment maangti hai.
-- **B (Incorrect):** Superficial phlebitis arm ki vein mein local inflammation hai. Isse ek lung ke breath sounds suddenly kam hona directly explain nahi hota.
-- **C (Incorrect):** Routine saline flush se sudden unilateral reduced breath sounds aur hypoxia expected nahi hai. Isko normal assume karna serious complication miss kar sakta hai.
-- **D (Correct):** Neck central access mein pleura injure ho sakti hai. Agar pleural space mein air jama ho toh lung collapse ho sakta hai, jise pneumothorax kehte hain. Nurse airway, breathing, circulation aur oxygenation immediately assess karti hai aur emergency help activate karti hai.
+- **A (Incorrect):** Worsening oxygenation after central insertion is not normal adaptation. New respiratory deterioration needs immediate assessment.
+- **B (Incorrect):** Superficial phlebitis means local inflammation of an arm vein and does not directly explain sudden reduction of breath sounds on one side.
+- **C (Incorrect):** Sudden unilateral reduced breath sounds and hypoxia are not expected from a routine saline flush. Treating these findings as normal may miss a serious complication.
+- **D (Correct):** Neck central access can injure the pleura. Air entering the pleural space may cause lung collapse, called pneumothorax. Assess airway, breathing, circulation and oxygenation immediately and activate emergency assistance.
 
-**Exam clue:** Central placement ke baad sudden dyspnea aur unilateral reduced breath sounds possible pneumothorax ke warning signs hain.
+**Exam clue:** Sudden dyspnea and unilateral reduced breath sounds after central placement may warn of pneumothorax.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#complications) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -311,20 +311,20 @@ C. Alert the operator urgently and avoid unplanned removal pending specialist ma
 D. Pull it out immediately without a clinical plan
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Alert the operator urgently and avoid unplanned removal pending specialist management**
 
-- **A (Incorrect):** Suspected arterial placement mein venous medication inject karke flow test karna unsafe hai. Device position aur injury specialist assess karega.
-- **B (Incorrect):** Routine dressing skin entry cover kar sakti hai, lekin large artery injury manage nahi karti. Procedure continue karne se complication worsen ho sakti hai.
-- **C (Correct):** Dilator insertion pathway widen karta hai. Large-bore dilator artery mein enter ho toh bina planned removal severe bleeding ya neurological injury ho sakti hai. Nurse operator ko urgently alert karti hai aur device ko independently manipulate ya remove nahi karti. Specialist safe removal plan banata hai.
-- **D (Incorrect):** Blind removal ke baad deep arterial bleeding ko simple pressure se control karna difficult ho sakta hai. Urgent specialist guidance zaroori hai.
+- **A (Incorrect):** Injecting venous medication to test flow through suspected arterial placement is unsafe. A specialist must assess position and injury.
+- **B (Incorrect):** A routine dressing covers skin entry but does not manage a large artery injury. Continuing the procedure may worsen complications.
+- **C (Correct):** A dilator widens the insertion pathway. If a large-bore dilator enters an artery, unplanned removal may cause severe bleeding or neurological injury. Urgently alert the operator and do not independently manipulate or remove the device. A specialist plans safe removal.
+- **D (Incorrect):** Deep arterial bleeding after blind removal may be difficult to control with simple pressure. Seek urgent specialist guidance.
 
-**Exam clue:** Suspected large-bore arterial cannulation mein device ko in situ secure rakho aur urgent specialist help lo.
+**Exam clue:** For suspected large-bore arterial cannulation, secure the device in situ and obtain urgent specialist assistance.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#complications) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -338,20 +338,20 @@ C. Infection excluded by the clean dressing
 D. Normal adaptation to an intact PICC
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Catheter-associated upper-extremity venous thrombosis**
 
-- **A (Incorrect):** Dressing se artery ke andar clot confirm nahi hota. Whole-arm swelling ka cause clinical assessment aur appropriate investigation se samajhte hain.
-- **B (Correct):** PICC ke around vein mein thrombus, yaani blood clot, ban sakta hai. Venous return obstruct ho toh arm swelling aur shoulder discomfort ho sakte hain. Nurse limb aur vital signs assess karti hai aur prompt review aur indicated imaging arrange karti hai. New chest pain ya dyspnea par emergency assessment chahiye.
-- **C (Incorrect):** Clean dressing external site ka appearance batati hai. Isse bloodstream infection ya deeper venous thrombosis completely exclude nahi hoti.
-- **D (Incorrect):** New whole-arm swelling normal PICC adaptation nahi hai. Isko ignore karne se serious vascular complication miss ho sakti hai.
+- **A (Incorrect):** A dressing does not diagnose an arterial clot. Clinical assessment and appropriate investigation establish the cause of whole-arm swelling.
+- **B (Correct):** A blood clot may form in the vein around a PICC. Obstruction of venous return can lead to arm swelling and shoulder discomfort. Assess the limb and vital signs and arrange prompt clinical review and indicated imaging. New chest pain or dyspnea requires emergency assessment.
+- **C (Incorrect):** A clean dressing reflects external site appearance. It does not completely exclude bloodstream infection or deeper venous thrombosis.
+- **D (Incorrect):** New whole-arm swelling is not a normal PICC adaptation. Ignoring it may miss a serious vascular complication.
 
-**Exam clue:** PICC wali side par nayi whole-arm swelling venous thrombosis ka possible clue hai.
+**Exam clue:** New whole-arm swelling on the PICC side may suggest venous thrombosis.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#complications) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -365,20 +365,20 @@ C. Remove the catheter independently as the only treatment
 D. Encourage vigorous exercise until swelling resolves
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Avoid massage and arrange prompt clinical evaluation**
 
-- **A (Correct):** Suspected clot mein massage safe diagnosis ya treatment nahi hai. Nurse arm ko unnecessarily manipulate nahi karti aur prompt evaluation arrange karti hai. New chest pain ya breathlessness par emergency pathway follow hota hai.
-- **B (Incorrect):** Firm massage painful tissue injure kar sakti hai aur thrombosis clear karne ka approved treatment nahi hai. Isse required assessment delay ho sakti hai.
-- **C (Incorrect):** Catheter removal clot, line ki necessity, function, position aur infection status par depend karta hai. Kuch suitable lines clinician ke anticoagulation plan ke saath retain ki ja sakti hain. Nurse independently remove nahi karti.
-- **D (Incorrect):** Vigorous exercise ko swelling resolve karne ka treatment samajhna unsafe hai. Suitable activity clinical evaluation aur treatment plan ke according decide hoti hai.
+- **A (Correct):** Massage is not a safe diagnostic technique or treatment for suspected clot. Avoid unnecessary manipulation and arrange prompt evaluation. Follow the emergency pathway for new chest pain or breathlessness.
+- **B (Incorrect):** Firm massage may injure painful tissue and is not an approved thrombosis treatment. It may delay required assessment.
+- **C (Incorrect):** Catheter removal depends on the clot, ongoing line necessity, function, position and infection status. Some suitable lines can remain under a clinician-directed anticoagulation plan. Do not independently remove the line.
+- **D (Incorrect):** Vigorous exercise is not a safe treatment for swelling. Suitable activity depends on clinical evaluation and the treatment plan.
 
-**Exam clue:** Suspected catheter-associated thrombosis mein massage nahi, prompt clinical review chahiye.
+**Exam clue:** Suspected catheter-associated thrombosis needs prompt clinical review, not massage.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#complications) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -392,20 +392,20 @@ C. Blood return is unnecessary for every central infusion
 D. Withdrawal occlusion or another dysfunction remains possible
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Withdrawal occlusion or another dysfunction remains possible**
 
-- **A (Incorrect):** Easy injection ke bawajood blood aspirate nahi ho raha hai. Isliye complete normal patency establish nahi hoti, kyunki aspiration aur injection dono assess karne hote hain.
-- **B (Incorrect):** Complete two-way obstruction mein fluid inject karna aur blood aspirate karna dono difficult ya impossible hote hain. Yahan injection possible hai.
-- **C (Incorrect):** Kuch therapies, especially vesicants, mein reliable blood return aur documented patency essential hai. Nurse absent return ignore karke routine infusion start nahi karti.
-- **D (Correct):** Withdrawal occlusion mein fluid andar ja sakta hai lekin blood aspirate nahi hota. Fibrin sheath catheter tip par one-way flap ki tarah behave kar sakti hai. Tip position ya mechanical problem bhi possible hai. Nurse affected line ka routine use hold karke cause-specific patency assessment karwati hai.
+- **A (Incorrect):** Injection may be easy while blood cannot be aspirated. This does not establish fully normal patency, since both aspiration and injection must be assessed.
+- **B (Incorrect):** With complete two-way obstruction, both injection and aspiration are difficult or impossible. Injection remains possible here.
+- **C (Incorrect):** Some therapies, especially vesicants, require reliable blood return and documented patency. Do not ignore absent blood return and start routine infusion.
+- **D (Correct):** Withdrawal occlusion permits fluid injection but prevents blood aspiration. A fibrin sheath may behave like a one-way flap near the tip. Tip-position or mechanical problems are also possible. Hold routine use and arrange cause-specific patency assessment.
 
-**Exam clue:** Easy flush alone full patency prove nahi karti. Absent blood return investigate karo.
+**Exam clue:** Easy flushing alone does not prove full patency. Investigate absent blood return.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#patency) · [Clinical reference](https://www.cnsa.org.au/implement/vascular-access-devices/section-1-patency-occlusion-prevention/occlusion-assessment-management.html)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -419,20 +419,20 @@ C. A cause-specific occlusion protocol with pharmacy and trained clinicians
 D. Automatic thrombolytic use for every obstruction
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. A cause-specific occlusion protocol with pharmacy and trained clinicians**
 
-- **A (Incorrect):** Household acidic solution sterile medical product nahi hai aur catheter ya blood ke saath unsafe interaction kar sakti hai. Unapproved chemical lumen mein nahi dete.
-- **B (Incorrect):** Forceful flush se catheter rupture ya obstructing material unsafe tareeke se move ho sakta hai. Resistance par nurse pressure badhane ke bajay assessment arrange karti hai.
-- **C (Correct):** Incompatible medicines mix hone par solid particles, yaani precipitate, lumen mein ban sakte hain. Chemical blockage clot aur mechanical obstruction se alag hai. Nurse drug history verify karti hai aur pharmacy aur trained clinicians ke approved cause-specific protocol se management karwati hai.
-- **D (Incorrect):** Thrombolytic selected thrombotic blockage mein prescribed ho sakta hai. Chemical precipitate ya kink ko automatically resolve nahi karta.
+- **A (Incorrect):** Household acidic solutions are not sterile medical products and may interact unsafely with a catheter or blood. Do not give unapproved chemicals into the lumen.
+- **B (Incorrect):** Forceful flushing may rupture the catheter or move obstructing material in an unsafe way. Arrange assessment rather than increasing pressure against resistance.
+- **C (Correct):** Incompatible medicines may form solid particles called precipitate in the lumen. Chemical blockage differs from clotting and mechanical obstruction. Verify drug history and manage through an approved cause-specific pharmacy and trained clinician protocol.
+- **D (Incorrect):** A thrombolytic may be prescribed for selected thrombotic blockages. It does not automatically resolve chemical precipitates or kinks.
 
-**Exam clue:** Occlusion ka cause identify karo. Chemical blockage aur clot ke treatments alag ho sakte hain.
+**Exam clue:** Identify the occlusion cause. Chemical blockage and clot treatment may differ.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#patency) · [Clinical reference](https://www.cnsa.org.au/implement/vascular-access-devices/section-1-patency-occlusion-prevention/occlusion-assessment-management.html)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -446,20 +446,20 @@ C. A universal rule that all locks are flushed into the patient
 D. A universal rule that every lock is discarded
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. The exact lock prescription, device instructions and local protocol**
 
-- **A (Incorrect):** External colour lock drug, volume ya handling method nahi batata. Actual medication prescription check karni chahiye.
-- **B (Correct):** Lock solution prescribed fluid hota hai jo unused lumen mein kuch samay rehta hai. Kuch medication-containing locks systemic circulation mein flush karne par harm kar sakte hain. Nurse exact drug, concentration, volume, device instructions aur aspiration ya flushing protocol verify karti hai.
-- **C (Incorrect):** Har lock flush karne se concentrated medication ki unintended systemic dose mil sakti hai. Universal flush rule unsafe hai.
-- **D (Incorrect):** Kuch approved locks flushing allow karte hain aur kuch aspiration require karte hain. Har lock discard karna bhi universal requirement nahi hai.
+- **A (Incorrect):** External colour does not identify the lock drug, volume or handling method. Check the actual prescription.
+- **B (Correct):** A lock is prescribed fluid that remains in an unused lumen for a period. Some medication-containing locks can harm patients if flushed into the circulation. Verify the exact drug, concentration, volume, device instructions and aspiration or flushing protocol.
+- **C (Incorrect):** Flushing every lock can deliver an unintended systemic dose of concentrated medication. A universal flush rule is unsafe.
+- **D (Incorrect):** Some approved locks can be flushed and others require aspiration. Discarding every lock is also not a universal requirement.
 
-**Exam clue:** Lock ka aspiration ya flushing decision exact prescription aur device protocol se lo.
+**Exam clue:** Decide whether to aspirate or flush a lock using the exact prescription and device protocol.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#patency) · [Clinical reference](https://www.cnsa.org.au/implement/vascular-access-devices/section-1-patency-occlusion-prevention/occlusion-assessment-management.html)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -473,20 +473,20 @@ C. Never clamp any central catheter
 D. Choose a sequence solely by patient age
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Follow the device-specific valve and connector instructions**
 
-- **A (Correct):** Valve aur connector design fluid reflux ko affect karte hain. Reflux ka matlab blood ka lumen mein wapas aana hai, jo blockage mein contribute kar sakta hai. Nurse unfamiliar device ke manufacturer aur local protocol se correct clamping sequence verify karti hai.
-- **B (Incorrect):** Different connector designs mein closure aur disconnection sequence alag ho sakta hai. Same sequence sab par apply karne se reflux ya unsafe access ho sakta hai.
-- **C (Incorrect):** Kuch open-ended devices mein clamping zaroori hoti hai aur valved designs ke instructions alag ho sakte hain. Never clamp ka blanket rule safe nahi hai.
-- **D (Incorrect):** Age patient care mein relevant hai, lekin clamping sequence actual connector aur valve design se decide hoti hai.
+- **A (Correct):** Valve and connector design influence fluid reflux. Reflux means blood flowing back into the lumen and may contribute to blockage. Verify the manufacturer instructions and local clamping protocol for an unfamiliar device.
+- **B (Incorrect):** Different connectors may require different closure and disconnection sequences. Applying the same sequence to every design can cause reflux or unsafe access.
+- **C (Incorrect):** Some open-ended devices require clamping, while valved designs may have different instructions. A blanket rule to never clamp is unsafe.
+- **D (Incorrect):** Age matters in patient care, but clamping sequence is determined by the actual connector and valve design.
 
-**Exam clue:** Clamping sequence device-specific hai. Unfamiliar connector ki instructions verify karo.
+**Exam clue:** Clamping sequence is device-specific. Verify unfamiliar connector instructions.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#patency) · [Clinical reference](https://www.cnsa.org.au/implement/vascular-access-devices/section-1-patency-occlusion-prevention/occlusion-assessment-management.html)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -500,20 +500,20 @@ C. Expected swelling requiring increased pump pressure
 D. Access needle displacement or malfunction with possible tissue leakage
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Access needle displacement or malfunction with possible tissue leakage**
 
-- **A (Incorrect):** Port reservoir defined chamber hota hai. Uske upar infusion ke dauran new visible swelling expected expansion nahi hai. Leakage ya malfunction assess karna chahiye.
-- **B (Incorrect):** Local swelling central tip function prove nahi karti. Yeh reservoir ke aas-paas fluid leakage ka warning sign ho sakti hai.
-- **C (Incorrect):** Pump pressure badhane se leaked fluid aur injury badh sakti hai. New swelling par infusion stop karna priority hai.
-- **D (Correct):** Port needle septum mein correctly seated honi chahiye. Agar needle displace ho ya device malfunction kare toh medicine tissue mein leak ho sakti hai. Vesicant leakage ko extravasation kehte hain aur serious injury ho sakti hai. Nurse infusion stop karti hai, line flush nahi karti aur needle ko drug-specific protocol ke according manage karke urgent help leti hai.
+- **A (Incorrect):** A port reservoir is a defined chamber. New visible swelling above it during infusion is not expected expansion. Assess for leakage or malfunction.
+- **B (Incorrect):** Local swelling does not prove central tip function. It may warn of fluid leakage around the reservoir.
+- **C (Incorrect):** Raising pump pressure can increase leakage and injury. Stopping the infusion is the priority when new swelling appears.
+- **D (Correct):** The port needle must sit correctly in the septum. If it displaces or the device malfunctions, medication may leak into tissue. Leakage of a vesicant is called extravasation and may cause serious injury. Stop the infusion, do not flush, manage the needle under the drug-specific protocol and obtain urgent help.
 
-**Exam clue:** Port infusion ke dauran new swelling mein infusion stop karo aur leakage ya extravasation assess karo.
+**Exam clue:** Stop infusion when new swelling appears during port infusion and assess for leakage or extravasation.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#complications) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -527,20 +527,20 @@ C. Defer access and seek specialist assessment
 D. Attempt repeated blind punctures until blood is obtained
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Defer access and seek specialist assessment**
 
-- **A (Incorrect):** Cutting needle septum damage kar sakti hai. Isse rotated reservoir ki orientation confirm nahi hoti.
-- **B (Incorrect):** Central-only medicine surrounding tissue mein inject karne se tissue injury aur wrong-route administration ho sakti hai. Verified venous access ke bina dose nahi deni chahiye.
-- **C (Correct):** Port rotate ho jaaye toh septum ki position uncertain ho sakti hai. Blind puncture se tissue injury ya device damage ho sakta hai. Nurse access defer karti hai aur specialist se correct orientation aur safe function verify karwati hai.
-- **D (Incorrect):** Repeated blind punctures pain, bleeding aur infection risk badhate hain. Blood milne se alone correct port access establish nahi hota.
+- **A (Incorrect):** A cutting needle can damage the septum. It does not establish the orientation of a rotated reservoir.
+- **B (Incorrect):** Injecting central-only medicine into surrounding tissue may cause injury and wrong-route administration. Do not administer without verified venous access.
+- **C (Correct):** Rotation of the port may make septum position uncertain. Blind puncture can cause tissue injury or device damage. Defer access and arrange specialist verification of correct orientation and safe function.
+- **D (Incorrect):** Repeated blind punctures increase pain, bleeding and infection risk. Blood return alone does not establish correct port access.
 
-**Exam clue:** Port orientation uncertain ho toh blind access mat karo. Specialist assessment arrange karo.
+**Exam clue:** Do not attempt blind access when port orientation is uncertain. Arrange specialist assessment.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#devices) · [Clinical reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519924/)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -554,20 +554,20 @@ C. Mix every scheduled drug into the nutrition bag
 D. Use the nutrition lumen for all sampling without reviewing policy
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Protect the designated nutrition lumen and coordinate other drugs through suitable compatible access**
 
-- **A (Incorrect):** Nutrition ko convenience ke liye baar-baar interrupt karne se nutrient delivery affect ho sakti hai aur unnecessary line manipulation badh sakti hai.
-- **B (Correct):** Parenteral nutrition vein se glucose, amino acids, fats aur other nutrients dene ka tareeka hai. Is complex mixture mein compatibility aur infection prevention important hain. Nurse designated lumen protect karti hai aur other drugs ke liye pharmacy-verified compatible access plan follow karti hai.
-- **C (Incorrect):** Har medication nutrition bag mein add karne se precipitation, emulsion instability ya contamination ho sakti hai. Additives sirf authorized compatible preparation process se hone chahiye.
-- **D (Incorrect):** Nutrition lumen se blood sampling delivery interrupt kar sakti hai aur residual solution sample result affect kar sakta hai. Nurse policy aur suitable sampling access check karti hai.
+- **A (Incorrect):** Repeatedly interrupting nutrition for convenience can affect nutrient delivery and increase unnecessary line manipulation.
+- **B (Correct):** Parenteral nutrition gives glucose, amino acids, fats and other nutrients through a vein. Compatibility and infection prevention matter for this complex mixture. Protect the designated lumen and follow a pharmacy-verified compatible access plan for other medications.
+- **C (Incorrect):** Adding every medicine to the nutrition bag may cause precipitation, emulsion instability or contamination. Additives require an authorized compatible preparation process.
+- **D (Incorrect):** Blood sampling from a nutrition lumen can interrupt delivery, and retained solution may affect results. Check policy and suitable sampling access.
 
-**Exam clue:** Designated nutrition lumen ko protect karo aur other medicines ka approved compatibility plan follow karo.
+**Exam clue:** Protect the designated nutrition lumen and follow the approved compatibility plan for other medicines.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#devices) · [Clinical reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519924/)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -581,20 +581,20 @@ C. A reading independent of height
 D. Direct measurement of left ventricular ejection fraction
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. A falsely high displayed pressure**
 
-- **A (Correct):** CVP transducer fluid pressure ko electrical reading mein convert karta hai. Right atrium ke reference level se neeche hone par fluid column ka extra hydrostatic pressure add hota hai. Isliye displayed CVP falsely high ho sakti hai. Nurse transducer ko prescribed reference par level karti hai.
-- **B (Incorrect):** Falsely low reading tab ho sakti hai jab transducer reference se upar ho. Yahan neeche hai, isliye error opposite direction mein hai.
-- **C (Incorrect):** Fluid-filled pressure system mein height difference hydrostatic pressure change karta hai. Reading height se independent nahi hoti.
-- **D (Incorrect):** CVP central venous aur right atrial pressure ka estimate hai. Left ventricular ejection fraction left ventricle se eject hone wale blood ka proportion hai aur alag assessment chahiye.
+- **A (Correct):** A CVP transducer converts fluid pressure into an electrical reading. Below the right atrial reference level, additional hydrostatic pressure from the fluid column makes displayed CVP falsely high. Level the transducer at the prescribed reference.
+- **B (Incorrect):** A false low reading can occur when the transducer is above the reference. It is below it here, so the error is in the opposite direction.
+- **C (Incorrect):** In a fluid-filled pressure system, height differences change hydrostatic pressure. The reading is not independent of height.
+- **D (Incorrect):** CVP estimates central venous and right atrial pressure. Left ventricular ejection fraction describes the proportion of blood ejected from the left ventricle and requires a separate assessment.
 
-**Exam clue:** Transducer neeche ho toh reading falsely high, upar ho toh falsely low ho sakti hai.
+**Exam clue:** A transducer positioned too low may read falsely high, and one too high may read falsely low.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#monitoring) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** [Supplementary CVP chapter-marker lead at 2:40:37](https://www.youtube.com/watch?v=TKqG10U7Pco&t=9637s). Pehle record kiya gaya chapter marker ek research lead hai. Dobara direct access nahi mila, isliye channel, exact question aur playback confirm nahi hue hain.
+**YouTube MCQ practice: verification pending.** [Supplementary CVP chapter-marker lead at 2:40:37](https://www.youtube.com/watch?v=TKqG10U7Pco&t=9637s). The previously recorded chapter marker is a research lead. Direct access was not available on recheck, so channel, exact question and playback remain unconfirmed.
 
 </details>
 
@@ -608,20 +608,20 @@ C. Convert the reading to heart rate
 D. Relevel the transducer and use a consistent documented measurement method
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Relevel the transducer and use a consistent documented measurement method**
 
-- **A (Incorrect):** Repositioning ke baad right atrium ki reference height change ho sakti hai. Purani transducer height se hydrostatic error aa sakta hai.
-- **B (Incorrect):** Position change ke baad pressure change venous return, chest pressure ya measurement error se related ho sakta hai. Blood volume definitely badhne ka proof nahi hai.
-- **C (Incorrect):** Heart rate beats per minute mein measure hota hai aur CVP pressure hai. Dono alag physiological measurements hain.
-- **D (Correct):** Supine se semi-recumbent hone par chest aur right atrium ki height change ho sakti hai. Nurse transducer relevel karti hai, prescribed zero verification aur respiratory phase protocol follow karti hai aur position document karti hai. Isse serial readings better compare ho sakti hain.
+- **A (Incorrect):** After repositioning, right atrial reference height may change. Using the former transducer height may cause hydrostatic error.
+- **B (Incorrect):** A pressure change after repositioning may reflect venous return, chest pressure or measurement error. It does not prove that blood volume increased.
+- **C (Incorrect):** Heart rate is measured in beats per minute, and CVP measures pressure. These are distinct physiological measurements.
+- **D (Correct):** Changing from supine to semi-recumbent may alter chest and right atrial height. Relevel the transducer, follow prescribed zero-verification and respiratory-phase protocols, and document position. This helps compare serial readings.
 
-**Exam clue:** Position change ke baad transducer relevel karo aur measurement conditions document karo.
+**Exam clue:** Relevel the transducer after changing position and document the measurement conditions.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#monitoring) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** [Supplementary CVP chapter-marker lead at 2:40:37](https://www.youtube.com/watch?v=TKqG10U7Pco&t=9637s). Pehle record kiya gaya chapter marker ek research lead hai. Dobara direct access nahi mila, isliye channel, exact question aur playback confirm nahi hue hain.
+**YouTube MCQ practice: verification pending.** [Supplementary CVP chapter-marker lead at 2:40:37](https://www.youtube.com/watch?v=TKqG10U7Pco&t=9637s). The previously recorded chapter marker is a research lead. Direct access was not available on recheck, so channel, exact question and playback remain unconfirmed.
 
 </details>
 
@@ -635,20 +635,20 @@ C. Intrathoracic pressure can influence CVP, so the change alone does not prove 
 D. The patient definitely gained intravascular fluid
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Intrathoracic pressure can influence CVP, so the change alone does not prove overload**
 
-- **A (Incorrect):** CVP right-sided pressure se related hai. PEEP ke baad rise se left ventricular failure independently prove nahi hota.
-- **B (Incorrect):** Positive pressure ventilation chest pressure change karti hai. Yeh pressure central veins aur right atrium tak transmit ho sakta hai aur measured CVP affect kar sakta hai.
-- **C (Correct):** PEEP ka matlab expiration ke end par airway mein positive pressure maintain karna hai. PEEP badhne se intrathoracic pressure badh sakta hai aur measured CVP rise ho sakti hai. Nurse ventilator setting, perfusion aur clinical findings ke saath reading interpret karti hai. Sirf is change se fluid overload diagnose nahi karti.
-- **D (Incorrect):** Fluid gain se CVP badh sakti hai, lekin PEEP bhi independent influence hai. Fluid balance aur clinical findings ke bina definite fluid gain conclude nahi karte.
+- **A (Incorrect):** CVP relates to right-sided pressure. A rise after PEEP does not independently establish left ventricular failure.
+- **B (Incorrect):** Positive pressure ventilation changes chest pressure. Pressure may be transmitted to central veins and the right atrium and may affect measured CVP.
+- **C (Correct):** PEEP maintains positive airway pressure at the end of expiration. Increased PEEP can raise intrathoracic pressure and the measured CVP. Interpret the reading alongside ventilator settings, perfusion and clinical findings. Do not diagnose fluid overload from this change alone.
+- **D (Incorrect):** Fluid gain can raise CVP, but PEEP is also an independent influence. Do not conclude definite fluid gain without assessing balance and clinical findings.
 
-**Exam clue:** PEEP aur chest pressure CVP ko influence karte hain. Rise ko automatically fluid overload mat samjho.
+**Exam clue:** PEEP and chest pressure influence CVP. Do not automatically interpret a rise as fluid overload.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#monitoring) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** [Supplementary CVP chapter-marker lead at 2:40:37](https://www.youtube.com/watch?v=TKqG10U7Pco&t=9637s). Pehle record kiya gaya chapter marker ek research lead hai. Dobara direct access nahi mila, isliye channel, exact question aur playback confirm nahi hue hain.
+**YouTube MCQ practice: verification pending.** [Supplementary CVP chapter-marker lead at 2:40:37](https://www.youtube.com/watch?v=TKqG10U7Pco&t=9637s). The previously recorded chapter marker is a research lead. Direct access was not available on recheck, so channel, exact question and playback remain unconfirmed.
 
 </details>
 
@@ -662,20 +662,20 @@ C. Low CVP always guarantees a response to fluids
 D. CVP directly measures left ventricular stroke volume
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. A single CVP value does not reliably predict fluid responsiveness**
 
-- **A (Incorrect):** Unrestricted fluid pulmonary edema ya tissue edema cause kar sakta hai, especially cardiac ya renal dysfunction mein. Nurse authorized reassessment-based resuscitation plan follow karti hai.
-- **B (Correct):** Fluid responsiveness ka matlab fluid dene par stroke volume ya cardiac output improve hona hai. CVP ek static pressure reading hai jo venous tone, right heart function aur chest pressure se bhi affect hoti hai. Single low CVP response reliably predict nahi karti. Overall perfusion aur suitable authorized dynamic assessment ke saath fluid plan decide hota hai.
-- **C (Incorrect):** Low CVP kuch patients mein low filling pressure suggest kar sakti hai, lekin har heart additional fluid par same response nahi deta. Isliye guaranteed response nahi hai.
-- **D (Incorrect):** Stroke volume ek heartbeat mein eject hone wale blood ka volume hai. CVP pressure measure karti hai, left ventricular stroke volume directly nahi.
+- **A (Incorrect):** Unrestricted fluids may cause pulmonary or tissue oedema, especially with cardiac or renal dysfunction. Follow an authorized reassessment-based resuscitation plan.
+- **B (Correct):** Fluid responsiveness means that giving fluid increases stroke volume or cardiac output. CVP is a static pressure influenced by venous tone, right heart function and chest pressure. A single low CVP cannot reliably predict response. Base fluid planning on overall perfusion and appropriate authorized dynamic assessment.
+- **C (Incorrect):** A low CVP may suggest low filling pressure in some patients, but not every heart responds the same way to more fluid. Response is not guaranteed.
+- **D (Incorrect):** Stroke volume is the volume of blood ejected per heartbeat. CVP measures pressure, not left ventricular stroke volume directly.
 
-**Exam clue:** Single static CVP se fluid responsiveness reliably predict nahi hoti.
+**Exam clue:** A single static CVP does not reliably predict fluid responsiveness.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#monitoring) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** [Supplementary CVP chapter-marker lead at 2:40:37](https://www.youtube.com/watch?v=TKqG10U7Pco&t=9637s). Pehle record kiya gaya chapter marker ek research lead hai. Dobara direct access nahi mila, isliye channel, exact question aur playback confirm nahi hue hain.
+**YouTube MCQ practice: verification pending.** [Supplementary CVP chapter-marker lead at 2:40:37](https://www.youtube.com/watch?v=TKqG10U7Pco&t=9637s). The previously recorded chapter marker is a research lead. Direct access was not available on recheck, so channel, exact question and playback remain unconfirmed.
 
 </details>
 
@@ -689,20 +689,20 @@ C. Remove the line upright without reviewing risk
 D. Cancel removal permanently without reviewing alternatives
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Discuss an individualized removal position and air-entry precautions with the responsible clinician**
 
-- **A (Correct):** Central line removal mein residual tract se air venous circulation mein enter kar sakti hai, especially jab venous pressure atmospheric pressure se kam ho. Lekin flat position respiratory distress worsen karti ho toh force karna unsafe hai. Nurse responsible clinician se individualized position, respiratory maneuver, occlusion aur observation precautions confirm karti hai.
-- **B (Incorrect):** Forced supine position patient ki breathing compromise kar sakti hai. Routine positioning ke liye respiratory distress worsen nahi karni chahiye.
-- **C (Incorrect):** Upright removal mein air entry risk badh sakta hai. Bina risk review aur approved precautions line remove nahi karni chahiye.
-- **D (Incorrect):** Permanent cancellation unnecessary access retain kar sakti hai aur infection ya thrombosis risk bana reh sakta hai. Team alternative safe plan consider kar sakti hai.
+- **A (Correct):** When removing a central line, air may enter the venous circulation through the remaining tract, particularly when venous pressure is lower than atmospheric pressure. Forcing the patient flat is unsafe if it worsens respiratory distress. Confirm individualized positioning, breathing manoeuvres, occlusion and observation precautions with the responsible clinician.
+- **B (Incorrect):** A forced supine position may compromise breathing. Routine positioning must not worsen respiratory distress.
+- **C (Incorrect):** Removing the line upright may increase air-entry risk. Do not proceed without risk review and approved precautions.
+- **D (Incorrect):** Permanent cancellation may leave unnecessary access in place and sustain infection or thrombosis risk. The team can consider a safe alternative plan.
 
-**Exam clue:** Removal mein air-entry prevention aur patient's respiratory tolerance dono assess karo.
+**Exam clue:** At removal, consider both prevention of air entry and the patient's respiratory tolerance.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#complications) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -716,20 +716,20 @@ C. Only bleeding matters after removal
 D. The residual tract may permit air entry and needs appropriate occlusive dressing per protocol
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The residual tract may permit air entry and needs appropriate occlusive dressing per protocol**
 
-- **A (Incorrect):** Removal ke baad skin se vein tak tract kuch samay open reh sakta hai. Immediate sealing guaranteed nahi hai.
-- **B (Incorrect):** Uncovered tract faster seal hone ka reliable proof nahi hai. Appropriate occlusive covering air entry aur contamination risk kam karne ke liye use hoti hai.
-- **C (Incorrect):** Bleeding ke saath air embolism aur delayed respiratory ya neurological symptoms bhi possible concerns hain. Patient observation chahiye.
-- **D (Correct):** Residual catheter tract se air bloodstream mein enter kar sakti hai. Nurse prescribed pressure aur air-occlusive dressing apply karti hai aur duration aur observation local protocol ke according maintain karti hai. New dyspnea, chest pain ya altered consciousness par urgent help leti hai.
+- **A (Incorrect):** After removal, the tract from skin to vein may stay open for a time. Immediate sealing is not guaranteed.
+- **B (Incorrect):** An uncovered tract is not proven to seal more quickly. An appropriate occlusive covering reduces air-entry and contamination risk.
+- **C (Incorrect):** Besides bleeding, air embolism and delayed respiratory or neurological symptoms are possible concerns. Observe the patient.
+- **D (Correct):** Air can enter the bloodstream through a residual catheter tract. Apply prescribed pressure and an air-occlusive dressing, and maintain duration and observation according to local protocol. Obtain urgent help if new dyspnea, chest pain or altered consciousness occurs.
 
-**Exam clue:** Removal ke baad bleeding control, air-occlusive dressing aur observation zaroori hain.
+**Exam clue:** Bleeding control, an air-occlusive dressing and observation are needed after removal.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#complications) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
@@ -743,20 +743,20 @@ C. Obtain insertion and verification records and clarify restrictions
 D. Use the line because the patient arrived from a hospital
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Obtain insertion and verification records and clarify restrictions**
 
-- **A (Incorrect):** Dressing colour catheter type, internal tip ya permitted infusates confirm nahi karta. Documentation check karni chahiye.
-- **B (Incorrect):** Different devices aur lumens ki pressure rating, flow limit aur allowed therapies alag ho sakti hain. Identical limits assume karna unsafe hai.
-- **C (Correct):** Transferred patient ki central line routine use karne se pehle nurse device type, insertion record, tip confirmation, external length, lumen function aur restrictions verify karti hai. Records missing hon toh responsible team se clarification aur required assessment arrange karti hai. Isse wrong-route use aur device injury ka risk kam hota hai.
-- **D (Incorrect):** Hospital transfer se device ki current position aur function automatically verified nahi hote. Receiving team ko safe handover aur assessment chahiye.
+- **A (Incorrect):** Dressing colour does not confirm catheter type, internal tip or permitted infusates. Check documentation.
+- **B (Incorrect):** Different devices and lumens may have different pressure ratings, flow limits and permitted therapies. Assuming identical limits is unsafe.
+- **C (Correct):** Before routine use of a transferred patient's central line, verify device type, insertion record, tip confirmation, external length, lumen function and restrictions. If records are missing, clarify with the responsible team and arrange required assessment. This reduces wrong-route use and device injury risk.
+- **D (Incorrect):** Hospital transfer does not automatically verify current device position and function. The receiving team needs safe handover and assessment.
 
-**Exam clue:** Unfamiliar central line ke routine use se pehle documented identity, tip aur restrictions verify karo.
+**Exam clue:** Before routine use of an unfamiliar central line, verify its documented identity, tip and restrictions.
 
 [Related concept](../Concepts/08C-Central-Venous-Access.md#position) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic)
 
-**YouTube MCQ practice: verification pending.** Is specific learning task ke liye confirmed question-solving video abhi nahi mila hai.
+**YouTube MCQ practice: verification pending.** No confirmed question-solving video has yet been found for this specific learning task.
 
 </details>
 
