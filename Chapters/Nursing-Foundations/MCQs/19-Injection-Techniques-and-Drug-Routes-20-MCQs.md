@@ -11,18 +11,18 @@
 - **C.** 5 degrees
 - **D.** 90 degrees
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 90 degrees**
 
-Intramuscular ya IM injection ka target skeletal muscle hota hai, jo skin aur subcutaneous fat ke neeche hoti hai. Conventional perpendicular approach mein needle skin ke plane se 90 degrees par enter karti hai. Sirf angle correct hona enough nahi hai. Nurse prescribed route, medication, patient anatomy, suitable site aur needle length verify karti hai taaki medicine intended tissue mein deliver ho.
+An intramuscular (IM) injection delivers medicine into skeletal muscle beneath the skin and subcutaneous fat. The conventional needle approach is perpendicular to the skin at 90 degrees. The angle alone is not enough: verify the prescribed route, medicine, patient anatomy, suitable site and needle length so the medicine reaches the intended tissue.
 
 **Option-wise explanation:**
 
-- **A (Galat):** 15 degrees shallow approach hai aur intradermal route ke liye commonly relevant hai, routine IM ke liye nahi.
-- **B (Galat):** 25 degrees ka angle muscle tak reliable delivery establish nahi karta. IV access ke angles situation ke according different ho sakte hain.
-- **C (Galat):** 5 degrees almost parallel approach hai, jo dermis jaise superficial tissue ke liye suitable ho sakti hai.
-- **D (Sahi):** 90 degrees conventional IM insertion angle hai. Appropriate landmark aur needle length bhi essential hain.
+- **A (Incorrect):** A 15-degree angle is shallow and commonly used for intradermal rather than routine IM injections.
+- **B (Incorrect):** A 25-degree angle does not reliably ensure delivery into muscle. IV access angles depend on the situation.
+- **C (Incorrect):** A 5-degree angle is nearly parallel to the skin and may suit very superficial tissue such as the dermis.
+- **D (Correct):** 90 degrees is the conventional IM insertion angle, with appropriate landmarks and needle length.
 
 **Exam clue:** IM = 90 degrees, but site and needle selection matter.
 
@@ -47,18 +47,18 @@ Intramuscular ya IM injection ka target skeletal muscle hota hai, jo skin aur su
 - **C.** 5–15 degrees
 - **D.** 45–60 degrees
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 5–15 degrees**
 
-Intradermal ya ID injection mein drug epidermis ke neeche dermis ki superficial layer mein deliver hoti hai. Bevel up aur approximately 5–15 degrees ka shallow approach needle tip ko intended layer mein rakhne mein help karta hai. Skin testing mein small wheal expected ho sakti hai. Product-specific technique aur trained clinical protocol follow karo.
+An intradermal (ID) injection delivers medicine into the superficial dermis beneath the epidermis. A shallow, bevel-up approach at about 5–15 degrees helps keep the needle tip in the intended layer. A small wheal may be expected in skin testing. Follow the product-specific technique and trained clinical protocol.
 
 **Option-wise explanation:**
 
-- **A (Galat):** 90 degrees perpendicular approach routine IM technique se associated hai aur ID ke liye unnecessarily deep ho sakti hai.
-- **B (Galat):** 70–80 degrees steep approach hai. Needle dermis se deeper tissue mein ja sakti hai.
-- **C (Sahi):** 5–15 degrees bevel-up approach superficial intradermal placement ke liye conventional range hai.
-- **D (Galat):** 45–60 degrees ID target ke liye steep hai aur subcutaneous tissue tak placement ka risk ho sakta hai.
+- **A (Incorrect):** A 90-degree perpendicular approach is associated with IM injections and may be too deep for ID placement.
+- **B (Incorrect):** 70–80 degrees is steep and may enter tissue deeper than the dermis.
+- **C (Correct):** A bevel-up 5–15-degree approach is the conventional range for superficial intradermal placement.
+- **D (Incorrect):** 45–60 degrees is too steep for the ID target and may reach subcutaneous tissue.
 
 **Exam clue:** ID = shallow 5–15 degrees, bevel up.
 
@@ -83,18 +83,18 @@ Intradermal ya ID injection mein drug epidermis ke neeche dermis ki superficial 
 - **C.** The dose in milligrams alone
 - **D.** Patient age alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Needle length, tissue thickness and product-specific technique**
 
-Subcutaneous ya SC route mein medicine dermis ke neeche adipose tissue mein deliver hoti hai. Needle length, skinfold thickness aur product/device instructions determine karte hain ki 45 ya 90 degrees suitable hai. Short insulin pen needles aur longer conventional needles ki techniques same nahi hoti. Patient-specific assessment se unintended muscle delivery avoid karne mein help milti hai.
+A subcutaneous (SC) injection delivers medicine into fat beneath the dermis. Needle length, skinfold thickness and product or device instructions determine whether 45 or 90 degrees is suitable. Short insulin pen needles and longer conventional needles do not always use the same technique. Individual assessment helps avoid unintended injection into muscle.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Universal 45-degree rule har needle aur product par apply nahi hota.
-- **B (Sahi):** Needle length, tissue thickness aur specific technique target tissue ki depth determine karne ke relevant factors hain.
-- **C (Galat):** Dose in milligrams drug quantity batati hai, skin aur fat depth nahi.
-- **D (Galat):** Age important ho sakti hai lekin body composition, needle aur product ke bina angle decide nahi karti.
+- **A (Incorrect):** A universal 45-degree rule does not apply to every needle or product.
+- **B (Correct):** Needle length, tissue thickness and the specific technique determine the depth reached.
+- **C (Incorrect):** Milligrams describe the amount of medicine, not the depth of skin and fat.
+- **D (Incorrect):** Age can matter, but it cannot determine the angle without considering body composition, needle and product.
 
 **Exam clue:** SC angle is device- and patient-dependent.
 
@@ -117,18 +117,18 @@ Subcutaneous ya SC route mein medicine dermis ke neeche adipose tissue mein deli
 - **C.** Rectus abdominis
 - **D.** Gastrocnemius
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Deltoid**
 
-Deltoid upper arm ki muscle hai aur adequate muscle mass wale adults mein routine IM vaccination ke liye preferred site hoti hai. Correct anatomical landmark, needle length, vaccine-specific route aur contraindications check karo. Anterolateral thigh kuch circumstances mein alternative ho sakti hai. Routine adult vaccine site aur non-vaccine IM drug site ko same rule mat samjho.
+The deltoid is the upper-arm muscle and is generally preferred for routine adult IM vaccination when muscle mass is adequate. Check anatomical landmarks, needle length, route and contraindications. The anterolateral thigh may be an alternative in some situations. Do not automatically apply the vaccination-site rule to every non-vaccine IM drug.
 
 **Option-wise explanation:**
 
-- **A (Sahi):** Deltoid recommended adult IM vaccine site hai jab anatomy aur product suitable hon.
-- **B (Galat):** Forearm flexor routine IM vaccine site nahi hai. Forearm skin selected intradermal tests ke liye relevant ho sakti hai.
-- **C (Galat):** Rectus abdominis routine adult IM vaccine ke liye recommended muscle nahi hai. Abdominal fat selected SC medicines ke liye use ho sakta hai.
-- **D (Galat):** Calf ka gastrocnemius standard adult IM vaccination site nahi hai.
+- **A (Correct):** The deltoid is the recommended adult IM vaccine site when the anatomy and product are suitable.
+- **B (Incorrect):** The forearm flexor is not a usual IM vaccination site. Forearm skin can be used for certain intradermal tests.
+- **C (Incorrect):** The rectus abdominis is not a routine IM vaccine site. Abdominal fat may be used for certain SC medicines.
+- **D (Incorrect):** The gastrocnemius in the calf is not a standard adult IM vaccination site.
 
 **Exam clue:** Adult routine IM vaccine: deltoid when suitable.
 
@@ -149,18 +149,18 @@ Deltoid upper arm ki muscle hai aur adequate muscle mass wale adults mein routin
 - **C.** It contains no muscle
 - **D.** It eliminates the need to assess anatomy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. It is relatively distant from the sciatic nerve and major vessels**
 
-Ventrogluteal site hip ke lateral region mein gluteal muscles ko access karti hai. Dorsogluteal site ke comparison mein sciatic nerve aur major vessels se relative distance iski safety advantage hai. Drug formulation, permitted site, volume, patient anatomy aur correct landmarking verify karo. Site ko blindly select karna safe nahi hai.
+The ventrogluteal site accesses the gluteal muscles on the side of the hip. Compared with the dorsogluteal site, its relative distance from the sciatic nerve and major vessels is a safety advantage. Check the medicine formulation, permitted site, volume, anatomy and landmarks. No site should be selected blindly.
 
 **Option-wise explanation:**
 
-- **A (Sahi):** Sciatic nerve aur major vessels se relative distance suitable ventrogluteal placement ka main safety reason hai.
-- **B (Galat):** IV medication directly bloodstream mein enter karti hai. IM absorption drug aur tissue perfusion par depend karti hai, universally IV se faster nahi.
-- **C (Galat):** Ventrogluteal region muscle contain karti hai. Isi muscle tissue mein suitable IM medicine deliver hoti hai.
-- **D (Galat):** Correct anatomical assessment aur landmarks phir bhi zaroori hain. No site is automatically risk-free.
+- **A (Correct):** Its relative distance from the sciatic nerve and major vessels is an important safety advantage.
+- **B (Incorrect):** IV medicines enter the bloodstream directly. IM absorption varies by medicine and tissue blood flow and is not universally faster than IV.
+- **C (Incorrect):** The ventrogluteal area contains muscle, the intended target for suitable IM medicine.
+- **D (Incorrect):** Individual anatomy and correct landmarks still matter. No site is automatically risk-free.
 
 **Exam clue:** Ventrogluteal: relative neurovascular safety, not no-risk placement.
 
@@ -183,18 +183,18 @@ Ventrogluteal site hip ke lateral region mein gluteal muscles ko access karti ha
 - **C.** Blood return is required before injection
 - **D.** It is not recommended at correctly selected vaccine sites
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. It is not recommended at correctly selected vaccine sites**
 
-Aspiration ka matlab needle insert karne ke baad injection se pehle plunger withdraw karke blood return check karna hai. CDC routine vaccines ke recommended anatomical sites par aspiration necessary nahi maanta, kyunki wahan large blood vessels present nahi hoti aur aspiration discomfort badha sakti hai. Is recommendation ko sab non-vaccine IM drugs ke liye universal rule mat banao. Unke liye product instructions aur local policy follow karo.
+Aspiration means pulling back the plunger after needle insertion and before injection to check for blood return. CDC does not consider aspiration necessary at recommended vaccination sites because large blood vessels are not present there and aspiration can increase discomfort. This recommendation is not a universal rule for all non-vaccine IM medicines. Follow their product instructions and local policy.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Every vaccine ke liye mandatory aspiration current CDC guidance se match nahi karti.
-- **B (Galat):** Vaccine delivery ke baad aspiration karna pre-injection check ka purpose fulfill nahi karta.
-- **C (Galat):** Blood return intentionally seek karna routine vaccine delivery ka requirement nahi hai. Vaccine intended muscle tissue mein jaati hai.
-- **D (Sahi):** Correctly selected recommended vaccine sites par routine aspiration recommended nahi hai.
+- **A (Incorrect):** Mandatory aspiration for every vaccine does not match current CDC guidance.
+- **B (Incorrect):** Aspiration after vaccine delivery cannot serve as a pre-injection check.
+- **C (Incorrect):** Intentionally looking for blood return is not required for routine vaccination at the intended muscle site.
+- **D (Correct):** Routine aspiration is not recommended at correctly selected vaccine sites.
 
 **Exam clue:** Routine IM vaccination: no aspiration at recommended sites.
 
@@ -215,18 +215,18 @@ Aspiration ka matlab needle insert karne ke baad injection se pehle plunger with
 - **C.** Reduce leakage back into subcutaneous tissue
 - **D.** Create a dermal wheal
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Reduce leakage back into subcutaneous tissue**
 
-Z-track technique mein selected IM medicine ke liye skin aur underlying subcutaneous tissue ko displace kiya jaata hai. Needle remove hone ke baad displaced tissue release hone se puncture path offset ho jaata hai. Iska purpose medication ke superficial tissue mein wapas leak hone ka risk kam karna hai, especially irritating ya staining formulations ke liye jab indicated ho. Drug-specific instructions follow karo.
+For selected IM medicines, the Z-track technique displaces skin and underlying subcutaneous tissue. After the needle is removed, releasing the tissue offsets the puncture path. This helps reduce leakage back into superficial tissue, particularly with certain irritating or staining formulations when indicated. Follow product-specific instructions.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Venous access IV procedure ka objective hai. Z-track selected IM administration ka method hai.
-- **B (Galat):** Allergy immune response se related hoti hai. Z-track allergic reaction prevention guarantee nahi karta.
-- **C (Sahi):** Offset tissue track medicine ko muscle mein retain karne aur leakage reduce karne mein help karta hai.
-- **D (Galat):** Dermal wheal intradermal technique se associated hai, Z-track ka purpose nahi.
+- **A (Incorrect):** Venous access is an IV procedure; Z-track is a selected IM technique.
+- **B (Incorrect):** An allergy is an immune response. Z-track does not guarantee prevention of allergic reactions.
+- **C (Correct):** The offset track helps retain medicine in muscle and reduce leakage.
+- **D (Incorrect):** A dermal wheal is associated with intradermal administration, not the purpose of Z-track.
 
 **Exam clue:** Z-track reduces tracking of selected IM medicine into superficial tissue.
 
@@ -251,18 +251,18 @@ Z-track technique mein selected IM medicine ke liye skin aur underlying subcutan
 - **C.** Continue injecting into the lumps
 - **D.** Massage the lumps vigorously after every dose
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Rotate sites systematically and avoid abnormal tissue according to guidance**
 
-Lipohypertrophy ka matlab repeated insulin exposure aur local injection trauma ke saath subcutaneous fatty tissue ka thickened ya lumpy ho jaana hai. Abnormal tissue mein insulin absorption delayed ya variable ho sakti hai. Nurse site examine karti hai aur systematic rotation, fresh needles aur abnormal areas avoid karna sikhati hai. Normal tissue par switch karne se insulin absorption change ho sakti hai, isliye glucose monitoring aur dose review prescribing team ke saath zaroori hain.
+Lipohypertrophy is thickened or lumpy subcutaneous fat associated with repeated insulin exposure and local injection trauma. Insulin absorption through abnormal tissue may be delayed or variable. Examine injection sites and teach systematic rotation, fresh needles and avoidance of abnormal areas. Switching to normal tissue can change insulin absorption, so monitor glucose and coordinate dose review with the prescribing team.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Same puncture point daily use karne se local tissue injury aur lipohypertrophy continue ho sakti hai.
-- **B (Sahi):** Systematic rotation aur abnormal tissue avoidance insulin absorption ko more predictable banane mein help karte hain.
-- **C (Galat):** Lumps mein repeated dosing se variable absorption ka concern persist karta hai.
-- **D (Galat):** Forceful massage lipohypertrophy ka treatment nahi hai aur local trauma badha sakti hai.
+- **A (Incorrect):** Repeatedly using the same point can perpetuate tissue injury and lipohypertrophy.
+- **B (Correct):** Systematic rotation and avoiding abnormal tissue help make insulin absorption more predictable.
+- **C (Incorrect):** Repeated injection into lumps can continue to cause variable absorption.
+- **D (Incorrect):** Forceful massage is not a treatment for lipohypertrophy and may increase tissue trauma.
 
 **Exam clue:** Rotate insulin injection sites and reassess glucose when changing away from lumps.
 
@@ -283,18 +283,18 @@ Lipohypertrophy ka matlab repeated insulin exposure aur local injection trauma k
 - **C.** Share it after each needle change
 - **D.** Use a pen with no patient label
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Dedicate it to one patient even when the needle is changed**
 
-Insulin pen mein reusable patient-specific cartridge ya reservoir hota hai. Injection ke waqt microscopic blood pen ke internal system mein enter kar sakta hai, jo visible hona zaroori nahi. Isliye needle change karne ke baad bhi pen ko kisi doosre patient par use nahi karna chahiye. Pen ko clearly label karo, new needle use karo aur safe sharps disposal follow karo.
+An insulin pen has a reusable, patient-specific cartridge or reservoir. Microscopic blood can enter the pen during injection even when it is not visible. Never share a pen between patients, even after changing the needle. Label the pen clearly, use a new needle and follow safe sharps disposal.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Same insulin type hone se blood contamination aur wrong-patient risk remove nahi hota.
-- **B (Sahi):** One pen for one patient, even with a new needle, CDC injection safety rule hai.
-- **C (Galat):** Needle change internal cartridge contamination ko eliminate nahi karta.
-- **D (Galat):** Unlabeled pen wrong patient ko administer hone ka risk badhati hai aur traceability reduce karti hai.
+- **A (Incorrect):** The same insulin type does not eliminate blood contamination or wrong-patient risks.
+- **B (Correct):** One pen for one patient, even after changing the needle, is the CDC injection safety principle.
+- **C (Incorrect):** A new needle does not eliminate possible contamination inside the cartridge.
+- **D (Incorrect):** An unlabeled pen increases wrong-patient risk and reduces traceability.
 
 **Exam clue:** One patient, one labeled insulin pen, fresh needle each use.
 
@@ -317,18 +317,18 @@ Insulin pen mein reusable patient-specific cartridge ya reservoir hota hai. Inje
 - **C.** Reuse a needle wiped with alcohol
 - **D.** Keep opened needles for later reuse
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Use a new sterile syringe and needle for each injection as indicated**
 
-Needle aur syringe skin barrier cross karte hain, isliye asepsis important hai. Used needle aur syringe blood ya microorganisms se contaminated ho sakte hain. Standard injection practice mein fresh sterile single-use equipment use karo aur after use sharps container mein discard karo. Needle badalne se used syringe safe nahi ho jaati.
+Needles and syringes cross the skin barrier, so aseptic technique is essential. Used equipment can be contaminated with blood or microorganisms. Use fresh sterile single-use equipment as indicated and discard used sharps in the appropriate container. Changing only the needle does not make a used syringe safe.
 
 **Option-wise explanation:**
 
-- **A (Sahi):** New sterile syringe aur needle as indicated use karna bloodborne infection prevention ka basic step hai.
-- **B (Galat):** Used syringe ke barrel mein contamination remain ho sakti hai. Patients ke beech needle change alone unsafe hai.
-- **C (Galat):** Alcohol wiping used needle ko validated sterile equipment mein convert nahi karti.
-- **D (Galat):** Opened needles ko later reuse ke liye store karna sterility aur safety assure nahi karta.
+- **A (Correct):** A new sterile syringe and needle as indicated is a basic step in preventing bloodborne infection.
+- **B (Incorrect):** Contamination can remain in a used syringe barrel; changing only the needle between patients is unsafe.
+- **C (Incorrect):** Wiping a used needle with alcohol does not restore validated sterility.
+- **D (Incorrect):** Storing opened needles for reuse does not assure sterility or safety.
 
 **Exam clue:** Never reuse a used syringe between patients, even if the needle changes.
 
@@ -351,18 +351,18 @@ Needle aur syringe skin barrier cross karte hain, isliye asepsis important hai. 
 - **C.** Use beyond the applicable discard date
 - **D.** Use a new sterile needle and syringe each time and follow dating and storage policy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Use a new sterile needle and syringe each time and follow dating and storage policy**
 
-Multidose vial manufacturer ki approval ke according repeated withdrawal ke liye designed hoti hai, lekin preservative complete sterility guarantee nahi karta. Har entry par new sterile needle aur syringe, aseptic stopper preparation aur clean medication preparation area use karo. Vial ko possible ho toh one patient ke liye dedicate karo. Opening date, storage aur applicable discard date product/policy se verify karo. Contamination suspect ho toh discard karo.
+A multidose vial is designed for repeated withdrawal according to its manufacturer’s approval, but preservatives do not guarantee sterility. For every entry use a new sterile needle and syringe, prepare the stopper aseptically and use a clean preparation area. Dedicate the vial to one patient when possible. Check opening date, storage and applicable discard date against the product and policy. Discard the vial if contamination is suspected.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Used patient syringe vial mein blood ya microorganisms introduce kar sakti hai.
-- **B (Galat):** Stopper mein needle permanently leave karne se contamination ke liye direct route ban sakta hai.
-- **C (Galat):** Applicable discard date ke baad drug integrity aur sterility assured nahi hoti.
-- **D (Sahi):** New sterile equipment aur correct dating/storage contamination risk reduce karte hain.
+- **A (Incorrect):** A used patient syringe can introduce blood or microorganisms into the vial.
+- **B (Incorrect):** Leaving a needle permanently through the stopper can create a contamination route.
+- **C (Incorrect):** Drug integrity and sterility are not assured after the applicable discard date.
+- **D (Correct):** New sterile equipment and correct dating and storage reduce contamination risk.
 
 **Exam clue:** Every vial entry uses a fresh sterile needle and syringe.
 
@@ -385,18 +385,18 @@ Multidose vial manufacturer ki approval ke according repeated withdrawal ke liye
 - **C.** Withhold it and check product integrity with pharmacy
 - **D.** Inject it through a larger needle
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Withhold it and check product integrity with pharmacy**
 
-Unexpected visible particles injectable product mein formulation defect, incompatibility, precipitation ya contamination ka clue ho sakte hain. Har cloudy drug unsafe nahi hoti, kyunki kuch products intended suspensions hote hain. Nurse expected appearance ko product instructions se verify karti hai. Agar appearance unexpected ya integrity doubtful ho toh dose withhold karke pharmacy se clarification aur suitable replacement arrange karo.
+Unexpected visible particles in an injectable product may suggest a defect, incompatibility, precipitation or contamination. Some medicines are intended suspensions, so cloudiness alone does not establish that a product is unsafe. Verify the expected appearance against product instructions. If the appearance is unexpected or integrity is doubtful, withhold the dose and obtain pharmacy clarification or a suitable replacement.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Shaking without verification unexpected particles ka cause establish nahi karti aur kuch preparations ko damage kar sakti hai.
-- **B (Galat):** Slow administration questionable product ko safe nahi banati.
-- **C (Sahi):** Withholding aur pharmacy verification preventable unsafe medication exposure ko avoid karte hain.
-- **D (Galat):** Larger needle particles ko pass hone de sakti hai, lekin contamination ya product defect resolve nahi karti.
+- **A (Incorrect):** Shaking without checking does not establish the cause of particles and could damage some preparations.
+- **B (Incorrect):** Slow administration does not make a questionable product safe.
+- **C (Correct):** Withholding and pharmacy verification avoid preventable unsafe exposure.
+- **D (Incorrect):** A larger needle may let particles pass but cannot resolve a defect or contamination.
 
 **Exam clue:** Unexpected appearance: stop, verify, replace if needed.
 
@@ -417,18 +417,18 @@ Unexpected visible particles injectable product mein formulation defect, incompa
 - **C.** Against the inner cheek
 - **D.** Under the lower eyelid
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Against the inner cheek**
 
-Buccal route mein specially prescribed medicine gum aur inner cheek ke beech rakhi jaati hai, jahan oral mucosa se absorption ho sakti hai. Yeh sublingual route se different hai, jisme medicine tongue ke neeche rakhi jaati hai. Product ki dissolution aur swallowing instructions follow karo. Har ordinary oral tablet buccal use ke liye suitable nahi hai.
+The buccal route places a specially prescribed medicine between the gum and inner cheek for absorption through the oral mucosa. The sublingual route instead places medicine under the tongue. Follow product instructions for dissolution and swallowing. Ordinary oral tablets are not all suitable for buccal use.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Ear canal mein medicine dena otic route hai.
-- **B (Galat):** External cheek skin par medicine apply karna topical route ho sakta hai, buccal nahi.
-- **C (Sahi):** Inner cheek aur gum ke beech placement buccal route ko describe karta hai.
-- **D (Galat):** Lower eyelid ke andar conjunctival sac ophthalmic medication ke liye hoti hai, buccal route nahi.
+- **A (Incorrect):** Medicine in the ear canal is administered by the otic route.
+- **B (Incorrect):** Applying medicine to the skin of the outer cheek is topical, not buccal administration.
+- **C (Correct):** Placement between the inner cheek and gum describes the buccal route.
+- **D (Incorrect):** The conjunctival sac inside the lower eyelid is for ophthalmic medicines, not buccal administration.
 
 **Exam clue:** Buccal = inner cheek, sublingual = under tongue.
 
@@ -449,18 +449,18 @@ Buccal route mein specially prescribed medicine gum aur inner cheek ke beech rak
 - **C.** Ointment before drops
 - **D.** Mix them in the same dropper
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Drops before ointment with the recommended interval**
 
-Eye drops liquid preparation hoti hain aur ointment semi-solid preparation hai. Agar same eye ke liye dono prescribed hain toh generally drops pehle aur ointment last di jaati hai. Ointment ki coating liquid drug ki subsequent delivery interfere kar sakti hai. Individual product ki recommended interval aur sequence verify karo. Dropper ya tube tip eye se touch na ho.
+Eye drops are liquids and ointments are semi-solid. When both are prescribed for the same eye, drops generally go first and ointment last because the ointment coating can interfere with later liquid delivery. Verify the recommended interval and sequence for the products. Avoid touching the eye with the dropper or tube tip.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Closed eyelid ki outer skin par dono apply karne se routine intended conjunctival delivery nahi hoti.
-- **B (Sahi):** Drops before ointment with recommended interval appropriate general sequence hai.
-- **C (Galat):** Ointment pehle dene se surface coating subsequent drop delivery affect kar sakti hai.
-- **D (Galat):** Dono products mix karne se dose, stability aur sterility compromise ho sakti hai.
+- **A (Incorrect):** Applying both products to the outside of a closed eyelid does not provide the intended routine conjunctival delivery.
+- **B (Correct):** Giving drops before ointment, with the recommended interval, is the appropriate general sequence.
+- **C (Incorrect):** An ointment coating can interfere with later drop delivery.
+- **D (Incorrect):** Mixing products can compromise dose, stability and sterility.
 
 **Exam clue:** Drops first, ointment last, product-specific interval.
 
@@ -481,18 +481,18 @@ Eye drops liquid preparation hoti hain aur ointment semi-solid preparation hai. 
 - **C.** Onto the eyelashes only
 - **D.** Into the lacrimal duct using the tip
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Lower conjunctival sac without touching the dropper tip**
 
-Lower eyelid gently pull karne par conjunctival sac, yani lid aur eyeball ke beech pocket, accessible hoti hai. Routine eye drops prescribed eye ki is pocket mein instill ki jaati hain. Dropper tip ko eyelashes, skin aur eye se contact na karne do taaki injury aur contamination avoid ho. Correct dose, laterality aur product instructions check karo.
+Gently pulling the lower eyelid exposes the conjunctival sac, the pocket between the lid and eyeball. Routine prescribed eye drops are placed into this pocket. Avoid touching eyelashes, skin or the eye with the dropper tip to prevent injury or contamination. Check dose, the correct eye and product instructions.
 
 **Option-wise explanation:**
 
-- **A (Sahi):** Lower conjunctival sac suitable routine instillation site hai aur no-touch technique contamination reduce karti hai.
-- **B (Galat):** Cornea sensitive tissue hai. Direct tip contact abrasion aur contamination cause kar sakta hai.
-- **C (Galat):** Eyelashes par drops lagane se intended ocular dose deliver hona assured nahi hai.
-- **D (Galat):** Lacrimal duct tear drainage pathway hai. Dropper tip directly insert karna routine ophthalmic administration nahi hai.
+- **A (Correct):** The lower conjunctival sac is a suitable routine instillation site; no-touch technique reduces contamination.
+- **B (Incorrect):** The cornea is sensitive. Direct tip contact can cause abrasion or contamination.
+- **C (Incorrect):** Placing drops on the eyelashes does not ensure the intended medicine reaches the eye.
+- **D (Incorrect):** The lacrimal duct drains tears. Inserting a dropper tip into it is not routine ophthalmic administration.
 
 **Exam clue:** Lower conjunctival sac, no tip contact.
 
@@ -513,18 +513,18 @@ Lower eyelid gently pull karne par conjunctival sac, yani lid aur eyeball ke bee
 - **C.** Instill the drops as cold as possible
 - **D.** Allow drops to reach an appropriate temperature according to instructions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Allow drops to reach an appropriate temperature according to instructions**
 
-Cold ear drops vestibular system, yani balance control karne wale inner-ear mechanism, ko indirectly stimulate kar sakti hain. Isse temporary vertigo ya dizziness ho sakti hai. Product instructions allow karein toh bottle ko suitable room/body-near temperature tak gently warm hone do, without overheating. Persistent pain, vertigo, discharge ya suspected eardrum problem par clinical review lo.
+Cold ear drops can indirectly stimulate the vestibular system, which controls balance, and may cause temporary dizziness or vertigo. If product instructions allow, let the bottle reach an appropriate room or near-body temperature without overheating. Persistent pain, vertigo, discharge or concern about the eardrum warrants clinical review.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Boiling bottle product ko damage kar sakti hai aur ear burn ka risk create karti hai.
-- **B (Galat):** Eardrum par dropper tip press karna injury ka risk hai aur dizziness prevent nahi karta.
-- **C (Galat):** Bahut cold drops symptoms ko trigger kar sakti hain. Cold exposure maximize karna appropriate nahi hai.
-- **D (Sahi):** Instruction-based suitable temperature cold-induced vestibular stimulation kam karne mein help kar sakta hai.
+- **A (Incorrect):** Boiling can damage the product and risk burning the ear.
+- **B (Incorrect):** Pressing the dropper tip against the eardrum risks injury and does not prevent dizziness.
+- **C (Incorrect):** Very cold drops may trigger symptoms; maximizing cold exposure is inappropriate.
+- **D (Correct):** Reaching the appropriate temperature according to instructions can reduce cold-induced vestibular stimulation.
 
 **Exam clue:** Ear drops: appropriate temperature, no overheating or tip contact.
 
@@ -545,18 +545,18 @@ Cold ear drops vestibular system, yani balance control karne wale inner-ear mech
 - **C.** Pull directly downward with force
 - **D.** Gently pull the pinna upward and backward
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Gently pull the pinna upward and backward**
 
-Adult external auditory canal curved hota hai. Pinna ko gently upward aur backward move karne se canal relatively straighten ho sakta hai aur prescribed drops ka passage improve hota hai. Infants aur young children mein anatomical technique age-specific hoti hai. Force avoid karo aur dropper tip ko canal ke andar deep insert mat karo.
+The adult external ear canal is curved. Gently pulling the pinna upward and backward can straighten the canal and improve delivery of prescribed drops. Infants and young children require age-appropriate technique. Avoid force and do not insert the dropper deeply into the canal.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Downward and forward pulling adult routine technique nahi hai.
-- **B (Galat):** Pinna inward push karne se canal access improve nahi hota aur discomfort ho sakta hai.
-- **C (Galat):** Forceful downward pulling unnecessary trauma kar sakti hai. Pediatric technique bhi gentle hoti hai.
-- **D (Sahi):** Gentle upward-backward traction adult ear-drop administration ka conventional approach hai.
+- **A (Incorrect):** Pulling downward and forward is not the conventional adult technique.
+- **B (Incorrect):** Pushing the pinna inward does not improve access and can cause discomfort.
+- **C (Incorrect):** Forceful downward traction can cause unnecessary injury. Pediatric technique must also be gentle.
+- **D (Correct):** Gentle upward and backward traction is the conventional adult ear-drop approach.
 
 **Exam clue:** Adult ear: up and back, gentle traction.
 
@@ -577,18 +577,18 @@ Adult external auditory canal curved hota hai. Pinna ko gently upward aur backwa
 - **C.** Give one actuation at a time and inhale using the taught device technique
 - **D.** Spray all puffs together into the spacer
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Give one actuation at a time and inhale using the taught device technique**
 
-Metered-dose inhaler ya MDI measured aerosol puff release karta hai. Compatible spacer medicine ko temporary chamber mein hold karke actuation aur inhalation coordinate karne mein help karta hai. One actuation at a time aur device-specific breathing instructions follow karna important hai. Har patient ki technique periodically observe karo. All inhaler types spacer-compatible nahi hote.
+A metered-dose inhaler (MDI) releases a measured aerosol puff. A compatible spacer holds the medicine briefly in a chamber, helping coordinate actuation and inhalation. Give one actuation at a time and follow the device-specific breathing technique. Periodically observe the patient’s technique. Not every inhaler is compatible with a spacer.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Actuation ke waqt spacer mein exhale karne se intended aerosol inhalation disrupt ho sakti hai.
-- **B (Galat):** Technique errors time ke saath develop ho sakte hain. Reassessment aur demonstration useful hain.
-- **C (Sahi):** Single actuation aur taught compatible-device technique lung delivery support karte hain.
-- **D (Galat):** Multiple puffs chamber mein ek saath spray karne se aerosol deposition aur delivered dose variability badh sakti hai.
+- **A (Incorrect):** Exhaling into the spacer during actuation can disrupt inhalation of the intended aerosol.
+- **B (Incorrect):** Technique errors may develop over time, so reassessment and demonstration are useful.
+- **C (Correct):** One actuation at a time with the taught compatible-device technique supports delivery to the lungs.
+- **D (Incorrect):** Spraying multiple puffs into the chamber at once may increase aerosol deposition and make delivery less predictable.
 
 **Exam clue:** Compatible MDI spacer: one puff at a time, assess technique.
 
@@ -609,18 +609,18 @@ Metered-dose inhaler ya MDI measured aerosol puff release karta hai. Compatible 
 - **C.** Massage the swelling vigorously
 - **D.** Inject the next dose into the swelling
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assess bleeding and tissue status, apply suitable pressure and seek review**
 
-Hematoma ka matlab tissue mein blood collect hona hai. Anticoagulant therapy clotting ability affect kar sakti hai, isliye injection ke baad enlarging swelling ongoing bleeding ka clue ho sakti hai. Nurse size, pain, skin, distal sensation aur circulation assess karti hai. Suitable local pressure aur prompt clinical review arrange karo. Rapid expansion, severe pain, numbness, perfusion change ya systemic instability urgent escalation maangte hain. Anticoagulant medicine khud se stop ya change mat karo.
+A hematoma is a collection of blood within tissue. Anticoagulants can affect clotting, so enlarging swelling after an injection may indicate ongoing bleeding. Assess size, pain, skin, sensation and circulation beyond the site. Arrange appropriate local pressure and prompt clinical review. Rapid expansion, severe pain, numbness, reduced perfusion or systemic instability need urgent escalation. Do not independently stop or change the anticoagulant.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Enlarging hematoma ko ignore karne se ongoing bleeding ya tissue compression miss ho sakti hai.
-- **B (Sahi):** Assessment, appropriate pressure aur prompt review possible bleeding complication address karte hain.
-- **C (Galat):** Vigorous massage local tissue trauma aur bleeding worsen kar sakti hai.
-- **D (Galat):** Swollen abnormal site mein repeat injection further injury aur medication delivery problems cause kar sakti hai.
+- **A (Incorrect):** Ignoring an enlarging hematoma can miss ongoing bleeding or tissue compression.
+- **B (Correct):** Assessment, suitable pressure and prompt review address the possible bleeding complication.
+- **C (Incorrect):** Vigorous massage can worsen tissue trauma and bleeding.
+- **D (Incorrect):** Repeating an injection at a swollen abnormal site may injure tissue or affect medicine delivery.
 
 **Exam clue:** Expanding hematoma: assess perfusion, control bleeding, escalate.
 
@@ -641,18 +641,18 @@ Hematoma ka matlab tissue mein blood collect hona hai. Anticoagulant therapy clo
 - **C.** Only the syringe size
 - **D.** Only the name of the ward
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Drug, dose, route, site, actual time and relevant response**
 
-Injection documentation se team ko actual administered treatment aur patient response ka reliable record milta hai. Drug name, dose, route, site, actual administration time aur relevant response record karo. Vaccine ya special products mein required batch/lot information bhi policy ke hisaab se record ho sakti hai. Omitted, refused ya adverse reaction events accurately document aur communicate karo. Pre-charting actual administration ka substitute nahi hai.
+Injection documentation gives the team a reliable record of administered treatment and response. Record the medicine, dose, route, site, actual time and relevant response. Vaccine or special product batch or lot numbers may also be required. Accurately document and communicate omitted or refused doses and adverse reactions. Recording a dose before it is given does not replace actual administration documentation.
 
 **Option-wise explanation:**
 
-- **A (Sahi):** Drug, dose, route, site, time aur response traceability, site rotation aur follow-up support karte hain.
-- **B (Galat):** Prescribed time actual administration ka time prove nahi karta.
-- **C (Galat):** Syringe size administered medicine, dose aur route establish nahi karti.
-- **D (Galat):** Ward name location batata hai, patient-specific treatment details nahi.
+- **A (Correct):** Medicine, dose, route, site, time and response support traceability, site rotation and follow-up.
+- **B (Incorrect):** The scheduled time does not prove the actual administration time.
+- **C (Incorrect):** Syringe size does not establish the medicine, dose or route administered.
+- **D (Incorrect):** Ward name identifies location, not the details of an individual patient’s treatment.
 
 **Exam clue:** Record actual administration and response, not only planned details.
 

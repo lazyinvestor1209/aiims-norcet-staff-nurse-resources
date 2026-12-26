@@ -17,7 +17,7 @@
 
 ## Research and evidence requirements
 
-Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete conversational Hinglish explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
+Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete simple plain-English explanations with each new or revised item. Dedicated teaching and MCQ video links need topic-specific verification.
 
 ## Continue studying
 
@@ -25,4 +25,9 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 - [Original questions](../MCQs/Hepatobiliary-and-Pancreatic-System-Topic-Wise-Starter-MCQs.md)
 
 ## Question-level evidence added
-[1 source-linked reported questions with English options and Hinglish answers](Hepatobiliary-and-Pancreatic-System-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
+[1 source-linked reported questions with English options and legacy bilingual answers (plain-English migration pending)](Hepatobiliary-and-Pancreatic-System-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
+
+
+## Kerala PSC Staff Nurse, 28 September 2019, 044/2019
+
+[Open 1 independent source-based nursing practice adaptation(s)](Kerala-PSC-044-2019-Source-Based-Practice.md). [Official alpha A paper](https://keralapsc.gov.in/sites/default/files/2019-09/44_2019_question_paper.pdf) and [final answer key](https://keralapsc.gov.in/sites/default/files/2019-10/044_2019.pdf) provide question text and final correct letters. [Evidence and duplicate screening](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-044-2019-Dec26-Evidence.md). No general knowledge or aptitude.
