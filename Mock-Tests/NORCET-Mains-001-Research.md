@@ -1,6 +1,6 @@
 # Mains mock 001 research and candidate review checkpoint
 
-26 Dec 2026, candidate only: 80/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
+26 Dec 2026, candidate only: 90/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
 
 Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing maternal from fetal pulse, vaccine excursion data, catheter hub contamination, catheter infection risk compared to fistula, pulse oximeter poor signal, chlorhexidine intolerance, transducer repositioning, catheter/ointment compatibility, disinfectant wet contact time, Ballard maturity, sensory aid for delirium, lymphatic overlapping endothelium, prolonged neonatal indirect bilirubin fraction measurement, developmental regression, nutritional oedema hiding weight loss, generic weight-based dose calculation, otic/ophthalmic route mismatch, amiodarone persistence and abrupt antiepileptic discontinuation. Later exclusions: factor XIII cross-linking, chloride shift reversal overlap, cupula deflection, hepatic dual blood supply, C. difficile transfer handover and sporicidal cleaning, assigning dedicated cohort personnel, consent interpretation, nodding language barrier and rabies saliva-to-eye category. Additional exclusions: osilodrostat precursor-related hypertension/hypokalaemia (same objective for metyrapone), routine seven-day backup after prolonged vomiting too close to missed-pill backup, and symptomatic visitor restriction overlap. Further exclusions: underfilled boric-acid urine culture tube, microwave hot spots, and car-seat-to-flat-sleep-surface counselling, all already represented by existing questions. They are excluded because related existing objectives were found. Keep a fresh batch moving without sacrificing distinctness.
 
@@ -10,7 +10,7 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 |---|---:|---:|
 | Anatomy-and-Physiology | 2 | 2 |
 | Biochemistry-and-Pathology | 2 | 0 |
-| Cardiovascular-System | 6 | 1 |
+| Cardiovascular-System | 6 | 6 |
 | Child-Health-Nursing | 13 | 7 |
 | Communicable-and-Tropical-Diseases | 4 | 2 |
 | Community-Health-Nursing | 10 | 5 |
@@ -31,7 +31,7 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Neonatal-Nursing | 7 | 4 |
 | Nervous-System | 2 | 0 |
 | Neurological-System | 4 | 0 |
-| Nursing-Foundations | 9 | 2 |
+| Nursing-Foundations | 9 | 7 |
 | Nursing-Management-and-Education | 4 | 3 |
 | Nursing-Research-and-Statistics | 2 | 2 |
 | Nutrition-and-Dietetics | 2 | 0 |
@@ -43,7 +43,7 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Psychology-and-Sociology | 2 | 0 |
 | Renal-and-Urinary-System | 5 | 3 |
 | Respiratory-System | 5 | 5 |
-| Total | 160 | 80 |
+| Total | 160 | 90 |
 
 ## Five-provider research log for this preliminary group
 
@@ -73,3 +73,6 @@ Checkpoint 75: seven further obstetric nursing candidates from NICE NG235 and NG
 
 
 Checkpoint 80: respiratory quota complete; retained COPD non-macrolide rescue during long-term azithromycin, chest drain chart observations, induced sputum identification, CRP/PCT testing at suspected treatment failure, CPAP use during naps. Rejected IPC removal threshold and daily pleurodesis as already active/PR314, and arthritis-specific inhaler change as Geriatrics Bank05 duplicate. Current difficulty 17 Easy / 49 Medium / 14 Difficult; 31/31/18 yet to author. All remain unapproved.
+
+
+Checkpoint 90: Cardiovascular quota complete (AHA/ACC aortic exercise, standard metal detector reassurance distinct from existing pacemaker ID card, no IE prophylaxis for colonoscopy absent infection, pre-BP bladder emptying, stable HF review interval per NICE). Foundations adds stand-pivot neck safety, pre-bed-bath prescribed analgesia timing, clinician-approved stronger-side chewing, contracted palm moisture protection, and eyelid crust softening based on NIH MedlinePlus and OpenStax. Existing ACS lipid recheck, home rehabilitation, annual monitor verification and nurse-specific near overlaps were screened out. No release credit. Final answer-position and distractor calibration outstanding.

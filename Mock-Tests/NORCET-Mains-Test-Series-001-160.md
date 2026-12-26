@@ -1,6 +1,7 @@
 # NORCET Mains — Full Mock 001 (incomplete candidate)
 
-**Unreleased authoring checkpoint.** 80 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+**Unreleased authoring checkpoint.** 90 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+
 
 
 
@@ -1924,5 +1925,245 @@ Correct answer: A
 - D. Using the device while awake alone does not treat events occurring during sleep.
 
 Clinical reference: [Source](https://www.nhlbi.nih.gov/health/cpap)
+
+</details>
+
+
+## Q81. A patient with a significant stable thoracic aortic aneurysm asks about resuming weight training. Which activity should the nurse specifically caution against until an individualised exercise plan is agreed?
+Chapter: Cardiovascular-System
+Difficulty: Easy
+Priority: High yield
+
+- A. Heavy lifting involving breath-holding and straining
+- B. Gentle walking at a clinician-approved intensity
+- C. Relaxed breathing during light mobility activities
+- D. A prescribed supervised cardiac rehabilitation activity
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. ACC/AHA recommends avoiding intense isometric effort, including heavy lifting with a Valsalva manoeuvre, in significant aortic disease because it can cause a sharp rise in pressure.
+- B. Appropriately prescribed mild activity is not the same as heavy straining.
+- C. Relaxed breathing avoids the sustained pressure associated with breath-holding.
+- D. Supervised rehabilitation can support appropriate activity decisions after clinical assessment.
+
+Clinical reference: [Source](https://professional.heart.org/-/media/PHD-Files-2/Science-News/2/2022/2022-Aortic-Disease-Guideline-Slide-Set.pdf)
+
+</details>
+
+
+## Q82. A patient with a permanent pacemaker is concerned that passing through a standard airport metal detector will immediately stop the device. Which explanation is accurate under American Heart Association guidance?
+Chapter: Cardiovascular-System
+Difficulty: Easy
+Priority: High yield
+
+- A. A standard metal detector may detect the implanted metal but does not damage the pacemaker; inform screening staff
+- B. Ordinary screening permanently disables every pacemaker
+- C. Screening only detects nonmetallic implants
+- D. The patient must have the pacemaker switched off before every standard metal detector
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. AHA advises informing security staff; a routine metal detector may detect metal in the implant but does not damage it.
+- B. A standard metal detector does not routinely disable pacemakers.
+- C. Implanted metal can trigger a metal detector.
+- D. A patient should not switch off an implanted device for ordinary screening. Follow the device and security staff's specific advice.
+
+Clinical reference: [Source](https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/living-with-your-pacemaker)
+
+</details>
+
+
+## Q83. A patient with a prosthetic heart valve is scheduled for elective colonoscopy. There are no signs of active infection. A family member asks for antibiotics solely to prevent infective endocarditis. Which interpretation follows AHA recommendations?
+Chapter: Cardiovascular-System
+Difficulty: Medium
+Priority: High yield
+
+- A. Routine endocarditis prophylaxis is required for every invasive test in prosthetic-valve patients
+- B. Prophylaxis solely for endocarditis is generally not recommended for this non-dental procedure without active infection
+- C. Antibiotics are never appropriate even if a separate infection is diagnosed
+- D. Replace the colonoscopy with dental radiographs to avoid infection
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. High-risk valve status does not automatically require prophylaxis for every procedure.
+- B. AHA does not recommend prophylaxis solely to prevent infective endocarditis for colonoscopy without active infection. Other indications may still justify antibiotics.
+- C. An established infection or separate procedural indication can require antibiotics.
+- D. Unrelated dental imaging cannot substitute for a clinically indicated colonoscopy.
+
+Clinical reference: [Source](https://www.heart.org/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf)
+
+</details>
+
+
+## Q84. A patient comes to a blood pressure education session directly after a long journey and says their bladder is full. Before taking a planned non-urgent resting blood pressure, what simple action supports measurement accuracy?
+Chapter: Cardiovascular-System
+Difficulty: Easy
+Priority: High yield
+
+- A. Ask the patient to empty the bladder, then rest before the measurement
+- B. Take the measurement immediately while they deliberately hold urine
+- C. Ask them to strain while the cuff inflates
+- D. Have them drink a large volume of water before recording pressure
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. AHA advises emptying the bladder before resting blood pressure measurement. Bladder distension can affect the reading.
+- B. Holding a full bladder can introduce avoidable measurement error.
+- C. Straining can transiently influence blood pressure and does not reflect resting pressure.
+- D. Additional water may increase bladder fullness and is not required for routine resting blood pressure measurement.
+
+Clinical reference: [Source](https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home)
+
+</details>
+
+
+## Q85. A patient with confirmed stable chronic heart failure has had no recent medication change or clinical deterioration. Under NICE follow-up guidance, what is the minimum routine clinical monitoring frequency?
+Chapter: Cardiovascular-System
+Difficulty: Easy
+Priority: High yield
+
+- A. At least every 6 months, with earlier monitoring if the condition or treatment changes
+- B. Only once after the initial diagnosis
+- C. Every 3 years regardless of symptoms
+- D. Only when the patient is admitted to hospital
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE recommends review at least six-monthly for stable heart failure and shorter intervals, from days to two weeks, after clinical or medication changes.
+- B. Heart failure is a chronic condition that requires ongoing review.
+- C. A three-year interval is longer than suggested and does not allow adequate routine monitoring.
+- D. Waiting for admission misses preventive review and the opportunity to optimise care.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng106/chapter/recommendations)
+
+</details>
+
+
+## Q86. A patient who is eligible for an assisted stand-pivot transfer reaches to wrap both arms around the nurse's neck. Which safer correction should the nurse make before standing?
+Chapter: Nursing-Foundations
+Difficulty: Easy
+Priority: High yield
+
+- A. Guide the patient to push from the bed and then use approved hand support, rather than pulling on the nurse's neck
+- B. Lift the patient by accepting their full weight around the nurse's neck
+- C. Ask the patient to pull sharply on the nurse's shoulders as they stand
+- D. Hold the patient's arms around the nurse's neck to prevent movement
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The patient should assist with a safe push from the bed and use appropriate support. Gripping around the neck risks injury and affects balance.
+- B. The nurse should not accept full patient weight through the neck; reassess transfer equipment or assistance if needed.
+- C. Sharp pulling can cause injury to both people and destabilise the transfer.
+- D. Restricting the patient's arms around the nurse's neck does not make the manoeuvre safe.
+
+Clinical reference: [Source](https://medlineplus.gov/ency/patientinstructions/000428.htm)
+
+</details>
+
+
+## Q87. A bedbound patient has prescribed analgesia for significant pain during movement. Which timing is most appropriate for a planned non-urgent bed bath if the patient agrees?
+Chapter: Nursing-Foundations
+Difficulty: Easy
+Priority: High yield
+
+- A. After the prescribed pain relief has had time to work
+- B. Immediately before administering pain relief, irrespective of discomfort
+- C. Only after pain medication has completely worn off
+- D. At the moment when the patient asks that bathing be delayed because of pain
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. Planning bathing when analgesia is effective improves comfort and allows movement and participation as tolerated.
+- B. Bathing immediately before pain relief may cause avoidable distress.
+- C. Waiting for analgesia to wear off defeats its comfort benefit.
+- D. The patient's concerns should guide the plan; postponing non-urgent care may be appropriate.
+
+Clinical reference: [Source](https://medlineplus.gov/ency/patientinstructions/000427.htm)
+
+</details>
+
+
+## Q88. An adult with established dysphagia has a speech-language therapist-approved oral diet. The patient has marked weakness on the left side of the mouth. Which chewing instruction is appropriate if consistent with the individual swallowing plan?
+Chapter: Nursing-Foundations
+Difficulty: Medium
+Priority: High yield
+
+- A. Chew on the stronger right side of the mouth
+- B. Place all food on the weaker left side automatically
+- C. Alternate bites regardless of food remaining in the mouth
+- D. Tilt the head backward with every bite without therapist advice
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. MedlinePlus advises using the stronger oral side when one side is weaker. Follow the therapist's specific swallowing strategy.
+- B. Placing food on the weak side may make chewing and control harder.
+- C. Ensure each bite is safely cleared before offering more rather than following a rigid alternating pattern.
+- D. Head-position changes must be individually assessed; tilting backward is not a universal safe swallowing technique.
+
+Clinical reference: [Source](https://medlineplus.gov/ency/patientinstructions/000065.htm)
+
+</details>
+
+
+## Q89. A bedbound person has a chronically flexed hand contracture and moisture collecting in the closed palm. During hygiene care, which comfort and skin-protection measure should the nurse consider after assessing the hand and care plan?
+Chapter: Nursing-Foundations
+Difficulty: Medium
+Priority: High yield
+
+- A. Place appropriate soft absorbent palm protection such as a rolled washcloth without forcing the fingers open
+- B. Force the contracted fingers straight each shift against resistance
+- C. Leave the palm moist under an occlusive glove continuously
+- D. Apply a rigid object tightly across the flexed fingers
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. OpenStax describes using a rolled washcloth to wick moisture and support a more neutral finger position. Assess skin regularly and avoid force or pressure.
+- B. Forcing a fixed contracture can cause pain or tissue injury.
+- C. Trapped moisture may contribute to maceration and skin breakdown.
+- D. Rigid tight pressure can damage the skin and circulation.
+
+Clinical reference: [Source](https://openstax.org/books/clinical-nursing-skills/pages/9-4-positioning-in-bed)
+
+</details>
+
+
+## Q90. During routine morning hygiene, a patient's closed eyelid has dried secretions that do not loosen with a gentle wipe. There is no acute eye injury. What is the safest next cleansing measure?
+Chapter: Nursing-Foundations
+Difficulty: Easy
+Priority: High yield
+
+- A. Soften the crust with a damp clean gauze or cloth before gently removing it
+- B. Scrape the eyelid margin with a dry abrasive pad
+- C. Pull at the dried secretion until it detaches
+- D. Apply strong soap directly into the eye to dissolve the crust
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. OpenStax recommends moistening dried exudate to loosen it before gentle cleansing. Use a clean material and assess for concerning redness, pain or discharge.
+- B. Abrasive scraping can injure the delicate eyelid and eye surface.
+- C. Forceful pulling may damage the skin or eyelashes.
+- D. Soap in the eye can irritate the ocular surface.
+
+Clinical reference: [Source](https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion)
 
 </details>
