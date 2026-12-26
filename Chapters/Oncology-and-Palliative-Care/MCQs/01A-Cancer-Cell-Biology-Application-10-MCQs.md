@@ -1,6 +1,6 @@
 # Cancer Cell Biology — 10 application and patient-education MCQs
 
-**Study-ready candidate, unattempted.** Yeh 10 new originals pehle 30 cancer biology questions ke baad practice karne ke liye hain. Combined staged inventory 40 hai. Main integration abhi pending hai.
+**Study-ready candidate, unattempted.** Practice these 10 original questions after the first 30 cancer biology questions. The combined staged inventory contains 40 questions. Main integration remains pending.
 
 [Chapter](../README.md) · [First 20](01A-Cancer-Cell-Biology-20-MCQs.md) · [Supplement 10](01A-Cancer-Cell-Biology-Supplement-10-MCQs.md) · [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md) · [Historical evidence](../Previous-Year-Questions/01A-Cancer-Biology-Evidence-Gaps.md)
 
@@ -15,22 +15,22 @@ INC Adult Health Nursing II Unit VIII and Pathology neoplasia. Original NORCET-s
 - **C.** Maintenance of telomeres during repeated cell division
 - **D.** Elimination of all acquired DNA mutations
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Maintenance of telomeres during repeated cell division**
 
-- **A (Incorrect).** Chromosome ends par telomeres protective structures hote hain. Telomerase activity badhne se unki maintenance support ho sakti hai, isliye reduced maintenance opposite effect hai.
-- **B (Incorrect).** Telomerase activity badhne se cells ko repeated division support mil sakta hai. Isse har dividing cell permanently arrest ho jaaye, aisa nahi hota.
-- **C (Correct).** Telomerase telomeres mein DNA add karne wala enzyme hai. Kai cancer cells mein iski activity badh sakti hai, jis wajah se repeated divisions ke dauran chromosome ends maintain ho sakte hain.
-- **D (Incorrect).** Telomerase ka specific role chromosome ends ki maintenance hai. Yeh cell ke saare acquired mutations remove karne wala universal DNA repair mechanism nahi hai.
+- **A (Incorrect).** Telomeres are protective structures at chromosome ends. Increased telomerase activity may support their maintenance, so reduced maintenance would be the opposite effect.
+- **B (Incorrect).** Higher telomerase activity may support repeated cell division. It does not mean every dividing cell stops permanently.
+- **C (Correct).** Telomerase adds DNA to telomeres. Its activity may increase in many cancer cells, helping maintain chromosome ends during repeated divisions.
+- **D (Incorrect).** Telomerase has a specific role in maintaining chromosome ends. It is not a universal DNA repair mechanism that removes all acquired mutations.
 
-**Exam clue:** Telomerase chromosome ends ko maintain karne mein help karta hai.
+**Exam clue:** Telomerase helps maintain chromosome ends.
 
 **Concept:** [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md#growth-survival-and-metabolism)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/telomerase)
 
-**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. Search-index description oncology biology aur metastasis practice mention karti hai. Is question ka exact match aur playback verify nahi hua hai.
+**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. The search-index description mentions oncology biology and metastasis practice. Exact question matching and playback have not been verified.
 
 </details>
 
@@ -43,22 +43,22 @@ INC Adult Health Nursing II Unit VIII and Pathology neoplasia. Original NORCET-s
 - **C.** Advise replacing prescribed cancer therapy with a sugar-free diet
 - **D.** Recommend a low-calorie diet solely because cancer cells use glucose
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Arrange nutrition assessment and explain that carbohydrate elimination is not a proven cancer treatment**
 
-- **A (Correct).** Cancer cells glucose use kar sakti hain, lekin healthy cells bhi energy ke liye glucose use karti hain. Carbohydrate elimination se cancer cure hota hai, iska proof nahi hai. Weight loss ke kaaran nurse ko dietary intake assess karke oncology dietitian se individualized plan discuss karna chahiye.
-- **B (Incorrect).** Complete restriction se patient ki energy intake aur weight aur kam ho sakte hain. Tumor disappear hone tak aisi diet dena evidence-based oncology treatment nahi hai.
-- **C (Incorrect).** Sugar-free diet prescribed cancer therapy ka replacement nahi hai. Nurse ko patient ki concerns samajhkar evidence-based treatment aur nutrition support continue karne mein madad karni chahiye.
-- **D (Incorrect).** Weight loss wale patient mein calories aur kam karna nutritional risk badha sakta hai. Cancer cells glucose use karti hain, lekin is fact se har patient ko low-calorie diet dene ka conclusion nahi nikalta.
+- **A (Correct).** Cancer cells use glucose, but healthy cells also use glucose for energy. There is no proof that eliminating carbohydrates cures cancer. Because of weight loss, the nurse assesses dietary intake and discusses an individual plan with an oncology dietitian.
+- **B (Incorrect).** Complete restriction may reduce the patient's energy intake and weight further. Continuing such a diet until a tumor disappears is not evidence-based cancer treatment.
+- **C (Incorrect).** A sugar-free diet does not replace prescribed cancer therapy. Understand patient concerns and help continue evidence-based treatment and nutrition support.
+- **D (Incorrect).** Reducing calories further in a patient with weight loss may increase nutritional risk. Cancer cells use glucose, but this does not mean every patient needs a low-calorie diet.
 
-**Exam clue:** Tumor metabolism aur nutrition advice ko direct cure claim mein convert mat karo.
+**Exam clue:** Do not turn tumor metabolism and nutrition advice into a direct cure claim.
 
 **Concept:** [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md#growth-survival-and-metabolism)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/about-cancer/causes-prevention/risk/myths)
 
-**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. Search-index description oncology biology aur metastasis practice mention karti hai. Is question ka exact match aur playback verify nahi hua hai.
+**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. The search-index description mentions oncology biology and metastasis practice. Exact question matching and playback have not been verified.
 
 </details>
 
@@ -71,22 +71,22 @@ INC Adult Health Nursing II Unit VIII and Pathology neoplasia. Original NORCET-s
 - **C.** Tumor differentiation
 - **D.** Necrosis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Necrosis**
 
-- **A (Incorrect).** Metaplasia mein viable mature cell type ki jagah doosra mature cell type develop ho sakta hai. Dead central tissue ka finding mature cell replacement nahi hai.
-- **B (Incorrect).** Hyperplasia mein cells ki number badhti hai. Central area mein tissue death hona hyperplasia ke definition se match nahi karta.
-- **C (Incorrect).** Differentiation batati hai ki viable cells original mature tissue se kitni milti hain. Is term se blood supply kam hone ke baad tissue death describe nahi hoti.
-- **D (Correct).** Necrosis ka matlab living tissue ka mar jaana hai. Agar tumor ke kuch areas ko sufficient blood supply na mile, toh wahan tissue death ho sakti hai. Baaki tumor viable ho sakta hai, isliye central necrosis ko complete cure mat samjho.
+- **A (Incorrect).** In metaplasia, one viable mature cell type may replace another. Dead central tissue does not represent mature cell replacement.
+- **B (Incorrect).** Hyperplasia means an increase in cell number. Death of tissue in the central area does not fit this definition.
+- **C (Incorrect).** Differentiation describes how closely viable cells resemble original mature tissue. It does not describe tissue death caused by reduced blood supply.
+- **D (Correct).** Necrosis means death of living tissue. If parts of a tumor do not receive enough blood, tissue death may occur there. Other tumor areas may remain viable, so central necrosis does not establish complete cure.
 
-**Exam clue:** Necrosis tissue death ko describe karta hai, poore tumor ki eradication ko nahi.
+**Exam clue:** Necrosis describes tissue death, not eradication of the entire tumor.
 
 **Concept:** [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md#growth-survival-and-metabolism)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/necrosis)
 
-**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. Search-index description oncology biology aur metastasis practice mention karti hai. Is question ka exact match aur playback verify nahi hua hai.
+**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. The search-index description mentions oncology biology and metastasis practice. Exact question matching and playback have not been verified.
 
 </details>
 
@@ -99,22 +99,22 @@ INC Adult Health Nursing II Unit VIII and Pathology neoplasia. Original NORCET-s
 - **C.** A tumor-free lymphatic vessel
 - **D.** A primary bone marrow site
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. A sentinel lymph node**
 
-- **A (Incorrect).** Distant metastatic deposit primary site se door cancer cells ke spread ko describe karta hai. Tracer se drainage node identify karna distant spread ka proof nahi hai.
-- **B (Correct).** Sentinel lymph node primary tumor se drainage receive karne wale likely first node ya nodes mein se hota hai. Uski pathological examination regional spread assess karne mein madad kar sakti hai. Tracer identification alone malignancy confirm nahi karti.
-- **C (Incorrect).** Lymphatic vessel lymph fluid ko carry karta hai, jabki question mein identified structure node hai. Tracer ka uptake vessel ya node mein cancer absent hone ka proof nahi deta.
-- **D (Incorrect).** Bone marrow blood cells banane ka important site hai. Breast tumor ke first draining lymph node ki mapping ko marrow assessment nahi kehte.
+- **A (Incorrect).** A distant metastatic deposit describes spread of cancer cells away from the primary site. Tracer identification of a draining node does not prove distant spread.
+- **B (Correct).** A sentinel lymph node is one of the first nodes likely to receive drainage from the primary tumor. Pathological examination may help assess regional spread. Tracer identification alone does not confirm malignancy.
+- **C (Incorrect).** A lymphatic vessel carries lymph fluid, while the structure identified here is a node. Tracer uptake in a vessel or node does not prove the absence of cancer.
+- **D (Incorrect).** Bone marrow is important for producing blood cells. Mapping the first draining lymph node from a breast tumor is not a bone marrow assessment.
 
-**Exam clue:** Sentinel node likely first drainage node hai, automatically positive node nahi.
+**Exam clue:** A sentinel node is one of the first likely draining nodes, not automatically a positive node.
 
 **Concept:** [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md#routes-of-spread)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/about-cancer/diagnosis-staging/staging/sentinel-node-biopsy-fact-sheet)
 
-**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. Search-index description oncology biology aur metastasis practice mention karti hai. Is question ka exact match aur playback verify nahi hua hai.
+**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. The search-index description mentions oncology biology and metastasis practice. Exact question matching and playback have not been verified.
 
 </details>
 
@@ -127,22 +127,22 @@ INC Adult Health Nursing II Unit VIII and Pathology neoplasia. Original NORCET-s
 - **C.** Direct extension through a continuous tissue bridge
 - **D.** Lymphatic spread exclusively
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Transcoelomic implantation**
 
-- **A (Correct).** Peritoneal cavity abdomen ki body cavity hai. Jab malignant cells cavity mein shed hokar omentum ya peritoneal surfaces par implant karti hain, toh ise transcoelomic spread kehte hain. Is route ko automatically distant organ parenchymal spread ke barabar mat samjho.
-- **B (Incorrect).** Hematogenous spread blood vessels ke through hota hai. Ovarian cancer blood ke through bhi spread kar sakta hai, lekin stem mein cavity shedding aur surface deposits ka specific route describe hua hai.
-- **C (Incorrect).** Direct extension mein tumor adjacent tissue mein continuous growth ke through ghusta hai. Yahan separated implants cells ke cavity mein shed hone ke baad bane hain.
-- **D (Incorrect).** Lymphatic route lymph vessels ke through spread ko describe karta hai. Question mein cells ke peritoneal cavity mein shed hone ka evidence diya gaya hai, isliye lymphatic route alone best explanation nahi hai.
+- **A (Correct).** The peritoneal cavity is the body cavity of the abdomen. When malignant cells shed into the cavity and implant on omental or peritoneal surfaces, this is transcoelomic spread. Do not automatically equate it with spread into the tissue of a distant organ.
+- **B (Incorrect).** Hematogenous spread occurs through blood vessels. Ovarian cancer can also spread through blood, but the stem describes shedding into a cavity and surface deposits.
+- **C (Incorrect).** Direct extension means continuous tumor growth into adjacent tissue. Here separated implants formed after cells shed into a cavity.
+- **D (Incorrect).** Lymphatic spread occurs through lymph vessels. The question gives evidence of cells shedding into the peritoneal cavity, so lymphatic spread alone is not the best explanation.
 
-**Exam clue:** Body cavity mein shedding aur surface implantation ko transcoelomic spread kehte hain.
+**Exam clue:** Shedding into a body cavity and implantation on its surfaces is transcoelomic spread.
 
 **Concept:** [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md#routes-of-spread)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/types/ovarian/hp/ovarian-epithelial-treatment-pdq)
 
-**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. Search-index description oncology biology aur metastasis practice mention karti hai. Is question ka exact match aur playback verify nahi hua hai.
+**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. The search-index description mentions oncology biology and metastasis practice. Exact question matching and playback have not been verified.
 
 </details>
 
@@ -155,22 +155,22 @@ INC Adult Health Nursing II Unit VIII and Pathology neoplasia. Original NORCET-s
 - **C.** Hematogenous dissemination
 - **D.** Perineural spread alone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Hematogenous dissemination**
 
-- **A (Incorrect).** Transcoelomic implantation mein cells body cavity mein shed hokar surfaces par attach ho sakti hain. Question mein vein ke andar entry documented hai, isliye blood route zyada directly support hota hai.
-- **B (Incorrect).** Local direct extension nearby tissue mein continuous growth ko describe karta hai. Renal tumor se lung deposits tak blood vessel entry ke saath spread ko sirf local extension nahi kehte.
-- **C (Correct).** Hematogenous dissemination mein tumor cells bloodstream mein enter karke door ke tissues tak pahunch sakti hain. Renal tumor ki venous entry aur confirmed lung deposits is mechanism ko support karte hain. Sirf imaging se har case mein exact route prove nahi hota.
-- **D (Incorrect).** Perineural spread mein malignant cells nerve ke aas-paas ya along nerve grow kar sakti hain. Stem mein venous entry ka evidence hai, nerve-associated spread ka nahi.
+- **A (Incorrect).** In transcoelomic implantation, cells may shed into a body cavity and attach to surfaces. The question documents entry into a vein, which supports a blood route more directly.
+- **B (Incorrect).** Direct local extension means continuous growth into nearby tissue. Spread from a kidney tumor to lung deposits with blood vessel entry is not simply local extension.
+- **C (Correct).** In hematogenous dissemination, tumor cells may enter the bloodstream and reach distant tissues. Venous entry from a kidney tumor and confirmed lung deposits support this mechanism. Imaging alone does not prove the exact route in every case.
+- **D (Incorrect).** In perineural spread, malignant cells may grow around or along a nerve. The stem describes venous entry, not nerve-associated spread.
 
-**Exam clue:** Vein ke through door ke organ tak spread hematogenous route ko support karta hai.
+**Exam clue:** Spread through a vein to a distant organ supports the hematogenous route.
 
 **Concept:** [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md#routes-of-spread)
 
 **Clinical reference:** [NCI / SEER](https://training.seer.cancer.gov/ss2k/descriptions/distant.html)
 
-**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. Search-index description oncology biology aur metastasis practice mention karti hai. Is question ka exact match aur playback verify nahi hua hai.
+**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. The search-index description mentions oncology biology and metastasis practice. Exact question matching and playback have not been verified.
 
 </details>
 
@@ -183,22 +183,22 @@ INC Adult Health Nursing II Unit VIII and Pathology neoplasia. Original NORCET-s
 - **C.** Osteoma
 - **D.** Melanoma
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Melanoma**
 
-- **A (Incorrect).** Lipoma generally fatty tissue ka benign tumor hai. Is example se suffix rule ka malignant exception demonstrate nahi hota.
-- **B (Incorrect).** Adenoma benign epithelial tumor ko describe karta hai. Kuch adenomas ka clinical follow-up important ho sakta hai, lekin word itself malignant exception nahi hai.
-- **C (Incorrect).** Osteoma benign bone-forming tumor hai. Is diagnosis se har '-oma' malignant hone ka evidence nahi milta.
-- **D (Correct).** Melanoma melanocytes ki malignant neoplasm hai, bhale hi naam '-oma' par end hota hai. Lymphoma jaise doosre malignant exceptions bhi hain. Nurse ko exact pathological diagnosis dekhna chahiye, sirf suffix se prognosis assume nahi karna chahiye.
+- **A (Incorrect).** A lipoma is generally a benign tumor of fatty tissue. It does not show a malignant exception to the suffix rule.
+- **B (Incorrect).** An adenoma is a benign epithelial tumor. Some adenomas may need clinical follow-up, but the word itself is not a malignant exception.
+- **C (Incorrect).** An osteoma is a benign bone-forming tumor. This diagnosis does not show that an '-oma' is always malignant.
+- **D (Correct).** Melanoma is a malignant neoplasm of melanocytes even though its name ends in '-oma'. Lymphoma is another malignant exception. The nurse should look at the exact pathology diagnosis rather than assume prognosis from the suffix.
 
-**Exam clue:** Tumor ka suffix akela behavior decide nahi karta.
+**Exam clue:** A tumor's suffix alone does not determine its behavior.
 
 **Concept:** [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md#terminology-and-patient-education)
 
 **Clinical reference:** [NCI / SEER](https://training.seer.cancer.gov/disease/cancer/terms.html)
 
-**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. Search-index description oncology biology aur metastasis practice mention karti hai. Is question ka exact match aur playback verify nahi hua hai.
+**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. The search-index description mentions oncology biology and metastasis practice. Exact question matching and playback have not been verified.
 
 </details>
 
@@ -211,22 +211,22 @@ INC Adult Health Nursing II Unit VIII and Pathology neoplasia. Original NORCET-s
 - **C.** A new primary endocrine malignancy established by symptoms alone
 - **D.** Normal physiological hormone regulation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. A paraneoplastic effect**
 
-- **A (Incorrect).** Direct compression mein mass nearby tissue par pressure daalta hai. Stem mein endocrine disturbance tumor-released substance ke kaaran hai, compression ke kaaran nahi.
-- **B (Correct).** Paraneoplastic effects mein tumor se release hone wale substances ya tumor-related immune responses body ke doosre functions disturb kar sakte hain. Nurse symptoms aur relevant laboratory changes assess karke medical team ko report karegi.
-- **C (Incorrect).** Endocrine disturbance hone se naya primary endocrine cancer confirm nahi hota. Tumor-related secretion aur separate primary malignancy ko distinguish karne ke liye clinical evaluation chahiye.
-- **D (Incorrect).** Normal hormone regulation body ki needs ke hisaab se adjust hoti hai. Tumor-derived substance se systemic disturbance hona physiological regulation alone nahi hai.
+- **A (Incorrect).** In direct compression, a mass presses on nearby tissue. The endocrine disturbance in the stem is caused by a substance released by the tumor, not by compression.
+- **B (Correct).** In paraneoplastic effects, substances released by tumors or tumor-related immune responses may disturb other body functions. The nurse assesses symptoms and relevant laboratory changes and reports them to the medical team.
+- **C (Incorrect).** An endocrine disturbance does not confirm a new primary endocrine cancer. Clinical evaluation is needed to distinguish tumor-related secretion from a separate primary malignancy.
+- **D (Incorrect).** Normal hormone regulation adjusts to body needs. A systemic disturbance caused by a tumor-derived substance is not simply normal physiological regulation.
 
-**Exam clue:** Paraneoplastic symptoms local mass effect ke bina bhi ho sakte hain.
+**Exam clue:** Paraneoplastic symptoms can occur without local pressure from a mass.
 
 **Concept:** [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md#terminology-and-patient-education)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/paraneoplastic-syndrome)
 
-**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. Search-index description oncology biology aur metastasis practice mention karti hai. Is question ka exact match aur playback verify nahi hua hai.
+**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. The search-index description mentions oncology biology and metastasis practice. Exact question matching and playback have not been verified.
 
 </details>
 
@@ -239,22 +239,22 @@ INC Adult Health Nursing II Unit VIII and Pathology neoplasia. Original NORCET-s
 - **C.** A tumor diagnosis requires airborne isolation in every case
 - **D.** Contact is unsafe until all tumor cells have been eliminated
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Ordinary social contact does not transmit cancer between people**
 
-- **A (Correct).** Cancer ordinary social contact, jaise haath pakadne ya saath baithne, se spread nahi hota. Kuch infections cancer risk badha sakti hain, lekin infection transmission aur cancer transmission alag baatein hain. Nurse normal supportive contact encourage kar sakti hai.
-- **B (Incorrect).** Direct skin contact se har cancer transmit nahi hota. Aisa belief unnecessary isolation aur stigma badha sakta hai.
-- **C (Incorrect).** Airborne isolation specific infectious indications ke liye hoti hai. Cancer diagnosis alone airborne precautions ka indication nahi hai, lekin patient ki infection aur immunity ke hisaab se precautions decide hote hain.
-- **D (Incorrect).** Patient se normal social contact karne ke liye tumor elimination ka wait zaruri nahi hai. Standard precautions aur any indicated infection-specific advice follow karni chahiye.
+- **A (Correct).** Cancer does not spread through ordinary social contact, such as holding hands or sitting together. Some infections can raise cancer risk, but infection transmission and cancer transmission are different. Nurses can encourage normal supportive contact.
+- **B (Incorrect).** Cancer is not spread by ordinary skin contact. This belief can increase unnecessary isolation and stigma.
+- **C (Incorrect).** Airborne isolation is used for specific infectious indications. Cancer alone is not an indication for airborne precautions, but precautions depend on the patient's infections and immunity.
+- **D (Incorrect).** Ordinary social contact with the patient does not have to wait for the tumor to be eliminated. Follow standard precautions and any indicated infection-specific advice.
 
-**Exam clue:** Cancer aur cancer risk badhane wali transmissible infection alag concepts hain.
+**Exam clue:** Cancer and transmissible infections that increase cancer risk are different.
 
 **Concept:** [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md#terminology-and-patient-education)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/about-cancer/causes-prevention/risk/myths)
 
-**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. Search-index description oncology biology aur metastasis practice mention karti hai. Is question ka exact match aur playback verify nahi hua hai.
+**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. The search-index description mentions oncology biology and metastasis practice. Exact question matching and playback have not been verified.
 
 </details>
 
@@ -267,22 +267,22 @@ INC Adult Health Nursing II Unit VIII and Pathology neoplasia. Original NORCET-s
 - **C.** Local tumor hypoxia can occur despite normal systemic oxygen saturation
 - **D.** Low tumor oxygen establishes complete tumor necrosis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Local tumor hypoxia can occur despite normal systemic oxygen saturation**
 
-- **A (Incorrect).** Peripheral pulse oximetry arterial hemoglobin ki oxygen saturation estimate karti hai. Kisi local tissue ko blood supply insufficient ho sakti hai, isliye normal SpO2 har tissue ki adequate oxygen delivery prove nahi karti.
-- **B (Incorrect).** Local tumor hypoxia se systemic respiratory failure automatically diagnose nahi hota. Respiratory status ko clinical signs aur appropriate investigations ke saath assess karte hain.
-- **C (Correct).** Hypoxia ka matlab tissue ko oxygen supply kam milna hai. Tumor ke abnormal vascular supply ki wajah se kuch regions hypoxic ho sakte hain, jabki peripheral oxygen saturation normal rahe. Local tumor biology aur systemic respiratory assessment alag hain.
-- **D (Incorrect).** Hypoxic region mein viable cells abhi bhi present ho sakti hain. Low oxygen concentration se complete tumor tissue death establish nahi hoti.
+- **A (Incorrect).** Peripheral pulse oximetry estimates arterial hemoglobin oxygen saturation. Local tissue may receive too little blood, so normal SpO2 does not prove adequate oxygen delivery to every tissue.
+- **B (Incorrect).** Local tumor hypoxia does not automatically establish systemic respiratory failure. Assess respiratory status using clinical signs and appropriate investigations.
+- **C (Correct).** Hypoxia means reduced oxygen supply to tissue. An abnormal tumor blood supply can make some regions hypoxic while peripheral oxygen saturation remains normal. Local tumor biology and systemic respiratory assessment are different.
+- **D (Incorrect).** Viable cells may remain in a hypoxic region. Low oxygen concentration does not prove complete tumor tissue death.
 
-**Exam clue:** SpO2 systemic arterial oxygenation ko reflect karti hai, har tumor region ki oxygen supply ko nahi.
+**Exam clue:** SpO2 reflects systemic arterial oxygenation, not the oxygen supply to every tumor region.
 
 **Concept:** [Application concepts](../Concepts/01A-Cancer-Cell-Biology-Application.md#growth-survival-and-metabolism)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hypoxia)
 
-**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. Search-index description oncology biology aur metastasis practice mention karti hai. Is question ka exact match aur playback verify nahi hua hai.
+**▶️ [YouTube MCQ practice — oncology quiz](https://www.youtube.com/watch?v=HNV8IlEtJfY)**. The search-index description mentions oncology biology and metastasis practice. Exact question matching and playback have not been verified.
 
 </details>
 

@@ -1,10 +1,10 @@
 # Cancer Cell Biology — 10 supplemental original MCQs
 
-**Study-ready candidate, unattempted.** Yeh 10 new questions pehle 20 original questions ke baad practice karne ke liye hain. Combined biology inventory 30 original questions hai, lekin main branch integration pending hai.
+**Study-ready candidate, unattempted.** Practice these 10 new questions after the first 20 original questions. The combined biology inventory contains 30 original questions, but integration to the main branch is pending.
 
 [Chapter](../README.md) · [First 20 MCQs](01A-Cancer-Cell-Biology-20-MCQs.md) · [Concepts](../Concepts/01A-Cancer-Cell-Biology.md) · [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md) · [Research evidence](../Previous-Year-Questions/01A-Cancer-Biology-Evidence-Gaps.md)
 
-INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. Difficulty aur priority editorial labels hain.
+INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. Difficulty and priority are editorial labels.
 
 ### Q1. A smoker's bronchial biopsy shows replacement of ciliated columnar epithelium by mature squamous epithelium without reported atypia. Which adaptive change is described?
 
@@ -15,22 +15,22 @@ INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. D
 - **C.** Dysplasia
 - **D.** Carcinoma in situ
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Metaplasia**
 
-- **A (Incorrect).** Hyperplasia mein cells ki number badhti hai. Is report mein mature lining cell ka type change hua hai, isliye sirf number badhne wala process fit nahi hota.
-- **B (Correct).** Metaplasia mein ek mature cell type ki jagah doosra mature cell type aa sakta hai. Chronic irritation mein airway ki ciliated lining squamous lining mein badal sakti hai. Is finding se invasive cancer establish nahi hota, lekin ongoing exposure ko address karna zaruri hai.
-- **C (Incorrect).** Dysplasia mein cellular atypia aur disordered maturation important findings hain. Is report mein atypia mention nahi hui hai, isliye described mature cell replacement metaplasia ko support karta hai.
-- **D (Incorrect).** Carcinoma in situ mein neoplastic epithelial cells boundary ke andar confined hoti hain. Mature cell type change alone se aisi neoplastic lesion diagnose nahi ki ja sakti.
+- **A (Incorrect).** Hyperplasia is an increase in cell number. This report describes a change in the type of mature lining cells, not simply an increase in number.
+- **B (Correct).** In metaplasia, one mature cell type may replace another. With chronic irritation, ciliated airway lining may change into squamous lining. This finding does not establish invasive cancer, but ongoing exposure needs attention.
+- **C (Incorrect).** Cellular atypia and disordered maturation are important findings in dysplasia. Atypia is not mentioned in this report. The described mature cell replacement supports metaplasia.
+- **D (Incorrect).** In carcinoma in situ, tumor-forming epithelial cells remain confined within a boundary. A mature cell type change alone cannot diagnose such a lesion.
 
-**Exam clue:** Mature cell type badalne aur cell number badhne mein difference yaad rakho.
+**Exam clue:** Distinguish a change of mature cell type from an increase in cell number.
 
 **Concept:** [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md#metaplasia)
 
 **Clinical reference:** [NCI / SEER](https://training.seer.cancer.gov/disease/cancer/terms.html)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Is question ka exact match, channel confirmation aur playback pending hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Exact question matching, channel confirmation and playback remain pending.
 
 </details>
 
@@ -43,22 +43,22 @@ INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. D
 - **C.** M
 - **D.** S
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. S**
 
-- **A (Incorrect).** G1 mein cell grow karti hai aur DNA copying ke liye proteins aur doosri zaruri cheezein prepare karti hai. Question mein active DNA duplication measure hui hai, sirf preparation nahi.
-- **B (Incorrect).** G2 mein DNA copy ho chuka hota hai aur cell division se pehle preparation karti hai. Isliye G2 percentage ko active DNA synthesis percentage nahi bolenge.
-- **C (Incorrect).** M phase mein chromosomes separate hote hain aur cell division hoti hai. DNA ki main copying is phase se pehle ho chuki hoti hai.
-- **D (Correct).** S phase mein DNA duplicate hota hai taaki daughter cells ke liye genetic material ready rahe. Is report ka 24% S-phase fraction hai. Is value se akela treatment outcome guarantee nahi kiya ja sakta.
+- **A (Incorrect).** In G1 the cell grows and prepares proteins and other materials needed to copy DNA. The question measures active DNA duplication, not just preparation.
+- **B (Incorrect).** In G2, DNA has already been copied, and the cell prepares to divide. The G2 percentage is not the percentage actively synthesizing DNA.
+- **C (Incorrect).** In M phase, chromosomes separate and cell division occurs. Most DNA copying is completed before this phase.
+- **D (Correct).** In S phase, DNA is duplicated so genetic material is ready for daughter cells. The report gives an S-phase fraction of 24%. This alone cannot guarantee the treatment outcome.
 
-**Exam clue:** S ko synthesis of DNA se connect karo.
+**Exam clue:** Remember S for DNA synthesis.
 
 **Concept:** [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md#cell-cycle-and-treatment-effects)
 
 **Clinical reference:** [NCI / SEER](https://training.seer.cancer.gov/disease/cancer/biology/cycle.html)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Is question ka exact match, channel confirmation aur playback pending hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Exact question matching, channel confirmation and playback remain pending.
 
 </details>
 
@@ -71,22 +71,22 @@ INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. D
 - **C.** S
 - **D.** G2
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. G0**
 
-- **A (Correct).** G0 mein cell active division cycle se bahar hoti hai. Kuch cells viable reh sakti hain aur conditions badalne par cycle mein wapas aa sakti hain, isliye resting state ko cell elimination samajhna sahi nahi hai.
-- **B (Incorrect).** G1 active cell cycle ka growth aur preparation phase hai. G0 se wapas aayi cell G1 mein enter kar sakti hai, lekin question specifically cycle se bahar resting cells ki baat kar raha hai.
-- **C (Incorrect).** S phase mein DNA actively duplicate hota hai. Resting cells jo active cycle se bahar hain unhe S phase mein count nahi karte.
-- **D (Incorrect).** G2 mein cell DNA replication complete karne ke baad mitosis ke liye ready hoti hai. Ismein cell active cycle ke andar hai, bahar nahi.
+- **A (Correct).** In G0, the cell is outside the active division cycle. Some cells remain viable and can return to the cycle if conditions change. A resting state does not mean the cell has been eliminated.
+- **B (Incorrect).** G1 is the growth and preparation phase of the active cell cycle. A cell returning from G0 can enter G1, but the question describes resting cells outside the cycle.
+- **C (Incorrect).** In S phase, DNA is actively duplicated. Resting cells outside the active cycle are not counted in S phase.
+- **D (Incorrect).** In G2, the cell prepares for mitosis after DNA replication is complete. It is still inside the active cycle.
 
-**Exam clue:** G0 active division cycle ke bahar ki resting state hai, cell death nahi.
+**Exam clue:** G0 is a resting state outside the active division cycle, not cell death.
 
 **Concept:** [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md#cell-cycle-and-treatment-effects)
 
 **Clinical reference:** [NCI / SEER](https://training.seer.cancer.gov/disease/cancer/biology/cycle.html)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Is question ka exact match, channel confirmation aur playback pending hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Exact question matching, channel confirmation and playback remain pending.
 
 </details>
 
@@ -99,22 +99,22 @@ INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. D
 - **C.** Anaphase
 - **D.** Telophase
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Anaphase**
 
-- **A (Incorrect).** Prophase mein chromatin condense hota hai aur division ki machinery develop hoti hai. Chromatids ka opposite poles ki taraf actual separation anaphase mein hota hai.
-- **B (Incorrect).** Metaphase mein chromosomes cell ke middle plane par line up karte hain. Agar chromosomes poles ki taraf move kar rahe hain, toh alignment wali stage se aage badh chuke hain.
-- **C (Correct).** Anaphase mein sister chromatids separate hokar opposite poles ki taraf jaati hain. Isse dono future daughter cells ko chromosome copies milne mein madad milti hai.
-- **D (Incorrect).** Telophase mein chromosomes poles tak pahunchne ke baad naye nuclei form hone lagte hain. Question mein chromatids abhi pull ho rahi hain, isliye anaphase best hai.
+- **A (Incorrect).** In prophase, chromatin condenses and the division machinery develops. Actual separation of chromatids toward opposite poles occurs during anaphase.
+- **B (Incorrect).** In metaphase, chromosomes line up at the center of the cell. If they are moving toward the poles, they have passed the alignment stage.
+- **C (Correct).** During anaphase, sister chromatids separate and move toward opposite poles. This helps future daughter cells receive chromosome copies.
+- **D (Incorrect).** In telophase, new nuclei begin forming after chromosomes reach the poles. The chromatids are still being pulled apart in this question, making anaphase best.
 
-**Exam clue:** Metaphase mein alignment aur anaphase mein separation hoti hai.
+**Exam clue:** Metaphase is alignment; anaphase is separation.
 
 **Concept:** [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md#cell-cycle-and-treatment-effects)
 
 **Clinical reference:** [NCI / SEER](https://training.seer.cancer.gov/disease/cancer/biology/cycle.html)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Is question ka exact match, channel confirmation aur playback pending hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Exact question matching, channel confirmation and playback remain pending.
 
 </details>
 
@@ -127,22 +127,22 @@ INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. D
 - **C.** Mouth ulcers always demonstrate new oral metastases
 - **D.** All cytotoxic agents selectively destroy only malignant cells
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Oral epithelial cells also renew rapidly**
 
-- **A (Correct).** Mouth ki lining ki cells regularly replace hoti hain. Kai cytotoxic medicines fast-dividing cells ko harm kar sakti hain, isliye healthy oral lining ki repair slow ho sakti hai aur sores develop ho sakte hain. Nurse ko pain, intake, infection signs aur oral care assess karna chahiye.
-- **B (Incorrect).** Oral epithelium ki renewal active hoti hai. Permanent nondividing tissue samajhne se chemotherapy ke mucosal effects ka mechanism galat samjha jaayega.
-- **C (Incorrect).** Mouth sores treatment injury, infection ya doosre causes se bhi ho sakte hain. Har ulcer ko metastasis kehna unsafe hai aur appropriate assessment ko delay kar sakta hai.
-- **D (Incorrect).** Cytotoxic treatment cancer cells ke saath kuch healthy fast-dividing cells ko bhi affect kar sakta hai. Har medicine ka effect same nahi hota aur dose ya management oncology team decide karti hai.
+- **A (Correct).** Cells of the mouth lining are replaced regularly. Some cytotoxic medicines damage rapidly dividing cells, slowing healthy mouth lining repair and causing sores. Assess pain, intake, infection signs and mouth care.
+- **B (Incorrect).** The oral epithelium renews actively. Treating it as permanently nondividing would misrepresent the mechanism of chemotherapy-related mucosal effects.
+- **C (Incorrect).** Mouth sores can result from treatment injury, infection or other causes. Calling every ulcer a metastasis is unsafe and may delay proper assessment.
+- **D (Incorrect).** Cytotoxic treatment can affect some healthy rapidly dividing cells as well as cancer cells. Effects vary by medicine; the oncology team decides doses and management.
 
-**Exam clue:** Rapidly renewing healthy tissues bhi cytotoxic treatment se affect ho sakte hain.
+**Exam clue:** Cytotoxic treatment may also affect rapidly renewing healthy tissues.
 
 **Concept:** [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md#cell-cycle-and-treatment-effects)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/about-cancer/treatment/types/chemotherapy)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Is question ka exact match, channel confirmation aur playback pending hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Exact question matching, channel confirmation and playback remain pending.
 
 </details>
 
@@ -155,22 +155,22 @@ INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. D
 - **C.** Gene deletion
 - **D.** Epigenetic alteration
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Epigenetic alteration**
 
-- **A (Incorrect).** Translocation mein chromosome ka segment rearrange ho sakta hai. Report mein DNA packaging aur expression change diya hai, chromosomal segment movement nahi.
-- **B (Incorrect).** Point mutation mein DNA sequence ke specific base mein change hota hai. Yahan base sequence unchanged hai, isliye point mutation description fit nahi karti.
-- **C (Incorrect).** Deletion mein genetic material ka kuch hissa lost hota hai. Is report mein gene ki expression kam hui hai lekin sequence deletion demonstrate nahi hui hai.
-- **D (Correct).** Epigenetic alteration DNA ke letters ko badle bina gene ki activity par effect daal sakti hai. DNA packaging ya chemical marking change hone se gene expression change ho sakti hai. Yeh genetic sequence mutation se alag concept hai.
+- **A (Incorrect).** Translocation may rearrange a chromosome segment. The report describes a change in DNA packaging and expression, not movement of chromosome segments.
+- **B (Incorrect).** A point mutation changes a specific base in the DNA sequence. Here the base sequence is unchanged, so point mutation does not fit.
+- **C (Incorrect).** Deletion means loss of part of the genetic material. This report describes decreased gene expression without demonstrating a sequence deletion.
+- **D (Correct).** An epigenetic alteration may affect gene activity without changing the DNA letters. Changes in DNA packaging or chemical marks can alter gene expression. This differs from a sequence mutation.
 
-**Exam clue:** DNA letters unchanged hon lekin gene expression badle, toh epigenetic regulation consider karo.
+**Exam clue:** When the DNA letters remain unchanged but gene expression changes, consider epigenetic regulation.
 
 **Concept:** [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md#gene-regulation-and-molecular-findings)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/about-cancer/causes-prevention/genetics)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Is question ka exact match, channel confirmation aur playback pending hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Exact question matching, channel confirmation and playback remain pending.
 
 </details>
 
@@ -183,22 +183,22 @@ INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. D
 - **C.** The variant becomes irrelevant once adulthood is reached
 - **D.** Cancer risk can be inferred only from the current tumor size
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. The variant may increase risk without making cancer inevitable**
 
-- **A (Incorrect).** Inherited variant se risk badh sakta hai, lekin cancer develop hona guaranteed nahi hota. Inevitable bolne se patient ko unnecessary fear ho sakta hai.
-- **B (Correct).** Kuch inherited variants cells mein protective pathways ko affect karke cancer ka risk badha sakti hain. Individual risk gene, family history aur doosre factors se vary karta hai. Genetic counseling aur advised surveillance plan useful ho sakte hain.
-- **C (Incorrect).** Adulthood ke baad inherited variant disappear nahi hoti hai. Age ke saath risk aur surveillance needs change ho sakti hain, isliye professional follow-up important hai.
-- **D (Incorrect).** Tumor size existing disease ke assessment ka ek part ho sakta hai. Inherited susceptibility assess karne ke liye current tumor size alone sufficient nahi hai.
+- **A (Incorrect).** An inherited variant may raise risk, but cancer is not guaranteed to develop. Saying it is inevitable can cause unnecessary fear.
+- **B (Correct).** Some inherited variants can affect protective pathways in cells and increase cancer risk. Individual risk varies with the gene, family history and other factors. Genetic counseling and advised surveillance may help.
+- **C (Incorrect).** An inherited variant does not disappear after adulthood. Risk and screening needs may change with age, so professional follow-up matters.
+- **D (Incorrect).** Tumor size may be one part of assessing an existing disease. Current size alone is insufficient to assess inherited susceptibility.
 
-**Exam clue:** Inherited susceptibility aur confirmed cancer diagnosis alag baatein hain.
+**Exam clue:** Inherited susceptibility and a confirmed cancer diagnosis are different.
 
 **Concept:** [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md#gene-regulation-and-molecular-findings)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/about-cancer/causes-prevention/genetics)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Is question ka exact match, channel confirmation aur playback pending hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Exact question matching, channel confirmation and playback remain pending.
 
 </details>
 
@@ -211,22 +211,22 @@ INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. D
 - **C.** Treatment selection may differ according to the molecular findings and clinical context
 - **D.** The biomarker makes all subsequent monitoring unnecessary
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Treatment selection may differ according to the molecular findings and clinical context**
 
-- **A (Incorrect).** Same histological diagnosis ke bawajood tumors ke molecular features different ho sakte hain. Isliye har targeted drug ka response dono patients mein identical assume nahi karna chahiye.
-- **B (Incorrect).** Biomarker treatment selection ya prognostic assessment mein help kar sakta hai. Anatomical extent establish karne ke liye cancer-specific staging assessment bhi chahiye.
-- **C (Correct).** Actionable biomarker aisi molecular finding hai jo specific treatment choice mein help kar sakti hai. Oncology team biomarker, cancer type, available therapy aur patient ki clinical condition ko saath mein consider karti hai. Response guaranteed nahi hota.
-- **D (Incorrect).** Treatment ke baad clinical assessment, adverse effects aur response monitoring ki zarurat rehti hai. Biomarker result monitoring ka replacement nahi hai.
+- **A (Incorrect).** Tumors may have different molecular features despite identical histological diagnoses. Do not assume both patients will respond identically to every targeted drug.
+- **B (Incorrect).** A biomarker may help select treatment or assess prognosis. Cancer-specific staging is also needed to establish anatomical extent.
+- **C (Correct).** An actionable biomarker is a molecular finding that can help guide a specific treatment choice. The oncology team considers the biomarker, cancer type, available therapy and the patient's clinical condition together. Response is not guaranteed.
+- **D (Incorrect).** Clinical assessment and monitoring of adverse effects and treatment response are still needed. A biomarker result does not replace them.
 
-**Exam clue:** Same histology ka matlab same actionable molecular target nahi hota.
+**Exam clue:** The same histology does not mean the same actionable molecular target.
 
 **Concept:** [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md#gene-regulation-and-molecular-findings)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/about-cancer/treatment/types/biomarker-testing-cancer-treatment)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Is question ka exact match, channel confirmation aur playback pending hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Exact question matching, channel confirmation and playback remain pending.
 
 </details>
 
@@ -239,22 +239,22 @@ INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. D
 - **C.** A negative scan is by definition evidence of disease progression
 - **D.** Further follow-up is useful only when a visible tumor is present
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. No detectable disease is reassuring, but microscopic residual cells may still be present**
 
-- **A (Incorrect).** Scan ki detection limits hoti hain. Bohot chhoti cell populations visible nahi ho sakti hain, isliye negative scan se har tissue mein microscopic absence prove nahi hoti.
-- **B (Correct).** Scan mein disease detect na hona reassuring finding hai. Lekin microscopic residual cells kabhi-kabhi remain kar sakti hain. Nurse patient ko realistic explanation degi aur oncology team ka follow-up plan continue karne mein help karegi.
-- **C (Incorrect).** Progression ka matlab disease ka badhna ya spread hona hai. Negative scan alone progression ka evidence nahi hota.
-- **D (Incorrect).** Follow-up sirf visible tumor ke liye nahi hota. Recurrence ke signs aur treatment ke late effects monitor karna bhi important ho sakta hai.
+- **A (Incorrect).** Scans have detection limits. Very small cell populations may not be visible, so a negative scan does not prove microscopic absence in every tissue.
+- **B (Correct).** A scan with no detectable disease is reassuring. However, microscopic residual cells may sometimes remain. The nurse provides a realistic explanation and supports the oncology team's follow-up plan.
+- **C (Incorrect).** Progression means growth or spread of disease. A negative scan alone is not evidence of progression.
+- **D (Incorrect).** Follow-up is not only for visible tumors. Monitoring signs of recurrence and late treatment effects may be important.
 
-**Exam clue:** No detectable disease aur guaranteed cure ko interchangeable mat samjho.
+**Exam clue:** No detectable disease and a guaranteed cure are not interchangeable.
 
 **Concept:** [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md#residual-disease-and-remission)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Is question ka exact match, channel confirmation aur playback pending hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Exact question matching, channel confirmation and playback remain pending.
 
 </details>
 
@@ -267,22 +267,22 @@ INC Adult Health Nursing II Unit VIII. Original NORCET-style nursing practice. D
 - **C.** Physiological bone-marrow regeneration alone
 - **D.** Anatomical T-stage progression
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Measurable residual disease**
 
-- **A (Correct).** Measurable residual disease ka matlab treatment ke baad ya treatment ke dauran bahut kam cancer cells ka sensitive test se detect hona hai. Leukemia mein yeh information treatment planning aur prognosis mein help kar sakti hai. Result ko disease-specific assay aur specialist interpretation ke saath samajhna chahiye.
-- **B (Incorrect).** Leukemia mein remaining abnormal cell population se naya solid primary tumor establish nahi hota. Is finding ka relation existing blood malignancy se hai.
-- **C (Incorrect).** Marrow recovery mein normal developing cells ho sakti hain. Lekin validated assay ne specifically abnormal malignant population detect ki hai, isliye normal regeneration alone explanation nahi hai.
-- **D (Incorrect).** T-stage solid tumors mein primary tumor extent describe karne ke liye use hota hai. Leukemia ke sensitive residual cell assay ko anatomical T-stage progression nahi kehte.
+- **A (Correct).** Measurable residual disease means detection of very small numbers of cancer cells by sensitive testing during or after treatment. In leukemia, this may help treatment planning and prognosis. Interpret it using the disease-specific assay and specialist advice.
+- **B (Incorrect).** Remaining abnormal cells in leukemia do not establish a new solid primary tumor. This finding relates to the existing blood malignancy.
+- **C (Incorrect).** Normal developing cells may be present during marrow recovery. However, the validated test identified an abnormal malignant population, so normal regeneration alone is not the explanation.
+- **D (Incorrect).** T stage describes the primary tumor extent in solid tumors. A sensitive test for residual leukemia cells is not anatomical T-stage progression.
 
-**Exam clue:** Sensitive assay se detected remaining malignant cells ko MRD kaha ja sakta hai.
+**Exam clue:** Remaining malignant cells detected by a sensitive assay may be called MRD.
 
 **Concept:** [Extended theory](../Concepts/01A-Cancer-Cell-Biology-Extended-Theory.md#residual-disease-and-remission)
 
 **Clinical reference:** [NCI / SEER](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/mrd)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Is question ka exact match, channel confirmation aur playback pending hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). General indexed oncology question-solving candidate. Exact question matching, channel confirmation and playback remain pending.
 
 </details>
 
