@@ -140,3 +140,8 @@ Checked 26 November 2026. One scanned historical question visually verified; off
 ## AIIMS NORCET 11 (2026) — national recall-linked practice, batch 02
 
 [Open 1 independently written practice question(s)](AIIMS-NORCET-11-2026-Reported-Recall-Linked-Practice-Batch-02.md). [NPrep Prelims recall](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/nprep_assets/norcet11/NORCET-11-NPrep-GOLD-proof.pdf) and [Adda247 Mains recall](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf) are third-party reported memory-based material, not official AIIMS questions or keys. [Evidence register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/NORCET-11-2026-Recall-Linked-Evidence-Batch-02.md). Answers independently checked; nursing only.
+
+
+## National NORCET Mains (2025–2026) — recall-linked practice, batch 04
+
+[Open 2 independently written practice adaptation(s)](AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-04.md). Individual NPrep source locators are included in the explanations. [Evidence and qualification register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/NORCET-National-Mains-Recall-Evidence-Batch-04.md). Third-party reported recall, not authenticated official AIIMS questions or keys. Nursing only.
