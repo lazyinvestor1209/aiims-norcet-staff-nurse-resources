@@ -1,6 +1,6 @@
 # Nervous System — NORCET 12 / Staff Nurse / CHO
 
-**Study-ready theory, not marked studied. 240 original topic practice questions and two original-exclusive 120-question mocks available. Full expansion in progress.**
+**Study-ready theory, not marked studied. 240 original topic practice questions and three original-exclusive 120-question mocks available. Full expansion in progress.**
 
 **Verified published inventory (29 November 2026 IST): 240 topic MCQs · 120 compiled mock slots · 10 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46227781371).
 
@@ -49,7 +49,7 @@
   - **Priority:** High
 
 
-These priorities are study guidance, not official exam weights. The concept notes contain diagrams and teaching and practice video links. The new content is unattempted. Each of the first eight groups contains 15 topic MCQs, and each of the five Cycle 02 banks contains 24 questions. Individual topic expansion remains in progress. Two original-exclusive chapter mocks are available, and six further mocks are planned.
+These priorities are study guidance, not official exam weights. The concept notes contain diagrams and teaching and practice video links. The new content is unattempted. Each of the first eight groups contains 15 topic MCQs, and each of the five Cycle 02 banks contains 24 questions. Individual topic expansion remains in progress. Three original-exclusive chapter mocks are available, and five further mocks are planned.
 
 ## Cycle 02 — 120 additional topic MCQs
 
@@ -65,7 +65,7 @@ Original practice questions, not authenticated PYQs. [Cycle 02 clinical sources 
 
 ## Mock practice
 
-[120-question mock 01 (Version 2)](Mock-Tests/Nervous-System-Mock-01-120-v2.md) · [120-question mock 02](Mock-Tests/Nervous-System-Mock-02-120.md) · [Mock plan and remaining work](Mock-Tests/Nervous-System-Mock-Test-Plan.md).
+[120-question mock 01 (Version 2)](Mock-Tests/Nervous-System-Mock-01-120-v2.md) · [120-question mock 02](Mock-Tests/Nervous-System-Mock-02-120.md) · [120-question mock 03](Mock-Tests/Nervous-System-Mock-03-120.md) · [Mock plan and remaining work](Mock-Tests/Nervous-System-Mock-Test-Plan.md).
 
 ## Priority — what to study first
 
@@ -75,4 +75,4 @@ Original practice questions, not authenticated PYQs. [Cycle 02 clinical sources 
 | High | Neuroanatomy, synapse, reflexes, ANS, diagnostics, Parkinson, MS, hydrocephalus, dementia, rehabilitation, rabies/JE/AFP |
 | Medium | Headache subtypes, rare tumor types, peripheral entrapment details, detailed neurotransmitter comparisons |
 
-These are editorial study priorities, not statistical evidence of question frequency. **14 original schematic diagrams** and **10 source-linked reported question prompts** are available in the dated inventory. Additional topic videos and six original-exclusive full mocks remain planned.
+These are editorial study priorities, not statistical evidence of question frequency. **14 original schematic diagrams** and **10 source-linked reported question prompts** are available in the dated inventory. Additional topic videos and five original-exclusive full mocks remain planned.
