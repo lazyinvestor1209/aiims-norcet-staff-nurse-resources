@@ -302,7 +302,7 @@ function youtubeVideoFolder(chapter,type,videos,records,search='',expanded=new S
 }
 async function showProgress(){
  $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=true;$('progress-page').hidden=false;document.title='My progress | Nursing Study Hub';
- const data=await getMetrics();if(!data){$('progress-status').textContent='Study inventory unavailable. Your saved progress is unchanged.';return}
+ const [data,catalog]=await Promise.all([getMetrics(),getCatalog()]);if(!data){$('progress-status').textContent='Study inventory unavailable. Your saved progress is unchanged.';return}
  const records=completionRecords(data);progressCatalog=records;
  const chapter=$('progress-chapter'),kind=$('progress-kind'),query=$('progress-search'),filter=$('progress-filter'),list=$('progress-list'),summary=$('progress-summary'),message=$('progress-status');
  for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;chapter.append(o)}for(const [key,label] of Object.entries(progressTypes)){const o=node('option',label);o.value=key;kind.append(o)}const videoOption=node('option','YouTube videos');videoOption.value='videos';kind.append(videoOption)
@@ -355,7 +355,7 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
    if(videoOnly){if(!shownVideos.length&&(search||show))continue;for(const v of shownVideos)visibleVideoIds.add(v.id)}else{if(!matches.length&&!videoMatch)continue;visible+=matches.length}
    const card=node('details',undefined,'completion-chapter');card.dataset.chapter=c.id;
    const head=node('summary'),cs=completionSummary(all,marks,routine),label=node('div');const ca=aggregateProgress(all,marks,routine);label.append(node('strong',c.name),node('small',countPhrase(['mcq','mock','pyq','imported','embedded'].reduce((n,k)=>n+Number(c.totals[k]||0),0),'available question')+' · '+countPhrase(Number(c.totals.mcq||0),'topic MCQ'),'progress-inventory-label'),node('small',ca.label+' · '+cs.done+' / '+cs.total+' resources done'));if(chapterVideos.length)label.append(bindVideoProgress(node('small',undefined,'muted'),chapterVideos));const chapterPriority=chapterPriorityTag(c.id);if(chapterPriority)label.append(chapterPriority);head.append(label,node('strong',ca.percent+'%','chapter-completion-percent'));card.append(head,completionMeter(ca.percent,c.name+' completion'));
-   const actions=node('div',undefined,'completion-chapter-actions'),link=node('a','Open chapter');link.href=route('Chapters/'+c.id+'/README.md');const reset=node('button','Reset chapter progress','completion-reset');reset.type='button';reset.onclick=()=>{if(!resetCompletionScope(all,c.name))return};actions.append(link,reset);card.append(actions);
+   const actions=node('div',undefined,'completion-chapter-actions'),link=node('a','Open chapter');link.href=route('Chapters/'+c.id+'/README.md');const reset=node('button','Reset chapter progress','completion-reset');reset.type='button';reset.onclick=()=>{if(!resetCompletionScope(all,c.name))return};const shortcuts=node('div',undefined,'progress-chapter-shortcuts');for(const folder of primaryStudyFolders){const section=availableSections(catalog,c.id).find(([,path])=>path===folder);if(!section)continue;shortcuts.append(chapterStudyLink(c.id,c.name,section[0],folder))}actions.append(link,reset);card.append(actions);if(shortcuts.children.length)card.append(shortcuts);
    const categories=node('div',undefined,'completion-categories');card.append(categories);
    function populate(){
     if(categories.children.length)return;

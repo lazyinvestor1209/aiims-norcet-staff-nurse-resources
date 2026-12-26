@@ -14,9 +14,9 @@
 **▶️ [YouTube MCQ practice — Nursing Margdarshan R.N.M., image-based equipment questions](https://www.youtube.com/watch?v=tUteiKjol8s)** · Description lists pulse oximeter among equipment MCQs; device-level practice only, exact question and playback pending.
 <!-- /job4-metadata -->
 
-Pulse oximeter ek noninvasive device hai jo peripheral arterial blood mein hemoglobin ki oxygen saturation estimate karta hai. SpO2 ka matlab hai ki available hemoglobin ke oxygen-binding sites ka approximate kitna percentage oxygen se occupied hai. Conventional pulse oximeter sensor red aur infrared light use karta hai. Oxygenated aur deoxygenated hemoglobin in lights ko alag tareeke se absorb karte hain. Device pulsatile arterial optical signal analyze karke saturation estimate karta hai.
+A pulse oximeter is a noninvasive device that estimates the oxygen saturation of hemoglobin in peripheral arterial blood. SpO2 estimates the percentage of available hemoglobin oxygen-binding sites occupied by oxygen. A conventional pulse oximeter sensor uses red and infrared light. Oxygenated and deoxygenated hemoglobin absorb these lights differently. The device analyzes the optical signal from arterial pulsations to estimate saturation.
 
-Display par usually SpO2 percentage aur pulse rate dikhte hain. Ye ECG nahi hai, isliye exact electrical heart rhythm establish nahi karta. Ye PaCO2, yaani arterial carbon dioxide pressure, ya hemoglobin concentration bhi directly measure nahi karta.
+The display usually shows SpO2 as a percentage and the pulse rate. It is not an ECG, so it cannot establish the exact electrical heart rhythm. It also does not directly measure PaCO2 (arterial carbon dioxide pressure) or hemoglobin concentration.
 
 ```mermaid
 flowchart LR
@@ -27,18 +27,18 @@ flowchart LR
  E --> F[Interpret with clinical assessment]
 ```
 
-Sea level par healthy adult ki SpO2 aksar 95–100% hoti hai. Lekin patient ki usual baseline, altitude aur clinical condition bhi matter karti hai. Har patient ko 100% saturation tak pahunchana zaroori nahi hai. Kuch patients jinmein hypercapnic respiratory failure ka risk hai, unke liye clinician 88–92% target prescribe kar sakta hai. Nurse patient-specific target, local protocol aur authorized treatment plan follow karti hai. Agar patient ko nayi breathing distress ho rahi hai, toh number apparently normal hone par bhi urgent assessment chahiye.
+At sea level, a healthy adult often has an SpO2 of 95–100%. However, the patient's usual baseline, altitude and clinical condition also matter. It is not necessary to raise every patient's saturation to 100%. A clinician may prescribe an 88–92% target for some patients at risk of hypercapnic respiratory failure. Follow the individual target, local protocol and authorized treatment plan. New breathing distress requires urgent assessment even if the reading looks normal.
 
 | Parameter | Meaning | Limitation |
 |---|---|---|
-| SpO2 | Ye oxygen se occupied hemoglobin ka approximate percentage batata hai. | Isse total oxygen content ya ventilation directly pata nahi chalti. |
-| PaO2 | Ye arterial blood mein dissolved oxygen ka partial pressure batata hai. | Ye hemoglobin saturation ke exactly barabar nahi hota. |
-| PaCO2 | Ye arterial blood mein carbon dioxide ka partial pressure batata hai. | Pulse oximeter PaCO2 measure nahi karta. |
-| Hemoglobin | Ye blood mein oxygen carry karne wale protein ki concentration hai. | Hemoglobin kam ho toh high SpO2 ke bawajood total oxygen content kam ho sakta hai. |
+| SpO2 | Estimates the percentage of hemoglobin oxygen-binding sites occupied by oxygen. | Does not directly measure total oxygen content or ventilation. |
+| PaO2 | The partial pressure of oxygen dissolved in arterial blood. | Not the same as hemoglobin saturation. |
+| PaCO2 | The partial pressure of carbon dioxide in arterial blood. | A pulse oximeter does not measure PaCO2. |
+| Hemoglobin | The concentration of the oxygen-carrying protein in blood. | Low hemoglobin can mean low total oxygen content even with high SpO2. |
 
-Is concept ko bus ke example se samjho. Ek bus mein agar 98% seats occupied hain, toh occupancy percentage high hai. Lekin agar bus mein total seats hi bahut kam hain, toh total passengers bhi kam ho sakte hain. Isi tarah severe anemia mein available hemoglobin kam hota hai. Us hemoglobin ka saturation high ho sakta hai, lekin blood ka total oxygen content phir bhi kam ho sakta hai. Tissues tak oxygen delivery blood circulation par bhi depend karti hai.
+Think of oxygen saturation like seats on a bus. If 98% of the seats are occupied, the percentage is high. However, a bus with very few seats can still carry very few passengers. Similarly, severe anemia means less hemoglobin is available. That hemoglobin may have high saturation even though the blood's total oxygen content is low. Oxygen delivery to tissues also depends on blood circulation.
 
-Oxygen dissociation curve hemoglobin saturation aur PaO2 ka relationship dikhati hai aur iska shape sigmoid, yaani S jaisa, hota hai. Curve ke upper flat part par PaO2 mein considerable change hone ke bawajood saturation mein sirf chhota change dikh sakta hai. Isliye pulse oximeter high saturation ke basis par hyperoxia, yaani oxygen ka excessive level, quantify nahi kar sakta.
+The oxygen dissociation curve shows the relationship between hemoglobin saturation and PaO2. It has a sigmoid or S shape. In the upper, flat part of the curve, PaO2 can change considerably while saturation changes very little. A pulse oximeter therefore cannot quantify hyperoxia (excessive oxygen levels) from a high saturation reading.
 
 <a name="safe-procedure"></a>
 
@@ -48,9 +48,9 @@ Oxygen dissociation curve hemoglobin saturation aur PaO2 ka relationship dikhati
 **YouTube MCQ practice: verification pending** — specific sensor placement, care and error-management questions not established; existing teaching resources below retained. [Related original practice](../MCQs/03D-Pulse-Oximetry-Assessment-29-MCQs.md).
 <!-- /job4-metadata -->
 
-Pulse oximetry se pehle nurse patient ki identity verify karti hai, procedure samjhati hai, hand hygiene karti hai aur current condition assess karti hai. Patient ki age aur approved measurement site ke according validated compatible sensor choose karna chahiye. Finger sensor, appropriate ear sensor ya infant sensor alag situations mein use ho sakte hain. Nurse skin aur perfusion check karti hai aur manufacturer instructions ke according sensor lagati hai, taaki excessive pressure na pade.
+Before pulse oximetry, verify the patient's identity, explain the procedure, perform hand hygiene and assess their current condition. Choose a validated, compatible sensor suited to the patient's age and an approved measurement site. Finger, ear or infant sensors may be suitable in different situations. Check the skin and blood flow, then apply the sensor according to manufacturer instructions without excessive pressure.
 
-Agar patient move kar raha hai ya nail products reading interfere kar rahe hain, toh feasible hone par interference kam karo. Signal quality check karo aur zaroorat ke hisaab se displayed pulse rate ko patient ki clinical pulse se compare karo. Stable reading ke saath time, symptoms, oxygen support aur applicable device, flow rate ya concentration record karo. Continuous monitoring mein prescribed targets, appropriate alarms, skin checks aur policy ke according sensor site rotation chahiye. Reusable sensor ko patients ke beech approved method se clean karna chahiye. Agar patient unstable hai, toh perfect reading ka wait karke urgent care delay nahi karni chahiye.
+If movement or nail products interfere with the reading, reduce the interference when feasible. Check signal quality and compare the displayed pulse rate with the patient's clinical pulse as needed. With a stable reading, record the time, symptoms, oxygen support and applicable device, flow rate or concentration. For continuous monitoring, follow prescribed targets, set appropriate alarms, check the skin and rotate the sensor site according to policy. Clean reusable sensors between patients using approved methods. Do not delay urgent care for an unstable patient while waiting for a perfect reading.
 
 ```mermaid
 flowchart TD
@@ -72,14 +72,14 @@ flowchart TD
 **YouTube MCQ practice: verification pending** — specific artifacts and clinical scenarios not established. Do not infer accuracy from an apparently normal display alone.
 <!-- /job4-metadata -->
 
-- Patient ki movement, cold extremities, poor perfusion, nail products, ambient light aur loose ya unsuitable sensor fit se reading inaccurate ho sakti hai. Nurse patient aur signal dono check karti hai.
-- Agar BP cuff aur oximeter same limb par hain, toh cuff inflate hone par pulsatile signal temporarily interrupt ho sakta hai. Feasible hone par suitable alternate site use ki ja sakti hai.
-- Skin pigmentation-related measurement bias documented limitation hai. Iska solution har patient ki reading mein fixed number add ya subtract karna nahi hai. Symptoms, clinical findings aur indicated confirmatory assessment ko saath mein consider karo.
-- Carbon monoxide poisoning mein conventional two-wavelength oximeter falsely reassuring saturation dikha sakta hai. Methemoglobinemia mein bhi reading unreliable ho sakti hai. Aise concerns mein appropriate co-oximetry aur clinical evaluation chahiye.
-- Oxygenation aur ventilation alag hain. Maan lo sedated patient oxygen support par hai. SpO2 normal dikh sakti hai, lekin ventilation inadequate hone se carbon dioxide retain ho sakti hai. Nurse ko breathing aur consciousness bhi assess karni chahiye.
-- Agar same SpO2 maintain karne ke liye oxygen support badhana pad raha hai, toh ye patient ki condition deteriorate hone ka clue ho sakta hai. Number ke saath support requirement ka trend bhi dekho.
-- Consumer wellness monitor necessarily medical-purpose validated nahi hota. Concerning symptoms hone par sirf aise monitor ki reading par depend nahi karna chahiye.
-- Alarm acknowledge karne se underlying clinical concern solve nahi ho jaati. Nurse patient assess karti hai, equipment aur signal verify karti hai, indicated action leti hai aur response dobara check karti hai.
+- Patient movement, cold hands or feet, poor blood flow, nail products, surrounding light and a loose or poorly fitting sensor can cause inaccurate readings. Check both the patient and the signal.
+- If a BP cuff and pulse oximeter are on the same limb, cuff inflation may temporarily interrupt the pulse signal. Use a suitable alternative site when feasible.
+- Measurement bias related to skin pigmentation is a documented limitation. Adding or subtracting a fixed number for every patient is not the solution. Consider symptoms, clinical findings and any indicated confirmatory assessment together.
+- In carbon monoxide poisoning, a conventional two-wavelength oximeter can give a falsely reassuring saturation reading. Readings may also be unreliable in methemoglobinemia. These concerns require appropriate co-oximetry and clinical evaluation.
+- Oxygenation and ventilation are different. A sedated patient receiving oxygen may have normal SpO2 but retain carbon dioxide because ventilation is inadequate. Also assess breathing and consciousness.
+- If increasing oxygen support is needed to maintain the same SpO2, the patient's condition may be deteriorating. Track both the reading and the amount of support required.
+- A consumer wellness monitor may not be validated for medical use. Do not rely only on such a monitor when concerning symptoms are present.
+- Acknowledging an alarm does not solve the underlying clinical problem. Assess the patient, check the equipment and signal, take the indicated action and reassess the response.
 
 <a name="clinical-references"></a>
 
