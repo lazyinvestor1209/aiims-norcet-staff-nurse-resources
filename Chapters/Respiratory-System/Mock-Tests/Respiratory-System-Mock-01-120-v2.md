@@ -2,7 +2,7 @@
 
 Version 2, original-exclusive NORCET and India-wide staff nurse practice. Not official previous-year questions. The active legacy compilation is replaced by distinct scoreable questions while the historical original and saved-attempt identity remain intact. 48 Easy, 48 Medium, 24 Difficult. Six mixed blocks of 20. Suggested timing 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Attempt before opening answers. Clinical practice follows local protocols, prescribing clinicians and the treating team. Product-specific instructions refer only to the cited formulation.
 
-[Chapter](../README.md) · [Mock index](Respiratory-System-Mock-Test-Plan.md) · [Historical version](Respiratory-System-Mock-01-120.md) · [Question-level evidence](../../../Drafts/Respiratory-System/Mock01-V2-20261226/Evidence-and-Selection-Register.md)
+[Chapter](../README.md) · [Mock index](Respiratory-System-Mock-Test-Plan.md) · [Historical version](Respiratory-System-Mock-01-120.md) · [Question-level evidence](../../../Evidence/Respiratory-System/Mock01-V2-20261226/Evidence-and-Selection-Register.md)
 
 ## Block 1
 
