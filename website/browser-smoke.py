@@ -430,6 +430,10 @@ def verify_master_series(page, inventory):
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
         expect(exam.locator("#section-ring")).to_be_visible()
+        expect(exam.locator("#leave-note")).to_have_text("Timer keeps running. Sections still lock.")
+        expect(exam.get_by_role("button",name="Save and leave")).to_have_attribute("aria-describedby","leave-note")
+        assert exam.locator("#exam .palette button").first.bounding_box()["height"]>=44
+        assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
         expect(exam.locator("#exam .palette button")).to_have_count(40)
         expect(exam.locator("#exam .result-card")).to_have_count(0)
         keys=exam.evaluate("""async p=>parseBank(await (await fetch('./source-cache/'+p)).text()).items.slice(0,2).map(q=>q.key)""",rec["path"])
@@ -440,12 +444,21 @@ def verify_master_series(page, inventory):
         exam.locator("input[name=answer][value="+wrong+"]").check()
         exam.get_by_role("button",name="Mark for review").click()
         key="nursing-master-series-v1:active:"+rec["path"]
+        exam.get_by_role("button",name="Save and leave").click()
+        expect(card.get_by_role("button",name="Resume timed attempt")).to_be_visible()
+        expect(exam.locator("#catalog")).to_contain_text("Saving or leaving does not pause the timer.")
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+45*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
+        exam.reload(wait_until="domcontentloaded")
+        expect(card.get_by_role("button",name="Resume timed attempt")).to_be_visible(timeout=30000)
+        card.get_by_role("button",name="Resume timed attempt").click()
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 2 of 4",timeout=10000)
         expect(exam.locator("#exam .palette button")).to_have_count(40)
         expect(exam.locator("#exam .palette button").first).to_have_text("41")
         expect(exam.get_by_role("button",name="Previous",exact=True)).to_be_disabled()
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+        exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+90*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
+        expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 3 of 4",timeout=10000)
+        expect(exam.locator("#exam .palette button").first).to_have_text("81")
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+180*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
         expect(exam.locator("#results")).to_be_visible(timeout=10000)
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
@@ -480,6 +493,15 @@ def verify_mission_goal(page, inventory):
     meter=section.locator("progress")
     assert meter.evaluate("e=>[e.max,e.value]")==[48000,min(distinct,48000)]
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
+    # Metrics reports the same full-vs-mini split as the chapter Library.
+    records=[r for c in inventory["chapters"] for r in c["records"] if r["category"]=="mock" and r["slots"] and inventory["resources"].get(r["path"],{}).get("type")=="Mock test" and not inventory["resources"].get(r["path"],{}).get("draft")]
+    full=[r for r in records if "/Mock-Tests/" in r["path"]]
+    mini=[r for r in records if "/Mock-Tests/" not in r["path"]]
+    tile=page.locator('#metrics-totals [data-category=mock]')
+    expect(tile.locator('strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",len(full)))
+    expect(tile.locator('.mock-question-total')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(r["slots"] for r in full))+(" question" if sum(r["slots"] for r in full)==1 else " questions"))
+    if mini:
+        expect(tile.locator('.mock-mini-total')).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",len(mini))+(" mini mock" if len(mini)==1 else " mini mocks"))
 
 
 def expand_chapter(page, kind="metric"):
