@@ -1,6 +1,7 @@
 # NORCET Mains — Full Mock 001 (incomplete candidate)
 
-**Unreleased authoring checkpoint.** 60 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+**Unreleased authoring checkpoint.** 68 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+
 
 
 
@@ -1441,5 +1442,197 @@ Correct answer: B
 - D. The infant's face should remain visible and the airway clear during carrying.
 
 Clinical reference: [Source](https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2022-057990/188304/Sleep-Related-Infant-Deaths-Updated-2022)
+
+</details>
+
+
+## Q61. A patient receiving external beam radiation applies a very thick layer of skin ointment over the treatment field immediately before attending the treatment unit. Which physical effect should the nurse discuss with the radiation team?
+Chapter: Oncology-and-Palliative-Care
+Difficulty: Medium
+Priority: High yield
+
+- A. A thick layer may act as unintended tissue-equivalent material and alter radiation dose at the skin surface
+- B. A thick layer reliably prevents all radiation from reaching the tumour
+- C. Skin ointment always increases radiation dose equally to every organ
+- D. Topical products replace the need for the prescribed radiation plan
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NCI notes that a thick layer of some skin care products in the treatment field may produce an undesired bolus effect. Ask the radiation team about suitable products and timing.
+- B. An ointment does not reliably block the therapeutic radiation beam.
+- C. Any dose effect depends on material, position and treatment technique and is not an equal whole-body effect.
+- D. Skin products are supportive care and cannot replace the prescribed oncological treatment plan.
+
+Clinical reference: [Source](https://www.cancer.gov/about-cancer/treatment/side-effects/skin-nail-changes/pruritus-hp-pdq)
+
+</details>
+
+
+## Q62. A cancer survivor with treatment-related fatigue reports taking long daytime naps and then being unable to sleep at night. The team has assessed for urgent causes of fatigue. Which self-management adjustment best supports a more consistent sleep pattern?
+Chapter: Oncology-and-Palliative-Care
+Difficulty: Medium
+Priority: High yield
+
+- A. Spend most of the daytime in bed because all activity worsens cancer fatigue
+- B. Use short planned daytime rest periods and a consistent nighttime sleep schedule as tolerated
+- C. Stay awake throughout the entire night to reset sleep timing
+- D. Avoid reporting persistent sleep problems because they are unavoidable after treatment
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. Prolonged bed rest may contribute to deconditioning and disrupt nighttime sleep.
+- B. NCI suggests brief daytime naps or rest breaks and regular sleep habits. Individualised activity, nutritional support and evaluation of persistent problems may also help.
+- C. Deliberately avoiding all nighttime sleep can worsen fatigue and is not a safe routine strategy.
+- D. Persistent sleep disturbance is a modifiable issue that may warrant clinical evaluation and supportive care.
+
+Clinical reference: [Source](https://www.cancer.gov/rare-brain-spine-tumor/living/symptoms/fatigue)
+
+</details>
+
+
+## Q63. A small infant needs specialist-prescribed irradiated red cells because of transfusion-associated graft-versus-host disease risk. The neonatal team also asks about the potassium burden of the component. Which effect of irradiation explains this additional review?
+Chapter: Hematology-and-Blood-Disorders
+Difficulty: Medium
+Priority: High yield
+
+- A. Irradiation causes potassium to be actively pumped into red cells during storage
+- B. Irradiation can injure the red cell membrane and increase potassium in the unit's supernatant
+- C. Irradiation converts all haemoglobin into plasma protein
+- D. Irradiation eliminates all electrolyte-related transfusion risks
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. Stored red cells may leak potassium rather than actively accumulate it under these conditions.
+- B. AABB notes that irradiation damages red cell membranes and can increase supernatant potassium. Discuss appropriate component selection with the transfusion service, especially for vulnerable infants.
+- C. Irradiation does not convert haemoglobin into a different plasma substance.
+- D. Irradiation addresses donor lymphocyte proliferation but does not eliminate other transfusion risks.
+
+Clinical reference: [Source](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf)
+
+</details>
+
+
+## Q64. A patient has a specialist-ordered apheresis granulocyte transfusion. The nurse notices that the available tubing includes a leukocyte-reduction filter designed to remove white blood cells. Which concern must be clarified with the transfusion service before use?
+Chapter: Hematology-and-Blood-Disorders
+Difficulty: Medium
+Priority: High yield
+
+- A. Such a filter may remove the granulocytes that the transfusion is intended to deliver
+- B. A leukocyte-reduction filter is mandatory because granulocytes are red blood cells
+- C. The filter converts granulocytes into platelets during infusion
+- D. Every cellular blood component requires this type of filter irrespective of its purpose
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. AABB's circular specifies that leukocyte-reduction filters must not be used for apheresis granulocytes. Use the appropriate standard administration equipment directed by the transfusion service.
+- B. Granulocytes are white blood cells, not erythrocytes.
+- C. Filtration does not convert one blood cell type into another.
+- D. Filter requirements depend on the component and clinical purpose. Avoid equipment that removes the intended cellular treatment.
+
+Clinical reference: [Source](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf)
+
+</details>
+
+
+## Q65. A contact lens user asks why even clean tap water can cause discomfort and injury when a soft lens is worn. Which physical effect of water can create a route for infection in addition to exposing the eye to microorganisms?
+Chapter: Eye-and-ENT-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Water can cause the soft lens to swell or change shape and damage the corneal surface
+- B. Water makes the lens permanently more transparent and protects the cornea
+- C. Water transforms all soft contact lenses into rigid glasses
+- D. Water produces an immediate retinal detachment without affecting the cornea
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. CDC explains that water can change the shape of a soft lens, causing swelling or sticking and corneal scratches. This can facilitate infection, so avoid exposing lenses to water.
+- B. Water exposure can damage the lens-eye interface rather than protect it.
+- C. Water does not convert a contact lens into spectacles.
+- D. The main described physical concern is at the cornea, not an automatic retinal detachment.
+
+Clinical reference: [Source](https://www.cdc.gov/contact-lenses/about/healthy-habits-keeping-water-away-from-contact-lenses.html)
+
+</details>
+
+
+## Q66. An adult with hearing loss declines hearing aids after audiology counselling and chooses an assistive listening device and communication strategies instead. Which follow-up plan is supported by NICE?
+Chapter: Eye-and-ENT-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Discharge from all hearing services because hearing aids were declined
+- B. Require hearing aids before any further assessment can be offered
+- C. Offer a follow-up appointment to evaluate whether the chosen device and strategies meet the person's needs
+- D. Arrange repeat audiometry only after complete deafness develops
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: C
+
+- A. Declining one technology does not mean the person has no ongoing hearing support needs.
+- B. People can choose among suitable options. Hearing aid acceptance should not be a condition for follow-up.
+- C. NICE recommends follow-up to assess the usefulness of alternative devices or communication strategies and adjust support as needed.
+- D. Waiting until profound hearing loss may unnecessarily prolong difficulties in communication and everyday activities.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng98/chapter/recommendations)
+
+</details>
+
+
+## Q67. A patient has recently been diagnosed with chronic cholestatic cirrhosis. Which planned investigation checks for a long-term skeletal complication of this condition?
+Chapter: Hepatobiliary-and-Pancreatic-System
+Difficulty: Easy
+Priority: High yield
+
+- A. Dual-energy X-ray absorptiometry (DXA)
+- B. Electroencephalography
+- C. Peak expiratory flow measurement
+- D. Tympanometry
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. Cirrhosis, especially cholestatic disease, increases the risk of reduced bone density. DXA can identify bone loss before a fragility fracture.
+- B. An EEG measures electrical activity in the brain, not bone mineral density.
+- C. Peak flow measures airflow during expiration, not skeletal health.
+- D. Tympanometry tests middle-ear function, not bone density.
+
+Clinical reference: [Source](https://www.aasld.org/liver-fellow-network/core-series/back-basics/back-basics-outpatient-management-cirrhosis)
+
+</details>
+
+
+## Q68. A low-risk asymptomatic adult's hepatitis B panel shows negative surface antigen, negative surface antibody and positive total core antibody. The clinician considers a false-positive core antibody possible. Which next laboratory step helps clarify this possibility under the CDC screening guidance?
+Chapter: Hepatobiliary-and-Pancreatic-System
+Difficulty: Difficult
+Priority: High yield
+
+- A. Assume acute infection solely from total core antibody and omit further testing
+- B. Repeat total core antibody testing using the same assay and interpret with exposure history
+- C. Measure hepatitis A IgM to confirm the hepatitis B core antibody result
+- D. Document definite vaccine-induced immunity on the basis of total core antibody alone
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. Total core antibody alone does not prove acute infection; other possibilities include previous infection, occult infection and a false-positive result.
+- B. CDC recommends repeat testing using the same assay if the individual lacks risk factors and a false-positive result is suspected. Further evaluation depends on risk and immune status.
+- C. Hepatitis A IgM measures a response to a different virus and cannot validate this result.
+- D. Hepatitis B vaccination causes surface antibody, not core antibody. This panel cannot prove vaccine-induced immunity.
+
+Clinical reference: [Source](https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm)
 
 </details>

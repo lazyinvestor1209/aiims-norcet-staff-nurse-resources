@@ -1,6 +1,6 @@
 # Mains mock 001 research and candidate review checkpoint
 
-26 Dec 2026, candidate only: 60/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
+26 Dec 2026, candidate only: 68/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
 
 Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing maternal from fetal pulse, vaccine excursion data, catheter hub contamination, catheter infection risk compared to fistula, pulse oximeter poor signal, chlorhexidine intolerance, transducer repositioning, catheter/ointment compatibility, disinfectant wet contact time, Ballard maturity, sensory aid for delirium, lymphatic overlapping endothelium, prolonged neonatal indirect bilirubin fraction measurement, developmental regression, nutritional oedema hiding weight loss, generic weight-based dose calculation, otic/ophthalmic route mismatch, amiodarone persistence and abrupt antiepileptic discontinuation. Later exclusions: factor XIII cross-linking, chloride shift reversal overlap, cupula deflection, hepatic dual blood supply, C. difficile transfer handover and sporicidal cleaning, assigning dedicated cohort personnel, consent interpretation, nodding language barrier and rabies saliva-to-eye category. Additional exclusions: osilodrostat precursor-related hypertension/hypokalaemia (same objective for metyrapone), routine seven-day backup after prolonged vomiting too close to missed-pill backup, and symptomatic visitor restriction overlap. Further exclusions: underfilled boric-acid urine culture tube, microwave hot spots, and car-seat-to-flat-sleep-surface counselling, all already represented by existing questions. They are excluded because related existing objectives were found. Keep a fresh batch moving without sacrificing distinctness.
 
@@ -16,13 +16,13 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Community-Health-Nursing | 10 | 5 |
 | Emergency-and-Critical-Care-Nursing | 8 | 3 |
 | Endocrine-System | 5 | 4 |
-| Eye-and-ENT-Nursing | 2 | 0 |
+| Eye-and-ENT-Nursing | 2 | 2 |
 | Fluids-Electrolytes-and-Acid-Base | 4 | 1 |
 | Gastrointestinal-System | 4 | 2 |
 | Geriatric-Nursing | 2 | 1 |
 | Gynecological-and-Reproductive-Nursing | 4 | 3 |
-| Hematology-and-Blood-Disorders | 3 | 0 |
-| Hepatobiliary-and-Pancreatic-System | 2 | 0 |
+| Hematology-and-Blood-Disorders | 3 | 2 |
+| Hepatobiliary-and-Pancreatic-System | 2 | 2 |
 | Immunology-Allergy-and-Rheumatology | 2 | 0 |
 | Infection-Control-and-Microbiology | 6 | 1 |
 | Integumentary-System-and-Burns | 2 | 2 |
@@ -36,14 +36,14 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Nursing-Research-and-Statistics | 2 | 2 |
 | Nutrition-and-Dietetics | 2 | 0 |
 | Obstetric-and-Midwifery-Nursing | 14 | 2 |
-| Oncology-and-Palliative-Care | 2 | 0 |
+| Oncology-and-Palliative-Care | 2 | 2 |
 | Perioperative-Nursing | 3 | 2 |
 | Pharmacology | 6 | 3 |
 | Professional-Ethics-Law-and-Informatics | 2 | 0 |
 | Psychology-and-Sociology | 2 | 0 |
 | Renal-and-Urinary-System | 5 | 3 |
 | Respiratory-System | 5 | 0 |
-| Total | 160 | 60 |
+| Total | 160 | 68 |
 
 ## Five-provider research log for this preliminary group
 
@@ -64,3 +64,6 @@ Complete all 160 items with 48 Easy / 80 Medium / 32 Difficult as editorial dist
 Additional provider searches (26 Dec, anatomy, musculoskeletal, coagulation, chloride shift, ENT balance, pharmacology, immunisation and pediatrics): Utkarsh [nervous system anatomy](https://www.youtube.com/watch?v=s_4cfff-wrg), NPrep [Pharmacology recent updates](https://www.youtube.com/watch?v=GT_HYO4svRM), Adda247 [NORCET 12 MSN MCQ session](https://www.youtube.com/watch?v=fHgDB_WXHUE) identified broad relevance based on titles/descriptions. PW and Vijay searches returned no verified matching direct video for these distinct objectives. Exact question-to-video evidence remains an explicit gap and not a release claim.
 
 Additional child health and neonatal provider review (26 Dec): NPrep [NORCET 10 Mains pediatric question practice](https://www.youtube.com/watch?v=6W-NS9SVn0Y), Adda247 [Pediatrics full concept MCQs](https://www.youtube.com/watch?v=Dg2z1Sfhsa0), PW [Respiratory nursing lesson overview](https://www.pw.live/nursing/exams/top-videos-on-respiratory-system-medical-surgical-nursing-norcet), indexed Utkarsh Pediatrics MCQ video lead `KonjYIW_w4E`; Vijay search no verified candidate-level match. Public titles and descriptions only, no exact item playback or timestamp claims. Root Endocrine and NORCET 11 recall reservations updated, covered topics explicitly excluded from new authoring. Candidate total 60, final scope and difficulty balancing pending.
+
+
+Checkpoint 68: AABB component safety, NCI skin dose and fatigue support, CDC contact lens and HBV testing, NICE hearing follow-up and AASLD cirrhosis bone surveillance. Nearest-board review excludes raw shellfish/Vibrio duplicates, HBV reactivation, and broad bone-density test objectives in other populations; specific cirrhosis surveillance and low-risk isolated core repeat-testing are retained. Final board-wide review pending; no release or mission credit.
