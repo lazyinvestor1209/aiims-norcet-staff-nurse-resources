@@ -32,7 +32,16 @@ def ready(page):
     elif page.locator("#content>.folder-summary").count():
         expect(page.locator("#content>.folder-summary")).to_be_visible(timeout=10000)
         expect(page.locator("#content>h1:visible")).to_have_count(0)
-        assert page.locator("#content>.folder-summary").evaluate("""e=>{const f=e.parentElement.querySelector(".inline-search-toggle"),r=e.getBoundingClientRect(),b=f.getBoundingClientRect();return b.height>=44&&Math.abs(r.top+r.height/2-b.top-b.height/2)<=3&&r.right<=b.left+2}"""), "Folder item count and filter should share one row"
+        # Directory enrichment and the entrance animation may finish after status text.
+        # Wait for the exact geometry condition, without relaxing the target or alignment.
+        geometry="""()=>{const e=document.querySelector("#content>.folder-summary"),f=document.querySelector("#content>.inline-search-bar .inline-search-toggle");if(!e||!f)return false;const r=e.getBoundingClientRect(),b=f.getBoundingClientRect();return b.height>=44&&Math.abs(r.top+r.height/2-b.top-b.height/2)<=3&&r.right<=b.left+2}"""
+        expect(page.locator("#content>.inline-search-bar .inline-search-toggle")).to_be_visible()
+        try:
+            page.wait_for_function(geometry,timeout=5000)
+        except Exception:
+            print("Folder geometry failure:",page.url,page.viewport_size,page.locator("#content>.folder-summary").evaluate("""e=>{const f=e.parentElement.querySelector(".inline-search-toggle"),r=e.getBoundingClientRect(),b=f.getBoundingClientRect();return {summary:{x:r.x,y:r.y,w:r.width,h:r.height},filter:{x:b.x,y:b.y,w:b.width,h:b.height},grid:getComputedStyle(e.parentElement).gridTemplateColumns}}"""),flush=True)
+            raise
+        assert page.evaluate(geometry), "Folder item count and filter should share one row"
     elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
