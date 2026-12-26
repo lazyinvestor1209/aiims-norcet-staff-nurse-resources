@@ -14,21 +14,21 @@ C. 100
 D. 110
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 85**
 
 <!-- job5-rationale -->
-Morse Fall Scale (MFS) mein chhah risk items ke assigned points jodkar total score nikala jaata hai. Is patient ka recent fall 25, secondary diagnosis 15, walker 15, IV 20, weak gait 10 aur apni limitations pehchanne ka score 0 hai. Pehle 25 + 15 = 40, phir 40 + 15 = 55, 55 + 20 = 75 aur 75 + 10 + 0 = 85. Facility ka validated tool aur cutoff check karo. NICE 2025 guidance apni covered population mein prediction score ki jagah comprehensive individualized fall assessment recommend karti hai. Exam calculation ko clinical prevention decision se alag samjho.
+The Morse Fall Scale (MFS) total is calculated by adding assigned points for six risk items. This patient scores 25 for a recent fall, 15 for a secondary diagnosis, 15 for a walker, 20 for an IV, 10 for weak gait and 0 for recognizing limitations. First 25 + 15 = 40, then 40 + 15 = 55, then 55 + 20 = 75, and 75 + 10 + 0 = 85. Check the facility's validated tool and cutoff. NICE 2025 guidance recommends comprehensive individualized fall assessment rather than prediction scores for its covered population. Keep exam calculations separate from clinical prevention decisions.
 
 **Option-by-option reasoning**
 
-- **A:** 70 tab aa sakta hai jab 15 points wala secondary diagnosis ya walker item chhoot jaaye. Question mein dono count karne hain.
-- **B:** 85 sahi hai kyunki chhah assigned values ek-ek baar jodne par yahi total aata hai.
-- **C:** 100 mein 15 extra points aa gaye hain. Patient apni limitations pehchanta hai, isliye mental-status item ko 15 dena galat hoga.
-- **D:** 110 correct total se 25 zyada hai. Diye gaye items mein is extra score ka koi basis nahi hai.
+- **A:** 70 may result from omitting the 15 points for secondary diagnosis or walker use. Both must be counted.
+- **B:** 85 is correct because adding each of the six assigned values once gives this total.
+- **C:** 100 includes an extra 15 points. The patient recognizes limitations, so assigning 15 points to mental status would be incorrect.
+- **D:** 110 is 25 more than the correct total. None of the given items supports this extra score.
 
-**Exam clue:** Har assigned item ek baar jodo. Risk score individualized clinical assessment ka substitute nahi hai.
+**Exam clue:** Add every assigned item once. A risk score cannot replace individualized clinical assessment.
 
 [Additional concept reference](https://psnet.ahrq.gov/web-mm/falling-through-crack-bedrails)
 <!-- /job5-rationale -->
@@ -53,21 +53,21 @@ C. Patient wears glasses
 D. Patient has fever
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Patient forgets that walking requires assistance**
 
 <!-- job5-rationale -->
-Morse ka mental-status item general orientation test nahi hai. Ismein nurse dekhti hai ki patient apni actual chalne ki ability aur help ki zarurat ko realistically samajhta hai ya nahi. Nurse patient ki baat ko observed ability se compare karti hai. Traditional scoring mein apni limitations pehchanne par 0 aur unhe bhoolne ya ability overestimate karne par 15 points milte hain. Doosri cognitive problems bhi broader clinical fall assessment mein important hain.
+The Morse mental-status item is not a general orientation test. The nurse assesses whether the patient realistically understands their walking ability and need for help, comparing the patient's statement with observed ability. Traditional scoring assigns 0 points for recognizing limitations and 15 points for forgetting them or overestimating ability. Other cognitive problems also matter in a broader fall assessment.
 
 **Option-by-option reasoning**
 
-- **A:** Patient agar bhool jaata hai ki chalne ke liye help chahiye, toh yeh directly mobility limitations ki awareness wale item se match karta hai.
-- **B:** Date na bata pana cognition ki problem ka clue ho sakta hai, lekin yahan patient sahi tarah assistance maang raha hai. Date alone se Morse mental item decide nahi hota.
-- **C:** Glasses vision support karte hain. Unko pehenna apni walking limitations bhoolne ka evidence nahi hai.
-- **D:** Fever acute illness ya delirium ka risk badha sakta hai, lekin fever khud is specific Morse item ka criterion nahi hai.
+- **A:** Forgetting that help is needed to walk directly matches the item assessing awareness of mobility limitations.
+- **B:** Inability to state the date may indicate cognitive difficulty, but the patient correctly requests help. Date alone does not determine the Morse mental-status item.
+- **C:** Glasses support vision. Wearing them does not indicate forgetting walking limitations.
+- **D:** Fever may increase risk of acute illness or delirium, but it is not a criterion for this specific Morse item.
 
-**Exam clue:** Morse mental status mein apni mobility ability ki awareness dekho, sirf time orientation nahi.
+**Exam clue:** Morse mental status assesses awareness of mobility ability, not just orientation to time.
 
 [Additional concept reference](https://psnet.ahrq.gov/web-mm/falling-through-crack-bedrails)
 <!-- /job5-rationale -->
@@ -92,21 +92,21 @@ C. 65
 D. 80
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 65**
 
 <!-- job5-rationale -->
-Question mein six assigned scores diye hain. Recent fall 0, secondary diagnosis 0, furniture support 30, IV 0, impaired gait 20 aur overestimated mobility ability 15. Pehle 30 + 20 = 50, phir 50 + 15 = 65. Zero values total nahi badalti hain. Furniture par depend karna prescribed walker ke comparison mein unstable ho sakta hai. Score ke saath nurse actual mobility aur required assistance assess karti hai.
+The six assigned scores are recent fall 0, secondary diagnosis 0, furniture support 30, IV 0, impaired gait 20 and overestimated mobility ability 15. First 30 + 20 = 50, then 50 + 15 = 65. Zero scores do not change the total. Relying on furniture may be less stable than using a prescribed walker. Along with the score, assess actual mobility and the required level of assistance.
 
 **Option-by-option reasoning**
 
-- **A:** 45 furniture ke 30 aur mental item ke 15 jodne se aata hai. Ismein impaired gait ke 20 points chhoot gaye hain.
-- **B:** 50 furniture aur impaired gait ka sum hai. Patient ability overestimate karta hai, isliye mental item ke 15 points bhi jodne hain.
-- **C:** 65 sahi hai kyunki 30 + 20 + 15 = 65 aur remaining items zero hain.
-- **D:** 80 mein correct total se 15 extra points hain. Question mein extra item assign nahi hua hai.
+- **A:** 45 adds 30 for furniture and 15 for the mental item, but omits 20 for impaired gait.
+- **B:** 50 adds furniture and impaired gait. The patient overestimates ability, so add the 15 mental-status points as well.
+- **C:** 65 is correct because 30 + 20 + 15 = 65, and the remaining items are zero.
+- **D:** 80 is 15 above the correct total. There is no extra assigned item.
 
-**Exam clue:** Furniture 30 + impaired gait 20 + overestimation 15 = 65. Har item ek baar count karo.
+**Exam clue:** Furniture 30 + impaired gait 20 + overestimation 15 = 65. Count each item once.
 
 [Additional concept reference](https://psnet.ahrq.gov/web-mm/falling-through-crack-bedrails)
 <!-- /job5-rationale -->
@@ -131,21 +131,21 @@ C. Increase score without assessment
 D. Reassess now and revise prevention plan
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Reassess now and revise prevention plan**
 
 <!-- job5-rationale -->
-Fall risk admission ke baad change ho sakta hai. Delirium mein attention fluctuate kar sakti hai aur patient apni safety limitations bhool sakta hai. Nurse new confusion aur possible acute illness ka assessment karti hai, timely clinical review arrange karti hai aur current needs ke hisaab se orientation, observation, toileting aur mobility assistance revise karti hai. Purana low-risk score aaj ki safety guarantee nahi karta.
+Fall risk can change after admission. Delirium may involve fluctuating attention and forgetting safety limitations. Assess new confusion and possible acute illness, arrange timely clinical review and revise orientation, observation, toileting and mobility support based on current needs. A previous low-risk score cannot guarantee safety today.
 
 **Option-by-option reasoning**
 
-- **A:** Admission score purani condition ko reflect karta hai. New delirium ke baad use discharge tak unchanged rakhna current risk miss karega.
-- **B:** Fall hone ka wait karna prevention ke purpose ke against hai. Risk badhne par hi reassess karna chahiye.
-- **C:** Assessment ke bina score badhana actual findings par based nahi hai. Isse inaccurate documentation aur inappropriate plan ho sakta hai.
-- **D:** Abhi reassessment karke prevention plan revise karna naye clinical risk ko timely address karta hai.
+- **A:** The admission score reflects the previous condition. Keeping it unchanged after new delirium would overlook current risk.
+- **B:** Waiting for a fall defeats prevention. Reassess as soon as risk increases.
+- **C:** Increasing the score without assessment is not based on actual findings and may produce inaccurate documentation or an inappropriate plan.
+- **D:** Reassessing now and revising prevention addresses the new clinical risk promptly.
 
-**Exam clue:** Condition change ho toh fall risk dobara assess karo aur findings ko care plan se link karo.
+**Exam clue:** When condition changes, reassess fall risk and link findings to the care plan.
 
 [Additional concept reference](https://www.ncbi.nlm.nih.gov/books/NBK615910/)
 <!-- /job5-rationale -->
@@ -170,21 +170,21 @@ C. Unprescribed fluid restriction
 D. Fall-risk wristband alone
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Scheduled and prompt assisted toileting with safe access**
 
 <!-- job5-rationale -->
-Nocturia ka matlab raat mein urine pass karne ke liye baar-baar uthna hai. Patient ko urgent toilet jana ho aur staff help der se mile toh woh unsafe tareeke se akele uth sakta hai. Nurse toileting pattern assess karti hai aur timely offered assistance, reachable call bell, clear route, adequate lighting aur required mobility support arrange karti hai. New urinary symptoms ya medicines contributing hon toh clinical team se review karwati hai. Fluid needs individual hoti hain.
+Nocturia means repeatedly getting up at night to pass urine. An urgent need to use the toilet and delayed staff assistance can trigger unsafe attempts to get up alone. Assess toileting patterns and arrange timely assistance, a reachable call bell, a clear route, lighting and necessary mobility support. Ask the clinical team to review contributing new urinary symptoms or medications. Fluid needs are individual.
 
 **Option-by-option reasoning**
 
-- **A:** Scheduled aur prompt assisted toileting patient ki actual need address karti hai. Isse help ke bina uthne ka trigger kam ho sakta hai.
-- **B:** Sirf bed rest dene se urine pass karne ki need khatam nahi hoti. Patient phir bhi uthne ki koshish kar sakta hai.
-- **C:** Bina prescription fluids restrict karne se dehydration aur other clinical problems ho sakti hain. Patient ki fluid needs assess karni chahiye.
-- **D:** Wristband staff ko risk batata hai, lekin patient ko toilet tak safely le jaane ki physical help nahi deta.
+- **A:** Scheduled and prompt assisted toileting addresses the actual need and may reduce attempts to get up alone.
+- **B:** Bed rest does not remove the need to pass urine. The patient may still try to get up.
+- **C:** Restricting fluids without prescription may cause dehydration or other problems. Assess individual fluid needs.
+- **D:** A wristband alerts staff but does not provide physical help to reach the toilet safely.
 
-**Exam clue:** Risk label se aage badho. Toileting urgency ko timely individualized assistance se address karo.
+**Exam clue:** Move beyond a risk label. Address toileting urgency through timely individualized assistance.
 
 [Additional concept reference](https://psnet.ahrq.gov/primer/falls)
 <!-- /job5-rationale -->
@@ -209,21 +209,21 @@ C. Ask patient to memorize the room unaided
 D. Switch off lighting overnight
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Demonstrate call system and route, keep items consistently accessible**
 
 <!-- job5-rationale -->
-Visual impairment ke saath unfamiliar ward mein patient ko obstacles, call bell aur toilet ka route pehchanne mein difficulty ho sakti hai. Nurse patient ki preferred communication method se room orient karti hai, call system demonstrate karti hai aur essential items consistent jagah par reachable rakhti hai. Useful contrast, safe lighting aur assessed mobility assistance maintain hoti hai. Patient ko demonstration repeat karne ka mauka do taaki understanding check ho sake.
+A patient with visual impairment in an unfamiliar ward may have trouble identifying obstacles, the call bell and the route to the toilet. Orient the patient using their preferred communication method, demonstrate the call system and keep essential objects within reach in consistent locations. Maintain useful contrast, lighting and assessed mobility assistance. Ask the patient to repeat the demonstration to verify understanding.
 
 **Option-by-option reasoning**
 
-- **A:** Essential objects baar-baar move karne se patient ka familiar spatial map badal jaata hai aur collision ya trip risk badh sakta hai.
-- **B:** Call bell aur route demonstrate karna, phir items accessible rakhna, patient ko safe participation aur help maangne mein support karta hai.
-- **C:** Bina assistance room memorize karne ko kehna visual barrier ko address nahi karta. Patient ko practical orientation chahiye.
-- **D:** Lighting band karne se residual vision wale patient ko obstacles dekhna aur mushkil ho sakta hai.
+- **A:** Moving essential objects repeatedly changes the patient's familiar layout and may increase collision or trip risk.
+- **B:** Demonstrating the call bell and route, then keeping items accessible, supports safe participation and requests for help.
+- **C:** Asking the patient to memorize the room alone does not address visual barriers. Practical orientation is needed.
+- **D:** Turning off lighting may make obstacles harder to see for a person with residual vision.
 
-**Exam clue:** Room orientation, consistent placement aur accessible call system ko saath mein yaad rakho.
+**Exam clue:** Combine room orientation, consistent item placement and an accessible call system.
 
 [Additional concept reference](https://www.ncbi.nlm.nih.gov/books/NBK615910/)
 <!-- /job5-rationale -->
@@ -252,21 +252,21 @@ C. Safe seated or lying position, symptom and BP assessment, then planned assist
 D. Permanent cancellation of mobility
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Safe seated or lying position, symptom and BP assessment, then planned assistance**
 
 <!-- job5-rationale -->
-New antihypertensive dose ke baad sitting par lightheadedness postural BP change ya kisi doosri clinical problem ka clue ho sakti hai. Nurse patient ko safe seated ya lying position mein support karti hai aur symptoms, BP, pulse aur medication context assess karti hai. Orthostatic measurements sirf safe aur appropriate hone par ki jaati hain. Severe ya persistent symptoms mein clinical escalation chahiye. Walking tab plan karo jab safety dobara assess ho.
+Lightheadedness on sitting after a new antihypertensive dose may indicate a postural blood pressure change or another clinical problem. Support the patient in a safe seated or lying position and assess symptoms, blood pressure, pulse and medication context. Measure orthostatic blood pressure only when safe and appropriate. Severe or persistent symptoms require clinical escalation. Plan walking after reassessing safety.
 
 **Option-by-option reasoning**
 
-- **A:** Rapid standing se lightheaded patient ka balance aur bigad sakta hai ya fainting ho sakti hai. Pehle stability assess karna zaruri hai.
-- **B:** Cane se kuch mechanical support milta hai, lekin current dizziness ka cause resolve nahi hota. Unassisted walking abhi unsafe ho sakti hai.
-- **C:** Safe position mein rakhkar symptoms aur BP assess karna aur phir suitable assistance plan karna immediate risk aur cause dono address karta hai.
-- **D:** Permanent mobility cancellation se deconditioning badh sakti hai aur dizziness ka cause bhi identify nahi hoga. Activity ko reassessment ke hisaab se adapt karo.
+- **A:** Rapid standing may worsen balance or cause fainting in a dizzy patient. Assess stability first.
+- **B:** A cane provides some support but does not address the cause of current dizziness. Unassisted walking may be unsafe.
+- **C:** Safe positioning, symptom and blood pressure assessment, and suitable assistance address immediate risk and its possible cause.
+- **D:** Permanent mobility cancellation may increase deconditioning and fail to identify the cause of dizziness. Adapt activity after reassessment.
 
-**Exam clue:** Postural symptoms mein pehle safety aur assessment, phir planned mobilization.
+**Exam clue:** For postural symptoms, ensure safety and assess first, then plan mobilization.
 
 [Additional concept reference](https://www.ncbi.nlm.nih.gov/books/NBK615910/)
 <!-- /job5-rationale -->
@@ -291,21 +291,21 @@ C. Ask patient to crawl to the walker
 D. Bring prescribed aid and assist according to mobility plan
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Bring prescribed aid and assist according to mobility plan**
 
 <!-- job5-rationale -->
-Walker patient ki assessed balance aur support needs ke hisaab se select kiya gaya aid hai. Agar walker door rakha hai toh patient furniture pakadkar chalne ki koshish kar sakta hai. Nurse prescribed aid patient tak laati hai, uski fit aur condition check karti hai aur documented mobility plan ke hisaab se help deti hai. Bathroom route aur call system accessible rakhna bhi important hai.
+A walker is selected for the patient's assessed balance and support needs. If it is out of reach, the patient may try to walk by holding furniture. Bring the prescribed aid to the patient, check its fit and condition, and provide assistance according to the documented mobility plan. Keep the bathroom route and call system accessible.
 
 **Option-by-option reasoning**
 
-- **A:** Furniture move ya tip ho sakta hai. Woh patient ke weight aur balance support ke liye approved walker ki jagah nahi le sakta.
-- **B:** Cane ka support level walker se different hai. Bina reassessment aid change karne se instability ho sakti hai.
-- **C:** Crawl karne ko kehna injury ka risk aur dignity concerns create karta hai. Isse safe prescribed mobility achieve nahi hoti.
-- **D:** Prescribed walker laakar assessed assistance dena patient ki actual support need ko meet karta hai.
+- **A:** Furniture may move or tip. It cannot replace an approved walker designed to support weight and balance.
+- **B:** A cane provides a different support level from a walker. Changing aids without reassessment may cause instability.
+- **C:** Crawling risks injury and dignity concerns and does not achieve safe prescribed mobility.
+- **D:** Bringing the prescribed walker and providing assessed assistance meets the actual support needs.
 
-**Exam clue:** Right aid ko reachable rakho aur right assistance level follow karo.
+**Exam clue:** Keep the right aid available and follow the required assistance level.
 
 [Additional concept reference](https://psnet.ahrq.gov/primer/falls)
 <!-- /job5-rationale -->
@@ -330,21 +330,21 @@ C. Oversized shoes
 D. Slippery socks on polished floor
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Well-fitting shoes with stable nonslip soles**
 
 <!-- job5-rationale -->
-Safe footwear patient ke foot ko achhi tarah hold karti hai aur surface par adequate grip deti hai. Well-fitting shoes with stable nonslip soles slipping aur tripping ka risk kam kar sakte hain. Nurse edema, altered sensation, foot problems aur prescribed special footwear needs ko consider karti hai. Sirf shoes pehenne se balance problem resolve nahi hoti, isliye required assistance bhi maintain karo.
+Safe footwear holds the foot securely and provides adequate grip. Well-fitting shoes with stable nonslip soles may reduce slipping and tripping. Consider edema, altered sensation, foot problems and prescribed special footwear. Footwear alone does not resolve balance problems, so maintain required assistance.
 
 **Option-by-option reasoning**
 
-- **A:** Sahi fit foot ko stable rakhti hai aur nonslip sole grip improve karti hai. Dono assisted walking ko safer banate hain.
-- **B:** Loose worn slippers foot se nikal sakti hain ya floor par atak sakti hain, isliye tripping ka risk badhta hai.
-- **C:** Oversized shoes mein foot slide kar sakta hai aur toe area floor par catch ho sakta hai. Poor fit safe walking ko compromise karta hai.
-- **D:** Polished floor par slippery socks traction kam kar sakti hain. Patient ka foot aasani se slide ho sakta hai.
+- **A:** A proper fit keeps the foot stable, and nonslip soles improve grip. Both support safer assisted walking.
+- **B:** Loose worn slippers may slip off or catch on the floor and increase trip risk.
+- **C:** Feet may slide inside oversized shoes, and the toe area may catch on the floor. Poor fit compromises safe walking.
+- **D:** Slippery socks on polished floors may reduce traction and cause the foot to slide.
 
-**Exam clue:** Footwear choose karte waqt fit aur grip dono check karo.
+**Exam clue:** Check both fit and grip when selecting footwear.
 
 [Additional concept reference](https://psnet.ahrq.gov/primer/falls)
 <!-- /job5-rationale -->
@@ -371,21 +371,21 @@ C. Disable alarm without reassessment
 D. Assume alarm prevents all falls
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Review toileting needs and response plan, provide timely help**
 
 <!-- job5-rationale -->
-Bed-exit alarm staff ko alert karta hai ki patient bed se uth raha hai. Alarm khud patient ko girne se physically nahi rokta. Baar-baar alarm toileting need ya delayed response ka signal ho sakta hai. Nurse patient ki need, timing, alarm suitability aur staff response responsibility review karti hai. Timely toileting assistance aur personalized plan underlying trigger address karte hain. Alarm settings approved policy ke hisaab se change hoti hain.
+A bed-exit alarm alerts staff when a patient gets out of bed. It cannot physically prevent a fall. Repeated alarms may signal toileting needs or delayed response. Review the patient's needs, timing, alarm suitability and staff response responsibility. Timely toileting assistance and an individualized plan address the underlying trigger. Change alarm settings according to approved policy.
 
 **Option-by-option reasoning**
 
-- **A:** Volume badhane se alarm zyada sunai de sakta hai, lekin patient ki unmet toileting need solve nahi hoti.
-- **B:** Toileting need aur response plan review karke samay par assistance dena baar-baar unsafe uthne ke actual reason ko address karta hai.
-- **C:** Bina reassessment alarm disable karne se useful safety alert hat sakta hai. Pehle plan aur suitability review karo.
-- **D:** Alarm staff response ke bina all falls prevent nahi kar sakta. Effective assistance aur other precautions bhi chahiye.
+- **A:** Increasing volume may make the alarm more audible, but does not meet the patient's toileting need.
+- **B:** Reviewing toileting needs and response plans, then providing timely assistance, addresses the reason for repeated unsafe attempts to get up.
+- **C:** Disabling the alarm without reassessment may remove a useful safety alert. Review suitability and the plan first.
+- **D:** An alarm cannot prevent all falls without staff response. Effective assistance and other precautions remain necessary.
 
-**Exam clue:** Alarm ek alert hai. Uske baad effective staff response aur trigger management zaruri hai.
+**Exam clue:** An alarm is a warning. Effective staff response and management of the trigger are essential.
 
 [Additional concept reference](https://psnet.ahrq.gov/innovation/preventing-falls-through-patient-and-family-engagement-create-customized-prevention)
 <!-- /job5-rationale -->
@@ -410,21 +410,21 @@ C. Support and guide to safe seated or lowered position, summon help as needed
 D. Pull patient upright by arm
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Support and guide to safe seated or lowered position, summon help as needed**
 
 <!-- job5-rationale -->
-Assisted walking ke dauran sudden dizziness balance loss ya fainting ka warning sign ho sakti hai. Nurse trained safe technique se patient ko support karti hai aur nearby stable seat ya safe lowered position tak guide karti hai. Nurse apni aur patient ki safety maintain karke zarurat par help bulati hai. Symptoms aur vital signs assess hote hain aur needed escalation hoti hai. Forceful upright hold ya unsafe lifting avoid karo.
+Sudden dizziness during assisted walking may warn of loss of balance or fainting. Use a trained safe technique to support the patient and guide them to a nearby stable seat or safe lowered position. Maintain patient and staff safety and call for help as needed. Assess symptoms and vital signs and escalate as needed. Avoid forceful upright holding or unsafe lifting.
 
 **Option-by-option reasoning**
 
-- **A:** Dizziness ke bawajood walking continue karne se patient balance lose karke gir sakta hai. Activity abhi stop karni chahiye.
-- **B:** Patient ko standing position mein unsupported chhodna immediate fall hazard create karta hai. Help aane tak safe support chahiye.
-- **C:** Safe supported positioning aur zarurat par help bulana patient ko immediate injury se bachane ki appropriate priority hai.
-- **D:** Patient ko arm se kheenchkar upright rakhna joint ya soft tissue injury aur instability cause kar sakta hai.
+- **A:** Continuing to walk despite dizziness may cause loss of balance and a fall. Stop the activity now.
+- **B:** Leaving the patient unsupported while standing creates an immediate fall hazard. Provide safe support until help arrives.
+- **C:** Safe supported positioning and calling for help as needed appropriately prioritize prevention of immediate injury.
+- **D:** Pulling the patient upright by the arm may injure joints or soft tissue and worsen instability.
 
-**Exam clue:** Stop, support safely, help bulao aur patient ko reassess karo.
+**Exam clue:** Stop, support safely, call for help and reassess.
 
 [Additional concept reference](https://psnet.ahrq.gov/primer/falls)
 <!-- /job5-rationale -->
@@ -449,21 +449,21 @@ C. Change transfer technique without review
 D. Arrange required trained assistance first
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Arrange required trained assistance first**
 
 <!-- job5-rationale -->
-Two-person transfer plan patient ki weight-bearing ability, balance, equipment aur trained support ki assessed need par based hota hai. Sirf ek nurse available hone se patient ki physical ability change nahi hoti. Nurse required trained help aur prescribed aid arrange karti hai. Urgent toileting ho toh safe alternative assistance coordinate karti hai. Transfer plan qualified reassessment ke baad hi change hota hai.
+A two-person transfer plan reflects assessed weight-bearing ability, balance, equipment and trained support needs. Having only one nurse available does not change the patient's physical ability. Arrange required trained help and prescribed aids. Coordinate safe alternative assistance if toileting is urgent. Change the transfer plan only after qualified reassessment.
 
 **Option-by-option reasoning**
 
-- **A:** Patient agree kar de tab bhi one-person transfer assessed support requirement meet nahi karta. Consent physical safety risk eliminate nahi karta.
-- **B:** Untrained visitor ko required competent staff ka substitute banana unsafe hai, kyunki visitor proper technique aur hazard response nahi jaanta ho sakta hai.
-- **C:** Bina review transfer technique badalne se patient ya staff ko injury ho sakti hai. Plan evidence-based reassessment se change karo.
-- **D:** Required trained assistance arrange karke transfer karna documented mobility plan aur patient safety maintain karta hai.
+- **A:** Patient agreement does not make a one-person transfer meet assessed assistance requirements. Consent does not eliminate physical risk.
+- **B:** An untrained visitor cannot safely replace competent staff because they may not know proper technique or hazard response.
+- **C:** Changing transfer technique without review may injure patients or staff. Change the plan following evidence-based reassessment.
+- **D:** Arranging trained assistance before transfer preserves the documented mobility plan and patient safety.
 
-**Exam clue:** Staff convenience ke bajay assessed assistance level follow karo.
+**Exam clue:** Follow assessed assistance needs, not staff convenience.
 
 [Additional concept reference](https://www.ncbi.nlm.nih.gov/books/NBK615910/)
 <!-- /job5-rationale -->
@@ -488,21 +488,21 @@ C. Give an extra sedative
 D. Document but make no change
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Request medication review and maintain safety precautions**
 
 <!-- job5-rationale -->
-Sedating medicines alertness, coordination aur postural stability ko affect kar sakti hain. Kai medicines saath lene par combined effect bhi important ho sakta hai. Do near-falls medication-related modifiable risk review karne ka signal hain. Nurse prescriber ya pharmacist ko symptoms, timing aur medication details batati hai, existing fall precautions continue karti hai aur authorized changes ke baad response monitor karti hai.
+Sedating medicines can affect alertness, coordination and postural stability. Combined effects of multiple medicines may also matter. Two near-falls signal a need to review potentially modifiable medication risks. Tell the prescriber or pharmacist the symptoms, timing and medication details, continue fall precautions and monitor response to authorized changes.
 
 **Option-by-option reasoning**
 
-- **A:** Medication review request karne se possible contributing drugs aur dose timing assess ho sakti hain. Fall precautions patient ko review ke dauran bhi protect karti hain.
-- **B:** Sab medicines independently stop karna unsafe hai. Kuch treatments essential ho sakte hain aur abrupt withdrawal harm cause kar sakta hai.
-- **C:** Extra sedative alertness aur balance ko aur impair kar sakta hai, isliye yeh fall prevention ka appropriate response nahi hai.
-- **D:** Sirf documentation se modifiable risk reduce nahi hoga. Findings ke basis par clinical review aur prevention action bhi chahiye.
+- **A:** Medication review can identify contributing drugs and dose timing. Fall precautions continue to protect the patient during review.
+- **B:** Independently stopping all medicines is unsafe. Some are essential and abrupt withdrawal may cause harm.
+- **C:** Extra sedation may further impair alertness and balance, so it is not appropriate fall prevention.
+- **D:** Documentation alone does not reduce modifiable risk. Clinical review and preventive action are also needed.
 
-**Exam clue:** Near-fall aur sedating medicines ka link dekho. Authorized medication review karwao, khud se medicines band mat karo.
+**Exam clue:** Consider sedating medications after near-falls. Arrange authorized review without independently stopping medicines.
 
 [Additional concept reference](https://www.ncbi.nlm.nih.gov/books/NBK615910/)
 <!-- /job5-rationale -->
@@ -529,21 +529,21 @@ C. Bed number only
 D. Previous ward name only
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Specific risks, assistance requirements and effective prevention measures**
 
 <!-- job5-rationale -->
-Transfer handover ka purpose receiving team ko aisi information dena hai jisse woh safe care continue kar sake. Fall score ke saath standing dizziness, required walker, two-person assistance, scheduled toileting aur effective cueing jaise specific details batao. Current mobility status aur reassessment triggers clear hone se receiving nurse ko pata hota hai ki patient ko kaise help deni hai. Responsibilities bhi communicate karni chahiye.
+Transfer handover provides information the receiving team needs for safe continuity of care. Alongside a fall score, communicate specific details such as dizziness on standing, walker use, two-person assistance, scheduled toileting and effective cueing. Clarify current mobility status, reassessment triggers and responsibilities so the receiving nurse knows how to help.
 
 **Option-by-option reasoning**
 
-- **A:** Numeric score risk ki broad category bata sakta hai, lekin required walking aid ya assistance level nahi batata.
-- **B:** Specific risks, required assistance aur effective prevention measures share karne se receiving team individualized plan continue kar sakti hai.
-- **C:** Bed number patient ki location batata hai. Isse fall ke triggers ya safe transfer method ki information nahi milti.
-- **D:** Previous ward ka naam care location batata hai, current fall risk aur mobility needs nahi.
+- **A:** A numerical score gives a broad risk category but not the required walking aid or level of assistance.
+- **B:** Sharing specific risks, support requirements and effective prevention measures helps the receiving team maintain individualized care.
+- **C:** A bed number indicates location, not fall triggers or safe transfer methods.
+- **D:** The previous ward's name indicates care location, not current fall risk or mobility needs.
 
-**Exam clue:** Handover mein risk score ke saath practical risks aur prevention actions batao.
+**Exam clue:** Handover should include practical risks and prevention actions alongside the score.
 
 [Additional concept reference](https://psnet.ahrq.gov/innovation/preventing-falls-through-patient-and-family-engagement-create-customized-prevention)
 <!-- /job5-rationale -->
@@ -568,21 +568,21 @@ C. Review toileting needs, rail hazards and less restrictive alternatives
 D. Label behavior as deliberate noncompliance
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Review toileting needs, rail hazards and less restrictive alternatives**
 
 <!-- job5-rationale -->
-Agar patient toilet jaane ke liye raised rail ke upar chadh raha hai, toh aur rails utha dena automatically safer nahi hai. Zyada height se girne par injury aur entrapment ka risk badh sakta hai. Nurse toileting urgency, confusion, pain aur mobility needs assess karti hai. Low bed, timely assistance, appropriate observation aur least restrictive alternatives review hote hain. Rails ka use patient-specific risks aur policy ke hisaab se decide kiya jaata hai.
+If a patient climbs over raised rails to use the toilet, raising more rails is not automatically safer. Falling from a greater height or becoming trapped can increase injury risk. Assess urgency, confusion, pain and mobility. Review a low bed, timely assistance, appropriate observation and least restrictive alternatives. Decide rail use according to individual risks and policy.
 
 **Option-by-option reasoning**
 
-- **A:** Saare rails utha kar patient ko akela chhodne se climbing aur entrapment hazards badh sakte hain. Toileting need bhi unresolved rahegi.
-- **B:** Routine sedation movement kam kar sakti hai, lekin confusion, balance aur other safety problems worsen kar sakti hai. Yeh appropriate routine prevention nahi hai.
-- **C:** Toileting need aur rail-related hazards assess karke less restrictive alternatives choose karna unsafe climbing ke actual trigger ko address karta hai.
-- **D:** Behavior ko deliberate noncompliance label karne se pain, urgency ya confusion jaise causes miss ho sakte hain. Nurse ko assessment karna chahiye.
+- **A:** Raising all rails and leaving the patient alone may increase climbing and entrapment hazards while toileting needs remain unresolved.
+- **B:** Routine sedation may reduce movement but worsen confusion, balance and other safety problems. It is not appropriate routine prevention.
+- **C:** Assessing toileting needs and rail hazards, then choosing less restrictive alternatives, addresses the trigger for unsafe climbing.
+- **D:** Labeling behavior as deliberate noncompliance may overlook causes such as pain, urgency or confusion. Assess the patient.
 
-**Exam clue:** Rail climbing ko warning samjho. Trigger assess karo aur individualized less restrictive plan banao.
+**Exam clue:** Treat rail climbing as a warning. Assess the trigger and create an individualized less restrictive plan.
 
 [Additional concept reference](https://psnet.ahrq.gov/web-mm/falling-through-crack-bedrails)
 <!-- /job5-rationale -->
@@ -609,21 +609,21 @@ C. Assist patient to walk to examination room
 D. Summon urgent help, assess immediate threats and avoid unnecessary movement until evaluated
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Summon urgent help, assess immediate threats and avoid unnecessary movement until evaluated**
 
 <!-- job5-rationale -->
-Head strike ke baad neck pain possible cervical spine injury ka warning sign hai. Nurse urgent clinical help bulati hai aur airway, breathing, circulation aur consciousness promptly assess karti hai. Unnecessary movement avoid hoti hai aur trained team spinal injury precautions follow karti hai. Immediate danger ya resuscitation ki zarurat ho toh approved emergency technique use ki jaati hai. Routine walking ya neck movement test se spinal injury rule out nahi hoti.
+Neck pain after a head strike may indicate cervical spine injury. Call urgent clinical help and promptly assess airway, breathing, circulation and consciousness. Avoid unnecessary movement while trained staff follow spinal injury precautions. Use approved emergency techniques if immediate danger or resuscitation requires movement. Routine walking or neck movement tests cannot rule out spinal injury.
 
 **Option-by-option reasoning**
 
-- **A:** Patient ko bina assessment bed mein lift karne se suspected cervical injury worsen ho sakti hai. Trained evaluation aur immediate safety pehle chahiye.
-- **B:** Neck rotate karne ko kehna suspected injury mein unnecessary movement create karta hai. Isse injury reliably exclude nahi hoti.
-- **C:** Patient ko walk karwana spinal injury aur fall-related complications ka risk badha sakta hai. Evaluation pehle honi chahiye.
-- **D:** Urgent help, immediate life threats ka assessment aur unnecessary movement avoid karna suspected spinal injury mein appropriate initial response hai.
+- **A:** Lifting the patient into bed without assessment may worsen a suspected cervical injury. Trained assessment and immediate safety come first.
+- **B:** Asking the patient to rotate the neck causes unnecessary movement in suspected injury and cannot reliably exclude it.
+- **C:** Walking may increase spinal injury and fall-related complications. Evaluate first.
+- **D:** Urgent help, assessment of immediate life threats and avoidance of unnecessary movement are appropriate initial responses.
 
-**Exam clue:** Head strike plus neck pain mein urgent assessment karo aur unnecessary movement avoid karo. ABC priority hai.
+**Exam clue:** After a head strike with neck pain, obtain urgent assessment and avoid unnecessary movement. ABC takes priority.
 
 [Additional concept reference](https://www.nice.org.uk/guidance/QS86/chapter/Quality-statement-4-Checks-for-injury-after-an-inpatient-fall)
 <!-- /job5-rationale -->
@@ -648,21 +648,21 @@ C. Wait for visible bleeding
 D. Assume no pain means no injury
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Promptly report and arrange assessment under head-injury protocol**
 
 <!-- job5-rationale -->
-Anticoagulants clot formation ko reduce karte hain, isliye head injury ke baad intracranial bleeding ka risk important hota hai. Patient shuru mein bilkul theek feel kar sakta hai aur visible wound bhi nahi ho sakta. Nurse prompt head-injury pathway activate karti hai aur baseline neurological observations, medicines aur injury ka time communicate karti hai. NICE guidance anticoagulant use ke context mein doosre indications absent hone par bhi CT consider karne ko kehti hai. Imaging decision clinical team aur applicable protocol ke hisaab se hota hai.
+Anticoagulants reduce clot formation, so intracranial bleeding after head injury is a concern. A patient may initially feel well and have no visible wound. Activate the head-injury pathway promptly and communicate baseline neurological observations, medications and injury time. NICE guidance advises considering CT in people taking anticoagulants even without other indications. Imaging decisions follow the clinical team's judgment and applicable protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Prompt reporting aur head-injury assessment hidden ya delayed bleeding ke risk ko timely evaluate karne mein madad karte hain.
-- **B:** Routine reassurance alone sufficient nahi hai, kyunki initial symptoms absent hone par bhi intracranial injury possible hai.
-- **C:** Visible bleeding ka wait unsafe hai. Skull ke andar bleeding external wound ke bina bhi ho sakti hai.
-- **D:** Pain absent hone se head injury rule out nahi hoti. Anticoagulant use ke saath prompt review important hai.
+- **A:** Prompt reporting and head-injury assessment help evaluate hidden or delayed bleeding risk.
+- **B:** Reassurance alone is insufficient because intracranial injury may occur without initial symptoms.
+- **C:** Waiting for visible bleeding is unsafe. Bleeding inside the skull may occur without an external wound.
+- **D:** No pain does not rule out head injury. Prompt review matters when anticoagulants are used.
 
-**Exam clue:** Anticoagulant plus head strike mein well appearance par rely mat karo. Prompt head-injury assessment arrange karo.
+**Exam clue:** With anticoagulant use and head strike, do not rely on a well appearance. Arrange prompt head-injury assessment.
 
 [Additional concept reference](https://www.nice.org.uk/guidance/NG232/chapter/recommendations)
 <!-- /job5-rationale -->
@@ -687,21 +687,21 @@ C. Medical diagnosis alone
 D. Fall was unavoidable
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Time, location, activity, symptoms and witnessed details**
 
 <!-- job5-rationale -->
-Post-fall investigation mein team actual event reconstruct karti hai taaki contributing factors aur prevention opportunities samajh aayein. Nurse time, location, pre-fall activity, reported symptoms, witnessed observations, environment aur immediate clinical assessment document karti hai. Jo information available nahi hai use unknown hi likho. Clinical chart aur safety report facility policy ke hisaab se complete hote hain. Speculation aur blame factual documentation ki jagah nahi lete.
+A post-fall investigation reconstructs the event to identify contributing factors and prevention opportunities. Document time, location, activity before the fall, reported symptoms, witnessed observations, environment and immediate clinical assessment. Mark unavailable information as unknown. Complete the clinical record and safety report according to facility policy. Speculation and blame do not replace factual documentation.
 
 **Option-by-option reasoning**
 
-- **A:** Patient was careless ek judgment hai, observed fact nahi. Isse event ke actual causes identify nahi hote.
-- **B:** Time, location, activity, symptoms aur witnessed details objective investigation aur prevention planning ke liye useful evidence dete hain.
-- **C:** Medical diagnosis relevant ho sakti hai, lekin diagnosis alone event ka time, mechanism aur circumstances explain nahi karti.
-- **D:** Fall unavoidable tha kehna investigation se pehle unsupported conclusion hai. Preventable factors review hone chahiye.
+- **A:** Calling a patient careless is a judgment, not an observed fact. It does not identify actual causes.
+- **B:** Time, location, activity, symptoms and witnessed details provide useful evidence for objective investigation and prevention planning.
+- **C:** A diagnosis may be relevant, but does not alone explain event timing, mechanism and circumstances.
+- **D:** Calling the fall unavoidable before investigation is unsupported. Review preventable factors.
 
-**Exam clue:** Post-fall chart mein observed facts aur patient-reported details likho, assumptions nahi.
+**Exam clue:** Document observed facts and patient-reported details, not assumptions.
 
 [Additional concept reference](https://psnet.ahrq.gov/primer/falls)
 <!-- /job5-rationale -->
@@ -726,21 +726,21 @@ C. Document, monitor as indicated and revise prevention plan
 D. Remove all precautions
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Document, monitor as indicated and revise prevention plan**
 
 <!-- job5-rationale -->
-Fall ke baad visible injury na dikhne ka matlab yeh nahi hai ki further assessment ki need khatam ho gayi. Delayed symptoms ya fall ka underlying cause possible hai. Nurse relevant clinical assessment, indicated monitoring, event documentation aur team notification continue karti hai. Mobility, medicines, toileting aur environment dobara review hote hain aur prevention plan update kiya jaata hai. No-injury fall bhi future prevention ke liye valuable learning hai.
+No visible injury after a fall does not mean assessment is no longer needed. Delayed symptoms or an underlying cause may still be present. Continue relevant clinical assessment, indicated monitoring, documentation and team notification. Review mobility, medications, toileting and environment, and update the prevention plan. A fall without injury still offers valuable prevention lessons.
 
 **Option-by-option reasoning**
 
-- **A:** Reassessment cancel karne se delayed injury ya changing risk miss ho sakta hai. Current findings ke hisaab se follow-up zaruri hai.
-- **B:** Second fall ka wait karna avoidable harm ka risk badhata hai. Pehle event ke baad hi prevention plan review karna chahiye.
-- **C:** Documentation, clinically indicated monitoring aur revised prevention plan current patient safety aur future fall prevention dono support karte hain.
-- **D:** Sab precautions remove karna inappropriate hai, kyunki fall risk abhi bhi present ho sakta hai. Precautions individualized reassessment se revise karo.
+- **A:** Cancelling reassessment may miss delayed injury or changing risk. Follow up according to current findings.
+- **B:** Waiting for a second fall increases avoidable harm risk. Review the prevention plan after the first event.
+- **C:** Documentation, clinically indicated monitoring and an updated prevention plan support safety now and future prevention.
+- **D:** Removing all precautions is inappropriate because risk may remain. Revise precautions after individualized reassessment.
 
-**Exam clue:** No apparent injury ke baad bhi assess, document, monitor as indicated aur prevention plan update karo.
+**Exam clue:** Even without apparent injury, assess, document, monitor as indicated and update the prevention plan.
 
 [Additional concept reference](https://psnet.ahrq.gov/primer/falls)
 <!-- /job5-rationale -->
@@ -765,21 +765,21 @@ C. Ignore refusal
 D. Explore concerns and agree on safest feasible mobility plan
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Explore concerns and agree on safest feasible mobility plan**
 
 <!-- job5-rationale -->
-Patient ko lag sakta hai ki assistance lene se uski independence kam ho jaayegi. Nurse concern respectfully sunti hai aur batati hai ki assistance ka goal injury prevent karke safe mobility maintain karna hai. Patient ki preferences aur actual capability ke hisaab se achievable mobility goals agree kiye jaate hain. Decision-making capacity wale patient ki informed choices respect hoti hain. Refusal aur agreed alternatives document karo. Capacity concerns ya imminent harm mein local policy follow hoti hai.
+The patient may feel that assistance threatens independence. Listen respectfully and explain that assistance aims to prevent injury and maintain safe mobility. Agree on achievable mobility goals based on preferences and ability. Respect informed choices of patients with decision-making capacity. Document refusal and agreed alternatives. Follow local policy for capacity concerns or imminent harm.
 
 **Option-by-option reasoning**
 
-- **A:** Indefinite mobility prohibition deconditioning aur autonomy loss cause kar sakta hai. Isse patient ka concern resolve nahi hota.
-- **B:** Family se force karwana consent aur dignity ko compromise kar sakta hai. Nurse ko patient ke saath respectful discussion karni chahiye.
-- **C:** Refusal ignore karne se unsafe mobility ka risk aur patient ki preference dono unaddressed reh jaate hain.
-- **D:** Concern explore karke safest feasible plan agree karna patient autonomy aur safety ko balance karta hai.
+- **A:** Indefinitely prohibiting mobility may cause deconditioning and loss of autonomy. It does not resolve the patient's concern.
+- **B:** Having family force compliance may compromise consent and dignity. Discuss concerns respectfully with the patient.
+- **C:** Ignoring refusal leaves both unsafe mobility risk and patient preferences unaddressed.
+- **D:** Exploring concerns and agreeing on the safest feasible plan balances autonomy and safety.
 
-**Exam clue:** Refusal mein reason samjho, informed choice respect karo aur safe shared plan document karo.
+**Exam clue:** Explore the reasons for refusal, respect informed choices and document an agreed safe plan.
 
 [Additional concept reference](https://psnet.ahrq.gov/innovation/preventing-falls-through-patient-and-family-engagement-create-customized-prevention)
 <!-- /job5-rationale -->
@@ -804,21 +804,21 @@ C. 12
 D. 30
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 3**
 
 <!-- job5-rationale -->
-Fall rate patient exposure ke hisaab se quality indicator calculate karta hai. Formula hai number of falls ÷ patient-days × 1,000. Yahan 6 ÷ 2,000 = 0.003 falls per patient-day. Isko 1,000 se multiply karne par 3 falls per 1,000 patient-days milte hain. Patient-days sabhi admitted patients ke inpatient days ka total hai, sirf ek waqt par occupied beds ya unique patients ki count nahi.
+Fall rate is a quality indicator adjusted for patient exposure. The formula is number of falls ÷ patient-days × 1,000. Here 6 ÷ 2,000 = 0.003 falls per patient-day. Multiplying by 1,000 gives 3 falls per 1,000 patient-days. Patient-days are the total inpatient days of all admitted patients, not just occupied beds at one time or the number of individual patients.
 
 **Option-by-option reasoning**
 
-- **A:** 3 correct hai kyunki 6 ÷ 2,000 × 1,000 = 3 falls per 1,000 patient-days.
-- **B:** 6 sirf raw fall count hai. Isse 2,000 patient-days ke exposure ke hisaab se standardize nahi kiya gaya.
-- **C:** 12 raw count ko double karne se milta hai, lekin yahan 2,000 se 1,000 patient-days par rate convert karne ke liye count half hoga.
-- **D:** 30 correct rate se ten times zyada hai. Given denominator aur multiplier is value ko support nahi karte.
+- **A:** 3 is correct because 6 ÷ 2,000 × 1,000 = 3 falls per 1,000 patient-days.
+- **B:** 6 is the raw fall count, not standardized for exposure of 2,000 patient-days.
+- **C:** 12 doubles the raw count, but converting 2,000 patient-days to 1,000 requires halving it.
+- **D:** 30 is ten times the correct rate. The given denominator and multiplier do not support it.
 
-**Exam clue:** Falls ÷ patient-days × 1,000. Answer ki unit falls per 1,000 patient-days hai.
+**Exam clue:** Falls ÷ patient-days × 1,000. The unit is falls per 1,000 patient-days.
 
 [Additional concept reference](https://psnet.ahrq.gov/primer/falls)
 <!-- /job5-rationale -->
@@ -843,21 +843,21 @@ C. Both have rate six
 D. Raw count proves A safer
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. A has 4 and B 2 per 1,000 patient-days**
 
 <!-- job5-rationale -->
-Do wards ka patient exposure different ho toh sirf total falls compare karna misleading ho sakta hai. Ward A mein 4 ÷ 1,000 × 1,000 = 4 falls per 1,000 patient-days. Ward B mein 6 ÷ 3,000 × 1,000 = 2 falls per 1,000 patient-days. Ward B ke raw events zyada hain, lekin standardized rate lower hai. Meaningful comparison mein same definitions, reporting completeness, case mix aur time period consider karte hain. Rate alone overall quality prove nahi karta.
+Comparing total falls alone can mislead when patient exposure differs between wards. Ward A: 4 ÷ 1,000 × 1,000 = 4 falls per 1,000 patient-days. Ward B: 6 ÷ 3,000 × 1,000 = 2 falls per 1,000 patient-days. Ward B has more raw events but a lower standardized rate. Meaningful comparison considers identical definitions, reporting completeness, case mix and time period. Rate alone cannot establish overall care quality.
 
 **Option-by-option reasoning**
 
-- **A:** Ward B ka raw count zyada hai, lekin exposure bhi zyada hai. Calculation se B ka rate 2 aur A ka rate 4 aata hai, isliye B higher nahi hai.
-- **B:** A ka rate 4 aur B ka rate 2 per 1,000 patient-days hai. Dono rates correct denominators se calculate hue hain.
-- **C:** Dono wards ka rate 6 nahi hai. Raw events aur patient-days dono alag hain, isliye formula separately apply karna hoga.
-- **D:** A ke raw falls kam hain, lekin standardized rate zyada hai. Raw count alone ward safety prove nahi karta.
+- **A:** Ward B has more raw events but greater exposure. Its rate is 2 and Ward A's is 4, so B is not higher.
+- **B:** A has 4 and B has 2 per 1,000 patient-days. Both rates use the correct denominators.
+- **C:** The rates are not both 6. Raw events and patient-days differ, so use the formula separately.
+- **D:** Ward A has fewer raw falls but a higher standardized rate. Raw count alone does not establish ward safety.
 
-**Exam clue:** Raw count nahi, same denominator par standardized fall rate compare karo.
+**Exam clue:** Compare standardized fall rates using the same denominator, not raw counts.
 
 [Additional concept reference](https://psnet.ahrq.gov/primer/falls)
 <!-- /job5-rationale -->
@@ -882,21 +882,21 @@ C. Link risk factors to documented interventions and audit implementation
 D. Classify everyone high risk
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Link risk factors to documented interventions and audit implementation**
 
 <!-- job5-rationale -->
-Risk score complete karna fall prevention ka first step hai, final care nahi. Nurse findings ko concrete actions se link karti hai. Example: nocturia ke liye timely assisted toileting aur weak gait ke liye assessed aid aur assistance arrange karo. Plan staff ko accessible aur samajh mein aana chahiye. Audit verify kare ki documented interventions actual practice mein deliver ho rahe hain. Outcome rates aur patient feedback se improvement monitor ki ja sakti hai.
+Completing a risk score is the first step in fall prevention, not the final care intervention. Connect findings to specific actions: for example, offer timely assisted toileting for nocturia and assessed mobility aids and assistance for weak gait. Keep the plan accessible and understandable for staff. Audit whether documented interventions are delivered in practice. Monitor improvement through outcome rates and patient feedback.
 
 **Option-by-option reasoning**
 
-- **A:** Ek aur score field add karne se missing individualized care plan automatically complete nahi hoga. Action implementation improve karni hai.
-- **B:** Falls measure karna band karne se outcome monitoring aur prevention effectiveness evaluate karna difficult ho jaayega.
-- **C:** Risk factors ko documented interventions se link karke actual implementation audit karna identified gap directly address karta hai.
-- **D:** Sabko high risk classify karne se patient-specific triggers identify nahi hote. Isse resources aur interventions inappropriate ho sakte hain.
+- **A:** Adding another score field does not automatically complete missing individualized care. Improve implementation of care actions.
+- **B:** Stopping fall measurement makes outcome monitoring and assessment of prevention effectiveness difficult.
+- **C:** Linking risk factors to documented interventions and auditing actual implementation directly addresses the gap.
+- **D:** Classifying everyone as high risk does not identify individual triggers and may lead to inappropriate resource use and interventions.
 
-**Exam clue:** Score se action tak link banao. Audit mein dekho ki care sach mein deliver hui ya nahi.
+**Exam clue:** Link the score to action. Audit whether care was actually delivered.
 
 [Additional concept reference](https://psnet.ahrq.gov/innovation/preventing-falls-through-patient-and-family-engagement-create-customized-prevention)
 <!-- /job5-rationale -->
@@ -921,21 +921,21 @@ C. Restraints during every activity
 D. Coordinate supervised mobility with rehabilitation team
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Coordinate supervised mobility with rehabilitation team**
 
 <!-- job5-rationale -->
-High fall risk hone ka matlab har movement rok dena nahi hai. Prolonged immobility se muscle weakness, endurance loss aur dependence badh sakti hai. Nurse rehabilitation team ke saath current ability, functional goals, suitable aids, supervision aur gradually progressive safe activity plan karti hai. New dizziness ya acute illness ho toh activity adapt hoti hai aur progress reassess ki jaati hai. Goal injury prevention ke saath strength aur function recover karna hai.
+High fall risk does not mean all movement should stop. Prolonged immobility may increase muscle weakness, loss of endurance and dependence. Work with the rehabilitation team to plan current ability, functional goals, suitable aids, supervision and gradually progressive safe activity. Adapt activity and reassess progress if new dizziness or acute illness develops. The goal is to prevent injury while restoring strength and function.
 
 **Option-by-option reasoning**
 
-- **A:** Permanent bed rest se deconditioning aur weakness badh sakti hai. Patient ki functional recovery unnecessarily delay ho sakti hai.
-- **B:** Unrestricted walking assessed fall risk aur required assistance ignore karti hai. Patient ko individualized supervision chahiye ho sakti hai.
-- **C:** Har activity ke dauran restraint use karna unnecessary restriction aur harm create kar sakta hai. High fall risk alone routine restraint indication nahi hai.
-- **D:** Rehabilitation team ke saath supervised mobility coordinate karne se patient strength regain kar sakta hai aur individualized fall precautions bhi maintain hoti hain.
+- **A:** Permanent bed rest may increase weakness and deconditioning and unnecessarily delay recovery.
+- **B:** Unrestricted walking ignores assessed fall risk and assistance needs. Individualized supervision may be required.
+- **C:** Restraint for every activity is unnecessarily restrictive and may cause harm. High fall risk alone is not an indication for routine restraint.
+- **D:** Coordinating supervised mobility with rehabilitation helps regain strength while maintaining individual fall precautions.
 
-**Exam clue:** Fall prevention aur rehabilitation dono goals balance karo. Assessed supervised mobility use karo.
+**Exam clue:** Balance fall prevention with rehabilitation through assessed supervised mobility.
 
 [Additional concept reference](https://www.ncbi.nlm.nih.gov/books/NBK615910/)
 <!-- /job5-rationale -->
