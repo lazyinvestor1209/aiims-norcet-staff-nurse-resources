@@ -79,3 +79,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## National NORCET Mains (2025–2026) — recall-linked practice, batch 04
 
 [Open 2 independently written practice adaptation(s)](AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-04.md). Individual NPrep source locators are included in the explanations. [Evidence and qualification register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/NORCET-National-Mains-Recall-Evidence-Batch-04.md). Third-party reported recall, not authenticated official AIIMS questions or keys. Nursing only.
+
+
+## AIIMS NORCET national Mains recall-linked practice — Batch 06 (2025–2026)
+
+- [Independently written nursing practice (2 questions)](AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-06.md) — reported concepts, not an authenticated official paper or key. See the individual source locators and independent clinical references.

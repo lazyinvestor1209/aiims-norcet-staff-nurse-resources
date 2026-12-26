@@ -38,3 +38,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## AIIMS NORCET 2023 (reported; stage unverified) — national exam related practice (batch 03)
 
 [Open one independently written practice adaptation](AIIMS-NORCET-2023-Reported-Source-Based-Practice-Batch-03.md). [Reported source](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2024/09/11115512/AIIMS_NORCET_2023_Question-Paper.pdf) and [clinical/provenance evidence](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/NORCET-National-Recall-Linked-Evidence-Batch-03.md). The source is third-party, not an authenticated official AIIMS paper or key. Nursing only.
+
+
+## AIIMS NORCET national Mains recall-linked practice — Batch 05 (2025–2026)
+
+- [Independently written nursing practice (2 questions)](AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-05.md) — reported concepts, not an authenticated official paper or key. See the individual source locators and independent clinical references.
