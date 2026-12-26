@@ -383,18 +383,18 @@ def verify_mission_goal(page, inventory):
     scoreable=sum(r["scoreable"] for r in records)
     parser_keys=len(set(k for r in records for k in r["questionKeys"]))
     distinct=goal["distinctStems"]
-    assert goal["targetQuestions"]==40000 and goal["activeSlots"]==active
+    assert goal["targetQuestions"]==48000 and goal["activeSlots"]==active
     assert goal["scoreableOccurrences"]==scoreable and goal["distinctParserKeys"]==parser_keys
     assert 0<=distinct<=scoreable<=active
-    assert goal["remainingQuestions"]==max(0,40000-distinct)
-    assert abs(goal["completionPercent"]-distinct*100/40000)<=0.0050001
+    assert goal["remainingQuestions"]==max(0,48000-distinct)
+    assert abs(goal["completionPercent"]-distinct*100/48000)<=0.0050001
     section=page.locator("#mission-goal")
     expect(section).to_have_count(1)
     expect(section).to_be_visible()
     expected_text=page.evaluate("(g)=>[g.distinctStems,g.targetQuestions,g.completionPercent,g.remainingQuestions].map(n=>n.toLocaleString('en-IN'))",goal)
     expect(section.locator("p")).to_have_text(f"{expected_text[0]} / {expected_text[1]} distinct scoreable stems · {expected_text[2]}% · {expected_text[3]} remaining")
     meter=section.locator("progress")
-    assert meter.evaluate("e=>[e.max,e.value]")==[40000,min(distinct,40000)]
+    assert meter.evaluate("e=>[e.max,e.value]")==[48000,min(distinct,48000)]
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
 
 

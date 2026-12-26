@@ -184,14 +184,14 @@ assert.deepEqual(new Set(categorizedVideos.map(v=>v.id)),originalVideoIds,'All v
 for(const list of Object.values(videoCatalog))list.sort((a,b)=>a.kind.localeCompare(b.kind)||a.source.localeCompare(b.source)||a.title.localeCompare(b.title));
 console.log('VIDEO CATALOG:',JSON.stringify({chapters:Object.values(videoCatalog).filter(v=>v.length).length,links:Object.values(videoCatalog).reduce((n,v)=>n+v.length,0),uniqueVideos:new Set(Object.values(videoCatalog).flat().map(v=>v.id)).size,byKind:Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,new Set(Object.values(videoCatalog).flat().filter(v=>v.kind===k).map(v=>v.id)).size]))}));
 for(const c of chapters){const list=videoCatalog[c.id]||[];console.log('VIDEO CHAPTER:',JSON.stringify({chapter:c.id,unique:new Set(list.map(v=>v.id)).size,links:list.length,byKind:Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,new Set(list.filter(v=>v.kind===k).map(v=>v.id)).size]))}));}
-const missionTarget=40000;
+const missionTarget=48000;
 const activeRecords=chapters.flatMap(c=>c.records);
 const activeSlots=cats.reduce((sum,k)=>sum+totals[k],0);
 const scoreableOccurrences=activeRecords.reduce((sum,r)=>sum+r.scoreable,0);
 const distinctParserKeys=new Set(activeRecords.flatMap(r=>r.questionKeys)).size;
 function missionProgress(distinctStems){assert(Number.isSafeInteger(distinctStems)&&distinctStems>=0,'Invalid distinct stem count');return {targetQuestions:missionTarget,distinctStems,remainingQuestions:Math.max(0,missionTarget-distinctStems),completionPercent:Number((distinctStems*100/missionTarget).toFixed(2))}}
-assert.deepEqual(missionProgress(0),{targetQuestions:40000,distinctStems:0,remainingQuestions:40000,completionPercent:0});
-assert.equal(missionProgress(40001).remainingQuestions,0);
+assert.deepEqual(missionProgress(0),{targetQuestions:48000,distinctStems:0,remainingQuestions:48000,completionPercent:0});
+assert.equal(missionProgress(48001).remainingQuestions,0);
 assert(missionStems.size<=scoreableOccurrences&&distinctParserKeys<=scoreableOccurrences&&scoreableOccurrences<=activeSlots,'Mission and slot inventory consistency');
 const missionGoal={...missionProgress(missionStems.size),activeSlots,scoreableOccurrences,distinctParserKeys};
 console.log('MISSION GOAL:',JSON.stringify(missionGoal));
