@@ -13,17 +13,17 @@
 - **C.** Mercury
 - **D.** Excess iron as the main lost electrolyte
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Sodium**
 
-Ileostomy se fluid ke saath sodium bhi nikal sakta hai. High output mein dehydration aur electrolyte loss ka assessment zaroori hai.
+Fluid from an ileostomy can contain substantial amounts of sodium. High output requires assessment for dehydration and electrolyte loss, with replacement guided by the clinical team.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect**
 
-- **B.** Lead toxic metal hai, replacement nutrient nahi hai.
-- **C.** Mercury toxic hai.
-- **D.** Iron high-output salt loss ka main replacement nahi hai.
+- **B.** Lead is a toxic metal, not a replacement nutrient.
+- **C.** Mercury is toxic and should not be given to replace electrolyte losses.
+- **D.** Iron is not the main electrolyte lost with high ileostomy output.
 
 </details>
 
