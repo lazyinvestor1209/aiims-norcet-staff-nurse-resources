@@ -1,6 +1,6 @@
 # NORCET 12 / Staff Nurse — full-syllabus master test series
 
-**Mains 001 and 002 published; Mains 003 complete, exact release digest pinned; production verification pending.** [Start the full Mains series](https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/master-series.html). Earlier Prelims rows remain planning only.
+**Mains 001–003 published; Mains 004 complete, exact release digest pinned; production verification pending.** [Start the full Mains series](https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/master-series.html). Earlier Prelims rows remain planning only.
 
 Current learner priority: [NORCET Mains full-syllabus series](NORCET-Mains-Series-Plan.md), 50 minimum and 100 preferred, using the latest official nursing-only 160-question stage II pattern. The 100-question Prelims ledger below is retained, but new GK/aptitude content is paused. Learner authorization: [Issue 72, 7344296189](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/issues/72#issuecomment-7344296189). The approved existing 36-chapter curriculum and the 48,000 question mission remain intact.
 
