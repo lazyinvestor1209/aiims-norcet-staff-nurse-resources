@@ -6,7 +6,7 @@ Non-scoring evidence and stable-ID map. This document contains no question block
 
 360 relevant current and preserved research/topic/mock/PYQ files, 5,225 recognized question headings. Final normalized-stem comparison no exact matches. Reviewed high lexical similarities on enacted Act title and FHIR generic resource wording, different sections and entities. Replaced prior candidates Q001 (CPD repeated Foundations), Q015 (feedback loop Foundations 04D Q9), Q022 (reported event counts Foundations 04D Q10/Q26), Q106 (report completeness HMIS Q3), Q107 (timeliness HMIS Q4 / IDSP Q11), Q108 (outlier HMIS Q10), Q115 (reporting coverage also related IDSP Q13) with seven distinct R1 objectives after direct source review. Old candidates are retained as authoring history only and never counted. Legal text scoped to enacted sections; statutory commencement and local implementation not assumed. Verify candidate catalog, exact-head CI and production before counting. No independent comprehensive semantic or clinical certification claimed.
 
-Original draft files, five-part research and replacement records in [Drafts](../../../Drafts/Professional-Ethics-Law-and-Informatics/Mock-01-Continuation-Checkpoint.md). Named provider discovery Nursing Wallah PW, Utkarsh Nursing Classes, NPrep, Adda247 Nursing, Vijay Education plus Nursing Next Live logged for every part and question ranges. Direct exact-item video or timestamp unavailable, no invented links or attribution. All 120 original practice, not historical PYQs.
+Original draft files, five-part research and replacement records in [Drafts](../../../Evidence/Professional-Ethics-Law-and-Informatics/Mock-01-Continuation-Checkpoint.md). Named provider discovery Nursing Wallah PW, Utkarsh Nursing Classes, NPrep, Adda247 Nursing, Vijay Education plus Nursing Next Live logged for every part and question ranges. Direct exact-item video or timestamp unavailable, no invented links or attribution. All 120 original practice, not historical PYQs.
 
 | Final question | Stable ID | Difficulty | Objective | Independent source |
 |---|---|---|---|---|
@@ -130,3 +130,8 @@ Original draft files, five-part research and replacement records in [Drafts](../
 | 118 | ETH-M01-081 | Medium | Indian patient charter | [source](https://clinicalestablishments.mohfw.gov.in/sites/default/files/2023-06/3181.pdf) |
 | 119 | ETH-M01-001-R1 | Easy | Cybersecurity | [source](https://csrc.nist.gov/glossary/term/vulnerability) |
 | 120 | ETH-M01-119 | Difficult | Data processing workflow | [source](https://openstax.org/books/foundations-information-systems/pages/3-1-data-types-database-management-systems-and-tools-for-managing-data) |
+
+
+## Historical archive location update — 26 December 2026
+
+Remaining original provisional part/checkpoint records for this released mock are preserved byte-for-byte in the [non-scoring chapter evidence directory](../../../Evidence/Professional-Ethics-Law-and-Informatics/); original immutable [Drafts snapshot](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/tree/79b288159941aa326a04393b5c15fa03af65c916/Drafts/Professional-Ethics-Law-and-Informatics) retained in Git history. Earlier selected-only duplicate removals and prior R1/clinical wording dispositions remain recorded in the [duplicate cleanup audit](../../../.github/audits/2026-12-26-selected-question-only-draft-duplicates.md). This provenance update adds no scoreable questions and does not change existing selection, learner history, or unresolved question-level video gaps.
