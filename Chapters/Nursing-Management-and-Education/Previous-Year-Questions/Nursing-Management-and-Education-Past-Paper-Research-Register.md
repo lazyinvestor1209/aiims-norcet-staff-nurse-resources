@@ -26,7 +26,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 ## Official Kerala PSC 038/2021 reference — non-scored
 
-[Official Staff Nurse Grade II paper](https://keralapsc.gov.in/sites/default/files/2021-07/staff_nurse_gr_ii__qp.pdf) and [official final key](https://www.keralapsc.gov.in/sites/default/files/2021-07/038_2021.pdf). Booklet A item 96, printed pages 14–15 evidence range, official key D. Earlier visual source verification and canonical comparison are preserved in the [source crosswalk](../../../Drafts/PYQ-Research/Kerala-PSC-038-2021-Research-Management-Dedup-Crosswalk.md).
+[Official Staff Nurse Grade II paper](https://keralapsc.gov.in/sites/default/files/2021-07/staff_nurse_gr_ii__qp.pdf) and [official final key](https://www.keralapsc.gov.in/sites/default/files/2021-07/038_2021.pdf). Booklet A item 96, printed pages 14–15 evidence range, official key D. Earlier visual source verification and canonical comparison are preserved in the [source crosswalk](../../../Evidence/PYQ-Research/Kerala-PSC-038-2021-Research-Management-Dedup-Crosswalk.md).
 
 **Span of control:** Span of control is the number of staff members who report directly to one supervisor. Unity of command means having one immediate superior for routine reporting. Existing [Organizational Design bank, Q98 / NME-B02-098](../MCQs/10-Organizational-Design-and-Operational-Planning-24-MCQs.md) uses a numerical direct-report example and has its own key A. Historical D and original-practice A must not be conflated. This is a reference only, not an additional scored question. Q94 and Q99 remain in the research crosswalk pending further screening.
 

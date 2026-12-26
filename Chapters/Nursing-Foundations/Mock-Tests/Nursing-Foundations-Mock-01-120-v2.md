@@ -2,7 +2,7 @@
 
 Version 2, original-exclusive NORCET and India-wide staff nurse practice. Not official previous-year questions. Replaces the active legacy topic-bank compilation with distinct, scoreable questions while preserving the exact historical version and learner attempt records. 48 Easy, 48 Medium, 24 Difficult. Six mixed blocks of 20. Suggested timing 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Attempt before opening answers. Clinical practice follows local protocols and the treating team.
 
-[Chapter](../README.md) · [Mock index](Nursing-Foundations-Mock-Test-Plan.md) · [Historical version](Nursing-Foundations-Mock-01-120.md) · [Question-level evidence](../../../Drafts/Nursing-Foundations/Mock01-V2-20261225/Evidence-and-Selection-Register.md)
+[Chapter](../README.md) · [Mock index](Nursing-Foundations-Mock-Test-Plan.md) · [Historical version](Nursing-Foundations-Mock-01-120.md) · [Question-level evidence](../../../Evidence/Nursing-Foundations/Mock01-V2-20261225/Evidence-and-Selection-Register.md)
 
 ## Block 1
 

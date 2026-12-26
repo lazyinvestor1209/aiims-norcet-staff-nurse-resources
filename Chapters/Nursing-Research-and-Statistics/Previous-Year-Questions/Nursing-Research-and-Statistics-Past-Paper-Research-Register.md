@@ -29,7 +29,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 ## Official Kerala PSC 038/2021 reference — non-scored
 
-[Official Staff Nurse Grade II paper](https://keralapsc.gov.in/sites/default/files/2021-07/staff_nurse_gr_ii__qp.pdf) and [official final key](https://www.keralapsc.gov.in/sites/default/files/2021-07/038_2021.pdf). Booklet A item 89, printed pages 14–15 evidence range, official key C. Earlier visual source verification and canonical comparison are preserved in the [source crosswalk](../../../Drafts/PYQ-Research/Kerala-PSC-038-2021-Research-Management-Dedup-Crosswalk.md).
+[Official Staff Nurse Grade II paper](https://keralapsc.gov.in/sites/default/files/2021-07/staff_nurse_gr_ii__qp.pdf) and [official final key](https://www.keralapsc.gov.in/sites/default/files/2021-07/038_2021.pdf). Booklet A item 89, printed pages 14–15 evidence range, official key C. Earlier visual source verification and canonical comparison are preserved in the [source crosswalk](../../../Evidence/PYQ-Research/Kerala-PSC-038-2021-Research-Management-Dedup-Crosswalk.md).
 
 **Observer reactivity / Hawthorne effect:** When participants know a researcher is observing them, their behavior may change from their normal routine. Researchers should consider observer reactivity when interpreting findings. Existing [Data Collection Methods bank, Q8](../MCQs/04-Data-Collection-Methods-and-Research-Tools-20-MCQs.md) assesses the same learning objective and has its own key C. Keep its original-practice classification. This historical source is a reference, not another scored question. The remaining Q90 related application stays in the research crosswalk pending further screening.
 
