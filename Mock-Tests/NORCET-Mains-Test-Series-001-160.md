@@ -1,6 +1,7 @@
 # NORCET Mains — Full Mock 001 (incomplete candidate)
 
-**Unreleased authoring checkpoint.** 92 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+**Unreleased authoring checkpoint.** 100 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+
 
 
 
@@ -2214,5 +2215,197 @@ Correct answer: A
 - D. Accurate measurement is still essential, regardless of how the label is held.
 
 Clinical reference: [Source](https://openstax.org/books/fundamentals-nursing/pages/11-3-the-medication-administration-process)
+
+</details>
+
+
+## Q93. An adult is preparing for a clinician-requested 24-hour urinary 5-HIAA test for suspected neuroendocrine tumour. The laboratory gives a specific food restriction list. Why should the nurse reinforce avoiding items such as bananas and walnuts for the stated interval?
+Chapter: Biochemistry-and-Pathology
+Difficulty: Medium
+Priority: High yield
+
+- A. They can alter measured 5-HIAA and interfere with interpretation
+- B. They permanently stop production of serotonin
+- C. They make all urine specimens sterile
+- D. They prevent urine volume from being measured
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. 5-HIAA is a serotonin breakdown product. Certain foods can affect urine measurements, so follow the laboratory-specific preparation instructions.
+- B. These foods do not permanently stop serotonin production.
+- C. Dietary restriction does not sterilise urine.
+- D. Urine volume can still be measured regardless of these foods; the issue is biochemical interference.
+
+Clinical reference: [Source](https://medlineplus.gov/ency/article/003612.htm)
+
+</details>
+
+
+## Q94. An adult scheduled for serum creatinine testing is instructed by the laboratory not to eat meat for 24 hours beforehand. What is the main purpose of following that instruction?
+Chapter: Biochemistry-and-Pathology
+Difficulty: Easy
+Priority: High yield
+
+- A. Reduce the influence of recent meat intake on the creatinine result
+- B. Prevent the kidney from producing any urine before collection
+- C. Remove all muscle tissue as a source of creatinine
+- D. Make the blood sample independent of kidney function
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. Recent meat consumption can affect measured creatinine. Follow the ordered preparation to minimise this influence on interpretation.
+- B. Not eating meat does not intentionally stop urine production.
+- C. Muscle remains a major source of creatinine; the instruction does not remove that source.
+- D. Creatinine remains relevant to kidney assessment, though several nonrenal factors can influence it.
+
+Clinical reference: [Source](https://medlineplus.gov/lab-tests/creatinine-test/)
+
+</details>
+
+
+## Q95. A lesion in the lower brainstem interrupts a sensory nucleus that receives facial pain and temperature information from the trigeminal pathway. Which nucleus is the most direct anatomical match?
+Chapter: Nervous-System
+Difficulty: Difficult
+Priority: High yield
+
+- A. Spinal trigeminal nucleus
+- B. Abducens motor nucleus
+- C. Hypoglossal motor nucleus
+- D. Dorsal motor nucleus of the vagus
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The spinal trigeminal nucleus receives pain and temperature input from the face, serving a sensory role similar to the spinothalamic system for the body.
+- B. The abducens nucleus supplies the lateral rectus muscle for eye movement.
+- C. The hypoglossal nucleus supplies tongue muscles.
+- D. The dorsal motor nucleus of the vagus provides parasympathetic output to visceral organs.
+
+Clinical reference: [Source](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing)
+
+</details>
+
+
+## Q96. A patient has a lesion involving a paired structure in the dorsal midbrain that helps orient the eyes toward sudden sensory stimuli by integrating visual, auditory and somatosensory spatial information. Which structure is affected?
+Chapter: Nervous-System
+Difficulty: Difficult
+Priority: High yield
+
+- A. Superior colliculus
+- B. Inferior colliculus
+- C. Caudate nucleus
+- D. Pituitary gland
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The superior colliculus in the midbrain tectum integrates spatial sensory input and helps direct eye orientation toward stimuli.
+- B. The inferior colliculus is mainly a relay within the auditory pathway.
+- C. The caudate is part of the basal nuclei and participates in movement-related circuits rather than this direct midbrain orienting function.
+- D. The pituitary regulates endocrine functions; it is not the midbrain sensory orientation structure.
+
+Clinical reference: [Source](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system)
+
+</details>
+
+
+## Q97. A patient is receiving protocol-directed IV thrombolytic therapy for acute ischaemic stroke. An additional eptifibatide infusion is suggested solely to improve the thrombolytic outcome. Which issue should the nurse clarify with the stroke team?
+Chapter: Neurological-System
+Difficulty: Difficult
+Priority: High yield
+
+- A. The 2026 guidance does not recommend this adjuvant antithrombotic strategy for improving thrombolysis outcomes
+- B. Eptifibatide is mandatory with every thrombolytic infusion
+- C. Administer it independently because antiplatelets cannot increase bleeding risk
+- D. Replace post-thrombolysis neurological observations with platelet-function testing
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. AHA/ASA reports that trials of adjunct agents such as eptifibatide did not show benefit in this setting. Do not add it solely to improve thrombolytic outcomes without a separate specialist indication.
+- B. It is not a routine required adjunct.
+- C. Adding an antiplatelet can increase bleeding concerns and needs an authorised plan.
+- D. Neurological and haemodynamic observation remains essential after stroke thrombolysis.
+
+Clinical reference: [Source](https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know)
+
+</details>
+
+
+## Q98. A person with multiple sclerosis has a clinician-confirmed relapse that limits usual daily activities. Which treatment-timing principle should the nurse support under NICE guidance?
+Chapter: Neurological-System
+Difficulty: Medium
+Priority: High yield
+
+- A. Arrange assessment and offer suitable treatment as early as possible, within 14 days of symptom onset
+- B. Wait a fixed 30 days before any treatment is discussed
+- C. Treat every mild sensory symptom automatically without assessing effect or cause
+- D. Postpone all contact until the next routine annual review
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE advises early assessment and treatment for relapses that affect usual tasks, within 14 days. Treatment depends on severity, infection exclusion and clinical needs.
+- B. A fixed month-long delay could withhold useful early treatment.
+- C. Not all symptoms are relapses or warrant treatment; infection and other explanations need assessment.
+- D. Annual review is too delayed for an activity-limiting confirmed relapse.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng220/chapter/Recommendations)
+
+</details>
+
+
+## Q99. A person with Parkinson disease reports severe daytime sleepiness. The specialist is considering modafinil. What assessment should precede this decision under NICE guidance?
+Chapter: Neurological-System
+Difficulty: Medium
+Priority: High yield
+
+- A. A detailed sleep history to exclude reversible medication-related and physical causes
+- B. An assessment limited to resting tremor severity
+- C. Routine imaging of the lumbar spine to rule out sleepiness
+- D. An automatic reduction in all fluid intake
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE advises considering modafinil only after a detailed sleep history excludes reversible pharmacological and physical causes. Review existing medicines and other causes of sleepiness.
+- B. Tremor severity alone does not identify why a person is sleepy.
+- C. Lumbar imaging is not a routine preliminary test for this indication.
+- D. Fluid restriction is not the recommended investigation for daytime sleepiness.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng71/chapter/Recommendations)
+
+</details>
+
+
+## Q100. During stroke rehabilitation a patient develops painful shoulder movement on the weak side. The team has assessed the cause of pain and recommends positioning adaptations. Which additional intervention may be considered under NICE guidance as part of individualised management?
+Chapter: Neurological-System
+Difficulty: Medium
+Priority: High yield
+
+- A. Therapeutic taping by appropriately trained staff
+- B. Routine pull on the weak arm during transfers
+- C. Forceful passive movement beyond the point of pain
+- D. Maintaining an unsupported hanging shoulder throughout the day
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE lists taping as one of several options that may be considered after assessment of post-stroke shoulder pain. The rehabilitation team selects it according to findings and skin tolerance.
+- B. Pulling the weak arm can cause trauma and increase pain.
+- C. Forcing movement beyond pain risks injury; therapy should be appropriately graded.
+- D. An unsupported weak shoulder may be vulnerable to painful traction; positioning and support need individual review.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations)
 
 </details>
