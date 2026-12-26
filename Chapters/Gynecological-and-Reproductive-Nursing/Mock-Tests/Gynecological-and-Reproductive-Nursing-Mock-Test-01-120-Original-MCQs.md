@@ -4,7 +4,7 @@ Study-ready, original-exclusive practice for AIIMS NORCET, HP Staff Nurse and al
 
 Suggested time: 135 minutes
 
-120 questions • Easy 48 • Medium 48 • Difficult 24 • +1 correct, −1/3 wrong, 0 skipped. Six blocks of 20. Hidden answers, four-option explanations and academic references. [Question-level evidence and review register](../../../Drafts/Gynecological-and-Reproductive-Nursing/Mock01-20261225/Selected-Evidence-and-Review.md).
+120 questions • Easy 48 • Medium 48 • Difficult 24 • +1 correct, −1/3 wrong, 0 skipped. Six blocks of 20. Hidden answers, four-option explanations and academic references. [Question-level evidence and review register](../../../Evidence/Gynecological-and-Reproductive-Nursing/Mock01-20261225/Selected-Evidence-and-Review.md).
 
 ## Practice block 1
 
