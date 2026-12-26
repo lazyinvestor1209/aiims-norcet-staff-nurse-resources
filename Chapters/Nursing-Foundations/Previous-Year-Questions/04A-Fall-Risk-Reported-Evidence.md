@@ -12,16 +12,16 @@ C. Reduce risk of accidental rolling from bed in suitable patients
 D. Restrict every patient's movement routinely
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Reduce risk of accidental rolling from bed in suitable patients**
 
-- **A (Incorrect):** Side rails patient assessment, timely supervision aur assistance ko replace nahi karti. Confusion, mobility aur toileting needs ke hisaab se fall prevention plan banana padta hai.
-- **B (Incorrect):** IV bag approved IV pole ya compatible equipment support par hang karna chahiye. Side rail ko IV support samajhne se device displacement ya bed operation mein interference ho sakta hai.
-- **C (Correct):** Suitable patient ke liye appropriately selected side rail accidental rolling from bed ka risk reduce kar sakti hai. Patient ki mobility, cognition, bed-mattress-rail compatibility aur entrapment risk assess karo. Confused patient rail ke upar climb kar sakta hai, jisse greater height se fall ho sakta hai. Individual assessment aur reassessment essential hain.
-- **D (Incorrect):** Har patient ki movement routine restrict karna inappropriate hai. Rail ka intended use aur patient ki ability determine karte hain ki restraint policy apply hoti hai ya nahi.
+- **A (Incorrect):** Side rails do not replace assessment, timely supervision or assistance. Plan fall prevention according to confusion, mobility and toileting needs.
+- **B (Incorrect):** Hang the IV bag on an approved IV pole or compatible equipment support. Using a side rail to support it may displace the device or interfere with bed operation.
+- **C (Correct):** An appropriately selected side rail may reduce accidental rolling from the bed in a suitable patient. Assess mobility, cognition, bed-mattress-rail compatibility and entrapment risk. A confused patient may climb over a rail and fall from a greater height. Individual assessment and reassessment are essential.
+- **D (Incorrect):** Routinely restricting all patients' movement is inappropriate. The rail's intended use and the patient's abilities determine whether restraint policy applies.
 
-**Exam clue:** Side rail individualized safety aid hai, universal fall-prevention solution nahi.
+**Exam clue:** A side rail is an individualized safety aid, not a universal fall-prevention solution.
 
 [Third-party question report](https://testbook.com/question-answer/the-most-important-intended-outcome-of-using-side--630ddd5ac64ded60a36f6665) · [Concept](../Concepts/04A-Fall-Risk-and-Prevention.md#individualized-prevention)
 
@@ -43,16 +43,16 @@ C. Permit unsupported walking despite assessed need
 D. Apply restraints solely because of fall risk
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Provide accessible call bell, safe footwear and patient-specific assistance**
 
-- **A (Correct):** Accessible call bell se patient help request kar sakta hai. Safe footwear aur clear, well-lit pathway slipping aur tripping risks reduce karte hain. Nurse assessed mobility level ke according assistance aur walking aid arrange karti hai. Plan ko changing condition ke hisaab se update karo.
-- **B (Incorrect):** Sedatives alertness, reaction time aur balance impair kar sakte hain. Sirf fall prevent karne ke liye routine sedation appropriate nahi hai.
-- **C (Incorrect):** Agar assessment assistance ki need batata hai toh unsupported walking patient ko unnecessary risk mein daalti hai. Independence ko safe supervised mobility ke through promote karo.
-- **D (Incorrect):** Fall risk alone routine restraint justify nahi karta. Restraints agitation, climbing, entrapment aur injury ka risk badha sakte hain. Least restrictive alternatives use karo.
+- **A (Correct):** An accessible call bell lets the patient request help. Safe footwear and a clear, well-lit path reduce slipping and tripping. The nurse arranges assistance and walking aids based on assessed mobility. Update the plan as the patient's condition changes.
+- **B (Incorrect):** Sedatives may impair alertness, reaction time and balance. Routine sedation solely to prevent falls is inappropriate.
+- **C (Incorrect):** If assessment shows the need for assistance, unsupported walking introduces unnecessary risk. Promote independence with safe supervised mobility.
+- **D (Incorrect):** Fall risk alone does not justify routine restraint. Restraints may increase agitation, climbing, entrapment and injury risk. Use least restrictive alternatives.
 
-**Exam clue:** Fall prevention ka goal safe mobility hai, unnecessary immobility nahi.
+**Exam clue:** The goal of fall prevention is safe mobility, not unnecessary immobility.
 
 [Third-party memory-based report](https://testbook.com/question-answer/nursing-intervention-for-a-patient-at-risk-for-fal--68c94308cd5ef1faf9b15ad1/amp) · [Clinical reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/)
 

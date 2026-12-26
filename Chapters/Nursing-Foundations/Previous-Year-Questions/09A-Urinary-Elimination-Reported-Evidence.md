@@ -24,10 +24,10 @@ D. An abnormal communication allowing continuous leakage
 
 **Correct: B. Involuntary detrusor contractions during bladder filling.**
 
-- **A — Incorrect:** Outlet obstruction bladder emptying ko impair kar sakta hai. Yeh retention aur overflow symptoms ka contributor ho sakta hai, lekin sudden urgency-associated leakage ka classic mechanism nahi hai.
-- **B — Correct:** Storage phase mein involuntary detrusor contractions urgency aur leakage contribute kar sakti hain. Clinical urgency incontinence aur urodynamically proven detrusor overactivity ko identical diagnosis nahi samajhna chahiye.
-- **C — Incorrect:** Pelvic support loss pressure-related urethral closure ko impair kar sakta hai. Yeh coughing ya lifting ke saath stress leakage se zyada closely associated hai.
-- **D — Incorrect:** Fistula se urine abnormal pathway se leak ho sakta hai. Iska pattern persistent leakage ho sakta hai aur sudden urgency ke saath classic association nahi hai.
+- **A — Incorrect:** Outlet obstruction can impair bladder emptying and contribute to retention and overflow symptoms, but it is not the classic mechanism of sudden urgency-related leakage.
+- **B — Correct:** Involuntary detrusor contractions during bladder storage can contribute to urgency and leakage. Clinical urgency incontinence and urodynamically confirmed detrusor overactivity should not be treated as identical diagnoses.
+- **C — Incorrect:** Loss of pelvic support may impair pressure-related urethral closure. This is more closely associated with stress leakage during coughing or lifting.
+- **D — Incorrect:** A fistula allows urine leakage through an abnormal pathway. The leakage may persist and is not classically associated with sudden urgency.
 
 Clinical reference: [NIDDK bladder control symptoms and causes](https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes). Related to original 09A Q2 but focuses on underlying mechanism. Exclude from the unique original and reported historical inventories until cross-bank reconciliation.
 

@@ -14,16 +14,16 @@ C. No-harm incident that reached the patient
 D. Natural disease progression
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Near miss**
 
-- **A (Incorrect):** Harmful incident ka matlab hai ki care se patient ko actual harm hua. Yahan wrong specimen pehle hi pakda gaya, isliye patient ko is incident se injury nahi hui.
-- **B (Correct):** Near miss mein error ho chuka hota hai lekin safety barrier usko patient tak pahunchne se pehle rok deta hai. Yahan specimen verification ne galat sample ko rok diya. Nurse ko incident report karna chahiye, kyunki agali baar wahi error patient tak pahunch sakta hai.
-- **C (Incorrect):** No-harm incident mein error patient tak pahunch chuka hota hai, lekin assessment mein koi discernible harm nahi milta. Yahan exposure hi nahi hua.
-- **D (Incorrect):** Disease progression mein bimari apne course ke karan badhti hai. Galat specimen care process ka error hai, bimari ka natural course nahi.
+- **A (Incorrect):** A harmful incident means care caused actual harm to the patient. Here the wrong specimen was intercepted, so the patient was not injured by this incident.
+- **B (Correct):** A near miss occurs when an error happens but a safety barrier stops it before it reaches the patient. Specimen verification intercepted the wrong sample. Report it because the same error could reach a patient next time.
+- **C (Incorrect):** In a no-harm incident the error reaches the patient, but assessment finds no discernible harm. Here there was no exposure.
+- **D (Incorrect):** Disease progression is worsening through the natural course of illness. A wrong specimen is an error in the care process, not natural disease progression.
 
-**Exam clue:** WHO ke hisab se pehle dekho ki incident patient tak pahuncha ya nahi, phir dekho ki harm hua ya nahi.
+**Exam clue:** Under WHO terminology, first check whether the incident reached the patient, then whether harm occurred.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#event-classification) · [Reference](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/psf/curriculum-guide/resources/ps-curr-handouts/course01a_handout_patient-safety-definitions.pdf) · [Additional verification](https://academic.oup.com/intqhc/article/21/1/18/1888152)
 
@@ -45,16 +45,16 @@ C. Unrelated underlying disease
 D. Confirmed harmful incident
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. No-harm incident**
 
-- **A (Correct):** No-harm incident mein galat action patient tak pahunchta hai, lekin us samay koi pehchanne layak injury nahi milti. Extra dose de di gayi hai, isliye ab nurse ko drug ke effect, vital signs aur delayed toxicity ka risk assess karke responsible team ko inform karna aur report karna chahiye.
-- **B (Incorrect):** Near miss mein galat dose dene se pehle error rok diya jaata hai. Is case mein dose di ja chuki hai.
-- **C (Incorrect):** Underlying disease patient ki pehle se maujood bimari hai. Extra dose ka milna treatment process se judi alag ghatna hai.
-- **D (Incorrect):** Harmful incident ke liye actual harm establish hona chahiye. Baad mein harm dikhe toh event classification update ki ja sakti hai.
+- **A (Correct):** In a no-harm incident the wrong action reaches the patient but no discernible injury is found at that time. The extra dose has already been given, so assess effects, vital signs and risk of delayed toxicity, inform the responsible team and report it.
+- **B (Incorrect):** A near miss would mean the error was stopped before giving the incorrect dose. Here the dose was administered.
+- **C (Incorrect):** Underlying disease is a patient's pre-existing illness. Receiving an extra dose is a separate treatment-related event.
+- **D (Incorrect):** A harmful incident requires actual harm to be established. If harm appears later, the event classification can be updated.
 
-**Exam clue:** No harm abhi mila nahi hai, iska matlab yeh nahi hai ki monitoring ki zaroorat nahi hai.
+**Exam clue:** No harm detected at present does not mean monitoring is unnecessary.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#event-classification) · [Reference](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/psf/curriculum-guide/resources/ps-curr-handouts/course01a_handout_patient-safety-definitions.pdf) · [Additional verification](https://academic.oup.com/intqhc/article/21/1/18/1888152)
 
@@ -76,16 +76,16 @@ C. A care-related harmful event can occur without a preventable error
 D. An unpredictable reaction should never be reported
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. A care-related harmful event can occur without a preventable error**
 
-- **A (Incorrect):** Negligence ka conclusion sirf injury dekhkar nahi nikala ja sakta. Iske liye care standard, breach aur harm ka sambandh jaise facts ki jaanch chahiye.
-- **B (Incorrect):** Sahi drug aur dose dene ke baad bhi patient ko unexpected adverse drug reaction ho sakta hai. Har adverse event ke peeche administration error hona zaroori nahi hai.
-- **C (Correct):** Adverse event care se sambandhit harm ko batata hai, jabki error mein planned action sahi tarah se poora nahi hua ya galat plan use hua. Yahan medicine appropriately di gayi thi, phir bhi reaction hua. Nurse ko reaction manage aur report karna chahiye, aur preventability ko facts ke basis par review karna chahiye.
-- **D (Incorrect):** Unpredictable reaction ko bhi relevant pharmacovigilance ya safety-reporting pathway se report kiya ja sakta hai. Isse future safety signals identify hote hain.
+- **A (Incorrect):** Injury alone does not establish negligence. Facts such as standard of care, breach and relationship to harm require investigation.
+- **B (Incorrect):** Unexpected adverse drug reactions can occur even when the correct medication and dose are given. Not every adverse event involves an administration error.
+- **C (Correct):** An adverse event refers to harm related to care, whereas an error means a planned action was not completed correctly or the wrong plan was used. Here the medicine was given appropriately but a reaction occurred. Manage and report it, then review preventability using the facts.
+- **D (Incorrect):** An unpredictable reaction may still be reported through a relevant pharmacovigilance or safety-reporting pathway. This helps identify future safety signals.
 
-**Exam clue:** Harm, error aur preventability ko ek hi cheez mat samjho.
+**Exam clue:** Harm, error and preventability are distinct concepts.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#event-classification) · [Reference](https://psnet.ahrq.gov/primer/reporting-patient-safety-events) · [Additional verification](https://academic.oup.com/intqhc/article/21/1/18/1888152)
 
@@ -107,16 +107,16 @@ C. Report only if a staff member admits fault
 D. Activate the applicable serious-event response, protect the patient and initiate systematic review
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Activate the applicable serious-event response, protect the patient and initiate systematic review**
 
-- **A (Incorrect):** Permanent disability serious harm hai. Review se pehle ise unavoidable kehne se preventable contributing factors miss ho sakte hain.
-- **B (Incorrect):** Annual audit ka wait karne se patient ki further care aur doosre patients ki safety dono delay hongi. Serious event ko timely escalate karte hain.
-- **C (Incorrect):** Reporting ka purpose facts aur safety hai. Kisi staff member ka fault accept karna report shuru karne ki condition nahi hai.
-- **D (Correct):** Patient ko urgent assessment, required treatment aur protection dene ke baad serious-event policy ke hisab se escalation aur systematic review shuru karna chahiye. Permanent harm se pata chalta hai ki event ki severity high hai. Exact sentinel-event classification aur external reporting local applicable standard par depend karte hain.
+- **A (Incorrect):** Permanent disability is serious harm. Calling it unavoidable before review may overlook preventable contributing factors.
+- **B (Incorrect):** Waiting for an annual audit delays further patient care and the safety of others. Escalate serious events promptly.
+- **C (Incorrect):** Reporting serves factual documentation and safety. Admission of fault by a staff member is not a condition for initiating a report.
+- **D (Correct):** After urgent assessment, necessary treatment and protection of the patient, escalate and begin systematic review under the serious-event policy. Permanent harm indicates high severity. Exact sentinel-event classification and external reporting depend on applicable local standards.
 
-**Exam clue:** Pehle patient safety, phir timely report aur system review. Har serious event ko bina policy dekhe ek hi legal label mat do.
+**Exam clue:** Patient safety first, then timely reporting and system review. Do not apply the same legal label to all serious events without checking policy.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#event-classification) · [Reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/sentinel-event-policy-and-procedures) · [Additional verification](https://psnet.ahrq.gov/primer/responding-patient-safety-events)
 
@@ -140,16 +140,16 @@ C. Keep it available but warn only one colleague
 D. Record a patient injury that did not happen
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Remove the trolley from service and report the unsafe condition according to policy**
 
-- **A (Correct):** Loose wheel trolley ko unstable bana sakta hai. Patient ko trolley par rakhne se pehle use service se hatao, defect identify karo aur authorized maintenance aur safety pathway ko inform karo. WHO framework mein aise significant hazard ko reportable circumstance kaha ja sakta hai.
-- **B (Incorrect):** Injury ka wait karne se preventable fall ho sakta hai. Hazard milte hi action lena prevention hai.
-- **C (Incorrect):** Ek colleague ko batane se trolley kisi aur shift mein use ho sakti hai. Equipment ko physically unavailable banana aur formal notification zaroori hai.
-- **D (Incorrect):** Jab patient injury hui hi nahi, toh injury record karna false documentation hai. Sirf observed defect aur action record karo.
+- **A (Correct):** A loose wheel can make the trolley unstable. Remove it from service before placing a patient on it, identify the defect and notify authorized maintenance and safety channels. Under WHO terminology, this significant hazard may be a reportable circumstance.
+- **B (Incorrect):** Waiting for injury may allow a preventable fall. Acting when a hazard is found is prevention.
+- **C (Incorrect):** Telling one colleague may not prevent another shift from using the trolley. Make the equipment physically unavailable and notify through formal channels.
+- **D (Incorrect):** Recording an injury when none occurred is false documentation. Record only the observed defect and action.
 
-**Exam clue:** Hazard abhi incident nahi bana hai, phir bhi reportable unsafe condition ho sakta hai.
+**Exam clue:** A hazard may be a reportable unsafe condition before it becomes an incident.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#event-classification) · [Reference](https://psnet.ahrq.gov/primer/reporting-patient-safety-events) · [Additional verification](https://academic.oup.com/intqhc/article/21/1/18/1888152)
 
@@ -171,16 +171,16 @@ C. The patient definitely slipped because of poor judgment
 D. The fall was unavoidable and no review is necessary
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. At 14:10 the patient was found seated on the floor beside the bed, with no witness present**
 
-- **A (Incorrect):** Careless word staff ke behavior par judgment lagata hai. Is statement mein actual time, location aur observation nahi diya gaya.
-- **B (Correct):** Nurse ne jo dekha wahi likha hai. Time 14:10, bed ke paas floor par seated position aur witness na hona review ke liye useful facts hain. Agar fall ka mechanism nahi dekha, toh usko confirmed cause ki tarah nahi likhna chahiye.
-- **C (Incorrect):** Slip aur poor judgment dono assumptions hain. Patient ya witness se verified information mile toh uska source alag se document kiya ja sakta hai.
-- **D (Incorrect):** Unavoidable kehna investigation se pehle conclusion dena hai. Facts record karke contributing factors ki jaanch karni chahiye.
+- **A (Incorrect):** Calling someone careless is a judgment about behavior. The statement lacks actual time, location and observations.
+- **B (Correct):** The nurse documented what was observed. The time 14:10, seated position on the floor near the bed and lack of a witness are useful facts. An unobserved mechanism of falling should not be documented as a confirmed cause.
+- **C (Incorrect):** Slipping and poor judgment are assumptions. Verified information from a patient or witness may be documented with its source.
+- **D (Incorrect):** Calling the event unavoidable is a conclusion made before investigation. Record facts and investigate contributing factors.
 
-**Exam clue:** Objective report mein observed facts, time, location aur action likho. Blame aur guesswork nahi.
+**Exam clue:** An objective report records observed facts, time, location and action, not blame or guesses.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#reporting-and-just-culture) · [Reference](https://psnet.ahrq.gov/primer/reporting-patient-safety-events) · [Additional verification](https://psnet.ahrq.gov/primer/responding-patient-safety-events)
 
@@ -202,16 +202,16 @@ C. Record clinical facts, assessment and treatment in the patient record and com
 D. Remove earlier observations from the chart
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Record clinical facts, assessment and treatment in the patient record and complete the separate safety report per policy**
 
-- **A (Incorrect):** Safety investigation mein opinions aur hypotheses aa sakti hain, lekin clinical record mein unverified conclusions ko patient assessment ke badle nahi likhna chahiye.
-- **B (Incorrect):** Incident form quality team ke liye useful hai, lekin treatment karne wale next nurse ko clinical findings, interventions aur response patient chart mein chahiye.
-- **C (Correct):** Patient record mein injury, assessment, treatment, notification aur response jaise clinical facts document hote hain. Separate safety report incident review aur system improvement ke liye hoti hai. Dono ko facility policy ke hisab se complete karna chahiye.
-- **D (Incorrect):** Earlier observations ko delete karna continuity aur record integrity kharab karta hai. Agar correction chahiye toh authorized amendment process use karo.
+- **A (Incorrect):** Safety investigations may involve opinions and hypotheses, but unverified conclusions should not replace patient assessment in the clinical record.
+- **B (Incorrect):** The incident form helps the quality team, but the next nurse needs clinical findings, interventions and response in the patient chart.
+- **C (Correct):** The patient record documents clinical facts such as injury, assessment, treatment, notification and response. A separate safety report supports incident review and system improvement. Complete both according to facility policy.
+- **D (Incorrect):** Deleting earlier observations harms continuity and record integrity. Use an authorized amendment process if correction is required.
 
-**Exam clue:** Clinical chart patient ki care ke liye hai. Safety report system learning ke liye hai.
+**Exam clue:** The clinical chart supports patient care. The safety report supports system learning.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#reporting-and-just-culture) · [Reference](https://psnet.ahrq.gov/primer/reporting-patient-safety-events) · [Additional verification](https://psnet.ahrq.gov/primer/responding-patient-safety-events)
 
@@ -233,16 +233,16 @@ C. Promise a particular investigation outcome
 D. Communicate established facts honestly and arrange timely disclosure through the responsible team
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Communicate established facts honestly and arrange timely disclosure through the responsible team**
 
-- **A (Incorrect):** Denial patient ko sahi information se door rakhta hai aur trust ko nuksan pahunchata hai. Unexpected injury ko ignore nahi karna chahiye.
-- **B (Incorrect):** Fault abhi investigation se establish nahi hua hai. Kisi staff member par guess karke blame karna patient ko misleading information de sakta hai.
-- **C (Incorrect):** Investigation ka final result pehle se pata nahi hota. Nurse ko aisa promise nahi karna chahiye jo fulfill na ho sake.
-- **D (Correct):** Patient ko known facts, current clinical care aur next review steps simple language mein batane chahiye. Empathy se concern acknowledge karo aur responsible disclosure team ko timely involve karo. Jo abhi unknown hai usko unknown hi bolo.
+- **A (Incorrect):** Denial keeps accurate information from the patient and damages trust. Unexpected injury should not be ignored.
+- **B (Incorrect):** Fault has not yet been established by investigation. Speculative blame may mislead the patient.
+- **C (Incorrect):** The final investigation outcome cannot be known in advance. Do not make promises that may not be fulfilled.
+- **D (Correct):** Explain known facts, current care and next review steps in simple language. Acknowledge concerns with empathy and involve the responsible disclosure team promptly. Be clear about what remains unknown.
 
-**Exam clue:** Disclosure ek ongoing process hai. Facts honestly batao, speculation mat karo.
+**Exam clue:** Disclosure is an ongoing process. State facts honestly and avoid speculation.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#reporting-and-just-culture) · [Reference](https://psnet.ahrq.gov/primer/reporting-patient-safety-events) · [Additional verification](https://psnet.ahrq.gov/primer/responding-patient-safety-events)
 
@@ -264,16 +264,16 @@ C. Remove the reporting system
 D. Publicly identify the reporter
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Assign an action owner, track completion and communicate the outcome to relevant staff**
 
-- **A (Correct):** Action owner woh person ya team hai jise correction complete karne ki responsibility di jaati hai. Hazard ka review, due date, action verification aur relevant staff ko feedback dene se reporting ka loop close hota hai. Isse repeat hazard reduce karne ka chance milta hai.
-- **B (Incorrect):** Reports ka pile badhne se hazard apne aap repair nahi hota. Review aur effective action ke bina reporting ka purpose adhura hai.
-- **C (Incorrect):** Reporting system remove karne se staff ko future hazard batane ka important route nahi milega.
-- **D (Incorrect):** Reporter ko publicly identify karne se confidentiality aur psychological safety kam ho sakti hai. Future staff error batane se dar sakte hain.
+- **A (Correct):** An action owner is the person or team responsible for completing a correction. Reviewing the hazard, setting a due date, verifying action and giving feedback close the reporting loop. This helps reduce repeat hazards.
+- **B (Incorrect):** Accumulating reports does not repair hazards by itself. Reporting is incomplete without review and effective action.
+- **C (Incorrect):** Removing the reporting system deprives staff of an important route for reporting future hazards.
+- **D (Incorrect):** Publicly identifying a reporter may compromise confidentiality and psychological safety. Staff may become afraid to report future errors.
 
-**Exam clue:** Report se action, action se verification, aur phir feedback. Isi se learning loop complete hota hai.
+**Exam clue:** Report, act, verify and provide feedback to complete the learning loop.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#reporting-and-just-culture) · [Reference](https://psnet.ahrq.gov/primer/reporting-patient-safety-events) · [Additional verification](https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events)
 
@@ -295,16 +295,16 @@ C. Every new report represents a severe adverse event
 D. The reporting system should be discontinued
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Reporting behavior may have changed, so assess independent harm measures and exposure**
 
-- **A (Incorrect):** Report count badhne ka matlab necessarily true harm badhna nahi hai. Confidential reporting ke baad pehle chhupe incidents bhi report ho sakte hain.
-- **B (Correct):** Voluntary reporting mein log kitna report karte hain, woh bhi count ko affect karta hai. True harm ka comparison karne ke liye consistent event definitions, patient exposure aur independent measures jaise chart review ya harm surveillance dekho.
-- **C (Incorrect):** Near misses, unsafe conditions aur no-harm incidents bhi report ho sakte hain. Har new report severe injury nahi hai.
-- **D (Incorrect):** Reporting system ko sirf increased count dekhkar band karna galat hoga. Is change ka reason aur actual harm trend assess karna chahiye.
+- **A (Incorrect):** An increased report count does not necessarily mean actual harm increased. Confidential reporting may reveal previously unreported incidents.
+- **B (Correct):** Voluntary reporting counts depend partly on how often people report. Compare actual harm using consistent definitions, patient exposure and independent measures such as chart review or harm surveillance.
+- **C (Incorrect):** Near misses, unsafe conditions and no-harm incidents may also be reported. Not every new report represents severe injury.
+- **D (Incorrect):** Closing the reporting system simply because counts increased would be wrong. Assess the reason for the change and actual harm trends.
 
-**Exam clue:** Reported count aur actual incidence alag measures hain. Denominator aur reporting completeness dekho.
+**Exam clue:** Reported count and actual incidence differ. Check the denominator and reporting completeness.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#reporting-and-just-culture) · [Reference](https://psnet.ahrq.gov/primer/reporting-patient-safety-events) · [Additional verification](https://www.who.int/publications-detail-redirect/9789240010338)
 
@@ -326,16 +326,16 @@ C. Support the staff member and examine interface design and contributing condit
 D. Remove all accountability for deliberate unsafe behavior
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Support the staff member and examine interface design and contributing conditions**
 
-- **A (Incorrect):** Punishment se pehle menu design aur workload jaise system factors samajhna zaroori hai. Bina review blame karne se staff future error chhupa sakta hai.
-- **B (Incorrect):** Unintentional error bhi patient safety ko affect kar sakta hai. Isliye incident se learning aur preventive action zaroori hai.
-- **C (Correct):** Just culture mein inadvertent human error ko fair tareeke se assess karte hain. Staff ko support dete hain aur confusing menu, similar names ya selection barriers ki jaanch karte hain. Interface redesign se future slip ki possibility kam ho sakti hai.
-- **D (Incorrect):** Just culture ka matlab no accountability nahi hai. Intentional ya reckless unsafe behavior ko fair policy ke according address karte hain.
+- **A (Incorrect):** Before punishment, understand system factors such as menu design and workload. Blaming without review may cause staff to hide future errors.
+- **B (Incorrect):** Unintentional mistakes can still affect patient safety. Learning and preventive action remain necessary.
+- **C (Correct):** Just culture assesses inadvertent human error fairly. Support staff and investigate confusing menus, similar names or selection barriers. Interface redesign can reduce future slips.
+- **D (Incorrect):** Just culture does not mean absence of accountability. Address intentional or reckless unsafe behavior under fair policy.
 
-**Exam clue:** Human error ke liye support aur redesign, risky behavior ke liye coaching aur system barriers ka review, reckless behavior ke liye fair accountability.
+**Exam clue:** Support and redesign for human error; coaching and system-barrier review for risky behavior; fair accountability for reckless behavior.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#reporting-and-just-culture) · [Reference](https://psnet.ahrq.gov/primer/reporting-patient-safety-events) · [Additional verification](https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/guide4.html)
 
@@ -357,16 +357,16 @@ C. Investigate only the last person involved
 D. Examine incentives and barriers, distinguish behavior types and implement a safer workable process
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Examine incentives and barriers, distinguish behavior types and implement a safer workable process**
 
-- **A (Incorrect):** Repeated bypass ka matlab automatically malicious intent nahi hai. Workflow barrier, staffing aur risk perception ko pehle assess karo.
-- **B (Incorrect):** Unsafe workaround ko permanently approve karne se required check ki safety protection khatam ho sakti hai. Safer practical alternative validate karna chahiye.
-- **C (Incorrect):** Sirf last person ko investigate karne se poori team ko affect karne wala impractical process miss ho jayega.
-- **D (Correct):** Just culture individual behavior aur system conditions dono ko dekhti hai. Team samjhe ki check kyun bypass ho raha hai, safer workable check design kare aur deliberate high-risk behavior ko fair accountability ke saath address kare.
+- **A (Incorrect):** Repeated bypass does not automatically imply malicious intent. Assess workflow barriers, staffing and perception of risk first.
+- **B (Incorrect):** Permanently approving an unsafe workaround can remove the protection of a required check. Validate a safer practical alternative.
+- **C (Incorrect):** Investigating only the last person may overlook an impractical process affecting the whole team.
+- **D (Correct):** Just culture examines both individual behavior and system conditions. Understand why checks are bypassed, design a safer workable check and address deliberate high-risk behavior with fair accountability.
 
-**Exam clue:** Repeated workaround aksar system signal hota hai. Use normal mat banao aur bina evidence blame bhi mat karo.
+**Exam clue:** Repeated workarounds often signal a system problem. Do not normalize them or blame without evidence.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#reporting-and-just-culture) · [Reference](https://psnet.ahrq.gov/primer/reporting-patient-safety-events) · [Additional verification](https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/guide4.html)
 
@@ -388,16 +388,16 @@ C. Patient satisfaction survey alone
 D. Final discharge audit alone
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Failure mode and effects analysis**
 
-- **A (Correct):** Failure mode ka matlab hai kisi process step ke fail hone ka sambhavit tareeka. FMEA mein team new device ke workflow ko step by step dekhti hai, possible failure, effects aur risk ko pehle identify karti hai aur controls plan karti hai. Isliye yeh prospective tool hai.
-- **B (Incorrect):** Retrospective mortality review death ke baad existing care ka review karta hai. Naye workflow ki possible failure prediction iska primary purpose nahi hai.
-- **C (Incorrect):** Patient satisfaction survey experience batata hai. Isse device ke har setup aur administration step ki technical failure ka analysis nahi ho jaata.
-- **D (Incorrect):** Discharge audit completed patient records ko assess karta hai. New device start karne se pehle risk analysis ke liye yeh best choice nahi hai.
+- **A (Correct):** A failure mode is a possible way a process step may fail. In FMEA, the team examines the new device workflow step by step, identifies possible failures, effects and risks in advance, and plans controls. It is a prospective tool.
+- **B (Incorrect):** Retrospective mortality review examines care after death. Predicting failures in a new workflow is not its primary purpose.
+- **C (Incorrect):** Patient satisfaction surveys describe experience. They do not analyze technical failures in every device setup and administration step.
+- **D (Incorrect):** Discharge audits examine completed records. They are not the best choice for risk analysis before introducing a new device.
 
-**Exam clue:** FMEA future failure ke liye hai. RCA usually already occurred event ko samajhne ke liye hai.
+**Exam clue:** FMEA examines potential future failures. RCA usually examines an event that has already occurred.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#investigation-and-prevention) · [Reference](https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events) · [Additional verification](https://www.ihi.org/library/tools/quality-improvement-essentials-toolkit)
 
@@ -419,16 +419,16 @@ C. A medication administration record only
 D. A patient identification wristband
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. A fishbone diagram**
 
-- **A (Incorrect):** Pain scale patient ki pain intensity measure karti hai. Packaging aur interruptions jaise system causes ko classify nahi karti.
-- **B (Correct):** Fishbone ya Ishikawa diagram mein problem ko ek side rakhte hain aur possible causes ko categories jaise people, equipment, process aur environment mein organize karte hain. Yahan similar packaging, interruption aur guidance access ko alag branches par rakh sakte hain. Har suspected cause ko evidence se test karna bhi zaroori hai.
-- **C (Incorrect):** Medication administration record dose aur time ka evidence de sakta hai, lekin akela multiple cause categories ko visually organize nahi karta.
-- **D (Incorrect):** Wristband patient identity verify karne ka safety barrier hai. Yeh incident ke multiple contributing factors analyze karne ka diagram nahi hai.
+- **A (Incorrect):** A pain scale measures pain intensity. It does not classify system factors such as packaging and interruptions.
+- **B (Correct):** A fishbone or Ishikawa diagram places the problem on one side and organizes possible causes into categories such as people, equipment, process and environment. Similar packaging, interruptions and access to guidance can sit on separate branches. Each suspected cause still needs evidence-based testing.
+- **C (Incorrect):** A medication administration record can show dose and time but does not by itself visually organize multiple cause categories.
+- **D (Incorrect):** A wristband is a barrier for verifying identity, not a diagram for analyzing multiple contributing factors.
 
-**Exam clue:** Fishbone possible causes organize karta hai. Pareto categories ki frequency prioritize karta hai.
+**Exam clue:** Fishbone diagrams organize possible causes. Pareto charts prioritize categories by frequency.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#investigation-and-prevention) · [Reference](https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events) · [Additional verification](https://www.ihi.org/library/tools/cause-and-effect-diagram)
 
@@ -450,16 +450,16 @@ C. Introduce compatible purpose-specific connectors that physically prevent the 
 D. Ask staff to remember connector colors only
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Introduce compatible purpose-specific connectors that physically prevent the mismatch where feasible**
 
-- **A (Incorrect):** Ek email staff ki memory par depend karta hai. Similar connectors physically fit hote rahenge, isliye hazard bana rahega.
-- **B (Incorrect):** Lecture se knowledge improve ho sakti hai, lekin tired ya interrupted worker se incorrect connection ab bhi ho sakta hai. Design hazard ko fix karna zaroori hai.
-- **C (Correct):** Approved purpose-specific connector ek physical barrier banata hai jo galat tubing ko fit hone se rok sakta hai. Isse safety sirf memory par depend nahi karti. Equipment change ko biomedical aur clinical team se compatibility aur safety ke liye validate karna chahiye.
-- **D (Incorrect):** Colors helpful cue hain, lekin color confusion, lighting ya different products ke karan error ho sakta hai. Color code physical mismatch ko nahi rokta.
+- **A (Incorrect):** An email depends on staff remembering it. Similar connectors will still physically fit, leaving the hazard in place.
+- **B (Incorrect):** A lecture may improve knowledge, but a tired or interrupted worker may still connect incorrectly. Correct the design hazard.
+- **C (Correct):** An approved purpose-specific connector provides a physical barrier that can prevent incorrect tubing from fitting. Safety then does not depend solely on memory. Validate equipment compatibility and safety with biomedical and clinical teams.
+- **D (Incorrect):** Colors are useful cues, but confusion, lighting and product variation can cause errors. Color coding does not physically prevent a wrong connection.
 
-**Exam clue:** Strong corrective action hazard ko design se remove karta hai. Reminder ya training uska substitute nahi hai.
+**Exam clue:** Strong corrective action removes hazards through design. Reminders and training do not replace it.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#investigation-and-prevention) · [Reference](https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events) · [Additional verification](https://psnet.ahrq.gov/primer/root-cause-analysis)
 
@@ -481,16 +481,16 @@ C. Anatomical diagram
 D. Pareto chart
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Pareto chart**
 
-- **A (Incorrect):** Electrocardiogram heart ki electrical activity dikhata hai. Documentation defects ke groups rank karne mein iska role nahi hai.
-- **B (Incorrect):** Scatter plot do numerical variables ke relationship ko dekhne mein madad karta hai. Height aur weight ka plot defect frequency rank nahi karta.
-- **C (Incorrect):** Anatomical diagram body structures dikhata hai. Quality defect counts ka comparison nahi deta.
-- **D (Correct):** Pareto chart mein defect categories ko high se low frequency mein arrange karte hain. Isse team ko pata chalta hai kaun se few categories overall defects mein zyada contribute kar rahi hain. Low-frequency but high-severity risk ko separately assess karna chahiye.
+- **A (Incorrect):** An electrocardiogram shows electrical activity of the heart. It does not rank groups of documentation defects.
+- **B (Incorrect):** A scatter plot helps show relationships between two numerical variables. A height and weight plot does not rank defect frequency.
+- **C (Incorrect):** An anatomical diagram shows body structures, not comparison of quality defect counts.
+- **D (Correct):** A Pareto chart arranges defect categories from highest to lowest frequency. This shows which few categories contribute most to overall defects. Low-frequency but high-severity risk must be assessed separately.
 
-**Exam clue:** Pareto frequency priority dikhata hai. Sabse frequent problem hamesha sabse dangerous problem nahi hoti.
+**Exam clue:** Pareto charts show frequency priorities. The most frequent problem is not always the most dangerous.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#investigation-and-prevention) · [Reference](https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events) · [Additional verification](https://www.ihi.org/library/tools/pareto-chart)
 
@@ -512,16 +512,16 @@ C. Act
 D. Do
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Plan**
 
-- **A (Correct):** Plan phase mein team objective, prediction, participants, timing aur data collection method decide karti hai. Yahan one-shift handover prompt ka small test abhi design ho raha hai, isliye Plan hai.
-- **B (Incorrect):** Study phase trial ke results ko prediction se compare karta hai. Abhi results aaye hi nahi hain.
-- **C (Incorrect):** Act phase results ke baad change adopt, adapt ya abandon karne ka decision leta hai. Design karna isse pehle hota hai.
-- **D (Incorrect):** Do phase mein team actual shift par prompt try karti hai aur observations record karti hai. Yahan actual trial start nahi hua.
+- **A (Correct):** In the Plan phase, define the objective, prediction, participants, timing and data collection method. Here the one-shift handover prompt test is still being designed, so it is Plan.
+- **B (Incorrect):** Study compares trial results with predictions. No results exist yet.
+- **C (Incorrect):** Act involves deciding to adopt, adapt or abandon the change after reviewing results. Designing the change happens earlier.
+- **D (Incorrect):** In Do, the team tries the prompt during the actual shift and records observations. The trial has not started.
 
-**Exam clue:** PDSA mein pehle Plan, phir Do, phir Study aur last mein Act.
+**Exam clue:** PDSA means Plan, Do, Study, then Act.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#improvement-and-measurement) · [Reference](https://www.ihi.org/library/model-for-improvement) · [Additional verification](https://www.ihi.org/library/model-for-improvement/testing-changes)
 
@@ -545,16 +545,16 @@ C. Do
 D. Act
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Study**
 
-- **A (Incorrect):** Plan mein trial ka aim aur prediction banate hain. Actual data ko original prediction se compare karna later step hai.
-- **B (Correct):** Study phase mein team results ko analyze karti hai. Prediction ke saath comparison se pata chalta hai ki change expected tareeke se kaam kar raha hai ya koi unexpected effect hai. Isi learning se next cycle ka decision banta hai.
-- **C (Incorrect):** Do mein change practically try kiya jaata hai aur data collect hota hai. Collected results ka interpretation Study mein hota hai.
-- **D (Incorrect):** Act mein team Study se mili learning ke basis par next action decide karti hai. Result comparison khud Study phase hai.
+- **A (Incorrect):** Plan sets the trial aim and prediction. Comparing actual data with the original prediction happens later.
+- **B (Correct):** In Study, analyze results. Comparison with predictions reveals whether the change worked as expected or produced unexpected effects. This informs the next cycle.
+- **C (Incorrect):** In Do, the change is tried and data are collected. Interpretation of collected results occurs in Study.
+- **D (Incorrect):** In Act, decide the next action based on learning from Study. Comparing results is part of Study itself.
 
-**Exam clue:** Do mein data lo, Study mein data samjho, Act mein next decision lo.
+**Exam clue:** Collect data in Do, understand them in Study and decide the next action in Act.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#improvement-and-measurement) · [Reference](https://www.ihi.org/library/model-for-improvement) · [Additional verification](https://www.ihi.org/library/model-for-improvement/testing-changes)
 
@@ -578,16 +578,16 @@ C. Modify the checklist and retest while monitoring both measures
 D. Ignore delays because documentation improved
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Modify the checklist and retest while monitoring both measures**
 
-- **A (Incorrect):** Unchanged rollout se clinically important delay doosri wards mein bhi ho sakta hai. Completeness improve hona alone safe adoption prove nahi karta.
-- **B (Incorrect):** Completion measure batata hai ki checklist ka desired effect bana hai ya nahi. Isko stop karne se retest ka useful data nahi milega.
-- **C (Correct):** Act phase mein learning ke basis par checklist adapt karna aur safe small-scale retest karna chahiye. Completion ke saath delay bhi measure karo, kyunki delay balancing measure hai. Agar delay unsafe ho toh test stop ya modify karo.
-- **D (Incorrect):** Delay ignore karne se time-sensitive patient care compromise ho sakti hai. Quality improvement mein benefit aur unintended harm dono check hote hain.
+- **A (Incorrect):** An unchanged rollout could cause clinically important delays in other wards. Improved completeness alone does not establish safe adoption.
+- **B (Incorrect):** The completion measure shows whether the checklist achieved its intended effect. Stopping this measure would lose useful retest data.
+- **C (Correct):** In Act, adapt the checklist based on learning and retest safely on a small scale. Measure completion and delays, since delay is a balancing measure. Stop or modify the test if the delay is unsafe.
+- **D (Incorrect):** Ignoring delay may compromise time-sensitive care. Quality improvement examines both benefits and unintended harm.
 
-**Exam clue:** Ek measure better ho aur doosra worse ho toh change ko blindly adopt mat karo.
+**Exam clue:** If one measure improves while another worsens, do not adopt the change without review.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#improvement-and-measurement) · [Reference](https://www.ihi.org/library/model-for-improvement) · [Additional verification](https://www.ihi.org/library/model-for-improvement/testing-changes)
 
@@ -611,16 +611,16 @@ C. Patient-reported pain improvement
 D. Availability of functioning emergency call equipment in the ward
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Availability of functioning emergency call equipment in the ward**
 
-- **A (Incorrect):** Required assessment kitne patients ko mila, yeh care process ka measure hai. Yeh ward ke available resources nahi batata.
-- **B (Incorrect):** Complications patient care ke baad hone wale results hain, isliye outcome measure hain.
-- **C (Incorrect):** Pain mein improvement patient ki health ya comfort ka result hai, isliye outcome measure hai.
-- **D (Correct):** Donabedian framework mein structure ka matlab hai setting, staff aur available resources jinse care di jaati hai. Functioning emergency call equipment ward ki infrastructure capacity hai. Yeh available hai ya nahi, isliye structure measure hai.
+- **A (Incorrect):** The proportion of patients receiving assessment measures the care process, not ward resources.
+- **B (Incorrect):** Complications are results after patient care, so they are outcome measures.
+- **C (Incorrect):** Improvement in pain is a result of patient health or comfort, so it is an outcome measure.
+- **D (Correct):** In the Donabedian framework, structure means the setting, staff and resources used to provide care. Working emergency call equipment is part of ward infrastructure. Measuring its availability is a structure measure.
 
-**Exam clue:** Structure = resources, process = care steps, outcome = patient result.
+**Exam clue:** Structure means resources, process means care steps, and outcome means patient results.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#improvement-and-measurement) · [Reference](https://www.ihi.org/library/model-for-improvement) · [Additional verification](https://psnet.ahrq.gov/primer/measurement-patient-safety)
 
@@ -642,16 +642,16 @@ C. Outcome measure of actual injury
 D. Population prevalence measure
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Process measure**
 
-- **A (Correct):** Medication reconciliation mein patient ki medicine list compare aur verify ki jaati hai. Kitne eligible patients ka required reconciliation complete hua, yeh care step ki completion batata hai. Isliye numerator completed cases aur denominator eligible cases se process measure banta hai.
-- **B (Incorrect):** Structure measure staff, equipment ya electronic system availability batata. Reconciliation ka actual completion resource availability nahi hai.
-- **C (Incorrect):** Actual drug-related injury ya readmission outcome measure ho sakta hai. Process completion se outcome improve hua ya nahi, alag measure se pata chalega.
-- **D (Incorrect):** Prevalence kisi defined population mein existing disease ya condition ka proportion hai. Yahan care activity ka completion assess ho raha hai.
+- **A (Correct):** Medication reconciliation compares and verifies a patient's medicine list. Completion among eligible patients measures a care step. Completed cases divided by eligible cases is a process measure.
+- **B (Incorrect):** A structure measure describes staffing, equipment or electronic system availability. Actual reconciliation completion is not resource availability.
+- **C (Incorrect):** Actual medication-related injury or readmission may be an outcome measure. Whether process completion improves outcomes requires a separate measure.
+- **D (Incorrect):** Prevalence is the proportion of a defined population with an existing disease or condition. This question assesses care activity completion.
 
-**Exam clue:** Jo care step actually kiya gaya, woh process measure hai.
+**Exam clue:** A care step actually completed is a process measure.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#improvement-and-measurement) · [Reference](https://www.ihi.org/library/model-for-improvement) · [Additional verification](https://psnet.ahrq.gov/primer/measurement-patient-safety)
 
@@ -673,16 +673,16 @@ C. Number of project meetings
 D. Number of staff emails
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Median waiting time for routine assessments during the project**
 
-- **A (Incorrect):** Posters ki number activity count hai. Isse routine patients ko wait zyada karna pada ya nahi, yeh pata nahi chalta.
-- **B (Correct):** Balancing measure check karta hai ki ek part improve karne se system ke doosre part mein problem toh nahi aayi. Urgent assessment faster karne ke saath routine waiting time badh raha ho toh median routine wait us trade-off ko dikhayega.
-- **C (Incorrect):** Meetings ki count team activity batati hai, routine care ka delay nahi.
-- **D (Incorrect):** Emails ki count communication activity hai. Patient waiting ka clinical effect isse directly measure nahi hota.
+- **A (Incorrect):** The number of posters is an activity count. It does not show whether routine patients had to wait longer.
+- **B (Correct):** A balancing measure checks whether improving one part of a system causes a problem elsewhere. Median routine waiting time can show the trade-off if urgent assessments become faster while routine waiting rises.
+- **C (Incorrect):** Meeting counts describe team activity, not delays in routine care.
+- **D (Incorrect):** Email counts describe communication activity, not the direct clinical effect of patient waiting.
 
-**Exam clue:** Outcome ke saath balancing measure bhi rakho. Ek area improve karne se doosra kharab nahi hona chahiye.
+**Exam clue:** Keep a balancing measure alongside the outcome. Improvement in one area should not harm another.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#improvement-and-measurement) · [Reference](https://www.ihi.org/library/model-for-improvement) · [Additional verification](https://qi.elft.nhs.uk/resource/the-model-for-improvement)
 
@@ -704,16 +704,16 @@ C. 80%
 D. 125%
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 80%**
 
-- **A (Incorrect):** 72 compliant records ki raw count hai. Total eligible records ke hisab se proportion calculate kiye bina ise 72% nahi keh sakte.
-- **B (Incorrect):** 90 eligible records denominator hai. Yeh audit mein included cases ki sankhya hai, compliance percentage nahi.
-- **C (Correct):** Compliance = compliant records / eligible records × 100. Yahan 72 / 90 × 100 = 0.8 × 100 = 80%. Cross-check karo, 90 ka 80% 72 hota hai. Isliye C sahi hai.
-- **D (Incorrect):** 125% tab milega jab 90 ko 72 se divide karke 100 multiply karoge. Is question mein numerator compliant cases hain, denominator total eligible cases hain.
+- **A (Incorrect):** 72 compliant records is a raw count. It is not 72% without calculating the proportion of eligible records.
+- **B (Incorrect):** 90 eligible records is the denominator. It is the number of included cases, not compliance percentage.
+- **C (Correct):** Compliance = compliant records / eligible records × 100. Here 72 / 90 × 100 = 0.8 × 100 = 80%. As a cross-check, 80% of 90 is 72. C is correct.
+- **D (Incorrect):** 125% results from dividing 90 by 72 and multiplying by 100. The numerator here is compliant cases, and the denominator is total eligible cases.
 
-**Exam clue:** Percentage nikalte waqt eligible total denominator mein rakho. Is scenario mein compliance 100% se zyada nahi ho sakta.
+**Exam clue:** Use the eligible total as the denominator. Compliance cannot exceed 100% in this scenario.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#improvement-and-measurement) · [Reference](https://www.ihi.org/library/model-for-improvement)
 
@@ -735,16 +735,16 @@ C. 135 percentage points
 D. 15 percentage points
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 15 percentage points**
 
-- **A (Incorrect):** 25% relative increase hai, kyunki 15 / 60 × 100 = 25%. Question absolute percentage-point improvement pooch raha hai.
-- **B (Incorrect):** 75% final compliance hai. Yeh baseline se kitni improvement hui uska difference nahi batata.
-- **C (Incorrect):** 135% dono percentages add karne se aata hai. Improvement measure ke liye final aur initial value add nahi karte.
-- **D (Correct):** Absolute change = final compliance minus baseline compliance = 75% minus 60% = 15 percentage points. Relative change alag se 15 / 60 × 100 = 25% hota hai. Is question mein absolute change poocha gaya hai.
+- **A (Incorrect):** 25% is the relative increase because 15 / 60 × 100 = 25%. The question asks for the absolute percentage-point improvement.
+- **B (Incorrect):** 75% is the final compliance. It does not show the difference from baseline.
+- **C (Incorrect):** 135% results from adding both percentages. Improvement is not measured by adding final and initial values.
+- **D (Correct):** Absolute change = final compliance minus baseline compliance = 75% minus 60% = 15 percentage points. Relative change is separately 15 / 60 × 100 = 25%. The question asks for absolute change.
 
-**Exam clue:** Percentage points ke liye subtraction. Relative percent change ke liye difference ko baseline se divide karo.
+**Exam clue:** Subtract for percentage points. For relative percent change divide the difference by baseline.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#improvement-and-measurement) · [Reference](https://www.ihi.org/library/model-for-improvement)
 
@@ -766,16 +766,16 @@ C. Change the denominator to exclude all failures
 D. Declare success because training was delivered
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Re-audit against the same defined standard and evaluate the change**
 
-- **A (Correct):** Audit cycle mein standard define karte hain, baseline measure karte hain, improvement action implement karte hain aur same standard par re-audit karte hain. Isse pata chalta hai ki actual practice badli ya nahi. Agar gap baaki hai toh further action aur repeat review karo.
-- **B (Incorrect):** Initial findings archive karna record keeping hai. Bina repeat measurement ke improvement establish nahi hogi.
-- **C (Incorrect):** Failures ko denominator se select karke hataane se artificially high compliance aayegi. Same eligibility rules ke saath fair comparison chahiye.
-- **D (Incorrect):** Training deliver hona intervention ka completion hai. Actual compliance improve hui ya nahi, re-audit se hi pata chalega.
+- **A (Correct):** The audit cycle defines a standard, measures baseline, implements improvement and re-audits against the same standard. This shows whether practice actually changed. If gaps remain, take further action and repeat review.
+- **B (Incorrect):** Archiving initial findings is record keeping. Improvement cannot be established without repeat measurement.
+- **C (Incorrect):** Selectively excluding failures from the denominator would artificially inflate compliance. Use the same eligibility rules for fair comparison.
+- **D (Incorrect):** Delivering training completes an intervention. Re-audit shows whether actual compliance improved.
 
-**Exam clue:** Audit cycle ka closure re-audit se hota hai, sirf action plan ya training se nahi.
+**Exam clue:** Re-audit closes the audit cycle, not just an action plan or training.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#improvement-and-measurement) · [Reference](https://www.ihi.org/library/model-for-improvement) · [Additional verification](https://www.ihi.org/library/model-for-improvement/testing-changes)
 
@@ -797,16 +797,16 @@ C. Rank wards by staff numbers alone
 D. Assume the ward with fewer reports has safer care
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use comparable defined event rates with appropriate denominators and consider case mix**
 
-- **A (Incorrect):** Raw counts 8 aur 12 mein exposure ka difference account nahi hota. Bigger ward mein patients ya patient-days zyada ho sakte hain.
-- **B (Correct):** Comparable event rate ke liye same event definition, same measurement period aur appropriate exposure denominator use karo, jaise events per 1,000 patient-days. Case mix ka matlab patient risk aur illness severity ka difference hai. Reporting completeness aur case mix ko dhyan mein rakhkar rates interpret karo.
-- **C (Incorrect):** Staff count kuch staffing questions mein useful ho sakta hai, lekin harm exposure ka denominator patient-days ya relevant procedure count ho sakta hai. Staff number alone fair comparison nahi deta.
-- **D (Incorrect):** Kam reports ka reason low harm ho sakta hai, lekin underreporting ya smaller exposure bhi ho sakta hai. Bina further assessment safer care conclude nahi kar sakte.
+- **A (Incorrect):** Raw counts of 8 and 12 do not account for differences in exposure. A larger ward may have more patients or patient-days.
+- **B (Correct):** For comparable event rates, use identical event definitions, measurement periods and appropriate exposure denominators, such as events per 1,000 patient-days. Case mix refers to differences in patient risk and illness severity. Interpret rates considering reporting completeness and case mix.
+- **C (Incorrect):** Staff count may be useful for staffing questions, but harm exposure may require patient-days or relevant procedure counts. Staff number alone does not ensure fair comparison.
+- **D (Incorrect):** Fewer reports may reflect less harm, underreporting or smaller exposure. Further assessment is needed before concluding care is safer.
 
-**Exam clue:** Different exposure ke liye comparable rates dekho, raw counts nahi.
+**Exam clue:** Compare rates for different exposures, not raw counts.
 
 [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#improvement-and-measurement) · [Reference](https://www.ihi.org/library/model-for-improvement)
 

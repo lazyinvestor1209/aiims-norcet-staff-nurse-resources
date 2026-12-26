@@ -12,14 +12,14 @@ C. Asking staff to adjust room lighting
 D. Requesting assistance before standing
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Repeatedly attempting to remove a clinically essential IV despite supportive measures**
 
-- **A (Incorrect):** Quiet reading se essential device removal ya immediate injury ka evidence nahi milta. Normal independent activity ko unnecessary restriction ka indication nahi banana chahiye.
-- **B (Correct):** Clinically essential IV ko repeatedly remove karne ki attempt se treatment interruption, bleeding ya injury ho sakti hai. Nurse pain, delirium, confusion, discomfort aur treatment ki ongoing need assess kare. Reorientation, supervision, appropriate device protection aur less restrictive alternatives consider kare. Restraint automatic nahi hai, sirf clinically justified last resort with applicable authorization, monitoring aur early discontinuation. Indian mental health establishments mein Mental Healthcare Act section 97 ki specific requirements apply hoti hain, jo general ward policy se distinguish karni chahiye.
-- **C (Incorrect):** Lighting adjust karne ki request comfort aur orientation improve kar sakti hai. Is behavior se immediate harmful device-removal risk establish nahi hota.
-- **D (Incorrect):** Standing se pehle assistance request karna safety awareness aur cooperation dikhata hai. Is behavior ko support karna chahiye, restrain nahi karna chahiye.
+- **A (Incorrect):** Quiet reading does not indicate removal of an essential device or immediate risk of injury. Normal independent activity should not justify unnecessary restriction.
+- **B (Correct):** Repeated attempts to remove a clinically essential IV can interrupt treatment, cause bleeding or lead to injury. Assess pain, delirium, confusion, discomfort and the ongoing need for treatment. Consider reorientation, supervision, suitable device protection and less restrictive alternatives. Restraint is not automatic; it is a clinically justified last resort requiring applicable authorization, monitoring and early discontinuation. Indian mental health establishments have specific requirements under Section 97 of the Mental Healthcare Act, distinct from general ward policy.
+- **C (Incorrect):** Requesting a lighting adjustment may improve comfort and orientation. This does not establish an immediate risk of harmful device removal.
+- **D (Incorrect):** Asking for assistance before standing demonstrates safety awareness and cooperation. Support this behaviour rather than using restraint.
 
 **Exam clue:** Threat to essential treatment warrants prompt assessment, not automatic restraint.
 

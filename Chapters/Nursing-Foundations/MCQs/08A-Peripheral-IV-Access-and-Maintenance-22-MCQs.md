@@ -12,16 +12,16 @@ C. The wrist joint vein because movement keeps it patent
 D. A vein in the foot despite suitable upper-limb veins
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. The straight forearm vein**
 
-- **A (Incorrect):** Gauge ko therapy aur vein ke size se match karna hota hai. Sirf bada catheter choose karna vessel trauma badha sakta hai.
-- **B (Correct):** Forearm ka straight segment joint movement se kam disturb hota hai. Isse catheter bend hone aur traction ka chance kam ho sakta hai.
-- **C (Incorrect):** Wrist movement catheter ko bend ya pull kar sakta hai. Movement patency ka reliable method nahi hai.
-- **D (Incorrect):** Adult mein suitable upper limb available ho toh lower limb ko routine first choice nahi banate.
+- **A (Incorrect):** Match catheter gauge to the therapy and the size of the vein. Simply choosing a larger catheter may increase vessel trauma.
+- **B (Correct):** The straight forearm segment is less affected by joint movement. This may reduce the chance of catheter bending or traction.
+- **C (Incorrect):** Wrist movement can bend or pull the catheter. Movement is not a reliable method of maintaining patency.
+- **D (Incorrect):** In adults with a suitable upper limb available, the lower limb is not the routine first choice.
 
-**Exam clue:** Vein ko future use aur patient comfort ke liye preserve karo.
+**Exam clue:** Preserve veins for future access and patient comfort.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#site-selection) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -39,16 +39,16 @@ C. Place the catheter just above the fistula without consultation
 D. Apply a prolonged tourniquet over the fistula to locate a vein
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Use the suitable right forearm vein**
 
-- **A (Correct):** Dialysis access ko preserve karna zaroori hai. Suitable opposite arm available hai, toh usse routine peripheral access le sakte hain.
-- **B (Incorrect):** AV fistula dialysis ke liye banaya gaya access hai. Routine IV medication ke liye usko independently puncture nahi karna chahiye.
-- **C (Incorrect):** Fistula wale limb ki veins ko bhi protect karna hota hai. Specialist plan ke bina us limb mein access choose nahi karo.
-- **D (Incorrect):** Prolonged compression fistula flow ko disturb kar sakti hai. Isliye ye safe routine technique nahi hai.
+- **A (Correct):** Preserve dialysis access. A suitable vein in the opposite arm can provide routine peripheral access.
+- **B (Incorrect):** An AV fistula is constructed for dialysis. Do not independently puncture it for routine IV medication.
+- **C (Incorrect):** Protect the veins in the limb with a fistula. Do not select access in that limb without a specialist plan.
+- **D (Incorrect):** Prolonged compression may interfere with fistula flow and is not a safe routine technique.
 
-**Exam clue:** Vein ko future use aur patient comfort ke liye preserve karo.
+**Exam clue:** Preserve veins for future access and patient comfort.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#site-selection) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -66,16 +66,16 @@ C. Assume vein preservation matters only after dialysis begins
 D. Consult the renal and vascular-access team using the documented plan
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Consult the renal and vascular-access team using the documented plan**
 
-- **A (Incorrect):** Kuch devices vein injury ya thrombosis ka risk rakhte hain. Plan ignore karne se future options kam ho sakte hain.
-- **B (Incorrect):** Hand dominance comfort ka factor hai, lekin renal access preservation ko override nahi karta.
-- **C (Incorrect):** Dialysis shuru hone se pehle hi planning important ho sakti hai. Baad tak wait karna suitable veins ko risk mein daal sakta hai.
-- **D (Correct):** Advanced kidney disease mein future fistula banane ke liye suitable veins ki zaroorat ho sakti hai. Specialist se device aur site choose karna vessel preservation mein madad karta hai.
+- **A (Incorrect):** Some devices carry a risk of vascular injury or thrombosis. Ignoring the plan may reduce future options.
+- **B (Incorrect):** Hand dominance can affect comfort but does not override preservation of renal access.
+- **C (Incorrect):** Planning can be important even before dialysis begins. Waiting until later may put suitable veins at risk.
+- **D (Correct):** Advanced kidney disease may require suitable veins for a future fistula. Specialist selection of device and site helps preserve vessels.
 
-**Exam clue:** Vein ko future use aur patient comfort ke liye preserve karo.
+**Exam clue:** Preserve veins for future access and patient comfort.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#site-selection) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -93,16 +93,16 @@ C. Escalate early to a trained difficult-access clinician, with ultrasound if av
 D. Perform repeated blind attempts until a vein is found
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Escalate early to a trained difficult-access clinician, with ultrasound if available**
 
-- **A (Incorrect):** Time-sensitive therapy mein shift ke end tak delay clinically harmful ho sakta hai.
-- **B (Incorrect):** Patient preference poochna achha hai, lekin device selection trained assessment par based hota hai.
-- **C (Correct):** Previous difficult access ek useful warning hai. Early specialist help se unnecessary puncture aur treatment delay kam ho sakta hai.
-- **D (Incorrect):** Repeated blind attempts bruising, pain aur vein damage kar sakte hain. Local escalation limit follow karo.
+- **A (Incorrect):** Delaying time-sensitive therapy until the end of the shift may cause clinical harm.
+- **B (Incorrect):** Ask about patient preferences, but select the device using a trained assessment.
+- **C (Correct):** Previous difficult access is a useful warning. Early specialist help can reduce unnecessary punctures and treatment delays.
+- **D (Incorrect):** Repeated blind attempts can cause bruising, pain and vein damage. Follow local escalation limits.
 
-**Exam clue:** Uncertain position ya unexpected symptoms mein procedure stop karke assess karo.
+**Exam clue:** Stop and assess if position is uncertain or unexpected symptoms occur.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#insertion-safety) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -120,16 +120,16 @@ C. Promise the procedure will cause no discomfort
 D. Restrict the child without first considering comfort measures
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use age-appropriate explanation, comfort support and suitable pain-relief measures**
 
-- **A (Incorrect):** Child aur caregiver ko information dena participation aur coping mein madad karta hai.
-- **B (Correct):** Simple explanation, caregiver support aur appropriate pain relief se child ka fear kam ho sakta hai. Procedure phir trained staff safe tarike se karte hain.
-- **C (Incorrect):** Pain bilkul nahi hoga kehna misleading hai. Honest age-appropriate explanation trust banata hai.
-- **D (Incorrect):** Nonurgent procedure mein unnecessary restriction distress badha sakti hai. Least restrictive safe approach use karo.
+- **A (Incorrect):** Giving the child and caregiver information helps them participate and cope.
+- **B (Correct):** Simple explanations, caregiver support and appropriate pain relief can reduce fear. Trained staff then perform the procedure safely.
+- **C (Incorrect):** Promising absolutely no pain is misleading. Honest age-appropriate explanations build trust.
+- **D (Incorrect):** Unnecessary restraint during a nonurgent procedure can increase distress. Use the least restrictive safe approach.
 
-**Exam clue:** Uncertain position ya unexpected symptoms mein procedure stop karke assess karo.
+**Exam clue:** Stop and assess if position is uncertain or unexpected symptoms occur.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#insertion-safety) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -147,16 +147,16 @@ C. The smaller diameter guarantees that infiltration cannot occur
 D. The catheter diameter should be selected independently of the therapy
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. It can reduce unnecessary vessel trauma while meeting the prescribed flow**
 
-- **A (Correct):** Jab chhota diameter prescribed flow ke liye sufficient ho, toh unnecessary vessel irritation kam ho sakti hai.
-- **B (Incorrect):** Large catheter fragile vein ke lumen ka zyada hissa occupy kar sakta hai. Isliye hamesha kam irritation nahi hoti.
-- **C (Incorrect):** Infiltration kisi bhi catheter size mein ho sakti hai. Site monitoring zaroori rehti hai.
-- **D (Incorrect):** Therapy ki properties, flow requirement aur vein ka size device selection ke important factors hain.
+- **A (Correct):** If a smaller diameter meets the prescribed flow needs, it may reduce unnecessary vessel irritation.
+- **B (Incorrect):** A large catheter can occupy more of a fragile vein's lumen and does not always cause less irritation.
+- **C (Incorrect):** Infiltration can occur with any catheter size. Site monitoring remains necessary.
+- **D (Incorrect):** Therapy characteristics, required flow and vein size are important factors in device selection.
 
-**Exam clue:** Therapy, vein, catheter diameter aur length ko saath mein assess karo.
+**Exam clue:** Consider the therapy, vein, catheter diameter and catheter length together.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#device-selection) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -174,16 +174,16 @@ C. The longer catheter doubles flow regardless of other factors
 D. The shorter catheter generally offers lower flow resistance
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The shorter catheter generally offers lower flow resistance**
 
-- **A (Incorrect):** Longer path fluid ke flow ko zyada resist karta hai, kam nahi.
-- **B (Incorrect):** Length flow resistance ka ek factor hai. Diameter, pressure aur fluid properties bhi important hain.
-- **C (Incorrect):** Length badhane se flow automatically double nahi hota. Ye relationship ulta samajh liya gaya hai.
-- **D (Correct):** Same radius aur fluid conditions mein tube lambi hogi toh resistance badhega. Shorter tube generally kam resistance deti hai. Actual manufacturer flow ratings bhi check karo.
+- **A (Incorrect):** A longer path creates more resistance to fluid flow, not less.
+- **B (Incorrect):** Length is one factor affecting flow resistance. Diameter, driving pressure and fluid characteristics are also important.
+- **C (Incorrect):** Increasing length does not automatically double flow. This reverses the actual relationship.
+- **D (Correct):** With the same radius and fluid conditions, a longer tube increases resistance. A shorter tube generally offers less resistance. Check actual manufacturer flow ratings too.
 
-**Exam clue:** Therapy, vein, catheter diameter aur length ko saath mein assess karo.
+**Exam clue:** Consider the therapy, vein, catheter diameter and catheter length together.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#device-selection) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -201,16 +201,16 @@ C. Review catheter length and suitability with the trained access clinician
 D. Select the shortest catheter because depth is irrelevant
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Review catheter length and suitability with the trained access clinician**
 
-- **A (Incorrect):** Device ki actual length se zyada advance karna possible nahi hai aur unsafe manipulation ho sakti hai.
-- **B (Incorrect):** Initial blood return access ka ek clue ho sakta hai, lekin long-term securement aur correct position guarantee nahi karta.
-- **C (Correct):** Deep vein mein sufficient catheter length vein ke andar rehna important hai. Trained clinician suitable length aur device decide karega.
-- **D (Incorrect):** Short catheter ka intravascular portion inadequate reh sakta hai. Depth isliye important hai.
+- **A (Incorrect):** It is not possible to advance a device beyond its physical length, and manipulating it in this way may be unsafe.
+- **B (Incorrect):** Initial blood return may suggest access, but does not guarantee correct position or long-term securement.
+- **C (Correct):** With a deep vein, adequate catheter length must remain inside the vein. A trained clinician selects the suitable length and device.
+- **D (Incorrect):** A short catheter may leave an inadequate portion inside the vein. That is why depth matters.
 
-**Exam clue:** Therapy, vein, catheter diameter aur length ko saath mein assess karo.
+**Exam clue:** Consider the therapy, vein, catheter diameter and catheter length together.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#device-selection) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -228,16 +228,16 @@ C. Use chlorhexidine because all IV sites require it without exception
 D. Omit skin preparation entirely
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. An approved alternative skin antiseptic compatible with the patient and procedure**
 
-- **A (Incorrect):** Allergen ki quantity badhane se allergy ka risk door nahi hota.
-- **B (Correct):** Known allergy mein suitable approved alternative select karna hota hai. Product instructions aur local policy ke hisaab se skin preparation karo.
-- **C (Incorrect):** Severe allergy ko ignore karne se serious reaction ho sakta hai. Antiseptic ke alternatives available ho sakte hain.
-- **D (Incorrect):** Skin antisepsis skip karne se microorganisms introduce hone ka risk badhta hai.
+- **A (Incorrect):** Increasing the quantity of an allergen does not remove allergy risk.
+- **B (Correct):** For a known allergy, select a suitable approved alternative. Prepare the skin according to product instructions and local policy.
+- **C (Incorrect):** Ignoring a severe allergy may cause a serious reaction. Alternative antiseptics may be available.
+- **D (Incorrect):** Skipping skin antisepsis increases the risk of introducing microorganisms.
 
-**Exam clue:** Uncertain position ya unexpected symptoms mein procedure stop karke assess karo.
+**Exam clue:** Stop and assess if position is uncertain or unexpected symptoms occur.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#insertion-safety) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -255,16 +255,16 @@ C. Blow on the site to accelerate drying
 D. Insert immediately because wetness proves full antiseptic effect
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Allow the antiseptic to dry according to its instructions before insertion**
 
-- **A (Correct):** Antiseptic ko product instructions ke hisaab se dry hone do. Isse appropriate contact time milta hai aur site preparation complete hoti hai.
-- **B (Incorrect):** Nonsterile tissue prepared site ko contaminate kar sakta hai.
-- **C (Incorrect):** Blowing se droplets ya microbes prepared area tak pahunch sakte hain.
-- **D (Incorrect):** Visibly wet surface adequate contact time complete hone ka proof nahi hai.
+- **A (Correct):** Allow the antiseptic to dry according to product instructions. This helps achieve adequate contact time and complete site preparation.
+- **B (Incorrect):** Nonsterile tissue can contaminate the prepared site.
+- **C (Incorrect):** Blowing may carry droplets or microorganisms onto the prepared area.
+- **D (Incorrect):** A visibly wet surface does not prove adequate contact time is complete.
 
-**Exam clue:** Uncertain position ya unexpected symptoms mein procedure stop karke assess karo.
+**Exam clue:** Stop and assess if position is uncertain or unexpected symptoms occur.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#insertion-safety) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -282,16 +282,16 @@ C. Cut the catheter tip to make reinsertion easier
 D. Prevent reinsertion of the needle and follow the failed-attempt procedure
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Prevent reinsertion of the needle and follow the failed-attempt procedure**
 
-- **A (Incorrect):** Needle reinsertion se catheter shear hone ka risk hai. Ye safe repositioning method nahi hai.
-- **B (Incorrect):** Resistance ke against needle push karne se tissue aur device injury ho sakti hai.
-- **C (Incorrect):** Catheter ko cut karna device integrity destroy karta hai aur foreign material ka risk banata hai.
-- **D (Correct):** Withdrawn introducer needle ko catheter ke andar wapas push karne se plastic catheter damage ya cut ho sakta hai. Failed attempt mein safe removal aur fresh device policy follow karo.
+- **A (Incorrect):** Reinserting the needle can shear the catheter. This is not a safe repositioning method.
+- **B (Incorrect):** Pushing the needle against resistance may injure tissue and damage the device.
+- **C (Incorrect):** Cutting the catheter destroys its integrity and creates a risk of retained foreign material.
+- **D (Correct):** Pushing the withdrawn introducer needle back into the plastic catheter may damage or cut it. After a failed attempt, follow the safe removal and fresh-device protocol.
 
-**Exam clue:** Uncertain position ya unexpected symptoms mein procedure stop karke assess karo.
+**Exam clue:** Stop and assess if position is uncertain or unexpected symptoms occur.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#insertion-safety) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -309,16 +309,16 @@ C. Stop the attempt and assess for possible nerve contact or injury
 D. Continue advancing because radiating pain confirms venous access
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Stop the attempt and assess for possible nerve contact or injury**
 
-- **A (Incorrect):** Uncertain device position mein medicine dena unsafe hai.
-- **B (Incorrect):** Nerve symptoms ko ignore karne se assessment delay ho sakta hai.
-- **C (Correct):** Electric shock jaisi radiating pain nerve irritation ya injury ka clue ho sakti hai. Attempt stop karke assessment aur escalation karo.
-- **D (Incorrect):** Radiating pain venous access confirm nahi karti. Further advancement injury badha sakta hai.
+- **A (Incorrect):** Administering medicines when device position is uncertain is unsafe.
+- **B (Incorrect):** Ignoring nerve symptoms may delay assessment.
+- **C (Correct):** Electric shock-like radiating pain may indicate nerve irritation or injury. Stop the attempt, assess and escalate.
+- **D (Incorrect):** Radiating pain does not confirm venous access. Advancing further may increase injury.
 
-**Exam clue:** Uncertain position ya unexpected symptoms mein procedure stop karke assess karo.
+**Exam clue:** Stop and assess if position is uncertain or unexpected symptoms occur.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#insertion-safety) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -336,16 +336,16 @@ C. Administer a test dose to determine the vessel type
 D. Assume that all blood return is venous
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Do not use the catheter until its position has been assessed by the appropriate clinician**
 
-- **A (Incorrect):** Pressure badhane se wrong-vessel infusion ka risk badh sakta hai.
-- **B (Correct):** Pulsatile blood return arterial placement ka warning clue ho sakta hai. Position uncertain hai toh device use mat karo aur trained team se assessment karao.
-- **C (Incorrect):** Test medicine galat vessel mein ja sakti hai. Ye vessel identification ka safe method nahi hai.
-- **D (Incorrect):** Venous aur arterial dono vessels se blood aa sakta hai. Blood return alone location confirm nahi karta.
+- **A (Incorrect):** Increasing pressure may raise the risk of infusion into the wrong vessel.
+- **B (Correct):** Pulsatile blood return may warn of arterial placement. Do not use the device while position is uncertain; obtain trained assessment.
+- **C (Incorrect):** A test medication may enter the wrong vessel. It is not a safe way to identify the vessel.
+- **D (Incorrect):** Blood can return from both veins and arteries. Blood return alone does not confirm location.
 
-**Exam clue:** Uncertain position ya unexpected symptoms mein procedure stop karke assess karo.
+**Exam clue:** Stop and assess if position is uncertain or unexpected symptoms occur.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#insertion-safety) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -363,16 +363,16 @@ C. Leave the air in place because the connector removes all air
 D. Use an incompatible solution solely to fill the tubing
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Prepare and prime the set with the appropriate compatible solution according to policy**
 
-- **A (Correct):** Priming ka matlab tubing ko appropriate fluid se fill karke air remove karna hai. Patient connection se pehle approved procedure follow karo.
-- **B (Incorrect):** Patient line ko air expel karne ke liye use karna unsafe hai. Air ko connection se pehle remove karo.
-- **C (Incorrect):** Needleless connector har air bubble ko automatically remove nahi karta.
-- **D (Incorrect):** Incompatible fluid medicine ya patient ke liye unsafe ho sakta hai.
+- **A (Correct):** Priming means filling the tubing with an appropriate fluid and removing air. Follow the approved procedure before connecting to the patient.
+- **B (Incorrect):** Using the patient line to expel air is unsafe. Remove air before connecting.
+- **C (Incorrect):** A needleless connector does not automatically remove every air bubble.
+- **D (Incorrect):** Incompatible fluid may be unsafe for the medicine or patient.
 
-**Exam clue:** Site aur patient ko assess karo, sirf pump display par depend mat karo.
+**Exam clue:** Assess the site and the patient; do not rely only on the pump display.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#maintenance) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -390,16 +390,16 @@ C. Use an opaque permanent covering until discharge
 D. Support the joint without excessive pressure and keep the insertion area accessible
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Support the joint without excessive pressure and keep the insertion area accessible**
 
-- **A (Incorrect):** Tight wrap circulation compromise kar sakta hai aur complications hide kar sakta hai.
-- **B (Incorrect):** Hub par direct pressure skin injury aur catheter movement ka risk badha sakta hai.
-- **C (Incorrect):** Permanent opaque covering se early swelling ya leakage miss ho sakta hai.
-- **D (Correct):** Splint movement kam karta hai, lekin site visible aur distal circulation assess karne layak honi chahiye. Excess pressure avoid karo.
+- **A (Incorrect):** A tight wrap can compromise circulation and hide complications.
+- **B (Incorrect):** Direct pressure on the hub may increase skin injury and catheter movement risk.
+- **C (Incorrect):** A permanently opaque covering may hide early swelling or leakage.
+- **D (Correct):** A splint reduces movement, but keep the site visible and distal circulation assessable. Avoid excessive pressure.
 
-**Exam clue:** Site aur patient ko assess karo, sirf pump display par depend mat karo.
+**Exam clue:** Assess the site and the patient; do not rely only on the pump display.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#maintenance) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -417,16 +417,16 @@ C. Arrange adequate supported tubing slack without loops that create a trip haza
 D. Pull the tubing tighter to prevent contamination
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Arrange adequate supported tubing slack without loops that create a trip hazard**
 
-- **A (Incorrect):** Continuous tension device ko dislodge ya site ko injure kar sakti hai.
-- **B (Incorrect):** Routine unauthorized disconnection therapy interrupt kar sakti hai aur access risk badha sakti hai.
-- **C (Correct):** Tubing ko aise support karo ki arm movement se cannula par pull na aaye aur patient trip na kare. Mobility aur line safety dono important hain.
-- **D (Incorrect):** Tight tubing catheter par traction badhati hai. Isse contamination prevent nahi hoti.
+- **A (Incorrect):** Continuous tension may dislodge the device or injure the site.
+- **B (Incorrect):** Routine unauthorized disconnection may interrupt therapy and increase access-related risks.
+- **C (Correct):** Support the tubing so that arm movement does not pull the cannula and the patient is not at risk of tripping. Both mobility and line safety matter.
+- **D (Incorrect):** Tight tubing increases traction on the catheter. It does not prevent contamination.
 
-**Exam clue:** Site aur patient ko assess karo, sirf pump display par depend mat karo.
+**Exam clue:** Assess the site and the patient; do not rely only on the pump display.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#maintenance) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -444,16 +444,16 @@ C. Every peripheral IV must run continuous fluid at all times
 D. Continuous infusion is mandatory even for severe fluid restriction
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. The prescribed therapy, device requirements, fluid allowance and local policy**
 
-- **A (Incorrect):** Saline lock ke bawajood site, patency aur continuing need assess karni hoti hai.
-- **B (Correct):** Saline lock intermittent access provide karta hai. Continuous fluid har patient ko zaroori nahi hota. Order, device aur fluid restriction ke hisaab se plan decide karo.
-- **C (Incorrect):** Har cannula ko continuous fluid chahiye ye universal rule nahi hai.
-- **D (Incorrect):** Fluid restriction mein unnecessary infusion total fluid load badha sakta hai.
+- **A (Incorrect):** A saline lock still requires assessment of the site, patency and ongoing need.
+- **B (Correct):** A saline lock provides intermittent access. Continuous fluids are not necessary for every patient. Follow the order, device requirements and fluid restriction.
+- **C (Incorrect):** There is no universal rule that every cannula requires continuous fluid.
+- **D (Incorrect):** Unnecessary infusion in a fluid-restricted patient may increase total fluid load.
 
-**Exam clue:** Site aur patient ko assess karo, sirf pump display par depend mat karo.
+**Exam clue:** Assess the site and the patient; do not rely only on the pump display.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#maintenance) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -471,16 +471,16 @@ C. Ignore all flushes because they contain no active drug
 D. Count every flush as an arbitrary fixed amount regardless of actual volume
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Record the actual prescribed flush and carrier-fluid volumes as part of intake**
 
-- **A (Correct):** Flush aur carrier fluid bhi patient ke body mein fluid add karte hain. Actual volume record karne se total intake accurate rehta hai.
-- **B (Incorrect):** Sirf large bags count karne se chhote repeated volumes miss ho sakte hain.
-- **C (Incorrect):** Drug na hone ka matlab fluid intake zero nahi hota.
-- **D (Incorrect):** Arbitrary amount record karne se intake chart inaccurate ho sakta hai.
+- **A (Correct):** Flushes and carrier fluids add fluid to the body. Record the actual volume to keep total intake accurate.
+- **B (Incorrect):** Counting only large bags may miss repeated small volumes.
+- **C (Incorrect):** A fluid without medication still contributes to fluid intake.
+- **D (Incorrect):** Recording arbitrary amounts can make the intake chart inaccurate.
 
-**Exam clue:** Site aur patient ko assess karo, sirf pump display par depend mat karo.
+**Exam clue:** Assess the site and the patient; do not rely only on the pump display.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#maintenance) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -498,16 +498,16 @@ C. Remove all access without considering the ongoing prescribed therapy
 D. Prompt reassessment and replacement according to the applicable emergency-insertion policy
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Prompt reassessment and replacement according to the applicable emergency-insertion policy**
 
-- **A (Incorrect):** Working flow infection risk ko exclude nahi karta. Emergency conditions ka review zaroori hai.
-- **B (Incorrect):** Fever aane ka wait karna preventive opportunity miss karta hai.
-- **C (Incorrect):** Ongoing therapy ke liye safe replacement access plan banana bhi important hai.
-- **D (Correct):** Emergency insertion mein asepsis compromise ho sakti hai. Stabilization ke baad ongoing need assess karke prompt replacement policy follow karo. CDC recommends replacement as soon as possible within 48 hours when asepsis could not be ensured.
+- **A (Incorrect):** Working flow does not exclude infection risk. Review the conditions of emergency insertion.
+- **B (Incorrect):** Waiting for fever misses an opportunity for prevention.
+- **C (Incorrect):** Planning safe replacement access is also important for ongoing therapy.
+- **D (Correct):** Asepsis may have been compromised during emergency insertion. After stabilization, assess ongoing need and follow prompt replacement policy. CDC recommends replacement as soon as possible, within 48 hours, when asepsis could not be ensured.
 
-**Exam clue:** Site aur patient ko assess karo, sirf pump display par depend mat karo.
+**Exam clue:** Assess the site and the patient; do not rely only on the pump display.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#maintenance) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -525,16 +525,16 @@ C. Escalate promptly for suspected retained catheter material and follow local m
 D. Assume a short catheter is normal without checking the device
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Escalate promptly for suspected retained catheter material and follow local management policy**
 
-- **A (Incorrect):** Blind probing tissue injury kar sakta hai aur fragment ko further move kar sakta hai.
-- **B (Incorrect):** Device discard aur documentation omit karne se evaluation aur incident review mushkil ho jata hai.
-- **C (Correct):** Expected length se chhota removed catheter fragment retention ka concern raise karta hai. Device preserve karke urgent clinical assessment aur local escalation follow karo.
-- **D (Incorrect):** Device integrity check kiye bina normal assume karna unsafe hai.
+- **A (Incorrect):** Blind probing may injure tissue or move a fragment further.
+- **B (Incorrect):** Discarding the device and omitting documentation make assessment and incident review harder.
+- **C (Correct):** A removed catheter shorter than expected raises concern for a retained fragment. Preserve the device, obtain urgent clinical assessment and follow local escalation.
+- **D (Incorrect):** It is unsafe to assume normal removal without checking device integrity.
 
-**Exam clue:** Removal ke baad device integrity verify karo.
+**Exam clue:** Verify device integrity after removal.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#removal) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -552,16 +552,16 @@ C. I will wait for the pump alarm before reporting any problem
 D. I will tighten the dressing myself if the tubing pulls
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. I will tell the nurse if the site begins to hurt or leak, even if the pump is running normally**
 
-- **A (Incorrect):** Discomfort par staff ko inform karna chahiye taaki cause assess ho aur safe action liya jaye.
-- **B (Correct):** Patient ki early report nurse ko timely assessment ka chance deti hai. Pump normal hone par bhi local problem ho sakti hai.
-- **C (Incorrect):** Pump alarm har local complication detect nahi karta.
-- **D (Incorrect):** Patient khud dressing tighten kare toh circulation aur device position disturb ho sakti hai.
+- **A (Incorrect):** Report discomfort to staff so the cause can be assessed and safe action taken.
+- **B (Correct):** Early reports give the nurse an opportunity for timely assessment. A local problem may occur while the pump appears normal.
+- **C (Incorrect):** Pump alarms do not detect every local complication.
+- **D (Incorrect):** If a patient tightens the dressing independently, circulation and device position may be affected.
 
-**Exam clue:** Site aur patient ko assess karo, sirf pump display par depend mat karo.
+**Exam clue:** Assess the site and the patient; do not rely only on the pump display.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#maintenance) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -579,16 +579,16 @@ C. Keep the catheter until discharge even if therapy ends
 D. Stop all site assessments once a clinically indicated policy is adopted
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Continue documented assessment and remove or replace when indicated rather than using an unrelated fixed deadline**
 
-- **A (Correct):** Clinically indicated policy mein regular documented assessment zaroori hai. Ongoing need, site condition aur device function ke hisaab se removal ya replacement hoti hai.
-- **B (Incorrect):** Har shift replacement unnecessary punctures aur discomfort de sakti hai. Policy ko follow karo.
-- **C (Incorrect):** Therapy end hone par unnecessary catheter remove karna important hai.
-- **D (Incorrect):** Assessment hi clinically indicated decision ka basis hai. Monitoring band karna policy ka opposite hai.
+- **A (Correct):** Regular documented assessment is necessary under a clinically indicated policy. Remove or replace according to ongoing need, site condition and device function.
+- **B (Incorrect):** Replacing every shift can cause unnecessary punctures and discomfort. Follow the policy.
+- **C (Incorrect):** Remove unnecessary catheters when therapy ends.
+- **D (Incorrect):** Assessment is the foundation of clinically indicated decisions. Stopping monitoring is the opposite of this policy.
 
-**Exam clue:** Site aur patient ko assess karo, sirf pump display par depend mat karo.
+**Exam clue:** Assess the site and the patient; do not rely only on the pump display.
 
 [Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#maintenance) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 

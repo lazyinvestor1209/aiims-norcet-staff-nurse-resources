@@ -12,14 +12,14 @@ C. Hold the questionable dose and urgently clarify the intended frequency with t
 D. Change the order to weekly independently
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Hold the questionable dose and urgently clarify the intended frequency with the prescriber and pharmacist**
 
-- **A (Incorrect):** New prescription bhi transcription ya prescribing error contain kar sakti hai. Prior verified weekly regimen se discrepancy ko resolve karna zaroori hai.
-- **B (Incorrect):** Half daily dose karne se frequency error resolve nahi hota. Repeated exposure se toxicity accumulate ho sakti hai.
-- **C (Correct):** Rheumatoid arthritis ke liye methotrexate commonly once weekly diya jaata hai. Accidental daily dosing se bone marrow suppression, mouth ulcers, infection aur potentially fatal toxicity ho sakti hai. Questionable dose hold karo aur urgently authorized clarification lo. Agar extra doses already di gayi hain toh urgent clinical assessment arrange karo.
-- **D (Incorrect):** Nurse independently order ko weekly rewrite nahi karti. Prescriber se current authorized order chahiye.
+- **A (Incorrect):** A new prescription may contain a transcription or prescribing error. Resolve the discrepancy with the previously verified weekly regimen.
+- **B (Incorrect):** Halving the daily dose does not resolve the frequency error. Repeated exposure may cause toxicity to accumulate.
+- **C (Correct):** Methotrexate for rheumatoid arthritis is commonly given once weekly. Accidental daily dosing can lead to bone marrow suppression, mouth ulcers, infection and potentially fatal toxicity. Hold the questionable dose and urgently obtain authorized clarification. Arrange urgent clinical assessment if extra doses have already been given.
+- **D (Incorrect):** Do not independently rewrite the order as weekly. Obtain the current authorized order from the prescriber.
 
 **Exam clue:** Non-oncology methotrexate frequency mismatch is a high-risk warning.
 
@@ -41,14 +41,14 @@ C. Select the item stored in the familiar location
 D. Read only the first three letters of the brand name
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Compare the full drug name, strength and formulation with the order before preparation**
 
-- **A (Incorrect):** Packaging color manufacturer aur strength ke according change ho sakta hai. Similar color se wrong medicine select ho sakti hai.
-- **B (Correct):** Look-alike sound-alike yani LASA medicines mein similar packaging ya names confusion create karte hain. Full generic name, strength, dosage form aur order compare karo. Barcode available ho toh additional safeguard use karo.
-- **C (Incorrect):** Storage location stocking mistake ke karan wrong product contain kar sakti hai.
-- **D (Incorrect):** Brand ke first three letters full identity distinguish nahi karte.
+- **A (Incorrect):** Packaging colour may vary by manufacturer and strength. Similar colours can lead to selecting the wrong medicine.
+- **B (Correct):** Look-alike sound-alike (LASA) medicines have similar names or packaging that cause confusion. Compare the full generic name, strength, dosage form and order. Use barcode scanning as an additional safeguard when available.
+- **C (Incorrect):** A storage location may contain the wrong product because of a stocking error.
+- **D (Incorrect):** The first three letters of a brand name do not establish full identity.
 
 **Exam clue:** LASA: read full name, strength and formulation.
 
@@ -70,14 +70,14 @@ C. Replace the original product with any insulin of the same appearance
 D. Pause and clarify the intended product, concentration and approved device with pharmacy
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Pause and clarify the intended product, concentration and approved device with pharmacy**
 
-- **A (Incorrect):** Same volume of different concentration different insulin units deliver kar sakta hai, leading to severe glucose disturbance.
-- **B (Incorrect):** Improvised conversion without authorized product confirmation wrong dose aur wrong device error cause kar sakti hai.
-- **C (Incorrect):** Appearance insulin type, concentration ya action duration verify nahi karti.
-- **D (Correct):** Concentrated insulin ke liye specified product aur compatible delivery device verify karna essential hai. Pharmacy aur prescriber se discrepancy clarify karo. Correct units aur concentration confirm hone tak questionable administration proceed mat karo.
+- **A (Incorrect):** The same volume at a different concentration can deliver a different number of insulin units and lead to severe glucose disturbances.
+- **B (Incorrect):** Improvised conversion without authorized product confirmation may cause wrong-dose and wrong-device errors.
+- **C (Incorrect):** Appearance does not verify insulin type, concentration or duration of action.
+- **D (Correct):** For concentrated insulin, verify the specified product and compatible delivery device. Clarify discrepancies with the pharmacist and prescriber. Do not give a questionable dose until units and concentration are confirmed.
 
 **Exam clue:** Insulin units, concentration and delivery device must match.
 
@@ -99,14 +99,14 @@ C. Copy the first nurse's calculation
 D. Ask the first nurse to announce the calculated dose before checking
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Independently review the order, product and relevant calculation before comparing results**
 
-- **A (Correct):** Independent check mein second nurse first calculation se influence hue bina order, product, patient-specific parameters aur calculation verify karti hai. Dono results baad mein compare karte hain. Disagreement resolve hone tak administration pause karo.
-- **B (Incorrect):** Signature sirf check document karti hai, actual verification prove nahi karti.
-- **C (Incorrect):** First calculation copy karne se same mistake repeat ho sakti hai.
-- **D (Incorrect):** Calculated dose pehle announce karne se confirmation bias ho sakta hai.
+- **A (Correct):** During an independent check, a second nurse verifies the order, product, patient-specific parameters and calculation without being influenced by the first calculation. Compare the results afterward and pause administration until disagreement is resolved.
+- **B (Incorrect):** A signature documents a check but does not prove that verification occurred.
+- **C (Incorrect):** Copying the first calculation can repeat the same error.
+- **D (Incorrect):** Announcing a calculated dose beforehand may cause confirmation bias.
 
 **Exam clue:** Independently calculate first, compare afterward.
 
@@ -128,14 +128,14 @@ C. An error involving it carries an increased risk of serious harm
 D. It can only be administered intravenously
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. An error involving it carries an increased risk of serious harm**
 
-- **A (Incorrect):** Controlled substance legal regulation category hai. Har high-alert medicine controlled substance nahi hai.
-- **B (Incorrect):** High-alert designation ka main criterion harm severity hai, error frequency necessarily highest nahi.
-- **C (Correct):** High-alert medicine ka error patient ko particularly serious harm pahucha sakta hai. Insulin, anticoagulants aur concentrated electrolytes examples hain. Standardized products, storage controls aur selected independent checks risk reduce karte hain.
-- **D (Incorrect):** High-alert medicines oral, subcutaneous aur other routes se bhi di ja sakti hain.
+- **A (Incorrect):** Controlled substances are a legal regulation category. Not every high-alert medicine is a controlled substance.
+- **B (Incorrect):** High-alert designation mainly concerns harm severity, not necessarily the highest frequency of errors.
+- **C (Correct):** An error involving a high-alert medicine may cause particularly serious harm. Insulin, anticoagulants and concentrated electrolytes are examples. Standardized products, storage controls and selected independent checks reduce risk.
+- **D (Incorrect):** High-alert medicines can also be given by oral, subcutaneous and other routes.
 
 **Exam clue:** High alert means increased harm if an error occurs.
 
@@ -157,14 +157,14 @@ C. Ask nurses to memorize packaging colors
 D. Use pharmacy-prepared standardized products where appropriate and restrict concentrated electrolyte storage under policy
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Use pharmacy-prepared standardized products where appropriate and restrict concentrated electrolyte storage under policy**
 
-- **A (Incorrect):** Poster awareness increase kar sakta hai, lekin concentrated KCl aur routine flush ka physical selection hazard remain rahega.
-- **B (Incorrect):** Bedside unrestricted concentrated stock accidental use ka risk increase karta hai.
-- **C (Incorrect):** Packaging color memorize karna reliable system barrier nahi hai.
-- **D (Correct):** Concentrated potassium chloride accidental undiluted IV administration se lethal arrhythmia ya cardiac arrest cause kar sakta hai. Appropriate standardized pharmacy-prepared solutions aur restricted storage high-risk selection opportunities reduce karte hain. Authorized institutional policy follow karo.
+- **A (Incorrect):** A poster may improve awareness, but the physical selection hazard between concentrated KCl and routine flush remains.
+- **B (Incorrect):** Unrestricted concentrated stock at the bedside increases accidental-use risk.
+- **C (Incorrect):** Memorizing packaging colour is not a reliable system barrier.
+- **D (Correct):** Accidental undiluted IV administration of concentrated potassium chloride can cause lethal arrhythmia or cardiac arrest. Suitable standardized pharmacy-prepared solutions and restricted storage reduce hazardous selection opportunities. Follow authorized institutional policy.
 
 **Exam clue:** Remove or restrict hazardous stock rather than rely on memory alone.
 
@@ -186,14 +186,14 @@ C. Replace full medication label verification
 D. Specify the dose independently of the prescription
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Make distinguishing parts of easily confused names more noticeable**
 
-- **A (Incorrect):** Tall Man lettering kidney function assess karne ka clinical tool nahi hai.
-- **B (Correct):** Tall Man lettering confusing drug names ke distinguishing portions ko capital letters mein highlight karti hai. Isse selection ke time difference notice karna easier ho sakta hai, lekin full label verification still required hai.
-- **C (Incorrect):** Visual cue complete medicine name, strength aur formulation check replace nahi karti.
-- **D (Incorrect):** Lettering prescribed dose decide nahi karti.
+- **A (Incorrect):** Tall Man lettering is not a clinical tool for assessing kidney function.
+- **B (Correct):** Tall Man lettering uses capital letters to highlight distinguishing parts of confusing drug names. This may help notice differences during selection, but full label verification remains required.
+- **C (Incorrect):** A visual cue cannot replace checking the medicine's full name, strength and formulation.
+- **D (Incorrect):** Lettering does not determine the prescribed dose.
 
 **Exam clue:** Tall Man lettering is a LASA visual safeguard, not a substitute for checks.
 
@@ -215,14 +215,14 @@ C. Withhold the mismatched product, secure it and report the stocking discrepanc
 D. Use another unopened package from the same compartment without checking
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Withhold the mismatched product, secure it and report the stocking discrepancy to pharmacy**
 
-- **A (Incorrect):** Cabinet screen intended item dikhati hai, physical compartment ka actual stock wrong ho sakta hai.
-- **B (Incorrect):** Mismatched product wapas without notification rakhne se next nurse same error face kar sakti hai.
-- **C (Correct):** Physical label discrepancy identify hote hi item administer mat karo. Pharmacy ko report karke suspect stock secure karo aur correct medicine obtain karo. Related compartment stock review se repeat error prevent ho sakta hai.
-- **D (Incorrect):** Same compartment ka another packet bhi misstocked ho sakta hai. Every selected product verify karo.
+- **A (Incorrect):** The cabinet screen shows the intended item, but the actual compartment stock may be incorrect.
+- **B (Incorrect):** Returning a mismatched product without notifying anyone may expose the next nurse to the same error.
+- **C (Correct):** Do not administer an item when a physical label discrepancy is identified. Report to pharmacy, secure suspect stock and obtain the correct medicine. Review related compartment stock to prevent repeat errors.
+- **D (Incorrect):** Another packet in the same compartment may also be incorrectly stocked. Verify every selected product.
 
 **Exam clue:** Electronic selection does not guarantee physical product identity.
 
@@ -244,14 +244,14 @@ C. Use a spare patient wristband at the station
 D. Document all scans as administrations before giving the drugs
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Perform the patient and medication scans at the intended bedside as required by policy**
 
-- **A (Correct):** Bedside patient wristband aur actual medicine scan ko current order se link karna wrong-patient error reduce karta hai. Approved workflow follow karo aur active identifiers verify karo. Scan alone clinical assessment replace nahi karta.
-- **B (Incorrect):** Whole trolley ke liye one scan individual patient-product matching establish nahi karta.
-- **C (Incorrect):** Spare wristband scan actual bedside person verify nahi karta.
-- **D (Incorrect):** Scan ko administration record karna jab dose di nahi gayi inaccurate hai.
+- **A (Correct):** Link bedside scanning of the actual patient wristband and medicine to the current order to reduce wrong-patient errors. Follow the approved workflow and verify active identifiers. Scanning alone does not replace clinical assessment.
+- **B (Incorrect):** One scan for an entire trolley does not establish individual patient-product matching.
+- **C (Incorrect):** Scanning a spare wristband does not verify the person at the bedside.
+- **D (Incorrect):** Recording a scan as administration when the dose was not given is inaccurate.
 
 **Exam clue:** Scan actual patient and medication at the bedside.
 
@@ -273,14 +273,14 @@ C. Omit the dose without telling anyone
 D. Follow the approved downtime or exception verification procedure and obtain assistance without unsafe workarounds
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Follow the approved downtime or exception verification procedure and obtain assistance without unsafe workarounds**
 
-- **A (Incorrect):** Similar package barcode scan karne se system wrong product ko verified maan sakta hai.
-- **B (Incorrect):** False successful scan record actual safety failure hide karta hai.
-- **C (Incorrect):** Clinically important dose silently omit karne se treatment delay ho sakta hai.
-- **D (Correct):** Unreadable barcode par approved exception ya downtime process use karo, actual product aur patient manually verify karo as required, pharmacy assistance lo aur discrepancy document karo. Time-critical dose promptly escalate karo.
+- **A (Incorrect):** Scanning the barcode of similar packaging may lead the system to treat the wrong product as verified.
+- **B (Incorrect):** A falsely successful scan hides the actual safety failure.
+- **C (Incorrect):** Silently omitting a clinically important dose may delay treatment.
+- **D (Correct):** For an unreadable barcode, use the approved exception or downtime procedure, manually verify the actual product and patient as required, seek pharmacy assistance and document the discrepancy. Escalate time-critical doses promptly.
 
 **Exam clue:** Use approved exception workflow, never a fake scan.
 
@@ -302,14 +302,14 @@ C. Ask the patient to identify all tablets
 D. Mark every tablet as checked and proceed
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Restart the necessary verification steps from a known safe point**
 
-- **A (Incorrect):** Interruption ke baad memory se continue karne par omitted ya repeated checks ka risk hai.
-- **B (Correct):** Preparation safely pause karo aur last reliably verified step se necessary checks repeat karo. Agar product identity uncertain hai toh discard/replace under policy. One patient at a time aur organized workspace helpful safeguards hain.
-- **C (Incorrect):** Patient apni medicine recognize kar sakta hai, par mixed tablets ka definitive verification unki responsibility nahi.
-- **D (Incorrect):** Unchecked tablets ko checked mark karna false documentation hai.
+- **A (Incorrect):** Relying on memory after an interruption may lead to omitted or repeated checks.
+- **B (Correct):** Safely pause preparation and repeat required checks from the last reliably verified step. If product identity is uncertain, discard or replace under policy. Preparing for one patient at a time and keeping the workspace organized are useful safeguards.
+- **C (Incorrect):** A patient may recognize their medicines, but definitive verification of mixed tablets is not their responsibility.
+- **D (Incorrect):** Marking unchecked tablets as checked creates false documentation.
 
 **Exam clue:** After interruption, restart from a known safe point.
 
@@ -331,14 +331,14 @@ C. Do not administer it and obtain a correctly identified replacement under poli
 D. Ask a colleague to guess the contents
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Do not administer it and obtain a correctly identified replacement under policy**
 
-- **A (Incorrect):** Solution color same hone se medicine identity, strength ya concentration establish nahi hoti.
-- **B (Incorrect):** Urgency unknown syringe ko safe nahi banati. Correct replacement urgently obtain karo.
-- **C (Correct):** Unlabelled syringe mein content reliably establish na ho toh administer mat karo. Approved discard process follow karo aur fresh correctly identified preparation obtain karo. Any required controlled-drug waste documentation complete karo.
-- **D (Incorrect):** Colleague guess verified label ya documented preparation history ka substitute nahi hai.
+- **A (Incorrect):** Matching solution colours do not establish medicine identity, strength or concentration.
+- **B (Incorrect):** Urgency does not make an unknown syringe safe. Obtain the right replacement urgently.
+- **C (Correct):** Do not administer an unlabelled syringe if its contents cannot be reliably established. Follow the approved disposal process and obtain a fresh, correctly identified preparation. Complete any required controlled-drug waste documentation.
+- **D (Incorrect):** A colleague's guess does not replace a verified label or documented preparation history.
 
 **Exam clue:** Unknown syringe contents = do not administer.
 
@@ -360,14 +360,14 @@ C. Ask another patient what the abbreviation means
 D. Obtain a clear authorized order using approved terminology before administration
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Obtain a clear authorized order using approved terminology before administration**
 
-- **A (Incorrect):** Ambiguous abbreviation ko assume karke dose convert karne se wrong drug, frequency ya dose error ho sakta hai.
-- **B (Incorrect):** Most common interpretation specific prescriber's intention prove nahi karti.
-- **C (Incorrect):** Another patient authorized prescription clarification nahi de sakta.
-- **D (Correct):** Prescriber se clear current order obtain karo aur approved unambiguous terminology use karo. Pharmacist support le sakte hain. Clarification aur actual administration document karo.
+- **A (Incorrect):** Assuming the meaning of an ambiguous abbreviation may lead to wrong-drug, frequency or dose errors.
+- **B (Incorrect):** The commonest interpretation does not establish the specific prescriber's intention.
+- **C (Incorrect):** Another patient cannot provide authorized prescription clarification.
+- **D (Correct):** Obtain a clear current order from the prescriber and use approved, unambiguous terminology. Seek pharmacist support if needed. Document clarification and actual administration.
 
 **Exam clue:** Ambiguous order: clarify, never guess.
 
@@ -389,14 +389,14 @@ C. Administer both at different times
 D. Delete the home entry without notifying the team
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Compare active ingredients and clarify whether both prescriptions are intended**
 
-- **A (Correct):** Different brands same active ingredient contain kar sakte hain. Dono lists ke active ingredients, strengths aur schedules compare karo. Duplicate therapy intentional hai ya accidental, responsible team se verify karo.
-- **B (Incorrect):** Brand name difference active ingredient difference guarantee nahi karta.
-- **C (Incorrect):** Different times par same ingredient dene se total daily dose still excessive ho sakti hai.
-- **D (Incorrect):** Home entry delete karne se treatment history lose aur reconciliation incomplete ho sakti hai.
+- **A (Correct):** Different brands may contain the same active ingredient. Compare active ingredients, strengths and schedules on both lists. Verify with the responsible team whether duplicate therapy is intentional or accidental.
+- **B (Incorrect):** Different brand names do not guarantee different active ingredients.
+- **C (Incorrect):** Giving the same ingredient at different times may still lead to an excessive total daily dose.
+- **D (Incorrect):** Deleting the home entry may lose treatment history and leave reconciliation incomplete.
 
 **Exam clue:** Check active ingredient, not brand alone.
 
@@ -418,14 +418,14 @@ C. Verify the history with appropriate sources and obtain a reconciled authorize
 D. Ask the patient to take it secretly from their belongings
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Verify the history with appropriate sources and obtain a reconciled authorized plan**
 
-- **A (Incorrect):** Admission list outdated ho sakti hai. Automatically restart karne se previously stopped medicine ka harmful re-exposure ho sakta hai.
-- **B (Incorrect):** Specialist ki sab medicines remove karna unrelated needed treatment interrupt kar sakta hai.
-- **C (Correct):** Patient report ko prescription records, specialist communication ya pharmacy history jaise reliable sources se verify karo. Reason for discontinuation aur current clinical indication clarify karke authorized reconciled list obtain karo.
-- **D (Incorrect):** Secret self-administration duplicate dose aur interaction risk create kar sakti hai.
+- **A (Incorrect):** An admission list may be outdated. Automatically restarting may expose the patient again to a previously stopped medicine and cause harm.
+- **B (Incorrect):** Removing all specialist medicines may interrupt needed, unrelated treatment.
+- **C (Correct):** Verify the patient's report using reliable sources such as prescription records, specialist communication or pharmacy history. Clarify the reason for discontinuation and current indication, then obtain an authorized reconciled list.
+- **D (Incorrect):** Secret self-administration may create duplicate dose and interaction risks.
 
 **Exam clue:** Medication history is evidence, not an automatic active order.
 
@@ -447,14 +447,14 @@ C. The hospital needs their purchase price
 D. These products may affect interactions, duplicate ingredients and treatment decisions
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. These products may affect interactions, duplicate ingredients and treatment decisions**
 
-- **A (Incorrect):** Nonprescription medicines aur supplements pharmacological effects aur interactions produce kar sakte hain.
-- **B (Incorrect):** Sab supplements automatically prohibited nahi hote. Individual safety aur clinical need assess karte hain.
-- **C (Incorrect):** Purchase price medication reconciliation ka primary objective nahi hai.
-- **D (Correct):** OTC drugs, herbal products aur supplements duplicate ingredients, bleeding risk, sedation ya altered drug metabolism cause kar sakte hain. Complete list se team safer decisions le sakti hai.
+- **A (Incorrect):** Nonprescription medicines and supplements can have pharmacological effects and interactions.
+- **B (Incorrect):** Not every supplement is automatically prohibited. Assess individual safety and clinical need.
+- **C (Incorrect):** Purchase price is not the main objective of medication reconciliation.
+- **D (Correct):** OTC medicines, herbal products and supplements may cause duplicate ingredients, bleeding risk, sedation or altered drug metabolism. A complete list helps the team make safer decisions.
 
 **Exam clue:** Reconciliation includes OTC, herbal and supplements.
 
@@ -476,14 +476,14 @@ C. Assume the prescribed dose is correct regardless of weight
 D. Round the child's weight to a standard adult weight
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Verify current weight in kilograms and reconcile the dose with the authorized order**
 
-- **A (Incorrect):** Old estimated weight current child dose accurately reflect nahi kar sakta, especially growth ya illness ke baad.
-- **B (Correct):** Current measured weight kilograms mein confirm karo, unit entry verify karo aur prescribed mg/kg dose, maximum limits aur formulation se compare karo. Discrepancy promptly clarify karo.
-- **C (Incorrect):** Weight-dependent treatment mein prescribed dose ko current data se verify karna important hai.
-- **D (Incorrect):** Child ka weight adult standard par round karna potentially major dosing error cause karega.
+- **A (Incorrect):** An old estimated weight may not reflect a child's current dose accurately, particularly after growth or illness.
+- **B (Correct):** Confirm current measured weight in kilograms, verify the unit entry, and compare the prescribed mg/kg dose with maximum limits and formulation. Promptly clarify discrepancies.
+- **C (Incorrect):** For weight-dependent treatment, verify the prescribed dose against current data.
+- **D (Incorrect):** Rounding a child's weight to an adult standard could create a major dosing error.
 
 **Exam clue:** Use current verified kilograms for weight-based orders.
 
@@ -505,14 +505,14 @@ C. Independently reduce every dose by half
 D. Wait until discharge to report the result
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Seek timely clinical and pharmacy clarification of the dose before administration**
 
-- **A (Correct):** Kidney clearance kam hone par renally eliminated medicine accumulate ho sakti hai. Latest renal function, trend aur drug-specific dose guidance review ke liye clinician/pharmacist ko promptly alert karo. Drug ki urgency aur authorized decision consider karo.
-- **B (Incorrect):** Usual adult dose reduced renal clearance mein excessive ho sakti hai.
-- **C (Incorrect):** Har drug ka renal adjustment same nahi hota. Independently half dose karna unreliable hai.
-- **D (Incorrect):** Discharge tak delay current toxicity risk miss karega.
+- **A (Correct):** Reduced renal clearance may cause renally eliminated medicines to accumulate. Promptly alert the clinician or pharmacist to review current renal function, trends and drug-specific dosing guidance. Consider medication urgency and the authorized decision.
+- **B (Incorrect):** The usual adult dose may be excessive with reduced renal clearance.
+- **C (Incorrect):** Renal adjustments differ by drug. Independently halving every dose is unreliable.
+- **D (Incorrect):** Waiting until discharge would miss current toxicity risk.
 
 **Exam clue:** Renal dose review is drug-specific, not a universal half dose.
 
@@ -534,14 +534,14 @@ C. Pause and verify the dispensed product against the prescription and explain a
 D. Automatically discard every medication of that color
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Pause and verify the dispensed product against the prescription and explain any confirmed difference**
 
-- **A (Incorrect):** Appearance manufacturer change se harmless differ kar sakti hai, lekin dispensing error bhi possible hai. Concern dismiss nahi karo.
-- **B (Incorrect):** Swallow karane se potential wrong drug exposure verification se pehle ho jaayega.
-- **C (Correct):** Patient concern ko safety signal samjho. Label, active ingredient, strength, formulation aur order compare karo, pharmacy se confirm karo aur verified difference explain karo.
-- **D (Incorrect):** Color alone incorrect medicine prove nahi karta, blanket discard unnecessary hai.
+- **A (Incorrect):** Appearance may differ harmlessly after a manufacturer change, but a dispensing error is also possible. Do not dismiss the concern.
+- **B (Incorrect):** Asking the patient to swallow before verification could expose them to the wrong medicine.
+- **C (Correct):** Treat the patient's concern as a safety signal. Compare the label, active ingredient, strength, formulation and order, obtain pharmacy confirmation and explain the verified difference.
+- **D (Incorrect):** Colour alone does not prove the medicine is wrong; blanket disposal is unnecessary.
 
 **Exam clue:** Patient questions are an additional medication safety barrier.
 
@@ -563,14 +563,14 @@ C. Erase the existing record
 D. Promptly verify actual administration, assess the patient and obtain an authorized decision before any repeat dose
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Promptly verify actual administration, assess the patient and obtain an authorized decision before any repeat dose**
 
-- **A (Incorrect):** Repeat dose se double administration ho sakti hai, particularly high-risk or long-acting drug mein.
-- **B (Incorrect):** Omission mark karke next shift tak wait karna time-critical treatment delay kar sakta hai.
-- **C (Incorrect):** Existing record erase karna traceability aur investigation compromise karta hai.
-- **D (Correct):** Actual administration ko outgoing nurse, record, available evidence aur patient assessment se urgently verify karo. Uncertainty remains toh prescriber/pharmacist se authorized decision lo. Record ko approved correction process se update karo.
+- **A (Incorrect):** Repeating a dose may cause double administration, especially for a high-risk or long-acting drug.
+- **B (Incorrect):** Marking a dose omitted and waiting until the next shift may delay time-critical treatment.
+- **C (Incorrect):** Erasing an existing record compromises traceability and investigation.
+- **D (Correct):** Urgently verify actual administration using the outgoing nurse, record, available evidence and patient assessment. If uncertainty remains, obtain an authorized decision from the prescriber or pharmacist. Update the record through the approved correction process.
 
 **Exam clue:** Uncertain dose status: verify and escalate before repeat.
 
@@ -594,14 +594,14 @@ C. Percentage of alerts dismissed quickly
 D. Number of patients receiving all drugs without questions
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Correctly resolved alerts and observed adherence to the complete bedside verification process**
 
-- **A (Incorrect):** Purchased scanners structural resource count hai, actual safe use prove nahi karta.
-- **B (Correct):** Observed complete bedside verification aur appropriate alert resolution process quality measure karte hain. Bypass ke reasons identify karo, usability improve karo aur outcome reassess karo. Alert resolution ka matlab every alert automatically accept karna nahi hai.
-- **C (Incorrect):** Fast dismissal unresolved risk hide kar sakti hai.
-- **D (Incorrect):** Questions discourage karna patient safety culture undermine karta hai.
+- **A (Incorrect):** Purchased scanners measure structural resources, not actual safe use.
+- **B (Correct):** Observed complete bedside verification and appropriate alert resolution measure process quality. Identify reasons for bypasses, improve usability and reassess outcomes. Alert resolution does not mean automatically accepting every alert.
+- **C (Incorrect):** Fast dismissal may hide unresolved risk.
+- **D (Incorrect):** Discouraging questions undermines patient safety culture.
 
 **Exam clue:** Measure safe verification behavior, not just scanner availability.
 
@@ -623,14 +623,14 @@ C. Re-enter the old order independently
 D. Assume the patient no longer needs monitoring
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Clarify whether discontinuation was intentional and obtain a current authorized order before administration**
 
-- **A (Correct):** Electronic order disappear hone ka reason intentional discontinuation ya unintended omission ho sakta hai. Current authorized order clarify karo aur time-critical medicine ke liye timely escalation karo. Monitoring clinical need ke according continue rakho.
-- **B (Incorrect):** Previous printout outdated ho sakta hai aur current order override nahi karta.
-- **C (Incorrect):** Nurse unauthorized prescription independently re-enter nahi karti.
-- **D (Incorrect):** Order change monitoring requirement automatically end nahi karta.
+- **A (Correct):** An electronic order disappearing may reflect intentional discontinuation or unintended omission. Clarify the current authorized order and escalate time-critical medication promptly. Continue monitoring according to clinical need.
+- **B (Incorrect):** A prior printout may be outdated and cannot override the current order.
+- **C (Incorrect):** Do not independently re-enter an unauthorized prescription.
+- **D (Incorrect):** An order change does not automatically end monitoring requirements.
 
 **Exam clue:** Current authorized order controls administration.
 

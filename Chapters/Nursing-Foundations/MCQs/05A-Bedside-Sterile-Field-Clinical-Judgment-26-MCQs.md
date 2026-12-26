@@ -12,16 +12,16 @@ C. Open the kit before drying the table
 D. Use the patient's bedding instead
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Allow the surface to dry after the required disinfection contact time**
 
-- **A (Incorrect):** Gauze liquid absorb kar sakti hai, lekin wet table aur sterile wrapper ke beech reliable moisture barrier nahi banati.
-- **B (Correct):** Disinfectant ko pehle required wet contact time do, phir product instructions ke according table dry hone do. Wet surface se porous sterile barrier ke through moisture aur microbes transfer ho sakte hain. Dry, stable work surface field setup ko safe banati hai.
-- **C (Incorrect):** Wet table par kit kholne se wrapper ki integrity compromise ho sakti hai. Field kholne ke baad cleaning karna bhi contamination ka risk hai.
-- **D (Incorrect):** Patient ki bedding par skin organisms aur secretions ho sakte hain. Yeh controlled clean dry work surface ka replacement nahi hai.
+- **A (Incorrect):** Gauze may absorb liquid, but it does not form a reliable moisture barrier between a wet table and a sterile wrapper.
+- **B (Correct):** Allow the disinfectant to remain wet for the required contact time, then let the table dry according to the product instructions. Moisture and microbes can pass through a porous sterile barrier from a wet surface. A dry, stable work surface supports safe field preparation.
+- **C (Incorrect):** Opening the kit on a wet table can compromise the wrapper. Cleaning after opening the field also risks contamination.
+- **D (Incorrect):** Patient bedding may contain skin organisms and secretions. It cannot replace a controlled, clean, dry work surface.
 
-**Exam clue:** Disinfection ka contact time complete karo, phir dry surface par sterile field banao.
+**Exam clue:** Complete the required disinfection contact time, then prepare the sterile field on a dry surface.
 
 [Additional clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 
@@ -44,14 +44,14 @@ C. Both side flaps simultaneously
 D. The flap nearest the patient's head
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. The flap farthest from the nurse**
 
-- **A (Correct):** Door wala flap pehle kholne se central sterile area abhi exposed nahi hota jab nurse us direction mein move karti hai. Phir side flaps aur last mein nearest flap kholne se nonsterile arm ko sterile center ke upar le jaane ka risk kam hota hai.
-- **B (Incorrect):** Nearest flap pehle kholne par far flap tak pahunchte waqt arm exposed center ke upar aa sakti hai.
-- **C (Incorrect):** Dono side flaps ek saath kholne se control kam ho sakta hai aur wrapper wapas field par gir sakta hai.
-- **D (Incorrect):** Patient ke head ki direction kit opening order decide nahi karti. Nurse ke relative flap position important hai.
+- **A (Correct):** Opening the far flap first keeps the central sterile area covered while the nurse moves in that direction. Then opening the side flaps and finally the near flap reduces the risk of passing a nonsterile arm over the sterile center.
+- **B (Incorrect):** Opening the near flap first may bring the arm over the exposed center while reaching the far flap.
+- **C (Incorrect):** Opening both side flaps at once may reduce control and allow the wrapper to fall back onto the field.
+- **D (Incorrect):** The direction of the patient's head does not determine opening order. The flap position relative to the nurse is important.
 
 **Exam clue:** Conventional kit opening: far flap, sides, then near flap.
 
@@ -73,14 +73,14 @@ C. Replace the compromised sterile setup
 D. Wipe the central field with a clean cloth
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Replace the compromised sterile setup**
 
-- **A (Incorrect):** Corner flatten karne se pehle hua contact undo nahi hota. Outer wrapper ke organisms central surface par transfer ho sakte hain.
-- **B (Incorrect):** Microbes usually naked eye se nahi dikhte. Visible dirt absent hona sterility ka proof nahi hai.
-- **C (Correct):** Outer wrapper ko nonsterile maana jaata hai. Agar woh central field par wapas aa jaaye toh sterile barrier compromise ho sakti hai. Patient contact se pehle new setup prepare karo.
-- **D (Incorrect):** Clean cloth sterile processing ka validated method nahi hai aur aur organisms introduce kar sakti hai.
+- **A (Incorrect):** Flattening the corner cannot undo the contact. Organisms from the outer wrapper may have transferred to the central surface.
+- **B (Incorrect):** Microbes are usually invisible to the naked eye. The absence of visible dirt does not prove sterility.
+- **C (Correct):** The outer wrapper is treated as nonsterile. If it falls back onto the central field, the sterile barrier may be compromised. Prepare a new setup before patient contact.
+- **D (Incorrect):** A clean cloth is not a validated sterilization method and may introduce more organisms.
 
 **Exam clue:** Outer wrapper touched center = compromised field.
 
@@ -107,16 +107,16 @@ C. Assume the entire drape is sterile
 D. Replace the contacted item
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Replace the contacted item**
 
-- **A (Incorrect):** Item ko center mein move karne se outer margin ka contamination remove nahi hoga. Ulta central area bhi contaminate ho sakta hai.
-- **B (Incorrect):** Dry surface par bhi microorganisms survive kar sakte hain. Dry hona sterility ka proof nahi hai.
-- **C (Incorrect):** Conventional wrapped field mein outer 1 inch border ko contaminated treat karte hain. Entire drape ko sterile working area assume nahi karna chahiye.
-- **D (Correct):** Margin contact ke baad item ko replace karo aur check karo ki central field ya other instruments contact mein toh nahi aaye. One-inch rule conventional bedside teaching convention hai, product-specific boundaries aur local procedure bhi follow karo.
+- **A (Incorrect):** Moving the item to the center does not remove contamination from the outer margin. It may also contaminate the central area.
+- **B (Incorrect):** Microorganisms can survive on dry surfaces. Dryness does not prove sterility.
+- **C (Incorrect):** The conventional wrapped field treats the outer 1-inch border as contaminated. Do not assume the whole drape is a sterile working area.
+- **D (Correct):** Replace the item after margin contact and check whether it touched the central field or other instruments. The one-inch rule is a conventional bedside teaching practice; also follow product-specific boundaries and local procedures.
 
-**Exam clue:** Outer one-inch margin ko working sterile field mat samjho.
+**Exam clue:** Do not treat the outer one-inch margin as a sterile working area.
 
 [Additional clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 
@@ -139,16 +139,16 @@ C. Only floor contact matters
 D. Trolley height guarantees sterility
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Replace it because the hanging portion is outside the sterile working plane**
 
-- **A (Correct):** Hanging portion tabletop ke controlled sterile working plane se neeche hai. Is area ki visibility aur nonsterile contact ko reliably control nahi kar sakte. Instrument ko replace karo aur central surface ki integrity verify karo.
-- **B (Incorrect):** Drape initially sterile thi, lekin setup ke baad exposed boundaries aur contacts sterility change kar sakte hain.
-- **C (Incorrect):** Floor touch hona necessary nahi hai. Trolley sides, clothing ya unobserved contact se bhi contamination ho sakti hai.
-- **D (Incorrect):** Trolley height alone sterile status establish nahi karti. Item ki location aur contact history assess karni hoti hai.
+- **A (Correct):** The hanging portion is below the controlled sterile working plane of the tabletop. Its visibility and nonsterile contacts cannot be reliably controlled. Replace the instrument and verify the central surface remains intact.
+- **B (Incorrect):** The drape was initially sterile, but exposed boundaries and contacts after setup can change its sterile status.
+- **C (Incorrect):** Floor contact is not necessary for contamination. Trolley sides, clothing or unnoticed contact may also cause contamination.
+- **D (Incorrect):** Trolley height alone does not establish sterility. Assess the item's location and contact history.
 
-**Exam clue:** Sterile work tabletop ke controlled visible plane mein rakho.
+**Exam clue:** Keep sterile work within the controlled, visible tabletop area.
 
 [Additional clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 
@@ -173,16 +173,16 @@ C. Accept a patient's assurance as proof of sterility
 D. Cover it on return and continue
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Re-establish a sterile field according to policy**
 
-- **A (Incorrect):** Procedure short hone se unattended field ki integrity prove nahi hoti. Exposure during absence unknown hai.
-- **B (Correct):** Open bedside field ko continuously observe aur protect karna chahiye. Unattended field mein accidental touch ya exposure rule out nahi kar sakte. Local policy ke hisaab se fresh sterile setup re-establish karo.
-- **C (Incorrect):** Patient ki assurance trained assessment aur verified field protection ka substitute nahi hai.
-- **D (Incorrect):** Return ke baad cover karne se previous unobserved exposure undo nahi hota.
+- **A (Incorrect):** A short procedure does not prove that an unattended field remained intact. Exposure during absence is unknown.
+- **B (Correct):** An open bedside field must be continuously observed and protected. Accidental touch or exposure cannot be ruled out when unattended. Establish a fresh sterile setup according to local policy.
+- **C (Incorrect):** The patient's assurance cannot replace trained assessment and verified field protection.
+- **D (Incorrect):** Covering the field after returning cannot undo earlier unobserved exposure.
 
-**Exam clue:** Unobserved open bedside field ko doubtful treat karo.
+**Exam clue:** Treat an unobserved open bedside field as doubtful.
 
 [Additional clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 
@@ -205,16 +205,16 @@ C. Arrange controlled transfer to a trained sterile-gloved assistant
 D. Slide it across the outer margin
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Arrange controlled transfer to a trained sterile-gloved assistant**
 
-- **A (Incorrect):** Heavy instrument throw karne se drape tear, instrument bounce ya nonsterile edge contact ho sakta hai.
-- **B (Incorrect):** Outer carton transport packaging hai, sterile working surface nahi hai.
-- **C (Correct):** Trained sterile-gloved assistant se controlled transfer arrange karo. Nonsterile person outer packaging handle kare aur sterile assistant sirf sterile instrument receive kare. Heavy item safely support hone se field puncture aur accidental contact ka risk kam hota hai.
-- **D (Incorrect):** Outer margin par slide karne se sterile instrument contaminated edge touch kar sakta hai.
+- **A (Incorrect):** Throwing a heavy instrument can tear the drape, make the instrument bounce or cause contact with a nonsterile edge.
+- **B (Incorrect):** The outer carton is transport packaging, not a sterile working surface.
+- **C (Correct):** Arrange a controlled transfer with a trained assistant wearing sterile gloves. The nonsterile person handles the outer packaging, while the sterile assistant receives only the sterile instrument. Supporting a heavy item reduces field puncture and accidental contact.
+- **D (Incorrect):** Sliding the sterile instrument over the outer margin may bring it into contact with a contaminated edge.
 
-**Exam clue:** Large item ke liye controlled aseptic transfer, uncontrolled drop nahi.
+**Exam clue:** Use controlled aseptic transfer for a large item, not an uncontrolled drop.
 
 [Additional clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 
@@ -234,14 +234,14 @@ C. Pour directly over the central instruments
 D. Arrange an accessible position or aseptic transfer without crossing the field
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Arrange an accessible position or aseptic transfer without crossing the field**
 
-- **A (Incorrect):** Jaldi reach karne se nonsterile sleeve ya arm se organisms transfer hone ka risk khatam nahi hota.
-- **B (Incorrect):** Clean gloves sterile nahi hoti aur assistant ki sleeves bhi nonsterile rehti hain.
-- **C (Incorrect):** Central instruments ke upar pouring se bottle exterior contact aur splash ka risk hota hai.
-- **D (Correct):** Bowl ko setup stage mein accessible position par rakho ya approved aseptic transfer arrange karo. Nonsterile assistant ko exposed central field cross nahi karna chahiye. Agar existing field compromise hui ho toh replace karo.
+- **A (Incorrect):** Reaching quickly does not eliminate the risk of organisms transferring from a nonsterile sleeve or arm.
+- **B (Incorrect):** Clean gloves are not sterile, and the assistant's sleeves remain nonsterile.
+- **C (Incorrect):** Pouring over central instruments risks contact with the bottle exterior and splashing.
+- **D (Correct):** Position the bowl where it is accessible during setup or arrange an approved aseptic transfer. A nonsterile assistant should not cross the exposed central field. Replace the existing field if it has been compromised.
 
 **Exam clue:** Before pouring, plan access from the side.
 
@@ -263,14 +263,14 @@ C. Rest the bottle rim against the bowl
 D. Place the whole bottle on the sterile surface
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Pour from the side without touching its rim**
 
-- **A (Correct):** Bottle ko field ke side par control karke solution pour karo, rim ko receptacle se touch na hone do. Isse external surface aur bowl ke sterile rim ka direct contact avoid hota hai. Splash aur manufacturer instructions bhi dhyan mein rakho.
-- **B (Incorrect):** Bottle ko center ke upar hold karne se exterior ya arm field cross kar sakti hai.
-- **C (Incorrect):** Bottle rim bowl se touch kare toh contaminated external surface se microbes transfer ho sakte hain.
-- **D (Incorrect):** Whole bottle exterior sterile assume nahi karte. Isko field par rakhna contamination create kar sakta hai.
+- **A (Correct):** Control the bottle at the side of the field and pour without touching its rim to the receptacle. This avoids direct contact between the exterior surface and the sterile bowl rim. Consider splashing and manufacturer instructions.
+- **B (Incorrect):** Holding the bottle over the center may bring the exterior or arm across the field.
+- **C (Incorrect):** If the bottle rim touches the bowl, microbes may transfer from the contaminated external surface.
+- **D (Incorrect):** Do not assume the whole bottle exterior is sterile. Placing it on the field may cause contamination.
 
 **Exam clue:** No-touch pouring from the side protects the sterile receptacle.
 
@@ -292,14 +292,14 @@ C. Discard a small volume and assume the remaining solution is sterile
 D. Ask the patient to hold the bottle
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Obtain a new suitable sterile solution container**
 
-- **A (Incorrect):** Towel se wipe karna rim ko validated sterile condition mein restore nahi karta.
-- **B (Correct):** Rim contamination further solution stream ya receiving bowl mein transfer ho sakti hai. Isliye compromised single-procedure container reject karo aur new suitable sterile container use karo. Exposed solution ya affected field bhi assess karo.
-- **C (Incorrect):** Thoda solution discard karne se all organisms remove hone ki guarantee nahi hai.
-- **D (Incorrect):** Patient ko bottle hold karane se rim contamination resolve nahi hoti aur additional contact risk aa sakta hai.
+- **A (Incorrect):** Wiping with a towel does not restore the rim to a validated sterile condition.
+- **B (Correct):** Rim contamination may pass into the solution stream or receiving bowl. Reject the compromised single-procedure container and use a new suitable sterile container. Assess any exposed solution or affected field.
+- **C (Incorrect):** Discarding a little solution does not guarantee removal of all organisms.
+- **D (Incorrect):** Asking the patient to hold the bottle does not resolve rim contamination and may introduce further contact risks.
 
 **Exam clue:** Compromised sterile solution rim = replace.
 
@@ -321,14 +321,14 @@ C. The folded inner cuff is the intended skin-contact area
 D. Hand hygiene sterilizes all glove surfaces
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. The folded inner cuff is the intended skin-contact area**
 
-- **A (Incorrect):** Glove ka outer working surface bare skin contact se protect karna hota hai.
-- **B (Incorrect):** Cuff glove ka integral part hai, donning ke baad remove nahi hota.
-- **C (Correct):** Open gloving mein first glove ko folded inner cuff se hold karte hain, kyunki woh area skin ke contact ke liye intended hai. Outer sterile surface bare hand se touch nahi karni chahiye. Doosre glove ko sterile-gloved fingers se correct folded cuff area par handle karte hain.
-- **D (Incorrect):** Hand hygiene microbial load reduce karti hai, hands ko sterile nahi banati.
+- **A (Incorrect):** Protect the glove's outer working surface from bare skin contact.
+- **B (Incorrect):** The cuff is part of the glove and is not removed after putting it on.
+- **C (Correct):** In open gloving, hold the first glove by the folded inner cuff because that area is intended to touch skin. Bare hands should not touch the outer sterile surface. Handle the second glove using sterile-gloved fingers at the correct folded cuff area.
+- **D (Incorrect):** Hand hygiene reduces the number of microbes but does not make hands sterile.
 
 **Exam clue:** Bare hand touches intended inner cuff only.
 
@@ -350,14 +350,14 @@ C. Touch the other glove to equalize contamination
 D. Replace compromised gloves aseptically before sterile work
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Replace compromised gloves aseptically before sterile work**
 
-- **A (Incorrect):** Washed wrist par resident skin flora still present ho sakti hai. Sterile glove outer surface ka bare skin contact contamination hai.
-- **B (Incorrect):** Hand rub glove sterility restore karne ka approved method nahi hai.
-- **C (Incorrect):** Doosre glove ko touch karne se contamination aur spread ho sakti hai.
-- **D (Correct):** Glove contact identify hote hi sterile work pause karo. Aseptic manner mein compromised gloves replace karo aur affected field assess karo. Patient contact tabhi resume karo jab protection restore ho.
+- **A (Incorrect):** Resident skin organisms may remain on a washed wrist. Bare skin contact contaminates the sterile outer glove surface.
+- **B (Incorrect):** Hand rub is not an approved method for restoring glove sterility.
+- **C (Incorrect):** Touching the other glove may spread contamination further.
+- **D (Correct):** Pause sterile work as soon as glove contact is identified. Replace compromised gloves aseptically and assess the affected field. Resume patient contact only when protection is restored.
 
 **Exam clue:** Sterile outer glove touches skin = change glove.
 
@@ -384,16 +384,16 @@ C. Seal the hole with ordinary tape
 D. Cover it with a clean examination glove
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Pause, replace the glove and assess any affected instruments**
 
-- **A (Correct):** Pinhole glove barrier ko compromise karta hai aur microbes dono directions mein transfer ho sakte hain. Glove replace karo aur instrument ka contact history assess karo. Doubtful sterility wale instruments ko fresh sterile items se replace karo.
-- **B (Incorrect):** Fluid visible hone ka wait safe nahi hai, microorganisms microscopic hote hain.
-- **C (Incorrect):** Ordinary tape validated sterile glove repair nahi hai.
-- **D (Incorrect):** Clean examination glove outer sterile working surface provide nahi karti.
+- **A (Correct):** A pinhole compromises the glove barrier and may allow microbes to pass in either direction. Replace the glove and assess instrument contact history. Replace instruments of doubtful sterility with fresh sterile items.
+- **B (Incorrect):** Waiting for visible fluid is unsafe because microorganisms are microscopic.
+- **C (Incorrect):** Ordinary tape is not a validated repair for sterile gloves.
+- **D (Incorrect):** A clean examination glove does not provide a sterile outer working surface.
 
-**Exam clue:** Glove defect ke saath affected items bhi assess karo.
+**Exam clue:** When a glove is defective, assess affected items too.
 
 [Additional clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 
@@ -416,16 +416,16 @@ C. On a used dressing tray
 D. On the patient's blanket
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. At an appropriate clean position away from the field**
 
-- **A (Incorrect):** Field center ke upar gloving movements se wrapper, bare skin ya cuff contact ho sakta hai.
-- **B (Correct):** Separate clean dry work position par correct open gloving technique use karo. Isse nonsterile packaging aur bare hands already established sterile field se door rehte hain. Gloves donned hone ke baad sterile hands protect karo.
-- **C (Incorrect):** Used dressing tray organisms aur body fluids carry kar sakti hai.
-- **D (Incorrect):** Patient blanket controlled clean dry gloving station nahi hai.
+- **A (Incorrect):** Putting on gloves above the field center may cause contact with the wrapper, bare skin or cuff.
+- **B (Correct):** Use the correct open-gloving technique at a separate clean, dry work position. This keeps nonsterile packaging and bare hands away from the established sterile field. Protect sterile hands after the gloves are on.
+- **C (Incorrect):** A used dressing tray may carry organisms and body fluids.
+- **D (Incorrect):** A patient's blanket is not a controlled, clean, dry gloving station.
 
-**Exam clue:** Glove setup ko established sterile center se separate rakho.
+**Exam clue:** Keep glove setup separate from the established sterile center.
 
 [Additional clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 
@@ -445,14 +445,14 @@ C. Treat the uncertain field as compromised and replace it
 D. Move instruments to another corner of the same field
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Treat the uncertain field as compromised and replace it**
 
-- **A (Incorrect):** Contact witness na karna proof nahi hai ki contact nahi hua. Doubtful field se patient ko avoidable risk hoga.
-- **B (Incorrect):** Tissue wiping microorganisms reliably eliminate nahi karti aur sterile field restore nahi hota.
-- **C (Correct):** Patient reach ke baad central surface touch hua ya nahi confirm nahi hai. Is uncertainty ko contamination risk maan kar fresh field prepare karo. Patient ko politely boundary explain karo aur necessary items reachable rakho.
-- **D (Incorrect):** Instruments same field ke corner mein shift karne se uncertain contact undo nahi hota.
+- **A (Incorrect):** Not witnessing contact does not prove it did not happen. A doubtful field exposes the patient to avoidable risk.
+- **B (Incorrect):** Wiping with tissue does not reliably remove microorganisms or restore a sterile field.
+- **C (Correct):** It is unclear whether the patient touched the central surface while reaching. Treat this uncertainty as a contamination risk and prepare a fresh field. Politely explain the boundaries and keep needed items within reach.
+- **D (Incorrect):** Moving instruments to a corner of the same field cannot undo uncertain contact.
 
 **Exam clue:** When sterility is doubtful, replace before patient contact.
 
@@ -477,14 +477,14 @@ C. Move supplies closer to the visitor
 D. Explain the field boundary, arrange safe positioning and check for any breach
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Explain the field boundary, arrange safe positioning and check for any breach**
 
-- **A (Incorrect):** Visitor ki untrained handling se critical instrument ya field contaminate ho sakta hai.
-- **B (Incorrect):** Wound direct touch hi ek transmission route nahi hai. Clothing, hands aur droplets field tak pahunch sakte hain.
-- **C (Incorrect):** Supplies visitor ke paas rakhne se accidental contact ka risk badhta hai.
-- **D (Correct):** Visitor ko simple language mein samjhao ki sterile field wound infection prevent karne ke liye protected area hai. Unko safe position do, patient support continue rakho aur koi breach hua ho toh field correct karo.
+- **A (Incorrect):** Untrained handling by a visitor may contaminate a critical instrument or field.
+- **B (Incorrect):** Direct wound contact is not the only route of transmission. Clothing, hands and droplets can reach the sterile field.
+- **C (Incorrect):** Placing supplies close to the visitor increases accidental contact risk.
+- **D (Correct):** Explain in simple language that the protected sterile field helps prevent wound infection. Give the visitor a safe position, continue patient support and correct any field breach.
 
 **Exam clue:** Explain boundaries respectfully, assess and correct any breach.
 
@@ -506,14 +506,14 @@ C. Cover the field with the patient's blanket
 D. Ignore cough because it is not physical touch
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Address the patient's immediate needs and respiratory hygiene, then reassess and replace exposed supplies if compromised**
 
-- **A (Correct):** Cough patient distress, secretion ya respiratory illness ka sign ho sakti hai. Pehle immediate needs assess karo, suitable respiratory hygiene aur source control arrange karo. Exposed sterile supplies ka risk assess karke compromised items replace karo, phir nonurgent procedure safely resume karo.
-- **B (Incorrect):** Cough suppress karne ki request underlying need address nahi karti aur patient comfort compromise kar sakti hai.
-- **C (Incorrect):** Patient blanket nonsterile hai, use field cover karne se contamination ho sakti hai.
-- **D (Incorrect):** Respiratory droplets direct touch ke bina exposed supplies par settle ho sakti hain.
+- **A (Correct):** A cough may indicate discomfort, secretions or respiratory illness. Assess immediate needs first and arrange suitable respiratory hygiene and source control. Assess exposed sterile supplies and replace compromised items before safely resuming a nonurgent procedure.
+- **B (Incorrect):** Asking a patient to suppress coughing does not address the underlying need and may compromise comfort.
+- **C (Incorrect):** A patient's blanket is nonsterile and may contaminate the field if used as a cover.
+- **D (Incorrect):** Respiratory droplets can settle on exposed supplies without direct touch.
 
 **Exam clue:** Patient needs first, then reassess exposed sterile field.
 
@@ -538,14 +538,14 @@ C. The bedside clock
 D. The nurse's identity card
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. A sterile connector surface that contacts the access site**
 
-- **A (Incorrect):** Shipping carton sterile device ki outer packaging ho sakti hai lekin patient access ka direct critical surface nahi hai.
-- **B (Correct):** Key part woh component hai jiska contamination patient ke key site ya sterile fluid pathway mein microbes introduce kar sakta hai. Connector ka access-contact surface isliye protect karna zaroori hai. Approved non-touch technique aur indicated aseptic handling use karo.
-- **C (Incorrect):** Clock environmental item hai. Iski cleaning important ho sakti hai, par yeh described patient access pathway ka key part nahi hai.
-- **D (Incorrect):** Identity card patient identification mein useful hai, sterile connection surface nahi hai.
+- **A (Incorrect):** A shipping carton may be the outer packaging of a sterile device, but it is not a critical surface directly involved in patient access.
+- **B (Correct):** A key part is a component whose contamination can introduce microbes into a patient's key site or sterile fluid pathway. Protect the connector surface that contacts the access point. Use approved non-touch technique and indicated aseptic handling.
+- **C (Incorrect):** A clock is an environmental item. Cleaning may be important, but it is not a key part of the described patient access pathway.
+- **D (Incorrect):** An identity card supports patient identification but is not a sterile connection surface.
 
 **Exam clue:** Key part = direct infection pathway if contaminated.
 
@@ -567,14 +567,14 @@ C. Use a procedure-appropriate critical sterile field and sterile barriers as in
 D. Handle all parts with washed bare hands
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Use a procedure-appropriate critical sterile field and sterile barriers as indicated**
 
-- **A (Incorrect):** Clean towel sterile working field ki required protection provide nahi karti.
-- **B (Incorrect):** Ek small cap multiple large exposed key parts ko adequately protect nahi kar sakti.
-- **C (Correct):** Complex procedure mein multiple large key parts individually cover nahi ho paate. Procedure-appropriate critical sterile field aur sterile barriers un sab ko controlled protected area mein maintain karte hain. Local aseptic non-touch policy aur device instructions follow karo.
-- **D (Incorrect):** Washed bare hands par bhi resident organisms ho sakte hain, isliye key parts ko directly handle nahi karte.
+- **A (Incorrect):** A clean towel does not provide the protection required for a sterile working field.
+- **B (Incorrect):** One small cap cannot adequately protect several large exposed key parts.
+- **C (Correct):** Multiple large key parts in a complex procedure may not be individually coverable. An appropriate critical sterile field and sterile barriers keep them within a controlled protected area. Follow local aseptic non-touch policy and device instructions.
+- **D (Incorrect):** Resident organisms may remain even on washed bare hands, so avoid direct handling of key parts.
 
 **Exam clue:** Multiple exposed key parts may require a critical sterile field.
 
@@ -596,14 +596,14 @@ C. Non-touch technique eliminates hand hygiene
 D. Protect key parts and sites with hand hygiene, approved non-touch technique and risk-based barriers
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Protect key parts and sites with hand hygiene, approved non-touch technique and risk-based barriers**
 
-- **A (Incorrect):** Nonsterile glove key part ko sterile nahi banati. Glove contact khud contamination introduce kar sakta hai.
-- **B (Incorrect):** Har simple aseptic task ko full surgical gowning ki requirement nahi hoti. Barrier choice procedure aur risk se decide hoti hai.
-- **C (Incorrect):** Non-touch technique ke bawajood hand hygiene zaroori hai, kyunki hands environmental organisms transfer kar sakte hain.
-- **D (Correct):** Simple task mein agar key parts aur key sites ko touch kiye bina work safely complete ho sakta hai aur policy allow karti hai, toh hand hygiene, approved non-touch technique aur appropriate barriers use karo. Direct key-part contact needed ho toh sterile barriers as indicated select karo.
+- **A (Incorrect):** A nonsterile glove does not make a key part sterile. The glove itself may introduce contamination.
+- **B (Incorrect):** Not every simple aseptic task requires full surgical gowning. Barrier selection depends on the procedure and risk.
+- **C (Incorrect):** Hand hygiene remains necessary even with non-touch technique because hands can transfer environmental organisms.
+- **D (Correct):** If a simple task can safely be completed without touching key parts or key sites and policy permits it, use hand hygiene, approved non-touch technique and appropriate barriers. If direct contact with a key part is necessary, select sterile barriers as indicated.
 
 **Exam clue:** Aseptic non-touch technique does not mean no hand hygiene.
 
@@ -625,14 +625,14 @@ C. Surgical asepsis eliminates the need for clean preparation
 D. Both permit touching sterile key parts with bare hands
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Medical asepsis reduces microbial spread, while surgical asepsis maintains a sterile working field for indicated procedures**
 
-- **A (Correct):** Medical asepsis clean technique hai jisme microbial burden aur spread reduce karte hain. Surgical asepsis indicated invasive procedures ke liye sterile working field aur sterile supplies maintain karti hai. Dono mein hand hygiene aur correct contamination prevention important hai.
-- **B (Incorrect):** Routine care mein har activity ke liye full sterile field needed nahi hoti. Risk aur procedure determine karte hain.
-- **C (Incorrect):** Clean dry preparation sterile technique ka foundation hai, isko skip nahi karte.
-- **D (Incorrect):** Bare hands sterile key parts ko contaminate kar sakte hain even after washing.
+- **A (Correct):** Medical asepsis is clean technique that reduces the number and spread of microbes. Surgical asepsis maintains a sterile working field and supplies for indicated invasive procedures. Hand hygiene and contamination prevention matter in both.
+- **B (Incorrect):** Routine care does not require a full sterile field for every activity. The procedure and risk determine what is needed.
+- **C (Incorrect):** Clean, dry preparation is the foundation of sterile technique and should not be skipped.
+- **D (Incorrect):** Bare hands can contaminate sterile key parts even after washing.
 
 **Exam clue:** Medical asepsis reduces spread, surgical asepsis maintains a sterile field.
 
@@ -659,14 +659,14 @@ C. Whether the room appears clean
 D. The price of the kit
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Local policy and verified continuous field protection, otherwise replace the exposed setup**
 
-- **A (Incorrect):** Original expiry intact unopened package ki validity ka part hai. Open kit ki subsequent exposure history alag issue hai.
-- **B (Correct):** Opened field ki protection continuous aur verified honi chahiye. Local procedure policy decide karegi ki protected setup kitne time tak suitable hai. Next shift tak unprotected ya doubtful setup ko retain karne ke bajay fresh field use karo.
-- **C (Incorrect):** Room visibly clean hone se airborne settling ya accidental contact rule out nahi hota.
-- **D (Incorrect):** Kit ka cost patient infection risk aur sterile integrity requirements replace nahi karta.
+- **A (Incorrect):** The original expiry date applies to the validity of an intact unopened package. Exposure after the kit is opened is a separate issue.
+- **B (Correct):** Protection of an open field must remain continuous and verified. Local policy determines how long a protected setup is suitable. Use a fresh field rather than keeping an unprotected or doubtful setup until the next shift.
+- **C (Incorrect):** A visibly clean room does not rule out airborne settling or accidental contact.
+- **D (Incorrect):** The cost of a kit does not override patient infection risk or sterile integrity requirements.
 
 **Exam clue:** Open field safety depends on verified protection, not expiry alone.
 
@@ -688,14 +688,14 @@ C. Clear and prepare an adequate clean dry work area before opening
 D. Leave the sterile supplies on the floor
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Clear and prepare an adequate clean dry work area before opening**
 
-- **A (Incorrect):** Crowded surface par wrapper aur unrelated items central field touch kar sakte hain. Isliye remaining small area mein setup risky hai.
-- **B (Incorrect):** Unrelated supplies nonsterile ho sakti hain. Unko sterile field par stack karna contamination create kar sakta hai.
-- **C (Correct):** Procedure se pehle trolley clear karo, approved cleaning and disinfection complete karo aur dry adequate space arrange karo. Isse supplies reachable aur sterile boundaries visible rehti hain, accidental reach kam hoti hai.
-- **D (Incorrect):** Floor contaminated environmental surface hai, sterile supplies setup ke liye appropriate nahi hai.
+- **A (Incorrect):** On a crowded surface, wrappers and unrelated items may touch the central field. Setting up in the remaining small space is risky.
+- **B (Incorrect):** Unrelated supplies may be nonsterile. Stacking them on the sterile field can cause contamination.
+- **C (Correct):** Clear the trolley, complete approved cleaning and disinfection, and arrange enough dry space before the procedure. This keeps supplies reachable and boundaries visible, reducing accidental reaching.
+- **D (Incorrect):** The floor is a contaminated environmental surface and is not suitable for setting up sterile supplies.
 
 **Exam clue:** Prepare adequate clean dry space before opening sterile items.
 
@@ -717,14 +717,14 @@ C. Ask the patient to choose an alternative
 D. Pause and obtain the correct sterile item while protecting or replacing the field as needed
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Pause and obtain the correct sterile item while protecting or replacing the field as needed**
 
-- **A (Incorrect):** Clean instrument sterile instrument ki requirement meet nahi karta. Unreviewed substitution infection introduce kar sakti hai.
-- **B (Incorrect):** Used tray par instruments already contaminated ho sakte hain.
-- **C (Incorrect):** Patient choice required sterility aur equipment compatibility ka technical assessment replace nahi karti.
-- **D (Correct):** Patient stable hai, isliye pause karke correct sterile item arrange karo. Field ki continuous protection maintain karo aur agar doubt ho toh field replace karo. Unnecessary shortcuts se avoidable infection risk mat create karo.
+- **A (Incorrect):** A clean instrument does not meet the requirement for a sterile instrument. An unreviewed substitution can introduce infection.
+- **B (Incorrect):** Instruments on a used tray may already be contaminated.
+- **C (Incorrect):** Patient choice cannot replace technical assessment of required sterility and equipment compatibility.
+- **D (Correct):** The patient is stable, so pause and obtain the correct sterile item. Maintain continuous field protection and replace the field if sterility is doubtful. Avoid shortcuts that create preventable infection risks.
 
 **Exam clue:** Missing sterile item = pause and obtain suitable replacement.
 
@@ -749,14 +749,14 @@ C. Record that sterility was maintained
 D. Ignore the breach if the colleague is experienced
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Speak up promptly and support corrective action before patient contact**
 
-- **A (Correct):** Surgical conscience ka matlab hai ki nurse sterility breach ko honestly recognize aur correct karti hai even when nobody else notices. Colleague ko respectfully immediately alert karo, procedure pause karo aur contaminated item ya field replace karne mein support karo. Required report policy ke hisaab se karo.
-- **B (Incorrect):** Discharge tak wait karne se current patient exposure prevent nahi hoga.
-- **C (Incorrect):** Sterility maintained record karna inaccurate hoga aur later investigation compromise karega.
-- **D (Incorrect):** Experience contamination ko reverse nahi karti. Safety concern seniority se independent address karna chahiye.
+- **A (Correct):** Surgical conscience means honestly recognizing and correcting a sterility breach even when no one else notices. Immediately and respectfully alert the colleague, pause the procedure and help replace the contaminated item or field. Report as required by policy.
+- **B (Incorrect):** Waiting until discharge will not prevent current patient exposure.
+- **C (Incorrect):** Recording that sterility was maintained would be inaccurate and could compromise later investigation.
+- **D (Incorrect):** Experience cannot reverse contamination. Address safety concerns regardless of seniority.
 
 **Exam clue:** Speak up before patient exposure, not after.
 
@@ -783,14 +783,14 @@ C. Record attendance only
 D. Test only the definition of asepsis
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Observe simulated breaches and the nurse's corrective decisions**
 
-- **A (Incorrect):** Kits opened ki count practice exposure batati hai, safe corrective clinical judgment nahi.
-- **B (Correct):** Competency mein unexpected breach ka simulation include karo. Observe karo ki nurse contamination recognize karti hai, task safely pause karti hai, affected items assess karti hai aur sterile field restore karti hai ya nahi. Feedback aur repeat assessment se skill strengthen hoti hai.
-- **C (Incorrect):** Attendance se training attend hona prove hota hai, correct bedside performance nahi.
-- **D (Incorrect):** Definition recall important foundation hai, lekin real-time breach recognition aur response assess nahi hota.
+- **A (Incorrect):** The number of kits opened shows practice exposure, not safe corrective clinical judgment.
+- **B (Correct):** Include an unexpected breach in a competency simulation. Observe whether the nurse recognizes contamination, pauses safely, assesses affected items and restores the sterile field. Feedback and repeated assessment reinforce the skill.
+- **C (Incorrect):** Attendance proves participation in training, not correct bedside performance.
+- **D (Incorrect):** Knowing the definition is an important foundation but does not assess real-time recognition and response to breaches.
 
 **Exam clue:** Competency = correct technique plus recognition and response to breaches.
 
