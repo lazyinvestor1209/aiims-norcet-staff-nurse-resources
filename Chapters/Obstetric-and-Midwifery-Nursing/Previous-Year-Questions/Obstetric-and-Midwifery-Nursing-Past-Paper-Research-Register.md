@@ -220,3 +220,8 @@ Total indexed reported adaptations: 5. These are not authenticated verbatim offi
 ## DSSSB Nursing Officer, 28 August 2019 Shift 3
 
 [Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S3-Source-Based-Practice.md). Official index duplicate labels resolved by direct paper cover (Shift 3) and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s3.pdf#page=1). [Evidence and duplicate screening](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S3-Dec26-Evidence.md).
+
+
+## AIIMS NORCET 11 (2026) — national recall-linked practice, batch 02
+
+[Open 1 independently written practice question(s)](AIIMS-NORCET-11-2026-Reported-Recall-Linked-Practice-Batch-02.md). [NPrep Prelims recall](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/nprep_assets/norcet11/NORCET-11-NPrep-GOLD-proof.pdf) and [Adda247 Mains recall](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf) are third-party reported memory-based material, not official AIIMS questions or keys. [Evidence register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/NORCET-11-2026-Recall-Linked-Evidence-Batch-02.md). Answers independently checked; nursing only.
