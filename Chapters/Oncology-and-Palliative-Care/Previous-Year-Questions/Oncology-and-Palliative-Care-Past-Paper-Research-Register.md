@@ -44,3 +44,8 @@ Kerala PSC Staff Nurse Grade II, Health Services, 23 April 2015, paper 6/2015/OL
 ## SCTIMST Staff Nurse-A, 15 November 2015 — additional nursing practice
 
 [Open source-based adaptation](SCTIMST-Staff-Nurse-A-2015-11-15-Source-Based-Practice.md). [Official recruitment archive](https://rect.sctimst.ac.in/previousQuestions) (dated paper and key). [Evidence register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/SCTIMST-Staff-Nurse-A-2015-11-15-Evidence.md). No general knowledge or aptitude.
+
+
+## AIIMS NORCET national Mains recall-linked practice — Batch 06 (2025–2026)
+
+- [Independently written nursing practice (1 questions)](AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-06.md) — reported concepts, not an authenticated official paper or key. See the individual source locators and independent clinical references.
