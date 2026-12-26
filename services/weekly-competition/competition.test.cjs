@@ -25,3 +25,23 @@ const d=api.start({consent:true,shareScore:true});time+=4*SECTION_MS;
 assert.equal(api.state(d.token).completed,true);assert.equal(api.state(d.token).skipped,160);
 assert.throws(()=>api.answer(d.token,{questionId:'Q1',option:'A'}),/closed/);
 api.close();console.log('Weekly competition tests passed');
+
+let verifiedTime=1000000000000;const verifiedApi=createCompetition({storagePath:':memory:',schedule,now:()=>verifiedTime,verifiedIdentitySecret:'a'.repeat(32)});
+assert.throws(()=>verifiedApi.start({consent:true,shareScore:true,subject:'forged'}),/Verified participant/);
+const v=verifiedApi.start({consent:true,shareScore:true},'verified-account');
+assert.throws(()=>verifiedApi.start({consent:true,shareScore:false},'verified-account'),/already entered/);
+verifiedApi.answer(v.token,{questionId:'Q1',option:'A'});verifiedTime+=SECTION_MS;
+assert.equal(verifiedApi.state(v.token).serverNow,verifiedTime);assert.equal(verifiedApi.state(v.token).section,2);
+verifiedTime-=SECTION_MS;assert.equal(verifiedApi.state(v.token).section,2);assert.throws(()=>verifiedApi.answer(v.token,{questionId:'Q1',option:'D'}),/locked/);
+assert.equal(verifiedApi.submit(v.token).score,1);assert.equal(verifiedApi.leaderboard('fixture-week').identityVerified,true);
+verifiedApi.remove(v.token);assert.equal(verifiedApi.leaderboard('fixture-week').participants,0);
+assert.throws(()=>verifiedApi.start({consent:true,shareScore:true},'verified-account'),/already entered/);
+verifiedApi.close();console.log('Verified weekly identity and clock tests passed');
+
+// Verify expired anti-repeat identities are pruned even after the exam is removed from configured schedule.
+const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),{DatabaseSync}=require('node:sqlite');
+const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'weekly-retention-'));const dbPath=path.join(tmp,'weekly.sqlite');let oldApi=null,newApi=null,inspect=null;
+try{let at=schedule[0].opensAt;oldApi=createCompetition({storagePath:dbPath,schedule,now:()=>at,verifiedIdentitySecret:'b'.repeat(32)});const prior=oldApi.start({consent:true,shareScore:true},'synthetic-account-retention');oldApi.remove(prior.token);oldApi.close();oldApi=null;
+ inspect=new DatabaseSync(dbPath);assert.equal(inspect.prepare('SELECT count(*) n FROM verified_attempt').get().n,1);assert.equal(inspect.prepare('SELECT count(*) n FROM entry').get().n,0);inspect.close();inspect=null;
+ at=schedule[0].closesAt+1;newApi=createCompetition({storagePath:dbPath,schedule:[],now:()=>at,verifiedIdentitySecret:'b'.repeat(32)});newApi.prune(at);newApi.close();newApi=null;inspect=new DatabaseSync(dbPath);assert.equal(inspect.prepare('SELECT count(*) n FROM verified_attempt').get().n,0);console.log('Expired verified identity retention passed after schedule removal');
+}finally{if(inspect)inspect.close();if(oldApi)oldApi.close();if(newApi)newApi.close();fs.rmSync(tmp,{recursive:true,force:true})}
