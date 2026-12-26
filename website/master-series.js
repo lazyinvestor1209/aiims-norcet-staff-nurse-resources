@@ -72,7 +72,8 @@
   if(!sync())return;
   const s=sectionAt(attempt,profile);if(!s){finish();return}
   if(current<s.first||current>s.last){tick();return}
-  cb(bank[current]);updateAttempt();drawQuestion()
+  const focused=document.activeElement;const focusedValue=focused?.matches('input[name=answer]')?focused.value:null;
+  cb(bank[current]);updateAttempt();drawQuestion();if(focusedValue)exam.querySelector('input[name=answer][value='+focusedValue+']')?.focus({preventScroll:true})
  }
  function navigate(i){const s=sectionAt(attempt,profile);if(s&&i>=s.first&&i<=s.last){current=i;drawQuestion()}else tick()}
  function drawQuestion(){
