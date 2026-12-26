@@ -16,20 +16,20 @@
 - **C.** Patient identification and the immediate reason for the call
 - **D.** Every detail of the patient's remote medical history
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Patient identification and the immediate reason for the call**
 
-SBAR mein S ka matlab Situation hai. Maan lo patient ki breathing achanak kharab ho gayi hai aur nurse doctor ko phone kar rahi hai. Receiver ko sabse pehle pata hona chahiye ki baat kis patient ke baare mein ho rahi hai aur nurse abhi phone kyun kar rahi hai. Isliye nurse approved identifiers se patient ki identity batati hai aur immediate concern ko short aur clear sentence mein explain karti hai. Isse doctor urgency samajhkar appropriate response arrange kar sakta hai. Agar patient unstable hai, toh nurse emergency safety actions aur escalation ko phone call complete hone tak delay nahi karti.
+In SBAR, S stands for Situation. Suppose a patient's breathing suddenly worsens and the nurse calls a doctor. The receiver first needs to know which patient is involved and why the nurse is calling now. Identify the patient using approved identifiers and explain the immediate concern briefly and clearly. This helps the doctor understand urgency and arrange an appropriate response. If the patient is unstable, do not delay emergency safety actions and escalation until the call ends.
 
 **Option-by-option reasoning**
 
-- **A:** Har possible diagnosis ki lambi list dene se immediate problem clear nahi hoti. Relevant findings aur clinical interpretation SBAR ke Assessment part mein aati hain.
-- **B:** Discharge plan future care ke baare mein batata hai. Yahan patient ki condition achanak badli hai, isliye current urgent concern pehle communicate karna zaroori hai.
-- **C:** Patient identification aur call ka immediate reason batane se receiver ko samajh aata hai ki kis patient ko abhi help chahiye. Isliye C sahi hai.
-- **D:** Purani medical history mein se sirf current problem se related information Background mein deni chahiye. Har remote detail Situation ka part nahi hai.
+- **A:** Listing every possible diagnosis does not clarify the immediate problem. Relevant findings and clinical interpretation belong in Assessment.
+- **B:** Discharge planning concerns future care. Here the sudden change requires communicating the current urgent concern first.
+- **C:** Identification and the immediate reason for calling tell the receiver which patient needs help now. C is correct.
+- **D:** Include history relevant to the current problem in Background, not every remote detail in Situation.
 
-**Exam clue:** Situation mein pehle batao ki patient kaun hai aur abhi uske saath kya concerning change hua hai.
+**Exam clue:** In Situation, identify the patient and describe the concerning change now.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -55,20 +55,20 @@ SBAR mein S ka matlab Situation hai. Maan lo patient ki breathing achanak kharab
 - **C.** A request for immediate bedside review
 - **D.** The nurse's current interpretation of deteriorating findings
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Relevant diagnosis, recent procedure and treatment history that explain the current concern**
 
-SBAR mein B ka matlab Background hai. Is part mein nurse current concern ko samajhne ke liye zaroori purani ya recent clinical information batati hai. Maan lo operation ke baad patient ko nayi breathlessness hai. Recent surgery, relevant diagnosis, treatment, medicines aur baseline condition jaise facts receiver ko current problem ka context samajhne mein help kar sakte hain. Nurse allergies aur doosri important history bhi situation ke hisaab se include karti hai. Har purani detail dene ki zaroorat nahi hai, kyunki urgent message mein clinically relevant information ko pehchanna aasaan rehna chahiye.
+In SBAR, B stands for Background. Provide earlier or recent clinical information needed to understand the current concern. For example, if a patient develops breathlessness after an operation, recent surgery, relevant diagnoses, treatment, medicines and baseline condition give useful context. Include allergies and other important history as relevant. Avoid unnecessary old details so the urgent information remains easy to identify.
 
 **Option-by-option reasoning**
 
-- **A:** Receiver jab message repeat ya confirm karta hai, toh woh communication verification hai. Ye current concern ki clinical history nahi hai.
-- **B:** Relevant diagnosis, recent procedure aur treatment history se present concern ka clinical context clear hota hai. Isliye B sahi hai.
-- **C:** Immediate bedside review ki request Recommendation mein aati hai, kyunki nurse next action maang rahi hai.
-- **D:** Current deterioration ka clinical interpretation Assessment mein aata hai. Background us interpretation ko samajhne ke liye relevant context deta hai.
+- **A:** Repeating or confirming a message verifies communication. It is not clinical history.
+- **B:** Relevant diagnosis, recent procedures and treatment history clarify the context of the present concern. B is correct.
+- **C:** Requesting immediate bedside review belongs in Recommendation because it asks for action.
+- **D:** Clinical interpretation of deterioration belongs in Assessment. Background provides relevant context.
 
-**Exam clue:** Background mein woh past aur recent information batao jo patient ki abhi ki condition samajhne mein useful hai.
+**Exam clue:** Background includes past and recent information useful for understanding the current condition.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -94,20 +94,20 @@ SBAR mein B ka matlab Background hai. Is part mein nurse current concern ko sama
 - **C.** Recommendation alone
 - **D.** Situation alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Assessment**
 
-SBAR ka Assessment part nurse ki current clinical findings aur unke possible meaning ko communicate karta hai. Maan lo patient ki respiratory rate badh rahi hai, oxygen saturation gir rahi hai aur consciousness mein change aa raha hai. Nurse actual observations batati hai aur kehti hai ki use respiratory deterioration ki concern hai. Ye available findings ke basis par clinical interpretation hai, na ki bina evidence definitive medical diagnosis declare karna. Agar cause abhi uncertain hai, toh nurse uncertainty bhi honestly batati hai aur urgency ke hisaab se escalation karti hai.
+The Assessment part of SBAR communicates current clinical findings and their possible meaning. For example, a rising respiratory rate, falling oxygen saturation and altered consciousness may raise concern about respiratory deterioration. Report actual observations and your concern. This is clinical interpretation based on evidence, not a claim of definitive medical diagnosis without proof. State uncertainty honestly and escalate according to urgency.
 
 **Option-by-option reasoning**
 
-- **A:** Current findings aur unse nikalne wali reasoned clinical concern Assessment mein aati hai. Isliye A sahi hai.
-- **B:** Background mein earlier diagnosis, treatment aur relevant history batayi jaati hai. Ye current findings ka clinical interpretation nahi hai.
-- **C:** Recommendation mein nurse batati hai ki receiving clinician se kaunsa action ya review chahiye. Yahan question findings aur concern ke baare mein hai.
-- **D:** Situation current problem ko introduce karti hai, lekin detailed observations aur unka clinical meaning Assessment mein aata hai.
+- **A:** Current findings and the reasoned clinical concern they suggest belong in Assessment. A is correct.
+- **B:** Background describes earlier diagnoses, treatment and relevant history, not interpretation of current findings.
+- **C:** Recommendation explains what action or review is requested. The question concerns findings and clinical concern.
+- **D:** Situation introduces the problem, but detailed observations and their meaning belong in Assessment.
 
-**Exam clue:** Assessment mein current findings ke saath samjhao ki un findings se tumhe kis clinical problem ki concern ho rahi hai.
+**Exam clue:** In Assessment, provide current findings and explain the clinical problem they suggest.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -133,20 +133,20 @@ SBAR ka Assessment part nurse ki current clinical findings aur unke possible mea
 - **C.** I will assume no action is required if you do not respond.
 - **D.** Please review this patient now because the new change is concerning.
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Please review this patient now because the new change is concerning.**
 
-Urgent team communication mein sirf itna kehna kaafi nahi hai ki patient mein kuch change hua hai. Receiver ko clear pata hona chahiye ki nurse kya action chahti hai aur kitni jaldi chahti hai. Maan lo patient ki condition concerning hai. Nurse relevant observations batakar immediate bedside review request karti hai. Agar patient unstable hai, toh facility ki emergency escalation pathway activate karna zaroori ho sakta hai. Nurse response confirm karti hai aur agar timely response nahi milta ya patient aur deteriorate karta hai, toh further escalation karti hai.
+Urgent team communication must convey more than a change in condition. The receiver needs to know what action is requested and how soon. State relevant observations and request immediate bedside review when indicated. If a patient is unstable, activate the facility emergency escalation pathway as needed. Confirm the response and escalate further if it is delayed or the patient deteriorates.
 
 **Option-by-option reasoning**
 
-- **A:** Is statement se na specific action pata chalta hai aur na urgency. Receiver issue ko routine samajhkar delay kar sakta hai.
-- **B:** Receiver ko sirf chart dekhne ke liye kehne se urgent concern aur requested action clearly communicate nahi hote. Relevant findings direct batani chahiye.
-- **C:** Response na milna ye prove nahi karta ki patient safe hai ya action ki zaroorat nahi hai. Nurse ko receipt aur response confirm karna chahiye.
-- **D:** Patient ko abhi review karne ki direct request aur uski concern batane se action aur urgency clear hoti hai. Isliye D sahi hai.
+- **A:** This statement gives neither a specific action nor urgency. The receiver may interpret the problem as routine and delay.
+- **B:** Asking only to check the chart does not communicate the urgent concern and requested action clearly. State relevant findings directly.
+- **C:** No response does not prove safety or lack of need for action. Confirm receipt and response.
+- **D:** A direct request for immediate review, with the reason for concern, clarifies action and urgency. D is correct.
 
-**Exam clue:** Urgent recommendation mein batao ki kya action chahiye, kyun chahiye aur kab tak chahiye.
+**Exam clue:** An urgent recommendation specifies what action is needed, why and by when.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -172,20 +172,20 @@ Urgent team communication mein sirf itna kehna kaafi nahi hai ki patient mein ku
 - **C.** Unidirectional broadcast only
 - **D.** Teach-back used to evaluate patient's self-care understanding
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Check-back or closed-loop verification**
 
-Check-back ya closed-loop verification mein message bhejne wala person aur message receive karne wala person dono actively confirm karte hain ki information sahi samjhi gayi hai. Maan lo ek clinician numerical result communicate karta hai. Nurse us result ko dobara bolkar confirm karti hai aur clinician batata hai ki repeated value correct hai ya nahi. Isse digit, unit ya instruction galat sunne ki possibility identify ho sakti hai. Agar repeat ki gayi information match nahi karti, toh correct value batakar dobara confirmation lena chahiye.
+Check-back or closed-loop verification involves the sender and receiver actively confirming that information was understood correctly. For example, repeat a numerical result back to the clinician who communicated it and ask them to confirm accuracy. This helps identify misheard digits, units or instructions. If the repeated information differs, correct it and confirm again.
 
 **Option-by-option reasoning**
 
-- **A:** Sirf chup rehkar ya sir hila kar acknowledgment dene se ye confirm nahi hota ki exact numerical result sahi samjha gaya hai.
-- **B:** Message repeat hone aur original sender se accuracy confirm hone par communication loop verify hota hai. Isliye B sahi hai.
-- **C:** One-way broadcast mein information bheji jaati hai, lekin receiver ka feedback aur verification zaroori nahi hota. Yahan dono taraf confirmation ho rahi hai.
-- **D:** Teach-back patient ya caregiver ki teaching samajhne ki ability check karta hai. Yahan healthcare team ke beech message verify kiya ja raha hai.
+- **A:** Silence or nodding does not confirm that an exact numerical result was understood.
+- **B:** Repeating the message and confirming accuracy with the original sender verifies the communication loop. B is correct.
+- **C:** A one-way broadcast does not necessarily include receiver feedback or verification. Here both sides confirm.
+- **D:** Teach-back checks patient or caregiver understanding of teaching. This example verifies a message within the healthcare team.
 
-**Exam clue:** Check-back mein sender message deta hai, receiver repeat karta hai aur sender accuracy confirm karta hai.
+**Exam clue:** In check-back, the sender gives a message, the receiver repeats it and the sender confirms accuracy.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -211,20 +211,20 @@ Check-back ya closed-loop verification mein message bhejne wala person aur messa
 - **C.** End communication and document it as verified
 - **D.** Change the instruction silently without informing the receiver
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Correct the misunderstanding and request renewed confirmation**
 
-Check-back ka purpose galat communication ko action lene se pehle identify karna hai. Maan lo nurse instruction repeat karti hai, lekin repeated information original instruction se match nahi karti. Sender ko turant misunderstanding correct karni chahiye aur nurse se correct instruction dobara repeat karwani chahiye. Dose, unit, patient identity aur time-sensitive tasks mein aisi verification especially important ho sakti hai. Jab tak relevant content sahi confirm nahi hua hai, tab tak instruction ko verified assume nahi karna chahiye.
+Check-back identifies communication errors before action. If a nurse repeats an instruction incorrectly, the sender should correct the misunderstanding immediately and ask the nurse to repeat the corrected instruction. Verification is especially important for doses, units, patient identity and time-sensitive tasks. Do not treat the instruction as verified until the relevant content is confirmed accurately.
 
 **Option-by-option reasoning**
 
-- **A:** Galat repetition ko correct karke fresh confirmation lene se sender check kar sakta hai ki receiver ne ab instruction sahi samjhi hai. Isliye A sahi hai.
-- **B:** Kisi instruction ko repeat kar dena hi accuracy ka proof nahi hai. Agar repeat galat hai, toh misunderstanding abhi unresolved hai.
-- **C:** Galat message ko verified likhne se unsafe action aur inaccurate documentation ka risk ho sakta hai. Pehle correction aur confirmation chahiye.
-- **D:** Sender silently instruction change karega toh receiver ko correct updated information pata nahi chalegi. Change ko clearly communicate aur verify karna chahiye.
+- **A:** Correcting an inaccurate repetition and obtaining fresh confirmation verifies the corrected understanding. A is correct.
+- **B:** Repeating an instruction alone does not prove accuracy. An incorrect repeat means misunderstanding remains unresolved.
+- **C:** Marking the wrong message as verified risks unsafe action and inaccurate documentation. Correct and confirm first.
+- **D:** Silently changing the instruction leaves the receiver unaware of the updated information. Communicate and verify the change.
 
-**Exam clue:** Agar repeat-back galat hai, toh communication loop dobara complete karo aur correct understanding confirm karo.
+**Exam clue:** If repeat-back is inaccurate, complete the loop again to confirm correct understanding.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -250,20 +250,20 @@ Check-back ka purpose galat communication ko action lene se pehle identify karna
 - **C.** Charting by exception
 - **D.** Call-out
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Call-out**
 
-TeamSTEPPS mein call-out ek technique hai jisse important information ek hi samay responding team ke members tak pahunchayi jaati hai. Maan lo emergency ke dauran nurse ko ek critical observation milti hai. Woh team ko clearly aloud batati hai, taaki sab log patient ki changing condition samajh sakein aur relevant next action ke liye ready ho sakein. Agar kisi specific task ki zaroorat hai, toh responsible member ko role ya naam se identify karna helpful hai. Task acknowledgment aur completion ki communication bhi zaroori ho sakti hai. Situation ke hisaab se patient privacy aur local protocol maintain karna chahiye.
+In TeamSTEPPS, a call-out delivers important information simultaneously to responding team members. For example, during an emergency the nurse announces a critical observation clearly so the team can understand the change and prepare for action. For a specific task, identify the responsible person by role or name. Task acknowledgment and completion reporting may also be needed. Maintain privacy and local protocol as appropriate.
 
 **Option-by-option reasoning**
 
-- **A:** Discharge summary later care ke liye useful record hai, lekin rapidly changing emergency mein poori responding team ko immediate alert dene ka tool nahi hai.
-- **B:** One-to-one counselling mein nurse generally individual patient ki concern explore karti hai. Yahan urgent finding team ke sab members ko communicate ki ja rahi hai.
-- **C:** Charting by exception clinical documentation ka format hai. Iska purpose team ko real time mein aloud alert dena nahi hai.
-- **D:** Critical observation ko responding team tak ek saath clearly pahunchana call-out ka example hai. Isliye D sahi hai.
+- **A:** A discharge summary helps later care but does not immediately alert the whole responding team in a rapidly changing emergency.
+- **B:** One-to-one counseling explores an individual patient's concern. Here an urgent finding is communicated to the whole team.
+- **C:** Charting by exception is a documentation format, not a real-time spoken team alert.
+- **D:** Clearly communicating a critical observation to the responding team at once is a call-out. D is correct.
 
-**Exam clue:** Call-out mein urgent important information team ke multiple members ko ek saath batayi jaati hai.
+**Exam clue:** A call-out communicates urgent important information to multiple team members simultaneously.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -289,20 +289,20 @@ TeamSTEPPS mein call-out ek technique hai jisse important information ek hi sama
 - **C.** To establish that responsibility was understood and reduce missed or duplicated tasks
 - **D.** To transfer all patient accountability permanently
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. To establish that responsibility was understood and reduce missed or duplicated tasks**
 
-Emergency mein agar leader sirf kahe ki koi ye task kar do, toh har member assume kar sakta hai ki koi aur karega. Kabhi do log same task bhi kar sakte hain. Isliye leader specific role ya naam se task assign karta hai aur receiving member acknowledge karta hai ki usne responsibility samajh li hai. Member task apni authorized competence ke andar perform karta hai aur completion, result ya difficulty team ko report karta hai. Leader overall coordination maintain karta hai. Is clear communication se missed aur duplicate tasks ka risk kam hota hai.
+During an emergency, a vague request for someone to do a task may lead each person to assume someone else will act, or two people may duplicate the task. Assign it by name or role and have the receiver acknowledge responsibility. Perform tasks within authorized competence and report completion, results or difficulties. The leader maintains overall coordination. Clear communication reduces missed and duplicate tasks.
 
 **Option-by-option reasoning**
 
-- **A:** Assignment acknowledge karne se sirf ye clear hota hai ki task receive hua hai. Actual completion aur outcome baad mein report karna phir bhi zaroori ho sakta hai.
-- **B:** Team ke beech verbal confirmation useful hai, lekin facility ke required clinical documentation ka replacement nahi hai.
-- **C:** Specific assignment aur acknowledgment se responsible person clear ho jaata hai. Isse task miss ya duplicate hone ki possibility kam hoti hai, isliye C sahi hai.
-- **D:** Ek task ki responsibility assign karne se poore patient ki permanent accountability automatically transfer nahi hoti. Roles aur responsibilities policy ke according rehti hain.
+- **A:** Acknowledgment confirms receipt of a task, not actual completion. The outcome may still need reporting.
+- **B:** Verbal confirmation is useful but does not replace required clinical documentation.
+- **C:** Specific assignment and acknowledgment identify the responsible person and reduce missed or duplicated tasks. C is correct.
+- **D:** Assigning one task does not automatically transfer permanent accountability for the whole patient. Roles follow policy.
 
-**Exam clue:** Task clearly assign karo, receiver se acknowledgment lo aur actual completion ya problem ka report bhi confirm karo.
+**Exam clue:** Assign tasks clearly, obtain acknowledgment and confirm completion or any difficulty.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -328,20 +328,20 @@ Emergency mein agar leader sirf kahe ki koi ye task kar do, toh har member assum
 - **C.** Synthesis by receiver
 - **D.** Patient summary
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Illness severity**
 
-I-PASS ek structured clinical handover method hai. Ismein I ka matlab Illness severity hai, jisme nurse patient ki current stability aur urgency batati hai. Maan lo patient stable hai, lekin closer observation chahiye, ya patient unstable hai aur urgent review zaroori hai. Ye information receiving team ko decide karne mein help karti hai ki monitoring aur care ko kitni jaldi prioritize karna hai. Stability category actual patient assessment se supported honi chahiye. Agar patient deteriorate kar raha hai, toh sirf stable label use karke concerning findings chhupaani nahi chahiye.
+I-PASS is a structured clinical handover method. I stands for Illness severity, which describes current stability and urgency. A patient may be stable but require closer observation, or unstable and need urgent review. This information helps the receiving team prioritize monitoring and care. The category must be supported by current assessment. Do not use a stable label to conceal concerning findings in a deteriorating patient.
 
 **Option-by-option reasoning**
 
-- **A:** Illness severity current clinical stability aur urgency communicate karti hai. Isliye A sahi hai.
-- **B:** Action list mein pending tasks, timing aur responsible person bataye jaate hain. Ye patient ki stability category nahi hai.
-- **C:** Synthesis by receiver mein receiving clinician apni understanding summarize aur confirm karta hai.
-- **D:** Patient summary relevant diagnosis, recent clinical course aur care context explain karti hai. Illness severity specifically current stability batati hai.
+- **A:** Illness severity communicates current clinical stability and urgency. A is correct.
+- **B:** The Action list specifies pending tasks, timing and responsible people, not the stability category.
+- **C:** Synthesis by receiver means the receiving clinician summarizes and confirms understanding.
+- **D:** Patient summary explains diagnoses, recent course and care context. Illness severity specifically describes current stability.
 
-**Exam clue:** I-PASS ka I Illness severity hai. Ismein patient kitna stable hai aur kitni urgent attention chahiye, ye batao.
+**Exam clue:** I in I-PASS is Illness severity: state stability and urgency.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -367,20 +367,20 @@ I-PASS ek structured clinical handover method hai. Ismein I ka matlab Illness se
 - **C.** A verbal repetition by the receiver of all agreed points
 - **D.** Outstanding tasks with clear timing and assigned responsibility
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Outstanding tasks with clear timing and assigned responsibility**
 
-I-PASS ki Action list mein handover ke baad complete hone wale pending tasks clear kiye jaate hain. Maan lo ek lab result abhi pending hai, kuch der baad vital signs repeat karne hain ya scheduled treatment dena hai. Nurse batati hai ki kaunsa kaam baaki hai, kab tak karna hai aur responsible person kaun hoga. Agar result abnormal aata hai, toh relevant contingency aur escalation plan bhi clarify kiya ja sakta hai. Isse shift ya team change hone ke baad task miss hone ki possibility kam hoti hai.
+The I-PASS Action list clarifies pending tasks after handover, such as following up a laboratory result, repeating vital signs or giving scheduled treatment. State what remains, when it is due and who is responsible. Clarify relevant contingency and escalation plans if results are abnormal. This reduces missed tasks during shift or team changes.
 
 **Option-by-option reasoning**
 
-- **A:** Childhood history tab useful ho sakti hai jab current care se relevant ho. Lekin poori childhood history pending action list ka purpose nahi hai.
-- **B:** Patient stable hai kehna Illness severity ka part ho sakta hai. Isse receiving team ko kaunsa kaam karna hai, ye pata nahi chalta.
-- **C:** Receiving clinician jab agreed information dobara summarize karta hai, toh woh synthesis by receiver ka example hai.
-- **D:** Outstanding task, due time aur assigned responsibility clearly batane se Action list complete aur actionable banti hai. Isliye D sahi hai.
+- **A:** Childhood history may be relevant to care, but a complete childhood history is not an action list.
+- **B:** Saying the patient is stable describes Illness severity, not what the team still needs to do.
+- **C:** Repeating an agreed summary is synthesis by receiver.
+- **D:** Stating outstanding tasks, due times and assigned responsibilities makes the Action list actionable. D is correct.
 
-**Exam clue:** Action list mein clear karo ki kaunsa kaam baaki hai, kab karna hai aur kaun karega.
+**Exam clue:** The Action list specifies what remains, when it is due and who will do it.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -406,20 +406,20 @@ I-PASS ki Action list mein handover ke baad complete hone wale pending tasks cle
 - **C.** If the specified warning sign develops, reassess promptly and activate the agreed escalation pathway.
 - **D.** Nothing can change now because the patient is stable.
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. If the specified warning sign develops, reassess promptly and activate the agreed escalation pathway.**
 
-Situation awareness ka matlab patient ki current condition ko samajhna aur possible clinical change ke liye ready rehna hai. Contingency plan mein team pehle se clear karti hai ki agar koi specified warning sign develop ho, toh kya action lena hai. Maan lo patient filhaal stable hai lekin uski condition mein worsening ke kuch specific signs watch karne hain. Handover mein nurse un signs aur agreed reassessment ya escalation pathway ko explain karti hai. Isse receiving nurse ko problem develop hone par next action decide karne mein unnecessary delay nahi hota.
+Situation awareness means understanding the current condition and preparing for possible changes. A contingency plan specifies what action to take if warning signs appear. For a currently stable patient who might deteriorate, explain the specific signs to watch for and agreed reassessment or escalation pathway. This reduces delays in choosing the next action if a problem develops.
 
 **Option-by-option reasoning**
 
-- **A:** Sirf notes padhne ke liye kehne se specific warning sign aur required response clear nahi hote. Contingency plan actionable hona chahiye.
-- **B:** Outgoing nurse ka wait karne se receiving team ki current clinical responsibility aur urgent response delay ho sakte hain.
-- **C:** Specific warning sign develop hone par prompt reassessment aur agreed escalation batana clear contingency planning hai. Isliye C sahi hai.
-- **D:** Patient abhi stable hai, lekin future mein condition badal sakti hai. Stability ko permanent guarantee nahi samajhna chahiye.
+- **A:** Asking only to read notes does not specify warning signs or response. A contingency plan must be actionable.
+- **B:** Waiting for the outgoing nurse may delay the receiving team's responsibility and urgent response.
+- **C:** Specifying warning signs, prompt reassessment and agreed escalation is clear contingency planning. C is correct.
+- **D:** Current stability does not guarantee the patient remains stable in the future.
 
-**Exam clue:** Contingency plan mein samjhao ki kaunsa change dekhna hai aur agar woh change ho toh kya karna hai.
+**Exam clue:** A contingency plan explains what change to watch for and what to do if it occurs.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -445,20 +445,20 @@ Situation awareness ka matlab patient ki current condition ko samajhna aur possi
 - **C.** It authorizes the receiver to ignore the original plan
 - **D.** It replaces the need for any written record
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. It allows the receiving clinician to confirm understanding and clarify responsibilities**
 
-I-PASS mein synthesis by receiver ka matlab hai ki receiving clinician handover ki important information apne words mein summarize karke confirm karta hai. Maan lo outgoing nurse ne patient ki main concern, pending test aur urgent monitoring task bataya. Receiving nurse dobara explain karti hai ki usne in responsibilities ko kaise samjha. Sender agar koi misunderstanding notice karta hai, toh use correct kar sakta hai. Receiver missing details bhi pooch sakta hai. Sirf haan bolne ke comparison mein ye shared understanding verify karne ka stronger method hai. Required written documentation phir bhi maintain karni hoti hai.
+In I-PASS, synthesis by receiver means summarizing the main handover information in one's own words. If the outgoing nurse describes the main concern, pending test and urgent monitoring task, the receiving nurse explains their understanding of these responsibilities. The sender can correct misunderstandings and the receiver can ask about missing details. This verifies shared understanding more strongly than a simple yes. Required written documentation remains necessary.
 
 **Option-by-option reasoning**
 
-- **A:** Sender clarification unnecessary nahi hoti. Receiver ki summary se misunderstanding milne par sender use correct kar sakta hai.
-- **B:** Receiving clinician apni understanding confirm karta hai aur pending tasks ki responsibility clear karta hai. Isliye B sahi hai.
-- **C:** Synthesis se original care plan ignore karne ki permission nahi milti. Agar koi concern ya discrepancy hai, toh use appropriate clinical process se clarify karna chahiye.
-- **D:** Verbal synthesis shared understanding check karti hai, lekin required written clinical record ka substitute nahi hai.
+- **A:** Sender clarification remains necessary. A receiver summary may uncover a misunderstanding that the sender can correct.
+- **B:** The receiving clinician confirms understanding and pending task responsibilities. B is correct.
+- **C:** Synthesis does not authorize ignoring the original care plan. Resolve concerns or discrepancies through the appropriate process.
+- **D:** Verbal synthesis checks understanding but cannot replace required written clinical records.
 
-**Exam clue:** I-PASS ka last S synthesis by receiver hai. Receiver main points summarize karke understanding aur responsibility confirm karta hai.
+**Exam clue:** The last S in I-PASS is synthesis by receiver: summarize main points, understanding and responsibilities.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -484,20 +484,20 @@ I-PASS mein synthesis by receiver ka matlab hai ki receiving clinician handover 
 - **C.** Only the total number of IV poles on the ward
 - **D.** Medication or fluid, prescribed rate, relevant pump settings, access status and monitoring needs
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Medication or fluid, prescribed rate, relevant pump settings, access status and monitoring needs**
 
-Ongoing IV infusion ke handover mein nurse ko ye verify karna chahiye ki patient ko actual mein kaunsi medicine ya fluid mil raha hai aur prescribed order kya kehta hai. Medicine identity, applicable concentration, prescribed rate, current pump settings, line aur vascular access ki condition aur required monitoring relevant hain. Maan lo pump ki rate order se match nahi karti. Nurse approved safe process ke according discrepancy resolve aur escalate karti hai. High-alert medicine ke liye facility ki independent double-check policy applicable ho sakti hai. Sirf label ke colour par depend karne se wrong medicine ya wrong rate ka risk reh sakta hai.
+During ongoing IV infusion handover, verify what medication or fluid the patient is actually receiving against the prescribed order. Relevant information includes identity, applicable concentration, prescribed rate, pump settings, line and vascular access condition and monitoring. Resolve and escalate a discrepancy between pump rate and order using the approved safe process. Independent double-check policy may apply to high-alert medications. Label color alone does not prevent wrong medication or rate errors.
 
 **Option-by-option reasoning**
 
-- **A:** Label colour useful visual cue ho sakta hai, lekin usse medicine identity, prescribed rate aur patient ki therapy reliably verify nahi hoti.
-- **B:** Pump ki purchase date current infusion settings aur prescribed rate nahi batati. Transition par actual ongoing therapy verify karna chahiye.
-- **C:** Ward mein IV poles kitne hain, isse individual patient ki infusion identity, access ya monitoring needs clear nahi hoti.
-- **D:** Medicine ya fluid, rate, pump settings, access aur monitoring verify karne se ongoing infusion ke important safety details receiving nurse ko milte hain. Isliye D sahi hai.
+- **A:** Label color may help visually but cannot reliably verify medication identity, rate or treatment.
+- **B:** Pump purchase date does not establish current settings or prescribed rate. Verify actual ongoing therapy.
+- **C:** Ward IV pole counts do not identify the patient's infusion, access or monitoring needs.
+- **D:** Verification of medication or fluid, rate, pump settings, access and monitoring provides key safety information. D is correct.
 
-**Exam clue:** Handover ke waqt authorized order ko patient ki actual infusion, pump settings aur access ke saath verify karo.
+**Exam clue:** Match authorized orders with actual infusion, pump settings and access during handover.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -521,20 +521,20 @@ Ongoing IV infusion ke handover mein nurse ko ye verify karna chahiye ki patient
 - **C.** Communicate required precautions and ensure the receiving area is prepared before transfer
 - **D.** Assume isolation information will be discovered after arrival
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Communicate required precautions and ensure the receiving area is prepared before transfer**
 
-Isolation precautions ka purpose infection ko doosre patients aur healthcare workers tak phailne se rokna hai. Maan lo patient ko doosri ward mein transfer karna hai, lekin uske liye abhi bhi transmission-based precautions required hain. Sirf ward change hone se infection transmission ka risk khatam nahi hota. Outgoing nurse receiving team ko pehle batati hai ki kaunsi precautions applicable hain, kaunsa personal protective equipment chahiye aur patient placement ka kya arrangement hona chahiye. Transport ke dauran bhi relevant precautions follow karni chahiye. Patient ki privacy maintain karte hue authorized team ko care ke liye necessary information deni chahiye.
+Isolation precautions prevent infection from spreading to patients and workers. A transfer does not end transmission risk when precautions remain necessary. Inform the receiving team in advance of applicable precautions, PPE needs and patient placement requirements. Follow relevant transport precautions too. Maintain privacy while communicating information necessary for care to the authorized team.
 
 **Option-by-option reasoning**
 
-- **A:** Location change se pathogen ya transmission risk automatically khatam nahi hota. Precautions discontinue karne ka decision applicable clinical criteria aur policy se hona chahiye.
-- **B:** Confidentiality ka matlab unauthorized disclosure rokna hai. Receiving clinical team ko infection prevention ke liye necessary information dena safe care ka part hai.
-- **C:** Transfer se pehle applicable precautions communicate karne aur receiving area ki readiness confirm karne se unnecessary exposure ka risk kam hota hai. Isliye C sahi hai.
-- **D:** Patient ke pahunchne ke baad isolation requirement discover hone par suitable placement aur protective equipment arrange karne mein delay ho sakta hai.
+- **A:** Moving location does not remove the pathogen or transmission risk. Discontinue precautions only according to clinical criteria and policy.
+- **B:** Confidentiality prevents unauthorized disclosure. Necessary information for infection prevention is part of safe clinical handover.
+- **C:** Communicating precautions before transfer and confirming readiness reduces unnecessary exposure. C is correct.
+- **D:** Discovering isolation needs after arrival may delay suitable placement and PPE arrangements.
 
-**Exam clue:** Patient transfer hone par uski applicable infection-control precautions bhi care handover ke saath communicate karo.
+**Exam clue:** Communicate applicable infection-control precautions during transfer.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -558,20 +558,20 @@ Isolation precautions ka purpose infection ko doosre patients aur healthcare wor
 - **C.** Delete the allergy because the reaction is not known
 - **D.** Assume all allergies have the same severity
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Clarify the documented allergen and reaction history, and verify relevant records before exposure to the agent**
 
-Allergy handover mein nurse ko ye samajhna hota hai ki patient ko kis substance se reaction hua tha aur reaction kaisa tha. Maan lo record mein medicine allergy likhi hai, lekin reaction ki detail missing hai. Nausea jaisa adverse effect aur anaphylaxis jaisi serious allergic reaction ek hi cheez nahi hain. Nurse patient ki available history, documented allergy record aur authorized clinical team se clarification leti hai. Jab tak relevant uncertainty resolve na ho, suspected agent ke exposure ke risk ko facility policy ke according manage karti hai. Urgent treatment decision mein bhi appropriate clinical review lena chahiye. Bina verification allergy warning delete nahi karni chahiye.
+Allergy handover requires identifying the substance and reaction. For example, the record may list a medicine allergy without reaction details. Nausea as an adverse effect differs from serious allergic reactions such as anaphylaxis. Clarify available history, allergy documentation and information from the authorized clinical team. Manage suspected exposure risk under facility policy until uncertainty is resolved. Obtain appropriate clinical review for urgent treatment decisions. Do not delete allergy warnings without verification.
 
 **Option-by-option reasoning**
 
-- **A:** Reaction hone ka wait karne se preventable exposure aur patient harm ka risk reh sakta hai. Allergy warning ko pehle clarify karna chahiye.
-- **B:** Allergen ka naam aur reaction history verify karne se receiving team safer treatment decisions le sakti hai. Isliye B sahi hai.
-- **C:** Reaction ki detail unknown hone se allergy warning automatically invalid nahi hoti. Bina authorized review use remove karna unsafe hai.
-- **D:** Har allergic reaction ki type aur severity same nahi hoti. Isliye exact history aur patient-specific risk samajhna zaroori hai.
+- **A:** Waiting for a reaction risks preventable exposure and harm. Clarify the allergy warning beforehand.
+- **B:** Verifying the allergen and reaction history supports safer treatment decisions. B is correct.
+- **C:** Unknown reaction details do not invalidate an allergy warning automatically. Removing it without authorized review is unsafe.
+- **D:** Allergic reactions differ in type and severity. Understand exact history and patient-specific risk.
 
-**Exam clue:** Agar allergy reaction unclear hai, toh uske baare mein clarification lo. Uncertainty ko allergy erase karne ka reason mat banao.
+**Exam clue:** Clarify an uncertain allergy reaction. Do not erase the warning because information is incomplete.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -595,20 +595,20 @@ Allergy handover mein nurse ko ye samajhna hota hai ki patient ko kis substance 
 - **C.** Assume all transferred patients can eat normally
 - **D.** Continue a restriction indefinitely without verification
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Resolve the discrepancy with current authorized orders and communicate the confirmed restriction**
 
-Ward transfer ke baad oral intake restriction ka order receiving summary mein missing hai. Iska matlab ye nahi hai ki restriction cancel ho gayi hai. Nurse latest authorized orders check karti hai aur zaroorat padne par responsible clinician se discrepancy clarify karti hai. Restriction aspiration risk, procedure preparation ya doosri clinical condition ke liye ho sakti hai. Jab tak urgent clarification ho rahi hai, nurse unsafe oral intake avoid karti hai. Confirmed restriction, uski duration ya review timing aur relevant instructions patient aur receiving team ko batati hai. Bina review unnecessarily prolonged restriction se dehydration aur discomfort bhi ho sakte hain.
+If an oral intake restriction is missing from a transfer summary, it does not mean the restriction was cancelled. Check the latest authorized orders and clarify discrepancies with the responsible clinician as needed. The restriction may relate to aspiration risk, procedural preparation or another condition. Avoid unsafe oral intake while urgent clarification is underway. Explain the confirmed restriction, review timing or duration and relevant instructions to the patient and team. Unnecessarily prolonged restrictions without review can cause dehydration and discomfort.
 
 **Option-by-option reasoning**
 
-- **A:** Current authorized order reconcile karne aur confirmed restriction communicate karne se missing handover information resolve hoti hai. Isliye A sahi hai.
-- **B:** Routine meal schedule patient ki individual clinical restriction ko override nahi karta. Food offer karne se pehle current order clarify karna chahiye.
-- **C:** Har transferred patient normal oral intake safely tolerate karega, aisa assume nahi kar sakte. Swallowing risk aur procedure-related restrictions alag ho sakti hain.
-- **D:** Bina verification restriction indefinitely continue karne se unnecessary discomfort ya dehydration ka risk ho sakta hai. Timely review chahiye.
+- **A:** Reconciling current orders and communicating the confirmed restriction resolves missing handover information. A is correct.
+- **B:** Routine mealtimes do not override individual clinical restrictions. Clarify current orders before offering food.
+- **C:** Not every transferred patient can safely tolerate normal intake. Swallowing and procedure-related restrictions vary.
+- **D:** Continuing an unverified restriction indefinitely may cause discomfort or dehydration. Review promptly.
 
-**Exam clue:** Care orders mein discrepancy ho, toh latest authorized order verify karo aur confirmed plan communicate karne ke baad appropriate care implement karo.
+**Exam clue:** Reconcile discrepancies against current authorized orders, communicate the confirmed plan and implement appropriate care.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -632,20 +632,20 @@ Ward transfer ke baad oral intake restriction ka order receiving summary mein mi
 - **C.** Provide a protected handover process with arrangements for genuine urgent interruptions
 - **D.** Prohibit all interruptions even during emergencies
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Provide a protected handover process with arrangements for genuine urgent interruptions**
 
-Handover ke dauran baar-baar unrelated nonurgent requests aane se nurse important information ka sequence bhool sakti hai ya pending task batana miss kar sakti hai. Protected handover ka matlab hai aisa arrangement jahan routine interruptions kam ki ja sakein. Team suitable time, location aur routine care coverage decide kar sakti hai. Lekin agar kisi patient ki genuine emergency hai, toh usse turant address karna zaroori hai. Handover interrupt ho jaaye toh dobara shuru karte waqt last discussed point confirm karna helpful hai, taaki important information miss na ho.
+Repeated unrelated nonurgent interruptions during handover can cause lost sequence or missed pending tasks. Protected handover reduces routine interruptions through suitable timing, location and coverage arrangements. Genuine emergencies must still be addressed immediately. If interrupted, confirm the last discussed point on resuming to avoid omissions.
 
 **Option-by-option reasoning**
 
-- **A:** Unstable patients ko handover se omit karne par receiving team sabse urgent information miss kar sakti hai. Unki care priorities pehle communicate karni chahiye.
-- **B:** Written list useful support hai, lekin unreviewed list receiver ke questions, clarification aur task acceptance ko replace nahi karti.
-- **C:** Nonurgent interruptions kam karne aur real emergencies ke liye exception rakhne se communication quality aur patient safety dono protect hoti hain. Isliye C sahi hai.
-- **D:** Har interruption prohibit karne par emergency response delay ho sakta hai. Genuine urgent clinical concerns ko priority milni chahiye.
+- **A:** Omitting unstable patients would conceal the most urgent information. Communicate their priorities first.
+- **B:** A written list is useful but does not replace questions, clarification and acceptance of tasks.
+- **C:** Reducing nonurgent interruptions while allowing genuine emergency responses protects communication and safety. C is correct.
+- **D:** Prohibiting all interruptions may delay emergency responses. Prioritize genuine urgent needs.
 
-**Exam clue:** Handover ko routine interruptions se protect karo, lekin genuine patient emergency ko delay mat karo.
+**Exam clue:** Protect handover from routine interruptions, without delaying genuine emergencies.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -671,20 +671,20 @@ Handover ke dauran baar-baar unrelated nonurgent requests aane se nurse importan
 - **C.** Read all sensitive details aloud because handover is standardized
 - **D.** Omit relevant information from the receiving clinical team entirely
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Respect privacy, clarify consent and communicate sensitive details through an appropriate private channel**
 
-Bedside handover mein patient apni care ke baare mein input de sakta hai aur important details verify karne mein help kar sakta hai. Lekin shared room ya public area mein sensitive personal information discuss karne se privacy compromise ho sakti hai. Agar patient kisi topic ko privately discuss karna chahta hai, toh nurse uski wishes aur relevant consent clarify karti hai. Authorized receiving clinical team ko safe care ke liye necessary sensitive information appropriate private channel se communicate karna chahiye. Confidentiality ka purpose patient information ko unauthorized logon se protect karna hai, na ki essential care information ko responsible team se chhupaana.
+Bedside handover allows patients to contribute and verify information. However, discussing sensitive information in a shared room or public area can compromise privacy. Clarify patient wishes and relevant consent for private topics. Communicate essential sensitive clinical information to the authorized receiving team through an appropriate private channel. Confidentiality protects information from unauthorized people, not from the team responsible for safe care.
 
 **Option-by-option reasoning**
 
-- **A:** Public corridor mein doosre log sensitive discussion sun sakte hain. Sirf bedside se corridor mein jaana privacy ki guarantee nahi hai.
-- **B:** Private communication aur relevant consent se patient ki privacy respect hoti hai, jabki authorized team ko necessary information bhi milti hai. Isliye B sahi hai.
-- **C:** Standard handover format patient ki individual privacy needs ko automatically override nahi karta. Sensitive details suitable private setting mein share karni chahiye.
-- **D:** Receiving team ko necessary clinical information bilkul na dene se patient care aur safety compromise ho sakti hai. Appropriate authorized disclosure arrange karna chahiye.
+- **A:** Other people may overhear sensitive discussion in a public corridor. Leaving the bedside does not guarantee privacy.
+- **B:** Private communication and relevant consent respect privacy while ensuring necessary information reaches the authorized team. B is correct.
+- **C:** Standard formats do not automatically override individual privacy needs. Share sensitive details in an appropriate private setting.
+- **D:** Withholding necessary clinical information from the receiving team may compromise safety. Arrange appropriate authorized disclosure.
 
-**Exam clue:** Sensitive handover content ko private tareeke se communicate karo. Patient ki privacy protect karne ke liye necessary care information omit mat karo.
+**Exam clue:** Share sensitive handover information privately rather than omitting essential care information.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -710,20 +710,20 @@ Bedside handover mein patient apni care ke baare mein input de sakta hai aur imp
 - **C.** Accept the patient's statement without considering clinical restrictions
 - **D.** Continue with whichever plan is easiest for staff
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Acknowledge the input and verify the correct current assistance plan before care**
 
-Patient apni usual mobility, daily function aur kitni assistance normally chahiye, iske baare mein useful information de sakta hai. Maan lo bedside handover mein staff kuch aur assistance level bata raha hai aur patient kehta hai ki uski normal requirement alag hai. Nurse patient ki baat acknowledge karti hai aur current mobility assessment, prescribed restrictions aur care plan check karti hai. Ho sakta hai recent condition ke change ki wajah se ab extra help chahiye ho. Confirmed safe assistance level patient aur team ko batana aur record karna chahiye. Bina verification transfer ya walking shuru karne se fall ka risk badh sakta hai.
+Patients can provide useful information about baseline mobility and assistance. If staff report one level of assistance during bedside handover and the patient reports another, acknowledge the patient and check current assessment, restrictions and care plan. Recent changes may mean more help is now needed. Communicate and document the confirmed safe assistance level. Starting a transfer or walking without verification may increase fall risk.
 
 **Option-by-option reasoning**
 
-- **A:** Patient ka input sunne aur current plan verify karne se discrepancy identify karke safe mobility assistance decide ki ja sakti hai. Isliye A sahi hai.
-- **B:** Patient ko dismiss karne se baseline function ya existing care plan ki important galti correct karne ka mauka miss ho sakta hai.
-- **C:** Patient ki report important hai, lekin current restrictions aur clinical assessment check kiye bina use follow karna unsafe ho sakta hai.
-- **D:** Staff ke liye easiest plan zaroori nahi ki patient ke liye safest ho. Assistance level clinical findings aur patient needs se decide hona chahiye.
+- **A:** Listening to patient input and verifying the current plan helps resolve a discrepancy and select safe assistance. A is correct.
+- **B:** Dismissing the patient may miss important errors in baseline function or care plans.
+- **C:** Patient reports are useful, but following them without checking clinical assessment and current restrictions may be unsafe.
+- **D:** The easiest plan for staff is not necessarily safest for the patient. Base assistance on clinical findings and needs.
 
-**Exam clue:** Patient ki participation se useful evidence milta hai. Actual care shuru karne se pehle conflicting information verify karo.
+**Exam clue:** Patient participation adds useful evidence. Verify conflicting information before starting care.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -749,20 +749,20 @@ Patient apni usual mobility, daily function aur kitni assistance normally chahiy
 - **C.** Document task completed because a message was sent
 - **D.** Confirm receipt and task ownership through the approved escalation or communication method
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Confirm receipt and task ownership through the approved escalation or communication method**
 
-Secure message bhejne aur clinical task actually accept ya complete hone mein difference hai. Maan lo routine report secure message se bheji gayi hai, lekin usmein ek time-sensitive task bhi hai aur responsible clinician ne acknowledgment nahi diya hai. Nurse correct receiver, receipt, understanding aur task ownership confirm karti hai. Agar acknowledgment nahi milta, toh facility ke approved alternate communication ya escalation route ka use karti hai. Baad mein actual completion aur result bhi verify karna chahiye. Unrelated staff accounts ko message bhejne se privacy aur coordination dono affect ho sakte hain.
+Sending a secure message differs from acceptance or completion of a clinical task. If a routine report includes a time-sensitive task and the responsible clinician has not acknowledged it, confirm the correct recipient, receipt, understanding and ownership. Use an approved alternate communication or escalation route if acknowledgment is missing. Verify actual completion and result later. Messaging unrelated accounts may compromise confidentiality and coordination.
 
 **Option-by-option reasoning**
 
-- **A:** Sent message se ye confirm nahi hota ki correct person ne use padha, task samjha aur action lene ki responsibility accept ki.
-- **B:** Unrelated staff ko repeated messages bhejne se confidential information galat recipients tak pahunch sakti hai aur task ownership aur unclear ho sakti hai.
-- **C:** Message bhejna actual task completion nahi hai. Task perform hue bina completed record karna inaccurate hai.
-- **D:** Approved communication method se receipt aur responsibility confirm karne se time-sensitive task miss hone ka risk kam hota hai. Isliye D sahi hai.
+- **A:** A sent message does not prove the correct person has read it, understood it or accepted responsibility.
+- **B:** Sending unrelated staff repeated messages may expose confidential information and confuse ownership.
+- **C:** Sending a message is not actual task completion. Recording completion before performance is inaccurate.
+- **D:** Confirming receipt and responsibility through approved methods reduces missed time-sensitive tasks. D is correct.
 
-**Exam clue:** Message sent, received, accepted aur task completed hona alag-alag cheezein hain. Zaroorat ke hisaab se har important stage verify karo.
+**Exam clue:** Sent, received, accepted and completed are distinct stages. Verify important stages as needed.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -788,20 +788,20 @@ Secure message bhejne aur clinical task actually accept ya complete hone mein di
 - **C.** Fill gaps with plausible assumptions to make the report sound complete
 - **D.** Withhold all information until every minor detail is obtained
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Clearly state known facts and uncertainties, verify critical items and arrange follow-up ownership**
 
-Agar nurse ko unfamiliar patient ka handover incomplete information ke saath dena pad raha hai, toh report ko complete dikhane ke liye guess nahi karna chahiye. Nurse clearly batati hai ki kaunsi facts verify ho chuki hain aur kaunsi information abhi unknown hai. Approved patient identifiers, current clinical condition, allergies, critical orders aur high-risk pending tasks ko priority dekar verify karti hai. Receiving team ke saath agree karti hai ki baaki information kaun aur kab check karega. Urgent transfer ko har minor detail milne tak unnecessarily delay nahi karna chahiye. Lekin critical uncertainties ko clearly communicate karna zaroori hai.
+When handing over an unfamiliar patient with incomplete information, do not guess to make the report look complete. State which facts are verified and which remain unknown. Prioritize approved identifiers, current condition, allergies, critical orders and high-risk pending tasks. Agree who will verify remaining information and when. Do not unnecessarily delay urgent transfer for every minor detail, but communicate critical uncertainties clearly.
 
 **Option-by-option reasoning**
 
-- **A:** Unrelated patient ka template bina check copy karne se wrong-patient details report mein aa sakti hain. Har relevant fact current patient se verify hona chahiye.
-- **B:** Known facts aur uncertainties alag batane, critical items verify karne aur follow-up ownership agree karne se incomplete handover bhi transparent aur safer ban sakta hai. Isliye B sahi hai.
-- **C:** Plausible assumption ko confirmed information ki tarah batane se receiving team wrong clinical decision le sakti hai. Missing information honestly identify karni chahiye.
-- **D:** Saari information tab tak rokne se jab tak har minor detail mil jaaye, time-sensitive care aur continuity delay ho sakti hai. Available verified critical information promptly share karni chahiye.
+- **A:** Copying another patient's template without checking may introduce wrong-patient details. Verify relevant facts against the current patient.
+- **B:** Separating known facts from uncertainty, verifying critical items and agreeing follow-up ownership supports safer transparent handover. B is correct.
+- **C:** Presenting plausible assumptions as confirmed facts may lead to unsafe clinical decisions. Identify missing information honestly.
+- **D:** Withholding all information until every minor detail is available may delay time-sensitive care. Share verified critical information promptly.
 
-**Exam clue:** Incomplete handover mein clear batao ki kya known hai, kya unknown hai aur missing information kaun verify karega.
+**Exam clue:** State what is known, what is unknown and who will verify missing information.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -827,20 +827,20 @@ Agar nurse ko unfamiliar patient ka handover incomplete information ke saath den
 - **C.** Wait until the next shift without reassessment
 - **D.** Confront the recipient with personal insults instead of clinical data
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Restate the concern with supporting evidence and use the approved further escalation pathway**
 
-Agar nurse serious clinical concern report karti hai aur initial recipient use dismiss kar deta hai, toh ongoing concerning findings ko ignore nahi karna chahiye. Nurse current observations, baseline se change aur possible harm ki urgency calmly aur clearly dobara explain karti hai. Agar concern resolve nahi hota, toh facility ke approved further escalation pathway ka use karti hai. Patient ki reassessment aur required emergency support continue rehni chahiye. TeamSTEPPS advocacy aur two-challenge rule jaise principles healthcare staff ko unresolved safety concerns professionally raise karne mein help karte hain. Actual escalation route local policy aur patient condition ke according hona chahiye.
+If an initial recipient dismisses a serious clinical concern, do not ignore persistent concerning findings. Restate current observations, baseline changes and possible harm calmly and clearly. Use the approved further escalation pathway if unresolved. Continue patient reassessment and emergency support as required. TeamSTEPPS advocacy and two-challenge principles support professional escalation of unresolved safety concerns. The actual route depends on local policy and patient condition.
 
 **Option-by-option reasoning**
 
-- **A:** Supporting clinical evidence ke saath serious concern dobara raise karna aur approved further escalation use karna patient safety ko protect karta hai. Isliye A sahi hai.
-- **B:** Agar concerning findings persist kar rahi hain, toh initial dismissal accept karne se necessary assessment aur treatment delay ho sakte hain.
-- **C:** Next shift tak wait karne se patient deterioration badh sakti hai. Current reassessment aur timely escalation zaroori hain.
-- **D:** Personal insult se team communication kharab ho sakti hai aur clinical concern resolve nahi hoti. Nurse ko factual findings aur patient safety par focus karna chahiye.
+- **A:** Reasserting a serious concern with clinical evidence and using approved further escalation supports patient safety. A is correct.
+- **B:** Accepting an initial dismissal despite persistent concerning findings may delay necessary assessment and treatment.
+- **C:** Waiting until the next shift may allow deterioration. Reassess and escalate promptly.
+- **D:** Personal insults may damage communication without resolving clinical concerns. Focus on facts and patient safety.
 
-**Exam clue:** Patient safety concern resolve na ho, toh evidence ke saath respectfully dobara bolo aur approved escalation pathway follow karo.
+**Exam clue:** If a safety concern remains unresolved, respectfully restate evidence and use approved escalation.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -866,20 +866,20 @@ Agar nurse serious clinical concern report karti hai aur initial recipient use d
 - **C.** Delete the pending consultation from the summary
 - **D.** Agree who will follow the consultation and when action or escalation is due
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Agree who will follow the consultation and when action or escalation is due**
 
-Pending consultation ka matlab hai ki patient ki care ka ek clinical task abhi complete nahi hua hai. Maan lo transfer summary mein specialist consultation requested likha hai, lekin koi responsible person identify nahi kiya gaya hai. Outgoing aur receiving team request ka reason, current status, expected review timing aur follow-up responsibility clear karti hain. Agar review delay ho jaaye ya patient ki condition kharab ho, toh agreed escalation plan follow karna chahiye. Receiving clinician ki acknowledgment se task ownership confirm hoti hai. Patient ko relevant information deni chahiye, lekin clinical coordination ka poora burden us par nahi daalna chahiye.
+A pending consultation is an unfinished clinical task. If a specialist consultation is requested in the transfer summary without a named responsible person, the outgoing and receiving teams should clarify the reason, status, expected review time and follow-up responsibility. Follow agreed escalation if the review is delayed or the patient deteriorates. Acknowledgment from the receiving clinician confirms ownership. Inform the patient as relevant without shifting the entire clinical coordination burden to them.
 
 **Option-by-option reasoning**
 
-- **A:** Sab log record padh sakte hain, lekin isse ye clear nahi hota ki actual follow-up kaun karega. Implicit responsibility ki wajah se task miss ho sakta hai.
-- **B:** Patient ko care mein participate karna chahiye, lekin healthcare team ki clinical coordination responsibility automatically patient ko transfer nahi hoti.
-- **C:** Pending consultation delete karne se receiving team important unfinished task miss kar sakti hai. Uska actual status preserve karna chahiye.
-- **D:** Responsible person, expected timing aur escalation condition agree karne se pending consultation ka follow-up actionable ban jaata hai. Isliye D sahi hai.
+- **A:** Everyone may read the record, but that does not establish who will follow up. Implicit responsibility can lead to missed tasks.
+- **B:** Patients should participate, but clinical coordination responsibility does not automatically transfer to them.
+- **C:** Deleting the pending consultation may cause an important unfinished task to be missed. Preserve its actual status.
+- **D:** Agreeing on the responsible person, expected timing and escalation condition makes follow-up actionable. D is correct.
 
-**Exam clue:** Har time-sensitive pending task ke liye responsible person aur due time clear karo. Zaroorat par escalation plan bhi batao.
+**Exam clue:** Specify ownership and due time for every time-sensitive pending task, with escalation as needed.
 
 [Concept reference](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)
 <!-- /job5-rationale -->
@@ -905,20 +905,20 @@ Pending consultation ka matlab hai ki patient ki care ka ek clinical task abhi c
 - **C.** Brief
 - **D.** Debrief after completion
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Brief**
 
-Brief ek short team discussion hai jo planned activity se pehle hoti hai. Maan lo team ek complex procedure shuru karne wali hai. Team members pehle discuss karte hain ki procedure ka objective kya hai, kaun kya role perform karega, kaunse equipment aur staff chahiye aur kaunse risks anticipate karne hain. Isse sabhi members ko shared plan samajh aata hai. Brief local safety checklist ya required formal time-out ka replacement nahi hai. In procedures ko bhi applicable policy ke according follow karna hota hai.
+A brief is a short discussion before a planned activity. Before a complex procedure, discuss the objective, team roles, required staff and equipment and anticipated risks. This establishes a shared plan. A brief does not replace local safety checklists or required formal time-outs, which must still be followed under applicable policy.
 
 **Option-by-option reasoning**
 
-- **A:** Routine discharge counselling patient ko ghar ki care samjhane ke liye hoti hai. Yahan procedure se pehle healthcare team ki preparation discuss ho rahi hai.
-- **B:** Retrospective incident investigation kisi event ke baad uske circumstances aur contributing factors review karti hai. Yahan activity abhi shuru bhi nahi hui hai.
-- **C:** Planned activity se pehle roles, resources aur anticipated risks clear karna brief ka purpose hai. Isliye C sahi hai.
-- **D:** Debrief activity complete hone ke baad team learning aur performance review ke liye hota hai. Yahan preparation pehle ho rahi hai.
+- **A:** Discharge counseling explains home care to patients. This example concerns team preparation before a procedure.
+- **B:** A retrospective incident investigation reviews an event and contributing factors afterwards. Here the activity has not begun.
+- **C:** Clarifying roles, resources and anticipated risks before planned activity is the purpose of a brief. C is correct.
+- **D:** A debrief occurs after an activity to support learning and review. Here preparation happens beforehand.
 
-**Exam clue:** Brief planned activity se pehle hota hai. Team ismein roles, resources aur possible risks clear karti hai.
+**Exam clue:** A brief takes place before an activity to clarify roles, resources and potential risks.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -942,20 +942,20 @@ Brief ek short team discussion hai jo planned activity se pehle hoti hai. Maan l
 - **C.** Annual performance appraisal
 - **D.** Post-event debrief only after all patients leave
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Huddle**
 
-Huddle ek short team meeting hai jo ongoing care ke dauran tab useful hoti hai jab situation change ho jaaye aur existing plan ko revise karne ki zaroorat pade. Maan lo ward mein workload achanak badh gaya hai aur ek patient deteriorate kar raha hai. Team jaldi discuss karti hai ki ab urgent priorities kya hain, available staff aur resources kaise use honge aur kaunsa task kaun karega. Updated plan sabko clearly communicate kiya jaata hai aur relevant acknowledgment li jaati hai. Huddle ke chakkar mein immediate emergency treatment delay nahi hona chahiye.
+A huddle is a short team meeting during ongoing care when circumstances change and the current plan needs revision. For example, if ward workload rises and one patient deteriorates, quickly review urgent priorities, available staff and resources and task allocation. Communicate the updated plan clearly and obtain relevant acknowledgment. Do not delay immediate emergency treatment for a huddle.
 
 **Option-by-option reasoning**
 
-- **A:** Changing situation ke dauran priorities aur task allocation ko dobara decide karna huddle ka purpose hai. Isliye A sahi hai.
-- **B:** New patient orientation mein individual patient ki care aur relationship establish ki jaati hai. Ye unit-level team replanning ka substitute nahi hai.
-- **C:** Annual performance appraisal long-term staff performance review hai. Isse abhi ki urgent ward priorities timely resolve nahi hoti hain.
-- **D:** Post-event debrief baad mein learning ke liye useful hai, lekin current situation mein plan turant adjust karna zaroori hai.
+- **A:** Revising priorities and task allocation during changing conditions is the purpose of a huddle. A is correct.
+- **B:** New-patient orientation develops an individual care relationship and cannot replace unit-level team replanning.
+- **C:** Annual appraisal reviews long-term performance, not current urgent ward priorities.
+- **D:** A later debrief is useful for learning, but the current plan needs immediate adjustment.
 
-**Exam clue:** Huddle ongoing activity ke dauran hota hai, jab changing situation ke hisaab se current plan update karna ho.
+**Exam clue:** Use a huddle during ongoing activity when changes require updating the plan.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -979,20 +979,20 @@ Huddle ek short team meeting hai jo ongoing care ke dauran tab useful hoti hai j
 - **C.** Patient teach-back
 - **D.** Debrief
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Debrief**
 
-Debrief kisi activity ya event ke complete hone ke baad team ki structured reflection hoti hai. Maan lo patient ka transfer difficult raha. Team baad mein factual tareeke se discuss karti hai ki kya achha hua, kaunsi communication miss hui aur next time kya practical safeguard useful ho sakta hai. Purpose future care improve karna hai, sirf kisi individual ko blame karna nahi. Required clinical documentation aur formal incident reporting agar applicable hai, toh woh alag se complete karni chahiye. Jo improvement actions agree hue hain, unka follow-up bhi important hai.
+A debrief is structured team reflection after an activity or event. After a difficult patient transfer, discuss what went well, communication gaps and practical safeguards for next time using facts. The purpose is to improve future care, not merely blame individuals. Complete required clinical documentation and formal incident reporting separately where applicable. Follow up agreed improvement actions.
 
 **Option-by-option reasoning**
 
-- **A:** Pre-procedure brief activity se pehle team ki preparation ke liye hota hai. Yahan transfer complete hone ke baad review ho raha hai.
-- **B:** Call-out current urgent observation team ko announce karne ka tool hai. Ye completed event ki structured reflection nahi hai.
-- **C:** Teach-back patient ya caregiver ki teaching samajhne ki ability verify karta hai. Yahan team apna completed work review kar rahi hai.
-- **D:** Completed activity ke baad effective actions, communication gaps aur future improvements review karna debrief hai. Isliye D sahi hai.
+- **A:** A pre-procedure brief prepares the team before an activity. Here review takes place after transfer.
+- **B:** A call-out announces a current urgent observation, not structured reflection on a completed event.
+- **C:** Teach-back verifies patient or caregiver understanding. Here the team reviews completed work.
+- **D:** Reviewing effective actions, communication gaps and future improvements after an activity is a debrief. D is correct.
 
-**Exam clue:** Brief pehle preparation karta hai, huddle activity ke dauran plan adjust karta hai aur debrief baad mein learning aur improvement ke liye hota hai.
+**Exam clue:** Brief prepares before activity, huddle adjusts during activity and debrief supports learning afterwards.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
