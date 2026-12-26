@@ -1,6 +1,6 @@
 # Complement and immunodeficiency — Cycle 03 Bank 02 migration and evidence register
 
-**24 December 2026.** Source retained at [Drafts/Immunology-Allergy-and-Rheumatology/Cycle-03-Bank02-Complement-and-Innate-Immunity-Candidates.md](../../../Drafts/Immunology-Allergy-and-Rheumatology/Cycle-03-Bank02-Complement-and-Innate-Immunity-Candidates.md), source blob 2d7e9468b8e8af8143e46aec9156a2afc485a39d. Selected 20 original candidates and preserved their stable IDs. Display labels Q01–Q20 are sequential in the new bank, not new stable IDs. There were no prior scored attempts on the draft.
+**24 December 2026.** Source retained at [preserved original evidence](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/Immunology-Allergy-and-Rheumatology/Cycle-03-Bank02-Complement-and-Innate-Immunity-Candidates.md) ([immutable original](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/c4b0360f8d558d1d26f33780f5c2b04eb8d95321/Drafts/Immunology-Allergy-and-Rheumatology/Cycle-03-Bank02-Complement-and-Innate-Immunity-Candidates.md)), source blob 2d7e9468b8e8af8143e46aec9156a2afc485a39d. Selected 20 original candidates and preserved their stable IDs. Display labels Q01–Q20 are sequential in the new bank, not new stable IDs. There were no prior scored attempts on the draft.
 
 Selected stable IDs: IMR-B03-025, IMR-B03-026, IMR-B03-027, IMR-B03-028, IMR-B03-029, IMR-B03-030, IMR-B03-031, IMR-B03-032, IMR-B03-033, IMR-B03-035, IMR-B03-036, IMR-B03-037, IMR-B03-038, IMR-B03-039, IMR-B03-042, IMR-B03-043, IMR-B03-044, IMR-B03-045, IMR-B03-046, IMR-B03-047. Difficulty: 9 Easy, 6 Medium, 5 Difficult. Existing draft difficulty is preserved for this partial topic bank; it is not a new 120-item mock.
 
@@ -67,3 +67,7 @@ Exact Anatomy04 build Pages artifact 17905413809, sourceCommit `2c2a9e465cd14680
 - Vijay Education: [microbes in human welfare practice](https://www.youtube.com/watch?v=8BYsqDEAv4A), entrance-biology topic lead only, no exact item or timestamp.
 
 No direct playback or exact question-level video mapping verified. Two recovered original practice items can count only after guarded merge, existing regression and exact production verification. Original source file remains in Drafts; no deletion or relocation under this claim.
+
+### Historical source archive disposition — 26 December 2026
+
+The original 24-candidate mixed source is preserved byte-for-byte in the non-learner Evidence folder, with the immutable original Git lineage linked above (blob `2d7e9468b8e8af8143e46aec9156a2afc485a39d`). Twenty original positions were selected in PR199, one position in PR311 and two positions in PR362; the final IMR-B03-048 broad regulation alternative remains deliberately non-scoring, as detailed in the previous review. No additional question is admitted by this archive disposition. Both earlier recovered bank paths, signatures and their immutable source references remain unchanged. The archived original is historical evidence, not a learner practice bank.
