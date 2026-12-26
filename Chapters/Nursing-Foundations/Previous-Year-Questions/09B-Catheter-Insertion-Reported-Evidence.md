@@ -1,6 +1,6 @@
 # 📜 Group 09B — Catheter insertion and removal: exam and video evidence
 
-**Research date:** 28 November 2026. **New counted historical adaptations:** 0. Ye historical source aur clinical interpretation ko alag rakhta hai.
+**Research date:** 28 November 2026. **New counted historical adaptations:** 0. The register separates historical sources from clinical interpretation.
 
 [Chapter](../README.md) · [Concepts](../Concepts/09B-Urinary-Catheter-Insertion-and-Removal.md) · [Original bank](../MCQs/09B-Urinary-Catheter-Insertion-and-Removal-24-MCQs.md)
 
@@ -23,13 +23,13 @@ An adult woman without mobility restrictions requires routine urethral catheteri
 
 **Correct answer: B. Dorsal recumbent with knees flexed.**
 
-**A kyun galat hai:** Prone position mein patient pet ke bal hoti hai. Routine female urethral catheterization ke liye meatus ka suitable access mushkil hota hai.
+**A. Why incorrect:** In the prone position, the patient lies on the abdomen. Suitable access to the meatus is difficult for routine female urethral catheterization.
 
-**B kyun sahi hai:** Dorsal recumbent mein patient back par leti hai aur knees flexed hoti hain. Suitable leg positioning aur draping se meatus visualize karna aasaan hota hai. Mobility restrictions ho toh trained team safe alternative choose karti hai.
+**B. Why correct:** In dorsal recumbent position, the patient lies on the back with knees bent. Suitable leg positioning and draping help visualize the meatus. With mobility restrictions, the trained team chooses a safe alternative.
 
-**C kyun galat hai:** Trendelenburg mein head body se neeche hota hai. Ye routine female catheterization ke liye required position nahi hai.
+**C. Why incorrect:** In Trendelenburg position, the head is lower than the body. This is not required for routine female catheterization.
 
-**D kyun galat hai:** High Fowler's mein trunk upright hota hai aur bed ke edge par legs latkana routine sterile field aur genital access ke liye suitable nahi hai.
+**D. Why incorrect:** In high Fowler's position the trunk is upright; dangling the legs over the bed edge is not suitable for routine sterile field preparation and genital access.
 
 **Clinical reference:** [Open RN elimination skills](https://www.ncbi.nlm.nih.gov/sites/books/NBK596722/?report=reader).
 

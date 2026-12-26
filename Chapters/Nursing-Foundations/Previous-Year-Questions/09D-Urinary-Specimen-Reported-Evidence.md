@@ -31,13 +31,13 @@ What can happen to bacterial counts when an unpreserved culture specimen remains
 
 **Correct answer: A. Bacterial counts may increase because organisms multiply after collection**
 
-**A kyun sahi hai:** Bacteria collection ke baad bhi suitable conditions mein divide kar sakte hain. Delayed transport se culture count artificially increase ho sakta hai, isliye laboratory-specific time aur preservation instructions follow karo.
+**A. Why correct:** Bacteria can continue to divide under suitable conditions after collection. Delayed transport can artificially increase culture counts, so follow laboratory-specific timing and preservation instructions.
 
-**B kyun galat hai:** Collection time se lab ko transport delay aur sample acceptability assess karne mein help milti hai. Is information ko ignore nahi karna chahiye.
+**B. Why incorrect:** Collection time helps the laboratory assess transport delay and acceptability of the specimen. Do not ignore this information.
 
-**C kyun galat hai:** Room temperature sterilization method nahi hai. Kuch organisms grow kar sakte hain aur kuch ki recovery decrease ho sakti hai.
+**C. Why incorrect:** Room temperature is not a sterilization method. Some organisms may grow while recovery of others may decrease.
 
-**D kyun galat hai:** Delay bacterial population change kar sakta hai. Isliye original urinary count aur reported count ka correlation worsen ho sakta hai.
+**D. Why incorrect:** Delay may change the bacterial population, weakening the relationship between the original urinary bacterial count and the reported count.
 
 **Clinical reference:** [UW urine culture laboratory guidance](https://testguide.labmed.uw.edu/view/URNC?tabs=yes). Overlaps 09D Q5 and remains uncounted.
 
