@@ -123,3 +123,18 @@ Existing data/clinical logic remains intentionally imperative during this first 
 - Active-question focus mode hides the app chrome while preserving answer choices, bookmarking, timer/session status, explanations and exit controls. Every new focused question returns to the top. Motion is limited and honors reduced-motion preferences.
 - Static, crawlable About, Editorial policy, Privacy, Terms of use and Contact pages are linked in the footer. They reflect the current free, browser-local study experience; contact points to the public issue tracker rather than claiming an unsupported private email channel.
 - Publisher readiness is not ad approval: confirm publisher policies, content rights and current privacy/consent obligations; review the site owner's public support contact and policy text; choose hosting suitable for a commercial service and establish a publisher account before installing ads. No tracking, ad tags, ads.txt seller ID, payments, hosting migration, or new account is introduced in V15.
+
+
+## Learner continuity during hosting migration
+
+The current study app stores learner state in origin-specific browser local storage. GitHub Pages and Cloudflare Pages have different origins; branch previews also have different origins from the canonical Pages hostname. There is no automatic transfer and no cross-origin storage access.
+
+### Safe cutover sequence
+1. Keep the current GitHub Pages deployment accessible. Deploy and verify `study-backup.html` on both the old and new canonical hosts, and confirm the same approved question catalog, release commit, assets and all practice routes (including historical banks, Mains, bookmarks, timing and Progress).
+2. The permanent destination should be `https://govprep-preview.pages.dev/`, **not** `https://main.govprep-preview.pages.dev/` or a branch deployment URL. Do not redirect learners until the canonical host serves the exact current approved main snapshot.
+3. Before migration, ask learners to finish or save an active timed exam and open the old origin's `study-backup.html` in the browser/profile they actually use. Explicitly download their private JSON backup. No automatic data capture or disclosure; original timers continue.
+4. Open `https://govprep-preview.pages.dev/study-backup.html` in the intended browser. Choose the file, review the preview, and import compatible records. New records are added, stable-identity arrays/maps combine non-conflicting records, and differing existing records remain unchanged. Conflicting active attempts cannot both occupy one device-local key; keep the original backup and old site available to resolve the conflict. Authentication and shared competition tokens are deliberately excluded. Quota/concurrent-change checks guard against partial import.
+5. Learners verify saved questions, completed attempts, recorded durations, chapter/video progress and revision history on the canonical site before relying on it. Keep the backup private. Only then consider retiring the old study UI with a prominent transition page and durable old-origin export link; do not remove the old origin/export path while learners may still need their local data.
+6. Keep canonical preview and GitHub Pages health checks during transition, and retain rollback ability. No paid service, account migration, domain purchase, external leaderboard activation or site deletion is part of the backup feature.
+
+The transfer tool is an explicit local file operation. Unit and browser regression use synthetic records only and do not collect or upload actual learner state.

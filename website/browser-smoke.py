@@ -421,6 +421,40 @@ def verify_video_folders(page):
     expect(page.locator(".completion-resource")).to_have_count(0)
     print("Polished YouTube folders, direct links, compact question cards and priority badges passed.",flush=True)
 
+def verify_study_backup(browser):
+    # Synthetic records only, in separate browser contexts like two independent origins.
+    src=browser.new_context(viewport={"width":1440,"height":900},accept_downloads=True)
+    dst=browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True)
+    try:
+        page=src.new_page()
+        page.goto(base+"study-backup.html")
+        page.evaluate("""()=>{localStorage.setItem('nursing-marks-v1',JSON.stringify([{path:'Chapters/Respiratory-System/MCQs/Bank.md',stem:'Source bookmark'}]));localStorage.setItem('nursing-theme','dark');localStorage.setItem('sb-test-auth-token','SECRET');sessionStorage.setItem('nursing-weekly-shared-private-token-v1','PRIVATE')}""")
+        with page.expect_download() as download:
+            page.get_by_role("button",name="Download study backup").click()
+        file=download.value.path()
+        payload=json.loads(Path(file).read_text(encoding="utf-8"))
+        assert [r["key"] for r in payload["entries"]]==["nursing-marks-v1","nursing-theme"]
+        assert "SECRET" not in json.dumps(payload) and "PRIVATE" not in json.dumps(payload)
+        target=dst.new_page()
+        target.goto(base+"study-backup.html")
+        target.evaluate("""()=>{localStorage.setItem('nursing-marks-v1',JSON.stringify([{path:'Chapters/Respiratory-System/MCQs/Bank.md',stem:'Target bookmark'}]));localStorage.setItem('nursing-theme','light')}""")
+        target.locator("#backup-file").set_input_files(file)
+        expect(target.locator("#backup-preview")).to_be_visible()
+        expect(target.locator("#backup-conflicts")).to_be_visible()
+        assert target.evaluate("JSON.parse(localStorage.getItem('nursing-marks-v1')).length")==1
+        target.get_by_role("button",name="Import compatible records").click()
+        expect(target.locator("#backup-status")).to_contain_text("compatible records imported")
+        assert target.evaluate("JSON.parse(localStorage.getItem('nursing-marks-v1')).map(r=>r.stem)")==["Target bookmark","Source bookmark"]
+        assert target.evaluate("localStorage.getItem('nursing-theme')")=="light"
+        assert target.evaluate("localStorage.getItem('sb-test-auth-token')") is None
+        assert page.evaluate("JSON.parse(localStorage.getItem('nursing-marks-v1')).length")==1
+        assert target.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+        print("Study backup: isolated download, private token exclusion, preview, compatible import, safe conflict and mobile fit passed.",flush=True)
+    finally:
+        dst.close()
+        src.close()
+
+
 def verify_master_series(page, inventory):
     masters=inventory.get("masterSeries", {})
     records=[r for r in masters.get("records", []) if r["profile"]=="norcet-mains-practice"]
@@ -544,6 +578,7 @@ def expand_folders(page, kind="metric", only=None):
 try:
     with sync_playwright() as p:
         browser = p.chromium.launch()
+        verify_study_backup(browser)
         desktop = browser.new_context(viewport={"width": 1440, "height": 900})
         page = desktop.new_page()
         page.on("console", lambda message: print("BROWSER ERROR:",message.text,flush=True) if message.type=="error" else None)
