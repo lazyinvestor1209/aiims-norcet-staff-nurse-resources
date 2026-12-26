@@ -103,7 +103,7 @@ function compactIndex(content,p,catalog){
  if(!isIndexDocument(p)||!catalog)return;
  // Preserve the existing rendered DOM and named anchors; put long index notes behind a disclosure.
  const title=content.querySelector('h1');if(!title||title.parentElement!==content)return;
- const scope=indexScopeKind(p),groups=new Map(),seen=new Set();
+ const scope=indexScopeKind(p),overview=/^Chapters\/[^/]+\/README\.md$/.test(p),groups=new Map(),seen=new Set();
  for(const a of content.querySelectorAll('a[href]')){
   let target;try{const u=new URL(a.href);if(u.origin!==location.origin||!u.searchParams.has('doc'))continue;target=u.searchParams.get('doc')}catch{continue}
   if(!safe(target)||target===p||seen.has(a.href)||!a.textContent.trim())continue;
@@ -116,13 +116,35 @@ function compactIndex(content,p,catalog){
   for(const [path,meta] of Object.entries(studyInventory.resources||{}))if(path.startsWith(prefix)&&meta.type==='Mixed theory and MCQ practice'&&!links.some(l=>l.path===path))links.push({path,text:meta.title,href:route(path)});
   if(links.length)groups.set('mcq',links);
  }
- if(!groups.size&&!scope)return;
+ if(!groups.size&&!scope&&!overview)return;
+ const destinations=node('nav',undefined,'chapter-destination-list primary-chapter-links index-link-list');destinations.setAttribute('aria-label','Study this chapter');
+ if(overview){
+  const id=p.split('/')[1],preferred=[['Practice MCQs','MCQs/','mcq'],['Learn concepts','Concepts/','theory'],['Take a mock test','Mock-Tests/','mock'],['Previous-year questions','Previous-Year-Questions/','pyq']];
+  for(const [label,folder,kind] of preferred){
+   const target='Chapters/'+id+'/'+folder;
+   if(!Object.hasOwn(catalog.directories||{},target.slice(0,-1)))continue;
+   const a=node('a',undefined,'chapter-destination');a.href=route(target);a.dataset.studySection=folder.slice(0,-1);
+   a.append(node('strong',label));
+   const labels=inventoryLabelParts(target).filter(x=>x.kind===kind||kind==='theory'&&x.kind==='video-theory');
+   if(labels.length)a.append(node('small',labels.map(x=>x.text).join(' · ')));
+   destinations.append(a);
+  }
+ }
+ const isChapterHub=overview&&destinations.childElementCount>0;
+ const extraDestinations=node('nav',undefined,'chapter-topic-shortcuts index-link-list');extraDestinations.setAttribute('aria-label','Other chapter sections');
+ if(isChapterHub){const id=p.split('/')[1];for(const [label,folder] of availableSections(catalog,id)){if(folder==='README.md'||primaryStudyFolders.includes(folder))continue;const a=node('a',label);a.href=route('Chapters/'+id+'/'+folder);a.dataset.studySection=folder.split('/')[0];extraDestinations.append(a)}}
  const panel=node('section',undefined,'compact-index');
  if(scope){panel.dataset.scope=scope;const guide=node('p','Showing '+indexKindLabel(scope).toLowerCase()+' resources only. Use the chapter tabs for other study sections. Original notes and cross-references are preserved below.','muted');panel.append(guide)}
  const filter=node('input');filter.type='search';filter.placeholder='Find a topic or study resource…';filter.setAttribute('aria-label','Find a topic in this index');panel.append(filter);mountInlineSearch(filter);const groupList=node('div',undefined,'index-resource-groups');panel.append(groupList);
  function draw(){groupList.replaceChildren();const query=filter.value.trim().toLowerCase();for(const kind of (scope?[scope]:['theory','mcq','mock','pyq','external','revision','other'])){const links=groups.get(kind)||[],label=indexKindLabel(kind),matches=links.filter(l=>!query||(l.text+' '+label).toLowerCase().includes(query));if(!matches.length&&(query||!scope&&(!['theory','mcq','mock','pyq'].includes(kind)||!/^Chapters\/[^/]+\/README\.md$/.test(p))))continue;const section=node('details',undefined,'index-resource-group');section.dataset.kind=kind;const summary=node('summary');summary.append(node('strong',label));if(kind==='theory'){const unique=new Set(matches.map(l=>l.path).filter(path=>getResourceMeta(path).type==='Theory'&&!getResourceMeta(path).draft));summary.append(node('span',theoryCountText(unique.size)+' linked here'))}else summary.append(node('span',countPhrase(matches.length,'study item')));const status=node('small',undefined,'index-study-status'),paths=new Set(matches.map(l=>l.path));summary.querySelector('strong').append(bindScopeStatus(status,(progressCatalog||[]).filter(r=>paths.has(r.path)),' · '));section.append(summary);const list=node('div',undefined,'index-link-list');let destination=list;const pyqFolder='Chapters/'+p.split('/')[1]+'/Previous-Year-Questions';if(kind==='pyq'&&catalog.directories?.[pyqFolder]){const launch=node('a','Practise all chapter previous-year questions →','unified-pyq-index-link');launch.href=route(pyqFolder+'/');list.append(launch);if(matches.length){const sources=node('details',undefined,'unified-pyq-index-sources');destination=node('div',undefined,'unified-pyq-resources-list');sources.append(node('summary','Original source links · '+matches.length),destination);list.append(sources)}}for(const l of matches){const a=node('a',l.text);a.href=l.href;if(destination===list)destination.append(resourceCardWithProgress(a,l.path));else{a.className='unified-pyq-source';destination.append(a)}}if(!matches.length&&destination===list)list.append(node('p','No linked resources yet.','muted'));section.append(list);groupList.append(section)}if(!groupList.children.length)groupList.append(node('p','No matching resources.','muted'))}
  filter.oninput=draw;draw();
- const original=node('details',undefined,'original-index');original.id='original-index';original.append(node('summary',scope?'Original study notes and cross-references':'Full original index and study notes'));const nodes=[...content.childNodes];for(const n of nodes)if(n!==title)original.append(n);content.append(panel,original);
+ const original=node('details',undefined,'original-index');original.id='original-index';original.append(node('summary',scope?'Original study notes and cross-references':'Full original index and study notes'));const nodes=[...content.childNodes];for(const n of nodes)if(n!==title||isChapterHub)original.append(n);
+ if(isChapterHub){
+  const topics=node('details',undefined,'chapter-topic-disclosure');topics.append(node('summary','Browse individual topics and resources'));if(extraDestinations.childElementCount)topics.append(extraDestinations);topics.append(panel);content.append(destinations,topics,original);
+  // The direct study cards are the chapter overview navigation. Retain the
+  // full tab rail only in folders and individual readers, where it aids movement.
+  $('reader-sections-panel').hidden=true;
+ }else content.append(panel,original);
 }
 function openAnchor(hash){
  if(!hash)return;

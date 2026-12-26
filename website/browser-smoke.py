@@ -25,6 +25,10 @@ def ready(page):
         expect(page.locator(".bank-support-table a").first).to_be_attached()
     elif page.locator("#unified-pyq").count():
         expect(page.locator("#unified-pyq")).to_be_visible(timeout=10000)
+    elif page.locator(".chapter-destination-list").count():
+        expect(page.locator(".chapter-destination-list")).to_be_visible(timeout=10000)
+        expect(page.locator("#reader-sections-panel")).to_be_hidden()
+        expect(page.locator("#content h1:visible")).to_have_count(0)
     elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
@@ -33,6 +37,21 @@ def no_overflow(page):
 
 
 def verify_chapter_folders(page):
+    destinations=page.locator(".chapter-destination-list")
+    expect(destinations).to_be_visible()
+    assert destinations.evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length>=2 && e.scrollWidth<=e.clientWidth+2")
+    for folder in ("MCQs","Concepts","Mock-Tests","Previous-Year-Questions"):
+        link=destinations.locator(f"[data-study-section='{folder}']")
+        expect(link).to_be_visible()
+        assert link.evaluate("(a,f)=>new URL(a.href).searchParams.get('doc').endsWith('/'+f+'/')",folder)
+    topics=page.locator(".chapter-topic-disclosure")
+    expect(topics).not_to_have_attribute("open","")
+    topics.locator(":scope > summary").click()
+    for folder in ("External-Practice-MCQs","Revision"):
+        extra=topics.locator(f".chapter-topic-shortcuts [data-study-section='{folder}']")
+        if extra.count():
+            expect(extra).to_be_visible()
+            assert extra.evaluate("(a,f)=>new URL(a.href).searchParams.get('doc').endsWith('/'+f+'/')",folder)
     expect(page.locator(".index-resource-group").first).to_be_visible()
     expect(page.locator(".index-resource-group[open]")).to_have_count(0)
     expect(page.locator("#original-index")).not_to_have_attribute("open","")
@@ -60,6 +79,7 @@ def verify_chapter_folders(page):
     for selector in ("#original-index > summary",outline_control):
         assert page.locator(selector).bounding_box()["height"]>=44, f"{selector} below 44px"
     expect(page.locator(".index-resource-group[open]")).to_have_count(0)
+    topics.locator(":scope > summary").click()
 
 
 def verify_month_outcomes(page):
@@ -469,6 +489,9 @@ try:
         personal.goto(base + "?resume=1")
         expect(personal.locator("#resume-page")).to_be_visible(timeout=30000)
         expect(personal.locator("#home")).to_be_hidden()
+        expect(personal.locator("#recent-panel .personal-preview-link")).to_have_count(0)
+        expect(personal.locator("#resume-page [data-pending-videos]")).to_have_count(0)
+        expect(personal.locator("#recent .resource-question-count")).to_have_count(0)
         assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         expect(personal.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
         assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
@@ -1134,6 +1157,18 @@ try:
             mobile = ctx.new_page()
             mobile.goto(base)
             expect(mobile.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+            if width==390:
+                # Exact mobile Resume geometry that failed on deployed 12/26 build.
+                restore_last=mobile.evaluate("()=>localStorage.getItem('nursing-last')")
+                mobile.evaluate("()=>localStorage.setItem('nursing-last','Chapters/Respiratory-System/README.md')")
+                mobile.goto(base+"?resume=1")
+                expect(mobile.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
+                assert mobile.locator("#recent .recent-card").first.evaluate("e=>e.getBoundingClientRect().height<=170 && e.scrollWidth<=e.clientWidth+2"), "Mobile Resume card should fit its compact row"
+                expect(mobile.locator("#recent .resource-question-count")).to_have_count(0)
+                no_overflow(mobile)
+                mobile.evaluate("v=>{if(v===null)localStorage.removeItem('nursing-last');else localStorage.setItem('nursing-last',v)}",restore_last)
+                mobile.goto(base)
+                expect(mobile.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
             verify_daily_palette(mobile)
             assert mobile.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName==='none'")
             assert mobile.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
@@ -1518,8 +1553,16 @@ try:
                 assert audit_page.evaluate("()=>document.title.startsWith(document.querySelector('#reader-title').textContent)"), chapter_path
                 expect(audit_page.locator(".index-resource-group[open]")).to_have_count(0)
                 expect(audit_page.locator(".outline-card")).not_to_have_attribute("open","")
+                topic_panel=audit_page.locator(".chapter-topic-disclosure")
+                if topic_panel.count():
+                    expect(topic_panel).not_to_have_attribute("open","")
+                    for link in audit_page.locator(".chapter-destination-list a").all():
+                        assert link.bounding_box()["height"]>=44, chapter_path
+                    topic_panel.locator(":scope > summary").click()
                 for summary in audit_page.locator(".index-resource-group > summary").all():
                     assert summary.bounding_box()["height"]>=44, chapter_path
+                if topic_panel.count():
+                    topic_panel.locator(":scope > summary").click()
                 no_overflow(audit_page)
                 print(f"V11.9 chapter heading and disclosure audit {width}x{height}: {chapter_record['id']}",flush=True)
             assert audit_page.evaluate("""()=>{const host=document.createElement('div');addStudyCelebration(host,true);return host.querySelector('.study-celebration')?.getAttribute('aria-hidden')==='true'&&!host.querySelector('.study-confetti')}""")
