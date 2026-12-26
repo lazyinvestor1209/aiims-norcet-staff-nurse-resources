@@ -73,7 +73,7 @@ function completionLabel(p){
 function completionMeter(percent,label){const meter=node('progress',undefined,'completion-meter');meter.max=100;meter.value=percent;meter.setAttribute('aria-label',label);return meter}
 function completionControl(r){
  const wrap=node('div',undefined,'completion-control'),label=node('label',undefined,'completion-check'),input=node('input');input.type='checkbox';input.setAttribute('aria-label','Mark '+r.title+' done');
- const status=node('span'),reset=node('button','↺','completion-reset');reset.type='button';reset.setAttribute('aria-label','Reset progress for '+r.title);reset.title='Reset answered-question progress';
+ const status=node('span'),reset=node('button','↺','completion-reset');reset.type='button';reset.setAttribute('aria-label','Reset progress for '+r.title);reset.title=r.kind==='theory'&&!r.slots?'Reset topic completion':'Reset answered-question progress';
  const error=node('small','','completion-error');error.setAttribute('role','status');
  input.dataset.progressPath=r.path;label.append(input,status);wrap.append(label,reset,error);
  function refresh(){const x=completionState(r,loadCompletion(),loadRoutine());input.checked=x.done;status.textContent=x.automatic?'Done automatically':x.done?'Done':x.changed?'Mark done again':'Mark done';reset.disabled=!x.done&&!x.changed&&!x.checked;wrap.classList.toggle('is-completed',x.done)}
@@ -196,6 +196,9 @@ function bindScopeStatus(element,records,prefix=''){liveProgressRefresh(()=>{con
 function inventoryText(p){return inventoryLabelParts(p).map(x=>x.text).join(' · ')}
 function addInventoryCount(target,p,{compact=false}={}){
  const labels=inventoryLabelParts(p);if(!labels.length)return target;
+ // Folder enrichment can run after the tracked status has already been mounted.
+ const tracked=target.closest('.tracked-resource-card[data-resource-kind=theory]');
+ if(tracked?.querySelector('.tracked-resource-status')){const r=progressCatalog?.find(x=>x.path===p);if(r?.kind==='theory'&&!r.slots)compact=true}
  const wrap=node('span',undefined,'resource-question-count study-labels');for(const item of labels){const tag=item.kind==='theory'&&!compact?theoryProgressTag(studyInventory,p):studyTag(item.text,item.kind);if(item.kind==='theory'&&compact)tag.dataset.role='theory-count';wrap.append(tag)}target.append(wrap);if(p.endsWith('/')){const records=scopedProgressRecords(p);if(records.length){const status=node('small',undefined,'folder-progress-status');if(compact)liveProgressRefresh(()=>{const x=aggregateProgress(records,loadCompletion(),loadRoutine());status.hidden=x.percent===0;status.dataset.studyStatus=x.kind;status.textContent=x.percent===0?'':x.label+' · '+x.percent+'%'},status);else bindScopeStatus(status,records);target.append(status)}}return target;
 }
 const progressRefreshers=new Map();
@@ -209,7 +212,8 @@ function resourceCardWithProgress(anchor,p,options={}){
  if(!r){if(options.count!==false)addInventoryCount(anchor,p);return anchor}
  const card=node('div',undefined,'tracked-resource-card'),status=node('div',undefined,'tracked-resource-status'),line=node('div',undefined,'tracked-resource-line'),text=node('span'),percent=node('strong'),meter=completionMeter(0,r.title+' progress'),control=completionControl(r);
  card.dataset.resourceKind=surfaceKind;
- if(options.count!==false)addInventoryCount(anchor,p);
+ // A manual theory card already displays its done count in the dedicated status row.
+ if(options.count!==false)addInventoryCount(anchor,p,{compact:r.kind==='theory'&&!r.slots});
  const stateTag=studyTag('Not started');stateTag.dataset.role='status';line.append(text,percent);status.append(stateTag,line,meter,control);card.append(anchor,status);
  const refresh=()=>{const x=completionState(r,loadCompletion(),loadRoutine()),value=resourceProgressPercent(x);
   text.textContent=(r.slots?x.checked+' / '+r.slots+' checked':x.done?'1 / 1 topic done':'0 / 1 topic done')+(x.changed?' · Updated questions — review again':'');

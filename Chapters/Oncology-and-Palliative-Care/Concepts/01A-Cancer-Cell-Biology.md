@@ -1,10 +1,12 @@
 # Cancer Cell Biology — normal growth, malignant behavior and classification
 
-**Study-ready candidate.** Abhi learner ne is topic ko complete nahi kiya hai. Yeh INC Adult Health Nursing II, Unit VIII ka foundation hai.
+**Study-ready candidate.** The learner has not yet completed this topic. This is a foundation for INC Adult Health Nursing II, Unit VIII.
 
 [Chapter](../README.md) · [20 original MCQs](../MCQs/01A-Cancer-Cell-Biology-20-MCQs.md) · [Historical evidence](../Previous-Year-Questions/01A-Cancer-Biology-Evidence-Gaps.md) · [Mock plan](../Mock-Tests/Oncology-and-Palliative-Care-Mock-Test-Plan.md)
 
-## Is topic mein kya padhenge?
+<a id="is-topic-mein-kya-padhenge"></a>
+
+## What will you learn in this topic?
 
 - [Normal growth and genetic control](#normal-growth-and-genetic-control)
 - [Invasion, metastasis and tumor survival](#invasion-metastasis-and-tumor-survival)
@@ -15,21 +17,21 @@
 
 **🟠 HIGH YIELD | INC Unit VIII | NORCET-style foundation**
 
-Hamare body ke tissues bahut saari chhoti cells se milkar bante hain. Jab skin par chot lagti hai, toh kuch cells divide karti hain taaki nayi skin ban sake. Jab repair ho jaati hai, toh normal cells ko signals milte hain ki ab extra growth ki zarurat nahi hai. Is tarah body growth aur cell removal ke beech balance maintain karti hai.
+Body tissues are made of many small cells. When skin is injured, some cells divide so new skin can form. Once the injury is repaired, normal cells receive signals that extra growth is no longer needed. This helps the body balance cell growth and removal.
 
-Cell ke andar DNA hota hai. DNA ko instructions ki ek kitab samjho, jisme cell ke grow karne aur kaam karne ki information hoti hai. DNA ki instruction mein change ko mutation kehte hain. Har mutation cancer nahi banati hai. Lekin kuch changes cell growth, damage repair aur cell death ke important control ko disturb kar sakte hain. Agar abnormal cells survive karke divide karti rehti hain, toh additional changes accumulate ho sakte hain.
+Cells contain DNA. Think of DNA as an instruction book that tells a cell how to grow and function. A change in DNA instructions is called a mutation. Not every mutation causes cancer. Some changes, however, can disrupt important controls on growth, damage repair and cell death. If abnormal cells keep surviving and dividing, further changes may build up.
 
-Apoptosis ek controlled process hai jisme cell apne andar death pathway activate karti hai. Agar cell bahut damaged ho jaaye aur uski repair possible na ho, toh apoptosis abnormal cell ko remove karne mein madad kar sakti hai. Cancer cell is process se bach sakti hai. Iska matlab yeh nahi ki har cancer cell immortal hoti hai ya har damaged cell cancer ban jaati hai.
+Apoptosis is a controlled process in which a cell activates its own death pathway. If a cell is severely damaged and cannot be repaired, apoptosis can help remove it. Cancer cells may escape this process. This does not mean every cancer cell is immortal or that every damaged cell becomes cancer.
 
-| Genetic control | Simple meaning | Cancer mein kya badal sakta hai? |
+| Genetic control | Simple meaning | What can change in cancer? |
 |---|---|---|
-| Proto-oncogene | Yeh normal cell growth ko signal dene mein madad karta hai. | Kuch activating changes ke baad gene ko oncogene kehte hain. Cell ko growth signal zarurat se zyada mil sakta hai. |
-| Tumor suppressor gene | Yeh growth ki brake ya damaged cell ke control ka hissa hota hai. | Iska protective function kam ho jaaye toh abnormal growth par rok kam ho sakti hai. |
-| DNA repair gene | Yeh DNA copy karte waqt ya damage ke baad hui galti ko theek karne mein madad karta hai. | Repair kam ho toh additional genetic errors accumulate ho sakte hain. |
+| Proto-oncogene | This helps signal normal cell growth. | Some activating changes turn it into an oncogene. The cell may receive too much growth signal. |
+| Tumor suppressor gene | This helps slow growth or control damaged cells. | If its protective function decreases, abnormal growth may be less restricted. |
+| DNA repair gene | This helps repair errors during DNA copying or after damage. | If repair decreases, additional genetic errors may build up. |
 
-Example samjho. Car ka accelerator normal condition mein useful hai. Brake bhi useful hai. Mechanic damage ko identify aur repair karta hai. Accelerator stuck ho jaaye, brake kamzor ho jaaye ya repair system fail ho jaaye, toh risk badhta hai. Cell ki biology mein actual molecular mechanisms is analogy se zyada complex hain, lekin teen genetic control groups ko differentiate karne ke liye yeh useful hai.
+Think of a car. Its accelerator and brakes are useful, and a mechanic identifies and repairs damage. If the accelerator sticks, the brakes weaken or the repair system fails, risk increases. Cell biology is more complex than this analogy, but it helps distinguish these three groups of genes.
 
-**Exam clue:** Agar stem mein growth-promoting gene ki excessive activity ho, toh oncogene socho. Agar growth restrain karne wali protection lost ho, toh tumor suppressor gene socho. DNA copying errors correct na ho rahe hon, toh DNA repair defect socho.
+**Exam clue:** Excessive activity of a growth-promoting gene suggests an oncogene. Loss of the protection that restrains growth suggests a tumor suppressor gene. Failure to correct DNA copying errors suggests a DNA repair defect.
 
 [Practice Q1–5](../MCQs/01A-Cancer-Cell-Biology-20-MCQs.md)
 
@@ -37,21 +39,21 @@ Example samjho. Car ka accelerator normal condition mein useful hai. Brake bhi u
 
 **🔴 MOST IMPORTANT | Clinical application**
 
-Neoplasm abnormal growth ke liye use hone wala term hai. Neoplasm benign ya malignant ho sakta hai. Benign tumor distant organs mein metastasize nahi karta. Lekin agar mass brain, spinal cord ya kisi important passage par pressure daale, toh benign hone ke bawajood patient ko serious symptoms ho sakte hain. Nurse ko histology ka label dekhkar new neurological signs, breathing problem ya obstruction ko ignore nahi karna chahiye.
+Neoplasm is a term for abnormal growth. It can be benign or malignant. A benign tumor does not metastasize to distant organs. However, a mass pressing on the brain, spinal cord or an important passage can cause serious symptoms even when it is benign. The nurse should not ignore new neurological signs, breathing difficulties or obstruction because of a benign histology label.
 
-Malignant cells paas ke tissue ki boundary cross kar sakti hain. Isse invasion kehte hain. Epithelium ke neeche ek patli support boundary hoti hai jise basement membrane kehte hain. Jab malignant epithelial cells is boundary ko cross karke stroma, yaani neeche ka supporting tissue, mein ghus jaati hain, toh invasion ka evidence milta hai.
+Malignant cells may cross the boundary of nearby tissue. This is called invasion. The basement membrane is a thin supporting boundary underneath epithelium. When malignant epithelial cells cross it into the stroma, the supporting tissue beneath, there is evidence of invasion.
 
-Metastasis mein primary cancer ki cells door ke tissue tak pahunchkar naya malignant deposit bana sakti hain. Blood vessels aur lymphatic vessels is spread ke routes ho sakte hain. Har malignant tumor metastasize nahi karta aur har case ka route ya organ pattern ek jaisa nahi hota. Local invasion aur distant spread alag findings hain.
+In metastasis, cells from the primary cancer may reach distant tissue and form a new malignant deposit. Blood and lymph vessels can be routes of spread. Not every malignant tumor metastasizes, and routes and affected organs vary. Local invasion and distant spread are separate findings.
 
 ![Original teaching diagram showing an epithelial lesion confined above the basement membrane, local invasion across it and distant spread through vessels](../Assets/01A-cancer-invasion-metastasis.svg)
 
-Diagram mein pehla panel noninvasive epithelial lesion dikhata hai. Doosre panel mein malignant cells boundary cross karti hain. Teesre panel mein ek cell vessel ke through remote tissue tak pahunch sakti hai. Yeh simplified concept diagram hai, har patient mein mandatory sequence ya guaranteed outcome nahi hai.
+The first panel shows a noninvasive epithelial lesion. In the second, malignant cells cross the boundary. The third shows a cell reaching distant tissue through a vessel. This is a simplified concept diagram, not a required sequence or a guaranteed outcome for every patient.
 
-Agar colorectal cancer ki cells liver mein deposit banaati hain, toh disease ki original identity colorectal cancer hi rehti hai. Nurse documentation mein primary diagnosis aur metastatic site ko confuse nahi karegi. Pathology aur imaging reports se team disease ka extent assess karti hai.
+If colorectal cancer cells form a deposit in the liver, the original disease remains colorectal cancer. In documentation, the nurse should distinguish the primary diagnosis from the site of metastasis. The team assesses the disease extent using pathology and imaging reports.
 
-Tumor ko grow karne ke liye oxygen aur nutrients chahiye. Angiogenesis ka matlab naye blood vessels develop hona hai. Tumor ke surrounding signals vessels ki formation ko encourage kar sakte hain. Kuch cancer cells immune attack se bhi bach sakti hain. Ek hi tumor ke andar sab cells exactly same nahi hoti hain. Is difference ko heterogeneity kehte hain. Treatment ke baad kuch less sensitive cells survive kar sakti hain, isliye initial response ka matlab har case mein permanent cure nahi hota.
+A tumor needs oxygen and nutrients to grow. Angiogenesis means the development of new blood vessels. Signals around a tumor may encourage vessel formation. Some cancer cells can also escape immune attack. Not all cells in a tumor are exactly alike. This difference is called heterogeneity. Some less sensitive cells may survive treatment, so an initial response does not always mean permanent cure.
 
-Nursing care mein report ko samajhna, patient ki symptoms assess karna aur concerning changes timely escalate karna important hai. Agar benign brain tumor wale patient mein sudden confusion ya weakness aaye, toh nurse ko urgent assessment aur local neurological escalation pathway follow karna chahiye. Nurse imaging ya biopsy ka diagnosis khud assume nahi karegi.
+Nursing care includes understanding reports, assessing symptoms and promptly escalating concerning changes. If a patient with a benign brain tumor develops sudden confusion or weakness, the nurse should urgently assess the patient and follow the local neurological escalation pathway. The nurse should not independently assume an imaging or biopsy diagnosis.
 
 [Practice Q6–11](../MCQs/01A-Cancer-Cell-Biology-20-MCQs.md)
 
@@ -59,22 +61,22 @@ Nursing care mein report ko samajhna, patient ki symptoms assess karna aur conce
 
 **🟠 HIGH YIELD | Nursing pathology vocabulary**
 
-Cancer ka naam sirf us organ ke naam se decide nahi hota jahan lump dikhta hai. Cancer kis type ki cell se start hua, yeh bhi important hai.
+A cancer's name is not based only on the organ where a lump appears. The type of cell from which it started also matters.
 
 | Term | Simple explanation |
 |---|---|
-| Carcinoma | Yeh epithelial cells ki malignancy hai. Epithelium body surface aur internal organs ki lining ya glands mein milta hai. |
-| Adenocarcinoma | Yeh glandular epithelial differentiation wali malignancy hai. |
-| Sarcoma | Yeh supporting ya mesenchymal tissues, jaise bone ya soft tissue, se arise karne wali malignancy ho sakti hai. |
-| Leukemia | Yeh blood-forming tissues ki malignancy hai. Ismein discrete solid lump hona zaruri nahi hai. |
-| Lymphoma | Yeh lymphocytes se arise hone wali malignancy hai. |
-| Melanoma | Yeh melanocytes, yaani pigment banane wali cells, se arise hone wali malignancy hai. |
+| Carcinoma | A malignancy of epithelial cells, which are found on body surfaces, internal linings and in glands. |
+| Adenocarcinoma | A malignancy with glandular epithelial differentiation. |
+| Sarcoma | A malignancy that may arise from supporting or mesenchymal tissues, such as bone or soft tissue. |
+| Leukemia | A malignancy of blood-forming tissues. It does not necessarily cause a separate solid lump. |
+| Lymphoma | A malignancy that arises from lymphocytes. |
+| Melanoma | A malignancy that arises from melanocytes, the cells that produce pigment. |
 
-Normal tissue mein cells ka arrangement aur maturation organised hota hai. Hyperplasia mein cell number badhta hai. Yeh physiological stimulus se bhi ho sakti hai aur har hyperplasia cancer nahi hoti. Dysplasia mein cells ki appearance aur organisation abnormal ho sakti hai. Iske significance ko organ aur pathology report ke context mein assess karte hain.
+Cells in normal tissue are arranged and mature in an organized way. Hyperplasia is an increase in cell number. It may occur in response to a normal body stimulus, and not every hyperplasia is cancer. In dysplasia, cell appearance and arrangement may be abnormal. Its significance is assessed in the context of the organ and pathology report.
 
-Carcinoma in situ mein abnormal neoplastic epithelial cells apni original epithelial boundary mein confined hoti hain. Is sample mein stromal invasion demonstrate nahi hui hoti. Invasive epithelial carcinoma mein malignant cells underlying tissue mein ghus jaati hain. Har dysplastic lesion cancer nahi banta aur har cancer isi sequence se develop nahi hota. In situ result ko ignore nahi karna chahiye. Suitable specialist management aur follow-up important hai.
+In carcinoma in situ, abnormal tumor-forming epithelial cells remain within their original epithelial boundary. Invasion into the supporting tissue has not been demonstrated in the sample. In invasive epithelial carcinoma, malignant cells enter underlying tissue. Not every dysplastic lesion becomes cancer, and not every cancer develops along this sequence. An in situ result should not be ignored; appropriate specialist management and follow-up matter.
 
-Differentiation se pata chalta hai ki tumor cells original tissue ki mature cells se kitni milti hain. Poorly differentiated cells aksar normal tissue se kam resemble karti hain. Grade microscopic features aur tumor-specific grading criteria ko describe karta hai. Anatomical stage disease ka extent batata hai. Kuch cancers ki prognostic staging mein grade aur biomarkers bhi include ho sakte hain. Nurse grade aur stage ko interchangeable nahi samjhegi.
+Differentiation describes how closely tumor cells resemble the mature cells of their original tissue. Poorly differentiated cells often resemble normal tissue less closely. Grade describes microscopic features according to tumor-specific grading criteria. Anatomical stage describes disease extent. Prognostic staging of some cancers may also include grade and biomarkers. Nurses should not treat grade and stage as interchangeable.
 
 [Practice Q12–18](../MCQs/01A-Cancer-Cell-Biology-20-MCQs.md)
 
@@ -82,11 +84,11 @@ Differentiation se pata chalta hai ki tumor cells original tissue ki mature cell
 
 **🟠 HIGH YIELD | Patient education**
 
-Tumor ke aas-paas sirf malignant cells nahi hoti hain. Fibroblasts supporting tissue banane mein help karte hain, immune cells response deti hain aur vessels blood supply deti hain. In surrounding components aur unke signals ko tumor microenvironment kehte hain. Yeh surrounding environment tumor ke grow karne aur therapy ke response par effect daal sakta hai.
+A tumor is surrounded by more than just malignant cells. Fibroblasts help form supporting tissue, immune cells respond, and vessels provide blood supply. These surrounding components and their signals form the tumor microenvironment. It may affect tumor growth and response to treatment.
 
-Har cancer genetic changes se related ho sakta hai, lekin har cancer hereditary nahi hota. Genetic changes life ke dauran develop ho sakte hain. Inherited susceptibility tab ho sakti hai jab risk badhane wala genetic variant reproductive cells ke through pass hua ho. Tumor sample mein mutation milne se automatically yeh prove nahi hota ki patient ke children ne mutation inherit kiya hai.
+Cancer may involve genetic changes, but not every cancer is hereditary. Genetic changes can develop during life. Inherited susceptibility can occur when a risk-increasing genetic variant is passed through reproductive cells. Finding a mutation in a tumor sample does not automatically prove that the patient's children inherited it.
 
-Agar patient family risk ko lekar worried hai, toh nurse family history aur concerns ko respectfully document karegi. Appropriate genetic counseling aur confirmatory testing ke liye clinical team se referral discuss karegi. Patient ko certainty ka false promise nahi dena chahiye.
+If a patient is worried about family risk, the nurse documents the family history and concerns respectfully. Discuss referral with the clinical team for appropriate genetic counseling and confirmatory testing. Do not promise certainty that cannot be given.
 
 [Practice Q19–20](../MCQs/01A-Cancer-Cell-Biology-20-MCQs.md)
 
@@ -94,8 +96,8 @@ Agar patient family risk ko lekar worried hai, toh nurse family history aur conc
 
 | Topic | Teaching resource | MCQ practice resource and status |
 |---|---|---|
-| Growth regulation, genetic control, invasion, differentiation | [Juf Danielle — Oncology: from Cell to Disease](https://www.youtube.com/watch?v=82GcOQ_fJ8I). Indexed description mein in concepts ka coverage diya gaya hai. | [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed oncology quiz lead hai. Exact question timestamps aur playback abhi pending hain. |
-| Cancer fundamentals and prevention overview | [Concept RNA Nursing Coaching — Oncology One Shot Revision](https://www.youtube.com/watch?v=LRfNzoiQhpU). Indexed description mein benign versus malignant aur carcinogenesis included hain. | [Study With Anam — Oncology Nursing MCQ](https://www.youtube.com/watch?v=28tgWXx-KlU). General oncology quiz candidate hai, exact cell-biology question coverage abhi confirmed nahi hai. |
+| Growth regulation, genetic control, invasion, differentiation | [Juf Danielle — Oncology: from Cell to Disease](https://www.youtube.com/watch?v=82GcOQ_fJ8I). The indexed description lists these concepts. | [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). This is an indexed oncology quiz lead. Exact question timestamps and playback remain pending. |
+| Cancer fundamentals and prevention overview | [Concept RNA Nursing Coaching — Oncology One Shot Revision](https://www.youtube.com/watch?v=LRfNzoiQhpU). The indexed description includes benign versus malignant disease and carcinogenesis. | [Study With Anam — Oncology Nursing MCQ](https://www.youtube.com/watch?v=28tgWXx-KlU). This is a general oncology quiz candidate; exact cell biology question coverage remains unconfirmed. |
 
 ## Clinical and curriculum references
 
@@ -106,4 +108,4 @@ Agar patient family risk ko lekar worried hai, toh nurse family history aur conc
 - [National Cancer Institute — Cancer Staging](https://www.cancer.gov/about-cancer/diagnosis-staging/staging)
 - [WHO — Cancer](https://www.who.int/news-room/fact-sheets/detail/cancer)
 
-**Next:** Cancer cell biology ko pehle 30–40 distinct original questions tak expand karna hai. Uske baad risk factors, prevention aur screening ko separate meaningful topics mein padhenge. Abhi independent clinical review aur comprehensive semantic audit pending hain.
+**Next:** Expand cancer cell biology to 30–40 distinct original questions first. Then study risk factors, prevention and screening as separate meaningful topics. Independent clinical review and comprehensive semantic audit remain pending.

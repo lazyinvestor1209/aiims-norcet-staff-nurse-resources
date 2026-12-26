@@ -1,10 +1,10 @@
 # Cancer Cell Biology — 20 original MCQs
 
-**Study-ready candidate, unattempted.** Yeh pehla 20-question batch hai. Isse official previous-year questions ya completed topic mat samjho.
+**Study-ready candidate, unattempted.** This is the first 20-question batch. Do not treat these as official previous-year questions or a completed topic.
 
 [Chapter](../README.md) · [Concepts](../Concepts/01A-Cancer-Cell-Biology.md) · [Historical evidence](../Previous-Year-Questions/01A-Cancer-Biology-Evidence-Gaps.md) · [Mock plan](../Mock-Tests/Oncology-and-Palliative-Care-Mock-Test-Plan.md)
 
-INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. Difficulty aur priority editorial labels hain.
+INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. Difficulty and priority are editorial labels.
 
 ### Q1. A healing wound stops producing extra epithelial cells once its surface is restored. Which normal feature does this demonstrate?
 
@@ -15,20 +15,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Growth regulation in response to tissue needs
 - **D.** Invasion of adjacent tissue
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Growth regulation in response to tissue needs**
 
-- **A (Incorrect).** Programmed cell death ka matlab unwanted cells ka orderly removal hai. Wound ka cover hone ke baad growth rukna mainly growth regulation ko dikhata hai.
-- **B (Incorrect).** Permanent growth signal se cells repair complete hone ke baad bhi divide kar sakti hain. Yeh normal control ka example nahi hai.
-- **C (Correct).** Normal cells zarurat ke hisaab se divide karti hain. Jab wound cover ho jaata hai, toh growth rokne wale signals extra cell division ko control karte hain.
-- **D (Incorrect).** Invasion mein abnormal cells paas ke tissues mein ghus jaati hain. Normal wound repair mein tissue ki zarurat ke hisaab se growth hoti hai.
+- **A (Incorrect).** Programmed cell death is the orderly removal of unwanted cells. Growth stopping after a wound is covered mainly shows growth regulation.
+- **B (Incorrect).** A permanent growth signal could cause cells to divide even after repair is complete. This is not normal regulation.
+- **C (Correct).** Normal cells divide according to tissue needs. Once the wound is covered, growth-inhibiting signals control extra cell division.
+- **D (Incorrect).** In invasion, abnormal cells enter nearby tissues. Normal wound repair involves growth according to tissue needs.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#normal-growth-and-genetic-control)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -41,20 +41,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Differentiation
 - **D.** Extracellular matrix formation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Apoptosis**
 
-- **A (Correct).** Apoptosis mein cell apne andar controlled death pathway activate karti hai. Agar damaged cell is signal se bach jaaye, toh abnormal DNA wali cell zinda reh sakti hai.
-- **B (Incorrect).** Angiogenesis mein naye blood vessels bante hain. Yeh damaged cell ko orderly tareeke se remove karne ka mechanism nahi hai.
-- **C (Incorrect).** Differentiation mein cell apni specific structure aur function develop karti hai. Is process ko self-destruction nahi kehte.
-- **D (Incorrect).** Extracellular matrix cells ke bahar support dene wala material hai. Iska formation damaged cell ki programmed death ke barabar nahi hai.
+- **A (Correct).** During apoptosis, a cell activates its controlled death pathway. A damaged cell that escapes this signal may survive with abnormal DNA.
+- **B (Incorrect).** Angiogenesis forms new blood vessels. It is not the orderly removal of a damaged cell.
+- **C (Incorrect).** Differentiation means that a cell develops its specific structure and function. This is not self-destruction.
+- **D (Incorrect).** The extracellular matrix is material that supports cells from outside. Forming this material is not programmed cell death.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#normal-growth-and-genetic-control)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -67,20 +67,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Structural collagen gene
 - **D.** Hemoglobin transport gene
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Tumor suppressor gene**
 
-- **A (Incorrect).** Growth factor receptor cell ko growth ka signal de sakta hai. Oncogene ki excessive activity growth badhati hai, jabki yahan growth rokne wala function kho gaya hai.
-- **B (Correct).** Tumor suppressor gene ko cell ki brake samjho. Jab iska protective function khatam hota hai, toh cell division par normal rok kam ho sakti hai.
-- **C (Incorrect).** Collagen tissue ko structural support deta hai. Question mein specifically cell division ko rokne wali protection ki baat ho rahi hai.
-- **D (Incorrect).** Hemoglobin oxygen carry karta hai. Uske structural genes ka kaam yahan described growth brake dena nahi hai.
+- **A (Incorrect).** A growth factor receptor may signal a cell to grow. Excessive oncogene activity promotes growth, whereas this question describes lost growth restraint.
+- **B (Correct).** Think of a tumor suppressor gene as a cell's brake. When its protective function is lost, normal restraint on cell division may decrease.
+- **C (Incorrect).** Collagen gives structural support to tissues. The question concerns a specific protection against cell division.
+- **D (Incorrect).** Hemoglobin carries oxygen. Genes for its structure do not provide the growth restraint described here.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#normal-growth-and-genetic-control)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -93,20 +93,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Normal germline marker
 - **D.** Oncogene
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Oncogene**
 
-- **A (Incorrect).** Repair enzyme DNA mein hui galti ko theek karne mein madad karta hai. Yahan main problem repair ki kami nahi, balki extra growth signal hai.
-- **B (Incorrect).** Tumor suppressor growth ko restrain karta hai. Yahan altered gene ulta cell ko baar-baar divide karne ka signal de raha hai.
-- **C (Incorrect).** Germline marker inherited variation ko indicate kar sakta hai. Sirf inherited hone se gene oncogene nahi banta.
-- **D (Correct).** Proto-oncogene normal growth mein madad karta hai. Jab altered activity growth signal ko excessive bana de, toh use oncogene kaha jaata hai.
+- **A (Incorrect).** Repair enzymes help correct DNA errors. Here, the main problem is excessive growth signaling rather than a lack of repair.
+- **B (Incorrect).** Tumor suppressors restrain growth. Here the altered gene instead repeatedly signals the cell to divide.
+- **C (Incorrect).** A germline marker may indicate inherited variation. A gene does not become an oncogene simply because it is inherited.
+- **D (Correct).** A proto-oncogene supports normal growth. When altered activity makes its growth signal excessive, it is called an oncogene.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#normal-growth-and-genetic-control)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -119,20 +119,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Restoration of normal growth regulation
 - **D.** Accumulation of additional DNA mutations
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Accumulation of additional DNA mutations**
 
-- **A (Incorrect).** Replication errors repair na hona cell division ko hamesha band nahi karta. Kuch damaged cells divide karti rehti hain, jis wajah se mutations aage pass ho sakte hain.
-- **B (Incorrect).** Defective repair se har abnormal cell turant eliminate nahi hoti. Kuch cells apoptosis se bhi bach sakti hain aur mutations retain kar sakti hain.
-- **C (Incorrect).** Repair defect growth regulation ko automatically restore nahi karta. Ulta additional genetic changes normal control ko aur disturb kar sakte hain.
-- **D (Correct).** DNA copy hote waqt kuch errors ho sakte hain. Agar repair system unhe correct nahi karta, toh additional mutations jama ho sakte hain aur cell ke control pathways badal sakte hain.
+- **A (Incorrect).** Failure to repair replication errors does not always stop division. Some damaged cells keep dividing and may pass on mutations.
+- **B (Incorrect).** Defective repair does not immediately eliminate every abnormal cell. Some cells may escape apoptosis and retain mutations.
+- **C (Incorrect).** A repair defect does not automatically restore growth regulation. Additional genetic changes may further disturb normal control.
+- **D (Correct).** Errors can occur when DNA is copied. If the repair system does not correct them, further mutations may accumulate and alter the cell's control pathways.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#normal-growth-and-genetic-control)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -145,20 +145,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Benign histology excludes a neurological emergency
 - **D.** Symptoms establish malignant transformation without further assessment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. A localized mass can compress vital structures**
 
-- **A (Incorrect).** Benign tumor distant metastasis nahi karta. Neurological problem hone ka matlab yeh nahi ki tumor body mein spread ho gaya hai.
-- **B (Correct).** Skull ke andar space limited hoti hai. Benign mass bhi brain ya nerves par pressure daal sakta hai, isliye nurse ko new neurological signs promptly assess aur escalate karne chahiye.
-- **C (Incorrect).** Benign naam se urgent risk khatam nahi hota. Compression aur raised intracranial pressure jaise problems serious ho sakte hain.
-- **D (Incorrect).** Symptoms se pressure ya tissue dysfunction ka suspicion hota hai. Malignant transformation confirm karne ke liye suitable clinical aur pathological assessment chahiye.
+- **A (Incorrect).** A benign tumor does not metastasize to distant sites. A neurological problem does not therefore mean it has spread throughout the body.
+- **B (Correct).** Space inside the skull is limited. A benign mass can still press on the brain or nerves. New neurological signs require prompt assessment and escalation.
+- **C (Incorrect).** A benign label does not remove urgent risk. Compression and raised intracranial pressure can be serious.
+- **D (Incorrect).** Symptoms may suggest pressure or tissue dysfunction. Suitable clinical and pathological assessment is needed to confirm malignant transformation.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#invasion-metastasis-and-tumor-survival)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -171,20 +171,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Reactive hyperplasia
 - **D.** Distant metastasis established
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Local invasion**
 
-- **A (Correct).** Basement membrane epithelium aur neeche ke tissue ke beech boundary hoti hai. Malignant cells ka is boundary se stromal tissue mein jaana local invasion ko dikhata hai.
-- **B (Incorrect).** In situ epithelial lesion basement membrane ke andar confined hoti hai. Report mein boundary cross ho chuki hai, isliye in situ alone fit nahi hota.
-- **C (Incorrect).** Hyperplasia mein cells ki number badhti hai. Basement membrane cross karke surrounding tissue mein malignant cells ka ghusna simple hyperplasia nahi hai.
-- **D (Incorrect).** Local invasion distant spread ka risk badha sakti hai. Lekin distant metastasis establish karne ke liye remote site par spread ka evidence chahiye.
+- **A (Correct).** The basement membrane separates epithelium from underlying tissue. Malignant cells crossing this boundary into supporting tissue show local invasion.
+- **B (Incorrect).** An in situ epithelial lesion stays within the basement membrane. It does not explain a report in which that boundary has been crossed.
+- **C (Incorrect).** Hyperplasia means increased cell number. Malignant cells crossing the basement membrane into surrounding tissue are not simple hyperplasia.
+- **D (Incorrect).** Local invasion may increase the risk of distant spread. Establishing distant metastasis requires evidence of spread to a remote site.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#invasion-metastasis-and-tumor-survival)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -197,20 +197,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Colorectal cancer metastatic to the liver
 - **D.** A new primary cancer solely because the organ has changed
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Colorectal cancer metastatic to the liver**
 
-- **A (Incorrect).** Hepatocellular carcinoma liver cells se start hota hai. Biopsy yahan colorectal origin ko support karti hai, isliye primary liver cancer label galat hai.
-- **B (Incorrect).** Hepatic adenoma ek benign liver tumor hai. Biopsy mein original colorectal malignancy se matching cells milna is diagnosis ko support nahi karta.
-- **C (Correct).** Metastasis mein original cancer ki cells doosri jagah pahunchti hain. Liver mein colorectal cells milne par ise metastatic colorectal cancer kehte hain.
-- **D (Incorrect).** Organ change hone se cancer ki original identity nahi badalti. Naya primary cancer tab consider karte hain jab findings uske origin ko support karein.
+- **A (Incorrect).** Hepatocellular carcinoma begins in liver cells. The biopsy here supports colorectal origin, so the label of primary liver cancer is incorrect.
+- **B (Incorrect).** A hepatic adenoma is a benign liver tumor. Cells matching the original colorectal malignancy do not support this diagnosis.
+- **C (Correct).** In metastasis, cells from the original cancer reach another site. Colorectal cancer cells in the liver represent metastatic colorectal cancer.
+- **D (Incorrect).** A change in organ does not change the cancer's original identity. A new primary is considered only when findings support that origin.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#invasion-metastasis-and-tumor-survival)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -223,20 +223,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Restoration of contact inhibition
 - **D.** Normal epithelial maturation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Angiogenesis**
 
-- **A (Correct).** Angiogenesis mein naye blood vessels develop hote hain. Tumor ko oxygen aur nutrients milne se uski further growth support ho sakti hai.
-- **B (Incorrect).** Agar saari tumor cells apoptosis se remove ho jaayein, toh tumor growth kam hogi. Yeh blood supply badhane wala process nahi hai.
-- **C (Incorrect).** Contact inhibition restore hone par overcrowding mein growth rukne ki tendency badhegi. Isse naye vessels banne ki explanation nahi milti.
-- **D (Incorrect).** Normal maturation se epithelial cells specialised function develop karti hain. Yeh tumor ke nutrient supply ko directly increase karne wala process nahi hai.
+- **A (Correct).** Angiogenesis forms new blood vessels. A tumor's access to oxygen and nutrients may support its further growth.
+- **B (Incorrect).** If all tumor cells were removed by apoptosis, tumor growth would decrease. This process does not increase the blood supply.
+- **C (Incorrect).** Restored contact inhibition would increase the tendency for growth to stop when cells become crowded. It does not explain the formation of new vessels.
+- **D (Incorrect).** Normal maturation gives epithelial cells specialized functions. It does not directly increase the nutrient supply of a tumor.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#invasion-metastasis-and-tumor-survival)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -249,20 +249,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Evasion of immune destruction
 - **D.** Complete restoration of DNA repair
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Evasion of immune destruction**
 
-- **A (Incorrect).** Normal tissue regeneration injured tissue ki repair ke liye hoti hai. Immune recognition ke bawajood cancer cells ka survive karna normal regeneration se explain nahi hota.
-- **B (Incorrect).** Scar maturation mein wound ke connective tissue ki remodeling hoti hai. Yeh cancer cell ke immune attack se bachne ka mechanism nahi hai.
-- **C (Correct).** Kuch cancer cells immune attack ko suppress karne ya usse bachne ke mechanisms develop kar sakti hain. Isliye abnormal cell ki recognition hone ka matlab guaranteed elimination nahi hota.
-- **D (Incorrect).** DNA repair restore hone se genetic errors correct hone mein madad mil sakti hai. Lekin immune recognition ke bawajood survival ka direct explanation immune evasion hai.
+- **A (Incorrect).** Normal tissue regeneration repairs injured tissue. It does not explain cancer cell survival despite recognition by the immune system.
+- **B (Incorrect).** Scar maturation involves remodeling connective tissue in a wound. It does not explain how a cancer cell escapes immune attack.
+- **C (Correct).** Some cancer cells develop ways to suppress or escape immune attack. Recognizing an abnormal cell does not guarantee its elimination.
+- **D (Incorrect).** Restoring DNA repair can help correct genetic errors. However, immune evasion directly explains survival despite immune recognition.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#invasion-metastasis-and-tumor-survival)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -275,20 +275,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Uniform elimination of resistant cells
 - **D.** Intratumoral heterogeneity and selection
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Intratumoral heterogeneity and selection**
 
-- **A (Incorrect).** Agar sab cells ki sensitivity same hoti, toh less sensitive subgroup ka selectively survive karna explain nahi hota. Tumor ke andar different cell populations ho sakti hain.
-- **B (Incorrect).** Normal cells mein conversion se recurrent malignant growth explain nahi hoti. Yahan kuch malignant cells treatment ke baad bhi survive kar gayi hain.
-- **C (Incorrect).** Resistant cells ka uniform elimination hota toh wahi subgroup dobara expand nahi karta. Nurse ko initial response ko guaranteed permanent cure nahi samajhna chahiye.
-- **D (Correct).** Ek hi tumor ke andar cells ke genetic aur functional features different ho sakte hain. Treatment sensitive cells ko hata sakta hai aur less sensitive cells bachkar dobara grow kar sakti hain.
+- **A (Incorrect).** If all cells had the same sensitivity, selective survival of a less sensitive subgroup would not be explained. Different cell populations may exist within a tumor.
+- **B (Incorrect).** Conversion into normal cells would not explain recurrent malignant growth. Here, some malignant cells survived treatment.
+- **C (Incorrect).** If resistant cells were uniformly eliminated, that subgroup would not expand again. An initial response does not guarantee permanent cure.
+- **D (Correct).** Cells within one tumor can differ genetically and functionally. Treatment may remove sensitive cells while less sensitive ones survive and grow again.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#invasion-metastasis-and-tumor-survival)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -301,20 +301,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Melanoma
 - **D.** Lymphoma
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Adenocarcinoma**
 
-- **A (Incorrect).** Sarcoma connective ya supporting tissues se arise karta hai. Gland-forming epithelium us category mein nahi aata.
-- **B (Correct).** Adenocarcinoma glandular epithelial differentiation wali malignancy hai. Biopsy ki gland-forming description is classification ko support karti hai.
-- **C (Incorrect).** Melanoma pigment banane wali melanocytes se arise karta hai. Report mein gland-forming epithelium describe hua hai.
-- **D (Incorrect).** Lymphoma lymphocytes ki malignancy hoti hai. Gland-forming epithelial origin lymphoma ko support nahi karta.
+- **A (Incorrect).** Sarcoma arises from connective or supporting tissue. Gland-forming epithelium is not in this category.
+- **B (Correct).** Adenocarcinoma is a malignancy with glandular epithelial differentiation. The gland-forming biopsy appearance supports this classification.
+- **C (Incorrect).** Melanoma arises from pigment-producing melanocytes. The report describes gland-forming epithelium.
+- **D (Incorrect).** Lymphoma is a malignancy of lymphocytes. Gland-forming epithelial origin does not support lymphoma.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#classification-and-cell-appearance)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -327,20 +327,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Lymphoma
 - **D.** Adenoma
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Sarcoma**
 
-- **A (Incorrect).** Carcinoma epithelial cells se arise karta hai. Bone-forming mesenchymal cells epithelial origin nahi dikhati hain.
-- **B (Correct).** Sarcoma bone, muscle aur doosre connective ya supporting tissues se arise kar sakta hai. Bone-forming malignant mesenchymal cells isi category ko support karti hain.
-- **C (Incorrect).** Lymphoma lymphoid cells se arise karta hai. Bone mein lesion hona alone lymphoma establish nahi karta.
-- **D (Incorrect).** Adenoma benign glandular epithelial tumor hota hai. Malignant bone-forming tumor ko adenoma nahi kehte.
+- **A (Incorrect).** Carcinoma arises from epithelial cells. Bone-forming mesenchymal cells do not show epithelial origin.
+- **B (Correct).** Sarcoma may arise from bone, muscle and other connective or supporting tissues. Malignant bone-forming mesenchymal cells support this category.
+- **C (Incorrect).** Lymphoma arises from lymphoid cells. A bone lesion alone does not establish lymphoma.
+- **D (Incorrect).** An adenoma is a benign glandular epithelial tumor. A malignant bone-forming tumor is not an adenoma.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#classification-and-cell-appearance)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -353,20 +353,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Benign thyroid adenoma
 - **D.** Leukemia involving blood-forming tissue
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Leukemia involving blood-forming tissue**
 
-- **A (Incorrect).** Lipoma fatty tissue ka benign mass hota hai. Yeh malignancy without a discrete solid lump ka example nahi hai.
-- **B (Incorrect).** Papilloma commonly local epithelial growth ke roop mein dikh sakta hai. Yeh leukemia jaise blood-forming malignancy ko represent nahi karta.
-- **C (Incorrect).** Thyroid adenoma benign glandular nodule hai. Yeh malignant non-solid disease ka example nahi hai.
-- **D (Correct).** Leukemia blood-forming tissues mein start hone wali malignancy hai. Ismein abnormal blood cells accumulate ho sakti hain aur typical solid tumor mass hona zaruri nahi hai.
+- **A (Incorrect).** A lipoma is a benign mass of fatty tissue. It is not an example of a malignancy without a separate solid lump.
+- **B (Incorrect).** A papilloma may appear as a local epithelial growth. It does not represent a malignancy of blood-forming tissue like leukemia.
+- **C (Incorrect).** A thyroid adenoma is a benign glandular nodule. It is not an example of malignant non-solid disease.
+- **D (Correct).** Leukemia starts in blood-forming tissue. Abnormal blood cells may accumulate without forming a typical solid tumor mass.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#classification-and-cell-appearance)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -379,20 +379,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Normal physiological hypertrophy
 - **D.** Normal differentiated epithelium
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Dysplasia**
 
-- **A (Correct).** Dysplasia mein cells ki appearance aur arrangement abnormal ho sakti hai. Is finding ko appropriate follow-up chahiye, lekin yeh apne aap invasive cancer establish nahi karti.
-- **B (Incorrect).** Distant metastasis ke liye remote site par malignant spread ka evidence chahiye. Is sample mein aisa evidence nahi diya gaya hai.
-- **C (Incorrect).** Hypertrophy mein individual cells ka size badhta hai. Disordered maturation aur atypia ko simple physiological hypertrophy nahi kehte.
-- **D (Incorrect).** Normal differentiated epithelium mein maturation organised hoti hai. Report mein atypical cells aur disturbed maturation clearly describe ki gayi hai.
+- **A (Correct).** In dysplasia, cell appearance and arrangement may be abnormal. The finding requires appropriate follow-up, but does not itself establish invasive cancer.
+- **B (Incorrect).** Distant metastasis requires evidence of malignant spread at a remote site. No such evidence is given in this sample.
+- **C (Incorrect).** Hypertrophy is an increase in the size of individual cells. Disordered maturation and atypia are not simple physiological hypertrophy.
+- **D (Incorrect).** In normal differentiated epithelium, maturation is organized. The report clearly describes atypical cells and disturbed maturation.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#classification-and-cell-appearance)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -405,20 +405,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Hyperplasia
 - **D.** Invasive carcinoma
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Hyperplasia**
 
-- **A (Incorrect).** Anaplasia mein cells apne normal differentiated features kho deti hain. Yahan orderly architecture aur no atypia diya gaya hai.
-- **B (Incorrect).** Metastasis primary cancer ki cells ka distant site tak spread hai. Is biopsy mein malignant spread describe nahi hua hai.
-- **C (Correct).** Hyperplasia mein cell number badhta hai. Orderly pattern aur hormonal stimulus is observation ko support karte hain, lekin specific tissue ka diagnosis clinical context se decide hota hai.
-- **D (Incorrect).** Invasive carcinoma mein malignant epithelial cells surrounding tissue mein ghus jaati hain. Yahan invasion ya atypia ka evidence nahi hai.
+- **A (Incorrect).** In anaplasia, cells lose their normal differentiated features. Here, the tissue has orderly architecture and no atypia.
+- **B (Incorrect).** Metastasis is spread of primary cancer cells to a distant site. Malignant spread is not described in this biopsy.
+- **C (Correct).** Hyperplasia means increased cell number. The orderly pattern and hormonal stimulus support this finding, but the tissue-specific diagnosis depends on clinical context.
+- **D (Incorrect).** In invasive carcinoma, malignant epithelial cells enter surrounding tissue. No evidence of invasion or atypia is given here.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#classification-and-cell-appearance)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -431,20 +431,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** The tissue contains only normal cells
 - **D.** Abnormal neoplastic epithelial cells remain confined without demonstrated stromal invasion
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Abnormal neoplastic epithelial cells remain confined without demonstrated stromal invasion**
 
-- **A (Incorrect).** Underlying muscle invasion in situ definition ke opposite hai. Agar invasive component present ho, toh uski separate pathological assessment chahiye.
-- **B (Incorrect).** Distant metastasis report ke findings se establish nahi hui hai. In situ lesion ko automatically metastatic disease nahi bolna chahiye.
-- **C (Incorrect).** Carcinoma in situ mein cells normal nahi hoti hain. Noninvasive hone ka matlab normal tissue hona nahi hai.
-- **D (Correct).** In situ ka matlab lesion apni epithelial boundary ke andar confined hai. Basement membrane intact hone se described sample mein stromal invasion establish nahi hoti, lekin specialist management phir bhi zaruri ho sakta hai.
+- **A (Incorrect).** Underlying muscle invasion is opposite to the definition of in situ. If an invasive component is present, it needs separate pathological assessment.
+- **B (Incorrect).** The report does not establish distant metastasis. An in situ lesion should not automatically be called metastatic disease.
+- **C (Incorrect).** The cells of carcinoma in situ are not normal. Noninvasive does not mean normal tissue.
+- **D (Correct).** In situ means the lesion remains within its epithelial boundary. An intact basement membrane means stromal invasion is not established in the described sample, although specialist care may still be needed.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#classification-and-cell-appearance)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -457,20 +457,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** A confirmed benign behavior
 - **D.** Absence of genetic changes
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Poor differentiation**
 
-- **A (Incorrect).** Stage disease ke extent se related hota hai. Microscopic disorganization alone se same anatomical extent wale tumors ka stage automatically change nahi hota.
-- **B (Correct).** Differentiation batati hai ki tumor cells original normal tissue jaisi kitni lagti aur function karti hain. Kam resemblance poor differentiation ko support karta hai aur tumor-specific grade mein contribute kar sakta hai.
-- **C (Incorrect).** Poor differentiation benign behavior establish nahi karti. Is finding ko pathology aur cancer-specific classification ke context mein samajhna hota hai.
-- **D (Incorrect).** Cell appearance se genetic changes absent hone ka conclusion nahi nikal sakte. Genetic assessment aur microscopy alag types ki information dete hain.
+- **A (Incorrect).** Stage relates to disease extent. Microscopic disorganization alone does not automatically change the stage of tumors with the same anatomical extent.
+- **B (Correct).** Differentiation describes how closely tumor cells look and function like the original normal tissue. Less resemblance supports poor differentiation and may contribute to tumor-specific grading.
+- **C (Incorrect).** Poor differentiation does not establish benign behavior. Interpret it in the context of pathology and cancer-specific classification.
+- **D (Incorrect).** Cell appearance cannot prove that genetic changes are absent. Genetic assessment and microscopy provide different kinds of information.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#classification-and-cell-appearance)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -483,20 +483,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** Tumor microenvironment
 - **D.** An isolated germline mutation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Tumor microenvironment**
 
-- **A (Incorrect).** Hemoglobin synthesis red blood cell development se related hai. Surrounding stromal aur immune components ki interactions ka explanation yeh nahi hai.
-- **B (Incorrect).** Surrounding cells primary tumor ke paas bhi ho sakti hain. Unki presence alone distant metastatic deposit establish nahi karti.
-- **C (Correct).** Tumor microenvironment mein cancer cells ke aas-paas support cells, immune cells aur vessels shamil hote hain. Inke signals tumor growth aur treatment response ko influence kar sakte hain.
-- **D (Incorrect).** Germline mutation inherited genetic change ho sakti hai. Report mein surrounding tissue interactions describe ki gayi hain, sirf inherited gene variant nahi.
+- **A (Incorrect).** Hemoglobin synthesis relates to red blood cell development. It does not explain interactions among surrounding stromal and immune components.
+- **B (Incorrect).** Surrounding cells may be near the primary tumor. Their presence alone does not establish a distant metastatic deposit.
+- **C (Correct).** The tumor microenvironment includes supporting cells, immune cells and vessels around cancer cells. Their signals can influence tumor growth and response to treatment.
+- **D (Incorrect).** A germline mutation may be an inherited genetic change. The report describes surrounding tissue interactions, not simply an inherited variant.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#microenvironment-and-inherited-risk)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
@@ -509,20 +509,20 @@ INC Adult Health Nursing II, Unit VIII. Original NORCET-style nursing practice. 
 - **C.** A tumor mutation proves that all blood relatives have cancer
 - **D.** Every tumor mutation is inherited by children
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Tumor findings may be acquired and do not by themselves establish an inherited variant**
 
-- **A (Correct).** Tumor-only testing se acquired aur inherited change ka distinction hamesha confirm nahi hota. Nurse patient ko appropriate genetic counseling aur indicated confirmatory testing ke liye guide kar sakti hai.
-- **B (Incorrect).** Cancer usually parent se child ko cancer cells ke direct transfer se inherit nahi hota. Inherited susceptibility genes aur existing cancer alag concepts hain.
-- **C (Incorrect).** Tumor finding se relatives ka cancer confirm nahi hota. Family history aur suitable genetic evaluation ke bina aisa conclusion nahi dena chahiye.
-- **D (Incorrect).** Tumor ke andar life ke dauran acquired mutations develop ho sakti hain. Har tumor mutation reproductive cells mein present ho, yeh zaruri nahi hai.
+- **A (Correct).** Tumor-only testing cannot always distinguish acquired from inherited changes. The nurse may guide the patient toward appropriate genetic counseling and indicated confirmatory testing.
+- **B (Incorrect).** Cancer is generally not inherited by direct transfer of cancer cells from parent to child. Inherited susceptibility genes and an existing cancer are different concepts.
+- **C (Incorrect).** A tumor finding does not confirm cancer in relatives. Avoid this conclusion without family history and appropriate genetic evaluation.
+- **D (Incorrect).** Mutations may develop in a tumor during life. A tumor mutation is not necessarily present in reproductive cells.
 
 **Concept:** [Cancer cell biology](../Concepts/01A-Cancer-Cell-Biology.md#microenvironment-and-inherited-risk)
 
 **Clinical reference:** [NCI: What is cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer/) · [NCI: Genetics of cancer](https://www.cancer.gov/about-cancer/causes-prevention/genetics)
 
-**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. Is particular question ka exact video match aur playback abhi verify nahi hua hai.
+**Video:** [Oncology Nursing MCQs with Answer](https://www.youtube.com/watch?v=HNV8IlEtJfY). Indexed general oncology quiz candidate. The exact match and playback for this question have not yet been verified.
 
 </details>
 
