@@ -2,28 +2,28 @@
 
 **Draft only; isolated branch, not live or counted.** Claim8098376890. Original clinically sourced, plain-English candidates; no historical exam attribution. Whole-board active/historical/held and concurrent candidate review required before final release.
 
-### Q081. A child with Haemophilus influenzae type b epiglottitis begins effective antimicrobial treatment in hospital. Assuming no other reason for additional isolation, when may the named CDC illness-specific droplet precautions usually end?
+### Q081. A surgical unit is selecting sutures to reduce surgical site infections when suitable for the procedure. Which optional coating is supported by WHO and the Indian national IPC guideline?
 
 **Question ID:** IPC-M03-20261226-081
 **Difficulty:** Easy
-**Topic:** Hib epiglottitis precaution endpoint
+**Topic:** Triclosan-coated surgical sutures
 **Priority:** Important (editorial)
 
-- **A.** After 24 hours of effective treatment
-- **B.** Immediately after the first dose
-- **C.** Only when the child completes the entire antibiotic course
-- **D.** After six weeks in every case
+- **A.** Triclosan coating
+- **B.** Chlorhexidine coating
+- **C.** Povidone-iodine coating
+- **D.** Silver-based coating
 
 <details><summary>Answer and explanation</summary>
 
-**Correct: A. After 24 hours of effective treatment**
+**Correct: A. Triclosan coating**
 
-- **A.** Correct: CDC specifies the first 24 hours after effective therapy begins for Hib epiglottitis.
-- **B.** Incorrect: The initial treatment period has not yet elapsed.
-- **C.** Incorrect: The specified precaution interval is shorter than the entire course.
-- **D.** Incorrect: This is not the specified duration.
+- **A.** Correct: WHO conditionally supports considering triclosan-coated sutures to reduce infection risk, subject to clinical and procurement suitability.
+- **B.** Incorrect: Chlorhexidine has other important antisepsis uses, but is not the suture coating named in this recommendation.
+- **C.** Incorrect: Povidone-iodine has topical antisepsis and selected irrigation uses, but is not the named coating here.
+- **D.** Incorrect: Silver is used in some antimicrobial dressings and technologies, but is not the coating named in this particular recommendation.
 
-**Clinical reference:** [Guidance](https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html).
+**Clinical reference:** [Guidance](https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf).
 
 **Coaching video:** Exact item-level video playback and timestamps not verified.
 
