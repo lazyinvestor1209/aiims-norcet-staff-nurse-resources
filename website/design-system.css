@@ -476,3 +476,77 @@ html[data-theme=dark]{
 .studio-react :is(.unified-pyq-source-link,.unified-pyq-index-link,.unified-pyq-document-link) {display:inline-flex;min-height:var(--ds-control);align-items:center;justify-self:start;line-height:1.3;max-width:100%;overflow-wrap:anywhere;padding:4px 6px;font-size:12px}
 .studio-react .unified-pyq-index-sources {display:flex;gap:4px;flex-wrap:wrap}
 .studio-react .unified-pyq-more {min-height:var(--ds-control);justify-self:start;padding:5px 12px}
+
+/* Chapter entry points open study items directly; detailed topic indexes remain accessible. */
+.studio-react #reader #content .chapter-destination-list {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:0 0 8px;
+}
+.studio-react #reader #content .chapter-destination {
+  min-height:var(--ds-control);min-width:0;display:flex;flex-direction:column;justify-content:center;
+  align-items:flex-start;padding:7px 9px;gap:3px;background:var(--paper);border:1px solid var(--line);
+  border-radius:var(--ds-radius);text-decoration:none;overflow-wrap:anywhere;color:var(--ink);
+}
+.studio-react #reader #content .chapter-destination strong {font-size:14px;line-height:1.3}
+.studio-react #reader #content .chapter-destination small {font-size:11px;line-height:1.3;color:var(--muted)}
+.studio-react #reader #content .chapter-topic-disclosure {padding:0 7px;margin:6px 0;border:1px solid var(--line);border-radius:var(--ds-radius)}
+.studio-react #reader #content .chapter-topic-disclosure > summary {min-height:var(--ds-control);padding:8px 5px;font-size:13px;font-weight:650;color:var(--link);cursor:pointer}
+.studio-react #resume-page .resume-scope-meta {display:flex;flex-wrap:wrap;gap:4px;min-width:0;font-size:11px;line-height:1.35;color:var(--muted)}
+.studio-react #resume-page .resume-resource-type {font-size:11px;line-height:1.3;color:var(--muted)}
+@media(min-width:1100px){
+  .studio-react #reader #content .chapter-destination-list,.studio-react #library .primary-chapter-links {grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(hover:hover){
+  .studio-react #reader #content .chapter-destination:hover {background:var(--ds-action-subtle);border-color:var(--ds-action)}
+}
+
+/* The study calendar is a glanceable grid; active days retain all detailed results. */
+.studio-react #home .daily-week-details .study-week {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;
+}
+.studio-react #home .study-week .study-day.active {grid-column:1/-1}
+.studio-react #home .study-week .study-day.no-activity {
+  min-height:44px;padding:5px 7px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px;
+}
+.studio-react #home .study-week .study-day.no-activity .week-idle-label {
+  font-size:11px;line-height:1.2;text-align:end;overflow-wrap:anywhere
+}
+.studio-react #home .study-panel>summary {min-height:var(--ds-control);padding:8px 13px;font-size:15px;line-height:1.3}
+.studio-react #home .daily-action {min-height:var(--ds-control);padding:8px 10px;gap:3px;border-radius:var(--ds-radius)}
+@media(min-width:800px){
+  .studio-react #home .daily-week-details .study-week {grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(hover:hover){
+  .studio-react #home .daily-action:hover,.studio-react #library .chapter-card:hover {
+    transform:none;box-shadow:none;background-color:var(--ds-action-subtle);border-color:var(--ds-action);
+  }
+}
+
+/* Personal saved resources use the same compact panel and secondary actions as Resume. */
+.studio-react #saved-page .personal-heading {padding:12px 16px;margin-bottom:8px}
+.studio-react #saved-page .personal-heading h1 {margin:3px 0;font-size:clamp(24px,2.8vw,32px);line-height:1.2}
+.studio-react #saved-page .personal-heading p {margin:3px 0;font-size:13px}
+.studio-react #saved-page .saved-tools {padding:6px 8px;margin:0 0 7px;border-radius:var(--ds-radius)}
+.studio-react #saved-page #marks .mark-row {padding:8px 10px;gap:4px 8px;border-radius:var(--ds-radius)}
+.studio-react #saved-page #marks .saved-question-copy {gap:4px}
+.studio-react #saved-page #marks .saved-stem {line-height:1.4}
+.studio-react #saved-page #marks .saved-practice-link {min-height:var(--ds-control);padding:5px 8px;font-size:12px;line-height:1.3}
+.studio-react #saved-page #marks .mark-row>button {min-height:var(--ds-control);padding:4px 8px;border-radius:var(--ds-radius);font-size:12px}
+@media(max-width:600px){
+  .studio-react #saved-page .personal-heading {padding:9px 10px}
+  .studio-react #saved-page #marks .mark-row {padding:7px 8px}
+}
+
+/* Navigation/disclosure should not reanimate and flicker when study panels enter view. */
+.studio-react :is(#library .study-area-panel,#progress-page .completion-chapter,#metrics .study-panel) {
+  animation:none;
+}
+.studio-react #progress-page .completion-chapter-actions {
+  justify-content:flex-start;align-items:center;gap:5px;margin:3px 0;padding:3px 9px;
+}
+.studio-react #progress-page .completion-chapter-actions>button {margin-inline-start:auto}
+.studio-react #progress-page .completion-chapter-actions :is(a,button) {
+  min-height:var(--ds-control);padding:5px 8px;font-size:12px;line-height:1.25;
+}
+
+.studio-react #reader #content .chapter-topic-shortcuts {display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:4px 0}
+.studio-react #reader #content .chapter-topic-shortcuts>a {display:inline-flex;align-items:center;min-width:0;max-width:100%;min-height:var(--ds-control);padding:5px 8px;border-radius:var(--ds-radius);font-size:12px;line-height:1.3;text-decoration:none}
