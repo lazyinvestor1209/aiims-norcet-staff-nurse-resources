@@ -1,6 +1,7 @@
 # NORCET Mains — Full Mock 001 (incomplete candidate)
 
-**Unreleased authoring checkpoint.** 75 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+**Unreleased authoring checkpoint.** 80 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+
 
 
 
@@ -1803,5 +1804,125 @@ Correct answer: A
 - D. Four-hourly observation is too infrequent for this immediate post-bolus safety check.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng235/chapter/Recommendations)
+
+</details>
+
+
+## Q76. A patient with COPD takes prescribed azithromycin as long-term exacerbation prevention and remains at risk of flare-ups. The clinician prepares a rescue antibiotic for use under the action plan. Under NICE guidance, which antibiotic-selection principle should the nurse verify?
+Chapter: Respiratory-System
+Difficulty: Medium
+Priority: High yield
+
+- A. Use a second macrolide on top of the preventive macrolide routinely
+- B. Choose a non-macrolide rescue antibiotic when clinically appropriate
+- C. Stop all future antibiotic options because prevention has already been prescribed
+- D. Use whatever antibiotic was most recently prescribed to another household member
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. Adding another macrolide is not the rescue choice recommended for people already taking prophylactic azithromycin.
+- B. NICE recommends a non-macrolide antibiotic to keep at home as part of the exacerbation plan in those still at risk while taking prophylactic azithromycin. Selection depends on individual clinical factors.
+- C. Prophylaxis does not eliminate the risk of bacterial exacerbations or the need for appropriate treatment.
+- D. Antibiotic selection must be specific to the patient and authorised action plan.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng115/chapter/Recommendations)
+
+</details>
+
+
+## Q77. A patient with a chest drain needs shift-to-shift monitoring. Which record best supports assessment of the drain's mechanical function and fluid output?
+Chapter: Respiratory-System
+Difficulty: Easy
+Priority: High yield
+
+- A. Drainage volume, respiratory swinging and bubbling on the dedicated drain chart
+- B. Oxygen saturation and respiratory rate only
+- C. Amount of external dressing discharge without inspecting the collection chamber
+- D. Patient pain score and prescribed analgesia without assessing the system
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. BTS recommends documenting drainage volume, respiratory swinging and bubbling on a dedicated chart, in addition to checking the wound.
+- B. Oxygen saturation and respiratory rate describe the patient, but do not directly show whether a drain is functioning.
+- C. Dressing assessment is useful but does not replace examination of the drain and collection chamber.
+- D. Pain assessment matters but does not document the drainage system itself.
+
+Clinical reference: [Source](https://www.brit-thoracic.org.uk/document-library/clinical-statements/pleural-procedures/clinical-statement-on-pleural-procedures/)
+
+</details>
+
+
+## Q78. A trained team obtains induced sputum for tuberculosis testing. The container appears clear and watery, unlike the patient's earlier thick spontaneous sample. Which action helps prevent the laboratory from mistaking the new specimen for saliva?
+Chapter: Respiratory-System
+Difficulty: Medium
+Priority: High yield
+
+- A. Label it as an induced sputum specimen before transport
+- B. Add sterile water to increase specimen volume
+- C. Discard it solely because it is clear
+- D. Relabel it as a saliva sample for routine bacterial culture
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. CDC notes that induced sputum can look watery. Clearly identifying the collection method helps the laboratory interpret its appearance correctly.
+- B. Adding water may dilute the specimen and is not part of proper collection.
+- C. Watery appearance alone does not establish that an induced specimen is inadequate.
+- D. Sputum and saliva are different specimens. Incorrect labelling can cause rejection or unsuitable processing.
+
+Clinical reference: [Source](https://www.cdc.gov/tb/media/pdfs/Self_Study_Module_3_Testing_and_Diagnosis_of_Latent_TB_Infection_and_TB_Disease.pdf)
+
+</details>
+
+
+## Q79. On day 3 of antibiotic treatment for community-acquired pneumonia in hospital, a patient's breathing and vital signs are not improving as expected. Under NICE guidance, which additional investigation can help assess possible treatment failure alongside urgent clinical review?
+Chapter: Respiratory-System
+Difficulty: Difficult
+Priority: High yield
+
+- A. A repeat CRP or procalcitonin measurement
+- B. An isolated serum cholesterol measurement
+- C. Routine repeat total IgE as the sole treatment marker
+- D. A repeat arterial blood gas as the only measure of antibiotic response
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE suggests considering CRP or procalcitonin 3 to 4 days after treatment begins when there is concern about treatment failure. The result must be interpreted with clinical assessment.
+- B. Cholesterol does not measure short-term inflammatory response to pneumonia antibiotics.
+- C. IgE is not a standard indicator of bacterial pneumonia treatment response.
+- D. Blood gases may be important for respiratory deterioration, but alone do not measure inflammatory response or establish antibiotic failure.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng250/chapter/recommendations)
+
+</details>
+
+
+## Q80. An adult prescribed CPAP for obstructive sleep apnoea sleeps for a short afternoon nap every day. Which instruction about these naps is appropriate?
+Chapter: Respiratory-System
+Difficulty: Easy
+Priority: High yield
+
+- A. Use the CPAP during naps as well as nighttime sleep
+- B. Reserve CPAP for naps only if they exceed three hours
+- C. Skip CPAP during daytime sleep because apnoea occurs only at night
+- D. Use CPAP only while awake before the nap
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NHLBI recommends using the prescribed PAP device whenever sleeping, including naps and travel. The upper-airway obstruction is related to sleep, not the clock.
+- B. Even a brief sleep period can involve obstructive events.
+- C. Obstructive sleep apnoea can occur during daytime sleep.
+- D. Using the device while awake alone does not treat events occurring during sleep.
+
+Clinical reference: [Source](https://www.nhlbi.nih.gov/health/cpap)
 
 </details>
