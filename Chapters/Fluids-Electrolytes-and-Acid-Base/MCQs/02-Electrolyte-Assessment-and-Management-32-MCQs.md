@@ -13,19 +13,19 @@
 - **C.** Hyperkalemia
 - **D.** Hypocalcemia
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Hypokalemia**
 
-**A. Incorrect:** Hypernatremia sodium ki high concentration ko kehte hain. Is report mein potassium diya hai, sodium nahi.
+**A. Incorrect:** Hypernatremia means high sodium. This report concerns potassium, not sodium.
 
-**B. Correct:** Hypokalemia mein blood potassium normal lower limit se kam hota hai. 2.9 mmol/L low hai, isliye muscle function aur cardiac rhythm ka assessment important hai.
+**B. Correct:** Hypokalemia means blood potassium below the lower reference limit. A level of 2.9 mmol/L is low, so assess muscle function and cardiac rhythm.
 
-**C. Incorrect:** Hyperkalemia ka matlab potassium zyada hona hai. Is result mein potassium kam hai.
+**C. Incorrect:** Hyperkalemia means high potassium. This result is low.
 
-**D. Incorrect:** Hypocalcemia calcium kam hone ko bolte hain. Calcium result yahan diya hi nahi hai.
+**D. Incorrect:** Hypocalcemia means low calcium. No calcium result is provided.
 
-**Exam clue:** Hypo ka matlab kam hai, kalemia potassium se related hai.
+**Exam clue:** Hypo means low; kalemia refers to blood potassium.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia).
 
@@ -42,19 +42,19 @@
 - **C.** Bloody diarrhea
 - **D.** Painful swallowing
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Constipation**
 
-**A. Correct:** Potassium kam hone par intestinal smooth muscle contraction weak ho sakti hai. Is wajah se bowel movement slow hoti hai aur constipation ho sakta hai.
+**A. Correct:** Low potassium can weaken intestinal smooth-muscle contraction, slowing bowel movement and causing constipation.
 
-**B. Incorrect:** Hematemesis vomit mein blood aane ko kehte hain. Yeh upper GI bleeding ka sign hai, slow intestinal movement ka usual result nahi.
+**B. Incorrect:** Hematemesis means vomiting blood. It suggests upper GI bleeding rather than reduced intestinal movement.
 
-**C. Incorrect:** Bloody diarrhea mein stool ke saath blood aata hai. Iska cause infection ya inflammation ho sakta hai, low motility ka typical sign nahi hai.
+**C. Incorrect:** Bloody diarrhea contains blood in the stool. It may reflect infection or inflammation but is not typical of reduced motility.
 
-**D. Incorrect:** Painful swallowing ko odynophagia kehte hain. Yeh esophagus ya throat ki problem se related hai, intestinal movement se nahi.
+**D. Incorrect:** Painful swallowing is odynophagia. It concerns the throat or esophagus rather than intestinal movement.
 
-**Exam clue:** Low potassium mein gut ki movement slow ho sakti hai.
+**Exam clue:** Low potassium can slow gut movement.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia).
 
@@ -71,19 +71,19 @@
 - **C.** A prominent U wave
 - **D.** A new pacemaker spike in every tracing
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. A prominent U wave**
 
-**A. Incorrect:** Har lead mein ST elevation hypokalemia ka expected pattern nahi hai. ST changes ko clinical context aur other causes ke saath interpret karna chahiye.
+**A. Incorrect:** ST elevation in every lead is not an expected pattern of hypokalemia. Interpret ST changes in context and consider other causes.
 
-**B. Incorrect:** PR interval short hona low potassium ka typical sign nahi hai. Potassium changes conduction ko affect kar sakte hain lekin yeh option incorrect hai.
+**B. Incorrect:** A short PR interval is not typical of low potassium. Potassium can affect conduction, but this option is incorrect.
 
-**C. Correct:** Hypokalemia mein ventricular electrical recovery change ho sakti hai aur T wave ke baad U wave prominent dikh sakti hai. ECG alone se level confirm nahi hota, lab result bhi check karte hain.
+**C. Correct:** Hypokalemia may alter ventricular electrical recovery, producing a prominent U wave after the T wave. ECG findings alone cannot confirm the potassium level; check the laboratory result.
 
-**D. Incorrect:** Pacemaker spike implanted pacing device ke electrical stimulus ko show karta hai. Potassium deficiency apne aap pacing device ka signal generate nahi karti.
+**D. Incorrect:** A pacemaker spike represents electrical stimulation from a pacing device. Low potassium itself does not generate that signal.
 
-**Exam clue:** Low K ke saath flat T aur prominent U wave yaad rakho.
+**Exam clue:** Low potassium may produce a flattened T wave and prominent U wave.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia).
 
@@ -100,19 +100,19 @@
 - **C.** High phosphate only
 - **D.** Elevated serum calcium
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Elevated serum calcium**
 
-**A. Incorrect:** Low magnesium ko hypomagnesemia kehte hain. Magnesium aur calcium related electrolytes hain par inki terminology alag hai.
+**A. Incorrect:** Low magnesium is hypomagnesemia. Magnesium and calcium are related electrolytes but use different terminology.
 
-**B. Incorrect:** Low ionized calcium hypocalcemia ka evidence ho sakta hai. Hypercalcemia iska opposite hai.
+**B. Incorrect:** Low ionized calcium may indicate hypocalcemia, the opposite of hypercalcemia.
 
-**C. Incorrect:** High phosphate hyperphosphatemia hai. Isse calcium concentration ka direct conclusion nahi nikal sakte.
+**C. Incorrect:** High phosphate is hyperphosphatemia. It cannot directly establish the calcium concentration.
 
-**D. Correct:** Hypercalcemia mein blood calcium reference range se zyada hota hai. Total calcium ko albumin context aur zarurat par ionized calcium ke saath interpret karte hain.
+**D. Correct:** Hypercalcemia means blood calcium above the reference range. Interpret total calcium with albumin and, when needed, ionized calcium.
 
-**Exam clue:** Calcemia calcium se related hai, hyper ka matlab zyada hai.
+**Exam clue:** Calcemia refers to calcium; hyper means elevated.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypercalcemia).
 
@@ -129,19 +129,19 @@
 - **C.** Dark tarry stools
 - **D.** Loss of smell alone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Tingling around the lips**
 
-**A. Incorrect:** Jaundice bilirubin accumulate hone se hota hai. Yeh low calcium ki neuromuscular excitability ka expected symptom nahi.
+**A. Incorrect:** Jaundice results from bilirubin accumulation, not the neuromuscular excitability expected with low calcium.
 
-**B. Correct:** Calcium kam hone par nerve aur muscle cells aasani se stimulate ho sakte hain. Lips ke aas-paas tingling ek important early clue hai, especially recent thyroid surgery jaise context mein.
+**B. Correct:** Low calcium can make nerve and muscle cells easier to stimulate. Tingling around the lips is an early clue, especially following thyroid surgery.
 
-**C. Incorrect:** Dark tarry stool ko melena bolte hain aur GI bleeding consider karte hain. Iska direct relation low calcium excitability se nahi hai.
+**C. Incorrect:** Black, tarry stool is melena and suggests GI bleeding. It is not directly related to low-calcium excitability.
 
-**D. Incorrect:** Smell loss nasal ya neurological causes se ho sakta hai. Low calcium ka characteristic early sign nahi hai.
+**D. Incorrect:** Loss of smell may arise from nasal or neurological causes. It is not a characteristic early sign of low calcium.
 
-**Exam clue:** Perioral tingling aur muscle spasm low calcium ke clues hain.
+**Exam clue:** Tingling around the mouth and muscle spasms are clues to low calcium.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia).
 
@@ -158,19 +158,19 @@
 - **C.** Trousseau sign
 - **D.** Murphy sign
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Trousseau sign**
 
-**A. Incorrect:** Babinski sign plantar reflex assess karne ke liye use hota hai. Foot stimulation se response dekha jata hai, cuff se carpal spasm nahi.
+**A. Incorrect:** The Babinski sign assesses the plantar reflex after stimulation of the foot; it does not involve a cuff or carpal spasm.
 
-**B. Incorrect:** Kernig sign meningeal irritation ke assessment se related hai. Leg movement par resistance ya pain evaluate hota hai.
+**B. Incorrect:** The Kernig sign assesses meningeal irritation through pain or resistance during leg movement.
 
-**C. Correct:** Trousseau sign mein cuff inflation se characteristic hand spasm ho sakta hai. Yeh latent tetany ka clue hai, often low calcium se associated, lekin confirmatory lab testing zaroori hai.
+**C. Correct:** Inflating a blood pressure cuff may provoke characteristic hand spasm in the Trousseau sign. It suggests latent tetany, often associated with low calcium, but confirmatory laboratory testing is needed.
 
-**D. Incorrect:** Murphy sign gallbladder inflammation assessment se associated hai. Right upper abdomen par inspiration ke time pain evaluate hota hai.
+**D. Incorrect:** The Murphy sign is associated with gallbladder inflammation and assesses right upper abdominal pain during inspiration.
 
-**Exam clue:** Trousseau mein cuff, Chvostek mein facial nerve tapping yaad rakho.
+**Exam clue:** Trousseau uses a cuff; Chvostek involves tapping the facial nerve.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia).
 
@@ -187,19 +187,19 @@
 - **C.** Cataract due to trauma
 - **D.** Acute appendicitis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Renal calculi**
 
-**A. Correct:** Urine mein calcium zyada excrete hone par calcium-containing stones banne ka risk badh sakta hai. Isliye persistent hypercalcemia mein renal symptoms aur function evaluate karte hain.
+**A. Correct:** Increased urinary calcium can raise the risk of calcium-containing stones. Assess renal symptoms and function in persistent hypercalcemia.
 
-**B. Incorrect:** Otitis externa external ear canal ki inflammation hai. High urinary calcium uska typical cause nahi hai.
+**B. Incorrect:** Otitis externa is inflammation of the outer ear canal. High urinary calcium is not a typical cause.
 
-**C. Incorrect:** Traumatic cataract lens injury se develop ho sakta hai. Yeh urinary calcium loss ka expected complication nahi hai.
+**C. Incorrect:** A traumatic cataract may develop after lens injury. It is not an expected complication of urinary calcium loss.
 
-**D. Incorrect:** Appendicitis appendix ki inflammation hai. Calcium excretion badhne se appendicitis ka routine causal link nahi hai.
+**D. Incorrect:** Appendicitis is inflammation of the appendix. Increased calcium excretion has no routine causal link to it.
 
-**Exam clue:** Hypercalcemia mein renal stones ka risk yaad rakho.
+**Exam clue:** Hypercalcemia may increase the risk of kidney stones.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypercalcemia).
 
@@ -218,19 +218,19 @@
 - **C.** Glycogen
 - **D.** Phospholipids
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Phospholipids**
 
-**A. Incorrect:** Cholesterol cell membrane ko stability aur suitable fluidity dene mein help karta hai, lekin cholesterol ke molecule mein phosphate group nahi hota. Isliye membrane mein hona aur phosphorus-containing molecule hona alag baat hai.
+**A. Incorrect:** Cholesterol contributes to membrane stability and appropriate fluidity but has no phosphate group. Being present in a membrane does not mean a molecule contains phosphorus.
 
-**B. Incorrect:** Triglycerides glycerol aur teen fatty acids se bante hain. Yeh energy storage ka important form hai, lekin ordinary triglyceride mein phosphate group nahi hota.
+**B. Incorrect:** Triglycerides consist of glycerol and three fatty acids. They store energy, but an ordinary triglyceride contains no phosphate group.
 
-**C. Incorrect:** Glycogen glucose units ka storage polymer hai. Liver aur muscles mein glucose reserve ke liye important hai, lekin membrane ka main phosphorus-containing lipid nahi hai.
+**C. Incorrect:** Glycogen is a glucose storage polymer, important in the liver and muscles. It is not the main phosphorus-containing membrane lipid.
 
-**D. Correct:** Phospholipid ke structure mein phosphate-containing head hota hai. Iska water-attracting head aur water-repelling lipid region membrane ki bilayer arrangement banane mein help karte hain. Phosphorus sirf energy metabolism ke liye nahi, cell structure ke liye bhi important hai.
+**D. Correct:** A phospholipid has a phosphate-containing head. Its water-attracting head and water-repelling lipid region help form the membrane bilayer. Phosphorus is important for cellular structure as well as energy metabolism.
 
-**Exam clue:** Phospholipid ka phospho part phosphate se related hai; triglyceride mainly storage lipid hai.
+**Exam clue:** The phospho part of phospholipid refers to phosphate; triglycerides mainly store energy.
 
 **Clinical reference:** [NIH Office of Dietary Supplements, phosphorus health professional fact sheet](https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/).
 
@@ -247,19 +247,19 @@
 - **C.** Hypermagnesemia
 - **D.** Hyperchloremia
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Hypophosphatemia**
 
-**A. Incorrect:** Hyperphosphatemia phosphate zyada hone ko kehte hain. 1.6 mg/dL adult ke usual reference range se kam hai.
+**A. Incorrect:** Hyperphosphatemia means high phosphate. A level of 1.6 mg/dL is below the usual adult reference range.
 
-**B. Correct:** Hypophosphatemia mein phosphate kam hota hai. Low result ka cause, nutrition aur muscle strength assess karna useful hai, kyunki phosphate cellular energy ke liye important hai.
+**B. Correct:** Hypophosphatemia means low phosphate. Assess the cause, nutrition and muscle strength because phosphate is important for cellular energy.
 
-**C. Incorrect:** Hypermagnesemia magnesium high hone ko bolte hain. Phosphate ki report magnesium result nahi batati.
+**C. Incorrect:** Hypermagnesemia means high magnesium. A phosphate report does not establish magnesium levels.
 
-**D. Incorrect:** Hyperchloremia chloride high hone ko kehte hain. Chloride ki value yahan di nahi hai.
+**D. Incorrect:** Hyperchloremia means high chloride. No chloride value is provided.
 
-**Exam clue:** Phosphatemia mein phosphate ka result dekho, doosre electrolyte ka nahi.
+**Exam clue:** The term phosphatemia concerns phosphate, not another electrolyte.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypophosphatemia).
 
@@ -276,19 +276,19 @@
 - **C.** 1.1 mg/dL
 - **D.** 3.1 mg/dL
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. 1.1 mg/dL**
 
-**A. Incorrect:** 2.0 given reference range ke andar hai. Isse magnesium deficiency establish nahi hoti.
+**A. Incorrect:** 2.0 mg/dL is within the given reference range, so it does not establish magnesium deficiency.
 
-**B. Incorrect:** 2.2 bhi stated range ke andar hai. Patient symptoms alag se evaluate ho sakte hain lekin number low nahi hai.
+**B. Incorrect:** 2.2 mg/dL is also within the stated range. Symptoms may need assessment, but this value is not low.
 
-**C. Correct:** 1.1 mg/dL lower limit 1.7 se kam hai. Magnesium nerve, muscle aur cardiac electrical function mein role play karta hai, isliye low result report aur assess karna chahiye.
+**C. Correct:** 1.1 mg/dL is below the lower limit of 1.7. Magnesium supports nerve, muscle and cardiac electrical function, so report and assess the low result.
 
-**D. Incorrect:** 3.1 upper limit se zyada hai. Yeh low nahi, elevated magnesium result hai.
+**D. Incorrect:** 3.1 mg/dL is above the upper limit. It is an elevated, not low, magnesium result.
 
-**Exam clue:** Lab ki stated reference range se result compare karo.
+**Exam clue:** Compare the result with that laboratory's stated reference range.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypomagnesemia).
 
@@ -305,19 +305,19 @@
 - **C.** 130 mmol/L
 - **D.** 124 mmol/L
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. 151 mmol/L**
 
-**A. Correct:** 151 upper limit 145 se zyada hai, isliye hypernatremia hai. Nurse water balance, neurological status aur underlying cause assess karti hai.
+**A. Correct:** 151 mmol/L exceeds the upper limit of 145 and is hypernatremia. Assess water balance, neurological status and the underlying cause.
 
-**B. Incorrect:** 138 range mein aata hai. Is value ko hypernatremia nahi kahenge.
+**B. Incorrect:** 138 mmol/L is within the range and is not hypernatremia.
 
-**C. Incorrect:** 130 lower limit se kam hai. Yeh hyponatremia ke range mein hai.
+**C. Incorrect:** 130 mmol/L is below the lower limit and falls in the hyponatremia range.
 
-**D. Incorrect:** 124 bhi low sodium hai aur clinical context mein significant concern ho sakta hai. Yeh elevated result nahi hai.
+**D. Incorrect:** 124 mmol/L is also low and may be a significant clinical concern. It is not elevated.
 
-**Exam clue:** High sodium ko upper reference limit ke against identify karo.
+**Exam clue:** Identify high sodium by comparing with the upper reference limit.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia).
 
@@ -334,19 +334,19 @@
 - **C.** Replace red blood cells
 - **D.** Replace water and lost electrolytes
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Replace water and lost electrolytes**
 
-**A. Incorrect:** ORS diarrhea ko turant stop karne wali medicine nahi hai. Iska main goal dehydration prevent ya treat karna hai.
+**A. Incorrect:** ORS is not a medicine that immediately stops diarrhea. Its main purpose is to prevent or treat dehydration.
 
-**B. Incorrect:** ORS antimicrobial drug nahi hai. Antibiotics sirf selected indications mein clinician decide karta hai.
+**B. Incorrect:** ORS is not an antimicrobial drug. A clinician determines whether antibiotics are indicated.
 
-**C. Incorrect:** Red blood cells replace karne ke liye blood products ki need ho sakti hai. ORS ka composition hydration ke liye designed hai.
+**C. Incorrect:** Red blood cell replacement may require blood products. ORS is formulated for hydration.
 
-**D. Correct:** Loose stool ke saath water aur salts lose hote hain. Correctly prepared ORS gut se water aur electrolyte absorption support karta hai, agar patient safely drink kar sakta ho.
+**D. Correct:** Loose stools cause water and salt loss. Correctly prepared ORS supports intestinal water and electrolyte absorption when the patient can drink safely.
 
-**Exam clue:** ORS ka primary kaam rehydration hai, diarrhea ko immediately band karna nahi.
+**Exam clue:** ORS primarily rehydrates; it does not stop diarrhea immediately.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease).
 
@@ -363,19 +363,19 @@
 - **C.** The magnesium concentration has fallen to less than half its earlier level
 - **D.** The second result automatically establishes severe hypermagnesemia
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. The values are approximately equivalent after conversion**
 
-**A. Incorrect:** Sirf numerical values 0.80 aur 1.94 ko compare karne se galat impression aa sakta hai. Dono reports ki units alag hain, isliye pehle ek hi unit mein convert karna zaroori hai.
+**A. Incorrect:** Comparing only the numbers 0.80 and 1.94 can be misleading. The reports use different units, so convert to the same unit first.
 
-**B. Correct:** 0.80 ko 2.43 se multiply karne par 1.944 mg/dL milta hai. Yeh new result 1.94 mg/dL ke approximately barabar hai. Nurse laboratory reference interval aur clinical condition ko bhi dekhti hai, lekin in values se bada change establish nahi hota.
+**B. Correct:** 0.80 × 2.43 = 1.944 mg/dL, approximately equal to 1.94 mg/dL. Also consider the reference range and clinical condition; these values do not establish a major change.
 
-**C. Incorrect:** Conversion karne ke baad dono concentrations lagbhag same hain. Isliye in reports ke basis par concentration aadhi hone ka conclusion sahi nahi hai.
+**C. Incorrect:** After conversion, the concentrations are approximately the same, not half the previous value.
 
-**D. Incorrect:** Hypermagnesemia ka assessment correct units, local reference interval aur patient ki clinical condition se hota hai. Sirf numerical result ka pehle se bada dikhna severe hypermagnesemia establish nahi karta.
+**D. Incorrect:** Assess hypermagnesemia using the correct units, local reference range and clinical condition. A larger number alone does not establish severe hypermagnesemia.
 
-**Exam clue:** Lab trend compare karne se pehle units same karo.
+**Exam clue:** Convert to matching units before comparing laboratory trends.
 
 **Clinical reference:** [Relevant clinical source](https://www.labcorp.com/test-menu/resources/si-unit-conversion-table).
 
@@ -392,19 +392,19 @@
 - **C.** Herbal products cannot affect blood pressure or electrolytes.
 - **D.** Licorice use proves that the patient has primary hyperaldosteronism.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Glycyrrhizin-containing licorice can promote sodium retention and potassium loss.**
 
-**A. Correct:** Licorice root mein glycyrrhizin naam ka compound ho sakta hai. Iske metabolites kidney mein cortisol ke effect ko badha sakte hain, jisse sodium aur paani retain hote hain aur potassium urine se zyada nikal sakta hai. Blood pressure badhna aur potassium girna isi effect se related ho sakte hain. Nurse product ka naam, quantity aur use ki duration note karke clinical team ko batati hai, taaki cause aur treatment plan review ho sake.
+**A. Correct:** Licorice root may contain glycyrrhizin. Its metabolites can increase the effect of cortisol in the kidneys, causing sodium and water retention and increased potassium loss in urine. High blood pressure and low potassium may be related. Record the product name, amount and duration and communicate them so the clinical team can review the cause and treatment plan.
 
-**B. Incorrect:** Glycyrrhizin wali licorice kidney mein potassium ka loss badha sakti hai. Isliye low potassium wale patient mein ise potassium bachane wala product samajhna galat hai.
+**B. Incorrect:** Licorice containing glycyrrhizin can increase renal potassium loss. It should not be considered a potassium-sparing product for a patient with low potassium.
 
-**C. Incorrect:** Herbal product bhi body ke receptors, enzymes aur medicines par effect kar sakta hai. Isliye medication history mein supplements aur herbal preparations include karna important hai.
+**C. Incorrect:** Herbal products can affect receptors, enzymes and medicines. Include supplements and herbal preparations in the medication history.
 
-**D. Incorrect:** Licorice ke effect se primary hyperaldosteronism jaisi findings aa sakti hain, lekin isse actual adrenal disease prove nahi hoti. Diagnosis ke liye clinical assessment aur appropriate investigations chahiye.
+**D. Incorrect:** Licorice may cause findings resembling primary hyperaldosteronism, but does not prove adrenal disease. Clinical assessment and appropriate investigations are needed.
 
-**Exam clue:** Unexplained low potassium aur high BP mein herbal product history bhi relevant ho sakti hai.
+**Exam clue:** Herbal product history may help explain high blood pressure with unexplained low potassium.
 
 **Clinical reference:** https://www.merckmanuals.com/professional/special-subjects/dietary-supplements/licorice and https://pubmed.ncbi.nlm.nih.gov/28660884/ (indexed clinical evidence).
 
@@ -421,19 +421,19 @@
 - **C.** Excess water retention dilutes extracellular sodium
 - **D.** Calcium is converted into sodium in the kidney
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Excess water retention dilutes extracellular sodium**
 
-**A. Incorrect:** Extra sodium absorption se sodium concentration hamesha kam nahi hoti. SIADH mein primary issue water retention hai, sodium absorption ka simple increase nahi.
+**A. Incorrect:** Increased sodium absorption does not always lower sodium concentration. In SIADH, the primary problem is water retention, not simply increased sodium absorption.
 
-**B. Incorrect:** Hemoglobin oxygen carry karta hai. Oxygen carriage is electrolyte dilution ka primary mechanism nahi hai.
+**B. Incorrect:** Hemoglobin carries oxygen. Oxygen carriage is not the primary mechanism of electrolyte dilution.
 
-**C. Correct:** ADH kidney ko water retain karne ka signal deta hai. Inappropriate ADH effect mein water sodium ke comparison mein retain hota hai, jis se measured sodium dilute ho sakta hai.
+**C. Correct:** ADH signals the kidneys to retain water. Inappropriate ADH activity causes water retention relative to sodium, diluting the measured sodium concentration.
 
-**D. Incorrect:** Kidney calcium ko sodium mein convert nahi karti. Dono separate ions hain aur inki regulation alag mechanisms se hoti hai.
+**D. Incorrect:** The kidneys do not convert calcium to sodium. They are separate ions regulated by different mechanisms.
 
-**Exam clue:** SIADH mein water retention dilutional low sodium ka common mechanism hai.
+**Exam clue:** Water retention is a common mechanism of dilutional hyponatremia in SIADH.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia).
 
@@ -450,19 +450,19 @@
 - **C.** Routine monitoring of intake
 - **D.** Unrecognized ongoing water loss with inadequate replacement
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Unrecognized ongoing water loss with inadequate replacement**
 
-**A. Incorrect:** Prescribed appropriate water intake aur stable losses hydration maintain karne mein help karte hain. Yeh stated risk situation nahi hai.
+**A. Incorrect:** Appropriate prescribed water intake with stable losses helps maintain hydration and is not the stated risk situation.
 
-**B. Incorrect:** Thirst aur water access healthy compensatory mechanisms hain. Patient ko water mil raha ho toh excess water deficit ka risk kam ho sakta hai.
+**B. Incorrect:** Thirst and access to water are healthy compensatory mechanisms. Access to water can reduce the risk of excessive water deficit.
 
-**C. Incorrect:** Monitoring se inadequate intake aur excessive output detect karne mein help milti hai. Yeh risk ko identify karne ka tool hai.
+**C. Incorrect:** Monitoring helps detect inadequate intake and excessive output and is a tool for identifying risk.
 
-**D. Correct:** Dependent patient thirst communicate nahi kar sakta aur losses continue ho sakte hain. Water replacement sodium ke relative insufficient ho toh concentration rise kar sakti hai, isliye intake aur neurological assessment important hain.
+**D. Correct:** A dependent patient may be unable to communicate thirst while losses continue. If water replacement is inadequate relative to sodium, the concentration may rise. Assess intake and neurological status.
 
-**Exam clue:** Hypernatremia mein water access aur loss history check karo.
+**Exam clue:** In hypernatremia, assess water access and the history of losses.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia).
 
@@ -479,19 +479,19 @@
 - **C.** Previous blood group alone
 - **D.** Timing of the new medicine and recent fluid intake
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Timing of the new medicine and recent fluid intake**
 
-**A. Incorrect:** Eye colour sodium concentration mein recent change explain nahi karta.
+**A. Incorrect:** Eye color does not explain a recent sodium concentration change.
 
-**B. Incorrect:** Shoe brand electrolyte review ka clinically relevant medication history nahi.
+**B. Incorrect:** Shoe brand is not clinically relevant medication history for assessing electrolytes.
 
-**C. Incorrect:** Blood group sodium homeostasis ka marker nahi hai.
+**C. Incorrect:** Blood group is not a marker of sodium regulation.
 
-**D. Correct:** Thiazides sodium-water handling affect kar sakti hain. Start date, dose changes, fluid intake, symptoms aur lab trend report karne se clinician medication-related cause evaluate kar sakta hai.
+**D. Correct:** Thiazides can affect sodium and water handling. Report the start date, dose changes, fluid intake, symptoms and laboratory trends to help evaluate a medication-related cause.
 
-**Exam clue:** New low Na mein recent thiazide aur intake history check karo.
+**Exam clue:** With newly low sodium, check recent thiazide use and fluid intake.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/professional/multimedia/table/principal-causes-of-hyponatremia).
 
@@ -508,19 +508,19 @@
 - **C.** Ionized calcium
 - **D.** Serum triglycerides
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Ionized calcium**
 
-**A. Incorrect:** Bilirubin jaundice aur liver/biliary assessment ke liye use hota hai. Post-thyroidectomy spasm ka suspected calcium mechanism directly assess nahi karta.
+**A. Incorrect:** Bilirubin is used to assess jaundice and liver or biliary function. It does not directly assess suspected calcium-related spasms after thyroidectomy.
 
-**B. Incorrect:** Uric acid gout aur purine metabolism ke context mein useful hai. Tetany mein biologically active calcium ka result more relevant hai.
+**B. Incorrect:** Uric acid is useful in gout and purine metabolism. The biologically active calcium level is more relevant in tetany.
 
-**C. Correct:** Ionized calcium blood ka biologically active calcium fraction measure karta hai. Thyroid surgery ke baad parathyroid function disturb ho sakta hai aur symptoms par urgent assessment aur calcium testing important hoti hai.
+**C. Correct:** Ionized calcium measures the biologically active fraction of blood calcium. Thyroid surgery can disturb parathyroid function; symptoms require urgent assessment and calcium testing.
 
-**D. Incorrect:** Triglycerides lipid metabolism ka measure hai. Yeh neuromuscular irritability ke suspected low-calcium cause ko directly test nahi karta.
+**D. Incorrect:** Triglycerides measure lipid metabolism. They do not directly test a suspected calcium-related cause of neuromuscular irritability.
 
-**Exam clue:** Thyroid surgery ke baad tingling/spasm mein calcium aur airway risk evaluate karo.
+**Exam clue:** After thyroid surgery, tingling or spasm warrants calcium assessment and attention to airway risk.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia).
 
@@ -537,19 +537,19 @@
 - **C.** Guaranteed severe sodium deficiency
 - **D.** Permanent calcium loss in every patient
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Magnesium accumulation due to impaired clearance**
 
-**A. Correct:** Kidney excess magnesium clear karti hai. Renal impairment aur repeated magnesium intake ke saath accumulation ho sakta hai, isliye medication history, symptoms aur prescribed levels review karne chahiye.
+**A. Correct:** The kidneys clear excess magnesium. With renal impairment and repeated magnesium intake, it can accumulate. Review medication history, symptoms and prescribed levels.
 
-**B. Incorrect:** Renal impairment mein all electrolytes hamesha kam nahi hote. Kuch ions retain bhi ho sakte hain.
+**B. Incorrect:** Renal impairment does not always lower every electrolyte. Some ions can accumulate.
 
-**C. Incorrect:** Magnesium-containing laxative se severe sodium deficiency guaranteed nahi hai. Specific electrolyte risk patient ke intake, output aur renal function par depend karta hai.
+**C. Incorrect:** A magnesium-containing laxative does not guarantee severe sodium deficiency. Specific risk depends on intake, output and renal function.
 
-**D. Incorrect:** Har patient mein permanent calcium loss ka conclusion unsupported hai. Magnesium accumulation specific relevant concern hai.
+**D. Incorrect:** Permanent calcium loss in every patient is unsupported. Magnesium accumulation is the relevant concern.
 
-**Exam clue:** Renal impairment mein magnesium-containing OTC products bhi review karo.
+**Exam clue:** Review magnesium-containing over-the-counter products in renal impairment.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/en-ca/professional/nephrology/electrolyte-disorders/hypermagnesemia).
 
@@ -566,19 +566,19 @@
 - **C.** The antacid guarantees increased dietary phosphate absorption.
 - **D.** Phosphate concentration is independent of medicines taken by mouth.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. The antacid can bind phosphate in the intestine and reduce its absorption.**
 
-**A. Incorrect:** Sodium aur phosphate alag chemical ions hain. Antacid inko ek doosre mein convert nahi karta. Is situation mein intestine ke andar phosphate binding relevant mechanism hai.
+**A. Incorrect:** Sodium and phosphate are different ions; antacids do not convert one into the other. Phosphate binding in the intestine is the relevant mechanism.
 
-**B. Correct:** Aluminum-containing antacid phosphate ko digestive tract mein bind kar sakta hai. Agar long-term large amounts use hon, toh food se phosphate absorption kam ho sakti hai aur blood phosphate gir sakta hai. Nurse exact product, actual duration, diet, renal function aur lab results note karke prescriber ko report karti hai. Medicine change authorized review ke baad hona chahiye.
+**B. Correct:** Aluminum-containing antacids can bind phosphate in the digestive tract. Large amounts used over a long period can reduce phosphate absorption from food and lower blood phosphate. Document the exact product, actual duration, diet, renal function and laboratory results and report them. Change medicines only after authorized review.
 
-**C. Incorrect:** Binding ki wajah se phosphate absorption kam ho sakti hai, guaranteed increase nahi. Har antacid ka composition bhi same nahi hota, isliye actual ingredients dekhna zaroori hai.
+**C. Incorrect:** Binding may decrease phosphate absorption, not increase it. Antacid ingredients differ, so verify the actual product.
 
-**D. Incorrect:** Oral medicines bhi absorption, renal excretion ya electrolyte intake ko affect kar sakti hain. Medication history mein OTC products aur supplements ko include karna zaroori hai.
+**D. Incorrect:** Oral medicines can affect absorption, renal excretion or electrolyte intake. Include over-the-counter products and supplements in the medication history.
 
-**Exam clue:** Long-term aluminum antacid → intestinal phosphate binding → low phosphate ka risk.
+**Exam clue:** Long-term aluminum antacid use can bind intestinal phosphate and increase the risk of low phosphate.
 
 **Clinical reference:** [Merck Manual Professional, medications for gastric acidity](https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/medications-for-the-treatment-of-gastric-acidity).
 
@@ -595,19 +595,19 @@
 - **C.** Ignore every future phosphate result
 - **D.** Communicate the possible analytical interference and coordinate laboratory confirmation with clinical assessment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Communicate the possible analytical interference and coordinate laboratory confirmation with clinical assessment**
 
-**A. Incorrect:** Kidney dysfunction se phosphate retention ho sakti hai, lekin ek high result se advanced kidney failure prove nahi hota. Yahan lab ne measurement interference ki possibility bhi batayi hai. Renal function aur patient ki condition alag se assess karni chahiye.
+**A. Incorrect:** Kidney dysfunction can cause phosphate retention, but one high result does not prove advanced kidney failure. The laboratory also warned about possible interference. Assess renal function and the patient's condition separately.
 
-**B. Incorrect:** Phosphate binder ek prescribed treatment hai. Agar reported value falsely high ho toh bina confirmation aur clinical direction ke binder dena actual phosphate level ko unnecessarily kam kar sakta hai.
+**B. Incorrect:** Phosphate binders are prescribed treatment. If the reported value is falsely high, giving one without confirmation and clinical direction could unnecessarily lower true phosphate.
 
-**C. Incorrect:** Ek assay mein interference ka suspicion future results ko automatically invalid nahi banata. Laboratory appropriate confirmation method choose kar sakti hai, isliye future monitoring ko ignore karna galat hai.
+**C. Incorrect:** Suspected interference in one assay does not automatically invalidate future results. The laboratory can select a suitable confirmation method, so continue monitoring.
 
-**D. Correct:** Paraproteins abnormal proteins hote hain jo kuch laboratory measurement methods ko disturb kar sakte hain. Isse measured phosphate falsely high aa sakta hai, lekin true hyperphosphatemia bhi possible hai. Nurse result, clinical findings aur laboratory ki warning team ko promptly batati hai. Lab aur clinician se appropriate confirmation coordinate karti hai aur concerning symptoms par urgent assessment delay nahi karti.
+**D. Correct:** Paraproteins are abnormal proteins that may interfere with some laboratory assays. This can falsely elevate measured phosphate, although true hyperphosphatemia is also possible. Promptly communicate the result, clinical findings and laboratory warning. Coordinate confirmation with the laboratory and clinician without delaying urgent assessment for concerning symptoms.
 
-**Exam clue:** Unexpected phosphate result aur assay interference ki warning ko clinical context mein verify karo.
+**Exam clue:** Verify an unexpected phosphate result with assay-interference warnings in clinical context.
 
 **Clinical reference:** [Merck Manual — Hyperphosphatemia](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperphosphatemia?autoredirectid=37386&media=print).
 
@@ -624,19 +624,19 @@
 - **C.** Add extra salt until the solution tastes salty
 - **D.** Mix the sachet with an undiluted sugary soft drink
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Use the water volume specified on the packet**
 
-**A. Correct:** Packet par diya exact water volume follow karna chahiye. One-litre sachet ko one litre safe water mein dissolve karne se intended solute concentration milti hai aur unsafe concentration ka risk kam hota hai.
+**A. Correct:** Follow the exact water volume stated on the packet. Dissolving a one-litre sachet in one litre of safe water produces the intended solute concentration and reduces the risk of unsafe concentration.
 
-**B. Incorrect:** Half water mein same powder mix karne se salt aur sugar concentration double ho jayegi. Yeh rehydration ko unsafe bana sakta hai.
+**B. Incorrect:** Mixing the same powder in half the water doubles salt and sugar concentrations and may make rehydration unsafe.
 
-**C. Incorrect:** Extra salt se sodium concentration unintended tarike se badh sakti hai. Manufacturer ke measured formula ko alter nahi karte.
+**C. Incorrect:** Adding salt may raise sodium concentration unintentionally. Do not alter the measured formula.
 
-**D. Incorrect:** Sugary soft drink ka composition ORS ke liye designed nahi hai. Isse osmotic load change ho sakta hai aur diarrhea worse ho sakta hai.
+**D. Incorrect:** Sugary soft drinks are not formulated as ORS. They may alter the osmotic load and worsen diarrhea.
 
-**Exam clue:** ORS sachet ka prescribed dilution change mat karo.
+**Exam clue:** Do not change the stated ORS dilution.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease).
 
@@ -653,19 +653,19 @@
 - **C.** High calcium may reduce gastrointestinal motility
 - **D.** Calcium level determines bowel infection without other findings
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. High calcium may reduce gastrointestinal motility**
 
-**A. Incorrect:** Hypercalcemia constipation se associated ho sakti hai, lekin bleeding hamesha nahi hoti. Blood in stool alag red flag hai.
+**A. Incorrect:** Hypercalcemia may cause constipation but does not always cause bleeding. Blood in the stool is a separate warning sign.
 
-**B. Incorrect:** High calcium generally neuromuscular excitability ko reduce kar sakta hai. Every reflex increase ka claim correct nahi.
+**B. Incorrect:** High calcium can generally reduce neuromuscular excitability. The claim that every reflex increases is incorrect.
 
-**C. Correct:** Calcium imbalance smooth muscle activity affect karta hai. Elevated calcium se gut movement slow ho sakti hai, jis se constipation aur discomfort develop ho sakte hain. Nurse bowel pattern aur clinical status review karti hai.
+**C. Correct:** Calcium imbalance affects smooth-muscle activity. Elevated calcium can slow gut movement, causing constipation and discomfort. Review bowel habits and clinical status.
 
-**D. Incorrect:** Calcium level se GI infection diagnose nahi hoti. History, examination aur relevant tests required hote hain.
+**D. Incorrect:** Calcium concentration cannot diagnose a GI infection. History, examination and relevant tests are needed.
 
-**Exam clue:** High calcium mein constipation possible hai, lekin cause confirm karne ke liye context chahiye.
+**Exam clue:** High calcium may cause constipation, but evaluate the clinical context.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypercalcemia).
 
@@ -682,19 +682,19 @@
 - **C.** Digoxin always corrects potassium deficiency
 - **D.** Low potassium makes cardiac assessment unnecessary
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Low potassium can increase susceptibility to digoxin-related arrhythmias**
 
-**A. Incorrect:** Low potassium se digoxin ineffective hona guaranteed nahi hai. Is situation mein toxicity risk zyada relevant concern hai.
+**A. Incorrect:** Low potassium does not necessarily make digoxin ineffective. The more relevant concern is increased risk of toxicity.
 
-**B. Correct:** Potassium aur digoxin cardiac sodium-potassium pump se related effects rakhte hain. Hypokalemia se digoxin-related toxicity aur rhythm disturbance ka risk badh sakta hai, isliye nurse result aur symptoms urgently review aur report karti hai.
+**B. Correct:** Potassium and digoxin have related effects on the cardiac sodium-potassium pump. Hypokalemia can increase digoxin-related toxicity and rhythm disturbance. Review and report the result and symptoms urgently.
 
-**C. Incorrect:** Digoxin potassium replacement medicine nahi hai. Deficiency ka treatment separate clinical plan ke according hota hai.
+**C. Incorrect:** Digoxin is not a potassium replacement medicine. Treat potassium deficiency according to a separate clinical plan.
 
-**D. Incorrect:** Low potassium cardiac electrical instability ka risk badha sakta hai. Digoxin ke saath ECG aur clinical assessment aur important ho jate hain.
+**D. Incorrect:** Low potassium can increase electrical instability in the heart, making ECG and clinical assessment especially important during digoxin treatment.
 
-**Exam clue:** Digoxin plus low K mein toxicity risk ko yaad rakho.
+**Exam clue:** Digoxin with low potassium raises toxicity risk.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia).
 
@@ -711,19 +711,19 @@
 - **C.** Both excrete the same total amount because their concentrations match.
 - **D.** Patient X excretes 8 mmol and patient Y excretes 40 mmol per day, assuming both collections are complete.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Patient X excretes 8 mmol and patient Y excretes 40 mmol per day, assuming both collections are complete.**
 
-**A. Incorrect:** 20 mmol/L ek concentration hai. Isko daily amount samajhna tabhi sahi hoga jab total collection exactly ek litre ho.
+**A. Incorrect:** 20 mmol/L is a concentration. It equals the daily amount only if the entire collection is exactly one litre.
 
-**B. Incorrect:** Is option mein dono patients ke calculated amounts reverse ho gaye hain. X ka urine volume kam hai, isliye same concentration par uska total amount bhi kam hai.
+**B. Incorrect:** This option reverses the calculated amounts. X has a lower urine volume, so the total amount is lower at the same concentration.
 
-**C. Incorrect:** Concentration same hone ka matlab hai ki har litre mein amount same hai. Total litres alag hone par daily excretion alag hogi.
+**C. Incorrect:** Equal concentrations mean equal amounts per litre. Different total volumes produce different daily excretion amounts.
 
-**D. Correct:** Daily amount nikalne ke liye potassium concentration ko total collected litres se multiply karte hain. X mein 20 × 0.4 = 8 mmol aur Y mein 20 × 2 = 40 mmol milte hain. Nurse collection completeness verify karti hai, kyunki missed urine se result falsely low ho sakta hai. In numbers se akela renal wasting diagnose nahi karna chahiye, serum potassium, kidney function aur treatment context bhi important hain.
+**D. Correct:** Multiply potassium concentration by the total collected litres. X: 20 × 0.4 = 8 mmol; Y: 20 × 2 = 40 mmol. Verify collection completeness because missed urine can cause falsely low results. These numbers alone cannot diagnose renal wasting; also consider serum potassium, renal function and treatment context.
 
-**Exam clue:** mmol/L concentration hai, mmol/day total daily amount hai.
+**Exam clue:** mmol/L is a concentration; mmol/day is the total daily amount.
 
 **Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC5881435/ (24-hour urinary potassium assessment), https://www.kcl.ac.uk/open-global/assets/open-global-potassium-2019.pdf (indexed calculation guidance).
 
@@ -740,19 +740,19 @@
 - **C.** Phosphate depletion makes all hemoglobin measurements falsely high
 - **D.** Low phosphate alone establishes iron deficiency as the cause of anemia
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Low intracellular ATP can impair red blood cell membrane integrity and promote hemolysis**
 
-**A. Incorrect:** Phosphate depletion se red blood cell number automatically nahi badhta. Is patient mein hemoglobin gir raha hai aur hemolysis ke findings hain, isliye red cell destruction ki possibility review karna important hai.
+**A. Incorrect:** Phosphate depletion does not automatically increase red blood cell number. This patient has falling hemoglobin and signs of hemolysis, so assess possible red-cell destruction.
 
-**B. Correct:** Red blood cells ko apni membrane maintain karne aur shape preserve karne ke liye ATP ki zaroorat hoti hai. Severe phosphate depletion mein ATP ki availability kam ho sakti hai, jisse red cells fragile ho sakte hain aur tootne ka risk badh sakta hai. Yeh possible contributor hai, final diagnosis nahi. Nurse hemoglobin trend aur hemolysis ke signs clinician ko report karti hai aur prescribed evaluation support karti hai.
+**B. Correct:** Red cells require ATP to maintain their membrane and shape. Severe phosphate depletion can reduce ATP availability, making cells fragile and increasing their risk of destruction. This is a possible contributor, not a final diagnosis. Report the hemoglobin trend and signs of hemolysis and support the prescribed evaluation.
 
-**C. Incorrect:** Hypophosphatemia har hemoglobin measurement ko falsely high nahi banati. Sample quality verify karna useful ho sakta hai, lekin actual hemolysis ke findings ko sirf laboratory error maan lena unsafe hai.
+**C. Incorrect:** Hypophosphatemia does not make every hemoglobin result falsely high. Sample quality may need verification, but assuming laboratory error despite signs of hemolysis is unsafe.
 
-**D. Incorrect:** Iron deficiency mein hemoglobin synthesis affect hoti hai. Low phosphate akela iron deficiency confirm nahi karta. Hemolysis aur impaired red cell production alag mechanisms hain, aur patient mein dono ko relevant investigations se differentiate karna chahiye.
+**D. Incorrect:** Iron deficiency affects hemoglobin synthesis. Low phosphate alone does not establish iron deficiency. Hemolysis and impaired red-cell production are different mechanisms and require appropriate investigations.
 
-**Exam clue:** Severe phosphate depletion mein muscle weakness ke saath hematological complications bhi ho sakti hain.
+**Exam clue:** Severe phosphate depletion can cause hematological complications as well as muscle weakness.
 
 **Clinical reference:** [Merck Manual Professional, Hypophosphatemia](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypophosphatemia).
 
@@ -769,19 +769,19 @@
 - **C.** Low phosphate directly converts all hemoglobin into methemoglobin
 - **D.** Normal arterial oxygen saturation excludes any problem with oxygen delivery
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Reduced erythrocyte 2,3-DPG can increase hemoglobin oxygen affinity and impair oxygen unloading**
 
-**A. Incorrect:** 2,3-DPG red blood cells mein ek compound hai jo hemoglobin ki oxygen affinity ko influence karta hai. Iska level badhne se hemoglobin aam taur par oxygen ko tissues mein aasani se release karta hai, na ki zyada tightly hold karta hai.
+**A. Incorrect:** 2,3-DPG in red blood cells affects hemoglobin's oxygen affinity. Increased 2,3-DPG generally helps hemoglobin release oxygen to tissues rather than hold it more tightly.
 
-**B. Correct:** Profound phosphate deficiency mein red blood cells ke 2,3-DPG ka level kam ho sakta hai. Isse hemoglobin oxygen ko relatively tightly hold karta hai aur tissues mein oxygen release kam ho sakta hai. Yeh mechanism overall oxygen delivery ko affect kar sakta hai, lekin hemoglobin, circulation aur respiratory status bhi assess karne hote hain.
+**B. Correct:** Profound phosphate deficiency may lower red-cell 2,3-DPG. Hemoglobin can then hold oxygen more tightly, reducing oxygen release to tissues. This may impair overall oxygen delivery, but hemoglobin, circulation and respiratory status also require assessment.
 
-**C. Incorrect:** Methemoglobin ek altered form of hemoglobin hai jo particular oxidizing exposures aur kuch medical conditions se related ho sakta hai. Phosphate deficiency sab hemoglobin ko methemoglobin mein convert nahi karti.
+**C. Incorrect:** Methemoglobin is an altered form of hemoglobin associated with particular oxidizing exposures and medical conditions. Phosphate deficiency does not convert all hemoglobin to methemoglobin.
 
-**D. Incorrect:** Arterial oxygen saturation hemoglobin binding sites par oxygen occupancy ka estimate hai. Yeh tissue delivery aur unloading ki poori picture nahi batati. Nurse patient ki perfusion, hemoglobin aur clinical deterioration ko bhi review karti hai.
+**D. Incorrect:** Arterial oxygen saturation estimates oxygen occupancy of hemoglobin binding sites. It does not show the complete picture of tissue delivery and unloading. Assess perfusion, hemoglobin and clinical deterioration too.
 
-**Exam clue:** Saturation oxygen binding batati hai, tissue unloading ek alag physiological step hai.
+**Exam clue:** Saturation describes oxygen binding; tissue unloading is a separate physiological step.
 
 **Clinical reference:** [Merck Manual Professional, Hypophosphatemia](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypophosphatemia).
 
@@ -798,19 +798,19 @@
 - **C.** Magnesium deficiency prevents all potassium absorption irreversibly
 - **D.** Low magnesium proves the potassium result is a laboratory artifact
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Low magnesium can promote ongoing renal potassium loss and make correction difficult**
 
-**A. Correct:** Magnesium deficiency renal potassium handling ko disturb karke potassium wasting continue karwa sakti hai. Isliye persistent low K mein magnesium result review karna aur clinician-guided correction coordinate karna useful hai.
+**A. Correct:** Magnesium deficiency can disturb renal potassium handling and sustain potassium wasting. Review the magnesium result and coordinate clinician-guided correction in persistent hypokalemia.
 
-**B. Incorrect:** Magnesium replacement ka sodium par dangerous increase guaranteed nahi hai. Treatment safety individual labs aur renal function ke according assess hoti hai.
+**B. Incorrect:** Magnesium replacement does not necessarily cause dangerous sodium increases. Treatment safety depends on individual laboratory results and renal function.
 
-**C. Incorrect:** Intestinal potassium absorption permanently stop hone ka claim incorrect hai. Refractory potassium deficit mein renal loss aur concurrent magnesium deficiency relevant mechanisms hain.
+**C. Incorrect:** Permanent cessation of intestinal potassium absorption is incorrect. Renal losses and concurrent magnesium deficiency are relevant mechanisms in refractory hypokalemia.
 
-**D. Incorrect:** Low magnesium aur low potassium dono real electrolyte deficits ho sakte hain. Lab artifact conclude karne ke liye separate evidence chahiye.
+**D. Incorrect:** Low magnesium and low potassium can both be real deficits. Separate evidence is needed to establish a laboratory artifact.
 
-**Exam clue:** Refractory low potassium mein magnesium bhi check karo.
+**Exam clue:** Check magnesium in refractory hypokalemia.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypomagnesemia).
 
@@ -827,19 +827,19 @@
 - **C.** Low albumin can lower total measured calcium without lowering the biologically active fraction
 - **D.** Immediate unprescribed calcium infusion is required
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Low albumin can lower total measured calcium without lowering the biologically active fraction**
 
-**A. Incorrect:** Total calcium low hai, lekin patient asymptomatic hai aur active fraction normal measured hai. Severe symptomatic hypocalcemia is information se establish nahi hoti.
+**A. Incorrect:** Total calcium is low, but the patient has no symptoms and the measured active fraction is normal. This does not establish severe symptomatic hypocalcemia.
 
-**B. Incorrect:** Ionized calcium reassuring finding hai, lekin patient ki overall clinical condition aur planned monitoring continue honi chahiye. All lab tests permanently stop nahi karte.
+**B. Incorrect:** Normal ionized calcium is reassuring, but assess the overall clinical condition and continue the planned monitoring. Do not permanently stop all tests.
 
-**C. Correct:** Blood calcium ka kuch hissa albumin se bound hota hai. Albumin kam ho toh total calcium reading kam aa sakti hai even when free ionized calcium normal ho. Treatment decision symptoms aur measured active fraction ke context mein hota hai.
+**C. Correct:** Some blood calcium is bound to albumin. Low albumin can lower total calcium while free ionized calcium remains normal. Treatment depends on symptoms and the measured active fraction.
 
-**D. Incorrect:** Unprescribed calcium infusion unnecessary aur harmful ho sakti hai. Total result alone se emergency replacement decide nahi karte.
+**D. Incorrect:** An unprescribed calcium infusion may be unnecessary and harmful. Total calcium alone does not determine emergency replacement.
 
-**Exam clue:** Low albumin mein total calcium aur ionized calcium alag interpret karo.
+**Exam clue:** Interpret total and ionized calcium separately when albumin is low.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia).
 
@@ -856,19 +856,19 @@
 - **C.** Wait for the next scheduled routine assessment
 - **D.** Ask the patient to walk without assistance
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Pause the suspected contributing administration according to emergency protocol, assess ABCs and obtain urgent clinical help**
 
-**A. Incorrect:** Reduced reflexes excess magnesium ka warning sign ho sakte hain. Dose badhana respiratory aur circulatory depression worse kar sakta hai.
+**A. Incorrect:** Reduced reflexes can warn of excess magnesium. Increasing the dose could worsen respiratory and circulatory depression.
 
-**B. Correct:** Excess magnesium neuromuscular transmission depress kar sakta hai aur breathing slow ho sakti hai. Nurse emergency protocol ke according suspected administration pause karegi, ABCs assess karegi aur urgent clinician-led treatment prepare karegi.
+**B. Correct:** Excess magnesium can depress neuromuscular transmission and slow breathing. Pause suspected administration according to emergency protocol, assess airway, breathing and circulation, and prepare urgent clinician-led treatment.
 
-**C. Incorrect:** Slow breathing aur hypotension acute deterioration hain. Routine assessment tak wait karna unsafe delay hai.
+**C. Incorrect:** Slow breathing and hypotension are acute deterioration. Waiting for routine assessment would be unsafe.
 
-**D. Incorrect:** Patient hypotensive aur weak ho sakta hai, isliye unsupported walking fall risk badhati hai. Priority breathing aur circulation support hai.
+**D. Incorrect:** Hypotension and weakness increase fall risk during unsupported walking. Breathing and circulatory support take priority.
 
-**Exam clue:** Magnesium toxicity mein reflexes, respiration aur BP important warning signs hain.
+**Exam clue:** Reduced reflexes, respiration and blood pressure are important signs of magnesium toxicity.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/en-ca/professional/nephrology/electrolyte-disorders/hypermagnesemia).
 
@@ -885,19 +885,19 @@
 - **C.** Complete absence of insulin response to feeding
 - **D.** Insulin-associated cellular uptake of phosphate during renewed carbohydrate metabolism
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Insulin-associated cellular uptake of phosphate during renewed carbohydrate metabolism**
 
-**A. Incorrect:** Refeeding ke baad low phosphate hamesha permanent renal failure nahi hota. Nutritional history aur intracellular redistribution important clues hain.
+**A. Incorrect:** Low phosphate after refeeding does not always mean permanent renal failure. Nutritional history and intracellular redistribution are important clues.
 
-**B. Incorrect:** Calcium ko glucose mein convert nahi kiya jata. Yeh mechanism electrolyte shift explain nahi karta.
+**B. Incorrect:** Calcium does not convert to glucose. This mechanism cannot explain the electrolyte shift.
 
-**C. Incorrect:** Carbohydrate reintroduction se insulin response increase ho sakta hai. Insulin ki absence proposed mechanism ke opposite hai.
+**C. Incorrect:** Reintroducing carbohydrate can increase insulin response. Absent insulin is the opposite of the proposed mechanism.
 
-**D. Correct:** Nutrition restart hone par insulin cells mein glucose uptake aur metabolism promote karta hai. Phosphate aur other electrolytes cells mein shift ho sakte hain, jis se serum phosphate dangerously low ho sakta hai. High-risk patient ko monitored refeeding plan aur electrolyte surveillance chahiye.
+**D. Correct:** Restarting nutrition promotes insulin-mediated glucose uptake and metabolism. Phosphate and other electrolytes can shift into cells, causing dangerously low serum phosphate. High-risk patients need a monitored refeeding plan and electrolyte surveillance.
 
-**Exam clue:** Refeeding ke baad low phosphate, potassium aur magnesium ka risk assess karo.
+**Exam clue:** Assess the risk of low phosphate, potassium and magnesium after refeeding.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypophosphatemia).
 
@@ -914,19 +914,19 @@
 - **C.** Stop all monitoring once symptoms improve
 - **D.** Give unrestricted salt tablets without an order
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Promptly escalate the unexpected trend and follow the prescribed adjustment and monitoring protocol**
 
-**A. Correct:** Chronic hyponatremia mein brain low osmolality ke saath adapt kar sakta hai. Sodium bahut jaldi correct hone se osmotic demyelination ka serious risk ho sakta hai. Nurse trend promptly report karegi aur clinician-led adjustment aur repeat labs follow karegi.
+**A. Correct:** In chronic hyponatremia, the brain can adapt to low osmolality. Correcting sodium too rapidly risks serious osmotic demyelination. Promptly report the trend and follow clinician-led adjustments and repeat laboratory testing.
 
-**B. Incorrect:** Immediate normal sodium target har chronic case mein safe nahi hai. Correction limit underlying duration aur risk factors ke according individualize hoti hai.
+**B. Incorrect:** Immediate normalization is not safe in every chronic case. Correction limits depend on duration and individual risk factors.
 
-**C. Incorrect:** Symptoms improve hone ke baad bhi sodium rise continue ho sakta hai. Monitoring stop karne se excessive correction miss ho sakti hai.
+**C. Incorrect:** Sodium may continue rising despite symptom improvement. Stopping monitoring may miss excessive correction.
 
-**D. Incorrect:** Salt tablets bina order dene se correction unpredictable ho sakti hai. Existing treatment plan aur urgent clinician assessment priority hai.
+**D. Incorrect:** Giving salt tablets without an order may produce unpredictable correction. Follow the existing treatment plan and seek urgent clinician assessment.
 
-**Exam clue:** Chronic low sodium mein controlled correction aur serial monitoring zaroori hain.
+**Exam clue:** Chronic hyponatremia requires controlled correction and serial monitoring.
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia).
 
