@@ -27,3 +27,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## Kerala PSC 222/2023, 9 November 2023
 
 - [Two source-based practice adaptations](Kerala-PSC-222-2023-TB-and-Pertussis-Source-Based-Practice.md). Final booklet A Q8 B and Q38 B confirmed from the official final key. Independent clinical scenarios, not verbatim historical questions. Q38 wording is reconciled with current CDC incubation guidance. Q9/A zoonosis and Q10/C endemic are reference-only pending canonical objective allocation, no added score. Printed pages 4 and 8 checked. [Paper](https://www.keralapsc.gov.in/sites/default/files/2023-11/222_2023_a.pdf) · [Final key](https://www.keralapsc.gov.in/sites/default/files/2023-12/222_2023_slsx.pdf).
+
+
+## DSSSB Nursing Officer, 28 August 2019 Shift 1
+
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S1-Dec26-Evidence.md).

@@ -77,3 +77,8 @@ Total cumulative bounded headings checked: 862 outside the initial Psychology re
 ## Kerala PSC 021/2021 — marriage pattern and methods of psychology
 
 [Two source-based adaptations](Kerala-PSC-021-2021-Marriage-and-Psychology-Methods-Source-Based-Practice.md) of A14 final B (serial monogamy), A17 final C (introspection). Paper printed page 5 and final key visually checked. Academic IGNOU/OpenStax references and five-provider searches recorded in file. No duplicated historical or original scoring, no new count from this register.
+
+
+## DSSSB Nursing Officer, 28 August 2019 Shift 1
+
+[Open 3 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S1-Dec26-Evidence.md).
