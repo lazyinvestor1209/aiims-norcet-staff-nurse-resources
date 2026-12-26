@@ -22,3 +22,26 @@ No exact item video or playback claim. Do not count source links as PYQs. Earlie
 
 ## Cross-bank comparison
 Screened 58 relevant active chapter, immunity, hematology, Anatomy and neonatal bank files (1590 stems), prior draft parts, and targeted PNH/neuromuscular and clinical cross-category sections. No observed exact normalized-stem match among selected candidates; related C3 and general innate tasks held conservatively. No exhaustive repository-wide semantic certification. Existing live migration counts remain unchanged until Pages and exact inventory verification succeed. No other scope or learner history modified.
+
+
+## Follow-up: 26 December 2026 — disposition of IMR-B03-040 only
+
+Issue 72 claim 8084751691. The original 24-question candidate file, the earlier 20-question bank and their exact source identities remain unchanged. This separate review resolves only the prior complement/innate-immunity overlap hold on IMR-B03-040 (defensins). [Recovered original practice](../MCQs/13-Innate-Immune-Defensins-Recovered-Practice.md) retains its English stem, options, correct D answer, Medium difficulty and stable ID. The four explanations were converted to simple English. The original source remains available at [immutable original draft](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/254b051fb6ee3b98c3aa083e437f6f1e4bba0cea/Drafts/Immunology-Allergy-and-Rheumatology/Cycle-03-Bank02-Complement-and-Innate-Immunity-Candidates.md) (blob 2d7e9468b8e8af8143e46aec9156a2afc485a39d). The existing 20-item practice bank keeps its original path and signature so previous attempts are not changed.
+
+Repository-wide screen of 37,735 scoreable stems with correct answer text across the current local nursing chapter, archived/draft material and 260 earlier held PR records. Word unigram/bigram and character 3–5 TF-IDF comparisons found the same draft itself as the sole exact hit. Highest other word similarity 0.116 was MHC II peptide presentation, a different mechanism. Highest other character similarity 0.232 was antibiotic-related loss of protective microbiota and 0.224 was Anatomy Mock01 v2 Q85, which asks the intestinal cell type secreting defensins (Paneth cells), not the peptide class or action. The targeted terminology and closest-objective review distinguished complement membrane attack complex, antibiotic membrane damage, host microbe defenses, and defensin function. No other same learning objective observed. This bounded review is not a proof of absolute semantic absence or independent clinical certification.
+
+OpenStax Microbiology 17.2, Antimicrobial Peptides and Table 17.3 directly reviewed: defensins are a group of host antimicrobial peptides capable of disrupting microbial membranes. Other peptides can also damage membranes, but none of the three given distractors belongs to that class. The selected key is clinically and academically supported. Original questions remain original practice, no PYQ claim.
+
+Three other held IDs, IMR-B03-034 (C3-associated recurrent infections), IMR-B03-041 (resident microbiota protective mechanism), and IMR-B03-048 (complement regulation), remain excluded. Existing IPC22 Q20, IPC06 microbiota disruption and complement regulation questions respectively test closely related objectives. No draft candidate file is deleted in this migration because the mixed file retains these holds and other evidence.
+
+### Provider search follow-up
+
+| Provider | Scope and result |
+|---|---|
+| Nursing Wallah by PW | Innate immunity / antimicrobial peptides. [Immunity lecture](https://www.youtube.com/watch?v=Ig7RmQzgsaQ) indexed provider and topic. Direct playback unavailable. No item-specific mapping. |
+| Utkarsh Nursing Classes | Innate immunity / microbiology nursing MCQ. A general immunity teaching lead appeared in a third-party index. No verified direct source for this specific item. |
+| NPrep Nursing Classes | Innate immunity / antimicrobial peptide / microbiology exam MCQ. No verified direct exact-item result. |
+| Adda247 Nursing | Innate immunity / microbiology MCQ. [Immunity and types](https://www.youtube.com/watch?v=hJDd85oi6dA) indexed provider and broad practice description. Direct playback unavailable. |
+| Vijay Education | Innate immunity / nursing microbiology MCQ. [Microbes in human welfare MCQs](https://www.youtube.com/watch?v=8BYsqDEAv4A) indexed provider metadata, but general entrance biology scope does not establish defensin coverage. |
+
+Exact question-level video and timestamp remain an explicit gap. No verified official historical item or source-based PYQ was added. One new scoreable item may count only after existing CI, merged production and exact live metrics readback.
