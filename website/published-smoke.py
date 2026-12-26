@@ -22,7 +22,7 @@ for c in expected["chapters"]:
 
 # The trusted checkout, not the live page, defines required version declarations.
 # Keep the fixed required asset set so a missing declaration cannot weaken the gate.
-REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","media.js","favicon.svg"}
+REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","timing.js","media.js","favicon.svg"}
 
 class VersionedAssetParser(HTMLParser):
     def __init__(self):
@@ -1328,22 +1328,23 @@ with sync_playwright() as p:
             expect(page.locator("html")).to_have_attribute("data-theme",theme)
             for panel in (page.locator("#weak-topics-panel"), page.locator("#test-history-panel")):
                 expect(panel).not_to_have_attribute("open","")
-                expect(panel.locator(".study-panel-body")).to_be_hidden()
-                expect(panel.locator(".insight-count")).to_be_visible()
-                panel.locator("summary").click()
+                expect(panel.locator(":scope > .study-panel-body")).to_be_hidden()
+                expect(panel.locator(":scope > summary .insight-count")).to_be_visible()
+                panel.locator(":scope > summary").click()
                 expect(panel).to_have_attribute("open","")
                 expect(panel.locator(".insight-card").first).to_be_visible()
                 assert panel.locator(".insight-card").first.bounding_box()["height"] <= 240
                 assert panel.locator(".insight-metric").evaluate_all("els=>new Set(els.map(e=>getComputedStyle(e).backgroundColor)).size >= 2")
-                assert panel.locator("summary").bounding_box()["height"]>=44
-                panel.locator("summary").click()
-                expect(panel.locator(".study-panel-body")).to_be_hidden()
-                panel.locator("summary").click()
+                assert panel.locator(":scope > summary").bounding_box()["height"]>=44
+                panel.locator(":scope > summary").click()
+                expect(panel.locator(":scope > .study-panel-body")).to_be_hidden()
+                panel.locator(":scope > summary").click()
                 expect(panel.locator(".insight-card").first).to_be_visible()
             fit()
             print(f"Compact study insights {theme} {width}x{height}: collapsed defaults, count, color, size and reversible disclosure passed.",flush=True)
         expect(page.locator("#weak-topics-panel")).to_contain_text("0 / 5 correct",timeout=30000)
         expect(page.locator("#test-history-panel")).to_contain_text("Date not recorded")
+        expect(page.locator("#test-history-panel")).to_contain_text("Duration unavailable")
         expect(page.locator("#test-history-panel")).to_contain_text("Score 1.00 / 44")
         fit()
         page.locator("#weak-topics-panel").get_by_role("link",name="Practise this topic").click()
