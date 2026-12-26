@@ -407,28 +407,28 @@
 
 </details>
 
-### Q016. A US hospital uses two-step tuberculin skin testing for pre-placement screening. A nurse provides a documented negative skin test from eight months ago and has no new TB exposure. Under CDC baseline guidance how may the second stage be completed?
+### Q016. An IPC committee in an Indian teaching hospital is asked to contribute hospital pharmacy antibiotic consumption data to the national programme. Which NCDC network specifically collects these use data rather than laboratory susceptibility patterns?
 
 **Question ID:** IPC-M03-20261226-016
 **Difficulty:** Medium
-**Topic:** TB two-step recent negative documentation
+**Topic:** India NAC-NET consumption surveillance
 **Priority:** Important (editorial)
 
-- **A.** Repeat two full tests six months apart
-- **B.** Wait until that result is two years old
-- **C.** Replace documentation with a routine annual chest CT
-- **D.** Administer one skin test now
+- **A.** Integrated Disease Surveillance Programme
+- **B.** National Vector Borne Disease Control Programme
+- **C.** Universal Immunisation Programme
+- **D.** National Antimicrobial Consumption Network (NAC-NET)
 
 <details><summary>Answer and explanation</summary>
 
-**Correct: D. Administer one skin test now**
+**Correct: D. National Antimicrobial Consumption Network (NAC-NET)**
 
-- **A.** Incorrect: The documentation can count as the first stage; two more tests are unnecessary in this context.
-- **B.** Incorrect: The prior test is already within the applicable twelve-month interval.
-- **C.** Incorrect: Chest CT is not the substitute for this screening process.
-- **D.** Correct: A single current test represents the second step when a documented negative test occurred within the previous twelve months.
+- **A.** Incorrect: IDSP performs wider disease surveillance, not the specific hospital antimicrobial consumption network.
+- **B.** Incorrect: Vector-borne disease control is a different public health programme.
+- **C.** Incorrect: Universal Immunisation concerns immunisation services.
+- **D.** Correct: NAC-NET is coordinated by NCDC and tracks antibiotic consumption in participating healthcare institutions.
 
-**Clinical reference:** [Guidance](https://www.cdc.gov/tb-healthcare-settings/hcp/screening-testing/baseline-testing.html).
+**Clinical reference:** [Guidance](https://ncdc.mohfw.gov.in/wp-content/uploads/2025/09/National-Antimicrobial-Consumption-Network-NACNET-report-2023.pdf).
 
 **Coaching video:** Exact item-level video playback and timestamps not verified.
 
