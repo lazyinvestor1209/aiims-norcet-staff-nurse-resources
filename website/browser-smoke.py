@@ -723,6 +723,12 @@ try:
         page.locator("#search").fill("Respiratory")
         expect(cards).to_have_count(1)
         primary=page.locator(".primary-chapter-links")
+        expect(page.locator(".chapter-card .chapter .resource-question-count")).to_have_count(0)
+        expect(primary.locator("a[data-study-section=Mock-Tests] .study-tag[data-kind=mock]")).to_be_visible()
+        assert primary.locator("a[data-study-section=MCQs] .study-tag[data-kind=mock]").count()==0
+        header=page.locator(".chapter-card .chapter")
+        assert header.bounding_box()["height"]<=85
+        print(f"Single chapter inventory desktop header {header.bounding_box()['height']:.1f}px; four direct tiles, no header counts.",flush=True)
         for section in ("MCQs","Concepts","Mock-Tests","Previous-Year-Questions"):
             expect(primary.locator(f"a[data-study-section='{section}']")).to_be_visible()
         page.locator("#clear-library").click()
@@ -803,7 +809,7 @@ try:
         expect(page.locator(".progress-inventory .inventory-heading strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
         expect(page.locator(".inventory-note, .video-library-note")).to_have_count(0)
         expect(page.locator("#progress-summary")).not_to_contain_text("completion excludes drafts")
-        expect(page.locator(".completion-chapter > summary .progress-inventory-label")).to_contain_text("available question")
+        expect(page.locator(".completion-chapter > summary .progress-inventory-label")).to_have_count(0)
         expand_folders(page,"progress","mcq")
         expect(page.locator(".progress-chapter-shortcuts a")).to_have_count(4)
         assert page.locator(".completion-resource").first.evaluate("e=>{const a=e.querySelector('.completion-resource-link').getBoundingClientRect(),c=e.querySelector('.completion-control').getBoundingClientRect();return c.left>=a.right-1&&Math.abs(c.top-a.top)<=1}")
@@ -1422,7 +1428,11 @@ try:
             group.locator(":scope > summary").tap()
             card=mobile.locator(".chapter-card-details").first
             shortcuts=mobile.locator(".primary-chapter-links a")
+            expect(mobile.locator(".chapter-card .chapter .resource-question-count")).to_have_count(0)
             expect(shortcuts).to_have_count(4)
+            header=mobile.locator(".chapter-card .chapter")
+            assert header.bounding_box()["height"]<=85
+            print(f"Single chapter inventory {width}x{height} header {header.bounding_box()['height']:.1f}px; four direct tiles, no header counts.",flush=True)
             for shortcut in shortcuts.all():
                 expect(shortcut).to_be_visible()
                 assert shortcut.bounding_box()["height"]>=43
