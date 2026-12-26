@@ -432,3 +432,5 @@ body{background-image:none}
 .studio-react #progress-summary .progress-video-summary>.panel-text-link{justify-self:end;min-height:44px}
 .studio-react #progress-summary .progress-video-summary>.video-library-grid{min-width:0}
 .studio-react #progress-summary .video-library-tile small{word-break:normal;overflow-wrap:normal}
+/* A thin edge retains the visual hierarchy of an expanded resource category. */
+.studio-react #progress-page .completion-category[open]{border-inline-start:3px solid color-mix(in srgb,var(--surface-edge) 65%,var(--line))}
