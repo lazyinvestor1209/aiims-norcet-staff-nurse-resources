@@ -557,6 +557,9 @@ try:
         assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         expect(personal.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
         assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
+        expect(personal.locator("#recent .recent-card .recent-continue").first).to_have_text("→")
+        expect(personal.locator("#recent .resume-scope-meta:visible")).to_have_count(0)
+        assert "Study collection" not in personal.locator("#recent").inner_text()
         assert personal.locator("#recent").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(\' \').length===1"), "Resume should keep a compact reading list"
         assert personal.locator("#recent .recent-card").first.evaluate("e=>e.getBoundingClientRect().height<=170 && e.scrollWidth<=e.clientWidth+2"), "Resume card should fit its compact row"
         personal.evaluate("localStorage.removeItem('nursing-last')")
@@ -1310,6 +1313,9 @@ try:
                 expect(mobile.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
                 assert mobile.locator("#recent .recent-card").first.evaluate("e=>e.getBoundingClientRect().height<=170 && e.scrollWidth<=e.clientWidth+2"), "Mobile Resume card should fit its compact row"
                 expect(mobile.locator("#recent .resource-question-count")).to_have_count(0)
+                expect(mobile.locator("#recent .recent-continue").first).to_have_text("→")
+                expect(mobile.locator("#recent .resume-scope-meta:visible")).to_have_count(0)
+                assert mobile.locator("#recent .recent-card").first.evaluate("""e=>{const a=e.querySelector(".recent-continue").getBoundingClientRect(),t=e.querySelector(".recent-title").getBoundingClientRect();return a.left>=t.right-2&&e.getBoundingClientRect().height<=105}"""), "Resume arrow should sit alongside the title on mobile"
                 no_overflow(mobile)
                 mobile.evaluate("v=>{if(v===null)localStorage.removeItem('nursing-last');else localStorage.setItem('nursing-last',v)}",restore_last)
                 mobile.goto(base)

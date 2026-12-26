@@ -689,3 +689,8 @@ html[data-theme=dark]{
 .studio-react #reader #content .chapter-destination>.folder-progress-status{margin:0;font-size:10px;line-height:1.25;color:var(--muted)}
 
 .studio-react #progress-page .section-video-status[hidden]{display:none!important}
+
+/* Resume rows already link directly to each destination; avoid a redundant action row. */
+.studio-react #resume-page .recent-card{grid-template-columns:minmax(0,1fr) auto;gap:2px 8px}
+.studio-react #resume-page .recent-card .recent-continue{grid-column:2;grid-row:1/span 2;justify-self:end;align-self:center;font-size:15px;white-space:nowrap}
+.studio-react #resume-page .resume-scope-meta[hidden]{display:none!important}
