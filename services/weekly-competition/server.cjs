@@ -20,10 +20,13 @@ function createServer(api,{origin,resolveVerifiedSubject=null}={}){
     let body='';for await(const buf of req){body+=buf;if(Buffer.byteLength(body)>4096)throw Object.assign(Error('Request too large'),{status:413})}
     try{const data=JSON.parse(body);if(!data||Array.isArray(data)||typeof data!=='object')throw Error();return data}catch{throw Object.assign(Error('Invalid JSON'),{status:400})}
    };
-   if(req.method==='GET'&&route==='/weekly/current')return send(200,{exam:api.current()});
+   if(req.method==='GET'&&route==='/weekly/current')return send(200,{exam:api.current(),authenticatedWithdrawalAvailable:api.verifiedIdentityRequired});
    const rank=route.match(/^\/weekly\/leaderboard\/([a-zA-Z0-9-]{1,80})$/);
    if(req.method==='GET'&&rank)return send(200,api.leaderboard(rank[1]));
    if(req.method==='POST'&&route==='/weekly/start'){const body=await read();if(Object.hasOwn(body,'subject')||Object.hasOwn(body,'trustedSubject'))return send(400,{error:'Client-provided identity is not accepted'});const subject=api.verifiedIdentityRequired?await resolveVerifiedSubject(req):null;return send(201,api.start(body,subject))}
+   if(req.method==='GET'&&route==='/weekly/my-entries'){if(!api.verifiedIdentityRequired)return send(404,{error:'Authenticated entry recovery not enabled'});return send(200,api.verifiedEntries(await resolveVerifiedSubject(req)))}
+   const withdraw=route.match(/^\/weekly\/my-entries\/([a-zA-Z0-9-]{1,80})$/);
+   if(req.method==='DELETE'&&withdraw){if(!api.verifiedIdentityRequired)return send(404,{error:'Authenticated entry recovery not enabled'});return send(200,api.removeVerifiedEntry(withdraw[1],await resolveVerifiedSubject(req)))}
    if(!token)return send(401,{error:'Entry token required'});
    if(req.method==='GET'&&route==='/weekly/state')return send(200,api.state(token));
    if(req.method==='POST'&&route==='/weekly/answer')return send(200,api.answer(token,await read()));

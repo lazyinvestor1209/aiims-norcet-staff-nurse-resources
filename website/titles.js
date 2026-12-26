@@ -2,6 +2,8 @@
 // Stable display metadata only. Never change original file names, Markdown, or question anchors.
 // Version registry: keep the original path and bytes for historical attempts.
 const historicalBankVersions=Object.freeze({
+ "Chapters/Anatomy-and-Physiology/MCQs/13-Special-Senses-Eye-Ear-Taste-and-Smell-20-MCQs.md":"Chapters/Anatomy-and-Physiology/MCQs/13-Special-Senses-Eye-Ear-Taste-and-Smell-20-MCQs-v2.md",
+ "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs.md":"Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
  "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md":"Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs-v2.md",
  "Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120.md":"Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120-v2.md",
  "Chapters/Neurological-System/Mock-Tests/Neurological-System-Mock-01-120.md":"Chapters/Neurological-System/Mock-Tests/Neurological-System-Mock-01-120-v2.md",
@@ -24,6 +26,8 @@ const historicalBankVersions=Object.freeze({
 });
 // Explicit preserved-objective count for each history-safe successor. Zero means wholly original replacement.
 const historicalBankExpectedOverlap=Object.freeze({
+ "Chapters/Anatomy-and-Physiology/MCQs/13-Special-Senses-Eye-Ear-Taste-and-Smell-20-MCQs.md":19,
+ "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs.md":19,
  "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md":13,
  "Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120.md":0,
  "Chapters/Neurological-System/Mock-Tests/Neurological-System-Mock-01-120.md":0,

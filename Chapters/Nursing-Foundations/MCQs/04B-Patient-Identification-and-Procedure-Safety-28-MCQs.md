@@ -14,21 +14,21 @@ C. Date of birth
 D. Registered full name
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Bed number**
 
 <!-- job5-rationale -->
-Patient-specific identifier woh information hai jo particular patient ki pehchan confirm karti hai, jaise registered full name, hospital record number ya date of birth. Bed number sirf current location batata hai. Ward transfer ke baad bed change ho sakta hai aur purane bed par doosra patient aa sakta hai. Isliye nurse treatment ya procedure se pehle do approved identifiers ko current record aur intended order se match karti hai. Wristband identifiers dikhane ka carrier hai, apne aap mein alag identifier nahi.
+A patient-specific identifier confirms the identity of a particular patient, such as registered full name, hospital record number or date of birth. Bed number describes current location only. Beds may change after transfer and another patient may occupy the old bed. Before treatment or a procedure, match two approved identifiers with the current record and intended order. A wristband displays identifiers but is not itself a separate identifier.
 
 **Option-by-option reasoning**
 
-- **A:** Hospital record number institution patient ko assign karta hai. Approved workflow mein yeh person-specific identifier ho sakta hai.
-- **B:** Bed number patient ke saath permanently associated nahi hota. Isliye ise person-specific identifier ki jagah use nahi karna chahiye.
-- **C:** DOB approved identifying information ho sakti hai. Ise doosre approved identifier ke saath match karo.
-- **D:** Registered full name patient ki pehchan ka ek approved identifier ho sakta hai. Same name ke risk ki wajah se doosra identifier bhi check karo.
+- **A:** The hospital assigns the record number to the patient. It may be a person-specific identifier in an approved workflow.
+- **B:** A bed number is not permanently associated with a patient and should not replace a person-specific identifier.
+- **C:** Date of birth may be approved identifying information. Match it with another approved identifier.
+- **D:** A registered full name may be an approved identifier. Since names can be shared, check a second identifier.
 
-**Exam clue:** Patient ki pehchan confirm karo, bed ya room ki location nahi.
+**Exam clue:** Confirm the patient's identity, not bed or room location.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463)
 <!-- /job5-rationale -->
@@ -55,21 +55,21 @@ C. Ask only for the room number
 D. Use the diagnosis as the second identifier
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Ask the patient to state their registered name and date of birth without prompting**
 
 <!-- job5-rationale -->
-Jab nurse poochti hai ki aap Sunita Devi hain kya, toh patient bina naam clearly sune bhi haan bol sakta hai. Agar patient reliably communicate kar sakta hai, toh nurse usse apna registered name aur DOB khud batane ko kehti hai. Phir details approved record aur wristband se match karti hai. Is open-ended approach se active verification hoti hai. Agar patient reliably jawab nahi de sakta, toh facility ka approved alternative process use hota hai.
+A patient may say yes when asked whether they are Sunita Devi even without clearly hearing the name. If the patient can communicate reliably, ask them to state their registered name and date of birth without prompting. Match the details to the approved record and wristband. Open-ended questions support active verification. Use the facility's approved alternative process if the patient cannot respond reliably.
 
 **Option-by-option reasoning**
 
-- **A:** Patient se apne identifiers khud bulwana leading question ki wajah se hone wali galat confirmation ka risk kam karta hai.
-- **B:** Wahi leading question do baar repeat karne se independent information nahi milti. Patient dono baar galat haan bol sakta hai.
-- **C:** Room number location hai, patient-specific identity nahi. Room change ho sakta hai.
-- **D:** Same diagnosis kai patients ka ho sakta hai. Diagnosis approved person-specific identifier ka reliable substitute nahi hai.
+- **A:** Asking the patient to state identifiers reduces false confirmation caused by leading questions.
+- **B:** Repeating the same leading question gives no independent information. The patient may answer yes incorrectly twice.
+- **C:** Room number indicates location and can change. It is not person-specific identity.
+- **D:** Multiple patients may share a diagnosis. It cannot reliably replace an approved person-specific identifier.
 
-**Exam clue:** Patient ko answer suggest mat karo. Approved identifiers khud batane ko kaho.
+**Exam clue:** Do not suggest the answer. Ask the patient to state approved identifiers.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463)
 <!-- /job5-rationale -->
@@ -96,21 +96,21 @@ C. Use accessible written communication and verify approved identifiers against 
 D. Use only a bed card
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Use accessible written communication and verify approved identifiers against the record**
 
 <!-- job5-rationale -->
-Hearing impairment ki wajah se usual spoken questions sunai nahi de rahe, lekin isse patient ki identity batane ki ability automatically khatam nahi hoti. Yahan patient read aur write kar sakta hai, isliye nurse accessible written communication se name aur doosra approved identifier obtain karti hai. Details record aur wristband se verify hoti hain. Preferred communication method aur privacy ka dhyan rakho, aur zarurat par trained interpreter ya approved support arrange karo.
+Hearing impairment may make spoken questions inaccessible without removing the patient's ability to identify themselves. This patient can read and write, so obtain the name and a second approved identifier through accessible written communication. Verify against the record and wristband. Respect communication preferences and privacy and arrange a trained interpreter or approved support if needed.
 
 **Option-by-option reasoning**
 
-- **A:** Doosre patient ki pehchan par rely karna authorized verification nahi hai. Usse galat naam bataya ja sakta hai aur privacy bhi affect ho sakti hai.
-- **B:** Spoken communication difficult hone par alternative method chahiye. Saare identity checks omit karne se wrong-patient care ka risk badhta hai.
-- **C:** Written communication patient ki actual ability ke hisaab se verification ko accessible banati hai, bina safety standard kam kiye.
-- **D:** Bed card current location ki information de sakta hai, lekin patient aur record ka approved independent match replace nahi karta.
+- **A:** Relying on another patient's identification is not authorized verification. It risks incorrect information and privacy problems.
+- **B:** Difficulty with speech requires an alternative method. Omitting identity checks increases wrong-patient care risk.
+- **C:** Written communication makes verification accessible according to patient ability without lowering the safety standard.
+- **D:** A bed card may indicate location but does not replace an approved independent match between the patient and record.
 
-**Exam clue:** Communication method adapt karo, identity verification standard nahi.
+**Exam clue:** Adapt the communication method, not the identity verification standard.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463)
 <!-- /job5-rationale -->
@@ -137,21 +137,21 @@ C. Create an informal name without a record
 D. Use the emergency temporary identification protocol while providing urgent care
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Use the emergency temporary identification protocol while providing urgent care**
 
 <!-- job5-rationale -->
-Unconscious unidentified trauma patient mein airway, breathing aur circulation ki urgent care legal name pata chalne tak delay nahi honi chahiye. Facility ke emergency identification protocol ke through unique temporary ID assign ki jaati hai. Nurse orders, specimens, medicines aur treatment records ko isi ID se consistently link karti hai. Baad mein confirmed identity milne par authorized reconciliation hoti hai, taaki purane care records ka trace bana rahe.
+Urgent airway, breathing and circulation care for an unconscious unidentified trauma patient should not wait for a legal name. Assign a unique temporary ID through the facility's emergency identification protocol. Consistently link orders, specimens, medicines and treatment records to that ID. When identity is confirmed, use authorized reconciliation so earlier care remains traceable.
 
 **Option-by-option reasoning**
 
-- **A:** Legal name milne tak resuscitation rokna life-threatening delay ho sakta hai. Emergency protocol identity aur treatment dono ko manage karta hai.
-- **B:** Kisi doosre patient ka hospital number use karne se do patients ke results, medicines aur records mix ho sakte hain.
-- **C:** Informal name bina proper record ke traceable identity nahi banata. Baad mein treatment aur specimen match karna difficult hoga.
-- **D:** Unique emergency temporary ID ke saath urgent care continue karna life-saving treatment aur record traceability dono protect karta hai.
+- **A:** Waiting for a legal name before resuscitation can cause a life-threatening delay. Emergency protocols address identification and treatment.
+- **B:** Using another patient's hospital number may mix results, medicines and records for two patients.
+- **C:** An informal name without a proper record does not create traceable identity. Matching treatment or specimens later would be difficult.
+- **D:** Continuing urgent care with a unique emergency temporary ID protects both life-saving treatment and record traceability.
 
-**Exam clue:** Emergency mein care delay mat karo. Approved unique temporary identity use karo.
+**Exam clue:** Do not delay emergency care. Use an approved unique temporary identity.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463)
 <!-- /job5-rationale -->
@@ -176,21 +176,21 @@ C. Proceed based on familiarity with the patient
 D. Ask the patient to carry the chart instead
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Pause the procedure and verify identity and replace the band according to policy**
 
 <!-- job5-rationale -->
-Illegible wristband ka matlab hai ki printed identifiers reliably read nahi kiye ja sakte. Stable patient ka planned bedside procedure pause karo. Nurse available approved evidence aur patient record se identity verify karti hai aur facility policy ke according replacement wristband lagwati hai. Phir patient, intended order aur correct record dobara match hote hain. Patient ko pehle se jaanna formal safety check replace nahi karta.
+An illegible wristband means its printed identifiers cannot be read reliably. Pause the stable patient's planned bedside procedure. Verify identity from approved evidence and records, and replace the wristband according to policy. Match the patient, intended order and correct record again. Familiarity with a patient does not replace formal safety verification.
 
 **Option-by-option reasoning**
 
-- **A:** Procedure pause karke identity verify aur band replace karna planned care se pehle reliable verification restore karta hai.
-- **B:** Guessed name likhne se wrong information band par permanently carry ho sakti hai. Verification ke bina correction unsafe hai.
-- **C:** Familiar appearance patient-specific identifiers ka substitute nahi hai. Same ward mein mix-up phir bhi ho sakta hai.
-- **D:** Chart patient ke paas hone se yeh prove nahi hota ki chart usi ka hai. Approved band replacement aur identity check ab bhi chahiye.
+- **A:** Pausing, verifying identity and replacing the wristband restores reliable verification before planned care.
+- **B:** Writing a guessed name may permanently carry incorrect information on the band. Correction without verification is unsafe.
+- **C:** Familiar appearance does not replace person-specific identifiers. Mix-ups can occur in the same ward.
+- **D:** A chart being nearby does not prove it belongs to the patient. Approved replacement and identity checks remain necessary.
 
-**Exam clue:** Illegible ID ko approved process se resolve karo, phir nonurgent procedure resume karo.
+**Exam clue:** Resolve an illegible ID through the approved process before resuming nonurgent care.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463)
 <!-- /job5-rationale -->
@@ -217,21 +217,21 @@ C. Use cot position as the identifier
 D. Use birth weight alone
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use distinct assigned newborn identifiers and verify each infant against the matching record**
 
 <!-- job5-rationale -->
-Newborn twins maternal surname, DOB aur similar temporary names share kar sakte hain. Isliye facility ka distinct newborn naming ya numbering method important hai. Har infant ke assigned identifiers ko uske matching record aur approved banding ya alert system se verify karo. Routine treatment, specimen collection aur feeding ke relevant encounters mein har newborn independently identify hona chahiye. Maternal name alone se twins differentiate nahi hote.
+Newborn twins may share a maternal surname, date of birth and similar temporary names. Distinct newborn naming or numbering is important. Verify each infant's assigned identifiers with the corresponding record and approved banding or alert system. Identify each newborn independently during relevant treatment, specimen collection and feeding encounters. Maternal name alone cannot distinguish twins.
 
 **Option-by-option reasoning**
 
-- **A:** Dono twins ki mother same hai. Mother ka name alone use karne se specific infant ki identity clear nahi hoti.
-- **B:** Distinct assigned newborn identifiers aur matching records independently check karne se twins ke beech care mix-up ka risk kam hota hai.
-- **C:** Cot location badal sakti hai. Cot position newborn ki person-specific identity prove nahi karti.
-- **D:** Birth weight same ya similar ho sakta hai aur samay ke saath weight badalta hai. Yeh reliable standalone identifier nahi hai.
+- **A:** Twins share a mother. Her name alone cannot identify the individual infant.
+- **B:** Independent verification of distinct assigned newborn identifiers and matching records reduces care mix-ups between twins.
+- **C:** Cot location can change and does not establish person-specific newborn identity.
+- **D:** Birth weights may be similar or identical and change over time. Weight is not a reliable standalone identifier.
 
-**Exam clue:** Twins ke liye distinct assigned newborn identity verify karo, shared maternal details par rely mat karo.
+**Exam clue:** Use distinct assigned newborn identities for twins, not just shared maternal details.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001460)
 <!-- /job5-rationale -->
@@ -258,21 +258,21 @@ C. Resolve the discrepancy through the approved registration process before proc
 D. Assume both records belong to the same person
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Resolve the discrepancy through the approved registration process before proceeding**
 
 <!-- job5-rationale -->
-Registration correction ke baad name spelling ka difference genuine update bhi ho sakta hai ya wrong record ka sign bhi. Nurse scheduled test pause karke authorized registration ya health-information team se discrepancy resolve karwati hai. Correct verified identifiers aur linked record confirm hone ke baad hi test proceed hota hai. Bina reconciliation naya chart banane se allergies, results aur treatment history alag-alag records mein fragment ho sakti hai.
+A name spelling difference after registration correction may reflect a genuine update or the wrong record. Pause the scheduled test and ask the authorized registration or health information team to resolve it. Proceed only when verified identifiers and linked records are confirmed. Creating a new chart without reconciliation may fragment allergies, results and treatment history.
 
 **Option-by-option reasoning**
 
-- **A:** Shorter name select karne ka clinical verification basis nahi hai. Sahi identity sirf spelling length se determine nahi hoti.
-- **B:** Independent duplicate chart banane se important clinical information split ho sakti hai aur future care errors badh sakte hain.
-- **C:** Approved registration process se discrepancy resolve karna correct identity aur traceable record establish karta hai.
-- **D:** Dono records ko automatically same person ka maan lena wrong-patient test ya result assignment ka risk hai.
+- **A:** Selecting the shorter name has no clinical verification basis. Spelling length does not determine correct identity.
+- **B:** Creating a duplicate chart independently may split important clinical information and increase future care errors.
+- **C:** Resolving the discrepancy through approved registration establishes correct identity and traceable records.
+- **D:** Assuming both records belong to the same person risks a wrong-patient test or assigning the result to the wrong person.
 
-**Exam clue:** Demographic mismatch mein guess nahi, authorized reconciliation karo.
+**Exam clue:** Resolve demographic mismatches through authorized reconciliation, not guesses.
 
 [Additional concept reference](https://healthit.gov/resources/2025-safer-guide-patient-identification/)
 <!-- /job5-rationale -->
@@ -299,21 +299,21 @@ C. Replace the label without confirming identity
 D. Pause and reconcile the conflicting identifiers before nonurgent care
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Pause and reconcile the conflicting identifiers before nonurgent care**
 
 <!-- job5-rationale -->
-Barcode scanner electronic code read karta hai, lekin successful scan se printed DOB mismatch automatically explain nahi hota. Nurse patient se approved identifiers confirm karti hai aur printed band, current chart aur intended care compare karti hai. Nonurgent care pause hoti hai aur authorized process se mismatch resolve kiya jaata hai. Galat band, record discrepancy ya barcode issue possible hai. Kisi ek source ko bina review automatically correct mat maano.
+A barcode scanner reads electronic code, but a successful scan does not explain a conflicting printed date of birth. Confirm approved identifiers with the patient and compare wristband, current chart and intended care. Pause nonurgent care and resolve the mismatch through the authorized process. A wrong wristband, record discrepancy or barcode problem is possible. Do not assume any one source is automatically correct.
 
 **Option-by-option reasoning**
 
-- **A:** Electronic scanner accurate reading de sakta hai, lekin scanned code wrong band se bhi aa sakta hai. Conflicting DOB abhi unresolved hai.
-- **B:** Printed discrepancy ignore karne se ek important safety warning miss ho jaati hai.
-- **C:** Identity confirm kiye bina label replace karne se galat information ko aur reinforce kiya ja sakta hai.
-- **D:** Care pause karke conflicting identifiers reconcile karna technology aur independent clinical verification dono ka proper use hai.
+- **A:** A scanner may read accurately but the code may be on the wrong band. The conflicting date of birth is unresolved.
+- **B:** Ignoring a printed discrepancy overlooks an important safety warning.
+- **C:** Replacing a label without confirming identity may reinforce incorrect information.
+- **D:** Pausing care and reconciling conflicting identifiers properly combines technology with independent clinical verification.
 
-**Exam clue:** Technology verification support karti hai, conflicting identifiers ko ignore karne ki permission nahi deti.
+**Exam clue:** Technology supports verification; it does not justify ignoring conflicting identifiers.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463)
 <!-- /job5-rationale -->
@@ -340,21 +340,21 @@ C. Place loose labels in a shared tray
 D. Use only the phlebotomy schedule to assign samples
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Collect and label one patient's specimens at the point of collection after verification**
 
 <!-- job5-rationale -->
-Specimen collection laboratory testing ka pre-analytical stage hai. Agar sample wrong patient ke label se match ho jaaye, toh correct laboratory measurement bhi wrong clinical decision tak le ja sakta hai. Nurse ek patient ko ek baar identify karti hai, ordered specimen collect karti hai aur collection point par patient ki presence mein approved identifiers ke saath label verify karti hai. Time aur site details test policy ke hisaab se record hoti hain. Multiple patients ke tubes ko batch mein pre-label karke match karna avoid karo.
+Specimen collection is the pre-analytical stage of laboratory testing. The correct laboratory measurement can lead to a wrong clinical decision if a sample bears the wrong patient's label. Identify one patient at a time, collect the ordered specimen and verify its label against approved identifiers at the collection point in the patient's presence. Record time and site according to test policy. Avoid batch pre-labeling and matching tubes from multiple patients.
 
 **Option-by-option reasoning**
 
-- **A:** Ek patient ka sample verify, collect aur point of collection par label karne se doosre patient ke tube se exchange hone ka risk kam hota hai.
-- **B:** Sab specimens collect karke baad mein label lagane par memory aur sample order par dependence badhti hai. Tubes mix ho sakte hain.
-- **C:** Shared tray mein loose labels rakhne se wrong label wrong container par lag sakta hai.
-- **D:** Phlebotomy schedule expected collection list hai. Yeh actual specimen ki verified patient identity prove nahi karta.
+- **A:** Verifying, collecting and labeling one patient's specimen at the collection point reduces sample swaps.
+- **B:** Labeling all specimens later increases dependence on memory and sample order. Tubes may be mixed.
+- **C:** Loose labels on a shared tray may be attached to the wrong containers.
+- **D:** A phlebotomy schedule lists expected collections but does not prove actual specimen identity.
 
-**Exam clue:** Verify, collect aur patient ki presence mein label karo. Batch labeling avoid karo.
+**Exam clue:** Verify, collect and label in the patient's presence. Avoid batch labeling.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463)
 <!-- /job5-rationale -->
@@ -381,21 +381,21 @@ C. Label it using the most likely patient's record
 D. Run the sample and assign the result later
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Follow laboratory rejection and recollection policy rather than guessing identity**
 
 <!-- job5-rationale -->
-Routine blood specimen par label nahi hai toh uski identity sirf collector ki memory se reliably establish nahi hoti. Laboratory ki rejection aur recollection policy follow karo, clinical team ko notify karo aur indicated sample safely dobara collect karwao. Irreplaceable specimens ke liye formal documented exception process ho sakta hai. Routine recollectable sample mein patient identity guess karna acceptable nahi hai.
+An unlabeled routine blood specimen cannot be reliably identified using only the collector's memory. Follow laboratory rejection and recollection policy, inform the clinical team and safely recollect an indicated specimen. Irreplaceable specimens may have a formal documented exception process. Guessing identity is unacceptable for a routine recollectable sample.
 
 **Option-by-option reasoning**
 
-- **A:** Collector ko source yaad lag sakta hai, lekin memory error exclude nahi hota. Traceable verification required hai.
-- **B:** Rejection aur recollection policy wrong-patient test result ko clinical care mein aane se prevent karti hai.
-- **C:** Most likely patient ka label lagana assumption hai. Isse doosre patient ko wrong result mil sakta hai.
-- **D:** Unverified sample run karke result baad mein assign karne se laboratory result ki patient traceability establish nahi hoti.
+- **A:** The collector may think they remember the source, but memory errors cannot be excluded. Traceable verification is required.
+- **B:** Rejection and recollection policy prevent wrong-patient results from entering clinical care.
+- **C:** Labeling for the most likely patient is a guess and may result in another patient receiving a wrong result.
+- **D:** Testing an unverified specimen and assigning the result later does not establish patient traceability.
 
-**Exam clue:** Routine unlabeled sample mein guess mat karo. Lab policy ke hisaab se reject aur recollect karo.
+**Exam clue:** Do not guess identity for routine unlabeled samples. Reject and recollect according to laboratory policy.
 
 [Additional concept reference](https://labmed.washington.edu/test-guide/view/specimen_collection)
 <!-- /job5-rationale -->
@@ -422,21 +422,21 @@ C. Stop and obtain documented clarification through the specimen discrepancy pro
 D. Remove laterality from both records
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Stop and obtain documented clarification through the specimen discrepancy protocol**
 
 <!-- job5-rationale -->
-Container par left breast aur requisition par right breast likha hai. Yeh laterality discrepancy hai, yani body ki side match nahi kar rahi. Nurse ya lab team processing ya reporting progression hold karke collector, laboratory aur responsible clinical team se approved documented clarification leti hai. Irreplaceable tissue ko bina authorized discrepancy management discard ya alter mat karo. Correct anatomical side pathology interpretation aur treatment planning ke liye important hai.
+The container states left breast while the requisition states right breast. This is a laterality discrepancy, meaning the anatomical side does not match. Hold progression of processing or reporting and obtain approved documented clarification from the collector, laboratory and responsible clinical team. Do not discard or alter irreplaceable tissue without authorized discrepancy management. Correct anatomical side matters for pathology interpretation and treatment planning.
 
 **Option-by-option reasoning**
 
-- **A:** Typed requisition hone se information automatically correct nahi ho jaati. Typing error bhi possible hai.
-- **B:** Container se label attached hone par bhi wrong side likhi ho sakti hai. Isliye discrepancy investigate karni hogi.
-- **C:** Documented clarification ke saath specimen discrepancy protocol follow karna actual site verify karne aur traceability preserve karne ka safest approach hai.
-- **D:** Laterality hata dene se mismatch solve nahi hota. Important anatomical information lose ho jaati hai.
+- **A:** A typed requisition is not automatically correct. Typing errors are possible.
+- **B:** Even a label attached to the container may state the wrong side. Investigate the discrepancy.
+- **C:** Following specimen discrepancy protocol with documented clarification establishes the actual site and preserves traceability.
+- **D:** Removing laterality does not resolve the mismatch and loses important anatomical information.
 
-**Exam clue:** Left-right mismatch ko resolve karo. Guess, silent relabeling ya laterality erase mat karo.
+**Exam clue:** Resolve left-right mismatches. Do not guess, silently relabel or erase laterality.
 
 [Additional concept reference](https://labmed.washington.edu/test-guide/view/specimen_collection)
 <!-- /job5-rationale -->
@@ -463,21 +463,21 @@ C. Copy the value into the current chart
 D. Prevent use of the mismatched result and notify the responsible team for correction
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Prevent use of the mismatched result and notify the responsible team for correction**
 
 <!-- job5-rationale -->
-Printed result mein kisi doosre person ka name hai, toh ise current patient ka result maan kar treatment decide nahi karna chahiye. Nurse mismatched result ko clinical decision se exclude karti hai, privacy maintain karti hai aur responsible lab aur clinical team ko prompt correction ke liye notify karti hai. Actual discrepancy document hoti hai aur correct verified result obtain kiya jaata hai. Agar urgent clinical concern hai, toh valid clinical evaluation continue hoti hai.
+A printed result bearing another person's name must not be used to decide treatment for the current patient. Exclude the mismatched result from decisions, protect privacy, and notify responsible laboratory and clinical teams for prompt correction. Document the discrepancy and obtain a verified result. Continue valid clinical evaluation if there is an urgent concern.
 
 **Option-by-option reasoning**
 
-- **A:** Wrong name wala result explain karna patient ko incorrect diagnosis ya treatment information de sakta hai.
-- **B:** Patient values familiar lagne ke basis par result ki identity confirm nahi kar sakta. Approved record reconciliation chahiye.
-- **C:** Wrong result ko current chart mein copy karne se permanent clinical record contaminate ho sakta hai.
-- **D:** Mismatched result ka use rokna aur responsible team se correct verified result arrange karna wrong-patient treatment aur privacy risk reduce karta hai.
+- **A:** Explaining a wrong-name result may give the patient incorrect diagnosis or treatment information.
+- **B:** Familiar-looking values cannot establish the result's identity. Approved record reconciliation is needed.
+- **C:** Copying the wrong result into the chart may contaminate the permanent clinical record.
+- **D:** Preventing use of the mismatched result and obtaining the verified result reduces wrong-patient treatment and privacy risks.
 
-**Exam clue:** Wrong-patient result ko decision mein use mat karo. Notify, document aur reconcile karo.
+**Exam clue:** Do not use another patient's result. Notify, document and reconcile.
 
 [Additional concept reference](https://healthit.gov/resources/2025-safer-guide-patient-identification/)
 <!-- /job5-rationale -->
@@ -504,21 +504,21 @@ C. Ask the nurse to alter the consent wording
 D. Use the procedure with the shorter duration
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Hold the planned procedure until the discrepancy is resolved with the authorized clinician and patient**
 
 <!-- job5-rationale -->
-Informed consent mein patient ko intended intervention samjhaya jaata hai aur uski voluntary agreement li jaati hai. Patient ki identity sahi hone par bhi booking aur consent mein different procedure likha ho toh safety checks incomplete hain. Planned procedure hold karo aur authorized clinician aur patient ke saath intended intervention clarify karo. Required consent clarification ya correction approved process se complete hone ke baad hi nonurgent procedure proceed hota hai.
+Informed consent involves explaining the intended intervention and obtaining voluntary agreement. Even with correct patient identity, different procedures on booking and consent mean safety checks are incomplete. Hold the planned procedure and clarify the intervention with the authorized clinician and patient. Resume nonurgent care only after required consent clarification or correction through the approved process.
 
 **Option-by-option reasoning**
 
-- **A:** Procedure rok kar clinician aur patient ke saath discrepancy resolve karna intended intervention aur informed consent dono verify karta hai.
-- **B:** Theatre schedule logistical planning batata hai. Woh conflicting consent ko automatically override nahi karta.
-- **C:** Nurse khud wording badalkar patient ki informed agreement establish nahi kar sakti. Authorized consent process follow hona chahiye.
-- **D:** Shorter procedure select karna convenience-based guess hai, patient ke intended treatment ki verification nahi.
+- **A:** Holding the procedure and resolving the discrepancy with the clinician and patient verifies both intended intervention and informed consent.
+- **B:** The theatre schedule supports logistics. It does not automatically override conflicting consent.
+- **C:** The nurse cannot establish informed agreement by independently changing wording. Follow the authorized consent process.
+- **D:** Selecting the shorter procedure is a convenience-based guess, not verification of intended treatment.
 
-**Exam clue:** Right patient ke saath right procedure aur valid consent bhi match hona chahiye.
+**Exam clue:** Match the right patient, the right procedure and valid consent.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001458)
 <!-- /job5-rationale -->
@@ -543,21 +543,21 @@ C. Ask the patient to sign a blank form
 D. Treat earlier consent as irreversible
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Pause and arrange clarification before seeking agreement to proceed**
 
 <!-- job5-rationale -->
-Capable patient jab batata hai ki proposed procedure pehle explain ki gayi procedure se different hai, toh is concern ko important safety warning samjho. Nurse planned care pause karti hai aur responsible clinician se accurate clarification arrange karti hai. Patient ko questions poochne aur voluntary informed decision lene ka mauka milta hai. Earlier consent withdraw ki ja sakti hai. Applicable facility consent policy follow karo.
+When a capable patient says the proposed procedure differs from the one previously explained, treat it as an important safety warning. Pause planned care and arrange accurate clarification from the responsible clinician. Allow the patient to ask questions and make a voluntary informed decision. Earlier consent may be withdrawn. Follow applicable consent policy.
 
 **Option-by-option reasoning**
 
-- **A:** Schedule hamesha correct hai kehna patient ke genuine concern ko ignore karta hai. Booking error possible hai.
-- **B:** Pause aur clarification se patient ko accurate information milti hai aur team intended procedure verify kar sakti hai.
-- **C:** Blank form sign karwana specific intervention ki informed agreement establish nahi karta.
-- **D:** Earlier consent irreversible nahi hai. Decision-making capacity wala patient consent withdraw kar sakta hai.
+- **A:** Assuming the schedule is always correct ignores the patient's concern. Booking errors are possible.
+- **B:** Pausing for clarification provides accurate information to the patient and allows the team to verify the intended procedure.
+- **C:** Signing a blank form does not establish informed agreement to a specific intervention.
+- **D:** Prior consent is not irreversible. A patient with decision-making capacity may withdraw consent.
 
-**Exam clue:** Patient ka concern suno, discrepancy resolve karo aur informed agreement confirm karo.
+**Exam clue:** Listen to concerns, resolve discrepancies and confirm informed agreement.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001458)
 <!-- /job5-rationale -->
@@ -582,21 +582,21 @@ C. To make the intended anatomical site visible for subsequent verification
 D. To document the patient's diagnosis
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. To make the intended anatomical site visible for subsequent verification**
 
 <!-- job5-rationale -->
-Laterality-dependent procedure mein body ki right ya left side aur exact anatomical site important hoti hai. Approved site marking intended site ko visible banati hai taaki later verification mein team use identify kar sake. Appropriate authorized person local protocol ke according mark lagata hai aur where possible patient involvement hoti hai. Mark preparation aur draping ke baad applicable requirements ke mutabik identifiable rehna chahiye. Final active verbal verification ab bhi zaruri hai.
+For procedures involving laterality, the right or left side and exact anatomical site matter. Approved site marking makes the intended site visible for later verification. An appropriate authorized person marks according to local protocol with patient involvement where possible. The mark should remain identifiable after preparation and draping according to applicable requirements. Final active verbal verification is still needed.
 
 **Option-by-option reasoning**
 
-- **A:** Site mark ek visual safety barrier hai, verbal team confirmation ka substitute nahi.
-- **B:** Operating room number procedure ki location hai. Site mark patient ke body par intended anatomical site dikhata hai.
-- **C:** Approved mark intended site ko subsequent verification ke liye visible aur identifiable banata hai. Yeh wrong-site procedure ka risk kam karne mein madad karta hai.
-- **D:** Diagnosis clinical record mein documented hoti hai. Site marking ka main purpose planned anatomical location verify karna hai.
+- **A:** A site mark is a visual barrier, not a replacement for verbal team confirmation.
+- **B:** Operating room number indicates location. A site mark identifies the intended anatomical location on the patient.
+- **C:** The approved mark makes the intended site visible and identifiable for later verification, helping reduce wrong-site risk.
+- **D:** Diagnosis is recorded in the clinical record. Site marking primarily verifies the planned anatomical location.
 
-**Exam clue:** Site mark aur active team time-out complementary safety checks hain.
+**Exam clue:** Site marking and active team time-out are complementary checks.
 
 [Additional concept reference](https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001461)
 <!-- /job5-rationale -->
@@ -621,21 +621,21 @@ C. Make a new mark based on the drape position
 D. Resolve visibility and site verification according to policy before starting
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Resolve visibility and site verification according to policy before starting**
 
 <!-- job5-rationale -->
-Draping ke baad required site mark nahi dikh raha, toh final verification incomplete ho sakti hai. Incision se pehle team stop karti hai aur local policy ke through site mark ki visibility ya documented authorized alternative resolve karti hai. Consent, relevant imaging aur correct intended site ko dobara match kiya jaata hai. Drape ki position dekhkar naya mark guess karna wrong-site risk create kar sakta hai.
+If a required site mark cannot be seen after draping, final verification may be incomplete. Stop before incision and resolve mark visibility or use a documented authorized alternative through local policy. Reconcile consent, relevant imaging and the correct intended site. Guessing a new mark from drape position risks wrong-site surgery.
 
 **Option-by-option reasoning**
 
-- **A:** Earlier check assume karne se current visibility requirement resolve nahi hoti. Final verification actual findings par based honi chahiye.
-- **B:** Sirf surgeon se poochna required team verification aur conflicting evidence review replace nahi karta.
-- **C:** Drape position anatomical site ki independent confirmation nahi hai. Is basis par naya mark banana unsafe hai.
-- **D:** Visibility aur site verification ko approved policy se resolve karke hi incision start karna required safety barrier restore karta hai.
+- **A:** Assuming earlier checking occurred does not resolve the current visibility requirement. Final verification must reflect actual findings.
+- **B:** Asking only the surgeon does not replace required team verification and review of conflicting evidence.
+- **C:** Drape position is not independent anatomical confirmation. Creating a new mark on this basis is unsafe.
+- **D:** Resolving visibility and site verification through approved policy before incision restores the required safety barrier.
 
-**Exam clue:** Required site mark final check mein verifiable hona chahiye. Unresolved ho toh incision mat karo.
+**Exam clue:** The required site mark must be verifiable at the final check. Do not incise while unresolved.
 
 [Additional concept reference](https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001461)
 <!-- /job5-rationale -->
@@ -660,21 +660,21 @@ C. During wound closure only
 D. After arrival in the recovery unit
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Before induction of anesthesia**
 
 <!-- job5-rationale -->
-WHO Surgical Safety Checklist ka Sign In phase anesthesia induction se pehle hota hai. Team identity, intended procedure, site aur consent review karti hai. Anesthesia safety, allergy, difficult airway ya aspiration risk aur anticipated blood loss jaise relevant points bhi check hote hain. Time Out incision se pehle aur Sign Out patient ke operating room leave karne se pehle hota hai. Local checklist applicable adaptations include kar sakti hai.
+The WHO Surgical Safety Checklist Sign In phase occurs before induction of anesthesia. Review identity, procedure, site and consent, as well as relevant anesthesia safety, allergy, difficult airway or aspiration risk and anticipated blood loss. Time Out occurs before incision and Sign Out before the patient leaves the operating room. Local checklists may have applicable adaptations.
 
 **Option-by-option reasoning**
 
-- **A:** Before induction correct Sign In timing hai, kyunki anesthesia start hone se pehle relevant patient aur anesthesia safety risks verify hote hain.
-- **B:** Skin incision ke baad Sign In karna bahut late hai. Anesthesia aur pre-incision checks pehle hi complete hone chahiye.
-- **C:** Wound closure period Sign Out-related checks ka context ho sakta hai, lekin Sign In anesthesia se pehle hota hai.
-- **D:** Recovery unit arrival tak surgical checklist ke relevant intraoperative phases complete ho chuke hone chahiye.
+- **A:** Before induction is the correct timing for Sign In because patient and anesthesia risks are verified before anesthesia begins.
+- **B:** Sign In after skin incision is too late. Anesthesia and pre-incision checks should already be complete.
+- **C:** Wound closure may involve Sign Out-related checks, but Sign In occurs before anesthesia.
+- **D:** Relevant intraoperative checklist phases should be complete by recovery unit arrival.
 
-**Exam clue:** Sign In: anesthesia se pehle. Time Out: incision se pehle. Sign Out: OR leave karne se pehle.
+**Exam clue:** Sign In: before anesthesia. Time Out: before incision. Sign Out: before leaving the OR.
 <!-- /job5-rationale -->
 
 [Concept](../Concepts/04B-Patient-Identification-and-Procedure-Safety.md#procedure-safety) · [Clinical reference](https://www.who.int/news-room/questions-and-answers/item/safe-surgery-saves-lives-frequently-asked-questions)
@@ -697,21 +697,21 @@ C. Ask one person to sign for everyone
 D. Perform the time-out retrospectively
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Ensure active team participation and resolve incomplete verification before incision**
 
 <!-- job5-rationale -->
-Surgical time-out sirf checklist form bharna nahi hai. Yeh active team pause hai jisme relevant participants patient, intended procedure, site aur applicable concerns ko confirm karte hain. Agar koi active member acknowledge nahi karta ya discrepancy milti hai, toh incision se pehle incomplete verification resolve hoti hai. Completion tabhi document karo jab required safety check actual mein perform hua ho.
+A surgical time-out is an active team pause, not merely a completed form. Relevant participants confirm patient identity, intended procedure, site and applicable concerns. If an active participant does not acknowledge the check or a discrepancy appears, resolve the incomplete verification before incision. Document completion only when the required check has actually been performed.
 
 **Option-by-option reasoning**
 
-- **A:** Form present hone se yeh prove nahi hota ki team ne actively confirmation ki. Missing acknowledgment abhi bhi safety gap hai.
-- **B:** Active participation ensure karke incomplete verification resolve karna shared understanding establish karta hai aur wrong procedure ka risk reduce karta hai.
-- **C:** Ek person ke sabki taraf se sign karne par real participation establish nahi hoti. Documentation actual team check reflect karni chahiye.
-- **D:** Retrospective time-out planned procedure ke pehle error intercept nahi kar sakta. Prevention ke liye check timely hona chahiye.
+- **A:** A form does not establish active team confirmation. Missing acknowledgment remains a safety gap.
+- **B:** Ensuring active participation and resolving incomplete verification establishes shared understanding and reduces wrong-procedure risk.
+- **C:** One person signing for everyone does not establish participation. Documentation must reflect the actual team check.
+- **D:** A retrospective time-out cannot intercept an error before the planned procedure. Perform it in time for prevention.
 
-**Exam clue:** Time-out active team action hai, sirf paperwork tick nahi.
+**Exam clue:** Time-out is an active team action, not just paperwork.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001458)
 <!-- /job5-rationale -->
@@ -736,21 +736,21 @@ C. Verify each procedure and perform required time-outs according to the local p
 D. Wait until discharge to reconcile procedure records
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Verify each procedure and perform required time-outs according to the local protocol**
 
 <!-- job5-rationale -->
-Ek anesthetic session mein same patient par alag procedures aur teams involved ho sakte hain. Lekin intended operation, anatomical site, equipment aur risks har procedure ke saath change ho sakte hain. Isliye local protocol ke hisaab se har distinct procedure ki documentation verify karo aur required time-outs perform karo. Nayi team ke saath shared understanding dobara establish karna important hai.
+Different procedures and teams may be involved in one anesthetic session for the same patient. The planned operation, anatomical site, equipment and risks may change with each procedure. Verify documentation for each distinct procedure and perform required time-outs according to local protocol. Establish shared understanding again with the new team.
 
 **Option-by-option reasoning**
 
-- **A:** Admission ka single check later procedures ke changed site, team aur intended intervention ko verify nahi karta.
-- **B:** Pehli team ki confirmation automatically har subsequent procedure ke liye valid nahi hoti. Naye procedure ke risks alag ho sakte hain.
-- **C:** Har procedure ko verify karna aur applicable time-outs perform karna changing clinical context mein safety maintain karta hai.
-- **D:** Discharge tak wait karne se error hone se pehle intercept karne ka chance chhoot jaata hai.
+- **A:** A single admission check cannot verify later changes to site, team or intended intervention.
+- **B:** The first team's confirmation is not automatically valid for every subsequent procedure, which may have different risks.
+- **C:** Verifying each procedure and performing applicable time-outs maintains safety as the clinical context changes.
+- **D:** Waiting until discharge misses the opportunity to intercept an error before it happens.
 
-**Exam clue:** Har distinct procedure mein applicable verification aur time-out follow karo.
+**Exam clue:** Follow applicable verification and time-out requirements for each distinct procedure.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001458)
 <!-- /job5-rationale -->
@@ -775,21 +775,21 @@ C. Ask the patient alone to approve skipping
 D. Speak up and insist on resolving the required safety check before proceeding
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Speak up and insist on resolving the required safety check before proceeding**
 
 <!-- job5-rationale -->
-Stable elective case running late hai, lekin schedule pressure safety checks omit karne ka justification nahi hai. Nurse respectfully concern raise karti hai aur required time-out complete karne par zor deti hai. Agar issue resolve nahi hota, toh approved escalation ya stop-work pathway follow hota hai. Seniority se safety responsibility khatam nahi hoti. Sirf actual performed verification document karo.
+Schedule pressure in a stable elective case does not justify omitting safety checks. Raise concerns respectfully and insist on completing the required time-out. Use the approved escalation or stop-work process if unresolved. Seniority does not remove safety responsibility. Document only verification actually performed.
 
 **Option-by-option reasoning**
 
-- **A:** Bina discussion unsafe instruction accept karne se required safety barrier miss ho jaata hai.
-- **B:** Time-out perform kiye bina completed document karna inaccurate documentation hai aur risk ko conceal karta hai.
-- **C:** Patient agreement alone team ki required safety verification replace nahi karta. Procedure-specific checks ab bhi zaruri hain.
-- **D:** Respectfully speak up karna aur required check resolve karna stable elective case mein preventable harm se protection deta hai.
+- **A:** Accepting an unsafe instruction without discussion bypasses a required safety barrier.
+- **B:** Documenting a time-out that did not occur is inaccurate and conceals risk.
+- **C:** Patient agreement alone does not replace required team safety verification. Procedure-specific checks remain necessary.
+- **D:** Respectfully speaking up and completing required checks protects against preventable harm in stable elective cases.
 
-**Exam clue:** Time pressure ke liye required elective safety verification skip mat karo.
+**Exam clue:** Do not skip required elective safety verification because of time pressure.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001458)
 <!-- /job5-rationale -->
@@ -814,21 +814,21 @@ C. Use one check only when a discrepancy is already known
 D. Do not review records if the site is marked
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Review relevant records and consent in advance, then actively reconfirm immediately before the procedure**
 
 <!-- job5-rationale -->
-Pre-procedure verification ek earlier aur ongoing process hai. Team consent, relevant records, imaging, site aur equipment requirements ko advance mein reconcile karti hai. Final time-out actual procedure ke immediately pehle active team pause hota hai jahan correct patient, site aur procedure dobara confirm hote hain. Dono checks alag timing par risk intercept karte hain aur ek doosre ko complement karte hain.
+Pre-procedure verification is an earlier and ongoing process. The team reconciles consent, relevant records, imaging, site and equipment requirements in advance. The final time-out is an active team pause immediately before the procedure to reconfirm patient, site and procedure. Both checks intercept risk at different times and complement each other.
 
 **Option-by-option reasoning**
 
-- **A:** Advance record review ke saath immediately pre-procedure reconfirmation dono safety layers ko correctly describe karta hai.
-- **B:** Kai din pehle ki confirmation final time-out nahi hai. Beech mein patient condition, booking ya team change ho sakti hai.
-- **C:** Discrepancy pehle se pata hone par hi check karna unsafe hai. Verification unknown mismatches detect karne ke liye bhi hoti hai.
-- **D:** Site mark consent, order aur imaging ki accuracy establish nahi karta. Relevant records review ab bhi chahiye.
+- **A:** Advance record review and immediate pre-procedure reconfirmation correctly describe both safety layers.
+- **B:** Confirmation days earlier is not a final time-out. Patient condition, booking or team may change.
+- **C:** Checking only known discrepancies is unsafe. Verification also detects unknown mismatches.
+- **D:** A site mark does not establish the accuracy of consent, orders or imaging. Review relevant records too.
 
-**Exam clue:** Advance verification ke baad procedure se turant pehle active final pause karo.
+**Exam clue:** Follow advance verification with an active final pause immediately before the procedure.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001458)
 <!-- /job5-rationale -->
@@ -853,21 +853,21 @@ C. Use only the room number for bedside procedures
 D. Perform safety verification only after complications occur
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use applicable procedure verification and a time-out according to institutional policy**
 
 <!-- job5-rationale -->
-Bedside invasive procedure bhi wrong-patient, wrong-site ya wrong-procedure error ka risk rakhta hai. Operating theatre ke bahar hone se identity safety ki need khatam nahi hoti. Facility procedure type ke according consent, identity confirmation, site verification aur time-out requirements define karti hai. Nurse actual applicable workflow procedure se pehle follow karti hai. Har procedure ke liye identical checklist assume nahi karni chahiye.
+Bedside invasive procedures also carry wrong-patient, wrong-site and wrong-procedure risks. Being outside an operating theatre does not remove identification requirements. The facility defines consent, identity, site and time-out requirements according to procedure type. Follow the applicable workflow before the procedure. Do not assume every procedure requires an identical checklist.
 
 **Option-by-option reasoning**
 
-- **A:** Identity checks sirf theatre tak limited nahi hain. Bedside treatment mein bhi patient mix-up ho sakta hai.
-- **B:** Applicable procedure verification aur institutional time-out policy follow karna location ke bajay actual procedure risk address karta hai.
-- **C:** Room number patient ki location batata hai aur person-specific identity ki jagah use nahi hona chahiye.
-- **D:** Complication hone ke baad safety verification preventive purpose fulfill nahi karti. Check procedure se pehle chahiye.
+- **A:** Identity checks are not limited to the operating theatre. Bedside care may also involve patient mix-ups.
+- **B:** Applicable procedure verification and institutional time-out policy address procedure risk rather than location.
+- **C:** Room number indicates patient location and cannot replace person-specific identity.
+- **D:** Checking after a complication defeats the preventive purpose. Verify before the procedure.
 
-**Exam clue:** Safety checks procedure ke type aur risk ke hisaab se follow hote hain, room ke hisaab se nahi.
+**Exam clue:** Follow safety checks according to procedure type and risk, not the room.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001458)
 <!-- /job5-rationale -->
@@ -892,21 +892,21 @@ C. Relevant recovery concerns and agreed postoperative management priorities
 D. The next patient's scheduled procedure
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Relevant recovery concerns and agreed postoperative management priorities**
 
 <!-- job5-rationale -->
-Sign Out patient ke operating room leave karne se pehle team review hota hai. Team actual performed procedure, applicable counts, specimen identification, equipment issues aur key recovery concerns clarify karti hai. Receiving team ko structured handover se agreed postoperative management priorities, monitoring needs aur unresolved risks communicate kiye jaate hain. Isse surgery ke baad care safely continue ho sakti hai.
+Sign Out is a team review before the patient leaves the operating room. Clarify the actual procedure, applicable counts, specimen identification, equipment issues and key recovery concerns. A structured handover communicates agreed postoperative priorities, monitoring needs and unresolved risks to the receiving team. This supports safe continuity of postoperative care.
 
 **Option-by-option reasoning**
 
-- **A:** Admission date useful background ho sakti hai, lekin recovery risks aur monitoring requirements nahi batati.
-- **B:** OR number sirf location information hai. Isse postoperative clinical priorities clear nahi hoti hain.
-- **C:** Relevant recovery concerns aur agreed postoperative plan receiving team ko safe continuity of care provide karne mein help karte hain.
-- **D:** Next patient ka scheduled procedure current patient ke recovery management se unrelated hai.
+- **A:** Admission date may provide background but does not communicate recovery risks or monitoring needs.
+- **B:** OR number indicates location but does not clarify postoperative clinical priorities.
+- **C:** Recovery concerns and agreed postoperative plans help the receiving team continue care safely.
+- **D:** The next patient's scheduled procedure is unrelated to the current patient's recovery management.
 
-**Exam clue:** Sign Out mein surgery ki safety information ko recovery handover se connect karo.
+**Exam clue:** Connect surgical safety information to recovery handover during Sign Out.
 <!-- /job5-rationale -->
 
 [Concept](../Concepts/04B-Patient-Identification-and-Procedure-Safety.md#procedure-safety) · [Clinical reference](https://www.who.int/news-room/questions-and-answers/item/safe-surgery-saves-lives-frequently-asked-questions)
@@ -929,21 +929,21 @@ C. Ask laboratory staff to infer the site from appearance
 D. Verify each specimen's patient identifiers and specific anatomical site using a documented team check
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Verify each specimen's patient identifiers and specific anatomical site using a documented team check**
 
 <!-- job5-rationale -->
-Different anatomical sites se collect hue specimens ki individual traceability maintain karni zaruri hai. Har container par approved patient identifiers, exact anatomical site aur applicable laterality aur specimen description requisition se match karo. Local protocol ke mutabik team read-back ya documented check specimen swap prevent karne mein help karta hai. Wrong-site labeling pathology interpretation aur subsequent treatment ko affect kar sakti hai.
+Maintain individual traceability for specimens collected from distinct anatomical sites. Match approved patient identifiers, exact site and applicable laterality and specimen description on each container against the requisition. A team read-back or documented check according to local protocol helps prevent specimen swaps. Wrong-site labeling can affect pathology interpretation and subsequent treatment.
 
 **Option-by-option reasoning**
 
-- **A:** Identical site labels lagane se do different anatomical specimens ke beech distinction lose ho jaata hai.
-- **B:** Collection order alone specific anatomical origin prove nahi karta. Containers ka order bhi badal sakta hai.
-- **C:** Specimen appearance dekhkar exact site reliably infer nahi ki ja sakti. Collector aur team ko verified information deni chahiye.
-- **D:** Har specimen ke patient identifiers aur exact anatomical site ka documented team check individual traceability support karta hai.
+- **A:** Identical site labels erase distinctions between specimens from different anatomical locations.
+- **B:** Collection order alone does not establish anatomical origin, and container order may change.
+- **C:** Appearance does not reliably establish the exact site. The collector and team must provide verified information.
+- **D:** Documented team verification of patient identifiers and exact anatomical site supports individual traceability.
 
-**Exam clue:** Har specimen ka correct patient aur specific site independently verify karo.
+**Exam clue:** Verify the correct patient and specific site independently for every specimen.
 <!-- /job5-rationale -->
 
 [Concept](../Concepts/04B-Patient-Identification-and-Procedure-Safety.md#procedure-safety) · [Clinical reference](https://www.who.int/news-room/questions-and-answers/item/safe-surgery-saves-lives-frequently-asked-questions)
@@ -966,21 +966,21 @@ C. The hospital has lost all medical records
 D. The checks are necessary only for unfamiliar staff
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Different care encounters need their own safety verification to prevent mix-ups**
 
 <!-- job5-rationale -->
-Same admission ke dauran patient ko multiple medicines, tests, specimens aur procedures mil sakte hain. Har relevant encounter par patient aur order ka naya match required ho sakta hai. Nurse explain karti hai ki approved identifiers, jaise name aur DOB, baar-baar confirm karna mix-up prevent karne ka standard safety step hai. Yeh patient par trust na karne ki baat nahi hai. Patient ko mismatch notice ho toh staff ko batane ke liye encourage karo.
+Patients may receive multiple medicines, tests, specimens and procedures during one admission. Fresh matching of patient and order may be required at each relevant encounter. Explain that repeatedly confirming approved identifiers such as name and date of birth prevents mix-ups and is not a sign of distrust. Encourage the patient to tell staff about any mismatch.
 
 **Option-by-option reasoning**
 
-- **A:** Har relevant encounter ki safety verification ka purpose batana patient ko repeated checks ki clinical importance samjhata hai.
-- **B:** Lack of trust kehna identification ka actual purpose galat present karta hai aur patient-staff relationship affect kar sakta hai.
-- **C:** Repeated checks ka matlab records lost nahi hain. Existing record aur patient ko match karna hi safety process hai.
-- **D:** Familiar staff se bhi human error ho sakta hai. Identity checks sirf unfamiliar staff ke liye nahi hote.
+- **A:** Explaining verification at each relevant encounter helps the patient understand the clinical importance of repeated checks.
+- **B:** Describing identification as distrust misrepresents its purpose and may harm the patient-staff relationship.
+- **C:** Repeated checks do not mean records are lost. Matching the patient to an existing record is the safety process.
+- **D:** Familiar staff can still make human errors. Identity checks are not only for unfamiliar staff.
 
-**Exam clue:** Har relevant care encounter mein approved identifiers dobara verify karne ka reason patient ko samjhao.
+**Exam clue:** Explain why approved identifiers are checked again at each relevant care encounter.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463)
 <!-- /job5-rationale -->
@@ -1007,21 +1007,21 @@ C. Manually copy only the latest vital signs to a new record
 D. Continue using two unrelated records permanently
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use an authorized record-linking process that preserves traceability of results and treatments**
 
 <!-- job5-rationale -->
-Emergency temporary ID ke under tests, medicines, imaging aur treatment history record ho sakti hai. Legal identity confirm hone ke baad authorized health-information workflow se temporary aur confirmed records link ya merge kiye jaate hain. Audit trail aur clinical reconciliation preserve karna zaruri hai, taaki earlier results, orders, allergies aur treatments lose na hon. Wrong merge bhi harm cause kar sakta hai, isliye identity confirmation aur authorized process dono important hain.
+Tests, medications, imaging and treatment history may be recorded using an emergency temporary ID. Once legal identity is confirmed, link or merge temporary and confirmed records through an authorized health information workflow. Preserve the audit trail and clinical reconciliation so earlier results, orders, allergies and treatments are not lost. A wrong merge can also cause harm, so verified identity and authorized processes both matter.
 
 **Option-by-option reasoning**
 
-- **A:** Temporary record delete karne se urgent treatment ki history aur test results lose ho sakte hain.
-- **B:** Authorized record linking traceability preserve karta hai aur verified identity ke saath complete prior care history accessible banata hai.
-- **C:** Sirf latest vitals copy karne se medicines, allergies, imaging aur other important information chhoot jaati hai.
-- **D:** Do unrelated records permanently rakhne se duplicate testing, fragmented history aur wrong-record care ka risk bana rehta hai.
+- **A:** Deleting the temporary record may lose urgent treatment history and test results.
+- **B:** Authorized record linking preserves traceability and makes complete previous care accessible under verified identity.
+- **C:** Copying only recent vital signs omits medicines, allergies, imaging and other important information.
+- **D:** Permanently maintaining unrelated records risks duplicate testing, fragmented history and care based on the wrong record.
 
-**Exam clue:** Temporary identity ko confirmed identity se authorized traceable process ke through reconcile karo.
+**Exam clue:** Reconcile temporary and confirmed identity through an authorized traceable process.
 
 [Additional concept reference](https://healthit.gov/resources/2025-safer-guide-patient-identification/)
 <!-- /job5-rationale -->
@@ -1048,21 +1048,21 @@ C. Train and observe the approved active identification workflow and address bar
 D. Use the percentage of scanned bands as proof of complete verification
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Train and observe the approved active identification workflow and address barriers to compliance**
 
 <!-- job5-rationale -->
-Barcode scan percentage ek process indicator hai, lekin yeh complete active patient identification ka proof nahi hai. Audit team approved workflow actual care encounters mein observe karti hai aur capable patients se identifiers khud batane ko kehne mein jo barriers hain, unhe identify karti hai. Staff training, feedback aur accessible alternatives for patients who cannot communicate reliably zaruri hain. Changes ke baad compliance aur related error outcomes dobara audit karo.
+Barcode scanning percentage is a process indicator, not proof of complete active patient identification. Observe approved workflows during real encounters and identify barriers to asking capable patients to state identifiers. Provide staff training, feedback and accessible alternatives for patients unable to communicate reliably. After changes, re-audit compliance and related error outcomes.
 
 **Option-by-option reasoning**
 
-- **A:** Scanners remove karne se ek useful safety technology chali jaati hai. Actual problem incomplete workflow hai, scanner ka hona nahi.
-- **B:** Additional forms se actual behavior automatically improve nahi hota. Identified barrier ko address karna zaruri hai.
-- **C:** Training, direct observation aur compliance barriers address karna complete approved identification process improve karta hai.
-- **D:** Scan percentage sirf electronic action measure karta hai. Isse patient-stated identifiers aur full verification ka proof nahi milta.
+- **A:** Removing scanners eliminates useful safety technology. The problem is incomplete workflow, not scanner availability.
+- **B:** More forms do not automatically improve actual behavior. Address identified barriers.
+- **C:** Training, direct observation and addressing barriers to compliance improve the complete approved identification process.
+- **D:** The scanning percentage measures electronic activity only. It cannot prove patient-stated identifiers or full verification.
 
-**Exam clue:** Audit actual verification behavior ko measure kare, sirf electronic completion ko nahi.
+**Exam clue:** Audit real verification behavior rather than electronic completion alone.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463)
 <!-- /job5-rationale -->
@@ -1089,21 +1089,21 @@ C. Ask the circulating nurse to choose the most likely side
 D. Stop progression and reconcile imaging, consent, site and intended procedure with the responsible team
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Stop progression and reconcile imaging, consent, site and intended procedure with the responsible team**
 
 <!-- job5-rationale -->
-Final check mein imaging aur booking ki side mismatch hai. Patient anesthetized hai, isliye usse abhi direct clarification milna possible nahi. Team ko verified records, existing consent, correct imaging orientation, site mark aur intended procedure reconcile karne chahiye. Nonurgent procedure tab tak hold rahe jab tak authorized documented agreement aur required consent process satisfy na ho. Booking ya image ko bina review automatically correct assume nahi karna chahiye.
+A final check shows conflicting sides on imaging and booking. The anesthetized patient cannot clarify directly now. The team must reconcile verified records, existing consent, correct imaging orientation, site mark and intended procedure. Hold nonurgent care until authorized documented agreement and required consent processes are satisfied. Do not automatically assume the booking or image is correct without review.
 
 **Option-by-option reasoning**
 
-- **A:** Patient asleep hone se booking ki accuracy prove nahi hoti. Unresolved mismatch ke saath incision wrong-site harm cause kar sakta hai.
-- **B:** Imaging interpretation ya orientation mein bhi issue ho sakta hai. Team aur consent verification ke bina image side select karna unsafe hai.
-- **C:** Circulating nurse se most likely side guess karwana authorized multidisciplinary verification replace nahi karta.
-- **D:** Progression stop karke responsible team se imaging, consent, site aur intended procedure reconcile karna wrong-site surgery prevent karne ka appropriate response hai.
+- **A:** The patient being asleep does not prove booking accuracy. Incision with an unresolved mismatch may cause wrong-site harm.
+- **B:** Imaging interpretation or orientation may also be incorrect. Selecting a side without team and consent verification is unsafe.
+- **C:** Asking the circulating nurse to guess the likely side cannot replace authorized multidisciplinary verification.
+- **D:** Stopping progression and reconciling imaging, consent, site and intended procedure with the responsible team appropriately prevents wrong-site surgery.
 
-**Exam clue:** Unresolved laterality mismatch mein nonurgent incision nahi. Authorized verification aur consent requirements resolve karo.
+**Exam clue:** Do not make a nonurgent incision with unresolved laterality. Resolve authorized verification and consent requirements.
 
 [Additional concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001458)
 <!-- /job5-rationale -->

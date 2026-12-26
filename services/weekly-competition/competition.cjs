@@ -33,7 +33,7 @@ function createCompetition({storagePath,schedule,now=Date.now,verifiedIdentitySe
  if(typeof storagePath!=='string'||!storagePath)throw Error('Persistent database path required');
  const wallClock=now;const exams=validateSchedule(schedule),byId=new Map(exams.map(e=>[e.id,e]));
  const db=new DatabaseSync(storagePath);
- db.exec('PRAGMA journal_mode=WAL; PRAGMA busy_timeout=5000;');
+ db.exec('PRAGMA journal_mode=WAL; PRAGMA busy_timeout=5000; PRAGMA foreign_keys=ON;');
  db.exec(`CREATE TABLE IF NOT EXISTS entry (
   token_hash TEXT PRIMARY KEY, exam_id TEXT NOT NULL, paper_digest TEXT NOT NULL, alias TEXT NOT NULL,
   started_at INTEGER NOT NULL, deadline INTEGER NOT NULL, opt_in INTEGER NOT NULL,
@@ -41,6 +41,7 @@ function createCompetition({storagePath,schedule,now=Date.now,verifiedIdentitySe
  ); CREATE INDEX IF NOT EXISTS ranking ON entry(exam_id,paper_digest,opt_in,thirds);
  CREATE TABLE IF NOT EXISTS exam_security(exam_id TEXT PRIMARY KEY,mode TEXT NOT NULL,tag TEXT NOT NULL);
  CREATE TABLE IF NOT EXISTS verified_attempt(exam_id TEXT NOT NULL,subject_hash TEXT NOT NULL,closes_at INTEGER NOT NULL,PRIMARY KEY(exam_id,subject_hash));
+ CREATE TABLE IF NOT EXISTS verified_entry_link(exam_id TEXT NOT NULL,subject_hash TEXT NOT NULL,entry_token_hash TEXT PRIMARY KEY REFERENCES entry(token_hash) ON DELETE CASCADE,UNIQUE(exam_id,subject_hash));
  CREATE TABLE IF NOT EXISTS clock_floor(singleton INTEGER PRIMARY KEY CHECK(singleton=1),at INTEGER NOT NULL);
  INSERT OR IGNORE INTO clock_floor(singleton,at) VALUES(1,0);`);
  // Persist monotonic observed time; a clock rollback cannot reopen an expired section.
@@ -76,7 +77,7 @@ function createCompetition({storagePath,schedule,now=Date.now,verifiedIdentitySe
   const exam=currentExam(),at=now();
   if(!exam||at+SECTION_MS*SECTIONS>exam.closesAt)throw fail(409,'No full weekly exam window remains');
   const token=randomBytes(32).toString('hex'),alias='Learner-'+randomBytes(8).toString('hex');
-  transaction(()=>{enforceExamMode(exam);cleanExpiredIdentity();if(verified){const hash=verifiedHash(exam,trustedSubject);if(db.prepare('SELECT 1 FROM verified_attempt WHERE exam_id=? AND subject_hash=?').get(exam.id,hash))throw fail(409,'Verified participant already entered');db.prepare('INSERT INTO verified_attempt(exam_id,subject_hash,closes_at) VALUES(?,?,?)').run(exam.id,hash,exam.closesAt)}db.prepare('INSERT INTO entry(token_hash,exam_id,paper_digest,alias,started_at,deadline,opt_in) VALUES(?,?,?,?,?,?,?)').run(digest(token),exam.id,exam.paperDigest,alias,at,at+SECTION_MS*SECTIONS,shareScore?1:0)});
+  transaction(()=>{enforceExamMode(exam);cleanExpiredIdentity();if(verified){const hash=verifiedHash(exam,trustedSubject);if(db.prepare('SELECT 1 FROM verified_attempt WHERE exam_id=? AND subject_hash=?').get(exam.id,hash))throw fail(409,'Verified participant already entered');db.prepare('INSERT INTO verified_attempt(exam_id,subject_hash,closes_at) VALUES(?,?,?)').run(exam.id,hash,exam.closesAt)}db.prepare('INSERT INTO entry(token_hash,exam_id,paper_digest,alias,started_at,deadline,opt_in) VALUES(?,?,?,?,?,?,?)').run(digest(token),exam.id,exam.paperDigest,alias,at,at+SECTION_MS*SECTIONS,shareScore?1:0);if(verified)db.prepare('INSERT INTO verified_entry_link(exam_id,subject_hash,entry_token_hash) VALUES(?,?,?)').run(exam.id,verifiedHash(exam,trustedSubject),digest(token))});
   return {token,exam:examInfo(exam),alias,startedAt:at,deadline:at+SECTION_MS*SECTIONS,shareScore};
  }
  function state(token){
@@ -116,8 +117,21 @@ function createCompetition({storagePath,schedule,now=Date.now,verifiedIdentitySe
   const exam=byId.get(id);if(!exam)throw fail(404,'Exam unavailable');
   return transaction(()=>{settleExpired(exam);const rows=rankingRows(exam);return {exam:examInfo(exam),participants:rows.length,entries:rows.slice(0,100).map((r,i)=>({alias:r.alias,score:r.thirds/3,rank:rows.findIndex(x=>x.thirds===r.thirds)+1})),unproctored:true,identityVerified:db.prepare('SELECT mode FROM exam_security WHERE exam_id=?').get(exam.id)?.mode==='verified'};});
  }
+ // Recovery uses the same trusted server-side authenticated subject, never a client-supplied identity.
+ function requireVerifiedSubject(subject){if(!verified)throw fail(404,'Authenticated entry recovery not enabled');if(typeof subject!=='string'||!subject.trim()||subject.length>512)throw fail(401,'Verified participant required')}
+ function verifiedEntries(subject){
+  requireVerifiedSubject(subject);
+  return transaction(()=>{cleanExpiredIdentity();const result=[];const ids=db.prepare("SELECT DISTINCT l.exam_id FROM verified_entry_link l JOIN exam_security s ON s.exam_id=l.exam_id WHERE s.mode='verified' AND s.tag=?").all(identityTag);
+   for(const {exam_id:id} of ids){const row=db.prepare('SELECT e.exam_id,e.alias,e.opt_in,e.submitted_at FROM verified_entry_link l JOIN entry e ON e.token_hash=l.entry_token_hash WHERE l.exam_id=? AND l.subject_hash=?').get(id,verifiedHash({id},subject));if(row)result.push({examId:row.exam_id,alias:row.alias,shared:row.opt_in===1,submitted:row.submitted_at!==null})}
+   return {entries:result};
+  });
+ }
+ function removeVerifiedEntry(id,subject){
+  requireVerifiedSubject(subject);if(typeof id!=='string'||!/^[a-zA-Z0-9-]{1,80}$/.test(id))throw fail(400,'Invalid exam identity');
+  return transaction(()=>{const security=db.prepare('SELECT mode,tag FROM exam_security WHERE exam_id=?').get(id);if(security?.mode==='verified'&&security.tag!==identityTag)throw fail(409,'Authenticated entry recovery requires the original identity key');const link=db.prepare('SELECT entry_token_hash FROM verified_entry_link WHERE exam_id=? AND subject_hash=?').get(id,verifiedHash({id},subject));if(link)db.prepare('DELETE FROM entry WHERE token_hash=?').run(link.entry_token_hash);cleanExpiredIdentity();return {removed:true}});
+ }
  function remove(token){const hash=tokenHash(token);if(hash)db.prepare('DELETE FROM entry WHERE token_hash=?').run(hash);cleanExpiredIdentity();return {removed:true}}
  function prune(before){if(!validTime(before)||before>now())throw Error('Invalid retention cutoff');cleanExpiredIdentity();return db.prepare('DELETE FROM entry WHERE deadline<?').run(before).changes}
- return {verifiedIdentityRequired:verified,current:()=>{const x=currentExam();return x?examInfo(x):null},start,state,answer,submit,leaderboard,remove,prune,close:()=>db.close()};
+ return {verifiedIdentityRequired:verified,current:()=>{const x=currentExam();return x?examInfo(x):null},start,state,answer,submit,leaderboard,remove,verifiedEntries,removeVerifiedEntry,prune,close:()=>db.close()};
 }
 module.exports={createCompetition,validateSchedule,SECTION_MS};

@@ -14,16 +14,16 @@ C. Collect cleaning supplies from the room
 D. Activate the fire alarm and initiate the facility response from a safe location
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Activate the fire alarm and initiate the facility response from a safe location**
 
-- **A (Incorrect):** Visible flame dikhne se pehle bhi smoke serious fire ka warning sign ho sakta hai. Wait karne se response team late pahunch sakti hai.
-- **B (Incorrect):** Smoke wale room mein bina training aur protection enter karne se toxic smoke exposure aur escape route lose hone ka risk hai. Source investigate karna trained responders ka kaam hai.
-- **C (Incorrect):** Cleaning supplies retrieve karna life safety se important nahi hai. Isse nurse ko unnecessary exposure ho sakta hai.
-- **D (Correct):** Is scenario mein room unoccupied hai aur nurse safe location par alarm ke paas hai. Isliye immediate fire alarm activate karke hospital emergency response shuru karna sahi hai. RACE mnemonic mein rescue tab priority hota hai jab koi immediate danger mein ho aur rescue safely possible ho.
+- **A (Incorrect):** Smoke may warn of a serious fire before flames are visible. Waiting can delay the response team.
+- **B (Incorrect):** Entering a smoke-filled room without training or protection risks toxic smoke exposure and loss of an escape route. Trained responders investigate the source.
+- **C (Incorrect):** Retrieving cleaning supplies is less important than life safety and may unnecessarily expose the nurse.
+- **D (Correct):** The room is unoccupied and the nurse is near the alarm in a safe location. Activate the fire alarm immediately and initiate the hospital emergency response. In RACE, rescue takes priority when someone is in immediate danger and rescue is safely possible.
 
-**Exam clue:** RACE ko situation ke hisab se apply karo. Unoccupied room mein safe alarm activation ko delay mat karo.
+**Exam clue:** Apply RACE to the situation. Do not delay safe alarm activation for an unoccupied room.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#fire-response-and-evacuation) · [Reference](https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/62dc36c7ac9aeedefb0e969de50686d1.pdf) · [Reported evidence](../Previous-Year-Questions/04E-Environmental-Safety-Reported-Evidence.md) · [Additional verification](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2257800&lang=2&reg=48)
 
@@ -49,16 +49,16 @@ C. At the base of the fire
 D. At the ceiling above the fire
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. At the base of the fire**
 
-- **A (Incorrect):** Smoke burning material se upar uthta hai. Sirf smoke par extinguisher aim karne se burning fuel effectively address nahi hota.
-- **B (Incorrect):** Safe exit available hona zaroori hai, lekin nozzle ko exit ki taraf aim karna fire ko control nahi karega.
-- **C (Correct):** PASS ka matlab Pull, Aim, Squeeze, Sweep hai. Aim ka matlab nozzle ko fire ke base ki taraf rakhna hai, jahan fuel burn ho raha hai. Suitable extinguisher ka use sirf trained person kare jab fire small ho aur safe escape possible ho.
-- **D (Incorrect):** Ceiling par aim karna PASS ka standard step nahi hai. Target burning material ka base hai.
+- **A (Incorrect):** Smoke rises from burning material. Aiming only at smoke will not effectively address the burning fuel.
+- **B (Incorrect):** A safe exit is essential, but aiming the nozzle at the exit does not control the fire.
+- **C (Correct):** PASS means Pull, Aim, Squeeze, Sweep. Aim the nozzle at the base of the fire where the fuel is burning. Only a trained person should use a suitable extinguisher when the fire is small and safe escape is possible.
+- **D (Incorrect):** Aiming at the ceiling is not the standard PASS step. Target the base of the burning material.
 
-**Exam clue:** PASS mein A = Aim at base. Life safety extinguisher use se pehle aati hai.
+**Exam clue:** A in PASS means aim at the base. Life safety comes before extinguisher use.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#fire-response-and-evacuation) · [Reference](https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/62dc36c7ac9aeedefb0e969de50686d1.pdf) · [Additional verification](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2257800&lang=2&reg=48)
 
@@ -82,16 +82,16 @@ C. Open the nearest smoke-filled room to improve ventilation
 D. Continue extinguisher use until the cylinder empties
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Withdraw to safety, alert the response team and follow evacuation instructions**
 
-- **A (Incorrect):** Charts useful hote hain, lekin smoke aur fire mein unko collect karne se evacuation delay ho sakti hai. Immediate life safety pehle hai.
-- **B (Correct):** Rapidly growing fire aur threatened exit ka matlab hai ki nurse ke paas safe firefighting conditions nahi hain. Safe jagah retreat karo, response team ko alert karo aur hospital evacuation instructions follow karo. Trained rescuers ko situation communicate karo.
-- **C (Incorrect):** Smoke-filled room ka door open karne se smoke spread aur exposure badh sakte hain. Ventilation ka improvisation trained fire response ki jagah nahi le sakta.
-- **D (Incorrect):** Extinguisher empty hone tak fight karna unsafe hai jab fire grow kar rahi ho ya exit threatened ho. Escape route preserve karna zaroori hai.
+- **A (Incorrect):** Charts are useful, but collecting them during smoke or fire may delay evacuation. Immediate life safety comes first.
+- **B (Correct):** A rapidly growing fire and threatened exit mean firefighting conditions are unsafe for the nurse. Retreat to a safe place, alert the response team and follow hospital evacuation instructions. Communicate the situation to trained rescuers.
+- **C (Incorrect):** Opening the door of a smoke-filled room may increase smoke spread and exposure. Improvised ventilation cannot replace a trained fire response.
+- **D (Incorrect):** Continuing until the extinguisher is empty is unsafe when the fire grows or the exit is threatened. Preserve the escape route.
 
-**Exam clue:** Agar safe exit threatened hai toh fire fight continue mat karo.
+**Exam clue:** Do not continue firefighting when safe escape is threatened.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#fire-response-and-evacuation) · [Reference](https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/62dc36c7ac9aeedefb0e969de50686d1.pdf) · [Additional verification](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2257800&lang=2&reg=48)
 
@@ -113,16 +113,16 @@ C. Prevent staff from reaching emergency equipment
 D. Limit the spread of smoke and fire between protected compartments
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Limit the spread of smoke and fire between protected compartments**
 
-- **A (Incorrect):** Oxygen cylinder temperature ko safe storage aur heat separation se manage karte hain. Fire door ka main purpose cylinder cooling nahi hai.
-- **B (Incorrect):** Open airflow smoke ko doosre areas mein spread kar sakta hai. Fire doors ka purpose smoke movement limit karna hai, increase karna nahi.
-- **C (Incorrect):** Fire doors ko staff ke emergency access ko permanently block karne ke liye nahi lagaya jaata. Approved doors protected escape aur compartmentalization support karte hain.
-- **D (Correct):** Fire compartment ka matlab hospital ka fire-resistant boundary se separated area hai. Designated fire doors band hone par smoke aur fire ka spread delay hota hai, jisse safe movement ke liye time mil sakta hai. Unhe wedge karke open nahi rakhna chahiye.
+- **A (Incorrect):** Manage oxygen cylinder temperature through safe storage and separation from heat. Fire doors are not primarily intended to cool cylinders.
+- **B (Incorrect):** Open airflow may spread smoke into other areas. Fire doors limit smoke movement rather than increase it.
+- **C (Incorrect):** Fire doors are not installed to permanently block emergency staff access. Approved doors support protected escape and compartmentalization.
+- **D (Correct):** A fire compartment is an area separated by a fire-resistant boundary. Closed designated fire doors delay smoke and fire spread, allowing time for safe movement. Do not wedge them open.
 
-**Exam clue:** Fire doors smoke aur fire ko limit karte hain, evacuation ke liye time protect karte hain.
+**Exam clue:** Fire doors limit smoke and fire spread and preserve evacuation time.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#fire-response-and-evacuation) · [Reference](https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/62dc36c7ac9aeedefb0e969de50686d1.pdf) · [Additional verification](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2257800&lang=2&reg=48)
 
@@ -144,16 +144,16 @@ C. Wait until all routine nursing documentation is complete
 D. Move the patient alone with the bed and request help later
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Coordinate trained transport personnel, appropriate portable ventilation and monitoring before movement as circumstances permit**
 
-- **A (Correct):** Ventilator-dependent patient khud adequate ventilation maintain nahi kar pa sakta. Trained transport team, portable ventilation, oxygen supply, battery capacity aur appropriate monitoring ko situation ke hisab se coordinate karo. Immediate fire danger mein incident command ke safe evacuation plan ko follow karo, preparation ke liye unsafe delay mat karo.
-- **B (Incorrect):** Ventilatory support abruptly hataane se hypoxia aur cardiac arrest ka risk ho sakta hai. Movement ke dauran suitable backup support chahiye.
-- **C (Incorrect):** Routine charting complete karna patient ko immediate danger se nikalne se pehle zaroori nahi hai. Essential handover aur safety details team ko communicate karo.
-- **D (Incorrect):** Single nurse ko airway, lines, monitoring aur bed movement sab manage karna mushkil ho sakta hai. Trained help aur equipment coordinate karna safer hai.
+- **A (Correct):** Ventilator-dependent patients cannot maintain adequate ventilation independently. Coordinate a trained transport team, portable ventilation, oxygen supply, battery capacity and appropriate monitoring as the situation allows. In immediate fire danger, follow the incident command evacuation plan without unsafe preparation delays.
+- **B (Incorrect):** Abrupt removal of ventilation may cause hypoxia and cardiac arrest. Suitable backup support is needed during movement.
+- **C (Incorrect):** Routine charting need not be completed before moving the patient from immediate danger. Communicate essential handover and safety details.
+- **D (Incorrect):** One nurse may struggle to manage airway, lines, monitoring and bed movement. Coordinating trained assistance and equipment is safer.
 
-**Exam clue:** Critical patient evacuation mein movement ke saath essential life support continue rakho.
+**Exam clue:** Maintain essential life support during critical patient evacuation.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#fire-response-and-evacuation) · [Reference](https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/62dc36c7ac9aeedefb0e969de50686d1.pdf) · [Additional verification](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2257800&lang=2&reg=48)
 
@@ -175,16 +175,16 @@ C. Moving all patients to the roof
 D. Moving patients to a protected safe compartment on the same floor
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Moving patients to a protected safe compartment on the same floor**
 
-- **A (Incorrect):** Doosre floor par movement vertical evacuation hota hai. Ordinary lift ka use fire emergency mein default safe option nahi hai. Facility plan aur authorized instructions follow karo.
-- **B (Incorrect):** Doosre hospital ya city mein transfer interfacility evacuation hai. Yeh same-floor horizontal evacuation nahi hai.
-- **C (Incorrect):** Roof par movement same-floor protected compartment ka meaning nahi hai. Roof ko automatic safe destination assume nahi karte.
-- **D (Correct):** Horizontal evacuation mein patient ko same floor par fire-resisting protected compartment mein shift karte hain. Isse stairs use kiye bina dependent patients ko immediate threatened area se door le jaane mein help milti hai. Safe route incident team decide karti hai.
+- **A (Incorrect):** Movement to a different floor is vertical evacuation. An ordinary lift is not the default safe choice during a fire emergency. Follow the facility plan and authorized instructions.
+- **B (Incorrect):** Transfer to another hospital or city is interfacility evacuation, not same-floor horizontal evacuation.
+- **C (Incorrect):** Movement to the roof is not movement to a protected compartment on the same floor. Do not assume the roof is a safe destination.
+- **D (Correct):** Horizontal evacuation moves the patient to a fire-resistant protected compartment on the same floor. This helps move dependent patients away from immediate danger without using stairs. The incident team determines the safe route.
 
-**Exam clue:** Horizontal = same level. Vertical = different floor.
+**Exam clue:** Horizontal means the same level. Vertical means a different floor.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#fire-response-and-evacuation) · [Reference](https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/62dc36c7ac9aeedefb0e969de50686d1.pdf) · [Additional verification](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2257800&lang=2&reg=48)
 
@@ -206,16 +206,16 @@ C. Coordinate authorized zone isolation with incident leadership and alternative
 D. Leave oxygen isolation decisions to the nearest visitor
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Coordinate authorized zone isolation with incident leadership and alternative oxygen support for affected patients**
 
-- **A (Incorrect):** Sabhi oxygen valves bina coordination close karne se unrelated ICU aur oxygen-dependent patients ka treatment ruk sakta hai. Isliye unauthorized blanket shutdown unsafe hai.
-- **B (Incorrect):** Indiscriminate oxygen increase smoke exposure ka treatment nahi hai. Oxygen enrichment fire ko intensify kar sakta hai aur flow clinical need ke according prescribed hona chahiye.
-- **C (Correct):** Central oxygen isolation sirf authorized staff aur incident command ke coordination se honi chahiye. Affected zone aur dependent patients identify karke alternative oxygen ya ventilation support arrange karna zaroori hai, as emergency conditions permit.
-- **D (Incorrect):** Visitor ko hospital medical gas system aur patient dependencies ka authorized knowledge nahi hota. Yeh decision trained clinical aur engineering team ka hai.
+- **A (Incorrect):** Closing all oxygen valves without coordination may interrupt treatment for unrelated ICU and oxygen-dependent patients. Unauthorized blanket shutdown is unsafe.
+- **B (Incorrect):** Indiscriminately increasing oxygen is not a treatment for smoke exposure. Oxygen enrichment may intensify fire, and prescribed flow must reflect clinical need.
+- **C (Correct):** Central oxygen isolation should only be coordinated by authorized staff and incident command. Identify the affected zone and dependent patients, and arrange alternative oxygen or ventilation as emergency conditions permit.
+- **D (Incorrect):** A visitor does not have authorized knowledge of the hospital medical gas system or patient dependencies. This decision belongs to trained clinical and engineering teams.
 
-**Exam clue:** Oxygen fire safety aur life support dono protect karo. Uncoordinated valve closure mat karo.
+**Exam clue:** Protect both oxygen fire safety and life support. Avoid uncoordinated valve closure.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#fire-response-and-evacuation) · [Reference](https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/62dc36c7ac9aeedefb0e969de50686d1.pdf) · [Additional verification](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2257800&lang=2&reg=48)
 
@@ -237,16 +237,16 @@ C. Oxygen supports combustion and can intensify burning
 D. Oxygen prevents combustion by cooling materials
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Oxygen supports combustion and can intensify burning**
 
-- **A (Incorrect):** Oxygen-enriched atmosphere mein ignition source zyada dangerous ho sakta hai, harmless nahi. Isliye smoking aur open flames avoid karte hain.
-- **B (Incorrect):** Oxygen khud flammable fuel nahi hai. Yeh oxidizer hai, matlab burning process ko support karta hai.
-- **C (Correct):** Combustion mein fuel aur oxygen reaction karte hain. Oxygen enrichment se combustible materials easily ignite ho sakte hain aur zyada intensely burn kar sakte hain. Medical oxygen ko ignition aur combustible materials se safely separate rakhte hain.
-- **D (Incorrect):** Oxygen fire extinguishing agent nahi hai. Oxygen ki presence combustion ko support karti hai, cooling se fire automatically stop nahi hoti.
+- **A (Incorrect):** Ignition sources can be more dangerous in oxygen-enriched surroundings. Avoid smoking and open flames.
+- **B (Incorrect):** Oxygen is not a flammable fuel. It is an oxidizer, meaning it supports burning.
+- **C (Correct):** Combustion involves a reaction between fuel and oxygen. Oxygen enrichment can make combustible materials ignite more easily and burn more intensely. Keep medical oxygen safely separated from ignition sources and combustible materials.
+- **D (Incorrect):** Oxygen is not a fire extinguishing agent. Its presence supports combustion, and cooling alone does not automatically stop a fire.
 
-**Exam clue:** Oxygen burns nahi karti, burning ko support karti hai.
+**Exam clue:** Oxygen does not burn; it supports burning.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#oxygen-and-medical-gas-safety) · [Reference](https://www.mohfw.gov.in/sites/default/files/Oxygen%20Guideline%20finalized%202025.pdf) · [Additional verification](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115648&lang=2&reg=3)
 
@@ -268,16 +268,16 @@ C. Wipe it with a routine oily lubricant and connect it
 D. Connect it at a lower flow rate
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Keep it out of service and obtain an approved clean replacement**
 
-- **A (Correct):** Regulator pressure control karta hai. Oil ya grease oxygen-rich environment mein dangerous ignition hazard create kar sakta hai. Contaminated regulator ko isolate karo aur authorized clean compatible replacement lo. Inspection trained personnel karein.
-- **B (Incorrect):** Tape contamination remove nahi karti. Isse defect hide ho sakta hai aur agla user danger se unaware reh sakta hai.
-- **C (Incorrect):** Oily lubricant contamination aur badha sakta hai. Oxygen equipment par sirf manufacturer-approved oxygen-compatible materials use hote hain.
-- **D (Incorrect):** Low flow se contaminated regulator safe establish nahi hota. Problem equipment contamination hai, prescribed oxygen flow nahi.
+- **A (Correct):** A regulator controls pressure. Oil or grease may create a dangerous ignition hazard in oxygen-rich surroundings. Isolate the contaminated regulator and obtain an authorized, clean, compatible replacement. Trained personnel should inspect it.
+- **B (Incorrect):** Tape does not remove contamination. It may conceal the defect and leave the next user unaware of danger.
+- **C (Incorrect):** Oily lubricant may increase contamination. Use only manufacturer-approved oxygen-compatible materials on oxygen equipment.
+- **D (Incorrect):** Low flow does not make a contaminated regulator safe. The problem is equipment contamination, not prescribed oxygen flow.
 
-**Exam clue:** Oxygen fittings par oil ya grease nahi. Suspect equipment ko use se hatao.
+**Exam clue:** Keep oil and grease off oxygen fittings. Remove suspect equipment from use.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#oxygen-and-medical-gas-safety) · [Reference](https://www.mohfw.gov.in/sites/default/files/Oxygen%20Guideline%20finalized%202025.pdf) · [Additional verification](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115648&lang=2&reg=3)
 
@@ -299,16 +299,16 @@ C. Keep cylinders loose next to an electrical heater
 D. Secure cylinders in an approved ventilated area away from heat and ignition sources
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Secure cylinders in an approved ventilated area away from heat and ignition sources**
 
-- **A (Incorrect):** Combustible waste fuel ka source hai. Oxygen cylinders ke paas aise materials rakhne se fire hazard badhta hai.
-- **B (Incorrect):** Escape corridor ko clear rakhna zaroori hai. Cylinder storage se emergency evacuation obstruct nahi honi chahiye.
-- **C (Incorrect):** Loose pressurized cylinder girkar damage ho sakta hai. Heater ke paas storage additional heat aur ignition hazard create karta hai.
-- **D (Correct):** Cylinders ko authorized ventilated storage mein securely restrain karte hain, heat aur ignition sources se door. Isse cylinder fall, valve damage aur oxygen-enrichment fire hazards reduce hote hain. Full aur empty cylinders ko facility procedure ke according identify aur segregate karo.
+- **A (Incorrect):** Combustible waste provides fuel. Storing such materials near oxygen cylinders increases fire hazards.
+- **B (Incorrect):** Keep escape corridors clear. Cylinder storage must not obstruct emergency evacuation.
+- **C (Incorrect):** An unsecured pressurized cylinder may fall and become damaged. Storage near heaters adds heat and ignition risks.
+- **D (Correct):** Secure cylinders in authorized ventilated storage away from heat and ignition sources. This reduces falls, valve damage and oxygen-enrichment fire hazards. Identify and segregate full and empty cylinders according to facility procedure.
 
-**Exam clue:** Cylinder safety = secure storage, ventilation, correct identification aur heat se separation.
+**Exam clue:** Cylinder safety requires secure storage, ventilation, correct identification and separation from heat.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#oxygen-and-medical-gas-safety) · [Reference](https://www.mohfw.gov.in/sites/default/files/Oxygen%20Guideline%20finalized%202025.pdf) · [Additional verification](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115648&lang=2&reg=3)
 
@@ -330,16 +330,16 @@ C. Test the gas on a stable patient
 D. Attach the usual regulator and observe the pressure reading
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Do not use it until the gas identity is confirmed through the authorized supply process**
 
-- **A (Incorrect):** Cylinder paint color ek supplementary clue ho sakta hai, lekin gas identity ka reliable replacement nahi hai. Color conventions supplier ya jurisdiction ke hisab se differ kar sakti hain.
-- **B (Correct):** Missing label ka matlab gas identity verify nahi hui. Cylinder ko use se alag rakho aur authorized gas supplier ya engineering team se identity confirm karvao. Patient ko sirf confirmed correct gas supply do.
-- **C (Incorrect):** Unknown gas patient ko dene se oxygen deprivation, toxicity ya serious injury ho sakti hai. Patient ko testing method banana unsafe hai.
-- **D (Incorrect):** Pressure gauge cylinder pressure batata hai, gas ka chemical identity nahi. Usual regulator fit hone se bhi gas identity prove nahi hoti.
+- **A (Incorrect):** Cylinder paint color may be a supplementary clue but cannot reliably replace gas identification. Color conventions may vary by supplier or jurisdiction.
+- **B (Correct):** A missing label means the gas identity is unverified. Separate the cylinder from use and ask the authorized gas supplier or engineering team to confirm its identity. Give patients only confirmed correct gas.
+- **C (Incorrect):** Giving an unknown gas to a patient may cause oxygen deprivation, toxicity or serious injury. Using a patient as a test method is unsafe.
+- **D (Incorrect):** A pressure gauge indicates cylinder pressure, not the chemical identity of the gas. A familiar regulator fitting does not prove gas identity.
 
-**Exam clue:** Medical gas ko label aur authorized supply verification se identify karo, sirf color se nahi.
+**Exam clue:** Identify medical gas using labeling and authorized supply verification, not color alone.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#oxygen-and-medical-gas-safety) · [Reference](https://www.mohfw.gov.in/sites/default/files/Oxygen%20Guideline%20finalized%202025.pdf) · [Additional verification](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115648&lang=2&reg=3)
 
@@ -361,16 +361,16 @@ C. Avoid petroleum products near oxygen equipment and seek an approved compatibl
 D. Apply it to the oxygen tubing instead
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Avoid petroleum products near oxygen equipment and seek an approved compatible alternative**
 
-- **A (Incorrect):** Prescribed oxygen flow ko bina clinical reason badalna unsafe hai. Flow badalne se petroleum product compatible nahi ban jaata.
-- **B (Incorrect):** Petroleum-based product combustible ho sakta hai. Oxygen-rich area mein thick application fire hazard badha sakti hai.
-- **C (Correct):** Family ko samjhao ki oxygen burning support karti hai aur petroleum products near oxygen equipment avoid karne chahiye. Dry nostrils ke liye clinical team se approved oxygen-compatible alternative lo. Prescribed oxygen ko bina medical indication stop mat karo.
-- **D (Incorrect):** Tubing par petroleum lagana bhi combustible contamination introduce kar sakta hai. Tubing manufacturer ke instructions ke according clean aur use hoti hai.
+- **A (Incorrect):** Changing prescribed oxygen flow without clinical reason is unsafe. Changing flow does not make petroleum products compatible.
+- **B (Incorrect):** Petroleum-based products may be combustible. Thick application in an oxygen-rich area may increase fire hazards.
+- **C (Correct):** Explain that oxygen supports burning and petroleum products should be avoided near oxygen equipment. Ask the clinical team for an approved oxygen-compatible alternative for dry nostrils. Do not stop prescribed oxygen without medical indication.
+- **D (Incorrect):** Applying petroleum to tubing may also introduce combustible contamination. Clean and use tubing according to manufacturer instructions.
 
-**Exam clue:** Oxygen ke saath approved compatible products use karo. Oxygen therapy unnecessary discontinue mat karo.
+**Exam clue:** Use approved oxygen-compatible products. Do not unnecessarily discontinue oxygen therapy.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#oxygen-and-medical-gas-safety) · [Reference](https://www.mohfw.gov.in/sites/default/files/Oxygen%20Guideline%20finalized%202025.pdf) · [Additional verification](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115648&lang=2&reg=3)
 
@@ -392,16 +392,16 @@ C. Keep the device out of service, label the defect and notify biomedical engine
 D. Cover the damage with a temporary dressing and use it
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Keep the device out of service, label the defect and notify biomedical engineering**
 
-- **A (Incorrect):** Socket change karne se cable ki damaged insulation repair nahi hoti. Exposed conductor energized ho sakta hai aur shock ka risk rahega.
-- **B (Incorrect):** Patient ko tingling report karne ke liye kehna unko avoidable electrical hazard mein expose karta hai. Safety testing trained technical staff karein.
-- **C (Correct):** Insulation electric current ko safe conductor ke andar contain karti hai. Exposed wire shock, burn ya fire cause kar sakta hai. Device ko out of service mark karo, safe tareeke se isolate karo aur biomedical engineering ko inspection aur repair ke liye notify karo.
-- **D (Incorrect):** Dressing electrical insulation ke approved repair ka substitute nahi hai. Temporary cover ke neeche defect chhupa rahega.
+- **A (Incorrect):** Changing sockets does not repair damaged cable insulation. An exposed conductor may be energized and continue to pose a shock risk.
+- **B (Incorrect):** Asking a patient to report tingling exposes them to an avoidable electrical hazard. Trained technical staff should conduct safety testing.
+- **C (Correct):** Insulation keeps electrical current within the intended conductor. An exposed wire may cause shock, burns or fire. Mark the device out of service, isolate it safely and notify biomedical engineering for inspection and repair.
+- **D (Incorrect):** A dressing cannot substitute for approved electrical insulation repair. It would conceal the defect.
 
-**Exam clue:** Damaged electrical device ko test on patient nahi karna. Tag, isolate aur authorized repair.
+**Exam clue:** Do not test damaged electrical equipment on a patient. Tag it, isolate it and arrange authorized repair.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#electrical-and-power-safety) · [Reference](https://www.ncbi.nlm.nih.gov/books/NBK610816/?report=classic) · [Additional verification](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/electrical-safety)
 
@@ -423,16 +423,16 @@ C. Use a metal instrument to remove fluid from the socket
 D. Wipe the energized socket with a wet cloth
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Keep people clear and arrange safe electrical isolation by authorized personnel before cleanup**
 
-- **A (Correct):** Wet energized socket ke paas electric current body tak pahunch sakta hai. Logon ko area se door rakho aur authorized personnel se circuit safely isolate karvao. Electrical hazard control confirm hone ke baad hi spill cleanup shuru karo.
-- **B (Incorrect):** Additional equipment switch on karne se faulty circuit aur expose ho sakta hai. Isse safety verify nahi hoti.
-- **C (Incorrect):** Metal instrument current conduct kar sakta hai. Energized socket mein instrument daalne se serious shock ka risk hai.
-- **D (Incorrect):** Wet cloth se energized socket wipe karna unsafe hai. Moisture current ke liye path bana sakti hai.
+- **A (Correct):** Electrical current may reach the body near a wet energized socket. Keep people away and have authorized personnel isolate the circuit safely. Clean up only after confirming the electrical hazard is controlled.
+- **B (Incorrect):** Turning on additional equipment may expose a faulty circuit further. It does not verify safety.
+- **C (Incorrect):** A metal instrument can conduct current. Inserting it into an energized socket risks serious shock.
+- **D (Incorrect):** Wiping an energized socket with a wet cloth is unsafe. Moisture can provide a path for current.
 
-**Exam clue:** Water plus electricity mein pehle safe isolation, phir cleanup.
+**Exam clue:** When water and electricity are involved, isolate safely before cleaning.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#electrical-and-power-safety) · [Reference](https://www.ncbi.nlm.nih.gov/books/NBK610816/?report=classic) · [Additional verification](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/electrical-safety)
 
@@ -454,16 +454,16 @@ C. They reduce all alarm noise
 D. They improve device grounding automatically
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. They can compromise electrical protection and cause overheating**
 
-- **A (Correct):** Overloaded board rated current se zyada load le sakta hai, jisse heating aur fire ka risk badhta hai. Unauthorized adapter protective grounding ya device compatibility ko compromise kar sakta hai. Hospital-approved connections use karo.
-- **B (Incorrect):** Adapter battery life increase karne ki guarantee nahi deta. Battery duration charge, device load aur battery condition par depend karti hai.
-- **C (Incorrect):** Alarm sound electrical adapter se appropriately manage nahi hoti. Alarm ko clinical purpose ke according set karte hain.
-- **D (Incorrect):** Improper adapter protective earth connection ko bypass ya damage kar sakta hai. Grounding improve hona automatic nahi hai.
+- **A (Correct):** An overloaded board may exceed its current rating, increasing heat and fire risk. Unauthorized adapters may compromise protective grounding or device compatibility. Use hospital-approved connections.
+- **B (Incorrect):** An adapter does not guarantee longer battery life. Battery duration depends on charge, device load and condition.
+- **C (Incorrect):** An electrical adapter does not appropriately manage alarm sound. Set alarms according to clinical purpose.
+- **D (Incorrect):** An improper adapter may bypass or damage protective grounding. Grounding is not automatically improved.
 
-**Exam clue:** Electrical equipment mein approved rating aur protective grounding important hain.
+**Exam clue:** Approved electrical ratings and protective grounding matter for equipment safety.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#electrical-and-power-safety) · [Reference](https://www.ncbi.nlm.nih.gov/books/NBK610816/?report=classic) · [Additional verification](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/electrical-safety)
 
@@ -485,16 +485,16 @@ C. Assume the battery will last indefinitely
 D. Turn off all patient monitoring until power returns
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Verify ongoing function and battery status, escalate and prepare approved backup support**
 
-- **A (Incorrect):** Critical device ko disconnect karne se essential therapy abruptly stop ho sakti hai. Battery conserve karne ke liye life support ko bina alternative band nahi karte.
-- **B (Correct):** Battery mode activate hone ke baad nurse ko patient ki condition, device ka actual function aur remaining battery status verify karna chahiye. Responsible team ko inform karke approved backup power ya equipment arrange karo. Battery fail hone se pehle transition plan ready hona chahiye.
-- **C (Incorrect):** Battery capacity limited hoti hai aur old battery expected se jaldi discharge ho sakti hai. Indefinite function assume karna unsafe hai.
-- **D (Incorrect):** Monitoring band karne se hypoxia, hypotension ya therapy interruption miss ho sakta hai. Essential monitoring ko backup se maintain karo.
+- **A (Incorrect):** Disconnecting a critical device may abruptly stop essential therapy. Do not turn off life support to conserve battery power without an alternative.
+- **B (Correct):** After battery mode activates, verify the patient condition, actual device function and remaining battery status. Inform the responsible team and arrange approved backup power or equipment. Prepare a transition before the battery fails.
+- **C (Incorrect):** Battery capacity is limited, and an old battery may discharge sooner than expected. Assuming indefinite operation is unsafe.
+- **D (Incorrect):** Stopping monitoring may miss hypoxia, hypotension or therapy interruption. Maintain essential monitoring with a backup.
 
-**Exam clue:** Power failure mein device display ke saath patient aur battery status bhi check karo.
+**Exam clue:** During power failure, check the patient and battery status as well as the device display.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#electrical-and-power-safety) · [Reference](https://www.ncbi.nlm.nih.gov/books/NBK610816/?report=classic) · [Additional verification](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/electrical-safety)
 
@@ -516,16 +516,16 @@ C. Continue using the faulty pump until the next maintenance date
 D. Transfer the prescribed therapy safely using approved replacement equipment and quarantine the faulty pump
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Transfer the prescribed therapy safely using approved replacement equipment and quarantine the faulty pump**
 
-- **A (Incorrect):** Prescribed drug concentration ko pump defect compensate karne ke liye change karna serious dose error cause kar sakta hai. Prescription aur approved concentration maintain karo.
-- **B (Incorrect):** Error history incident investigation ke liye useful evidence hai. Faulty device ko clear karke stock mein bhejna repeat exposure ka risk create karta hai.
-- **C (Incorrect):** Next maintenance date tak faulty pump chalate rehne se over-infusion ya under-infusion ho sakti hai. Critical therapy ko safe backup chahiye.
-- **D (Correct):** Patient aur prescribed infusion ko assess karo. Trained team approved replacement pump par therapy ko safely transfer kare, correct settings aur drug concentration verify kare aur interruption minimize kare. Suspect pump ko tag karke quarantine aur report karo. Error logs preserve karo.
+- **A (Incorrect):** Changing prescribed drug concentration to compensate for a pump defect may cause a serious dosing error. Maintain the prescription and approved concentration.
+- **B (Incorrect):** Error history is useful evidence for incident investigation. Clearing a faulty device and returning it to stock risks repeated exposure.
+- **C (Incorrect):** Continuing to use a faulty pump until its next maintenance date may cause over-infusion or under-infusion. Critical therapy needs safe backup.
+- **D (Correct):** Assess the patient and prescribed infusion. The trained team should transfer therapy safely to an approved replacement pump, verify settings and concentration, and minimize interruption. Tag, quarantine and report the suspect pump. Preserve error logs.
 
-**Exam clue:** Patient therapy pehle safe karo, phir faulty equipment isolate aur report karo.
+**Exam clue:** Make patient therapy safe first, then isolate and report faulty equipment.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#equipment-and-alarms) · [Reference](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 
@@ -547,16 +547,16 @@ C. Examine the patient, access site and tubing, and follow the device-specific p
 D. Force saline through the line until resistance disappears
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Examine the patient, access site and tubing, and follow the device-specific protocol without force-flushing**
 
-- **A (Incorrect):** Occlusion ka matlab flow path block ya restricted hona hai. Pressure limit badha dene se actual cause hide ho sakta hai aur tissue ya device risk increase ho sakta hai.
-- **B (Incorrect):** Alarm permanently silence karne se continuing obstruction aur missed therapy ka warning signal khatam ho jaayega.
-- **C (Correct):** Patient ki condition, IV access site aur tubing check karo. Kink, clamp, infiltration ya device fault jaise causes ko approved protocol ke hisab se assess karo. Patency doubtful ho toh force-flush mat karo. Drug interruption aur pressure release se unintended bolus ke risk ko device instructions ke hisab se manage karo.
-- **D (Incorrect):** Resistance ke against force-flush karne se catheter damage, extravasation ya unintended drug delivery ho sakti hai. Pehle cause identify karo aur trained help lo.
+- **A (Incorrect):** Occlusion means the flow path is blocked or restricted. Increasing the pressure limit may conceal the cause and increase tissue or device risk.
+- **B (Incorrect):** Permanently silencing the alarm removes the warning of continued obstruction and missed therapy.
+- **C (Correct):** Assess the patient, IV access site and tubing. Check causes such as kinks, clamps, infiltration or device fault using approved protocol. Do not force-flush if patency is doubtful. Manage interruption and unintended bolus risks from pressure release according to device instructions.
+- **D (Incorrect):** Force-flushing against resistance may damage the catheter, cause extravasation or unintentionally deliver medication. Identify the cause and seek trained help first.
 
-**Exam clue:** Pump alarm ko sirf silence mat karo. Patient aur line assess karo.
+**Exam clue:** Do not merely silence a pump alarm. Assess the patient and line.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#equipment-and-alarms) · [Reference](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians) · [Additional verification](https://www.fda.gov/medical-devices/infusion-pumps/examples-reported-infusion-pump-problems)
 
@@ -578,16 +578,16 @@ C. Increase the volume of every device to maximum
 D. Use clinically appropriate patient-specific settings under policy and address avoidable false alarms
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Use clinically appropriate patient-specific settings under policy and address avoidable false alarms**
 
-- **A (Incorrect):** Same limit sab patients ke liye suitable nahi hoti. Individual baseline aur clinical condition ke hisab se unnecessary ya missed alarms ho sakte hain.
-- **B (Incorrect):** Overnight alarms disable karne se deteriorating patient ka warning miss ho sakta hai. Essential alarms active rehne chahiye.
-- **C (Incorrect):** Maximum volume se alarms zyada stressful ho sakte hain, lekin false alarm ka cause fix nahi hota. Audible settings safe policy ke hisab se honi chahiye.
-- **D (Correct):** Alarm fatigue tab hoti hai jab bahut frequent unnecessary alarms se staff ki responsiveness kam ho sakti hai. Authorized patient-specific limits, correct sensor placement aur equipment maintenance avoidable alarms ko reduce karte hain. Clinically important alerts preserve karo aur promptly respond karo.
+- **A (Incorrect):** The same limit is not suitable for every patient. Differences in baseline and clinical condition may create unnecessary or missed alarms.
+- **B (Incorrect):** Disabling alarms overnight may miss warnings of patient deterioration. Essential alarms should remain active.
+- **C (Incorrect):** Maximum volume may make alarms more stressful without correcting false-alarm causes. Follow safe policy for audible settings.
+- **D (Correct):** Alarm fatigue occurs when frequent unnecessary alarms reduce staff responsiveness. Authorized patient-specific limits, correct sensor placement and equipment maintenance reduce avoidable alarms. Preserve important alerts and respond promptly.
 
-**Exam clue:** Alarm fatigue ka solution safe personalization aur false-alarm causes fix karna hai, alarm band karna nahi.
+**Exam clue:** Address alarm fatigue through safe personalization and correcting false-alarm causes, not by disabling alarms.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#equipment-and-alarms) · [Reference](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians) · [Additional verification](https://www.jointcommission.org/-/media/tjc/documents/standards/national-patient-safety-goals/2025/hap-npsg-chapter-2025.pdf)
 
@@ -609,16 +609,16 @@ C. Assume the alarm is false because alarms are frequent
 D. Read the device manual in another room before examining the patient
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Assess the patient immediately and summon trained help to maintain ventilation as needed**
 
-- **A (Incorrect):** Family ko ventilator reset karne ke liye kehna unsafe hai. Critical respiratory equipment trained staff handle karein.
-- **B (Correct):** Reduced chest movement effective ventilation kam hone ka sign ho sakta hai. Nurse patient ka airway, breathing, oxygenation aur circulation immediately assess kare, emergency trained help bulaye aur protocol ke hisab se appropriate backup ventilation ensure kare. Patient stable hone ke saath device cause troubleshoot karo.
-- **C (Incorrect):** Frequent alarms false ho sakte hain, lekin is patient mein chest movement reduced hai. Alarm ignore karna actual respiratory compromise miss kar sakta hai.
-- **D (Incorrect):** Manual device troubleshooting ke liye useful hai, lekin patient ko breathing support chahiye toh assessment delay nahi kar sakte.
+- **A (Incorrect):** Asking family to reset a ventilator is unsafe. Trained staff should handle critical respiratory equipment.
+- **B (Correct):** Reduced chest movement may indicate inadequate ventilation. Immediately assess airway, breathing, oxygenation and circulation, call trained emergency help and ensure appropriate backup ventilation according to protocol. Troubleshoot the device while stabilizing the patient.
+- **C (Incorrect):** Frequent alarms may be false, but this patient has reduced chest movement. Ignoring the alarm may miss real respiratory compromise.
+- **D (Incorrect):** A manual helps troubleshoot equipment, but patient assessment cannot be delayed when breathing support is needed.
 
-**Exam clue:** Ventilator alarm mein patient first, machine second. Effective ventilation maintain karna priority hai.
+**Exam clue:** For ventilator alarms, assess the patient first, then the machine. Maintaining effective ventilation is the priority.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#equipment-and-alarms) · [Reference](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians) · [Additional verification](https://www.ncbi.nlm.nih.gov/sites/books/NBK526044/)
 
@@ -640,16 +640,16 @@ C. Low-protein natural rubber latex
 D. Powder-free natural rubber latex
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Verified not made with natural rubber latex, with appropriate protective performance**
 
-- **A (Correct):** Natural rubber latex mein proteins allergic reaction trigger kar sakte hain. Confirmed allergy mein verified non-latex glove select karo, jaise suitable nitrile product, aur procedure ke liye required barrier performance ensure karo.
-- **B (Incorrect):** Hypoallergenic ka label natural rubber latex absence prove nahi karta. Latex proteins ab bhi present ho sakte hain.
-- **C (Incorrect):** Low-protein latex exposure kam kar sakta hai, lekin confirmed allergy mein trigger completely avoid karna preferable hai.
-- **D (Incorrect):** Powder-free latex gloves airborne powder reduce kar sakte hain, lekin latex proteins remove hone ki guarantee nahi hai.
+- **A (Correct):** Proteins in natural rubber latex may trigger allergic reactions. With confirmed allergy, choose verified non-latex gloves such as suitable nitrile gloves and ensure required barrier performance for the procedure.
+- **B (Incorrect):** A hypoallergenic label does not prove absence of natural rubber latex. Latex proteins may still be present.
+- **C (Incorrect):** Low-protein latex may reduce exposure, but complete avoidance of the trigger is preferable in confirmed allergy.
+- **D (Incorrect):** Powder-free latex gloves may reduce airborne powder, but do not guarantee removal of latex proteins.
 
-**Exam clue:** Confirmed latex allergy mein verified not made with natural rubber latex choose karo, sirf powder-free nahi.
+**Exam clue:** For confirmed latex allergy, choose products verified as not made with natural rubber latex, not merely powder-free products.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#latex-and-chemical-exposure) · [Reference](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/latex-allergy)
 
@@ -671,16 +671,16 @@ C. Apply a topical antihistamine and use the unverified catheter
 D. Verify catheter material and obtain a suitable non-latex product before the procedure
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Verify catheter material and obtain a suitable non-latex product before the procedure**
 
-- **A (Incorrect):** Sterility microorganisms ke control ke baare mein batati hai. Sterile catheter natural rubber latex se bana ho sakta hai.
-- **B (Incorrect):** Non-latex gloves use karne se sirf glove-related exposure avoid hota hai. Catheter aur other supplies bhi verify karne chahiye.
-- **C (Incorrect):** Topical antihistamine severe systemic allergic reaction prevent karne ki reliable strategy nahi hai. Unknown material ko use karna safe nahi ban jaata.
-- **D (Correct):** Catheter directly mucosal tissue ke contact mein aata hai. Confirmed latex allergy mein manufacturer information se catheter material verify karo aur suitable verified non-latex catheter arrange karo. Team ko allergy aur latex precautions communicate karo.
+- **A (Incorrect):** Sterility concerns control of microorganisms. A sterile catheter may still be made of natural rubber latex.
+- **B (Incorrect):** Non-latex gloves avoid glove-related exposure only. Catheters and other supplies must also be checked.
+- **C (Incorrect):** Topical antihistamine does not reliably prevent severe systemic allergic reactions. It does not make an unknown material safe.
+- **D (Correct):** A catheter directly contacts mucosal tissue. For confirmed latex allergy, verify catheter material from manufacturer information and obtain a suitable verified non-latex catheter. Communicate the allergy and precautions to the team.
 
-**Exam clue:** Latex precaution sirf gloves nahi. Patient ke contact mein aane wale sab relevant products check karo.
+**Exam clue:** Latex precautions extend beyond gloves. Check all relevant products that contact the patient.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#latex-and-chemical-exposure) · [Reference](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/latex-allergy)
 
@@ -702,16 +702,16 @@ C. The finding alone confirms immediate IgE-mediated latex allergy
 D. Irritant dermatitis is possible, but clinical evaluation is needed to distinguish causes
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Irritant dermatitis is possible, but clinical evaluation is needed to distinguish causes**
 
-- **A (Incorrect):** Anaphylaxis acute severe systemic allergic reaction hai jo airway, breathing ya circulation compromise kar sakti hai. Local dry cracked skin alone ise prove nahi karti.
-- **B (Incorrect):** Frequent handwashing aur irritant exposure occupational skin condition cause kar sakte hain. Yeh finding work-related dermatitis ko exclude nahi karti.
-- **C (Incorrect):** IgE-mediated immediate allergy immune reaction hai jo exposure ke shortly after hives, wheeze ya systemic symptoms produce kar sakti hai. Dry skin alone uska diagnostic proof nahi hai.
-- **D (Correct):** Irritant dermatitis mein repeated water, soap ya chemicals skin barrier damage kar sakte hain. Delayed allergic contact dermatitis aur immediate IgE-mediated latex allergy alag mechanisms hain. Occupational exposure history aur clinical evaluation se cause distinguish karo.
+- **A (Incorrect):** Anaphylaxis is an acute severe systemic allergic reaction that may compromise airway, breathing or circulation. Local dry cracked skin alone does not prove it.
+- **B (Incorrect):** Frequent handwashing and irritant exposure can cause occupational skin conditions. These findings do not exclude work-related dermatitis.
+- **C (Incorrect):** IgE-mediated immediate allergy is an immune reaction that may produce hives, wheezing or systemic symptoms shortly after exposure. Dry skin alone is not diagnostic.
+- **D (Correct):** Repeated exposure to water, soap or chemicals can damage the skin barrier in irritant dermatitis. Delayed allergic contact dermatitis and immediate IgE-mediated latex allergy have different mechanisms. Distinguish the cause through occupational exposure history and clinical evaluation.
 
-**Exam clue:** Dry cracked hands = possible irritant dermatitis, automatic latex allergy ya anaphylaxis nahi.
+**Exam clue:** Dry cracked hands may indicate irritant dermatitis, not automatically latex allergy or anaphylaxis.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#latex-and-chemical-exposure) · [Reference](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/latex-allergy)
 
@@ -733,16 +733,16 @@ C. Apply a skin moisturizer and observe routinely
 D. Finish the procedure before reporting the symptoms
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Stop suspected exposure, activate emergency response and initiate anaphylaxis management according to protocol**
 
-- **A (Correct):** Wheezing breathing compromise, hypotension circulation compromise aur generalized urticaria systemic allergic reaction suggest karte hain. Suspected exposure safely stop karo, emergency help activate karo aur ABC support ke saath anaphylaxis protocol follow karo. IM adrenaline first-line hai in general anaphylaxis management. Specialist perioperative situations mein trained team apna specific emergency protocol follow karti hai. Lab confirmation ka wait mat karo.
-- **B (Incorrect):** Anaphylaxis rapidly life-threatening ho sakti hai. Emergency treatment clinical recognition ke basis par start hota hai, lab result ka wait nahi karte.
-- **C (Incorrect):** Moisturizer dry skin ke liye useful ho sakta hai. Yeh bronchospasm, shock aur systemic allergic reaction treat nahi karta.
-- **D (Incorrect):** Procedure continue karne se trigger exposure aur respiratory or circulatory deterioration badh sakti hai. Immediate safety response zaroori hai.
+- **A (Correct):** Wheezing indicates breathing compromise, hypotension indicates circulatory compromise, and generalized hives suggest a systemic allergic reaction. Stop suspected exposure safely, activate emergency help and follow the anaphylaxis protocol with ABC support. IM adrenaline is first-line in general anaphylaxis management. In specialist perioperative situations, trained teams follow their specific emergency protocol. Do not wait for laboratory confirmation.
+- **B (Incorrect):** Anaphylaxis can rapidly become life-threatening. Begin emergency treatment based on clinical recognition rather than waiting for lab results.
+- **C (Incorrect):** Moisturizer may help dry skin but does not treat bronchospasm, shock or a systemic allergic reaction.
+- **D (Incorrect):** Continuing the procedure may increase trigger exposure and respiratory or circulatory deterioration. An immediate safety response is needed.
 
-**Exam clue:** Sudden wheeze plus hypotension after exposure = suspect anaphylaxis and activate urgent treatment.
+**Exam clue:** Sudden wheezing and hypotension after exposure suggest anaphylaxis: activate urgent treatment.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#latex-and-chemical-exposure) · [Reference](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/latex-allergy) · [Additional verification](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines)
 
@@ -764,16 +764,16 @@ C. Mix it with another cleaning chemical to neutralize it
 D. Clean it immediately without checking the safety data sheet
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Restrict access, move exposed people to safety when possible and activate the chemical-spill protocol**
 
-- **A (Correct):** Unknown chemical fumes breathing aur eyes ko irritate kar sakte hain. Area restrict karo, exposed persons ko safe location tak move karo jab rescue safely possible ho, aur trained chemical-spill response activate karo. Safety Data Sheet yani SDS se product hazard, protective equipment aur safe cleanup instructions identify hote hain.
-- **B (Incorrect):** Chemical ko smell karke identify karna deliberate inhalation exposure create karta hai. Unprotected staff ko hazardous area mein nahi bhejna chahiye.
-- **C (Incorrect):** Unknown chemicals mix karne se toxic gas ya dangerous reaction ho sakta hai. Neutralization sirf known product-specific approved procedure se trained staff karein.
-- **D (Incorrect):** SDS aur protective equipment guidance ke bina cleanup staff ko chemical exposure mein daal sakta hai. Area secure karke trained response ka wait karo.
+- **A (Correct):** Unknown chemical fumes may irritate breathing passages and eyes. Restrict access, move exposed people to safety when rescue is safely possible and activate trained chemical-spill response. The Safety Data Sheet (SDS) identifies product hazards, protective equipment and safe cleanup instructions.
+- **B (Incorrect):** Identifying a chemical by smell deliberately creates inhalation exposure. Do not send unprotected staff into hazardous areas.
+- **C (Incorrect):** Mixing unknown chemicals may release toxic gas or cause dangerous reactions. Only trained staff should neutralize known products using approved product-specific procedures.
+- **D (Incorrect):** Without SDS or protective equipment guidance, cleanup may expose staff to chemicals. Secure the area and wait for trained response.
 
-**Exam clue:** Unknown chemical spill mein isolate, alert aur SDS-based trained cleanup. Chemicals ko mix mat karo.
+**Exam clue:** For an unknown chemical spill, isolate, alert and arrange trained SDS-based cleanup. Do not mix chemicals.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#latex-and-chemical-exposure) · [Reference](https://www.ncbi.nlm.nih.gov/books/NBK610816/?report=classic) · [Additional verification](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/hazardous-chemicals)
 
@@ -795,16 +795,16 @@ C. Repair the internal circuitry at the bedside before notifying anyone
 D. Discard the device without recording its identification
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Record the device identification, preserve relevant evidence, quarantine it and report through facility channels**
 
-- **A (Correct):** Immediate burn care ke baad device ka model, serial ya asset ID, settings aur event details available evidence ke according document karo. Device ko tagged quarantine mein rakho, relevant records preserve karo aur facility safety aur biomedical team ko report karo. Isse cause investigate karke repeat injury prevent karne mein help milti hai.
-- **B (Incorrect):** Device ka power on hona normal temperature control ya electrical safety prove nahi karta. Authorized testing ke bina stock mein return nahi karna chahiye.
-- **C (Incorrect):** Unauthorized internal repair se electrical hazard badh sakta hai aur original evidence change ho sakta hai. Trained biomedical personnel investigation karein.
-- **D (Incorrect):** Unrecorded disposal se device traceability aur malfunction evidence lose ho sakta hai. Facility-approved quarantine aur disposal process follow karo.
+- **A (Correct):** After immediate burn care, document the device model, serial or asset ID, settings and event details using available evidence. Keep the device tagged and quarantined, preserve relevant records and report to facility safety and biomedical teams. This supports investigation and prevention of repeat injury.
+- **B (Incorrect):** Powering on does not prove normal temperature control or electrical safety. Do not return the device to stock without authorized testing.
+- **C (Incorrect):** Unauthorized internal repair may increase electrical hazards and alter original evidence. Trained biomedical personnel should investigate.
+- **D (Incorrect):** Unrecorded disposal may lose traceability and malfunction evidence. Follow facility-approved quarantine and disposal procedures.
 
-**Exam clue:** Device-related injury mein patient care ke baad traceability, quarantine, evidence preservation aur reporting zaroori hain.
+**Exam clue:** After patient care for device-related injury, trace the equipment, quarantine it, preserve evidence and report the incident.
 
 [Concept](../Concepts/04E-Environmental-and-Equipment-Safety.md#equipment-and-alarms) · [Reference](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians) · [Additional verification](https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events)
 
