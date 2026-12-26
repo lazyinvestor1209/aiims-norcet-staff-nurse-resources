@@ -35,6 +35,11 @@ function validateAttempt(saved,items){
  for(const [id,a] of Object.entries(saved.selected)){if(!allowed.has(id)||!['A','B','C','D'].includes(a))return null;selected[id]=a}
  return {...saved,selected};
 }
+// Render from the immutable attempt deadline; the duration affects only the ring fill.
+function timedClock(deadline,durationMs,now=Date.now()){
+ const remainingMs=Math.max(0,Number.isFinite(deadline)&&Number.isFinite(now)?deadline-now:0),seconds=Math.ceil(remainingMs/1000),total=Number.isFinite(durationMs)&&durationMs>0?durationMs:Math.max(1,remainingMs);
+ return {seconds,text:Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'),percent:Math.min(100,Math.max(0,remainingMs/total*100)),urgency:seconds<=60?'critical':seconds<=300?'urgent':'normal'};
+}
 function resultMetrics(items,selected,penalty){
  const s=scoreBank(items,selected,penalty),answered=s.correct+s.wrong;
  return {...s,answered,percentage:s.total?100*s.score/s.total:0,accuracy:answered?100*s.correct/answered:null};
@@ -143,23 +148,25 @@ function mountQuiz(md,path,content,render,route){
  const neg=el('input');neg.type='checkbox';neg.checked=true;const negLabel=el('label',' Deduct ⅓ for incorrect answers');negLabel.prepend(neg);config.append(timeLabel,negLabel);root.append(config);
  const actions=el('div',undefined,'practice-start-actions');root.append(actions);
  const state=el('p');state.setAttribute('role','status');state.setAttribute('aria-live','off');root.append(state);
+ const clockRing=el('span',undefined,'quiz-timer-ring'),clockDigits=el('strong','0:00','quiz-timer-digits'),clockInfo=el('span',undefined,'quiz-timer-info'),clockLabel=el('strong','Time remaining','quiz-timer-label'),clockAnswered=el('small',undefined,'quiz-timer-answered'),clockWarning=el('small',undefined,'quiz-timer-warning');
+ clockRing.setAttribute('role','timer');clockRing.setAttribute('aria-live','off');clockRing.append(clockDigits);clockInfo.append(clockLabel,clockAnswered,clockWarning);
  const body=el('div',undefined,'practice-body');root.append(body);
  const controls=el('div',undefined,'quiz-controls');root.append(controls);
- let selected={},started=false,finished=false,timer=null,deadline=0,penalty=0,at=0,reviewFilter='all',reviewPage=0,submitReason='submitted',palette=null,progress=null,milestone=null,highestMilestone=0;
+ let selected={},started=false,finished=false,timer=null,deadline=0,durationMs=0,penalty=0,at=0,reviewFilter='all',reviewPage=0,submitReason='submitted',palette=null,progress=null,milestone=null,highestMilestone=0;
  const attemptKey='nursing-attempt-v1:'+path;
  const signature=bankSignature(bank.items);
  let difficulty='all',completedAt=null;
  const difficultyLabel=el('label','Learning difficulty '),difficultySelect=el('select');const counts=difficultyCounts(bank.items);
  for(const [level,label] of [['all','All'],['easy','Easy'],['medium','Medium'],['difficult','Difficult'],['unknown','Unlabelled']]){const option=el('option',label+' ('+counts[level]+')');option.value=level;option.disabled=counts[level]===0;difficultySelect.append(option)}difficultyLabel.append(difficultySelect);difficultyLabel.className='learning-difficulty';difficultySelect.setAttribute('aria-label','Learning difficulty');difficultySelect.title='Learning and quick practice only. Timed tests use the full bank.';config.append(difficultyLabel);intro.append(el('p','Difficulty applies to learning and quick practice. Timed tests always retain the original full bank.','muted'));difficultySelect.onchange=()=>{difficulty=difficultySelect.value;drawStartActions()};
  if(typeof attachBankProgress==='function')attachBankProgress(root,path);
- function persist(){try{localStorage.setItem(attemptKey,JSON.stringify({signature,selected,finished,deadline,penalty,at,submitReason,completedAt}));return true}catch{return false}}
+ function persist(){try{localStorage.setItem(attemptKey,JSON.stringify({signature,selected,finished,deadline,penalty,at,submitReason,completedAt,...(durationMs>0?{durationMs}:{})}));return true}catch{return false}}
  function getSaved(){try{return validateAttempt(JSON.parse(localStorage.getItem(attemptKey)||'null'),bank.items)}catch{return null}}
  function archiveTimed(saved){if(!saved?.finished)return true;return saveHistoryRow(historyRow(path,'timed-'+signature+'-'+saved.deadline,'timed',bank.items,saved.selected,saved.penalty,Number.isFinite(saved.completedAt)?saved.completedAt:null))}
  function clearSaved(){try{if(!archiveTimed(getSaved())){state.textContent='Could not archive your previous result. Free some browser storage before replacing it.';return false}localStorage.removeItem(attemptKey);return true}catch{state.textContent='Could not remove saved attempt.';return false}}
  function loadMarks(){try{const v=JSON.parse(localStorage.getItem('nursing-marks-v1')||'[]');return Array.isArray(v)?v.filter(m=>m&&typeof m.path==='string'&&typeof m.stem==='string'):[]}catch{return []}}
  function toggleMark(q,b){let marks=loadMarks();const exists=marks.some(m=>m.path===path&&m.stem===q.stem);marks=exists?marks.filter(m=>!(m.path===path&&m.stem===q.stem)):[...marks,{path,stem:q.stem}];try{localStorage.setItem('nursing-marks-v1',JSON.stringify(marks));b.textContent=exists?'☆ Bookmark':'★ Bookmarked';b.setAttribute('aria-pressed',String(!exists));document.dispatchEvent(new CustomEvent('study-bookmarks-change'))}catch{b.textContent='Bookmark unavailable'}}
  function markButton(q){const saved=loadMarks().some(m=>m.path===path&&m.stem===q.stem);const b=btn(saved?'★ Bookmarked':'☆ Bookmark',()=>toggleMark(q,b));b.setAttribute('aria-pressed',String(saved));b.dataset.bookmarkStem=q.stem;return b}
- function setView(view){root.dataset.view=view;const locationText=document.getElementById('reading-position');if(locationText)locationText.textContent=view==='results'?'Test results & answer review':view==='practice'?(root.dataset.learning==='true'?'Learning mode':'Interactive practice'):'Document introduction';const u=new URL(location.href);if(view==='results')u.searchParams.set('view','results');else u.searchParams.delete('view');if(view!=='setup')u.hash='';u.searchParams.delete('session');history.replaceState(history.state,'',u.href)}
+ function setView(view){if(view!=='practice'||root.dataset.learning==='true'){state.classList.remove('timed-status');delete state.dataset.timerUrgency}root.dataset.view=view;const locationText=document.getElementById('reading-position');if(locationText)locationText.textContent=view==='results'?'Test results & answer review':view==='practice'?(root.dataset.learning==='true'?'Learning mode':'Interactive practice'):'Document introduction';const u=new URL(location.href);if(view==='results')u.searchParams.set('view','results');else u.searchParams.delete('view');if(view!=='setup')u.hash='';u.searchParams.delete('session');history.replaceState(history.state,'',u.href)}
  function focusHeading(h){h.tabIndex=-1;h.focus({preventScroll:true});
   if(document.body.classList.contains('focus-study')&&root.dataset.view==='practice'&&h.matches('.question-meta h3')){window.scrollTo({top:0,behavior:'instant'});return}
   h.scrollIntoView({block:'start',behavior:'instant'})
@@ -204,7 +211,15 @@ function mountQuiz(md,path,content,render,route){
   drawReview();if(focus)focusHeading(h);
  }
  function finish(reason='submitted'){if(!started||finished)return;showResults(reason,true,true)}
- function tick(){if(!started||finished)return;const remain=Math.max(0,Math.ceil((deadline-Date.now())/1000));const text='Time remaining: '+Math.floor(remain/60)+':'+String(remain%60).padStart(2,'0')+' · '+Object.keys(selected).length+'/'+bank.items.length+' answered';if(state.textContent!==text)state.textContent=text;if(!remain)finish('expired')}
+ function tick(){
+  if(!started||finished)return;const clock=timedClock(deadline,durationMs);
+  if(!state.contains(clockRing)){state.replaceChildren(clockRing,clockInfo);state.classList.add('timed-status')}
+  if(clockDigits.textContent!==clock.text){clockDigits.textContent=clock.text;clockRing.setAttribute('aria-label','Time remaining '+clock.text)}
+  clockRing.style.setProperty('--timer-fill',clock.percent.toFixed(2)+'%');clockRing.dataset.urgency=clock.urgency;state.dataset.timerUrgency=clock.urgency;
+  const answered=Object.keys(selected).length+'/'+bank.items.length+' answered';if(clockAnswered.textContent!==answered)clockAnswered.textContent=answered;
+  clockWarning.hidden=clock.urgency==='normal';const warning=clock.urgency==='critical'?'Final minute':clock.urgency==='urgent'?'Final 5 minutes':'';if(clockWarning.textContent!==warning)clockWarning.textContent=warning;
+  if(!clock.seconds)finish('expired')
+ }
  function syncProgress(announce=false){const answered=Object.keys(selected).length;if(progress)progress.value=answered;if(announce&&milestone){const reached=Math.floor(4*answered/bank.items.length);if(reached>highestMilestone){highestMilestone=reached;milestone.textContent=reached>=4?'All questions answered. Review your selections before submitting.':reached>=2?'Good progress — '+answered+' questions answered.':'Nice start — keep going.';milestone.hidden=false;milestone.classList.remove('celebrate-once');void milestone.offsetWidth;milestone.classList.add('celebrate-once')}}if(palette){for(const b of palette.querySelectorAll('button[data-index]')){const i=Number(b.dataset.index),yes=!!selected[bank.items[i].id];b.classList.toggle('answered',yes);b.setAttribute('aria-label','Question '+(i+1)+(yes?', answered':', unanswered'));if(i===at)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')}}}
  function confirmSubmit(){const answered=Object.keys(selected).length,skipped=bank.items.length-answered;
   if(typeof HTMLDialogElement==='undefined'||typeof HTMLDialogElement.prototype.showModal!=='function'){if(confirm('Submit '+answered+' answered and '+skipped+' unanswered questions?'))finish();return}
@@ -223,8 +238,8 @@ function mountQuiz(md,path,content,render,route){
  }
  function begin(saved){
   stopTimer();started=true;finished=false;intro.hidden=true;config.hidden=true;actions.hidden=true;content.hidden=true;setView('practice');
-  if(saved){({selected,finished,deadline,penalty,at}=saved);completedAt=Number.isFinite(saved.completedAt)?saved.completedAt:null;submitReason=saved.submitReason||'submitted';if(finished){showResults(submitReason);return}}
-  else{completedAt=null;selected={};at=0;penalty=neg.checked?1/3:0;deadline=Date.now()+Number(minutes.value)*60000;submitReason='submitted'}
+  if(saved){({selected,finished,deadline,penalty,at}=saved);durationMs=Number.isFinite(saved.durationMs)&&saved.durationMs>0?saved.durationMs:finished?0:Math.max(1,deadline-Date.now());completedAt=Number.isFinite(saved.completedAt)?saved.completedAt:null;submitReason=saved.submitReason||'submitted';if(finished){showResults(submitReason);return}}
+  else{completedAt=null;selected={};at=0;penalty=neg.checked?1/3:0;durationMs=Number(minutes.value)*60000;deadline=Date.now()+durationMs;submitReason='submitted'}
   highestMilestone=Math.floor(4*Object.keys(selected).length/bank.items.length);drawPractice(true);tick();if(!finished)timer=setInterval(tick,250)
  }
 
@@ -284,4 +299,4 @@ function mountQuiz(md,path,content,render,route){
  }
  drawStartActions();const saved=getSaved(),session=new URLSearchParams(location.search).get('session');if(session==='saved'){const stem=new URLSearchParams(location.search).get('question'),matches=bank.items.filter(q=>q.stem===stem);if(matches.length===1)startLearning('saved',matches);else{setView('setup');state.textContent='This saved question has changed or could not be found. Choose a practice mode or read the original notes.'}}else if(['quick','review','remaining','mistakes','weak'].includes(session)){startLearning(session)}else if(new URLSearchParams(location.search).get('view')==='results'){if(saved?.finished)begin(saved);else{setView('setup');state.textContent='No saved result is available for this question bank.'}}
 }
-if(typeof module!=='undefined')module.exports={parseBank,scoreBank,bankSignature,validateAttempt,resultMetrics,answerStatus,performanceFeedback,questionDifficulty,difficultyCounts,filterDifficulty,historyRow,saveHistoryRow,readHistoryRows,weakTopicRows,latestTopicOutcomes};
+if(typeof module!=='undefined')module.exports={parseBank,scoreBank,bankSignature,validateAttempt,timedClock,resultMetrics,answerStatus,performanceFeedback,questionDifficulty,difficultyCounts,filterDifficulty,historyRow,saveHistoryRow,readHistoryRows,weakTopicRows,latestTopicOutcomes};
