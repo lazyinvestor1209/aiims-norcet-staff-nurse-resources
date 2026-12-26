@@ -22,7 +22,7 @@ for c in expected["chapters"]:
 
 # The trusted checkout, not the live page, defines required version declarations.
 # Keep the fixed required asset set so a missing declaration cannot weaken the gate.
-REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","media.js","favicon.svg"}
+REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","media.js","favicon.svg"}
 
 class VersionedAssetParser(HTMLParser):
     def __init__(self):
@@ -498,6 +498,8 @@ with sync_playwright() as p:
         assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         expect(personal.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
         assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
+        assert personal.locator("#recent").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(\' \').length===1"), "Resume should keep a compact reading list"
+        assert personal.locator("#recent .recent-card").first.evaluate("e=>e.getBoundingClientRect().height<=170 && e.scrollWidth<=e.clientWidth+2"), "Resume card should fit its compact row"
         personal.evaluate("localStorage.removeItem('nursing-last')")
         personal.close()
         page.goto(base+"?build="+commit)

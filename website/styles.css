@@ -1767,3 +1767,27 @@ html[data-theme=dark] :is(.study-tag[data-kind=pyq],.study-tag[data-kind=video-p
 #metrics-video-chapters .completion-meter{width:100%;max-width:100%;height:6px}
 #metrics-video-chapters [data-pending-videos]{justify-self:end;white-space:normal;min-height:44px}
 @media(max-width:600px){#metrics-video-chapters .chapter-video-row{grid-template-columns:minmax(0,1fr) auto;gap:.2rem .45rem}#metrics-video-chapters .chapter-video-row>strong{grid-column:1/-1}#metrics-video-chapters [data-pending-videos]{font-size:.75rem}}
+
+/* Timed study clock: canonical remaining time, semantic red ring, compact and motion-safe. */
+#reader #practice>.timed-status { display:flex;align-items:center;justify-content:space-between;gap:.65rem;padding:.45rem .65rem;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:10px; }
+#reader #practice .quiz-timer-ring {
+ --timer-red:var(--bad);--timer-track:var(--line);--timer-fill:100%;
+ position:relative;display:grid;place-items:center;flex:none;order:2;inline-size:64px;block-size:64px;border-radius:50%;
+ color:var(--timer-red);background:conic-gradient(var(--timer-red) 0 var(--timer-fill),var(--timer-track) var(--timer-fill) 100%);
+}
+#reader #practice .quiz-timer-ring::before { content:"";position:absolute;inset:4px;border-radius:50%;background:var(--paper); }
+#reader #practice .quiz-timer-digits { position:relative;z-index:1;color:var(--timer-red);font-size:.95rem;font-weight:760;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap; }
+#reader #practice .quiz-timer-info { order:1;display:flex;flex-direction:column;gap:.15rem;min-width:0;flex:1; }
+#reader #practice .quiz-timer-label { font-size:.88rem;line-height:1.2;color:var(--ink); }
+#reader #practice .quiz-timer-answered { font-size:.76rem;line-height:1.2;color:var(--muted);font-weight:580; }
+#reader #practice .quiz-timer-warning { font-size:.72rem;line-height:1.2;font-weight:720;color:var(--bad); }
+#reader #practice .quiz-timer-ring[data-urgency=urgent],#reader #practice .quiz-timer-ring[data-urgency=critical] { --timer-track:var(--bad-bg); }
+#reader #practice .quiz-timer-ring[data-urgency=critical]::before { background:var(--bad-bg); }
+#reader #practice>.timed-status[data-timer-urgency=critical] { border-color:var(--bad); }
+@media(max-width:600px){
+ #reader #practice>.timed-status { gap:.5rem;padding:.35rem .55rem; }
+ #reader #practice .quiz-timer-ring { inline-size:56px;block-size:56px; }
+ #reader #practice .quiz-timer-ring::before { inset:3px; }
+ #reader #practice .quiz-timer-digits { font-size:.8rem; }
+}
+@media(prefers-reduced-motion:reduce){#reader #practice .quiz-timer-ring,#reader #practice .quiz-timer-digits { animation:none!important;transition:none!important; }}
