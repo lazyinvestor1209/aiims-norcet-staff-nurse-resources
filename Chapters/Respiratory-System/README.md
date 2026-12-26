@@ -198,4 +198,6 @@ Asthma and COPD revision stays in Day 3. Day 4 includes high-yield extensions wi
 
 **[Respiratory Mock 01 v2](Mock-Tests/Respiratory-System-Mock-01-120-v2.md)** — 120 original-exclusive questions, 48 Easy / 48 Medium / 24 Difficult, with individual plain-English rationales. The former Mock 01 has 102 repeated scoreable stems and 18 parser-rejected slots; its exact [historical practice file](Mock-Tests/Respiratory-System-Mock-01-120.md) and saved attempts remain preserved.
 
+**[Respiratory Mock 02 v2](Mock-Tests/Respiratory-System-Mock-02-120-v2.md)** — 120 original-exclusive questions, 48 Easy / 48 Medium / 24 Difficult, with individual plain-English rationales. The old Mock 02 is retained as an exact [historical practice file](Mock-Tests/Respiratory-System-Mock-02-120.md), preserving saved attempts. Its two nominally distinct acidosis stems tested objectives already covered elsewhere; both remain in the historical version.
+
 **[Respiratory Mock 03 v2](Mock-Tests/Respiratory-System-Mock-03-120-v2.md)** — 120 original exclusive questions, 48 Easy / 48 Medium / 24 Difficult, with plain English explanations for all four options. The old Mock 03 revision compilation remains available as [historical practice](Mock-Tests/Respiratory-System-Mock-03-120.md); saved attempts are preserved.
