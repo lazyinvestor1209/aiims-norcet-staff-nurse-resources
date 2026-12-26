@@ -49,3 +49,8 @@ The [official Alpha A question paper](https://www.keralapsc.gov.in/sites/default
 Academic reading: [OpenStax correlation](https://openstax.org/books/introductory-business-statistics-2e/pages/13-1-the-correlation-coefficient-r), [OpenStax central tendency](https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data), [NCBI prospective study evidence](https://www.ncbi.nlm.nih.gov/books/NBK621603/) and [snowball sampling research](https://pmc.ncbi.nlm.nih.gov/articles/PMC3974746/). These are existing source-linked revision cues, not separately scored questions or global uniqueness clearance. Q099 remains on its original ambiguity hold outside this scope.
 
 Coaching search: Nursing Wallah by PW, Utkarsh, NPrep, Adda247 and Vijay Education queried on 2 December 2026. Adda247 Nursing sampling lesson MS2YSKkeu6A returned topic-level metadata. Exact-question playback and timestamps remain unverified. No new video placement is claimed.
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 1
+
+[Open 2 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S1-Dec26-Evidence.md).

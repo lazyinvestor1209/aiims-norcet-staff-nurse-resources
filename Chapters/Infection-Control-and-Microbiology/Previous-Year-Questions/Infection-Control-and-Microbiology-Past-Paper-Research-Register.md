@@ -46,3 +46,8 @@ Staff Nurse Grade II / Junior Male Nurse, Insurance Medical Services and Health 
 | 9 | C | Routine MacConkey agar kai Gram-negative enteric bacteria ki selection aur lactose fermentation ke differentiation ke liye use hota hai. Yeh dedicated anaerobic culture system nahi hai. [Culture bank Q18/Q19/Q29](../MCQs/08-Staining-Microscopy-and-Bacterial-Culture-40-MCQs.md) aur [anaerobes bank Q1/Q2](../MCQs/13-Anaerobes-and-Spore-Forming-Pathogens-40-MCQs.md) related practice dete hain. |
 
 **Evidence status:** Official historical keys retained from the verified research record. Q8 is a confirmed same-objective match, while Q7 and Q9 are related references pending full scored-item eligibility. No new scored PYQ or topic-bank slot, no change to existing English questions, keys or learner identifiers. Dedicated item-solving video playback/timestamps remain unverified.
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 1
+
+[Open 2 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S1-Dec26-Evidence.md).
