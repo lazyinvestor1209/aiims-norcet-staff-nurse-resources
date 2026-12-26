@@ -8,6 +8,7 @@ const historicalBankVersions=Object.freeze({
  "Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-03-120.md":"Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-03-120-v2.md",
  "Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-02-120.md":"Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-02-120-v2.md",
  "Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120.md":"Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120-v2.md",
+ "Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-02-120.md":"Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-02-120-v2.md",
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-01-120.md":"Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-01-120-v2.md",
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-02-120.md":"Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-02-120-v2.md"
 });
@@ -19,6 +20,7 @@ const historicalBankExpectedOverlap=Object.freeze({
  "Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-03-120.md":0,
  "Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-02-120.md":0,
  "Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120.md":0,
+ "Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-02-120.md":0,
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-01-120.md":0,
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-02-120.md":0
 });
