@@ -130,3 +130,8 @@ Checked 26 November 2026. One scanned historical question visually verified; off
 ## SCTIMST Staff Nurse-A, 15 November 2015 — additional nursing practice
 
 [Open source-based adaptation](SCTIMST-Staff-Nurse-A-2015-11-15-Source-Based-Practice.md). [Official recruitment archive](https://rect.sctimst.ac.in/previousQuestions) (dated paper and key). [Evidence register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/SCTIMST-Staff-Nurse-A-2015-11-15-Evidence.md). No general knowledge or aptitude.
+
+
+## AIIMS NORCET 11 (2026) — national exam recall-linked practice
+
+[Open 1 independently written practice question(s)](AIIMS-NORCET-11-2026-Reported-Recall-Linked-Practice.md). [NPrep Prelims recall](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/nprep_assets/norcet11/NORCET-11-NPrep-GOLD-proof.pdf) and [Adda247 Mains recall](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf) are third-party reported memory-based material, not official AIIMS questions or keys. [Evidence register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/NORCET-11-2026-Recall-Linked-Evidence.md). Answers independently checked; no general knowledge or aptitude.
