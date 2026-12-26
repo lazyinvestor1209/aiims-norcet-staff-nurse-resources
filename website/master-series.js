@@ -1,0 +1,106 @@
+'use strict';
+(()=>{
+ const byId=id=>document.getElementById(id);
+ const catalog=byId('catalog'),exam=byId('exam'),results=byId('results'),status=byId('status');
+ const prefix='nursing-master-series-v1:',labels='ABCD';
+ let series=null,bank=null,record=null,profile=null,attempt=null,current=0,timer=null,shownSection=-1;
+ function node(tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
+ function btn(txt,cb,cls){const b=node('button',txt,cls);b.type='button';b.addEventListener('click',cb);return b}
+ function say(msg,bad=false){status.textContent=msg;status.className=bad?'status-error':''}
+ function get(key,fallback){try{const v=localStorage.getItem(key);return v?JSON.parse(v):fallback}catch{return fallback}}
+ function put(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch{say('This browser could not save your attempt. Keep this page open. You can still complete the test.',true);return false}}
+ function clock(ms){const s=Math.max(0,Math.ceil(ms/1000));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+ function view(target){catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
+ function setTheme(dark){document.documentElement.dataset.theme=dark?'dark':'light';byId('theme').textContent=dark?'Light mode':'Dark mode'}
+ try{setTheme(localStorage.getItem('nursing-theme')==='dark')}catch{setTheme(false)}
+ byId('theme').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';setTheme(dark);try{localStorage.setItem('nursing-theme',dark?'dark':'light')}catch{}};
+ function liveKey(r){return prefix+'active:'+r.path}
+ function historyKey(r){return prefix+'history:'+r.path}
+ function safePath(p){return /^Mock-Tests\/(?:NORCET-Mains-Test-Series-\d{3}-160|NORCET-12-Staff-Nurse-Test-Series-\d{3}-100)\.md$/.test(p)}
+ function validState(a,r){return a&&a.signature===r.signature&&typeof a.id==='string'&&Number.isFinite(a.start)&&Number.isFinite(a.lastSeen)&&a.lastSeen>=a.start&&a.answers&&typeof a.answers==='object'&&a.marked&&typeof a.marked==='object'}
+ function elapsed(attempt){const n=Date.now();return Math.max(n,attempt.lastSeen,attempt.start)}
+ function sectionAt(a,p){const n=Math.floor((elapsed(a)-a.start)/(p.sectionMinutes*60000));return n>=p.sections?null:{index:n,first:n*p.sectionQuestions,last:(n+1)*p.sectionQuestions-1,deadline:a.start+(n+1)*p.sectionMinutes*60000}}
+ function remaining(a,p){return Math.max(0,a.start+p.minutes*60000-elapsed(a))}
+ function updateAttempt(){attempt.lastSeen=elapsed(attempt);put(liveKey(record),attempt)}
+ function getHistory(r){const rows=get(historyKey(r),[]);return Array.isArray(rows)?rows.filter(a=>a&&typeof a.id==='string'&&a.finishedAt&&a.outcome):[]}
+ async function loadPaper(r){if(!safePath(r.path))throw Error('Invalid catalog path');const p=series.profiles[r.profile];if(!p||p.questions!==r.scoreable||p.questions!==p.sections*p.sectionQuestions||p.minutes!==p.sections*p.sectionMinutes)throw Error('Invalid exam profile');
+  const resp=await fetch('./source-cache/'+r.path.split('/').map(encodeURIComponent).join('/'),{cache:'no-cache'});if(!resp.ok)throw Error('The approved paper could not be loaded.');
+  const parsed=parseBank(await resp.text());if(parsed.items.length!==p.questions||parsed.rejected.length||bankSignature(parsed.items)!==r.signature)throw Error('The approved source does not match the catalog. Please try again after refreshing.');
+  record=r;profile=p;bank=parsed.items
+ }
+ function format(r){const p=series.profiles[r.profile];return p.questions+' questions · '+p.minutes+' min · '+p.sections+' locked sections'}
+ function drawCatalog(){
+  if(timer)clearInterval(timer);timer=null;say('');catalog.replaceChildren();view(catalog);
+  const list=series.records;if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
+  catalog.append(node('h2',list.length+' available full mock '+(list.length===1?'test':'tests')));
+  const intro=node('p','Each test follows its stated examination profile. You can navigate within the active section only. At the section deadline, answers are locked and the next section opens. Correct answers earn 1 mark, incorrect answers lose one-third mark, and unanswered items earn 0.','muted');catalog.append(intro);
+  const grid=node('div',undefined,'cards');catalog.append(grid);
+  for(const r of list){
+   const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.append(node('h3',r.title),node('p',format(r),'muted'),node('p',p.general?'80 nursing + 20 general knowledge/aptitude':'160 nursing questions • full Mains simulation'));
+   const buttons=node('div',undefined,'buttons'),saved=get(liveKey(r),null);card.append(buttons);
+   const start=btn('Start new test',()=>open(r,'new'),'primary');buttons.append(start);
+   if(validState(saved,r)&&!saved.finishedAt)buttons.append(btn('Resume timed attempt',()=>open(r,'resume')));
+   if(saved&&!validState(saved,r))card.append(node('p','A saved attempt belongs to an older paper version. Existing saved history will remain available.','muted'));
+   const hist=getHistory(r);if(hist.length){const h=node('div',undefined,'history');h.append(node('strong','Saved results'));for(const row of hist){const score=row.outcome.score.toFixed(2);h.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total,()=>open(r,'history',row)))}card.append(h)}
+   grid.append(card)
+  }
+ }
+ async function open(r,mode,row){
+  say('Loading the approved paper…');
+  try{await loadPaper(r);say('');if(mode==='history'){if(row.signature!==r.signature){showSummary(row,true);return}showSummary(row);return}
+   const saved=get(liveKey(r),null);
+   if(mode==='resume'){if(!validState(saved,r)||saved.finishedAt){drawCatalog();return}attempt=saved}
+   else{if(validState(saved,r)&&!saved.finishedAt){if(!remaining(saved,profile)){attempt=saved;finish();return}if(!confirm('Replace the current unfinished attempt? Completed results are retained.'))return}const now=Date.now();attempt={id:globalThis.crypto?.randomUUID?.()||String(now)+'-'+Math.random(),signature:r.signature,start:now,lastSeen:now,answers:{},marked:{}};updateAttempt()}
+   shownSection=-1;const sect=sectionAt(attempt,profile);if(!sect){finish();return}current=sect.first;view(exam);drawQuestion();timer=setInterval(tick,500)
+  }catch(e){say(e.message||'Unable to open mock test.',true)}
+ }
+ function sync(){
+  const saved=get(liveKey(record),null);
+  if(validState(saved,record)&&saved.id===attempt.id){
+   if(saved.finishedAt){attempt=saved;showSummary(attempt);return false}
+   if(saved.lastSeen>attempt.lastSeen){attempt=saved}
+  }else if(saved&&saved.id!==attempt.id){clearInterval(timer);timer=null;drawCatalog();say('This attempt was changed in another tab.',true);return false}
+  return true
+ }
+ function tick(){
+  if(!attempt||!sync())return;
+  const s=sectionAt(attempt,profile);if(!s){finish();return}
+  if(s.index!==shownSection){current=s.first;drawQuestion();say('Section '+(s.index+1)+' is open. Earlier sections are locked.')}
+  const time=byId('section-clock'),total=byId('total-clock');if(time)time.textContent=clock(s.deadline-elapsed(attempt));if(total)total.textContent=clock(remaining(attempt,profile))
+ }
+ function edit(cb){
+  if(!sync())return;
+  const s=sectionAt(attempt,profile);if(!s){finish();return}
+  if(current<s.first||current>s.last){tick();return}
+  cb(bank[current]);updateAttempt();drawQuestion()
+ }
+ function navigate(i){const s=sectionAt(attempt,profile);if(s&&i>=s.first&&i<=s.last){current=i;drawQuestion()}else tick()}
+ function drawQuestion(){
+  const s=sectionAt(attempt,profile);if(!s){finish();return}shownSection=s.index;
+  if(current<s.first||current>s.last)current=s.first;
+  exam.replaceChildren();const header=node('div',undefined,'exam-header'),section=node('strong','Section '+(s.index+1)+' of '+profile.sections);
+  const clocks=node('div'),st=node('span',clock(s.deadline-elapsed(attempt)),'timer'),tt=node('span',clock(remaining(attempt,profile)),'timer');st.id='section-clock';tt.id='total-clock';clocks.append(node('span','Section: '),st,node('span',' · Total: '),tt);
+  header.append(section,clocks,btn('Save and leave',()=>{updateAttempt();drawCatalog()}));exam.append(header);
+  const q=bank[current],box=node('article',undefined,'question');box.append(node('p','Question '+(current+1)+' of '+profile.questions,'muted'),node('h3',q.stem));const choices=node('fieldset',undefined,'choices');choices.append(node('legend','Select one answer'));
+  for(let i=0;i<4;i++){const lab=node('label',undefined,'choice'),input=node('input');input.type='radio';input.name='answer';input.value=labels[i];input.checked=attempt.answers[q.id]===labels[i];input.onchange=()=>edit(q=>attempt.answers[q.id]=input.value);lab.append(input,node('span',labels[i]+'. '+q.options[i]));choices.append(lab)}box.append(choices);
+  const controls=node('div',undefined,'buttons');const prev=btn('Previous',()=>navigate(current-1));prev.disabled=current===s.first;const next=btn('Next',()=>navigate(current+1),'primary');next.disabled=current===s.last;controls.append(prev,next,btn('Clear answer',()=>edit(q=>delete attempt.answers[q.id])),btn(attempt.marked[q.id]?'Remove review mark':'Mark for review',()=>edit(q=>{if(attempt.marked[q.id])delete attempt.marked[q.id];else attempt.marked[q.id]=true})));box.append(controls);exam.append(box);
+  const nav=node('details',undefined,'review-panel');nav.open=true;nav.append(node('summary','Question navigation · current section only'),node('p','Green: answered · Dashed: marked for review.','muted'));const palette=node('div',undefined,'palette');for(let i=s.first;i<=s.last;i++){const qi=bank[i],b=btn(String(i+1),()=>navigate(i));b.dataset.state=attempt.marked[qi.id]?'review':attempt.answers[qi.id]?'answered':'unanswered';b.setAttribute('aria-label','Question '+(i+1)+' '+b.dataset.state);if(i===current)b.setAttribute('aria-current','true');palette.append(b)}nav.append(palette);exam.append(nav);
+  const foot=node('div',undefined,'buttons');foot.append(btn('Finish entire exam',()=>{if(confirm('Submit the whole exam now? You cannot return to it. Unanswered questions receive zero.'))finish()},'primary'));exam.append(foot)
+ }
+ function finish(){
+  if(!attempt.finishedAt){attempt.finishedAt=elapsed(attempt);attempt.lastSeen=attempt.finishedAt;attempt.outcome=scoreBank(bank,attempt.answers,profile.penalty);const rows=getHistory(record).filter(a=>a.id!==attempt.id);put(historyKey(record),[{...attempt},...rows]);put(liveKey(record),attempt)}
+  showSummary(attempt)
+ }
+ function showSummary(row,old=false){
+  if(timer)clearInterval(timer);timer=null;results.replaceChildren();view(results);say('');
+  const score=row.outcome;results.append(node('h2',record.title+' results'),node('p',new Date(row.finishedAt).toLocaleString(),'muted'));
+  const top=node('div',undefined,'result-card');top.append(node('h3','Score: '+score.score.toFixed(2)+' / '+score.total),node('p',score.correct+' correct · '+score.wrong+' wrong · '+score.skipped+' unanswered'),btn('Back to mock series',drawCatalog,'primary'));results.append(top);
+  if(old){results.append(node('p','This result is saved from an older version. Individual answer review is unavailable because the question source changed.'));return}
+  const list=node('div',undefined,'result-list');results.append(node('h2','Answer review'),list);
+  for(let i=0;i<bank.length;i++){const q=bank[i],a=row.answers[q.id],d=node('details',undefined,'result-card');d.append(node('summary','Q'+(i+1)+'. '+q.stem+' · '+(a===q.key?'Correct':a?'Incorrect':'Unanswered'),a===q.key?'good':a?'bad':'muted'));d.append(node('p','Your answer: '+(a||'Unanswered')+' · Correct answer: '+q.key));for(let j=0;j<4;j++)d.append(node('p',labels[j]+'. '+q.options[j]));d.append(node('p',q.explanation,'rationale'));list.append(d)}
+ }
+ addEventListener('storage',e=>{if(record&&e.key===liveKey(record)&&!exam.hidden)tick()});
+ addEventListener('pagehide',()=>{if(attempt&&!attempt.finishedAt&&!exam.hidden){const saved=get(liveKey(record),null);if(!saved||saved.id===attempt.id&&!saved.finishedAt&&saved.lastSeen<=attempt.lastSeen)updateAttempt()}});
+ async function init(){try{const r=await fetch('./study-metrics.json',{cache:'no-cache'});if(!r.ok)throw Error('Mock catalog unavailable.');const data=await r.json();series=data.masterSeries||{profiles:{},records:[]};drawCatalog()}catch(e){say(e.message,true)}}
+ init()
+})();
