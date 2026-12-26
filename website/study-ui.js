@@ -128,8 +128,7 @@ function compactIndex(content,p,catalog){
    if(!Object.hasOwn(catalog.directories||{},target.slice(0,-1)))continue;
    const a=node('a',undefined,'chapter-destination');a.href=route(target);a.dataset.studySection=folder.slice(0,-1);
    a.append(node('strong',label));
-   const labels=inventoryLabelParts(target).filter(x=>x.kind===kind||kind==='theory'&&x.kind==='video-theory');
-   if(labels.length)a.append(node('small',labels.map(x=>x.text).join(' · ')));
+   addInventoryCount(a,target,{compact:true});
    destinations.append(a);
   }
  }

@@ -689,7 +689,9 @@ with sync_playwright() as p:
         fit()
         # Library entry point: counts and controls must be reachable without using Progress first.
         respiratory=page.locator(".chapter-card").filter(has=page.locator(".chapter strong",has_text="Respiratory System"))
-        expect(respiratory.locator(".chapter .resource-question-count")).to_contain_text("MCQs")
+        expect(respiratory.locator(".chapter .resource-question-count")).to_have_count(0)
+        expect(respiratory.locator(".primary-chapter-links a[data-study-section=MCQs] .resource-question-count")).to_contain_text("MCQs")
+        expect(page.locator(".chapter-card .chapter .resource-question-count")).to_have_count(0)
         for section in ("MCQs","Concepts","Mock-Tests","Previous-Year-Questions"):
             expect(respiratory.locator(f".primary-chapter-links a[data-study-section='{section}']")).to_be_visible()
         if respiratory.locator(".chapter-card-details").get_attribute("open") is None:
@@ -703,26 +705,34 @@ with sync_playwright() as p:
         print(f"V11.5 exact complete chapter inventory and reduced-motion welcome passed at {width}x{height}.",flush=True)
         theory_all=[p for p,m in expected["resources"].items() if m["type"]=="Theory" and not m["draft"]]
         expect(page.locator("#theory-total")).to_have_text(str(len(theory_all)))
-        for c in page.locator(".chapter-card .chapter").evaluate_all("""els=>els.map(e=>({id:new URL(e.href).searchParams.get('doc').split('/')[1],text:e.querySelector('.study-tag[data-role=theory-count]')?.textContent,video:e.querySelector('.study-tag[data-kind=video-theory]')?.textContent}))"""):
-            n=sum(p.startswith("Chapters/"+c["id"]+"/") for p in theory_all)
+        for c in page.locator(".chapter-card .primary-chapter-links a[data-study-section=Concepts]").evaluate_all("""els=>els.map(e=>({id:new URL(e.href).searchParams.get('doc').split('/')[1],text:e.querySelector('.study-tag[data-role=theory-count]')?.textContent,video:e.querySelector('.study-tag[data-kind=video-theory]')?.textContent}))"""):
+            n=sum(p.startswith("Chapters/"+c["id"]+"/Concepts/") for p in theory_all)
             v=len({v["id"] for v in expected["videoCatalog"].get(c["id"],[]) if v["kind"]=="theory"})
             if not n and v:
                 assert not c.get("text"),c
             else:
-                assert c["text"]==f"{n} theory topic{'s' if n!=1 else ''} · 0 done",c
+                assert c["text"]==f"{n} theory topic{'s' if n!=1 else ''}",c
             if v:
                 assert c["video"]==f"{v} YouTube theory lecture{'s' if v!=1 else ''}",c
         expect(respiratory.locator(".chapter-links a[data-study-section=Concepts] .study-tag[data-kind=theory]")).to_be_visible()
         resp=next(c for c in expected["chapters"] if c["id"]=="Respiratory-System")
-        resp_mocks=[f for f in resp["records"] if f["category"]=="mock" and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
-        expect(respiratory.locator(".chapter .study-tag[data-kind=mock]")).to_have_text(f"{len(resp_mocks)} mock tests · {sum(f['slots'] for f in resp_mocks):,} questions")
-        # Check every displayed Library chapter against the actual deployment inventory.
-        actual=page.locator(".chapter-card .chapter").evaluate_all("""els=>els.map(e=>({id:new URL(e.href).searchParams.get('doc').split('/')[1],text:e.querySelector('.study-tag[data-kind=mock]')?.textContent||''}))""")
+        def actual_mocks(records,folder):
+            return [f for f in records if f["category"]=="mock" and folder in f["path"] and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
+        resp_mocks=actual_mocks(resp["records"],"/Mock-Tests/")
+        expect(respiratory.locator(".primary-chapter-links a[data-study-section=Mock-Tests] .study-tag[data-kind=mock]")).to_have_text(f"{len(resp_mocks)} mock tests · {sum(f['slots'] for f in resp_mocks):,} questions")
+        # Every direct Mock Tests tile counts only its folder; MCQ mini mocks remain separately labelled.
+        actual=page.locator(".chapter-card .primary-chapter-links a[data-study-section=Mock-Tests]").evaluate_all("""els=>els.map(e=>({id:new URL(e.href).searchParams.get('doc').split('/')[1],text:e.querySelector('.study-tag[data-kind=mock]')?.textContent||''}))""")
         for item in actual:
             c=next(c for c in expected["chapters"] if c["id"]==item["id"])
-            m=[f for f in c["records"] if f["category"]=="mock" and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
+            m=actual_mocks(c["records"],"/Mock-Tests/")
             q=sum(f["slots"] for f in m)
             assert item["text"]==f"{len(m)} mock test{'s' if len(m)!=1 else ''} · {q:,} question{'s' if q!=1 else ''}",item
+        mini=actual_mocks(resp["records"],"/MCQs/")
+        if mini:
+            expect(respiratory.locator(".primary-chapter-links a[data-study-section=MCQs] .resource-question-count")).to_contain_text(f"{len(mini)} mini mock{'s' if len(mini)!=1 else ''} · {sum(f['slots'] for f in mini):,} questions")
+        assert page.locator(".primary-chapter-links .folder-progress-status:visible").count()==0
+        all_full=actual_mocks([f for c in expected["chapters"] for f in c["records"]],"/Mock-Tests/")
+        expect(page.locator("#mock-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",len(all_full)))
         respiratory.get_by_role("link",name="Respiratory System MCQs",exact=True).click()
         ready()
         expect(page.locator("#unified-mcq .unified-pyq-card[data-mode=interactive]").first).to_be_visible()
@@ -804,7 +814,8 @@ with sync_playwright() as p:
         print(f"Daily manual mark, existing answer deduplication and reset verified at {width}x{height}.",flush=True)
         go({"doc":"Chapters/Respiratory-System/README.md"})
         ready()
-        expect(page.locator(".resource-subtitle .resource-question-count")).to_contain_text("MCQs")
+        expect(page.locator("#resource-subtitle .resource-question-count")).to_have_count(0)
+        expect(page.locator(".chapter-destination-list a[data-study-section=MCQs] .resource-question-count")).to_contain_text("MCQs")
         expect(page.locator(".chapter-destination-list")).to_be_visible()
         expect(page.locator("#reader-sections-panel")).to_be_hidden()
         expect(page.locator("#content h1:visible")).to_have_count(0)

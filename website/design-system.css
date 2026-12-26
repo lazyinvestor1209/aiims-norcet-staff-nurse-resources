@@ -680,3 +680,12 @@ html[data-theme=dark]{
  .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status>.completion-meter{grid-column:1;grid-row:3}
  .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status>.completion-control{grid-column:2;grid-row:1/4;max-width:10rem}
 }
+
+/* Chapter title contains identity and priority only; section tiles own inventory. */
+.studio-react :is(#library .primary-chapter-links,#reader #sections,#reader #content .chapter-destination-list) a>.folder-progress-status[hidden]{display:none!important}
+.studio-react #reader #content .chapter-destination>.resource-question-count{display:flex;flex-wrap:wrap;align-items:flex-start;gap:1px 4px;margin:0;padding:0;min-width:0}
+.studio-react #reader #content .chapter-destination .resource-question-count .study-tag{display:inline;border:0;margin:0;padding:0;background:transparent;color:var(--muted);font-size:11px;line-height:1.3;white-space:normal;overflow-wrap:anywhere}
+.studio-react #reader #content .chapter-destination .resource-question-count .study-tag+.study-tag::before{content:" · ";color:var(--muted)}
+.studio-react #reader #content .chapter-destination>.folder-progress-status{margin:0;font-size:10px;line-height:1.25;color:var(--muted)}
+
+.studio-react #progress-page .section-video-status[hidden]{display:none!important}
