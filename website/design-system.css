@@ -46,7 +46,7 @@ html[data-theme=dark]{
 .studio-react :is(#reader,#progress-page,#library,#metrics,#resume-page,#saved-page) :is(
   .studio-action,.reader-progress-link,.completion-chapter-actions>a,.completion-chapter-actions>button,
   .progress-chapter-shortcuts>a,.chapter-card-progress>a,.panel-text-link,.personal-heading>a,.inline-search-toggle,
-  .metric-tile>a,.metrics-progress-link>a,.video-done-toggle,.chapter-video-row>a
+  .metric-tile>a,.metrics-progress-link>a,.chapter-video-row>a
 ) {
   border-radius:var(--ds-radius);
   min-height:var(--ds-control);
