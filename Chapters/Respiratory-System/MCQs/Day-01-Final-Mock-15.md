@@ -1,16 +1,16 @@
 # 🎯 Day 1 — Final Revision Mock: 15 Questions
 
-> **Dhyan de:** Sawaal aur A/B/C/D options original English mein hain. Answer ki explanation easy Hinglish mein hai. Ye practice questions hain, actual Previous Year Questions nahi.
+> **Note:** Questions and the original A/B/C/D options are in English. Explanations use simple English. These are practice questions, not actual previous-year questions.
 
-## 🎬 Mock se pehle / baad quick video revision
+## 🎬 Quick video revision before or after the mock
 
 [Respiratory full chapter — Bhushan Science Nursing](https://www.youtube.com/watch?v=g6top1bzdUg) · [Respiration MCQ practice — Dear Competitive Exams](https://youtu.be/nLSz8qI5Pgo) · [Day 1 topic-wise videos](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md)
 
-**15 questions · Har sahi answer = 1 mark.** Pehle khud solve karo, phir explanation kholo. Ye Day 1 ka practice mock hai.
+**15 questions · Each correct answer = 1 mark.** Try the questions before opening the explanations. This is the Day 1 practice mock.
 
 [🏠 Chapter](../README.md) · [📖 Day 1 Concepts](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [📝 44 practice slots](Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md)
 
-![Right aur left lung lobes diagram](../Assets/lung-lobes-comparison.svg)
+![Right and left lung lobes diagram](../Assets/lung-lobes-comparison.svg)
 
 ![Adult respiratory normal values](../Assets/normal-values-study-chart.svg)
 
@@ -24,17 +24,17 @@
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: A. Pharynx → larynx → trachea → bronchi**
 
-**Kyun sahi hai?** Nose se air pharynx, phir larynx, trachea aur main bronchi tak jaati hai. Is sequence ko upper airway se lower airway ki taraf follow karo.
+**Why the answer is correct:** Inhaled air passes from the nose through the pharynx, larynx, trachea and main bronchi. Follow the sequence from the upper airway toward the lower airway.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Pharynx larynx se pehle aur trachea bronchi se pehle hoti hai.
-- **C.** Trachea larynx ke baad aati hai, pehle nahi.
-- **D.** Bronchi trachea ke branches hain. Normal inward airflow bronchi se pharynx ki taraf start nahi hoti.
+- **B.** The pharynx comes before the larynx, and the trachea comes before the bronchi.
+- **C.** The trachea follows the larynx, not the reverse.
+- **D.** The bronchi branch from the trachea. Normal inhalation does not start in the bronchi and move toward the pharynx.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology/pages/22-1-organs-and-structures-of-the-respiratory-system)
 
@@ -50,17 +50,17 @@
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: C. Warm, filter and humidify air**
 
-**Kyun sahi hai?** Nasal passages incoming air ko warm, filter aur humidify karti hain. Mucus aur nasal structures particles trap karne mein help karte hain.
+**Why the answer is correct:** The nasal passages warm, filter and humidify incoming air. Mucus and nasal structures help trap particles.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Main oxygen exchange alveolar-capillary membrane par hota hai.
-- **B.** Pulmonary surfactant Type II alveolar cells banate hain.
-- **D.** Pulmonary venous blood vessels mein flow karta hai, nasal air passage mein nahi.
+- **A.** Most oxygen exchange occurs across the alveolar-capillary membrane.
+- **B.** Type II alveolar cells produce pulmonary surfactant.
+- **D.** Pulmonary venous blood flows through blood vessels, not the nasal air passages.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology/pages/22-1-organs-and-structures-of-the-respiratory-system)
 
@@ -78,17 +78,17 @@
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: B. Right 3; left 2**
 
-**Kyun sahi hai?** Healthy adult right lung ke superior, middle aur inferior lobes hote hain. Left lung ke superior aur inferior lobes hote hain. Left side mein cardiac notch aur heart ke liye space hoti hai.
+**Why the answer is correct:** The healthy adult right lung normally has superior, middle and inferior lobes; the left lung has superior and inferior lobes. The left side has a cardiac notch and space for the heart.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Right aur left ka count ulta diya hai.
-- **C.** Left lung mein normally teen lobes nahi hote.
-- **D.** Right lung mein normally do nahi, teen lobes hote hain.
+- **A.** The numbers for the right and left lungs are reversed.
+- **C.** The left lung normally has two lobes, not three.
+- **D.** The right lung normally has three lobes, not two.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs)
 
@@ -106,17 +106,17 @@
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: D. Respiratory bronchiole**
 
-**Kyun sahi hai?** Terminal bronchiole conducting zone ka last segment hai. Respiratory bronchiole respiratory zone ka first part hai, jahan walls mein alveoli ki wajah se gas exchange possible hota hai.
+**Why the answer is correct:** The terminal bronchiole is the last part of the conducting zone. The respiratory bronchiole is the first part of the respiratory zone, where alveoli in its walls permit gas exchange.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Primary bronchus conducting airway hai.
-- **B.** Terminal bronchiole conducting zone ke end par hai.
-- **C.** Trachea conducting airway hai, gas exchange zone ka first part nahi.
+- **A.** The primary bronchus is a conducting airway.
+- **B.** The terminal bronchiole is at the end of the conducting zone.
+- **C.** The trachea is a conducting airway, not the beginning of the gas-exchange zone.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology/pages/22-1-organs-and-structures-of-the-respiratory-system)
 
@@ -134,17 +134,17 @@
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: A. Alveolar macrophage**
 
-**Kyun sahi hai?** Alveolar macrophages inhaled dust aur microbes ko engulf karke lung defense mein help karte hain. Is process ko phagocytosis kehte hain.
+**Why the answer is correct:** Alveolar macrophages engulf inhaled dust and microbes to help protect the lungs. This process is called phagocytosis.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Type I pneumocytes thin gas-exchange surface provide karte hain.
-- **C.** Type II pneumocytes surfactant produce karte hain.
-- **D.** Ciliated epithelium conducting airway mein mucus transport mein help karti hai, alveolar phagocytosis ka primary cell nahi.
+- **B.** Type I pneumocytes provide a thin surface for gas exchange.
+- **C.** Type II pneumocytes produce surfactant.
+- **D.** Ciliated epithelium helps transport mucus in conducting airways; it is not the primary cell for alveolar phagocytosis.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology/pages/22-1-organs-and-structures-of-the-respiratory-system)
 
@@ -164,17 +164,17 @@
 
 **Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: C. More prone to collapse**
 
-**Kyun sahi hai?** Surfactant alveolar fluid ki surface tension kam karta hai. Jab surfactant insufficient ho, alveoli ko inflate rakhna harder ho sakta hai aur collapse tendency badhti hai.
+**Why the answer is correct:** Surfactant lowers surface tension in alveolar fluid. When surfactant is insufficient, keeping the alveoli inflated becomes harder and they are more likely to collapse.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Deficiency se lung expansion easy nahi hoti.
-- **B.** Surfactant kam hone se surface tension badhne ki tendency hoti hai.
-- **D.** Alveoli oxygen generate nahi karti, gas exchange karti hain.
+- **A.** Surfactant deficiency makes lung expansion harder, not easier.
+- **B.** Less surfactant tends to increase surface tension.
+- **D.** The alveoli exchange gases; they do not produce oxygen.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
 
@@ -192,17 +192,17 @@
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: B. Visceral pleura**
 
-**Kyun sahi hai?** Visceral pleura lung ki surface se attached hoti hai. Parietal pleura thoracic cavity ki inner wall aur related surfaces line karti hai.
+**Why the answer is correct:** The visceral pleura attaches directly to the lung surface. The parietal pleura lines the inner chest wall and related surfaces.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Parietal pleura chest wall side par hoti hai.
-- **C.** Pericardium heart ki covering hai.
-- **D.** Mucosa internal passages ki lining hai, lung surface ki pleural covering nahi.
+- **A.** The parietal pleura lies against the chest wall.
+- **C.** The pericardium surrounds the heart.
+- **D.** Mucosa lines internal passages; it is not the pleural covering of the lung surface.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs)
 
@@ -220,17 +220,17 @@
 
 **Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: D. Diaphragm contraction and increased chest volume**
 
-**Kyun sahi hai?** Quiet inspiration mein diaphragm contract karke flatten aur descend hota hai. Thoracic volume badhta hai aur airflow ke dauran alveolar pressure atmospheric pressure se kam hota hai. Air lungs mein enter karti hai.
+**Why the answer is correct:** During quiet inspiration, the diaphragm contracts, flattens and descends. Chest volume increases, and alveolar pressure falls below atmospheric pressure while air enters the lungs.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Diaphragm relaxation usual quiet expiration se related hai.
-- **B.** Diaphragm contraction se thoracic volume increase hota hai, decrease nahi.
-- **C.** Quiet inspiration ka primary mechanism relaxation nahi, contraction hai.
+- **A.** Diaphragm relaxation normally occurs during quiet expiration.
+- **B.** Diaphragm contraction increases chest volume rather than decreasing it.
+- **C.** Contraction, not relaxation, is the main diaphragm action during quiet inspiration.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
 
@@ -248,17 +248,17 @@
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: A. Left atrium**
 
-**Kyun sahi hai?** Pulmonary veins oxygenated blood lungs se left atrium tak return karti hain. Phir blood mitral valve cross karke left ventricle mein jaata hai.
+**Why the answer is correct:** Pulmonary veins return oxygenated blood from the lungs to the left atrium. Blood then passes through the mitral valve into the left ventricle.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Right atrium normally systemic venous blood receive karta hai.
-- **C.** Right ventricle blood pulmonary arteries ke through lungs bhejta hai.
-- **D.** Left ventricle blood left atrium ke through receive karta hai, pulmonary veins directly nahi.
+- **B.** The right atrium normally receives systemic venous blood.
+- **C.** The right ventricle sends blood to the lungs through the pulmonary arteries.
+- **D.** The left ventricle receives blood via the left atrium, not directly from the pulmonary veins.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs)
 
@@ -276,17 +276,17 @@
 
 **Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: C. 2650 mL**
 
-**Kyun sahi hai?** TLC = IC + FRC. IC = 5400 − 2200 = 3200 mL. IC = TV + IRV, isliye IRV = 3200 − 550 = 2650 mL. Pehle capacity find karo, phir known volume subtract karo.
+**Why the answer is correct:** Total lung capacity (TLC) equals inspiratory capacity (IC) plus functional residual capacity (FRC). IC = 5,400 − 2,200 = 3,200 mL. IC = tidal volume (TV) + inspiratory reserve volume (IRV), so IRV = 3,200 − 550 = 2,650 mL.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** 2100 mL given formulas ka correct result nahi hai.
-- **B.** 3200 mL IC hai, IRV alone nahi.
-- **D.** 3750 mL IC mein TV add karne se aata hai, jabki subtract karna hai.
+- **A.** 2,100 mL does not result from the given formulas.
+- **B.** 3,200 mL is inspiratory capacity, not IRV alone.
+- **D.** 3,750 mL results from adding TV to IC, when it should be subtracted.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
 
@@ -304,17 +304,17 @@
 
 **Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: B. 18/min**
 
-**Kyun sahi hai?** Minute ventilation = RR × TV. 8.64 L/min = 8640 mL/min. RR = 8640 ÷ 480 = 18 breaths/min.
+**Why the answer is correct:** Minute ventilation = respiratory rate (RR) × tidal volume (TV). Convert 8.64 L/min to 8,640 mL/min. RR = 8,640 ÷ 480 = 18 breaths/min.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** 16 × 480 = 7680 mL/min, given 8640 nahi.
-- **C.** 20 × 480 = 9600 mL/min.
-- **D.** 22 × 480 = 10560 mL/min.
+- **A.** 16 × 480 = 7,680 mL/min, not the stated 8,640.
+- **C.** 20 × 480 = 9,600 mL/min.
+- **D.** 22 × 480 = 10,560 mL/min.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
 
@@ -332,17 +332,17 @@
 
 **Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: D. 25%**
 
-**Kyun sahi hai?** Old MV = 18 × 400 = 7200 mL/min. New MV = 20 × 450 = 9000 mL/min. Increase = 1800 mL/min. Percentage increase = 1800 ÷ 7200 × 100 = 25%. Old value denominator use karo.
+**Why the answer is correct:** Old minute ventilation = 18 × 400 = 7,200 mL/min. New ventilation = 20 × 450 = 9,000 mL/min. The increase is 1,800 mL/min. Divide by the original value: 1,800 ÷ 7,200 × 100 = 25%.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** 12.5% given before-after volumes se match nahi karta.
-- **B.** 20% new value ko denominator lene se aata hai.
-- **C.** 30% correct relative increase nahi hai.
+- **A.** 12.5% does not match the stated before-and-after ventilation values.
+- **B.** 20% results from using the new value as the denominator instead of the original value.
+- **C.** 30% is not the correct relative increase.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
 
@@ -360,17 +360,17 @@
 
 **Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: A. RR 14/min AND PaCO₂ 43 mmHg**
 
-**Kyun sahi hai?** RR 14/min common resting adult 12–20 range mein hai. PaCO2 43 mmHg usual 35–45 teaching interval mein hai. Dono measurements acceptable hain, clinical context aur lab reference intervals bhi matter karte hain.
+**Why the answer is correct:** A respiratory rate of 14/min is within the usual resting adult teaching range of 12–20/min. PaCO₂ of 43 mmHg falls within the usual 35–45 mmHg interval. Both are acceptable; clinical context and local laboratory ranges also matter.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** pH 7.48 usual 7.35–7.45 se high hai. SpO2 94% bhi typical healthy sea-level teaching interval ke lower side par hai.
-- **C.** RR 24/min aur PaCO2 50 mmHg usual reference intervals se high hain.
-- **D.** pH 7.48 elevated aur RR 9/min usual resting range se low hai.
+- **B.** pH 7.48 is above the usual 7.35–7.45 range. SpO₂ of 94% is also at the low end of the typical healthy sea-level teaching range.
+- **C.** RR 24/min and PaCO₂ 50 mmHg exceed the usual reference intervals.
+- **D.** pH 7.48 is elevated and RR 9/min is below the usual resting range.
 
 [Clinical reference 1](https://www.ncbi.nlm.nih.gov/books/NBK593208/) · [Clinical reference 2](https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/)
 
@@ -388,17 +388,17 @@
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: A. True**
 
-**Kyun sahi hai?** PaO2 89 mmHg common nursing teaching interval 80–100 mmHg mein aata hai. MedlinePlus 75–100 mmHg bhi list karta hai. Age, altitude, inspired oxygen aur lab interval ke hisaab se interpretation vary karti hai.
+**Why the answer is correct:** A PaO₂ of 89 mmHg is within the common nursing teaching interval of 80–100 mmHg. MedlinePlus also lists 75–100 mmHg. Interpretation varies with age, altitude, inspired oxygen and laboratory reference ranges.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** 89 mmHg ko universally abnormal kehna correct nahi hai.
-- **C.** Is value ko normal interval mein hone ke liye PaCO2 high hona required nahi hai.
-- **D.** Forced inspiration bhi required condition nahi hai.
+- **B.** It is incorrect to call 89 mmHg universally abnormal.
+- **C.** A high PaCO₂ is not required for this PaO₂ to be within the reference range.
+- **D.** Forced inspiration is not required.
 
 [Clinical reference 1](https://www.ncbi.nlm.nih.gov/books/NBK593208/) · [Clinical reference 2](https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/)
 
@@ -416,17 +416,17 @@
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ View answer and explanation</summary>
 
 **Correct answer: D. RV**
 
-**Kyun sahi hai?** Maximum forced expiration ke baad lungs mein jo air bachi rehti hai usse residual volume kehte hain. Normal quiet expiration ke baad FRC = ERV + RV remains.
+**Why the answer is correct:** Residual volume is the air that remains in the lungs after maximal forced expiration. After normal quiet expiration, the remaining air is functional residual capacity (FRC = expiratory reserve volume + residual volume).
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** FRC normal expiration ke end par remaining air hai, maximal forced expiration ke end par nahi.
-- **B.** IC normal expiration ke baad maximum inspiration tak inhale ki ja sakne wali air hai.
-- **C.** VC maximal inspiration ke baad maximum voluntarily exhaled air hai.
+- **A.** FRC is the air remaining at the end of quiet expiration, not maximal forced expiration.
+- **B.** Inspiratory capacity is the maximum air that can be inhaled after quiet expiration.
+- **C.** Vital capacity is the maximum volume that can be voluntarily exhaled following maximal inspiration.
 
 [Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)
 
@@ -436,12 +436,12 @@
 
 </details>
 
-[🏠 Respiratory chapter](../README.md) · [📖 Day 1 ke notes](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md)
+[🏠 Respiratory chapter](../README.md) · [📖 Day 1 notes](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md)
 
 
 ---
 
-**🔗 Aage navigate karo:** [🏠 Chapter](../README.md) · [📖 Day 1 Concepts](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [📝 44 practice slots](Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md)
+**🔗 Continue studying:** [🏠 Chapter](../README.md) · [📖 Day 1 Concepts](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [📝 44 practice slots](Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md)
 
 
 ## Post-mock video and evidence review
