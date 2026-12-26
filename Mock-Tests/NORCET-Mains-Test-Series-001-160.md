@@ -1,6 +1,7 @@
 # NORCET Mains — Full Mock 001 (incomplete candidate)
 
-**Unreleased authoring checkpoint.** 68 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+**Unreleased authoring checkpoint.** 75 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+
 
 
 
@@ -1634,5 +1635,173 @@ Correct answer: B
 - D. Hepatitis B vaccination causes surface antibody, not core antibody. This panel cannot prove vaccine-induced immunity.
 
 Clinical reference: [Source](https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm)
+
+</details>
+
+
+## Q69. A woman in established labour with epidural analgesia has lost awareness of bladder fullness. No urine has been recorded for four hours. Which review is most appropriate?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Ask only about urge to pass urine at the next vaginal examination
+- B. Review recorded intake and output, assess bladder emptying and discuss catheterisation if concern persists
+- C. Delay bladder assessment until the placenta has delivered
+- D. Increase hypotonic oral fluids without reviewing balance
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. Epidural analgesia can alter bladder sensation. Relying on urge alone can miss retention.
+- B. NICE advises bladder care review at least four-hourly and fluid balance monitoring when bladder sensation is abnormal or absent; offer catheterisation if concerns persist.
+- C. Delayed assessment may allow bladder overdistension during labour.
+- D. Fluids without assessment may worsen overload or retention and do not address impaired emptying.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng235/chapter/Recommendations)
+
+</details>
+
+
+## Q70. During labour a woman has received oral water and an oxytocin infusion. Recorded total fluid intake exceeds measured output by 1600 mL. She has no new seizure or confusion. Under NICE intrapartum guidance, what should the nurse prompt at this point?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. Wait for neurological symptoms before escalating
+- B. Give extra free water to dilute circulating oxytocin
+- C. Obstetric review and serum sodium assessment
+- D. Document the balance as acceptable because oxytocin is a uterotonic
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: C
+
+- A. Symptoms may be absent initially; waiting for neurological deterioration can delay treatment.
+- B. Excess hypotonic fluid further increases dilutional hyponatraemia risk.
+- C. NICE identifies a positive balance of 1500 mL or more as a trigger for escalation and sodium testing. Labour and oxytocin increase vulnerability to hyponatraemia.
+- D. Oxytocin also has an antidiuretic effect. It does not make excess fluid balance safe.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng235/chapter/Rationale-and-impact)
+
+</details>
+
+
+## Q71. A woman without diabetes has been in labour for several hours. A urine dipstick shows ketones, but assessment finds she is well hydrated, clinically stable and has normal glucose. What should the midwife avoid doing solely because of this isolated result?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Offer food or drinks as appropriate to her clinical situation and preferences
+- B. Continue reassessment if clinical circumstances change
+- C. Give intravenous fluids to clear ketones despite normal hydration
+- D. Consider the result together with glucose, symptoms and hydration
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: C
+
+- A. Individualised oral intake may be appropriate; ketosis alone does not require unnecessary intravenous hydration.
+- B. Continued assessment helps detect changing needs.
+- C. NICE highlights that treatment of ketosis with IV fluids or excessive oral fluids in non-diabetic labour is often unnecessary and may increase hyponatraemia risk. Treat actual dehydration or other clinical indications.
+- D. This approach accounts for the overall clinical condition rather than treating a dipstick value alone.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng235/chapter/Rationale-and-impact)
+
+</details>
+
+
+## Q72. During an uncomplicated labour, the shift changes. The incoming midwife needs to receive the birth care plan and discuss the woman's preferences. What is the recommended approach when appropriate and agreed?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. Invite the woman to participate in the bedside handover
+- B. Exclude her from the discussion even if she wants to contribute
+- C. Ask the birth companion to replace the woman's decisions
+- D. Discuss care privately only because labour has begun
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE recommends involving the woman in handovers, in her room where appropriate, so she remains central to her care.
+- B. Excluding a consenting woman can prevent her from raising preferences or correcting misunderstandings.
+- C. A companion can support but cannot routinely replace the woman's own decisions.
+- D. Privacy-sensitive details may need special care, but the start of labour is not a reason to routinely exclude the woman.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng235/chapter/Recommendations)
+
+</details>
+
+
+## Q73. During the second stage of labour a fetal scalp electrode is connected, but the tracing suddenly resembles the mother's pulse. Which safety step remains necessary even with this internal electrode?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Accept the tracing automatically because internal electrodes cannot detect maternal signals
+- B. Compare the tracing with simultaneous maternal heart rate and arrange urgent assessment if fetal heartbeat cannot be confirmed
+- C. Switch off maternal pulse monitoring to avoid electrical interference
+- D. Record the mother's heart rate as the fetal baseline until birth
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. An internal scalp electrode may still register maternal signals when no fetal heartbeat is present.
+- B. NICE advises maternal heart rate monitoring alongside fetal scalp electrodes. Confirm the fetal signal rather than assuming it is fetal, and promptly escalate uncertainty.
+- C. Maternal heart rate data help distinguish signals and should not be deliberately removed.
+- D. Maternal and fetal rates must be distinguished; recording one as the other may conceal serious fetal compromise.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng229/chapter/Recommendations)
+
+</details>
+
+
+## Q74. A woman chooses immersion for comfort during uncomplicated first-stage labour. Which temperature practice matches NICE guidance for labouring in water?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. Check only the water temperature when the pool is first filled
+- B. Measure maternal and water temperatures hourly and keep the pool at or below 37.5°C
+- C. Keep the water above 39°C to reduce contractions
+- D. Monitor the water temperature without checking maternal temperature when she feels comfortable
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. The water can become warmer or colder during use, and maternal condition needs ongoing assessment.
+- B. Hourly checks of both the person and water help ensure comfort and detect maternal fever. The recommended maximum water temperature is 37.5°C.
+- C. Water above 37.5°C does not meet the guideline and can increase overheating risk.
+- D. Maternal temperature is also required because comfort alone does not exclude fever.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng235/chapter/Recommendations)
+
+</details>
+
+
+## Q75. A woman in labour has established low-dose epidural analgesia and receives a prescribed 12 mL top-up bolus from the anaesthesia team. Under NICE guidance, which immediate blood pressure surveillance is indicated?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Every 5 minutes for 15 minutes
+- B. Once after 60 minutes if she reports no discomfort
+- C. Every 30 minutes until she requests another bolus
+- D. Only at the next routine four-hourly observation
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE recommends blood pressure every five minutes for 15 minutes during establishment of regional analgesia or following further boluses of at least 10 mL of low-dose solution.
+- B. Hypotension can occur quickly after regional analgesia, so waiting an hour is inappropriate.
+- C. A 30-minute interval may miss early hypotension after the specified bolus.
+- D. Four-hourly observation is too infrequent for this immediate post-bolus safety check.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng235/chapter/Recommendations)
 
 </details>
