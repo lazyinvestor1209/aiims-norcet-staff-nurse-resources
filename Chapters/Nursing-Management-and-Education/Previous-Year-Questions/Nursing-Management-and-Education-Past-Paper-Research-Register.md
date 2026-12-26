@@ -105,3 +105,8 @@ Coaching discovery on 2 December 2026: Nursing Wallah by PW, Utkarsh Nursing Cla
 ## Kerala PSC Staff Nurse, 26 February 2016, 27/2016/OL
 
 [Open 1 independent source-based nursing practice adaptation(s)](Kerala-PSC-27-2016-OL-Source-Based-Practice.md). [Official final answer key](https://www.keralapsc.gov.in/sites/default/files/2019-04/FKEY-27-16-OL.pdf) contains question text and final correct letters, alpha A, category 277/2015. [Evidence and duplicate screening](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-27-2016-OL-Dec26-Evidence.md). No general knowledge or aptitude.
+
+
+## Kerala PSC Staff Nurse Grade II, 23 April 2015, 6/2015/OL — additional nursing practice
+
+[Open 2 distinct independently worded source-based practice adaptation(s)](Kerala-PSC-006-2015-OL-Dec26-Source-Based-Practice.md). [Official final answer key containing question text](https://keralapsc.gov.in/sites/default/files/2018-09/fky-6-15.pdf), alpha A. [Evidence and screening register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-006-2015-OL-Dec26-Evidence.md). No general knowledge or aptitude.

@@ -78,3 +78,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## Kerala PSC Staff Nurse, 28 September 2019, 044/2019
 
 [Open 1 independent source-based nursing practice adaptation(s)](Kerala-PSC-044-2019-Source-Based-Practice.md). [Official alpha A paper](https://keralapsc.gov.in/sites/default/files/2019-09/44_2019_question_paper.pdf) and [final answer key](https://keralapsc.gov.in/sites/default/files/2019-10/044_2019.pdf) provide question text and final correct letters. [Evidence and duplicate screening](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-044-2019-Dec26-Evidence.md). No general knowledge or aptitude.
+
+
+## Kerala PSC Staff Nurse Grade II, 23 April 2015, 6/2015/OL — additional nursing practice
+
+[Open 1 distinct independently worded source-based practice adaptation(s)](Kerala-PSC-006-2015-OL-Dec26-Source-Based-Practice.md). [Official final answer key containing question text](https://keralapsc.gov.in/sites/default/files/2018-09/fky-6-15.pdf), alpha A. [Evidence and screening register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-006-2015-OL-Dec26-Evidence.md). No general knowledge or aptitude.
