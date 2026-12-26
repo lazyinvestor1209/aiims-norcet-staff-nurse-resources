@@ -32,16 +32,33 @@ def ready(page):
     elif page.locator("#content>.folder-summary").count():
         expect(page.locator("#content>.folder-summary")).to_be_visible(timeout=10000)
         expect(page.locator("#content>h1:visible")).to_have_count(0)
-        # Directory enrichment and the entrance animation may finish after status text.
-        # Wait for the exact geometry condition, without relaxing the target or alignment.
-        geometry="""()=>{const e=document.querySelector("#content>.folder-summary"),f=document.querySelector("#content>.inline-search-bar .inline-search-toggle");if(!e||!f)return false;const r=e.getBoundingClientRect(),b=f.getBoundingClientRect();return b.height>=44&&Math.abs(r.top+r.height/2-b.top-b.height/2)<=3&&r.right<=b.left+2}"""
+        # Status and the first satisfying frame are not proof that asynchronous
+        # directory rendering/fonts have settled. Require consecutive real
+        # animation frames satisfying the original geometry; assert that same
+        # measured sample instead of racing a separate evaluation.
+        geometry="""async()=>{
+          const measure=()=>{const e=document.querySelector("#content>.folder-summary"),f=document.querySelector("#content>.inline-search-bar .inline-search-toggle");if(!e||!f)return null;const r=e.getBoundingClientRect(),b=f.getBoundingClientRect();return {summary:{x:r.x,y:r.y,w:r.width,h:r.height,right:r.right,center:r.top+r.height/2},filter:{x:b.x,y:b.y,w:b.width,h:b.height,center:b.top+b.height/2},grid:getComputedStyle(e.parentElement).gridTemplateColumns}};
+          let stableSince=null;const start=performance.now();
+          do {
+            await new Promise(requestAnimationFrame);
+            const m=measure(),now=performance.now();
+            if(!m||m.filter.h<44||Math.abs(m.summary.center-m.filter.center)>3||m.summary.right>m.filter.x+2){stableSince=null;continue}
+            if(stableSince===null)stableSince=now;
+            if(now-stableSince>=180)return m;
+          }while(performance.now()-start<5000);
+          return null;
+        }"""
         expect(page.locator("#content>.inline-search-bar .inline-search-toggle")).to_be_visible()
         try:
-            page.wait_for_function(geometry,timeout=5000)
+            measured=page.evaluate(geometry)
+            assert measured is not None, "Folder geometry never stabilized within 5 seconds"
         except Exception:
             print("Folder geometry failure:",page.url,page.viewport_size,page.locator("#content>.folder-summary").evaluate("""e=>{const f=e.parentElement.querySelector(".inline-search-toggle"),r=e.getBoundingClientRect(),b=f.getBoundingClientRect();return {summary:{x:r.x,y:r.y,w:r.width,h:r.height},filter:{x:b.x,y:b.y,w:b.width,h:b.height},grid:getComputedStyle(e.parentElement).gridTemplateColumns}}"""),flush=True)
             raise
-        assert page.evaluate(geometry), "Folder item count and filter should share one row"
+        r,b=measured["summary"],measured["filter"]
+        assert b["h"]>=44 and abs(r["center"]-b["center"])<=3 and r["right"]<=b["x"]+2, "Folder item count and filter should share one row"
+        if page.viewport_size["width"]<=600 or "Anatomy-and-Physiology" in page.url:
+            print("Stable folder geometry:",page.url,page.viewport_size,measured,flush=True)
     elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
@@ -907,6 +924,17 @@ try:
         no_overflow(page)
         print("Metrics totals, topic filter, PYQ cards, original explanation and source video links passed.",flush=True)
         # Unified previous-year practice uses the actual published source identities.
+        anatomy_pyq="Chapters/Anatomy-and-Physiology/Previous-Year-Questions/"
+        page.goto(base+"?"+urlencode({"doc":anatomy_pyq}))
+        ready(page)
+        clean_pyq=page.locator("#unified-pyq")
+        slots=int(clean_pyq.get_attribute("data-source-slots"))
+        assert slots==int(clean_pyq.get_attribute("data-interactive"))+int(clean_pyq.get_attribute("data-source-cards"))
+        summary=clean_pyq.locator(".unified-pyq-summary")
+        expect(summary).to_contain_text(str(slots)+" published question slots")
+        assert "matching study items" not in summary.inner_text()
+        clean_pyq.get_by_role("searchbox",name="Search previous year questions").fill("no matching pyq phrase xyz")
+        expect(summary).to_contain_text("0 matching study items · "+str(slots)+" published question slots")
         pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
         pyq_records=[r for r in chapter["records"] if r["category"]=="pyq"]
         page.goto(base+"?"+urlencode({"doc":pyq_folder}))
@@ -1399,6 +1427,10 @@ try:
                 expect(mobile.locator("#recent .recent-continue").first).to_have_text("→")
                 expect(mobile.locator("#recent .resume-scope-meta:visible")).to_have_count(0)
                 assert mobile.locator("#recent .recent-card").first.evaluate("""e=>{const a=e.querySelector(".recent-continue").getBoundingClientRect(),t=e.querySelector(".recent-title").getBoundingClientRect();return a.left>=t.right-2&&e.getBoundingClientRect().height<=105}"""), "Resume arrow should sit alongside the title on mobile"
+                no_overflow(mobile)
+                mobile.goto(base+"?"+urlencode({"doc":"Chapters/Anatomy-and-Physiology/Mock-Tests/"}))
+                ready(mobile)
+                expect(mobile.locator(".file-card").first).to_be_visible()
                 no_overflow(mobile)
                 mobile.evaluate("v=>{if(v===null)localStorage.removeItem('nursing-last');else localStorage.setItem('nursing-last',v)}",restore_last)
                 mobile.goto(base)

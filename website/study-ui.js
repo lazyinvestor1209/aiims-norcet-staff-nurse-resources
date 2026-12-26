@@ -379,7 +379,9 @@ async function unifiedPyqDirectory(p,content,files){
  function known(row,routine){return row.q?routine.banks[row.record.path]?.questions?.[practiceKey(row.q)]:null}
  function updateSummary(){
   const routine=loadRoutine(),checked=interactive.filter(row=>known(row,routine)).length;
-  summary.textContent=matching.length+' matching study items · '+slots+' published question slots · '+interactive.length+' interactive · '+sourceOnly+' read-only cards · '+checked+' checked'+declared+(failures.length?' · '+failures.length+' source files unavailable':'');
+  // Keep the two totals whenever filtered, unavailable or fallback rows make them distinct.
+  const sameTotal=matching.length===rows.length&&rows.length===slots&&rows.length===interactive.length+sourceOnly&&!failures.length;
+  summary.textContent=(sameTotal?'':matching.length+' matching study items · ')+slots+' published question slots · '+interactive.length+' interactive · '+sourceOnly+' read-only cards · '+checked+' checked'+declared+(failures.length?' · '+failures.length+' source files unavailable':'');
  }
  function matchingRows(){
   const terms=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean),routine=loadRoutine();

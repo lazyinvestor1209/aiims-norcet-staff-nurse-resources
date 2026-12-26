@@ -1047,6 +1047,17 @@ with sync_playwright() as p:
         fit()
         print(f"Section-specific index isolation passed at {width}x{height}.",flush=True)
         # Published unified PYQ folder and exact original legacy source route.
+        anatomy_pyq="Chapters/Anatomy-and-Physiology/Previous-Year-Questions/"
+        go({"doc":anatomy_pyq})
+        ready()
+        clean_pyq=page.locator("#unified-pyq")
+        slots=int(clean_pyq.get_attribute("data-source-slots"))
+        assert slots==int(clean_pyq.get_attribute("data-interactive"))+int(clean_pyq.get_attribute("data-source-cards"))
+        summary=clean_pyq.locator(".unified-pyq-summary")
+        expect(summary).to_contain_text(str(slots)+" published question slots")
+        assert "matching study items" not in summary.inner_text()
+        clean_pyq.get_by_role("searchbox",name="Search previous year questions").fill("no matching pyq phrase xyz")
+        expect(summary).to_contain_text("0 matching study items · "+str(slots)+" published question slots")
         pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
         pyq_chapter=next(c for c in expected["chapters"] if c["id"]=="Nursing-Foundations")
         pyq_records=[r for r in pyq_chapter["records"] if r["category"]=="pyq"]

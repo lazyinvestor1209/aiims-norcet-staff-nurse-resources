@@ -15,11 +15,11 @@
 - **C.** Cerebral ventricles
 - **D.** Bronchioles
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Haversian canals**
 
-Haversian canals osteons ke center mein blood vessels aur nerves carry karte hain. Collecting ducts kidney, ventricles brain aur bronchioles lungs mein hote hain.
+Haversian canals at the centers of osteons carry blood vessels and nerves. Collecting ducts are in the kidneys, ventricles are in the brain, and bronchioles are in the lungs.
 
 </details>
 
@@ -34,11 +34,11 @@ Haversian canals osteons ke center mein blood vessels aur nerves carry karte hai
 - **C.** Corpus callosum
 - **D.** Hypothalamus
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Hypothalamus**
 
-Hypothalamus body temperature feedback integrate karta hai. Thalamus sensory relay, cerebellum coordination aur corpus callosum hemispheric communication mein role rakhte hain. Same concept HPSSC 2022 Q19 mein reported hai.
+The hypothalamus integrates feedback that regulates body temperature. The thalamus relays sensory information, the cerebellum coordinates movement, and the corpus callosum supports communication between the cerebral hemispheres. The same concept is reported in HPSSC 2022 Q19.
 
 </details>
 
@@ -53,11 +53,11 @@ Hypothalamus body temperature feedback integrate karta hai. Thalamus sensory rel
 - **C.** Olfactory bulb
 - **D.** Mitral valve
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Olfactory bulb**
 
-Mitral cells olfactory bulb ki projection neurons hain. Source olfactory tract wording use karta hai, lekin cell bodies bulb mein hoti hain aur axons tract mein jaate hain. Heart valve, optic disc aur renal cortex in neurons ki usual location nahi hain.
+Mitral cells are projection neurons in the olfactory bulb. The source uses the wording 'olfactory tract,' but the cell bodies are in the bulb and their axons enter the tract. The heart valve, optic disc and renal cortex are not the usual locations of these neurons.
 
 </details>
 
@@ -72,11 +72,11 @@ Mitral cells olfactory bulb ki projection neurons hain. Source olfactory tract w
 - **C.** Mitochondrial cristae alone
 - **D.** Nuclear DNA alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Rough endoplasmic reticulum and ribosomes**
 
-Nissl substance rough ER aur ribosome-rich regions hain. RNA ki wajah se staining prominent hoti hai. Mitochondria ATP banati hain, nuclear DNA genetic information carry karta hai aur myelin axon insulation deta hai.
+Nissl substance contains regions rich in rough endoplasmic reticulum and ribosomes. Its RNA produces prominent staining. Mitochondria produce ATP, nuclear DNA carries genetic information, and myelin insulates axons.
 
 </details>
 
@@ -91,11 +91,11 @@ Nissl substance rough ER aur ribosome-rich regions hain. RNA ki wajah se stainin
 - **C.** Ball-and-socket joint
 - **D.** Pivot joint
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Secondary cartilaginous joint or symphysis**
 
-Sacrum aur coccyx ke beech fibrocartilaginous joint commonly symphysis ke roop mein describe hota hai. Age ke saath fusion ho sakti hai. Ball-and-socket, pivot aur suture different joint types hain.
+The fibrocartilaginous joint between the sacrum and coccyx is commonly described as a symphysis. It may fuse with age. Ball-and-socket, pivot and suture joints are different joint types.
 
 </details>
 
@@ -110,11 +110,11 @@ Sacrum aur coccyx ke beech fibrocartilaginous joint commonly symphysis ke roop m
 - **C.** Hemoglobin
 - **D.** Albumin
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Urea**
 
-Urea liver mein ammonia se banti hai aur kidney urine mein excrete karti hai. Glucose aur albumin normally significant amounts mein urine mein nahi hone chahiye. Hemoglobinuria bhi abnormal finding ho sakti hai.
+Urea is made from ammonia in the liver and excreted in urine by the kidneys. Significant amounts of glucose or albumin should not normally be present in urine. Hemoglobin in urine may also be an abnormal finding.
 
 </details>
 
@@ -129,11 +129,11 @@ Urea liver mein ammonia se banti hai aur kidney urine mein excrete karti hai. Gl
 - **C.** Cervix
 - **D.** Ovary
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Ovary**
 
-Oogenesis ovary mein oocytes ke development ka process hai. Uterine tube fertilization aur transport mein role rakhti hai. Endometrium implantation site aur cervix uterine outlet hai.
+Oogenesis is the development of oocytes in the ovary. The uterine tube supports fertilization and transport. The endometrium is the site of implantation, and the cervix is the outlet of the uterus.
 
 </details>
 
@@ -148,11 +148,11 @@ Oogenesis ovary mein oocytes ke development ka process hai. Uterine tube fertili
 - **C.** Connective tissue
 - **D.** Epithelial tissue
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Connective tissue**
 
-Bone specialized connective tissue hai jisme mineralized extracellular matrix aur cells present hain. Epithelium lining, nervous tissue signaling aur muscle tissue contraction mein specialized hain.
+Bone is a specialized connective tissue with cells and a mineralized extracellular matrix. Epithelium forms linings, nervous tissue carries signals, and muscle tissue contracts.
 
 </details>
 
@@ -167,11 +167,11 @@ Bone specialized connective tissue hai jisme mineralized extracellular matrix au
 - **C.** From a sensory receptor toward the central nervous system
 - **D.** From CNS toward an effector muscle
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. From a sensory receptor toward the central nervous system**
 
-Afferent fibers sensory information CNS tak laati hain. Efferent fibers CNS se muscles ya other effectors tak response le jaati hain. Motor end plate aur vascular flow afferent direction define nahi karte.
+Afferent fibers carry sensory information to the central nervous system. Efferent fibers carry responses from the central nervous system to muscles or other effectors. The motor end plate and blood flow do not define the direction of afferent signaling.
 
 </details>
 
@@ -186,11 +186,11 @@ Afferent fibers sensory information CNS tak laati hain. Efferent fibers CNS se m
 - **C.** 3–4 cm
 - **D.** 8–10 cm
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 18–20 cm**
 
-Adult male urethra bladder se penis ke tip tak roughly 18–20 cm hoti hai. Female urethra much shorter hoti hai, often around 3–4 cm. Other values typical adult male length nahi hain.
+The adult male urethra extends from the bladder to the tip of the penis and is roughly 18–20 cm long. The female urethra is much shorter, often around 3–4 cm. The other values are not typical adult male lengths.
 
 </details>
 
@@ -205,11 +205,11 @@ Adult male urethra bladder se penis ke tip tak roughly 18–20 cm hoti hai. Fema
 - **C.** Louis Pasteur
 - **D.** Joseph Lister
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Karl Landsteiner**
 
-Karl Landsteiner ne ABO blood groups identify kiye. Koch microbiology aur TB, Pasteur germ theory aur vaccination, Lister antiseptic surgery se associated hain.
+Karl Landsteiner identified the ABO blood groups. Koch is associated with microbiology and tuberculosis, Pasteur with germ theory and vaccination, and Lister with antiseptic surgery.
 
 </details>
 
@@ -224,11 +224,11 @@ Karl Landsteiner ne ABO blood groups identify kiye. Koch microbiology aur TB, Pa
 - **C.** Great saphenous vein
 - **D.** Left anterior descending artery
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Left anterior descending artery**
 
-LAD anterior interventricular groove mein travel karti hai aur anterior myocardium supply karti hai. Right marginal right ventricle supply karti hai. Coronary sinus venous blood drain karta hai aur saphenous leg vein hai.
+The left anterior descending artery travels in the anterior interventricular groove and supplies the anterior myocardium. The right marginal artery supplies the right ventricle. The coronary sinus drains venous blood from the heart, and the saphenous vein is a leg vein.
 
 </details>
 
@@ -243,11 +243,11 @@ LAD anterior interventricular groove mein travel karti hai aur anterior myocardi
 - **C.** Secretory IgA
 - **D.** IgG
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. IgG**
 
-IgG placenta cross karke fetus ko temporary antibody protection de sakti hai. IgM usually cross nahi karti. IgE allergy aur IgA mucosal defense mein important hai.
+IgG can cross the placenta and provide temporary antibody protection to the fetus. IgM usually does not cross. IgE is important in allergic responses, and IgA supports mucosal defense.
 
 </details>
 
@@ -262,11 +262,11 @@ IgG placenta cross karke fetus ko temporary antibody protection de sakti hai. Ig
 - **C.** Hypertonic
 - **D.** Hypotonic
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Hypertonic**
 
-Hypertonic solution water ko cell se extracellular space ki taraf kheench sakti hai. Hypotonic solution cell swelling favor karti hai, isotonic major osmotic shift nahi karti aur pure water hypotonic hai.
+A hypertonic solution may draw water out of cells into the extracellular space. A hypotonic solution favors cell swelling; an isotonic solution does not cause a major osmotic shift. Pure water is hypotonic.
 
 </details>
 
@@ -281,11 +281,11 @@ Hypertonic solution water ko cell se extracellular space ki taraf kheench sakti 
 - **C.** 16
 - **D.** 28
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 20**
 
-Primary dentition mein normally 20 teeth hoti hain. Most children age three tak full primary dentition develop kar lete hain, though timing vary karti hai. 28 ya 32 permanent dentition counts hain, 16 complete primary count nahi hai.
+Primary dentition normally has 20 teeth. Most children have a complete primary dentition by about age three, although timing varies. Twenty-eight or 32 are permanent dentition counts, and 16 is not the full primary count.
 
 </details>
 
@@ -300,11 +300,11 @@ Primary dentition mein normally 20 teeth hoti hain. Most children age three tak 
 - **C.** Left second intercostal space at the sternal edge
 - **D.** Left sixth intercostal space at the anterior axillary line
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Left fifth intercostal space at or near the midclavicular line**
 
-Left ventricle apex chest ke left fifth intercostal region mein impulse produce kar sakta hai. Body size aur disease se location shift ho sakti hai. Other sites normal adult apical landmark nahi hain. Full source page could not be reopened, so attribution remains a lead.
+The apex of the left ventricle may produce an impulse in the left fifth intercostal region. Body size and disease can shift the location. The other sites are not the usual adult apical landmark. The full source page could not be reopened, so the attribution remains a lead.
 
 </details>
 
@@ -319,11 +319,11 @@ Left ventricle apex chest ke left fifth intercostal region mein impulse produce 
 - **C.** Epiglottic cartilage
 - **D.** Arytenoid cartilage
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Thyroid cartilage**
 
-Thyroid cartilage anterior prominence banati hai. Cricoid complete ring, epiglottis swallowing protection aur arytenoids vocal folds se related hain. Same concept ESIC 2019 reported question mein hai. HPRCA page full open nahi hui, isliye attribution provisional hai.
+The thyroid cartilage forms the anterior prominence. The cricoid forms a complete ring, the epiglottis protects the airway during swallowing, and the arytenoid cartilages help move the vocal folds. The same concept is reported in an ESIC 2019 question. The full HPRCA page did not reopen, so the attribution remains provisional.
 
 </details>
 
