@@ -1,0 +1,62 @@
+# Mains mock 001 research and candidate review checkpoint
+
+26 Dec 2026, candidate only: 27/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
+
+Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing maternal from fetal pulse, vaccine excursion data, catheter hub contamination, catheter infection risk compared to fistula, pulse oximeter poor signal, chlorhexidine intolerance, transducer repositioning, catheter/ointment compatibility, disinfectant wet contact time, Ballard maturity, sensory aid for delirium, lymphatic overlapping endothelium, prolonged neonatal indirect bilirubin fraction measurement, developmental regression, nutritional oedema hiding weight loss, generic weight-based dose calculation, otic/ophthalmic route mismatch, amiodarone persistence and abrupt antiepileptic discontinuation. They are excluded because related existing objectives were found. Keep a fresh batch moving without sacrificing distinctness.
+
+## Proposed mock 001 coverage
+
+| Nursing scope | Paper target | Current retained candidates |
+|---|---:|---:|
+| Anatomy-and-Physiology | 2 | 0 |
+| Biochemistry-and-Pathology | 2 | 0 |
+| Cardiovascular-System | 6 | 1 |
+| Child-Health-Nursing | 13 | 1 |
+| Communicable-and-Tropical-Diseases | 4 | 0 |
+| Community-Health-Nursing | 10 | 5 |
+| Emergency-and-Critical-Care-Nursing | 8 | 2 |
+| Endocrine-System | 5 | 0 |
+| Eye-and-ENT-Nursing | 2 | 0 |
+| Fluids-Electrolytes-and-Acid-Base | 4 | 0 |
+| Gastrointestinal-System | 4 | 2 |
+| Geriatric-Nursing | 2 | 0 |
+| Gynecological-and-Reproductive-Nursing | 4 | 0 |
+| Hematology-and-Blood-Disorders | 3 | 0 |
+| Hepatobiliary-and-Pancreatic-System | 2 | 0 |
+| Immunology-Allergy-and-Rheumatology | 2 | 0 |
+| Infection-Control-and-Microbiology | 6 | 0 |
+| Integumentary-System-and-Burns | 2 | 1 |
+| Mental-Health-Nursing | 7 | 3 |
+| Musculoskeletal-System | 3 | 0 |
+| Neonatal-Nursing | 7 | 1 |
+| Nervous-System | 2 | 0 |
+| Neurological-System | 4 | 0 |
+| Nursing-Foundations | 9 | 2 |
+| Nursing-Management-and-Education | 4 | 2 |
+| Nursing-Research-and-Statistics | 2 | 0 |
+| Nutrition-and-Dietetics | 2 | 0 |
+| Obstetric-and-Midwifery-Nursing | 14 | 2 |
+| Oncology-and-Palliative-Care | 2 | 0 |
+| Perioperative-Nursing | 3 | 1 |
+| Pharmacology | 6 | 3 |
+| Professional-Ethics-Law-and-Informatics | 2 | 0 |
+| Psychology-and-Sociology | 2 | 0 |
+| Renal-and-Urinary-System | 5 | 1 |
+| Respiratory-System | 5 | 0 |
+| Total | 160 | 27 |
+
+## Five-provider research log for this preliminary group
+
+Public searches performed on 26 Dec with NORCET 11/10 Mains, clinical nursing scenario MCQ, MSN, OBG, CHN, FON, neonatal, pediatric, psychiatric, telemetry, sepsis, vaccine, ostomy, medication safety terms:
+
+- PW Nursing Wallah: [NORCET 11 Mains analysis](https://www.youtube.com/watch?v=Ie1vUVb_5w8) title/description, broad clinical format. No specific matching playback or timestamps for the candidate objectives established.
+- Utkarsh Nursing Classes: [NORCET 11 paper analysis](https://www.youtube.com/watch?v=vnqT_cmE1cw) preliminary memory-based exam review. Indexed immunisation session video candidate `sMKKLAA34KE` (third-party video metadata only), not confirmed direct playback.
+- NPrep: [Medical Surgical Nursing MCQs for NORCET 11](https://www.youtube.com/watch?v=BsfW9eeXrvE) publisher, title and description reviewed. Specific matching questions/timestamps not inspected. NPrep lists separate NORCET 11 Mains recall by MSN, OBG, CHN, FON, psychiatry, pediatrics and pharmacology.
+- Adda247: [NORCET 11 paper recall article](https://www.adda247.com/exams/nursing/aiims-norcet-11-question-paper-2026/) and indexed Pediatrics MCQ lesson `Dg2z1Sfhsa0`. The latter has broadly relevant neonatal/child health description, no exact question playback verified.
+- Vijay Education: provider searched for nursing officer/NORCET Mains and topic MCQ. Public results predominantly advertised entrance classes or generic nursing-officer lessons. No verified candidate-level video match.
+
+Primary references are linked individually in every candidate answer. The five-provider searches establish research attempted. They do not establish exact questions from those teachers or official historical provenance. Every question currently has a documented exact-video coverage gap; revisit specific topics and map any independently inspected relevant videos before release. Do not fabricate timestamps or source claims.
+
+## Remaining
+
+Complete all 160 items with 48 Easy / 80 Medium / 32 Difficult as editorial distribution, realistic scenarios, four strong options, 640 distinct explanations, and answer-position balancing. Confirm all 35 nursing scopes and no GK. Update IDs/order only before first release. Independently re-check final clinical sources, exact whole-board and substantive-learning-task duplicate clearance, live parser, release digest, timed four sections, history, and production. Parent-coordinated publication only.
