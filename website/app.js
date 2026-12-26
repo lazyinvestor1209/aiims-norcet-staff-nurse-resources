@@ -37,7 +37,13 @@ function updateNavigation(){
 updateNavigation();addEventListener('hashchange',updateNavigation);
 function initReadingTools(){
  const focus=$('focus-study'),size=$('reading-size'),body=document.body;
- const apply=value=>{body.classList.toggle('focus-study',value);focus.setAttribute('aria-pressed',String(value));focus.textContent=value?'Exit focus mode':'Focus mode';focus.setAttribute('aria-label',focus.textContent);focus.title=focus.textContent};
+ let returnScroll=0;
+ const apply=value=>{
+  if(value===body.classList.contains('focus-study'))return;
+  if(value)returnScroll=window.scrollY;
+  body.classList.toggle('focus-study',value);focus.setAttribute('aria-pressed',String(value));focus.textContent=value?'Exit focus mode':'Focus mode';focus.setAttribute('aria-label',focus.textContent);focus.title=focus.textContent;
+  if(document.querySelector('#practice[data-view="practice"]'))requestAnimationFrame(()=>window.scrollTo({top:value?0:returnScroll,behavior:'instant'}));
+ };
  apply(false);focus.onclick=()=>apply(focus.getAttribute('aria-pressed')!=='true');
  const saved=storage('nursing-reading-size');size.value=['normal','large','extra'].includes(saved)?saved:'normal';
  const resize=()=>{body.dataset.readingSize=size.value;storage('nursing-reading-size',size.value)};resize();size.onchange=resize;
@@ -51,8 +57,8 @@ function drawMarks(){const box=$('marks'),marks=getMarks(),search=$('saved-searc
 $('saved-search').oninput=drawMarks;
 // Shared collapsed search control; retain original input and filter state.
 function mountInlineSearch(input,container){
- const bar=node('div',undefined,'inline-search-bar'),button=node('button',undefined,'panel-icon inline-search-toggle');button.type='button';button.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4" stroke-linecap="round"/></svg>';const field=container||input;field.before(bar);bar.append(button);
- function set(open){field.hidden=!open;button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Hide search':'Show search');if(open)input.focus()}
+ const bar=node('div',undefined,'inline-search-bar'),button=node('button','Filter items','panel-icon inline-search-toggle');button.type='button';const field=container||input;field.before(bar);bar.append(button);
+ function set(open){field.hidden=!open;button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Hide search':'Show search');button.textContent=open?'Hide filter':'Filter items';if(open)input.focus()}
  set(false);button.onclick=()=>set(field.hidden);input.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();set(false);button.focus()}})
 }
 mountInlineSearch($('saved-search'),$('saved-search').closest('label'));

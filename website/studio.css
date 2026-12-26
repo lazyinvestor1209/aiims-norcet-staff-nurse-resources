@@ -159,3 +159,276 @@ body{background-image:none}
  .studio-react #home .performance-period{padding:4px;gap:1px}
  .studio-react #home .performance-period .period-badge{padding:2px 3px}
 }
+
+/* V15 Compact Studio — a calm, denser study system. Preserve content and native controls. */
+:root{--studio-gap:12px;--studio-inset:16px;--studio-small:12px;--studio-label:11px;--studio-control:44px;--studio-outline:var(--line)}
+.studio-react :is(#library,#progress-page,#metrics,#reader,#saved-page,#resume-page) :is(a:not(.study-ui a),.studio-action){text-decoration:none}
+.studio-react :is(.studio-action,.reader-progress-link,.chapter-card-progress>a,.completion-chapter-actions>a,.metrics-progress-link>a,.metric-tile>a,.chapter-video-row>a,.panel-text-link,.personal-heading>a){display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:var(--studio-control);width:max-content;max-width:100%;padding:7px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font-size:12px;font-weight:650;line-height:1.25;text-decoration:none;box-shadow:none;white-space:normal}
+.studio-react :is(.studio-action,.reader-progress-link,.chapter-card-progress>a,.completion-chapter-actions>a,.metrics-progress-link>a,.metric-tile>a,.chapter-video-row>a,.panel-text-link):hover{background:var(--accent-bg);border-color:var(--accent);color:var(--accent);text-decoration:none}
+.studio-react :is(#library,#progress-page,#metrics,#reader) :is(.study-tag,.inventory-chip){font-size:var(--studio-label)!important;line-height:1.3;padding:1px 5px!important;border-radius:4px;margin:0 2px 2px 0;font-weight:570;white-space:normal;box-shadow:none}
+.studio-react :is(#library,#progress-page,#metrics,#reader) .study-tag:not([data-kind=done]):not([data-kind=active]){background:var(--ambient-raised);color:var(--muted);border-color:transparent}
+.studio-react :is(#library,#progress-page,#metrics,#reader) .study-labels{gap:3px;align-items:center;margin:0}
+.studio-react :is(#library,#progress-page,#metrics,#reader) :is(.folder-progress-status,.progress-inventory-label,.chapter-completion-label){color:var(--muted);font-size:12px;line-height:1.35;font-weight:500}
+.studio-react :is(#library,#progress-page,#metrics) :is(.section-heading,.library-toolbar){margin:0 0 var(--studio-gap);align-items:center;gap:8px;padding:0}
+.studio-react :is(#progress-page,#metrics) .section-heading>div{padding:0}
+.studio-react :is(#progress-page,#metrics) .section-heading p{font-size:12px;line-height:1.35;margin:4px 0 0}
+.studio-react :is(#library,#progress-page,#metrics) :is(.section-heading h1,.library-toolbar h1){font-size:clamp(25px,2.9vw,34px);line-height:1.12;margin:0;letter-spacing:-.045em}
+.studio-react :is(#library,#progress-page,#metrics) .filter-summary{display:flex;align-items:center;justify-content:space-between;min-height:32px;gap:6px;margin:4px 0 8px;padding:0 2px}
+.studio-react :is(#library,#progress-page,#metrics) .filter-summary p{margin:0;font-size:12px;color:var(--muted);font-weight:550}
+.studio-react :is(#library,#progress-page,#metrics) .panel-icon,.studio-react .reader-panel-toggle{background:var(--paper);border:1px solid var(--line);box-shadow:none;color:var(--muted);border-radius:9px}
+.studio-react :is(#library,#progress-page,#metrics) .panel-icon[aria-expanded=true]{background:var(--accent-bg);color:var(--accent)}
+/* Overview: equal-width numerical cells, one regular question breakdown, no coloured pills. */
+.studio-react #library #library-overview{margin:0 0 8px;padding:0;overflow:hidden;box-shadow:none;border-radius:14px}
+.studio-react #library #library-overview>summary{padding:9px 14px;font-size:14px;min-height:44px}
+.studio-react #library #library-overview .stats{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;margin:0;padding:0;border:0;border-block:1px solid var(--line);background:var(--line);border-radius:0}
+.studio-react #library #library-overview .stats>.stat{grid-column:auto;min-width:0;min-height:64px;display:flex;flex-direction:column;justify-content:center;gap:2px;border:0;border-radius:0;margin:0;padding:9px 10px;background:var(--paper)}
+.studio-react #library #library-overview .stat span{font-size:10px;line-height:1.25;letter-spacing:.03em;color:var(--muted);text-transform:none}
+.studio-react #library #library-overview .stat strong{font-size:21px;font-weight:720;line-height:1.12;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.studio-react #library #library-overview .stat small{font-size:11px;line-height:1.25;margin:0;color:var(--muted)}
+.studio-react #library #question-breakdown{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);margin:0;padding:0}
+.studio-react #library #question-breakdown .inventory-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;font-size:11px!important;color:var(--muted);background:var(--ambient-raised);border:0;border-radius:0;padding:7px 10px!important;margin:0}
+.studio-react #library #question-breakdown .inventory-chip strong{font-size:14px;color:var(--ink);font-weight:650}
+/* Chapter deck: a single grid with stable row rhythm and smaller, neutral resource rows. */
+.studio-react #library #chapters{gap:10px;margin:0;display:grid}
+.studio-react #library .study-area-panel{margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--paper);box-shadow:none;overflow:hidden}
+.studio-react #library .study-area-panel>summary{min-height:44px;padding:8px 12px;gap:7px;font-size:14px;font-weight:650;line-height:1.3}
+.studio-react #library .study-area-panel .group-number{display:none}
+.studio-react #library .study-area-panel .group-count{font-size:11px;color:var(--muted);font-weight:500;background:transparent;border:0;padding:0;margin-left:auto}
+.studio-react #library .chapter-grid{padding:6px;gap:6px;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr))}
+.studio-react #library .chapter-card{border:1px solid var(--line);border-radius:9px;background:var(--paper);box-shadow:none;min-width:0;position:relative;display:block}
+.studio-react #library .chapter-card .chapter{min-height:60px;align-items:center;gap:8px;padding:9px 48px 9px 10px;display:flex;text-decoration:none}
+.studio-react #library .chapter-card .chapter strong{font-size:14px;font-weight:680;line-height:1.3;display:block}
+.studio-react #library .chapter-card .chapter-icon{width:28px;height:28px;flex:0 0 28px;border-radius:7px}
+.studio-react #library .chapter-card .chapter-arrow{display:none}
+.studio-react #library .chapter-card-details{margin:0;border:0;border-radius:0;background:transparent}
+.studio-react #library .chapter-card-details>summary{position:absolute;right:3px;top:7px;width:44px;height:44px;min-height:44px;display:grid;place-items:center;padding:0;font-size:0;gap:0;background:var(--paper);border:0;border-radius:8px}
+.studio-react #library .chapter-card-details>summary::after{content:"";width:8px;height:8px;border:solid var(--muted);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 0 4px;transition:transform .18s}
+.studio-react #library .chapter-card-details[open]>summary::after{transform:rotate(225deg);margin:4px 0 0}
+.studio-react #library .chapter-card-details[open]{border:0!important}
+.studio-react #library .chapter-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:6px;border-top:1px solid var(--line)!important}
+.studio-react #library .chapter-links a,.studio-react #reader #reader-sections-panel .tabs a{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:3px;min-height:44px;min-width:0;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-size:12px;font-weight:650;line-height:1.25;text-decoration:none;box-shadow:none}
+.studio-react #library .chapter-links a:hover,.studio-react #reader #reader-sections-panel .tabs a:hover{background:var(--accent-bg);color:var(--accent);text-decoration:none}
+.studio-react #library .chapter-links .study-tag,.studio-react #reader #reader-sections-panel .tabs .study-tag{padding:0!important;background:transparent!important;border-color:transparent!important;line-height:1.2}
+.studio-react #library .chapter-links .folder-progress-status,.studio-react #reader #reader-sections-panel .tabs .folder-progress-status{font-size:10px;line-height:1.15;margin:0}
+.studio-react #library .chapter-card-progress{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 7px;align-items:center;padding:4px 7px 7px;border:0}
+.studio-react #library .chapter-card-progress>.tracked-resource-line{grid-column:1;grid-row:1;font-size:11px}
+.studio-react #library .chapter-card-progress>progress{grid-column:1;grid-row:2;height:3px}
+.studio-react #library .chapter-card-progress>a{grid-column:2;grid-row:1/3;width:auto;min-height:44px;font-size:11px;padding:5px 8px}
+/* Progress: flatter row hierarchy, fewer stacked decorations, compact actions. */
+.studio-react :is(#progress-page,#metrics) .study-panel{margin:0 0 10px;border-radius:13px;box-shadow:none}
+.studio-react :is(#progress-page,#metrics) .study-panel>summary{min-height:44px;padding:9px 13px;font-size:15px;line-height:1.3}
+.studio-react :is(#progress-page,#metrics) .study-panel-body{padding:8px 10px}
+.studio-react #progress-page .completion-chapter,.studio-react #progress-page .completion-category{padding:0;margin:0 0 7px;border:1px solid var(--line);border-radius:10px;background:var(--paper);box-shadow:none}
+.studio-react #progress-page .completion-chapter>summary,.studio-react #progress-page .completion-category>summary{min-height:44px;padding:8px 10px;align-items:center;gap:6px}
+.studio-react #progress-page .completion-chapter>summary strong,.studio-react #progress-page .completion-category>summary strong{font-size:14px;line-height:1.3}
+.studio-react #progress-page .completion-chapter>summary small,.studio-react #progress-page .completion-category>summary small{font-size:11px;line-height:1.3}
+.studio-react #progress-page .completion-chapter>.completion-meter{height:3px;width:calc(100% - 20px);margin:0 10px 6px}
+.studio-react #progress-page .completion-chapter-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:6px;padding:4px 10px;margin:0}
+.studio-react #progress-page .completion-chapter-actions>a,.studio-react #progress-page .completion-chapter-actions>button,.studio-react #progress-page #reset-progress{flex:0 1 auto;width:auto;min-width:0;min-height:44px;padding:5px 9px;font-size:11px;line-height:1.25;border-radius:8px;text-decoration:none}
+.studio-react #progress-page .completion-chapter-actions>button,.studio-react #progress-page #reset-progress{background:var(--paper);border-color:var(--line);color:var(--muted);box-shadow:none}
+.studio-react #progress-page .completion-categories{padding:4px 6px 1px;gap:5px}
+.studio-react #progress-page .completion-category-copy .section-count-title .study-tag{font-size:10px!important}
+.studio-react #progress-page .completion-resources{padding:4px;gap:5px}
+.studio-react #progress-page .completion-category .completion-resource{padding:8px;border:1px solid var(--line);border-radius:8px;box-shadow:none;gap:3px;background:var(--paper)}
+.studio-react #progress-page .completion-resource-meta{justify-content:flex-start;gap:3px;margin:0}
+.studio-react #progress-page .completion-resource-meta [data-role=status]{margin-left:auto}
+.studio-react #progress-page .completion-resource-title strong{font-size:13px;line-height:1.35}
+.studio-react #progress-page .completion-resource-title .progress-inventory-label{font-size:10px}
+.studio-react #progress-page .completion-resource>.completion-meter,.studio-react #reader .tracked-resource-status>.completion-meter{height:3px;margin:0}
+.studio-react :is(#progress-page,#reader) .completion-control{display:flex;align-items:center;justify-content:space-between;gap:5px;padding:0;margin:0;min-width:0}
+.studio-react :is(#progress-page,#reader) .completion-control .completion-check{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 3px;font-size:12px;line-height:1.2;flex:0 1 auto}
+.studio-react :is(#progress-page,#reader) .completion-control .completion-check input{width:17px;height:17px;min-height:0;min-width:17px;margin:0;accent-color:var(--accent)}
+.studio-react :is(#progress-page,#reader) .completion-control .completion-reset{width:44px;min-width:44px;height:44px;min-height:44px;padding:0;margin:0;border-radius:7px;font-size:15px;box-shadow:none}
+.studio-react :is(#progress-page,#reader) .completion-error:empty{display:none}
+.studio-react :is(#progress-page,#home) .video-done-toggle{width:auto;min-width:64px;min-height:44px;padding:4px 7px;border-radius:8px;font-size:11px;line-height:1.15;box-shadow:none;justify-self:end;align-self:start}
+.studio-react #progress-page .progress-video-item{border-radius:8px;padding:6px;gap:4px}
+.studio-react #progress-page .video-item-labels{gap:3px}
+.studio-react #progress-page .video-watch-link{font-size:12px;font-weight:600;line-height:1.35;text-decoration:none}
+.studio-react #progress-page .progress-video-folder>summary,.studio-react #progress-page .progress-video-topic>summary{min-height:44px;padding:7px 8px;gap:5px}
+.studio-react #progress-page .completion-stat,.studio-react #metrics .metric-tile{padding:10px;border-radius:9px;box-shadow:none}
+.studio-react #progress-page .completion-stat>.completion-meter,.studio-react #metrics .metric-tile>.completion-meter{height:3px}
+.studio-react #metrics .metrics-progress-link{margin:10px 0}
+.studio-react #metrics .metric-tile>a{font-size:11px;padding:4px 8px;margin:3px 0 0;width:auto}
+.studio-react #metrics .chapter-video-row{padding:7px;gap:5px}
+.studio-react #metrics .chapter-video-row>a{font-size:11px;padding:4px 7px;min-height:44px}
+.studio-react #metrics .inventory-heading{margin:12px 0 3px;font-size:17px}
+.studio-react #metrics #metrics-status{font-size:12px;margin:3px 0 10px}
+.studio-react #metrics .mission-goal{padding:11px;border-radius:10px;margin:8px 0}
+.studio-react #metrics .history-outcome-grid{gap:3px}
+.studio-react #metrics .history-outcome{padding:4px 5px;border-radius:5px}
+/* Reader: controls and progress are not separate oversized surfaces. */
+.studio-react #reader .reader-head{padding:12px 15px;margin:0 0 8px;border-radius:12px;box-shadow:none}
+.studio-react #reader .reader-head h1{font-size:clamp(23px,2.8vw,32px);line-height:1.2;margin:4px 0}
+.studio-react #reader .reader-head .resource-subtitle{font-size:12px;margin:4px 0;line-height:1.35}
+.studio-react #reader .reader-progress-link{margin:4px 0;font-size:12px;padding:4px 9px}
+.studio-react #reader #reader-completion{padding:5px 0;margin:4px 0;gap:5px;border:0;box-shadow:none}
+.studio-react #reader #reader-completion .reader-progress-summary{min-width:0;flex:1;gap:3px;padding:0}
+.studio-react #reader #reader-completion .reader-progress-summary strong{font-size:11px;line-height:1.3}
+.studio-react #reader #reader-completion .reader-progress-summary progress{height:3px;margin:0}
+.studio-react #reader #reader-sections-panel{border-radius:9px;box-shadow:none;margin:6px 0 0}
+.studio-react #reader #reader-sections-panel .tabs{gap:5px}
+.studio-react #reader #reader-sections-panel .tabs a[aria-current=page]{background:var(--accent-bg);color:var(--accent);border-color:var(--accent)}
+.studio-react #reader .study-ui{padding:14px;border-radius:12px;box-shadow:none}
+.studio-react #reader .study-ui>.inline-search-bar{margin:0 0 4px;align-items:center}
+.studio-react #reader .inline-search-toggle,.studio-react #saved-page .inline-search-toggle{width:auto;min-height:44px;height:44px;padding:0 10px;font-size:12px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;border-radius:8px}
+.studio-react #reader .tracked-resource-card{padding:0;border:1px solid var(--line);border-radius:9px;box-shadow:none;background:var(--paper);margin:4px 0}
+.studio-react #reader .tracked-resource-card>a{padding:8px;gap:4px;text-decoration:none}
+.studio-react #reader .tracked-resource-status{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:2px 5px;padding:3px 8px 4px}
+.studio-react #reader .tracked-resource-status .tracked-resource-line{font-size:11px;line-height:1.3}
+.studio-react #reader .tracked-resource-status>.completion-meter,.studio-react #reader .tracked-resource-status>.completion-control{grid-column:1/-1}
+.studio-react #reader .tracked-resource-status>.completion-control{min-height:44px}
+.studio-react #reader .reading-location{min-height:44px;padding:5px 9px;border-radius:9px;box-shadow:none;margin-bottom:8px}
+.studio-react #reader .quiz-panel[data-view=practice]{padding:12px 16px;border-radius:12px;box-shadow:none}
+.studio-react #reader .quiz-panel[data-view=practice]>[role=status]{font-size:12px;line-height:1.4;padding:6px 9px;margin:4px 0}
+.studio-react #reader .quiz-panel[data-view=practice] .question-meta{padding:4px 8px;margin:4px 0;min-height:44px;border-radius:8px}
+.studio-react #reader .quiz-panel[data-view=practice] .question-meta h3{font-size:14px;margin:0}
+.studio-react #reader .quiz-panel[data-view=practice] .question-meta button{min-height:40px;min-width:44px;padding:4px 8px;font-size:12px;border-radius:7px}
+.studio-react #reader .quiz-panel[data-view=practice] .practice-body>.question-stem{font-size:clamp(16px,1.65vw,20px);line-height:1.45;margin:12px 0;font-weight:640}
+.studio-react #reader .quiz-panel[data-view=practice] .question-stem>p{margin:0 0 7px}
+.studio-react #reader .quiz-panel[data-view=practice] .quiz-option{min-height:48px;padding:9px 10px;margin:4px 0;font-size:14px;line-height:1.4;border-radius:8px}
+.studio-react #reader .quiz-panel[data-view=practice] .quiz-option p{margin:0}
+.studio-react #reader .quiz-panel[data-view=practice] .quiz-progress{height:4px;margin:4px 0}
+.studio-react #reader .quiz-panel[data-view=practice] .quiz-controls{padding:7px 0 0;gap:6px}
+.studio-react #reader .quiz-panel[data-view=practice] .quiz-controls button{min-height:44px;padding:6px 9px;font-size:12px}
+.studio-react #reader .quiz-panel[data-view=practice] fieldset{margin:5px 0;padding:0;border:0}
+.studio-react #reader .quiz-panel[data-view=practice] legend{font-size:11px;line-height:1.4;margin-bottom:4px}
+/* Real full-screen practice. The original exit control stays available in its mobile/desktop host. */
+.studio-react body.focus-study:has(#practice[data-view=practice]){--studio-top:0px;--header-offset:0px;--location-offset:48px}
+.studio-react body.focus-study:has(#practice[data-view=practice]) :is(.topbar,footer,#back-top,#reader>.toolbar,#reader-aside,#sibling-nav){display:none!important}
+.studio-react body.focus-study:has(#practice[data-view=practice]) main{width:100%;max-width:940px;padding:6px 14px 18px;min-height:100dvh;margin:0 auto}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader .reader-layout{max-width:none;gap:0;margin:0}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader .reader-main{max-width:none}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader .reader-main>:not(#practice){display:none!important}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader .reader-head{display:none}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader .reading-location{position:sticky;top:0;z-index:20;min-height:44px;max-height:none;padding:2px 6px;margin:0 0 6px;border:0;border-radius:0;background:var(--bg);justify-content:flex-end}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader .reading-location>span,.studio-react body.focus-study:has(#practice[data-view=practice]) #reader .reading-location>strong{display:none}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader #focus-study{min-height:44px;font-size:12px;padding:5px 9px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:8px;background:var(--paper)}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader #practice{background:var(--paper);border:1px solid var(--line);margin:0;padding:10px 14px}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader #practice>.quiz-bank-progress{display:none}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader #practice>[role=status]{position:static;top:auto}
+.studio-react body.focus-study:has(#practice[data-view=practice]) .quiz-panel [tabindex="-1"]{scroll-margin-top:0}
+.studio-react .studio-footer-links{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.studio-react .studio-footer-links a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none;font-size:12px;color:var(--muted)}
+.studio-react .studio-footer-links a:hover{color:var(--ink);text-decoration:underline}
+@media(max-width:700px){
+ :root{--studio-gap:8px;--studio-inset:10px;--studio-label:10px}
+ .studio-react main{padding:10px 11px 86px}
+ .studio-react #library #library-overview .stats{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .studio-react #library #library-overview .stats>.stat{grid-column:span 2;min-height:56px;padding:7px 8px}
+ .studio-react #library #library-overview .stats>.stat:nth-child(n+4){grid-column:span 3}
+ .studio-react #library #library-overview .stat strong{font-size:19px}
+ .studio-react #library #library-overview .stat span,.studio-react #library #library-overview .stat small{font-size:10px}
+ .studio-react #library #question-breakdown{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .studio-react #library #question-breakdown .inventory-chip{grid-column:span 2;padding:5px 7px!important;gap:1px;font-size:10px!important}
+ .studio-react #library #question-breakdown .inventory-chip:nth-child(n+4){grid-column:span 3}
+ .studio-react #library #question-breakdown .inventory-chip strong{font-size:13px}
+ .studio-react #library .chapter-grid{grid-template-columns:1fr;gap:5px;padding:5px}
+ .studio-react #library .chapter-card .chapter{min-height:55px;padding:7px 48px 7px 8px}
+ .studio-react #library .chapter-card-details>summary{top:5px}
+ .studio-react #library .study-area-panel>summary{font-size:13px;padding:6px 9px}
+ .studio-react #library .chapter-links,.studio-react #reader #reader-sections-panel .tabs{gap:4px}
+ .studio-react #library .chapter-links a,.studio-react #reader #reader-sections-panel .tabs a{padding:5px 7px;min-height:44px;font-size:11px}
+ .studio-react #progress-page .completion-chapter>summary,.studio-react #progress-page .completion-category>summary{padding:7px 8px}
+ .studio-react #progress-page .completion-chapter>summary strong,.studio-react #progress-page .completion-category>summary strong{font-size:13px}
+ .studio-react #progress-page .completion-resource-title strong{font-size:12px}
+ .studio-react #reader .reader-head{padding:8px 10px}
+ .studio-react #reader .reader-head h1{font-size:23px}
+ .studio-react #reader .study-ui{padding:9px}
+ .studio-react #reader .mobile-reader-controls{margin:0 0 3px;gap:5px}
+ .studio-react #reader .quiz-panel[data-view=practice]{padding:8px 10px}
+ .studio-react #reader .quiz-panel[data-view=practice] .practice-body>.question-stem{font-size:16px;line-height:1.45;margin:10px 0}
+ .studio-react #reader .quiz-panel[data-view=practice] .quiz-option{font-size:14px;min-height:48px;padding:7px 8px}
+ .studio-react #reader .quiz-panel[data-view=practice] .quiz-controls{gap:5px}
+ .studio-react body.focus-study:has(#practice[data-view=practice]) main{padding:4px 9px 12px}
+ .studio-react body.focus-study:has(#practice[data-view=practice]) #reader #practice{padding:8px 10px}
+ .studio-react .studio-footer-links{gap:0 12px}
+}
+@media(max-width:600px){
+ .studio-react body.focus-study:has(#practice[data-view=practice]) #reader .reader-head{display:block;position:sticky;top:0;z-index:20;padding:0;margin:0 0 4px;border:0;border-radius:0;background:var(--bg);box-shadow:none}
+ .studio-react body.focus-study:has(#practice[data-view=practice]) #reader .reader-head>:not(.mobile-reader-controls){display:none!important}
+ .studio-react body.focus-study:has(#practice[data-view=practice]) #reader .mobile-reader-controls{display:flex;justify-content:flex-end;margin:0;padding:0}
+ .studio-react body.focus-study:has(#practice[data-view=practice]) #reader #focus-study::before{content:none}
+ .studio-react body.focus-study:has(#practice[data-view=practice]) #reader #focus-study{width:auto;height:44px;min-width:44px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .studio-react :is(.studio-action,.reader-progress-link,.completion-chapter-actions>a,.completion-chapter-actions>button,.metric-tile>a,.chapter-links a,.quiz-option,.video-done-toggle){transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .14s ease}
+ .studio-react :is(.studio-action,.reader-progress-link,.chapter-links a,.quiz-option,.video-done-toggle):active{transform:scale(.985)}
+ .studio-react :is(#library,#progress-page,#metrics,#reader):not([hidden]){animation:studio-soft-in .22s ease-out}
+ .studio-react :is(.chapter-card-details,.completion-category,.progress-video-folder,.progress-video-topic)[open]>:not(summary){animation:studio-soft-in .19s ease-out}
+ .studio-react #reader .quiz-panel[data-view=practice] .practice-body>.question-meta{animation:studio-soft-in .18s ease-out}
+ @keyframes studio-soft-in{from{opacity:.65;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+ @supports(animation-timeline:view()){
+  .studio-react :is(#library .study-area-panel,#progress-page .completion-chapter,#metrics .study-panel){animation:studio-scroll-in linear both;animation-timeline:view();animation-range:entry 0% entry 13%}
+  @keyframes studio-scroll-in{from{opacity:.8;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+ }
+}
+@media(prefers-reduced-motion:reduce){.studio-react *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.studio-react #reader :is(.index-link-list,.index-resource-group,.study-ui) :is(a.file-card,a.recent-card,a.reader-progress-link),.studio-react #reader .index-link-list>a{text-decoration:none!important}
+.studio-react #reader .study-ui a.file-card:hover,.studio-react #reader .index-link-list>a:hover{background:var(--accent-bg);color:var(--accent)}
+/* Information and publisher-readiness pages: static, crawlable, same palette, no ad code. */
+.policy-page{margin:0;background:var(--bg);font-family:var(--ui-font);color:var(--ink);line-height:1.7}
+.policy-page *{box-sizing:border-box}
+.policy-header{border-bottom:1px solid var(--line);background:var(--paper);padding:14px 20px}
+.policy-header>div{max-width:860px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.policy-brand{color:var(--ink);font-size:16px;font-weight:750;letter-spacing:-.035em;text-decoration:none}
+.policy-navlink{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border:1px solid var(--line);border-radius:9px;font-size:13px;color:var(--ink);text-decoration:none}
+.policy-main{max-width:860px;margin:36px auto;padding:0 18px}
+.policy-article{padding:clamp(18px,4vw,38px);border:1px solid var(--line);background:var(--paper);border-radius:16px;box-shadow:var(--studio-shadow)}
+.policy-article h1{font-size:clamp(28px,5vw,42px);line-height:1.12;letter-spacing:-.045em;margin:0 0 14px}
+.policy-article h2{font-size:18px;line-height:1.3;margin:24px 0 6px}
+.policy-article p,.policy-article li{font-size:15px;color:var(--ink);line-height:1.65}
+.policy-article ul{padding-left:20px}
+.policy-article a{color:var(--link);text-underline-offset:3px;overflow-wrap:anywhere}
+.policy-footer{max-width:860px;margin:0 auto;padding:8px 18px 32px;display:flex;flex-wrap:wrap;gap:10px 18px}
+.policy-footer a{color:var(--muted);font-size:13px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+.policy-footer a[aria-current=page]{color:var(--accent);font-weight:750}
+.policy-page a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){.policy-main{margin:14px auto;padding:0 10px}.policy-header{padding:5px 12px}.policy-article{border-radius:12px}.policy-article p,.policy-article li{font-size:14px}}
+/* Final density pass, with a full 44px exit target even on narrow phones. */
+.studio-react #reader .quiz-panel[data-view=practice] .quiz-option{min-height:52px;line-height:1.5}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader #focus-study{flex:0 0 auto!important;width:max-content!important;max-width:none!important;white-space:nowrap!important}
+.studio-react #reader .study-ui:has(.compact-index)>h1:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0;white-space:nowrap}
+.studio-react #reader .compact-index{margin:0;padding:0}
+.studio-react #reader .compact-index>.inline-search-bar{margin:0 0 4px}
+.studio-react #reader .index-resource-group{padding:0 7px;border:1px solid var(--line);border-radius:8px;margin:4px 0;box-shadow:none}
+.studio-react #reader .index-resource-group>summary{align-items:center;min-height:44px;padding:7px 2px;gap:6px;line-height:1.25}
+.studio-react #reader .index-resource-group>summary strong{font-size:13px;line-height:1.35;font-weight:650}
+.studio-react #reader .index-resource-group>summary .index-study-status{display:block;font-size:10px;font-weight:500;color:var(--muted);line-height:1.2}
+.studio-react #reader .index-resource-group>summary>span{font-size:11px;line-height:1.25}
+.studio-react #library .chapter-card .chapter .resource-question-count{display:flex;flex-wrap:wrap;gap:2px 5px;margin-top:3px}
+.studio-react #library .chapter-card .chapter .resource-question-count .study-tag{background:transparent!important;border:0;padding:0!important;color:var(--muted);font-size:10px!important}
+.studio-react #library .chapter-card .chapter .resource-question-count .study-tag+.study-tag:before{content:"·";margin-right:4px;color:var(--muted)}
+.studio-react #progress-page #progress-summary{margin:3px 0;gap:7px}
+.studio-react #progress-summary :is(.progress-inventory,.progress-video-summary){padding:9px;gap:5px}
+.studio-react #progress-page .inventory-tile,.studio-react #progress-page .video-library-tile{padding:5px 7px;gap:2px;border-radius:6px;background:var(--paper)}
+.studio-react #progress-page .inventory-tile-count,.studio-react #progress-page .video-library-tile strong{font-size:15px;line-height:1.2}
+.studio-react #progress-page .inventory-tile-label,.studio-react #progress-page .video-library-tile span{font-size:11px;line-height:1.25}
+.studio-react #progress-page .video-library-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px}
+.studio-react #progress-page .video-library-title h3{font-size:13px}
+.studio-react #progress-page .video-library-total strong{font-size:19px}
+.studio-react #progress-page .video-library-grid{gap:4px;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+.studio-react #progress-page .video-library-tile{display:flex;flex-direction:column;align-items:flex-start;width:auto;max-width:none}
+.studio-react #progress-page .video-library-tile small{font-size:10px;line-height:1.25}
+.studio-react #metrics .history-periods{gap:5px}
+.studio-react #metrics .history-period{padding:6px;gap:2px;border-radius:8px;box-shadow:none}
+.studio-react #metrics .history-period .history-outcome-grid{gap:1px}
+.studio-react #metrics .history-period .history-outcome{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px;padding:3px 4px;background:var(--ambient-raised);border-radius:3px;min-height:28px}
+.studio-react #metrics .history-period .history-outcome-label,.studio-react #metrics .history-period .history-outcome-percent{font-size:10px;line-height:1.15}
+.studio-react #metrics .history-period .history-outcome-value{font-size:12px;line-height:1.1}
+.studio-react #metrics .history-period .history-outcome-percent{grid-column:1/-1}
+@media(max-width:700px){
+ .studio-react #progress-page .inventory-body{grid-template-columns:74px minmax(0,1fr);gap:6px}
+ .studio-react #progress-page .inventory-donut{width:74px;max-width:74px}
+ .studio-react #progress-page .inventory-tile{padding:4px 5px;gap:1px}
+ .studio-react #progress-page .inventory-tile-label,.studio-react #progress-page .video-library-tile span{font-size:10px}
+ .studio-react #progress-page .video-library-title h3{font-size:12px}
+ .studio-react #metrics .history-period .history-outcome-grid{grid-template-columns:1fr}
+ .studio-react #metrics .history-period .history-outcome{padding:3px;min-height:23px}
+ .studio-react #library #library-overview .stats>.stat{min-height:49px;padding:6px 7px}
+ .studio-react #library .chapter-card .chapter{min-height:55px}
+}
+/* Keep the video counts legible: the action has its own row, not a competing column. */
+.studio-react #progress-summary .progress-video-summary{grid-template-columns:minmax(0,1fr)}
+.studio-react #progress-summary .progress-video-summary>.panel-text-link{justify-self:end;min-height:44px}
+.studio-react #progress-summary .progress-video-summary>.video-library-grid{min-width:0}
+.studio-react #progress-summary .video-library-tile small{word-break:normal;overflow-wrap:normal}
