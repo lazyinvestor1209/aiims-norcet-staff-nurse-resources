@@ -154,3 +154,8 @@ NICE NG45, NG180, NG125, NG89 and NG24; RCoA GPAS regional, pediatric and non-th
 | 118 | 054 | PER-M01-054-R1 | Easy | C |
 | 119 | 101 | PER-M01-101-R1 | Easy | C |
 | 120 | 011 | PER-M01-011 | Medium | C |
+
+
+## Historical archive location update — 26 December 2026
+
+Remaining original provisional part/checkpoint records for this released mock are preserved byte-for-byte in the [non-scoring chapter evidence directory](../../../Evidence/Perioperative-Nursing/); original immutable [Drafts snapshot](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/tree/79b288159941aa326a04393b5c15fa03af65c916/Drafts/Perioperative-Nursing) retained in Git history. Earlier selected-only duplicate removals and prior R1/clinical wording dispositions remain recorded in the [duplicate cleanup audit](../../../.github/audits/2026-12-26-selected-question-only-draft-duplicates.md). This provenance update adds no scoreable questions and does not change existing selection, learner history, or unresolved question-level video gaps.
