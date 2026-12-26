@@ -1,0 +1,10 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Robots-Tag: noindex
+/source-cache/*
+  Cache-Control: no-cache
+/study-metrics.json
+  Cache-Control: no-cache
+/site-catalog.json
+  Cache-Control: no-cache

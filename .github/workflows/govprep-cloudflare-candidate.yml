@@ -1,0 +1,25 @@
+name: GovPrep Cloudflare candidate (build only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'deployment/cloudflare/**'
+      - '.github/workflows/govprep-cloudflare-candidate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: govprep-cloudflare-candidate-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Offline packaging regression
+        run: python3 deployment/cloudflare/test_build.py
+      - name: Build complete static candidate from exact checkout
+        run: python3 deployment/cloudflare/build.py

@@ -1,0 +1,18 @@
+# Supabase integration preparation (not active)
+
+No Supabase project has been created or linked and no student data is transmitted. The site remains browser-local. This is a reviewed-candidate schema for an OPTIONAL future user-controlled backup, not an active authentication integration, paid access system, question database or complete sync implementation.
+
+## Safe implementation sequence
+
+1. Create a separate free Supabase test project only with owner approval and select an appropriate region and data controls. Avoid production learner data. For local Supabase use its own disposable test instance. Do not put the project service-role/secret key, database password, management token, real data exports or payment credentials in this public Git repo or browser.
+2. Apply `migrations/202612260001_learner_backup.sql` once in the isolated project; review existing schema before applying. The table uses one capped JSON object per auth user, an explicit format version, foreign-key deletion on account removal, server timestamps, explicit minimal grants and RLS for select/insert/update/delete. Signed-out access is denied. The payload size is capped at 2 MiB; this alone is not protection against account creation abuse, high request rates or quota exhaustion. Real student data lifecycle, retention and account deletion are separate launch gates.
+3. Run `tests/learner_backup_rls.sql` as database admin against a freshly migrated disposable instance; it creates two synthetic auth users in a rolled-back transaction and checks anonymous isolation and cross-user operations. It is not yet executed against Supabase. Never run this fixture on production. Review dashboard table policy/grants, test actual API with two unrelated signed-in users plus an unauthenticated client.
+4. Implement auth and explicit export/import next in a dedicated feature PR after the open UI and history PRs settle. Configure exact preview and production redirect allowlists, email verification/rate limits, account deletion and consent. A browser may use the Supabase publishable/anon key with RLS, never the service-role key. No automatic upload of full browser storage or student progress. Define a strict payload key allowlist with versioned validation and handle capacity/stale writes, concurrent devices, unsupported old records, backups and conflict resolution before offering sync. For the current schema use explicit insert and conditional update, not unrestricted generic upsert. Preserve all original question IDs and local data until the import is verified. Permit deletion of a backup and account.
+5. Premium content must be sourced separately, privately, and served only after server-authenticated subscription entitlement; do not rely on UI toggles or the backup table. Existing public GitHub content has already been exposed, including answers and historical commits. No retroactive confidentiality is promised. Payments require a separate reviewed backend webhook flow with server-side signature and idempotency checks; none is activated here.
+
+Supabase Free plan can be used for proving this integration (500 MB DB, 50,000 monthly active users, separate transfer/compute limits, may pause on inactivity); do not treat these as practical supported concurrency. Monitor database/egress and measure typical backup size before real usage. Pro starts at $25/month before additional usage, not approved. No secret or project-specific ID is required for this candidate.
+
+Official references:
+- https://supabase.com/docs/guides/database/postgres/row-level-security
+- https://supabase.com/docs/guides/auth/managing-user-data
+- https://supabase.com/pricing
