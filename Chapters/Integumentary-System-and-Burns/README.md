@@ -1,6 +1,6 @@
 # Skin, Wounds and Burns
 
-**Verified published inventory (29 November 2026 IST): 304 topic MCQs · 0 mock slots · 1 reported PYQ slot.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46281932318).
+**Historical verified inventory (29 November 2026 IST): 304 topic MCQs before mock/PYQ expansion.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46281932318).
 
 Cycle 02 added 120 original practice questions (45 Easy, 45 Medium, 30 Difficult), verified in production. Cycle 03 added five 24-question dermatology practice banks (45 Easy, 45 Medium, 30 Difficult; 480 option rationales), verified in production.
 
@@ -20,7 +20,7 @@ Study expansion in progress; availability does not imply learner completion or f
   - [Benign skin lesions and cutaneous tumors — 24 MCQs](MCQs/11-Benign-Skin-Lesions-and-Cutaneous-Tumors-24-MCQs.md)
   - [Inflammatory facial and papulosquamous dermatoses — 24 MCQs](MCQs/12-Inflammatory-Facial-and-Papulosquamous-Dermatoses-24-MCQs.md)
   - [Sweat disorders, photosensitivity and reactive dermatoses — 24 MCQs](MCQs/13-Sweat-Disorders-Photosensitivity-and-Reactive-Dermatoses-24-MCQs.md)
-- **Chapter-only mocks** — [Mock plan](Mock-Tests/Integumentary-System-and-Burns-Mock-Test-Plan.md)
+- **Chapter-only mocks** — [Mock 01](Mock-Tests/Integumentary-System-and-Burns-Mock-01-120-Questions.md) · [Mock 02 (120 original-exclusive questions, plain English)](Mock-Tests/Integumentary-System-and-Burns-Mock-02-120-Questions.md) · [Mock plan](Mock-Tests/Integumentary-System-and-Burns-Mock-Test-Plan.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Integumentary-System-and-Burns-Past-Paper-Research-Register.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
