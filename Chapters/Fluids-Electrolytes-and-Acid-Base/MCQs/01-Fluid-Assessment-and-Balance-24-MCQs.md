@@ -13,19 +13,19 @@
 - **C.** 0.5 mEq
 - **D.** 4 mEq
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. 2 mEq**
 
-**A. Incorrect:** 1 mEq tab hoga jab ion ka charge magnitude 1 ho. Calcium divalent hai.
+**A. Incorrect:** 1 mEq applies when the ion has a charge magnitude of 1. Calcium is divalent.
 
-**B. Correct:** Calcium ion ka charge +2 hai. mEq = mmol × absolute valence, isliye 1 mmol calcium ions = 2 mEq. Units verify karna medication calculations mein important hai.
+**B. Correct:** Calcium has a charge of +2. Since mEq = mmol × absolute valence, 1 mmol of calcium ions equals 2 mEq. Checking units is important in medication calculations.
 
-**C. Incorrect:** 0.5 mEq calculation mein charge se divide karne ki mistake hai.
+**C. Incorrect:** Dividing by the charge gives the incorrect result of 0.5 mEq.
 
-**D. Incorrect:** 4 mEq ke liye 2 mmol calcium ions chahiye honge, na ki 1 mmol.
+**D. Incorrect:** 4 mEq would require 2 mmol of calcium ions, not 1 mmol.
 
-**Exam clue:** Divalent ion: mmol ko 2 se multiply karo.
+**Exam clue:** For divalent ions, multiply mmol by 2.
 
 **Clinical reference:** [OpenStax fluid and electrolyte balances](https://openstax.org/books/fundamentals-nursing/pages/20-1-fluid-and-electrolyte-balances).
 
@@ -42,19 +42,19 @@
 - **C.** Set the container on a level surface and read the scale at eye level.
 - **D.** Read the scale while walking.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Set the container on a level surface and read the scale at eye level.**
 
-**A. Incorrect:** Container tilt hone se liquid ka level scale ke saath sahi align nahi hota, isliye reading galat ho sakti hai.
+**A. Incorrect:** Tilting the container prevents the liquid level from aligning correctly with the scale and can cause a wrong reading.
 
-**B. Incorrect:** Urine ka color concentration ka clue de sakta hai, lekin volume nahi batata. Isliye actual graduated measurement zaroori hai.
+**B. Incorrect:** Urine color may suggest concentration but does not show volume. Use a graduated container to measure the volume.
 
-**C. Correct:** Flat surface par container seedha rakhne se liquid level stable rehta hai. Eye level par markings dekhne se viewing angle ki galti kam hoti hai. Nurse measured amount ko mL mein chart karti hai aur required infection-control procedure follow karti hai.
+**C. Correct:** Place the container upright on a flat surface to stabilize the liquid level. Reading at eye level reduces viewing-angle error. Record the measured amount in mL and follow the required infection-control procedure.
 
-**D. Incorrect:** Chalte hue container hil sakta hai, isliye stable reading nahi milti. Pehle container ko stable position mein rakhna chahiye.
+**D. Incorrect:** The container may move while walking, preventing a stable reading. Place it on a stable surface first.
 
-**Exam clue:** Accurate fluid measurement ke liye flat surface aur eye-level reading use karo.
+**Exam clue:** Measure fluid on a flat surface at eye level.
 
 **Clinical reference:** [Open RN nursing skills, urinary elimination](https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/) and [Urinary elimination practice](https://opentextbc.ca/hcalabtheoryandpractice/chapter/urinary-elimination/).
 
@@ -71,19 +71,19 @@
 - **C.** Fluid aspirated through a nasogastric tube
 - **D.** Measured drainage from a surgical drain
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Water vapour lost during normal breathing**
 
-**A. Correct:** Normal breathing mein lungs se water vapour bahar jata hai. Is quantity ko routine bedside measuring jug se measure nahi kar sakte, isliye ise insensible loss kehte hain.
+**A. Correct:** Normal breathing releases water vapor through the lungs. A routine bedside measuring jug cannot measure this quantity, so it is an insensible loss.
 
-**B. Incorrect:** Graduated container mein urine ka volume padha ja sakta hai. Yeh measurable output hai.
+**B. Incorrect:** Urine volume can be read from a graduated container. This is measurable output.
 
-**C. Incorrect:** Nasogastric aspirate ko container mein collect karke measure kar sakte hain. Isliye yeh recorded output hai.
+**C. Incorrect:** Nasogastric aspirate can be collected in a container and measured. It is recorded output.
 
-**D. Incorrect:** Drain collection ka volume scale markings ya measuring container se pata chal sakta hai. Yeh insensible loss nahi hai.
+**D. Incorrect:** The volume from a drain can be measured using its scale or a measuring container. It is not an insensible loss.
 
-**Exam clue:** Insensible loss ko routine fluid chart directly measure nahi karta.
+**Exam clue:** Routine fluid charts cannot directly measure insensible losses.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://openstax.org/books/clinical-nursing-skills/pages/19-1-fluid-and-electrolytes).
 
@@ -100,19 +100,19 @@
 - **C.** As a solid food that can always be excluded
 - **D.** As fluid intake according to the charting protocol
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. As fluid intake according to the charting protocol**
 
-**A. Incorrect:** Gelatin khane ke baad body mein fluid enter karta hai. Urinary output tab record hota hai jab urine body se bahar nikalta hai.
+**A. Incorrect:** Gelatin adds fluid to the body when eaten. Urinary output is recorded when urine leaves the body.
 
-**B. Incorrect:** Insensible loss skin aur breathing se unnoticed water loss ko describe karta hai. Gelatin lena fluid input hai.
+**B. Incorrect:** Insensible loss means unnoticed water loss through the skin and breathing. Eating gelatin adds fluid.
 
-**C. Incorrect:** Gelatin liquid ban sakta hai aur uska water content important hota hai. Fluid restriction wale patient mein ise automatically exclude karna galat hoga.
+**C. Incorrect:** Gelatin can become liquid, so its water content matters. Automatically excluding it for a patient on fluid restriction would be incorrect.
 
-**D. Correct:** Liquid-equivalent food ko hospital ke intake chart protocol ke hisab se measure karke include karna chahiye. Isse actual intake aur restriction dono ka sahi idea milta hai.
+**D. Correct:** Measure and include liquid-equivalent food according to the hospital intake-chart protocol. This helps accurately track intake and adherence to the restriction.
 
-**Exam clue:** Room temperature par liquid banne wala food bhi fluid allowance ka hissa ho sakta hai.
+**Exam clue:** Foods that become liquid at room temperature may count toward the fluid allowance.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
@@ -129,19 +129,19 @@
 - **C.** Osmolarity
 - **D.** Specific gravity
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Osmolarity**
 
-**A. Incorrect:** Osmolality solvent ke kilogram ke hisab se particles describe karti hai, litre ke hisab se nahi.
+**A. Incorrect:** Osmolality describes dissolved particles per kilogram of solvent, not per litre.
 
-**B. Incorrect:** Oncotic pressure proteins ki wajah se fluid movement par effect ko describe karta hai; osmoles per litre iska unit nahi.
+**B. Incorrect:** Oncotic pressure describes the effect of proteins on fluid movement. Osmoles per litre is not its unit.
 
-**C. Correct:** Osmolarity solution ke volume, yani litre ke against osmoles express karti hai. Osmolality aur osmolarity ko units se distinguish karo.
+**C. Correct:** Osmolarity expresses osmoles per litre of solution. Distinguish osmolarity from osmolality by their units.
 
-**D. Incorrect:** Specific gravity density ko reference density se compare karta hai. Iska result ratio hota hai.
+**D. Incorrect:** Specific gravity compares density with a reference density and is expressed as a ratio.
 
-**Exam clue:** Osmolarity = per litre; osmolality = per kilogram.
+**Exam clue:** Osmolarity is per litre; osmolality is per kilogram.
 
 **Clinical reference:** [OpenStax fluid and electrolyte balances](https://openstax.org/books/fundamentals-nursing/pages/20-1-fluid-and-electrolyte-balances).
 
@@ -158,19 +158,19 @@
 - **C.** Spleen
 - **D.** Kidneys
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Kidneys**
 
-**A. Incorrect:** Skin sweat ke through water lose karti hai, lekin controlled urine excretion ka main organ nahi hai.
+**A. Incorrect:** The skin loses water through sweat but is not the main organ controlling urine excretion.
 
-**B. Incorrect:** Stomach fluid receive aur digest karne mein help karta hai. Excess body water ka regulated excretion stomach nahi karta.
+**B. Incorrect:** The stomach receives fluid and helps digestion. It does not regulate excretion of excess body water.
 
-**C. Incorrect:** Spleen blood aur immune function mein role play karta hai; urine formation ka organ nahi.
+**C. Incorrect:** The spleen plays roles in blood and immune function. It does not form urine.
 
-**D. Correct:** Kidneys filtration aur tubular reabsorption adjust karke urine volume aur concentration regulate karti hain. Hormones aur fluid balance is process ko influence karte hain.
+**D. Correct:** The kidneys regulate urine volume and concentration by adjusting filtration and tubular reabsorption. Hormones and fluid balance influence this process.
 
-**Exam clue:** Water excretion ka main regulated route kidney hai.
+**Exam clue:** The kidneys are the main route of regulated water excretion.
 
 **Clinical reference:** [OpenStax fluid and electrolyte balances](https://openstax.org/books/fundamentals-nursing/pages/20-1-fluid-and-electrolyte-balances).
 
@@ -187,19 +187,19 @@
 - **C.** 150 mL emesis at 14:00
 - **D.** Output unknown, record 500 mL
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. 150 mL emesis at 14:00**
 
-**A. Incorrect:** A lot subjective wording hai aur total balance calculate nahi karne deta. Nurse ko measured volume aur time likhna chahiye.
+**A. Incorrect:** 'A lot' is subjective and cannot be used to calculate total fluid balance. Record the measured volume and time.
 
-**B. Incorrect:** Normal likhne se actual fluid loss conceal ho sakta hai. Vomiting ko objective quantity ke saath document karna useful hai.
+**B. Incorrect:** Recording 'normal' can conceal the actual loss. Document vomiting with an objective quantity when possible.
 
-**C. Correct:** Time aur measured 150 mL dono diye gaye hain. Is entry se next nurse ongoing losses track kar sakti hai aur prescribed replacement plan review ho sakta hai.
+**C. Correct:** Both the time and the measured volume of 150 mL are specified. This helps the next nurse track ongoing losses and review prescribed replacement.
 
-**D. Incorrect:** Unknown measurement ko invented number dena inaccurate documentation hai. Agar measure nahi hua toh estimate ki nature aur uncertainty honestly record karo.
+**D. Incorrect:** Inventing a number for an unmeasured loss is inaccurate. If it was not measured, honestly record the estimate and its uncertainty.
 
-**Exam clue:** Chart mein quantity, time aur fluid type clearly likho.
+**Exam clue:** Document quantity, time and fluid type clearly.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
@@ -216,19 +216,19 @@
 - **C.** Observed ankle swelling
 - **D.** The patient's report of feeling unusually thirsty
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. The patient's report of feeling unusually thirsty**
 
-**A. Incorrect:** Blood pressure instrument se measured value hai. Isliye yeh objective information hai.
+**A. Incorrect:** Blood pressure is measured with an instrument, so it is objective information.
 
-**B. Incorrect:** Urine volume container ya meter se measure hota hai. Yeh observable numerical data hai.
+**B. Incorrect:** Urine volume is measured with a container or meter and is observable numerical data.
 
-**C. Incorrect:** Swelling nurse directly observe aur examine kar sakti hai. Isliye yeh objective finding hai.
+**C. Incorrect:** A nurse can directly observe and examine swelling. It is an objective finding.
 
-**D. Correct:** Thirst patient ki personal feeling hai jo patient khud report karta hai. Nurse is subjective clue ko vitals, intake aur examination ke saath compare karti hai.
+**D. Correct:** Thirst is a personal sensation reported by the patient. Compare this subjective clue with vital signs, intake and examination findings.
 
-**Exam clue:** Jo patient feel karke batata hai woh subjective data hota hai.
+**Exam clue:** A sensation that the patient describes is subjective data.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
@@ -245,19 +245,19 @@
 - **C.** Replacement of a measured surgical drain loss
 - **D.** Redistribution assessment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Routine maintenance**
 
-**A. Correct:** Maintenance ka goal normal daily water aur electrolyte requirements poori karna hai. Jab patient oral ya enteral route se sufficient intake nahi le sakta, prescribed IV maintenance use ho sakti hai.
+**A. Correct:** Maintenance fluids aim to meet normal daily water and electrolyte requirements. Prescribed IV maintenance may be used when oral or enteral intake is insufficient.
 
-**B. Incorrect:** Resuscitation ka goal urgent circulatory compromise treat karna hota hai. Routine daily needs usse alag indication hain.
+**B. Incorrect:** Resuscitation treats urgent circulatory compromise. Routine daily needs are a different indication.
 
-**C. Incorrect:** Replacement measured ya estimated abnormal loss ko compensate karne ke liye hoti hai. Yeh ordinary maintenance requirement ke upar additional need ho sakti hai.
+**C. Incorrect:** Replacement fluids compensate for measured or estimated abnormal losses. These may be needed in addition to routine maintenance.
 
-**D. Incorrect:** Redistribution mein body ke compartments mein fluid abnormal jagah collect ho sakta hai. Iska assessment maintenance ka synonym nahi hai.
+**D. Incorrect:** Redistribution involves abnormal accumulation of fluid in body compartments. Its assessment is not the same as routine maintenance.
 
-**Exam clue:** Maintenance daily need hai, replacement abnormal loss aur resuscitation emergency circulation ke liye hai.
+**Exam clue:** Maintenance meets daily needs, replacement covers abnormal losses and resuscitation treats emergency circulatory compromise.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://www.nice.org.uk/guidance/cg174/chapter/recommendations).
 
@@ -274,19 +274,19 @@
 - **C.** Record metabolic water as measured urine output.
 - **D.** Assume that cellular metabolism produces no water while a patient is fasting.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Recognize metabolic water as a physiological source but chart measured intake according to the prescribed recording protocol.**
 
-**A. Incorrect:** IV intake woh fluid hai jo vein ke through patient ko actually diya gaya ho. Cells ke andar nutrients se energy banne ke process mein jo water banta hai, woh IV line se nahi aata. Dono ko ek category mein likhne se chart par diya gaya fluid asal se zyada dikh sakta hai.
+**A. Incorrect:** IV intake is fluid actually delivered through a vein. Water produced when cells convert nutrients into energy does not come from an IV line. Combining the categories can overstate administered fluid.
 
-**B. Correct:** Jab cells oxygen ki madad se nutrients se energy banate hain, toh kuch water bhi banta hai. Ise metabolic water kehte hain. Yeh body ke total water balance mein contribute karta hai, lekin routine measured intake chart mein ise oral ya IV fluid ki tarah man se estimate karke add nahi karna chahiye. Nurse actual administered fluids ko record karti hai aur agar special balance assessment mein metabolic water ka estimate chahiye, toh approved protocol ke hisab se use separately identify karti hai.
+**B. Correct:** Cells produce some water during aerobic nutrient metabolism. This metabolic water contributes to total body water, but routine measured intake charts should not include an arbitrary oral or IV estimate for it. Record actual administered fluids and separately identify metabolic water only when an approved specialized balance protocol requires it.
 
-**C. Incorrect:** Urine output kidney se bahar nikle urine ki measured quantity hoti hai. Metabolic water body ke andar banta hai aur zaroori nahi ki utni hi quantity turant urine mein nikal jaye. Isliye usko measured output ke column mein likhna galat balance dikha sakta hai.
+**C. Incorrect:** Urine output is the measured quantity of urine leaving the kidneys. Metabolic water is made within the body and may not immediately appear in urine in the same amount. Recording it as measured output creates a false balance.
 
-**D. Incorrect:** Fasting mein bhi body stored nutrients ko use karke energy banati rehti hai aur aerobic metabolism ke dauran water ban sakta hai. Iska matlab yeh nahi hai ki metabolic water patient ki saari water requirement poori kar dega. Nurse prescribed intake plan aur clinical hydration assessment dono follow karti hai.
+**D. Incorrect:** During fasting, the body still metabolizes stored nutrients and can produce water aerobically. This does not mean metabolic water meets all fluid needs. Follow the prescribed intake plan and assess hydration clinically.
 
-**Exam clue:** Metabolic water body ke andar banta hai, jabki routine measured intake chart actual external fluid administration ko record karta hai.
+**Exam clue:** Metabolic water is produced internally, whereas measured intake records actual externally administered fluid.
 
 **Clinical references:** [OpenStax Anatomy and Physiology 2e, Water Balance](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance) · [OpenStax Clinical Nursing Skills, Nursing Assessment for Fluid and Electrolytes](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
@@ -303,19 +303,19 @@
 - **C.** Glucose makes every urine specimen dilute
 - **D.** Specific gravity measures arterial blood pH
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Dissolved glucose can contribute to the measured urine density**
 
-**A. Correct:** Specific gravity urine density compare karti hai. Glucose jaisa dissolved substance reading badha sakta hai; isliye hydration status ko symptoms, volume aur other labs ke saath assess karo.
+**A. Correct:** Specific gravity compares urine density. Dissolved substances such as glucose can raise the reading; assess hydration alongside symptoms, volumes and other laboratory findings.
 
-**B. Incorrect:** Serum sodium blood electrolyte concentration hai, urine specific gravity ek alag urine measure hai. Dono numerically identical nahi hote.
+**B. Incorrect:** Serum sodium is the blood electrolyte concentration; urine specific gravity is a separate urine measurement. Their values are not numerically identical.
 
-**C. Incorrect:** Glucose urine mein solute add karta hai aur osmotic diuresis cause kar sakta hai. High glucose ka matlab every specimen dilute hona nahi.
+**C. Incorrect:** Glucose adds solute to urine and may cause osmotic diuresis. High urine glucose does not mean every specimen is dilute.
 
-**D. Incorrect:** Arterial pH ABG se measure hota hai. Urine density se blood pH directly nahi pata chalta.
+**D. Incorrect:** Arterial pH is measured by an arterial blood gas test. Urine density cannot directly determine blood pH.
 
-**Exam clue:** Urine density solutes se bhi badal sakti hai.
+**Exam clue:** Solutes can also change urine density.
 
 **Clinical reference:** [OpenStax urine specimens](https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen).
 
@@ -332,19 +332,19 @@
 - **C.** Immediate unrestricted IV fluid is required
 - **D.** Normal urine output rules out every fluid disorder
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Skin turgor may be age-related, so evaluate other hydration findings**
 
-**A. Incorrect:** Older adults mein age ki wajah se skin elasticity naturally kam ho sakti hai. Ek isolated finding se severe deficit diagnose karna reliable nahi hai.
+**A. Incorrect:** Skin elasticity may naturally decrease with aging. One isolated finding does not reliably diagnose a severe fluid deficit.
 
-**B. Correct:** Age-related skin change ko dhyan mein rakhkar weight trend, oral mucosa, vitals, intake-output aur symptoms ko saath assess karna chahiye. Isse unnecessary fluid treatment ka risk kam hota hai.
+**B. Correct:** Consider age-related skin changes and assess weight trends, oral mucosa, vital signs, intake and output, and symptoms together. This reduces the risk of unnecessary fluid treatment.
 
-**C. Incorrect:** Bina full assessment aur prescription ke unrestricted IV fluid dena overload kar sakta hai. Patient ko actual clinical indication ke hisab se treatment chahiye.
+**C. Incorrect:** Unrestricted IV fluids without a full assessment and prescription may cause overload. Treatment must follow the actual clinical indication.
 
-**D. Incorrect:** Normal urine output reassuring ho sakta hai, lekin kisi bhi fluid disorder ko completely exclude nahi karta. Multiple findings aur trends important hain.
+**D. Incorrect:** Normal urine output may be reassuring, but does not completely exclude a fluid disorder. Multiple findings and trends matter.
 
-**Exam clue:** Older patient mein turgor alone reliable hydration marker nahi hai.
+**Exam clue:** Skin turgor alone is not a reliable hydration marker in an older patient.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/overview-of-disorders-of-fluid-volume).
 
@@ -361,19 +361,19 @@
 - **C.** Review the result, patient status and prescription, and seek clarification according to protocol
 - **D.** Give an unprescribed potassium injection immediately
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Review the result, patient status and prescription, and seek clarification according to protocol**
 
-**A. Incorrect:** Extra loop diuretic se potassium loss aur badh sakta hai. Dose change bina authorized assessment ke unsafe hai.
+**A. Incorrect:** Extra loop diuretic may increase potassium loss. Changing the dose without authorized assessment is unsafe.
 
-**B. Incorrect:** Loop diuretics renal electrolyte handling ko affect karte hain aur potassium kam kar sakte hain. Low potassium arrhythmia ka risk badha sakta hai.
+**B. Incorrect:** Loop diuretics affect renal electrolyte handling and can lower potassium. Low potassium can increase the risk of arrhythmias.
 
-**C. Correct:** Nurse potassium result, renal function, symptoms, other medicines aur prescribed parameters review karegi. Concerning result par administration se pehle local protocol ke according prescriber se clarification lena safety step hai.
+**C. Correct:** Review the potassium result, renal function, symptoms, other medicines and prescribed parameters. If the result is concerning, obtain clarification from the prescriber before administration according to local protocol.
 
-**D. Incorrect:** Potassium replacement ka dose aur route clinical order par depend karta hai. Bina prescription injection dena serious harm cause kar sakta hai.
+**D. Incorrect:** The dose and route of potassium replacement depend on the clinical order. Giving an unprescribed injection can cause serious harm.
 
-**Exam clue:** Loop diuretic ke saath electrolytes aur renal status check karo.
+**Exam clue:** Check electrolytes and renal status with loop diuretic therapy.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://openstax.org/books/clinical-nursing-skills/pages/19-3-considerations-for-fluid-and-electrolyte-imbalances).
 
@@ -390,19 +390,19 @@
 - **C.** The type of drainage determines the patient's blood group
 - **D.** Only the colour matters and the measured volume can be ignored
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Different losses may have different electrolyte and acid-base consequences**
 
-**A. Incorrect:** Gastric, intestinal aur urinary fluids ki electrolyte composition different ho sakti hai. Sirf total volume se complete replacement need nahi pata chalti.
+**A. Incorrect:** Gastric, intestinal and urinary fluids may have different electrolyte compositions. Volume alone does not show the full replacement need.
 
-**B. Correct:** Loss ki type se sodium, chloride, potassium ya bicarbonate loss ka clinical clue milta hai. Clinician measured volume, source aur laboratory trends ke basis par replacement plan review karta hai.
+**B. Correct:** The type of loss provides clues about sodium, chloride, potassium or bicarbonate losses. The clinician reviews the replacement plan using the measured volume, source and laboratory trends.
 
-**C. Incorrect:** Blood group red-cell antigens se determine hota hai; drainage source blood group decide nahi karta.
+**C. Incorrect:** Blood group is determined by red-cell antigens, not the source of drainage.
 
-**D. Incorrect:** Colour useful observation ho sakti hai, lekin accurate volume aur source dono important hain.
+**D. Incorrect:** Color may be a useful observation, but both accurate volume and drainage source are important.
 
-**Exam clue:** Abnormal loss: quantity plus composition.
+**Exam clue:** Assess the amount and composition of abnormal losses.
 
 **Clinical reference:** [NICE adult IV fluid guidance](https://www.nice.org.uk/guidance/cg174/chapter/recommendations).
 
@@ -419,19 +419,19 @@
 - **C.** 410 mL
 - **D.** 160 mL
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. 160 mL**
 
-**A. Incorrect:** 250 mL cup mein shuru ka available volume hai. Patient ne poora cup nahi piya, toh yeh number actual intake ko overestimate karega.
+**A. Incorrect:** 250 mL is the original amount available in the cup. The patient did not drink all of it, so this would overestimate actual intake.
 
-**B. Incorrect:** 90 mL bacha hua fluid hai. Isse measured consumption confuse nahi karna chahiye.
+**B. Incorrect:** 90 mL is the amount left over, not the measured consumption.
 
-**C. Incorrect:** 410 mL original aur consumed volume ko add karta hai. Same fluid ko do baar count karna incorrect documentation hai.
+**C. Incorrect:** 410 mL adds the original and consumed volumes, counting some fluid twice.
 
-**D. Correct:** Patient ne actual 160 mL piya hai. Fluid intake chart mein consumed amount likhna chahiye, na ki serve ki gayi quantity.
+**D. Correct:** The patient actually drank 160 mL. Record the consumed amount rather than the amount served.
 
-**Exam clue:** Intake ka matlab consumed ya administered volume hai, served volume nahi.
+**Exam clue:** Intake means the consumed or administered amount, not the amount served.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
@@ -448,19 +448,19 @@
 - **C.** Help the patient plan the permitted volume across meals and medication times
 - **D.** Tell the patient to stop recording drinks
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Help the patient plan the permitted volume across meals and medication times**
 
-**A. Incorrect:** Unrestricted intake prescribed limit exceed kar sakta hai; condition-specific fluid plan follow karna zaroori hai.
+**A. Incorrect:** Unrestricted intake can exceed the prescribed limit. Follow the fluid plan for the patient's condition.
 
-**B. Incorrect:** Poora allowance bedtime tak hold karna thirst aur medication administration ko difficult bana sakta hai.
+**B. Incorrect:** Saving the entire allowance until bedtime may make thirst and medication administration more difficult.
 
-**C. Correct:** Daily allowance ko routine activities, meals aur medicine times ke according divide karne se patient ko manageable plan milta hai. Individual preferences aur clinical restrictions respect karo.
+**C. Correct:** Dividing the daily allowance around normal activities, meals and medication times gives the patient a manageable plan. Respect individual preferences and clinical restrictions.
 
-**D. Incorrect:** Recording stop karne se intake track karna difficult ho jayega. Patient education aur monitoring together useful hain.
+**D. Incorrect:** Stopping documentation makes intake harder to track. Education and monitoring work together.
 
-**Exam clue:** Fluid allowance ko din bhar plan karke use karo.
+**Exam clue:** Plan the fluid allowance across the day.
 
 **Clinical reference:** [OpenStax nursing assessment](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
@@ -477,19 +477,19 @@
 - **C.** Give an unprescribed diuretic
 - **D.** Document the symptom and postpone assessment until the next day
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Provide support to sit or lie safely and assess vital signs and symptoms**
 
-**A. Incorrect:** Standing dizziness mein fall ka risk hota hai. Akele chalne ko kehna injury ka risk badha sakta hai.
+**A. Incorrect:** Dizziness on standing creates a fall risk. Asking the patient to walk alone may increase the risk of injury.
 
-**B. Correct:** Patient ko safe position mein help karna pehle fall prevent karta hai. Phir vital signs, fluid losses aur perfusion assess karke concerning signs ko timely escalate karna chahiye.
+**B. Correct:** First help the patient into a safe position to prevent falls. Then assess vital signs, fluid losses and perfusion, and escalate concerning findings promptly.
 
-**C. Incorrect:** Diuretic extra fluid loss cause kar sakti hai aur suspected volume depletion ko worsen kar sakti hai. Unprescribed medication dena inappropriate hai.
+**C. Incorrect:** A diuretic can cause additional fluid loss and worsen suspected volume depletion. Giving an unprescribed medicine is inappropriate.
 
-**D. Incorrect:** Dizziness circulation issue ka clue ho sakta hai. Assessment postpone karne se deterioration miss ho sakti hai.
+**D. Incorrect:** Dizziness may indicate a circulatory problem. Delaying assessment may miss deterioration.
 
-**Exam clue:** Dizziness on standing mein pehle fall safety, phir circulation assessment.
+**Exam clue:** First prevent falls, then assess circulation.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/overview-of-disorders-of-fluid-volume).
 
@@ -506,19 +506,19 @@
 - **C.** 500 mL
 - **D.** 400 mL
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. 400 mL**
 
-**A. Incorrect:** 80 mL sirf 100 mL formula ka water contribution hai. 500 mL mein five such portions hain.
+**A. Incorrect:** 80 mL is the water contribution from only 100 mL of formula. A 500 mL dose contains five such portions.
 
-**B. Incorrect:** 100 mL reference formula volume hai, administered water nahi.
+**B. Incorrect:** 100 mL is the reference formula volume, not the administered water amount.
 
-**C. Incorrect:** 500 mL formula ka total volume hai. Question specific water content puch raha hai; formula volume aur water contribution alag record ho sakte hain.
+**C. Incorrect:** 500 mL is the total formula volume. The question asks for its water content; the formula volume and water contribution can be recorded separately.
 
-**D. Correct:** 500 × 0.80 = 400 mL water hai. Actual formula volume bhi charting policy ke mutabik record karo; water-specific review mein label ka verified fraction use karo.
+**D. Correct:** 500 × 0.80 = 400 mL of water. Record the actual formula volume according to charting policy and use its verified water fraction for a water-specific review.
 
-**Exam clue:** Formula volume aur free-water contribution ko confuse mat karo.
+**Exam clue:** Do not confuse formula volume with its water contribution.
 
 **Clinical reference:** [NICE adult IV fluid guidance](https://www.nice.org.uk/guidance/cg174/chapter/recommendations).
 
@@ -535,19 +535,19 @@
 - **C.** Negative 400 mL
 - **D.** Negative 200 mL
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Positive 400 mL**
 
-**A. Correct:** Total input 900 plus 300 plus 200, yani 1,400 mL hai. Total measured output 850 plus 150, yani 1,000 mL hai. Difference positive 400 mL hai. Irrigation ko input mein aur total drainage ko output mein rakhne se uska effect cancel ho jata hai.
+**A. Correct:** Total input is 900 + 300 + 200 = 1,400 mL. Total measured output is 850 + 150 = 1,000 mL. The balance is positive 400 mL. Recording irrigation as input and combined drainage as output cancels the irrigation amount.
 
-**B. Incorrect:** Positive 200 mL tab aayega agar irrigation ko input mein ignore karke full drainage subtract ki jaye. Isse body fluid loss artificially zyada dikh sakta hai.
+**B. Incorrect:** Positive 200 mL results if irrigation is omitted from input while the full drainage is subtracted. This can falsely overestimate body fluid loss.
 
-**C. Incorrect:** Negative 400 mL sign reverse karne se aata hai. Input measured output se zyada hai, isliye net balance positive hai.
+**C. Incorrect:** Negative 400 mL reverses the sign. Input exceeds measured output, so the balance is positive.
 
-**D. Incorrect:** Negative 200 mL wrong totals aur sign dono ko reflect karta hai. Pehle all measured entries ko appropriate side par add karo, phir output subtract karo.
+**D. Incorrect:** Negative 200 mL reflects incorrect totals and sign. First add the measured entries on the appropriate side, then subtract output.
 
-**Exam clue:** Irrigation input aur combined drainage dono record karo, ya consistently net urine calculate karo.
+**Exam clue:** Record both irrigation input and combined drainage, or calculate net urine consistently.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
@@ -564,19 +564,19 @@
 - **C.** Reconcile intake and output records, reassess volume status and escalate concerning findings
 - **D.** Automatically prescribe a fixed fluid bolus
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Reconcile intake and output records, reassess volume status and escalate concerning findings**
 
-**A. Incorrect:** Fluid chart mein missed oral intake, IV medicines, drains ya documentation errors ho sakte hain. Ek conflicting chart se deficit conclude karna unsafe hai.
+**A. Incorrect:** The chart may contain omitted oral intake, IV medicines, drain loss or documentation errors. A conflicting record alone cannot establish a deficit safely.
 
-**B. Incorrect:** New edema aur rapid weight gain abnormal trend ho sakte hain. Monitoring stop karne se developing overload ya redistribution miss ho sakta hai.
+**B. Incorrect:** New edema and rapid weight gain may be abnormal trends. Stopping monitoring could miss developing overload or redistribution.
 
-**C. Correct:** Nurse actual administered fluids, oral intake, measured output aur weight method verify karegi. Breathing, vitals, edema aur relevant labs assess karke clinician ko discrepancy aur new findings communicate karegi. Treatment cause aur clinical status ke hisab se decide hoga.
+**C. Correct:** Verify actual administered fluids, oral intake, measured output and the weighing method. Assess breathing, vital signs, edema and relevant laboratory results; communicate the discrepancy and new findings. Treatment depends on the cause and clinical condition.
 
-**D. Incorrect:** Fixed bolus se fluid overload worsen ho sakta hai. Conflicting findings mein bina assessment aur authorized plan fluid dena appropriate nahi hai.
+**D. Incorrect:** A fixed bolus could worsen overload. Giving fluid without assessment and an authorized plan is inappropriate when findings conflict.
 
-**Exam clue:** Chart aur clinical findings disagree karein toh data reconcile karo, patient ko reassess karo.
+**Exam clue:** If the chart and clinical findings disagree, reconcile the data and reassess the patient.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://www.nice.org.uk/guidance/cg174/chapter/recommendations).
 
@@ -593,19 +593,19 @@
 - **C.** A freely permeating solute always produces the greater sustained water gradient
 - **D.** Cell water movement depends only on the colour of a fluid
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. The relatively impermeant solute can sustain a water gradient across the cell membrane**
 
-**A. Correct:** Cell volume ko sustained water gradient affect karta hai. Jo solute membrane cross nahi kar pata, woh effective osmotic difference maintain kar sakta hai. Freely crossing solute equilibrate ho sakta hai; isliye osmolality aur tonicity same concept nahi.
+**A. Correct:** Cell volume depends on a sustained water gradient. A solute that cannot cross the membrane can maintain an effective osmotic difference. A freely crossing solute may equilibrate, so osmolality and tonicity are different concepts.
 
-**B. Incorrect:** Measured particles equal hone se membrane permeability equal nahi hoti. Tonicity effective, relatively nonpenetrating solutes par depend karti hai.
+**B. Incorrect:** Equal measured particle concentrations do not establish equal membrane permeability. Tonicity depends on effective, relatively nonpenetrating solutes.
 
-**C. Incorrect:** Freely crossing solute dono sides distribute ho sakta hai, jisse sustained gradient kam ho sakta hai; always greater nahi.
+**C. Incorrect:** A freely crossing solute can distribute on both sides and reduce the sustained gradient; it does not always increase the gradient.
 
-**D. Incorrect:** Fluid colour osmosis ka physical determinant nahi. Membrane permeability aur solute concentration important hain.
+**D. Incorrect:** Fluid color is not a physical determinant of osmosis. Membrane permeability and solute concentration matter.
 
-**Exam clue:** Osmolality particles count karti hai; tonicity cell-volume effect.
+**Exam clue:** Osmolality counts particles; tonicity describes the effect on cell volume.
 
 **Clinical reference:** [OpenStax fluid and electrolyte balances](https://openstax.org/books/fundamentals-nursing/pages/20-1-fluid-and-electrolyte-balances).
 
@@ -622,19 +622,19 @@
 - **C.** High glucose converts directly into serum sodium
 - **D.** Measured osmolality becomes irrelevant when glucose is high
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Extracellular glucose can draw water out of cells and dilute measured extracellular sodium**
 
-**A. Incorrect:** Low sodium concentration ke multiple mechanisms hote hain. High glucose ke context mein water redistribution consider karna zaroori hai, sirf oral water excess assume nahi.
+**A. Incorrect:** Low sodium has several mechanisms. In marked hyperglycemia, consider water redistribution rather than assuming excessive oral water intake.
 
-**B. Correct:** Glucose extracellular effective osmole ki tarah water ko cells se bahar draw kar sakta hai. ECF dilution se measured sodium low dikh sakta hai despite high tonicity. Clinician glucose, sodium aur osmolality ko together review karta hai.
+**B. Correct:** Glucose can act as an effective extracellular osmole and draw water out of cells. Dilution of extracellular fluid can lower measured sodium despite high tonicity. Review glucose, sodium and osmolality together.
 
-**C. Incorrect:** Glucose carbohydrate hai aur sodium ion hai. Ek doosre mein directly convert nahi hote.
+**C. Incorrect:** Glucose is a carbohydrate and sodium is an ion. They do not directly convert into each other.
 
-**D. Incorrect:** Osmolality high glucose ke context mein important hai; measured sodium alone fluid tonicity describe nahi karta.
+**D. Incorrect:** Osmolality is important in marked hyperglycemia. The measured sodium alone does not describe fluid tonicity.
 
-**Exam clue:** High glucose ke saath low Na ko clinical context mein interpret karo.
+**Exam clue:** Interpret low sodium with high glucose in the clinical context.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/en-ca/professional/nephrology/electrolyte-disorders/hyponatremia).
 
@@ -651,19 +651,19 @@
 - **C.** Discuss possible pseudohyponatremia with the clinician and laboratory and obtain an appropriate confirmatory measurement
 - **D.** Ignore all future electrolyte tests
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Discuss possible pseudohyponatremia with the clinician and laboratory and obtain an appropriate confirmatory measurement**
 
-**A. Incorrect:** Low reported sodium aur normal measured osmolality ka combination possible analytical artifact suggest kar sakta hai. Clinical assessment aur method verification chahiye.
+**A. Incorrect:** Low reported sodium with normal measured osmolality may indicate a measurement artifact. Assess the patient and verify the method.
 
-**B. Incorrect:** Bina true hypotonicity establish kiye hypertonic saline harmful sodium exposure de sakti hai. Authorized diagnosis aur monitored treatment plan zaroori hai.
+**B. Incorrect:** Hypertonic saline without established true hypotonicity may expose the patient to harmful sodium levels. An authorized diagnosis and monitored treatment plan are necessary.
 
-**C. Correct:** Severe lipid excess indirect measurement mein aqueous fraction ke estimate ko distort kar sakta hai. Direct ion-selective electrode jaisa suitable confirmatory method laboratory decide karegi; patient status bhi reassess karo.
+**C. Correct:** Severe lipid excess can distort the estimated aqueous fraction in an indirect measurement. The laboratory can select a suitable confirmatory method, such as direct ion-selective electrode measurement; reassess the patient's condition.
 
-**D. Incorrect:** Artifact suspect karne ka matlab future monitoring unnecessary nahi. Correct measurement establish karke ongoing treatment follow karna chahiye.
+**D. Incorrect:** Suspecting an artifact does not remove the need for monitoring. Confirm the correct measurement and follow ongoing treatment.
 
-**Exam clue:** Normal measured osmolality with very high lipids: consider measurement artifact.
+**Exam clue:** Normal measured osmolality with extremely high lipids suggests a possible measurement artifact.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/en-ca/professional/nephrology/electrolyte-disorders/hyponatremia).
 
@@ -680,19 +680,19 @@
 - **C.** Urine output is 25 mL/kg/hour so no assessment is needed
 - **D.** The result independently establishes permanent renal failure
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Urine output averages about 0.42 mL/kg/hour and the accompanying findings require prompt assessment and escalation**
 
-**A. Correct:** 75 mL ko 3 ghante aur 60 kg se divide karne par lagbhag 0.42 mL/kg/hour aata hai. Yeh low hourly output ka concerning clue hai, especially tachycardia aur drain losses ke saath. Nurse catheter patency where relevant, vitals, perfusion aur losses check karke timely escalate karegi.
+**A. Correct:** 75 mL divided by 3 hours and 60 kg is about 0.42 mL/kg/hour. This is concerning low hourly output, especially with tachycardia and drain losses. Check catheter patency where relevant, vital signs, perfusion and losses, and escalate promptly.
 
-**B. Incorrect:** 1.25 mL/kg total three-hour urine ko weight se divide karne par milta hai, hourly rate nahi. Yeh calculation clinical risk ko understate karegi.
+**B. Incorrect:** 1.25 mL/kg is the total three-hour urine amount per kilogram, not the hourly rate. It understates the clinical risk.
 
-**C. Incorrect:** 25 mL per hour hai, per kg per hour nahi. Weight ko ignore karke rate incorrectly label karna assessment mein mistake karega.
+**C. Incorrect:** 25 mL is the amount per hour, not per kilogram per hour. Ignoring the weight gives the wrong units.
 
-**D. Incorrect:** Low urine output ke multiple causes ho sakte hain. Teen ghante ka result permanent renal failure establish nahi karta, aur urgent assessment ko replace nahi kar sakta.
+**D. Incorrect:** Low urine output has multiple causes. Three hours of low output does not establish permanent kidney failure or replace urgent assessment.
 
-**Exam clue:** mL/kg/hour ke liye volume ko weight aur hours dono se divide karo.
+**Exam clue:** Divide volume by both body weight and hours to calculate mL/kg/hour.
 
 **Clinical reference:** [Relevant clinical guidance or nursing text](https://www.nice.org.uk/guidance/cg174/chapter/recommendations).
 

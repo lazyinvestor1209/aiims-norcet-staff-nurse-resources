@@ -13,19 +13,19 @@
 - **C.** Specific heat
 - **D.** Hydrostatic pressure
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Osmolality**
 
-**A. Correct:** Osmolality water ke ek kilogram mein dissolved particles ki concentration batati hai. Sodium aur doosre solutes water balance affect karte hain.
+**A. Correct:** Osmolality describes dissolved particles per kilogram of water. Sodium and other solutes affect water balance.
 
-**B. Incorrect:** Viscosity fluid ke flow resistance ko batati hai; particle concentration ka stated unit nahi hai.
+**B. Incorrect:** Viscosity describes resistance to fluid flow, not the stated particle concentration.
 
-**C. Incorrect:** Specific heat temperature badalne ke liye energy requirement hai, dissolved particles ka measure nahi.
+**C. Incorrect:** Specific heat is the energy required to change temperature, not a measure of dissolved particles.
 
-**D. Incorrect:** Hydrostatic pressure fluid ka mechanical pressure hai; osmolality concentration ka measure hai.
+**D. Incorrect:** Hydrostatic pressure is fluid's mechanical pressure. Osmolality measures concentration.
 
-**Exam clue:** Osmolality = osmoles per kg of water.
+**Exam clue:** Osmolality equals osmoles per kilogram of water.
 
 **Clinical reference:** [Relevant clinical source](https://openstax.org/books/pharmacology/pages/4-2-osmolality).
 
@@ -42,17 +42,17 @@
 - **C.** 10% dextrose in water
 - **D.** 0.9% sodium chloride
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. 0.45% sodium chloride**
 
-**A. Incorrect:** 3% saline mein sodium chloride concentration zyada hai, isliye hypertonic hai.
+**A. Incorrect:** 3% saline has a high sodium chloride concentration and is hypertonic.
 
-**B. Correct:** 0.45% saline ka effective solute concentration plasma se kam hai. Iska use patient ki sodium, volume aur clinical condition ke hisab se hota hai.
+**B. Correct:** 0.45% saline has a lower effective solute concentration than plasma. Its use depends on the patient's sodium, volume and clinical condition.
 
-**C. Incorrect:** 10% dextrose bag mein hyperosmolar hai; glucose metabolism ke baad effect alag ho sakta hai.
+**C. Incorrect:** 10% dextrose is hyperosmolar in the bag; its effect can change after glucose metabolism.
 
-**D. Incorrect:** 0.9% saline ko clinical practice mein isotonic crystalloid classify karte hain, half-normal saline nahi.
+**D. Incorrect:** 0.9% saline is classified clinically as an isotonic crystalloid, not half-normal saline.
 
 **Exam clue:** Half-normal saline is hypotonic.
 
@@ -71,19 +71,19 @@
 - **C.** 3% sodium chloride
 - **D.** 0.9% sodium chloride
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. 3% sodium chloride**
 
-**A. Incorrect:** 0.225% saline plasma ke relative hypotonic hai.
+**A. Incorrect:** 0.225% saline is hypotonic relative to plasma.
 
-**B. Incorrect:** 0.45% saline half-normal saline hai aur hypotonic hai.
+**B. Incorrect:** 0.45% saline is half-normal saline and is hypotonic.
 
-**C. Correct:** 3% saline concentrated sodium solution hai, jise specific indications par prescribed monitoring ke saath use karte hain.
+**C. Correct:** 3% saline is a concentrated sodium solution, used for specific prescribed indications with monitoring.
 
-**D. Incorrect:** 0.9% saline usual isotonic crystalloid hai, concentrated hypertonic saline nahi.
+**D. Incorrect:** 0.9% saline is the usual isotonic crystalloid, not concentrated hypertonic saline.
 
-**Exam clue:** 3% saline = hypertonic; clinical monitoring essential.
+**Exam clue:** 3% saline is hypertonic and requires clinical monitoring.
 
 **Clinical reference:** [Relevant clinical source](https://openstax.org/books/pharmacology/pages/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products).
 
@@ -100,17 +100,17 @@
 - **C.** Sodium chloride 3%
 - **D.** Glucose
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Glucose**
 
-**A. Incorrect:** Albumin plasma protein hai; dextrose-water bag ka defining ingredient nahi.
+**A. Incorrect:** Albumin is a plasma protein, not the defining ingredient of a dextrose-water bag.
 
-**B. Incorrect:** Red blood cells blood product mein hote hain, glucose solution mein nahi.
+**B. Incorrect:** Red blood cells are in blood products, not glucose solution.
 
-**C. Incorrect:** 3% sodium chloride separate concentrated saline preparation hai.
+**C. Incorrect:** 3% sodium chloride is a separate concentrated saline preparation.
 
-**D. Correct:** Dextrose glucose ka form hai. D5W mein glucose aur water hote hain; metabolism ke baad delivered water ka effect consider karte hain.
+**D. Correct:** Dextrose is a form of glucose. D5W contains glucose and water; consider the effect of delivered water after glucose metabolism.
 
 **Exam clue:** Dextrose means glucose.
 
@@ -129,19 +129,19 @@
 - **C.** Platelet concentrate
 - **D.** Albumin colloid
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Crystalloid**
 
-**A. Correct:** Crystalloid mein water aur small solutes hote hain jo extracellular space mein distribute ho sakte hain. Different solutions ki tonicity alag hoti hai.
+**A. Correct:** Crystalloids contain water and small solutes that can distribute in extracellular spaces. Their tonicity varies by solution.
 
-**B. Incorrect:** Packed cells oxygen carrying capacity support karne wala blood component hai.
+**B. Incorrect:** Packed red cells are a blood component used to support oxygen-carrying capacity.
 
-**C. Incorrect:** Platelet concentrate hemostasis support ke liye blood component hai.
+**C. Incorrect:** Platelet concentrate is a blood component used to support hemostasis.
 
-**D. Incorrect:** Albumin ek large protein colloid hai; crystalloid se composition different hai.
+**D. Incorrect:** Albumin is a large-protein colloid and has a different composition from crystalloids.
 
-**Exam clue:** Crystalloid = water plus small solutes.
+**Exam clue:** Crystalloids contain water and small solutes.
 
 **Clinical reference:** [Relevant clinical source](https://openstax.org/books/pharmacology/pages/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products).
 
@@ -158,19 +158,19 @@
 - **C.** Hyperchloremia
 - **D.** Hypokalemia
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Hypochloremia**
 
-**A. Incorrect:** Hyperphosphatemia mein phosphate elevated hota hai; chloride ka result nahi batata.
+**A. Incorrect:** Hyperphosphatemia is elevated phosphate and does not describe chloride.
 
-**B. Correct:** Hypochloremia mein chloride low hota hai. Fluid loss aur acid-base context saath review karna important hai.
+**B. Correct:** Hypochloremia is low chloride. Review the fluid-loss and acid-base context.
 
-**C. Incorrect:** Hyperchloremia chloride high hone ko kehte hain, low nahi.
+**C. Incorrect:** Hyperchloremia means high chloride, not low.
 
-**D. Incorrect:** Hypokalemia potassium low hone ko kehte hain; chloride different electrolyte hai.
+**D. Incorrect:** Hypokalemia means low potassium, a different electrolyte.
 
-**Exam clue:** Chloremia = blood chloride.
+**Exam clue:** Chloremia refers to blood chloride.
 
 **Clinical reference:** [Relevant clinical source](https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance).
 
@@ -187,19 +187,19 @@
 - **C.** Lactate
 - **D.** Platelet count
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Lactate**
 
-**A. Incorrect:** HbA1c longer-term glucose exposure reflect karta hai, lactate concentration directly measure nahi.
+**A. Incorrect:** HbA1c reflects longer-term glucose exposure and does not directly measure lactate.
 
-**B. Incorrect:** Cholesterol lipid marker hai aur acute acid load identify nahi karta.
+**B. Incorrect:** Cholesterol is a lipid marker and does not identify an acute acid load.
 
-**C. Correct:** Lactate elevated ho kar acid-base disturbance se associate ho sakta hai. Causes mein increased production aur reduced clearance dono ho sakte hain.
+**C. Correct:** Elevated lactate can be associated with an acid-base disturbance. Causes include increased production or reduced clearance.
 
-**D. Incorrect:** Platelets clotting-related cells hain, lactate marker nahi.
+**D. Incorrect:** Platelets are clotting-related cells, not a lactate marker.
 
-**Exam clue:** Lactic acidosis: lactate and clinical context.
+**Exam clue:** Assess lactate and the clinical context in lactic acidosis.
 
 **Clinical reference:** [Relevant clinical source](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/lactic-acidosis).
 
@@ -216,19 +216,19 @@
 - **C.** An antibiotic
 - **D.** A buffer
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. A buffer**
 
-**A. Incorrect:** Anticoagulant blood clotting reduce karta hai; pH stabilization uski general definition nahi.
+**A. Incorrect:** An anticoagulant reduces clotting; pH stabilization is not its general definition.
 
-**B. Incorrect:** Diuretic urine formation ya sodium excretion affect karta hai.
+**B. Incorrect:** A diuretic affects urine formation or sodium excretion.
 
-**C. Incorrect:** Antibiotic susceptible bacteria ke against use hota hai, pH resistance ki definition nahi.
+**C. Incorrect:** An antibiotic acts against susceptible bacteria, not resistance to pH changes.
 
-**D. Correct:** Buffer added hydrogen ions bind ya release karke sudden pH change limit karta hai. Body mein buffer, lungs aur kidneys together balance maintain karte hain.
+**D. Correct:** A buffer binds or releases hydrogen ions to limit sudden changes in pH. In the body, buffers, lungs and kidneys regulate this balance together.
 
-**Exam clue:** Buffer resists pH change, not every acid load indefinitely.
+**Exam clue:** Buffers resist changes in pH but cannot handle every acid load indefinitely.
 
 **Clinical reference:** [Relevant clinical source](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation).
 
@@ -245,17 +245,17 @@
 - **C.** mL/kg
 - **D.** g/L
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. mmHg**
 
-**A. Correct:** PaCO2 partial pressure hai aur conventional report mein mmHg use hota hai. Kuch labs kPa bhi use karte hain.
+**A. Correct:** PaCO2 is a partial pressure conventionally reported in mmHg. Some laboratories also use kPa.
 
-**B. Incorrect:** mg/dL mass concentration ka unit hai, partial pressure nahi.
+**B. Incorrect:** mg/dL is a unit of mass concentration, not partial pressure.
 
-**C. Incorrect:** mL/kg volume per body weight hai, pressure nahi.
+**C. Incorrect:** mL/kg is volume per body weight, not pressure.
 
-**D. Incorrect:** g/L mass concentration hai; CO2 partial pressure ko is unit mein label nahi karte.
+**D. Incorrect:** g/L is mass concentration and is not a unit for carbon dioxide partial pressure.
 
 **Exam clue:** PaCO2 is a pressure, not a drug concentration.
 
@@ -274,19 +274,19 @@
 - **C.** It increases
 - **D.** It becomes a measure of urine volume
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. It decreases**
 
-**A. Incorrect:** Hydrogen ion concentration change ho toh pH change hota hai unless offset by other buffering effects.
+**A. Incorrect:** A change in hydrogen ion concentration changes pH unless offset by other buffering effects.
 
-**B. Correct:** pH hydrogen ion activity ka negative logarithm hai. Hydrogen ions zyada hone se pH lower hota hai; blood more acidic ho sakta hai.
+**B. Correct:** pH is the negative logarithm of hydrogen ion activity. Increased hydrogen ions lower pH and can make blood more acidic.
 
-**C. Incorrect:** High pH lower hydrogen ion activity se associated hai, increased hydrogen ions se nahi.
+**C. Incorrect:** Higher pH is associated with lower hydrogen ion activity, not increased hydrogen ions.
 
-**D. Incorrect:** pH acidity ka measure hai, urine volume ka nahi.
+**D. Incorrect:** pH measures acidity, not urine volume.
 
-**Exam clue:** More H+ means lower pH.
+**Exam clue:** More hydrogen ions mean lower pH.
 
 **Clinical reference:** [Relevant clinical source](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation).
 
@@ -303,17 +303,17 @@
 - **C.** The solution name and concentration
 - **D.** The ward's wall clock time alone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. The solution name and concentration**
 
-**A. Incorrect:** Bed linen color bag content verify nahi karta.
+**A. Incorrect:** Bed linen color cannot verify bag contents.
 
-**B. Incorrect:** Diet preference oral planning mein help kar sakti hai, IV solution identification mein nahi.
+**B. Incorrect:** Diet preference may inform oral intake planning, but does not identify the IV solution.
 
-**C. Correct:** Solution name aur concentration verify karne se wrong-fluid error prevent hota hai. Order, patient identity, expiry aur integrity bhi check karte hain.
+**C. Correct:** Verify the solution name and concentration to prevent wrong-fluid errors. Check the order, patient identity, expiry and bag integrity as well.
 
-**D. Incorrect:** Clock timing documentation mein useful hai, lekin bag composition nahi batata.
+**D. Incorrect:** The clock time is useful for documentation, but cannot identify the bag contents.
 
 **Exam clue:** Name and concentration must match the order.
 
@@ -332,19 +332,19 @@
 - **C.** A dissolved substance such as sodium chloride
 - **D.** The entire volume of circulating blood
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. A dissolved substance such as sodium chloride**
 
-**A. Incorrect:** Solvent liquid hota hai, body mein usually water. Solute solvent se different hai.
+**A. Incorrect:** A solvent is the liquid, usually water in the body. It differs from the solute.
 
-**B. Incorrect:** Blood vessel wall structural tissue hai, solution mein dissolved particle ki definition nahi.
+**B. Incorrect:** The blood vessel wall is structural tissue and not the definition of a dissolved particle.
 
-**C. Correct:** Solute woh substance hai jo solvent mein dissolved hota hai. Sodium aur chloride jaise particles fluid concentration aur osmotic effects mein role play karte hain.
+**C. Correct:** A solute is a substance dissolved in a solvent. Particles such as sodium and chloride affect fluid concentration and osmotic effects.
 
-**D. Incorrect:** Blood volume poore circulation ka amount hai. Solute specific dissolved substance ko describe karta hai.
+**D. Incorrect:** Blood volume is the amount of blood in circulation. A solute is a specific dissolved substance.
 
-**Exam clue:** Solvent dissolves; solute gets dissolved.
+**Exam clue:** The solvent dissolves; the solute is dissolved.
 
 **Clinical reference:** [OpenStax fluid and electrolyte balances](https://openstax.org/books/fundamentals-nursing/pages/20-1-fluid-and-electrolyte-balances).
 
@@ -361,19 +361,19 @@
 - **C.** D5W contains the same sodium concentration as normal saline
 - **D.** Its glucose is converted into circulating albumin immediately
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. After glucose metabolism, much of the delivered water distributes beyond the vascular space**
 
-**A. Correct:** Glucose uptake aur metabolism ke baad water free-water ki tarah distribute ho sakta hai, isliye D5W reliable sustained resuscitation fluid nahi hai. Indication patient condition par depend karti hai.
+**A. Correct:** After glucose uptake and metabolism, water can distribute as free water. D5W is therefore not a reliable sustained resuscitation fluid. Its indication depends on the patient's condition.
 
-**B. Incorrect:** Glucose permanently extracellular trapped nahi rehta; cells uptake aur metabolism karte hain.
+**B. Incorrect:** Glucose is not permanently trapped outside cells; cells take it up and metabolize it.
 
-**C. Incorrect:** D5W mein sodium chloride routinely added nahi hota, unlike normal saline.
+**C. Incorrect:** D5W does not routinely contain added sodium chloride, unlike normal saline.
 
-**D. Incorrect:** Glucose immediately albumin mein convert nahi hota; metabolism aur protein synthesis different processes hain.
+**D. Incorrect:** Glucose is not immediately converted to albumin. Metabolism and protein synthesis are different processes.
 
-**Exam clue:** Bag tonicity and physiological water effect can differ.
+**Exam clue:** Bag tonicity and the physiological effect of its water can differ.
 
 **Clinical reference:** [Relevant clinical source](https://openstax.org/books/pharmacology/pages/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products).
 
@@ -390,19 +390,19 @@
 - **C.** Assume all clear fluids are equivalent
 - **D.** Replace the order with concentrated saline independently
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Clarify the prescription and assess the neurological context before administration**
 
-**A. Incorrect:** Hypotonic fluid excess water movement into cells promote kar sakta hai; double rate unsafe hai.
+**A. Incorrect:** Excess hypotonic fluid may move water into cells; doubling the rate is unsafe.
 
-**B. Correct:** Raised intracranial pressure mein hypotonic fluid cerebral swelling worsen kar sakta hai. Nurse patient status aur order clarify karegi, authorized plan follow karegi.
+**B. Correct:** Hypotonic fluid may worsen cerebral swelling in raised intracranial pressure. Assess the patient's status, clarify the order and follow the authorized plan.
 
-**C. Incorrect:** Clear appearance se fluid tonicity equal prove nahi hoti.
+**C. Incorrect:** Clear appearance does not establish equal tonicity.
 
-**D. Incorrect:** Hypertonic fluid selected situations mein use hota hai, lekin independently prescription change nahi karte.
+**D. Incorrect:** Hypertonic fluid is used in selected situations, but do not independently change the prescription.
 
-**Exam clue:** Brain swelling risk: check fluid tonicity and order.
+**Exam clue:** When brain swelling is a concern, verify fluid tonicity and the order.
 
 **Clinical reference:** [Relevant clinical source](https://openstax.org/books/pharmacology/pages/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products).
 
@@ -419,19 +419,19 @@
 - **C.** Change the restriction without review
 - **D.** Provide appropriate mouth care and coordinate permitted fluids within the allowance
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Provide appropriate mouth care and coordinate permitted fluids within the allowance**
 
-**A. Incorrect:** Oral hygiene stop karne se comfort aur mucosal health worsen ho sakti hai.
+**A. Incorrect:** Stopping oral hygiene can worsen comfort and mucosal health.
 
-**B. Incorrect:** Unlimited drinks prescribed plan exceed kar sakte hain. Patient ka clinical indication assess karna important hai.
+**B. Incorrect:** Unlimited drinks may exceed the prescribed plan. Assess the patient's clinical indication.
 
-**C. Incorrect:** Restriction change cause aur clinician review ke hisab se hota hai; nurse independently unlimited intake authorize nahi karti.
+**C. Incorrect:** Changes to restriction depend on the cause and clinician review; the nurse does not independently authorize unlimited intake.
 
-**D. Correct:** Regular appropriate mouth care dryness aur discomfort reduce karne mein help kar sakti hai. Jo fluid swallowed ho use allowance mein count karo, aur persistent thirst ko team ko report karo.
+**D. Correct:** Appropriate regular mouth care may reduce dryness and discomfort. Count any swallowed fluid within the allowance and report persistent thirst to the team.
 
-**Exam clue:** Dry mouth mein mouth care aur prescribed allowance dono consider karo.
+**Exam clue:** For dry mouth, consider both mouth care and the prescribed allowance.
 
 **Clinical reference:** [OpenStax nursing assessment](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
@@ -448,19 +448,19 @@
 - **C.** Only the brand of the measuring cup
 - **D.** No medication history because nonprescription products cannot affect acid-base balance
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. The amount and frequency of bicarbonate use, renal history and other medicines**
 
-**A. Correct:** Bicarbonate alkali load add karta hai. Dose, frequency, kidney ability to excrete alkali aur interacting conditions review karne se potential cause identify ho sakta hai.
+**A. Correct:** Bicarbonate adds an alkali load. Review dose, frequency, renal ability to excrete alkali and interacting conditions to identify a possible cause.
 
-**B. Incorrect:** Dominant hand acid-base cause explain nahi karta.
+**B. Incorrect:** Hand dominance does not explain the acid-base cause.
 
-**C. Incorrect:** Cup brand se actual bicarbonate exposure quantify nahi hota; dose aur frequency relevant hain.
+**C. Incorrect:** Cup brand does not quantify actual bicarbonate exposure; dose and frequency matter.
 
-**D. Incorrect:** OTC medicines acid-base balance change kar sakti hain. Medication history mein supplements aur nonprescription products bhi include karo.
+**D. Incorrect:** Over-the-counter medicines may change acid-base balance. Include supplements and nonprescription products in the medication history.
 
-**Exam clue:** Metabolic alkalosis review mein alkali-containing OTC products poochho.
+**Exam clue:** Ask about alkali-containing over-the-counter products when reviewing metabolic alkalosis.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis).
 
@@ -477,17 +477,17 @@
 - **C.** It proves the patient has bacterial infection regardless of context
 - **D.** It directly identifies the exact dose of every required IV drug
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. It helps evaluate the trend alongside perfusion and the underlying condition**
 
-**A. Correct:** Lactate trend tissue perfusion aur metabolic clearance ke context mein useful hai. Improvement ya worsening ko vitals, urine output aur treatment response se combine karte hain.
+**A. Correct:** Lactate trends are useful in the context of tissue perfusion and metabolic clearance. Consider improvement or worsening together with vital signs, urine output and treatment response.
 
-**B. Incorrect:** BP aur mental status organ perfusion ke important clues hain; lactate unko replace nahi karta.
+**B. Incorrect:** Blood pressure and mental status are important clues to organ perfusion; lactate does not replace them.
 
-**C. Incorrect:** High lactate shock, seizures, medications aur other causes mein ho sakta hai. Infection alone prove nahi hoti.
+**C. Incorrect:** High lactate may occur in shock, seizures, medication effects and other causes. It does not prove infection alone.
 
-**D. Incorrect:** Lactate drug dose calculation ka direct universal formula nahi hai; prescription cause aur patient status par depend karti hai.
+**D. Incorrect:** Lactate is not a universal direct formula for medication doses. Prescriptions depend on cause and patient status.
 
 **Exam clue:** Lactate is a contextual trend, not a standalone diagnosis.
 
@@ -506,19 +506,19 @@
 - **C.** Water can leave the body only through sweating
 - **D.** Glucose in urine always proves a laboratory identification error
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Excess filtered glucose remaining in tubular fluid can promote osmotic diuresis**
 
-**A. Incorrect:** Tubular solute water ko lumen mein retain kar sakta hai, so excess solute water loss promote bhi kar sakta hai.
+**A. Incorrect:** Tubular solute can retain water in the lumen, so excess solute can promote water loss.
 
-**B. Correct:** Jab filtered glucose reabsorptive capacity se exceed hota hai, urine mein glucose remain karke water excretion increase kar sakta hai. Intake, output, glucose aur volume status review karo.
+**B. Correct:** When filtered glucose exceeds reabsorptive capacity, glucose remaining in urine can increase water excretion. Review intake, output, glucose and volume status.
 
-**C. Incorrect:** Urine, respiration aur gastrointestinal losses bhi water loss pathways hain.
+**C. Incorrect:** Urine, respiration and gastrointestinal losses are also routes of water loss.
 
-**D. Incorrect:** Glucosuria real physiological finding ho sakti hai. Identification error assume karna appropriate nahi.
+**D. Incorrect:** Glucosuria can be a genuine physiological finding. Do not assume an identification error.
 
-**Exam clue:** Glucosuria plus polyuria: osmotic diuresis consider karo.
+**Exam clue:** Glucosuria with polyuria suggests possible osmotic diuresis.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/overview-of-disorders-of-fluid-volume).
 
@@ -535,19 +535,19 @@
 - **C.** Document the actual observed episodes and clearly identify any estimate or unmeasured loss
 - **D.** Record all losses as urine
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Document the actual observed episodes and clearly identify any estimate or unmeasured loss**
 
-**A. Incorrect:** Zero enter karne se ongoing loss invisible ho jayega aur clinical review misleading ho sakta hai.
+**A. Incorrect:** Recording zero conceals ongoing losses and can mislead clinical review.
 
-**B. Incorrect:** Invented volume inaccurate hai. Estimated amount ko estimate label karo ya unavailable measurement honestly note karo.
+**B. Incorrect:** Inventing a volume is inaccurate. Label estimates as such or honestly note unavailable measurements.
 
-**C. Correct:** Observed frequency, characteristics aur measurable volume where possible document karo. Unmeasured loss clearly record karne se clinician chart limitation samajhta hai.
+**C. Correct:** Document observed frequency, characteristics and measurable volume when possible. Clearly recording unmeasured losses helps the clinician understand the chart's limitations.
 
-**D. Incorrect:** Stool aur urine different outputs hain. Wrong category se clinical interpretation aur replacement planning affect ho sakti hai.
+**D. Incorrect:** Stool and urine are separate outputs. Using the wrong category can affect clinical interpretation and replacement planning.
 
-**Exam clue:** Unmeasured loss ko zero ya invented value mat banao.
+**Exam clue:** Do not record unmeasured losses as zero or invent values.
 
 **Clinical reference:** [OpenStax nursing assessment](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
@@ -564,19 +564,19 @@
 - **C.** Replacing potassium independently is safe without assessing kidney function
 - **D.** Potassium depletion can help maintain renal bicarbonate retention and metabolic alkalosis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Potassium depletion can help maintain renal bicarbonate retention and metabolic alkalosis**
 
-**A. Incorrect:** Kidneys potassium aur hydrogen ion handling coordinate karti hain. Potassium abnormality acid-base regulation affect kar sakti hai.
+**A. Incorrect:** The kidneys coordinate potassium and hydrogen ion handling. Potassium abnormalities can affect acid-base regulation.
 
-**B. Incorrect:** Hypokalemia metabolic alkalosis ke saath coexist aur usko sustain kar sakti hai. Har case acidosis nahi hota.
+**B. Incorrect:** Hypokalemia can coexist with and sustain metabolic alkalosis. Not every case causes acidosis.
 
-**C. Incorrect:** Replacement kidney function, ECG risk aur prescription par depend karti hai. Unsupervised potassium dangerous ho sakta hai.
+**C. Incorrect:** Replacement depends on renal function, ECG risk and the prescription. Unsupervised potassium can be dangerous.
 
-**D. Correct:** Potassium depletion renal hydrogen secretion aur bicarbonate conservation ko influence kar sakti hai. Clinician underlying cause aur electrolyte correction together review karta hai.
+**D. Correct:** Potassium depletion can influence renal hydrogen secretion and bicarbonate conservation. The clinician reviews the underlying cause and electrolyte correction together.
 
-**Exam clue:** Low K metabolic alkalosis ko sustain kar sakta hai.
+**Exam clue:** Low potassium can sustain metabolic alkalosis.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis).
 
@@ -593,19 +593,19 @@
 - **C.** Serum cholesterol
 - **D.** Serum hemoglobin
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. Serum calcium**
 
-**A. Correct:** Phosphate replacement calcium balance affect kar sakti hai aur hypocalcemia risk hai. Calcium, phosphate, kidney function aur symptoms prescribed schedule par assess karna chahiye.
+**A. Correct:** Phosphate replacement can affect calcium balance and carries a risk of hypocalcemia. Assess calcium, phosphate, renal function and symptoms according to the prescribed schedule.
 
-**B. Incorrect:** Bilirubin bile pigment hai, phosphate replacement ka directly linked electrolyte nahi.
+**B. Incorrect:** Bilirubin is a bile pigment, not an electrolyte directly linked to phosphate replacement.
 
-**C. Incorrect:** Cholesterol lipid measure hai; acute phosphate-calcium interaction ka primary marker nahi.
+**C. Incorrect:** Cholesterol measures lipids and is not the main marker of the acute phosphate-calcium interaction.
 
-**D. Incorrect:** Hemoglobin oxygen-carrying protein hai, electrolyte trend nahi. Calcium here relevant hai.
+**D. Incorrect:** Hemoglobin carries oxygen and is not an electrolyte trend. Calcium is relevant here.
 
-**Exam clue:** IV phosphate ke saath calcium monitor karna important hai.
+**Exam clue:** Monitor calcium during IV phosphate replacement.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypophosphatemia).
 
@@ -622,19 +622,19 @@
 - **C.** Normal sodium always indicates fluid overload
 - **D.** Only the sodium number is needed to prescribe all replacement
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Volume depletion may still be present if water and sodium were lost in similar proportions**
 
-**A. Incorrect:** Serum sodium concentration hai, total body fluid amount nahi. Normal concentration deficit ko exclude nahi karti.
+**A. Incorrect:** Serum sodium is a concentration, not the total amount of body fluid. A normal concentration does not exclude a deficit.
 
-**B. Correct:** Water aur sodium similar proportions mein lose hone par concentration normal reh sakti hai, even when circulating volume reduced ho. Vitals, perfusion aur loss history assess karo.
+**B. Correct:** Losing water and sodium in similar proportions may leave the concentration normal even when circulating volume is reduced. Assess vital signs, perfusion and loss history.
 
-**C. Incorrect:** Normal sodium fluid overload prove nahi karta. Volume status independent assessment se determine hota hai.
+**C. Incorrect:** Normal sodium does not prove fluid overload. Volume status requires separate assessment.
 
-**D. Incorrect:** Replacement cause, actual losses, clinical status aur other labs par depend karti hai. Single result insufficient hai.
+**D. Incorrect:** Replacement depends on the cause, actual losses, clinical status and other laboratory results. A single sodium result is insufficient.
 
-**Exam clue:** Normal Na does not rule out hypovolemia.
+**Exam clue:** Normal sodium does not rule out hypovolemia.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/overview-of-disorders-of-fluid-volume).
 
@@ -651,19 +651,19 @@
 - **C.** Assess distal neurovascular status promptly and obtain urgent clinical review
 - **D.** Ask the patient to wait until the next routine appointment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Assess distal neurovascular status promptly and obtain urgent clinical review**
 
-**A. Incorrect:** New numbness aur cool hand possible impaired perfusion ka warning sign ho sakte hain. Assessment ke bina discharge unsafe hai.
+**A. Incorrect:** New numbness and a cool hand may warn of impaired perfusion. Discharging without assessment is unsafe.
 
-**B. Incorrect:** Extra tight bandage blood flow compromise kar sakti hai. Existing dressing aur circulation assess karke protocol follow karo.
+**B. Incorrect:** An overly tight bandage can compromise blood flow. Assess the current dressing and circulation, then follow protocol.
 
-**C. Correct:** Colour, temperature, sensation, capillary refill aur pulses where appropriate compare karo. New deterioration ko urgent clinician review chahiye, especially arterial puncture ke baad.
+**C. Correct:** Compare color, temperature, sensation, capillary refill and pulses where appropriate. New deterioration requires urgent clinician review, particularly after arterial puncture.
 
-**D. Incorrect:** Routine visit tak wait karne se circulation compromise worsen ho sakta hai. Timely assessment zaroori hai.
+**D. Incorrect:** Waiting for a routine visit could allow impaired circulation to worsen. Timely assessment is necessary.
 
-**Exam clue:** Post-arterial puncture mein distal circulation changes urgent review demand karte hain.
+**Exam clue:** Distal circulatory changes after arterial puncture require urgent review.
 
 **Clinical reference:** [OpenStax nursing assessment](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
@@ -680,17 +680,17 @@
 - **C.** Only dietary salt matters
 - **D.** The cause, volume status, duration and prescribed correction plan determine safe fluid treatment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. The cause, volume status, duration and prescribed correction plan determine safe fluid treatment**
 
-**A. Incorrect:** Hyponatremia aur hypernatremia opposite concentration patterns hain aur causes different ho sakte hain.
+**A. Incorrect:** Hyponatremia and hypernatremia are opposite concentration patterns and may have different causes.
 
-**B. Incorrect:** Water sodium concentration dilute ya correct kar sakta hai depending on context, so it does affect the result.
+**B. Incorrect:** Water can dilute or correct sodium concentration depending on circumstances, so it does affect the result.
 
-**C. Incorrect:** Sodium-water balance kidneys, hormones, fluid losses aur treatment se influence hota hai, salt intake alone nahi.
+**C. Incorrect:** Sodium-water balance is influenced by the kidneys, hormones, fluid losses and treatment, not salt intake alone.
 
-**D. Correct:** Safe correction cause aur clinical status ke according individualized hoti hai. Unsupervised large water intake dangerous ho sakta hai, especially low sodium mein.
+**D. Correct:** Safe correction is individualized to cause and clinical status. Drinking large amounts of water without supervision can be dangerous, especially in hyponatremia.
 
 **Exam clue:** Treat the cause and follow a controlled fluid plan.
 
@@ -709,19 +709,19 @@
 - **C.** 46.2 mmol
 - **D.** 700 mmol
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. 92.4 mmol**
 
-**A. Correct:** A mein 0.5 L ×154=77 mmol aur B mein 0.2 L ×77=15.4 mmol. Total 92.4 mmol hai. Yeh delivered amount hai, serum sodium change ka direct prediction nahi.
+**A. Correct:** Solution A provides 0.5 L × 154 = 77 mmol. Solution B provides 0.2 L × 77 = 15.4 mmol. Total sodium administered is 92.4 mmol. This does not directly predict the serum sodium change.
 
-**B. Incorrect:** 231 dono full-litre concentrations add karta hai, actual partial volumes ignore hote hain.
+**B. Incorrect:** 231 adds both full-litre concentrations and ignores the actual partial volumes administered.
 
-**C. Incorrect:** 46.2 mmol roughly half actual amount hai; har solution ka volume independently multiply karna hai.
+**C. Incorrect:** 46.2 mmol is approximately half the actual amount. Multiply each concentration by its own volume.
 
-**D. Incorrect:** 700 total mL hai, sodium mass/amount nahi. Units alag hain.
+**D. Incorrect:** 700 is the total volume in mL, not sodium amount. The units differ.
 
-**Exam clue:** Multiply each concentration by actual litres, then add.
+**Exam clue:** Multiply each concentration by the actual litres administered, then add the results.
 
 **Clinical reference:** [Relevant clinical source](https://openstax.org/books/pharmacology/pages/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products).
 
@@ -738,19 +738,19 @@
 - **C.** It directly measures oxygen saturation
 - **D.** It may worsen hypoxia or interfere with compensatory ventilation if a serious underlying cause is present
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. It may worsen hypoxia or interfere with compensatory ventilation if a serious underlying cause is present**
 
-**A. Incorrect:** Paper-bag rebreathing ka effect inspired gases par hota hai; irreversible metabolic alkalosis always cause hone ka claim wrong hai.
+**A. Incorrect:** Paper-bag rebreathing changes inhaled gases. The claim that it always causes irreversible metabolic alkalosis is incorrect.
 
-**B. Incorrect:** Rapid breathing anxiety ke alawa hypoxia, pulmonary disease ya metabolic acidosis se bhi ho sakti hai. Universal paper-bag treatment unsafe hai.
+**B. Incorrect:** Rapid breathing can result from hypoxia, pulmonary disease or metabolic acidosis as well as anxiety. Universal paper-bag treatment is unsafe.
 
-**C. Incorrect:** Paper bag oxygen saturation measure nahi karta. Pulse oximetry aur clinical assessment needed hain.
+**C. Incorrect:** A paper bag does not measure oxygen saturation. Pulse oximetry and clinical assessment are needed.
 
-**D. Correct:** Rebreathing se oxygen availability reduce aur CO2 increase ho sakta hai. Agar patient hypoxic hai ya metabolic acidosis compensate kar raha hai, situation worse ho sakti hai. Cause assess aur appropriate help arrange karo.
+**D. Correct:** Rebreathing can reduce oxygen availability and increase carbon dioxide. If the patient is hypoxic or compensating for metabolic acidosis, this may worsen the situation. Assess the cause and arrange appropriate help.
 
-**Exam clue:** Hyperventilation mein serious cause exclude kiye bina paper-bag rebreathing nahi.
+**Exam clue:** Do not use paper-bag rebreathing for unassessed hyperventilation.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-alkalosis).
 
@@ -767,19 +767,19 @@
 - **C.** 119.6 mmol/L
 - **D.** 134.0 mmol/L
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. 132.4 mmol/L**
 
-**A. Correct:** Glucose excess 500−100=400 mg/dL, yani four increments. 4 ×1.6=6.4. 126+6.4=132.4 mmol/L. Yeh teaching estimate hai, actual correction factor aur treatment clinical protocol se decide hota hai.
+**A. Correct:** Glucose excess is 500 − 100 = 400 mg/dL, or four increments. 4 × 1.6 = 6.4. Then 126 + 6.4 = 132.4 mmol/L. This is a teaching estimate; the actual correction factor and treatment depend on clinical protocol.
 
-**B. Incorrect:** 127.6 mein sirf one increment add kiya gaya. Glucose 400 mg/dL above baseline hai.
+**B. Incorrect:** 127.6 adds only one increment. Glucose is 400 mg/dL above baseline.
 
-**C. Incorrect:** 119.6 subtraction se aata hai. Stated correction positive hai, isliye measured sodium mein add karte hain.
+**C. Incorrect:** 119.6 comes from subtraction. The stated correction is positive, so add it to measured sodium.
 
-**D. Incorrect:** 134.0 result different assumed factor se aa sakta hai; question ne explicitly 1.6 rule specify kiya hai.
+**D. Incorrect:** 134.0 may result from a different assumed factor, but the question explicitly specifies the 1.6 rule.
 
-**Exam clue:** Given correction factor follow karo; corrected sodium treatment prescription nahi.
+**Exam clue:** Use the given correction factor; corrected sodium is not itself a treatment prescription.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/acute-complications-of-diabetes-mellitus).
 
@@ -796,19 +796,19 @@
 - **C.** Bicarbonate can never change during recovery
 - **D.** Normal glucose alone proves all acid-base abnormalities have resolved
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. Correction of the underlying organic acid process can restore bicarbonate; unnecessary alkali may cause overshoot**
 
-**A. Incorrect:** Ketoacidosis management underlying cause, fluid, insulin aur electrolyte plan par depend karta hai. Bicarbonate selected situations mein protocol-based hota hai, automatic unlimited nahi.
+**A. Incorrect:** Ketoacidosis management depends on the underlying cause and the fluid, insulin and electrolyte plan. Bicarbonate is used in selected protocol-based situations, not automatically in unlimited amounts.
 
-**B. Correct:** Organic acids ka metabolism recovery mein bicarbonate regenerate kar sakta hai. Unnecessary additional alkali se later alkalemia possible hai. Serial clinical/lab assessment important hai.
+**B. Correct:** Metabolism of organic acids during recovery may regenerate bicarbonate. Unnecessary extra alkali can contribute to later alkalemia. Serial clinical and laboratory assessment is important.
 
-**C. Incorrect:** Bicarbonate recovery ke saath change ho sakta hai, isliye trends assess karte hain.
+**C. Incorrect:** Bicarbonate can change during recovery, so monitor trends.
 
-**D. Incorrect:** Glucose improve hone ke baad bhi ketosis aur acidosis persist kar sakte hain. Resolution criteria clinical team verify karti hai.
+**D. Incorrect:** Ketosis and acidosis may persist after glucose improves. The clinical team verifies resolution criteria.
 
-**Exam clue:** Organic acid recovery mein bicarbonate regenerate ho sakta hai.
+**Exam clue:** Bicarbonate can regenerate during recovery from organic acid accumulation.
 
 **Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-acidosis).
 
@@ -825,19 +825,19 @@
 - **C.** 12–14 mmol/L
 - **D.** 30–32 mmol/L
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: A. 22–23 mmol/L**
 
-**A. Correct:** CO2 10 mmHg lower hai; acute rule ke according bicarbonate 1–2 lower, yani 22–23 expected hai. Patient context aur pH bhi zaroori hain.
+**A. Correct:** Carbon dioxide fell by 10 mmHg. Under the acute rule, bicarbonate decreases by 1–2 to 22–23. Patient context and pH also matter.
 
-**B. Incorrect:** 26–28 bicarbonate increase hai, expected respiratory alkalosis compensation direction opposite hai.
+**B. Incorrect:** 26–28 is an increase in bicarbonate, opposite to the expected compensation for respiratory alkalosis.
 
-**C. Incorrect:** 12–14 decrease given rule se much greater hai, possible additional metabolic disturbance evaluate karna hoga.
+**C. Incorrect:** 12–14 is a much greater decrease than the stated rule. Evaluate for an additional metabolic disturbance.
 
-**D. Incorrect:** 30–32 high bicarbonate hai, stated acute compensation match nahi karta.
+**D. Incorrect:** 30–32 is elevated bicarbonate and does not match the stated acute compensation.
 
-**Exam clue:** Acute low CO2: small bicarbonate decrease.
+**Exam clue:** An acute decrease in carbon dioxide produces a small bicarbonate decrease.
 
 **Clinical reference:** [Relevant clinical source](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders).
 
@@ -854,17 +854,17 @@
 - **C.** Gastric losses eliminate any possibility of shock
 - **D.** A single bicarbonate value identifies every acid-base disorder
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: B. An acid-generating process and an acid-loss alkalinizing process may offset the measured bicarbonate**
 
-**A. Incorrect:** Normal bicarbonate net value ho sakti hai, opposing processes ko rule out nahi karti.
+**A. Incorrect:** Normal bicarbonate may reflect the net result of opposing processes and does not exclude them.
 
-**B. Correct:** Gastric acid loss alkalosis promote kar sakti hai, jabki poor perfusion-related lactate acidifying process contribute kar sakta hai. ABG, anion gap, trends aur clinical context evaluate karo.
+**B. Correct:** Loss of gastric acid can promote alkalosis, while lactate associated with poor perfusion can contribute an acidifying process. Evaluate ABG, anion gap, trends and clinical context.
 
-**C. Incorrect:** Gastric losses fluid depletion aur shock risk create kar sakte hain; shock impossible nahi.
+**C. Incorrect:** Gastric losses can cause fluid depletion and increase shock risk. Shock is not impossible.
 
-**D. Incorrect:** Single bicarbonate result mixed acid-base problem miss kar sakta hai. pH, CO2, history aur electrolytes assess karna chahiye.
+**D. Incorrect:** A single bicarbonate result may miss a mixed acid-base disorder. Assess pH, carbon dioxide, history and electrolytes.
 
 **Exam clue:** Opposing metabolic processes can mask each other.
 
@@ -883,17 +883,17 @@
 - **C.** Reduced albumin lowers the background unmeasured anion contribution and can mask an increased acid-related gap
 - **D.** A normal gap excludes every metabolic acidosis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: C. Reduced albumin lowers the background unmeasured anion contribution and can mask an increased acid-related gap**
 
-**A. Incorrect:** Albumin negatively charged protein hai; low albumin usually background gap reduce kar sakta hai, rise nahi.
+**A. Incorrect:** Albumin is a negatively charged protein. Low albumin usually lowers the background anion gap rather than raising it.
 
-**B. Incorrect:** PaCO2 arterial gas measurement hai; albumin test se direct measure nahi hota.
+**B. Incorrect:** PaCO2 is measured in an arterial blood gas test and is not directly measured by an albumin test.
 
-**C. Correct:** Albumin major unmeasured anion contribution deta hai. Low level mein baseline gap lower ho sakta hai, isliye clinically relevant acid accumulation hide ho sakta hai; appropriate correction/context review karein.
+**C. Correct:** Albumin contributes substantially to unmeasured anions. Low albumin can lower the baseline gap and conceal clinically important acid accumulation. Review appropriate correction and context.
 
-**D. Incorrect:** Normal-gap metabolic acidosis possible hai aur hypoalbuminemia high-gap process ko mask kar sakti hai.
+**D. Incorrect:** Normal-gap metabolic acidosis is possible, and hypoalbuminemia can mask a high-gap process.
 
 **Exam clue:** Low albumin can hide an elevated anion gap.
 
@@ -912,19 +912,19 @@
 - **C.** The bicarbonate rise proves that the patient no longer requires electrolyte monitoring.
 - **D.** Metabolism of citrate can contribute bicarbonate, while impaired citrate metabolism and other clinical factors may produce different disturbances.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Show answer and detailed explanation</summary>
 
 **Correct answer: D. Metabolism of citrate can contribute bicarbonate, while impaired citrate metabolism and other clinical factors may produce different disturbances.**
 
-**A. Incorrect:** Blood components mein citrate anticoagulant ke roop mein ho sakta hai. Jab body citrate ko metabolize karti hai, toh bicarbonate contribution ho sakta hai. Isliye har transfusion ke baad acidosis hi hoga, aisa fixed rule nahi hai.
+**A. Incorrect:** Blood components may contain citrate as an anticoagulant. When the body metabolizes citrate, it can contribute bicarbonate; acidosis is not inevitable after every transfusion.
 
-**B. Incorrect:** Citrate metabolism se bicarbonate banne ka effect ho sakta hai, isliye citrate ko bicarbonate rise rokne wala substance samajhna galat hai. Patient ki perfusion aur kidney function bhi result par effect dalte hain.
+**B. Incorrect:** Citrate metabolism can contribute bicarbonate rather than prevent a bicarbonate rise. The patient's perfusion and kidney function also influence the result.
 
-**C. Incorrect:** Bicarbonate badhna safe electrolyte status ka proof nahi hai. Large transfusion ke baad calcium, potassium aur doosre parameters bhi abnormal ho sakte hain. Nurse prescribed serial testing, vital signs aur clinical assessment continue karti hai.
+**C. Incorrect:** Rising bicarbonate does not prove safe electrolyte status. After large transfusion, calcium, potassium and other measures may be abnormal. Continue prescribed serial tests, vital signs and clinical assessment.
 
-**D. Correct:** Citrate blood ko storage ke dauran clot hone se bachane mein help karta hai. Body mein citrate metabolize hone par bicarbonate contribute kar sakta hai. Agar citrate load zyada ho aur extra alkali excrete na ho paaye, toh metabolic alkalosis develop ho sakti hai. Poor perfusion ya impaired citrate metabolism mein alag problems bhi ho sakti hain, isliye nurse transfusion history, acid-base trend, electrolytes aur patient ki condition clinical team ko communicate karti hai. Sirf citrate ko dekhkar final cause assume nahi karna chahiye.
+**D. Correct:** Citrate helps prevent stored blood from clotting. Its metabolism can contribute bicarbonate. With substantial citrate load and inability to excrete excess alkali, metabolic alkalosis may develop. Poor perfusion or impaired citrate metabolism may cause different problems. Communicate transfusion history, acid-base trends, electrolytes and clinical status to the team. Do not assume citrate alone establishes the final cause.
 
-**Exam clue:** Citrate ka metabolic effect patient ki perfusion, metabolism aur bicarbonate handling par depend karta hai.
+**Exam clue:** Citrate's metabolic effect depends on perfusion, metabolism and bicarbonate handling.
 
 **Clinical references:** [Massive Transfusion](https://www.ncbi.nlm.nih.gov/books/NBK499929/) and [Acid-Base Disorders in the Critically Ill Patient](https://pmc.ncbi.nlm.nih.gov/articles/PMC10101555/).
 
