@@ -83,3 +83,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## Kerala PSC Staff Nurse Grade II, 23 April 2015, 6/2015/OL — additional nursing practice
 
 [Open 1 distinct independently worded source-based practice adaptation(s)](Kerala-PSC-006-2015-OL-Dec26-Source-Based-Practice.md). [Official final answer key containing question text](https://keralapsc.gov.in/sites/default/files/2018-09/fky-6-15.pdf), alpha A. [Evidence and screening register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-006-2015-OL-Dec26-Evidence.md). No general knowledge or aptitude.
+
+
+## AIIMS NORCET national Mains recall-linked practice — Batch 07 (2025–2026)
+
+- [Independently written nursing practice (1 questions)](AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-07.md) — reported concepts, not an authenticated official paper or key. See the individual source locators and independent clinical references.
