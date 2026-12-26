@@ -52,3 +52,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## Kerala PSC Staff Nurse, 26 February 2016, 27/2016/OL
 
 [Open 1 independent source-based nursing practice adaptation(s)](Kerala-PSC-27-2016-OL-Source-Based-Practice.md). [Official final answer key](https://www.keralapsc.gov.in/sites/default/files/2019-04/FKEY-27-16-OL.pdf) contains question text and final correct letters, alpha A, category 277/2015. [Evidence and duplicate screening](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-27-2016-OL-Dec26-Evidence.md). No general knowledge or aptitude.
+
+
+## AIIMS NORCET 11 (2026) — national recall-linked practice, batch 02
+
+[Open 1 independently written practice question(s)](AIIMS-NORCET-11-2026-Reported-Recall-Linked-Practice-Batch-02.md). [NPrep Prelims recall](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/nprep_assets/norcet11/NORCET-11-NPrep-GOLD-proof.pdf) and [Adda247 Mains recall](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf) are third-party reported memory-based material, not official AIIMS questions or keys. [Evidence register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/NORCET-11-2026-Recall-Linked-Evidence-Batch-02.md). Answers independently checked; nursing only.
