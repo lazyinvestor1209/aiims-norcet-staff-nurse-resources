@@ -70,4 +70,4 @@
 
 </details>
 
-[Question-level evidence and screening](../../../Drafts/PYQ-Research/SCTIMST-Nursing-Officer-A-2023-Dec25-Evidence.md)
+[Question-level evidence and screening](../../../Evidence/PYQ-Research/SCTIMST-Nursing-Officer-A-2023-Dec25-Evidence.md)

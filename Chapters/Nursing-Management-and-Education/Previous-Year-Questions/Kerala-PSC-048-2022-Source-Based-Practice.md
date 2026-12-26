@@ -105,4 +105,4 @@
 
 ## Evidence and scope
 
-Only the independently authored practice items above are scored. The official paper is used to authenticate the historical concept and key, not to imply that the new wording appeared in the exam. Full-source evidence, provider research, historical hold resolution and cross-bank deduplication are retained in [publication evidence](../../../Drafts/PYQ-Research/Kerala-PSC-048-2022-Dec25-Publication-Evidence.md). No exact coaching video mapping asserted.
+Only the independently authored practice items above are scored. The official paper is used to authenticate the historical concept and key, not to imply that the new wording appeared in the exam. Full-source evidence, provider research, historical hold resolution and cross-bank deduplication are retained in [publication evidence](../../../Evidence/PYQ-Research/Kerala-PSC-048-2022-Dec25-Publication-Evidence.md). No exact coaching video mapping asserted.

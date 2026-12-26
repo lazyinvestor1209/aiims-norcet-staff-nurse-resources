@@ -33,7 +33,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 ## SVSU Staff Nurse 28 January 2022 — source-based adaptation
 
-[Open the independently authored vital versus education statistics practice question](SVSU-Staff-Nurse-2022-Source-Based-Practice.md). Official booklet A, no. 5, item 62, printed page 10, historical final-key choice C. [Official paper and appended updated key](https://svsu.ac.in/wp-content/uploads/2022/02/STAFF%20NURSE.pdf) · [Final-key notice](https://svsu.ac.in/wp-content/uploads/2022/02/Notice%20for%20updated%20Answer%20keys.pdf). One new scoreable item only after deployment. Full explanation in plain English and exact source limitation recorded in [selection evidence](../../../Drafts/PYQ-Research/SVSU-Staff-Nurse-2022-December25-Evidence.md).
+[Open the independently authored vital versus education statistics practice question](SVSU-Staff-Nurse-2022-Source-Based-Practice.md). Official booklet A, no. 5, item 62, printed page 10, historical final-key choice C. [Official paper and appended updated key](https://svsu.ac.in/wp-content/uploads/2022/02/STAFF%20NURSE.pdf) · [Final-key notice](https://svsu.ac.in/wp-content/uploads/2022/02/Notice%20for%20updated%20Answer%20keys.pdf). One new scoreable item only after deployment. Full explanation in plain English and exact source limitation recorded in [selection evidence](../../../Evidence/PYQ-Research/SVSU-Staff-Nurse-2022-December25-Evidence.md).
 
 
 ## DSSSB Nursing Officer, 28 August 2019 Shift 1

@@ -39,4 +39,4 @@
 
 ## Evidence and scope
 
-Only the independently authored items above are scoreable. The official paper authenticates the historical concept and answer key, not the wording of these practice questions. [Publication evidence](../../../Drafts/PYQ-Research/SKAU-Staff-Nurse-2026-Dec25-Publication-Evidence.md). No exact coaching video match claimed.
+Only the independently authored items above are scoreable. The official paper authenticates the historical concept and answer key, not the wording of these practice questions. [Publication evidence](../../../Evidence/PYQ-Research/SKAU-Staff-Nurse-2026-Dec25-Publication-Evidence.md). No exact coaching video match claimed.
