@@ -2769,30 +2769,30 @@ Previous attempt history is preserved in the [historical bank](Nursing-Foundatio
 
 </details>
 
-### Q096. A patient has reduced sensation in both feet and cannot reliably judge the temperature of water during an assisted bath. What preparation best reduces risk of thermal injury?
+### Q096. A patient’s sleep record shows lights out at 22:00, sleep onset at 22:30, awake for 40 minutes during the night, and final awakening at 06:00. What estimated total sleep duration should the nurse record from this history?
 
 **Question ID:** FND-M05V2-20261226-096
 **Difficulty:** Medium
-**Topic:** Bath temperature impaired thermal sensation
+**Topic:** Sleep log actual hours asleep
 **Priority:** Important (editorial)
 
-- **A.** Let the patient’s affected feet judge temperature alone
-- **B.** Use hot water briefly because sensory loss prevents discomfort
-- **C.** Add boiling water directly to the basin while the patient’s feet are immersed
-- **D.** Check water temperature independently before exposure
+- **A.** 8 hours
+- **B.** 7 hours 30 minutes
+- **C.** 7 hours 20 minutes
+- **D.** 6 hours 50 minutes
 
 <details><summary>Answer and explanation</summary>
 
-**Correct: D. Check water temperature independently before exposure**
+**Correct: D. 6 hours 50 minutes**
 
-- **A.** Incorrect: Reduced sensation makes subjective temperature testing unreliable.
-- **B.** Incorrect: Absence of discomfort does not prevent burns.
-- **C.** Incorrect: Adding very hot water directly may cause injury.
-- **D.** Correct: Independent checking and skin monitoring help prevent thermal injury.
+- **A.** Incorrect: Eight hours is time from lights out to final awakening, not actual sleep.
+- **B.** Incorrect: Seven and a half hours omits the nighttime awake period.
+- **C.** Incorrect: This is not the duration after deducting both sleep onset delay and nighttime wakefulness.
+- **D.** Correct: From 22:30 to 06:00 is 7 hours 30 minutes; subtract 40 minutes to obtain 6 hours 50 minutes.
 
-**Exam clue:** Reduced sensation requires extra thermal safety checks.
+**Exam clue:** Estimate actual sleep, not total time in bed.
 
-**Clinical reference:** [Reference](https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion).
+**Clinical reference:** [Reference](https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest).
 
 **Coaching video:** Topic discovery only; item-level playback and timestamps not verified.
 
