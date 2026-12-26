@@ -12,14 +12,14 @@ C. Pain and functional ability reassessed at an appropriate interval
 D. Whether the patient knows the tablet color
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Pain and functional ability reassessed at an appropriate interval**
 
-- **A (Incorrect):** Signed prescription treatment authorization batati hai, pain relief ka actual evidence nahi.
-- **B (Incorrect):** Empty medication cup dose receipt ya therapeutic benefit prove nahi karta.
-- **C (Correct):** Analgesic ka therapeutic effect pain reduction aur meaningful functional improvement se assess karo. Baseline pain score 7/10 se post-dose score compare karo, movement aur comfort assess karo aur medicine ki onset aur route ke according reassessment time choose karo. Sedation aur respiratory status bhi as indicated check karo.
-- **D (Incorrect):** Tablet color identify karna patient education ka part ho sakta hai, efficacy measurement nahi.
+- **A (Incorrect):** A signed prescription establishes treatment authorization, not actual pain relief.
+- **B (Incorrect):** An empty medication cup does not prove receipt or therapeutic benefit.
+- **C (Correct):** Assess an analgesic's therapeutic effect through reduced pain and meaningful functional improvement. Compare pain after the dose with the baseline 7/10 score, assess movement and comfort, and select the reassessment time based on onset and route. Check sedation and respiratory status when indicated.
+- **D (Incorrect):** Identifying tablet colour may be part of teaching, but does not measure efficacy.
 
 **Exam clue:** Evaluate both therapeutic response and adverse effects.
 
@@ -41,14 +41,14 @@ C. Give the next opioid dose because pain was severe
 D. Ask the patient to walk independently
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Activate urgent help, support airway and breathing, and follow the authorized opioid-toxicity protocol**
 
-- **A (Correct):** Difficult arousal aur slow shallow breathing opioid-induced ventilatory impairment ke warning signs hain. Further opioid administration rok kar urgent help activate karo, airway aur breathing support do, emergency protocol ke according naloxone administer karo if indicated and authorized, aur response monitor karo. Naloxone ka effect kuch opioids se shorter ho sakta hai, isliye recurrent depression ke liye monitoring zaroori hai.
-- **B (Incorrect):** Routine assessment tak wait karne se hypoxia aur respiratory arrest develop ho sakte hain.
-- **C (Incorrect):** Next opioid dose respiratory depression worsen kar sakti hai.
-- **D (Incorrect):** Drowsy patient ko independent walking karana fall risk badhata hai aur breathing problem treat nahi karta.
+- **A (Correct):** Difficulty waking and slow, shallow breathing are warning signs of opioid-induced ventilatory impairment. Stop further opioid administration, activate urgent help, support airway and breathing, give naloxone if indicated and authorized under the emergency protocol, and monitor response. Naloxone may act for a shorter time than some opioids, so monitor for recurrent depression.
+- **B (Incorrect):** Waiting until routine assessment may allow hypoxia or respiratory arrest to develop.
+- **C (Incorrect):** The next opioid dose may worsen respiratory depression.
+- **D (Incorrect):** Independent walking while drowsy increases fall risk and does not treat the breathing problem.
 
 **Exam clue:** Opioid toxicity: breathing support and urgent reversal protocol.
 
@@ -70,14 +70,14 @@ C. Check the medication package expiry date alone
 D. Assess symptoms and blood pressure with appropriate postural measurements when safe
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Assess symptoms and blood pressure with appropriate postural measurements when safe**
 
-- **A (Incorrect):** Dizziness report discourage karne se hypotension aur fall risk miss ho sakta hai.
-- **B (Incorrect):** Temperature infection assess karne mein useful hai, postural BP change ka direct measure nahi.
-- **C (Incorrect):** Expiry check medication quality ke liye important hai, symptomatic BP response assess nahi karta.
-- **D (Correct):** Standing dizziness orthostatic hypotension suggest kar sakti hai. Patient ko safe position mein assist karo, BP aur pulse assess karo aur safe ho toh approved postural measurement protocol follow karo. Severe symptoms mein standing test force mat karo. Results aur medication timing clinician ko communicate karo.
+- **A (Incorrect):** Discouraging reports of dizziness may cause hypotension and fall risk to be missed.
+- **B (Incorrect):** Temperature helps assess infection, but does not directly measure postural BP change.
+- **C (Incorrect):** Expiry checks matter for medicine quality but do not assess symptomatic BP response.
+- **D (Correct):** Dizziness on standing may suggest orthostatic hypotension. Assist the patient into a safe position and assess BP and pulse; if safe, follow the approved postural measurement protocol. Do not force standing with severe symptoms. Communicate results and medication timing to the clinician.
 
 **Exam clue:** Postural symptoms require safe BP assessment and fall prevention.
 
@@ -99,14 +99,14 @@ C. Increase sedation to improve rest
 D. Remove the monitoring equipment
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Assess ventilation, consciousness and breathing urgently rather than rely on oxygen saturation alone**
 
-- **A (Incorrect):** Supplemental oxygen SpO2 normal maintain kar sakti hai even when ventilation inadequate ho. Normal saturation alone safe breathing prove nahi karti.
-- **B (Correct):** Ventilation ka matlab air ka lungs mein aana aur jaana hai. Sedation se shallow respiration aur CO2 retention ho sakti hai. Respiratory rate, depth, consciousness aur indicated capnography assess karo, urgent help lo aur airway/breathing support arrange karo.
-- **C (Incorrect):** Additional sedation respiratory drive further depress kar sakti hai.
-- **D (Incorrect):** Monitoring equipment remove karne se deterioration detect karna difficult hoga.
+- **A (Incorrect):** Supplemental oxygen may maintain normal SpO2 despite inadequate ventilation. Normal saturation alone does not prove safe breathing.
+- **B (Correct):** Ventilation is the movement of air into and out of the lungs. Sedation may cause shallow respiration and CO2 retention. Assess respiratory rate, depth, consciousness and indicated capnography, seek urgent help and arrange airway and breathing support.
+- **C (Incorrect):** Further sedation may depress the respiratory drive.
+- **D (Incorrect):** Removing monitoring equipment makes deterioration harder to detect.
 
 **Exam clue:** Oxygenation and ventilation are different. Assess both.
 
@@ -128,14 +128,14 @@ C. The patient's height
 D. The label color
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Temperature trend at a clinically appropriate time together with comfort**
 
-- **A (Incorrect):** Stock count resource measure hai, patient fever response nahi.
-- **B (Correct):** Antipyretic fever reduce karne wali medicine hai. Baseline temperature aur discomfort ko drug-specific appropriate interval par reassess karo. Hydration aur overall clinical status bhi assess karo, kyunki fever relief underlying cause cure hone ka proof nahi hai.
-- **C (Incorrect):** Patient height antipyretic response measure nahi karti.
-- **D (Incorrect):** Label color drug effect nahi batata.
+- **A (Incorrect):** Stock count measures resources, not the patient's fever response.
+- **B (Correct):** An antipyretic reduces fever. Reassess baseline temperature and discomfort at a drug-appropriate interval. Assess hydration and overall clinical status because fever relief does not prove the underlying cause is cured.
+- **C (Incorrect):** Patient height does not measure antipyretic response.
+- **D (Incorrect):** Label colour does not reveal drug effect.
 
 **Exam clue:** Antipyretic response = temperature trend plus comfort.
 
@@ -157,14 +157,14 @@ C. The improvement in fever does not exclude deterioration, so assess and escala
 D. Discontinue all observation because the medication worked
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. The improvement in fever does not exclude deterioration, so assess and escalate urgently**
 
-- **A (Incorrect):** Confusion aur falling BP urgent deterioration ke signs hain. Routine care without reassessment unsafe hai.
-- **B (Incorrect):** Fever reduce hona antipyretic effect ho sakta hai, underlying infection ya shock resolution ka evidence nahi.
-- **C (Correct):** Hypotension aur new confusion impaired circulation ya serious illness, including sepsis, suggest kar sakte hain. Immediate ABC assessment, vital signs aur authorized emergency escalation follow karo. Lower temperature ko reassurance mat samjho.
-- **D (Incorrect):** Observation discontinue karne se worsening perfusion miss ho sakti hai.
+- **A (Incorrect):** Confusion and falling BP indicate urgent deterioration. Routine care without reassessment is unsafe.
+- **B (Incorrect):** Lower fever may reflect an antipyretic effect, not resolution of infection or shock.
+- **C (Correct):** Hypotension and new confusion may indicate impaired circulation or serious illness, including sepsis. Perform immediate ABC assessment, check vital signs and follow authorized emergency escalation. Do not treat lower temperature as reassurance.
+- **D (Incorrect):** Stopping observation can miss worsening perfusion.
 
 **Exam clue:** Improved symptom does not exclude serious deterioration.
 
@@ -186,14 +186,14 @@ C. Dismiss it because it is common
 D. Change the dose independently
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Assess severity, timing, associated findings and the medicine-specific plan**
 
-- **A (Correct):** Nausea medicine effect, illness ya another cause se ho sakti hai. Onset, severity, vomiting, hydration, associated symptoms aur medicine timing assess karo. Drug-specific advice aur clinician review as indicated arrange karo. Serious warning signs par urgent escalation karo.
-- **B (Incorrect):** Nausea alone anaphylaxis establish nahi karti. Airway, breathing aur circulation symptoms bhi assess karo.
-- **C (Incorrect):** Common adverse effect bhi patient intake aur adherence compromise kar sakta hai. Ignore mat karo.
-- **D (Incorrect):** Independent dose alteration efficacy aur safety compromise kar sakti hai.
+- **A (Correct):** Nausea may arise from medication, illness or another cause. Assess onset, severity, vomiting, hydration, associated symptoms and medication timing. Arrange drug-specific advice and clinician review as indicated. Escalate urgently for serious warning signs.
+- **B (Incorrect):** Nausea alone does not establish anaphylaxis. Assess airway, breathing and circulation symptoms too.
+- **C (Incorrect):** Even a common adverse effect can compromise intake and adherence. Do not ignore it.
+- **D (Incorrect):** Independent dose changes may compromise efficacy and safety.
 
 **Exam clue:** Assess adverse effects rather than assume or dismiss.
 
@@ -215,14 +215,14 @@ C. Give an oral antihistamine alone and observe
 D. Treat as suspected anaphylaxis and activate emergency response, including prompt IM adrenaline per protocol
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Treat as suspected anaphylaxis and activate emergency response, including prompt IM adrenaline per protocol**
 
-- **A (Incorrect):** Circulatory compromise mein patient ko stand ya walk karana collapse risk increase kar sakta hai.
-- **B (Incorrect):** Anaphylaxis skin rash ke bina bhi ho sakti hai. Rash ka wait emergency care delay karega.
-- **C (Incorrect):** Oral antihistamine airway obstruction ya shock ke liye first-line lifesaving treatment nahi hai.
-- **D (Correct):** Sudden stridor airway narrowing ka sign hai aur circulatory compromise severe systemic reaction suggest karta hai. Suspected trigger stop karo if possible, emergency help activate karo, appropriate positioning aur ABC support do aur prompt IM adrenaline protocol follow karo.
+- **A (Incorrect):** Asking a patient with circulatory compromise to stand or walk can increase collapse risk.
+- **B (Incorrect):** Anaphylaxis can occur without a skin rash. Waiting for a rash delays emergency care.
+- **C (Incorrect):** An oral antihistamine is not the first-line lifesaving treatment for airway obstruction or shock.
+- **D (Correct):** Sudden stridor signals airway narrowing, and circulatory compromise suggests a severe systemic reaction. Stop the suspected trigger if possible, activate emergency help, provide appropriate positioning and ABC support, and promptly follow the IM adrenaline protocol.
 
 **Exam clue:** Anaphylaxis may occur without skin findings. Adrenaline is first-line.
 
@@ -244,14 +244,14 @@ C. Record the exact reported reaction and clarify allergy versus intolerance wit
 D. Record only the antibiotic's color
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Record the exact reported reaction and clarify allergy versus intolerance with the clinical team**
 
-- **A (Incorrect):** Reported reaction delete karne se future review ke liye important history lose ho jaati hai.
-- **B (Incorrect):** Diarrhea alone confirmed anaphylaxis nahi hai. Inaccurate severe allergy label future antibiotic options unnecessarily restrict kar sakta hai.
-- **C (Correct):** Exact medicine, symptoms, timing, severity aur treatment history document karo. Isolated GI symptoms allergy se less suggestive ho sakte hain, lekin final classification clinical review se decide karo. Allergy aur nonallergic intolerance ko clearly distinguish karo.
-- **D (Incorrect):** Drug color reaction mechanism ya medicine identity reliably establish nahi karta.
+- **A (Incorrect):** Deleting a reported reaction loses important history for future review.
+- **B (Incorrect):** Diarrhoea alone does not confirm anaphylaxis. An inaccurate severe allergy label may unnecessarily restrict future antibiotic options.
+- **C (Correct):** Document the exact medicine, symptoms, timing, severity and treatment history. Isolated gastrointestinal symptoms may be less suggestive of allergy, but clinical review determines the classification. Clearly distinguish allergy and nonallergic intolerance.
+- **D (Incorrect):** Drug colour does not reliably establish reaction mechanism or medicine identity.
 
 **Exam clue:** Record actual reaction, not an unsupported allergy diagnosis.
 
@@ -273,14 +273,14 @@ C. Wait for all lesions to resolve spontaneously
 D. Ask the patient to take an additional dose
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Arrange urgent medical evaluation and follow the suspected severe drug-reaction protocol**
 
-- **A (Incorrect):** Blistering rash aur mouth sores severe cutaneous drug reaction ka warning sign ho sakte hain. Moisturizer alone appropriate treatment nahi hai.
-- **B (Correct):** Suspected Stevens-Johnson syndrome ya toxic epidermal necrolysis jaise serious reaction mein urgent medical assessment chahiye. Suspect medicine ki further dose ke baare mein emergency protocol aur responsible clinician se immediate action lo. Skin, mucosal involvement aur systemic status assess karo.
-- **C (Incorrect):** Spontaneous resolution wait karna serious progression aur organ involvement risk ignore karta hai.
-- **D (Incorrect):** Additional dose suspect exposure worsen kar sakti hai.
+- **A (Incorrect):** Blistering rash and mouth sores may warn of a severe cutaneous drug reaction. Moisturizer alone is inappropriate treatment.
+- **B (Correct):** A suspected serious reaction such as Stevens-Johnson syndrome or toxic epidermal necrolysis requires urgent medical assessment. Take immediate action regarding further doses of the suspect medicine according to emergency protocol and the responsible clinician. Assess skin, mucosal involvement and systemic condition.
+- **C (Incorrect):** Waiting for spontaneous recovery ignores the risk of serious progression and organ involvement.
+- **D (Incorrect):** An additional dose may increase suspect exposure.
 
 **Exam clue:** Blistering rash with mucosal lesions requires urgent evaluation.
 
@@ -302,14 +302,14 @@ C. Give no guidance unless symptoms occur
 D. Advise stopping every medicine for any mild symptom
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Explain specific warning symptoms, whom to contact and when emergency help is needed**
 
-- **A (Correct):** Drug-specific expected effects, common manageable symptoms aur serious warning signs explain karo. Patient ko clinician contact aur emergency help ki indications batao. Teach-back se understanding check karo aur written plan provide karo where possible.
-- **B (Incorrect):** Annual visit tak wait serious reaction treatment delay kar sakta hai.
-- **C (Incorrect):** Proactive teaching patient ko symptoms early recognize karne mein help karti hai.
-- **D (Incorrect):** Every mild symptom par all medicines stop karna unnecessary treatment interruption cause kar sakta hai.
+- **A (Correct):** Explain drug-specific expected effects, common manageable symptoms and serious warning signs. Explain when to contact a clinician or seek emergency help. Check understanding with teach-back and provide a written plan where possible.
+- **B (Incorrect):** Waiting for an annual visit may delay treatment of a serious reaction.
+- **C (Incorrect):** Proactive teaching helps patients recognize symptoms early.
+- **D (Incorrect):** Stopping all medicines for every mild symptom may unnecessarily interrupt needed treatment.
 
 **Exam clue:** Teach specific red flags and what action to take.
 
@@ -331,14 +331,14 @@ C. Only the drug's purchase price
 D. Objective symptoms, medicine exposure, timing, interventions and response, followed by appropriate reporting
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Objective symptoms, medicine exposure, timing, interventions and response, followed by appropriate reporting**
 
-- **A (Incorrect):** Suspected ADR report ke liye definite causality establish hona necessary nahi hai.
-- **B (Incorrect):** Bina assessment confirmed causal diagnosis record karna misleading hai.
-- **C (Incorrect):** Purchase price clinical reaction evaluation ke liye relevant evidence nahi hai.
-- **D (Correct):** Objective symptoms, suspected medicine name, dose, route, exposure timing, interventions aur outcome document karo. Clinical team aur institutional reporting pathway ko inform karo. India mein suspected reactions PvPI ke ADR monitoring centre ko report ki ja sakti hain even when causality uncertain ho.
+- **A (Incorrect):** Definite causality is not required before reporting a suspected adverse drug reaction.
+- **B (Incorrect):** Recording a confirmed causal diagnosis without assessment is misleading.
+- **C (Incorrect):** Purchase price is not relevant evidence for clinical reaction evaluation.
+- **D (Correct):** Document objective symptoms, suspected medicine, dose, route, exposure timing, interventions and outcome. Notify the clinical team and institutional reporting pathway. In India, suspected reactions may be reported to a PvPI ADR monitoring centre even when causality remains uncertain.
 
 **Exam clue:** Suspected ADRs can be reported before causality is proven.
 
@@ -360,14 +360,14 @@ C. Adjust the next dose using this result independently
 D. Discard the result without notifying the team
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Report the actual sampling and administration times and arrange clarification before interpreting the result as a trough**
 
-- **A (Incorrect):** Post-dose sample ko trough label karna misleading concentration interpretation create karega.
-- **B (Correct):** Trough generally next scheduled dose se pehle measured drug concentration hota hai, exact timing drug-specific hai. Actual last dose aur sample times document karo, laboratory aur clinical team ko inform karo aur appropriate repeat sampling arrange karo as instructed.
-- **C (Incorrect):** Incorrectly timed result se independent adjustment underdose ya toxicity cause kar sakti hai.
-- **D (Incorrect):** Result silently discard karne se clinical team useful information aur sampling error history lose karegi.
+- **A (Incorrect):** Labelling a post-dose specimen as trough produces misleading concentration interpretation.
+- **B (Correct):** A trough generally refers to the drug concentration measured before the next scheduled dose, with drug-specific timing. Document actual last-dose and sample times, notify the laboratory and clinical team, and arrange correctly timed repeat sampling as instructed.
+- **C (Incorrect):** Adjusting independently from an incorrectly timed result may cause underdose or toxicity.
+- **D (Incorrect):** Silently discarding a result deprives the clinical team of useful information and sampling error history.
 
 **Exam clue:** Correct sampling time is essential for therapeutic drug monitoring.
 
@@ -389,14 +389,14 @@ C. Small changes in exposure may increase toxicity or reduce effectiveness, requ
 D. The same monitoring is required for every medication
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Small changes in exposure may increase toxicity or reduce effectiveness, requiring drug-specific monitoring**
 
-- **A (Incorrect):** Narrow therapeutic window mein drug response aur toxicity assess karna particularly important hai.
-- **B (Incorrect):** Small exposure changes toxicity risk increase kar sakte hain, drug toxicity-free nahi hai.
-- **C (Correct):** Therapeutic window effective aur toxic exposure ke beech ka range hai. Narrow range mein comparatively small changes clinically important ho sakte hain. Drug-specific levels, renal function, symptoms aur monitoring schedule review karo. Sab drugs mein serum levels mandatory nahi hote.
-- **D (Incorrect):** Monitoring drug ke pharmacology aur patient risk ke according vary karti hai.
+- **A (Incorrect):** Monitoring drug response and toxicity is particularly important for a narrow therapeutic window.
+- **B (Incorrect):** Small exposure changes may increase toxicity risk; the drug is not free of toxicity.
+- **C (Correct):** A therapeutic window is the range between effective and toxic exposure. Small changes may matter clinically when the range is narrow. Review drug-specific levels, renal function, symptoms and monitoring schedule. Serum levels are not mandatory for every drug.
+- **D (Incorrect):** Monitoring varies according to drug pharmacology and patient risk.
 
 **Exam clue:** Narrow therapeutic window requires individualized monitoring.
 
@@ -418,14 +418,14 @@ C. Double the next dose to stabilize the level
 D. Ignore the finding until discharge
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Promptly review actual timing, patient status and the result with the clinical team before the next dose decision**
 
-- **A (Correct):** High level actual toxicity ya incorrectly timed sample reflect kar sakta hai. Patient symptoms, last dose, specimen timing, renal function aur result promptly review karo. Next dose ke liye authorized hold or adjustment decision obtain karo. Severe toxicity signs mein emergency response delay mat karo.
-- **B (Incorrect):** High result ko false assume karne se actual toxicity worsen ho sakti hai.
-- **C (Incorrect):** Double dose high concentration ko stabilize nahi karti, exposure badha sakti hai.
-- **D (Incorrect):** Discharge tak delay time-sensitive dose review miss karta hai.
+- **A (Correct):** A high level may reflect genuine toxicity or incorrect sampling time. Promptly review symptoms, last dose, specimen timing, renal function and the result. Obtain an authorized hold or adjustment decision for the next dose. Do not delay emergency response for severe toxicity signs.
+- **B (Incorrect):** Assuming a high result is false may worsen actual toxicity.
+- **C (Incorrect):** A double dose does not stabilize a high concentration and may increase exposure.
+- **D (Incorrect):** Waiting until discharge misses a time-sensitive dose review.
 
 **Exam clue:** Unexpected level: assess patient, verify timing, escalate.
 
@@ -447,14 +447,14 @@ C. Recommend doubling the dose if relief is not immediate
 D. Explain the expected time course, follow-up plan and warning signs without encouraging unauthorized dose changes
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Explain the expected time course, follow-up plan and warning signs without encouraging unauthorized dose changes**
 
-- **A (Incorrect):** One day mein effect absent hona delayed-onset medicine failure prove nahi karta. Permanent discontinuation unauthorized ho sakti hai.
-- **B (Incorrect):** Full relief after first dose promise karna inaccurate ho sakta hai.
-- **C (Incorrect):** Doubling dose se toxicity badh sakti hai without faster therapeutic benefit.
-- **D (Correct):** Expected onset, gradual benefit, prescribed schedule aur review timing explain karo. Warning signs aur missed-dose instructions drug-specific honi chahiye. Patient ko unauthorized dose changes se bachne aur concern report karne ko bolo.
+- **A (Incorrect):** Lack of effect in one day does not prove failure of a delayed-onset medicine. Permanent discontinuation may be unauthorized.
+- **B (Incorrect):** Promising full relief after the first dose may be inaccurate.
+- **C (Incorrect):** Doubling the dose may increase toxicity without faster benefit.
+- **D (Correct):** Explain expected onset, gradual benefit, prescribed schedule and review timing. Warning signs and missed-dose instructions must be drug-specific. Encourage the patient to avoid unauthorized dose changes and report concerns.
 
 **Exam clue:** Delayed onset requires realistic expectations and follow-up.
 
@@ -476,14 +476,14 @@ C. Prompt clinical assessment and escalation for possible bleeding, with medicat
 D. Delay reporting until the next routine clinic visit
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prompt clinical assessment and escalation for possible bleeding, with medication review under protocol**
 
-- **A (Incorrect):** Extra anticoagulant possible bleeding worsen kar sakta hai.
-- **B (Incorrect):** Anticoagulant-associated bleeding serious ya life-threatening ho sakti hai.
-- **C (Correct):** Black tarry stools melena suggest karte hain, jo GI bleeding ka sign ho sakta hai. New weakness blood loss ya poor perfusion se related ho sakti hai. Vital signs, consciousness aur bleeding assess karo, urgent clinical escalation aur authorized anticoagulant review arrange karo.
-- **D (Incorrect):** Routine visit tak wait significant hemorrhage treatment delay kar sakta hai.
+- **A (Incorrect):** An extra anticoagulant may worsen possible bleeding.
+- **B (Incorrect):** Anticoagulant-associated bleeding may be serious or life-threatening.
+- **C (Correct):** Black tarry stools suggest melena, a possible sign of GI bleeding. New weakness may relate to blood loss or poor perfusion. Assess vital signs, consciousness and bleeding, escalate urgently, and arrange an authorized anticoagulant review.
+- **D (Incorrect):** Waiting for the routine visit may delay treatment of significant haemorrhage.
 
 **Exam clue:** Anticoagulant plus melena and weakness = urgent assessment.
 
@@ -505,14 +505,14 @@ C. Give unprescribed potassium without checking results
 D. Record only fluid intake
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Assess vital signs and rhythm as indicated, review electrolytes and notify the clinical team promptly**
 
-- **A (Incorrect):** Increased urine output intended diuretic effect ho sakta hai, lekin new weakness aur palpitations normal assume nahi karte.
-- **B (Correct):** Diuretics fluid aur electrolyte balance change kar sakte hain. Potassium ya magnesium disturbance rhythm problem aur muscle weakness cause kar sakti hai. Vital signs, cardiac rhythm as indicated, current electrolytes aur renal function review karke clinical team ko promptly notify karo.
-- **C (Incorrect):** Unprescribed potassium unsafe hai, kyunki some diuretics potassium increase bhi kar sakte hain.
-- **D (Incorrect):** Only fluid intake electrolyte disturbance aur cardiac status capture nahi karta.
+- **A (Incorrect):** Increased urine output may be an intended diuretic effect, but do not assume new weakness and palpitations are normal.
+- **B (Correct):** Diuretics can alter fluid and electrolyte balance. Potassium or magnesium disturbances may cause rhythm problems and muscle weakness. Review vital signs, cardiac rhythm when indicated, current electrolytes and renal function, and promptly notify the clinical team.
+- **C (Incorrect):** Unprescribed potassium is unsafe because some diuretics also increase potassium.
+- **D (Incorrect):** Fluid intake alone does not capture electrolyte disturbance or cardiac status.
 
 **Exam clue:** Diuretic symptoms: assess rhythm and electrolytes before replacement.
 
@@ -534,14 +534,14 @@ C. Recommend driving faster to reduce fatigue
 D. Suggest another sedating medicine before driving
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Review drug-specific impairment warnings and advise against driving while impaired**
 
-- **A (Correct):** Sedating medicines alertness, reaction time aur judgment impair kar sakti hain. Drug-specific label aur clinician instructions review karo, impairment ke dauran driving avoid karne ko bolo aur safe transport arrange karo if needed.
-- **B (Incorrect):** Prescription status driving safety guarantee nahi karta.
-- **C (Incorrect):** Faster driving impairment ka risk reduce nahi karti, accident risk badha sakti hai.
-- **D (Incorrect):** Additional sedative impairment worsen kar sakti hai.
+- **A (Correct):** Sedating medicines may impair alertness, reaction time and judgment. Review the drug label and clinician instructions, advise avoiding driving while impaired, and arrange safe transport if needed.
+- **B (Incorrect):** Being prescribed a medication does not guarantee driving safety.
+- **C (Incorrect):** Faster driving does not reduce impairment risk and can increase accident risk.
+- **D (Incorrect):** An additional sedative may worsen impairment.
 
 **Exam clue:** Prescribed does not mean safe to drive while impaired.
 
@@ -563,14 +563,14 @@ C. Give extra doses to overcome reduced urine output
 D. Assess and promptly communicate the trend for drug-specific renal monitoring and treatment review
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Assess and promptly communicate the trend for drug-specific renal monitoring and treatment review**
 
-- **A (Incorrect):** Declining urine output aur rising creatinine timely assessment warrant karte hain. Arbitrary delay unsafe hai.
-- **B (Incorrect):** First dose tolerate hone se later cumulative nephrotoxicity rule out nahi hoti.
-- **C (Incorrect):** Extra dose renal clearance reduced hone par drug accumulation worsen kar sakti hai.
-- **D (Correct):** Nephrotoxic ka matlab kidney ko damage kar sakne wali medicine hai. Urine output, fluid status, creatinine trend aur concurrent drugs assess karo, results promptly communicate karo aur drug-specific monitoring aur treatment review arrange karo.
+- **A (Incorrect):** Declining urine output and rising creatinine require timely assessment. Arbitrary delay is unsafe.
+- **B (Incorrect):** Tolerating the first dose does not exclude later cumulative nephrotoxicity.
+- **C (Incorrect):** An extra dose may worsen drug accumulation when renal clearance falls.
+- **D (Correct):** Nephrotoxic medicines can damage the kidneys. Assess urine output, fluid status, creatinine trend and concurrent medicines, communicate results promptly, and arrange drug-specific monitoring and treatment review.
 
 **Exam clue:** Renal deterioration requires prompt review, not routine continuation.
 
@@ -592,14 +592,14 @@ C. Every positive culture requires lifelong antibiotics
 D. Culture results are unrelated to therapy
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Results may guide whether the current treatment remains appropriate**
 
-- **A (Incorrect):** Culture result stronger or broader drug always require nahi karta. Narrower appropriate therapy possible ho sakti hai.
-- **B (Correct):** Culture organism identify karne aur susceptibility test suitable antimicrobial select karne mein help karta hai. Clinical diagnosis, site, patient response aur resistance data ke saath review karke team treatment continue, narrow, change ya stop kar sakti hai.
-- **C (Incorrect):** Positive culture colonization ya contamination bhi represent kar sakti hai. Lifelong treatment universal nahi hai.
-- **D (Incorrect):** Culture information antimicrobial stewardship aur targeted treatment mein relevant hai.
+- **A (Incorrect):** A culture result does not always require a stronger or broader medicine. Narrower appropriate therapy may be possible.
+- **B (Correct):** Culture identifies organisms and susceptibility testing helps select suitable antimicrobials. Review the clinical diagnosis, infection site, response and resistance data so the team can continue, narrow, change or stop treatment.
+- **C (Incorrect):** A positive culture may represent colonization or contamination. Lifelong treatment is not universal.
+- **D (Incorrect):** Culture information matters for antimicrobial stewardship and targeted treatment.
 
 **Exam clue:** Culture results support targeted antibiotic review.
 
@@ -621,14 +621,14 @@ C. Document both therapeutic relief and concerning sedation, assess safety and e
 D. Repeat the PRN dose immediately
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Document both therapeutic relief and concerning sedation, assess safety and escalate as indicated**
 
-- **A (Incorrect):** Pain relief aur adverse effect dono actual response ka part hain. No response record karna inaccurate hai.
-- **B (Incorrect):** Only pain improvement record karne se concerning sedation hide ho jaayegi.
-- **C (Correct):** Therapeutic pain relief aur new marked drowsiness separately document karo. Consciousness, respiratory rate/depth aur vital signs assess karo, further sedating doses review karo aur urgency ke according escalate karo.
-- **D (Incorrect):** Immediate repeat dose sedation aur respiratory depression risk increase kar sakti hai.
+- **A (Incorrect):** Pain relief and adverse effects are both actual responses. Recording no response is inaccurate.
+- **B (Incorrect):** Recording only pain improvement conceals concerning sedation.
+- **C (Correct):** Document therapeutic pain relief and new marked drowsiness separately. Assess consciousness, respiratory rate and depth, and vital signs, review further sedating doses and escalate according to urgency.
+- **D (Incorrect):** An immediate repeat dose may increase sedation and respiratory depression risk.
 
 **Exam clue:** Evaluate benefit and harm together.
 
@@ -650,14 +650,14 @@ C. Record administration as complete
 D. Threaten to withdraw other nursing care
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Explore the concern, assess understanding and discuss alternatives with the responsible team**
 
-- **A (Correct):** Patient ka unpleasant effect aur concern samjho, severity aur understanding assess karo, prescribed treatment ka purpose explain karo aur responsible team se suitable alternatives discuss karo. Capable informed refusal respect karo aur actual decision document karo.
-- **B (Incorrect):** Covert administration bina appropriate legal/clinical authorization consent compromise kar sakti hai.
-- **C (Incorrect):** Medicine given record karna jab patient ne refuse kiya inaccurate hai.
-- **D (Incorrect):** Other nursing care withdraw karne ki threat coercion hai aur therapeutic trust damage karti hai.
+- **A (Correct):** Explore the patient's unpleasant effect and concerns, assess severity and understanding, explain treatment purpose, and discuss suitable alternatives with the responsible team. Respect informed refusal by a capable patient and document the actual decision.
+- **B (Incorrect):** Covert administration without appropriate legal or clinical authorization may compromise consent.
+- **C (Incorrect):** Recording administration when the patient refused is inaccurate.
+- **D (Incorrect):** Threatening withdrawal of other nursing care is coercion and damages therapeutic trust.
 
 **Exam clue:** Explore refusal without coercion and coordinate alternatives.
 
@@ -679,14 +679,14 @@ C. Give it despite missing essential information
 D. Arrange urgent assessment and clarification, documenting any delay and escalating according to policy
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Arrange urgent assessment and clarification, documenting any delay and escalating according to policy**
 
-- **A (Incorrect):** Next day move karna time-critical drug ka therapeutic schedule disrupt kar sakta hai.
-- **B (Incorrect):** Silent omission patient safety aur handover compromise karti hai.
-- **C (Incorrect):** Essential assessment missing ho toh administration contraindication ya hold condition miss kar sakti hai.
-- **D (Correct):** Required assessment urgently arrange karo, responsible clinician/pharmacy se clarification lo aur delay minimize karo. Actual reason, escalation, revised authorized timing aur patient monitoring document karo.
+- **A (Incorrect):** Moving a time-critical medicine to the next day may disrupt its therapeutic schedule.
+- **B (Incorrect):** Silent omission compromises patient safety and handover.
+- **C (Incorrect):** If essential assessment is missing, administration may overlook a contraindication or hold condition.
+- **D (Correct):** Arrange the required assessment urgently, obtain clarification from the responsible clinician or pharmacy and minimize delay. Document the actual reason, escalation, revised authorized timing and patient monitoring.
 
 **Exam clue:** Time-critical dose: urgently resolve barriers, never bypass safety checks.
 
@@ -708,14 +708,14 @@ C. Expected effects, monitoring plan, recent findings and escalation triggers
 D. Only the time of ward admission
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Expected effects, monitoring plan, recent findings and escalation triggers**
 
-- **A (Incorrect):** Prescriber name useful contact detail ho sakta hai, monitoring requirements explain nahi karta.
-- **B (Incorrect):** Brand color drug effect ya escalation criteria convey nahi karta.
-- **C (Correct):** Handover mein medicine name, indication, dose/time, expected response, required monitoring, latest findings aur clear escalation triggers include karo. Pending tests aur next review time bhi communicate karo as relevant.
-- **D (Incorrect):** Admission time alone medication observation plan communicate nahi karta.
+- **A (Incorrect):** The prescriber's name may be useful contact information, but does not communicate monitoring needs.
+- **B (Incorrect):** Brand colour does not convey drug effects or escalation criteria.
+- **C (Correct):** Handover should include the medicine name, indication, dose and timing, expected response, required monitoring, latest findings and clear escalation triggers. Communicate pending tests and next review time as relevant.
+- **D (Incorrect):** Admission time alone does not communicate a medication observation plan.
 
 **Exam clue:** Handover must convey monitoring and escalation requirements.
 
@@ -737,14 +737,14 @@ C. Advise skipping all prescribed medicines permanently
 D. Document only the last normal glucose reading
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Review the pattern, meal timing and administered therapy with the clinical team to prevent recurrence**
 
-- **A (Incorrect):** Recurrent symptoms meal timing, insulin ya other glucose-lowering therapy, renal function aur illness se related ho sakte hain. Medication link ignore nahi karo.
-- **B (Correct):** Immediate hypoglycemia treatment ke baad glucose trend, symptoms, administered doses, nutrition aur precipitating factors review karo. Clinical team se authorized regimen modification aur patient education coordinate karo, kyunki recurrence prevention important hai.
-- **C (Incorrect):** All medicines permanently stop karna hyperglycemia ya other treatment harm cause kar sakta hai.
-- **D (Incorrect):** Only last normal reading document karne se repeated low glucose episodes aur treatment response hide ho jaayenge.
+- **A (Incorrect):** Recurrent symptoms may relate to meal timing, insulin or other glucose-lowering treatment, renal function and illness. Do not ignore the possible medication link.
+- **B (Correct):** After immediate hypoglycaemia treatment, review glucose trend, symptoms, administered doses, nutrition and precipitating factors. Coordinate authorized regimen modification and patient teaching with the clinical team to prevent recurrence.
+- **C (Incorrect):** Permanently stopping all medicines may cause hyperglycaemia or other treatment-related harm.
+- **D (Incorrect):** Recording only the last normal reading hides repeated low-glucose episodes and treatment response.
 
 **Exam clue:** Treat acute hypoglycemia, then review the regimen to prevent recurrence.
 

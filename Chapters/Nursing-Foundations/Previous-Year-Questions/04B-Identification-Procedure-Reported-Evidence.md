@@ -12,14 +12,14 @@ C. Ask the patient to confirm their surname alone and then give the medicine
 D. Check the medication record without identifying the person at the bedside
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Ask the patient to state two approved identifiers and match these to the identification band and medication record**
 
-- **A (Incorrect):** Bed number patient ka location batata hai, identity nahi. Bed transfer aur room change hone par wrong-person medication error ho sakta hai.
-- **B (Correct):** Patient se open-ended question ke through do approved identifiers, jaise naam aur date of birth ya unique record number, state karvao. Inko identity band aur current medication record se match karo. Mismatch mile toh administration pause karke authorized process se resolve karo. Barcode scanning additional safeguard hai, identity verification ka replacement nahi.
-- **C (Incorrect):** Sirf surname insufficient hai kyunki multiple patients ka surname same ho sakta hai. Leading question se patient galat identity ko bhi agree kar sakta hai.
-- **D (Incorrect):** Correct medication order hone ke bawajood bedside par wrong person ko medicine mil sakti hai. Record aur actual patient ki identity ko link karna zaroori hai.
+- **A (Incorrect):** A bed number identifies location, not the patient. Bed transfers and room changes can contribute to wrong-person medication errors.
+- **B (Correct):** Ask the patient an open-ended question to state two approved identifiers, such as name and date of birth or a unique record number. Match these to the identity band and current medication record. If anything differs, pause administration and resolve it through the authorized process. Barcode scanning is an additional safeguard, not a replacement for identity verification.
+- **C (Incorrect):** A surname alone is insufficient because several patients may share it. A leading question may prompt agreement with the wrong identity.
+- **D (Incorrect):** Even a correct order can be administered to the wrong person at the bedside. Link the record to the actual patient's identity.
 
 **Exam clue:** Two approved person-specific identifiers, not bed or room number.
 
@@ -45,14 +45,14 @@ C. Participate in confirmation of the correct patient, intended site and procedu
 D. Perform the postoperative pain assessment
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Participate in confirmation of the correct patient, intended site and procedure**
 
-- **A (Incorrect):** Discharge teaching recovery instructions ke liye important hai, lekin incision se pehle time-out ka objective wrong patient, wrong procedure aur wrong site prevent karna hai.
-- **B (Incorrect):** Instrument aur swab counts facility protocol ke relevant stages par kiye jaate hain. Surgery shuru hone se pehle final count complete claim karna incorrect hai aur time-out ke identity checks ko replace nahi karta.
-- **C (Correct):** Team time-out mein members actively correct patient, procedure aur surgical site confirm karte hain. Nurse discrepancies aur safety concerns raise karti hai. Planned incision discrepancy resolve hone tak start nahi honi chahiye. Surgical checklist ke sign-in, time-out aur sign-out stages alag hain.
-- **D (Incorrect):** Postoperative pain assessment recovery phase ka clinical task hai. Woh pre-incision team verification ka main purpose nahi hai.
+- **A (Incorrect):** Discharge teaching is important for recovery instructions, but the goal of pre-incision time-out is to prevent wrong-patient, wrong-procedure and wrong-site errors.
+- **B (Incorrect):** Instrument and swab counts occur at relevant stages according to facility protocol. Claiming that the final count is complete before surgery begins is incorrect and does not replace time-out identity checks.
+- **C (Correct):** During the time-out, team members actively confirm the correct patient, procedure and surgical site. The nurse raises discrepancies and safety concerns. Do not begin the planned incision until discrepancies are resolved. Sign-in, time-out and sign-out are separate stages of the surgical checklist.
+- **D (Incorrect):** Postoperative pain assessment is a recovery-phase clinical task. It is not the main purpose of pre-incision team verification.
 
 **Exam clue:** Time-out = team pause immediately before procedure/incision for shared verification.
 

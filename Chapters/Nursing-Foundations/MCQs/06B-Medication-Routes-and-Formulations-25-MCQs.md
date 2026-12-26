@@ -12,14 +12,14 @@ C. Dilute it with water
 D. Check formulation suitability with pharmacy and the swallowing plan before administering
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Check formulation suitability with pharmacy and the swallowing plan before administering**
 
-- **A (Incorrect):** Straw se thin liquid fast flow kar sakti hai. Dysphagia yani swallowing difficulty mein aspiration ka risk individualized assessment se decide hota hai.
-- **B (Incorrect):** Liquid medicine thin bhi ho sakti hai. Liquid form alone safe swallowing guarantee nahi karti.
-- **C (Incorrect):** Water add karne se consistency aur thin ho sakti hai aur prescribed swallowing plan violate ho sakta hai.
-- **D (Correct):** Pharmacist aur swallowing team se suitable formulation aur required consistency verify karo. Kuch medicines thickeners ke saath interact kar sakti hain, isliye bina guidance modify mat karo. Aspiration ka matlab liquid ya food airway mein chala jaana hai.
+- **A (Incorrect):** A straw may deliver a thin liquid rapidly. Aspiration risk with dysphagia, or difficulty swallowing, depends on individual assessment.
+- **B (Incorrect):** A liquid medicine may still be thin. A liquid formulation alone does not guarantee safe swallowing.
+- **C (Incorrect):** Adding water can make the consistency thinner and breach the prescribed swallowing plan.
+- **D (Correct):** Verify a suitable formulation and required consistency with the pharmacist and swallowing team. Some medicines interact with thickeners; do not modify them without advice. Aspiration means liquid or food enters the airway.
 
 **Exam clue:** Liquid medicine does not automatically mean safe for dysphagia.
 
@@ -41,14 +41,14 @@ C. It must be crushed before use
 D. It can always be administered through any feeding tube
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Its administration follows the product instructions and is not automatically equivalent to a sublingual drug**
 
-- **A (Incorrect):** Orally disintegrating tablet mouth mein break hoti hai, lekin drug necessarily sublingual mucosa se absorb nahi hoti.
-- **B (Correct):** ODT ki formulation mouth mein disintegrate karne ke liye designed hoti hai. Kai products swallow hone ke baad GI tract se absorb hote hain. Product label ke according administration karo aur sublingual route assume mat karo.
-- **C (Incorrect):** ODT ko crush karna automatically required nahi hai.
-- **D (Incorrect):** Feeding tube compatibility particle size, formulation aur tube-tip location par depend karti hai.
+- **A (Incorrect):** An orally disintegrating tablet breaks down in the mouth, but its drug is not necessarily absorbed through the sublingual mucosa.
+- **B (Correct):** An ODT is designed to disintegrate in the mouth. Many products are then swallowed and absorbed through the GI tract. Follow the product label and do not assume a sublingual route.
+- **C (Incorrect):** An ODT does not automatically require crushing.
+- **D (Incorrect):** Feeding-tube compatibility depends on particle size, formulation and tube-tip location.
 
 **Exam clue:** ODT and sublingual are not synonymous.
 
@@ -70,14 +70,14 @@ C. Whether the patient prefers the brand
 D. Whether the tablet color is similar
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Whether the release profile, dose schedule and authorized order are appropriate**
 
-- **A (Correct):** Immediate-release aur modified-release formulations ki drug release rate aur duration differ kar sakti hai. Same ingredient hone ke bawajood schedule aur total dose verify karna chahiye. Authorized order aur pharmacy guidance se substitution confirm karo.
-- **B (Incorrect):** Identical packaging pharmacokinetic equivalence prove nahi karti.
-- **C (Incorrect):** Brand preference relevant ho sakti hai lekin release profile aur authorized dose ka substitute nahi hai.
-- **D (Incorrect):** Color formulation ya release rate establish nahi karta.
+- **A (Correct):** Immediate-release and modified-release formulations can differ in the rate and duration of drug release. Even with the same ingredient, verify the schedule and total dose. Confirm substitution with an authorized order and pharmacy guidance.
+- **B (Incorrect):** Identical packaging does not prove pharmacokinetic equivalence.
+- **C (Incorrect):** Brand preference may matter, but it does not replace checking the release profile and authorized dose.
+- **D (Incorrect):** Colour does not establish formulation or release rate.
 
 **Exam clue:** Same ingredient does not guarantee same dosing schedule.
 
@@ -97,14 +97,14 @@ C. Product-specific instructions and pharmacy advice
 D. The patient's request alone
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Product-specific instructions and pharmacy advice**
 
-- **A (Incorrect):** Small tablet size uniform drug distribution ya safe splitting prove nahi karti.
-- **B (Incorrect):** Visible score line kabhi swallowing ease ke liye bhi ho sakti hai. Equal dose splitting ka approval verify karo.
-- **C (Correct):** Product instructions aur pharmacy advice se check karo ki splitting dose accuracy, stability aur release mechanism affect karegi ya nahi. Modified-release aur coated products mein particular caution chahiye.
-- **D (Incorrect):** Patient request ko consider karo, lekin safety criteria aur authorized dose follow karo.
+- **A (Incorrect):** A small tablet does not prove uniform drug distribution or safe splitting.
+- **B (Incorrect):** A score line may sometimes aid swallowing. Verify approval for equal-dose splitting.
+- **C (Correct):** Check product instructions and pharmacy advice to determine whether splitting affects dose accuracy, stability or release. Use particular caution with modified-release and coated products.
+- **D (Incorrect):** Consider the patient's request, but follow safety criteria and the authorized dose.
 
 **Exam clue:** A score line alone is not proof of safe dose splitting.
 
@@ -126,14 +126,14 @@ C. Dissolve the granules in boiling water
 D. Assume all capsules with the same ingredient have the same instructions
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Administer intact granules in the permitted vehicle as instructed**
 
-- **A (Incorrect):** Grinding granules ki modified-release coating destroy kar sakta hai, jisse drug rapidly release ho sakti hai.
-- **B (Correct):** Specific product capsule opening allow karta hai toh intact granules approved food ya liquid vehicle mein administer karo. Granules chew ya crush na karne ki instruction explain karo aur complete dose consume hona ensure karo.
-- **C (Incorrect):** Boiling water coating aur drug stability alter kar sakta hai. Product instructions ke bina use mat karo.
-- **D (Incorrect):** Same active ingredient ke different brands aur formulations ki instructions different ho sakti hain.
+- **A (Incorrect):** Grinding granules may destroy their modified-release coating and cause rapid drug release.
+- **B (Correct):** If the specific product permits capsule opening, administer intact granules in an approved food or liquid. Explain not to chew or crush the granules and ensure the whole dose is consumed.
+- **C (Incorrect):** Boiling water may alter the coating and drug stability. Do not use it without product instructions.
+- **D (Incorrect):** Different brands and formulations of the same active ingredient may have different instructions.
 
 **Exam clue:** Opening a capsule is not the same as crushing its granules.
 
@@ -155,14 +155,14 @@ C. Resuspend according to label instructions before measuring
 D. Heat the bottle until the sediment disappears
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Resuspend according to label instructions before measuring**
 
-- **A (Incorrect):** Sediment discard karne se active drug ka part remove ho sakta hai aur measured dose incorrect hogi.
-- **B (Incorrect):** Clear upper liquid mein intended drug concentration nahi ho sakti kyunki suspended particles settle ho jaate hain.
-- **C (Correct):** Suspension mein insoluble drug particles liquid mein dispersed hote hain. Storage ke dauran settling ho sakti hai. Label ke according resuspend karke calibrated device se measure karo.
-- **D (Incorrect):** Heating product stability change kar sakti hai aur approved preparation method nahi hai.
+- **A (Incorrect):** Discarding sediment may remove some active drug, making the measured dose incorrect.
+- **B (Incorrect):** The clear upper liquid may lack the intended drug concentration because suspended particles have settled.
+- **C (Correct):** A suspension contains insoluble drug particles dispersed in liquid. They may settle during storage. Resuspend according to the label and measure with a calibrated device.
+- **D (Incorrect):** Heating may change product stability and is not an approved preparation method.
 
 **Exam clue:** Suspension: resuspend as directed, then measure.
 
@@ -184,14 +184,14 @@ C. Crush it in an open container near the bedside
 D. Crush it in the shared ward tablet crusher
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Consult pharmacy for a safe formulation and hazardous-drug handling plan**
 
-- **A (Correct):** Hazardous oral drug crush karne se dust exposure patient, nurse aur caregiver ke liye risk create kar sakta hai. Pharmacy se suitable alternative aur approved containment, PPE aur handling plan verify karo.
-- **B (Incorrect):** Family ko unprotected crushing karne ko kehna exposure risk transfer karta hai.
-- **C (Incorrect):** Open bedside crushing airborne dust aur surface contamination spread kar sakti hai.
-- **D (Incorrect):** Shared crusher se hazardous residue next patient's medicine contaminate kar sakta hai.
+- **A (Correct):** Crushing a hazardous oral medicine creates dust exposure risks for patients, nurses and caregivers. Verify appropriate alternatives, containment, PPE and handling with pharmacy.
+- **B (Incorrect):** Asking family members to crush it without protection transfers exposure risk.
+- **C (Incorrect):** Open bedside crushing can spread airborne dust and contaminate surfaces.
+- **D (Incorrect):** A shared crusher can leave hazardous residue in the next patient's medicine.
 
 **Exam clue:** Hazardous medicine modification requires pharmacy-led risk controls.
 
@@ -213,14 +213,14 @@ C. An unmarked drinking cup
 D. A suitable graduated oral syringe
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. A suitable graduated oral syringe**
 
-- **A (Incorrect):** Needle-attached IV syringe wrong-route connection aur sharps injury risk create karti hai.
-- **B (Incorrect):** Household teaspoons standardized volume nahi dete.
-- **C (Incorrect):** Unmarked cup small volume accurately measure nahi kar sakta.
-- **D (Correct):** Graduated oral syringe small liquid dose accurately measure karne mein help karti hai aur route-specific design IV misconnections ka risk reduce karta hai. Correct units aur concentration verify karo.
+- **A (Incorrect):** An IV syringe with a needle risks wrong-route connection and sharps injury.
+- **B (Incorrect):** Household teaspoons do not provide a standardized volume.
+- **C (Incorrect):** An unmarked cup cannot accurately measure a small volume.
+- **D (Correct):** A graduated oral syringe helps measure small liquid doses accurately, and its route-specific design reduces IV misconnections. Verify the units and concentration.
 
 **Exam clue:** Use a calibrated oral device for oral liquids.
 
@@ -242,14 +242,14 @@ C. Double the dose to compensate for the site
 D. Move the tube independently into the stomach
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Confirm tube-tip location and medicine suitability with pharmacy before administration**
 
-- **A (Incorrect):** Gastric aur jejunal tube ka delivery site different hota hai. Drug absorption, acidity aur formulation performance change ho sakte hain.
-- **B (Correct):** Jejunal tube stomach bypass karti hai. Drug ki site-specific absorption aur formulation requirements pharmacy se verify karo. Tube tip position aur authorized administration route confirm karke alternative plan arrange karo if unsuitable.
-- **C (Incorrect):** Double dose independently dene se unpredictable absorption aur toxicity ho sakti hai.
-- **D (Incorrect):** Tube position independently change karna invasive unsafe action ho sakta hai. Authorized clinical team review required hai.
+- **A (Incorrect):** Gastric and jejunal tubes have different delivery sites. Absorption, acidity and formulation performance may differ.
+- **B (Correct):** A jejunal tube bypasses the stomach. Verify site-specific absorption and formulation requirements with pharmacy. Confirm tube-tip position and the authorized route, and arrange an alternative if unsuitable.
+- **C (Incorrect):** Independently doubling the dose can cause unpredictable absorption and toxicity.
+- **D (Incorrect):** Changing tube position independently is invasive and potentially unsafe. An authorized clinical team must review it.
 
 **Exam clue:** Enteral tube tip location matters for drug suitability.
 
@@ -271,14 +271,14 @@ C. Prepare and administer each separately with prescribed flushing between them
 D. Crush all medicines together regardless of formulation
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prepare and administer each separately with prescribed flushing between them**
 
-- **A (Incorrect):** Same syringe mein mixing chemical incompatibility, precipitation ya blockage cause kar sakti hai.
-- **B (Incorrect):** Full feed container mein medicines add karne se dose delivery incomplete aur drug-feed interaction possible hai.
-- **C (Correct):** Har medicine separately compatible form mein prepare karo aur approved water/flush plan follow karo before, between and after medicines. Flush amount fluid restriction, age aur device instructions ke according individualize karo.
-- **D (Incorrect):** All tablets together crush karna release coating aur formulation safety ignore karta hai.
+- **A (Incorrect):** Mixing medicines in one syringe may cause chemical incompatibility, precipitation or blockage.
+- **B (Incorrect):** Adding medicines to a full feed container can result in incomplete dose delivery and drug-feed interactions.
+- **C (Correct):** Prepare each medicine separately in a compatible form. Follow the approved water and flush plan before, between and after medicines. Individualize flush volume for fluid restrictions, age and device instructions.
+- **D (Incorrect):** Crushing all tablets together ignores release coatings and formulation safety.
 
 **Exam clue:** Separate medicines and flush according to individualized instructions.
 
@@ -298,14 +298,14 @@ C. Increase the medication dose independently
 D. Stop all nutrition for the entire day
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Use a drug-specific feed-break and restart plan agreed with the clinical team**
 
-- **A (Correct):** Drug-feed interaction se absorption reduce ya effect alter ho sakta hai. Drug-specific feed hold aur restart timing pharmacist, dietitian aur clinical team ke saath agree karo. Nutrition loss minimize aur plan document karo.
-- **B (Incorrect):** Prescription ka hona interaction risk remove nahi karta.
-- **C (Incorrect):** Independent dose increase se feed timing change hone par overdose ho sakta hai.
-- **D (Incorrect):** Whole-day nutrition stop karna unnecessarily calorie aur fluid deficit cause kar sakta hai.
+- **A (Correct):** Drug-feed interactions may reduce absorption or alter effects. Agree on drug-specific feed interruption and restart timing with pharmacy, dietetics and the clinical team. Minimize nutritional loss and document the plan.
+- **B (Incorrect):** Having a prescription does not remove interaction risk.
+- **C (Incorrect):** An independent dose increase could lead to overdose if feed timing changes.
+- **D (Incorrect):** Stopping an entire day's nutrition may cause unnecessary calorie and fluid deficits.
 
 **Exam clue:** Feed breaks must be drug-specific, not universal.
 
@@ -327,14 +327,14 @@ C. Use an unapproved chemical to clear the blockage
 D. Stop and assess tube patency using the approved blockage protocol
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Stop and assess tube patency using the approved blockage protocol**
 
-- **A (Incorrect):** Yesterday patency current tube patency guarantee nahi karti.
-- **B (Incorrect):** Forceful push tube damage, dislodgement ya uncontrolled drug delivery cause kar sakta hai.
-- **C (Incorrect):** Unapproved chemicals tube material damage kar sakte hain aur patient harm cause kar sakte hain.
-- **D (Correct):** Resistance milne par stop karo, clamp, kink aur position-related concerns assess karo aur approved blockage protocol follow karo. Patency uncertain ho toh medicine administer mat karo.
+- **A (Incorrect):** Yesterday's patency does not guarantee current tube patency.
+- **B (Incorrect):** Forceful pushing may damage or dislodge the tube or deliver drug uncontrollably.
+- **C (Incorrect):** Unapproved chemicals may damage tube material and harm the patient.
+- **D (Correct):** Stop when resistance occurs. Assess clamps, kinks and position-related concerns, and follow the approved blockage protocol. Do not administer medication while patency is uncertain.
 
 **Exam clue:** Do not force medication through an obstructed tube.
 
@@ -356,14 +356,14 @@ C. Use the same maximum volume for every patient
 D. Record only the medicine volume
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Agree safe flush volumes with the team and include them in fluid accounting**
 
-- **A (Correct):** Flushes tube patency maintain karte hain lekin strict fluid allowance mein unka volume total intake mein count hota hai. Team ke saath safe individualized flush plan agree karo aur medication aur flush volumes document karo.
-- **B (Incorrect):** All flushes omit karne se obstruction aur medicine retention ho sakti hai.
-- **C (Incorrect):** Same maximum volume every patient ke liye suitable nahi hai, especially pediatric aur fluid-restricted patients.
-- **D (Incorrect):** Only medicine volume record karne se actual fluid intake underestimate hoga.
+- **A (Correct):** Flushes support tube patency, but their volume counts toward total intake under strict fluid allowances. Agree on a safe individualized flush plan and document medicine and flush volumes.
+- **B (Incorrect):** Omitting all flushes may lead to blockage or medicine retention.
+- **C (Incorrect):** The same maximum volume is not appropriate for every patient, especially children and those with fluid restrictions.
+- **D (Incorrect):** Recording medicine volume alone underestimates actual fluid intake.
 
 **Exam clue:** Flush water is part of total fluid intake.
 
@@ -383,14 +383,14 @@ C. It helps prevent accidental connection of enteral medication to an intravenou
 D. It guarantees the prescribed dose is correct
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. It helps prevent accidental connection of enteral medication to an intravenous line**
 
-- **A (Incorrect):** Connector design drug sterility establish nahi karta. Preparation and handling separately verify hote hain.
-- **B (Incorrect):** Wrong-route risk reduce hota hai, lekin dose, identity aur other errors possible rehte hain.
-- **C (Correct):** Enteral-specific connectors physical incompatibility se IV access ke saath accidental connection prevent karne mein help karte hain. Isse safety memory alone par depend nahi karti. Correct route verification still required hai.
-- **D (Incorrect):** Connector prescribed dose calculate ya verify nahi karta.
+- **A (Incorrect):** Connector design does not establish drug sterility. Verify preparation and handling separately.
+- **B (Incorrect):** Wrong-route risk is reduced, but dose, identity and other errors remain possible.
+- **C (Correct):** Enteral-specific connectors use physical incompatibility to help prevent accidental connection to IV access. This safety measure does not rely on memory alone. Correct route verification is still required.
+- **D (Incorrect):** A connector does not calculate or verify the prescribed dose.
 
 **Exam clue:** Route-specific connectors reduce misconnections.
 
@@ -410,14 +410,14 @@ C. The patch should be applied directly over the lesion regardless of instructio
 D. The intended local or systemic effect and prescribed formulation must be reviewed before substitution
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The intended local or systemic effect and prescribed formulation must be reviewed before substitution**
 
-- **A (Incorrect):** Skin products ka intended effect aur absorption different ho sakta hai.
-- **B (Incorrect):** Topical cream usually local effect ke liye hoti hai, systemic absorption product-specific hoti hai.
-- **C (Incorrect):** Patch ko lesion par apply karna instructions violate kar sakta hai aur altered skin absorption risk create kar sakta hai.
-- **D (Correct):** Topical preparation local effect ke liye prescribed ho sakti hai, jabki transdermal patch skin se systemic drug delivery provide karti hai. Indication, dose aur authorized formulation review ke bina substitute mat karo.
+- **A (Incorrect):** Skin preparations may have different intended effects and absorption patterns.
+- **B (Incorrect):** Topical cream usually acts locally, and systemic absorption is product-specific.
+- **C (Incorrect):** Applying a patch to a lesion may violate instructions or alter skin absorption.
+- **D (Correct):** Topical preparations may be prescribed for local effects, while transdermal patches deliver medicine systemically through the skin. Do not substitute without review of indication, dose and authorized formulation.
 
 **Exam clue:** Topical and transdermal are not automatically interchangeable.
 
@@ -439,14 +439,14 @@ C. Heat prevents opioid adverse effects
 D. The patch should be covered with a hot wet towel
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Avoid external heat over the patch because it may increase drug delivery**
 
-- **A (Incorrect):** Heat har patch ko activate karne ke liye required nahi hai.
-- **B (Correct):** External heat skin blood flow aur fentanyl absorption increase kar sakti hai. Isse sedation aur life-threatening respiratory depression ka risk badhta hai. Heating pad aur other direct heat avoid karne ki product guidance explain karo.
-- **C (Incorrect):** Heat opioid adverse effects prevent nahi karti, risk badha sakti hai.
-- **D (Incorrect):** Hot wet towel bhi external heat exposure hai aur patch adhesion affect kar sakta hai.
+- **A (Incorrect):** Heat is not required to activate every patch.
+- **B (Correct):** External heat may increase skin blood flow and fentanyl absorption, increasing sedation and life-threatening respiratory depression risk. Explain the product instructions to avoid heating pads and other direct heat.
+- **C (Incorrect):** Heat does not prevent opioid adverse effects; it may increase their risk.
+- **D (Incorrect):** A hot wet towel is also external heat exposure and may affect patch adhesion.
 
 **Exam clue:** Fentanyl patch plus external heat can cause overdose.
 
@@ -468,14 +468,14 @@ C. Assume all patches are MRI safe
 D. Cover the patch with metallic foil
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Check the specific patch's MRI compatibility and coordinate removal and replacement if required**
 
-- **A (Correct):** Some patches metal-containing backing rakhte hain jo MRI mein heating aur burn risk create kar sakta hai. Specific product compatibility verify karo aur MRI team/pharmacy ke saath removal, replacement timing aur treatment continuity coordinate karo.
-- **B (Incorrect):** Every patch permanently remove karne se necessary therapy interrupt ho sakti hai.
-- **C (Incorrect):** All patches MRI safe nahi hote. Product-specific check needed hai.
-- **D (Incorrect):** Metallic foil additional MRI hazard create kar sakti hai.
+- **A (Correct):** Some patches contain metal backing that may heat and cause burns during MRI. Verify the specific product's compatibility, and coordinate removal, replacement timing and treatment continuity with MRI staff and pharmacy.
+- **B (Incorrect):** Permanently removing every patch may interrupt necessary treatment.
+- **C (Incorrect):** Not all patches are MRI safe. Check the specific product.
+- **D (Incorrect):** Metallic foil may create an additional MRI hazard.
 
 **Exam clue:** MRI patch safety depends on the specific product.
 
@@ -497,14 +497,14 @@ C. Check product-specific instructions and obtain an authorized suitable strengt
 D. Apply the cut patch with extra adhesive
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Check product-specific instructions and obtain an authorized suitable strength or alternative**
 
-- **A (Incorrect):** All patches cut nahi kiye ja sakte. Reservoir system cutting se uncontrolled drug release ho sakti hai.
-- **B (Incorrect):** Higher-strength patch ko shorter duration use karna prescribed release rate ya total absorption reliably match nahi karta.
-- **C (Correct):** Suitable licensed strength ya alternative formulation obtain karo. Cutting exceptional off-label decision ho sakta hai aur specific product design, pharmacy guidance aur authorized plan required hai.
-- **D (Incorrect):** Extra adhesive release profile aur cut-edge risks correct nahi karta.
+- **A (Incorrect):** Not all patches can be cut. Cutting a reservoir system may lead to uncontrolled drug release.
+- **B (Incorrect):** Using a higher-strength patch for a shorter period does not reliably reproduce the prescribed release rate or total absorption.
+- **C (Correct):** Obtain a suitable licensed strength or alternative formulation. Cutting may be an exceptional off-label decision that requires specific product design review, pharmacy guidance and an authorized plan.
+- **D (Incorrect):** Extra adhesive does not fix the release profile or cut-edge risks.
 
 **Exam clue:** Never routinely cut a higher-strength patch.
 
@@ -526,14 +526,14 @@ C. Wash the remaining medicine into the sink
 D. Follow product-specific safe disposal instructions because residual drug may remain
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Follow product-specific safe disposal instructions because residual drug may remain**
 
-- **A (Incorrect):** Used patch mein clinically significant residual medicine remain ho sakti hai.
-- **B (Incorrect):** Child exposure especially opioid patch mein severe poisoning cause kar sakta hai.
-- **C (Incorrect):** Sink mein wash karna exposure aur environmental contamination risk create kar sakta hai.
-- **D (Correct):** Product-specific disposal instructions aur local pharmaceutical waste policy follow karo. Used patch ko children, pets aur unintended skin contact se protect karo. Folding adhesive sides together where instructed useful ho sakta hai.
+- **A (Incorrect):** A used patch may still contain clinically significant medicine.
+- **B (Incorrect):** Exposure in a child, especially to an opioid patch, can cause severe poisoning.
+- **C (Incorrect):** Washing it in a sink may create exposure and environmental contamination risks.
+- **D (Correct):** Follow product-specific disposal instructions and local pharmaceutical waste policy. Protect children, pets and others from unintended skin contact with used patches. Folding adhesive sides together may help when specifically instructed.
 
 **Exam clue:** Used patch may still contain active medicine.
 
@@ -555,14 +555,14 @@ C. Tape every patch with any available dressing
 D. Ignore detachment until the next scheduled change
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Check the specific product's instructions and obtain advice on securing or replacing it**
 
-- **A (Incorrect):** Extra patches unintended excessive dose produce kar sakti hain.
-- **B (Correct):** Partial detachment se drug delivery unreliable ho sakti hai. Product instructions check karo, time aur adhesion issue document karo aur approved securing or replacement plan obtain karo. Previous dose exposure consider karo.
-- **C (Incorrect):** Every patch par arbitrary tape ya dressing use karna absorption ya adhesion affect kar sakta hai.
-- **D (Incorrect):** Detachment ignore karne se inadequate therapy ya accidental exposure ho sakta hai.
+- **A (Incorrect):** Extra patches can cause an unintended excessive dose.
+- **B (Correct):** Partial detachment can cause unreliable drug delivery. Check product instructions, document the time and adhesion issue, and obtain an approved securing or replacement plan. Consider previous exposure.
+- **C (Incorrect):** Using arbitrary tape or dressings on every patch may alter absorption or adhesion.
+- **D (Incorrect):** Ignoring detachment can cause inadequate therapy or accidental exposure.
 
 **Exam clue:** Check product-specific adhesion and replacement instructions.
 
@@ -584,14 +584,14 @@ C. Mix it with a full meal without checking
 D. Change the prescribed route to intramuscular
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Follow the product-specific food timing instructions and coordinate with the meal schedule**
 
-- **A (Incorrect):** Food kuch drugs ki absorption increase aur kuch ki reduce kar sakta hai. Universal meal advice incorrect hai.
-- **B (Correct):** Empty-stomach instructions drug-specific food interaction ya absorption requirements ke liye hoti hain. Label timing verify karke meals aur other medicines se coordinate karo. Patient ko exact approved schedule samjhao.
-- **C (Incorrect):** Full meal mixing empty-stomach requirement violate kar sakti hai.
-- **D (Incorrect):** Route independently IM change karna unauthorized aur potentially unsafe hai.
+- **A (Incorrect):** Food can increase absorption of some drugs and decrease absorption of others. Universal meal advice is incorrect.
+- **B (Correct):** Empty-stomach directions reflect drug-specific interactions or absorption requirements. Verify label timing, coordinate meals and other medicines, and explain the approved schedule.
+- **C (Incorrect):** Mixing medication with a full meal may violate the empty-stomach requirement.
+- **D (Incorrect):** Changing the route to IM independently is unauthorized and may be unsafe.
 
 **Exam clue:** Food timing is product-specific.
 
@@ -613,14 +613,14 @@ C. Assess the situation and obtain a drug-specific authorized decision before an
 D. Record the original dose as never administered without explanation
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Assess the situation and obtain a drug-specific authorized decision before any replacement dose**
 
-- **A (Incorrect):** Vomiting ke baad full repeat dose se absorbed portion ke upar extra dose add ho sakti hai.
-- **B (Incorrect):** Fragments visible hone se complete absorption ya no absorption prove nahi hota.
-- **C (Correct):** Vomiting timing, drug type, observed fragments, patient condition aur repeat-dose toxicity assess karo. Prescriber/pharmacist se drug-specific authorized decision lo aur actual dose/vomiting document karo.
-- **D (Incorrect):** Original administration ko erase karne se exposure history inaccurate ho jaati hai.
+- **A (Incorrect):** Repeating a full dose after vomiting may add extra medicine on top of the amount already absorbed.
+- **B (Incorrect):** Visible fragments do not prove complete or absent absorption.
+- **C (Correct):** Assess vomiting timing, drug type, observed fragments, patient condition and risk from a repeated dose. Obtain an authorized drug-specific decision from the prescriber or pharmacist and document the actual dose and vomiting.
+- **D (Incorrect):** Erasing the original administration makes exposure history inaccurate.
 
 **Exam clue:** Vomited dose: do not automatically repeat.
 
@@ -642,14 +642,14 @@ C. Whether the product has the same color as oral tablets
 D. Only the patient's oral fluid intake
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. The prescribed indication, route and any relevant rectal contraindications**
 
-- **A (Correct):** Rectal route local ya systemic effect ke liye use ho sakti hai. Indication, formulation, bleeding, recent rectal surgery ya other relevant contraindications assess karo. Consent, privacy aur facility technique follow karo.
-- **B (Incorrect):** Rectal formulation oral use ke liye automatically suitable nahi hai.
-- **C (Incorrect):** Color correct route establish nahi karta.
-- **D (Incorrect):** Oral fluid intake alone rectal medication suitability assess nahi karti.
+- **A (Correct):** Rectal medicines may have local or systemic effects. Assess indication, formulation, bleeding, recent rectal surgery and other relevant contraindications. Follow consent, privacy and facility procedure.
+- **B (Incorrect):** A rectal formulation is not automatically suitable for oral use.
+- **C (Incorrect):** Colour does not establish the intended route.
+- **D (Incorrect):** Oral fluid intake alone does not assess suitability of rectal medication.
 
 **Exam clue:** Verify indication and contraindications for the prescribed rectal route.
 
@@ -671,14 +671,14 @@ C. Select the fastest route without consulting the team
 D. The authorized replacement dose may differ because bioavailability and formulation vary by route
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The authorized replacement dose may differ because bioavailability and formulation vary by route**
 
-- **A (Incorrect):** Oral aur IV routes ka absorption aur first-pass metabolism differ kar sakta hai.
-- **B (Incorrect):** Same milligram dose every route mein equivalent exposure guarantee nahi karti.
-- **C (Incorrect):** Fastest route select karna indication, formulation aur safety ignore kar sakta hai.
-- **D (Correct):** Bioavailability ka matlab administered dose ka fraction jo systemic circulation tak pahunchta hai. Oral absorption aur first-pass metabolism IV se differ karte hain. Authorized conversion drug-specific dose aur monitoring plan par based honi chahiye.
+- **A (Incorrect):** Oral and IV routes may differ in absorption and first-pass metabolism.
+- **B (Incorrect):** The same milligram dose does not guarantee equivalent exposure by every route.
+- **C (Incorrect):** Choosing the fastest route ignores indication, formulation and safety.
+- **D (Correct):** Bioavailability describes the fraction of an administered dose reaching systemic circulation. Oral absorption and first-pass metabolism differ from IV delivery. Authorized conversion requires a drug-specific dosing and monitoring plan.
 
 **Exam clue:** Route conversion is not automatically milligram-for-milligram.
 
@@ -700,14 +700,14 @@ C. Dissolve it according to the product instructions and administer the prepared
 D. Crush it into the patient's feeding formula without verification
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Dissolve it according to the product instructions and administer the prepared solution**
 
-- **A (Incorrect):** Dry effervescent tablet swallow karna intended preparation nahi hai aur irritation risk ho sakta hai.
-- **B (Incorrect):** Topical application prescribed oral formulation ka intended route nahi hai.
-- **C (Correct):** Product instructions ke specified water volume mein tablet dissolve karo aur prepared solution administer karo. Sodium content, fluid allowance aur swallowing suitability check karo when relevant.
-- **D (Incorrect):** Unverified feed mixing compatibility aur dose delivery problems cause kar sakti hai.
+- **A (Incorrect):** Swallowing a dry effervescent tablet is not the intended preparation and may cause irritation.
+- **B (Incorrect):** Topical application is not the intended route of a prescribed oral formulation.
+- **C (Correct):** Dissolve the tablet in the volume of water specified by product instructions, then administer the solution. Check sodium content, fluid allowance and swallowing suitability when relevant.
+- **D (Incorrect):** Mixing with feed without verification may cause compatibility and dose-delivery problems.
 
 **Exam clue:** Effervescent tablets are dissolved as directed before administration.
 
