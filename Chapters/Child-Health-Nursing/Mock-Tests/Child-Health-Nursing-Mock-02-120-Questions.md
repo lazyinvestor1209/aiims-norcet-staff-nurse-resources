@@ -1,6 +1,6 @@
 # Child Health and Pediatric Nursing Mock 02 — 120 original questions
 
-**Unattempted chapter-only original practice.** 120 original-exclusive questions: 48 Easy, 48 Medium, 24 Difficult. Suggested duration 135 minutes; +1 correct, −1/3 wrong, 0 skipped. Custom NORCET/Staff Nurse exam-style format; not an official past paper. Plain English explanations for all four options. [Chapter](../README.md) · [Mock plan](Child-Health-Nursing-Mock-Test-Plan.md) · [Draft research and selection evidence](../../../Drafts/Child-Health-Nursing/Mock02-20261225/Evidence-and-Selection-Register.md)
+**Unattempted chapter-only original practice.** 120 original-exclusive questions: 48 Easy, 48 Medium, 24 Difficult. Suggested duration 135 minutes; +1 correct, −1/3 wrong, 0 skipped. Custom NORCET/Staff Nurse exam-style format; not an official past paper. Plain English explanations for all four options. [Chapter](../README.md) · [Mock plan](Child-Health-Nursing-Mock-Test-Plan.md) · [Draft research and selection evidence](../../../Evidence/Child-Health-Nursing/Mock02-20261225/Evidence-and-Selection-Register.md)
 
 ### Q001. Two trained healthcare professionals give CPR to a 4-year-old child without an advanced airway. What compression-to-breath ratio is reasonable in AHA 2025 pediatric BLS?
 **Question ID:** CHN-M02-001
