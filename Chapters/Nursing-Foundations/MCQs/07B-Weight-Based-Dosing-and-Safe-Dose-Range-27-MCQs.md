@@ -14,18 +14,18 @@ C. 20 mg and 44 mg
 D. 60 mg and 60 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 60 mg and 132 mg**
 
-**Formula, steps aur reverse check:** 44 lb / 2.2 lb/kg = 20 kg. Correct dose 20 × 3 = 60 mg, erroneous dose 44 × 3 = 132 mg. Reverse: 60/3 = 20 kg, 132/3 = 44 kg. Error factor 132/60 = 2.2.
+**Formula, steps and reverse check:** 44 lb / 2.2 lb/kg = 20 kg. Correct dose 20 × 3 = 60 mg, erroneous dose 44 × 3 = 132 mg. Reverse: 60/3 = 20 kg, 132/3 = 44 kg. Error factor 132/60 = 2.2.
 
-- **A (Correct):** Correct aur erroneous values respectively 60 aur 132 mg hain.
-- **B (Incorrect):** Values reverse hain.
-- **C (Incorrect):** 20 aur 44 weights hain, doses nahi.
-- **D (Incorrect):** Wrong weight se 132 mg aayega, 60 nahi.
+- **A (Correct):** The correct and erroneous values are 60 and 132 mg, respectively.
+- **B (Incorrect):** The values are reversed.
+- **C (Incorrect):** 20 and 44 are weights, not doses.
+- **D (Incorrect):** Using the wrong weight gives 132 mg, not 60 mg.
 
-**Exam clue:** Weight ki unit verify karo.
+**Exam clue:** Verify the weight unit.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#weight-and-frequency) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -45,18 +45,18 @@ C. 1.2 mL
 D. 2.4 mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 1.2 mL**
 
-**Formula, steps aur reverse check:** 2400 g/1000 = 2.4 kg. Dose = 2.4 × 5 = 12 mg. Volume = 12/10 = 1.2 mL. Reverse: 1.2 × 10/2.4 = 5 mg/kg.
+**Formula, steps and reverse check:** 2400 g/1000 = 2.4 kg. Dose = 2.4 × 5 = 12 mg. Volume = 12/10 = 1.2 mL. Reverse: 1.2 × 10/2.4 = 5 mg/kg.
 
 - **A (Incorrect):** 12 mL = 120 mg, tenfold.
-- **B (Incorrect):** 0.12 mL = 1.2 mg, tenfold kam.
+- **B (Incorrect):** 0.12 mL = 1.2 mg, one-tenth of the required dose.
 - **C (Correct):** 1.2 mL = 12 mg.
 - **D (Incorrect):** 2.4 mL = 24 mg, double.
 
-**Exam clue:** Grams ko kg mein convert karo.
+**Exam clue:** Convert grams to kilograms.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#weight-and-frequency) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -76,14 +76,14 @@ C. 288 mg
 D. 432 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 216 mg**
 
-**Formula, steps aur reverse check:** Per dose = 18 × 4 = 72 mg. Doses/day = 24/8 = 3. Daily total = 72 × 3 = 216 mg. Reverse: 216/3/18 = 4 mg/kg/dose.
+**Formula, steps and reverse check:** Per dose = 18 × 4 = 72 mg. Doses/day = 24/8 = 3. Daily total = 72 × 3 = 216 mg. Reverse: 216/3/18 = 4 mg/kg/dose.
 
-- **A (Incorrect):** 72 mg ek dose hai.
-- **B (Correct):** 216 mg teen doses ka total hai.
+- **A (Incorrect):** 72 mg is one dose.
+- **B (Correct):** 216 mg is the total of three doses.
 - **C (Incorrect):** 288 mg implies four doses.
 - **D (Incorrect):** 432 mg implies six doses.
 
@@ -105,18 +105,18 @@ C. 3 mL
 D. 6 mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 6 mL**
 
-**Formula, steps aur reverse check:** Daily = 16 × 12 = 192 mg. Each = 192/4 = 48 mg. Concentration = 24/3 = 8 mg/mL. Volume = 48/8 = 6 mL. Reverse: 6 × 8 × 4/16 = 12 mg/kg/day.
+**Formula, steps and reverse check:** Daily = 16 × 12 = 192 mg. Each = 192/4 = 48 mg. Concentration = 24/3 = 8 mg/mL. Volume = 48/8 = 6 mL. Reverse: 6 × 8 × 4/16 = 12 mg/kg/day.
 
-- **A (Incorrect):** 24 mL gives entire daily mass 192 mg at once.
-- **B (Incorrect):** 12 mL gives 96 mg, twice per dose.
-- **C (Incorrect):** 3 mL gives 24 mg, half per dose.
+- **A (Incorrect):** 24 mL gives the entire daily mass of 192 mg at once.
+- **B (Incorrect):** 12 mL gives 96 mg, twice the required amount per dose.
+- **C (Incorrect):** 3 mL gives 24 mg, half the required amount per dose.
 - **D (Correct):** 6 mL gives 48 mg.
 
-**Exam clue:** Daily mass ko frequency se divide karo.
+**Exam clue:** Divide the daily mass by the frequency.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#weight-and-frequency) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -134,18 +134,18 @@ C. 12 mg and 12 mg
 D. 24 mg and 168 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 12 mg and 84 mg**
 
-**Formula, steps aur reverse check:** 0.5 × 24 = 12 mg per intended weekly dose. Erroneous daily schedule gives 12 × 7 = 84 mg in seven days. Reverse: 84/7 = 12 mg.
+**Formula, steps and reverse check:** 0.5 × 24 = 12 mg per intended weekly dose. Erroneous daily schedule gives 12 × 7 = 84 mg in seven days. Reverse: 84/7 = 12 mg.
 
-- **A (Correct):** 12 mg intended, 84 mg erroneous total hai.
-- **B (Incorrect):** Dono totals reverse hain.
-- **C (Incorrect):** Daily frequency se weekly total sevenfold hoga.
-- **D (Incorrect):** 24 mg per dose implies 1 mg/kg, double.
+- **A (Correct):** 12 mg is intended; 84 mg is the erroneous total.
+- **B (Incorrect):** The two totals are reversed.
+- **C (Incorrect):** A daily schedule gives a sevenfold weekly total.
+- **D (Incorrect):** 24 mg per dose implies 1 mg/kg, double the intended rate.
 
-**Exam clue:** Weekly/daily discrepancy promptly clarify karo.
+**Exam clue:** Promptly clarify any weekly-versus-daily discrepancy.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#weight-and-frequency) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -163,18 +163,18 @@ C. 180 mg
 D. 225 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 180 mg**
 
-**Formula, steps aur reverse check:** Weight calculation = 25 × 8 = 200 mg. Stated cap = 180 mg. Lower of both = 180 mg. Reverse: 180/25 = 7.2 mg/kg, cap respected.
+**Formula, steps and reverse check:** Weight calculation = 25 × 8 = 200 mg. Stated cap = 180 mg. Lower of both = 180 mg. Reverse: 180/25 = 7.2 mg/kg, cap respected.
 
-- **A (Incorrect):** 200 mg cap se 20 mg zyada hai.
-- **B (Incorrect):** 160 mg arbitrary reduction hai, specified cap rule ka result nahi.
-- **C (Correct):** 180 mg protocol cap ke according correct hai.
-- **D (Incorrect):** 225 mg cap se 45 mg zyada.
+- **A (Incorrect):** 200 mg exceeds the cap by 20 mg.
+- **B (Incorrect):** 160 mg is an arbitrary reduction, not the result of the stated cap rule.
+- **C (Correct):** 180 mg is correct according to the protocol cap.
+- **D (Incorrect):** 225 mg exceeds the cap by 45 mg.
 
-**Exam clue:** Weight-based amount aur absolute cap dono check karo.
+**Exam clue:** Check the weight-based amount and the absolute cap.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#dose-limits-and-ranges) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -192,18 +192,18 @@ C. 180 mg
 D. 250 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 80 mg**
 
-**Formula, steps aur reverse check:** Daily allowance = 22 × 15 = 330 mg. Given = 100 + 150 = 250 mg. Remaining = 330 − 250 = 80 mg. Reverse: 250 + 80 = 330 mg.
+**Formula, steps and reverse check:** Daily allowance = 22 × 15 = 330 mg. Given = 100 + 150 = 250 mg. Remaining = 330 − 250 = 80 mg. Reverse: 250 + 80 = 330 mg.
 
-- **A (Incorrect):** 330 mg full daily allowance hai.
-- **B (Correct):** 80 mg remaining hai.
-- **C (Incorrect):** 180 mg only 150 mg dose subtract karta hai.
-- **D (Incorrect):** 250 mg already administered hai.
+- **A (Incorrect):** 330 mg is the full daily allowance.
+- **B (Correct):** 80 mg remains.
+- **C (Incorrect):** 180 mg subtracts only the 150 mg dose.
+- **D (Incorrect):** 250 mg has already been given.
 
-**Exam clue:** Remaining allowance next dose authorization nahi hai.
+**Exam clue:** A remaining allowance does not authorize the next dose.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#dose-limits-and-ranges) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -221,18 +221,18 @@ C. Below lower limit by 60 mg
 D. Below lower limit by 12 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Below lower limit by 12 mg**
 
-**Formula, steps aur reverse check:** Lower = 12 × 6 = 72 mg, upper = 12 × 10 = 120 mg. Ordered 60 mg, lower se 72 − 60 = 12 mg kam. Reverse: 60/12 = 5 mg/kg.
+**Formula, steps and reverse check:** Lower = 12 × 6 = 72 mg, upper = 12 × 10 = 120 mg. The ordered 60 mg is below the lower limit by 72 − 60 = 12 mg. Reverse: 60/12 = 5 mg/kg.
 
-- **A (Incorrect):** 60 mg range 72–120 mg ke andar nahi.
-- **B (Incorrect):** Upper bound 120 mg hai, 60 mg usse above nahi.
-- **C (Incorrect):** Difference 12 mg hai, 60 mg nahi.
-- **D (Correct):** 12 mg below lower bound correct hai.
+- **A (Incorrect):** 60 mg is not within the 72–120 mg range.
+- **B (Incorrect):** The upper bound is 120 mg, and 60 mg is not above it.
+- **C (Incorrect):** The difference is 12 mg, not 60 mg.
+- **D (Correct):** 12 mg below the lower bound is correct.
 
-**Exam clue:** Lower aur upper limits separately calculate karo.
+**Exam clue:** Calculate the lower and upper limits separately.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#dose-limits-and-ranges) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -250,18 +250,18 @@ C. Each dose exceeds the per-dose limit
 D. Daily total exceeds the limit by 540 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Per-dose amount fits, but daily total exceeds the limit by 180 mg**
 
-**Formula, steps aur reverse check:** Per-dose limit = 18 × 10 = 180 mg. Daily max = 18 × 30 = 540 mg. Every 6h = 4 doses/day. Total = 180 × 4 = 720 mg/day. Excess = 720 − 540 = 180 mg. Reverse: 720/18 = 40 mg/kg/day.
+**Formula, steps and reverse check:** Per-dose limit = 18 × 10 = 180 mg. Daily max = 18 × 30 = 540 mg. Every 6h = 4 doses/day. Total = 180 × 4 = 720 mg/day. Excess = 720 − 540 = 180 mg. Reverse: 720/18 = 40 mg/kg/day.
 
-- **A (Correct):** Per-dose limit met, daily excess 180 mg hai.
-- **B (Incorrect):** Daily max cross hota hai.
-- **C (Incorrect):** Each dose equals per-dose limit.
-- **D (Incorrect):** 540 mg daily limit hai, excess nahi.
+- **A (Correct):** The per-dose limit is met, but the daily excess is 180 mg.
+- **B (Incorrect):** The daily maximum is exceeded.
+- **C (Incorrect):** Each dose equals the per-dose limit.
+- **D (Incorrect):** 540 mg is the daily limit, not the excess.
 
-**Exam clue:** Per-dose aur daily limits independently verify karo.
+**Exam clue:** Verify per-dose and daily limits independently.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#dose-limits-and-ranges) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -279,18 +279,18 @@ C. 120–150 mg
 D. 4–6 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 120–150 mg**
 
-**Formula, steps aur reverse check:** Weight range = 30 × 4 to 30 × 6 = 120–180 mg. Absolute cap 150 mg, so valid intersection 120–150 mg. Reverse: 120/30 = 4, 150/30 = 5 mg/kg.
+**Formula, steps and reverse check:** Weight range = 30 × 4 to 30 × 6 = 120–180 mg. Absolute cap 150 mg, so valid intersection 120–150 mg. Reverse: 120/30 = 4, 150/30 = 5 mg/kg.
 
-- **A (Incorrect):** 120–180 allows above cap.
-- **B (Incorrect):** 150–180 omits valid lower doses and exceeds cap.
-- **C (Correct):** 120–150 meets both constraints.
-- **D (Incorrect):** 4–6 mg/kg rate hai, total mg nahi.
+- **A (Incorrect):** 120–180 mg allows doses above the cap.
+- **B (Incorrect):** 150–180 mg omits valid lower doses and exceeds the cap.
+- **C (Correct):** 120–150 mg meets both constraints.
+- **D (Incorrect):** 4–6 mg/kg is the rate, not the total mass in mg.
 
-**Exam clue:** Upper bound ko cap se restrict karo.
+**Exam clue:** Restrict the upper bound to the cap.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#dose-limits-and-ranges) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -308,18 +308,18 @@ C. 20 mL
 D. 98 mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 14 mL**
 
-**Formula, steps aur reverse check:** Dose = 14 × 7 = 98 mg. Concentration = 35/5 = 7 mg/mL. Volume = 98/7 = 14 mL. Reverse: 14 × 7/14 = 7 mg/kg.
+**Formula, steps and reverse check:** Dose = 14 × 7 = 98 mg. Concentration = 35/5 = 7 mg/mL. Volume = 98/7 = 14 mL. Reverse: 14 × 7/14 = 7 mg/kg.
 
 - **A (Incorrect):** 7 mL = 49 mg.
 - **B (Correct):** 14 mL = 98 mg.
 - **C (Incorrect):** 20 mL = 140 mg.
 - **D (Incorrect):** 98 mL = 686 mg.
 
-**Exam clue:** mg/kg se mass, phir concentration se volume.
+**Exam clue:** Calculate mass from mg/kg, then volume from concentration.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#concentration-and-dosing-basis) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -339,18 +339,18 @@ C. 0.8 mL
 D. 2 mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 2 mL**
 
-**Formula, steps aur reverse check:** 25 × 32 = 800 micrograms = 0.8 mg. Volume = 0.8/0.4 = 2 mL. Reverse: 2 × 0.4 × 1000/32 = 25 micrograms/kg.
+**Formula, steps and reverse check:** 25 × 32 = 800 micrograms = 0.8 mg. Volume = 0.8/0.4 = 2 mL. Reverse: 2 × 0.4 × 1000/32 = 25 micrograms/kg.
 
 - **A (Incorrect):** 0.2 mL = 80 micrograms.
 - **B (Incorrect):** 20 mL = 8000 micrograms.
 - **C (Incorrect):** 0.8 mL = 320 micrograms.
 - **D (Correct):** 2 mL = 800 micrograms.
 
-**Exam clue:** Mass units match karo.
+**Exam clue:** Use matching mass units.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#concentration-and-dosing-basis) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -370,18 +370,18 @@ C. 12 mL
 D. 180 mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 3 mL**
 
-**Formula, steps aur reverse check:** Dose = 12 × 15 = 180 units. Volume = 180/60 = 3 mL. Reverse: 3 × 60/15 = 12 units/kg.
+**Formula, steps and reverse check:** Dose = 12 × 15 = 180 units. Volume = 180/60 = 3 mL. Reverse: 3 × 60/15 = 12 units/kg.
 
 - **A (Correct):** 3 mL = 180 units.
 - **B (Incorrect):** 0.3 mL = 18 units.
 - **C (Incorrect):** 12 mL = 720 units.
 - **D (Incorrect):** 180 mL = 10800 units.
 
-**Exam clue:** Units ko mg assume mat karo.
+**Exam clue:** Do not assume units mean mg.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#concentration-and-dosing-basis) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -399,18 +399,18 @@ C. 60 mg
 D. 75 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 60 mg**
 
-**Formula, steps aur reverse check:** 0.75 m² × 80 mg/m² = 60 mg. Reverse: 60/0.75 = 80 mg/m².
+**Formula, steps and reverse check:** 0.75 m² × 80 mg/m² = 60 mg. Reverse: 60/0.75 = 80 mg/m².
 
 - **A (Incorrect):** 80 mg would correspond to 1 m².
-- **B (Incorrect):** 106.7 mg is approximately 80/0.75, multiply required.
-- **C (Correct):** 60 mg correct mass hai.
+- **B (Incorrect):** 106.7 mg is approximately 80/0.75, but multiplication is required.
+- **C (Correct):** 60 mg is the correct mass.
 - **D (Incorrect):** 75 mg implies 100 mg/m².
 
-**Exam clue:** Verified BSA use karo.
+**Exam clue:** Use verified BSA.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#concentration-and-dosing-basis) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -428,18 +428,18 @@ C. 60 mg
 D. 83.3 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 50 mg**
 
-**Formula, steps aur reverse check:** BSA = √(100 × 25/3600) = √(25/36) = 5/6 m². Dose = 60 × 5/6 = 50 mg. Reverse: (50/60)² × 3600 = 2500 = 100 × 25.
+**Formula, steps and reverse check:** BSA = √(100 × 25/3600) = √(25/36) = 5/6 m². Dose = 60 × 5/6 = 50 mg. Reverse: (50/60)² × 3600 = 2500 = 100 × 25.
 
-- **A (Incorrect):** 41.7 mg is result of skipping square root.
-- **B (Correct):** 50 mg exact before rounding hai.
-- **C (Incorrect):** 60 mg assumes BSA 1 m².
-- **D (Incorrect):** 83.3 mg implies dose rate 100 mg/m², not 60.
+- **A (Incorrect):** 41.7 mg results from skipping the square root.
+- **B (Correct):** 50 mg is exact before rounding.
+- **C (Incorrect):** 60 mg assumes a BSA of 1 m².
+- **D (Incorrect):** 83.3 mg implies a dose rate of 100 mg/m², not 60.
 
-**Exam clue:** Mosteller formula mein square root important hai.
+**Exam clue:** The square root in the Mosteller formula is important.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#concentration-and-dosing-basis) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -457,18 +457,18 @@ C. 150 mg
 D. 30 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 30 mg**
 
-**Formula, steps aur reverse check:** Old = 25 × 6 = 150 mg, new = 20 × 6 = 120 mg. Difference = 30 mg. Reverse: (25 − 20) × 6 = 30 mg.
+**Formula, steps and reverse check:** Old = 25 × 6 = 150 mg, new = 20 × 6 = 120 mg. Difference = 30 mg. Reverse: (25 − 20) × 6 = 30 mg.
 
-- **A (Incorrect):** 6 mg/kg rate hai, difference nahi.
-- **B (Incorrect):** 120 mg new dose hai.
-- **C (Incorrect):** 150 mg old dose hai.
-- **D (Correct):** 30 mg difference hai.
+- **A (Incorrect):** 6 mg/kg is the rate, not the difference.
+- **B (Incorrect):** 120 mg is the new dose.
+- **C (Incorrect):** 150 mg is the old dose.
+- **D (Correct):** 30 mg is the difference.
 
-**Exam clue:** Weight change par authorized review karo.
+**Exam clue:** Arrange authorized review after a change in weight.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#concentration-and-dosing-basis) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -486,18 +486,18 @@ C. 50 mg
 D. 100 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 60 mg**
 
-**Formula, steps aur reverse check:** First interval 10 se below 20 kg hai, second 20 through 30 kg. Exactly 20 second band mein aata hai. Reverse check: 20 excluded from first, included in second.
+**Formula, steps and reverse check:** The first interval is from 10 to below 20 kg, the second is 20 through 30 kg. Exactly 20 kg falls in the second band. Reverse check: 20 excluded from first, included in second.
 
-- **A (Correct):** 60 mg applies at boundary.
+- **A (Correct):** 60 mg applies at the boundary.
 - **B (Incorrect):** 40 mg applies only below 20 kg.
-- **C (Incorrect):** 50 mg interpolation stated protocol mein nahi.
-- **D (Incorrect):** 100 mg adds both bands incorrectly.
+- **C (Incorrect):** 50 mg uses interpolation not specified in the protocol.
+- **D (Incorrect):** 100 mg incorrectly adds both bands.
 
-**Exam clue:** Inclusive aur exclusive boundary padho.
+**Exam clue:** Read inclusive and exclusive boundaries carefully.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#concentration-and-dosing-basis) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -515,18 +515,18 @@ C. 140 mg
 D. 70 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 140 mg**
 
-**Formula, steps aur reverse check:** Protocol dosing weight 70 kg hai. 70 × 2 = 140 mg. Reverse: 140/2 = 70 kg.
+**Formula, steps and reverse check:** The protocol dosing weight is 70 kg. 70 × 2 = 140 mg. Reverse: 140/2 = 70 kg.
 
-- **A (Incorrect):** 200 mg actual 100 kg use karta hai.
-- **B (Incorrect):** 170 mg implies 85 kg, not given.
-- **C (Correct):** 140 mg stated dosing weight se calculated hai.
-- **D (Incorrect):** 70 mg weight ko dose samajhta hai.
+- **A (Incorrect):** 200 mg uses the actual weight of 100 kg.
+- **B (Incorrect):** 170 mg implies 85 kg, which was not given.
+- **C (Correct):** 140 mg is calculated using the stated dosing weight.
+- **D (Incorrect):** 70 mg mistakes the weight for the dose.
 
-**Exam clue:** Dosing weight drug-specific authorized rule se choose hoti hai.
+**Exam clue:** Dosing weight is chosen using the authorized drug-specific rule.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#concentration-and-dosing-basis) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -544,18 +544,18 @@ C. 100 mg/kg
 D. 200 mg/kg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 10 mg/kg**
 
-**Formula, steps aur reverse check:** Planned daily = 10 × 20 = 200 mg. Two doses = 100 mg each. Actual documented one dose = 100 mg. Per kg = 100/10 = 10 mg/kg. Reverse: 10 × 10 = 100 mg.
+**Formula, steps and reverse check:** Planned daily = 10 × 20 = 200 mg. Two doses = 100 mg each. Actual documented one dose = 100 mg. Per kg = 100/10 = 10 mg/kg. Reverse: 10 × 10 = 100 mg.
 
-- **A (Incorrect):** 20 mg/kg intended daily amount hai.
-- **B (Correct):** 10 mg/kg actual documented amount hai.
-- **C (Incorrect):** 100 mg actual mass hai, mg/kg nahi.
-- **D (Incorrect):** 200 mg planned daily mass hai.
+- **A (Incorrect):** 20 mg/kg is the intended daily amount.
+- **B (Correct):** 10 mg/kg is the actual documented amount.
+- **C (Incorrect):** 100 mg is the actual mass, not mg/kg.
+- **D (Incorrect):** 200 mg is the planned daily mass.
 
-**Exam clue:** Planned and actual amounts distinguish karo.
+**Exam clue:** Distinguish planned and actual amounts.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#review-and-error-prevention) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -573,18 +573,18 @@ C. 0.167 mg/kg
 D. 6 mg/kg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 6 mg/kg**
 
-**Formula, steps aur reverse check:** Dose per kg = 90 mg/15 kg = 6 mg/kg per dose. Reverse: 6 × 15 = 90 mg.
+**Formula, steps and reverse check:** Dose per kg = 90 mg/15 kg = 6 mg/kg per dose. Reverse: 6 × 15 = 90 mg.
 
-- **A (Incorrect):** 90 mg total mass hai.
-- **B (Incorrect):** 15 kg body weight hai.
-- **C (Incorrect):** 0.167 is inverted ratio 15/90.
-- **D (Correct):** 6 mg/kg correct comparison hai.
+- **A (Incorrect):** 90 mg is total mass.
+- **B (Incorrect):** 15 kg is body weight.
+- **C (Incorrect):** 0.167 is the inverted ratio 15/90.
+- **D (Correct):** 6 mg/kg is the correct comparison.
 
-**Exam clue:** Reference units match karo.
+**Exam clue:** Match the reference units.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#review-and-error-prevention) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -602,18 +602,18 @@ C. 180 mg/day versus 180 mg/day
 D. 60 mg/day versus 180 mg/day
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 180 mg/day versus 540 mg/day**
 
-**Formula, steps aur reverse check:** First: 9 × 20 = 180 mg/day, divided into 3 = 60 mg each. Second: 9 × 20 = 180 mg/dose, 3 × 180 = 540 mg/day. Reverse: 180/20 = 9 mg/kg/day and 540/3/20 = 9 mg/kg/dose.
+**Formula, steps and reverse check:** First: 9 × 20 = 180 mg/day, divided into 3 = 60 mg each. Second: 9 × 20 = 180 mg/dose, 3 × 180 = 540 mg/day. Reverse: 180/20 = 9 mg/kg/day and 540/3/20 = 9 mg/kg/dose.
 
-- **A (Correct):** 180 vs 540 correct daily totals.
-- **B (Incorrect):** Totals reverse hain.
-- **C (Incorrect):** Second daily amount 540 mg hai.
-- **D (Incorrect):** 60 mg first per-dose amount hai.
+- **A (Correct):** 180 and 540 mg are the correct daily totals.
+- **B (Incorrect):** The totals are reversed.
+- **C (Incorrect):** The second daily amount is 540 mg.
+- **D (Incorrect):** 60 mg is the first per-dose amount.
 
-**Exam clue:** mg/kg/day aur mg/kg/dose different hain.
+**Exam clue:** mg/kg/day and mg/kg/dose are different.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#review-and-error-prevention) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -631,18 +631,18 @@ C. 30 mg
 D. 5 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 30 mg**
 
-**Formula, steps aur reverse check:** Confirmed group q12h. Dose = 3 × 5 = 15 mg. 24/12 = 2 doses, daily = 30 mg. Reverse: 30/2/3 = 5 mg/kg/dose.
+**Formula, steps and reverse check:** Confirmed group q12h. Dose = 3 × 5 = 15 mg. 24/12 = 2 doses, daily = 30 mg. Reverse: 30/2/3 = 5 mg/kg/dose.
 
-- **A (Incorrect):** 45 mg q8h group ka total hai.
-- **B (Incorrect):** 15 mg one dose hai.
-- **C (Correct):** 30 mg correct daily total.
-- **D (Incorrect):** 5 mg/kg rate hai, total mass nahi.
+- **A (Incorrect):** 45 mg is the total for the every-8-hour group.
+- **B (Incorrect):** 15 mg is one dose.
+- **C (Correct):** 30 mg is the correct daily total.
+- **D (Incorrect):** 5 mg/kg is the rate, not the total mass.
 
-**Exam clue:** Age-specific interval verify karo.
+**Exam clue:** Verify the age-specific interval.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#review-and-error-prevention) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -660,16 +660,16 @@ C. 128 mg
 D. 160 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 32 mg**
 
-**Formula, steps aur reverse check:** Maximum = 16 × 8 = 128 mg. Excess = 160 − 128 = 32 mg. Reverse: 128 + 32 = 160 mg, proposed rate 10 mg/kg.
+**Formula, steps and reverse check:** Maximum = 16 × 8 = 128 mg. Excess = 160 − 128 = 32 mg. Reverse: 128 + 32 = 160 mg, proposed rate 10 mg/kg.
 
-- **A (Incorrect):** 8 mg/kg rate hai, excess nahi.
-- **B (Correct):** 32 mg excess hai.
-- **C (Incorrect):** 128 mg maximum hai.
-- **D (Incorrect):** 160 mg proposed dose hai.
+- **A (Incorrect):** 8 mg/kg is the rate, not the excess.
+- **B (Correct):** 32 mg is the excess.
+- **C (Incorrect):** 128 mg is the maximum.
+- **D (Incorrect):** 160 mg is the proposed dose.
 
 **Exam clue:** Excess = proposed minus allowed maximum.
 
@@ -689,18 +689,18 @@ C. It delivers 120 mg/day
 D. It delivers 360 mg/day, three times the planned total
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. It delivers 360 mg/day, three times the planned total**
 
-**Formula, steps aur reverse check:** Planned each = 120/3 = 40 mg = 2 mL. Proposed 6 mL × 20 = 120 mg each, ×3 = 360 mg/day. Reverse: 360/120 = 3.
+**Formula, steps and reverse check:** Planned each = 120/3 = 40 mg = 2 mL. Proposed 6 mL × 20 = 120 mg each, ×3 = 360 mg/day. Reverse: 360/120 = 3.
 
-- **A (Incorrect):** 6 mL is total daily planned volume, not each time.
-- **B (Incorrect):** Proposed amount triple hai, half nahi.
-- **C (Incorrect):** 120 mg proposed per-dose mass hai.
-- **D (Correct):** 360 mg/day triple planned total hai.
+- **A (Incorrect):** 6 mL is the planned total daily volume, not each dose.
+- **B (Incorrect):** The proposed amount is triple, not half.
+- **C (Incorrect):** 120 mg is the proposed per-dose mass.
+- **D (Correct):** 360 mg/day is triple the planned total.
 
-**Exam clue:** Daily volume ko per-dose volume mat samjho.
+**Exam clue:** Do not confuse daily volume with per-dose volume.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#review-and-error-prevention) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -718,18 +718,18 @@ C. From 8.4 mg to 9 mg
 D. From 0.84 mg to 0.84 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. From 0.84 mg to 0.90 mg**
 
-**Formula, steps aur reverse check:** 2.8 × 0.3 = 0.84 mg, rounded weight 3 × 0.3 = 0.90 mg. Difference 0.06 mg. Reverse: 0.84/0.3 = 2.8 kg and 0.90/0.3 = 3 kg.
+**Formula, steps and reverse check:** 2.8 × 0.3 = 0.84 mg, rounded weight 3 × 0.3 = 0.90 mg. Difference 0.06 mg. Reverse: 0.84/0.3 = 2.8 kg and 0.90/0.3 = 3 kg.
 
-- **A (Correct):** 0.84 to 0.90 mg correct.
-- **B (Incorrect):** Values reverse hain.
-- **C (Incorrect):** 8.4 and 9 mg tenfold errors hain.
-- **D (Incorrect):** Weight rounding changes dose.
+- **A (Correct):** 0.84 to 0.90 mg is correct.
+- **B (Incorrect):** The values are reversed.
+- **C (Incorrect):** 8.4 and 9 mg are tenfold errors.
+- **D (Incorrect):** Weight rounding changes the dose.
 
-**Exam clue:** Premature rounding avoid karo.
+**Exam clue:** Avoid premature rounding.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#review-and-error-prevention) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -749,18 +749,18 @@ C. 4 mg/kg/day
 D. 0.25 mg/kg/day
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 4 mg/kg/day**
 
-**Formula, steps aur reverse check:** 48 mg/day /12 kg = 4 mg/kg/day. Reverse: 4 × 12 = 48 mg/day.
+**Formula, steps and reverse check:** 48 mg/day /12 kg = 4 mg/kg/day. Reverse: 4 × 12 = 48 mg/day.
 
-- **A (Incorrect):** 48 mg/day absolute daily mass hai.
-- **B (Incorrect):** 12 kg weight hai.
-- **C (Correct):** 4 mg/kg/day correct hai.
-- **D (Incorrect):** 0.25 is inverted ratio 12/48.
+- **A (Incorrect):** 48 mg/day is the absolute daily mass.
+- **B (Incorrect):** 12 kg is the weight.
+- **C (Correct):** 4 mg/kg/day is correct.
+- **D (Incorrect):** 0.25 is the inverted ratio 12/48.
 
-**Exam clue:** Daily mass divide by kg.
+**Exam clue:** Divide daily mass by kilograms.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#review-and-error-prevention) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
@@ -778,18 +778,18 @@ C. Above range by 10 mg
 D. At the lower bound of 24 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. At the upper bound of 40 mg**
 
-**Formula, steps aur reverse check:** Range = 8 × 3 to 8 × 5 = 24–40 mg. Proposed = 4 mL × 10 = 40 mg. Reverse: 40/8 = 5 mg/kg, exactly upper bound.
+**Formula, steps and reverse check:** Range = 8 × 3 to 8 × 5 = 24–40 mg. Proposed = 4 mL × 10 = 40 mg. Reverse: 40/8 = 5 mg/kg, exactly upper bound.
 
-- **A (Incorrect):** 16 mg range width hai, proposed below nahi.
-- **B (Correct):** 40 mg upper bound equal hai.
-- **C (Incorrect):** Excess 40 − 40 = 0 mg, not 10.
-- **D (Incorrect):** 24 mg lower bound hai, actual 40 mg.
+- **A (Incorrect):** 16 mg is the range width; the proposed dose is not below it.
+- **B (Correct):** 40 mg equals the upper bound.
+- **C (Incorrect):** Excess = 40 − 40 = 0 mg, not 10 mg.
+- **D (Incorrect):** 24 mg is the lower bound, but the actual amount is 40 mg.
 
-**Exam clue:** Numeric fit alone clinical authorization prove nahi karta.
+**Exam clue:** A numerical fit alone does not establish clinical authorization.
 
 [Concept](../Concepts/07B-Weight-Based-Dosing-and-Safe-Dose-Range.md#review-and-error-prevention) · [Open RN Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK593207/)
 
