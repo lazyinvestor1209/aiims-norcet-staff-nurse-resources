@@ -15,11 +15,11 @@
 - **C.** Crest
 - **D.** Tubercle
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Foramen**
 
-Foramen bone ki opening hai. Fossa depression, crest raised ridge aur tubercle small rounded projection hota hai. In landmarks se nerves aur vessels ki location samajh aati hai.
+A foramen is an opening in a bone. A fossa is a depression, a crest is a raised ridge, and a tubercle is a small rounded projection. These landmarks help identify the location of nerves and blood vessels.
 
 </details>
 
@@ -34,11 +34,11 @@ Foramen bone ki opening hai. Fossa depression, crest raised ridge aur tubercle s
 - **C.** Alveolar sacs
 - **D.** Skeletal muscle fibers
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Skeletal muscle fibers**
 
-Fascicle multiple muscle fibers ka bundle hai. Muscle fiber ek elongated contractile cell hoti hai. Osteocytes bone cells, nephrons renal units aur alveolar sacs respiratory structures hain.
+A fascicle is a bundle of muscle fibers. Each muscle fiber is an elongated contractile cell. Osteocytes are bone cells, nephrons are kidney units, and alveolar sacs are respiratory structures.
 
 </details>
 
@@ -53,11 +53,11 @@ Fascicle multiple muscle fibers ka bundle hai. Muscle fiber ek elongated contrac
 - **C.** Flexor-pronator and extensor-supinator groups
 - **D.** Only hip abductors and adductors
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Flexor-pronator and extensor-supinator groups**
 
-Anterior forearm mainly flexor-pronator aur posterior mainly extensor-supinator muscles contain karta hai. Hip groups aur quadriceps-hamstrings lower limb mein hain. Respiratory-cardiac groups is regional classification ka part nahi hain.
+The anterior forearm mainly contains flexor-pronator muscles, while the posterior forearm mainly contains extensor-supinator muscles. The hip muscle groups, quadriceps and hamstrings are in the lower limb. Respiratory and cardiac muscles are not part of this regional classification.
 
 </details>
 
@@ -72,11 +72,11 @@ Anterior forearm mainly flexor-pronator aur posterior mainly extensor-supinator 
 - **C.** Muscle to bone
 - **D.** Neuron to muscle fiber
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Bone to bone**
 
-Ligament bones connect karke joint stability support karta hai. Tendon muscle-bone connect karta hai. Neuromuscular junction nerve-muscle contact hai. Artery-vein connection vascular system ka concept hai.
+A ligament connects bones and helps stabilize a joint. A tendon connects muscle to bone. A neuromuscular junction is a contact between a nerve and muscle. Arteries and veins belong to the vascular system.
 
 </details>
 
@@ -91,11 +91,11 @@ Ligament bones connect karke joint stability support karta hai. Tendon muscle-bo
 - **C.** Cricoid cartilage
 - **D.** Epiglottis
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Thyroid cartilage**
 
-Thyroid cartilage ke anterior plates laryngeal prominence banate hain. Cricoid lower complete ring hai. Epiglottis airway protection mein aur arytenoids vocal fold movements mein role rakhte hain.
+The front plates of the thyroid cartilage form the laryngeal prominence. The cricoid is the complete ring below it. The epiglottis helps protect the airway, and the arytenoid cartilages help move the vocal folds.
 
 </details>
 
@@ -110,11 +110,11 @@ Thyroid cartilage ke anterior plates laryngeal prominence banate hain. Cricoid l
 - **C.** Corpus callosum
 - **D.** Pons
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Choroid plexus**
 
-Choroid plexus ventricles mein CSF produce karta hai. Cerebellum movement coordination, corpus callosum hemispheric connection aur pons brainstem signaling mein role rakhta hai.
+The choroid plexus produces cerebrospinal fluid in the ventricles. The cerebellum helps coordinate movement, the corpus callosum connects the cerebral hemispheres, and the pons supports signaling in the brainstem.
 
 </details>
 
@@ -129,11 +129,11 @@ Choroid plexus ventricles mein CSF produce karta hai. Cerebellum movement coordi
 - **C.** Lacrimal duct
 - **D.** Pupil
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Pupil**
 
-Pupil iris ke beech opening hai. Iris muscles iska size change karti hain. Optic disc nerve exit hai, fovea detailed vision aur lacrimal duct tear drainage se related hai.
+The pupil is the opening in the center of the iris. Iris muscles adjust its size. The optic disc is the exit point of the optic nerve, the fovea supports detailed vision, and the lacrimal duct drains tears.
 
 </details>
 
@@ -148,11 +148,11 @@ Pupil iris ke beech opening hai. Iris muscles iska size change karti hain. Optic
 - **C.** Diaphragm
 - **D.** Rectus abdominis
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Diaphragm**
 
-Diaphragm contract hokar flatten hoti hai aur thoracic volume badhati hai. Abdominal aur internal intercostal muscles forced expiration mein assist kar sakti hain. Anal sphincter continence se related hai.
+The diaphragm contracts and flattens, increasing chest volume. Abdominal and internal intercostal muscles can assist forced expiration. The anal sphincter controls continence.
 
 </details>
 

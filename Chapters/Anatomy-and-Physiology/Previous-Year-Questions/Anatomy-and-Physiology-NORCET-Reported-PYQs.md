@@ -15,11 +15,11 @@
 - **C.** Hypoglossal nerve
 - **D.** Greater auricular nerve
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Recurrent laryngeal nerve**
 
-Recurrent laryngeal nerve most intrinsic laryngeal muscles ko control karti hai. Injury se voice hoarse ho sakti hai. Phrenic diaphragm, hypoglossal tongue aur greater auricular skin sensation se related hain. Airway symptoms urgently assess karo.
+The recurrent laryngeal nerve controls most intrinsic laryngeal muscles. Injury can cause hoarseness. The phrenic nerve is related to the diaphragm, the hypoglossal nerve to the tongue, and the greater auricular nerve to skin sensation. Urgently assess any airway symptoms.
 
 </details>
 
@@ -34,11 +34,11 @@ Recurrent laryngeal nerve most intrinsic laryngeal muscles ko control karti hai.
 - **C.** Facial nerve
 - **D.** Trochlear nerve
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Trochlear nerve**
 
-CN IV superior oblique ko supply karti hai. Source ka movement description ambiguous ho sakta hai, isliye question ko specific muscle ke basis par clear kiya hai. CN VI lateral rectus, CN II vision aur CN VII facial expression se related hain.
+Cranial nerve IV supplies the superior oblique muscle. The source description of movement may be ambiguous, so the question specifies the muscle. Cranial nerve VI supplies the lateral rectus, cranial nerve II supports vision, and cranial nerve VII supports facial expression.
 
 </details>
 
@@ -53,11 +53,11 @@ CN IV superior oblique ko supply karti hai. Source ka movement description ambig
 - **C.** Nine
 - **D.** Four
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Nine**
 
-Two vertical aur two horizontal reference lines abdomen ko nine regions mein divide karti hain. Four alternate quadrant method hai. Six aur twelve conventional clinical region count nahi hain.
+Two vertical and two horizontal reference lines divide the abdomen into nine regions. Four is the alternative quadrant system. Six and 12 are not the conventional clinical region count.
 
 </details>
 
@@ -72,11 +72,11 @@ Two vertical aur two horizontal reference lines abdomen ko nine regions mein div
 - **C.** TSH
 - **D.** Prolactin
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. ADH**
 
-Head trauma hypothalamic-pituitary ADH pathway affect kar sakta hai. ADH kam ho toh kidney water conserve nahi karti. TSH thyroid, prolactin breast milk production aur calcitonin calcium regulation mein role rakhte hain. Urine concentration aur sodium assess karke cause establish hota hai.
+Head trauma may affect the hypothalamic-pituitary ADH pathway. Reduced ADH can prevent the kidneys from conserving water. TSH relates to thyroid function, prolactin to milk production, and calcitonin to calcium regulation. Urine concentration and sodium assessment help determine the cause.
 
 </details>
 
@@ -91,11 +91,11 @@ Head trauma hypothalamic-pituitary ADH pathway affect kar sakta hai. ADH kam ho 
 - **C.** Low-volume concentrated urine
 - **D.** Complete absence of urine in every case
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. High-volume dilute urine**
 
-ADH collecting ducts mein water reabsorption support karta hai. ADH action kam ho toh water urine mein reh jaata hai. Concentrated urine ADH action se favored hai. Anuria aur heavy albumin loss alag renal problems suggest kar sakte hain.
+ADH promotes water reabsorption in the collecting ducts. Reduced ADH action leaves more water in the urine. ADH favors concentrated urine. Anuria and significant albumin loss may point to different kidney problems.
 
 </details>
 
@@ -110,11 +110,11 @@ ADH collecting ducts mein water reabsorption support karta hai. ADH action kam h
 - **C.** Adrenal medulla
 - **D.** Pancreatic islets
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Parathyroid glands**
 
-Parathyroid PTH release karti hain. PTH kidney calcium conserve karne aur vitamin D activation support karne mein help karta hai. Pineal melatonin, adrenal medulla catecholamines aur pancreas insulin-glucagon banata hai.
+The parathyroid glands release PTH. PTH helps the kidneys conserve calcium and supports vitamin D activation. The pineal gland produces melatonin, the adrenal medulla produces catecholamines, and the pancreas produces insulin and glucagon.
 
 </details>
 
@@ -129,11 +129,11 @@ Parathyroid PTH release karti hain. PTH kidney calcium conserve karne aur vitami
 - **C.** Lordosis
 - **D.** Genu varum
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Genu varum**
 
-Genu varum mein legs bow outward dikh sakti hain. Genu valgum knock-knee pattern hai. Kyphosis aur lordosis spinal curvature terms hain. Age aur clinical context assessment mein important hote hain.
+In genu varum, the legs may bow outward. Genu valgum is the knock-knee pattern. Kyphosis and lordosis describe spinal curvatures. Age and clinical context are important during assessment.
 
 </details>
 
