@@ -15,14 +15,14 @@
 - **C.** Administer a uterine stimulant without assessment
 - **D.** Ask the patient to conceal the missed period
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: A. Inform the procedural team and arrange pregnancy assessment according to protocol**
 
-- **A kyun sahi hai:** Hysteroscopy mein instrument uterus ke andar jaata hai. Possible pregnancy mein elective procedure se pehle pregnancy exclude karna important hai. Team ko inform karo aur appropriate test arrange karo.
-- **B kyun galat hai:** Intrauterine instrumentation pregnancy ko harm kar sakti hai. Risk ignore nahi karna chahiye.
-- **C kyun galat hai:** Uterine stimulant bina indication aur assessment unsafe hai.
-- **D kyun galat hai:** Missed period clinically relevant history hai. Team se conceal karne se patient safety compromise hoti hai.
+- **A correct:** During hysteroscopy, an instrument enters the uterus. If pregnancy is possible, exclude it before the elective procedure. Inform the team and arrange appropriate testing.
+- **B incorrect:** Instruments placed inside the uterus may harm a pregnancy. Do not ignore the risk.
+- **C incorrect:** A uterine stimulant is unsafe without a clinical indication and assessment.
+- **D incorrect:** A missed period is relevant medical history. Concealing it from the team compromises safety.
 
 **Exam clue:** Before elective hysteroscopy, exclude pregnancy when relevant.
 
@@ -41,14 +41,14 @@
 - **C.** Tell her severe pain must always be accepted
 - **D.** Give an unprescribed sedative and continue
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: B. Stop the procedure safely and reassess pain, preferences and alternatives**
 
-- **A kyun galat hai:** Consent ongoing process hai. Patient procedure ke beech mein bhi consent withdraw kar sakti hai.
-- **B kyun sahi hai:** Procedure safely stop karna aur pain assess karna patient ki autonomy aur safety respect karta hai. Alternative pain relief ya another setting discuss ki ja sakti hai.
-- **C kyun galat hai:** Pain experience individual hota hai. Severe pain ko dismiss nahi karna chahiye.
-- **D kyun galat hai:** Sedation ke liye appropriate order, monitoring aur trained staff chahiye. Consent withdrawal ko override nahi kar sakte.
+- **A incorrect:** Consent is an ongoing process. The patient can withdraw it during the procedure.
+- **B correct:** Stopping safely and assessing pain respects autonomy and safety. Discuss alternative pain relief or a different care setting.
+- **C incorrect:** Pain is experienced differently by each person. Do not dismiss severe pain.
+- **D incorrect:** Sedation requires an appropriate order, monitoring and trained staff. It cannot override withdrawal of consent.
 
 **Exam clue:** Consent can be withdrawn during a procedure.
 
@@ -67,14 +67,14 @@
 - **C.** Stop stimulation, summon help, assess ABC and position safely while monitoring vital signs
 - **D.** Ask her to stand immediately
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: C. Stop stimulation, summon help, assess ABC and position safely while monitoring vital signs**
 
-- **A kyun galat hai:** Cervical manipulation vasovagal response trigger kar sakti hai. Bradycardia aur hypotension warning signs hain, procedure continue nahi karna chahiye.
-- **B kyun galat hai:** Fainting patient ko oral fluid dene se aspiration ka risk hai.
-- **C kyun sahi hai:** Stimulation stop karo, airway, breathing aur circulation assess karo, patient ko safe supine position mein monitor karo aur clinical help lo. Bleeding ya other serious causes bhi exclude karne hain.
-- **D kyun galat hai:** Standing se cerebral blood flow aur kam ho sakta hai aur fall ka risk badhta hai.
+- **A incorrect:** Cervical manipulation can trigger a vasovagal response. A slow pulse and falling blood pressure are warning signs; the procedure should not continue.
+- **B incorrect:** Giving oral fluid to a fainting patient may lead to aspiration.
+- **C correct:** Stop the stimulus, assess airway, breathing and circulation, keep the patient safely supine, monitor and seek clinical help. Exclude bleeding and other serious causes.
+- **D incorrect:** Standing may further reduce blood flow to the brain and increase fall risk.
 
 **Exam clue:** Pallor plus bradycardia after cervical manipulation suggests vasovagal reaction, but assess urgently.
 
@@ -93,14 +93,14 @@
 - **C.** 5,850 mL
 - **D.** 550 mL
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: D. 550 mL**
 
-- **A kyun galat hai:** 250 mL subtraction ka correct result nahi hai. Inflow aur recovered outflow check karo.
-- **B kyun galat hai:** 850 mL bhi given volumes ka difference nahi hai.
-- **C kyun galat hai:** 5,850 mL dono values ka sum hai, deficit nahi.
-- **D kyun sahi hai:** Fluid deficit = inflow minus outflow. 3,200 − 2,650 = 550 mL. Unrecovered fluid body mein absorb ya outside collection spill ho sakta hai. Team threshold aur fluid type ke hisaab se action leti hai.
+- **A incorrect:** 250 mL is not the correct subtraction. Check the fluid administered and recovered.
+- **B incorrect:** 850 mL is not the difference between the given volumes.
+- **C incorrect:** 5,850 mL is the sum, not the deficit.
+- **D correct:** Fluid deficit equals inflow minus outflow. 3,200 − 2,650 = 550 mL. Unrecovered fluid may have been absorbed or spilled outside the collection system. The team acts according to the fluid type and applicable limits.
 
 **Exam clue:** Fluid deficit = inflow − measured outflow.
 
@@ -114,7 +114,7 @@ C --> D[Fluid deficit]
 D --> E[Compare with patient-specific protocol and monitor]
 ```
 
-Deficit ko true absorption ke barabar automatically assume nahi karna hai.
+Do not automatically assume that the measured deficit equals the true amount absorbed.
 
 **Clinical reference:** [ACOG](https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2020/03/the-use-of-hysteroscopy-for-the-diagnosis-and-treatment-of-intrauterine-pathology)
 
@@ -131,14 +131,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Iron deficiency from menopause alone
 - **D.** A normal expected cognitive response
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: A. Dilutional hyponatremia and fluid overload**
 
-- **A kyun sahi hai:** Hypotonic fluid circulation mein absorb ho toh serum sodium dilute ho sakta hai. Confusion neurological warning sign hai. Procedure stop karne aur electrolytes, respiratory aur cardiovascular status assess karne ke liye urgent team action chahiye.
-- **B kyun galat hai:** Hypercalcemia is fluid absorption ka expected primary mechanism nahi hai.
-- **C kyun galat hai:** Chronic iron deficiency sudden confusion aur large fluid deficit ko adequately explain nahi karti.
-- **D kyun galat hai:** New confusion ko normal bolkar ignore karna dangerous hai. Acute electrolyte disturbance ya other emergency evaluate karo.
+- **A correct:** Hypotonic fluid absorbed into the circulation can dilute serum sodium. Confusion is a neurological warning sign. Urgent team action is needed to stop the procedure and assess electrolytes, breathing and circulation.
+- **B incorrect:** High calcium is not the expected primary effect of this fluid absorption.
+- **C incorrect:** Chronic iron deficiency does not adequately explain sudden confusion with a large fluid deficit.
+- **D incorrect:** Ignoring new confusion as normal is dangerous. Assess for an acute electrolyte disturbance or other emergency.
 
 **Exam clue:** Hypotonic distension fluid absorption can cause hyponatremia.
 
@@ -159,14 +159,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** It always causes the same dilutional hyponatremia as electrolyte-free hypotonic fluid
 - **D.** Fluid monitoring is unnecessary with isotonic media
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: B. It can still produce intravascular volume overload and pulmonary edema**
 
-- **A kyun galat hai:** Isotonic saline sodium-related risk ko reduce kar sakta hai, lekin excess volume heart aur lungs par stress daal sakta hai.
-- **B kyun sahi hai:** Large saline absorption circulating volume badha sakti hai. Pulmonary edema aur breathing difficulty possible hain. Deficit aur patient status monitor karo.
-- **C kyun galat hai:** Electrolyte-free hypotonic medium ka dilutional sodium effect different hota hai. Saline ke saath volume overload phir bhi serious hai.
-- **D kyun galat hai:** Har distension fluid type mein accurate monitoring chahiye. Stop thresholds patient condition aur protocol se decide hote hain.
+- **A incorrect:** Isotonic saline may reduce sodium-related risk, but excess absorbed volume can overload the heart and lungs.
+- **B correct:** Large amounts of absorbed saline can increase circulating volume. Pulmonary edema and breathing difficulty are possible. Monitor the deficit and patient condition.
+- **C incorrect:** Electrolyte-free hypotonic fluid has a different effect on sodium dilution. Volume overload with saline is still serious.
+- **D incorrect:** Accurate monitoring is needed for every type of distension fluid. Stop limits depend on the patient and local protocol.
 
 **Exam clue:** Isotonic fluid does not eliminate fluid overload risk.
 
@@ -185,14 +185,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** It removes abnormal cervical tissue with an electrically energized wire loop for histological assessment
 - **D.** It treats ovarian cysts through the abdominal wall
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: C. It removes abnormal cervical tissue with an electrically energized wire loop for histological assessment**
 
-- **A kyun galat hai:** Ablation tissue destroy kar sakti hai, jabki excisional LEEP se tissue specimen mil sakta hai.
-- **B kyun galat hai:** LEEP cervix ke selected abnormal area ka procedure hai. Total hysterectomy nahi hai.
-- **C kyun sahi hai:** LEEP mein thin wire loop electrical energy use karke cervical tissue excise karta hai. Sample histology ke liye bheja ja sakta hai. Nurse labeling aur follow-up ensure kare.
-- **D kyun galat hai:** Ovarian cyst different anatomical site ka problem hai. LEEP ka target cervix hai.
+- **A incorrect:** Ablation can destroy tissue, whereas excisional LEEP can provide a specimen.
+- **B incorrect:** LEEP removes a selected abnormal area of the cervix. It is not a total hysterectomy.
+- **C correct:** LEEP uses an electrically powered thin wire loop to remove cervical tissue. Send the sample for histology and ensure labeling and follow-up.
+- **D incorrect:** An ovarian cyst is in a different anatomical site. LEEP targets the cervix.
 
 **Exam clue:** LEEP = cervical excision, with tissue for pathology.
 
@@ -211,14 +211,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Perform vaginal douching to clean the wound
 - **D.** Avoid inserting products or intercourse for the clinician-advised healing period and report concerning bleeding or infection signs
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: D. Avoid inserting products or intercourse for the clinician-advised healing period and report concerning bleeding or infection signs**
 
-- **A kyun galat hai:** Tampons healing tissue irritate kar sakte hain. Pads commonly preferred hote hain during recovery.
-- **B kyun galat hai:** Immediate intercourse healing area disturb kar sakta hai. Individual clinician ki timing follow karo.
-- **C kyun galat hai:** Douching local tissue irritation aur infection risk badha sakti hai.
-- **D kyun sahi hai:** Cervix ko heal hone ka time chahiye. Vaginal insertion aur intercourse restrictions, expected discharge aur warning signs clearly samjhao. Heavy bleeding, fever ya severe pain par medical review chahiye.
+- **A incorrect:** Tampons may irritate healing tissue. Pads are commonly preferred during recovery.
+- **B incorrect:** Immediate intercourse may disturb the healing area. Follow the individual clinician's instructions on timing.
+- **C incorrect:** Douching can irritate local tissue and increase infection risk.
+- **D correct:** The cervix needs time to heal. Explain restrictions on vaginal insertion and intercourse, expected discharge and warning signs. Heavy bleeding, fever or severe pain require medical review.
 
 **Exam clue:** LEEP aftercare protects the healing cervix.
 
@@ -237,14 +237,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Measure ovarian reserve
 - **D.** Seal the fallopian tubes permanently
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: A. Gradually open the cervical canal to permit indicated uterine instrumentation**
 
-- **A kyun sahi hai:** Dilator cervix ke opening ko controlled way mein widen karne mein madad karta hai. Trained clinician procedure karta hai, nurse appropriate instrument aur safety checks assist karti hai.
-- **B kyun galat hai:** Cervix remove karna dilator ka purpose nahi hai.
-- **C kyun galat hai:** Ovarian reserve tests ovaries ki function assess karte hain. Cervical dilation se reserve measure nahi hota.
-- **D kyun galat hai:** Tubal occlusion permanent contraception ka alag procedure hai.
+- **A correct:** A dilator helps widen the cervical opening in a controlled way. A trained clinician performs the procedure, and the nurse assists with instrument and safety checks.
+- **B incorrect:** Removal of the cervix is not the purpose of a dilator.
+- **C incorrect:** Ovarian reserve tests assess ovarian function. Cervical dilation does not measure ovarian reserve.
+- **D incorrect:** Tubal occlusion is a separate permanent contraception procedure.
 
 **Exam clue:** Dilation opens the cervix, curettage removes selected uterine contents or tissue.
 
@@ -263,14 +263,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Discharge the patient before checking vital signs
 - **D.** Treat the finding as evidence of successful cervical screening
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: B. Stop instrumentation and assist urgent assessment for uterine perforation and bleeding**
 
-- **A kyun galat hai:** Suspected perforation mein continue karne se nearby organ injury ya bleeding ka risk badh sakta hai.
-- **B kyun sahi hai:** Uterine perforation ka matlab instrument uterine wall ko breach kar sakta hai. Team procedure stop karke hemodynamic status aur possible organ injury assess karegi. Nurse monitoring aur escalation assist kare.
-- **C kyun galat hai:** Vital signs aur symptoms check kiye bina discharge unsafe hai.
-- **D kyun galat hai:** Cervical screening abnormal cells detect karti hai. Uterine wall breach complication hai, success sign nahi.
+- **A incorrect:** Continuing after suspected perforation can increase the risk of bleeding or injury to nearby organs.
+- **B correct:** Uterine perforation means an instrument may have breached the uterine wall. The team stops the procedure and assesses circulation and possible organ injury. The nurse assists with monitoring and escalation.
+- **C incorrect:** Discharge without checking vital signs and symptoms would be unsafe.
+- **D incorrect:** Cervical screening detects abnormal cells. A breach of the uterine wall is a complication, not a sign of success.
 
 **Exam clue:** Suspected uterine perforation requires prompt procedural reassessment.
 
@@ -291,14 +291,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Continue appropriate cervical screening based on age, history and local recommendations
 - **D.** Screen the removed uterine body with a Pap smear
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: C. Continue appropriate cervical screening based on age, history and local recommendations**
 
-- **A kyun galat hai:** Subtotal hysterectomy ke baad cervix present hai. Cervical disease risk completely eliminate nahi hota.
-- **B kyun galat hai:** Ultrasound cervical epithelial screening ka replacement nahi hai.
-- **C kyun sahi hai:** Cervix retain hone par eligible patient ko local screening programme ke according follow-up chahiye. Previous abnormal results bhi plan affect karte hain.
-- **D kyun galat hai:** Uterine body remove ho chuka hai. Pap sample cervical cells se related hai, removed uterus se nahi.
+- **A incorrect:** After subtotal hysterectomy, the cervix remains. The risk of cervical disease is not eliminated.
+- **B incorrect:** Ultrasound does not replace cervical epithelial screening.
+- **C correct:** When the cervix remains, an eligible patient needs follow-up according to the local screening program. Previous abnormal results may affect the plan.
+- **D incorrect:** The uterine body has been removed. A Pap specimen relates to cervical cells, not the removed uterus.
 
 **Exam clue:** Subtotal hysterectomy retains the cervix.
 
@@ -317,14 +317,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Removal of the uterine body while preserving the cervix
 - **D.** Removal of uterus and cervix with adjacent parametrial tissue and part of the upper vagina
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: D. Removal of uterus and cervix with adjacent parametrial tissue and part of the upper vagina**
 
-- **A kyun galat hai:** Fallopian tubes remove karna salpingectomy hai, radical hysterectomy nahi.
-- **B kyun galat hai:** Oophorectomy ovaries remove karti hai. Radical hysterectomy mein uterus aur cervix central structures hain.
-- **C kyun galat hai:** Cervix retain karna subtotal hysterectomy ka feature hai.
-- **D kyun sahi hai:** Radical surgery mein uterus, cervix aur surrounding tissue ka wider removal hota hai. Exact extent aur lymph-node assessment cancer stage aur plan ke hisaab se vary karte hain.
+- **A incorrect:** Removal of fallopian tubes is salpingectomy, not radical hysterectomy.
+- **B incorrect:** Oophorectomy removes ovaries. The uterus and cervix are central structures removed during radical hysterectomy.
+- **C incorrect:** Keeping the cervix is a feature of subtotal hysterectomy.
+- **D correct:** Radical surgery removes the uterus, cervix and a wider area of surrounding tissue. The exact extent and lymph-node assessment depend on the cancer stage and treatment plan.
 
 **Exam clue:** Radical hysterectomy includes surrounding tissue, not just uterus and cervix.
 
@@ -343,14 +343,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Remove it without checking instructions
 - **D.** Omit it from the record unless symptoms occur
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: A. Reconcile the pack status, document it in handover and confirm the authorized removal plan**
 
-- **A kyun sahi hai:** Intentional retained vaginal pack ka clear handover essential hai. Record mein presence, count aur removal plan confirm karo, taaki pack accidentally retained na rahe aur premature removal bhi na ho.
-- **B kyun galat hai:** Operation finish hone ka matlab har intentionally placed pack remove ho gaya, aisa assume nahi karna chahiye.
-- **C kyun galat hai:** Removal timing surgical plan par depend karti hai. Bina authorization remove karne se bleeding ya tissue damage risk ho sakta hai.
-- **D kyun galat hai:** Documentation missing hone se next team pack status nahi jaan paayegi. Patient safety ke liye timely handover chahiye.
+- **A correct:** A clear handover of an intentionally retained vaginal pack is essential. Confirm its presence, count and removal plan in the record to avoid accidental retention or early removal.
+- **B incorrect:** Do not assume that every intentionally placed pack has been removed when the operation ends.
+- **C incorrect:** Removal timing depends on the surgical plan. Removing it without authorization may cause bleeding or tissue injury.
+- **D incorrect:** Without documentation, the next care team may not know the pack status. Timely handover supports patient safety.
 
 **Exam clue:** Intentional packing must be accounted for and handed over.
 
@@ -369,14 +369,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Disconnect the closed drainage system repeatedly
 - **D.** Administer antibiotics solely because a catheter remains
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: B. Remove it as soon as appropriate, preferably within 24 hours postoperatively unless continued use is indicated**
 
-- **A kyun galat hai:** Unnecessary catheter duration infection ka risk badhati hai. Discharge tak routine retention appropriate nahi hai.
-- **B kyun sahi hai:** Catheter ke through bacteria bladder mein pahunch sakte hain. CDC appropriate cases mein early removal prefer karta hai. Bladder repair, retention ya other indications mein plan different ho sakta hai.
-- **C kyun galat hai:** Closed system disconnect karne se contamination risk badhta hai. System integrity maintain karo.
-- **D kyun galat hai:** Routine antibiotic prophylaxis catheter ke liye generally recommended nahi hai. Infection indication aur clinician order chahiye.
+- **A incorrect:** Keeping a catheter longer than necessary increases infection risk. Routine retention until discharge is not appropriate.
+- **B correct:** Bacteria may enter the bladder through a catheter. CDC supports early removal in suitable cases. Bladder repair, urinary retention and other indications may require a different plan.
+- **C incorrect:** Disconnecting the closed drainage system increases contamination risk. Keep the system intact.
+- **D incorrect:** Routine antibiotic prevention for a catheter is generally not recommended. An infection indication and clinical order are needed.
 
 **Exam clue:** Remove catheter promptly when indication ends.
 
@@ -395,14 +395,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Assess bladder volume with a bladder scanner when available and follow the retention protocol
 - **D.** Restart catheterization indefinitely without review
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: C. Assess bladder volume with a bladder scanner when available and follow the retention protocol**
 
-- **A kyun galat hai:** Fullness urinary retention ka clue ho sakti hai. Kidney urine bana rahi ho lekin bladder empty nahi ho raha, yeh possibility check karo.
-- **B kyun galat hai:** Extra fluids already full bladder ko aur distend kar sakte hain. Fluid status aur bladder assessment pehle chahiye.
-- **C kyun sahi hai:** Bladder scan noninvasive way mein retained urine estimate karta hai. Findings ke according provider ya protocol se intermittent catheterization ya other care decide hoti hai.
-- **D kyun galat hai:** Indefinite catheterization infection risk badhati hai. Reassessment aur clear indication zaroori hai.
+- **A incorrect:** Fullness may suggest urinary retention. The kidneys may produce urine that the bladder cannot empty; assess this possibility.
+- **B incorrect:** Extra fluid may further distend an already full bladder. Assess hydration status and bladder volume first.
+- **C correct:** A bladder scan estimates retained urine without an invasive procedure. Findings guide intermittent catheterization or other care according to the provider and protocol.
+- **D incorrect:** Indefinite catheterization increases infection risk. Reassessment and a clear indication are necessary.
 
 **Exam clue:** Post-catheter inability to void plus fullness suggests retention assessment.
 
@@ -423,14 +423,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Use repeated forceful straining
 - **D.** Discuss adequate fluids, dietary fiber, gentle mobilization and prescribed bowel medication if needed
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: D. Discuss adequate fluids, dietary fiber, gentle mobilization and prescribed bowel medication if needed**
 
-- **A kyun galat hai:** Dehydration aur low fiber stool hard kar sakte hain. Individual fluid restriction ho toh provider instructions follow karo.
-- **B kyun galat hai:** Immobility bowel motility slow kar sakti hai. Safe gentle activity recovery mein help karti hai.
-- **C kyun galat hai:** Forceful straining pelvic healing tissues par pressure badha sakti hai. Isko avoid karna useful hai.
-- **D kyun sahi hai:** Opioids bowel motility reduce kar sakte hain. Fiber, fluids, gentle activity aur clinician-advised laxative help kar sakte hain. Severe pain, vomiting ya distension par urgent assessment chahiye.
+- **A incorrect:** Dehydration and low fiber intake may harden stools. Follow provider instructions if a fluid restriction applies.
+- **B incorrect:** Immobility can slow bowel movement. Safe gentle activity may aid recovery.
+- **C incorrect:** Forceful straining can increase pressure on healing pelvic tissues. Avoiding it may help.
+- **D correct:** Opioids can slow bowel movement. Fiber, fluids, gentle activity and a clinician-recommended laxative may help. Severe pain, vomiting or swelling of the abdomen need urgent assessment.
 
 **Exam clue:** Prevent constipation and straining during pelvic recovery.
 
@@ -449,14 +449,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Keep fasting solely until all bowel sounds become loud
 - **D.** Give a large meal despite active vomiting
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: A. Resume oral intake as tolerated and according to the surgical plan**
 
-- **A kyun sahi hai:** Enhanced recovery mein stable patients ko appropriate early intake support kar sakte hain. Tolerance, nausea aur operation-specific instructions assess karo.
-- **B kyun galat hai:** Routine seven-day fasting unnecessary hai aur nutrition delay kar sakta hai.
-- **C kyun galat hai:** Bowel sounds alone har patient ke feeding decision ka complete basis nahi hain. Clinical status aur protocol matter karte hain.
-- **D kyun galat hai:** Active vomiting aspiration ya bowel complication ka concern raise kar sakti hai. Force feeding nahi karna chahiye.
+- **A correct:** Enhanced recovery supports appropriate early oral intake in stable patients. Assess tolerance, nausea and operation-specific instructions.
+- **B incorrect:** Routine fasting for seven days is unnecessary and can delay nutrition.
+- **C incorrect:** Bowel sounds alone are not sufficient for every feeding decision. Clinical status and protocol also matter.
+- **D incorrect:** Active vomiting raises concern for aspiration or bowel complications. Do not force food.
 
 **Exam clue:** Enhanced recovery supports individualized early oral intake.
 
@@ -475,14 +475,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Recommend increasing exercise until pain resolves
 - **D.** Treat only constipation without examining her
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: B. Arrange urgent surgical assessment for possible bowel or bladder injury or another serious complication**
 
-- **A kyun galat hai:** Residual gas discomfort generally improve hota hai. Progressive pain, vomiting aur fever red flags hain.
-- **B kyun sahi hai:** Delayed organ injury ya infection serious complication ho sakti hai. Urgent surgical assessment arrange karo aur hemodynamic status monitor karo. Diagnosis sirf symptoms se final nahi hota.
-- **C kyun galat hai:** Exercise acute concerning symptoms ka treatment nahi hai. Assessment delay ho sakta hai.
-- **D kyun galat hai:** Constipation possible hai, lekin fever aur progressive symptoms ko simple constipation assume karna unsafe hai.
+- **A incorrect:** Discomfort from remaining gas generally improves. Worsening pain, vomiting and fever are warning signs.
+- **B correct:** Delayed organ injury or infection may be serious. Arrange urgent surgical assessment and monitor circulation. Symptoms alone do not establish a definitive diagnosis.
+- **C incorrect:** Exercise does not treat acute concerning symptoms and may delay assessment.
+- **D incorrect:** Constipation is possible, but assuming fever and worsening symptoms are simple constipation is unsafe.
 
 **Exam clue:** Worsening pain plus fever and vomiting after pelvic surgery needs urgent evaluation.
 
@@ -501,14 +501,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Confirm separate correctly labeled specimens, patient identifiers and anatomical sites with the team
 - **D.** Wait for pathology to guess the collection sites
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: C. Confirm separate correctly labeled specimens, patient identifiers and anatomical sites with the team**
 
-- **A kyun galat hai:** Different sites ko mix karne se pathology interpretation aur treatment planning inaccurate ho sakti hai.
-- **B kyun galat hai:** Bed number patient ka stable unique identifier nahi hai. Correct identifiers aur specimen site verify karo.
-- **C kyun sahi hai:** Specimen traceability wrong-patient ya wrong-site result prevent karne mein help karti hai. Team ke saath label, container aur requisition reconcile karo according to local policy.
-- **D kyun galat hai:** Pathologist ko accurate site information chahiye. Guessing patient safety compromise karti hai.
+- **A incorrect:** Mixing specimens from different sites may lead to incorrect pathology interpretation and treatment planning.
+- **B incorrect:** A bed number is not a stable unique patient identifier. Verify approved identifiers and specimen sites.
+- **C correct:** Specimen traceability helps prevent wrong-patient or wrong-site results. Reconcile labels, containers and request forms with the team according to local policy.
+- **D incorrect:** The pathologist needs accurate site information. Guessing compromises patient safety.
 
 **Exam clue:** WHO surgical sign-out includes specimen identification checks.
 
@@ -527,14 +527,14 @@ Deficit ko true absorption ke barabar automatically assume nahi karna hai.
 - **C.** Ignore the finding if the wound looks normal
 - **D.** Reassess causes and delay discharge until safe individualized criteria are met
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: D. Reassess causes and delay discharge until safe individualized criteria are met**
 
-- **A kyun galat hai:** Discharge date se zyada patient ki clinical readiness important hai. Fall ya other complication ka risk assess karo.
-- **B kyun galat hai:** Dizziness ke saath independent walking se fall ho sakta hai. Assisted mobilization aur assessment chahiye.
-- **C kyun galat hai:** Normal wound se anemia, hypotension, dehydration ya medication-related dizziness exclude nahi hoti.
-- **D kyun sahi hai:** Safe mobilization, oral intake, symptom control aur follow-up readiness evaluate karo. Persistent dizziness mein cause assess karke clinician se discharge plan review karna chahiye.
+- **A incorrect:** Clinical readiness matters more than the planned discharge date. Assess fall risk and possible complications.
+- **B incorrect:** Independent walking while dizzy may cause a fall. Provide assisted movement and assessment.
+- **C incorrect:** A normal wound does not exclude anemia, low blood pressure, dehydration or medication-related dizziness.
+- **D correct:** Assess safe mobility, oral intake, symptom control and readiness for follow-up. Investigate persistent dizziness and review discharge plans with the clinician.
 
 **Exam clue:** Discharge is based on readiness, not a fixed calendar date.
 

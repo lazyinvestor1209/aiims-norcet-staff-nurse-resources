@@ -15,14 +15,14 @@
 - **C.** Cervical swab culture
 - **D.** Renal function testing
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: A. Outpatient hysteroscopy**
 
-- **A kyun sahi hai:** Hysteroscopy mein patla camera cervix se uterus ke andar jaata hai. Isse cavity mein nikle fibroid ya polyp ko directly dekha ja sakta hai. Consent aur procedure ke discomfort ki counselling karo.
-- **B kyun galat hai:** Chest X-ray lungs ko assess karta hai, uterine cavity ko nahi.
-- **C kyun galat hai:** Swab infection detect karne mein help karta hai, structural lesion nahi dikhata.
-- **D kyun galat hai:** Renal tests kidney function batate hain. Cavity visualize nahi karte.
+- **A correct:** During hysteroscopy, a thin camera passes through the cervix into the uterus. This gives a direct view of fibroids or polyps projecting into the cavity. Discuss consent and possible discomfort.
+- **B incorrect:** A chest X-ray examines the lungs, not the uterine cavity.
+- **C incorrect:** A swab can help detect infection, but does not show a structural lesion.
+- **D incorrect:** Renal tests assess kidney function. They do not show the uterine cavity.
 
 **Exam clue:** Persistent intermenstrual bleeding plus suspected cavity lesion: hysteroscopy.
 
@@ -41,14 +41,14 @@
 - **C.** A diagnosis of fibroids without investigation
 - **D.** Routine CT of the brain
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: B. Assessment for a coagulation disorder**
 
-- **A kyun galat hai:** Thyroid testing symptoms ke basis par useful ho sakti hai. Family bleeding history specifically clotting disorder ka clue hai.
-- **B kyun sahi hai:** Menarche se excessive bleeding aur family history inherited bleeding disorder, jaise von Willebrand disease, ka suspicion badhate hain. Provider se appropriate coagulation evaluation arrange karo.
-- **C kyun galat hai:** Fibroid assume karne se bleeding disorder miss ho sakta hai. History aur exam dono chahiye.
-- **D kyun galat hai:** Brain CT uterine bleeding ke cause ka routine test nahi hai.
+- **A incorrect:** Thyroid testing may be useful when symptoms suggest thyroid disease. A family history of abnormal bleeding specifically suggests a clotting disorder.
+- **B correct:** Heavy bleeding since menarche and a family history raise concern for an inherited bleeding disorder such as von Willebrand disease. Arrange appropriate coagulation assessment with the provider.
+- **C incorrect:** Assuming a fibroid is the cause may miss a bleeding disorder. Both history and examination matter.
+- **D incorrect:** Brain CT is not a routine investigation for the cause of uterine bleeding.
 
 **Exam clue:** HMB since menarche plus personal or family bleeding history: consider coagulopathy.
 
@@ -67,14 +67,14 @@
 - **C.** Reduce bleeding by inhibiting fibrinolysis
 - **D.** Provide permanent contraception
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: C. Reduce bleeding by inhibiting fibrinolysis**
 
-- **A kyun galat hai:** Tranexamic acid fibroid ko destroy nahi karta. Yeh blood loss control ke liye hai.
-- **B kyun galat hai:** Is drug ka primary purpose ovulation induce karna nahi hai.
-- **C kyun sahi hai:** Fibrinolysis ka matlab blood clot ka breakdown hai. Tranexamic acid clot ke breakdown ko kam karta hai aur menstrual blood loss reduce karne mein help karta hai. Contraindications aur provider orders check karo.
-- **D kyun galat hai:** Yeh contraceptive nahi hai. Pregnancy prevention alag discuss karni hoti hai.
+- **A incorrect:** Tranexamic acid does not destroy fibroids. It helps control blood loss.
+- **B incorrect:** The main purpose of this medicine is not to induce ovulation.
+- **C correct:** Fibrinolysis is the breakdown of blood clots. Tranexamic acid slows this breakdown and helps reduce menstrual blood loss. Check contraindications and prescribed orders.
+- **D incorrect:** It is not a contraceptive. Pregnancy prevention must be discussed separately.
 
 **Exam clue:** Tranexamic acid = antifibrinolytic, not fibroid cure.
 
@@ -93,14 +93,14 @@
 - **C.** Permanent sterilization
 - **D.** Levonorgestrel-releasing intrauterine system
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: D. Levonorgestrel-releasing intrauterine system**
 
-- **A kyun galat hai:** Stable patient mein hysterectomy sabke liye first-line nahi hai. Choice aur suitability assess karni hoti hai.
-- **B kyun galat hai:** Copper IUD kuch patients mein bleeding badha sakta hai. Yeh HMB reduce karne ke liye chosen hormonal system nahi hai.
-- **C kyun galat hai:** Sterilization pregnancy prevent karti hai, HMB ka direct treatment nahi.
-- **D kyun sahi hai:** LNG-IUS uterus mein progestin release karke lining patli kar sakta hai aur bleeding kam karta hai. Chhota fibroid cavity distort na kare toh NICE is option ko consider karta hai, agar eligible ho.
+- **A incorrect:** Hysterectomy is not the first treatment for every stable patient. Preferences and suitability must be considered.
+- **B incorrect:** A copper IUD can increase bleeding in some patients. It is not the hormonal system selected to reduce heavy menstrual bleeding.
+- **C incorrect:** Sterilization prevents pregnancy but is not a direct treatment for heavy menstrual bleeding.
+- **D correct:** An LNG-IUS releases progestin in the uterus, which can thin its lining and reduce bleeding. NICE considers this option when a small fibroid does not distort the uterine cavity and the patient is eligible.
 
 **Exam clue:** LNG-IUS for HMB when cavity is suitable.
 
@@ -113,7 +113,7 @@ B --> C[Assess cavity and fibroid features]
 C --> D[Discuss suitable treatment and fertility preferences]
 ```
 
-Yeh diagram individualized choice ka process dikhata hai, har patient ka treatment same nahi hota.
+This diagram shows how treatment choices are individualized; the same treatment is not suitable for every patient.
 
 **Clinical reference:** [NICE guidance](https://www.nice.org.uk/guidance/ng88/chapter/recommendations)
 
@@ -130,14 +130,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** All fibroids must be treated with antibiotics
 - **D.** Treatment depends only on body weight
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: A. Treatment depends on size, location, number, symptoms and reproductive preferences**
 
-- **A kyun sahi hai:** Fibroid ka size, location aur number bleeding ya pressure symptoms ko affect karte hain. Future pregnancy ki preference bhi treatment choice badal sakti hai. Specialist patient ke saath options discuss karega.
-- **B kyun galat hai:** Fibroid uterus ki muscle se banta hai. Ovaries ko routinely remove karna necessary nahi hai.
-- **C kyun galat hai:** Fibroids bacterial infection nahi hote. Antibiotic unka routine treatment nahi hai.
-- **D kyun galat hai:** Weight alone se surgery ya medicine choose nahi hoti. Full clinical assessment chahiye.
+- **A correct:** Fibroid size, location and number affect bleeding and pressure symptoms. The desire for future pregnancy may also alter treatment choices. The specialist discusses the options with the patient.
+- **B incorrect:** Fibroids arise from uterine muscle. Routine removal of the ovaries is not necessary.
+- **C incorrect:** Fibroids are not bacterial infections. Antibiotics are not their routine treatment.
+- **D incorrect:** Weight alone does not determine the choice of surgery or medicine. A full clinical assessment is needed.
 
 **Exam clue:** Larger symptomatic fibroids need individualized specialist discussion.
 
@@ -158,14 +158,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Cervical cytology
 - **D.** Tubal ligation
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: B. Uterine artery embolization**
 
-- **A kyun galat hai:** Biopsy tissue sample leti hai. Yeh fibroid ki arterial supply block nahi karti.
-- **B kyun sahi hai:** Embolization mein specialist catheter ke through selected uterine arteries ki blood supply reduce karta hai. Fibroid shrink ho sakta hai. Future fertility, complications aur alternatives pehle discuss karna important hai.
-- **C kyun galat hai:** Cytology cervix ke cells examine karti hai. Uterine blood supply change nahi karti.
-- **D kyun galat hai:** Tubal ligation fallopian tubes ko block karta hai, fibroid ki arteries ko nahi.
+- **A incorrect:** A biopsy collects a tissue sample. It does not block the arterial supply to a fibroid.
+- **B correct:** During embolization, a specialist uses a catheter to reduce blood flow through selected uterine arteries. Fibroids may shrink. Discuss future fertility, complications and alternatives first.
+- **C incorrect:** Cytology examines cervical cells. It does not change uterine blood supply.
+- **D incorrect:** Tubal ligation blocks the fallopian tubes, not the arteries supplying a fibroid.
 
 **Exam clue:** Embolization reduces fibroid blood supply.
 
@@ -184,14 +184,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Ablation is unsuitable for someone planning pregnancy
 - **D.** Ablation is a reliable sterilization method
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: C. Ablation is unsuitable for someone planning pregnancy**
 
-- **A kyun galat hai:** Ablation uterine lining ko damage ya remove karta hai. Fertility improve karne ke liye nahi hai.
-- **B kyun galat hai:** Ablation ke baad pregnancy dangerous ho sakti hai. Isliye future pregnancy plan important hai.
-- **C kyun sahi hai:** Future pregnancy chahiye toh ablation suitable choice nahi hai. Agar procedure ho, pregnancy avoid karne aur effective contraception ki counselling zaroori hai.
-- **D kyun galat hai:** Ablation pregnancy ko reliably prevent nahi karta. Separate contraception chahiye.
+- **A incorrect:** Ablation damages or removes the uterine lining. Its aim is not to improve fertility.
+- **B incorrect:** Pregnancy after ablation can be dangerous. Future pregnancy plans are therefore important.
+- **C correct:** Ablation is not suitable when future pregnancy is desired. If it is performed, counsel the patient to avoid pregnancy and use effective contraception.
+- **D incorrect:** Ablation does not reliably prevent pregnancy. Separate contraception is needed.
 
 **Exam clue:** Endometrial ablation is not contraception and is unsuitable for planned pregnancy.
 
@@ -210,14 +210,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Permanent destruction of the ovaries
 - **D.** Suppression of gonadotropins and ovarian estrogen production
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: D. Suppression of gonadotropins and ovarian estrogen production**
 
-- **A kyun galat hai:** Hot flushes hormonal change se related ho sakte hain, bacterial growth se nahi.
-- **B kyun galat hai:** Breastfeeding wala prolactin mechanism is medication ka main effect nahi hai.
-- **C kyun galat hai:** Drug temporary hormonal suppression karta hai. Permanent ovarian destruction assume nahi karna chahiye.
-- **D kyun sahi hai:** Continuous GnRH agonist therapy initial stimulation ke baad pituitary response suppress kar sakti hai. Estrogen kam hone par hot flushes aur bone loss ka concern hota hai. Provider follow-up important hai.
+- **A incorrect:** Hot flushes may be related to hormonal changes, not bacterial growth.
+- **B incorrect:** The prolactin mechanism involved in breastfeeding is not the main effect of this medicine.
+- **C incorrect:** The medicine causes temporary hormonal suppression. Do not assume permanent ovarian destruction.
+- **D correct:** Continuous GnRH agonist treatment may suppress the pituitary response after initial stimulation. Reduced estrogen can cause hot flushes and raise concerns about bone loss. Provider follow-up is important.
 
 **Exam clue:** Sustained GnRH agonist therapy produces a low-estrogen state.
 
@@ -236,14 +236,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Intravenous pyelogram
 - **D.** Mammography
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: A. Transvaginal ultrasound**
 
-- **A kyun sahi hai:** Transvaginal ultrasound probe uterus ke close hota hai aur uterine muscle ki changes assess karne mein help karta hai. Patient ki consent aur comfort important hain.
-- **B kyun galat hai:** Chest CT thoracic organs assess karta hai, adenomyosis ka initial test nahi.
-- **C kyun galat hai:** Pyelogram urinary tract ke liye hai. Uterine muscle ka preferred test nahi.
-- **D kyun galat hai:** Mammography breast tissue assess karti hai.
+- **A correct:** The transvaginal ultrasound probe is close to the uterus and helps assess changes in uterine muscle. Consent and comfort are important.
+- **B incorrect:** Chest CT examines organs in the chest. It is not the initial test for adenomyosis.
+- **C incorrect:** A pyelogram examines the urinary tract. It is not the preferred test for uterine muscle.
+- **D incorrect:** Mammography examines breast tissue.
 
 **Exam clue:** Suspected adenomyosis: transvaginal ultrasound if acceptable.
 
@@ -262,14 +262,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** ECG as the only anatomical test
 - **D.** Sputum microscopy
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: B. MRI of the pelvis**
 
-- **A kyun galat hai:** Dental X-ray pelvic anatomy assess nahi karta.
-- **B kyun sahi hai:** MRI soft tissues ko detailed view mein dikhata hai. Ultrasound se fibroid position, number ya vascularity clear na ho toh specialist MRI consider kar sakta hai.
-- **C kyun galat hai:** ECG cardiac electrical activity assess karta hai. Preoperative assessment mein useful ho sakta hai, but fibroid map nahi banata.
-- **D kyun galat hai:** Sputum microscopy respiratory infection ke liye hai.
+- **A incorrect:** A dental X-ray does not assess pelvic anatomy.
+- **B correct:** MRI gives a detailed view of soft tissues. If ultrasound does not clearly show fibroid position, number or blood supply, the specialist may consider MRI.
+- **C incorrect:** An ECG measures the heart's electrical activity. It may be useful before surgery but does not map fibroids.
+- **D incorrect:** Sputum microscopy is used for investigating respiratory infections.
 
 **Exam clue:** MRI can assist selected complex fibroid surgical planning.
 
@@ -290,14 +290,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Arrange further clinical evaluation if symptoms persist
 - **D.** Diagnose ovarian cancer solely from pain
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: C. Arrange further clinical evaluation if symptoms persist**
 
-- **A kyun galat hai:** Superficial endometriosis ultrasound par miss ho sakta hai. Normal scan disease ko exclude nahi karta.
-- **B kyun galat hai:** Pain ko dismiss karna patient ki care delay karta hai. Symptoms genuine ho sakte hain.
-- **C kyun sahi hai:** Symptoms, daily activities aur fertility concerns assess karo. Persistent symptoms par referral aur additional evaluation, including laparoscopy in selected cases, consider ho sakti hai.
-- **D kyun galat hai:** Pain alone cancer diagnosis establish nahi karta. Differential diagnosis aur evidence chahiye.
+- **A incorrect:** Superficial endometriosis may not be visible on ultrasound. A normal scan does not exclude the disease.
+- **B incorrect:** Dismissing pain may delay care. The symptoms can be genuine.
+- **C correct:** Assess symptoms, daily activities and fertility concerns. Persistent symptoms may warrant referral and further assessment, including laparoscopy in selected cases.
+- **D incorrect:** Pain alone does not establish a cancer diagnosis. Other possible causes and evidence need assessment.
 
 **Exam clue:** Normal imaging does not exclude superficial endometriosis.
 
@@ -316,14 +316,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Urinalysis for relevant urinary symptoms
 - **D.** Serum CA-125
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: D. Serum CA-125**
 
-- **A kyun galat hai:** Pregnancy test differential diagnosis ke liye important ho sakta hai. Yeh endometriosis confirm nahi karta.
-- **B kyun galat hai:** Hb blood loss aur anemia assess karta hai. Iska supportive purpose alag hai.
-- **C kyun galat hai:** Urinalysis urinary symptoms ka cause assess karne mein useful ho sakti hai.
-- **D kyun sahi hai:** CA-125 multiple benign aur malignant conditions mein badh sakta hai. NICE is marker ko endometriosis diagnose karne ke liye use nahi karne ko kehta hai.
+- **A incorrect:** A pregnancy test may help assess other possible causes. It does not confirm endometriosis.
+- **B incorrect:** Hemoglobin helps assess blood loss and anemia. It has a different supportive purpose.
+- **C incorrect:** Urinalysis may help evaluate causes of urinary symptoms.
+- **D correct:** CA-125 may rise in several noncancerous and cancerous conditions. NICE advises against using this marker to diagnose endometriosis.
 
 **Exam clue:** CA-125 is not a diagnostic test for endometriosis.
 
@@ -342,14 +342,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Advise long-term antibiotics without assessment
 - **D.** Delay assessment until menopause
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: A. Refer for evaluation of possible deep disease involving the urinary tract**
 
-- **A kyun sahi hai:** Deep endometriosis bladder ya ureter involve kar sakta hai. Cyclic urinary symptoms ke saath specialist assessment useful hai. Urinary infection aur doosre causes bhi evaluate karne hain.
-- **B kyun galat hai:** Cystitis possible hai, lekin cyclic pattern ko ignore karna appropriate nahi.
-- **C kyun galat hai:** Bina evidence long-term antibiotics unnecessary adverse effects aur resistance cause kar sakti hain.
-- **D kyun galat hai:** Persistent urinary symptoms ko menopause tak delay karne se complication miss ho sakti hai.
+- **A correct:** Deep endometriosis may involve the bladder or ureter. Recurring urinary symptoms during periods warrant specialist assessment. Urinary infection and other causes also need evaluation.
+- **B incorrect:** Cystitis is possible, but the recurring pattern with periods should not be ignored.
+- **C incorrect:** Long-term antibiotics without supporting evidence can cause unnecessary adverse effects and antibiotic resistance.
+- **D incorrect:** Delaying assessment of persistent urinary symptoms until menopause may miss complications.
 
 **Exam clue:** Cyclic urinary symptoms can suggest deep endometriosis.
 
@@ -368,14 +368,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** It guarantees pregnancy within one cycle
 - **D.** It is the only fertility treatment available
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: B. It should not be prescribed solely to improve fertility**
 
-- **A kyun galat hai:** Hormonal suppression ovulation ko reduce kar sakta hai. Isliye active conception ke dauran pregnancy guarantee nahi karta.
-- **B kyun sahi hai:** Hormonal treatment pain manage kar sakta hai, lekin solely fertility improve karne ke liye ovarian suppression recommended nahi hai. Fertility assessment aur individualized options discuss karne hain.
-- **C kyun galat hai:** Koi medicine ek cycle mein pregnancy guarantee nahi karti.
-- **D kyun galat hai:** Fertility care mein assessment, selected surgery aur assisted reproduction jaise options ho sakte hain.
+- **A incorrect:** Hormonal suppression may reduce ovulation and does not guarantee pregnancy during attempts to conceive.
+- **B correct:** Hormonal treatment may help manage pain, but ovarian suppression solely to improve fertility is not recommended. Discuss fertility assessment and individualized options.
+- **C incorrect:** No medicine guarantees pregnancy in a single cycle.
+- **D incorrect:** Fertility care may include assessment, selected surgery or assisted reproduction.
 
 **Exam clue:** Pain treatment and fertility treatment have different goals.
 
@@ -394,14 +394,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Discuss longer-term hormonal suppression
 - **D.** Repeat surgery every month
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: C. Discuss longer-term hormonal suppression**
 
-- **A kyun galat hai:** Endometrioma bacterial infection nahi hai. Long-term antibiotics routine recurrence prevention nahi hain.
-- **B kyun galat hai:** Recurrence aur symptoms assess karne ke liye follow-up helpful hai.
-- **C kyun sahi hai:** Hormonal suppression ovulation aur hormonal stimulation ko reduce kar sakta hai. ESHRE selected patients not seeking pregnancy mein long-term hormonal treatment consider karta hai. Risks aur preferences review karo.
-- **D kyun galat hai:** Repeated surgery unnecessary tissue damage aur ovarian reserve loss ka risk badha sakti hai.
+- **A incorrect:** An endometrioma is not a bacterial infection. Long-term antibiotics are not routine prevention of recurrence.
+- **B incorrect:** Follow-up helps assess recurrence and symptoms.
+- **C correct:** Hormonal suppression may reduce ovulation and hormonal stimulation. ESHRE considers long-term hormonal treatment in selected patients who are not trying to conceive. Review risks and preferences.
+- **D incorrect:** Unnecessary repeat surgery can increase tissue injury and reduce ovarian reserve.
 
 **Exam clue:** Postoperative suppression can be considered if pregnancy is not immediately desired.
 
@@ -422,14 +422,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Every endometrioma must be aspirated at home
 - **D.** Routine surgery solely for this purpose is not recommended
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: D. Routine surgery solely for this purpose is not recommended**
 
-- **A kyun galat hai:** Surgery decision pain, follicle access aur individual factors par depend karta hai. Har IVF cycle se pehle mandatory nahi.
-- **B kyun galat hai:** Ovarian surgery healthy ovarian tissue ko affect kar sakti hai. Reserve improve hona guaranteed nahi hai.
-- **C kyun galat hai:** Home aspiration unsafe hai aur infection ya bleeding cause kar sakti hai.
-- **D kyun sahi hai:** Evidence routine pre-IVF endometrioma surgery se live birth benefit support nahi karta. Surgery ovarian reserve reduce kar sakti hai. Individual specialist decision chahiye.
+- **A incorrect:** The decision about surgery depends on pain, access to follicles and individual factors. It is not mandatory before every IVF cycle.
+- **B incorrect:** Ovarian surgery may affect healthy ovarian tissue. Improved ovarian reserve is not guaranteed.
+- **C incorrect:** Aspiration at home is unsafe and can cause infection or bleeding.
+- **D correct:** Evidence does not support routine endometrioma surgery before IVF solely to improve live birth rates. It may reduce ovarian reserve. Specialist assessment is required.
 
 **Exam clue:** Endometrioma before ART: avoid automatic surgery.
 
@@ -448,14 +448,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** It eliminates the need for clinical review
 - **D.** It guarantees permanent cure
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: A. It helps reduce low-estrogen adverse effects such as bone loss**
 
-- **A kyun sahi hai:** Hormone suppression se estrogen kam ho sakta hai. Add-back therapy selected hormone replacement se hot flushes aur bone loss jaise effects reduce karne mein help karti hai. Regimen clinician decide karta hai.
-- **B kyun galat hai:** Add-back hormones infection create nahi karte. Endometriosis bacterial disease nahi hai.
-- **C kyun galat hai:** Treatment ke benefits, adverse effects aur duration review karna ab bhi zaroori hai.
-- **D kyun galat hai:** Symptoms improve ho sakte hain but permanent cure guaranteed nahi.
+- **A correct:** Hormonal suppression may lower estrogen. Selected hormone replacement as add-back therapy can help reduce hot flushes and bone loss. The clinician determines the regimen.
+- **B incorrect:** Add-back hormones do not cause infection. Endometriosis is not a bacterial disease.
+- **C incorrect:** The benefits, side effects and duration of treatment still need regular review.
+- **D incorrect:** Symptoms may improve, but a permanent cure is not guaranteed.
 
 **Exam clue:** Add-back therapy addresses hypoestrogenic effects.
 
@@ -474,14 +474,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Document only her height
 - **D.** Record only a single normal temperature
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: B. Record a symptom diary including cycle timing and functional impact**
 
-- **A kyun galat hai:** Symptoms ignore karne se delay aur distress badh sakta hai.
-- **B kyun sahi hai:** Diary pain timing, bleeding, bowel ya urinary symptoms aur daily activity ka impact record karti hai. Isse clinician ko pattern aur treatment response samajhne mein help milti hai.
-- **C kyun galat hai:** Height general assessment ka part hai, but cyclic pain pattern explain nahi karta.
-- **D kyun galat hai:** Normal temperature chronic endometriosis symptoms exclude nahi karta.
+- **A incorrect:** Ignoring symptoms may lead to further delay and distress.
+- **B correct:** A diary records the timing of pain, bleeding, bowel or urinary symptoms and effects on daily activity. It helps the clinician understand patterns and treatment response.
+- **C incorrect:** Height is part of a general assessment but does not explain recurring pain around periods.
+- **D incorrect:** A normal temperature does not exclude chronic endometriosis symptoms.
 
 **Exam clue:** Symptom diary links menstrual timing and daily function.
 
@@ -500,14 +500,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Symptoms and anatomical extent do not reliably correspond
 - **D.** Only the surgical stage determines treatment priorities
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: C. Symptoms and anatomical extent do not reliably correspond**
 
-- **A kyun galat hai:** Limited visible disease ke saath bhi severe pain ho sakta hai.
-- **B kyun galat hai:** Severe pain multiple causes se ho sakta hai. Cancer automatically prove nahi hota.
-- **C kyun sahi hai:** Pain inflammation, nerves aur other factors se affect ho sakta hai. Anatomical extent se pain ka level reliably predict nahi hota. Symptoms aur quality of life ko respect karo.
-- **D kyun galat hai:** Treatment symptoms, preferences, fertility goals aur clinical findings par based hota hai. Stage alone sufficient nahi.
+- **A incorrect:** Severe pain may occur even with limited visible disease.
+- **B incorrect:** Many conditions can cause severe pain. It does not automatically prove cancer.
+- **C correct:** Inflammation, nerves and other factors may affect pain. The anatomical extent of disease does not reliably predict pain intensity. Respect symptoms and quality of life.
+- **D incorrect:** Treatment depends on symptoms, preferences, fertility goals and clinical findings. Disease stage alone is not sufficient.
 
 **Exam clue:** Manage the person, not only the surgical stage.
 
@@ -526,14 +526,14 @@ Yeh diagram individualized choice ka process dikhata hai, har patient ka treatme
 - **C.** Yes, no further counseling is needed
 - **D.** No, symptoms may persist and treatment decisions require individualized counseling
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanations</summary>
 
 **Correct: D. No, symptoms may persist and treatment decisions require individualized counseling**
 
-- **A kyun galat hai:** Hysterectomy uterus remove karta hai, lekin endometriosis extrauterine sites par bhi ho sakti hai.
-- **B kyun galat hai:** Residual lesions se symptoms persist ho sakte hain. Extrauterine disease ko ignore nahi karna chahiye.
-- **C kyun galat hai:** Surgery ke risks, fertility loss, ovarian conservation aur possible ongoing symptoms discuss karna important hai.
-- **D kyun sahi hai:** Hysterectomy selected patients mein useful ho sakti hai, but complete cure guarantee nahi. Specialist ko disease sites aur patient goals assess karne hain.
+- **A incorrect:** Hysterectomy removes the uterus, but endometriosis may occur outside the uterus.
+- **B incorrect:** Remaining lesions may cause persistent symptoms. Disease outside the uterus should not be ignored.
+- **C incorrect:** Discuss surgical risks, loss of fertility, preservation of the ovaries and the possibility of ongoing symptoms.
+- **D correct:** Hysterectomy may help selected patients, but does not guarantee a complete cure. The specialist assesses disease sites and patient goals.
 
 **Exam clue:** Hysterectomy is not a guaranteed cure for extrauterine endometriosis.
 
