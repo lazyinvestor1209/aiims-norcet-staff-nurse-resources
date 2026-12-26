@@ -30,9 +30,14 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 ## DSSSB Nursing Officer, 28 August 2019 Shift 1
 
-[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S1-Dec26-Evidence.md).
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s1_1.pdf#page=1). [Evidence and duplicate screening](../../../Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S1-Dec26-Evidence.md).
 
 
 ## DSSSB Nursing Officer, 29 August 2019 Shift 3
 
-[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s3_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S3-Dec26-Evidence.md).
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s3_1.pdf#page=1). [Evidence and duplicate screening](../../../Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S3-Dec26-Evidence.md).
+
+
+## Kerala PSC Staff Nurse Grade II, 3 February 2018, 018/2018 — additional nursing practice
+
+[Open 2 distinct independently worded source-based practice adaptation(s)](Kerala-PSC-018-2018-Dec26-Source-Based-Practice.md). [Official alpha A paper](https://www.keralapsc.gov.in/pscnew/sites/default/files/inline-files/018_2018_english_set_a.pdf) and [final answer key](https://keralapsc.gov.in/sites/default/files/2018-09/18_2018_0.pdf). [Evidence and screening register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-018-2018-Dec26-Evidence.md). No general knowledge or aptitude.

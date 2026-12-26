@@ -1,6 +1,6 @@
 # Liver, Biliary and Pancreatic Disorders
 
-**Verified published inventory (29 November 2026 IST): 1,287 topic MCQs · 0 mock slots · 1 reported PYQ slot.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46276714171).
+**Historical verified inventory (29 November 2026 IST): 1,287 topic MCQs · 1 reported PYQ slot before mock expansion.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46276714171).
 
 Study expansion in progress; four original starter questions remain included in the topic count. Availability does not imply learner completion or independent clinical certification. [Browse all MCQ banks](MCQs/).
 
@@ -8,7 +8,7 @@ Study expansion in progress; four original starter questions remain included in 
 
 - **Concepts and topic coverage** — [Topic map](Concepts/Hepatobiliary-and-Pancreatic-System-Topic-Coverage-Map.md)
 - **Topic-wise original questions** — [4 starter MCQs](MCQs/Hepatobiliary-and-Pancreatic-System-Topic-Wise-Starter-MCQs.md)
-- **Chapter-only mocks** — [Mock plan](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-Test-Plan.md)
+- **Chapter-only mocks** — [Mock 01](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-Test-01-120-Original-MCQs.md) · [Mock 02 (120 original-exclusive questions, plain English)](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-02-120-Questions.md) · [Mock plan](Mock-Tests/Hepatobiliary-and-Pancreatic-System-Mock-Test-Plan.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Hepatobiliary-and-Pancreatic-System-Past-Paper-Research-Register.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
