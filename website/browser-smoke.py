@@ -975,6 +975,8 @@ try:
         assert page.locator("#sections [aria-current=page]").evaluate("e=>getComputedStyle(e).overflowWrap")== "anywhere"
         assert page.locator("#content h2").first.evaluate("e=>getComputedStyle(e).overflowWrap")== "anywhere"
         expect(page.locator("#reading-chapter")).to_contain_text("Nursing Foundations")
+        expect(page.locator("#reader-concept-videos")).to_have_attribute("open","")
+        expect(page.locator("#reader-concept-videos .video-watch-link").first).to_be_visible()
         expect(page.locator("#sibling-nav")).to_be_visible()
         chart = page.locator(".flowchart-card").first
         chart.scroll_into_view_if_needed()
@@ -1023,6 +1025,13 @@ try:
         page.goto(base + "?" + urlencode({"doc":"Chapters/Nursing-Foundations/Concepts/"}))
         ready(page)
         expect(page.locator(".file-card").first).to_be_visible()
+        assert page.locator(".reader-head").bounding_box()["height"]<370
+        assert page.locator(".file-card:has(>.resource-question-count)").first.evaluate("e=>e.querySelector(':scope > div').getBoundingClientRect().width>e.getBoundingClientRect().width*.55")
+        videos=page.locator("#reader-concept-videos")
+        expect(videos).not_to_have_attribute("open","")
+        videos.locator(":scope > summary").click()
+        expect(videos.locator(".video-watch-link").first).to_be_visible()
+        videos.locator(":scope > summary").click()
         expect(page.locator("#sections [aria-current=page]")).to_contain_text("Theory")
         expect(page.locator("#sections [aria-current=page] [data-role=theory-count]")).to_be_visible()
         page.unroute("https://api.github.com/repos/**/contents/**")
