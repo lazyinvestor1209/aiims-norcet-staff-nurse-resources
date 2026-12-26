@@ -23,3 +23,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 - [Chapter](../README.md)
 - [Original questions](../MCQs/Musculoskeletal-System-Topic-Wise-Starter-MCQs.md)
+
+
+## AIIMS NORCET national Mains recall-linked practice — Batch 05 (2025–2026)
+
+- [Independently written nursing practice (1 questions)](AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-05.md) — reported concepts, not an authenticated official paper or key. See the individual source locators and independent clinical references.
