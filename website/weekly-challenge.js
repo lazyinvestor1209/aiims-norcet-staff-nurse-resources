@@ -34,12 +34,12 @@ function mountWeeklyChallenge(){
  function render(){
   body.replaceChildren();const window=WeeklyChallenge.weekWindow(),paper=WeeklyChallenge.choose(metrics,window,WeeklyChallenge.readChoice(localStorage));
   const fmt=n=>new Date(n).toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short'});
-  body.append(node('p','Week of '+fmt(window.start)+' – '+fmt(window.end-1)+' (India time)','muted'),node('p','Track your personal weekly full-syllabus mock. Results are saved on this browser only. Shared national leaderboard and percentile are not available yet.','muted'));
+  body.append(node('p','Week of '+fmt(window.start)+' – '+fmt(window.end-1)+' (India time)','muted'),node('p','Personal results stay on this browser. Shared national leaderboard and percentile are not available yet.','muted'));
   if(!paper){body.append(node('p',metrics?'A released full-syllabus Mains mock is not available for this week yet.':'Checking the released mock series…','muted'));return}
   WeeklyChallenge.remember(localStorage,paper,window);const rows=WeeklyChallenge.attempts(localStorage,paper,window);
   body.append(node('h3',paper.title||'NORCET Mains practice mock'),node('p','160 questions · 180 minutes · Four timed sections · Negative marking','muted'));
   if(rows.length){const best=rows[0];body.append(node('strong','Best this week: '+best.outcome.score.toFixed(2)+' / 160'),node('p',rows.length+' completed attempt'+(rows.length===1?'':'s')+' on this paper','muted'))}
-  else body.append(node('p','No completed attempts for this week.','muted'));
+  else body.append(node('p','No completed attempts this week.','muted'));
   const link=node('a','Open full-syllabus mock series →','panel-text-link');link.href='./master-series.html?paper='+encodeURIComponent(paper.path);body.append(link);
  }
  render();Promise.resolve(getMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{metrics={};render()});

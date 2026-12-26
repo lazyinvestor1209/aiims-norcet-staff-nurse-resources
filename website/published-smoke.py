@@ -113,6 +113,37 @@ def verify_ambient_cards(page,selector,count,distinct=True):
         finally:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
 
+def verify_compact_challenges(page):
+    insights=page.locator("#chapter-insights-panel")
+    weekly=page.locator("#weekly-challenge-panel")
+    expect(insights.locator(".learning-actions > a")).to_be_visible(timeout=30000)
+    expect(insights.locator(".learning-actions > button")).to_be_visible()
+    expect(weekly.locator(".panel-text-link")).to_be_visible(timeout=30000)
+    assert insights.locator(".learning-actions > *").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().height>=44 && e.scrollWidth<=e.clientWidth+2)")
+    assert weekly.locator(".panel-text-link").bounding_box()["height"]>=44
+    expect(weekly).to_contain_text("Shared national leaderboard and percentile are not available yet.")
+    expect(weekly).to_contain_text("Personal results stay on this browser.")
+    method=insights.locator(".learning-method")
+    expect(method.locator(":scope > summary")).to_be_visible()
+    assert method.locator(":scope > summary").bounding_box()["height"]>=44
+    expect(method).not_to_have_attribute("open","")
+    width=page.viewport_size["width"]
+    if width>600:
+        assert insights.locator(".learning-actions").evaluate("e=>{const [a,b]=[...e.children].map(x=>x.getBoundingClientRect());return Math.abs(a.top+a.height/2-b.top-b.height/2)<=3&&a.right<=b.left+2}")
+    # Fresh fixtures must remain compact without concealing either feature.
+    ih,wh=insights.bounding_box()["height"],weekly.bounding_box()["height"]
+    print(f"Compact Home challenges at {width}px: insights {ih:.1f}px; weekly {wh:.1f}px",flush=True)
+    assert ih <= (350 if width>600 else 450), ih
+    assert wh <= (260 if width>600 else 340), wh
+    method.locator(":scope > summary").click()
+    expect(method.locator("p")).to_be_visible()
+    expect(method.locator("p")).to_contain_text("five checked questions and less than 60% accuracy")
+    method.locator(":scope > summary").click()
+    expect(method.locator("p")).to_be_hidden()
+    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+
+    page.evaluate("window.scrollTo(0,0)")
+
 def verify_daily_palette(page):
     cards=page.locator("#daily-study .daily-action")
     verify_ambient_cards(page,"#daily-study .daily-action",cards.count())
@@ -581,6 +612,7 @@ with sync_playwright() as p:
         personal.close()
         page.goto(base+"?build="+commit)
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+        verify_compact_challenges(page)
         verify_daily_palette(page)
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")

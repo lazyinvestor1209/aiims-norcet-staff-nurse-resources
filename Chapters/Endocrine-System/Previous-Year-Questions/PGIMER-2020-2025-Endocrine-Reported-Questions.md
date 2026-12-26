@@ -2,7 +2,7 @@
 
 [🏠 Chapter](../README.md) · [Concepts](../Concepts/Endocrine-System-Master-Guide.md) · [MCQs](../MCQs/Endocrine-Topic-Wise.md) · [Previous Year Questions](Endocrine-Previous-Year-Questions-Index.md) · [Revision](../Revision/Endocrine-Quick-Revision.md)
 
-> **Dhyan de:** Source-linked adaptations: English questions/options newly worded for practice, NOT verbatim official questions or official keys. Reported exam/year only where source supports it. Answers clinically reasoned; attempt before opening. No invented shifts or repetition counts.
+> **Important:** Source-linked adaptations: English questions/options newly worded for practice, NOT verbatim official questions or official keys. Reported exam/year only where source supports it. Answers clinically reasoned; attempt before opening. No invented shifts or repetition counts.
 
 ### Q1. Which finding is least typical of untreated primary hypothyroidism?
 
@@ -15,11 +15,11 @@
 - **C.** Persistent heat intolerance with tachycardia
 - **D.** Dry skin
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: C. Persistent heat intolerance with tachycardia** — Low thyroid hormone metabolism slow karta hai. Heat and tachycardia more hyperthyroid pattern.
+**Correct: C. Persistent heat intolerance with tachycardia** — Low thyroid hormone slows metabolism. Heat intolerance and a fast heart rate are more typical of hyperthyroidism.
 
-**Baaki options kyun nahi?** A/B/D classic hypo clues.
+**Why the other options are incorrect:** A, B and D are typical hypothyroid findings.
 
 **Exam trick:** EXCEPT question carefully read.
 
@@ -36,11 +36,11 @@
 - **C.** To cause permanent diabetes
 - **D.** To reduce thyroid vascularity and operative bleeding
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: D. To reduce thyroid vascularity and operative bleeding** — Selected preoperative short-term iodine thyroid vascularity and hormone release reduce kar sakta hai.
+**Correct: D. To reduce thyroid vascularity and operative bleeding** — A prescribed short course of iodine before surgery can reduce thyroid blood flow and hormone release in selected patients.
 
-**Baaki options kyun nahi?** A opposite; B not goal; C unrelated.
+**Why the other options are incorrect:** A is the opposite of the intended effect, B is not the goal, and C is unrelated.
 
 **Exam trick:** Lugol pre-op only prescribed short course, not all patients.
 
@@ -57,11 +57,11 @@
 - **C.** Purple striae
 - **D.** Carpal spasm
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: A. Sweating and trembling** — Adrenaline counter-regulation sweating and tremor produce karti hai.
+**Correct: A. Sweating and trembling** — The body's adrenaline response to low glucose can cause sweating and tremor.
 
-**Baaki options kyun nahi?** B hypothyroid; C cortisol excess; D low calcium.
+**Why the other options are incorrect:** B suggests hypothyroidism, C cortisol excess, and D low calcium.
 
 **Exam trick:** Early adrenergic symptoms may be absent in impaired awareness.
 
@@ -78,11 +78,11 @@
 - **C.** Normal serum calcium
 - **D.** Low serum sodium alone
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct: B. Random plasma glucose ≥200 mg/dL** — Classic symptoms + random plasma glucose ≥200 diabetes criterion. Appropriate plasma test use karo.
+**Correct: B. Random plasma glucose ≥200 mg/dL** — Classic symptoms together with a random plasma glucose of at least 200 mg/dL meet a diabetes diagnostic criterion. Use the appropriate plasma glucose test.
 
-**Baaki options kyun nahi?** A below criterion; C/D not diagnostic glucose tests.
+**Why the other options are incorrect:** A is below the diagnostic threshold; C and D are not glucose diagnostic tests.
 
 **Exam trick:** Symptoms plus random threshold; no symptoms may need confirmation.
 

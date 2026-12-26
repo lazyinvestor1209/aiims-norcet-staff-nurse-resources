@@ -1,10 +1,27 @@
-#chapter-insights-panel .learning-challenge,
-#chapter-insights-panel .learning-analytics {display:grid;gap:.65rem;min-width:0}
-#chapter-insights-panel .learning-challenge {padding-bottom:1rem;border-bottom:1px solid var(--line, currentColor)}
-#chapter-insights-panel .learning-analytics {margin-top:1rem}
-#chapter-insights-panel h3,#chapter-insights-panel p {margin:0}
-#chapter-insights-panel progress {width:100%;height:.65rem;accent-color:var(--accent)}
-#chapter-insights-panel .learning-challenge button {justify-self:start}
-#chapter-insights-panel .insight-copy {min-width:0;width:100%;overflow-wrap:anywhere}
-#chapter-insights-panel .insight-metrics {display:flex;flex-wrap:wrap;gap:.35rem}
-#chapter-insights-panel .learning-recommendation {margin-top:.45rem}
+/* Shared compact rhythm for personal Home challenges. Keep all actions at the
+   design-system touch target and all result/availability messages accessible. */
+.studio-react #home :is(#chapter-insights-panel,#weekly-challenge-panel) > .study-panel-body{
+  display:grid;gap:var(--ds-gap,8px);padding:var(--ds-card-pad,10px);min-width:0;
+}
+#chapter-insights-panel :is(.learning-challenge,.learning-analytics){display:grid;gap:var(--ds-gap,8px);min-width:0}
+#chapter-insights-panel .learning-challenge{padding-bottom:var(--ds-gap,8px);border-bottom:1px solid var(--line,currentColor)}
+#chapter-insights-panel .learning-analytics{margin-top:0}
+#chapter-insights-panel .learning-analytics .learning-analytics{margin-top:var(--ds-gap,8px)}
+:is(#chapter-insights-panel,#weekly-challenge-panel) h3,
+:is(#chapter-insights-panel,#weekly-challenge-panel) p{margin:0;overflow-wrap:anywhere}
+:is(#chapter-insights-panel,#weekly-challenge-panel) h3{font-size:1rem;line-height:1.35}
+#chapter-insights-panel .learning-heading-row,
+#chapter-insights-panel .learning-actions{display:flex;align-items:center;gap:var(--ds-gap,8px);flex-wrap:wrap;min-width:0}
+#chapter-insights-panel .learning-heading-row{justify-content:space-between}
+#chapter-insights-panel .learning-heading-row > *{min-width:0;max-width:100%}
+#chapter-insights-panel .learning-heading-row > p{flex:0 1 auto}
+#chapter-insights-panel progress{width:100%;height:.65rem;accent-color:var(--accent)}
+#chapter-insights-panel .learning-actions > :is(a,button),
+#weekly-challenge-panel .panel-text-link{min-height:var(--ds-control,44px);min-width:44px;max-width:100%;width:max-content;white-space:normal;justify-self:start}
+#chapter-insights-panel .learning-share-button{padding:7px 12px;font-size:.8rem}
+#chapter-insights-panel .learning-share-status:empty{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#chapter-insights-panel .learning-method > summary{min-height:var(--ds-control,44px);box-sizing:border-box;padding:10px 0;cursor:pointer;color:var(--muted)}
+#chapter-insights-panel .learning-method[open] > p{padding-bottom:var(--ds-gap,8px)}
+#chapter-insights-panel .insight-copy{min-width:0;width:100%;overflow-wrap:anywhere}
+#chapter-insights-panel .insight-metrics{display:flex;flex-wrap:wrap;gap:.35rem}
+#chapter-insights-panel .learning-recommendation{margin-top:.45rem}
