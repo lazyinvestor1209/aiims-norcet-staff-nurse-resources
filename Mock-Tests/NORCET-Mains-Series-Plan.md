@@ -1,6 +1,6 @@
 # NORCET Mains full-syllabus series
 
-**Status:** Paper 001 is complete and pinned by the independent review digest. It becomes scoreable only in the verified website build; further papers remain planned.
+**Status:** Paper 001 is live. Paper 002 is complete and pinned by its exact review digest; it becomes scoreable only in the verified website build. Further papers remain planned.
 
 ## Current exam pattern
 
@@ -24,6 +24,7 @@ Only independently authored, clinically sourced, fully reviewed and duplicate-sc
 
 | Mains paper | Questions | Status |
 |---|---:|---|
-| NORCET-Mains-Test-Series-001-160.md | 160 | Complete and exact reviewed manifest; publication verification pending |
-| NORCET-Mains-Test-Series-002–050 | 160 each | Planned, unassigned |
+| [NORCET-Mains-Test-Series-001-160.md](NORCET-Mains-Test-Series-001-160.md) | 160 | Published |
+| [NORCET-Mains-Test-Series-002-160.md](NORCET-Mains-Test-Series-002-160.md) | 160 | Complete; exact review digest pinned, production verification pending |
+| NORCET-Mains-Test-Series-003–050 | 160 each | Planned, unassigned |
 | NORCET-Mains-Test-Series-051–100 | 160 each | Stretch goal, unassigned |

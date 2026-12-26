@@ -1,0 +1,128 @@
+# NORCET Mains Mock 002 — release evidence
+
+Original practice, not a reconstructed or official previous-year paper. Exact candidate owner checkpoint: [a3b1a861](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/commit/a3b1a861bd1f9a2d9f258b8c33c46dd181844b50), Issue 72 claim 8096221306. 162 candidates in 25 isolated checkpoint files; Q030 excluded for communication-device overlap with Nervous Mock 02, Q059 excluded for stable-IV-fluid monitoring overlap with Foundations Mock 05. Final paper contains only 160 eligible items. Candidate files are retained in the isolated owner branch, not published as extra scoreable banks.
+
+## Format and review
+
+- Official [AIIMS NORCET-11 notice](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf), Stage II: 160 nursing questions, four successive locked sections of 40 questions / 45 minutes, 180 minutes total, one-third negative marking. No general or aptitude.
+- 48 Easy / 80 Medium / 32 Difficult, four sections each 12/20/8, answer letters 40 each, each section 10 each. All 35 nursing scopes represented. 640 individual plain-English rationales. Correct option length calibration: 30 longest, 56 shortest including ties; section and answer order shuffled, reasons remain aligned by letter.
+- Existing learner-facing master engine is retained rather than creating a new editor or resetting student history. No change to Mock001 or its digest. Original independent questions, not a claimed official NORCET 12 paper.
+- Exam style checked against [NPrep NORCET 10 Mains analysis](https://nprep.in/blogs/aiims-norcet-10-mains-exam-analysis-2026-difficulty-subject-weightage--key-insights), [PW NORCET 11 Mains analysis](https://www.pw.live/nursing/exams/aiims-norcet-11-mains-exam-analysis-2026), [Careers360 Stage 2 analysis](https://medicine.careers360.com/articles/norcet-11-stage-2-exam-analysis-2026) and [Adda247 recall](https://www.adda247.com/exams/nursing/aiims-norcet-11-question-paper-2026/). These commercial/recalled reports inform style only, not authentic item sourcing or official weightage. Earlier coaching-channel searches: [Nursing Wallah](https://www.youtube.com/watch?v=Ie1vUVb_5w8), [Utkarsh](https://www.youtube.com/watch?v=vnqT_cmE1cw), [NPrep](https://www.youtube.com/@NPrepnursingclasses); no exact-question video timestamps or transcript coverage claimed. Adda247 and Vijay searches did not establish a direct verified Mains video for these items.
+
+## Cross-bank review
+
+Final normalized-stem scan compared 33,281 rows from the current board snapshot and six concurrent nursing banks after excluding duplicate representations of the same Mains002 candidates; zero external exact stem matches. Earlier authoring scans also included 642 canonical held rows, Mains001, new endocrine and national PYQs. Highest TF-IDF candidate matches were manually inspected: CKD repeat early morning ACR vs pregnancy 8 mg/mmol threshold; post-ROSC ABG–ETCO2 discrepancy vs ETCO2 rise as ROSC indicator; hydroxyproline interference with newborn screening vs MSUD pathway; KMC documentation vs recommended daily duration; vaccination non-live exemption vs live oral rotavirus exception; washed RBC negligible antibodies vs IVIG 11-month interval; porphobilinogen specimen protection vs test selection; long-term hyperkalaemia glucose surveillance after repeat doses vs initial hypoglycemia monitoring. These assess separate decisions. Similarity scores cannot prove conceptual uniqueness, hence the earlier direct-overlap exclusions. No held candidate was promoted.
+
+## Exact artifact
+
+- Paper: [NORCET-Mains-Test-Series-002-160.md](NORCET-Mains-Test-Series-002-160.md)
+- SHA-256: `1aa732e57bb51d29565c373e85002352360841ebd866377289de05d6e767d680`
+- Git blob: `aaec1bf9c320ff859d0446401886a1651a754db4`
+- Stable bank signature: `1e17df50-160`
+- Final editorial readback refined the correct option wording in Q63 (angiography), Q88 (enhanced antenatal care), and Q121 (explicit persistent haematuria); no stem, key letter, scope or rationale changed.
+- Structural parser: 160 total / 160 scoreable / 0 rejected; 160 with four aligned explanations. Subject/section/penalty/catalog and production checks are performed separately against the exact release commit. Do not count the paper until verified deployment.
+
+## Clinical source index (102 distinct links)
+
+- [Clinical reference 1](https://www.nice.org.uk/guidance/ng128/resources/stroke-and-transient-ischaemic-attack-in-over-16s-diagnosis-andinitial-management-pdf-66141665603269)
+- [Clinical reference 2](https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-66143897812933)
+- [Clinical reference 3](https://www.nice.org.uk/guidance/ng234/chapter/Recommendations)
+- [Clinical reference 4](https://www.nice.org.uk/guidance/ng17/chapter/recommendations)
+- [Clinical reference 5](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16)
+- [Clinical reference 6](https://www.nice.org.uk/guidance/ng128/chapter/Recommendations)
+- [Clinical reference 7](https://www.nice.org.uk/guidance/ng243/chapter/Recommendations)
+- [Clinical reference 8](https://www.nhlbi.nih.gov/sites/default/files/media/docs/Evd-Bsd_SickleCellDis_Rep2014.pdf)
+- [Clinical reference 9](https://www.nice.org.uk/guidance/ng85/evidence/full-guideline-pdf-170091398525)
+- [Clinical reference 10](https://www.nice.org.uk/guidance/ng19/chapter/Recommendations)
+- [Clinical reference 11](https://www.nice.org.uk/guidance/cg61/ifp/chapter/Managing-irritable-bowel-syndrome)
+- [Clinical reference 12](https://www.nice.org.uk/guidance/ng148/chapter/Recommendations)
+- [Clinical reference 13](https://nhm.gov.in/New-Update-2022-24/CH-Programmes/KMC-Documents/Operational-Guidelines_KMC.pdf)
+- [Clinical reference 14](https://www.nice.org.uk/guidance/ng20/chapter/Recommendations)
+- [Clinical reference 15](https://www.nice.org.uk/guidance/ng115/chapter/Recommendations)
+- [Clinical reference 16](https://www.nice.org.uk/guidance/ng250/chapter/recommendations)
+- [Clinical reference 17](https://www.nice.org.uk/guidance/ng122/chapter/Management)
+- [Clinical reference 18](https://www.nice.org.uk/guidance/ng37/chapter/recommendations)
+- [Clinical reference 19](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1bb347d-74f4-4976-8450-a375a271718f)
+- [Clinical reference 20](https://www.nice.org.uk/guidance/ng133/chapter/Recommendations)
+- [Clinical reference 21](https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer)
+- [Clinical reference 22](https://www.nice.org.uk/guidance/ng98/chapter/recommendations#follow-up-in-audiology-services)
+- [Clinical reference 23](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations)
+- [Clinical reference 24](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure)
+- [Clinical reference 25](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations)
+- [Clinical reference 26](https://www.nice.org.uk/guidance/ng88/chapter/recommendations)
+- [Clinical reference 27](https://www.nice.org.uk/guidance/cg32/chapter/Recommendations)
+- [Clinical reference 28](https://www.nice.org.uk/guidance/cg57/chapter/Recommendations)
+- [Clinical reference 29](https://www.nice.org.uk/guidance/ng196/resources/atrial-fibrillation-diagnosis-and-management-pdf-66142085507269)
+- [Clinical reference 30](https://www.nice.org.uk/guidance/ng158/chapter/Recommendations)
+- [Clinical reference 31](https://www.nice.org.uk/guidance/ng203/chapter/Recommendations)
+- [Clinical reference 32](https://www.nice.org.uk/guidance/ng125/chapter/Recommendations)
+- [Clinical reference 33](https://www1.wfh.org/publication/files/pdf-1863.pdf)
+- [Clinical reference 34](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations)
+- [Clinical reference 35](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397)
+- [Clinical reference 36](https://www.cdc.gov/vaccines/hcp/imz-best-practices/timing-spacing-immunobiologics.html)
+- [Clinical reference 37](https://www.nice.org.uk/guidance/cg179/chapter/Recommendations)
+- [Clinical reference 38](https://www.nice.org.uk/guidance/ng3/resources/diabetes-in%20-pregnancy-management%20of-diabetes-and-its-complications-from-preconception-to-the%20postnatal-period-51038446021)
+- [Clinical reference 39](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations)
+- [Clinical reference 40](https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941)
+- [Clinical reference 41](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf)
+- [Clinical reference 42](https://www.ncbi.nlm.nih.gov/books/NBK1193/)
+- [Clinical reference 43](https://www.cdc.gov/injection-safety/hcp/clinical-safety/index.html)
+- [Clinical reference 44](https://www.nice.org.uk/guidance/ng85/chapter/recommendations)
+- [Clinical reference 45](https://www.nice.org.uk/guidance/ng98/chapter/recommendations)
+- [Clinical reference 46](https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf)
+- [Clinical reference 47](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care)
+- [Clinical reference 48](https://www.nice.org.uk/guidance/ng106/chapter/Recommendations)
+- [Clinical reference 49](https://www.ncbi.nlm.nih.gov/books/NBK1322/table/biotin.T.biotinidase_deficiency_recommen/)
+- [Clinical reference 50](https://www.nice.org.uk/guidance/ng38/chapter/Recommendations)
+- [Clinical reference 51](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html)
+- [Clinical reference 52](https://www.nice.org.uk/guidance/cg174/chapter/Recommendations)
+- [Clinical reference 53](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints)
+- [Clinical reference 54](https://www.nice.org.uk/guidance/ng154/chapter/recommendations)
+- [Clinical reference 55](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63bb6fbf-dd59-4edc-af8f-d0c397ca1262)
+- [Clinical reference 56](https://www.nice.org.uk/guidance/ng65/chapter/Recommendations)
+- [Clinical reference 57](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-19)
+- [Clinical reference 58](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html)
+- [Clinical reference 59](https://www.nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-Medical-Officers/IMNCI-Chart-booklet-Medical-Officer-2023.pdf)
+- [Clinical reference 60](https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf)
+- [Clinical reference 61](https://www.nice.org.uk/guidance/cg61/evidence/addendum-pdf-7081259797)
+- [Clinical reference 62](https://iris.who.int/bitstream/handle/10665/378162/9789240096394-eng.pdf)
+- [Clinical reference 63](https://www.nice.org.uk/guidance/ng215/chapter/rationale-and-impact)
+- [Clinical reference 64](https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-Medical-Officers/IMNCI-Chart-booklet-Medical-Officer-2023.pdf)
+- [Clinical reference 65](https://www.nice.org.uk/guidance/ng89/chapter/recommendations)
+- [Clinical reference 66](https://www.nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/Immunization_Handbook_for_Medical_Officers%202017.pdf)
+- [Clinical reference 67](https://www.nice.org.uk/guidance/ng192/chapter/Recommendations)
+- [Clinical reference 68](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74358569-7a24-4a59-a7fc-500d2341d6cb)
+- [Clinical reference 69](https://www.nice.org.uk/guidance/ng185/chapter/Recommendations)
+- [Clinical reference 70](https://www.ncbi.nlm.nih.gov/books/NBK1312/)
+- [Clinical reference 71](https://www.nice.org.uk/guidance/ng69/chapter/recommendations)
+- [Clinical reference 72](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
+- [Clinical reference 73](https://www.nice.org.uk/guidance/ng52/chapter/Recommendations)
+- [Clinical reference 74](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
+- [Clinical reference 75](https://www.nice.org.uk/guidance/ng258/resources/anaphylaxis-assessment-and-referral-after-emergency-treatment-pdf-66144023784133)
+- [Clinical reference 76](https://www.nice.org.uk/guidance/ng180/chapter/Recommendations)
+- [Clinical reference 77](https://www.nice.org.uk/guidance/ng215/resources/medicines-associated-with-dependence-or-withdrawal-symptoms-safe-prescribing-and-withdrawal-management-for-adults-pdf-66143776880581)
+- [Clinical reference 78](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4afd48b-003f-4ffa-9ca0-9432b8b0e22b)
+- [Clinical reference 79](https://www.equator-network.org/wp-content/uploads/2015/10/STROBE_checklist_v4_cross-sectional.pdf)
+- [Clinical reference 80](https://www.resus.org.uk/sites/default/files/2021-04/Refractory%20anaphylaxis%20algorithm%202021.pdf)
+- [Clinical reference 81](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
+- [Clinical reference 82](https://www.nice.org.uk/guidance/ng104/resources/pancreatitis-pdf-66141537952453)
+- [Clinical reference 83](https://www.nice.org.uk/guidance/ng71/chapter/Recommendations)
+- [Clinical reference 84](https://www.cdc.gov/leptospirosis/pdf/fs-leptospirosis-clinicians-eng-508.pdf)
+- [Clinical reference 85](https://www.nice.org.uk/guidance/ng49/chapter/Recommendations)
+- [Clinical reference 86](https://www.nice.org.uk/guidance/cg65/resources/hypothermia-prevention-and-management-in-adults-having-surgery-pdf-975569636293)
+- [Clinical reference 87](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations)
+- [Clinical reference 88](https://www.nice.org.uk/guidance/ng136/chapter/Recommendations)
+- [Clinical reference 89](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/varicella.html)
+- [Clinical reference 90](https://guidelines.ukkidney.org/hyperkalaemia/11-1-ii-hyperkalaemia-in-hospital/11-1-5-ii-hyperkalaemia-in-hospital-17-1-17-2/)
+- [Clinical reference 91](https://www.nice.org.uk/guidance/ng145/chapter/recommendations)
+- [Clinical reference 92](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83a84897-ccca-42a1-ab1a-bbf1d43a982b)
+- [Clinical reference 93](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04df9620-6dcb-494a-83e2-6d28036be974)
+- [Clinical reference 94](https://www.ncbi.nlm.nih.gov/books/NBK1319/)
+- [Clinical reference 95](https://www.nice.org.uk/guidance/ng195/resources/neonatal-infection-antibiotics-for-prevention-and-treatment-pdf-66142083827653)
+- [Clinical reference 96](https://iris.who.int/bitstream/handle/10665/341996/9789240029200-eng.pdf?sequence=1)
+- [Clinical reference 97](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a89a37ec-a736-464b-a83a-84bef6ccd702)
+- [Clinical reference 98](https://www.cdc.gov/std/treatment-guidelines/pid.htm)
+- [Clinical reference 99](https://www.nice.org.uk/guidance/ng245/chapter/Recommendations)
+- [Clinical reference 100](https://www.nice.org.uk/guidance/ng100/chapter/recommendations)
+- [Clinical reference 101](https://academic.oup.com/ejendo/article/170/3/G1/6668028)
+- [Clinical reference 102](https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf)
