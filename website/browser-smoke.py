@@ -38,18 +38,20 @@ def ready(page):
         # measured sample instead of racing a separate evaluation.
         geometry="""async()=>{
           const measure=()=>{const e=document.querySelector("#content>.folder-summary"),f=document.querySelector("#content>.inline-search-bar .inline-search-toggle");if(!e||!f)return null;const r=e.getBoundingClientRect(),b=f.getBoundingClientRect();return {summary:{x:r.x,y:r.y,w:r.width,h:r.height,right:r.right,center:r.top+r.height/2},filter:{x:b.x,y:b.y,w:b.width,h:b.height,center:b.top+b.height/2},grid:getComputedStyle(e.parentElement).gridTemplateColumns}};
-          let result=null;const start=performance.now();
+          let stableSince=null;const start=performance.now();
           do {
             await new Promise(requestAnimationFrame);
-            const m=measure();
-            if(!m||m.filter.h<44||Math.abs(m.summary.center-m.filter.center)>3||m.summary.right>m.filter.x+2)return false;
-            result=m;
-          }while(performance.now()-start<180);
-          return result;
+            const m=measure(),now=performance.now();
+            if(!m||m.filter.h<44||Math.abs(m.summary.center-m.filter.center)>3||m.summary.right>m.filter.x+2){stableSince=null;continue}
+            if(stableSince===null)stableSince=now;
+            if(now-stableSince>=180)return m;
+          }while(performance.now()-start<5000);
+          return null;
         }"""
         expect(page.locator("#content>.inline-search-bar .inline-search-toggle")).to_be_visible()
         try:
-            measured=page.wait_for_function(geometry,timeout=5000).json_value()
+            measured=page.evaluate(geometry)
+            assert measured is not None, "Folder geometry never stabilized within 5 seconds"
         except Exception:
             print("Folder geometry failure:",page.url,page.viewport_size,page.locator("#content>.folder-summary").evaluate("""e=>{const f=e.parentElement.querySelector(".inline-search-toggle"),r=e.getBoundingClientRect(),b=f.getBoundingClientRect();return {summary:{x:r.x,y:r.y,w:r.width,h:r.height},filter:{x:b.x,y:b.y,w:b.width,h:b.height},grid:getComputedStyle(e.parentElement).gridTemplateColumns}}"""),flush=True)
             raise
