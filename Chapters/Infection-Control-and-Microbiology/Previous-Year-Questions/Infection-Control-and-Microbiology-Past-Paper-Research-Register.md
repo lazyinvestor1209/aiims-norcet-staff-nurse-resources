@@ -61,3 +61,8 @@ Staff Nurse Grade II / Junior Male Nurse, Insurance Medical Services and Health 
 ## DSSSB Nursing Officer, 29 August 2019 Shift 3
 
 [Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s3_1.pdf#page=1). [Evidence and duplicate screening](../../../Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S3-Dec26-Evidence.md).
+
+
+## Kerala PSC Staff Nurse Grade II, 23 April 2015, 6/2015/OL — additional nursing practice
+
+[Open 1 distinct independently worded source-based practice adaptation(s)](Kerala-PSC-006-2015-OL-Dec26-Source-Based-Practice.md). [Official final answer key containing question text](https://keralapsc.gov.in/sites/default/files/2018-09/fky-6-15.pdf), alpha A. [Evidence and screening register](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-006-2015-OL-Dec26-Evidence.md). No general knowledge or aptitude.
