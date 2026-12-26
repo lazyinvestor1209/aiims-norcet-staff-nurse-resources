@@ -13,17 +13,17 @@
 - **C.** Bajaj Committee
 - **D.** Bhore Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Bhore Committee**
 
-1946 Health Survey and Development report Bhore Committee ne submit ki thi.
+The Bhore Committee submitted the Health Survey and Development report in 1946.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Mudaliar report 1962 se related hai.
-- **B.** Kartar Singh committee multipurpose workers par focus karti thi.
-- **C.** Bajaj committee health manpower planning se related hai.
+- **A.** The Mudaliar report is associated with 1962.
+- **B.** The Kartar Singh Committee focused on multipurpose workers.
+- **C.** The Bajaj Committee focused on health workforce planning.
 
 **Exam clue:** Recall the 1946 foundational report.
 
@@ -38,17 +38,17 @@
 - **C.** Dr N Jungalwalla
 - **D.** Dr J S Bajaj
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Sir Joseph Bhore**
 
-Sir Joseph Bhore 1943 mein appointed committee ke chairman the.
+Sir Joseph Bhore chaired the committee appointed in 1943.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Mudaliar ne later health survey and planning committee lead ki.
-- **C.** Jungalwalla integration of health services committee se related the.
-- **D.** Bajaj health manpower committee ke chairman the.
+- **B.** Mudaliar led the later Health Survey and Planning Committee.
+- **C.** Jungalwalla was associated with the committee on integration of health services.
+- **D.** Bajaj chaired the health manpower committee.
 
 **Exam clue:** Match chairman to report.
 
@@ -63,17 +63,17 @@ Sir Joseph Bhore 1943 mein appointed committee ke chairman the.
 - **C.** Mudaliar Committee
 - **D.** Bajaj Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Mudaliar Committee**
 
-Mudaliar committee ne Bhore report ke baad health services ka performance review kiya.
+The Mudaliar Committee reviewed the performance of health services after the Bhore report.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Chadha committee malaria maintenance phase par thi.
-- **B.** Srivastava committee medical education aur support manpower par thi.
-- **D.** Bajaj committee later manpower planning par thi.
+- **A.** The Chadha Committee examined the malaria maintenance phase.
+- **B.** The Srivastava Committee focused on medical education and supporting health workers.
+- **D.** The Bajaj Committee focused on later workforce planning.
 
 **Exam clue:** Identify the post-Bhore review.
 
@@ -88,17 +88,17 @@ Mudaliar committee ne Bhore report ke baad health services ka performance review
 - **C.** Jungalwalla Committee
 - **D.** Bajaj Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Chadha Committee**
 
-Chadha committee malaria vigilance aur basic health worker arrangements examine karti thi.
+The Chadha Committee examined malaria vigilance and basic health worker arrangements.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Bhore broader health system development par thi.
-- **C.** Jungalwalla service integration par thi.
-- **D.** Bajaj manpower planning par thi.
+- **A.** Bhore focused on broader health system development.
+- **C.** Jungalwalla focused on service integration.
+- **D.** Bajaj focused on workforce planning.
 
 **Exam clue:** Link the committee to malaria vigilance.
 
@@ -113,17 +113,17 @@ Chadha committee malaria vigilance aur basic health worker arrangements examine 
 - **C.** Kartar Singh Committee
 - **D.** Srivastava Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Jungalwalla Committee**
 
-Jungalwalla report integrated health services aur cadre reform par focus karti thi.
+The Jungalwalla report focused on integrated health services and reforms to staff categories.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Mudaliar existing PHC strengthening review se related thi.
-- **C.** Kartar Singh peripheral multipurpose workers par thi.
-- **D.** Srivastava medical education aur support manpower par thi.
+- **B.** Mudaliar reviewed how to strengthen existing primary health centres.
+- **C.** Kartar Singh focused on multipurpose workers at the local level.
+- **D.** Srivastava focused on medical education and supporting health workers.
 
 **Exam clue:** Recall the 1967 integration report.
 
@@ -138,17 +138,17 @@ Jungalwalla report integrated health services aur cadre reform par focus karti t
 - **C.** Chadha Committee
 - **D.** Bajaj Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Kartar Singh Committee**
 
-Kartar Singh committee ne peripheral workers ke multipurpose framework ki recommendations di.
+The Kartar Singh Committee recommended a multipurpose framework for local health workers.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Bhore general health system restructuring par thi.
-- **C.** Chadha malaria maintenance vigilance se related thi.
-- **D.** Bajaj manpower production planning par thi.
+- **A.** Bhore dealt with general health system restructuring.
+- **C.** Chadha dealt with malaria maintenance and surveillance.
+- **D.** Bajaj focused on planning and training the health workforce.
 
 **Exam clue:** Match 1973 with peripheral workforce.
 
@@ -163,17 +163,17 @@ Kartar Singh committee ne peripheral workers ke multipurpose framework ki recomm
 - **C.** Bhore Committee
 - **D.** Bajaj Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Bajaj Committee**
 
-Bajaj committee health manpower planning production aur management par constituted hui thi.
+The Bajaj Committee was formed to examine planning, training and management of the health workforce.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** 1965 Mukherjee family planning staffing review se related thi.
-- **B.** Mudaliar PHC performance review se related thi.
-- **C.** Bhore earlier health development report thi.
+- **A.** The 1965 Mukherjee Committee reviewed family planning staffing.
+- **B.** Mudaliar reviewed primary health centre performance.
+- **C.** Bhore produced the earlier health development report.
 
 **Exam clue:** Recall the later workforce planning committee.
 
@@ -188,17 +188,17 @@ Bajaj committee health manpower planning production aur management par constitut
 - **C.** Bhore Committee
 - **D.** Bajaj Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Bhore Committee**
 
-Bhore report ne preventive aur curative care integration ko central recommendation banaya.
+The Bhore report made integration of preventive and curative care a central recommendation.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Mukherjee 1965 family planning staffing ko review karti thi.
-- **B.** Chadha malaria vigilance arrangements par thi.
-- **D.** Bajaj health manpower policy par thi.
+- **A.** The 1965 Mukherjee Committee reviewed family planning staffing.
+- **B.** Chadha examined malaria vigilance arrangements.
+- **D.** Bajaj focused on health workforce policy.
 
 **Exam clue:** Integration was a foundational Bhore principle.
 
@@ -213,17 +213,17 @@ Bhore report ne preventive aur curative care integration ko central recommendati
 - **C.** Chadha Committee
 - **D.** Srivastava Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Mudaliar Committee**
 
-Mudaliar ne existing PHCs ki unsatisfactory functioning identify karke strengthening first recommend ki.
+Mudaliar identified shortcomings in existing primary health centres and recommended strengthening them first.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Kartar Singh multipurpose worker organization par thi.
-- **C.** Chadha malaria maintenance workforce par thi.
-- **D.** Srivastava community manpower aur referral complex par thi.
+- **A.** Kartar Singh focused on organizing multipurpose workers.
+- **C.** Chadha focused on staffing for malaria maintenance.
+- **D.** Srivastava focused on community health workers and referral networks.
 
 **Exam clue:** Strengthen established centres before expansion.
 
@@ -238,17 +238,17 @@ Mudaliar ne existing PHCs ki unsatisfactory functioning identify karke strengthe
 - **C.** Malaria vigilance together with family planning and vital statistics duties
 - **D.** Only management of hospital pharmacy procurement
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Malaria vigilance together with family planning and vital statistics duties**
 
-Chadha ne basic health worker ko multipurpose malaria vigilance, family planning aur vital statistics duties suggest ki.
+Chadha proposed combining malaria vigilance, family planning and vital statistics duties for the basic health worker.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Neonatal surgery specialist service hai, Chadha recommendation nahi.
-- **B.** School exam work health vigilance duty nahi.
-- **D.** Pharmacy procurement Chadha worker framework ka focus nahi tha.
+- **A.** Neonatal surgery is a specialist service, not a Chadha recommendation.
+- **B.** School exam work is not a health vigilance duty.
+- **D.** Pharmacy procurement was not the focus of the Chadha worker framework.
 
 **Exam clue:** Recognize the proposed combined workload.
 
@@ -263,17 +263,17 @@ Chadha ne basic health worker ko multipurpose malaria vigilance, family planning
 - **C.** Bajaj Committee
 - **D.** Kartar Singh Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Mukherjee Committee**
 
-1965 Mukherjee review ne family planning ke liye separate staff recommend kiya kyunki combined workload impracticable tha.
+The 1965 Mukherjee review recommended separate staff for family planning because the combined workload was impractical.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Bhore report is earlier broad service reform.
-- **C.** Bajaj later workforce planning par thi.
-- **D.** Kartar Singh later multipurpose peripheral integration par thi.
+- **B.** The Bhore report was an earlier broad service reform.
+- **C.** Bajaj focused on later workforce planning.
+- **D.** Kartar Singh later focused on integration of local multipurpose workers.
 
 **Exam clue:** Distinguish the 1965 staffing correction.
 
@@ -288,17 +288,17 @@ Chadha ne basic health worker ko multipurpose malaria vigilance, family planning
 - **C.** Srivastava Committee
 - **D.** Jungalwalla Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Jungalwalla Committee**
 
-Jungalwalla report ne unified cadre, common seniority aur equal pay jaise service-condition reforms suggest kiye.
+The Jungalwalla report proposed reforms including unified staff categories, common seniority and equal pay.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Chadha malaria maintenance work par focused thi.
-- **B.** Mudaliar PHC aur district hospital strengthening par thi.
-- **C.** Srivastava medical education aur community manpower par thi.
+- **A.** Chadha focused on malaria maintenance work.
+- **B.** Mudaliar focused on strengthening primary health centres and district hospitals.
+- **C.** Srivastava focused on medical education and community health workers.
 
 **Exam clue:** Cadre service conditions point to Jungalwalla.
 
@@ -313,17 +313,17 @@ Jungalwalla report ne unified cadre, common seniority aur equal pay jaise servic
 - **C.** Auxiliary nurse midwives
 - **D.** Civil registration officers
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Auxiliary nurse midwives**
 
-ANMs ko MPW female cadre mein convert karne ki recommendation thi.
+The historical recommendation was to convert auxiliary nurse midwife posts into the female multipurpose worker category.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** District surgeons peripheral female MPW cadre nahi the.
-- **B.** Professors ka proposed conversion nahi tha.
-- **D.** Civil registration officers ANM cadre nahi hain.
+- **A.** District surgeons were not part of the local female multipurpose worker category.
+- **B.** The proposed change did not concern professors.
+- **D.** Civil registration officers are not auxiliary nurse midwives.
 
 **Exam clue:** Link historical ANM role to MPW(F).
 
@@ -338,17 +338,17 @@ ANMs ko MPW female cadre mein convert karne ki recommendation thi.
 - **C.** Mukherjee Committee of 1966
 - **D.** Srivastava Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Srivastava Committee**
 
-Srivastava report community workers aur PHC doctors ke beech linkage aur referral services complex propose karti thi.
+The Srivastava report proposed links between community workers and primary health centre doctors, as well as a referral services network.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Bajaj manpower survey aur national policies par focused thi.
-- **B.** Mudaliar established PHC strengthening review tha.
-- **C.** 1966 Mukherjee basic health services block level par focused thi.
+- **A.** Bajaj focused on workforce surveys and national policies.
+- **B.** Mudaliar reviewed how to strengthen established primary health centres.
+- **C.** The 1966 Mukherjee report focused on basic health services at block level.
 
 **Exam clue:** Community manpower plus referral complex identifies Srivastava.
 
@@ -363,17 +363,17 @@ Srivastava report community workers aur PHC doctors ke beech linkage aur referra
 - **C.** 10,000 for both
 - **D.** 3,000 for both
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 40,000 for Bhore; 50,000 for Kartar Singh**
 
-Bhore short-term proposal 40,000 aur Kartar Singh historical proposal 50,000 population per PHC tha.
+Bhore's short-term proposal was 40,000 people per primary health centre, and Kartar Singh's historical proposal was 50,000.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Is option mein historical recommendations reverse ho gayi hain.
-- **C.** 10,000 Chadha basic health worker proposal se associated figure hai, dono PHCs ka nahi.
-- **D.** 3,000 subcentre population range ke closer hai, PHC pair nahi.
+- **A.** This option reverses the historical recommendations.
+- **C.** 10,000 is associated with the Chadha basic health worker proposal, not both primary health centre proposals.
+- **D.** 3,000 is closer to a subcentre population figure, not these primary health centre proposals.
 
 **Exam clue:** These are historical proposals, not current IPHS norms.
 
@@ -388,17 +388,17 @@ Bhore short-term proposal 40,000 aur Kartar Singh historical proposal 50,000 pop
 - **C.** 50
 - **D.** 32
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 48**
 
-3 PHCs times 16 subcentres = 48 subcentres; ye historical model calculation hai.
+Three primary health centres multiplied by 16 subcentres each equals 48 subcentres in this historical model.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** 16 ek PHC ke subcentres hain.
-- **C.** 50,000 historical population figure se confuse nahi karna.
-- **D.** 32 do PHCs ke subcentres hote.
+- **B.** 16 is the number of subcentres for one primary health centre.
+- **C.** 50,000 is a historical population figure, not a subcentre count.
+- **D.** 32 is the number of subcentres for two primary health centres.
 
 **Exam clue:** Apply the historical organizational ratio.
 
@@ -413,17 +413,17 @@ Bhore short-term proposal 40,000 aur Kartar Singh historical proposal 50,000 pop
 - **C.** Kartar Singh, Jungalwalla, Chadha, Mudaliar, Bhore
 - **D.** Bhore, Mudaliar, Chadha, Jungalwalla, Kartar Singh
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Bhore, Mudaliar, Chadha, Jungalwalla, Kartar Singh**
 
-Reports respectively 1946, 1962, 1963, 1967 aur 1973 ke hain, isliye first sequence chronological hai.
+The report dates were 1946, 1962, 1963, 1967 and 1973 respectively. This sequence is chronological.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Mudaliar Bhore se baad hai aur Jungalwalla Chadha se baad.
-- **B.** Chadha Bhore se baad hai, Kartar Singh Mudaliar se baad.
-- **C.** Ye sequence largely reverse chronology hai.
+- **A.** Mudaliar came after Bhore, and Jungalwalla came after Chadha.
+- **B.** Chadha came after Bhore, and Kartar Singh came after Mudaliar.
+- **C.** This sequence is largely in reverse chronological order.
 
 **Exam clue:** Order report dates rather than committee appointment dates.
 
@@ -438,17 +438,17 @@ Reports respectively 1946, 1962, 1963, 1967 aur 1973 ke hain, isliye first seque
 - **C.** Both primarily recommended health science universities
 - **D.** Both were reports exclusively about neonatal care
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 1965 addressed separate family planning staffing; 1966 worked out block-level basic health services**
 
-1965 report family planning staffing review thi, 1966 report multiple programme resource issues aur block basic health service par thi.
+The 1965 report reviewed family planning staffing; the 1966 report addressed resource issues across programmes and basic health services at block level.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Rural Health Service Srivastava recommendations ke acceptance se later related hai, 1946 plan Bhore ka tha.
-- **C.** Health science universities Bajaj recommendation thi.
-- **D.** Neonatal care alone dono reports ka focus nahi tha.
+- **B.** The Rural Health Service was later associated with acceptance of the Srivastava recommendations, and the 1946 plan was Bhore's.
+- **C.** Health science universities were part of the Bajaj recommendations.
+- **D.** Neither report focused solely on neonatal care.
 
 **Exam clue:** Distinguish the two same-name reports.
 
@@ -463,17 +463,17 @@ Reports respectively 1946, 1962, 1963, 1967 aur 1973 ke hain, isliye first seque
 - **C.** Bajaj Committee
 - **D.** Kartar Singh Committee
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Bajaj Committee**
 
-Bajaj recommendations mein manpower policy, cells aur realistic survey included the, isliye teeno features match karte hain.
+Bajaj's recommendations included workforce policy, planning cells and realistic surveys, so all three features match.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Bhore wider health service development par focused thi.
-- **B.** Chadha basic worker malaria vigilance par focused thi.
-- **D.** Kartar Singh peripheral multipurpose cadre par focused thi.
+- **A.** Bhore focused on broader health service development.
+- **B.** Chadha focused on malaria vigilance by basic health workers.
+- **D.** Kartar Singh focused on local multipurpose staff.
 
 **Exam clue:** Use the combination of manpower-planning features.
 
@@ -488,17 +488,17 @@ Bajaj recommendations mein manpower policy, cells aur realistic survey included 
 - **C.** Replace historical dates with the year of the current standard
 - **D.** Assume current norms cannot differ from historical recommendations
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Identify them as historical recommendations and verify current applicable standards separately**
 
-Committee reports historical context explain karti hain; present staffing ke liye current authorized IPHS ya local standard check karna chahiye.
+Committee reports explain historical context. For current staffing, check the applicable authorized Indian Public Health Standards or local standard.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Historical recommendation current mandate automatically nahi hoti.
-- **C.** Dates change karna historical accuracy compromise karta hai.
-- **D.** Health standards time ke saath revise ho sakte hain.
+- **A.** A historical recommendation does not automatically become a current requirement.
+- **C.** Changing dates compromises historical accuracy.
+- **D.** Health standards may be revised over time.
 
 **Exam clue:** Distinguish historical exam facts from current practice.
 
