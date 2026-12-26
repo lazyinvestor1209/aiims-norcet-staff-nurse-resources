@@ -17,7 +17,7 @@
 
 ## Research and evidence requirements
 
-Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete conversational Hinglish explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
+Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete plain-English explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
 
 ## Continue studying
 
@@ -25,7 +25,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 - [Original questions](../MCQs/Infection-Control-and-Microbiology-Topic-Wise-Starter-MCQs.md)
 
 ## Question-level evidence added
-[2 source-linked reported questions with English options and Hinglish answers](Infection-Control-and-Microbiology-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
+[2 source-linked reported questions with English options and legacy bilingual explanations](Infection-Control-and-Microbiology-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
 
 ## Video practice
 [Aarogyam mixed Fundamentals MCQ including infection control](https://www.youtube.com/watch?v=q4pI8nzTclw). Public title/description checked. This is practice, not official PYQ proof. Full playback not reviewed. Dedicated concept lectures still need verification.
@@ -41,9 +41,9 @@ Staff Nurse Grade II / Junior Male Nurse, Insurance Medical Services and Health 
 
 | Original item | Official final A key | Learning cue and existing practice |
 |---|---|---|
-| 7 | C | Semmelweis ne hand hygiene aur maternal infection prevention ka sambandh dikhaya. [Hand hygiene practice](../MCQs/01-Hand-Hygiene-and-WHO-Five-Moments-40-MCQs.md) se clinical application revise karo. Exact historical stem ka duplicate bank nahi banaya gaya hai. |
-| 8 | B | Jab bacteriophage bacterial DNA ko ek bacterium se doosre mein transfer karta hai, toh ise transduction kehte hain. [Existing bacterial genetics bank Q14](../MCQs/07-Bacterial-Structure-Classification-and-Growth-40-MCQs.md) already tests the same learning objective, with its own option order and key A. Historical booklet key B ko existing original ka answer na samjhein. No second scored item. |
-| 9 | C | Routine MacConkey agar kai Gram-negative enteric bacteria ki selection aur lactose fermentation ke differentiation ke liye use hota hai. Yeh dedicated anaerobic culture system nahi hai. [Culture bank Q18/Q19/Q29](../MCQs/08-Staining-Microscopy-and-Bacterial-Culture-40-MCQs.md) aur [anaerobes bank Q1/Q2](../MCQs/13-Anaerobes-and-Spore-Forming-Pathogens-40-MCQs.md) related practice dete hain. |
+| 7 | C | Semmelweis demonstrated the connection between hand hygiene and prevention of maternal infection. [Hand hygiene practice](../MCQs/01-Hand-Hygiene-and-WHO-Five-Moments-40-MCQs.md) helps review clinical application. No duplicate bank reproducing the exact historical stem was created. |
+| 8 | B | Transfer of bacterial DNA from one bacterium to another by a bacteriophage is called transduction. [Existing bacterial genetics bank Q14](../MCQs/07-Bacterial-Structure-Classification-and-Growth-40-MCQs.md) already tests the same learning objective, with its own option order and key A. Do not confuse historical booklet key B with the existing original question’s answer. No second scored item. |
+| 9 | C | Routine MacConkey agar selects many Gram-negative enteric bacteria and differentiates lactose fermentation. It is not a dedicated anaerobic culture system. [Culture bank Q18/Q19/Q29](../MCQs/08-Staining-Microscopy-and-Bacterial-Culture-40-MCQs.md) and [anaerobes bank Q1/Q2](../MCQs/13-Anaerobes-and-Spore-Forming-Pathogens-40-MCQs.md) provide related practice. |
 
 **Evidence status:** Official historical keys retained from the verified research record. Q8 is a confirmed same-objective match, while Q7 and Q9 are related references pending full scored-item eligibility. No new scored PYQ or topic-bank slot, no change to existing English questions, keys or learner identifiers. Dedicated item-solving video playback/timestamps remain unverified.
 
@@ -56,3 +56,8 @@ Staff Nurse Grade II / Junior Male Nurse, Insurance Medical Services and Health 
 ## DSSSB Nursing Officer, 30 August 2019 Shift 1
 
 [Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-30-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_august_2019_s1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-30-S1-Dec26-Evidence.md).
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 3
+
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s3_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S3-Dec26-Evidence.md).

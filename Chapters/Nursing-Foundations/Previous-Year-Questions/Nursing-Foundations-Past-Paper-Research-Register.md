@@ -17,7 +17,7 @@
 
 ## Research and evidence requirements
 
-Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete conversational Hinglish explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
+Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete plain-English explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
 
 ## Continue studying
 
@@ -25,7 +25,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 - [Original questions](../MCQs/Nursing-Foundations-Topic-Wise-Starter-MCQs.md)
 
 ## Question-level evidence added
-[1 source-linked reported questions with English options and Hinglish answers](Nursing-Foundations-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
+[1 source-linked reported questions with English options and legacy bilingual explanations](Nursing-Foundations-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
 
 ## Video practice
 [Aarogyam NORCET 11 Fundamentals MCQ](https://www.youtube.com/watch?v=q4pI8nzTclw). Public title/description checked. This is practice, not official PYQ proof. Full playback not reviewed. Dedicated concept lectures still need verification.
@@ -58,3 +58,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## DSSSB Nursing Officer, 30 August 2019 Shift 1
 
 [Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-30-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_august_2019_s1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-30-S1-Dec26-Evidence.md).
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 3
+
+[Open 2 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s3_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S3-Dec26-Evidence.md).

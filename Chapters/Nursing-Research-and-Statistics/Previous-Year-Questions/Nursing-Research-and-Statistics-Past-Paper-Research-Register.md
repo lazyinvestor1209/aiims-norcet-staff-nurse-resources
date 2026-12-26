@@ -17,7 +17,7 @@
 
 ## Research and evidence requirements
 
-Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete conversational Hinglish explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
+Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete plain-English explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
 
 ## Continue studying
 
@@ -25,13 +25,13 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 - [Original questions](../MCQs/Nursing-Research-and-Statistics-Topic-Wise-Starter-MCQs.md)
 
 ## Question-level evidence added
-[1 source-linked reported questions with English options and Hinglish answers](Nursing-Research-and-Statistics-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
+[1 source-linked reported questions with English options and legacy bilingual explanations](Nursing-Research-and-Statistics-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
 
 ## Official Kerala PSC 038/2021 reference — non-scored
 
 [Official Staff Nurse Grade II paper](https://keralapsc.gov.in/sites/default/files/2021-07/staff_nurse_gr_ii__qp.pdf) and [official final key](https://www.keralapsc.gov.in/sites/default/files/2021-07/038_2021.pdf). Booklet A item 89, printed pages 14–15 evidence range, official key C. Earlier visual source verification and canonical comparison are preserved in the [source crosswalk](../../../Drafts/PYQ-Research/Kerala-PSC-038-2021-Research-Management-Dedup-Crosswalk.md).
 
-**Observer reactivity / Hawthorne effect:** Jab participant ko pata hota hai ki researcher usko observe kar raha hai, toh uska behavior usual routine se badal sakta hai. Isliye researcher ko findings interpret karte waqt observer reactivity consider karni chahiye. Existing [Data Collection Methods bank, Q8](../MCQs/04-Data-Collection-Methods-and-Research-Tools-20-MCQs.md) assesses the same learning objective and has its own key C. Keep its original-practice classification. This historical source is a reference, not another scored question. The remaining Q90 related application stays in the research crosswalk pending further screening.
+**Observer reactivity / Hawthorne effect:** When participants know a researcher is observing them, their behavior may change from their normal routine. Researchers should consider observer reactivity when interpreting findings. Existing [Data Collection Methods bank, Q8](../MCQs/04-Data-Collection-Methods-and-Research-Tools-20-MCQs.md) assesses the same learning objective and has its own key C. Keep its original-practice classification. This historical source is a reference, not another scored question. The remaining Q90 related application stays in the research crosswalk pending further screening.
 
 Coaching evidence: Nursing Wallah by PW, Utkarsh, NPrep, Adda247 and Vijay Education searched on 2 December 2026. Utkarsh has a topic-level Hawthorne effect short (bwK2Am2Rx3M), but playback and exact-question coverage were not verified. No new video placement or timestamp is claimed.
 
@@ -41,10 +41,10 @@ The [official Alpha A question paper](https://www.keralapsc.gov.in/sites/default
 
 | Historical item | Official Alpha A key | Paraphrased objective and revision cue |
 |---|---|---|
-| Q093 | B | Correlation. Jab do quantitative variables ke beech association measure karte hain, toh correlation uski strength aur direction samajhne mein help karta hai. Correlation se causation prove nahi hota. |
-| Q094 | C | Mode for nominal categories. Mode sabse frequently occurring category hoti hai. Unordered blood groups ka mean ya median meaningful nahi hota. Existing related mode practice is retained without another scored slot. |
-| Q095 | A | Prospective study design. Jab exposure pehle record karte hain aur subsequent outcome ko follow karte hain, toh time order establish karne mein help milti hai. Observational design apne aap causation prove nahi karta. |
-| Q096 | D | Snowball sampling. Jab initial participants researcher ko doosre eligible participants tak pahunchne mein help karte hain, toh ise referral-based non-probability sampling kehte hain. Sample ko automatically population representative nahi maana ja sakta. |
+| Q093 | B | Correlation. Correlation measures the strength and direction of an association between two quantitative variables. Correlation does not establish causation. |
+| Q094 | C | Mode for nominal categories. The mode is the most frequent category. Mean or median is not meaningful for unordered blood groups. Existing related mode practice is retained without another scored slot. |
+| Q095 | A | Prospective study design. Recording exposure first and following subsequent outcomes helps establish time order. An observational design alone does not prove causation. |
+| Q096 | D | Snowball sampling. When initial participants help researchers reach other eligible participants, this is referral-based nonprobability sampling. Do not automatically assume the sample represents the population. |
 
 Academic reading: [OpenStax correlation](https://openstax.org/books/introductory-business-statistics-2e/pages/13-1-the-correlation-coefficient-r), [OpenStax central tendency](https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data), [NCBI prospective study evidence](https://www.ncbi.nlm.nih.gov/books/NBK621603/) and [snowball sampling research](https://pmc.ncbi.nlm.nih.gov/articles/PMC3974746/). These are existing source-linked revision cues, not separately scored questions or global uniqueness clearance. Q099 remains on its original ambiguity hold outside this scope.
 
@@ -64,3 +64,8 @@ Coaching search: Nursing Wallah by PW, Utkarsh, NPrep, Adda247 and Vijay Educati
 ## DSSSB Nursing Officer, 30 August 2019 Shift 1
 
 [Open 2 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-30-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_august_2019_s1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-30-S1-Dec26-Evidence.md).
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 3
+
+[Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s3_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S3-Dec26-Evidence.md).

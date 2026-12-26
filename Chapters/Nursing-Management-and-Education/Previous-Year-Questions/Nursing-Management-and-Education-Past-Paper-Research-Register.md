@@ -17,7 +17,7 @@
 
 ## Research and evidence requirements
 
-Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete conversational Hinglish explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
+Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete plain-English explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
 
 ## Continue studying
 
@@ -28,7 +28,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 [Official Staff Nurse Grade II paper](https://keralapsc.gov.in/sites/default/files/2021-07/staff_nurse_gr_ii__qp.pdf) and [official final key](https://www.keralapsc.gov.in/sites/default/files/2021-07/038_2021.pdf). Booklet A item 96, printed pages 14–15 evidence range, official key D. Earlier visual source verification and canonical comparison are preserved in the [source crosswalk](../../../Drafts/PYQ-Research/Kerala-PSC-038-2021-Research-Management-Dedup-Crosswalk.md).
 
-**Span of control:** Span of control ka matlab hai ki ek supervisor ko directly kitne staff members report karte hain. Unity of command ka matlab routine reporting mein ek immediate superior hona hai. Existing [Organizational Design bank, Q98 / NME-B02-098](../MCQs/10-Organizational-Design-and-Operational-Planning-24-MCQs.md) uses a numerical direct-report example and has its own key A. Historical D and original-practice A must not be conflated. This is a reference only, not an additional scored question. Q94 and Q99 remain in the research crosswalk pending further screening.
+**Span of control:** Span of control is the number of staff members who report directly to one supervisor. Unity of command means having one immediate superior for routine reporting. Existing [Organizational Design bank, Q98 / NME-B02-098](../MCQs/10-Organizational-Design-and-Operational-Planning-24-MCQs.md) uses a numerical direct-report example and has its own key A. Historical D and original-practice A must not be conflated. This is a reference only, not an additional scored question. Q94 and Q99 remain in the research crosswalk pending further screening.
 
 Coaching evidence: Nursing Wallah by PW, Utkarsh, NPrep, Adda247 and Vijay Education searched on 2 December 2026. No exact item-specific video coverage was verified. No new video placement or timestamp is claimed.
 
@@ -36,7 +36,7 @@ Coaching evidence: Nursing Wallah by PW, Utkarsh, NPrep, Adda247 and Vijay Educa
 
 Exam: Dresser / Nursing Assistant Gr I / Staff Nurse / Staff Nurse Gr II / Nurse Gr II, 4 May 2023, English, booklet Alpha A, code 033/2023. [Official question paper](https://www.keralapsc.gov.in/sites/default/files/2023-05/qp.pdf) · [Official final answer key](https://www.keralapsc.gov.in/sites/default/files/2023-06/033_2023.pdf). Printed page 12, item 82, official key A, non-deleted. The [pinned source-locator evidence](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/blob/94c7af890c6f7013e6df992b2cf8672320505011/Drafts/PYQ-Research/Kerala-PSC-033-2023-Q081-Q084-Source-Locators.md) records prior paper/key visual verification on 30 November 2026.
 
-**VED inventory classification:** VED mein Vital, Essential aur Desirable categories item ki clinical criticality ke basis par decide hoti hain. ABC annual consumption expenditure dekhta hai aur FSN stock movement dekhta hai. Kam kharch wala emergency item bhi vital ho sakta hai. [Indian hospital ABC–VED study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4297849/) · [Jharkhand teaching hospital study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12807746/).
+**VED inventory classification:** VED classifies items as Vital, Essential or Desirable according to clinical importance. ABC considers annual consumption expenditure, while FSN considers stock movement. An inexpensive emergency item may still be vital. [Indian hospital ABC–VED study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4297849/) · [Jharkhand teaching hospital study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12807746/).
 
 Existing [Ward Inventory bank Q1, Q3 and Q4](../MCQs/05-Ward-Inventory-and-Material-Management-20-MCQs.md) already teaches this distinction. Original-practice keys A, D and B respectively remain unchanged, independent of the historical key A. This is an authenticated source reference, not a new scored PYQ or reclassification of the existing originals. Q081, Q083 and Q084 remain in the source-locator evidence for separate mapping and review.
 
@@ -75,3 +75,8 @@ Coaching discovery on 2 December 2026: Nursing Wallah by PW, Utkarsh Nursing Cla
 ## DSSSB Nursing Officer, 30 August 2019 Shift 1
 
 [Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-30-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_august_2019_s1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-30-S1-Dec26-Evidence.md).
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 3
+
+[Open 2 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s3_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S3-Dec26-Evidence.md).

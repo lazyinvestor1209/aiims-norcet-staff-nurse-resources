@@ -17,7 +17,7 @@
 
 ## Research and evidence requirements
 
-Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete conversational Hinglish explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
+Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete plain-English explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
 
 ## Continue studying
 
@@ -52,7 +52,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 ## AUB and amenorrhea historical evidence — 28 November 2026
 
-[One reported NORCET 9 Mains adaptation and related exam reports](12-13-AUB-Amenorrhea-Reported-Exam-Evidence.md) mein 27 September 2025 ka Asherman syndrome-related reported question include kiya gaya hai. AIIMS Raipur 2019 aur NORCET 2021 metrorrhagia reports, AIIMS Bhubaneswar 2019 dysmenorrhea aur DSSSB 2019 PMS report ko duplicate counting se bachne ke liye evidence leads ke roop mein rakha gaya hai. Ab 10 reported adaptations indexed hain. Official booklets, keys aur exact-item video verification abhi pending hain.
+[One reported NORCET 9 Mains adaptation and related exam reports](12-13-AUB-Amenorrhea-Reported-Exam-Evidence.md) includes a reported Asherman syndrome-related question from 27 September 2025. AIIMS Raipur 2019 and NORCET 2021 metrorrhagia reports, AIIMS Bhubaneswar 2019 dysmenorrhea and DSSSB 2019 PMS reports remain evidence leads to avoid duplicate counting. Ten reported adaptations are indexed. Official booklets, keys and exact-item video verification remain pending.
 
 
 ## Dysmenorrhea evidence refresh — 28 November 2026
@@ -73,3 +73,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## DSSSB Nursing Officer, 30 August 2019 Shift 1
 
 [Open 4 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-30-S1-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_august_2019_s1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-30-S1-Dec26-Evidence.md).
+
+
+## DSSSB Nursing Officer, 29 August 2019 Shift 3
+
+[Open 2 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-29-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s3_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S3-Dec26-Evidence.md).
