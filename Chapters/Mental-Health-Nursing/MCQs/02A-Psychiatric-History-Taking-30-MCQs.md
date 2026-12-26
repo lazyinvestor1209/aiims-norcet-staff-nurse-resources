@@ -1,10 +1,12 @@
 # 📝 Psychiatric History Taking — 30 original topic-wise MCQs
 
-**Study-ready, unattempted.** Ye original practice hai, official Previous Year Questions nahi. Difficulty aur priority editorial hain.
+**Study-ready, unattempted.** These are original practice questions, not official previous-year questions. Difficulty and priority labels are editorial.
 
 [🏠 Chapter](../README.md) · [📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [📜 Reported practice](../Previous-Year-Questions/02A-History-Assessment-Reported-Evidence.md) · [🔎 References](../References.md)
 
-**YouTube MCQ practice:** Dedicated history-taking question video ka exact coverage verify nahi hua. General psychiatry practice ko exact evidence nahi mana gaya.
+**YouTube MCQ practice:** Exact question-level coverage in a dedicated history-taking video has not been verified. General psychiatry practice has not been treated as exact source evidence.
+
+**Answer correction notice (26 December 2026):** The displayed keys and option explanations have been reviewed and corrected. Question order and answer choices are unchanged. A saved in-progress attempt from the former answer key may need to be restarted; completed test history remains as previously recorded.
 
 ### Q1. A patient gives a two-month history of insomnia. Which additional detail best establishes the onset?
 
@@ -15,21 +17,21 @@
 - **C.** The name of the ward
 - **D.** The patient's current room number
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. The date or circumstances when sleep first changed**
 
-**Kyun sahi hai?** Jab nurse pehli baar sleep change hone ka time samajhti hai, toh symptom ki shuruaat aur possible trigger ko timeline mein rakh sakti hai.
+**Why this is correct:** Finding when sleep first changed establishes the starting point of the symptom and helps the team look for possible triggers.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Diagnosis pehle choose karne se assessment biased ho sakta hai.
-- **C.** Ward ka naam illness ki shuruaat nahi batata.
-- **D.** Room number administrative information hai, symptom ka time nahi.
+- **B.** Choosing a diagnosis before collecting history may bias the assessment.
+- **C.** The ward name does not tell when the problem began.
+- **D.** A room number is administrative information, not a symptom timeline.
 
-**Exam clue:** Onset ka matlab symptom kab shuru hua.
+**Exam clue:** Onset means when a symptom first began.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Initial psychiatric assessment](https://www.merckmanuals.com/professional/multimedia/table/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -42,21 +44,21 @@
 - **C.** Drug allergy
 - **D.** Current vital signs
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: B. Family pedigree**
+**Correct answer: A. Course of symptoms**
 
-**Kyun sahi hai?** Symptoms kab aate hain aur beech mein kaise rehte hain, isse course samajh aata hai. Yahan symptoms particular periods mein aate hain.
+**Why this is correct:** The course describes how symptoms change over time. This patient's anxiety appears during a particular period and settles between episodes.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Pedigree family relationships aur illness patterns ko dikhata hai.
-- **C.** Allergy medicine ya substance se reaction ka history hai.
-- **D.** Vitals current physical condition batate hain, repeated pattern nahi.
+- **B.** A family pedigree shows family relationships and patterns of illness.
+- **C.** Drug allergy history records reactions to medicines, not the timing of anxiety.
+- **D.** Vital signs show current physical measurements, not the pattern across weeks.
 
-**Exam clue:** Course mein symptom ka time ke saath pattern dekho.
+**Exam clue:** Course means the pattern over time.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Initial psychiatric assessment](https://www.merckmanuals.com/professional/multimedia/table/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -69,21 +71,21 @@
 - **C.** Anxiety disorder confirmed
 - **D.** Psychosis due to work stress
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: C. Anxiety disorder confirmed**
+**Correct answer: B. Patient reports fear preventing attendance at work**
 
-**Kyun sahi hai?** Nurse patient ki complaint aur uska daily life par effect record karti hai. Is stage par reason ka diagnosis prove nahi hua hai.
+**Why this is correct:** This documents the patient's own report and the effect on work without adding an unverified diagnosis or judgment.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Anxiety disorder confirm karne ke liye additional assessment chahiye.
-- **B.** Uncooperative ek judgmental label hai jo actual complaint ko replace karta hai.
-- **D.** Psychosis ka evidence stem mein nahi hai.
+- **A.** Calling the person uncooperative is judgmental and does not describe what the patient reported.
+- **C.** An anxiety disorder requires further assessment; the statement alone does not confirm it.
+- **D.** There is no evidence here of psychosis or a proven cause.
 
-**Exam clue:** Chief complaint ko patient ki report ke roop mein likho.
+**Exam clue:** Record the complaint and its impact before deciding on a diagnosis.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Data collection and documentation](https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -96,21 +98,21 @@
 - **C.** Record both accounts with attribution and check available records
 - **D.** Discard the patient account
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: D. Discard the patient account**
+**Correct answer: C. Record both accounts with attribution and check available records**
 
-**Kyun sahi hai?** Jab sources disagree karte hain, toh nurse dono ka source clearly likhti hai aur consent aur policy ke mutabik records se date verify karti hai.
+**Why this is correct:** Record which person gave each date, acknowledge the disagreement, and verify available records with appropriate permission.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Patient ki baat automatically unreliable nahi hoti.
-- **B.** Caregiver bhi date galat yaad kar sakta hai.
-- **C.** Earlier date choose karne ka evidence nahi hai.
+- **A.** The caregiver's report may also contain an error; do not automatically prefer it.
+- **B.** There is no evidence that the earlier date is correct.
+- **D.** The patient's report is relevant evidence and should not be discarded.
 
-**Exam clue:** Collateral history ko primary report se alag identify karo.
+**Exam clue:** Identify each source when accounts conflict.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Data collection and documentation](https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -123,21 +125,21 @@
 - **C.** What medicine was administered this morning?
 - **D.** Which bed are you assigned?
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. How did you manage work and relationships before these symptoms began?**
 
-**Kyun sahi hai?** Premorbid functioning ka matlab illness ke pehle patient daily life kaise manage karta tha. Ye baseline se current change compare karne mein madad karta hai.
+**Why this is correct:** Premorbid functioning is how the patient managed everyday life before illness began. It provides a baseline for comparison.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Blood pressure current physical measurement hai.
-- **C.** Morning medicine recent treatment detail hai, purana functioning nahi.
-- **D.** Bed allocation administrative detail hai.
+- **B.** Current blood pressure does not describe previous functioning.
+- **C.** Today's medication administration does not establish the patient's usual level before symptoms.
+- **D.** Bed assignment is not a measure of previous functioning.
 
-**Exam clue:** Premorbid ka matlab illness ke pehle.
+**Exam clue:** Premorbid means before the illness.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Initial psychiatric assessment](https://www.merckmanuals.com/professional/multimedia/table/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -150,21 +152,21 @@
 - **C.** Can you promise never to miss a tablet again?
 - **D.** Can we remove that medicine from the record?
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: B. Why did you disobey the doctor?**
+**Correct answer: A. What happened after stopping it and what side effects worried you?**
 
-**Kyun sahi hai?** Nurse side effect, discontinuation ka time aur symptoms par effect samajhkar team ko useful medication history deti hai.
+**Why this is correct:** Ask about the adverse effect, the timing of stopping the medicine and any symptom changes. Relay the information to the care team so treatment can be reviewed.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Blaming se patient information share karne se dar sakta hai.
-- **C.** Promise se actual barrier samajh nahi aata.
-- **D.** Medicine remove karne se safety information lost ho sakti hai.
+- **B.** Blaming the patient discourages honest discussion of medicine use.
+- **C.** A promise does not uncover the side effect or the reason for stopping.
+- **D.** Removing the medicine would lose important treatment history.
 
-**Exam clue:** Adherence ka reason samjho, blame mat karo.
+**Exam clue:** Explore barriers to taking medicine without blame.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [AHRQ medication history interview](https://www.ahrq.gov/patient-safety/settings/hospital/match/figure-9.html) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -177,21 +179,21 @@
 - **C.** The color of the previous clinic building
 - **D.** The number of nurses on duty today
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: C. The color of the previous clinic building**
+**Correct answer: B. The patient's response and adverse effects during earlier therapies**
 
-**Kyun sahi hai?** Past treatment ka benefit aur unwanted effect future care planning mein useful hota hai. Nurse dose aur duration bhi confirm karti hai jab available hon.
+**Why this is correct:** Previous benefits, unwanted effects, duration and dose help the clinical team understand which treatments helped and which caused problems.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Building ka color treatment outcome nahi batata.
-- **B.** Address access planning mein useful hai lekin response nahi batata.
-- **D.** Current staffing old treatment outcome ka evidence nahi hai.
+- **A.** An address alone does not show response to treatment.
+- **C.** The clinic's appearance does not give evidence of treatment effectiveness.
+- **D.** The number of staff currently on duty does not describe a previous treatment response.
 
-**Exam clue:** Past treatment history mein response bhi pucho.
+**Exam clue:** Ask about response and side effects of earlier therapies.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Mental health assessment](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -204,21 +206,21 @@
 - **C.** Ask about all prescription, nonprescription and complementary products
 - **D.** List prescription medicines only
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: D. List prescription medicines only**
+**Correct answer: C. Ask about all prescription, nonprescription and complementary products**
 
-**Kyun sahi hai?** Herbal aur nonprescription products bhi prescribed drugs ke saath interact kar sakte hain. Nurse exact names aur available packaging document karti hai.
+**Why this is correct:** A full medicine history includes prescribed, over-the-counter and complementary products because products may interact or cause symptoms. Record names and available labels.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Prescription-only list incomplete reh sakti hai.
-- **B.** Nurse bina review ke sab products stop karne ki advice nahi deti.
-- **C.** Label na ho toh uncertainty record karke identification try karni chahiye.
+- **A.** The nurse should not advise stopping every product without an appropriate clinical review.
+- **B.** Unlabelled products can still be relevant to safety; document what is known.
+- **D.** Listing prescriptions only misses possible interactions and adverse effects.
 
-**Exam clue:** Medication reconciliation mein all products include karo.
+**Exam clue:** Include all medicines and supplements in medication reconciliation.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [AHRQ medication history interview](https://www.ahrq.gov/patient-safety/settings/hospital/match/figure-9.html) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -231,21 +233,21 @@
 - **C.** The patient must have a primary psychiatric disorder
 - **D.** The patient's family should change the prescription
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. The temporal relationship between treatment and symptom onset**
 
-**Kyun sahi hai?** Medicine shuru hone aur symptom ke beech timing drug effect ki possibility identify karne mein madad karti hai. Clinician ko review karna chahiye.
+**Why this is correct:** The timing raises the possibility of a medication-related symptom. Report the association for clinical review; timing alone does not prove the cause.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Shoes ka brand medication timing explain nahi karta.
-- **C.** Sirf symptom se primary psychiatric diagnosis confirm nahi hota.
-- **D.** Family ko independently prescription change nahi karni chahiye.
+- **B.** The patient's footwear has no relevance to the timing of insomnia.
+- **C.** A primary psychiatric disorder is not established by this history.
+- **D.** The family should not change a prescribed medicine independently.
 
-**Exam clue:** Medication changes ko symptom timeline se jodo.
+**Exam clue:** Look for the sequence between a new medicine and new symptoms.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Medical assessment of psychiatric symptoms](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/medical-assessment-of-the-patient-with-psychiatric-symptoms) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -258,21 +260,21 @@
 - **C.** The number of windows in the clinic
 - **D.** The name of the admitting clerk
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: B. The patient's favorite hospital meal**
+**Correct answer: A. The duration of each episode and symptom-free interval**
 
-**Kyun sahi hai?** Episode ki length aur recovery interval se longitudinal pattern samajh aata hai. Isse clinical team different possibilities consider kar sakti hai.
+**Why this is correct:** Episode duration and intervals of recovery help the team understand the long-term symptom pattern and consider appropriate assessments.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Meal preference care mein useful ho sakti hai par episode duration nahi batati.
-- **C.** Clinic windows illness ka pattern explain nahi karti.
-- **D.** Clerk ka naam clinical course ka part nahi hai.
+- **B.** Meal preference does not explain the timing of mood episodes.
+- **C.** The clinic's windows do not establish the course of illness.
+- **D.** The admitting clerk's name is administrative information.
 
-**Exam clue:** Repeated episode ka duration aur recovery note karo.
+**Exam clue:** Clarify both episode length and time between episodes.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Medical assessment of psychiatric symptoms](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/medical-assessment-of-the-patient-with-psychiatric-symptoms) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -285,21 +287,21 @@
 - **C.** It proves the patient has the same disorder
 - **D.** It establishes that treatment cannot help
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: C. It proves the patient has the same disorder**
+**Correct answer: B. It is one risk factor that must be interpreted with other findings**
 
-**Kyun sahi hai?** Family history vulnerability ke baare mein clue deti hai, lekin individual diagnosis ke liye symptoms aur context bhi chahiye.
+**Why this is correct:** A family history is one factor that may suggest vulnerability. It must be interpreted with the patient's symptoms, environment and other history.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Relative ka diagnosis patient ka diagnosis prove nahi karta.
-- **B.** Environment aur personal experiences bhi matter karte hain.
-- **D.** Family risk treatment benefit ko rule out nahi karta.
+- **A.** Family history does not exclude environmental or social factors.
+- **C.** A relative's diagnosis does not establish the patient's diagnosis.
+- **D.** Family history does not mean treatment will fail.
 
-**Exam clue:** Risk factor diagnosis nahi hota.
+**Exam clue:** Risk factors are not diagnoses.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Mental health risk and protective factors](https://openstax.org/books/psychiatric-mental-health/pages/1-2-risk-and-protective-factors-of-mental-health) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -312,21 +314,21 @@
 - **C.** Respect the boundary, explain relevance and offer to revisit when appropriate
 - **D.** Insist on a complete account immediately
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: D. Insist on a complete account immediately**
+**Correct answer: C. Respect the boundary, explain relevance and offer to revisit when appropriate**
 
-**Kyun sahi hai?** Trauma ki details force karne se distress badh sakta hai. Nurse choice respect karti hai aur current safety concern ko suitable tareeke se assess karti hai.
+**Why this is correct:** Respect the patient's choice in this stable interview, explain why the topic may help care and offer to return to it later. Assess immediate safety concerns appropriately.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Insistence patient ka control aur trust kam kar sakti hai.
-- **B.** Relative ke saamne sensitive information lena unsafe ya uncomfortable ho sakta hai.
-- **C.** Decline ka matlab trauma absent hona nahi hai.
+- **A.** Asking the relative to disclose sensitive information in front of the patient may violate the patient's preference and trust.
+- **B.** Declining to discuss trauma does not establish that trauma never occurred.
+- **D.** Forcing a detailed account may cause distress and harm trust.
 
-**Exam clue:** Not disclosed aur negative history alag hain.
+**Exam clue:** Use a trauma-informed approach: respect choice and safety.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [SAMHSA trauma-informed care](https://www.samhsa.gov/mental-health/trauma-violence/trauma-informed-approaches-programs) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -339,21 +341,21 @@
 - **C.** List medications by package color
 - **D.** Write the current diagnosis without a timeline
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Earliest symptom followed by subsequent changes and treatment events**
 
-**Kyun sahi hai?** Chronological history mein events time order mein aate hain. Isse worsening, triggers aur intervention response ko relate karna easy hota hai.
+**Why this is correct:** A timeline places the first symptom, later changes and treatments in order, making it easier to understand progression and possible associations.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Alphabetical list chronology lose kar deti hai.
-- **C.** Package color treatment sequence nahi batata.
-- **D.** Diagnosis alone illness ke development ko explain nahi karta.
+- **B.** An alphabetical list does not show the sequence of illness.
+- **C.** Medication package color does not establish when symptoms changed.
+- **D.** A diagnosis without a timeline omits important history.
 
-**Exam clue:** History of present illness ko time order mein arrange karo.
+**Exam clue:** Chronological means in time order.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Data collection and documentation](https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -366,21 +368,21 @@
 - **C.** Record that no medication was ever taken
 - **D.** Ignore all past treatment
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: B. Guess the most commonly prescribed drug**
+**Correct answer: A. Review the papers with permission and reconcile with current information**
 
-**Kyun sahi hai?** Discharge documents se medicine names aur earlier plan mil sakte hain. Nurse patient ki current use report se compare karti hai.
+**Why this is correct:** With appropriate permission, discharge records can help identify previous medicines and treatment plans. Compare these with the patient's current account.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Guess karne se wrong medicine record ho sakti hai.
-- **C.** Recall na hona treatment absent hone ka proof nahi hai.
-- **D.** Past treatment ignore karne se interaction aur response information miss hogi.
+- **B.** Guessing a drug can introduce a medication error.
+- **C.** Not remembering a name does not mean the patient never received medication.
+- **D.** Ignoring previous treatment loses useful medication and response information.
 
-**Exam clue:** Records ko collateral source ki tarah use karo.
+**Exam clue:** Use available records to verify, not guess, medication details.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [AHRQ medication history interview](https://www.ahrq.gov/patient-safety/settings/hospital/match/figure-9.html) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -393,21 +395,21 @@
 - **C.** The employer caused a psychiatric disorder
 - **D.** The patient has an established trauma diagnosis
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: C. The employer caused a psychiatric disorder**
+**Correct answer: B. The patient reports symptom onset after the incident**
 
-**Kyun sahi hai?** Nurse temporal association ko patient report ke roop mein record karti hai. Cause aur diagnosis ko further assessment ke bina confirm nahi karti.
+**Why this is correct:** Report the patient's account of when symptoms started. The timing may be relevant but does not prove cause or diagnosis.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Employer ne disorder cause kiya, ye available facts se prove nahi hota.
-- **B.** Patient report ko false label karne ka basis nahi hai.
-- **D.** Specific trauma diagnosis ke liye clinical criteria chahiye.
+- **A.** Do not dismiss the report as false without evidence.
+- **C.** The report alone cannot establish that the employer caused a disorder.
+- **D.** A specific trauma diagnosis requires further assessment.
 
-**Exam clue:** Reported association aur proven cause alag hote hain.
+**Exam clue:** Separate the patient's report from a proven causal conclusion.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Data collection and documentation](https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -420,21 +422,21 @@
 - **C.** Amount, frequency, last use and previous withdrawal symptoms
 - **D.** Whether the patient likes the bottle design
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: D. Whether the patient likes the bottle design**
+**Correct answer: C. Amount, frequency, last use and previous withdrawal symptoms**
 
-**Kyun sahi hai?** Quantity aur last use se recent exposure samajh aata hai. Previous withdrawal ka history urgent monitoring ki need identify karne mein madad karta hai.
+**Why this is correct:** Amount, frequency and last use describe exposure. Previous withdrawal helps identify the need for timely assessment and monitoring.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Bottle design clinical exposure nahi batata.
-- **B.** Friends ki approval se actual use quantify nahi hota.
-- **C.** Shop preference withdrawal risk explain nahi karti.
+- **A.** Friends' opinions do not establish exposure or withdrawal risk.
+- **B.** The shop used does not quantify alcohol consumption.
+- **D.** Bottle design is irrelevant to clinical substance history.
 
-**Exam clue:** Substance history mein amount aur last use pucho.
+**Exam clue:** Ask what, how much, how often, last use and withdrawal history.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Substance use assessment](https://openstax.org/books/psychiatric-mental-health/pages/19-1-substance-use-disorders) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -447,21 +449,21 @@
 - **C.** The patient's blood group alone
 - **D.** The hospital's visitor timings
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Sleep schedule on workdays and days off**
 
-**Kyun sahi hai?** Sleep schedule se nurse rest aur work timing ka relation samajh sakti hai. Poor sleep concentration ko affect kar sakti hai, lekin diagnosis further assessment se hoga.
+**Why this is correct:** A sleep history on workdays and days off helps assess how shift work and rest may relate to concentration. Further assessment is needed to establish the cause.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Nurse ki roster patient ki actual sleep routine nahi batati.
-- **C.** Blood group concentration ka routine factor nahi hai.
-- **D.** Visitor timing patient ke sleep pattern ko directly establish nahi karti.
+- **B.** The nurse's roster does not describe the patient's routine.
+- **C.** Blood group alone does not explain the sleep pattern.
+- **D.** Visitor hours do not establish the patient's daily sleep schedule.
 
-**Exam clue:** Daily routine ko symptom timing se relate karo.
+**Exam clue:** Daily routine and sleep timing matter to functional assessment.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Mental health assessment](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -474,21 +476,21 @@
 - **C.** Assume all psychiatric medicines are contraindicated
 - **D.** Record the reaction only after the next dose
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: B. Remove the allergy because the drug is unknown**
+**Correct answer: A. Flag the reported reaction and seek clarification before relevant medication administration**
 
-**Kyun sahi hai?** Reported severe reaction safety concern hai. Nurse uncertainty clearly document karti hai aur available records aur clinician se clarify karti hai.
+**Why this is correct:** A reported severe reaction is a safety concern even when the drug name is uncertain. Clearly flag the reported reaction, seek records and clinical clarification, and confirm relevant drug allergy status before administration.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Unknown medicine hone se reported reaction ko delete nahi karna chahiye.
-- **C.** Sab psychiatric medicines automatically contraindicated nahi ho jaati hain.
-- **D.** Next dose ke baad note karna preventable harm ka risk badhata hai.
+- **B.** Removing an unresolved severe allergy may expose the patient to harm.
+- **C.** One unknown drug reaction does not establish that all psychiatric medicines are contraindicated.
+- **D.** Waiting until after another dose could expose the patient to avoidable risk.
 
-**Exam clue:** Unverified allergy ko clarify karo, ignore nahi.
+**Exam clue:** Do not erase or ignore an uncertain severe allergy; flag and clarify.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [NICE CG183 drug allergy documentation](https://www.nice.org.uk/guidance/cg183/chapter/Recommendations#documenting-and-sharing-information-with-other-healthcare-professionals) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -501,21 +503,21 @@
 - **C.** Correct the patient in a confrontational manner
 - **D.** Assume the old summary is irrelevant
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: C. Correct the patient in a confrontational manner**
+**Correct answer: B. Document both sources and clarify the discrepancy with the team**
 
-**Kyun sahi hai?** Admission history ko source ke saath record karne se factual discrepancy clear rehti hai. Legal record ko applicable policy ke mutabik verify karna chahiye.
+**Why this is correct:** Document both attributed accounts without judgment. Clarify the discrepancy with the team and verify relevant records according to policy.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Confrontation trust kam kar sakti hai.
-- **B.** Admission type alone credibility decide nahi karta.
-- **D.** Old summary useful information de sakti hai.
+- **A.** The admission type does not determine credibility.
+- **C.** Confronting the person is not a respectful way to clarify conflicting information.
+- **D.** The earlier summary may contain relevant factual information and should not be dismissed.
 
-**Exam clue:** Legal history mein assumptions se bacho.
+**Exam clue:** Attribute and verify conflicting accounts calmly.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Data collection and documentation](https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -528,21 +530,21 @@
 - **C.** Relevant seizure history, current medicines and recent changes
 - **D.** Only psychiatric prescriptions
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: D. Only psychiatric prescriptions**
+**Correct answer: C. Relevant seizure history, current medicines and recent changes**
 
-**Kyun sahi hai?** Neurological illness aur uski medicines mental health assessment ko affect kar sakti hain. Nurse relevant history team ke saath share karti hai.
+**Why this is correct:** Seizure history, medicines and recent changes may affect psychiatric assessment, treatment decisions and patient safety. Share relevant medical information with the care team.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Psychiatric prescriptions tak limited list incomplete hogi.
-- **B.** Family history patient ki seizure history ko replace nahi karti.
-- **C.** Epilepsy physical aur neurological context ka important part hai.
+- **A.** Psychiatric family history alone misses relevant neurological history.
+- **B.** Neurological illness may affect mental health and treatment safety; do not exclude it.
+- **D.** Psychiatric medicines alone omit epilepsy treatment and possible interactions.
 
-**Exam clue:** Psychiatric history ke saath medical history bhi lo.
+**Exam clue:** Include relevant medical as well as psychiatric history.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Medical assessment of psychiatric symptoms](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/medical-assessment-of-the-patient-with-psychiatric-symptoms) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -555,21 +557,21 @@
 - **C.** Family genetic risk
 - **D.** Drug allergy
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Health-care access and social circumstances**
 
-**Kyun sahi hai?** Transport available na hone se treatment access difficult ho sakta hai. Nurse practical alternative aur follow-up planning mein team ko ye barrier batati hai.
+**Why this is correct:** Loss of transport is a practical barrier to obtaining health care. Document the social circumstance and help the team explore suitable follow-up arrangements.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Surgery history transport problem nahi explain karti.
-- **C.** Genetic risk access barrier se alag hai.
-- **D.** Allergy medicine reaction se related hai.
+- **B.** The transportation barrier is not a surgical history item.
+- **C.** It is not a family genetic risk.
+- **D.** It is unrelated to drug allergy history.
 
-**Exam clue:** Missed visit ke peeche practical barrier bhi ho sakta hai.
+**Exam clue:** Access to transport can affect continuity of care.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Mental health risk and protective factors](https://openstax.org/books/psychiatric-mental-health/pages/1-2-risk-and-protective-factors-of-mental-health) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -582,21 +584,21 @@
 - **C.** Tell the patient to choose a date at random
 - **D.** Use the admission date as the onset date
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: B. Ask whether symptoms definitely started last Monday**
+**Correct answer: A. Ask about memorable events around the first change**
 
-**Kyun sahi hai?** Memorable event se patient ko timeline yaad karne mein madad mil sakti hai. Nurse answer suggest nahi karti aur approximate date clearly mark karti hai.
+**Why this is correct:** An open question about memorable events can help the patient recall the timing without suggesting a particular answer. Record uncertain dates as approximate.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Last Monday suggest karna leading question ban sakta hai.
-- **C.** Random date reliable information nahi hai.
-- **D.** Admission aur onset alag events ho sakte hain.
+- **B.** Suggesting a specific day may lead the patient to agree inaccurately.
+- **C.** A random date would falsify the history.
+- **D.** The admission date is not necessarily the first symptom date.
 
-**Exam clue:** Approximate timing ko approximate hi likho.
+**Exam clue:** Use neutral prompts and mark uncertain dates.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Data collection and documentation](https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -609,21 +611,21 @@
 - **C.** Whether the sister has a nursing degree
 - **D.** Whether the sister agrees with the diagnosis
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: C. Whether the sister has a nursing degree**
+**Correct answer: B. The patient's preference and permission for information sharing**
 
-**Kyun sahi hai?** Support person hona automatic permission nahi hai. Nurse patient ki choice aur applicable confidentiality rules follow karti hai.
+**Why this is correct:** A support person does not automatically have permission to receive confidential details. Clarify the patient's preference and follow applicable consent and confidentiality rules.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Nursing degree disclosure ka permission establish nahi karti.
-- **B.** Same street mein rehna consent nahi hai.
-- **D.** Diagnosis se agreement information sharing ka basis nahi hai.
+- **A.** Proximity does not give permission to share clinical information.
+- **C.** A nursing degree does not grant access to this patient's confidential information.
+- **D.** Agreement with the diagnosis does not determine information-sharing permission.
 
-**Exam clue:** Support aur consent alag concepts hain.
+**Exam clue:** Support and consent are separate issues.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Nursing confidentiality and legal issues](https://openstax.org/books/psychiatric-mental-health/pages/10-2-legal-issues-relating-to-mental-health-nursing) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -636,21 +638,21 @@
 - **C.** Clarify appetite versus observed intake and compare sources
 - **D.** Write that the family is lying
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: D. Write that the family is lying**
+**Correct answer: C. Clarify appetite versus observed intake and compare sources**
 
-**Kyun sahi hai?** Appetite hunger ki feeling hai aur intake actual khaya hua food hai. Dono different ho sakte hain, isliye nurse context clarify karti hai.
+**Why this is correct:** Appetite is the desire to eat; intake measures food actually consumed. Clarify each report and compare the time periods before concluding there is a conflict.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Family ka report necessarily false nahi hai.
-- **B.** Normal intake se normal appetite prove nahi hoti.
-- **C.** Longer duration automatically accurate nahi hai.
+- **A.** Recording normal appetite would ignore the patient's reported loss of appetite.
+- **B.** The longer period cannot automatically be treated as certain.
+- **D.** The difference may reflect separate observations, not dishonesty.
 
-**Exam clue:** Subjective symptom aur observed behaviour separate rakho.
+**Exam clue:** Clarify what was reported or observed by each source.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Data collection and documentation](https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -663,21 +665,21 @@
 - **C.** Require relatives to remain present
 - **D.** Promise absolute secrecy in every circumstance
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Arrange a private, safe interview and explain confidentiality limits**
 
-**Kyun sahi hai?** Private setting sensitive history share karne mein help karti hai. Nurse confidentiality aur safety-related limits pehle explain karti hai.
+**Why this is correct:** A private and safe interview supports an honest account of sensitive concerns. Explain confidentiality and its safety-related limits before proceeding.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Reception par other people information sun sakte hain.
-- **C.** Relatives ki presence patient ko freely bolne se rok sakti hai.
-- **D.** Absolute secrecy ka promise safety aur legal duties se conflict kar sakta hai.
+- **B.** A reception counter is not an appropriate private setting.
+- **C.** Requiring relatives to stay may prevent disclosure and disregard the patient's request.
+- **D.** Absolute secrecy cannot be promised when safety or legal duties require appropriate sharing.
 
-**Exam clue:** Privacy ke saath confidentiality limits explain karo.
+**Exam clue:** Protect privacy and explain confidentiality limits.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Nursing confidentiality and legal issues](https://openstax.org/books/psychiatric-mental-health/pages/10-2-legal-issues-relating-to-mental-health-nursing) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -690,21 +692,21 @@
 - **C.** Was improvement definitely caused by one specific tablet?
 - **D.** Can we assume all previous interventions worked?
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: B. Which ward had the best paint color?**
+**Correct answer: A. What changes in routine, therapy or medication did you notice before improvement?**
 
-**Kyun sahi hai?** Open question patient ko previous improvement se related experiences describe karne deti hai. Nurse reported association ko verify karne ki koshish karti hai.
+**Why this is correct:** This neutral question invites the patient to describe possible helpful changes without assuming a single cause. The team can then verify the reported associations.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Paint color clinical intervention response nahi batata.
-- **C.** Specific tablet suggest karna leading ho sakta hai.
-- **D.** Sab interventions effective maan lena evidence ke bina hai.
+- **B.** Ward paint does not establish what helped the symptoms.
+- **C.** The question suggests a particular medication as the cause without evidence.
+- **D.** Improvement does not prove that every intervention was helpful.
 
-**Exam clue:** Previous benefit ko specific experience se samjho.
+**Exam clue:** Use open questions about what helped previously.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Mental health assessment](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -717,21 +719,21 @@
 - **C.** Why did you fail to save money?
 - **D.** Can the financial history be omitted?
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: C. Why did you fail to save money?**
+**Correct answer: B. What difficulties affect obtaining medicines, food or follow-up?**
 
-**Kyun sahi hai?** Basic needs aur treatment access ke barriers identify karne se nurse suitable social support referral plan kar sakti hai.
+**Why this is correct:** Identifying barriers to medicines, nutrition and follow-up supports a practical referral and care plan.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Blame karne se patient ko shame feel ho sakti hai.
-- **B.** Relative ko blame karna problem solve nahi karta.
-- **D.** Financial barriers omit karne se care plan impractical ho sakta hai.
+- **A.** Blaming a relative does not identify the patient's needs.
+- **C.** Criticizing the patient's savings is judgmental and does not support care.
+- **D.** Financial barriers may affect access to care and should not be omitted.
 
-**Exam clue:** Social history ko practical nursing plan se connect karo.
+**Exam clue:** Ask about practical needs without blame.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Mental health risk and protective factors](https://openstax.org/books/psychiatric-mental-health/pages/1-2-risk-and-protective-factors-of-mental-health) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -744,21 +746,21 @@
 - **C.** Patient reports several previous admissions, dates unknown, records requested
 - **D.** Three admissions occurred in January 2024
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: D. Three admissions occurred in January 2024**
+**Correct answer: C. Patient reports several previous admissions, dates unknown, records requested**
 
-**Kyun sahi hai?** Nurse available history ko source aur uncertainty ke saath document karti hai. Records se future clarification possible hoti hai.
+**Why this is correct:** This summary records the reported admissions while identifying that the dates are unknown. Relevant records may help clarify later.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Specific date invent karna inaccurate documentation hai.
-- **B.** Patient ne admissions report kiye hain, isliye no reported admissions galat hai.
-- **C.** Dates unknown hone par bhi useful history document karni chahiye.
+- **A.** The patient has reported admissions, so denying all reports is inaccurate.
+- **B.** Dates may help understand the course and should be documented when known.
+- **D.** The number and dates given are invented and should not be recorded as fact.
 
-**Exam clue:** Unknown detail ko invent mat karo.
+**Exam clue:** Preserve uncertainty and identify the source.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Data collection and documentation](https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -771,21 +773,21 @@
 - **C.** The patient is unable to perform every basic self-care task
 - **D.** The change proves a medication side effect
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. There is a reported change in instrumental daily functioning**
 
-**Kyun sahi hai?** Meals arrange karna instrumental daily activity hai. Baseline ke comparison se support need samajh aati hai, lekin cause further assessment se establish hoga.
+**Why this is correct:** Arranging meals is an instrumental activity of daily living. Comparing previous independence with current support needs helps establish functional change without deciding the cause.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Ek functional change dementia prove nahi karta.
-- **C.** Meal arrangement ki difficulty har basic ADL loss nahi batati.
-- **D.** Medication cause ka evidence nahi diya gaya hai.
+- **B.** The report alone cannot diagnose dementia.
+- **C.** Difficulty with one instrumental activity does not prove inability to perform all basic self-care tasks.
+- **D.** The history does not prove a medication adverse effect.
 
-**Exam clue:** Function change ko diagnosis se alag rakho.
+**Exam clue:** Assess change in daily function before deciding the cause.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Initial psychiatric assessment](https://www.merckmanuals.com/professional/multimedia/table/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
@@ -798,21 +800,21 @@
 - **C.** Tell the patient the initial account is always more reliable
 - **D.** Delete every earlier record without an audit trail
 
-<details><summary>✅ Answer aur easy explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
-**Correct answer: B. Keep the original timeline unchanged**
+**Correct answer: A. Confirm the revised account and document the correction according to policy**
 
-**Kyun sahi hai?** Summary check se misunderstanding identify hoti hai. Nurse correction ko appropriate documentation procedure se record karti hai.
+**Why this is correct:** Check the revised timeline with the patient and document the correction through the appropriate record process, preserving the required audit trail.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Known error retain karne se future care inaccurate ho sakti hai.
-- **C.** Initial account always correct nahi hota.
-- **D.** Clinical record correction mein audit trail preserve hona chahiye.
+- **B.** Keeping a known incorrect timeline may mislead the care team.
+- **C.** The initial account is not automatically more accurate.
+- **D.** Removing earlier records without the required audit trail destroys important documentation.
 
-**Exam clue:** Interview close karte waqt patient se summary confirm karo.
+**Exam clue:** Confirm and document corrections according to policy.
 
-[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**
+[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Data collection and documentation](https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation) · **YouTube MCQ practice: verification pending.**
 
 </details>
 
