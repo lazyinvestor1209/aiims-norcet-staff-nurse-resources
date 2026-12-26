@@ -11,17 +11,17 @@
 - **C.** A label claiming cosmetic skin softening only
 - **D.** A higher price than ward hand rub
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Validated suitability for surgical hand preparation**
 
-**Kyun sahi hai:** Surgical preparation ke liye product ki approved efficacy aur application instructions verify karni chahiye.
+**Why this is correct:** Verify the product's approved efficacy and application instructions for surgical preparation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Fragrance efficacy establish nahi karti.
-- **C.** Cosmetic claim surgical antisepsis validation nahi hai.
-- **D.** Price microbial efficacy ka measure nahi hai.
+- **B.** Fragrance does not establish efficacy.
+- **C.** A cosmetic claim is not surgical antisepsis validation.
+- **D.** Price does not measure microbial effectiveness.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Leave it in place if it is waterproof
 - **D.** Remove the watch before preparation
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Remove the watch before preparation**
 
-**Kyun sahi hai:** Watch ke neeche skin inaccessible ho sakti hai aur contamination retain ho sakti hai. Preparation se pehle remove karo.
+**Why this is correct:** Skin under a watch can be inaccessible and retain contamination. Remove the watch before preparation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Covering skin antisepsis ensure nahi karti.
-- **B.** Watch face clean karna underlying skin address nahi karta.
-- **C.** Waterproof hona asepsis prove nahi karta.
+- **A.** Covering the watch does not ensure skin antisepsis.
+- **B.** Cleaning the watch face does not address the skin underneath.
+- **C.** Waterproof construction does not establish asepsis.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Remove the artificial nails before performing sterile surgical duties
 - **D.** Apply a thicker layer of nail polish
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Remove the artificial nails before performing sterile surgical duties**
 
-**Kyun sahi hai:** Artificial nails surgical team mein prohibited hain. Nail surface aur edges microbes retain kar sakte hain.
+**Why this is correct:** Artificial nails are prohibited for surgical team members. Nail surfaces and edges can retain microbes.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Gloves alone artificial nail risk remove nahi karte.
-- **B.** Longer scrub policy violation correct nahi karta.
-- **D.** Polish extensions ki problem solve nahi karti.
+- **A.** Gloves alone do not remove artificial nail risk.
+- **B.** A longer scrub does not correct the policy violation.
+- **D.** Polish does not solve the problem of extensions.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Use only alcohol rub over the debris
 - **D.** Scrape the nail with a reusable unprocessed instrument
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Remove debris with a nail cleaner under suitable running water**
 
-**Kyun sahi hai:** Nail debris physical removal maangta hai. Approved nail cleaner use karo.
+**Why this is correct:** Nail debris requires physical removal. Use an approved nail cleaner.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Gloves ke neeche debris acceptable nahi hai.
-- **C.** Alcohol organic debris remove nahi karti.
-- **D.** Unprocessed instrument contamination introduce kar sakta hai.
+- **A.** Debris under gloves is not acceptable.
+- **C.** Alcohol does not remove organic debris.
+- **D.** An unprocessed instrument may introduce contamination.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Increase brushing pressure until the skin reddens
 - **D.** Use the brush for longer if the skin is dry
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Avoid routine brush use and follow the validated preparation technique**
 
-**Kyun sahi hai:** WHO routine brush use recommend nahi karta. Skin injury microbial shedding aur irritation badha sakti hai.
+**Why this is correct:** WHO does not recommend routine brush use. Skin injury may increase microbial shedding and irritation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Bleeding safe antisepsis ka endpoint nahi hai.
-- **C.** Redness tissue irritation ho sakti hai.
-- **D.** Dry skin ko extra brushing damage kar sakti hai.
+- **A.** Bleeding is not an endpoint of safe antisepsis.
+- **C.** Redness may indicate tissue irritation.
+- **D.** Extra brushing may damage dry skin.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Don gloves before removing soil
 - **D.** Apply an oily moisturizer over soil and begin rubbing
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Wash away soil and dry hands before applying the surgical handrub**
 
-**Kyun sahi hai:** Visible soil ko washing se remove karo. Dry skin par surgical rub product instructions ke according lagao.
+**Why this is correct:** Remove visible soil by washing. Apply surgical rub to dry skin according to product instructions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Soil cleaning required hai.
-- **C.** Gloves cleaning replace nahi karte.
-- **D.** Oil approved antisepsis technique nahi hai.
+- **B.** Soil must be removed.
+- **C.** Gloves do not replace cleaning.
+- **D.** Oil is not an approved antisepsis technique.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Omit preparation and rely on sterile gloves
 - **D.** Approved alcohol-based surgical handrub with appropriate preliminary cleaning if needed
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Approved alcohol-based surgical handrub with appropriate preliminary cleaning if needed**
 
-**Kyun sahi hai:** Water quality uncertain ho toh suitable surgical alcohol rub preferred ho sakta hai. Visible soil removal ke liye safe arrangements chahiye.
+**Why this is correct:** If water quality is uncertain, an appropriate surgical alcohol rub may be preferred. Safe arrangements for removing visible soil are needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unverified water recontamination risk hai.
-- **B.** Stored untreated water safe assume nahi kar sakte.
-- **C.** Gloves alone adequate preparation nahi hain.
+- **A.** Unverified water risks recontamination.
+- **B.** Stored untreated water cannot be assumed safe.
+- **C.** Gloves alone do not provide adequate preparation.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Follow the validated product application time
 - **D.** Use ten minutes regardless of product
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Follow the validated product application time**
 
-**Kyun sahi hai:** Surgical scrub duration product-specific hoti hai. WHO typical 2–5 minutes aur CDC usually 2–6 minutes describe karte hain.
+**Why this is correct:** Surgical scrub duration depends on the product. WHO describes a typical 2–5 minutes and CDC usually 2–6 minutes.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Routine washing duration surgical product requirement replace nahi karti.
-- **B.** Operation duration alone preparation time decide nahi karti.
-- **D.** Ten-minute universal rule unnecessary hai.
+- **A.** Routine washing duration does not replace surgical product requirements.
+- **B.** Operation duration alone does not determine preparation time.
+- **D.** A universal ten-minute rule is unnecessary.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** That the product is validated for surgical use and the full labeled technique and duration are followed
 - **D.** That every surgical preparation must instead last five minutes
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. That the product is validated for surgical use and the full labeled technique and duration are followed**
 
-**Kyun sahi hai:** Validated product-specific duration follow karo. Generic timing ko manufacturer instruction se override mat karo.
+**Why this is correct:** Follow the validated product-specific duration. Do not override manufacturer instructions with generic timing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Hands aur forearms ki required coverage chahiye.
-- **B.** Dilution efficacy affect kar sakti hai.
-- **D.** Five minutes universal duration nahi hai.
+- **A.** Cover all required surfaces of hands and forearms.
+- **B.** Dilution may affect efficacy.
+- **D.** Five minutes is not a universal duration.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Water guarantees a longer antimicrobial effect
 - **D.** Wet skin makes all antiseptics sterile
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Residual water can dilute the alcohol preparation and alter effectiveness**
 
-**Kyun sahi hai:** Alcohol surgical preparation dry hands aur forearms par apply karni chahiye. Residual water concentration affect kar sakta hai.
+**Why this is correct:** Apply alcohol surgical preparation to dry hands and forearms. Remaining water may alter concentration.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Drying application se pehle bhi important hai.
-- **C.** Water sustained activity guarantee nahi karta.
-- **D.** Wet skin sterile nahi hoti.
+- **A.** Drying before application also matters.
+- **C.** Water does not guarantee sustained activity.
+- **D.** Wet skin is not sterile.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Add tap water to the alcohol product
 - **D.** Apply product only to fingertips to conserve stock
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Use sufficient product to maintain wet coverage for the required preparation period**
 
-**Kyun sahi hai:** Required duration mein adequate wet coverage chahiye. Validated method ke according sufficient product use karo.
+**Why this is correct:** Adequate wet coverage is needed during the required period. Use sufficient product according to the validated method.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Dry rubbing antimicrobial contact replace nahi karti.
-- **C.** Water product dilute karta hai.
-- **D.** Forearms aur other required areas miss nahi hone chahiye.
+- **B.** Dry rubbing does not replace antimicrobial contact.
+- **C.** Water dilutes the product.
+- **D.** Forearms and other required surfaces should not be missed.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Repeat both methods until the skin becomes irritated
 - **D.** Do not routinely combine the two complete surgical antisepsis methods sequentially
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Do not routinely combine the two complete surgical antisepsis methods sequentially**
 
-**Kyun sahi hai:** WHO sequential full surgical scrub aur alcohol surgical rub combination recommend nahi karta. One validated method select karo. Plain soap cleaning when needed is different.
+**Why this is correct:** WHO does not recommend sequential full surgical scrubbing and surgical alcohol rubbing. Select one validated method. Plain soap cleaning when needed is different.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** More product automatically more protection nahi deta.
-- **B.** Gown par rub surgical hand preparation nahi hai.
-- **C.** Irritation harmful hai.
+- **A.** More product does not automatically provide greater protection.
+- **B.** Applying rub to a gown is not surgical hand preparation.
+- **C.** Irritation is harmful.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Shake water onto sterile supplies
 - **D.** Keep hands above elbows so water flows toward the forearms and elbows
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Keep hands above elbows so water flows toward the forearms and elbows**
 
-**Kyun sahi hai:** Hands elevated rakhne se rinse water distal clean hand region ki taraf wapas flow karne ka risk kam hota hai. Local validated technique follow karo.
+**Why this is correct:** Keeping hands elevated reduces the risk of rinse water returning to the clean hand area. Follow the validated local technique.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Backflow recontamination risk create karta hai.
-- **B.** Sink edge nonsterile hai.
-- **C.** Splash sterile field contaminate kar sakti hai.
+- **A.** Backward flow creates recontamination risk.
+- **B.** The sink edge is not sterile.
+- **C.** Splashes may contaminate the sterile field.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Use a sterile towel with aseptic technique according to the operating-room protocol
 - **D.** Use a communal cloth towel
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Use a sterile towel with aseptic technique according to the operating-room protocol**
 
-**Kyun sahi hai:** Sterile towel aur controlled drying prepared skin ko recontamination se protect karte hain.
+**Why this is correct:** A sterile towel and controlled drying help protect prepared skin from recontamination.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Scrub suit sterile towel nahi hai.
-- **B.** Used towel surface clean hand par wapas nahi laani chahiye.
-- **D.** Communal towel contamination carry kar sakta hai.
+- **A.** A scrub suit is not a sterile towel.
+- **B.** A used towel surface should not be returned to a clean hand.
+- **D.** A communal towel may carry contamination.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Wipe it away immediately to speed gowning
 - **D.** Rinse it off with ordinary water
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Allow the product to complete its application period and air dry thoroughly**
 
-**Kyun sahi hai:** Alcohol method mein required contact period complete karke hands aur forearms thoroughly dry hone do.
+**Why this is correct:** For the alcohol method, complete the required contact period and allow hands and forearms to dry thoroughly.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Wet alcohol ke saath glove donning appropriate nahi hai.
-- **C.** Early wiping contact reduce karti hai.
-- **D.** Routine rinse product instructions ke against ho sakta hai.
+- **A.** Putting gloves over wet alcohol is inappropriate.
+- **C.** Early wiping reduces contact.
+- **D.** Routine rinsing may conflict with product instructions.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Cover the touched fingers with adhesive tape
 - **D.** Add exactly one minute of rubbing regardless of product or protocol
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Stop and repeat the required preparation according to the approved breach protocol**
 
-**Kyun sahi hai:** Contact se recontamination ho sakti hai. Facility aur validated product breach procedure follow karo.
+**Why this is correct:** Contact may cause recontamination. Follow the facility's validated breach procedure and product instructions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Earlier scrub later contamination prevent nahi karta.
-- **C.** Tape antisepsis restore nahi karti.
-- **D.** Universal one-minute rule every product par verified nahi hai.
+- **B.** The earlier scrub does not prevent later contamination.
+- **C.** Tape does not restore antisepsis.
+- **D.** A universal one-minute rule is not verified for every product.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Use the gown to wipe the wet clothing
 - **D.** Touch sterile packs to the wet area
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Assess the wet attire and change it if required before sterile gowning**
 
-**Kyun sahi hai:** Moisture barrier integrity affect kar sakti hai. Attire aur gowning policy follow karo.
+**Why this is correct:** Moisture may affect barrier integrity. Follow attire and gowning policy.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Wet clothing risk-free nahi hai.
-- **C.** Sterile gown cleaning cloth nahi hai.
-- **D.** Sterile packs contaminated attire se touch nahi karne chahiye.
+- **B.** Wet clothing is not risk-free.
+- **C.** A sterile gown is not a cleaning cloth.
+- **D.** Sterile packs should not touch contaminated attire.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** To replace cleaning of the sink
 - **D.** To reduce contamination of prepared skin, attire and nearby surfaces
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. To reduce contamination of prepared skin, attire and nearby surfaces**
 
-**Kyun sahi hai:** Splash droplets contaminated water ya material transfer kar sakti hain. Sink design aur maintenance exposure reduce karte hain.
+**Why this is correct:** Splash droplets may transfer contaminated water or material. Sink design and maintenance reduce exposure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibiotic absorption unrelated hai.
-- **B.** Sink automatically sterile nahi hota.
-- **C.** Cleaning still required hai.
+- **A.** Antibiotic absorption is unrelated.
+- **B.** A sink is not automatically sterile.
+- **C.** Cleaning is still required.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Seek occupational health assessment and review safe surgical duty and skin care
 - **D.** Ignore the lesion and continue all sterile duties
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Seek occupational health assessment and review safe surgical duty and skin care**
 
-**Kyun sahi hai:** Damaged skin irritation aur microbial burden concern create kar sakti hai. Occupational health aur IPC individual duty assessment karte hain.
+**Why this is correct:** Damaged skin raises concerns about irritation and microbial burden. Occupational health and IPC assess individual duties.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unapproved cream product aur glove compatibility affect kar sakti hai.
-- **B.** Abrasion skin damage badha sakti hai.
-- **D.** Weeping lesion ignore nahi karni chahiye.
+- **A.** Unapproved cream may affect product and glove compatibility.
+- **B.** Abrasion can worsen skin damage.
+- **D.** Do not ignore a weeping lesion.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Only whether the lotion smells pleasant
 - **D.** Whether it makes the hands visibly shiny
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Compatibility with surgical antiseptic products and glove material**
 
-**Kyun sahi hai:** Some lotions antiseptic efficacy ya glove integrity affect kar sakti hain. Approved compatible product choose karo.
+**Why this is correct:** Some lotions may affect antiseptic efficacy or glove integrity. Choose an approved compatible product.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Skin care surgical antisepsis replace nahi karti.
-- **C.** Fragrance compatibility prove nahi karti.
-- **D.** Shine safety measure nahi hai.
+- **A.** Skin care does not replace surgical antisepsis.
+- **C.** Fragrance does not establish compatibility.
+- **D.** Shine is not a safety measure.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** Use the allergen for a shorter time
 - **D.** Use an ordinary cosmetic cleanser as the only preparation
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Arrange a suitable validated alternative and review the allergy before use**
 
-**Kyun sahi hai:** Allergy ke case mein safe validated alternative chahiye. Product suitability aur clinical history review karo.
+**Why this is correct:** A safe validated alternative is needed for an allergy. Review product suitability and clinical history.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Double gloves preparation replace nahi karte.
-- **C.** Short exposure bhi reaction cause kar sakta hai.
-- **D.** Cosmetic cleanser surgical antisepsis replace nahi karta.
+- **A.** Double gloves do not replace preparation.
+- **C.** Even brief exposure may cause a reaction.
+- **D.** A cosmetic cleanser does not replace surgical antisepsis.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** It eliminates the need for glove changes after perforation
 - **D.** It permanently removes all normal skin flora
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. It limits bacterial regrowth beneath gloves during the procedure**
 
-**Kyun sahi hai:** Sustained activity resident microorganisms ke regrowth ko limit kar sakti hai. Ye protection ka additional component hai.
+**Why this is correct:** Sustained activity can limit regrowth of resident microorganisms. This is an additional component of protection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Instruments separate sterile processing require karte hain.
-- **C.** Perforated gloves assess aur change karne chahiye.
-- **D.** Normal flora permanently remove nahi hoti.
+- **B.** Instruments require separate sterile processing.
+- **C.** Perforated gloves require assessment and change.
+- **D.** Normal flora are not permanently removed.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** It permits the perforated glove to be used until the end
 - **D.** It reduces microbial burden if the glove barrier is breached
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. It reduces microbial burden if the glove barrier is breached**
 
-**Kyun sahi hai:** Preparation microbial burden reduce karti hai but breach still risk hai. Glove change aur exposure protocol follow karo.
+**Why this is correct:** Preparation reduces microbial burden, but a breach remains a risk. Follow glove change and exposure protocols.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Perforation important barrier failure hai.
-- **B.** Wound sterility guaranteed nahi hai.
-- **C.** Damaged glove ko ignore nahi karna chahiye.
+- **A.** A perforation is an important barrier failure.
+- **B.** Wound sterility is not guaranteed.
+- **C.** A damaged glove should not be ignored.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** A new appropriate surgical hand preparation according to protocol
 - **D.** Only a fresh pair of gloves over unprepared hands
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. A new appropriate surgical hand preparation according to protocol**
 
-**Kyun sahi hai:** New sterile operation se pehle validated surgical preparation chahiye. Prior scrub later exposure cover nahi karti.
+**Why this is correct:** Perform validated surgical preparation before a new sterile operation. Previous scrubbing does not cover later exposure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Morning preparation indefinite protection nahi deti.
-- **B.** End-of-shift washing current procedure protect nahi karti.
-- **D.** Gloves alone sufficient nahi hain.
+- **A.** Morning preparation does not offer indefinite protection.
+- **B.** End-of-shift washing does not protect the current procedure.
+- **D.** Gloves alone are insufficient.
 
 </details>
 
@@ -563,17 +563,17 @@
 - **C.** Assess product suitability, coverage, preparation sequence and observed breaches
 - **D.** Measure only how many staff are employed
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Assess product suitability, coverage, preparation sequence and observed breaches**
 
-**Kyun sahi hai:** Time alone complete preparation prove nahi karti. Coverage aur aseptic steps bhi assess karo.
+**Why this is correct:** Time alone does not prove complete preparation. Assess coverage and aseptic steps too.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Room temperature alone adherence measure nahi hai.
-- **B.** Timer completion missed areas detect nahi karti.
-- **D.** Staff count technique measure nahi karta.
+- **A.** Room temperature alone is not a measure of adherence.
+- **B.** Completing the timer does not detect missed areas.
+- **D.** Staff count does not measure technique.
 
 </details>
 
@@ -586,17 +586,17 @@
 - **C.** Ask each staff member to guess the required dose
 - **D.** Add water to improve dispenser flow
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Arrange an approved reliable alternative and repair or replace the dispenser**
 
-**Kyun sahi hai:** Adequate product amount validated technique ka part hai. Reliable supply aur maintenance required hai.
+**Why this is correct:** Adequate product quantity is part of the validated technique. Reliable supply and maintenance are needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Faulty dispenser efficacy compromise kar sakta hai.
-- **C.** Guessing inadequate coverage create kar sakti hai.
-- **D.** Water product formulation change karta hai.
+- **A.** A faulty dispenser may compromise efficacy.
+- **C.** Guessing may lead to inadequate coverage.
+- **D.** Water alters the product formulation.
 
 </details>
 
@@ -609,17 +609,17 @@
 - **C.** Label it as whichever product is normally purchased
 - **D.** Mix it with a known approved product
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Remove it from use until identity and suitability are verified**
 
-**Kyun sahi hai:** Unidentified chemical ka concentration aur suitability verify nahi ho sakti. Quarantine aur replacement arrange karo.
+**Why this is correct:** The concentration and suitability of an unidentified chemical cannot be verified. Quarantine it and arrange replacement.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Appearance chemical identity prove nahi karti.
-- **C.** Guess label unsafe hai.
-- **D.** Mixing product integrity compromise karti hai.
+- **B.** Appearance does not prove chemical identity.
+- **C.** Guessing a label is unsafe.
+- **D.** Mixing compromises product integrity.
 
 </details>
 
@@ -632,17 +632,17 @@
 - **C.** It works by removing the entire epidermis
 - **D.** It substantially reduces microorganisms and limits regrowth but does not sterilize living skin
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. It substantially reduces microorganisms and limits regrowth but does not sterilize living skin**
 
-**Kyun sahi hai:** Surgical preparation microbial count reduce karti hai. Living skin ko complete sterilization karna realistic goal nahi hai.
+**Why this is correct:** Surgical preparation reduces microbial counts. Complete sterilization of living skin is not a realistic goal.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Complete elimination guaranteed nahi hai.
-- **B.** Other aseptic barriers still required hain.
-- **C.** Epidermis remove karna harmful hai.
+- **A.** Complete elimination is not guaranteed.
+- **B.** Other aseptic barriers are still required.
+- **C.** Removing the outer skin layer is harmful.
 
 </details>
 
@@ -655,17 +655,17 @@
 - **C.** Only the color of the handrub
 - **D.** Technique adherence, product tolerability and relevant infection outcomes
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Technique adherence, product tolerability and relevant infection outcomes**
 
-**Kyun sahi hai:** Product acceptance useful hai but quality monitoring technique aur patient outcomes bhi evaluate karti hai.
+**Why this is correct:** Product acceptance matters, but quality monitoring also evaluates technique and patient outcomes.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fewer complaints zero infection prove nahi karti.
-- **B.** Purchases adherence establish nahi karte.
-- **C.** Color efficacy indicator nahi hai.
+- **A.** Fewer complaints do not prove zero infections.
+- **B.** Purchasing products does not establish adherence.
+- **C.** Color does not indicate effectiveness.
 
 </details>
 
@@ -678,17 +678,17 @@
 - **C.** Pause the sterile task and seek supervision to correct the preparation
 - **D.** Continue silently to avoid delaying the team
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Pause the sterile task and seek supervision to correct the preparation**
 
-**Kyun sahi hai:** Supervised correction patient safety protect karti hai. Uncertainty aur breaches promptly report karo.
+**Why this is correct:** Supervised correction protects patient safety. Promptly report uncertainty and breaches.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Patient technical validation ka substitute nahi hai.
-- **B.** False documentation quality audit compromise karti hai.
-- **D.** Silent continuation unsafe ho sakti hai.
+- **A.** A patient is not a substitute for technical validation.
+- **B.** False documentation compromises quality audits.
+- **D.** Continuing silently may be unsafe.
 
 </details>
 
