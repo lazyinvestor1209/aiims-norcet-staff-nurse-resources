@@ -16,21 +16,21 @@
 - **C.** Establishing a definitive medical diagnosis
 - **D.** Recognizing a relevant cue
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Recognizing a relevant cue**
 
 <!-- job5-rationale -->
-Cue ka matlab hai patient ki condition ke baare mein ek important clue. Maan lo patient pehle normally baat kar raha tha, lekin ab use baar-baar jagana pad raha hai. Nurse jab is change ko notice karti hai, toh woh patient ke usual baseline se ek relevant difference recognize kar rahi hai. Nayi drowsiness serious deterioration ka sign ho sakti hai. Nurse rapid ABCDE assessment, vital signs aur appropriate glucose check ke liye facility protocol follow karti hai aur zaroorat par urgent help bulati hai.
+A cue is an important clue about a patient's condition. A patient who was speaking normally may now need repeated waking. Noticing this change recognizes a relevant difference from the usual baseline. New drowsiness may indicate serious deterioration. Perform rapid ABCDE assessment, vital signs and an appropriate glucose check according to facility protocol, and obtain urgent help when needed.
 
 **Option-by-option reasoning**
 
-- **A:** Care plan banane ke liye nurse ko pehle relevant findings collect aur interpret karni hoti hain. Yahan abhi sirf ek important change notice hua hai, completed plan nahi bana hai.
-- **B:** Evaluation mein nurse kisi intervention ke baad patient ka response check karti hai. Yahan kisi intervention ka result nahi bataya gaya hai.
-- **C:** Drowsiness ek finding hai jiske kai causes ho sakte hain. Sirf is finding se definitive medical diagnosis establish nahi hota.
-- **D:** Nurse ne patient ke usual behavior se naya aur clinically important change pehchaana hai. Ye recognizing a relevant cue hai, isliye D sahi hai.
+- **A:** A care plan requires collecting and interpreting relevant findings first. Here only an important change has been noticed, not a completed plan.
+- **B:** Evaluation checks the patient's response after an intervention. No intervention outcome is described.
+- **C:** Drowsiness has multiple possible causes. This finding alone cannot establish a definitive diagnosis.
+- **D:** The nurse identifies a new clinically important change from usual behavior. That is recognizing a relevant cue, so D is correct.
 
-**Exam clue:** Recognizing mein clue notice karte hain. Analyzing mein related clues ko jodkar unka possible meaning samajhte hain.
+**Exam clue:** Recognizing means noticing a clue. Analyzing means connecting related clues to interpret their possible meaning.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -58,21 +58,21 @@ Cue ka matlab hai patient ki condition ke baare mein ek important clue. Maan lo 
 - **C.** Analyzing cues
 - **D.** Recording observations without linking them
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Analyzing cues**
 
 <!-- job5-rationale -->
-Jab patient kam fluids le raha ho, khade hone par symptoms feel karta ho aur urine output kam ho, toh in findings ko alag-alag dekhne ke bajay unka relationship samjho. Ye combination fluid volume depletion ki possibility suggest kar sakta hai. Lekin medicines, bleeding aur kidney ya heart-related problems bhi possible causes ho sakti hain. Nurse blood pressure, pulse, intake-output aur relevant history verify karti hai. Multiple clues ko connect karke possible explanation banana analyzing cues hai. Isse diagnosis automatically confirm nahi hota.
+When a patient drinks little, has symptoms on standing and produces less urine, consider how the findings relate rather than viewing them separately. Together they may suggest fluid volume depletion, although medicines, bleeding, kidney or cardiac problems may also contribute. Verify blood pressure, pulse, intake-output and relevant history. Connecting cues to a possible explanation is analyzing cues. This does not automatically confirm a diagnosis.
 
 **Option-by-option reasoning**
 
-- **A:** Intervention select karne se pehle stable patient ki findings ka meaning samajhna useful hai. Bina interpretation action decide karna premature ho sakta hai.
-- **B:** Achieved outcome tab declare kiya jaata hai jab actual treatment result planned target se compare hua ho. Yahan aisa result nahi diya gaya hai.
-- **C:** Nurse poor intake, postural symptoms aur reduced urine output ke beech sambandh interpret kar rahi hai. Isliye C analyzing cues ka example hai.
-- **D:** Observations record karna assessment ka important part hai. Lekin sirf data likhne se ye nahi samajh aata ki findings milkar kya indicate kar sakti hain.
+- **A:** Before selecting interventions for a stable patient, understand the meaning of findings. Acting without interpretation may be premature.
+- **B:** An outcome is achieved when actual treatment results meet the planned target. No such result is given.
+- **C:** The nurse interprets the relationship between poor intake, postural symptoms and reduced urine output. C describes analyzing cues.
+- **D:** Recording observations matters, but writing data alone does not explain what the findings may indicate together.
 
-**Exam clue:** Related cues ko ek saath samjho, lekin possible cause ko confirmed diagnosis mat maan lo.
+**Exam clue:** Consider related cues together, but do not treat a possible cause as a confirmed diagnosis.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -100,21 +100,21 @@ Jab patient kam fluids le raha ho, khade hone par symptoms feel karta ho aur uri
 - **C.** The order in which diagnoses appear in a textbook
 - **D.** The first explanation suggested by a colleague
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Urgency and potential harm combined with the available supporting evidence**
 
 <!-- job5-rationale -->
-Hypothesis ka matlab hai patient ki findings ko samjhane wali ek possible explanation. Jab kai explanations possible hon, toh nurse sochti hai ki kaunsi problem ko delay karne se sabse zyada nuksaan ho sakta hai aur kaunsi explanation evidence se support hoti hai. Sabse common cause zaroori nahi ki sabse urgent bhi ho. Maan lo patient ko achanak breathing difficulty ho. Exact diagnosis pending hone par bhi possible airway threat assess karna urgent hai. Nurse relevant data aur healthcare team ki input se serious possibilities ko evaluate karti hai.
+A hypothesis is a possible explanation for patient findings. When several explanations are plausible, consider which problem could cause the greatest harm if delayed and which is supported by evidence. The most common cause is not always the most urgent. For sudden breathing difficulty, assess a possible airway threat urgently even if the exact diagnosis is pending. Evaluate serious possibilities using relevant data and team input.
 
 **Option-by-option reasoning**
 
-- **A:** Documentation kam karni padegi ya zyada, is basis par patient ki clinical priority decide nahi ki ja sakti. Priority patient ki safety aur actual findings par depend karti hai.
-- **B:** Available evidence ke saath urgency aur possible harm compare karne se nurse identify kar sakti hai ki kaunsi hypothesis ko pehle assess karna hai. Isliye B sahi hai.
-- **C:** Textbook ka order learning ke liye useful ho sakta hai, lekin woh current patient ki condition aur deterioration ki speed nahi batata.
-- **D:** Colleague ki first suggestion useful clue ho sakti hai. Lekin bina doosri findings dekhe usi explanation par atak jaana anchoring bias ho sakta hai.
+- **A:** Documentation workload does not determine clinical priority. Patient safety and actual findings do.
+- **B:** Comparing evidence, urgency and potential harm helps identify which hypothesis needs assessment first. B is correct.
+- **C:** Textbook order supports learning but does not reflect this patient's condition or speed of deterioration.
+- **D:** A colleague's first suggestion can be useful, but sticking to it without other evidence may be anchoring bias.
 
-**Exam clue:** Possible cause ki likelihood, severity aur time sensitivity ko saath mein consider karo.
+**Exam clue:** Consider likelihood, severity and time sensitivity together.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -142,21 +142,21 @@ Hypothesis ka matlab hai patient ki findings ko samjhane wali ek possible explan
 - **C.** Evaluating an already delivered intervention
 - **D.** Assigning a definitive medical diagnosis without review
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Generating solutions**
 
 <!-- job5-rationale -->
-Generating solutions mein nurse possible nursing concern identify karne ke baad safe care options sochti aur compare karti hai. Yahan patient stable hai aur dehydration ki possibility identify ho chuki hai. Nurse team ke saath oral fluid intake, prescribed fluid support, swallowing safety aur applicable restrictions review karti hai. Agar heart ya kidney condition hai, toh fluid choice aur amount par asar pad sakta hai. Is stage mein suitable plan choose karna hai, automatically fluid administer karna nahi hai.
+Generating solutions means considering and comparing safe care options after identifying a possible nursing concern. This patient is stable and possible dehydration has been recognized. Review oral intake, prescribed fluid support, swallowing safety and applicable restrictions with the team. Heart or kidney conditions may affect fluid type and amount. At this stage, choose a suitable plan rather than automatically administering fluid.
 
 **Option-by-option reasoning**
 
-- **A:** Different safe fluid-support options ko compare karna aur restrictions dekhna possible solutions develop karne ka part hai. Isliye A sahi hai.
-- **B:** Initial cue recognize karna pehle ho chuka hai, kyunki likely dehydration identify ho gayi hai. Ab nurse care options compare kar rahi hai.
-- **C:** Evaluation mein actually diye gaye intervention ka effect assess hota hai. Yahan intervention abhi deliver nahi hua hai.
-- **D:** Care options discuss karne se definitive medical diagnosis establish nahi hota. Diagnosis ke liye appropriate clinical evidence aur review zaroori hain.
+- **A:** Comparing safe fluid support options and reviewing restrictions is part of generating solutions. A is correct.
+- **B:** Initial cue recognition has occurred because possible dehydration is already identified. The nurse is now comparing care options.
+- **C:** Evaluation assesses effects of an intervention actually delivered. None has been delivered yet.
+- **D:** Discussing care options does not establish a definitive medical diagnosis. Appropriate evidence and review are needed.
 
-**Exam clue:** Generating solutions mein possible actions decide karte hain. Taking action mein selected intervention actually perform karte hain.
+**Exam clue:** Generating solutions chooses possible actions. Taking action performs the selected intervention.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -184,21 +184,21 @@ Generating solutions mein nurse possible nursing concern identify karne ke baad 
 - **C.** Taking action
 - **D.** Analyzing cues alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Taking action**
 
 <!-- job5-rationale -->
-Clinical judgment ke taking action step mein nurse assessment aur planning ke baad selected intervention ko actually perform karti hai. Yahan intervention prescribed hai aur usse pehle assessment aur planning ho chuki hai. Nurse patient identity, prescription, contraindications aur doosre relevant safety checks verify karti hai. Phir woh apne authorized scope ke andar intervention deti hai aur uske baad patient ka response assess karti hai.
+Taking action means actually performing the selected intervention after assessment and planning. Here the intervention is prescribed and assessment and planning have taken place. Verify patient identity, prescription, contraindications and other relevant safety checks. Deliver the intervention within authorized scope and assess the patient's response.
 
 **Option-by-option reasoning**
 
-- **A:** Hypotheses prioritize karne mein nurse possible problems ki urgency aur evidence compare karti hai. Ismein intervention actually perform karna zaroori nahi hota.
-- **B:** Baseline risk notice karna cue recognition ka example ho sakta hai. Yahan nurse sirf risk identify nahi kar rahi, balki selected intervention de rahi hai.
-- **C:** Selected prescribed intervention ko safety checks ke baad perform karna taking action hai. Isliye C sahi hai.
-- **D:** Analyzing cues mein nurse findings ka possible meaning samajhti hai. Yahan reasoning ke baad actual care action kiya ja raha hai.
+- **A:** Prioritizing hypotheses compares urgency and evidence for possible problems; it does not require performing an intervention.
+- **B:** Noticing baseline risk may be cue recognition. Here the nurse is delivering selected care rather than only identifying risk.
+- **C:** Performing the prescribed intervention after safety checks is taking action. C is correct.
+- **D:** Analyzing cues interprets findings. Here actual care follows reasoning.
 
-**Exam clue:** Jab question mein selected care actually perform ya administer ki ja rahi ho, toh taking action ko consider karo.
+**Exam clue:** When selected care is performed or administered, consider taking action.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -226,21 +226,21 @@ Clinical judgment ke taking action step mein nurse assessment aur planning ke ba
 - **C.** Declare success from the improved number alone
 - **D.** Declare every measurement inaccurate
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Reassess both findings and reconsider whether the overall intended outcome has been achieved**
 
 <!-- job5-rationale -->
-Maan lo kisi intervention ke baad monitor par ek reading improve ho gayi, lekin patient ki takleef badh rahi hai. Sirf better number dekhkar poore treatment ko successful nahi kehna chahiye. Jaise oxygen saturation reading improve ho sakti hai, lekin patient ko saans lene mein pehle se zyada mehnat lag rahi ho. Nurse measurement ki validity aur patient ke symptoms dono assess karti hai. Agar nayi danger signs milti hain, toh urgent help ke liye escalate karti hai. Evaluation mein benefit ke saath adverse effects aur overall patient condition bhi dekhni hoti hai.
+A measurement may improve after intervention while the patient feels worse. One better number does not establish overall treatment success. For example, oxygen saturation may improve despite greater breathing effort. Assess measurement validity and patient symptoms together. Escalate for urgent help if new danger signs appear. Evaluation considers benefit, adverse effects and overall condition.
 
 **Option-by-option reasoning**
 
-- **A:** Bina reassessment same intervention repeat karne se possible adverse effect ya deterioration badh sakti hai. Nurse ko pehle patient ki actual response samajhni chahiye.
-- **B:** Improved reading aur worsening symptoms dono ko reassess karke nurse decide kar sakti hai ki overall intended outcome achieve hua hai ya nahi. Isliye B sahi hai.
-- **C:** Ek number improve hone ka matlab ye nahi hai ki patient ki poori condition improve ho gayi hai. Worsening symptoms ko ignore karna unsafe ho sakta hai.
-- **D:** Har measurement ko galat maan lena bhi evidence-based validation nahi hai. Nurse relevant readings ko appropriate technique se verify karti hai.
+- **A:** Repeating the same intervention without reassessment may worsen adverse effects or deterioration. Understand the actual response first.
+- **B:** Reassessing both the improved number and worsening symptoms determines whether the intended overall outcome was achieved. B is correct.
+- **C:** One better number does not establish overall improvement. Ignoring worsening symptoms may be unsafe.
+- **D:** Assuming every measurement is wrong is not evidence-based validation. Verify relevant readings with appropriate technique.
 
-**Exam clue:** Patient ki clinical condition aur measurements ko saath mein dekho. Sirf monitor ka number treatment success ka proof nahi hota.
+**Exam clue:** Assess clinical condition alongside measurements. A monitor number alone does not prove treatment success.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation)
 <!-- /job5-rationale -->
@@ -268,21 +268,21 @@ Maan lo kisi intervention ke baad monitor par ek reading improve ho gayi, lekin 
 - **C.** Appropriate outcome evaluation
 - **D.** Correct use of baseline functional assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Anchoring on an initial explanation despite important new evidence**
 
 <!-- job5-rationale -->
-Anchoring bias tab hota hai jab hum pehli explanation par atak jaate hain aur nayi important findings milne par bhi apni soch nahi badalte. Yahan nurse patient ki confusion ko age ki wajah se maan rahi hai, jabki oxygenation mein recent change hua hai. Nayi confusion ke kai possible causes ho sakte hain, jaise hypoxia, infection aur metabolic problems. Nurse ko patient ki breathing aur oxygenation ke saath doosri relevant findings promptly assess karni chahiye. Zaroorat par urgent escalation karna chahiye.
+Anchoring bias occurs when someone holds onto an initial explanation despite new important findings. Here confusion is attributed to age despite a recent oxygenation change. New confusion may have multiple causes, including hypoxia, infection or metabolic problems. Promptly assess breathing, oxygenation and other relevant findings, and escalate urgently if needed.
 
 **Option-by-option reasoning**
 
-- **A:** Nurse pehle se bani explanation ko pakadkar baithi hai aur new evidence ko ignore kar rahi hai. Ye anchoring bias hai, isliye A sahi hai.
-- **B:** Effective hypothesis revision mein nurse new findings ke hisaab se apni possible explanation reconsider karti hai. Is question mein usne aisa nahi kiya hai.
-- **C:** Outcome evaluation mein intervention ke baad patient ka actual result compare kiya jaata hai. Is situation mein treatment outcome ka comparison nahi ho raha hai.
-- **D:** Sirf patient ki age se uska usual cognitive baseline establish nahi hota. Nurse ko uski pehle ki actual mental aur functional condition se current finding compare karni chahiye.
+- **A:** The nurse holds onto an initial explanation and ignores new evidence. This is anchoring bias, so A is correct.
+- **B:** Effective hypothesis revision reconsiders the explanation when findings change. That is not occurring here.
+- **C:** Outcome evaluation compares results after intervention. No treatment outcome is being compared.
+- **D:** Age alone does not establish an individual's cognitive baseline. Compare with actual previous mental and functional status.
 
-**Exam clue:** Anchoring mein insaan pehli explanation par atak jaata hai. Nayi relevant information milne par apni hypothesis dobara check karo.
+**Exam clue:** Anchoring means sticking to the first explanation. Recheck hypotheses when relevant information changes.
 
 **Supporting reference:** [Clinical or nursing concept](https://psnet.ahrq.gov/primer/diagnostic-errors)
 <!-- /job5-rationale -->
@@ -308,21 +308,21 @@ Anchoring bias tab hota hai jab hum pehli explanation par atak jaate hain aur na
 - **C.** Reliable data validation
 - **D.** Confirmation bias
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Confirmation bias**
 
 <!-- job5-rationale -->
-Confirmation bias tab hota hai jab nurse apni pehle se bani hui soch ko support karne wali findings par hi dhyan deti hai. Agar koi observation uski explanation ke against jaati hai, toh woh bina verify kiye use dismiss kar deti hai. Is wajah se galat hypothesis bhi sahi lag sakti hai. Safe clinical reasoning mein nurse contradictory cues ko check karti hai, objective measurements validate karti hai aur doosri possible explanations bhi consider karti hai.
+Confirmation bias occurs when attention is limited to findings that support an existing belief. Contrary observations are dismissed without verification, making even an incorrect hypothesis seem right. Safe reasoning checks contradictory cues, validates objective measurements and considers alternative explanations.
 
 **Option-by-option reasoning**
 
-- **A:** Disconfirming evidence dhoondhne ka matlab aisi information check karna hai jo initial explanation ke against ho sakti hai. Ye confirmation bias ko kam karne mein help karta hai, jabki yahan opposite hua hai.
-- **B:** Triage mein nurse urgency aur possible harm ke hisaab se care priority decide karti hai. Yahan selective evidence use karne ki reasoning error describe hui hai.
-- **C:** Reliable validation mein conflicting observations ko appropriate method se verify kiya jaata hai. Is question mein nurse ne unhe bina check kiye dismiss kar diya hai.
-- **D:** Nurse sirf apni suspicion ko support karne wali findings select kar rahi hai. Ye confirmation bias hai, isliye D sahi hai.
+- **A:** Seeking disconfirming evidence means checking information that may oppose the initial explanation. This reduces confirmation bias, whereas here the opposite occurs.
+- **B:** Triage prioritizes care by urgency and harm. The error here concerns selective use of evidence.
+- **C:** Reliable validation verifies conflicting observations appropriately. The nurse dismissed them without checking.
+- **D:** The nurse selects only findings that support suspicion. D describes confirmation bias.
 
-**Exam clue:** Confirmation bias mein insaan apni soch ko sahi sabit karne wali information hi dekhna chahta hai. Against evidence bhi check karna zaroori hai.
+**Exam clue:** Confirmation bias favors supporting information. Also examine contrary evidence.
 
 **Supporting reference:** [Clinical or nursing concept](https://psnet.ahrq.gov/primer/diagnostic-errors)
 <!-- /job5-rationale -->
@@ -348,21 +348,21 @@ Confirmation bias tab hota hai jab nurse apni pehle se bani hui soch ko support 
 - **C.** Systematic reassessment
 - **D.** Effective risk stratification
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Premature closure**
 
 <!-- job5-rationale -->
-Premature closure ka matlab hai ki clinician kisi plausible explanation par bahut jaldi conclusion nikal leta hai aur doosri possible causes ko adequately assess karna band kar deta hai. Familiar aur apparently minor condition sach mein cause ho sakti hai, lekin serious alternatives ko bina appropriate assessment ignore karna safe nahi hai. Nurse ko relevant findings check karni chahiye, uncertainty team ke saath communicate karni chahiye aur zaroorat par reassessment arrange karna chahiye.
+Premature closure means reaching a conclusion too early and stopping adequate assessment of other potential causes. A familiar minor condition may be the cause, but ignoring serious alternatives without appropriate assessment is unsafe. Check relevant findings, communicate uncertainty to the team and arrange reassessment when needed.
 
 **Option-by-option reasoning**
 
-- **A:** Validation mein uncertain finding ko dobara check kiya jaata hai. Yahan clinician ne adequate checking se pehle reasoning band kar di hai.
-- **B:** Plausible diagnosis milte hi doosri serious possibilities consider karna band kar dena premature closure hai. Isliye B sahi hai.
-- **C:** Systematic reassessment mein patient ki condition aur available evidence ko dobara review kiya jaata hai. Is question mein ye process continue nahi hua hai.
-- **D:** Risk stratification mein serious possibilities ki urgency aur harm assess kiye jaate hain. Yahan serious alternatives ko evaluate kiye bina conclusion nikala gaya hai.
+- **A:** Validation checks an uncertain finding again. Here reasoning stopped before adequate checking.
+- **B:** Stopping consideration of serious alternatives after finding a plausible explanation is premature closure. B is correct.
+- **C:** Systematic reassessment reviews condition and evidence again. That process did not continue here.
+- **D:** Risk stratification assesses urgency and harm of serious possibilities. Here a conclusion was reached without that evaluation.
 
-**Exam clue:** Premature closure mein clinician bahut jaldi conclusion nikal leta hai. Serious possible causes ko relevant assessment se address karo.
+**Exam clue:** Premature closure means concluding too soon. Assess relevant serious alternatives.
 
 **Supporting reference:** [Clinical or nursing concept](https://psnet.ahrq.gov/primer/diagnostic-errors)
 <!-- /job5-rationale -->
@@ -388,21 +388,21 @@ Premature closure ka matlab hai ki clinician kisi plausible explanation par bahu
 - **C.** Act on the number alone without any clinical review
 - **D.** Replace it with the previous normal value in the chart
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Repeat or validate the measurement using an appropriate technique while assessing the patient**
 
 <!-- job5-rationale -->
-Automated device par unexpected abnormal reading aane ka matlab actual deterioration bhi ho sakta hai aur measurement error bhi. Yahan patient stable dikh raha hai, isliye nurse patient ko assess karte hue appropriate technique se reading verify karti hai. Maan lo blood pressure reading unexpected hai. Cuff ka size aur arm ki position check karne se measurement error identify ho sakta hai. Agar reading dangerous hai ya patient mein concerning symptoms hain, toh repeat measurement ke chakkar mein urgent response delay nahi hona chahiye. Original aur repeat readings accurately record karni chahiye.
+An unexpectedly abnormal automated reading may indicate actual deterioration or measurement error. The patient appears stable here, so assess the patient and verify the reading with appropriate technique. For unexpected blood pressure, check cuff size and arm position. If the reading is dangerous or symptoms are concerning, do not delay urgent response while repeating the measurement. Accurately record original and repeat readings.
 
 **Option-by-option reasoning**
 
-- **A:** Appropriate technique se measurement validate karte hue patient ki actual condition assess karna error kam karne ka safe tareeka hai. Isliye A sahi hai.
-- **B:** Device error possible hai, lekin bina verify kiye abnormality dismiss karne se true deterioration miss ho sakti hai.
-- **C:** Number important evidence hai, lekin patient ki symptoms aur clinical appearance bhi consider karni chahiye. Sirf number par bina clinical review action decide karna galat direction de sakta hai.
-- **D:** Previous normal value ko new result ki jagah likhna inaccurate documentation hai. Actual observation aur repeat measurement record karna chahiye.
+- **A:** Patient assessment with appropriate measurement validation reduces errors safely. A is correct.
+- **B:** Device error is possible, but dismissing the reading without verification can miss true deterioration.
+- **C:** The reading matters alongside symptoms and appearance. Acting on a number alone without review may misdirect care.
+- **D:** Replacing a new result with an earlier normal value is inaccurate. Record the actual and repeat observations.
 
-**Exam clue:** Unexpected measurement ko validate karo aur patient ko assess karo. Reading ko kabhi fabricate ya replace mat karo.
+**Exam clue:** Validate unexpected measurements and assess the patient. Never fabricate or substitute readings.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -428,21 +428,21 @@ Automated device par unexpected abnormal reading aane ka matlab actual deteriora
 - **C.** Document the concern but avoid communicating it
 - **D.** Perform targeted assessment and escalate clinical concern according to policy
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Perform targeted assessment and escalate clinical concern according to policy**
 
 <!-- job5-rationale -->
-Experienced nurse ko kabhi-kabhi patient ke behavior, breathing ya overall appearance mein chhota change formal score badhne se pehle notice ho sakta hai. Ye clinical concern ek warning clue hai, kisi specific diagnosis ka final proof nahi. Nurse patient ki breathing, circulation, consciousness aur relevant observations promptly assess karti hai. Agar concern bana hua hai, toh local escalation policy ke hisaab se team ko batati hai, chahe numerical score abhi fixed threshold tak na pahunchaa ho. Isse deterioration pehchaanne mein unnecessary delay se bacha ja sakta hai.
+An experienced nurse may notice subtle changes in behavior, breathing or general appearance before a formal score rises. Such concern is a warning clue, not final proof of a diagnosis. Promptly assess breathing, circulation, consciousness and relevant observations. If concern persists, inform the team under local escalation policy even if the score has not reached a fixed threshold. This avoids needless delays in recognizing deterioration.
 
 **Option-by-option reasoning**
 
-- **A:** Fixed score ka wait karne se important clinical change ignore ho sakta hai. Early warning score clinical judgment ko support karta hai, replace nahi karta.
-- **B:** Intuition se possible concern identify ho sakta hai, lekin diagnosis confirm karne ke liye relevant assessment aur evidence chahiye.
-- **C:** Concern record karna useful hai, lekin relevant team ko communicate na karne se review aur zaroori care delay ho sakti hai.
-- **D:** Targeted assessment se nurse concern ko further evaluate karti hai aur applicable policy ke hisaab se escalate karti hai. Isliye D sahi hai.
+- **A:** Waiting for a fixed score may overlook important change. Early warning scores support rather than replace clinical judgment.
+- **B:** Intuition may identify concern, but relevant assessment and evidence are required to confirm diagnosis.
+- **C:** Documentation helps, but withholding concern from the team may delay review and care.
+- **D:** Targeted assessment and policy-based escalation evaluate the concern further. D is correct.
 
-**Exam clue:** Clinical concern ko score ke saath consider karo. Concerning deterioration mein escalation ko sirf fixed score ki wajah se delay mat karo.
+**Exam clue:** Use clinical concern alongside scores. Do not delay escalation of concerning deterioration solely for a score.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -468,21 +468,21 @@ Experienced nurse ko kabhi-kabhi patient ke behavior, breathing ya overall appea
 - **C.** Assess the unexpected functional change and integrate it with other patient cues
 - **D.** Assume the assistant can independently diagnose the cause
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Assess the unexpected functional change and integrate it with other patient cues**
 
 <!-- job5-rationale -->
-Maan lo patient pehle morning grooming khud kar leta tha, lekin aaj nursing assistant batata hai ki patient ye kaam complete nahi kar paaya. Ye patient ki functional ability mein naya change hai aur clinical assessment ke liye important clue ho sakta hai. Assistant ki observation ko seriously lena chahiye. Registered nurse patient ki current strength, cognition, pain aur mobility assess karti hai. Agar sudden focal weakness ya consciousness change mile, toh urgent response ki zaroorat ho sakti hai. Cause samjhe bina permanent dependency assume nahi karni chahiye.
+A patient who normally performs morning grooming independently may suddenly be unable to do so, as reported by an assistant. This new functional change may be important clinically. Take the assistant's observation seriously. The registered nurse assesses current strength, cognition, pain and mobility. Sudden focal weakness or altered consciousness may require urgent response. Do not assume permanent dependence without understanding the cause.
 
 **Option-by-option reasoning**
 
-- **A:** Grooming routine activity hai, lekin patient ki usual ability mein change clinically important ho sakta hai. Ise ignore karne se deterioration miss ho sakti hai.
-- **B:** Patient aaj grooming nahi kar paaya, isse permanent dependency confirm nahi hoti. Nurse ko reason aur current ability assess karni chahiye.
-- **C:** Unexpected functional change assess karke doosri relevant patient findings ke saath connect karna clinical judgment ka appropriate use hai. Isliye C sahi hai.
-- **D:** Assistant ki observation valuable information hai, lekin woh registered nurse ki assessment aur clinical interpretation ko replace nahi karti.
+- **A:** Grooming is routine, but a change in usual ability can be clinically important. Ignoring it may miss deterioration.
+- **B:** Inability to groom today does not establish permanent dependence. Assess reason and current ability.
+- **C:** Assessing unexpected functional change and connecting it to other findings appropriately uses clinical judgment. C is correct.
+- **D:** The assistant's observation is valuable but cannot replace registered nurse assessment and interpretation.
 
-**Exam clue:** Patient ki usual daily activity mein nayi difficulty ko relevant cue samjho aur uska cause assess karo.
+**Exam clue:** Treat new difficulty with daily activities as a cue and assess its cause.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -508,21 +508,21 @@ Maan lo patient pehle morning grooming khud kar leta tha, lekin aaj nursing assi
 - **C.** Document the opposite symptom to fit the assessment
 - **D.** Assign a specific diagnosis solely from the report
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Acknowledge the report, reassess relevant factors and communicate persistent concern**
 
 <!-- job5-rationale -->
-Subjective symptom woh experience hai jo patient khud report karta hai. Jaise pain, chakkar ya nausea initial physical examination mein clear objective sign ke bina bhi present ho sakte hain. Isliye patient ki baat ko fake nahi maanna chahiye. Nurse poochti hai ki symptom kab hota hai, kitna severe hai, kis cheez se badhta hai aur daily activities par kya effect ho raha hai. Persistent ya worsening concern ko team ke saath communicate karke suitable reassessment arrange karti hai. Sirf ek symptom se specific disease confirm nahi ki ja sakti.
+A subjective symptom is an experience reported by a patient. Pain, dizziness or nausea may be present without an obvious objective sign on initial examination. Do not assume the report is fabricated. Ask about timing, severity, aggravating factors and effects on daily activities. Communicate persistent or worsening concerns and arrange appropriate reassessment. A single symptom does not confirm a specific disease.
 
 **Option-by-option reasoning**
 
-- **A:** Patient ki baat acknowledge karke relevant factors dobara check karne se nurse uski concern ko appropriately address karti hai. Persistent symptoms communicate karna bhi safe approach hai, isliye A sahi hai.
-- **B:** Objective sign abhi na milne ka matlab patient symptom fabricate kar raha hai, aisa nahi hota. Symptoms ka further assessment zaroori ho sakta hai.
-- **C:** Patient ne jo symptom bataya hai, uske opposite symptom ko record karna inaccurate documentation hai. Nurse actual report aur assessment findings alag se likhti hai.
-- **D:** Patient ka report important evidence hai, lekin sirf usi se definitive disease diagnosis establish nahi hota. Relevant assessment aur review bhi chahiye.
+- **A:** Acknowledging the patient and reviewing relevant factors appropriately addresses the concern. Communicating persistent symptoms also supports safety, so A is correct.
+- **B:** No objective sign yet does not mean symptoms are fabricated. Further assessment may be needed.
+- **C:** Recording a statement opposite to the patient's report is inaccurate. Record the actual report and assessment separately.
+- **D:** A patient report is important evidence but does not alone establish a definitive disease diagnosis. Assessment and review are needed.
 
-**Exam clue:** Subjective symptom ko valid patient information samjho. Use ignore mat karo, lekin bina assessment definitive diagnosis bhi mat banao.
+**Exam clue:** Treat subjective symptoms as valid information without jumping to definitive diagnosis.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -548,21 +548,21 @@ Subjective symptom woh experience hai jo patient khud report karta hai. Jaise pa
 - **C.** Copy only the earlier finding because it is already charted
 - **D.** Check the time and context of both observations and clarify whether a true change occurred
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Check the time and context of both observations and clarify whether a true change occurred**
 
 <!-- job5-rationale -->
-Agar current shift ki assessment aur previous shift ki report alag hain, toh zaroori nahi ki kisi nurse ne galti ki ho. Patient ki condition time ke saath change ho sakti hai. Nurse check karti hai ki dono observations kab li gayi thi, kaunsa measurement method use hua tha aur patient ki position ya treatment mein koi change hua tha ya nahi. Woh current finding validate karti hai aur previous staff se zaroorat par clarification leti hai. Agar real deterioration identify hoti hai, toh usse appropriately escalate karti hai.
+Different assessments from current and previous shifts do not necessarily mean either nurse made an error because conditions may change. Check timing, measurement methods, patient position and any treatment changes. Validate the current finding and seek clarification from previous staff as needed. Escalate actual deterioration appropriately.
 
 **Option-by-option reasoning**
 
-- **A:** Previous nurse ki observation alag hai, lekin bina evidence usse error kehna sahi nahi hai. Patient ki actual condition bhi change ho sakti hai.
-- **B:** Readings ka average nikalne se clinically important change hide ho sakta hai. Pehle timing, method aur context clarify karna chahiye.
-- **C:** Sirf pehle chart ki gayi finding copy karne se current patient condition ka evidence miss ho sakta hai. New observation accurately record karni chahiye.
-- **D:** Dono observations ka timing aur context check karne se nurse samajh sakti hai ki difference measurement ki wajah se hai ya actual change hua hai. Isliye D sahi hai.
+- **A:** Different previous findings do not prove error without evidence. The condition may actually have changed.
+- **B:** Averaging readings may conceal an important clinical change. Clarify timing, method and context first.
+- **C:** Copying prior findings may overlook current evidence. Accurately document new observations.
+- **D:** Checking timing and context helps distinguish measurement differences from actual change. D is correct.
 
-**Exam clue:** Shift reports compare karte waqt time, technique aur patient ki clinical condition ko dhyan mein rakho.
+**Exam clue:** When comparing shift reports, consider timing, technique and clinical condition.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -588,21 +588,21 @@ Agar current shift ki assessment aur previous shift ki report alag hain, toh zar
 - **C.** It can reveal direction and rate of change relative to the patient's baseline
 - **D.** Every trend proves a specific diagnosis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. It can reveal direction and rate of change relative to the patient's baseline**
 
 <!-- job5-rationale -->
-Trend ka matlab hai ki multiple observations ko time ke according compare karke change ki direction samjhi jaaye. Maan lo patient ka blood pressure dheere-dheere gir raha hai ya respiratory rate har assessment mein badh raha hai. Akele ek reading se jitni information milti hai, trend se usse zyada context mil sakta hai. Nurse baseline aur change ki speed compare karti hai. Lekin agar ek reading bahut abnormal hai ya patient mein emergency signs hain, toh aur readings collect karne ka wait nahi karna chahiye. Bedside assessment aur timely response zaroori rehte hain.
+A trend shows direction of change by comparing observations over time. Examples include gradually falling blood pressure or a respiratory rate rising at each assessment. Trends provide more context than a single reading. Compare baseline and rate of change, but do not wait for further readings when one result is critical or emergency signs are present. Bedside assessment and timely response remain essential.
 
 **Option-by-option reasoning**
 
-- **A:** Ek single severe abnormality bhi serious problem indicate kar sakti hai. Use ignore karna patient safety ke liye unsafe ho sakta hai.
-- **B:** Trend se observations ka pattern samajh aata hai, lekin nurse ko patient ki actual bedside condition bhi assess karni hoti hai.
-- **C:** Baseline ke relative readings ki direction aur rate of change dekhne se deterioration ya improvement samajhne mein madad milti hai. Isliye C sahi hai.
-- **D:** Trend kisi possible clinical problem ka clue de sakta hai, lekin cause confirm karne ke liye relevant history, examination aur zaroorat par investigations chahiye.
+- **A:** One severe abnormality may indicate a serious problem. Ignoring it is unsafe.
+- **B:** Trends reveal patterns but do not replace bedside assessment.
+- **C:** Comparing the direction and speed of change relative to baseline helps identify improvement or deterioration. C is correct.
+- **D:** A trend suggests possible problems but confirming a cause requires relevant history, examination and sometimes investigations.
 
-**Exam clue:** Trend se clinical context milta hai. Ek critical finding ya emergency ko ignore karne ke liye trend ka wait mat karo.
+**Exam clue:** Use trends for context, but do not delay emergency response or ignore a critical finding.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -628,21 +628,21 @@ Trend ka matlab hai ki multiple observations ko time ke according compare karke 
 - **C.** Actual problems always outrank every risk without exception
 - **D.** Risk problems should never receive nursing interventions
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. A high-probability or high-consequence risk can outrank a less urgent existing problem**
 
 <!-- job5-rationale -->
-Actual problem woh hai jo patient mein abhi present hai. Risk problem woh concern hai jo future mein ho sakta hai. Lekin actual problem hamesha har risk se pehle aayegi, ye fixed rule nahi hai. Maan lo patient ko mild discomfort hai, lekin usme imminent aspiration ya airway compromise ka serious risk bhi hai. Aspiration ka matlab material ka airway mein chale jaana hai. Nurse dekhti hai ki problem kitni likely hai, kitna serious harm ho sakta hai aur preventive action kitni jaldi chahiye. Priority current patient context ke hisaab se decide hoti hai.
+An actual problem is currently present; a risk problem may develop in the future. Actual problems do not always take priority over every risk. For example, mild discomfort may coexist with imminent serious aspiration or airway compromise risk. Aspiration means material entering the airway. Consider likelihood, potential harm and urgency of prevention. Priority depends on current patient context.
 
 **Option-by-option reasoning**
 
-- **A:** Saare potential risks ko actual concerns se pehle rakhna sahi nahi hai. Existing life-threatening problem ko turant address karna pad sakta hai.
-- **B:** Agar risk hone ki possibility zyada hai ya uska consequence serious ho sakta hai, toh woh kam urgent current problem se higher priority ho sakta hai. Isliye B sahi hai.
-- **C:** Actual problem ko hamesha pehle rakhne se imminent serious risk ignore ho sakta hai. Nurse urgency aur potential harm compare karti hai.
-- **D:** Risk problem par preventive nursing interventions useful hote hain. Inse injury ya complication hone ki possibility kam karne mein madad mil sakti hai.
+- **A:** Not every potential risk takes priority over actual concerns. Existing life-threatening problems may need immediate action.
+- **B:** A highly likely or potentially serious risk may rank above a less urgent current problem. B is correct.
+- **C:** Always placing actual problems first may overlook an imminent serious risk. Compare urgency and harm.
+- **D:** Preventive nursing interventions are useful for risk problems and may reduce injury or complication.
 
-**Exam clue:** Priority decide karne ke liye actual ya risk label ke saath urgency, likelihood aur possible harm ko bhi consider karo.
+**Exam clue:** Consider actual or risk status alongside urgency, likelihood and potential harm.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -668,21 +668,21 @@ Actual problem woh hai jo patient mein abhi present hai. Risk problem woh concer
 - **C.** Record agreement despite refusal
 - **D.** Explore reasons and acceptable alternatives while respecting the informed decision
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Explore reasons and acceptable alternatives while respecting the informed decision**
 
 <!-- job5-rationale -->
-Stable patient jo informed decision lene mein capable hai, apni care activity refuse kar sakta hai. Nurse pehle patient se poochti hai ki woh activity kyun nahi karwana chahta. Benefits, risks aur available alternatives simple language mein explain karti hai aur understanding check karti hai. Agar patient adequate information ke baad low-risk activity refuse karta hai, toh force karne ke bajay acceptable alternatives discuss karne chahiye. Refusal aur agreed plan accurately document karna chahiye. Agar decision-making capacity ya immediate serious risk ka concern ho, toh applicable policy aur clinical review follow karna chahiye.
+A stable patient who can make informed decisions may refuse a care activity. Explore the reason, explain benefits, risks and alternatives simply and check understanding. If the patient refuses a low-risk activity after adequate information, discuss acceptable alternatives rather than forcing care. Document refusal and the agreed plan accurately. Follow applicable policy and clinical review if decision capacity or immediate serious risk is concerning.
 
 **Option-by-option reasoning**
 
-- **A:** Written care plan patient ki informed choice ko automatically override nahi karta. Low-risk activity force karne se patient ki autonomy violate ho sakti hai.
-- **B:** Ek activity refuse karne ka matlab patient baaki saari care refuse kar raha hai, aisa nahi hota. Har care need aur decision separately consider karna chahiye.
-- **C:** Patient ne refusal diya hai, isliye agreement record karna false documentation hoga. Actual decision record karna zaroori hai.
-- **D:** Refusal ka reason samajhkar safe acceptable alternatives discuss karna aur informed decision respect karna appropriate clinical judgment hai. Isliye D sahi hai.
+- **A:** A written care plan does not automatically override informed choice. Forcing low-risk care may violate autonomy.
+- **B:** Refusing one activity does not imply refusal of all care. Consider each need and decision separately.
+- **C:** Recording agreement after refusal is false documentation. Record the actual decision.
+- **D:** Exploring refusal, discussing safe alternatives and respecting informed choice are appropriate judgment. D is correct.
 
-**Exam clue:** Patient ka informed refusal respect karo, understanding check karo aur safe alternatives discuss karo.
+**Exam clue:** Respect informed refusal, verify understanding and discuss safe alternatives.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -708,21 +708,21 @@ Stable patient jo informed decision lene mein capable hai, apni care activity re
 - **C.** Review credible guidance, patient context and team expertise before proceeding
 - **D.** Choose whichever intervention is most popular on social media
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Review credible guidance, patient context and team expertise before proceeding**
 
 <!-- job5-rationale -->
-Evidence-informed practice ka matlab hai ki nurse credible clinical evidence, healthcare team ki expertise aur patient ki individual needs aur values ko saath mein consider karti hai. Agar koi nonurgent intervention hai aur uske benefit ke baare mein uncertainty hai, toh nurse pehle reliable guidance review karti hai. Woh possible benefit, harm, contraindications aur available alternatives assess karti hai. Facility guidance aur team ki input bhi check karti hai. Sirf isliye koi intervention safe ya effective nahi ho jaata ki log use kaafi samay se kar rahe hain ya social media par woh popular hai.
+Evidence-informed practice combines credible evidence, clinical expertise and individual patient needs and values. For a nonurgent intervention with uncertain benefit, review reliable guidance first. Consider benefits, harms, contraindications and alternatives, plus facility guidance and team input. Longstanding use or popularity on social media does not establish safety or effectiveness.
 
 **Option-by-option reasoning**
 
-- **A:** Purani habit se clinical benefit aur safety automatically establish nahi hote. Nurse ko current evidence aur patient-specific contraindications check karne chahiye.
-- **B:** Har patient ki clinical condition aur preferences alag ho sakti hain. Same intervention sab par apply karne se unnecessary care ya harm ho sakta hai.
-- **C:** Credible guidance, patient context aur team expertise ko combine karne se nurse informed aur safe decision le sakti hai. Isliye C sahi hai.
-- **D:** Social media par popularity clinical effectiveness ka reliable proof nahi hai. Intervention ke liye relevant credible evidence check karna chahiye.
+- **A:** Longstanding habit does not establish benefit or safety. Review current evidence and individual contraindications.
+- **B:** Patients differ in clinical condition and preferences. Applying one intervention to everyone may cause unnecessary care or harm.
+- **C:** Combining credible guidance, patient context and team expertise supports an informed safe decision. C is correct.
+- **D:** Social media popularity is not proof of effectiveness. Review credible relevant evidence.
 
-**Exam clue:** Evidence-informed care mein reliable evidence, clinical expertise aur patient ki needs aur preferences ko saath mein consider karo.
+**Exam clue:** Combine reliable evidence, clinical expertise and patient needs and preferences.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -748,21 +748,21 @@ Evidence-informed practice ka matlab hai ki nurse credible clinical evidence, he
 - **C.** Select the opinion of the most senior person without reviewing evidence
 - **D.** Delay all action until absolute agreement
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Compare supporting and contradictory cues, then agree on immediate safety actions and further assessment**
 
 <!-- job5-rationale -->
-Maan lo do healthcare staff members patient ke symptoms ko alag-alag possible causes se explain kar rahe hain. Dono explanations ko evidence ke basis par compare karna useful hai. Nurse batati hai ki kaunsi findings har explanation ko support karti hain aur kaunsi findings usse match nahi karti hain. Team milkar decide karti hai ki patient ki immediate safety ke liye abhi kya karna hai aur kaunsi information aur collect karni hai. Agar cause abhi clear nahi hai, toh uncertainty openly communicate karna weakness nahi hai. Urgent care ko poori agreement milne tak delay nahi karna chahiye.
+If two staff members explain symptoms differently, compare both possibilities against evidence. Identify findings supporting each and findings that do not fit. Agree on immediate safety actions and further information needed. Communicating uncertainty openly is appropriate. Do not delay urgent care until complete agreement is reached.
 
 **Option-by-option reasoning**
 
-- **A:** Uncertainty chhupane se team ko important information nahi mil paayegi. Open discussion se possible errors pehchaanne mein madad mil sakti hai.
-- **B:** Supporting aur contradictory findings compare karke team immediate safety action aur further assessment decide kar sakti hai. Isliye B clinical judgment ko best support karta hai.
-- **C:** Senior staff ka experience valuable hota hai, lekin seniority se har clinical opinion automatically correct nahi ho jaata. Relevant patient evidence bhi check karna chahiye.
-- **D:** Absolute agreement ka wait karne se patient ko urgent support milne mein delay ho sakta hai. Team ko immediate safety action ke saath reasoning continue karni chahiye.
+- **A:** Concealing uncertainty withholds important information. Open discussion can reveal possible errors.
+- **B:** Comparing supporting and contradictory findings helps the team choose immediate safety actions and further assessment. B is correct.
+- **C:** Senior staff experience is valuable, but seniority does not make every opinion correct. Check patient evidence.
+- **D:** Waiting for absolute agreement can delay urgent support. Continue reasoning alongside immediate safety action.
 
-**Exam clue:** Team discussion mein evidence aur patient ki safety par focus karo. Immediate danger ko address karne ke liye complete agreement ka wait mat karo.
+**Exam clue:** Focus team discussions on evidence and safety. Do not wait for complete agreement before addressing danger.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -788,21 +788,21 @@ Maan lo do healthcare staff members patient ke symptoms ko alag-alag possible ca
 - **C.** Continue without required monitoring to avoid transfer
 - **D.** Record that monitoring was provided when unavailable
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Escalate early and arrange suitable monitoring or level-of-care review**
 
 <!-- job5-rationale -->
-Anticipatory clinical judgment ka matlab hai ki nurse possible problem ko harm hone se pehle pehchaanne ki koshish karti hai. Maan lo patient abhi stable hai, lekin uski care needs aisi hain jinke liye ward mein available monitoring kaafi nahi hogi. Nurse responsible team ko jaldi batati hai, taaki suitable equipment, staffing ya higher level of care ka review arrange ho sake. Woh actual monitoring limitations document karti hai aur jab tak arrangement hota hai, applicable protocol ke according safe measures follow karti hai.
+Anticipatory clinical judgment identifies possible problems before harm occurs. A stable patient may need monitoring beyond the ward's available resources. Notify the responsible team early so equipment, staffing or higher-level care can be reviewed. Document actual limitations and follow safe measures under applicable protocol while arrangements are made.
 
 **Option-by-option reasoning**
 
-- **A:** Early escalation se team ko patient ki monitoring needs review karne aur appropriate resources arrange karne ka mauka milta hai. Isliye A sahi hai.
-- **B:** Actual harm hone ka wait karne se complication prevent karne ka mauka miss ho sakta hai. Nurse ko foreseeable risk pehle communicate karna chahiye.
-- **C:** Required monitoring ke bina care continue karna patient ko unrecognized deterioration ke risk mein chhod sakta hai. Transfer avoid karna patient safety se zyada important nahi hai.
-- **D:** Jo monitoring available nahi thi aur provide nahi hui, use provided record karna inaccurate documentation hai. Actual limitation aur action record karna chahiye.
+- **A:** Early escalation allows review of monitoring requirements and suitable resources. A is correct.
+- **B:** Waiting for harm misses prevention opportunities. Communicate foreseeable risk early.
+- **C:** Care without required monitoring risks unrecognized deterioration. Avoiding transfer is not more important than safety.
+- **D:** Recording unavailable, unprovided monitoring as delivered is inaccurate. Document actual limitation and action.
 
-**Exam clue:** Patient ki required monitoring aur available ward resources mein difference ho, toh harm hone se pehle appropriate escalation karo.
+**Exam clue:** Escalate differences between patient monitoring needs and ward resources before harm occurs.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -828,21 +828,21 @@ Anticipatory clinical judgment ka matlab hai ki nurse possible problem ko harm h
 - **C.** Assess the patient promptly, verify relevant context and communicate the critical result according to protocol
 - **D.** Wait for routine rounds because the result is not a physical symptom
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Assess the patient promptly, verify relevant context and communicate the critical result according to protocol**
 
 <!-- job5-rationale -->
-Critical laboratory result aisi finding ho sakti hai jiske liye timely clinical response zaroori hai. Yahan patient ki condition bhi badal gayi hai, isliye nurse uska prompt assessment karti hai. Woh verify karti hai ki report correct patient ki hai aur relevant clinical context check karti hai. Facility ke critical-result protocol ke according responsible team ko jaldi inform karti hai. Kuch situations mein repeat sample ki zaroorat ho sakti hai, lekin unnecessary repeat testing ke chakkar mein required notification delay nahi karni chahiye. Authorized team patient ki overall condition ke hisaab se management decide karti hai.
+A critical laboratory result may require timely response. The patient's condition has also changed, so assess promptly. Verify that the result belongs to the correct patient and consider clinical context. Inform the responsible team promptly under the critical-result protocol. A repeat specimen may be indicated, but unnecessary repetition must not delay required notification. The authorized team determines management according to overall condition.
 
 **Option-by-option reasoning**
 
-- **A:** Har test independently repeat karne tak communication postpone karne se critical finding ka response delay ho sakta hai. Repeat testing relevant protocol aur clinical direction ke hisaab se honi chahiye.
-- **B:** Lab result important evidence hai, lekin har treatment decision patient ki history, current condition aur relevant clinical review par bhi depend karta hai.
-- **C:** Patient ka prompt assessment, relevant verification aur critical result ki timely communication sab zaroori hain. Isliye C sahi hai.
-- **D:** Critical lab finding patient ko symptoms feel hone se pehle bhi serious concern bata sakti hai. Routine rounds tak wait karna unsafe ho sakta hai.
+- **A:** Postponing communication until independent repetition of all tests may delay critical response. Repeat testing according to relevant protocol and direction.
+- **B:** A laboratory result is important but treatment also depends on history, condition and clinical review.
+- **C:** Prompt assessment, relevant verification and timely communication of the critical result are essential. C is correct.
+- **D:** Critical results can signal serious problems before symptoms appear. Waiting for routine rounds may be unsafe.
 
-**Exam clue:** Critical result milne par patient ko assess karo, relevant details verify karo aur protocol ke according promptly communicate karo.
+**Exam clue:** Assess the patient, verify relevant details and promptly communicate critical results under protocol.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -868,21 +868,21 @@ Critical laboratory result aisi finding ho sakti hai jiske liye timely clinical 
 - **C.** Complete every nonurgent assessment before notifying the team
 - **D.** Avoid all assessment and transfer responsibility without communication
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Collect the information needed for safe immediate action without delaying necessary escalation**
 
 <!-- job5-rationale -->
-Time-sensitive concern ka matlab hai ki agar zaroori action delay ho gaya toh patient ko serious harm ho sakta hai. Aisi situation mein nurse pehle woh information collect karti hai jo immediate safe care ke liye zaroori hai. Woh ABCDE assessment, relevant vital signs aur immediate risk evaluate karti hai aur saath hi urgent help activate karti hai. Har diagnosis ko confirm karna ya poori nonurgent history lena pehle zaroori nahi hota. Handover ke time nurse clearly batati hai ki kya findings mili hain aur abhi tak kya actions liye gaye hain.
+A time-sensitive concern may cause serious harm if action is delayed. Gather information needed for immediate safe care. Assess ABCDE, relevant vital signs and immediate risks while activating urgent help. Confirming every diagnosis or collecting a full nonurgent history need not come first. During handover, explain findings and actions already taken.
 
 **Option-by-option reasoning**
 
-- **A:** Har diagnosis confirm hone tak wait karne se essential care delay ho sakti hai. Immediate safety actions available clinical findings ke basis par shuru ho sakte hain.
-- **B:** Focused information collect karte hue necessary escalation karna patient ki urgent safety ko address karta hai. Isliye B sahi hai.
-- **C:** Nonurgent assessments complete karne ke baad hi team ko batana time-sensitive condition mein unnecessary delay create karta hai.
-- **D:** Assessment aur communication dono avoid karne se receiving team ko important clinical information nahi milegi. Nurse ko available findings aur urgent concerns communicate karne chahiye.
+- **A:** Waiting for every diagnosis to be confirmed may delay essential care. Begin immediate safety actions using available findings.
+- **B:** Focused assessment alongside necessary escalation addresses urgent patient safety. B is correct.
+- **C:** Finishing nonurgent assessments before notifying the team creates needless delay in time-sensitive conditions.
+- **D:** Avoiding assessment and communication deprives the team of important clinical information. Communicate available findings and urgent concerns.
 
-**Exam clue:** Urgent care aur focused assessment saath-saath ho sakte hain. Detailed assessment ka wait karke necessary help delay mat karo.
+**Exam clue:** Urgent care and focused assessment can occur together. Do not delay help for detailed assessment.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -908,21 +908,21 @@ Time-sensitive concern ka matlab hai ki agar zaroori action delay ho gaya toh pa
 - **C.** The next available documentation opportunity only
 - **D.** Only the patient's request for reassessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Expected onset of effect, patient risk, intervention characteristics and relevant protocol**
 
 <!-- job5-rationale -->
-Reassessment ka time har intervention ke liye same nahi hota. Nurse ko samajhna chahiye ki expected benefit kitni der mein shuru ho sakta hai, intervention ka risk kya hai aur patient kitna stable hai. Maan lo medicine di gayi hai. Uska onset, yaani effect shuru hone ka time, medicine aur route ke hisaab se alag ho sakta hai. High-risk patient ko closer monitoring chahiye ho sakti hai. Nurse protocol ke hisaab se intended benefit aur adverse effects check karti hai. Agar patient ki condition kharab hoti hai, toh scheduled interval ka wait nahi karti.
+Reassessment timing varies with the expected benefit, risk and patient stability. For medication, onset (time until effect begins) varies by drug and route. High-risk patients may need closer monitoring. Assess intended benefit and adverse effects according to protocol. Do not wait for the scheduled interval if the condition worsens.
 
 **Option-by-option reasoning**
 
-- **A:** Expected onset, intervention ki characteristics, patient ka risk aur relevant protocol ko saath mein consider karne se appropriate review interval decide hota hai. Isliye A sahi hai.
-- **B:** Different procedures aur medicines ke effects alag time par aa sakte hain. Sabke liye same fixed interval use karna kuch situations mein inadequate monitoring karwa sakta hai.
-- **C:** Documentation ka convenient time clinical monitoring ka basis nahi hona chahiye. Review timing patient ki safety aur intervention ke expected effect par depend karti hai.
-- **D:** Patient har adverse effect ko notice ya report nahi kar sakta. Nurse ko indicated monitoring aur reassessment patient ke request ka wait kiye bina karni chahiye.
+- **A:** Expected onset, intervention characteristics, patient risk and protocol determine an appropriate review interval. A is correct.
+- **B:** Medicines and procedures take effect at different times. A single fixed interval may provide inadequate monitoring for some.
+- **C:** Convenient documentation timing should not determine monitoring. Review timing depends on safety and expected effect.
+- **D:** Patients may not notice or report every adverse effect. Perform indicated monitoring and reassessment without waiting for requests.
 
-**Exam clue:** Intervention ke expected onset aur patient ke risk ke according reassess karo. Deterioration hone par scheduled time se pehle assessment karo.
+**Exam clue:** Reassess according to intervention onset and patient risk. Assess earlier if deterioration occurs.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation)
 <!-- /job5-rationale -->
@@ -948,21 +948,21 @@ Reassessment ka time har intervention ke liye same nahi hota. Nurse ko samajhna 
 - **C.** Assume clinical judgment cannot improve with feedback
 - **D.** Reflect on both individual reasoning and system contributors, then implement practical safeguards
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Reflect on both individual reasoning and system contributors, then implement practical safeguards**
 
 <!-- job5-rationale -->
-Near miss aisa patient-safety incident hai jisme harm ho sakta tha, lekin woh patient ko actual harm pahunchane se pehle avoid ho gaya. Yahan nurse ko review mein pata chalta hai ki interruptions aur unclear equipment labels ne decision-making affect ki. Just culture ka matlab hai ki fair accountability ke saath individual actions aur system ki problems dono ko samjha jaaye. Team dekhti hai ki decision kaise hua aur work environment mein kya changes future risk kam kar sakte hain. Reporting, clear labels, unnecessary interruptions kam karna aur approved safeguards implement karna useful ho sakta hai. Accountability ka matlab sirf kisi ek person ko blame karna nahi hai.
+A near miss is a patient-safety incident in which harm could have occurred but was avoided before actual patient harm. The review here identifies interruptions and unclear equipment labels as influences on decision-making. Just culture examines both individual actions and system problems with fair accountability. Review how decisions were made and how changes in the work environment may reduce future risk. Reporting, clear labels, fewer unnecessary interruptions and approved safeguards may help. Accountability means more than blaming one person.
 
 **Option-by-option reasoning**
 
-- **A:** Sirf ek staff member ko blame karne se unclear labeling aur interruptions jaise system risks waise hi reh sakte hain. Future incidents prevent karne ke liye system factors bhi review karne chahiye.
-- **B:** Near misses report karne se team ko harm hone se pehle safety problems identify karne ka mauka milta hai. Reporting band karne se useful learning information miss hogi.
-- **C:** Clinical judgment feedback, reflection aur practice se improve ho sakta hai. Isliye improvement possible nahi hai, ye assumption sahi nahi hai.
-- **D:** Individual reasoning aur system contributors dono review karke practical safeguards banana future risk kam karne mein madad karta hai. Isliye D sahi hai.
+- **A:** Blaming one person alone leaves system hazards such as unclear labels and interruptions unresolved. Review system factors to prevent future events.
+- **B:** Reporting near misses allows safety problems to be identified before harm. Stopping reports removes useful learning information.
+- **C:** Feedback, reflection and practice can improve clinical judgment. Assuming improvement is impossible is incorrect.
+- **D:** Examining individual reasoning and system contributors and developing practical safeguards reduce future risk. D is correct.
 
-**Exam clue:** Near miss ko learning opportunity samjho. Actual event honestly report karo aur individual aur system dono factors ko review karo.
+**Exam clue:** Treat near misses as learning opportunities. Report honestly and review both individual and system factors.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -988,21 +988,21 @@ Near miss aisa patient-safety incident hai jisme harm ho sakta tha, lekin woh pa
 - **C.** Memorize additional isolated definitions only
 - **D.** Avoid all clinical scenarios until graduation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Guided case reasoning with feedback on cue interpretation and decisions**
 
 <!-- job5-rationale -->
-Guideline yaad hona aur patient ki actual situation mein usse sahi tarah apply karna alag skills hain. Student ko facts yaad hain, lekin conflicting patient findings ka meaning samajhne mein dikkat hai. Guided case reasoning mein educator patient ka scenario deta hai aur student relevant cues identify karta hai, possible explanations compare karta hai aur suitable action choose karke uska reason batata hai. Feedback se student ko pata chalta hai ki uski reasoning mein kahan confusion tha. Alag-alag cases par practice karne se learned knowledge ko nayi clinical situations mein apply karne mein madad mil sakti hai.
+Remembering a guideline and applying it appropriately to a patient's situation are different skills. A student may recall facts but struggle to interpret conflicting findings. In guided case reasoning, the educator provides a scenario and the student identifies cues, compares possible explanations, chooses an action and explains why. Feedback identifies confusion in reasoning. Practicing varied cases may help apply knowledge in new clinical situations.
 
 **Option-by-option reasoning**
 
-- **A:** Jaldi answer dene se safe clinical reasoning automatically prove nahi hoti. Student ne clues kaise interpret kiye aur decision kyun liya, ye bhi assess karna chahiye.
-- **B:** Guided scenarios aur specific feedback student ki actual difficulty, yaani knowledge ko clinical decision mein apply karna, address karte hain. Isliye B sahi hai.
-- **C:** Definitions yaad karna basic knowledge ke liye useful hai, lekin sirf isolated facts memorize karne se multiple patient findings ko connect karna automatically nahi aata.
-- **D:** Graduation tak clinical scenarios avoid karne se supervised reasoning practice aur feedback ka important learning opportunity miss ho jaata hai.
+- **A:** A quick answer does not prove safe reasoning. Assess how clues were interpreted and why a decision was made.
+- **B:** Guided cases and specific feedback address the actual difficulty of applying knowledge to clinical decisions. B is correct.
+- **C:** Definitions support basic knowledge, but memorizing isolated facts does not automatically teach how to connect patient findings.
+- **D:** Avoiding cases until graduation misses supervised practice and feedback opportunities.
 
-**Exam clue:** Recall ka matlab knowledge yaad karna hai. Application mein us knowledge ko patient ki actual situation ke hisaab se use karna hota hai.
+**Exam clue:** Recall means remembering knowledge; application means using it in the patient's actual situation.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)
 <!-- /job5-rationale -->
@@ -1028,21 +1028,21 @@ Guideline yaad hona aur patient ki actual situation mein usse sahi tarah apply k
 - **C.** Every good outcome proves the decision was correct
 - **D.** Ignore the outcome entirely
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Assess the quality of the reasoning using information available at the time, not outcome alone**
 
 <!-- job5-rationale -->
-Outcome bias tab hota hai jab hum kisi decision ki quality ko sirf uske final result ke basis par judge karte hain. Maan lo nurse ne us waqt available reasonable evidence ke according decision liya, lekin patient ka outcome poor raha. Isse automatically ye prove nahi hota ki decision negligent tha. Isi tarah unsafe decision ke baad bhi kabhi-kabhi luck se good outcome mil sakta hai. Review karte waqt team dekhti hai ki decision ke time kya information available thi, kaunse risks aur policies relevant the aur actual actions kya liye gaye. Outcome se learning zaroor milni chahiye, lekin process ko outcome se alag evaluate karna chahiye.
+Outcome bias means judging decision quality only by the final result. A nurse may make a reasonable decision using available evidence yet the patient may have a poor outcome; this does not automatically prove negligence. An unsafe decision may sometimes have a good outcome by chance. Review the information available at the time, relevant risks and policies and actual actions. Learn from the outcome but evaluate the process separately.
 
 **Option-by-option reasoning**
 
-- **A:** Decision ke time available evidence aur reasoning review karne se team samajh sakti hai ki process kitna appropriate tha. Sirf outcome par depend karne ke bajay ye fair assessment hai. Isliye A sahi hai.
-- **B:** Poor outcome kai factors ki wajah se ho sakta hai. Har poor outcome ko negligence ka proof maan lena evidence ke bina conclusion hoga.
-- **C:** Good outcome milne ka matlab ye zaroori nahi ki decision process safe tha. Kabhi harm avoid ho sakta hai, jabki decision mein error present tha.
-- **D:** Outcome ko completely ignore karne se patient safety aur future improvement ke liye important information miss ho sakti hai. Use process ke saath evaluate karna chahiye.
+- **A:** Reviewing available evidence and reasoning at the time supports fair assessment of the decision process instead of relying on outcome alone. A is correct.
+- **B:** Poor outcomes have multiple possible causes. Treating every poor outcome as proof of negligence is unsupported.
+- **C:** A good outcome does not prove the process was safe. Harm may be avoided even when a decision contains an error.
+- **D:** Ignoring outcomes loses useful safety and improvement information. Evaluate them alongside the process.
 
-**Exam clue:** Decision ki reasoning aur final outcome dono review karo. Sirf result achha ya bura hone se process ki quality decide mat karo.
+**Exam clue:** Review reasoning and outcome separately. Do not judge process quality solely by a good or poor result.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation)
 <!-- /job5-rationale -->
@@ -1068,21 +1068,21 @@ Outcome bias tab hota hai jab hum kisi decision ki quality ko sirf uske final re
 - **C.** Let family replace every capable patient's decision
 - **D.** Clarify the patient's wishes and consent about family participation and information sharing
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Clarify the patient's wishes and consent about family participation and information sharing**
 
 <!-- job5-rationale -->
-Patient family ko care mein involve karna chahta hai, lekin is preference ka matlab ye nahi hai ki family ko har confidential medical detail share karne ki permission mil gayi hai. Nurse patient se clarify karti hai ki woh kaunse family members ko involve karna chahta hai, kaunse details share karne ki permission deta hai aur care decisions mein unka kya role chahta hai. Agar patient khud informed decisions le sakta hai, toh uski autonomy central rehti hai. Nurse consent, privacy policy aur documented wishes follow karti hai. Isse family support bhi mil sakta hai aur patient ki confidentiality bhi protect rehti hai.
+A patient wanting family involvement does not grant permission to share every confidential medical detail. Clarify which family members to involve, what information may be shared and their preferred role in decisions. A patient able to make informed decisions retains central autonomy. Follow consent, privacy policy and documented wishes to support family participation while protecting confidentiality.
 
 **Option-by-option reasoning**
 
-- **A:** Family involvement ki preference ko unlimited information-sharing permission nahi maana ja sakta. Nurse ko patient ki actual consent clarify karni chahiye.
-- **B:** Family ko bina discussion exclude karne se patient ki stated preference ignore ho sakti hai. Appropriate consent ke saath family support involve kiya ja sakta hai.
-- **C:** Agar patient decision lene mein capable hai, toh family automatically uski jagah har decision nahi leti. Patient ki informed choice aur autonomy respect karni chahiye.
-- **D:** Patient ki wishes aur consent clarify karke nurse family participation aur information sharing ko patient-specific aur safe bana sakti hai. Isliye D sahi hai.
+- **A:** Wanting family involvement does not grant unlimited information sharing. Clarify the patient's actual consent.
+- **B:** Excluding family without discussion may ignore the patient's stated preference. Include support with appropriate consent.
+- **C:** If the patient can make decisions, family does not automatically decide everything on their behalf. Respect informed choice and autonomy.
+- **D:** Clarifying preferences and consent supports individualized safe family participation and information sharing. D is correct.
 
-**Exam clue:** Family involvement ke liye patient ki specific wishes aur consent samjho. Preference ko blanket permission mat samjho.
+**Exam clue:** Clarify specific wishes and consent for family involvement. A preference is not blanket permission.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation)
 <!-- /job5-rationale -->
