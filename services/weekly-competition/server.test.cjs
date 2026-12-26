@@ -24,3 +24,24 @@ const {createServer}=require('./server.cjs');
 })().catch(e=>{console.error(e);process.exitCode=1});
 
 (async()=>{const at=Date.now(),schedule=[{id:'verified-fixture',opensAt:at-1,closesAt:at+8*SECTION_MS,paperPath:'Mock-Tests/Fixture.md',signature:'fixture',questions:Array.from({length:160},(_,i)=>({id:'Q'+(i+1),stem:'Fixture '+i,key:'A',options:{A:'A',B:'B',C:'C',D:'D'}}))}];const api=createCompetition({storagePath:':memory:',schedule,now:()=>at,verifiedIdentitySecret:'fixture-secret-'.repeat(3)});const origin='https://example.invalid';assert.throws(()=>createServer(api,{origin}),/authentication adapter/);const server=createServer(api,{origin,resolveVerifiedSubject:()=> 'synthetic-verified-account'});await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));try{const url='http://127.0.0.1:'+server.address().port+'/weekly/start';const start=data=>fetch(url,{method:'POST',headers:{origin,'Content-Type':'application/json'},body:JSON.stringify(data)});assert.equal((await start({consent:true,shareScore:true,subject:'forged'})).status,400);assert.equal((await start({consent:true,shareScore:true})).status,201);assert.equal((await start({consent:true,shareScore:true})).status,409);console.log('Verified HTTP identity tests passed')}finally{await new Promise(resolve=>server.close(resolve));api.close()}})().catch(e=>{console.error(e);process.exitCode=1});
+
+(async()=>{const at=Date.now(),schedule=[{id:'recovery-fixture',opensAt:at-1,closesAt:at+8*SECTION_MS,paperPath:'Mock-Tests/Fixture.md',signature:'fixture',questions:Array.from({length:160},(_,i)=>({id:'Q'+(i+1),stem:'Fixture '+i,key:'A',options:{A:'A',B:'B',C:'C',D:'D'}}))}];
+ const api=createCompetition({storagePath:':memory:',schedule,now:()=>at,verifiedIdentitySecret:'fixture-recovery-secret-'.repeat(2)}),origin='https://example.invalid';
+ // Synthetic authentication adapter for this in-process test only.
+ const server=createServer(api,{origin,resolveVerifiedSubject:req=>{const fixture=req.headers['x-fixture-account'];return ['owner','other'].includes(fixture)?fixture:null}});
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));try{const base='http://127.0.0.1:'+server.address().port;
+ const req=(path,method='GET',account=null,data=null,token=null)=>fetch(base+path,{method,headers:{origin,...(account?{'x-fixture-account':account}:{}),...(data?{'Content-Type':'application/json'}:{}),...(token?{Authorization:'Bearer '+token}:{})},...(data?{body:JSON.stringify(data)}:{})});
+ const start=await req('/weekly/start','POST','owner',{consent:true,shareScore:true});assert.equal(start.status,201);const {token}=await start.json();
+ assert.equal((await req('/weekly/submit','POST',null,null,token)).status,200);
+ assert.equal((await req('/weekly/my-entries')).status,401);
+ assert.equal((await (await req('/weekly/my-entries','GET','other')).json()).entries.length,0);
+ assert.equal((await req('/weekly/my-entries/recovery-fixture','DELETE','other')).status,200);
+ assert.equal((await (await req('/weekly/leaderboard/recovery-fixture')).json()).participants,1);
+ const entries=await (await req('/weekly/my-entries','GET','owner')).json();assert.equal(entries.entries.length,1);assert.equal(entries.entries[0].examId,'recovery-fixture');assert.equal(entries.entries[0].token,undefined);
+ assert.equal((await req('/weekly/my-entries/recovery-fixture','DELETE','owner')).status,200);
+ assert.equal((await (await req('/weekly/leaderboard/recovery-fixture')).json()).participants,0);
+ assert.equal((await req('/weekly/state','GET',null,null,token)).status,404);
+ assert.equal((await req('/weekly/start','POST','owner',{consent:true,shareScore:true})).status,409);
+ console.log('Fresh-session authenticated withdrawal HTTP tests passed');
+ }finally{await new Promise(resolve=>server.close(resolve));api.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
