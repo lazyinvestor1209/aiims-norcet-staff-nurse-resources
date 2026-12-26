@@ -152,3 +152,10 @@ body{background-image:none}
 .studio-react #reader .quiz-progress::-webkit-progress-value{background:var(--accent);border-radius:99px}
 .studio-react #reader .quiz-progress::-moz-progress-bar{background:var(--accent);border-radius:99px}
 @media(max-width:700px){.studio-react body:has(.quiz-panel[data-view=practice]) #back-top{position:static;margin:0 12px 85px auto;float:right}}
+/* Retain all four performance outcomes without unnecessary horizontal padding on narrow screens. */
+@media(max-width:600px){
+ .studio-react #home #performance-panel .study-panel-body{padding-inline:5px}
+ .studio-react #home .performance-periods{gap:4px}
+ .studio-react #home .performance-period{padding:4px;gap:1px}
+ .studio-react #home .performance-period .period-badge{padding:2px 3px}
+}
