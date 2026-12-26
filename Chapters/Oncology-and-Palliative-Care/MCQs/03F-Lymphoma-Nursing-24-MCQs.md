@@ -1,6 +1,6 @@
 # Lymphoma nursing — 24 MCQs
 
-**Study-ready original practice. Not attempted.** 24 English originals (9 Easy/9 Medium/6 Difficult), 96 individual Roman Hinglish rationales. NCI PDQ, NICE NG52, EHA and ESR guidance, Indian expert consensus and primary CNS lymphoma review indexed. No authenticated Staff Nurse/NORCET item-key match established; do not label as PYQ. Related videos: [Lymphoma NCLEX review](https://www.youtube.com/watch?v=Bzy5x9EXlRo) and [Vooglyclasses Hodgkin, myeloma and leukemia NORCET review](https://www.youtube.com/watch?v=8nSJ6_QWw9Y), indexed titles/descriptions; playback and timestamps pending. Apply current specialist staging and treatment protocols.
+**Study-ready original practice. Not attempted.** 24 English originals (9 Easy/9 Medium/6 Difficult), 96 individual plain-English rationales. NCI PDQ, NICE NG52, EHA and ESR guidance, Indian expert consensus and primary CNS lymphoma review indexed. No authenticated Staff Nurse/NORCET item-key match established; do not label as PYQ. Related videos: [Lymphoma NCLEX review](https://www.youtube.com/watch?v=Bzy5x9EXlRo) and [Vooglyclasses Hodgkin, myeloma and leukemia NORCET review](https://www.youtube.com/watch?v=8nSJ6_QWw9Y), indexed titles/descriptions; playback and timestamps pending. Apply current specialist staging and treatment protocols.
 
 ### Q97. Which characteristic large abnormal cell is associated with classical Hodgkin lymphoma?
 
@@ -11,17 +11,17 @@
 - **C.** Megakaryocyte
 - **D.** Auer rod-containing myeloblast
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Reed–Sternberg cell**
 
-**A. Correct:** Classical Hodgkin lymphoma mein characteristic Reed–Sternberg cells appropriate reactive background aur immunophenotype ke saath identify kiye jaate hain. Final diagnosis pathology se hoti hai.
+**A. Correct:** Characteristic Reed–Sternberg cells in the appropriate reactive background and with the appropriate immunophenotype are identified in classical Hodgkin lymphoma. Pathology establishes the final diagnosis.
 
-**B. Incorrect:** Sickle erythrocyte hemoglobin disorder ka finding hai, lymphoma ki defining malignant cell nahi.
+**B. Incorrect:** Sickle-shaped red cells are a finding in a hemoglobin disorder, not the defining malignant cell of lymphoma.
 
-**C. Incorrect:** Megakaryocyte normal platelet-producing marrow lineage hai. Classical Hodgkin lymphoma mein characteristic cell alag hai.
+**C. Incorrect:** Megakaryocytes are the normal platelet-producing cells of the marrow. Classical Hodgkin lymphoma has a different characteristic cell.
 
-**D. Incorrect:** Auer rods myeloid differentiation ka clue hain. Hodgkin lymphoma ki histological identification is finding par based nahi.
+**D. Incorrect:** Auer rods suggest myeloid differentiation. Histological identification of Hodgkin lymphoma is not based on them.
 
 **Exam clue:** Hodgkin histology — Reed–Sternberg cell.
 
@@ -40,17 +40,17 @@
 - **C.** Isolated joint stiffness
 - **D.** Mild transient nausea
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Unexplained drenching night sweats**
 
-**A. Incorrect:** Pruritus lymphoma mein possible hai, lekin formal B-symptom definition mein itching alone include nahi.
+**A. Incorrect:** Itching can occur in lymphoma, but itching alone is not included in the formal B-symptom definition.
 
-**B. Correct:** Drenching night sweats defined systemic B symptoms mein include hain. Unexplained fever aur specified weight loss bhi relevant hain.
+**B. Correct:** Drenching night sweats are among the defined systemic B symptoms. Unexplained fever and the specified weight loss are also relevant.
 
-**C. Incorrect:** Joint stiffness nonspecific symptom hai. Formal B category ke liye defined systemic symptoms document karte hain.
+**C. Incorrect:** Joint stiffness is nonspecific. Document defined systemic symptoms for the formal B category.
 
-**D. Incorrect:** Transient nausea chemotherapy ya other causes se ho sakti hai, B-symptom criterion nahi.
+**D. Incorrect:** Temporary nausea may occur from chemotherapy or other causes; it is not a B-symptom criterion.
 
 **Exam clue:** B symptoms — Unexplained drenching night sweats.
 
@@ -69,17 +69,17 @@
 - **C.** Extranodal
 - **D.** Transdermal
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Extranodal**
 
-**A. Incorrect:** Intranodal lymph node ke andar disease ko describe karta hai. Gastric primary node ke outside hai.
+**A. Incorrect:** Intranodal means disease inside a lymph node. A primary gastric site is outside the nodes.
 
-**B. Incorrect:** Intravascular access blood vessel route hai, tumor location classification nahi.
+**B. Incorrect:** Intravascular access is a blood vessel route, not classification of tumor location.
 
-**C. Correct:** Extranodal lymphoma lymph nodes ke bahar organs ya tissues mein occur kar sakta hai. Gastric lesion iska example hai.
+**C. Correct:** Extranodal lymphoma can occur in organs or tissues outside lymph nodes. A gastric lesion is an example.
 
-**D. Incorrect:** Transdermal skin ke through delivery route hai, gastric lymphoma location ka term nahi.
+**D. Incorrect:** Transdermal means delivery through skin, not a term for the location of gastric lymphoma.
 
 **Exam clue:** Extranodal terminology — Extranodal.
 
@@ -98,17 +98,17 @@
 - **C.** Burkitt lymphoma
 - **D.** Follicular lymphoma
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Follicular lymphoma**
 
-**A. Incorrect:** APL myeloid leukemia hai, indolent B-cell lymphoma subtype nahi.
+**A. Incorrect:** Acute promyelocytic leukemia is a myeloid leukemia, not an indolent B-cell lymphoma subtype.
 
-**B. Incorrect:** Osteosarcoma bone-forming malignant tumor hai. Lymphoid neoplasm category se different hai.
+**B. Incorrect:** Osteosarcoma is a malignant bone-forming tumor, different from lymphoid neoplasms.
 
-**C. Incorrect:** Burkitt lymphoma typically rapidly progressive aggressive lymphoma hai. Isko routine indolent subtype nahi classify karte.
+**C. Incorrect:** Burkitt lymphoma is usually an aggressive, rapidly progressing lymphoma. It is not routinely classified as indolent.
 
-**D. Correct:** Follicular lymphoma often indolent B-cell lymphoma hota hai, lekin grade, progression aur transformation clinical behavior affect karte hain.
+**D. Correct:** Follicular lymphoma is often an indolent B-cell lymphoma, but grade, progression and transformation affect behavior.
 
 **Exam clue:** Follicular subtype — Follicular lymphoma.
 
@@ -127,17 +127,17 @@
 - **C.** Venetoclax
 - **D.** Valacyclovir
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Vinblastine**
 
-**A. Correct:** ABVD doxorubicin, bleomycin, vinblastine aur dacarbazine ka established regimen acronym hai. Actual order regimen-specific verify karo.
+**A. Correct:** ABVD is the established acronym for doxorubicin, bleomycin, vinblastine and dacarbazine. Verify the actual regimen-specific order.
 
-**B. Incorrect:** Vincristine related vinca alkaloid hai, lekin ABVD mein V vinblastine hai. Similar drug names substitution error cause kar sakte hain.
+**B. Incorrect:** Vincristine is a related vinca alkaloid, but the V in ABVD means vinblastine. Similar names can cause substitution errors.
 
-**C. Incorrect:** Venetoclax BCL-2 inhibitor hai, conventional ABVD component nahi.
+**C. Incorrect:** Venetoclax is a BCL-2 inhibitor, not a conventional ABVD component.
 
-**D. Incorrect:** Valacyclovir antiviral medicine hai. ABVD ka antineoplastic V component nahi.
+**D. Incorrect:** Valacyclovir is an antiviral medicine, not the antineoplastic V component of ABVD.
 
 **Exam clue:** ABVD components — Vinblastine.
 
@@ -156,17 +156,17 @@
 - **C.** Routine spirometry
 - **D.** Peripheral pulse oximetry
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. FDG PET imaging**
 
-**A. Incorrect:** Electrolyte panel metabolic complications assess karta hai; Deauville imaging response measure hai.
+**A. Incorrect:** An electrolyte panel assesses metabolic complications. Deauville measures imaging response.
 
-**B. Correct:** Deauville scale FDG uptake ko reference tissues se compare karke lymphoma metabolic response assess karne mein use hoti hai.
+**B. Correct:** The Deauville scale compares FDG uptake with reference tissues to help assess metabolic response to lymphoma treatment.
 
-**C. Incorrect:** Spirometry respiratory function test hai. Lymphoma PET uptake grading nahi karti.
+**C. Incorrect:** Spirometry assesses respiratory function, not PET uptake in lymphoma.
 
-**D. Incorrect:** Pulse oximetry oxygen saturation monitor karti hai, tumor response score nahi.
+**D. Incorrect:** Pulse oximetry measures oxygen saturation, not tumor response scores.
 
 **Exam clue:** Deauville assessment — FDG PET imaging.
 
@@ -185,17 +185,17 @@
 - **C.** Mucosa-associated lymphoid tissue
 - **D.** Malignant alveolar lung tissue
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Mucosa-associated lymphoid tissue**
 
-**A. Incorrect:** Marrow therapy se related acronym yahan valid nahi. MALT anatomical lymphoid tissue term hai.
+**A. Incorrect:** A marrow treatment acronym is not valid here. MALT is a term for anatomical lymphoid tissue.
 
-**B. Incorrect:** Arterial transport MALT ka expansion nahi. Gastric mucosa ke immune tissue se relation important hai.
+**B. Incorrect:** Arterial transport is not the expansion of MALT. Its relationship to immune tissue in the gastric mucosa is important.
 
-**C. Correct:** Mucosa-associated lymphoid tissue mucosal immune system ka part hai. Gastric MALT lymphoma marginal zone lymphoma ki form ho sakti hai.
+**C. Correct:** Mucosa-associated lymphoid tissue is part of the mucosal immune system. Gastric MALT lymphoma can be a form of marginal zone lymphoma.
 
-**D. Incorrect:** Alveolar lung tissue gastric mucosal lymphoma acronym ko describe nahi karta.
+**D. Incorrect:** Alveolar lung tissue does not describe the gastric mucosal lymphoma acronym.
 
 **Exam clue:** MALT terminology — Mucosa-associated lymphoid tissue.
 
@@ -214,17 +214,17 @@
 - **C.** Ductal large basal carcinoma lesion
 - **D.** Diffuse large B-cell lymphoma
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Diffuse large B-cell lymphoma**
 
-**A. Incorrect:** Bone cell lesion lymphoma acronym ka correct expansion nahi.
+**A. Incorrect:** A bone cell lesion is not the correct expansion of the lymphoma acronym.
 
-**B. Incorrect:** Bacterial load infection-related concept hai, malignant B-cell classification nahi.
+**B. Incorrect:** Bacterial load is an infection-related concept, not a classification of malignant B cells.
 
-**C. Incorrect:** Ductal carcinoma epithelial tumor hai. DLBCL lymphoid malignancy hai.
+**C. Incorrect:** Ductal carcinoma is an epithelial tumor, whereas DLBCL is a lymphoid malignancy.
 
-**D. Correct:** Diffuse large B-cell lymphoma aggressive B-cell malignancy ka recognized subtype hai. Subtype-specific specialist treatment planning required hai.
+**D. Correct:** Diffuse large B-cell lymphoma is a recognized aggressive B-cell malignancy subtype. Specialist treatment planning depends on the subtype.
 
 **Exam clue:** DLBCL abbreviation — Diffuse large B-cell lymphoma.
 
@@ -243,17 +243,17 @@
 - **C.** Emergency radiotherapy
 - **D.** Stem cell conditioning
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Watchful waiting**
 
-**A. Correct:** Watchful waiting mein scheduled assessment aur treatment initiation criteria defined hote hain. Yeh patient ko care se discharge karna nahi hai.
+**A. Correct:** Watchful waiting includes scheduled assessments and defined criteria for beginning treatment. It does not mean discharging the patient from care.
 
-**B. Incorrect:** Induction chemotherapy active treatment hai. Observation-only strategy se different hai.
+**B. Incorrect:** Induction chemotherapy is active treatment, unlike an observation-only strategy.
 
-**C. Incorrect:** Emergency radiotherapy urgent local treatment ho sakti hai, scheduled observation nahi.
+**C. Incorrect:** Emergency radiotherapy may provide urgent local treatment, not scheduled observation.
 
-**D. Incorrect:** Conditioning transplant se pehle ka regimen hai. Untreated observation strategy ka term nahi.
+**D. Incorrect:** Conditioning is a pretransplant regimen, not the name of an untreated observation strategy.
 
 **Exam clue:** Watchful waiting terminology — Watchful waiting.
 
@@ -272,17 +272,17 @@
 - **C.** Aspirates never contain lymphocytes
 - **D.** All lymphoma diagnoses depend only on node diameter
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Larger tissue samples can preserve architecture and permit subtype-specific pathology studies**
 
-**A. Incorrect:** Diagnostic excision se disease subtype identify ho sakta hai; systemic lymphoma cure automatically nahi hoti.
+**A. Incorrect:** Diagnostic excision may identify the disease subtype, but does not automatically cure systemic lymphoma.
 
-**B. Correct:** Lymphoma classification mein tissue architecture, morphology aur immunophenotyping important ho sakte hain. Adequate specimen diagnostic confidence improve karta hai.
+**B. Correct:** Tissue architecture, morphology and immunophenotyping may be important in classification. An adequate sample improves diagnostic confidence.
 
-**C. Incorrect:** Aspirate mein lymphocytes ho sakte hain, lekin architecture aur sufficient material limitations ho sakti hain.
+**C. Incorrect:** An aspirate may contain lymphocytes, but can have limitations in architecture and amount of material.
 
-**D. Incorrect:** Node size nonspecific hai. Diagnosis aur subtype ke liye pathology evaluation chahiye.
+**D. Incorrect:** Node size is nonspecific. Pathological assessment is needed for diagnosis and subtype.
 
 **Exam clue:** Biopsy tissue architecture — Larger tissue samples can preserve architecture and permit subtype-specific pathology studies.
 
@@ -301,17 +301,17 @@
 - **C.** Excision biopsy to obtain adequate tissue
 - **D.** Routine serum sodium testing instead of biopsy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Excision biopsy to obtain adequate tissue**
 
-**A. Incorrect:** Inadequate sample malignancy exclude nahi karta. Persistent suspicion mein further diagnostic plan required hai.
+**A. Incorrect:** An inadequate sample does not rule out malignancy. Persistent suspicion requires a further diagnostic plan.
 
-**B. Incorrect:** NICE nondiagnostic core ke baad surgically feasible ho toh excision ko second core par preference deta hai. Final decision individual risk par depend karta hai.
+**B. Incorrect:** NICE prefers excision over a second core biopsy after a nondiagnostic core when surgically feasible. The final decision depends on individual risk.
 
-**C. Correct:** Excision adequate tissue aur architecture provide kar sakti hai. Nurse preparation aur specimen coordination mein help karti hai.
+**C. Correct:** Excision may provide adequate tissue and architecture. The nurse assists with preparation and specimen coordination.
 
-**D. Incorrect:** Sodium metabolic status batata hai. Lymphoma subtype tissue diagnosis replace nahi karta.
+**D. Incorrect:** Sodium reflects metabolic status; it does not replace tissue diagnosis for lymphoma subtype.
 
 **Exam clue:** Nondiagnostic core biopsy — Excision biopsy to obtain adequate tissue.
 
@@ -330,17 +330,17 @@
 - **C.** Any loss of 5 kg meets the criterion regardless of baseline
 - **D.** Record approximately 7.1% loss; this does not by itself meet the stated weight-loss criterion
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Record approximately 7.1% loss; this does not by itself meet the stated weight-loss criterion**
 
-**A. Incorrect:** 5 divided by 70 ×100 approximately 7.1% hai. 10% threshold automatically meet nahi hoti.
+**A. Incorrect:** 5 divided by 70 × 100 is approximately 7.1%. The 10% threshold is not automatically met.
 
-**B. Incorrect:** Baseline aur current weights se percentage calculate kar sakte hain. Unintentional loss ki clinical significance still assess karo.
+**B. Incorrect:** A percentage can be calculated using baseline and current weights. Still assess the clinical significance of unintentional loss.
 
-**C. Incorrect:** Fixed kg loss different baseline weights par different percentage deta hai. Conventional criterion proportion based hai.
+**C. Incorrect:** The same kilogram loss gives different percentages at different baseline weights. The conventional criterion is based on proportion.
 
-**D. Correct:** 5 kg loss ka baseline-relative percentage 7.1% hai. Other defined B symptoms independently document karo aur nutrition assessment consider karo.
+**D. Correct:** The 5 kg loss is 7.1% of baseline weight. Document other defined B symptoms independently and consider nutritional assessment.
 
 **Exam clue:** B symptom weight history — Record approximately 7.1% loss; this does not by itself meet the stated weight-loss criterion.
 
@@ -359,17 +359,17 @@
 - **C.** Antibiotics replace all lymphoma follow-up permanently
 - **D.** Every lymphoma subtype is caused by H. pylori
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Removing the infection can help control this lymphoma subtype in selected patients**
 
-**A. Correct:** H. pylori gastric MALT pathogenesis se associated hai. Eradication selected patients mein lymphoma response produce kar sakti hai; response specialist follow-up se confirm hota hai.
+**A. Correct:** H. pylori is associated with the development of gastric MALT lymphoma. Eradication may produce lymphoma response in selected patients; specialist follow-up confirms the response.
 
-**B. Incorrect:** Eradication sirf analgesic treatment nahi hai. Is subtype mein underlying antigenic stimulation remove karne ka disease-related role hai.
+**B. Incorrect:** Eradication is not simply pain relief. It can remove the underlying antigenic stimulation in this subtype.
 
-**C. Incorrect:** Response delayed ya incomplete ho sakta hai. Endoscopic/pathology follow-up aur additional treatment discussion needed ho sakte hain.
+**C. Incorrect:** Response may be delayed or incomplete. Endoscopic or pathology follow-up and discussion of additional treatment may be needed.
 
-**D. Incorrect:** Lymphoma many distinct subtypes ka group hai. H. pylori association universally apply nahi hoti.
+**D. Incorrect:** Lymphoma includes many distinct subtypes. The H. pylori association does not apply universally.
 
 **Exam clue:** Gastric MALT initial management — Removing the infection can help control this lymphoma subtype in selected patients.
 
@@ -388,17 +388,17 @@
 - **C.** The result alone confirms a benign reactive node
 - **D.** The absence of circulating abnormal cells establishes complete remission
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. A tissue-based lymphoma may be present despite negative peripheral blood testing, so continue the planned diagnostic assessment**
 
-**A. Incorrect:** Lymphoma tissue mein localized ho sakta hai aur abnormal cells peripheral blood mein detectable hona zaroori nahi. Negative blood report se tissue disease fully exclude nahi hoti.
+**A. Incorrect:** Lymphoma may be localized in tissue without detectable abnormal cells in peripheral blood. A negative blood result does not fully rule out tissue disease.
 
-**B. Correct:** Peripheral blood flow cytometry selected circulating cell disorders assess kar sakti hai. Suspected nodal lymphoma mein clinical findings aur appropriate tissue biopsy important rehte hain. Nurse scheduled assessment continue karwati hai.
+**B. Correct:** Peripheral blood flow cytometry can assess selected disorders involving circulating cells. In suspected nodal lymphoma, clinical findings and appropriate tissue biopsy remain important. Support the scheduled assessment.
 
-**C. Incorrect:** Reactive node possible diagnosis hai, lekin negative blood test akela benign pathology confirm nahi karta. Adequate tissue evaluation ki need specialist decide karta hai.
+**C. Incorrect:** A reactive node is possible, but a negative blood test alone does not establish benign pathology. Specialists decide whether adequate tissue assessment is needed.
 
-**D. Incorrect:** Remission assessment established diagnosis aur treatment response ke context mein hoti hai. Undiagnosed lymphadenopathy mein single negative blood test remission prove nahi karta.
+**D. Incorrect:** Remission is assessed in the context of an established diagnosis and response to treatment. A single negative blood test does not prove remission in undiagnosed lymph node enlargement.
 
 **Exam clue:** Peripheral blood test limitation — A tissue-based lymphoma may be present despite negative peripheral blood testing, so continue the planned diagnostic assessment.
 
@@ -417,17 +417,17 @@
 - **C.** Keep scheduled review and understand which new symptoms warrant earlier contact
 - **D.** Use routine temperature checks as the only follow-up
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Keep scheduled review and understand which new symptoms warrant earlier contact**
 
-**A. Incorrect:** Observation mein active clinical monitoring hi care ka part hai. Drug start hone ka wait zaroori nahi.
+**A. Incorrect:** Active clinical monitoring is part of care during observation. There is no need to wait for drug treatment to begin.
 
-**B. Incorrect:** Scheduled review progression aur treatment indications identify kar sakta hai. Appointments important hain.
+**B. Incorrect:** Scheduled review can identify progression and indications for treatment. Appointments matter.
 
-**C. Correct:** Patient ko new enlarging nodes, systemic symptoms ya concerning changes report karne ka clear contact plan dena chahiye. Follow-up timing individualized hoti hai.
+**C. Correct:** Give the patient a clear contact plan to report enlarging nodes, systemic symptoms or concerning changes. Follow-up timing is individualized.
 
-**D. Incorrect:** Temperature useful ho sakti hai, lekin disease status aur symptom changes ke liye comprehensive review chahiye.
+**D. Incorrect:** Temperature may be useful, but comprehensive review is needed for disease status and symptom changes.
 
 **Exam clue:** Active surveillance contact plan — Keep scheduled review and understand which new symptoms warrant earlier contact.
 
@@ -446,17 +446,17 @@
 - **C.** The patient has no need for follow-up
 - **D.** Residual anatomical tissue need not represent active disease; interpret the combined findings with the lymphoma team
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Residual anatomical tissue need not represent active disease; interpret the combined findings with the lymphoma team**
 
-**A. Incorrect:** Residual mass fibrosis ya inactive tissue ho sakta hai. Size alone viable malignancy prove nahi karta.
+**A. Incorrect:** A residual mass may be fibrosis or inactive tissue. Size alone does not prove viable malignancy.
 
-**B. Incorrect:** FDG-avid lymphoma mein metabolic response relevant hai. PET aur CT findings together interpret hote hain.
+**B. Incorrect:** Metabolic response matters in FDG-avid lymphoma. Interpret PET and CT findings together.
 
-**C. Incorrect:** Complete metabolic response favorable finding hai, lekin follow-up requirements automatically end nahi hote.
+**C. Incorrect:** Complete metabolic response is favorable, but does not automatically end follow-up requirements.
 
-**D. Correct:** Anatomical residual tissue aur metabolic activity different information dete hain. Specialist response criteria aur clinical context se conclusion nikalta hai.
+**D. Correct:** Residual anatomical tissue and metabolic activity provide different information. Specialists interpret them using response criteria and clinical context.
 
 **Exam clue:** PET residual anatomy — Residual anatomical tissue need not represent active disease; interpret the combined findings with the lymphoma team.
 
@@ -475,17 +475,17 @@
 - **C.** Every below-diaphragm node establishes stage IV
 - **D.** Anatomical stage depends only on the largest node
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Nodal disease on both sides of the diaphragm is consistent with stage III in conventional staging**
 
-**A. Correct:** Cervical nodes diaphragm ke upar aur para-aortic nodes neeche hain. Both sides ka nodal involvement conventional stage III support karta hai, full staging specialist verify karta hai.
+**A. Correct:** Cervical nodes are above the diaphragm, and para-aortic nodes are below. Nodal involvement on both sides supports conventional stage III; specialists verify full staging.
 
-**B. Incorrect:** Stage I generally one nodal region ya defined limited site hai. Two-region distribution aur diaphragm relationship important hain.
+**B. Incorrect:** Stage I generally involves one nodal region or a defined limited site. Distribution of the two regions and their relation to the diaphragm matter.
 
-**C. Incorrect:** Below-diaphragm node akela disseminated extranodal stage IV nahi establish karta.
+**C. Incorrect:** A node below the diaphragm alone does not establish disseminated extranodal stage IV disease.
 
-**D. Incorrect:** Largest node bulky disease assessment mein relevant ho sakta hai, overall anatomical distribution replace nahi karta.
+**D. Incorrect:** The largest node may matter for assessing bulky disease, but it does not replace overall anatomical distribution.
 
 **Exam clue:** Distant nodal distribution — Nodal disease on both sides of the diaphragm is consistent with stage III in conventional staging.
 
@@ -504,17 +504,17 @@
 - **C.** Send every specimen in an unapproved container
 - **D.** Use the same preservation method for every possible ancillary test without checking
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Follow the pathology laboratory's specimen handling instructions and conserve tissue for additional required studies**
 
-**A. Incorrect:** Small samples valuable hote hain. Unnecessary disposal additional immunophenotyping ya molecular testing prevent kar sakta hai.
+**A. Incorrect:** Small tissue samples are valuable. Unnecessary disposal may prevent additional immunophenotyping or molecular testing.
 
-**B. Correct:** Pathology team test requirements aur preservation decide karti hai. Nurse labeling, transport aur timely communication verify karke diagnostic material protect karti hai.
+**B. Correct:** The pathology team determines test requirements and preservation. Verify labeling, transport and timely communication to protect diagnostic material.
 
-**C. Incorrect:** Unapproved container specimen quality affect kar sakta hai. Laboratory instructions follow karna zaroori hai.
+**C. Incorrect:** An unapproved container may affect specimen quality. Follow laboratory instructions.
 
-**D. Incorrect:** Histology aur selected ancillary tests ki handling requirements differ kar sakti hain. Specific laboratory protocol confirm karo.
+**D. Incorrect:** Handling requirements for histology and selected additional tests may differ. Confirm the laboratory-specific protocol.
 
 **Exam clue:** Pathology sample conservation — Follow the pathology laboratory's specimen handling instructions and conserve tissue for additional required studies.
 
@@ -533,17 +533,17 @@
 - **C.** 3
 - **D.** 5
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. 3**
 
-**A. Incorrect:** Score 1 mein abnormal uptake absent hota hai. Given uptake mediastinum se greater hai.
+**A. Incorrect:** Score 1 means no abnormal uptake. The given uptake is greater than the mediastinal reference.
 
-**B. Incorrect:** Score 2 uptake mediastinal reference se no greater hota hai. Given case isse above hai.
+**B. Incorrect:** Score 2 means uptake no greater than the mediastinal reference. The given case is above it.
 
-**C. Correct:** Score 3 mein uptake mediastinal blood pool se greater, lekin liver se no greater hota hai. Clinical response interpretation regimen aur assessment timing par depend karti hai.
+**C. Correct:** Score 3 means uptake greater than the mediastinal blood pool, but no greater than liver uptake. Clinical response interpretation depends on the regimen and assessment timing.
 
-**D. Incorrect:** Score 5 markedly increased uptake above liver aur/or new lesions describe kar sakta hai. Given findings us criterion ko fulfill nahi karte.
+**D. Incorrect:** Score 5 can indicate markedly increased uptake above liver and/or new lesions. The findings here do not meet that criterion.
 
 **Exam clue:** Deauville score reference tissues — 3.
 
@@ -562,17 +562,17 @@
 - **C.** Cancel biopsy if symptoms improve after steroids
 - **D.** Clarify timing with the specialist because corticosteroids may reduce diagnostic yield, while preserving emergency treatment when required
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Clarify timing with the specialist because corticosteroids may reduce diagnostic yield, while preserving emergency treatment when required**
 
-**A. Incorrect:** Steroids lymphotoxic effect se tumor tissue reduce kar sakte hain. Extra dose diagnostic material improve nahi karti.
+**A. Incorrect:** Steroids can reduce tumor tissue through lymphotoxic effects. An extra dose does not improve diagnostic material.
 
-**B. Incorrect:** Critical edema ya deterioration mein urgent clinician-directed steroids necessary ho sakte hain. Absolute prohibition unsafe hai.
+**B. Incorrect:** Urgent clinician-directed steroids may be necessary with critical swelling or deterioration. An absolute prohibition would be unsafe.
 
-**C. Incorrect:** Symptom improvement lymphoma exclude nahi karta. Specialist diagnostic plan still needed hai.
+**C. Incorrect:** Symptom improvement does not rule out lymphoma. A specialist diagnostic plan is still needed.
 
-**D. Correct:** PCNSL suspicion mein prebiopsy corticosteroids tissue diagnosis compromise kar sakte hain. Stable situation mein order timing clarify karo; emergency care ko delay mat karo.
+**D. Correct:** Corticosteroids before biopsy may compromise tissue diagnosis when primary CNS lymphoma is suspected. Clarify timing of the order in a stable situation; do not delay emergency care.
 
 **Exam clue:** Prebiopsy steroid coordination — Clarify timing with the specialist because corticosteroids may reduce diagnostic yield, while preserving emergency treatment when required.
 
@@ -591,17 +591,17 @@
 - **C.** PET-CT measures marrow histology directly in all subtypes
 - **D.** A negative PET rules out every possible marrow abnormality
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. In Hodgkin lymphoma PET-CT can often obviate routine marrow biopsy, while requirements differ across other subtypes**
 
-**A. Correct:** Hodgkin lymphoma staging mein adequate PET-CT frequently routine marrow biopsy ki need remove kar sakta hai. Other lymphoma subtypes aur atypical situations mein tissue sampling needed ho sakti hai.
+**A. Correct:** In Hodgkin lymphoma staging, adequate PET-CT often removes the need for routine marrow biopsy. Other lymphoma subtypes and atypical situations may need tissue sampling.
 
-**B. Incorrect:** Selected lymphoma types mein marrow biopsy relevant hai. Universal never statement incorrect hai.
+**B. Incorrect:** Marrow biopsy is relevant in selected lymphoma types. A universal 'never' statement is incorrect.
 
-**C. Incorrect:** PET metabolic imaging hai; histological architecture directly measure nahi karta.
+**C. Incorrect:** PET is metabolic imaging, not direct measurement of tissue architecture.
 
-**D. Incorrect:** Negative scan limitations rakhta hai, especially low FDG avidity ya discordant marrow disease. Clinical context important hai.
+**D. Incorrect:** Negative scans have limitations, especially with low FDG avidity or discordant marrow disease. Clinical context matters.
 
 **Exam clue:** PET marrow assessment distinction — In Hodgkin lymphoma PET-CT can often obviate routine marrow biopsy, while requirements differ across other subtypes.
 
@@ -620,17 +620,17 @@
 - **C.** A low uptake lesion is always benign
 - **D.** Response can be determined without any comparison to baseline
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. CT-based anatomical response may be more appropriate when the subtype lacks reliable FDG avidity**
 
-**A. Incorrect:** FDG avidity lymphoma subtype aur lesion biology ke according vary karti hai. Same imaging assumptions universally apply nahi hote.
+**A. Incorrect:** FDG avidity varies by subtype and lesion biology. The same imaging assumptions do not apply universally.
 
-**B. Correct:** Non-FDG-avid lymphoma mein CT measurements disease response assess karne ke liye more useful ho sakte hain. Specialist subtype-appropriate criteria choose karta hai.
+**B. Correct:** For non-FDG-avid lymphoma, CT measurements may be more useful for assessing response. Specialists choose criteria appropriate to the subtype.
 
-**C. Incorrect:** Low FDG uptake malignancy exclude nahi karta. Tumor biology aur imaging limitations consider karo.
+**C. Incorrect:** Low FDG uptake does not exclude malignancy. Consider tumor biology and imaging limitations.
 
-**D. Incorrect:** Response assessment ko baseline findings aur planned criteria ke saath compare karna hota hai. Single isolated result enough nahi.
+**D. Incorrect:** Assess response by comparison with baseline findings and planned criteria. One isolated result is insufficient.
 
 **Exam clue:** FDG avidity subtype selection — CT-based anatomical response may be more appropriate when the subtype lacks reliable FDG avidity.
 
@@ -649,17 +649,17 @@
 - **C.** FLIPI estimates prognosis but does not independently establish a treatment indication in an asymptomatic patient
 - **D.** A high score proves transformation without biopsy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. FLIPI estimates prognosis but does not independently establish a treatment indication in an asymptomatic patient**
 
-**A. Incorrect:** Prognostic risk aur immediate treatment need separate questions hain. Clinical indications review karna chahiye.
+**A. Incorrect:** Prognostic risk and the need for immediate treatment are separate questions. Review clinical indications.
 
-**B. Incorrect:** FLIPI lymphoma prognosis index hai, infusion reaction grading tool nahi.
+**B. Incorrect:** FLIPI is a lymphoma prognostic index, not an infusion reaction grading tool.
 
-**C. Correct:** FLIPI outcome risk stratification mein useful hai. Symptoms, tumor burden, organ threat aur current specialist criteria decide karte hain ki treatment kab appropriate hai.
+**C. Correct:** FLIPI helps stratify risk of outcomes. Symptoms, tumor burden, threats to organs and current specialist criteria determine when treatment is appropriate.
 
-**D. Incorrect:** Transformation suspicion further evaluation aur often biopsy maangti hai. Prognostic score alone histological change confirm nahi karta.
+**D. Incorrect:** Suspected transformation needs further evaluation and often biopsy. A prognostic score alone cannot confirm a histological change.
 
 **Exam clue:** FLIPI interpretation — FLIPI estimates prognosis but does not independently establish a treatment indication in an asymptomatic patient.
 
@@ -678,17 +678,17 @@
 - **C.** Dismiss all residual uptake as harmless inflammation
 - **D.** Coordinate the planned specialist review and tissue confirmation when appropriate before escalation, because uptake may have nonmalignant causes
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Coordinate the planned specialist review and tissue confirmation when appropriate before escalation, because uptake may have nonmalignant causes**
 
-**A. Incorrect:** Salvage therapy complex decision hai aur specialist prescription required hai. Nurse imaging alone se treatment initiate nahi karti.
+**A. Incorrect:** Salvage therapy is a complex decision that requires a specialist prescription. The nurse does not initiate it from imaging alone.
 
-**B. Incorrect:** FDG uptake inflammation ya infection se bhi ho sakti hai. Positive scan ka context assess karna zaroori hai.
+**B. Incorrect:** FDG uptake may also occur with inflammation or infection. Assess the context of a positive scan.
 
-**C. Incorrect:** Residual uptake viable disease bhi indicate kar sakti hai. Har finding ko harmless bolna unsafe hai.
+**C. Incorrect:** Residual uptake can indicate viable disease. Calling every finding harmless is unsafe.
 
-**D. Correct:** Specialist repeat imaging ya biopsy decide kar sakta hai to confirm suspected residual disease before major escalation. Patient ko plan aur uncertainty explain karna nursing care ka part hai.
+**D. Correct:** Specialists may decide to repeat imaging or perform biopsy to confirm suspected residual disease before major escalation. Explaining the plan and uncertainty to the patient is part of nursing care.
 
 **Exam clue:** Persistent positive PET and biopsy — Coordinate the planned specialist review and tissue confirmation when appropriate before escalation, because uptake may have nonmalignant causes.
 

@@ -13,17 +13,17 @@
 - **C.** Ondansetron
 - **D.** Letrozole
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Mesna**
 
-- **A (Incorrect).** Filgrastim neutrophil production support karta hai; bladder protection ke liye mesna substitute nahi hai.
+- **A (Incorrect).** Filgrastim supports neutrophil production. It is not a substitute for mesna in bladder protection.
 
-- **B (Correct).** Mesna urinary tract mein toxic metabolites ko neutralize karne mein help karta hai; prescribed uroprotection schedule follow karein.
+- **B (Correct).** Mesna helps neutralize toxic metabolites in the urinary tract. Follow the prescribed bladder-protection schedule.
 
-- **C (Incorrect).** Ondansetron antiemetic hai, urinary metabolite binding agent nahi.
+- **C (Incorrect).** Ondansetron is an antiemetic, not an agent that binds urinary metabolites.
 
-- **D (Incorrect).** Letrozole aromatase inhibitor hai; uroprotection iska role nahi hai.
+- **D (Incorrect).** Letrozole is an aromatase inhibitor; bladder protection is not its role.
 
 **Exam clue:** Ifosfamide — mesna uroprotection.
 
@@ -42,17 +42,17 @@
 - **C.** Oral candidiasis
 - **D.** Hand-foot syndrome
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Hand-foot syndrome**
 
-- **A (Incorrect).** Ascites abdomen mein fluid collection hai, skin toxicity nahi.
+- **A (Incorrect).** Ascites is fluid accumulation in the abdomen, not skin toxicity.
 
-- **B (Incorrect).** SVCO upper-body venous congestion karta hai, palm-sole peeling nahi.
+- **B (Incorrect).** Superior vena cava obstruction causes upper-body venous congestion, not peeling of the palms and soles.
 
-- **C (Incorrect).** Candidiasis fungal infection hai; described acral pattern typical nahi.
+- **C (Incorrect).** Candidiasis is a fungal infection; the described pattern affecting the palms and soles is not typical.
 
-- **D (Correct).** Capecitabine se palmar-plantar erythrodysesthesia ho sakti hai; palms/soles mein pain, erythema aur peeling typical hain.
+- **D (Correct).** Capecitabine can cause palmar-plantar erythrodysesthesia. Pain, redness and peeling of the palms and soles are typical.
 
 **Exam clue:** Capecitabine + palms/soles = hand-foot syndrome.
 
@@ -71,17 +71,17 @@
 - **C.** Middle-ear pressure alone
 - **D.** Kidney function
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Kidney function**
 
-- **A (Incorrect).** Pigmentation kidney function assess nahi karti.
+- **A (Incorrect).** Pigmentation does not assess kidney function.
 
-- **B (Incorrect).** Visual accommodation renal toxicity ka direct marker nahi.
+- **B (Incorrect).** Visual accommodation is not a direct marker of kidney toxicity.
 
-- **C (Incorrect).** Middle-ear pressure kidney clearance nahi batata.
+- **C (Incorrect).** Middle-ear pressure does not show kidney clearance.
 
-- **D (Correct).** Cisplatin kidney injury cause kar sakta hai; creatinine, renal function aur urine output protocol ke mutabik assess hote hain.
+- **D (Correct).** Cisplatin can cause kidney injury. Assess creatinine, kidney function and urine output according to the protocol.
 
 **Exam clue:** Nephrotoxicity means renal injury.
 
@@ -100,17 +100,17 @@
 - **C.** Cytokine release syndrome
 - **D.** Irritable bowel syndrome
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Cytokine release syndrome**
 
-- **A (Incorrect).** Carpal tunnel localized median nerve compression hai, systemic cytokine toxicity nahi.
+- **A (Incorrect).** Carpal tunnel syndrome involves local median nerve compression, not systemic cytokine toxicity.
 
-- **B (Incorrect).** Nephrotic syndrome proteinuria aur edema se linked renal disorder hai.
+- **B (Incorrect).** Nephrotic syndrome is a kidney disorder associated with proteinuria and swelling.
 
-- **C (Correct).** CAR T-cell activation se cytokines release ho sakte hain; fever, hypotension aur hypoxia serious CRS features hain.
+- **C (Correct).** CAR T-cell activation may release cytokines. Fever, low blood pressure and low oxygen are serious features of cytokine release syndrome (CRS).
 
-- **D (Incorrect).** IBS functional gastrointestinal disorder hai, CAR T inflammatory emergency nahi.
+- **D (Incorrect).** Irritable bowel syndrome is a functional gastrointestinal disorder, not an inflammatory CAR T-cell emergency.
 
 **Exam clue:** CAR T systemic inflammation → CRS.
 
@@ -129,17 +129,17 @@
 - **C.** Ondansetron
 - **D.** Filgrastim
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Bleomycin**
 
-- **A (Correct).** Bleomycin lung inflammation aur fibrosis se associated hai; respiratory symptoms promptly report aur assess karein.
+- **A (Correct).** Bleomycin is associated with lung inflammation and fibrosis. Promptly report and assess respiratory symptoms.
 
-- **B (Incorrect).** Mesna urinary tract protection ke liye use hota hai; bleomycin-type pulmonary toxicity iska characteristic concern nahi.
+- **B (Incorrect).** Mesna is used to protect the urinary tract; bleomycin-type lung toxicity is not its characteristic concern.
 
-- **C (Incorrect).** Ondansetron antiemetic hai, bleomycin nahi.
+- **C (Incorrect).** Ondansetron is an antiemetic, not bleomycin.
 
-- **D (Incorrect).** Filgrastim neutrophil recovery support karta hai; sawal characteristic pulmonary toxicity ka hai.
+- **D (Incorrect).** Filgrastim supports neutrophil recovery; the question concerns characteristic lung toxicity.
 
 **Exam clue:** Bleomycin — pulmonary toxicity.
 
@@ -158,17 +158,17 @@
 - **C.** Superior vena cava obstruction
 - **D.** Hand-foot syndrome
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Acute cholinergic syndrome**
 
-- **A (Correct).** Irinotecan acute cholinergic effects mein cramping, diaphoresis aur salivation ho sakte hain; infusion team ko promptly notify karein.
+- **A (Correct).** Irinotecan's acute cholinergic effects can include cramping, sweating and increased saliva. Promptly notify the infusion team.
 
-- **B (Incorrect).** Nephrotic syndrome heavy proteinuria aur edema se linked hai, acute cholinergic cluster nahi.
+- **B (Incorrect).** Nephrotic syndrome is associated with heavy proteinuria and swelling, not the acute cholinergic symptoms.
 
-- **C (Incorrect).** SVCO upper body venous obstruction hai, sweating-salivation cluster ka characteristic explanation nahi.
+- **C (Incorrect).** Superior vena cava obstruction affects upper-body venous drainage; it does not characteristically explain sweating with increased saliva.
 
-- **D (Incorrect).** Hand-foot syndrome palm-sole skin toxicity hai.
+- **D (Incorrect).** Hand-foot syndrome is skin toxicity affecting the palms and soles.
 
 **Exam clue:** Early irinotecan symptoms may be cholinergic.
 
@@ -187,17 +187,17 @@
 - **C.** Ordinary conversation
 - **D.** Cold exposure
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Cold exposure**
 
-- **A (Incorrect).** Quiet rest se characteristic cold-related symptoms provoke nahi hote.
+- **A (Incorrect).** Quiet rest does not trigger the characteristic cold-related symptoms.
 
-- **B (Incorrect).** Room lighting is toxicity ka characteristic trigger nahi.
+- **B (Incorrect).** Room lighting is not a characteristic trigger of this toxicity.
 
-- **C (Incorrect).** Conversation itself cold-induced neuropathy ka established trigger nahi.
+- **C (Incorrect).** Conversation itself is not an established trigger of cold-induced neuropathy.
 
-- **D (Correct).** Cold drink ya cold air oxaliplatin-associated sensory symptoms provoke kar sakte hain; treatment-specific counseling useful hai.
+- **D (Correct).** Cold drinks or cold air can trigger oxaliplatin-related sensory symptoms. Treatment-specific counseling is useful.
 
 **Exam clue:** Oxaliplatin: avoid cold triggers as advised.
 
@@ -216,17 +216,17 @@
 - **C.** Infectious cutaneous allergic nodular syndrome
 - **D.** Immune effector cell-associated neurotoxicity syndrome
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Immune effector cell-associated neurotoxicity syndrome**
 
-- **A (Incorrect).** Inherited cardiac neuropathy ICANS terminology nahi hai.
+- **A (Incorrect).** Inherited cardiac neuropathy is not the meaning of ICANS.
 
-- **B (Incorrect).** Arterial narrowing ek vascular concept hai, ICANS ka full form nahi.
+- **B (Incorrect).** Arterial narrowing is a vascular concept, not the expansion of ICANS.
 
-- **C (Incorrect).** Yeh skin-infection expansion correct nahi hai.
+- **C (Incorrect).** This expansion concerning skin infection is incorrect.
 
-- **D (Correct).** ICANS immune effector cell therapy ki neurologic complication hai; cognition, speech aur consciousness change ho sakte hain.
+- **D (Correct).** ICANS is a neurological complication of immune effector cell therapy. Cognition, speech and consciousness may change.
 
 **Exam clue:** ICANS = immune effector cell neurotoxicity.
 
@@ -245,17 +245,17 @@
 - **C.** Salivary amylase deficiency
 - **D.** Dihydropyrimidine dehydrogenase deficiency
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Dihydropyrimidine dehydrogenase deficiency**
 
-- **A (Incorrect).** Pepsin gastric protein digestion karta hai, DPD ka substitute nahi.
+- **A (Incorrect).** Pepsin digests protein in the stomach; it is not a substitute for DPD.
 
-- **B (Incorrect).** Lactase lactose digest karta hai, fluoropyrimidine clearance ka key enzyme nahi.
+- **B (Incorrect).** Lactase digests lactose; it is not a key enzyme for fluoropyrimidine clearance.
 
-- **C (Incorrect).** Amylase starch breakdown karta hai, 5-FU catabolism nahi.
+- **C (Incorrect).** Amylase breaks down starch, not 5-FU.
 
-- **D (Correct).** DPD fluoropyrimidine catabolism mein important hai; low activity se severe toxicity risk badhta hai. Testing aur dosing local protocol se guide hoti hai.
+- **D (Correct).** DPD is important in fluoropyrimidine breakdown. Low activity increases severe toxicity risk. Local protocols guide testing and dosing.
 
 **Exam clue:** DPD deficiency increases fluoropyrimidine toxicity risk.
 
@@ -274,17 +274,17 @@
 - **C.** Report the unhealed wound for treatment-timing review by the oncology and surgical teams
 - **D.** Give the scheduled infusion without documenting the wound
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Report the unhealed wound for treatment-timing review by the oncology and surgical teams**
 
-- **A (Incorrect).** Dressings remove karna prescribed wound-care plan replace nahi karta.
+- **A (Incorrect).** Removing dressings does not replace the prescribed wound care plan.
 
-- **B (Incorrect).** Angiogenesis inhibition wound healing accelerate karne ki guarantee nahi.
+- **B (Incorrect).** Inhibiting angiogenesis does not guarantee faster wound healing.
 
-- **C (Correct).** Bevacizumab angiogenesis inhibit karta hai aur healing impair kar sakta hai; timing aur restart decision teams wound status dekhkar leti hain.
+- **C (Correct).** Bevacizumab inhibits angiogenesis and may impair healing. Teams review wound status when deciding treatment timing and restart.
 
-- **D (Incorrect).** Unhealed wound significant safety information hai; document aur clarify karna zaroori hai.
+- **D (Incorrect).** An unhealed wound is important safety information. Document and clarify it.
 
 **Exam clue:** Anti-VEGF therapy may impair wound healing.
 
@@ -303,17 +303,17 @@
 - **C.** Loss of pancreatic enzymes
 - **D.** Decreased cerebrospinal fluid production
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Impaired venous return from the upper body**
 
-- **A (Incorrect).** Bile drainage upper-body venous pressure explain nahi karti.
+- **A (Incorrect).** Bile drainage does not explain upper-body venous pressure.
 
-- **B (Correct).** SVC obstruction upper body se right atrium tak venous drainage reduce karta hai; venous pressure badhne se face/neck edema hota hai.
+- **B (Correct).** Superior vena cava obstruction reduces venous drainage from the upper body to the right atrium. Raised venous pressure causes facial and neck swelling.
 
-- **C (Incorrect).** Pancreatic enzyme loss maldigestion se associated hai, SVC swelling se nahi.
+- **C (Incorrect).** Loss of pancreatic enzymes is associated with poor digestion, not swelling from superior vena cava obstruction.
 
-- **D (Incorrect).** CSF production change SVC obstruction ka mechanism nahi.
+- **D (Incorrect).** Changes in cerebrospinal fluid production do not explain superior vena cava obstruction.
 
 **Exam clue:** SVCO causes upper-body venous congestion.
 
@@ -332,17 +332,17 @@
 - **C.** Replace all need for renal blood tests
 - **D.** Maintain urine flow and support renal elimination
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Maintain urine flow and support renal elimination**
 
-- **A (Incorrect).** Dehydration kidney injury risk badha sakti hai.
+- **A (Incorrect).** Dehydration may increase the risk of kidney injury.
 
-- **B (Incorrect).** Oliguria renal risk ka sign ho sakti hai, treatment target nahi.
+- **B (Incorrect).** Low urine output may be a sign of kidney risk, not the treatment target.
 
-- **C (Incorrect).** Hydration ke bawajood renal labs aur electrolytes monitor karne hote hain.
+- **C (Incorrect).** Monitor kidney laboratory tests and electrolytes even when hydration is given.
 
-- **D (Correct).** Protocol hydration adequate urine flow maintain karne aur drug elimination support karne mein help karti hai; fluid status bhi monitor karein.
+- **D (Correct).** Protocol-directed hydration helps maintain adequate urine flow and supports drug elimination. Monitor fluid status as well.
 
 **Exam clue:** Cisplatin hydration supports renal clearance.
 
@@ -361,17 +361,17 @@
 - **C.** Tell the patient to conceal the symptom until the next cycle
 - **D.** Independently stop all prescribed hydration permanently
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Promptly report symptoms and arrange assessment for bladder toxicity and other causes**
 
-- **A (Correct).** Dysuria aur hematuria hemorrhagic cystitis suggest karte hain, par infection ya other causes bhi evaluate honge; prompt report important hai.
+- **A (Correct).** Painful urination and blood in the urine suggest hemorrhagic cystitis, but infection and other causes also need evaluation. Report promptly.
 
-- **B (Incorrect).** Mesna risk reduce karta hai, zero-risk guarantee nahi.
+- **B (Incorrect).** Mesna reduces risk but does not guarantee zero risk.
 
-- **C (Incorrect).** Delay se bleeding ya obstruction complications miss ho sakti hain.
+- **C (Incorrect).** Delay may cause bleeding or obstruction complications to be missed.
 
-- **D (Incorrect).** Hydration changes clinical assessment aur orders ke hisaab se honi chahiye.
+- **D (Incorrect).** Changes to hydration should follow clinical assessment and orders.
 
 **Exam clue:** Uroprotection does not eliminate all bladder risk.
 
@@ -390,17 +390,17 @@
 - **C.** Ignore function and record temperature alone
 - **D.** Advise continued friction to toughen the skin
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Record skin findings and degree of interference with daily activities**
 
-- **A (Correct).** Skin changes ke saath ADL limitation toxicity grading aur dose-review decision mein useful hai; prompt reporting karein.
+- **A (Correct).** Skin changes together with difficulty performing daily activities help grade toxicity and guide dose review. Report promptly.
 
-- **B (Incorrect).** Hair color hand-foot toxicity severity nahi batata.
+- **B (Incorrect).** Hair color does not show the severity of hand-foot toxicity.
 
-- **C (Incorrect).** Temperature alone pain aur functional impairment capture nahi karta.
+- **C (Incorrect).** Temperature alone does not capture pain or loss of function.
 
-- **D (Incorrect).** Friction symptoms worsen kar sakta hai; protective care preferable hai.
+- **D (Incorrect).** Friction can worsen symptoms; protective care is preferable.
 
 **Exam clue:** Grade toxicity by symptoms and functional impact.
 
@@ -419,17 +419,17 @@
 - **C.** Use very hot water without temperature checking
 - **D.** Ignore foot injuries if they are painless
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Inspect feet, use protective footwear and reduce fall hazards**
 
-- **A (Incorrect).** Barefoot hot surfaces burn ya injury cause kar sakte hain.
+- **A (Incorrect).** Walking barefoot on hot surfaces may cause burns or injuries.
 
-- **B (Correct).** Reduced sensation mein injury aur fall risk badhta hai; regular inspection, footwear aur safe environment helpful hain.
+- **B (Correct).** Reduced sensation increases the risk of injury and falls. Regular inspection, suitable footwear and a safe environment help.
 
-- **C (Incorrect).** Temperature sensation impaired ho to hot water burns ho sakte hain.
+- **C (Incorrect).** If temperature sensation is impaired, hot water may cause burns.
 
-- **D (Incorrect).** Painless injury bhi serious ho sakti hai; inspection aur reporting zaroori hai.
+- **D (Incorrect).** A painless injury can still be serious. Inspection and reporting are important.
 
 **Exam clue:** Loss of protective sensation requires injury prevention.
 
@@ -448,17 +448,17 @@
 - **C.** It may identify evolving neurologic toxicity early
 - **D.** It replaces vital-sign monitoring
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. It may identify evolving neurologic toxicity early**
 
-- **A (Incorrect).** Normal handwriting cure prove nahi karti.
+- **A (Incorrect).** Normal handwriting does not prove a cure.
 
-- **B (Incorrect).** Uric acid laboratory test se measure hota hai, handwriting se nahi.
+- **B (Incorrect).** Uric acid is measured through laboratory testing, not handwriting.
 
-- **C (Correct).** New word-finding, writing ya cognition changes ICANS ke early clues ho sakte hain; baseline comparison useful hai.
+- **C (Correct).** New difficulty finding words, writing or thinking can be early clues of ICANS. Comparison with baseline is useful.
 
-- **D (Incorrect).** Neurologic surveillance vitals aur other assessments ko complement karti hai.
+- **D (Incorrect).** Neurological monitoring complements vital signs and other assessments.
 
 **Exam clue:** Compare neurologic function with baseline.
 
@@ -477,17 +477,17 @@
 - **C.** Diarrhea proves bacterial infection without testing
 - **D.** Immunotherapy cannot affect the gastrointestinal tract
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Immune-mediated colitis is possible and requires severity assessment and exclusion of other causes**
 
-- **A (Incorrect).** Persistent diarrhea severe toxicity ban sakta hai; harmless assume karna unsafe hai.
+- **A (Incorrect).** Persistent diarrhea can become a severe toxicity. Assuming it is harmless is unsafe.
 
-- **B (Correct).** Checkpoint inhibition immune inflammation trigger kar sakta hai; colitis possible hai. Stool frequency, dehydration aur infection differential evaluate karein.
+- **B (Correct).** Checkpoint inhibition can trigger immune inflammation, including colitis. Assess stool frequency, dehydration and possible infection.
 
-- **C (Incorrect).** Infection possible hai but test aur assessment ke bina confirm nahi.
+- **C (Incorrect).** Infection is possible but cannot be confirmed without testing and assessment.
 
-- **D (Incorrect).** GI tract immune-related toxicity ka recognized site hai.
+- **D (Incorrect).** The gastrointestinal tract is a recognized site of immune-related toxicity.
 
 **Exam clue:** New diarrhea on checkpoint therapy needs evaluation.
 
@@ -506,17 +506,17 @@
 - **C.** Possible immune-mediated pneumonitis
 - **D.** A normal treatment effect requiring no review
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Possible immune-mediated pneumonitis**
 
-- **A (Incorrect).** Constipation se pneumonitis-type presentation establish nahi hoti.
+- **A (Incorrect).** Constipation does not establish a presentation consistent with pneumonitis.
 
-- **B (Incorrect).** Hair shedding respiratory symptoms explain nahi karti.
+- **B (Incorrect).** Hair loss does not explain respiratory symptoms.
 
-- **C (Correct).** Pneumonitis immune-mediated lung inflammation ho sakti hai; infection, embolism aur progression bhi differential hain. Urgent evaluation needed hai.
+- **C (Correct).** Pneumonitis can be immune-mediated lung inflammation, but infection, embolism and disease progression are other possible causes. Urgent evaluation is needed.
 
-- **D (Incorrect).** New dyspnea ko normal maan kar delay unsafe ho sakta hai.
+- **D (Incorrect).** Assuming new breathlessness is normal and delaying assessment can be unsafe.
 
 **Exam clue:** Checkpoint therapy + new respiratory symptoms → urgent review.
 
@@ -535,17 +535,17 @@
 - **C.** 50 mg/m²
 - **D.** 9000 mg/m²
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. 230 mg/m²**
 
-- **A (Incorrect).** Previous exposure subtract nahi karte; lifetime cumulative dose mein new administered dose add hoti hai.
+- **A (Incorrect).** Do not subtract previous exposure. Add newly administered doses to the lifetime cumulative dose.
 
-- **B (Correct).** 180 + 50 = 230 mg/m². Cumulative exposure record accurate hona chahiye; safe administration decision cardiac risk aur protocol review par depend karta hai.
+- **B (Correct).** 180 + 50 = 230 mg/m². Keep an accurate cumulative exposure record. Safe administration depends on cardiac risk and protocol review.
 
-- **C (Incorrect).** 50 sirf proposed current cycle dose hai, total lifetime exposure nahi.
+- **C (Incorrect).** 50 is only the proposed current cycle dose, not lifetime exposure.
 
-- **D (Incorrect).** Dose values multiply karna incorrect hai; same units mein addition appropriate hai.
+- **D (Incorrect).** Multiplying the doses is incorrect. Add doses recorded in the same units.
 
 **Exam clue:** Cumulative exposure = prior exposure + newly administered dose.
 
@@ -564,17 +564,17 @@
 - **C.** Stop the infusion and initiate urgent cardiac assessment according to the emergency protocol
 - **D.** Document only the next planned chemotherapy date
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Stop the infusion and initiate urgent cardiac assessment according to the emergency protocol**
 
-- **A (Incorrect).** Reflux differential ho sakta hai, but assessment bina cardiac event exclude nahi hota.
+- **A (Incorrect).** Reflux is a possible cause, but a cardiac event cannot be excluded without assessment.
 
-- **B (Incorrect).** Chest pressure potentially time-critical hai; continuing and delaying assessment unsafe hai.
+- **B (Incorrect).** Chest pressure may be time-critical. Continuing the infusion and delaying assessment is unsafe.
 
-- **C (Correct).** Fluoropyrimidines cardiac ischemia/vasospasm aur other cardiac toxicity se associated hain; infusion stop aur urgent cardiac assessment zaroori hai. Acute coronary syndrome bhi exclude karna hoga.
+- **C (Correct).** Fluoropyrimidines are associated with cardiac ischemia, vasospasm and other cardiac toxicities. Stop the infusion and urgently assess the heart. Acute coronary syndrome must also be excluded.
 
-- **D (Incorrect).** Next treatment date immediate ABC, ECG aur escalation needs address nahi karti.
+- **D (Incorrect).** The next treatment date does not address immediate airway, breathing, circulation, ECG and escalation needs.
 
 **Exam clue:** New chest pain during fluoropyrimidine treatment needs emergency review.
 
@@ -593,17 +593,17 @@
 - **C.** Assume all such symptoms are anaphylaxis without clinical assessment
 - **D.** Encourage an ice-cold drink while infusion continues
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Pause the infusion, assess airway and vital signs urgently, and differentiate sensory dysesthesia from hypersensitivity with the team**
 
-- **A (Correct).** Oxaliplatin laryngopharyngeal dysesthesia cold-triggered ho sakti hai, lekin hypersensitivity bhi dangerous hai; infusion pause aur urgent ABC assessment essential hai.
+- **A (Correct).** Oxaliplatin-related laryngopharyngeal dysesthesia may be triggered by cold, but hypersensitivity is also dangerous. Pause the infusion and urgently assess airway, breathing and circulation.
 
-- **B (Incorrect).** Normal saturation early serious reaction ko fully exclude nahi karti.
+- **B (Incorrect).** Normal oxygen saturation cannot fully rule out an early serious reaction.
 
-- **C (Incorrect).** Differential evaluate karna chahiye; anaphylaxis suspected ho to emergency protocol delay na karein.
+- **C (Incorrect).** Evaluate the possible causes. Do not delay the emergency protocol if anaphylaxis is suspected.
 
-- **D (Incorrect).** Cold trigger sensory symptoms worsen kar sakta hai; continue karna unsafe hai.
+- **D (Incorrect).** Cold exposure may worsen sensory symptoms; continuing it is unsafe.
 
 **Exam clue:** Do not dismiss throat symptoms; assess both possibilities.
 
@@ -622,17 +622,17 @@
 - **C.** Delay assessment until routine blood counts return
 - **D.** Give reassurance only because fever is expected
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Activate urgent assessment for CRS and possible sepsis with protocol-directed treatment**
 
-- **A (Correct).** CRS aur infection dono fever/hypotension cause kar sakte hain aur coexist bhi kar sakte hain; urgent team assessment, monitoring aur applicable emergency treatment chahiye.
+- **A (Correct).** Cytokine release syndrome and infection can both cause fever and low blood pressure and can occur together. Urgent team assessment, monitoring and applicable emergency treatment are needed.
 
-- **B (Incorrect).** CAR T history infection exclude nahi karti.
+- **B (Incorrect).** A history of CAR T-cell therapy does not rule out infection.
 
-- **C (Incorrect).** Hypotension mein delay dangerous ho sakta hai; investigations parallel arrange karein.
+- **C (Incorrect).** Delay may be dangerous with low blood pressure. Arrange investigations alongside urgent care.
 
-- **D (Incorrect).** Expected toxicity bhi serious ho sakti hai; reassurance alone inadequate hai.
+- **D (Incorrect).** An expected toxicity can still be serious. Reassurance alone is inadequate.
 
 **Exam clue:** CRS and sepsis can overlap.
 
@@ -651,17 +651,17 @@
 - **C.** Routine mild alopecia
 - **D.** Isolated cosmetic skin dryness
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Immune-related adrenal insufficiency or crisis**
 
-- **A (Incorrect).** Nail discoloration shock explain nahi karta.
+- **A (Incorrect).** Nail discoloration does not explain shock.
 
-- **B (Correct).** Checkpoint therapy endocrine inflammation cause kar sakti hai; adrenal insufficiency/crisis hypotension aur vomiting ke saath dangerous ho sakti hai. Emergency evaluation aur prescribed treatment zaroori hai.
+- **B (Correct).** Checkpoint therapy may cause endocrine inflammation. Adrenal insufficiency or crisis with low blood pressure and vomiting can be dangerous. Emergency evaluation and prescribed treatment are needed.
 
-- **C (Incorrect).** Mild alopecia hemodynamic instability ka reason nahi.
+- **C (Incorrect).** Mild hair loss does not explain circulatory instability.
 
-- **D (Incorrect).** Cosmetic dryness profound hypotension ko explain nahi karti.
+- **D (Incorrect).** Cosmetic dryness does not explain profound low blood pressure.
 
 **Exam clue:** Consider immune-related endocrine crisis in shock.
 
@@ -680,17 +680,17 @@
 - **C.** Activate the emergency airway and oncology response immediately
 - **D.** Provide only routine dietary counseling
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Activate the emergency airway and oncology response immediately**
 
-- **A (Incorrect).** Flat unattended positioning distress worsen kar sakti hai; safe supported positioning aur observation zaroori hai.
+- **A (Incorrect).** Leaving someone flat and unattended may worsen distress. Provide safe supported positioning and observation.
 
-- **B (Incorrect).** Routine appointment tak delay dangerous hai.
+- **B (Incorrect).** Waiting for a routine appointment is dangerous.
 
-- **C (Correct).** Stridor aur increasing distress possible airway compromise dikhate hain; immediate ABC assessment aur emergency escalation priority hai.
+- **C (Correct).** Stridor and increasing distress suggest possible airway compromise. Immediate airway, breathing and circulation assessment and emergency escalation are priorities.
 
-- **D (Incorrect).** Diet counseling acute airway threat address nahi karti.
+- **D (Incorrect).** Diet counseling does not address an acute airway threat.
 
 **Exam clue:** SVCO plus stridor is an emergency.
 

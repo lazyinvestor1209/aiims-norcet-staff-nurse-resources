@@ -13,17 +13,17 @@
 - **C.** Nitrogen
 - **D.** Argon
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Radon**
 
-- **A (Incorrect).** Helium inert gas hai; indoor radioactive lung carcinogen ka naam helium nahi hai.
+- **A (Incorrect).** Helium is an inert gas; it is not the indoor radioactive lung carcinogen described.
 
-- **B (Correct).** Radon mitti aur rocks se nikal kar ghar mein jama ho sakta hai; long-term exposure lung cancer risk badhata hai.
+- **B (Correct).** Radon can rise from soil and rocks and collect inside homes. Long-term exposure increases lung cancer risk.
 
-- **C (Incorrect).** Nitrogen hawa ka major component hai; sawal radioactive gas ke baare mein hai.
+- **C (Incorrect).** Nitrogen is a major component of air; the question concerns a radioactive gas.
 
-- **D (Incorrect).** Argon inert gas hai; is context mein established carcinogen radon hai.
+- **D (Incorrect).** Argon is an inert gas; radon is the established carcinogen in this context.
 
 **Exam clue:** Indoor radioactive gas = radon.
 
@@ -42,17 +42,17 @@
 - **C.** Fresh outdoor air
 - **D.** Drinking potable water
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Regular secondhand tobacco smoke**
 
-- **A (Incorrect).** Normal water steam tobacco carcinogen exposure nahi hai.
+- **A (Incorrect).** Ordinary water vapor is not exposure to tobacco carcinogens.
 
-- **B (Correct).** Dusre ke tobacco smoke mein bhi DNA-damaging chemicals hote hain; non-smoker bhi exposed ho sakta hai.
+- **B (Correct).** Other people's tobacco smoke also contains chemicals that damage DNA. A non-smoker can be exposed.
 
-- **C (Incorrect).** Fresh outdoor air ko tobacco smoke exposure nahi kehte.
+- **C (Incorrect).** Fresh outdoor air is not tobacco smoke exposure.
 
-- **D (Incorrect).** Safe drinking water tobacco-related cancer risk ka source nahi hai.
+- **D (Incorrect).** Safe drinking water is not a source of tobacco-related cancer risk.
 
 **Exam clue:** Passive exposure is still exposure.
 
@@ -71,17 +71,17 @@
 - **C.** Albumin
 - **D.** Bicarbonate
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Acetaldehyde**
 
-- **A (Incorrect).** Glycogen glucose storage form hai; ethanol ka carcinogenic metabolite nahi.
+- **A (Incorrect).** Glycogen stores glucose; it is not a carcinogenic metabolite of ethanol.
 
-- **B (Correct).** Ethanol metabolism se acetaldehyde banta hai; yeh DNA aur proteins ko damage kar sakta hai.
+- **B (Correct).** Ethanol metabolism produces acetaldehyde, which can damage DNA and proteins.
 
-- **C (Incorrect).** Albumin plasma protein hai; alcohol breakdown product nahi.
+- **C (Incorrect).** Albumin is a plasma protein, not an alcohol breakdown product.
 
-- **D (Incorrect).** Bicarbonate acid-base buffer hai; acetaldehyde ki jagah nahi.
+- **D (Incorrect).** Bicarbonate is an acid-base buffer, not acetaldehyde.
 
 **Exam clue:** Ethanol → acetaldehyde.
 
@@ -100,17 +100,17 @@
 - **C.** Sufficient evidence that it can cause cancer in humans
 - **D.** Exposure is safe at any dose
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Sufficient evidence that it can cause cancer in humans**
 
-- **A (Incorrect).** Same evidence category ka matlab same risk size nahi hota.
+- **A (Incorrect).** The same evidence category does not mean the same size of risk.
 
-- **B (Incorrect).** Cancer development dose, duration aur other factors par depend kar sakta hai; universal outcome guarantee nahi.
+- **B (Incorrect).** Cancer development may depend on dose, duration and other factors. The outcome is not guaranteed for every person.
 
-- **C (Correct).** Group 1 human carcinogenicity ke evidence ko describe karta hai, individual absolute risk ko nahi.
+- **C (Correct).** Group 1 describes evidence of carcinogenicity in humans, not a person's absolute risk.
 
-- **D (Incorrect).** Established hazard ko all doses par safe declare nahi kar sakte.
+- **D (Incorrect).** An established hazard cannot be declared safe at every dose.
 
 **Exam clue:** Evidence of hazard is not an individual risk prediction.
 
@@ -129,17 +129,17 @@
 - **C.** Only after all treatment ends
 - **D.** Only after recurrence
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. At cancer diagnosis**
 
-- **A (Correct).** Survivorship diagnosis se shuru hoti hai aur aage life course tak chalti hai, treatment ke dauran bhi.
+- **A (Correct).** Survivorship begins at diagnosis and continues throughout life, including during treatment.
 
-- **B (Incorrect).** Five-year survival ek statistic hai, survivorship shuru hone ki condition nahi.
+- **B (Incorrect).** Five-year survival is a statistic, not a requirement for survivorship to begin.
 
-- **C (Incorrect).** Treatment chal raha ho tab bhi survivorship needs ho sakti hain.
+- **C (Incorrect).** Survivorship needs may arise even while treatment is continuing.
 
-- **D (Incorrect).** Recurrence ka wait karna zaroori nahi; initial diagnosis se support relevant hai.
+- **D (Incorrect).** There is no need to wait for recurrence; support is relevant from diagnosis.
 
 **Exam clue:** Survivorship starts at diagnosis.
 
@@ -158,17 +158,17 @@
 - **C.** Meal preference card
 - **D.** Ward linen checklist
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Cancer treatment summary**
 
-- **A (Correct).** Treatment summary mein diagnosis aur actual treatment exposures record hote hain; future follow-up mein kaam aata hai.
+- **A (Correct).** A treatment summary records diagnosis and actual treatment exposures for future follow-up.
 
-- **B (Incorrect).** Visitor register treatment history nahi batata.
+- **B (Incorrect).** A visitor register does not record treatment history.
 
-- **C (Incorrect).** Meal card diet preference batata hai, oncology exposure nahi.
+- **C (Incorrect).** A meal card records dietary preferences, not cancer treatment exposures.
 
-- **D (Incorrect).** Linen checklist supply record hai, clinical summary nahi.
+- **D (Incorrect).** A linen checklist records supplies, not clinical information.
 
 **Exam clue:** Past exposure belongs in the treatment summary.
 
@@ -187,17 +187,17 @@
 - **C.** Blood crossmatching
 - **D.** Routine urinalysis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Sperm cryopreservation**
 
-- **A (Correct).** Sperm banking mein sample freeze karke future reproductive use ka option preserve kiya jata hai; treatment se pehle referral useful hai.
+- **A (Correct).** Sperm banking freezes samples to preserve the option of future reproductive use. Referral before treatment is helpful.
 
-- **B (Incorrect).** Chest X-ray sperm preserve nahi karta.
+- **B (Incorrect).** A chest X-ray does not preserve sperm.
 
-- **C (Incorrect).** Crossmatch blood compatibility check karta hai.
+- **C (Incorrect).** Crossmatching checks blood compatibility.
 
-- **D (Incorrect).** Urinalysis urine examine karta hai, fertility preservation nahi.
+- **D (Incorrect).** Urinalysis examines urine; it does not preserve fertility.
 
 **Exam clue:** Cryopreservation preserves reproductive material.
 
@@ -216,17 +216,17 @@
 - **C.** A dose that was missed yesterday
 - **D.** A health problem appearing months or years after treatment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. A health problem appearing months or years after treatment**
 
-- **A (Incorrect).** Normal exam apne aap mein adverse effect nahi hai.
+- **A (Incorrect).** A normal examination is not itself an adverse effect.
 
-- **B (Incorrect).** Diagnosis se pehle ke symptoms ko automatically treatment effect nahi bolte.
+- **B (Incorrect).** Symptoms occurring before diagnosis should not automatically be labeled treatment effects.
 
-- **C (Incorrect).** Missed dose treatment adherence issue hai.
+- **C (Incorrect).** A missed dose is a treatment adherence issue.
 
-- **D (Correct).** Late effect treatment ke kaafi samay baad develop ho sakta hai; exposure-based follow-up important hai.
+- **D (Correct).** A late effect may develop long after treatment. Follow-up based on treatment exposures is important.
 
 **Exam clue:** Late effects may emerge after treatment.
 
@@ -245,17 +245,17 @@
 - **C.** Abdominal ultrasound
 - **D.** Dental radiography
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Low-dose computed tomography**
 
-- **A (Correct).** LDCT selected high-risk adults mein lung cancer deaths kam kar sakta hai; eligibility guidelines ke hisaab se decide hoti hai.
+- **A (Correct).** Low-dose CT can reduce lung cancer deaths in selected high-risk adults. Eligibility depends on the applicable guidelines.
 
-- **B (Incorrect).** Ankle X-ray lungs screen nahi karta.
+- **B (Incorrect).** An ankle X-ray does not screen the lungs.
 
-- **C (Incorrect).** Abdominal ultrasound lung cancer screening ka validated modality nahi hai.
+- **C (Incorrect).** Abdominal ultrasound is not a validated lung cancer screening method.
 
-- **D (Incorrect).** Dental X-ray teeth evaluate karta hai, lung screening nahi.
+- **D (Incorrect).** Dental X-rays assess teeth, not lung cancer.
 
 **Exam clue:** Selected high-risk group: LDCT.
 
@@ -274,17 +274,17 @@
 - **C.** Address smoking only because radon is harmless
 - **D.** Reassure that the exposures cancel each other
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Address both exposures rather than treating them as unrelated risks**
 
-- **A (Incorrect).** Radon address karne se smoking ka independent risk khatam nahi hota.
+- **A (Incorrect).** Addressing radon does not remove smoking's independent risk.
 
-- **B (Correct).** Smoking aur radon saath hone par risk aur badh sakta hai; cessation support aur radon mitigation dono relevant hain.
+- **B (Correct).** Combined exposure to smoking and radon may further increase risk. Both smoking cessation support and radon reduction matter.
 
-- **C (Incorrect).** Radon established lung carcinogen hai; ignore karna galat hai.
+- **C (Incorrect).** Radon is an established lung carcinogen and should not be ignored.
 
-- **D (Incorrect).** Dono exposures ek dusre ko neutralize nahi karte.
+- **D (Incorrect).** The two exposures do not neutralize each other.
 
 **Exam clue:** Reduce both interacting risks.
 
@@ -303,17 +303,17 @@
 - **C.** Removal changes every inherited variant
 - **D.** Removal replaces all follow-up examinations
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Removal interrupts progression of a potential precursor lesion**
 
-- **A (Incorrect).** Har future cancer prevent hone ki guarantee nahi milti.
+- **A (Incorrect).** It does not guarantee prevention of every future cancer.
 
-- **B (Correct).** Kuch polyps malignant progression ke precursor ho sakte hain; remove karne se us pathway ka risk kam hota hai.
+- **B (Correct).** Some polyps may be precursors to malignant progression. Removal reduces the risk through that pathway.
 
-- **C (Incorrect).** Procedure inherited DNA variants ko replace nahi karta.
+- **C (Incorrect).** The procedure does not replace inherited DNA variants.
 
-- **D (Incorrect).** Follow-up interval pathology aur risk ke basis par ab bhi zaroori ho sakta hai.
+- **D (Incorrect).** Follow-up may still be needed at an interval based on pathology and risk.
 
 **Exam clue:** Precursor removal can prevent some cancers.
 
@@ -332,17 +332,17 @@
 - **C.** Alcohol affects the liver only
 - **D.** Alcohol risk disappears if tobacco is also used
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Risk reduction is meaningful but does not eliminate every cause of cancer**
 
-- **A (Incorrect).** Cancer multifactorial hai; absolute guarantee incorrect hai.
+- **A (Incorrect).** Cancer has multiple causes; an absolute guarantee is incorrect.
 
-- **B (Correct).** Alcohol kam ya avoid karna modifiable risk kam karta hai, lekin tobacco, infections aur dusre factors bhi relevant ho sakte hain.
+- **B (Correct).** Reducing or avoiding alcohol reduces a modifiable risk, but tobacco, infection and other factors may also matter.
 
-- **C (Incorrect).** Alcohol oral cavity, pharynx aur anya sites ke risk se associated hai.
+- **C (Incorrect).** Alcohol is associated with cancer risk in the mouth, pharynx and other sites.
 
-- **D (Incorrect).** Tobacco aur alcohol saath use karne se kuch cancers ka risk aur badhta hai.
+- **D (Incorrect).** Using tobacco and alcohol together increases the risk of some cancers further.
 
 **Exam clue:** Lower risk is not zero risk.
 
@@ -361,17 +361,17 @@
 - **C.** Promise that a normal CT excludes all cancers
 - **D.** Discuss uncertain benefit, radiation exposure and incidental findings; recommend indicated screening
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Discuss uncertain benefit, radiation exposure and incidental findings; recommend indicated screening**
 
-- **A (Incorrect).** Validated site-specific screening ko indiscriminately replace nahi karna chahiye.
+- **A (Incorrect).** Validated site-specific screening should not be replaced indiscriminately.
 
-- **B (Incorrect).** Zyada imaging hamesha mortality benefit nahi deti.
+- **B (Incorrect).** More imaging does not always lower mortality.
 
-- **C (Incorrect).** Normal CT har cancer ko exclude nahi karta.
+- **C (Incorrect).** A normal CT scan does not rule out every cancer.
 
-- **D (Correct).** Unselected whole-body CT ka benefit established nahi; radiation aur incidental findings se unnecessary tests ho sakte hain. Risk-based screening discuss karein.
+- **D (Correct).** The benefit of whole-body CT in unselected people is not established. Radiation and incidental findings may lead to unnecessary tests. Discuss risk-based screening.
 
 **Exam clue:** More testing is not automatically better care.
 
@@ -390,17 +390,17 @@
 - **C.** Oocyte freezing stores unfertilized eggs; embryo freezing stores fertilized embryos
 - **D.** Embryo freezing stores only unfertilized eggs
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Oocyte freezing stores unfertilized eggs; embryo freezing stores fertilized embryos**
 
-- **A (Incorrect).** Oocyte female germ cell hai, sperm nahi.
+- **A (Incorrect).** An oocyte is a female germ cell, not sperm.
 
-- **B (Incorrect).** Egg retrieval oocyte aur embryo methods ka step ho sakta hai; pre-existing embryos zaroori nahi.
+- **B (Incorrect).** Egg retrieval can be part of oocyte or embryo preservation. Existing embryos are not required for egg preservation.
 
-- **C (Correct).** Oocyte cryopreservation unfertilized eggs ko store karti hai; embryo cryopreservation fertilization ke baad embryos store karti hai. Suitability specialist assess karta hai.
+- **C (Correct).** Oocyte cryopreservation stores unfertilized eggs; embryo cryopreservation stores embryos after fertilization. A specialist assesses suitability.
 
-- **D (Incorrect).** Embryo fertilization ke baad develop hota hai, unfertilized egg nahi.
+- **D (Incorrect).** An embryo develops after fertilization, not from an unfertilized egg alone.
 
 **Exam clue:** Oocyte = unfertilized egg; embryo = after fertilization.
 
@@ -419,17 +419,17 @@
 - **C.** Only the date of first attendance
 - **D.** A statement that no further care is needed
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Treatment exposures, surveillance schedule and responsibilities for late-effect monitoring**
 
-- **A (Correct).** Complete care plan se primary team ko prior exposure, monitoring aur referral responsibilities pata chalti hain.
+- **A (Correct).** A complete care plan helps the primary team know past exposures and responsibilities for monitoring and referral.
 
-- **B (Incorrect).** Room number future clinical monitoring guide nahi karta.
+- **B (Incorrect).** A room number does not guide future clinical monitoring.
 
-- **C (Incorrect).** Attendance date alone incomplete hai.
+- **C (Incorrect).** An attendance date alone is incomplete.
 
-- **D (Incorrect).** Discharge ka matlab ongoing health care ki need khatam nahi hoti.
+- **D (Incorrect).** Discharge does not end the need for ongoing health care.
 
 **Exam clue:** Handover = exposures + plan + responsibility.
 
@@ -448,17 +448,17 @@
 - **C.** Dental assessment and individualized caries-prevention advice
 - **D.** Use frequent sugary sweets to protect enamel
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Dental assessment and individualized caries-prevention advice**
 
-- **A (Incorrect).** Oral hygiene maintain karna zaroori hai; permanent cessation harmful hai.
+- **A (Incorrect).** Maintaining oral hygiene is important. Permanently stopping it can be harmful.
 
-- **B (Incorrect).** Dental follow-up avoid karne se preventable disease miss ho sakti hai.
+- **B (Incorrect).** Avoiding dental follow-up may lead to missed preventable disease.
 
-- **C (Correct).** Saliva kam hone se teeth ka natural protection kam hota hai; dental review aur caries prevention important hain.
+- **C (Correct).** Reduced saliva decreases natural protection of the teeth. Dental review and prevention of tooth decay are important.
 
-- **D (Incorrect).** Frequent sugar exposure caries risk badha sakta hai.
+- **D (Incorrect).** Frequent exposure to sugar can increase the risk of tooth decay.
 
 **Exam clue:** Xerostomia increases dental risk.
 
@@ -477,17 +477,17 @@
 - **C.** Dermatology for acne alone
 - **D.** Audiology assessment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Audiology assessment**
 
-- **A (Incorrect).** Calorie counting hearing threshold nahi measure karti.
+- **A (Incorrect).** Calorie counting does not measure hearing thresholds.
 
-- **B (Incorrect).** Casting fracture care ke liye hai; hearing assess nahi karta.
+- **B (Incorrect).** Casting is for fracture care, not hearing assessment.
 
-- **C (Incorrect).** Acne review speech-hearing difficulty ka evaluation nahi hai.
+- **C (Incorrect).** Reviewing acne does not assess speech or hearing difficulties.
 
-- **D (Correct).** Ototoxic exposure ke baad hearing loss possible hai; audiology assessment aur educational support plan kar sakte hain.
+- **D (Correct).** Hearing loss is possible after ototoxic exposure. Audiology assessment and educational support can be planned.
 
 **Exam clue:** Hearing difficulty after treatment → audiology.
 
@@ -506,17 +506,17 @@
 - **C.** Stay outdoors at peak UV without protection
 - **D.** Use sunscreen only after a sunburn develops
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Use shade, protective clothing and appropriate sunscreen**
 
-- **A (Correct).** Shade, clothing aur sunscreen UV exposure kam karne ke complementary measures hain.
+- **A (Correct).** Shade, clothing and sunscreen are complementary ways to reduce UV exposure.
 
-- **B (Incorrect).** Tanning beds UV exposure badhate hain, resistance develop karne ka safe method nahi.
+- **B (Incorrect).** Tanning beds increase UV exposure. They are not a safe way to develop resistance.
 
-- **C (Incorrect).** Peak UV exposure bina protection risk badhata hai.
+- **C (Incorrect).** Peak UV exposure without protection increases risk.
 
-- **D (Incorrect).** Protection exposure se pehle use hoti hai; sunburn ke baad hi nahi.
+- **D (Incorrect).** Protection should be used before exposure, not only after sunburn.
 
 **Exam clue:** Prevent UV exposure rather than treating the burn.
 
@@ -535,17 +535,17 @@
 - **C.** Assume cancer recurrence is the only possible explanation
 - **D.** Arrange prompt clinical assessment including possible late cardiac toxicity
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Arrange prompt clinical assessment including possible late cardiac toxicity**
 
-- **A (Incorrect).** Unexplained dyspnea aur edema mein vigorous exercise se pehle clinical evaluation safer hai.
+- **A (Incorrect).** With unexplained breathlessness and swelling, clinical assessment before vigorous exercise is safer.
 
-- **B (Incorrect).** Age bolkar symptoms dismiss karne se treatable condition miss ho sakti hai.
+- **B (Incorrect).** Dismissing symptoms as age-related may miss a treatable condition.
 
-- **C (Incorrect).** Recurrence possible hai, par cardiac late effect aur other diagnoses ko exclude nahi kar sakte.
+- **C (Incorrect).** Recurrence is possible, but late cardiac effects and other diagnoses cannot be ruled out.
 
-- **D (Correct).** Chest radiation ke baad delayed cardiac problems possible hain; new dyspnea aur edema ko promptly evaluate karna chahiye. Recurrence aur other causes bhi differential mein hain.
+- **D (Correct).** Delayed cardiac problems may occur after chest radiation. Promptly evaluate new breathlessness and swelling. Recurrence and other causes should also be considered.
 
 **Exam clue:** Delayed exposure-related toxicity remains possible.
 
@@ -564,17 +564,17 @@
 - **C.** Consider a new primary cancer and arrange diagnostic evaluation
 - **D.** No biopsy is needed in any survivor
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Consider a new primary cancer and arrange diagnostic evaluation**
 
-- **A (Incorrect).** Different histology malignancy ko rule out nahi karti.
+- **A (Incorrect).** Different histology does not rule out malignancy.
 
-- **B (Incorrect).** Survivors mein recurrence ke saath second cancers bhi possible hain.
+- **B (Incorrect).** Survivors may develop second cancers as well as recurrence.
 
-- **C (Correct).** Different histology second primary ka possibility raise karta hai; definitive classification pathology aur clinical assessment se hoti hai.
+- **C (Correct).** Different histology raises the possibility of a second primary cancer. Definitive classification depends on pathology and clinical assessment.
 
-- **D (Incorrect).** Diagnostic sampling ki need clinical team decide karegi; history alone enough nahi hai.
+- **D (Incorrect).** The clinical team decides whether diagnostic sampling is needed. History alone is insufficient.
 
 **Exam clue:** New lesion needs classification, not assumption.
 
@@ -593,17 +593,17 @@
 - **C.** Guarantee benefit despite inability to undergo follow-up
 - **D.** Discuss individual benefits, harms and downstream treatment feasibility with the clinical team
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Discuss individual benefits, harms and downstream treatment feasibility with the clinical team**
 
-- **A (Incorrect).** Age alone se individualized benefit-burden assessment replace nahi hota.
+- **A (Incorrect).** Age alone cannot replace a personal assessment of benefits and burdens.
 
-- **B (Incorrect).** Eligibility discussion ki jagah automatic testing informed decision nahi hai.
+- **B (Incorrect).** Automatic testing without an eligibility discussion is not an informed decision.
 
-- **C (Incorrect).** Agar follow-up feasible nahi, expected benefit change ho sakta hai; guarantee nahi.
+- **C (Incorrect).** Expected benefit may change when follow-up is not feasible. It cannot be guaranteed.
 
-- **D (Correct).** Screening ka benefit downstream diagnosis aur treatment se linked hai; comorbidities, preferences aur procedural harms ko shared decision mein include karein.
+- **D (Correct).** Screening benefit is linked to subsequent diagnosis and treatment. Include other conditions, preferences and procedural harms in shared decision-making.
 
 **Exam clue:** Consider the full screening-to-treatment pathway.
 
@@ -622,17 +622,17 @@
 - **C.** Late-effect risks depend on the specific treatment exposures and doses
 - **D.** Only the original tumor diameter determines every follow-up test
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Late-effect risks depend on the specific treatment exposures and doses**
 
-- **A (Incorrect).** Prior exposure ka effect years baad bhi relevant ho sakta hai.
+- **A (Incorrect).** Past exposure may remain relevant years later.
 
-- **B (Incorrect).** Same age hone se treatment-related risk identical nahi hota.
+- **B (Incorrect).** People of the same age do not necessarily have identical treatment-related risks.
 
-- **C (Correct).** Drug type, cumulative dose, radiation field aur age at exposure se long-term risks vary ho sakte hain; plan individualized hona chahiye.
+- **C (Correct).** Long-term risks may vary by drug type, cumulative dose, radiation field and age at exposure. The plan should be individualized.
 
-- **D (Incorrect).** Tumor size staging mein useful hai, but late effects ke liye treatment history bhi important hai.
+- **D (Incorrect).** Tumor size is useful for staging, but treatment history also matters for late effects.
 
 **Exam clue:** Surveillance is exposure-specific.
 
@@ -651,17 +651,17 @@
 - **C.** Assume no chemotherapy was administered
 - **D.** Request verified prior records with appropriate consent rather than guessing the regimen
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Request verified prior records with appropriate consent rather than guessing the regimen**
 
-- **A (Incorrect).** Missing data ko resolve karna chahiye; follow-up abandon karna appropriate nahi.
+- **A (Incorrect).** Resolve missing data rather than abandoning follow-up.
 
-- **B (Incorrect).** Common regimen ko confirmed likhna inaccurate record create karega.
+- **B (Incorrect).** Recording a common regimen as confirmed creates an inaccurate record.
 
-- **C (Incorrect).** Memory gap se treatment absent prove nahi hota.
+- **C (Incorrect).** Failure to recall a treatment does not prove it was absent.
 
-- **D (Correct).** Verified treatment records exposure-based risk assess karne mein help karte hain; consent aur information-sharing process follow karein.
+- **D (Correct).** Verified treatment records help assess exposure-based risks. Follow consent and information-sharing processes.
 
 **Exam clue:** Unknown exposure is not a negative exposure history.
 
@@ -680,17 +680,17 @@
 - **C.** Explain evidence in understandable terms and support an informed, values-based decision
 - **D.** Use population benefit to promise individual cure
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Explain evidence in understandable terms and support an informed, values-based decision**
 
-- **A (Incorrect).** Competent patient informed choice kar sakta hai; pressure appropriate nahi.
+- **A (Incorrect).** A person with decision-making capacity may make an informed choice; pressure is inappropriate.
 
-- **B (Incorrect).** Relative benefit alone actual probability ka misleading impression de sakta hai.
+- **B (Incorrect).** Relative benefit alone may give a misleading impression of the actual probability.
 
-- **C (Correct).** Absolute benefit, false-positive possibility, follow-up burden aur patient values discuss karne se informed decision possible hota hai.
+- **C (Correct).** Discussing absolute benefit, false positives, follow-up burdens and patient values supports an informed decision.
 
-- **D (Incorrect).** Population-level evidence individual cure guarantee nahi karti.
+- **D (Incorrect).** Population-level evidence does not guarantee an individual cure.
 
 **Exam clue:** Shared decision-making includes benefits and harms.
 
