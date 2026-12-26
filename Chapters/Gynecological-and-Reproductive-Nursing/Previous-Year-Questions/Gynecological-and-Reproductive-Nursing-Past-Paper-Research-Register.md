@@ -83,3 +83,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## DSSSB Nursing Officer, 30 September 2019 Shift 1
 
 [Open 3 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-09-30-S1-Source-Based-Practice.md). Official index item 159 direct paper cover (Shift 1) and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_september_2019_s1.pdf#page=1). [Evidence and duplicate screening](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-09-30-S1-Dec26-Evidence.md).
+
+
+## AIIMS NORCET national Mains recall-linked practice — Batch 08 (2025–2026)
+
+- [Independently written nursing practice (1 questions)](AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-08.md) — reported concepts, not an authenticated official paper or key. See the individual source locators and independent clinical references.
