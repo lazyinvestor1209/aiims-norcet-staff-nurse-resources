@@ -196,6 +196,9 @@ function bindScopeStatus(element,records,prefix=''){liveProgressRefresh(()=>{con
 function inventoryText(p){return inventoryLabelParts(p).map(x=>x.text).join(' · ')}
 function addInventoryCount(target,p,{compact=false}={}){
  const labels=inventoryLabelParts(p);if(!labels.length)return target;
+ // Folder enrichment can run after the tracked status has already been mounted.
+ const tracked=target.closest('.tracked-resource-card[data-resource-kind=theory]');
+ if(tracked?.querySelector('.tracked-resource-status')){const r=progressCatalog?.find(x=>x.path===p);if(r?.kind==='theory'&&!r.slots)compact=true}
  const wrap=node('span',undefined,'resource-question-count study-labels');for(const item of labels){const tag=item.kind==='theory'&&!compact?theoryProgressTag(studyInventory,p):studyTag(item.text,item.kind);if(item.kind==='theory'&&compact)tag.dataset.role='theory-count';wrap.append(tag)}target.append(wrap);if(p.endsWith('/')){const records=scopedProgressRecords(p);if(records.length){const status=node('small',undefined,'folder-progress-status');if(compact)liveProgressRefresh(()=>{const x=aggregateProgress(records,loadCompletion(),loadRoutine());status.hidden=x.percent===0;status.dataset.studyStatus=x.kind;status.textContent=x.percent===0?'':x.label+' · '+x.percent+'%'},status);else bindScopeStatus(status,records);target.append(status)}}return target;
 }
 const progressRefreshers=new Map();
