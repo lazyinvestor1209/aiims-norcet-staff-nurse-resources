@@ -33,3 +33,8 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 ## DSSSB Nursing Officer, 30 September 2019 Shift 1
 
 [Open 1 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-09-30-S1-Source-Based-Practice.md). Official index item 159 direct paper cover (Shift 1) and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_september_2019_s1.pdf#page=1). [Evidence and duplicate screening](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-09-30-S1-Dec26-Evidence.md).
+
+
+## Kerala PSC Staff Nurse, 26 February 2016, 27/2016/OL
+
+[Open 1 independent source-based nursing practice adaptation(s)](Kerala-PSC-27-2016-OL-Source-Based-Practice.md). [Official final answer key](https://www.keralapsc.gov.in/sites/default/files/2019-04/FKEY-27-16-OL.pdf) contains question text and final correct letters, alpha A, category 277/2015. [Evidence and duplicate screening](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/blob/main/Evidence/PYQ-Research/Kerala-PSC-27-2016-OL-Dec26-Evidence.md). No general knowledge or aptitude.
