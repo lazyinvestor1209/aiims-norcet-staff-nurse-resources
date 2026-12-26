@@ -493,15 +493,22 @@ def verify_mission_goal(page, inventory):
     meter=section.locator("progress")
     assert meter.evaluate("e=>[e.max,e.value]")==[48000,min(distinct,48000)]
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
-    # Metrics reports the same full-vs-mini split as the chapter Library.
-    records=[r for c in inventory["chapters"] for r in c["records"] if r["category"]=="mock" and r["slots"] and inventory["resources"].get(r["path"],{}).get("type")=="Mock test" and not inventory["resources"].get(r["path"],{}).get("draft")]
-    full=[r for r in records if "/Mock-Tests/" in r["path"]]
-    mini=[r for r in records if "/Mock-Tests/" not in r["path"]]
-    tile=page.locator('#metrics-totals [data-category=mock]')
-    expect(tile.locator('strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",len(full)))
-    expect(tile.locator('.mock-question-total')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(r["slots"] for r in full))+(" question" if sum(r["slots"] for r in full)==1 else " questions"))
-    if mini:
-        expect(tile.locator('.mock-mini-total')).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",len(mini))+(" mini mock" if len(mini)==1 else " mini mocks"))
+    # Metrics reports the same full-vs-mini split as the chapter Library, both
+    # inside the selected chapter and across the whole catalog.
+    selected=page.locator("#metrics-chapter").input_value()
+    for scope in dict.fromkeys((selected,"","Respiratory-System")):
+        page.evaluate("""scope=>{const e=document.getElementById('metrics-chapter');e.value=scope;e.dispatchEvent(new Event('change'))}""",scope)
+        records=[r for c in inventory["chapters"] if not scope or c["id"]==scope for r in c["records"] if r["category"]=="mock" and r["slots"] and inventory["resources"].get(r["path"],{}).get("type")=="Mock test" and not inventory["resources"].get(r["path"],{}).get("draft")]
+        full=[r for r in records if "/Mock-Tests/" in r["path"]]
+        mini=[r for r in records if "/Mock-Tests/" not in r["path"]]
+        tile=page.locator('#metrics-totals [data-category=mock]')
+        expect(tile.locator('strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",len(full)))
+        expect(tile.locator('.mock-question-total')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(r["slots"] for r in full))+(" question" if sum(r["slots"] for r in full)==1 else " questions"))
+        if mini:
+            expect(tile.locator('.mock-mini-total')).to_have_text(page.evaluate("(ns)=>ns[0].toLocaleString('en-IN')+(ns[0]===1?' mini mock':' mini mocks')+' · '+ns[1].toLocaleString('en-IN')+(ns[1]===1?' question':' questions')",[len(mini),sum(r["slots"] for r in mini)]))
+        else:
+            expect(tile.locator('.mock-mini-total')).to_have_count(0)
+    page.evaluate("""scope=>{const e=document.getElementById('metrics-chapter');e.value=scope;e.dispatchEvent(new Event('change'))}""",selected)
 
 
 def expand_chapter(page, kind="metric"):
