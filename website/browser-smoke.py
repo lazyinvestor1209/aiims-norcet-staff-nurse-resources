@@ -485,7 +485,7 @@ try:
         expect(page.locator(".hero-library")).to_have_attribute("href","./?library=1")
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
-        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "My Progress", "Library", "Metrics", "More"]
+        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "My Progress", "Metrics", "More"]
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
@@ -509,6 +509,21 @@ try:
         assert page.evaluate("()=>DOMPurify.version==='3.4.17'")
         assert page.evaluate("""()=>{const holder=document.createElement('div');holder.innerHTML=DOMPurify.sanitize('<details><summary>Answer</summary><p>Safe text</p></details><script>unsafe</script><img src=x onerror=unsafe>',{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});return !!holder.querySelector('details summary')&&!holder.querySelector('script,[onerror]')}""")
         assert page.locator(".topbar").evaluate("e=>getComputedStyle(e).position")== "sticky"
+        # React shell deliberately changes desktop navigation to a collapsible rail.
+        expect(page.locator("html")).to_have_class(__import__("re").compile(r"studio-react"))
+        assert page.locator(".studio-nav").bounding_box()["width"] >= 200
+        page.locator(".studio-rail-toggle").click()
+        expect(page.locator("body")).to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
+        assert page.locator(".studio-nav").bounding_box()["width"] <= 80
+        page.locator(".studio-rail-toggle").click()
+        expect(page.locator("body")).not_to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
+        page.locator(".studio-find").click()
+        expect(page.locator(".studio-search-dialog")).to_be_visible()
+        page.locator(".studio-search-box input").fill("respiratory")
+        expect(page.locator(".studio-search-results a").last).to_have_attribute("href","./?library=1&q=respiratory")
+        page.keyboard.press("Escape")
+        expect(page.locator(".studio-search-dialog")).to_be_hidden()
+
         # V11.2: actual computed layout, keyboard focus and daily milestone grid.
         expect(page.locator("#home #library-overview")).to_have_count(0)
         totals=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["totals"]
@@ -539,8 +554,8 @@ try:
         page.evaluate("()=>{localStorage.removeItem(routineKey);document.dispatchEvent(new CustomEvent('study-progress-change'))}")
         expect(page.locator(".performance-period[data-period=daily] strong")).to_have_text("0")
         assert page.locator(".hero").bounding_box()["height"]<=240
-        assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
-        assert page.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return a.nextElementSibling===b&&!!(b.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
+        assert page.locator("#performance-panel").bounding_box()["y"]>page.locator("#daily-study").bounding_box()["y"]
+        assert page.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return b.nextElementSibling===a&&!!(a.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
         expect(page.locator(".daily-week-details")).to_have_attribute("open","")
         expect(page.locator(".study-day.today")).to_be_visible()
         expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
@@ -1016,7 +1031,7 @@ try:
             verify_daily_palette(mobile)
             assert mobile.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName==='none'")
             assert mobile.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
-            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "My Progress", "Library", "Metrics", "More"]
+            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "My Progress", "Metrics", "More"]
             expect(mobile.locator("#home-question-inventory")).to_have_count(0)
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
@@ -1038,8 +1053,8 @@ try:
                 assert mobile.locator(".hero").bounding_box()["height"]<=300
                 assert mobile.locator(".hero-actions .cta").bounding_box()["height"]>=43
                 assert mobile.locator(".hero-secondary").bounding_box()["height"]>=43
-                assert mobile.locator("#performance-panel").bounding_box()["y"]<mobile.locator("#daily-study").bounding_box()["y"]
-                assert mobile.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return a.nextElementSibling===b&&!!(b.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
+                assert mobile.locator("#performance-panel").bounding_box()["y"]>mobile.locator("#daily-study").bounding_box()["y"]
+                assert mobile.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return b.nextElementSibling===a&&!!(a.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
                 assert mobile.locator(".daily-milestones").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==2
                 expect(mobile.locator(".daily-week-details")).to_have_attribute("open","")
                 expect(mobile.locator(".study-day.today")).to_be_visible()
@@ -1071,6 +1086,12 @@ try:
                 expect(mobile.locator("#saved-link")).not_to_be_visible()
                 assert mobile.locator("#library-link").bounding_box()["height"]>=43
                 assert mobile.locator(".topbar").bounding_box()["height"]<=120
+                assert mobile.locator(".studio-nav").bounding_box()["y"] >= height-90
+                bar=mobile.locator(".topbar").bounding_box()
+                for selector in (".studio-brand",".studio-find","#theme"):
+                    box=mobile.locator(selector).bounding_box()
+                    assert bar["y"] <= box["y"] and box["y"]+box["height"] <= bar["y"]+bar["height"]+1
+
                 mobile.locator("#nav-more>summary").tap()
                 mobile.keyboard.press("Escape")
                 expect(mobile.locator("#saved-link")).not_to_be_visible()
