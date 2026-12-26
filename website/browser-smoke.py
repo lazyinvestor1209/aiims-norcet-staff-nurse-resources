@@ -23,6 +23,8 @@ def ready(page):
             expect(context.locator(".bank-practice-table")).to_be_hidden()
         expect(page.locator(".bank-supporting-references")).not_to_have_attribute("open","")
         expect(page.locator(".bank-support-table a").first).to_be_attached()
+    elif page.locator("#unified-pyq").count():
+        expect(page.locator("#unified-pyq")).to_be_visible(timeout=10000)
     elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
@@ -470,6 +472,8 @@ try:
         assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         expect(personal.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
         assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
+        assert personal.locator("#recent").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(\' \').length===1"), "Resume should keep a compact reading list"
+        assert personal.locator("#recent .recent-card").first.evaluate("e=>e.getBoundingClientRect().height<=170 && e.scrollWidth<=e.clientWidth+2"), "Resume card should fit its compact row"
         personal.evaluate("localStorage.removeItem('nursing-last')")
         personal.close()
         # The source must be the exact checkout; raw-main outages cannot affect Markdown reading.
@@ -515,14 +519,25 @@ try:
         page.locator(".studio-rail-toggle").click()
         expect(page.locator("body")).to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
         assert page.locator(".studio-nav").bounding_box()["width"] <= 80
+        page.reload()
+        expect(page.locator("body")).to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
+        assert page.locator(".studio-nav").bounding_box()["width"] <= 80
         page.locator(".studio-rail-toggle").click()
         expect(page.locator("body")).not_to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
         page.locator(".studio-find").click()
         expect(page.locator(".studio-search-dialog")).to_be_visible()
         page.locator(".studio-search-box input").fill("respiratory")
+        expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FREADME.md']")).to_be_visible()
+        expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FMCQs%2F']")).to_be_visible()
         expect(page.locator(".studio-search-results a").last).to_have_attribute("href","./?library=1&q=respiratory")
         page.keyboard.press("Escape")
         expect(page.locator(".studio-search-dialog")).to_be_hidden()
+        expect(page.locator(".studio-find")).to_be_focused()
+        page.locator(".hero-library").focus()
+        page.keyboard.press("Control+k")
+        expect(page.locator(".studio-search-dialog")).to_be_visible()
+        page.keyboard.press("Escape")
+        expect(page.locator(".hero-library")).to_be_focused()
 
         # V11.2: actual computed layout, keyboard focus and daily milestone grid.
         expect(page.locator("#home #library-overview")).to_have_count(0)
@@ -719,6 +734,61 @@ try:
         expect(page.locator(".pyq-card").first.locator(".pyq-source-links a.video-link").first).to_be_visible()
         no_overflow(page)
         print("Metrics totals, topic filter, PYQ cards, original explanation and source video links passed.",flush=True)
+        # Unified previous-year practice uses the actual published source identities.
+        pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
+        pyq_records=[r for r in chapter["records"] if r["category"]=="pyq"]
+        page.goto(base+"?"+urlencode({"doc":pyq_folder}))
+        ready(page)
+        unified=page.locator("#unified-pyq")
+        expect(unified).to_have_attribute("data-source-slots",str(sum(r["slots"] for r in pyq_records)))
+        expect(unified).to_have_attribute("data-scoreable",str(sum(r["scoreable"] for r in pyq_records)))
+        expect(unified).to_have_attribute("data-interactive",str(sum(r["scoreable"] for r in pyq_records)))
+        assert int(unified.get_attribute("data-source-cards"))>0
+        expect(page.locator("#content h1:visible")).to_have_count(0)
+        expect(unified.locator(".unified-pyq-resources")).not_to_have_attribute("open","")
+        expect(page.locator(".tracked-resource-card")).to_have_count(0)
+        # The user's exact respiration source remains readable here, not a fake scoreable bank.
+        search=unified.get_by_role("searchbox",name="Search previous year questions")
+        search.fill("Cheyne")
+        legacy=unified.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]').first
+        expect(legacy).to_have_attribute("data-mode","source")
+        expect(legacy.locator(".pyq-explanation")).not_to_have_attribute("open","")
+        legacy.locator(".pyq-explanation summary").click()
+        expect(legacy.locator(".pyq-source-links a").first).to_be_visible()
+        search.fill("")
+        exams=unified.get_by_role("combobox",name="Exam")
+        exams.select_option("NORCET")
+        assert unified.locator(".unified-pyq-card").count()>0
+        assert unified.locator(".unified-pyq-card .unified-pyq-meta").evaluate_all("els=>els.every(e=>[...e.children].some(c=>c.textContent==='NORCET'))")
+        exams.select_option("all")
+        # Check a single item from a multi-item source while keeping its other existing
+        # fingerprints. The unified chapter page must never create a synthetic progress bank.
+        multi=next(r for r in pyq_records if r["scoreable"]>=2)
+        search.fill(multi["title"])
+        interactive=unified.locator('.unified-pyq-card[data-mode=interactive][data-source-path="'+multi["path"]+'"]').first
+        expect(interactive).to_be_visible()
+        path=interactive.get_attribute("data-source-path")
+        key=interactive.get_attribute("data-question-key")
+        backup=page.evaluate("()=>localStorage.getItem(routineKey)")
+        try:
+            info=page.evaluate("""async([p,k])=>{const items=parseBank(await read(p)).items,q=items.find(x=>practiceKey(x)===k),other=items.find(x=>practiceKey(x)!==k);const d=emptyRoutine();if(other)updateRoutine(d,p,items,{[other.id]:other.key});localStorage.setItem(routineKey,JSON.stringify(d));return {key:q.key,other:other?practiceKey(other):null,total:items.length}}""",[path,key])
+            assert info["total"]>=2, "Expected a real multi-question source"
+            previous=interactive.locator("input[type=radio][value='"+info["key"]+"']")
+            previous.check()
+            interactive.get_by_role("button",name="Check answer").click()
+            expect(interactive).to_have_attribute("data-outcome","correct")
+            expect(interactive.locator(".unified-pyq-explanation")).to_be_visible()
+            assert page.evaluate("""([p,k,other,total,folder])=>{const d=loadRoutine(),b=d.banks[p];return b.total===total&&b.questions[k].right&&(!other||b.questions[other].right)&&!d.banks[folder]}""",[path,key,info["other"],info["total"],pyq_folder])
+        finally:
+            page.evaluate("""v=>{if(v===null)localStorage.removeItem(routineKey);else localStorage.setItem(routineKey,v);document.dispatchEvent(new CustomEvent('study-progress-change'))}""",backup)
+        no_overflow(page)
+        # Exact direct source URLs remain functional and provide a single-route return.
+        page.goto(base+"?"+urlencode({"doc":pyq_folder+"03C-Respiration-Reported-Evidence.md"}))
+        ready(page)
+        expect(page.locator(".pyq-card").first).to_be_visible()
+        expect(page.locator(".unified-pyq-document-link")).to_be_visible()
+        assert page.locator(".unified-pyq-document-link").evaluate("(a,p)=>new URL(a.href).searchParams.get('doc')===p",pyq_folder)
+        print("Unified chapter PYQ study, national filter, legacy source cards and original-path progress passed.",flush=True)
         # A chapter overview uses Assets/... relative to its own directory.
         page.goto(base + "?" + urlencode({"doc":"Chapters/Respiratory-System/README.md"}))
         ready(page)
@@ -848,9 +918,27 @@ try:
         page.get_by_role("button",name="Back to study material").click()
         print("Quick practice length and seven unique checked questions tracked.",flush=True)
 
+        page.locator(".quiz-config input[type=number]").fill("10")
         page.get_by_role("button", name="Start timed practice").click()
+        clock_ring=page.locator(".quiz-timer-ring")
+        expect(clock_ring).to_be_visible()
+        expect(clock_ring).to_have_attribute("data-urgency","normal")
+        expect(clock_ring).to_have_attribute("role","timer")
+        expect(clock_ring).to_have_attribute("aria-live","off")
+        assert clock_ring.evaluate("e=>{const r=e.getBoundingClientRect();return Math.abs(r.width-r.height)<1&&r.width>=63&&getComputedStyle(e).backgroundImage.includes('conic-gradient')}")
         expect(page.locator("#content")).to_be_hidden()
         expect(page.locator(".original-explanation")).to_have_count(0)
+        page.locator(".quiz-option input[value=B]").check()
+        page.locator(".question-map>summary").click()
+        page.get_by_role("button",name="Next →",exact=True).click()
+        expect(page.locator(".question-map")).to_have_attribute("open","")
+        expect(page.locator(".question-map button[data-index='1']")).to_have_attribute("aria-current","step")
+        page.get_by_role("button",name="← Previous",exact=True).click()
+        expect(page.locator(".question-map")).to_have_attribute("open","")
+        expect(page.locator(".quiz-option input[value=B]")).to_be_checked()
+        page.get_by_role("button",name="Clear answer",exact=True).click()
+        expect(page.locator(".quiz-option input[value=B]")).not_to_be_checked()
+        expect(page.get_by_role("button",name="Clear answer",exact=True)).to_be_focused()
         page.locator(".quiz-option input[value=B]").check()
         page.get_by_role("button", name="Bookmark").click()
         page.get_by_role("button", name="Submit test").click()
@@ -896,9 +984,13 @@ try:
         page.once("dialog", lambda dialog: dialog.accept())
         page.get_by_role("button",name="Start timed practice").click()
         page.locator(".quiz-option input[value=A]").check()
+        timing=page.evaluate("p=>{const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p));return [a.deadline,a.durationMs]}",sample)
         page.get_by_role("button",name="Save & exit").click()
+        expect(page.locator(".quiz-timer-ring")).to_have_count(0)
         page.locator(".quiz-config input[type=checkbox]").uncheck()
         page.get_by_role("button",name="Resume saved attempt").click()
+        expect(page.locator(".quiz-timer-ring")).to_be_visible()
+        assert page.evaluate("p=>{const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p));return [a.deadline,a.durationMs]}",sample)==timing
         expect(page.locator(".quiz-option input[value=A]")).to_be_checked()
         page.get_by_role("button",name="Submit test").click()
         page.get_by_role("button",name="Submit and see results").click()
@@ -975,6 +1067,8 @@ try:
         assert page.locator("#sections [aria-current=page]").evaluate("e=>getComputedStyle(e).overflowWrap")== "anywhere"
         assert page.locator("#content h2").first.evaluate("e=>getComputedStyle(e).overflowWrap")== "anywhere"
         expect(page.locator("#reading-chapter")).to_contain_text("Nursing Foundations")
+        expect(page.locator("#reader-concept-videos")).to_have_attribute("open","")
+        expect(page.locator("#reader-concept-videos .video-watch-link").first).to_be_visible()
         expect(page.locator("#sibling-nav")).to_be_visible()
         chart = page.locator(".flowchart-card").first
         chart.scroll_into_view_if_needed()
@@ -1023,6 +1117,13 @@ try:
         page.goto(base + "?" + urlencode({"doc":"Chapters/Nursing-Foundations/Concepts/"}))
         ready(page)
         expect(page.locator(".file-card").first).to_be_visible()
+        assert page.locator(".reader-head").bounding_box()["height"]<370
+        assert page.locator(".file-card:has(>.resource-question-count)").first.evaluate("e=>e.querySelector(':scope > div').getBoundingClientRect().width>e.getBoundingClientRect().width*.55")
+        videos=page.locator("#reader-concept-videos")
+        expect(videos).not_to_have_attribute("open","")
+        videos.locator(":scope > summary").click()
+        expect(videos.locator(".video-watch-link").first).to_be_visible()
+        videos.locator(":scope > summary").click()
         expect(page.locator("#sections [aria-current=page]")).to_contain_text("Theory")
         expect(page.locator("#sections [aria-current=page] [data-role=theory-count]")).to_be_visible()
         page.unroute("https://api.github.com/repos/**/contents/**")
@@ -1230,10 +1331,18 @@ try:
             mobile.clock.install()
             mobile.locator(".quiz-config input[type=number]").fill("1")
             mobile.get_by_role("button", name="Start timed practice").tap()
+            ring=mobile.locator(".quiz-timer-ring")
+            expect(ring).to_be_visible()
+            expect(ring).to_have_attribute("data-urgency","critical")
+            assert ring.evaluate("e=>{const r=e.getBoundingClientRect();return Math.abs(r.width-r.height)<1&&r.width>=55}")
             assert mobile.locator(".quiz-option").first.bounding_box()["height"] >= 51
             assert mobile.locator(".quiz-option").first.evaluate("e=>parseFloat(getComputedStyle(e).lineHeight)/parseFloat(getComputedStyle(e).fontSize)>=1.5")
             no_overflow(mobile)
-            mobile.clock.fast_forward(61000)
+            mobile.clock.fast_forward(30000)
+            assert ring.evaluate("e=>{const n=parseFloat(e.style.getPropertyValue('--timer-fill'));return n>=45&&n<=55}")
+            assert mobile.evaluate("p=>{const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p)),clock=timedClock(a.deadline,a.durationMs),t=document.querySelector('.quiz-timer-digits').textContent.split(':').map(Number);return Math.abs(t[0]*60+t[1]-clock.seconds)<=1}",sample)
+            mobile.clock.fast_forward(31000)
+            expect(mobile.locator(".quiz-timer-ring")).to_have_count(0)
             expect(mobile.locator(".quiz-panel [role=status]")).to_contain_text("44 skipped")
             assert mobile.evaluate("()=>performanceStudyStats(loadRoutine()).daily.unanswered")==44
             assert mobile.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==0
@@ -1363,6 +1472,13 @@ try:
                 no_overflow(mobile)
                 print("V11.6 mobile disclosures and isolated progress categories passed.",flush=True)
                 assert mobile.locator("#progress-chapter").bounding_box()["height"]>=43
+                no_overflow(mobile)
+            if width in (320,390):
+                mobile.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Previous-Year-Questions/"}))
+                ready(mobile)
+                expect(mobile.locator("#unified-pyq")).to_be_visible()
+                mobile.locator("#unified-pyq").get_by_role("searchbox",name="Search previous year questions").fill("Cheyne")
+                expect(mobile.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]').first).to_be_visible()
                 no_overflow(mobile)
             if width == 320:
                 mobile.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Previous-Year-Questions/01-Nursing-Process-Reported-Evidence.md"}))

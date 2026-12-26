@@ -60,5 +60,16 @@ assert.deepEqual(weakTopicRows({outcomes,banks:{}}),[{path:p,attempted:5,correct
 assert.equal(weakTopicRows({outcomes,banks:{}},6).length,0);
 console.log('Difficulty, additive test history and weak topic checks passed.');
 
+// The displayed clock always follows the deadline, not navigation or interval tick counts.
+const {timedClock}=require('./quiz.js');
+assert.deepEqual(timedClock(600000,600000,0),{seconds:600,text:'10:00',percent:100,urgency:'normal'});
+assert.deepEqual(timedClock(600000,600000,300000),{seconds:300,text:'5:00',percent:50,urgency:'urgent'});
+assert.deepEqual(timedClock(600000,600000,540000),{seconds:60,text:'1:00',percent:10,urgency:'critical'});
+assert.equal(timedClock(600000,600000,599999).text,'0:01');
+assert.deepEqual(timedClock(600000,600000,600001),{seconds:0,text:'0:00',percent:0,urgency:'critical'});
+assert.equal(timedClock(600000,300000,0).percent,100);
+assert.equal(timedClock(600000,undefined,300000).percent,100);
+console.log('Canonical timed clock, ring fill and urgency states passed.');
+
 // Run the root master-paper regression with the existing required quiz test entry point.
 require('./master-mocks.test.cjs');
