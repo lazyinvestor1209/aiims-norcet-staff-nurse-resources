@@ -13,17 +13,17 @@
 - **C.** Adjuvant chemotherapy
 - **D.** Radiotherapy simulation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Adjuvant chemotherapy**
 
-- **A (Incorrect).** Cytology cells examine karne ka diagnostic test hai, post-surgery systemic therapy nahi.
+- **A (Incorrect).** Cytology examines cells for diagnosis; it is not systemic treatment after surgery.
 
-- **B (Incorrect).** Neoadjuvant therapy main definitive treatment se pehle di jaati hai, for example tumor shrink karne ke liye.
+- **B (Incorrect).** Neoadjuvant therapy is given before the main definitive treatment, for example to shrink a tumor.
 
-- **C (Correct).** Adjuvant treatment main treatment ke baad residual microscopic disease ka risk kam karne ke liye diya ja sakta hai. Cancer visible na hone par bhi selected patient ko benefit ho sakta hai.
+- **C (Correct).** Adjuvant treatment may be given after the main treatment to reduce the risk from microscopic residual disease. Selected patients may benefit even when no cancer is visible.
 
-- **D (Incorrect).** Simulation radiation planning appointment hai; chemotherapy timing describe nahi karti.
+- **D (Incorrect).** Simulation is a radiation-planning appointment; it does not describe chemotherapy timing.
 
 **Exam clue:** Adjuvant = additional treatment after primary treatment.
 
@@ -44,17 +44,17 @@
 - **C.** Surgical margin
 - **D.** Radiation field
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Treatment cycle**
 
-- **A (Incorrect).** Grade tissue ke microscopic features describe karta hai, therapy schedule nahi.
+- **A (Incorrect).** Grade describes the microscopic features of tissue, not the treatment schedule.
 
-- **B (Correct).** Cycle mein prescribed treatment period aur planned rest/recovery interval include ho sakta hai. Different regimens ka duration different hota hai, so patient-specific calendar follow karein.
+- **B (Correct).** A cycle may include a prescribed treatment period and a planned rest or recovery interval. Durations vary, so follow the patient's regimen calendar.
 
-- **C (Incorrect).** Surgical margin excision ke cut edge se related pathological information hai.
+- **C (Incorrect).** A surgical margin is a pathological finding concerning the cut edge of an excision.
 
-- **D (Incorrect).** Radiation field irradiated body region ka plan hai, chemotherapy repetition schedule nahi.
+- **D (Incorrect).** The radiation field describes the area of the body to be irradiated, not a chemotherapy repetition schedule.
 
 **Exam clue:** Cycle includes the scheduled treatment and recovery period.
 
@@ -75,17 +75,17 @@
 - **C.** Peak response
 - **D.** Histological remission
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Nadir**
 
-- **A (Correct).** Nadir lowest point ko kehte hain. Timing drug aur regimen ke according vary karti hai; infection risk assessment mein actual counts aur clinical symptoms important hain.
+- **A (Correct).** Nadir means the lowest point. Timing varies by drug and regimen; actual counts and clinical symptoms matter when assessing infection risk.
 
-- **B (Incorrect).** Maintenance dose prescribed ongoing medication amount hai; measured cell count ka minimum nahi.
+- **B (Incorrect).** A maintenance dose is the amount prescribed for ongoing treatment, not the lowest measured cell count.
 
-- **C (Incorrect).** Peak response highest value ya effect refer kar sakti hai. Yahan count minimum hai.
+- **C (Incorrect).** Peak response may refer to the highest value or effect. The count here is at its lowest.
 
-- **D (Incorrect).** Remission disease response describe karta hai, neutrophil count minimum nahi.
+- **D (Incorrect).** Remission describes disease response, not the lowest neutrophil count.
 
 **Exam clue:** Nadir = lowest count, timing depends on regimen.
 
@@ -106,17 +106,17 @@
 - **C.** To replace intravenous access
 - **D.** To prevent or reduce treatment-related nausea and vomiting
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. To prevent or reduce treatment-related nausea and vomiting**
 
-- **A (Incorrect).** Stage diagnostic and clinical evidence se assigned hoti hai. Antiemetics staging test nahi hain.
+- **A (Incorrect).** Stage is assigned from diagnostic and clinical evidence. Antiemetics are not staging tests.
 
-- **B (Incorrect).** Antiemetics nausea pathways affect karte hain, platelet production therapy nahi.
+- **B (Incorrect).** Antiemetics affect nausea pathways; they do not produce platelets.
 
-- **C (Incorrect).** IV access drug delivery ke liye needed hai according to regimen; antiemetic access replacement nahi.
+- **C (Incorrect).** IV access is needed for drug delivery according to the regimen. Antiemetics do not replace access.
 
-- **D (Correct).** Antiemetics pehle dene se nausea/vomiting prevent ya reduce ho sakte hain. Regimen's emetic risk aur patient factors ke according prescription follow karein.
+- **D (Correct).** Giving antiemetics beforehand can prevent or reduce nausea and vomiting. Follow prescriptions according to the regimen's emetic risk and patient factors.
 
 **Exam clue:** Prophylaxis means preventing symptoms before they occur.
 
@@ -137,17 +137,17 @@
 - **C.** Lymphoedema
 - **D.** Ascites
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Oral mucositis**
 
-- **A (Correct).** Mucositis mucosal lining ki inflammation aur ulceration hai. Pain, reduced intake aur infection risk assess karna important hai. Every oral lesion ka cause automatically assume na karein.
+- **A (Correct).** Mucositis is inflammation and ulceration of a mucosal lining. Assess pain, reduced intake and infection risk. Do not automatically assume the cause of every oral lesion.
 
-- **B (Incorrect).** Alopecia hair loss describe karta hai, mouth lining injury nahi.
+- **B (Incorrect).** Alopecia describes hair loss, not injury to the mouth lining.
 
-- **C (Incorrect).** Lymphoedema impaired lymphatic drainage se swelling hoti hai.
+- **C (Incorrect).** Lymphoedema is swelling caused by impaired lymph drainage.
 
-- **D (Incorrect).** Ascites peritoneal cavity mein fluid accumulation hai.
+- **D (Incorrect).** Ascites is fluid accumulation in the peritoneal cavity.
 
 **Exam clue:** Mucositis = inflamed mucosal lining.
 
@@ -168,17 +168,17 @@
 - **C.** Tumor grading
 - **D.** Postoperative ileus
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Anticipatory nausea**
 
-- **A (Incorrect).** Delayed nausea therapy ke baad later period mein hoti hai. Here symptoms next administration se pehle start hain.
+- **A (Incorrect).** Delayed nausea occurs later after treatment. Here symptoms begin before the next administration.
 
-- **B (Correct).** Anticipatory nausea previous unpleasant treatment experience aur environmental cues se associated ho sakti hai. Patient ko blame na karein; oncology team symptom prevention and anxiety support assess kare.
+- **B (Correct).** Anticipatory nausea can be associated with previous unpleasant treatment experiences and environmental cues. Avoid blaming the patient; the oncology team assesses symptom prevention and anxiety support.
 
-- **C (Incorrect).** Tumor grade nausea onset ka pattern nahi.
+- **C (Incorrect).** Tumor grade does not describe the timing of nausea.
 
-- **D (Incorrect).** Ileus bowel motility impairment hai, clinic-linked learned nausea ka specific term nahi.
+- **D (Incorrect).** Ileus is impaired bowel movement; it is not the specific term for learned nausea linked to a clinic.
 
 **Exam clue:** Before treatment, associated with prior experience = anticipatory.
 
@@ -199,17 +199,17 @@
 - **C.** Food waste
 - **D.** Designated hazardous drug waste stream
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Designated hazardous drug waste stream**
 
-- **A (Incorrect).** Drug contamination ordinary paper recycling ko unsafe bana sakti hai.
+- **A (Incorrect).** Drug contamination can make ordinary paper recycling unsafe.
 
-- **B (Incorrect).** Public waste stream exposure risk ko control nahi karti. Hazardous waste segregation follow karein.
+- **B (Incorrect).** Public waste disposal does not control the exposure risk. Follow hazardous waste segregation requirements.
 
-- **C (Incorrect).** Food waste containers hazardous drug contaminated items ke liye designed nahi hote.
+- **C (Incorrect).** Food waste containers are not designed for items contaminated with hazardous drugs.
 
-- **D (Correct).** Designated waste containers and disposal procedure drug contamination ko safely manage karne ke liye required hain. Local policy aur applicable rules determine exact container and disposal method.
+- **D (Correct).** Designated containers and disposal procedures are needed to manage drug contamination safely. The exact container and method depend on local policy and applicable rules.
 
 **Exam clue:** Hazardous drug contamination requires designated disposal.
 
@@ -230,17 +230,17 @@
 - **C.** Immune checkpoint inhibition
 - **D.** Routine blood transfusion
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Immune checkpoint inhibition**
 
-- **A (Incorrect).** Radiation ionizing energy se target tissues treat karti hai. Immune inhibitory checkpoint removal specific mechanism nahi.
+- **A (Incorrect).** Radiation treats targeted tissue with ionizing energy. Removal of an inhibitory immune checkpoint is not its specific mechanism.
 
-- **B (Incorrect).** Antiemetics nausea/vomiting control karte hain.
+- **B (Incorrect).** Antiemetics control nausea and vomiting.
 
-- **C (Correct).** Checkpoint inhibitors inhibitory immune signals ko block kar sakte hain, allowing immune response against tumor. Healthy tissue inflammation bhi possible hai; mechanism treatment guarantee nahi.
+- **C (Correct).** Checkpoint inhibitors can block inhibitory immune signals, allowing an immune response against a tumor. Inflammation of healthy tissue is also possible; the mechanism does not guarantee success.
 
-- **D (Incorrect).** Transfusion selected blood component replace karti hai; immune checkpoint blockade nahi.
+- **D (Incorrect).** Transfusion replaces a selected blood component, not an immune checkpoint.
 
 **Exam clue:** Checkpoint inhibitor releases an immune brake.
 
@@ -261,17 +261,17 @@
 - **C.** Providing symptom relief without any biological action
 - **D.** Removing all regional lymph nodes in every patient
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Interfering with a defined molecular target involved in tumor behavior**
 
-- **A (Incorrect).** All cancers same drug respond nahi karte, aur molecular selection targeted approach ka central concept hai.
+- **A (Incorrect).** Not every cancer responds to the same drug, and molecular selection is central to targeted treatment.
 
-- **B (Correct).** Targeted treatment selected molecular pathways ya proteins ke against designed hota hai. Suitability depends on cancer type, biomarker and clinical indication; toxicity still possible.
+- **B (Correct).** Targeted treatment is designed to act against selected molecular pathways or proteins. Suitability depends on cancer type, biomarker and indication; toxicity remains possible.
 
-- **C (Incorrect).** Symptom relief possible benefit ho sakti hai, but targeted therapy biological target act karti hai.
+- **C (Incorrect).** Symptom relief may be a benefit, but targeted therapy acts on a biological target.
 
-- **D (Incorrect).** Lymph node surgery local procedure hai, molecular drug mechanism nahi.
+- **D (Incorrect).** Lymph node surgery is a local procedure, not a molecular drug mechanism.
 
 **Exam clue:** Targeted treatment acts on a selected biological target.
 
@@ -292,17 +292,17 @@
 - **C.** Review the exact regimen calendar, including planned non-treatment days, and confirm understanding
 - **D.** Use the same schedule as another patient receiving a different regimen
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Review the exact regimen calendar, including planned non-treatment days, and confirm understanding**
 
-- **A (Incorrect).** Route oral hone se schedule automatically continuous nahi ho jata. Independent change overdose/toxicity risk badha sakta hai.
+- **A (Incorrect).** An oral route does not automatically mean a continuous schedule. Independent changes can increase overdose and toxicity risk.
 
-- **B (Incorrect).** Symptoms alone treatment schedule decide nahi karte. Toxicity concerns team ko report karna important hai.
+- **B (Incorrect).** Symptoms alone do not determine the treatment schedule. Report toxicity concerns to the team.
 
-- **C (Correct).** Oral medicines bhi high-risk therapy ho sakti hain. Written regimen calendar, dose timing and rest days patient ke saath verify karein; teach-back se confusion identify karein.
+- **C (Correct).** Oral medicines can also be high-risk treatment. Verify the written calendar, timing and rest days with the patient; use teach-back to identify confusion.
 
-- **D (Incorrect).** Different drugs aur regimens ke schedules alag ho sakte hain. Another patient's prescription copy nahi karni.
+- **D (Incorrect).** Drug and regimen schedules differ. Never copy another patient's prescription.
 
 **Exam clue:** Oral route does not mean a continuous daily schedule.
 
@@ -323,17 +323,17 @@
 - **C.** Stop all anticancer treatment permanently
 - **D.** Contact the oncology team or oncology pharmacist for drug-specific advice rather than doubling
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Contact the oncology team or oncology pharmacist for drug-specific advice rather than doubling**
 
-- **A (Incorrect).** Double dose exposure and toxicity increase kar sakti hai. Missing dose ka management drug-specific hota hai.
+- **A (Incorrect).** A double dose may increase exposure and toxicity. Missed-dose management depends on the specific drug.
 
-- **B (Incorrect).** Rest period marrow aur normal tissue recovery ke liye planned ho sakta hai. Extra tablets independently add karna unsafe hai.
+- **B (Incorrect).** Rest periods may allow recovery of marrow and normal tissue. Adding extra tablets independently is unsafe.
 
-- **C (Incorrect).** Permanent discontinuation specialist decision hai. One missed dose automatically all treatment stop karne ka reason nahi.
+- **C (Incorrect).** Permanent discontinuation is a specialist decision. One missed dose does not automatically justify stopping all treatment.
 
-- **D (Correct).** Oncology pharmacist/team exact medicine, dose and timing check karke approved missed-dose guidance de sakti hai. Missed event document karein; independently catch-up dose na prescribe karein.
+- **D (Correct).** The oncology pharmacist or team can check the medicine, dose and timing and provide approved missed-dose advice. Record the missed dose and do not independently prescribe a catch-up dose.
 
 **Exam clue:** Missed oral anticancer dose: never improvise a catch-up dose.
 
@@ -354,17 +354,17 @@
 - **C.** Assume all oral preparations may be opened safely
 - **D.** Crush every anticancer tablet using ordinary kitchen equipment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Consult the oncology pharmacist about an approved formulation or administration method**
 
-- **A (Correct).** Oncology pharmacist formulation-specific safe method, alternate route or product review kar sakta hai. Approved instructions milne tak unauthorized manipulation avoid karein.
+- **A (Correct).** The oncology pharmacist can review safe methods specific to the formulation or an alternate route or product. Avoid unauthorized manipulation until approved instructions are available.
 
-- **B (Incorrect).** Product instructions differ karte hain; unapproved splitting dose or formulation alter kar sakti hai.
+- **B (Incorrect).** Product instructions differ. Unapproved splitting may alter dose or formulation.
 
-- **C (Incorrect).** Capsule opening ya crushing universal safe nahi. Some formulations have specific approved alternatives only.
+- **C (Incorrect).** Opening or crushing capsules is not universally safe. Some formulations have specific approved alternatives only.
 
-- **D (Incorrect).** Crushing hazardous drug powder exposure and dose delivery problems create kar sakta hai. Kitchen equipment contamination bhi possible hai.
+- **D (Incorrect).** Crushing a hazardous medicine can expose people to powder and affect dose delivery. Kitchen equipment may also become contaminated.
 
 **Exam clue:** Do not crush hazardous anticancer medicines without specialist verification.
 
@@ -385,17 +385,17 @@
 - **C.** Allow routine cleaning staff to proceed without warning
 - **D.** Restrict access and activate the institutional hazardous-drug spill procedure using trained personnel
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Restrict access and activate the institutional hazardous-drug spill procedure using trained personnel**
 
-- **A (Incorrect).** Leaking bag sterility, dose integrity aur occupational safety compromise kar sakti hai. Administration hold karke pharmacy review karein.
+- **A (Incorrect).** A leaking bag may compromise sterility, dose integrity and staff safety. Hold administration and obtain pharmacy review.
 
-- **B (Incorrect).** Visitors untrained and unprotected ho sakte hain. Direct exposure unnecessarily increase ho sakta hai.
+- **B (Incorrect).** Visitors may lack training and protection. Direct exposure could increase unnecessarily.
 
-- **C (Incorrect).** Routine cleaning without hazardous drug precautions contamination spread kar sakti hai. Staff ko hazard communicate karna zaroori hai.
+- **C (Incorrect).** Routine cleaning without hazardous drug precautions may spread contamination. Inform staff of the hazard.
 
-- **D (Correct).** Exposure prevent karne ke liye area secure karna aur trained response initiate karna important hai. Spill kit, appropriate PPE and reporting local protocol ke according use hote hain.
+- **D (Correct).** Secure the area and initiate a trained response to prevent exposure. Use a spill kit, appropriate protective equipment and reporting procedures according to local protocol.
 
 **Exam clue:** Hazardous spill = restrict access and follow the specialist spill process.
 
@@ -416,17 +416,17 @@
 - **C.** All anticancer agents require continuous heating
 - **D.** Compress selection depends only on the patient's age
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Thermal measures differ by drug and the wrong measure may worsen tissue injury**
 
-- **A (Correct).** Extravasated agent ke hisaab se warm ya cold compress aur antidote protocol differ karte hain. Exact drug verify karke approved procedure follow karein.
+- **A (Correct).** Warm or cold compresses and antidote protocols differ according to the extravasated drug. Verify the exact drug and follow the approved procedure.
 
-- **B (Incorrect).** Universal cold rule galat hai; kuch drugs ke liye warmth indicated ho sakti hai.
+- **B (Incorrect).** A universal cold-compress rule is incorrect; warmth may be indicated for some drugs.
 
-- **C (Incorrect).** Universal heat rule bhi unsafe hai; drug-specific guidance follow hoti hai.
+- **C (Incorrect).** A universal heat rule is also unsafe. Follow drug-specific guidance.
 
-- **D (Incorrect).** Age important clinical context ho sakti hai, lekin compress choice ka primary basis extravasated agent hai.
+- **D (Incorrect).** Age may be clinically relevant, but the extravasated drug is the main basis for selecting a compress.
 
 **Exam clue:** Use agent-specific extravasation guidance.
 
@@ -445,17 +445,17 @@
 - **C.** Hold commencement and resolve the required premedication step according to protocol
 - **D.** Substitute any available antihistamine without an order
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Hold commencement and resolve the required premedication step according to protocol**
 
-- **A (Incorrect).** Premedication ka purpose regimen-specific reaction or symptom prevention ho sakta hai. Later documentation actual missed step correct nahi karti.
+- **A (Incorrect).** Premedication may prevent reactions or symptoms specific to the regimen. Later documentation does not correct an actually missed step.
 
-- **B (Incorrect).** Previous tolerance future reaction absence guarantee nahi. Required preventive steps follow karein.
+- **B (Incorrect).** Previous tolerance does not guarantee that future reactions will not occur. Follow the required prevention steps.
 
-- **C (Correct).** Infusion start se pehle protocol requirements verify karein. Missed premedication clarify karke authorized treatment plan follow karna safe hai.
+- **C (Correct).** Verify protocol requirements before starting an infusion. Clarify missed premedication and follow the authorized treatment plan.
 
-- **D (Incorrect).** Different medications, timing and doses prescribed regimen par depend karte hain. Unauthorized substitution unsafe hai.
+- **D (Incorrect).** Medications, timing and doses depend on the prescribed regimen. Unauthorized substitution is unsafe.
 
 **Exam clue:** Required premedication is a pre-infusion safety gate.
 
@@ -476,17 +476,17 @@
 - **C.** The symptom must be anticipatory nausea
 - **D.** The patient necessarily has disease progression
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Delayed treatment-related emesis is possible; assess other causes and review the prescribed antiemetic plan**
 
-- **A (Incorrect).** Chemotherapy nausea/vomiting ka delayed phase first 24 hours ke baad develop ho sakta hai. Timing treatment effect exclude nahi karti.
+- **A (Incorrect).** The delayed phase of chemotherapy nausea and vomiting may develop after the first 24 hours. Timing does not exclude a treatment effect.
 
-- **B (Correct).** Delayed emesis possible hai. Fluid intake, urine output, severity aur red flags assess karein; persistent or severe symptoms promptly escalate karein. Oncology team regimen-specific prevention review karegi.
+- **B (Correct).** Delayed vomiting is possible. Assess fluid intake, urine output, severity and warning signs; promptly escalate persistent or severe symptoms. The oncology team reviews regimen-specific prevention.
 
-- **C (Incorrect).** Anticipatory symptoms next treatment se pehle cues se associated hote hain. Here symptoms recent therapy ke baad develop hue.
+- **C (Incorrect).** Anticipatory symptoms are associated with cues before the next treatment. Here symptoms followed recent treatment.
 
-- **D (Incorrect).** Vomiting alone progression prove nahi karta. Infection, obstruction, metabolic causes and drugs bhi assess ho sakte hain.
+- **D (Incorrect).** Vomiting alone does not prove progression. Infection, obstruction, metabolic causes and medicines may also require assessment.
 
 **Exam clue:** Delayed nausea can occur after the initial 24-hour period.
 
@@ -507,17 +507,17 @@
 - **C.** Tell the patient to increase the anticancer dose to offset any interaction
 - **D.** Advise stopping all long-term prescribed medicines without review
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Record the exact product and arrange interaction review by the oncology team or pharmacist**
 
-- **A (Correct).** Supplement name, ingredients, dose and frequency clarify karein. Oral anticancer exposure metabolism, absorption or drug interaction se affect ho sakta hai. Pharmacist agent-specific review karega.
+- **A (Correct).** Clarify the supplement name, ingredients, dose and frequency. Metabolism, absorption or drug interactions may affect exposure to oral anticancer medicines. The pharmacist reviews the specific agents.
 
-- **B (Incorrect).** Natural ya OTC label interaction absence prove nahi karta. Some products pharmacokinetics ya toxicity influence kar sakte hain.
+- **B (Incorrect).** A natural or over-the-counter label does not prove absence of interactions. Some products influence medicine levels or toxicity.
 
-- **C (Incorrect).** Dose increase without authorized clinical review dangerous ho sakti hai. Interaction direction unknown hai.
+- **C (Incorrect).** Increasing a dose without authorized clinical review may be dangerous. The direction of the interaction is unknown.
 
-- **D (Incorrect).** Other prescribed medicines important conditions treat kar sakti hain. Abrupt stopping without review harmful ho sakta hai.
+- **D (Incorrect).** Other prescribed medicines may treat important conditions. Stopping them abruptly without review can be harmful.
 
 **Exam clue:** Include OTC products in oncology medication reconciliation.
 
@@ -538,17 +538,17 @@
 - **C.** Withhold administration and consult the pharmacy about preparation integrity
 - **D.** Administer the bag because the label is correct
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Withhold administration and consult the pharmacy about preparation integrity**
 
-- **A (Incorrect).** Vigorous agitation drug-specific preparation rules violate kar sakti hai. Particle cause identify nahi hua.
+- **A (Incorrect).** Vigorous shaking may violate drug-specific preparation requirements. The cause of the particles has not been identified.
 
-- **B (Incorrect).** Unapproved filter drug delivery alter kar sakta hai aur compromised product safe prove nahi karta.
+- **B (Incorrect).** An unapproved filter may alter drug delivery and cannot prove a compromised product is safe.
 
-- **C (Correct).** Unexpected precipitation or contamination possibility requires pharmacy review. Correct storage and approved preparation information verify karne tak bag administer na karein.
+- **C (Correct).** Unexpected precipitation or possible contamination requires pharmacy review. Do not administer the bag until correct storage and approved preparation information are verified.
 
-- **D (Incorrect).** Correct label product integrity guarantee nahi karta. Visible abnormality separate safety issue hai.
+- **D (Incorrect).** A correct label does not guarantee product integrity. Visible abnormalities are a separate safety issue.
 
 **Exam clue:** Unexpected particles or leakage: do not administer until verified.
 
@@ -569,17 +569,17 @@
 - **C.** Change the administration date in the record to match the label without clarification
 - **D.** Withhold the drug until the authorized regimen, cycle day and order are reconciled
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Withhold the drug until the authorized regimen, cycle day and order are reconciled**
 
-- **A (Incorrect).** Identity matching essential hai, but regimen and cycle-day mismatch dose duplication or wrong therapy ka risk hai.
+- **A (Incorrect).** Identity matching is essential, but a mismatch in regimen or cycle day risks duplicate dosing or the wrong treatment.
 
-- **B (Incorrect).** Previous-cycle prescription current decision replace nahi karti. Dose or schedule toxicity and response ke basis par change ho sakta hai.
+- **B (Incorrect).** An earlier cycle's prescription does not replace the current decision. Dose or schedule may change according to toxicity and response.
 
-- **C (Incorrect).** Record alter karke mismatch hide karna unsafe hai. Original discrepancy transparently clarify and document karein.
+- **C (Incorrect).** Changing the record to hide the mismatch is unsafe. Clearly document and resolve the original discrepancy.
 
-- **D (Correct).** Cancer therapy mein exact regimen, day and authorized dose verify karna high-risk safety step hai. Discrepancy resolve karke qualified team documented authorization provide karegi.
+- **D (Correct).** Verifying the exact regimen, day and authorized dose is a high-risk cancer therapy safety step. Resolve discrepancies and obtain documented authorization from the qualified team.
 
 **Exam clue:** Correct patient alone is not enough; verify regimen and cycle day.
 
@@ -600,17 +600,17 @@
 - **C.** Treat only the itching and ignore breathing symptoms
 - **D.** Remove all monitoring equipment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Stop the infusion and activate the emergency assessment and treatment protocol**
 
-- **A (Incorrect).** New wheeze and light-headedness severe systemic reaction suggest kar sakte hain. Continuing infusion may worsen exposure and instability.
+- **A (Incorrect).** New wheezing and light-headedness may suggest a severe systemic reaction. Continuing the infusion can worsen exposure and instability.
 
-- **B (Correct).** Infusion stop, emergency assistance, airway/breathing/circulation assessment and prescribed emergency protocol urgently needed hain. Further drug delivery and access management authorized team decide karegi.
+- **B (Correct).** Urgently stop the infusion, obtain emergency assistance, assess airway, breathing and circulation, and follow the prescribed emergency protocol. The authorized team decides further drug delivery and access management.
 
-- **C (Incorrect).** Breathing and circulatory symptoms possible anaphylaxis indicate karte hain. Only skin symptom treat karna inadequate hai.
+- **C (Incorrect).** Breathing and circulatory symptoms may indicate anaphylaxis. Treating only skin symptoms is inadequate.
 
-- **D (Incorrect).** Monitoring vital signs and oxygenation urgent assessment ka important part hai. Equipment remove karna priority nahi.
+- **D (Incorrect).** Monitoring vital signs and oxygenation is an important part of urgent assessment. Removing equipment is not the priority.
 
 **Exam clue:** Systemic symptoms during infusion require immediate escalation.
 
@@ -631,17 +631,17 @@
 - **C.** Repeat half the dose without knowing absorption
 - **D.** Skip every remaining dose in the current cycle without contacting the team
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Do not advise an automatic replacement dose; document the event and obtain drug-specific oncology guidance**
 
-- **A (Incorrect).** Entire repeat dose partially absorbed original dose ke saath toxicity increase kar sakti hai.
+- **A (Incorrect).** A full repeat dose may increase toxicity if some of the original dose was already absorbed.
 
-- **B (Correct).** Absorbed quantity unknown ho sakti hai. Automatic redosing excess exposure cause kar sakti hai. Time, vomiting, intake and hydration status record karein and oncology advice obtain karein.
+- **B (Correct).** The absorbed amount may be unknown. Automatic redosing can cause excess exposure. Record timing, vomiting, intake and hydration status, and obtain oncology advice.
 
-- **C (Incorrect).** Half dose estimate actual absorption measure nahi karta. Independent fraction decide karna unsafe hai.
+- **C (Incorrect).** A half-dose estimate does not measure actual absorption. Choosing a replacement fraction independently is unsafe.
 
-- **D (Incorrect).** Every remaining dose stop karna regimen plan change hai. Vomiting severity and next steps treating team review karegi.
+- **D (Incorrect).** Stopping every remaining dose changes the regimen. The treating team reviews the vomiting severity and next steps.
 
 **Exam clue:** Vomited dose ≠ automatically lost dose.
 
@@ -662,17 +662,17 @@
 - **C.** Withhold treatment initiation and obtain the prescribed toxicity and laboratory review
 - **D.** Record the laboratory value as normal so the appointment can proceed
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Withhold treatment initiation and obtain the prescribed toxicity and laboratory review**
 
-- **A (Incorrect).** Booking treatment ki safety clearance guarantee nahi karta. New toxicity and hold criterion present hain.
+- **A (Incorrect).** Booking treatment does not guarantee safety clearance. New toxicity and a hold criterion are present.
 
-- **B (Incorrect).** Dose reduction clinical prescription decision hai. Nurse independently amount estimate nahi karti.
+- **B (Incorrect).** Dose reduction is a clinical prescribing decision. The nurse does not independently estimate the amount.
 
-- **C (Correct).** Protocol hold criterion patient protection ke liye hota hai. Symptoms, hydration and lab findings report karke authorized clinician's clearance and any revised order obtain karein.
+- **C (Correct).** A protocol hold criterion protects the patient. Report symptoms, hydration and laboratory findings, obtain the clinician's clearance and any revised order.
 
-- **D (Incorrect).** False documentation patient safety aur clinical decisions compromise karti hai. Actual laboratory value preserve karein.
+- **D (Incorrect).** False documentation compromises patient safety and clinical decisions. Preserve the actual laboratory value.
 
 **Exam clue:** A documented hold criterion requires review, not improvisation.
 
@@ -693,17 +693,17 @@
 - **C.** Touch the equipment and wipe gloves afterward
 - **D.** Use the same gloves until the entire shift ends
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Remove and dispose of contaminated gloves safely, perform hand hygiene, and use appropriate fresh protection before subsequent tasks**
 
-- **A (Correct).** Contaminated PPE ko approved waste process se remove karna cross-contamination reduce karta hai. Hand hygiene and fresh appropriate protection institutional workflow ke according follow karein.
+- **A (Correct).** Removing contaminated protective equipment through the approved waste process reduces cross-contamination. Follow institutional procedures for hand hygiene and fresh protection.
 
-- **B (Incorrect).** Patient ko medication equipment operate karna safe substitute nahi. Qualified staff responsible hain.
+- **B (Incorrect).** Asking the patient to operate medication equipment is not a safe substitute. Qualified staff are responsible.
 
-- **C (Incorrect).** Contaminated glove se shared surface par drug transfer ho sakta hai. Later glove wiping surface contamination undo nahi karti.
+- **C (Incorrect).** A contaminated glove can transfer drug to a shared surface. Later wiping the glove does not undo surface contamination.
 
-- **D (Incorrect).** Gloves time ke saath contaminated rehte hain; long reuse exposure risk increase kar sakta hai.
+- **D (Incorrect).** Gloves may remain contaminated over time; prolonged reuse may increase exposure risk.
 
 **Exam clue:** Avoid transferring hazardous residues to shared controls.
 
@@ -724,17 +724,17 @@
 - **C.** Treat every symptom as ordinary cytotoxic marrow suppression
 - **D.** Promptly communicate possible immune-related toxicity and arrange clinical assessment of severity and alternative causes
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Promptly communicate possible immune-related toxicity and arrange clinical assessment of severity and alternative causes**
 
-- **A (Incorrect).** Activated immune response healthy organs ko affect kar sakti hai. Cancer location alone toxicity distribution determine nahi karti.
+- **A (Incorrect).** Activated immune responses can affect healthy organs. The cancer location alone does not determine where toxicity occurs.
 
-- **B (Incorrect).** Immune-mediated adverse events can become serious. New persistent or severe symptoms ka timely clinical review important hai.
+- **B (Incorrect).** Immune-mediated adverse events can become serious. New persistent or severe symptoms require timely clinical review.
 
-- **C (Incorrect).** Checkpoint toxicity different mechanisms se occur kar sakti hai; marrow suppression universal explanation nahi.
+- **C (Incorrect).** Checkpoint toxicity may have different mechanisms. Marrow suppression is not a universal explanation.
 
-- **D (Correct).** Nurse agent, timing, onset, severity and associated symptoms document karke oncology team ko alert kare. Clinical evaluation infection, other drugs and alternate causes assess karegi. Independent steroid or treatment change nahi karein.
+- **D (Correct).** Document the agent, timing, onset, severity and associated symptoms and alert the oncology team. Clinical evaluation considers infection, other medicines and alternative causes. Do not independently change steroid or cancer treatment.
 
 **Exam clue:** Immunotherapy can cause inflammation beyond the tumor site.
 

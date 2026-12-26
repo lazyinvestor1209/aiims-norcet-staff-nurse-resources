@@ -15,17 +15,17 @@
 - **C.** Give a live vaccine immediately
 - **D.** Treat only with a cooling sponge and discharge
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Urgent assessment for febrile neutropenia and prompt treatment pathway**
 
-Neutrophils infection se ladne wale white cells hain. Chemotherapy se ye bahut kam ho sakte hain. Fever serious infection ka eklauta early sign bhi ho sakta hai, isliye urgent protocol chahiye.
+Neutrophils are white blood cells that fight infection. Chemotherapy can cause their count to become very low. Fever may be the only early sign of serious infection, so urgent assessment and treatment under the protocol are needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Wait karne se sepsis worsen ho sakti hai.
-- **C.** Live vaccine immunosuppression mein unsafe ho sakti hai.
-- **D.** Cooling infection ka cause treat nahi karti.
+- **B.** Waiting can allow sepsis to worsen.
+- **C.** Live vaccines may be unsafe during immunosuppression.
+- **D.** Cooling does not treat the cause of infection.
 
 </details>
 
@@ -40,17 +40,17 @@ Neutrophils infection se ladne wale white cells hain. Chemotherapy se ye bahut k
 - **C.** Remove the cannula immediately before checking the drug-specific protocol
 - **D.** Stop infusion and follow the extravasation protocol without flushing
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Stop infusion and follow the extravasation protocol without flushing**
 
-Vesicant medicine vein se bahar leak ho toh tissue damage ho sakta hai. Nurse infusion stop karti hai aur drug-specific protocol follow karti hai. Cannula aspiration ke liye temporarily needed ho sakti hai.
+A vesicant medicine can damage tissue if it leaks outside the vein. Stop the infusion and follow the drug-specific protocol. The cannula may temporarily be needed for aspiration.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Pressure leakage badha sakta hai.
-- **B.** Flush se drug tissues mein aur spread ho sakti hai.
-- **C.** Cannula removal ka timing protocol se decide hota hai.
+- **A.** Pressure may increase leakage.
+- **B.** Flushing may spread the medicine further into tissues.
+- **C.** The protocol determines when the cannula should be removed.
 
 </details>
 
@@ -65,17 +65,17 @@ Vesicant medicine vein se bahar leak ho toh tissue damage ho sakta hai. Nurse in
 - **C.** Tumor lysis syndrome
 - **D.** Uncomplicated iron deficiency
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Tumor lysis syndrome**
 
-Cancer cells bahut jaldi tootne par unke andar ke substances blood mein aa jaate hain. Kidney aur heart ko harm ho sakta hai. Nurse labs aur ECG ke saath urgent treatment review leti hai.
+When many cancer cells break down rapidly, substances inside them enter the bloodstream. The kidneys and heart may be harmed. The nurse arranges urgent treatment review with laboratory tests and ECG.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dehydration possible ho sakti hai par tumor lysis clues strong hain.
-- **B.** Rhinitis unrelated hai.
-- **D.** Iron deficiency ye electrolyte pattern nahi deti.
+- **A.** Dehydration is possible, but the clues strongly suggest tumor lysis.
+- **B.** Rhinitis is unrelated.
+- **D.** Iron deficiency does not cause this electrolyte pattern.
 
 </details>
 
@@ -90,17 +90,17 @@ Cancer cells bahut jaldi tootne par unke andar ke substances blood mein aa jaate
 - **C.** Assume pain is inevitable and cannot be treated
 - **D.** Stop analgesia because the disease is incurable
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Assess pain, review the prescribed breakthrough plan and communicate unmet needs**
 
-Palliative care ka aim symptoms kam karke comfort aur quality of life improve karna hai. Nurse pain ki intensity aur patient ki preference samajhkar treatment team se plan review karati hai.
+Palliative care aims to reduce symptoms and improve comfort and quality of life. The nurse assesses pain intensity and patient preferences and arranges review of the plan with the treating team.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Patient ki choice important hai.
-- **C.** Pain relief possible ho sakti hai.
-- **D.** Disease incurable hone se pain treatment ki need khatam nahi hoti.
+- **A.** Patient preferences matter.
+- **C.** Pain relief may be possible.
+- **D.** The need for pain treatment does not end because a disease is incurable.
 
 </details>
 

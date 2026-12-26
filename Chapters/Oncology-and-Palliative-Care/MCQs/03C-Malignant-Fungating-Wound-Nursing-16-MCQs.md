@@ -1,6 +1,6 @@
 # Malignant fungating wound nursing — 16 MCQs
 
-**Study-ready original practice. Not attempted.** 16 English originals (6 Easy, 6 Medium, 4 Difficult), 64 individual Roman Hinglish rationales. No historical question claim. Clinical guidance: [National Cancer Grid India](https://www.ncgindia.org/assets/palliative-care-guidelines/approach-to-managing-non-healing-malignant-wounds.pdf) (indexed text; PDF visual verification pending), [specialist review](https://journals.cambridgemedia.com.au/wpr/volume-30-number-3/managing-malignant-wound-palliative-care) and [PCNOW](https://www.mypcnow.org/fast-fact/malignant-wounds/) directly retrieved. Evidence quality for individual dressings is limited; follow specialist and local protocols. Related video: [Managing malignant wounds in patients receiving palliative care](https://www.youtube.com/watch?v=YepXbkqBvG8), [Palliative Wound Management: Assessment and Care Strategies for Malignant Wounds](https://www.youtube.com/watch?v=jYKWWshVD9c), indexed topic titles, publisher identity/playback/timestamps not confirmed. No authentic exam item/key located in targeted search.
+**Study-ready original practice. Not attempted.** 16 English originals (6 Easy, 6 Medium, 4 Difficult), 64 individual plain-English rationales. No historical question claim. Clinical guidance: [National Cancer Grid India](https://www.ncgindia.org/assets/palliative-care-guidelines/approach-to-managing-non-healing-malignant-wounds.pdf) (indexed text; PDF visual verification pending), [specialist review](https://journals.cambridgemedia.com.au/wpr/volume-30-number-3/managing-malignant-wound-palliative-care) and [PCNOW](https://www.mypcnow.org/fast-fact/malignant-wounds/) directly retrieved. Evidence quality for individual dressings is limited; follow specialist and local protocols. Related video: [Managing malignant wounds in patients receiving palliative care](https://www.youtube.com/watch?v=YepXbkqBvG8), [Palliative Wound Management: Assessment and Care Strategies for Malignant Wounds](https://www.youtube.com/watch?v=jYKWWshVD9c), indexed topic titles, publisher identity/playback/timestamps not confirmed. No authentic exam item/key located in targeted search.
 
 ### Q33. Which process directly produces a malignant fungating skin wound?
 
@@ -11,17 +11,17 @@
 - **C.** A simple superficial scratch without cancer involvement
 - **D.** Normal maturation of a healed scar
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Tumor infiltration and breakdown of skin tissue**
 
-**A. Correct:** Cancer cells skin aur underlying tissues mein invade kar sakte hain. Tissue damage, poor perfusion aur necrosis se open ya raised malignant lesion ban sakta hai.
+**A. Correct:** Cancer cells can invade the skin and underlying tissues. Tissue damage, poor blood supply and necrosis may produce an open or raised malignant lesion.
 
-**B. Incorrect:** Cold exposure se circulation temporarily change ho sakti hai, lekin yeh malignant lesion ka defining mechanism nahi hai.
+**B. Incorrect:** Cold exposure may temporarily change circulation, but it is not the defining mechanism of a malignant lesion.
 
-**C. Incorrect:** Simple scratch mein cancer infiltration hona zaroori nahi. Malignant wound ka origin tumor-related tissue damage hota hai.
+**C. Incorrect:** A simple scratch does not necessarily involve cancer infiltration. A malignant wound originates from tumor-related tissue damage.
 
-**D. Incorrect:** Healed scar tissue repair ka result hai. Scar maturation ko malignant tumor growth nahi kehte.
+**D. Incorrect:** A healed scar results from tissue repair. Scar maturation is not malignant tumor growth.
 
 **Exam clue:** Fungation reflects tumor-related skin destruction.
 
@@ -40,17 +40,17 @@
 - **C.** Removal of all tumor cells by dressing alone
 - **D.** Increasing dressing frequency regardless of symptoms
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Reduced distress and improved comfort in daily life**
 
-**A. Incorrect:** Jab cancer ki wajah se healing possible nahi hai, fixed closure date unrealistic ho sakti hai. Goals patient ki actual condition ke hisaab se set hote hain.
+**A. Incorrect:** A fixed closure date may be unrealistic when cancer prevents healing. Set goals according to the patient's actual condition.
 
-**B. Correct:** Pain, leakage, odor aur bleeding ka burden kam karna aur dignity maintain karna meaningful goals hain. Wound size same rehne par bhi patient ko benefit mil sakta hai.
+**B. Correct:** Reducing pain, leakage, odor and bleeding while preserving dignity are meaningful goals. The patient may benefit even if wound size does not change.
 
-**C. Incorrect:** Dressing symptom management mein help karti hai, lekin cancer cells ko reliably eradicate nahi karti.
+**C. Incorrect:** Dressings can help manage symptoms, but do not reliably eradicate cancer cells.
 
-**D. Incorrect:** Zyada dressing changes pain aur bleeding badha sakte hain. Frequency ko symptom control aur patient comfort ke hisaab se choose karna chahiye.
+**D. Incorrect:** More frequent dressing changes can increase pain and bleeding. Choose frequency according to symptom control and patient comfort.
 
 **Exam clue:** In a non-healable cancer wound, comfort can be a successful outcome.
 
@@ -69,17 +69,17 @@
 - **C.** Fragile tumor-associated blood vessels
 - **D.** Increased thickness of intact epidermis alone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Fragile tumor-associated blood vessels**
 
-**A. Incorrect:** Malignant lesions mein abnormal blood vessels ho sakte hain; vascular tissue bilkul absent hona bleeding ka explanation nahi hai.
+**A. Incorrect:** Malignant lesions may contain abnormal blood vessels. The complete absence of blood vessels does not explain bleeding.
 
-**B. Incorrect:** Mature scar collagen tumor ki fragile bleeding surface ka defining feature nahi hai.
+**B. Incorrect:** Mature scar collagen is not the defining feature of a tumor's fragile bleeding surface.
 
-**C. Correct:** Tumor ki new vessels fragile ho sakti hain aur necrosis se vascular structures damage ho sakte hain. Isliye minor trauma bhi bleeding trigger kar sakta hai.
+**C. Correct:** New tumor vessels may be fragile, and necrosis can damage vascular structures. Even minor trauma may trigger bleeding.
 
-**D. Incorrect:** Intact thick epidermis ek protective layer ho sakti hai. Fungating lesion ki bleeding ko sirf skin thickness se explain nahi karte.
+**D. Incorrect:** Intact thick skin can provide a protective layer. Skin thickness alone does not explain bleeding from a fungating lesion.
 
 **Exam clue:** Fragile tumor vessels increase hemorrhage risk.
 
@@ -98,17 +98,17 @@
 - **C.** An elastic fixation bandage
 - **D.** Activated charcoal
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Activated charcoal**
 
-**A. Incorrect:** Cotton moisture absorb kar sakta hai, lekin activated charcoal jaisi specific odor adsorption property assume nahi karni chahiye.
+**A. Incorrect:** Cotton can absorb moisture, but it should not be assumed to specifically adsorb odor like activated charcoal.
 
-**B. Incorrect:** Film ka role selected wound protection aur moisture control ho sakta hai. Is option mein odor adsorb karne wala material nahi diya hai.
+**B. Incorrect:** Film may protect selected wounds and control moisture. This option does not contain an odor-adsorbing material.
 
-**C. Incorrect:** Elastic bandage fixation ya selected compression ke liye use hota hai. Yeh odor-control ingredient nahi hai.
+**C. Incorrect:** Elastic bandages can provide fixation or selected compression. They are not an odor-control ingredient.
 
-**D. Correct:** Activated charcoal ki surface odor-producing compounds ko adsorb kar sakti hai. Suitable dressing patient ki wound condition aur specialist recommendation ke hisaab se select hoti hai; benefit guaranteed nahi hai.
+**D. Correct:** The surface of activated charcoal can adsorb odor-producing compounds. Select a suitable dressing with specialist recommendations and assessment of the wound; benefit is not guaranteed.
 
 **Exam clue:** Charcoal adsorbs odor compounds.
 
@@ -127,17 +127,17 @@
 - **C.** Glasgow Coma Scale
 - **D.** Apgar score
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Wound and Symptoms Self-Assessment Chart (WoSSAC)**
 
-**A. Correct:** WoSSAC wound symptoms aur patient ke experience ko document karne mein madad karta hai. Isse wound care response assess ho sakta hai; tool clinical assessment replace nahi karta.
+**A. Correct:** WoSSAC helps document wound symptoms and the patient's experience. It can help assess response to wound care, but does not replace clinical assessment.
 
-**B. Incorrect:** TNM tumor, nodes aur metastasis ke through cancer extent describe karta hai. Wound-specific discomfort quantify karne ke liye nahi bana.
+**B. Incorrect:** TNM describes cancer extent using tumor, nodes and metastasis. It is not designed to quantify wound-specific discomfort.
 
-**C. Incorrect:** Glasgow Coma Scale consciousness assess karti hai, malignant wound symptom burden nahi.
+**C. Incorrect:** The Glasgow Coma Scale assesses consciousness, not the symptom burden of a malignant wound.
 
-**D. Incorrect:** Apgar newborn ki initial adaptation assess karta hai. Adult malignant wound ka symptom tool nahi hai.
+**D. Incorrect:** Apgar assesses a newborn's initial adaptation, not adult malignant wound symptoms.
 
 **Exam clue:** Use a wound-specific outcome tool for wound symptoms.
 
@@ -156,17 +156,17 @@
 - **C.** Platelets in intact vessels
 - **D.** Healthy epidermal cells alone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Anaerobic bacteria**
 
-**A. Incorrect:** Erythrocytes oxygen carry karte hain. Yeh anaerobic bacterial metabolism jaisa odor source nahi hai.
+**A. Incorrect:** Red blood cells carry oxygen. They do not produce odor in the manner of anaerobic bacterial metabolism.
 
-**B. Correct:** Necrotic tissue mein anaerobic bacteria grow kar sakte hain aur badbu wale compounds bana sakte hain. Odor ke saath patient ko infection ke other signs ke liye bhi assess karna chahiye.
+**B. Correct:** Anaerobic bacteria can grow in dead tissue and make foul-smelling compounds. Also assess the patient for other signs of infection.
 
-**C. Incorrect:** Platelets hemostasis mein help karte hain. Intact vessels ke platelets se typical malignant wound odor explain nahi hota.
+**C. Incorrect:** Platelets help stop bleeding. Platelets inside intact vessels do not explain typical malignant wound odor.
 
-**D. Incorrect:** Healthy skin cells alone malignant wound ki typical foul smell ka primary explanation nahi hain.
+**D. Incorrect:** Healthy skin cells alone are not the primary explanation for typical malignant wound odor.
 
 **Exam clue:** Necrotic tissue plus anaerobic metabolism can produce odor.
 
@@ -185,17 +185,17 @@
 - **C.** Review local symptom-control measures and assess for infection before systemic antibiotic decisions
 - **D.** Stop all wound assessment because odor is expected
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Review local symptom-control measures and assess for infection before systemic antibiotic decisions**
 
-**A. Incorrect:** Sirf smell ki wajah se prolonged systemic antibiotics dena appropriate nahi. Side effects aur resistance ho sakti hai; actual infection assessment zaroori hai.
+**A. Incorrect:** Prolonged systemic antibiotics are not appropriate based only on smell. They may cause adverse effects and resistance; actual infection assessment is needed.
 
-**B. Incorrect:** Odor local colonization se bhi aa sakta hai. Bloodstream infection ko smell ke basis par prove nahi karte.
+**B. Incorrect:** Odor may also result from local bacterial colonization. Smell alone does not prove a bloodstream infection.
 
-**C. Correct:** Patient ka baseline wound, pain, exudate, surrounding skin aur systemic condition assess karo. Local odor management useful ho sakta hai; invasive infection ya sepsis suspicion mein timely escalation aur clinician-directed treatment chahiye.
+**C. Correct:** Assess the baseline wound, pain, exudate, surrounding skin and systemic condition. Local odor control may help. Timely escalation and clinician-directed treatment are needed if invasive infection or sepsis is suspected.
 
-**D. Incorrect:** Expected symptom hone par bhi naya change important hai. Reassessment stop karne se infection ya deterioration miss ho sakti hai.
+**D. Incorrect:** Even when a symptom is expected, a new change matters. Stopping reassessment can miss infection or deterioration.
 
 **Exam clue:** Odor alone is not a systemic-antibiotic indication.
 
@@ -214,17 +214,17 @@
 - **C.** Restrict the patient to the home until the lesion closes
 - **D.** Discuss a lower-profile dressing and suitable fixation that maintains symptom control
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Discuss a lower-profile dressing and suitable fixation that maintains symptom control**
 
-**A. Incorrect:** Dressing completely remove karne se leakage, discomfort aur bleeding ka risk ho sakta hai. Social goals ko safe wound plan ke saath balance karna chahiye.
+**A. Incorrect:** Completely removing the dressing may increase leakage, discomfort and bleeding. Balance social goals with safe wound care.
 
-**B. Incorrect:** Extra bulk patient ki actual concern ko worsen kar sakta hai. Pehle preference aur clinical requirements samjho.
+**B. Incorrect:** Extra bulk may worsen the patient's actual concern. First understand personal preferences and clinical needs.
 
-**C. Incorrect:** Non-healing lesion ke closure ka wait karna unnecessary isolation create kar sakta hai. Patient ki participation ko support karo.
+**C. Incorrect:** Waiting for a nonhealing wound to close can create unnecessary isolation. Support the patient's participation.
 
-**D. Correct:** Wound specialist ke saath less bulky dressing aur suitable support garment explore karo, jab tak absorption aur atraumatic contact adequate rahe. Patient ki comfort aur confidence bhi treatment outcomes hain.
+**D. Correct:** Explore a less bulky dressing and suitable support garment with the wound specialist, ensuring adequate absorption and gentle contact. Comfort and confidence are also treatment outcomes.
 
 **Exam clue:** Dressing design can support social participation.
 
@@ -243,17 +243,17 @@
 - **C.** It replaces every form of assessment for systemic infection
 - **D.** It guarantees immediate complete skin closure
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. It may reduce odor associated with anaerobic bacterial activity**
 
-**A. Correct:** Metronidazole anaerobic bacteria ke against active hota hai. Local use selected malignant wounds mein odor kam karne ke liye consider ho sakta hai; benefit monitor karna chahiye.
+**A. Correct:** Metronidazole acts against anaerobic bacteria. Local use may be considered in selected malignant wounds to reduce odor; monitor benefit.
 
-**B. Incorrect:** Yeh prescribed antimicrobial hai, cancer-eradicating drug nahi. Tumor treatment specialist oncology plan se hota hai.
+**B. Incorrect:** This is a prescribed antimicrobial, not a cancer-eradicating medicine. Tumor treatment follows the oncology plan.
 
-**C. Incorrect:** Local medicine deep infection ya sepsis ki assessment replace nahi karti. New fever ya deterioration promptly report karo.
+**C. Incorrect:** A local medicine does not replace assessment for deep infection or sepsis. Promptly report new fever or deterioration.
 
-**D. Incorrect:** Smell improve hone par bhi tumor-related wound heal hona guaranteed nahi hai. Realistic outcome symptom relief hai.
+**D. Incorrect:** Improved smell does not guarantee healing of a tumor-related wound. Symptom relief is the realistic outcome.
 
 **Exam clue:** Topical metronidazole targets odor, not cancer cure.
 
@@ -272,17 +272,17 @@
 - **C.** Use hydrocolloid for every cancer wound regardless of drainage
 - **D.** Assume a change in odor confirms tumor remission
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Review whether retained fluid is worsening symptoms and consider an individualized absorptive plan**
 
-**A. Incorrect:** Tighter sealing se retained exudate ka issue solve nahi hota. Skin aur dressing capacity assess karna zaroori hai.
+**A. Incorrect:** A tighter seal does not solve retained exudate. Assess skin and dressing capacity.
 
-**B. Correct:** High exudate mein moisture-retaining dressing unsuitable ho sakti hai. Wound specialist absorption, skin protection, odor aur comfort ke balance par regimen choose karta hai.
+**B. Correct:** A moisture-retaining dressing may be unsuitable when exudate is high. The wound specialist chooses a regimen balancing absorption, skin protection, odor and comfort.
 
-**C. Incorrect:** Hydrocolloid har wound ke liye appropriate nahi. Selected periwound use alag decision hai; tumor wound aur exudate characteristics matter karte hain.
+**C. Incorrect:** A hydrocolloid is not suitable for every wound. Selected use on surrounding skin is a separate decision; tumor wound and exudate characteristics matter.
 
-**D. Incorrect:** Odor change se cancer remission diagnose nahi hoti. Tumor response ke liye separate assessment hoti hai.
+**D. Incorrect:** A change in odor does not establish cancer remission. Tumor response requires separate assessment.
 
 **Exam clue:** Evaluate moisture retention against actual exudate burden.
 
@@ -301,17 +301,17 @@
 - **C.** Coordinate an affordable alternative or supply support while preserving essential symptom-control and safety requirements
 - **D.** Insist on the same expensive product regardless of feasibility
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Coordinate an affordable alternative or supply support while preserving essential symptom-control and safety requirements**
 
-**A. Incorrect:** Dressing changes omit karne se leakage aur discomfort badh sakte hain. Patient ke financial barrier ko address karna chahiye.
+**A. Incorrect:** Skipping dressing changes may increase leakage and discomfort. Address the patient's financial barrier.
 
-**B. Incorrect:** Access problem ko nonadherence kehna actual cause miss karta hai. Patient se respectfully cost aur availability discuss karo.
+**B. Incorrect:** Calling an access issue nonadherence misses its actual cause. Discuss cost and availability respectfully.
 
-**C. Correct:** Nurse wound team, palliative service aur social support ke saath practical regimen arrange kar sakti hai. Lower cost option ki absorption, safe contact aur change frequency assess karni chahiye.
+**C. Correct:** The nurse can coordinate a practical regimen with the wound team, palliative service and social support. Assess absorption, gentle contact and change frequency of a lower-cost option.
 
-**D. Incorrect:** Unaffordable plan ghar par sustainable nahi rahega. Clinical benefit ke saath patient ki resources bhi consider karo.
+**D. Incorrect:** An unaffordable plan will not be sustainable at home. Consider patient resources alongside clinical benefits.
 
 **Exam clue:** A workable home plan must be affordable and safe.
 
@@ -330,17 +330,17 @@
 - **C.** Only a laboratory culture can measure social distress
 - **D.** Include the patient's odor experience and its functional impact in the outcome review
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Include the patient's odor experience and its functional impact in the outcome review**
 
-**A. Incorrect:** Staff ka smell perception exposure ke baad change ho sakta hai. Patient ki report ko dismiss karna appropriate nahi.
+**A. Incorrect:** Staff may become less sensitive to smell after exposure. It is inappropriate to dismiss the patient's report.
 
-**B. Incorrect:** Odor ki aadat padna odor completely disappear hone ke barabar nahi. Patient aur caregiver ka experience important hai.
+**B. Incorrect:** Getting used to an odor does not mean it has disappeared. Patient and caregiver experience matters.
 
-**C. Incorrect:** Culture bacteria identify karne mein help kar sakta hai, lekin family visits aur embarrassment quantify nahi karta.
+**C. Incorrect:** A culture may identify bacteria, but does not measure effects such as embarrassment or family visits.
 
-**D. Correct:** Patient se smell severity, distress aur daily activity impact poochho. Is information se odor-control plan evaluate aur individualize kiya ja sakta hai.
+**D. Correct:** Ask about odor severity, distress and impact on daily activities. This helps evaluate and individualize the odor-control plan.
 
 **Exam clue:** Patient-reported odor impact matters even when staff adapt.
 
@@ -359,17 +359,17 @@
 - **C.** Discussion of anticipated dressing-related discomfort
 - **D.** Documentation of the location of the vascular concern
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Routine sharp removal of the adherent necrotic tissue without specialist review**
 
-**A. Correct:** Malignant tissue mein fragile vessels ho sakti hain aur necrosis ke neeche vascular structures involved ho sakte hain. Sharp debridement serious bleeding trigger kar sakta hai. Specialist assessment ke bina routine removal proceed nahi karna chahiye.
+**A. Correct:** Malignant tissue may contain fragile vessels, and structures underneath dead tissue may be involved. Sharp debridement may trigger severe bleeding. Do not proceed with routine removal without specialist assessment.
 
-**B. Incorrect:** Goals review se comfort aur realistic treatment priorities clarify hoti hain. Is step se direct tissue trauma nahi hota.
+**B. Incorrect:** Reviewing goals clarifies comfort and realistic treatment priorities. It does not cause direct tissue trauma.
 
-**C. Incorrect:** Pain assessment dressing plan ko safer banata hai. Discomfort discuss karna sharp tissue removal jaisa procedural risk nahi hai.
+**C. Incorrect:** Pain assessment makes dressing care safer. Discussing discomfort does not carry the procedural risk of sharp tissue removal.
 
-**D. Incorrect:** Vascular concern document karne se handover aur risk awareness improve hoti hai. Yeh appropriate safety measure hai.
+**D. Incorrect:** Documenting vascular concerns improves handover and awareness of risks. It is an appropriate safety measure.
 
 **Exam clue:** Avoid unreviewed sharp debridement of a vascular malignant wound.
 
@@ -388,17 +388,17 @@
 - **C.** Saline always removes all tumor cells from a deep cavity
 - **D.** Poor drainage guarantees that the cavity has healed
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Retained irrigant in the cavity may make routine irrigation inappropriate; obtain a specialist plan**
 
-**A. Incorrect:** Deep wound anatomy, communication aur drainage assess karna zaroori hai. Ek fixed irrigation rule har sinus par apply nahi hota.
+**A. Incorrect:** Assess deep wound anatomy, any communication with other structures and drainage. One fixed irrigation rule cannot apply to every sinus.
 
-**B. Correct:** Agar fluid cavity mein collect ho jaaye toh routine irrigation unsuitable ho sakti hai. Nurse wound specialist se safe cleansing method clarify karti hai, bina blind probing ya unapproved irrigation ke.
+**B. Correct:** Routine irrigation may be unsuitable if fluid could collect in a cavity. Clarify a safe cleansing method with the wound specialist without blind probing or unapproved irrigation.
 
-**C. Incorrect:** Saline cleansing ke liye use ho sakta hai, lekin tumor cells eradicate nahi karta. Deep malignancy ka treatment oncology plan par depend karta hai.
+**C. Incorrect:** Saline can be used for cleansing, but does not eradicate tumor cells. Treatment of deep malignancy depends on the oncology plan.
 
-**D. Incorrect:** Fluid drain na hona healing ka proof nahi. Cavity aur surrounding tissue ki clinical assessment chahiye.
+**D. Incorrect:** Failure of fluid to drain does not prove healing. The cavity and surrounding tissue need clinical assessment.
 
 **Exam clue:** A deep cavity with poor drainage needs individualized cleansing.
 
@@ -417,17 +417,17 @@
 - **C.** Pause implementation and obtain specialist review of malignancy and hemorrhage risk
 - **D.** Assume negative pressure eliminates the need for wound assessment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Pause implementation and obtain specialist review of malignancy and hemorrhage risk**
 
-**A. Incorrect:** Suction cancer cure nahi karti. Malignant tissue aur bleeding risk ki wajah se routine application unsuitable ho sakti hai.
+**A. Incorrect:** Suction does not cure cancer. Routine application may be unsuitable because of malignant tissue and bleeding risk.
 
-**B. Incorrect:** Active bleeding mein independently suction increase karna unsafe hai. Urgent assessment aur specialist instructions zaroori hain.
+**B. Incorrect:** Independently increasing suction during active bleeding is unsafe. Urgent assessment and specialist instructions are needed.
 
-**C. Correct:** NPWT malignant wounds mein generally avoided hoti hai, particularly bleeding concern ke saath. Selected exceptional use specialist decision ho sakta hai. Nurse order clarify karti hai aur bleeding ko timely address karwati hai.
+**C. Correct:** Negative pressure wound therapy is generally avoided in malignant wounds, particularly with bleeding concerns. Selected exceptional use is a specialist decision. Clarify the order and ensure timely management of bleeding.
 
-**D. Incorrect:** Device use ke saath bhi patient aur wound monitoring chahiye. Suction assessment replace nahi karta.
+**D. Incorrect:** The patient and wound still need monitoring when a device is used. Suction does not replace assessment.
 
 **Exam clue:** Malignancy and bleeding require specialist review before NPWT.
 
@@ -446,17 +446,17 @@
 - **C.** Require family members to perform an untrained invasive hemostatic procedure
 - **D.** Agree a documented anticipatory bleeding plan with the patient, caregivers and clinical team, including whom to contact urgently
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Agree a documented anticipatory bleeding plan with the patient, caregivers and clinical team, including whom to contact urgently**
 
-**A. Incorrect:** Major vessel involvement mein serious bleed possible hai. Guarantee dene se patient aur family unprepared reh sakte hain.
+**A. Incorrect:** Major vessel involvement may cause severe bleeding. Guarantees may leave the patient and family unprepared.
 
-**B. Incorrect:** Supplies helpful hain, lekin recurrent bleeding ke liye response aur escalation plan bhi chahiye. Sirf routine dressing teaching sufficient nahi.
+**B. Incorrect:** Supplies are helpful, but a response and escalation plan is also needed for recurrent bleeding. Routine dressing teaching alone is insufficient.
 
-**C. Incorrect:** Family ko invasive procedure karne ke liye kehna unsafe hai. Caregiver role unki ability, training aur professional support ke hisaab se define hona chahiye.
+**C. Incorrect:** Asking family members to perform an invasive procedure is unsafe. Define caregiver roles according to ability, training and professional support.
 
-**D. Correct:** Patient ki goals, likely risks aur available support ko openly discuss karo. Clinical team urgent contact, emergency response aur agreed comfort measures ka individualized plan document kare. Caregiver ko practical instructions aur support do.
+**D. Correct:** Discuss goals, likely risks and available support openly. The clinical team documents an individual plan for urgent contact, emergency response and agreed comfort measures. Provide practical instructions and caregiver support.
 
 **Exam clue:** Warning bleeds warrant a coordinated anticipatory plan.
 
