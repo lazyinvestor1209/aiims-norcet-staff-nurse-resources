@@ -23,6 +23,8 @@ def ready(page):
             expect(context.locator(".bank-practice-table")).to_be_hidden()
         expect(page.locator(".bank-supporting-references")).not_to_have_attribute("open","")
         expect(page.locator(".bank-support-table a").first).to_be_attached()
+    elif page.locator("#unified-pyq").count():
+        expect(page.locator("#unified-pyq")).to_be_visible(timeout=10000)
     elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
@@ -719,6 +721,61 @@ try:
         expect(page.locator(".pyq-card").first.locator(".pyq-source-links a.video-link").first).to_be_visible()
         no_overflow(page)
         print("Metrics totals, topic filter, PYQ cards, original explanation and source video links passed.",flush=True)
+        # Unified previous-year practice uses the actual published source identities.
+        pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
+        pyq_records=[r for r in chapter["records"] if r["category"]=="pyq"]
+        page.goto(base+"?"+urlencode({"doc":pyq_folder}))
+        ready(page)
+        unified=page.locator("#unified-pyq")
+        expect(unified).to_have_attribute("data-source-slots",str(sum(r["slots"] for r in pyq_records)))
+        expect(unified).to_have_attribute("data-scoreable",str(sum(r["scoreable"] for r in pyq_records)))
+        expect(unified).to_have_attribute("data-interactive",str(sum(r["scoreable"] for r in pyq_records)))
+        assert int(unified.get_attribute("data-source-cards"))>0
+        expect(page.locator("#content h1:visible")).to_have_count(0)
+        expect(unified.locator(".unified-pyq-resources")).not_to_have_attribute("open","")
+        expect(page.locator(".tracked-resource-card")).to_have_count(0)
+        # The user's exact respiration source remains readable here, not a fake scoreable bank.
+        search=unified.get_by_role("searchbox",name="Search previous year questions")
+        search.fill("Cheyne")
+        legacy=unified.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]').first
+        expect(legacy).to_have_attribute("data-mode","source")
+        expect(legacy.locator(".pyq-explanation")).not_to_have_attribute("open","")
+        legacy.locator(".pyq-explanation summary").click()
+        expect(legacy.locator(".pyq-source-links a").first).to_be_visible()
+        search.fill("")
+        exams=unified.get_by_role("combobox",name="Exam")
+        exams.select_option("NORCET")
+        assert unified.locator(".unified-pyq-card").count()>0
+        assert unified.locator(".unified-pyq-card .unified-pyq-meta").evaluate_all("els=>els.every(e=>[...e.children].some(c=>c.textContent==='NORCET'))")
+        exams.select_option("all")
+        # Check a single item from a multi-item source while keeping its other existing
+        # fingerprints. The unified chapter page must never create a synthetic progress bank.
+        multi=next(r for r in pyq_records if r["scoreable"]>=2)
+        search.fill(multi["title"])
+        interactive=unified.locator('.unified-pyq-card[data-mode=interactive][data-source-path="'+multi["path"]+'"]').first
+        expect(interactive).to_be_visible()
+        path=interactive.get_attribute("data-source-path")
+        key=interactive.get_attribute("data-question-key")
+        backup=page.evaluate("()=>localStorage.getItem(routineKey)")
+        try:
+            info=page.evaluate("""async([p,k])=>{const items=parseBank(await read(p)).items,q=items.find(x=>practiceKey(x)===k),other=items.find(x=>practiceKey(x)!==k);const d=emptyRoutine();if(other)updateRoutine(d,p,items,{[other.id]:other.key});localStorage.setItem(routineKey,JSON.stringify(d));return {key:q.key,other:other?practiceKey(other):null,total:items.length}}""",[path,key])
+            assert info["total"]>=2, "Expected a real multi-question source"
+            previous=interactive.locator("input[type=radio][value='"+info["key"]+"']")
+            previous.check()
+            interactive.get_by_role("button",name="Check answer").click()
+            expect(interactive).to_have_attribute("data-outcome","correct")
+            expect(interactive.locator(".unified-pyq-explanation")).to_be_visible()
+            assert page.evaluate("""([p,k,other,total,folder])=>{const d=loadRoutine(),b=d.banks[p];return b.total===total&&b.questions[k].right&&(!other||b.questions[other].right)&&!d.banks[folder]}""",[path,key,info["other"],info["total"],pyq_folder])
+        finally:
+            page.evaluate("""v=>{if(v===null)localStorage.removeItem(routineKey);else localStorage.setItem(routineKey,v);document.dispatchEvent(new CustomEvent('study-progress-change'))}""",backup)
+        no_overflow(page)
+        # Exact direct source URLs remain functional and provide a single-route return.
+        page.goto(base+"?"+urlencode({"doc":pyq_folder+"03C-Respiration-Reported-Evidence.md"}))
+        ready(page)
+        expect(page.locator(".pyq-card").first).to_be_visible()
+        expect(page.locator(".unified-pyq-document-link")).to_be_visible()
+        assert page.locator(".unified-pyq-document-link").evaluate("(a,p)=>new URL(a.href).searchParams.get('doc')===p",pyq_folder)
+        print("Unified chapter PYQ study, national filter, legacy source cards and original-path progress passed.",flush=True)
         # A chapter overview uses Assets/... relative to its own directory.
         page.goto(base + "?" + urlencode({"doc":"Chapters/Respiratory-System/README.md"}))
         ready(page)
@@ -1363,6 +1420,13 @@ try:
                 no_overflow(mobile)
                 print("V11.6 mobile disclosures and isolated progress categories passed.",flush=True)
                 assert mobile.locator("#progress-chapter").bounding_box()["height"]>=43
+                no_overflow(mobile)
+            if width in (320,390):
+                mobile.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Previous-Year-Questions/"}))
+                ready(mobile)
+                expect(mobile.locator("#unified-pyq")).to_be_visible()
+                mobile.locator("#unified-pyq").get_by_role("searchbox",name="Search previous year questions").fill("Cheyne")
+                expect(mobile.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]').first).to_be_visible()
                 no_overflow(mobile)
             if width == 320:
                 mobile.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Previous-Year-Questions/01-Nursing-Process-Reported-Evidence.md"}))
