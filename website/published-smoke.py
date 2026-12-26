@@ -1319,6 +1319,7 @@ with sync_playwright() as p:
         expect(page.locator("body")).to_have_attribute("data-reading-size","large")
         page.locator("#focus-study").click()
         expect(page.locator("#reader-aside")).not_to_be_visible()
+        expect(page.locator("#reader-sections-panel")).to_be_hidden()
         expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","true")
         page.keyboard.press("Escape")
         expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","false")

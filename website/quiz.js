@@ -153,10 +153,10 @@ function mountQuiz(md,path,content,render,route){
   if(icon)b.dataset.uiIcon=icon;return b};
  const root=el('section',undefined,'quiz-panel');root.id='practice';content.before(root);
  const intro=el('div',undefined,'practice-intro');intro.append(el('h2','Interactive practice'));
- const info=el('p',bank.items.length+' questions available for practice.'+(bank.rejected.length?' Some questions are read-only.':''),'muted');intro.append(el('p',typeof knownTitle==='function'?knownTitle(path):'', 'practice-topic'),info);root.append(intro);
+ const info=el('p',bank.items.length+' questions available for practice.'+(bank.rejected.length?' Some questions are read-only.':''),'muted practice-question-count');info.dataset.count=String(bank.items.length);info.dataset.readOnly=String(Boolean(bank.rejected.length));const topic=typeof knownTitle==='function'?knownTitle(path):'';if(topic&&topic!==document.getElementById('reader-title')?.textContent)intro.append(el('p',topic,'practice-topic'));intro.append(info);root.append(intro);
  if(!bank.items.length)return;
  root.dataset.scoreable='true';root.dataset.view='setup';
- const tips=el('p','Learning and quick practice show answers as you go; timed practice hides answers until submission.','study-mode-guide muted');intro.append(tips);
+ const tips=el('p','Learning and quick practice use instant feedback and difficulty filters. Timed practice uses the full bank; answers appear after submission.','study-mode-guide muted');intro.append(tips);
  const config=el('div',undefined,'quiz-config');
  const minutes=el('input');minutes.type='number';minutes.min='1';minutes.max='300';minutes.value=String(Number(md.match(/(?:Suggested time|Time limit)\s*:\s*(\d+)\s*minutes/i)?.[1]||Math.min(bank.items.length,135)));
  const timeLabel=el('label','Timer minutes ');timeLabel.append(minutes);
@@ -174,7 +174,7 @@ function mountQuiz(md,path,content,render,route){
  const signature=bankSignature(bank.items);
  let difficulty='all',completedAt=null;
  const difficultyLabel=el('label','Learning difficulty '),difficultySelect=el('select');const counts=difficultyCounts(bank.items);
- for(const [level,label] of [['all','All'],['easy','Easy'],['medium','Medium'],['difficult','Difficult'],['unknown','Unlabelled']]){const option=el('option',label+' ('+counts[level]+')');option.value=level;option.disabled=counts[level]===0;difficultySelect.append(option)}difficultyLabel.append(difficultySelect);difficultyLabel.className='learning-difficulty';difficultySelect.setAttribute('aria-label','Learning difficulty');difficultySelect.title='Learning and quick practice only. Timed tests use the full bank.';config.append(difficultyLabel);intro.append(el('p','Difficulty filters learning and quick practice; timed tests use the full bank.','muted'));difficultySelect.onchange=()=>{difficulty=difficultySelect.value;drawStartActions()};
+ for(const [level,label] of [['all','All'],['easy','Easy'],['medium','Medium'],['difficult','Difficult'],['unknown','Unlabelled']]){const option=el('option',label+' ('+counts[level]+')');option.value=level;option.disabled=counts[level]===0;difficultySelect.append(option)}difficultyLabel.append(difficultySelect);difficultyLabel.className='learning-difficulty';difficultySelect.setAttribute('aria-label','Learning difficulty');difficultySelect.title='Learning and quick practice only. Timed tests use the full bank.';config.append(difficultyLabel);difficultySelect.onchange=()=>{difficulty=difficultySelect.value;drawStartActions()};
  if(typeof attachBankProgress==='function')attachBankProgress(root,path);
  function attemptPayload(){return {signature,selected,finished,deadline,penalty,at,submitReason,completedAt,...(durationMs>0?{durationMs}:{}),...(timingVersion===1?{timingVersion:1,startedAt,questionMs:timedVisitClock?.snapshot()||{}}:{})}}
  function persist(){try{localStorage.setItem(attemptKey,JSON.stringify(attemptPayload()));lastTimingCheckpoint=Date.now();return true}catch{return false}}

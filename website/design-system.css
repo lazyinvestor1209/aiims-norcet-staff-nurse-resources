@@ -694,3 +694,19 @@ html[data-theme=dark]{
 .studio-react #resume-page .recent-card{grid-template-columns:minmax(0,1fr) auto;gap:2px 8px}
 .studio-react #resume-page .recent-card .recent-continue{grid-column:2;grid-row:1/span 2;justify-self:end;align-self:center;font-size:15px;white-space:nowrap}
 .studio-react #resume-page .resume-scope-meta[hidden]{display:none!important}
+
+/* One reader title and one progress summary; focus hides the entire unused section panel. */
+.studio-react #reader:is([data-surface=folder],[data-surface=overview]) #reader-kind,
+.studio-react #reader:is([data-surface=folder],[data-surface=overview]) #reading-position,
+.studio-react #reader #resource-subtitle:empty,
+.studio-react body.focus-study #reader #reader-sections-panel,
+.studio-react #reader:has(#practice[data-view=setup] .quiz-bank-progress) #reader-completion .reader-progress-summary,
+.studio-react #reader:has(#practice[data-view=setup]) #resource-subtitle[data-practice-count-duplicate=true]{display:none!important}
+.studio-react #reader:is([data-surface=folder],[data-surface=overview]) .reader-head #reader-title{grid-row:1}
+.studio-react #reader:is([data-surface=folder],[data-surface=overview]) .reader-head .reader-progress-link{grid-row:1;white-space:normal}
+.studio-react #reader:is([data-surface=folder],[data-surface=overview]) .reader-head #reader-sections-panel{grid-row:2}
+.studio-react #reader #content:has(>.folder-summary)>.folder-summary{grid-row:1;grid-column:1;align-self:center;margin:0}
+.studio-react #reader #content:has(>.folder-summary)>.inline-search-bar{grid-row:1;grid-column:2;align-self:center}
+.studio-react #reader #content:has(>.folder-summary){row-gap:4px}
+.studio-react #reader:has(#practice[data-view=setup] .quiz-bank-progress) #reader-completion{justify-content:flex-end}
+.studio-react #reader:has(#practice[data-view=setup] .quiz-bank-progress) #reader-completion .completion-control{margin-inline-start:auto}

@@ -29,6 +29,10 @@ def ready(page):
         expect(page.locator(".chapter-destination-list")).to_be_visible(timeout=10000)
         expect(page.locator("#reader-sections-panel")).to_be_hidden()
         expect(page.locator("#content h1:visible")).to_have_count(0)
+    elif page.locator("#content>.folder-summary").count():
+        expect(page.locator("#content>.folder-summary")).to_be_visible(timeout=10000)
+        expect(page.locator("#content>h1:visible")).to_have_count(0)
+        assert page.locator("#content>.folder-summary").evaluate("""e=>{const f=e.parentElement.querySelector(".inline-search-toggle"),r=e.getBoundingClientRect(),b=f.getBoundingClientRect();return b.height>=44&&Math.abs(r.top+r.height/2-b.top-b.height/2)<=3&&r.right<=b.left+2}"""), "Folder item count and filter should share one row"
     elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
@@ -1321,7 +1325,13 @@ try:
         expect(page.locator(".practice-start-actions button").first).to_be_visible()
         page.locator("#focus-study").click()
         expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","true")
-        assert page.locator(".practice-intro").bounding_box()["height"]<180
+        expect(page.locator("#reader-sections-panel")).to_be_hidden()
+        expect(page.locator(".practice-intro .practice-topic")).to_have_count(0)
+        expect(page.locator("#reader-completion .reader-progress-summary")).to_be_hidden()
+        expect(page.locator("#reader-completion input")).to_be_visible()
+        expect(page.locator(".practice-intro .study-mode-guide")).to_contain_text("Timed practice uses the full bank")
+        assert page.locator(".practice-intro").bounding_box()["height"]<120
+        print("Focused setup header/intro heights",page.locator(".reader-head").bounding_box()["height"],page.locator(".practice-intro").bounding_box()["height"],flush=True)
         assert page.locator(".quiz-panel").evaluate("e=>Math.abs(e.getBoundingClientRect().left-document.querySelector('.reader-head').getBoundingClientRect().left)<2")
         assert page.locator(".practice-start-actions button").first.bounding_box()["height"]>=44
         page.locator("#focus-study").click()
