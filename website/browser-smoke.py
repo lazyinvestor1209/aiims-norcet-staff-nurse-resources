@@ -23,8 +23,8 @@ def ready(page):
             expect(context.locator(".bank-practice-table")).to_be_hidden()
         expect(page.locator(".bank-supporting-references")).not_to_have_attribute("open","")
         expect(page.locator(".bank-support-table a").first).to_be_attached()
-    elif page.locator("#unified-pyq").count():
-        expect(page.locator("#unified-pyq")).to_be_visible(timeout=10000)
+    elif page.locator("#unified-pyq,#unified-mcq").count():
+        expect(page.locator("#unified-pyq,#unified-mcq")).to_be_visible(timeout=10000)
     elif page.locator(".chapter-destination-list").count():
         expect(page.locator(".chapter-destination-list")).to_be_visible(timeout=10000)
         expect(page.locator("#reader-sections-panel")).to_be_hidden()
