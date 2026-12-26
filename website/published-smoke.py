@@ -22,7 +22,7 @@ for c in expected["chapters"]:
 
 # The trusted checkout, not the live page, defines required version declarations.
 # Keep the fixed required asset set so a missing declaration cannot weaken the gate.
-REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","media.js","favicon.svg"}
+REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","media.js","favicon.svg","master-entry.js"}
 
 class VersionedAssetParser(HTMLParser):
     def __init__(self):
@@ -373,10 +373,62 @@ def verify_video_folders(page):
     expect(page.locator(".completion-resource")).to_have_count(0)
     print("Polished YouTube folders, direct links, compact question cards and priority badges passed.",flush=True)
 
+def verify_master_series(page, inventory):
+    masters=inventory.get("masterSeries", {})
+    records=[r for r in masters.get("records", []) if r["profile"]=="norcet-mains-practice"]
+    if not records:
+        return
+    rec=records[0]
+    profile=masters["profiles"][rec["profile"]]
+    assert profile["questions"]==160 and profile["minutes"]==180 and profile["sections"]==4
+    assert profile["sectionQuestions"]==40 and profile["sectionMinutes"]==45 and abs(profile["penalty"]-1/3)<1e-9
+    ctx=page.context.browser.new_context(viewport=page.viewport_size, is_mobile=page.viewport_size["width"]<600, has_touch=page.viewport_size["width"]<600)
+    try:
+        exam=ctx.new_page()
+        exam.goto(base+"?library=1", wait_until="domcontentloaded")
+        entry=exam.locator("#master-series-entry")
+        expect(entry).to_be_visible(timeout=30000)
+        entry.click()
+        card=exam.locator("[data-paper]").filter(has_text=rec["title"])
+        expect(card).to_be_visible(timeout=30000)
+        card.get_by_role("button",name="Start new test").click()
+        expect(exam.locator("#exam")).to_be_visible(timeout=30000)
+        expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
+        expect(exam.locator("#section-ring")).to_be_visible()
+        expect(exam.locator("#exam .palette button")).to_have_count(40)
+        expect(exam.locator("#exam .result-card")).to_have_count(0)
+        keys=exam.evaluate("""async p=>parseBank(await (await fetch('./source-cache/'+p)).text()).items.slice(0,2).map(q=>q.key)""",rec["path"])
+        exam.locator("input[name=answer][value="+keys[0]+"]").check()
+        exam.wait_for_timeout(200)
+        exam.get_by_role("button",name="Next",exact=True).click()
+        wrong=next(k for k in "ABCD" if k!=keys[1])
+        exam.locator("input[name=answer][value="+wrong+"]").check()
+        exam.get_by_role("button",name="Mark for review").click()
+        key="nursing-master-series-v1:active:"+rec["path"]
+        exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+45*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
+        expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 2 of 4",timeout=10000)
+        expect(exam.locator("#exam .palette button")).to_have_count(40)
+        expect(exam.locator("#exam .palette button").first).to_have_text("41")
+        expect(exam.get_by_role("button",name="Previous",exact=True)).to_be_disabled()
+        assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+        exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+180*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
+        expect(exam.locator("#results")).to_be_visible(timeout=10000)
+        expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
+        expect(exam.locator("#results")).to_contain_text("Exam duration: 3h 0m 0s")
+        expect(exam.locator("#results")).to_contain_text("Subject performance")
+        saved=exam.evaluate("k=>JSON.parse(localStorage.getItem(k))[0]","nursing-master-series-v1:history:"+rec["path"])
+        assert saved["timing"]["durationMs"]==180*60000 and len(saved["timing"]["sectionElapsedMs"])==4
+        assert len(saved["subjects"])==35 and sum(saved["timing"]["questionMs"].values())>0
+        print("Mains simulator: exact paper, negative score, section locks, timed history, subject accuracy and viewport passed",flush=True)
+    finally:
+        ctx.close()
+
+
 def verify_mission_goal(page, inventory):
     goal=inventory["missionGoal"]
-    active=sum(inventory["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
-    records=[r for c in inventory["chapters"] for r in c["records"]]
+    master=inventory.get("masterSeries", {})
+    active=sum(inventory["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))+master.get("slots",0)
+    records=[r for c in inventory["chapters"] for r in c["records"]]+master.get("records",[])
     scoreable=sum(r["scoreable"] for r in records)
     parser_keys=len(set(k for r in records for k in r["questionKeys"]))
     distinct=goal["distinctStems"]
@@ -808,6 +860,7 @@ with sync_playwright() as p:
         expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7,timeout=30000)
         verify_ambient_cards(page,"#metrics-totals .metric-tile",7)
         verify_mission_goal(page,expected)
+        verify_master_series(page,expected)
         expect(page.locator(".mock-draft-total")).to_have_count(0)
         expect(page.locator("#metrics-method")).to_have_count(0)
         expect(page.locator("#metrics-chapter")).to_have_value(chapter["id"])
