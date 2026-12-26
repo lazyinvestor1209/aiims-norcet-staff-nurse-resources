@@ -11,13 +11,13 @@
 - **C.** Squeeze the wound forcefully
 - **D.** Wait for the source patient's HIV report before washing
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Wash the puncture with soap and running water**
 
-Needle se blood skin ke andar ja sakta hai. Pehle wound ko soap aur running water se gently wash karo, phir promptly report karke exposure assessment karao.
+A needle can carry blood through the skin. Gently wash the wound with soap and running water, then promptly report it for exposure assessment.
 
-**Baaki options kyun sahi nahi hain?** Bleach tissue damage kar sakti hai. Forceful squeezing recommended nahi hai. Report ka wait karne se first aid delay hoti hai.
+**Why are the other options incorrect?** Bleach may damage tissue. Forceful squeezing is not recommended. Waiting to report delays first aid.
 
 </details>
 
@@ -30,13 +30,13 @@ Needle se blood skin ke andar ja sakta hai. Pehle wound ko soap aur running wate
 - **C.** Cover the eye without flushing until the shift ends
 - **D.** Flush the eye promptly with clean water or saline
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Flush the eye promptly with clean water or saline**
 
-Eye ki mucosa bloodborne viruses ka entry route ho sakti hai. Water ya saline se gently flush karne se exposed fluid remove hota hai.
+The mucous membrane of the eye can be an entry route for bloodborne viruses. Gentle flushing with water or saline removes the exposed fluid.
 
-**Baaki options kyun sahi nahi hain?** Concentrated antiseptic aur rubbing eye injure kar sakte hain. Eye cover karke delay karna exposure management nahi hai.
+**Why are the other options incorrect?** Concentrated antiseptics and rubbing can injure the eye. Covering the eye and delaying care does not manage exposure.
 
 </details>
 
@@ -49,13 +49,13 @@ Eye ki mucosa bloodborne viruses ka entry route ho sakti hai. Water ya saline se
 - **C.** Spit out the fluid and rinse the mouth with water
 - **D.** Swallow the fluid to clear the mouth
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Spit out the fluid and rinse the mouth with water**
 
-Mouth mein aaya blood spit out karke water se rinse karna chahiye. Occupational health assessment bhi promptly karwana hai.
+Spit out blood that enters the mouth and rinse with water. Arrange prompt occupational health assessment.
 
-**Baaki options kyun sahi nahi hain?** Swallowing helpful nahi hai. Industrial disinfectant toxic ho sakta hai. Bleeding gums additional injury create kar sakte hain.
+**Why are the other options incorrect?** Swallowing is not helpful. Industrial disinfectant may be toxic. Causing gum bleeding can create further injury.
 
 </details>
 
@@ -68,13 +68,13 @@ Mouth mein aaya blood spit out karke water se rinse karna chahiye. Occupational 
 - **C.** Treat all intact-skin contact as equivalent to a deep needlestick
 - **D.** Assume infection is inevitable
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Wash the area and assess whether any actual exposure route exists**
 
-Intact skin body ka protective barrier hai. Blood ko wash karna chahiye aur confirm karna chahiye ki skin sach mein intact thi.
+Intact skin is a protective barrier. Wash off blood and confirm that the skin was actually intact.
 
-**Baaki options kyun sahi nahi hain?** Deep needle injury barrier cross karti hai, isliye risk different hai. Infection inevitable nahi hai. Medicines risk assessment ke basis par decide hoti hain.
+**Why are the other options incorrect?** Deep needle injury crosses the barrier, so its risk differs. Infection is not inevitable. Medicines depend on risk assessment.
 
 </details>
 
@@ -87,13 +87,13 @@ Intact skin body ka protective barrier hai. Blood ko wash karna chahiye aur conf
 - **C.** A superficial scratch from an unused sterile needle
 - **D.** Blood on intact skin only
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A deep injury with a blood-filled hollow-bore needle used in a vein**
 
-Hollow-bore needle mein blood retain ho sakta hai aur deep injury se zyada blood tissue mein enter ho sakta hai. Isliye urgent assessment important hai.
+A hollow-bore needle can retain blood and a deep puncture may introduce more blood into tissue. Urgent assessment matters.
 
-**Baaki options kyun sahi nahi hain?** Unused sterile needle mein patient blood exposure nahi hota. Intact skin aur unopened packaging comparable exposure routes nahi hain.
+**Why are the other options incorrect?** An unused sterile needle has no patient blood exposure. Intact skin and unopened packaging are not comparable exposure routes.
 
 </details>
 
@@ -106,13 +106,13 @@ Hollow-bore needle mein blood retain ho sakta hai aur deep injury se zyada blood
 - **C.** Rabies, dengue and chikungunya
 - **D.** Rhinovirus, rotavirus and norovirus
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. HIV, HBV and HCV**
 
-HIV, hepatitis B aur hepatitis C infected blood ke through transmit ho sakte hain. Exposure evaluation mein in teenon ka risk assess hota hai.
+HIV, hepatitis B and hepatitis C can spread through infected blood. Assess the risk of all three during exposure evaluation.
 
-**Baaki options kyun sahi nahi hain?** Influenza group mainly respiratory hai. Rabies aur mosquito-borne viruses ke usual transmission routes alag hain. Enteric aur respiratory viruses listed trio ka substitute nahi hain.
+**Why are the other options incorrect?** Influenza is mainly respiratory. Rabies and mosquito-borne viruses have different usual routes. Enteric and respiratory viruses do not replace this trio.
 
 </details>
 
@@ -125,13 +125,13 @@ HIV, hepatitis B aur hepatitis C infected blood ke through transmit ho sakte hai
 - **C.** Schedule assessment after one week
 - **D.** Urgent risk assessment and immediate indicated HIV PEP without waiting unnecessarily for laboratory results
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Urgent risk assessment and immediate indicated HIV PEP without waiting unnecessarily for laboratory results**
 
-HIV PEP jitni jaldi start hoti hai utna better hota hai. NACO ideally do ghante ke andar start karne par emphasis karta hai. Indicated treatment ko pending tests ke liye delay nahi karna chahiye.
+HIV PEP works best when started as early as possible. NACO emphasizes ideally starting within two hours. Do not delay indicated treatment while awaiting tests.
 
-**Baaki options kyun sahi nahi hain?** 72 hours maximum routine initiation window hai, target nahi. Symptoms ya next week ka wait protective opportunity lose kar sakta hai.
+**Why are the other options incorrect?** 72 hours is the maximum routine initiation window, not the target. Waiting for symptoms or until next week can lose the protective opportunity.
 
 </details>
 
@@ -144,13 +144,13 @@ HIV PEP jitni jaldi start hoti hai utna better hota hai. NACO ideally do ghante 
 - **C.** 72 hours
 - **D.** 7 days
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 72 hours**
 
-WHO aur NACO ke according PEP as soon as possible start honi chahiye aur routine initiation 72 hours ke andar hoti hai.
+WHO and NACO advise starting PEP as soon as possible, with routine initiation within 72 hours.
 
-**Baaki options kyun sahi nahi hain?** 7 aur 14 days usual window se bahar hain. 28 days treatment duration hai, starting window nahi.
+**Why are the other options incorrect?** Seven and fourteen days are beyond the usual window. Twenty-eight days is the course duration rather than the initiation window.
 
 </details>
 
@@ -163,13 +163,13 @@ WHO aur NACO ke according PEP as soon as possible start honi chahiye aur routine
 - **C.** 28 days
 - **D.** 3 days
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 28 days**
 
-PEP ki prescribed antiretroviral medicines generally 28 days tak li jaati hain. Full course complete karna protection ke liye important hai.
+Prescribed antiretroviral PEP is generally taken for 28 days. Completing the full course is important for protection.
 
-**Baaki options kyun sahi nahi hain?** 3 days starting window ke equivalent hain, course nahi. 7 aur 72 days standard course nahi hain.
+**Why are the other options incorrect?** Three days concerns the initiation window, not the course. Seven and 72 days are not standard durations.
 
 </details>
 
@@ -182,13 +182,13 @@ PEP ki prescribed antiretroviral medicines generally 28 days tak li jaati hain. 
 - **C.** Guarantee that routine PEP will be fully effective
 - **D.** Refuse all assessment because 72 hours have passed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Arrange urgent expert assessment including testing, counseling and individualized management**
 
-Routine PEP initiation window cross ho chuki hai, lekin expert assessment abhi bhi zaroori hai. Clinician special circumstances, tests aur follow-up decide karega.
+The routine PEP initiation window has passed, but expert assessment is still needed. The clinician decides on special circumstances, testing and follow-up.
 
-**Baaki options kyun sahi nahi hain?** Effectiveness guarantee nahi kar sakte. Assessment refuse karna unsafe hai. Doosre patient ki medicines lena appropriate nahi hai.
+**Why are the other options incorrect?** Effectiveness cannot be guaranteed. Refusing assessment is unsafe. Taking another patient's medication is inappropriate.
 
 </details>
 
@@ -201,13 +201,13 @@ Routine PEP initiation window cross ho chuki hai, lekin expert assessment abhi b
 - **C.** Complete PEP and avoid HIV treatment review
 - **D.** Repeat the test only after one year
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Arrange confirmatory evaluation and linkage to HIV treatment rather than a routine preventive PEP course**
 
-Baseline positive result pre-existing infection indicate kar sakta hai. Confirmatory evaluation aur appropriate long-term treatment linkage chahiye.
+A positive baseline result may indicate pre-existing infection. Confirmatory assessment and appropriate long-term treatment linkage are needed.
 
-**Baaki options kyun sahi nahi hain?** Recent injury ka result immediately positive hona expected nahi hai. PEP established infection ka complete treatment plan nahi hai. One-year delay inappropriate hai.
+**Why are the other options incorrect?** The recent injury would not be expected to produce an immediately positive result. PEP is not a complete plan for established infection. A one-year delay is inappropriate.
 
 </details>
 
@@ -220,13 +220,13 @@ Baseline positive result pre-existing infection indicate kar sakta hai. Confirma
 - **C.** Assume unknown status means no risk
 - **D.** Assess the exposure urgently and start indicated PEP while source evaluation is arranged
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assess the exposure urgently and start indicated PEP while source evaluation is arranged**
 
-Unknown status mein exposure type aur source risk assess hota hai. Agar PEP indicated hai toh testing ke wait mein usse delay nahi karna chahiye.
+With unknown status, assess exposure type and source risk. If PEP is indicated, do not delay while awaiting testing.
 
-**Baaki options kyun sahi nahi hain?** Unknown status positive ya negative prove nahi karta. Unnecessary delay treatment window reduce karta hai.
+**Why are the other options incorrect?** Unknown status does not establish positive or negative results. Unnecessary delay reduces the treatment window.
 
 </details>
 
@@ -239,13 +239,13 @@ Unknown status mein exposure type aur source risk assess hota hai. Agar PEP indi
 - **C.** Declare the initial injury never occurred
 - **D.** Reassess and discontinue unnecessary HIV PEP according to the protocol
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Reassess and discontinue unnecessary HIV PEP according to the protocol**
 
-Reliable negative source evaluation se HIV PEP ki need change ho sakti hai. Clinician documented reassessment ke baad PEP stop kar sakta hai.
+A reliable negative source assessment may change the need for HIV PEP. The clinician can stop it after documented reassessment.
 
-**Baaki options kyun sahi nahi hain?** Permanent PEP routine nahi hai. HBV aur HCV risk separate assess hota hai. Injury record preserve karna chahiye.
+**Why are the other options incorrect?** Permanent PEP is not routine. HBV and HCV risks are assessed separately. Preserve the injury record.
 
 </details>
 
@@ -258,13 +258,13 @@ Reliable negative source evaluation se HIV PEP ki need change ho sakti hai. Clin
 - **C.** Antiretroviral medicines used after a potentially significant exposure to reduce infection risk
 - **D.** An antibody vaccine that guarantees lifelong protection
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Antiretroviral medicines used after a potentially significant exposure to reduce infection risk**
 
-PEP exposure ke baad short course antiretroviral medicines hai. Ye infection establish hone ka risk kam karne ke liye time-sensitive intervention hai.
+PEP is a short course of antiretroviral medicine after exposure. It is a time-sensitive intervention to reduce the risk of infection becoming established.
 
-**Baaki options kyun sahi nahi hain?** HIV PEP vaccine nahi hai. Antibiotics HCV prevent nahi karti. Viral load test diagnosis-monitoring ke liye hai.
+**Why are the other options incorrect?** HIV PEP is not a vaccine. Antibiotics do not prevent HCV. Viral load testing is for diagnosis and monitoring.
 
 </details>
 
@@ -277,13 +277,13 @@ PEP exposure ke baad short course antiretroviral medicines hai. Ye infection est
 - **C.** Stop every drug permanently without review
 - **D.** Take double doses randomly
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Contact the prescribing team promptly for adverse-effect and adherence management**
 
-Vomiting medicine absorption aur adherence affect kar sakti hai. Clinician supportive treatment ya suitable regimen review kar sakta hai.
+Vomiting can affect medicine absorption and adherence. A clinician may review supportive treatment or a suitable regimen.
 
-**Baaki options kyun sahi nahi hain?** Independent discontinuation protection compromise kar sakti hai. Random double doses toxic ho sakti hain. Vitamins PEP replace nahi karte.
+**Why are the other options incorrect?** Stopping treatment independently can compromise protection. Random double doses may cause toxicity. Vitamins do not replace PEP.
 
 </details>
 
@@ -296,13 +296,13 @@ Vomiting medicine absorption aur adherence affect kar sakti hai. Clinician suppo
 - **C.** A hepatitis B vaccine replaces HIV PEP
 - **D.** All exposed workers require the same regimen regardless of interactions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Three antiretroviral drugs are preferred when clinically appropriate**
 
-WHO three-drug PEP ko prefer karta hai. Clinician renal function, pregnancy, interactions aur local guideline ke according suitable regimen choose karta hai.
+WHO prefers a three-drug PEP regimen. Clinicians choose suitable medicines using kidney function, pregnancy, interactions and local guidance.
 
-**Baaki options kyun sahi nahi hain?** Antibiotics HIV replication target nahi karti. HBV vaccine HIV protect nahi karti. Individual assessment zaroori hai.
+**Why are the other options incorrect?** Antibiotics do not target HIV replication. HBV vaccine does not protect against HIV. Individual assessment is important.
 
 </details>
 
@@ -315,13 +315,13 @@ WHO three-drug PEP ko prefer karta hai. Clinician renal function, pregnancy, int
 - **C.** Replace first aid
 - **D.** Determine whether gloves should be used in future
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Identify pre-existing infection and establish a reference for follow-up**
 
-Baseline test exposure ke time par worker ki infection status document karta hai. Follow-up se new infection detect karne mein help milti hai.
+Baseline testing documents the worker's infection status at the time of exposure. Follow-up helps detect a new infection.
 
-**Baaki options kyun sahi nahi hain?** Immediate baseline result new transmission prove nahi karta. First aid aur standard precautions still required hain.
+**Why are the other options incorrect?** An immediate baseline result does not prove new transmission. First aid and standard precautions remain necessary.
 
 </details>
 
@@ -334,13 +334,13 @@ Baseline test exposure ke time par worker ki infection status document karta hai
 - **C.** A mandatory lifelong monthly hepatitis B booster
 - **D.** No additional HBV prophylaxis for a documented immunocompetent responder
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. No additional HBV prophylaxis for a documented immunocompetent responder**
 
-Documented anti-HBs 10 mIU/mL ya usse zyada adequate vaccine response indicate karta hai. Is situation mein HBV prophylaxis generally needed nahi hoti, lekin other exposure risks assess karne hain.
+Documented anti-HBs of 10 mIU/mL or higher shows an adequate vaccine response. HBV prophylaxis is generally not needed here, but assess other exposure risks.
 
-**Baaki options kyun sahi nahi hain?** HBIG aur revaccination documented responder mein routine nahi hain. HCV medicines HBV prophylaxis nahi hain. Monthly booster standard nahi hai.
+**Why are the other options incorrect?** HBIG and revaccination are not routine in a documented responder. HCV medicines do not prevent HBV. Monthly boosters are not standard.
 
 </details>
 
@@ -353,13 +353,13 @@ Documented anti-HBs 10 mIU/mL ya usse zyada adequate vaccine response indicate k
 - **C.** At least 10 mIU/mL
 - **D.** At least 1 mIU/mL
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. At least 10 mIU/mL**
 
-Anti-HBs surface antibody hai. Completed series ke baad 10 mIU/mL ya zyada standard protective response threshold hai.
+Anti-HBs is the hepatitis B surface antibody. After a completed series, 10 mIU/mL or more is the standard protective response threshold.
 
-**Baaki options kyun sahi nahi hain?** 1 threshold se kam hai. 1000 required minimum nahi hai. HBsAg antigen hai aur immunity marker nahi hai.
+**Why are the other options incorrect?** 1 is below the threshold; 1000 is not the minimum required. HBsAg is an antigen, not an immunity marker.
 
 </details>
 
@@ -372,13 +372,13 @@ Anti-HBs surface antibody hai. Completed series ke baad 10 mIU/mL ya zyada stand
 - **C.** HIV PEP alone as the entire HBV plan
 - **D.** Wait for jaundice before starting vaccination
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Prompt HBIG and initiation of hepatitis B vaccination according to the protocol**
 
-Unvaccinated worker mein active vaccine protection abhi develop nahi hui hai. HBIG immediate passive antibodies deta hai aur vaccine future active immunity develop karwati hai.
+An unvaccinated worker has not yet developed active vaccine protection. HBIG supplies immediate passive antibodies, while vaccination develops future active immunity.
 
-**Baaki options kyun sahi nahi hain?** HIV PEP alone HBV exposure plan replace nahi karti. Jaundice ka wait preventive care delay karta hai. HBV bloodborne virus hai.
+**Why are the other options incorrect?** HIV PEP alone does not replace the HBV exposure plan. Waiting for jaundice delays prevention. HBV is bloodborne.
 
 </details>
 
@@ -391,13 +391,13 @@ Unvaccinated worker mein active vaccine protection abhi develop nahi hui hai. HB
 - **C.** A single routine vaccine booster as the only measure
 - **D.** No assessment because six doses were already given
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Two doses of HBIG separated by one month**
 
-Do complete series ke baad documented nonresponse mein additional vaccine se reliable protection assume nahi kar sakte. CDC specified exposure mein HBIG ki do doses recommend karta hai.
+After two complete vaccine series with documented nonresponse, reliable protection from more vaccine cannot be assumed. CDC recommends two HBIG doses for the specified exposure.
 
-**Baaki options kyun sahi nahi hain?** Single booster alone specified nonresponder plan nahi hai. Prior doses response prove nahi karti. HCV drugs HBV prophylaxis nahi hain.
+**Why are the other options incorrect?** A single booster alone is not the specified nonresponder plan. Previous doses do not establish a response. HCV drugs do not prevent HBV.
 
 </details>
 
@@ -410,13 +410,13 @@ Do complete series ke baad documented nonresponse mein additional vaccine se rel
 - **C.** Naturally acquired active immunity
 - **D.** Innate immunity
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Artificial passive immunity**
 
-HBIG ready-made antibodies deta hai. Body ko khud antibodies banane ka wait nahi karna padta, isliye ye artificial passive protection hai.
+HBIG provides ready-made antibodies without waiting for the body to produce them. It is artificial passive protection.
 
-**Baaki options kyun sahi nahi hain?** Vaccine artificial active immunity deti hai. Infection natural active immunity stimulate kar sakti hai. Innate immunity antigen-specific injected antibodies nahi hai.
+**Why are the other options incorrect?** Vaccines provide artificial active immunity. Infection can stimulate natural active immunity. Innate immunity is not injected antigen-specific antibody.
 
 </details>
 
@@ -429,13 +429,13 @@ HBIG ready-made antibodies deta hai. Body ko khud antibodies banane ka wait nahi
 - **C.** Only after a confirmed needlestick infection
 - **D.** One to two months after the final vaccine dose
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. One to two months after the final vaccine dose**
 
-One to two months ka interval body ko vaccine response develop karne ka time deta hai. Result occupational protection document karne mein help karta hai.
+One to two months allows time for vaccine response to develop. The result helps document occupational protection.
 
-**Baaki options kyun sahi nahi hain?** First injection ke turant baad full response nahi bana hota. Ten years ya actual infection tak wait karna pre-exposure documentation miss karta hai.
+**Why are the other options incorrect?** A full response has not formed immediately after the first injection. Waiting ten years or for infection misses pre-exposure documentation.
 
 </details>
 
@@ -448,13 +448,13 @@ One to two months ka interval body ko vaccine response develop karne ka time det
 - **C.** Passively transferred antibodies may interfere with interpretation
 - **D.** HBIG permanently prevents all antibody formation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Passively transferred antibodies may interfere with interpretation**
 
-HBIG se externally supplied anti-HBs blood mein temporarily detectable ho sakte hain. Clinician testing time adjust karta hai taaki actual vaccine response assess ho.
+Externally provided anti-HBs from HBIG may be temporarily detectable. The clinician adjusts test timing to assess the actual vaccine response.
 
-**Baaki options kyun sahi nahi hain?** HBIG permanent antibody suppression nahi karta. Anti-HBs HCV RNA mein convert nahi hota. Tests permanently invalid nahi hote.
+**Why are the other options incorrect?** HBIG does not permanently suppress antibodies. Anti-HBs does not become HCV RNA. Tests are not permanently invalid.
 
 </details>
 
@@ -467,13 +467,13 @@ HBIG se externally supplied anti-HBs blood mein temporarily detectable ho sakte 
 - **C.** No, testing and appropriate follow-up are recommended
 - **D.** Yes, 28 days of HIV PEP prevents every HCV infection
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. No, testing and appropriate follow-up are recommended**
 
-HCV ke liye routine preventive drug course recommended nahi hai. Early testing aur infection detect hone par treatment referral important hai.
+A routine preventive drug course is not recommended for HCV. Early testing and referral for treatment if infection is detected are important.
 
-**Baaki options kyun sahi nahi hain?** HIV PEP HCV prophylaxis nahi hai. HBIG hepatitis B ke liye hai. Routine licensed HCV vaccine available nahi hai.
+**Why are the other options incorrect?** HIV PEP does not prevent HCV. HBIG is for hepatitis B. A routine licensed HCV vaccine is not available.
 
 </details>
 
@@ -486,13 +486,13 @@ HCV ke liye routine preventive drug course recommended nahi hai. Early testing a
 - **C.** HBsAg alone
 - **D.** HIV antibody alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. HCV RNA nucleic acid testing**
 
-HCV RNA test virus ka genetic material detect karta hai. Antibodies develop hone se pehle bhi infection identify ho sakti hai.
+An HCV RNA test identifies the virus's genetic material. Infection may be detected before antibodies develop.
 
-**Baaki options kyun sahi nahi hain?** HBsAg aur anti-HBs HBV markers hain. HIV antibody HCV detect nahi karta.
+**Why are the other options incorrect?** HBsAg and anti-HBs are HBV markers. HIV antibody does not detect HCV.
 
 </details>
 
@@ -505,13 +505,13 @@ HCV RNA test virus ka genetic material detect karta hai. Antibodies develop hone
 - **C.** Exactly 72 hours after exposure
 - **D.** No final testing is ever indicated
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 4–6 months after exposure**
 
-Early RNA negative hone par bhi CDC generally 4–6 months par final anti-HCV test recommend karta hai, with reflex RNA if positive.
+Even after a negative early RNA test, CDC generally recommends a final anti-HCV test at 4–6 months, with reflex RNA if positive.
 
-**Baaki options kyun sahi nahi hain?** Next morning aur 72 hours final antibody response assess karne ke liye too early hain. Follow-up universally unnecessary nahi hai.
+**Why are the other options incorrect?** The next morning and 72 hours are too early to assess the final antibody response. Follow-up is not universally unnecessary.
 
 </details>
 
@@ -524,13 +524,13 @@ Early RNA negative hone par bhi CDC generally 4–6 months par final anti-HCV te
 - **C.** Take another worker's PEP drugs
 - **D.** Prompt clinical review and indicated diagnostic testing rather than waiting for the routine appointment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Prompt clinical review and indicated diagnostic testing rather than waiting for the routine appointment**
 
-New symptoms hepatitis ya other condition suggest kar sakte hain. Prompt evaluation se cause aur timely treatment decide hota hai.
+New symptoms may suggest hepatitis or another condition. Prompt evaluation identifies the cause and guides timely care.
 
-**Baaki options kyun sahi nahi hain?** Symptoms alone diagnosis confirm nahi karte. Baseline negative new infection exclude nahi karta. Doosre worker ki medicines inappropriate hain.
+**Why are the other options incorrect?** Symptoms alone do not confirm diagnosis. A negative baseline does not rule out a new infection. Another worker's medicines are inappropriate.
 
 </details>
 
@@ -543,13 +543,13 @@ New symptoms hepatitis ya other condition suggest kar sakte hain. Prompt evaluat
 - **C.** Distribute only written incident forms
 - **D.** Use safety-engineered needles and accessible sharps containers
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Use safety-engineered needles and accessible sharps containers**
 
-Safety devices aur nearby sharps containers hazard ko equipment design ke through reduce karte hain. Training bhi saath mein important hai.
+Safety-engineered devices and nearby sharps containers reduce hazards through equipment design. Training is also important.
 
-**Baaki options kyun sahi nahi hain?** Lecture, memorization aur forms administrative measures hain, engineering controls nahi.
+**Why are the other options incorrect?** Lectures, memorization and forms are administrative measures rather than engineering controls.
 
 </details>
 
@@ -562,13 +562,13 @@ Safety devices aur nearby sharps containers hazard ko equipment design ke throug
 - **C.** Use an approved neutral zone or hands-free passing technique when suitable
 - **D.** Pass it blade-first toward the receiver
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Use an approved neutral zone or hands-free passing technique when suitable**
 
-Neutral zone se dono workers ko same sharp ek time par handle karna nahi padta. Isse accidental contact kam ho sakta hai.
+A neutral zone lets workers avoid handling the same sharp simultaneously, which can reduce accidental contact.
 
-**Baaki options kyun sahi nahi hain?** Blade-first passing, hidden blade aur simultaneous gripping injury risk badhate hain.
+**Why are the other options incorrect?** Blade-first passing, hidden blades and gripping simultaneously increase risk.
 
 </details>
 
@@ -581,13 +581,13 @@ Neutral zone se dono workers ko same sharp ek time par handle karna nahi padta. 
 - **C.** Use both hands to guide the cap toward the needle
 - **D.** Ask a colleague to hold the cap in bare fingers
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Use an approved mechanical device or one-handed technique**
 
-Routine recapping avoid karni chahiye. Agar procedure mein genuinely required ho toh approved device ya one-handed technique exposed sharp ke paas second hand jaane ka risk kam karti hai.
+Avoid routine recapping. If genuinely necessary for a procedure, an approved device or one-handed technique reduces the risk of bringing the second hand near the sharp.
 
-**Baaki options kyun sahi nahi hain?** Two-handed method aur colleague ke bare fingers puncture risk increase karte hain. Bending extra hazardous handling hai.
+**Why are the other options incorrect?** Two-handed recapping and a colleague's bare fingers increase puncture risk. Bending creates extra hazardous handling.
 
 </details>
 
@@ -600,13 +600,13 @@ Routine recapping avoid karni chahiye. Agar procedure mein genuinely required ho
 - **C.** Remove the feature manually for reuse
 - **D.** Place it in a red bag once the feature is activated
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Activate it as instructed and dispose of the device in an approved sharps container**
 
-Safety feature exposed sharp ko shield kar sakti hai, lekin used device still sharps waste hai. Manufacturer instructions follow karni chahiye.
+A safety feature may shield the exposed sharp, but the used device remains sharps waste. Follow manufacturer instructions.
 
-**Baaki options kyun sahi nahi hain?** Inactive feature protection nahi deti. Manual removal aur reuse unsafe hain. Activated sharp ko ordinary red bag mein nahi daalna chahiye.
+**Why are the other options incorrect?** Inactive features do not protect. Manual removal and reuse are unsafe. Do not put activated sharps into ordinary red bags.
 
 </details>
 
@@ -619,13 +619,13 @@ Safety feature exposed sharp ko shield kar sakti hai, lekin used device still sh
 - **C.** Assume no risk because the source is unknown
 - **D.** Automatically treat every unknown needle as a confirmed infection
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Evaluate the worker and exposure circumstances urgently without testing the discarded needle itself**
 
-Unknown discarded needle ka source aur contamination reliably establish karna difficult ho sakta hai. Occupational health exposure circumstances aur preventive options assess karta hai.
+It may be difficult to reliably establish the source and contamination of an unknown discarded needle. Occupational health assesses the circumstances and preventive options.
 
-**Baaki options kyun sahi nahi hain?** Needle testing unsafe aur unreliable ho sakti hai. Unknown source risk ko zero ya confirmed infection nahi banata.
+**Why are the other options incorrect?** Needle testing can be unsafe and unreliable. Unknown source does not mean zero risk or confirmed infection.
 
 </details>
 
@@ -638,13 +638,13 @@ Unknown discarded needle ka source aur contamination reliably establish karna di
 - **C.** Only the color of the ward walls
 - **D.** Time, device, exposure route, circumstances and immediate actions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Time, device, exposure route, circumstances and immediate actions**
 
-Exposure timing aur device details risk assessment aur preventive investigation mein help karti hain. Records confidential handling maangte hain.
+Exposure timing and device details help assess risk and investigate prevention. Keep records confidential.
 
-**Baaki options kyun sahi nahi hain?** Unrelated family history aur wall color relevant nahi hain. Public source identities privacy violate karti hain.
+**Why are the other options incorrect?** Unrelated family history and wall color are irrelevant. Public disclosure of source identities violates privacy.
 
 </details>
 
@@ -657,13 +657,13 @@ Exposure timing aur device details risk assessment aur preventive investigation 
 - **C.** Respect applicable consent requirements and manage the worker using available risk information
 - **D.** Obtain a specimen secretly without legal authority
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Respect applicable consent requirements and manage the worker using available risk information**
 
-Source testing applicable consent aur privacy rules follow karti hai. Refusal ke bawajood worker ka risk assessment aur indicated prophylaxis possible hai.
+Source testing follows applicable consent and privacy rules. Worker risk assessment and indicated prophylaxis are possible even if the source refuses.
 
-**Baaki options kyun sahi nahi hain?** Secret specimen aur public disclosure rights violate kar sakte hain. Preventive care source consent par completely depend nahi karti.
+**Why are the other options incorrect?** Secret collection and public disclosure may violate rights. Preventive worker care does not depend completely on source consent.
 
 </details>
 
@@ -676,13 +676,13 @@ Source testing applicable consent aur privacy rules follow karti hai. Refusal ke
 - **C.** Exclude PEP automatically because she is pregnant
 - **D.** Wait until delivery before assessing risk
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Arrange urgent expert evaluation and pregnancy-compatible PEP if indicated**
 
-Pregnancy HIV exposure assessment ka contraindication nahi hai. Clinician pregnancy ke liye appropriate medicines aur monitoring choose karta hai.
+Pregnancy is not a contraindication to HIV exposure assessment. The clinician selects appropriate medicines and monitoring for pregnancy.
 
-**Baaki options kyun sahi nahi hain?** Automatic exclusion ya delivery tak wait preventable risk badha sakta hai. Prenatal care continue honi chahiye.
+**Why are the other options incorrect?** Automatic exclusion or waiting until delivery may increase preventable risk. Prenatal care should continue.
 
 </details>
 
@@ -695,13 +695,13 @@ Pregnancy HIV exposure assessment ka contraindication nahi hai. Clinician pregna
 - **C.** Renal impairment eliminates HIV exposure risk
 - **D.** Every regimen is identical for all kidney function levels
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Some antiretroviral regimens require renal assessment and adjustment or alternative selection**
 
-Kidney function drug clearance aur safety affect kar sakti hai. Prescribing clinician appropriate regimen choose karta hai without unnecessary delay.
+Kidney function may affect drug clearance and safety. The prescriber chooses a suitable regimen without unnecessary delay.
 
-**Baaki options kyun sahi nahi hain?** Renal disease infection risk eliminate nahi karti. Regimens interchangeable nahi hote. Diuretic HIV prophylaxis nahi hai.
+**Why are the other options incorrect?** Renal disease does not eliminate infection risk. Regimens are not interchangeable. A diuretic does not prevent HIV.
 
 </details>
 
@@ -714,13 +714,13 @@ Kidney function drug clearance aur safety affect kar sakti hai. Prescribing clin
 - **C.** Reporting is only required when symptoms develop
 - **D.** A vaccine makes all needlestick wounds sterile
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Other pathogens such as HIV and HCV still require assessment**
 
-HBV vaccine specific hepatitis B protection deti hai. HIV aur HCV ke liye exposure assessment separately karna hota hai.
+HBV vaccine provides specific protection against hepatitis B. Assess HIV and HCV exposure separately.
 
-**Baaki options kyun sahi nahi hain?** HBV antibodies all pathogens neutralize nahi karti. Symptoms tak wait unsafe hai. Vaccine wound sterilize nahi karti.
+**Why are the other options incorrect?** HBV antibodies do not neutralize all pathogens. Waiting for symptoms is unsafe. Vaccination does not sterilize the wound.
 
 </details>
 
@@ -733,13 +733,13 @@ HBV vaccine specific hepatitis B protection deti hai. HIV aur HCV ke liye exposu
 - **C.** 50 per 1,000
 - **D.** 0.5 per 1,000
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 0.5 per 1,000**
 
-Rate calculate karne ke liye 12 ko 24,000 se divide karke 1,000 se multiply karo. Answer 0.5 per 1,000 hai.
+Calculate the rate as 12 ÷ 24,000 × 1,000 = 0.5 per 1,000.
 
-**Baaki options kyun sahi nahi hain?** 5 aur 50 decimal errors hain. 12 raw injury count hai, standardized rate nahi.
+**Why are the other options incorrect?** 5 and 50 are decimal errors. 12 is the raw injury count, not a standardized rate.
 
 </details>
 
@@ -752,13 +752,13 @@ Rate calculate karne ke liye 12 ko 24,000 se divide karke 1,000 se multiply karo
 - **C.** Review device design, bin placement, fill levels and workflow with frontline staff
 - **D.** Repeat the same lecture only
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Review device design, bin placement, fill levels and workflow with frontline staff**
 
-Disposal-related injuries equipment placement, overfilled containers ya workflow se linked ho sakti hain. System investigation se targeted improvements possible hain.
+Disposal-related injuries may be linked to equipment placement, overfilled containers or workflow. System investigation supports targeted improvement.
 
-**Baaki options kyun sahi nahi hain?** Lecture alone physical hazards fix nahi karti. Recording stop karne se reporting bias aata hai. Blame root causes identify nahi karta.
+**Why are the other options incorrect?** Lectures alone do not fix physical hazards. Stopping records introduces reporting bias. Blame does not identify root causes.
 
 </details>
 
