@@ -1,6 +1,8 @@
 # NORCET Mains — Full Mock 001 (incomplete candidate)
 
-**Unreleased authoring checkpoint.** 40 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+**Unreleased authoring checkpoint.** 60 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+
+
 
 
 ## Q1. The midwife is reviewing the first labour record after spontaneous rupture of membranes. Which missing observation should be added to describe the rupture itself?
@@ -959,5 +961,485 @@ Correct answer: A
 - D. Maternal haemoglobin assesses the mother's health rather than newborn behavioural organisation.
 
 Clinical reference: [Source](https://openstax.org/books/maternal-newborn-nursing/pages/23-2-estimation-of-gestational-age-of-the-newborn-and-newborn-behavioral-assessment)
+
+</details>
+
+
+## Q41. An adult with active Cushing syndrome is attending routine endocrine follow-up. Apart from monitoring cortisol and metabolic complications, which preventive-care review is particularly relevant because of chronic hypercortisolism?
+Chapter: Endocrine-System
+Difficulty: Medium
+Priority: High yield
+
+- A. Review eligibility for appropriate influenza, pneumococcal and zoster vaccination
+- B. Delay all vaccinations permanently even when clinically eligible
+- C. Use antibiotics continuously instead of preventive vaccination
+- D. Focus on travel vaccinations alone
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The Endocrine Society recommends reviewing age-appropriate vaccination because Cushing syndrome increases infection risk. Vaccine type and timing depend on the person's clinical status and applicable guidance.
+- B. Cushing syndrome does not make all vaccinations permanently inappropriate. Immune status and vaccine type should be assessed.
+- C. Routine continuous antibiotics are not a substitute for indicated preventive vaccination and can cause harms.
+- D. Travel vaccination may be relevant, but does not address all important vaccine-preventable risks.
+
+Clinical reference: [Source](https://www.endocrine.org/clinical-practice-guidelines/treatment-of-cushing-syndrome)
+
+</details>
+
+
+## Q42. A person with acromegaly and treated diabetes starts pegvisomant. Glucose readings begin to trend lower despite no change in the prescribed glucose-lowering medicines. Which explanation is relevant to the nurse's medication review?
+Chapter: Endocrine-System
+Difficulty: Medium
+Priority: High yield
+
+- A. Pegvisomant always produces excessive endogenous insulin secretion
+- B. The medicine causes permanent glucose malabsorption in all patients
+- C. Blocking growth hormone action may improve insulin sensitivity, changing glucose-lowering medication needs
+- D. The readings should be ignored because glucose cannot change after growth hormone receptor blockade
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: C
+
+- A. The explanation is not universal excessive insulin secretion. Review the patient's actual glucose trends and treatment.
+- B. The drug does not act by producing universal intestinal glucose malabsorption.
+- C. Growth hormone has effects that oppose insulin action. Pegvisomant can improve insulin sensitivity, so glucose monitoring and individualised medication review are appropriate to prevent hypoglycaemia.
+- D. These glucose trends are clinically important and should be communicated to the treating team.
+
+Clinical reference: [Source](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=professional&setid=3cbb485b-6df1-49ce-8747-592b395b1988)
+
+</details>
+
+
+## Q43. A child's medication chart lists desmopressin nasal spray for primary nocturnal enuresis, not central diabetes insipidus. The nurse knows that some other desmopressin formulations may be used in enuresis. Which formulation-specific safety issue needs clarification with the prescriber?
+Chapter: Endocrine-System
+Difficulty: Medium
+Priority: High yield
+
+- A. Nasal desmopressin cannot exert any antidiuretic effect
+- B. All desmopressin preparations are interchangeable at the same microgram dose
+- C. Nasal administration is selected specifically to avoid hyponatraemia
+- D. The cited nasal spray label does not indicate this use because of a higher risk of hyponatraemia and associated convulsions
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: D
+
+- A. Desmopressin nasal spray can exert antidiuretic effects, which are relevant to its adverse effect risk.
+- B. Different formulations have different bioavailability, dosing and indications. They are not directly interchangeable.
+- C. Excessive antidiuretic action and water retention can lower blood sodium. Nasal administration does not avoid this risk.
+- D. The cited nasal spray label excludes primary nocturnal enuresis because of postmarketing hyponatraemia and seizures. Clarify appropriate treatment with the prescriber before administering.
+
+Clinical reference: [Source](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ac423b8-27a6-4cef-4a82-c50bf81b4f49)
+
+</details>
+
+
+## Q44. A patient with stable primary hypothyroidism takes an unchanged levothyroxine dose and feels well. Which monitoring advice does the American Thyroid Association give for long-term routine treatment?
+Chapter: Endocrine-System
+Difficulty: Easy
+Priority: High yield
+
+- A. Continue appropriate thyroid hormone and TSH monitoring at least annually even without symptoms
+- B. Stop all blood tests if the patient is symptom free
+- C. Check only urine glucose to assess thyroid replacement
+- D. Repeat thyroid blood tests every day indefinitely
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. ATA recommends ongoing testing, at least annually, because replacement needs can change even when a patient feels well. Test sooner when clinically indicated.
+- B. Symptoms alone do not reliably establish whether hormone replacement remains appropriate.
+- C. Urine glucose is unrelated to monitoring thyroid hormone replacement.
+- D. Daily testing is not necessary for stable long-term treatment and does not reflect thyroid hormone kinetics.
+
+Clinical reference: [Source](https://www.thyroid.org/thyroid-hormone-treatment/)
+
+</details>
+
+
+## Q45. A woman using a combined hormonal contraceptive patch in the second patch week notices it has detached. She cannot determine when the patch came off and has not had unprotected intercourse in the current cycle. Under the CDC 2024 recommendations, which counselling plan is appropriate?
+Chapter: Gynecological-and-Reproductive-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. Assume it detached less than 24 hours ago and use no backup
+- B. Treat the unknown duration as at least 48 hours, apply a new patch and use backup until it has been worn for seven consecutive days
+- C. Wait until the original change day to apply any replacement patch
+- D. Apply two patches simultaneously for seven days
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. When the timing is unknown, CDC recommends the more conservative at-least-48-hour pathway rather than assuming a brief interruption.
+- B. A new patch should be applied promptly, keeping the scheduled change day, and backup contraception is used for seven consecutive days of patch use under this pathway.
+- C. Waiting for the next planned day extends the hormone-free period and is not the recommended response.
+- D. Using two patches is not the recommended replacement method and may increase hormone exposure.
+
+Clinical reference: [Source](https://www.cdc.gov/contraception/hcp/usspr/combined-hormonal-contraceptives.html)
+
+</details>
+
+
+## Q46. A contraceptive service follows CDC 2024 guidance for late replacement of the standard etonogestrel/ethinyl estradiol vaginal ring. A patient presents with the segesterone acetate/ethinyl estradiol ring and asks whether the same dosing-error instructions automatically apply. What should the nurse do?
+Chapter: Gynecological-and-Reproductive-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Apply identical instructions regardless of product formulation
+- B. Assume that all vaginal rings require monthly replacement
+- C. Consult the specific segesterone-containing product instructions and arrange appropriate counselling
+- D. Recommend using two different rings at once to prevent a gap
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: C
+
+- A. CDC's ring recommendations are based on evidence for the specified etonogestrel product and should not automatically be transferred to a different formulation.
+- B. Different ring products have different schedules and handling requirements.
+- C. Check the exact product and follow its package instructions and applicable clinical guidance for dosing errors.
+- D. Combining two contraceptive rings is not a safe substitute for product-specific guidance.
+
+Clinical reference: [Source](https://www.cdc.gov/contraception/hcp/usspr/combined-hormonal-contraceptives.html)
+
+</details>
+
+
+## Q47. A healthy woman with a contraceptive implant experiences irregular spotting. Pregnancy and other concerning causes have been evaluated. She understands the counselling but requests removal rather than medication to control the bleeding. What is the most appropriate approach?
+Chapter: Gynecological-and-Reproductive-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Arrange removal through a qualified provider and offer alternative methods if she wishes
+- B. Refuse removal until the scheduled expiry because irregular bleeding is usually harmless
+- C. Start an additional hormonal medication without her consent
+- D. Require the woman to keep the implant for six more months before considering her request
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The CDC 2024 recommendations support removal whenever the patient desires, with contraceptive counselling and alternatives as appropriate. Her informed preference guides the choice.
+- B. The fact that spotting may be harmless does not remove her right to discontinue the method.
+- C. Medication treatment requires clinical assessment and the patient's agreement.
+- D. A forced waiting period contradicts patient-centred contraceptive care.
+
+Clinical reference: [Source](https://www.cdc.gov/contraception/hcp/usspr/implants.html)
+
+</details>
+
+
+## Q48. A markedly underweight adult has persistent low muscle mass and a spot urine albumin-to-creatinine ratio above the expected range. The clinician is considering whether the spot ratio accurately reflects daily albumin excretion. Which physiological issue should the nurse recognise?
+Chapter: Renal-and-Urinary-System
+Difficulty: Difficult
+Priority: High yield
+
+- A. Low muscle mass invariably produces more urinary creatinine
+- B. Low creatinine excretion may increase the ratio relative to actual timed albumin excretion
+- C. Albumin-to-creatinine ratios are entirely independent of creatinine production
+- D. The albumin and creatinine ratio is unaffected by major differences in body composition
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. Reduced muscle mass can reduce creatinine production and excretion rather than increase it.
+- B. KDIGO notes that lower urinary creatinine excretion, including that associated with low body weight, can increase the ratio relative to timed excretion. Appropriate repeat or timed measurement may help if the result affects care.
+- C. Creatinine is the denominator in the ratio, so variations in excretion may affect interpretation.
+- D. The ratio reduces the effect of urine concentration but does not eliminate all biological variation from body composition.
+
+Clinical reference: [Source](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2024-CKD-Guideline.pdf)
+
+</details>
+
+
+## Q49. An adult has a urine sample taken shortly after a strenuous race for kidney disease assessment. The albumin-to-creatinine ratio is mildly increased and there is no previous abnormal result. Which factor should the nurse communicate before the result is used to establish persistent kidney damage?
+Chapter: Renal-and-Urinary-System
+Difficulty: Medium
+Priority: High yield
+
+- A. Temporary elevation associated with strenuous exercise
+- B. Exercise guarantees that the laboratory ratio is falsely low
+- C. A single spot urine result confirms the chronicity of any kidney disorder
+- D. The result does not require confirmation because exercise has no influence on urine protein
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. KDIGO identifies exercise as a factor that can increase urinary albumin or protein. Inform the team and arrange appropriate confirmation for persistent abnormality.
+- B. Exercise does not invariably lower the ratio. Temporary elevations are recognised.
+- C. Chronic kidney disease requires evidence of persistent abnormality or other appropriate evidence of chronicity. A single mildly raised result does not automatically establish it.
+- D. Potential biological variation from exercise is a reason to interpret an unexpected result carefully and consider repeat assessment.
+
+Clinical reference: [Source](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2024-CKD-Guideline.pdf)
+
+</details>
+
+
+## Q50. A norovirus outbreak unit needs to assign healthcare staff to care for symptomatic patients. Occupational health has cleared one worker who recently recovered from a suspected infection associated with this same outbreak. Which CDC staffing consideration may be useful?
+Chapter: Infection-Control-and-Microbiology
+Difficulty: Medium
+Priority: High yield
+
+- A. Recently recovered staff may be suitably allocated to symptomatic patients while normal infection-control measures continue
+- B. Assign recovered staff to prepare communal food for every affected patient
+- C. Remove all protective equipment requirements for recovered staff
+- D. Treat previous symptoms as proof of lifelong norovirus immunity
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The CDC outbreak recommendations note that staff who recently recovered may be best suited for caring for symptomatic patients. Standard outbreak precautions remain essential.
+- B. Food handling has separate safety requirements, and shared communal food should be restricted during an outbreak.
+- C. Previous illness does not negate the need for appropriate PPE and hand hygiene.
+- D. Norovirus immunity is not reliably lifelong or protective against all strains.
+
+Clinical reference: [Source](https://www.cdc.gov/infection-control/hcp/norovirus-guidelines/summary-recommendations.html)
+
+</details>
+
+
+## Q51. A theatre team proposes adding an antimicrobial plastic adhesive incise drape to routine sterile draping solely to reduce surgical-site infections. According to WHO surgical-site infection guidance, which evidence-based position is appropriate?
+Chapter: Perioperative-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Antimicrobial incise drapes should replace all sterile surgical drapes
+- B. Plain adhesive drapes are recommended for every incision because adhesive alone prevents infection
+- C. WHO recommends high-quality sterile routine draping but suggests not using plastic adhesive incise drapes solely for surgical-site infection prevention
+- D. Antimicrobial incise drapes make surgical hand preparation unnecessary
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: C
+
+- A. Sterile gowns and drapes remain required components of aseptic surgical practice.
+- B. WHO does not recommend routine plastic adhesive incise drapes with or without antimicrobial properties solely for infection prevention.
+- C. The recommendations distinguish conventional sterile draping from adding an adhesive incise drape for an unsupported infection-prevention purpose.
+- D. Incise drapes do not substitute for surgical hand antisepsis and sterile technique.
+
+Clinical reference: [Source](https://iris.who.int/bitstream/handle/10665/250680/9789241549882-eng.pdf)
+
+</details>
+
+
+## Q52. For an educational toxicology calculation, measured plasma osmolality is 330 mOsm/kg and the laboratory's calculated osmolality before including ethanol is 290 mOsm/kg. The measured ethanol is 114 mg/dL. Use the stated laboratory estimate ethanol contribution = ethanol concentration divided by 3.8. What unexplained osmolal gap remains?
+Chapter: Fluids-Electrolytes-and-Acid-Base
+Difficulty: Difficult
+Priority: High yield
+
+- A. 40 mOsm/kg
+- B. 30 mOsm/kg
+- C. 10 mOsm/kg
+- D. 70 mOsm/kg
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: C
+
+- A. 40 is the initial gap before accounting for ethanol.
+- B. 30 is the estimated ethanol contribution rather than the remaining gap.
+- C. The initial gap is 330 minus 290, or 40. Ethanol contributes approximately 114 divided by 3.8, or 30. The remaining gap is approximately 10 mOsm/kg. This calculation is only one part of clinical toxicology assessment and cannot exclude a poisoning on its own.
+- D. Adding the ethanol contribution to the initial gap would double count the explained component.
+
+Clinical reference: [Source](https://www.healthcare.uiowa.edu/Path_Handbook/Appendix/Chem/OSMO_GAP.html)
+
+</details>
+
+
+## Q53. An adult being assessed for suspected sepsis has a clinician-verified order for an isotonic crystalloid fluid bolus of 250 mL over 10 minutes. The only infusion pump at the bedside has a maximum flow of 999 mL/hour. Which response addresses the equipment limitation?
+Chapter: Emergency-and-Critical-Care-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. The pump cannot deliver 1,500 mL/hour as ordered, so promptly obtain an appropriate method or device and coordinate the prescribed resuscitation
+- B. Set 999 mL/hour and document the bolus as if given over ten minutes
+- C. Enter 250 mL/hour because the ordered bolus volume is 250 mL
+- D. Request a larger fluid bag because its size alone determines the pump's maximum rate
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. 250 mL over ten minutes corresponds to 1,500 mL/hour. A 999 mL/hour device cannot deliver that rate. NICE advises ensuring the device used for boluses can provide the required flow, with monitoring and reassessment.
+- B. At 999 mL/hour, the volume would take approximately 15 minutes, not ten. The actual delivered time must be documented.
+- C. 250 mL/hour would deliver the volume over one hour.
+- D. A larger fluid bag does not increase a pump's maximum flow capacity.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis)
+
+</details>
+
+
+## Q54. A 5-month-old with bronchiolitis also has severe spinal muscular atrophy and a weak cough. The medical team is considering whether respiratory physiotherapy could help with secretion clearance. How does NICE address this particular situation?
+Chapter: Child-Health-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Arrange a relevant physiotherapy assessment because the coexisting condition may impair secretion clearance
+- B. Provide routine chest physiotherapy to every child with uncomplicated bronchiolitis
+- C. Avoid all physiotherapy assessment because bronchiolitis is viral
+- D. Delay any assessment until the child completely recovers
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE advises considering chest physiotherapy assessment in bronchiolitis with relevant comorbidities such as spinal muscular atrophy that impair secretion clearance.
+- B. Routine chest physiotherapy is not recommended for uncomplicated bronchiolitis without relevant comorbidity.
+- C. The cause being viral does not remove the need to assess airway clearance when an underlying condition makes secretions difficult to clear.
+- D. Assessment should be guided by clinical needs while the child is ill, especially if airway clearance is impaired.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng9/chapter/Recommendations)
+
+</details>
+
+
+## Q55. A 4-week-old infant admitted with bronchiolitis is feeding adequately and otherwise clinically stable. The room-air oxygen saturation was consistently 94% for three awake hours, followed by 91% during one hour of sleep. Under NICE hospital discharge guidance, what should the nurse report?
+Chapter: Child-Health-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. The infant meets the oxygen criterion because the average saturation is above 90%
+- B. Discharge oxygen criteria are not yet met because infants younger than six weeks should maintain room-air saturation above 92% for four hours including sleep
+- C. The infant meets criteria because the first awake reading exceeded 92%
+- D. Only the oral intake matters once the child is clinically stable
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. For this age group, NICE uses maintenance of saturation above the stated threshold rather than the average of several readings.
+- B. The child is younger than six weeks and the sleeping saturation was 91%. Further assessment and observation are needed before the team makes a discharge decision.
+- C. One or several awake readings do not establish the required period that includes sleep.
+- D. Feeding and clinical stability are important, but the oxygenation criterion is also required.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng9/chapter/Recommendations)
+
+</details>
+
+
+## Q56. When collecting urine for a suspected urinary tract infection in an infant, a clean catch attempt has been unsuccessful. Which non-invasive collection alternative is described by NICE, using the manufacturer's instructions?
+Chapter: Child-Health-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. Cotton wool balls placed in the nappy
+- B. A previously used sanitary towel
+- C. A suitable urine collection pad designed for specimen collection
+- D. Gauze taken from a dressing tray
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: C
+
+- A. NICE advises against cotton wool balls for infant urine collection because the sample method can be unsuitable.
+- B. Sanitary towels are not the recommended collection material.
+- C. A purpose-designed urine collection pad is an accepted non-invasive alternative when clean catch is not possible. Follow instructions and the local laboratory method.
+- D. Routine gauze is not the recommended specimen collection material.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng224/chapter/Recommendations)
+
+</details>
+
+
+## Q57. A 10-month-old with a first urinary tract infection has a non-E. coli organism isolated. The infant responds well to prescribed antibiotics within 36 hours and has no other atypical features. Under NICE NG224, which imaging arrangement may be appropriate?
+Chapter: Child-Health-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. A non-urgent ultrasound within six weeks, as this is an isolated non-E. coli infection responding well
+- B. Immediate invasive urinary tract imaging in every such infant
+- C. No imaging can be considered because symptoms improved
+- D. Daily plain abdominal radiographs for six weeks
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE allows a non-urgent ultrasound within six weeks when a non-E. coli infection responds well and no other atypical features are present. Other findings may change the plan.
+- B. The stated situation has a specific modified imaging approach rather than a requirement for immediate invasive imaging.
+- C. Clinical improvement does not necessarily remove the need for indicated follow-up imaging.
+- D. Plain radiographs every day are not part of the recommended imaging pathway for this presentation.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng224/chapter/Recommendations)
+
+</details>
+
+
+## Q58. A child with diabetic ketoacidosis has tachycardia, deep rapid breathing and prolonged capillary refill. The blood pressure and consciousness are currently maintained. According to NICE NG18, why should these findings not be taken as proof of circulatory shock without the full clinical assessment?
+Chapter: Child-Health-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. DKA cannot cause circulatory shock in children
+- B. Tachycardia and tachypnoea occur only in mild hypoglycaemia
+- C. All children with DKA have normal peripheral perfusion
+- D. Metabolic acidosis and low carbon dioxide may produce vasoconstriction and similar findings, so the overall perfusion and shock assessment is necessary
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: D
+
+- A. Children with DKA can develop shock. It must be assessed and treated when present.
+- B. These signs can arise in DKA and other serious conditions and do not identify hypoglycaemia alone.
+- C. Peripheral perfusion may be abnormal, and a complete clinical assessment is essential.
+- D. NICE explains that prolonged refill, tachycardia and tachypnoea are common in moderate or severe DKA and do not alone establish shock. Assess the child urgently using the full clinical context and follow the specialist DKA protocol.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng18/chapter/recommendations)
+
+</details>
+
+
+## Q59. A preterm infant is not yet able to take a full oral feed and is receiving prescribed tube feeds. The neonatal team teaches supervised non-nutritive sucking. What is the intended feeding-related benefit?
+Chapter: Neonatal-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. To replace the infant's need for calories and fluids
+- B. To support development of oral feeding skills and readiness for the transition to full oral feeding
+- C. To remove the need for monitoring swallowing and breathing
+- D. To replace prescribed tube feeds before the infant is ready
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. Non-nutritive sucking does not provide the nutrients and fluid required for growth.
+- B. WHO notes that carefully supervised non-nutritive sucking or oral stimulation may shorten the transition to full oral feeds in preterm infants.
+- C. The infant's respiratory stability and feeding readiness still require assessment.
+- D. Tube feeds continue as prescribed until the team judges that oral feeding is safe and sufficient.
+
+Clinical reference: [Source](https://www.who.int/tools/elena/interventions/breastfeeding-inability)
+
+</details>
+
+
+## Q60. A parent carries a two-month-old in a cloth infant sling and has briefly covered the baby's head with fabric during feeding. Once feeding has finished, what positioning should the nurse demonstrate for safe continued carrying?
+Chapter: Child-Health-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Keep fabric over the face so the infant remains undisturbed
+- B. Position the infant's face above and clear of the fabric, with the nose and mouth unobstructed
+- C. Press the infant's face firmly against the parent's body to keep the baby warm
+- D. Lower the infant deeper into the sling so the head is no longer visible
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: B
+
+- A. Covering the face may obstruct breathing and makes the infant difficult to observe.
+- B. AAP advises repositioning after feeding so the head is up and the face, nose and mouth are clear of the sling fabric and the adult's body.
+- C. A compressed face can obstruct the infant's airway.
+- D. The infant's face should remain visible and the airway clear during carrying.
+
+Clinical reference: [Source](https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2022-057990/188304/Sleep-Related-Infant-Deaths-Updated-2022)
 
 </details>

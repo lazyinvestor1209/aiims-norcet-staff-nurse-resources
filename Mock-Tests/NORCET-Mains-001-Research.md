@@ -1,8 +1,8 @@
 # Mains mock 001 research and candidate review checkpoint
 
-26 Dec 2026, candidate only: 40/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
+26 Dec 2026, candidate only: 60/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
 
-Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing maternal from fetal pulse, vaccine excursion data, catheter hub contamination, catheter infection risk compared to fistula, pulse oximeter poor signal, chlorhexidine intolerance, transducer repositioning, catheter/ointment compatibility, disinfectant wet contact time, Ballard maturity, sensory aid for delirium, lymphatic overlapping endothelium, prolonged neonatal indirect bilirubin fraction measurement, developmental regression, nutritional oedema hiding weight loss, generic weight-based dose calculation, otic/ophthalmic route mismatch, amiodarone persistence and abrupt antiepileptic discontinuation. Later exclusions: factor XIII cross-linking, chloride shift reversal overlap, cupula deflection, hepatic dual blood supply, C. difficile transfer handover and sporicidal cleaning, assigning dedicated cohort personnel, consent interpretation, nodding language barrier and rabies saliva-to-eye category. They are excluded because related existing objectives were found. Keep a fresh batch moving without sacrificing distinctness.
+Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing maternal from fetal pulse, vaccine excursion data, catheter hub contamination, catheter infection risk compared to fistula, pulse oximeter poor signal, chlorhexidine intolerance, transducer repositioning, catheter/ointment compatibility, disinfectant wet contact time, Ballard maturity, sensory aid for delirium, lymphatic overlapping endothelium, prolonged neonatal indirect bilirubin fraction measurement, developmental regression, nutritional oedema hiding weight loss, generic weight-based dose calculation, otic/ophthalmic route mismatch, amiodarone persistence and abrupt antiepileptic discontinuation. Later exclusions: factor XIII cross-linking, chloride shift reversal overlap, cupula deflection, hepatic dual blood supply, C. difficile transfer handover and sporicidal cleaning, assigning dedicated cohort personnel, consent interpretation, nodding language barrier and rabies saliva-to-eye category. Additional exclusions: osilodrostat precursor-related hypertension/hypokalaemia (same objective for metyrapone), routine seven-day backup after prolonged vomiting too close to missed-pill backup, and symptomatic visitor restriction overlap. Further exclusions: underfilled boric-acid urine culture tube, microwave hot spots, and car-seat-to-flat-sleep-surface counselling, all already represented by existing questions. They are excluded because related existing objectives were found. Keep a fresh batch moving without sacrificing distinctness.
 
 ## Proposed mock 001 coverage
 
@@ -11,24 +11,24 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Anatomy-and-Physiology | 2 | 2 |
 | Biochemistry-and-Pathology | 2 | 0 |
 | Cardiovascular-System | 6 | 1 |
-| Child-Health-Nursing | 13 | 1 |
+| Child-Health-Nursing | 13 | 7 |
 | Communicable-and-Tropical-Diseases | 4 | 2 |
 | Community-Health-Nursing | 10 | 5 |
-| Emergency-and-Critical-Care-Nursing | 8 | 2 |
-| Endocrine-System | 5 | 0 |
+| Emergency-and-Critical-Care-Nursing | 8 | 3 |
+| Endocrine-System | 5 | 4 |
 | Eye-and-ENT-Nursing | 2 | 0 |
-| Fluids-Electrolytes-and-Acid-Base | 4 | 0 |
+| Fluids-Electrolytes-and-Acid-Base | 4 | 1 |
 | Gastrointestinal-System | 4 | 2 |
 | Geriatric-Nursing | 2 | 1 |
-| Gynecological-and-Reproductive-Nursing | 4 | 0 |
+| Gynecological-and-Reproductive-Nursing | 4 | 3 |
 | Hematology-and-Blood-Disorders | 3 | 0 |
 | Hepatobiliary-and-Pancreatic-System | 2 | 0 |
 | Immunology-Allergy-and-Rheumatology | 2 | 0 |
-| Infection-Control-and-Microbiology | 6 | 0 |
+| Infection-Control-and-Microbiology | 6 | 1 |
 | Integumentary-System-and-Burns | 2 | 2 |
 | Mental-Health-Nursing | 7 | 3 |
 | Musculoskeletal-System | 3 | 2 |
-| Neonatal-Nursing | 7 | 3 |
+| Neonatal-Nursing | 7 | 4 |
 | Nervous-System | 2 | 0 |
 | Neurological-System | 4 | 0 |
 | Nursing-Foundations | 9 | 2 |
@@ -37,13 +37,13 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Nutrition-and-Dietetics | 2 | 0 |
 | Obstetric-and-Midwifery-Nursing | 14 | 2 |
 | Oncology-and-Palliative-Care | 2 | 0 |
-| Perioperative-Nursing | 3 | 1 |
+| Perioperative-Nursing | 3 | 2 |
 | Pharmacology | 6 | 3 |
 | Professional-Ethics-Law-and-Informatics | 2 | 0 |
 | Psychology-and-Sociology | 2 | 0 |
-| Renal-and-Urinary-System | 5 | 1 |
+| Renal-and-Urinary-System | 5 | 3 |
 | Respiratory-System | 5 | 0 |
-| Total | 160 | 40 |
+| Total | 160 | 60 |
 
 ## Five-provider research log for this preliminary group
 
@@ -62,3 +62,5 @@ Primary references are linked individually in every candidate answer. The five-p
 Complete all 160 items with 48 Easy / 80 Medium / 32 Difficult as editorial distribution, realistic scenarios, four strong options, 640 distinct explanations, and answer-position balancing. Confirm all 35 nursing scopes and no GK. Update IDs/order only before first release. Independently re-check final clinical sources, exact whole-board and substantive-learning-task duplicate clearance, live parser, release digest, timed four sections, history, and production. Parent-coordinated publication only.
 
 Additional provider searches (26 Dec, anatomy, musculoskeletal, coagulation, chloride shift, ENT balance, pharmacology, immunisation and pediatrics): Utkarsh [nervous system anatomy](https://www.youtube.com/watch?v=s_4cfff-wrg), NPrep [Pharmacology recent updates](https://www.youtube.com/watch?v=GT_HYO4svRM), Adda247 [NORCET 12 MSN MCQ session](https://www.youtube.com/watch?v=fHgDB_WXHUE) identified broad relevance based on titles/descriptions. PW and Vijay searches returned no verified matching direct video for these distinct objectives. Exact question-to-video evidence remains an explicit gap and not a release claim.
+
+Additional child health and neonatal provider review (26 Dec): NPrep [NORCET 10 Mains pediatric question practice](https://www.youtube.com/watch?v=6W-NS9SVn0Y), Adda247 [Pediatrics full concept MCQs](https://www.youtube.com/watch?v=Dg2z1Sfhsa0), PW [Respiratory nursing lesson overview](https://www.pw.live/nursing/exams/top-videos-on-respiratory-system-medical-surgical-nursing-norcet), indexed Utkarsh Pediatrics MCQ video lead `KonjYIW_w4E`; Vijay search no verified candidate-level match. Public titles and descriptions only, no exact item playback or timestamp claims. Root Endocrine and NORCET 11 recall reservations updated, covered topics explicitly excluded from new authoring. Candidate total 60, final scope and difficulty balancing pending.
