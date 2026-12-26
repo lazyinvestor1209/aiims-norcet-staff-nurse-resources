@@ -15,14 +15,14 @@
 - **C.** Clinical breast examination every five years
 - **D.** Monthly mammography for every beneficiary
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: C. Clinical breast examination every five years**
 
-- **A kyun galat hai:** MRI selected high-risk ya diagnostic cases mein use hota hai, cited programme mein sabke liye nahi.
-- **B kyun galat hai:** Biopsy suspicious tissue ko diagnose karti hai. Healthy women ka routine bilateral biopsy programme nahi hai.
-- **C kyun sahi hai:** CBE mein trained health worker inspection aur palpation se breast changes check karta hai. NHM module mein 30–65 years ke liye five-year interval diya hai. Symptoms ho toh routine screening date ka wait mat karo.
-- **D kyun galat hai:** Monthly mammography cited Indian primary-care screening schedule nahi hai.
+- **A (Incorrect):** MRI is used for selected high-risk patients or diagnostic situations, not for everyone in the cited screening programme.
+- **B (Incorrect):** A biopsy diagnoses suspicious tissue. Routine biopsies of both breasts are not part of the screening programme for healthy women.
+- **C (Correct):** A trained health worker examines the breasts by looking and feeling for changes. The NHM module describes screening every five years for ages 30–65. Symptoms should be assessed without waiting for the routine screening date.
+- **D (Incorrect):** Monthly mammography is not the cited Indian primary-care screening schedule.
 
 **Exam clue:** India programme CBE differs from mammography programmes.
 
@@ -41,14 +41,14 @@
 - **C.** Declare metastatic cancer immediately
 - **D.** Start chemotherapy before diagnosis
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: A. Refer for diagnostic assessment and track completion**
 
-- **A kyun sahi hai:** Positive CBE se suspicion hota hai, confirmation nahi. Linked facility indicated ultrasound aur tissue biopsy arrange kar sakti hai. Nurse referral aur follow-up facilitate kare.
-- **B kyun galat hai:** Suspicious finding ko routine interval tak delay karna unsafe ho sakta hai.
-- **C kyun galat hai:** Metastasis confirm karne ke liye appropriate diagnosis aur staging chahiye.
-- **D kyun galat hai:** Chemotherapy pathology aur specialist treatment plan ke baad select hoti hai.
+- **A (Correct):** A positive clinical breast examination raises suspicion but does not confirm cancer. The referral facility may arrange indicated ultrasound and tissue biopsy. The nurse supports referral and follow-up.
+- **B (Incorrect):** Delaying assessment of a suspicious finding until the next routine screening interval can be unsafe.
+- **C (Incorrect):** Confirming distant spread requires appropriate diagnosis and staging.
+- **D (Incorrect):** Chemotherapy is selected after pathology assessment and specialist treatment planning.
 
 **Exam clue:** Positive screen is a referral trigger, not a diagnosis.
 
@@ -67,14 +67,14 @@
 - **C.** DCIS means the tumor is HER2-positive
 - **D.** Abnormal cells remain confined to ducts without stromal invasion
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: D. Abnormal cells remain confined to ducts without stromal invasion**
 
-- **A kyun galat hai:** Distant metastasis ka meaning remote organ spread hai. DCIS iski definition nahi hai.
-- **B kyun galat hai:** DCIS abnormal neoplastic cells ka finding hai, simple inflammation nahi.
-- **C kyun galat hai:** HER2 status separate biomarker hai. DCIS word se HER2 positivity determine nahi hoti.
-- **D kyun sahi hai:** In situ ka matlab cells original duct ke andar limited hain. Surrounding stroma invade nahi hua hai. Management specialist disease features se decide karta hai.
+- **A (Incorrect):** Distant metastasis means spread to a remote organ. That is not the definition of DCIS.
+- **B (Incorrect):** DCIS involves abnormal neoplastic cells, rather than simple inflammation.
+- **C (Incorrect):** HER2 status is a separate biomarker. The term DCIS does not establish HER2 positivity.
+- **D (Correct):** In situ means the abnormal cells remain within the original duct. They have not invaded the surrounding tissue. The specialist selects treatment according to disease features.
 
 **Exam clue:** In situ = no invasion beyond the duct.
 
@@ -93,14 +93,14 @@
 - **C.** To replace all staging investigations
 - **D.** To determine ABO blood group
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: B. To characterize the tumor and guide systemic treatment**
 
-- **A kyun galat hai:** Kidney filtration creatinine aur eGFR se assess hoti hai.
-- **B kyun sahi hai:** ER aur PR hormone receptors hain, HER2 growth-related protein hai. Inki status se endocrine aur targeted treatment select karne mein help milti hai. Stage aur patient factors bhi matter karte hain.
-- **C kyun galat hai:** Biomarkers clinical assessment aur staging ke complementary hain, replacement nahi.
-- **D kyun galat hai:** ABO blood group alag blood testing se determine hota hai.
+- **A (Incorrect):** Kidney filtration is assessed using creatinine and eGFR.
+- **B (Correct):** ER and PR are hormone receptors, while HER2 is a growth-related protein. Their status helps guide endocrine and targeted therapy. Disease stage and patient factors also matter.
+- **C (Incorrect):** Biomarker findings complement clinical assessment and staging; they do not replace them.
+- **D (Incorrect):** ABO blood type is determined with a separate blood test.
 
 **Exam clue:** Biomarkers guide individualized treatment.
 
@@ -112,7 +112,7 @@ flowchart TD
  C --> D
 ```
 
-Stage aur clinical factors bhi treatment selection mein important hain.
+Stage and clinical factors are also important in choosing treatment.
 
 **Clinical reference:** [NCI breast cancer guidance](https://www.cancer.gov/types/breast/diagnosis/breast-cancer-biomarker-tests)
 
@@ -129,14 +129,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Increase estrogen stimulation of tumor cells
 - **D.** Replace surgery at every stage
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: B. Reduce estrogen signaling that can stimulate susceptible cancer cells**
 
-- **A kyun galat hai:** Cancer bacterial infection nahi hai. Endocrine therapy antibiotic mechanism se kaam nahi karti.
-- **B kyun sahi hai:** ER-positive cells estrogen signal se grow kar sakti hain. Endocrine treatment estrogen action ya production kam karke growth control mein help karti hai. Regimen individual patient par depend karta hai.
-- **C kyun galat hai:** Estrogen stimulation badhana is treatment ka goal nahi hai.
-- **D kyun galat hai:** Endocrine therapy surgery ko automatically har case mein replace nahi karti.
+- **A (Incorrect):** Cancer is not a bacterial infection. Endocrine therapy does not work through an antibiotic mechanism.
+- **B (Correct):** ER-positive cancer cells may grow in response to estrogen. Endocrine treatment reduces estrogen action or production to help control growth. Treatment depends on the individual patient.
+- **C (Incorrect):** Increasing estrogen stimulation is not the goal of this treatment.
+- **D (Incorrect):** Endocrine therapy does not automatically replace surgery in every case.
 
 **Exam clue:** ER positivity may predict endocrine treatment benefit.
 
@@ -157,14 +157,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Antihistamine monotherapy
 - **D.** HER2-directed targeted treatment if clinically indicated
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: D. HER2-directed targeted treatment if clinically indicated**
 
-- **A kyun galat hai:** Antifungal medicines fungal infection treat karti hain, HER2 signaling nahi.
-- **B kyun galat hai:** Iron anemia treat kar sakta hai, cancer biomarker ko target nahi karta.
-- **C kyun galat hai:** Antihistamine allergy symptoms ke liye hai, HER2 treatment nahi.
-- **D kyun sahi hai:** HER2-related growth signaling ko target karne wali medicines, jaise suitable cases mein trastuzumab, tumor control mein help kar sakti hain. Prescribed cardiac monitoring bhi important ho sakti hai.
+- **A (Incorrect):** Antifungal medicines treat fungal infections, not HER2 signaling.
+- **B (Incorrect):** Iron can treat anemia but does not target a cancer biomarker.
+- **C (Incorrect):** Antihistamines treat allergy symptoms, not HER2-positive cancer.
+- **D (Correct):** Medicines that target HER2-related growth signaling, such as trastuzumab in suitable cases, may help control the tumor. Prescribed cardiac monitoring may also be important.
 
 **Exam clue:** HER2 status can guide targeted therapy.
 
@@ -183,14 +183,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** HER2-amplified breast cancer
 - **D.** Duct ectasia
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: A. Triple-negative breast cancer**
 
-- **A kyun sahi hai:** Triple-negative mein teen standard biomarkers ER, PR aur HER2 negative hote hain. Stage aur other biomarkers treatment decide karte hain.
-- **B kyun galat hai:** ER aur PR dono negative hain, so hormone receptor-positive classification fit nahi karti.
-- **C kyun galat hai:** HER2 negative finding HER2 amplification establish nahi karti.
-- **D kyun galat hai:** Duct ectasia benign duct disorder hai, tumor biomarker classification nahi.
+- **A (Correct):** Triple-negative cancer lacks all three standard biomarkers: ER, PR and HER2. Stage and other biomarkers help guide treatment.
+- **B (Incorrect):** Both ER and PR are negative, so hormone receptor-positive classification does not apply.
+- **C (Incorrect):** A negative HER2 result does not establish HER2 amplification.
+- **D (Incorrect):** Duct ectasia is a benign duct disorder, not a tumor biomarker classification.
 
 **Exam clue:** Triple negative = ER−, PR−, HER2−.
 
@@ -209,14 +209,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Sample the first draining nodes to assess regional spread
 - **D.** Treat distant metastasis alone
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: C. Sample the first draining nodes to assess regional spread**
 
-- **A kyun galat hai:** Sentinel biopsy selected nodes sample karti hai. Complete axillary dissection alag procedure hai.
-- **B kyun galat hai:** Milk production lymph node biopsy se measure nahi hoti.
-- **C kyun sahi hai:** Tumor se lymph pehle kuch regional nodes tak drain hoti hai. In sentinel nodes ki pathology regional spread aur further treatment decisions mein help karti hai.
-- **D kyun galat hai:** Regional sampling systemic treatment ka replacement nahi.
+- **A (Incorrect):** Sentinel node biopsy samples selected lymph nodes. Complete axillary dissection is a separate procedure.
+- **B (Incorrect):** Milk production is not measured through a lymph node biopsy.
+- **C (Correct):** Lymph from a tumor first drains to certain regional nodes. Examining these sentinel nodes helps determine regional spread and guide further treatment.
+- **D (Incorrect):** Regional lymph node sampling does not replace systemic treatment.
 
 **Exam clue:** Sentinel node = first draining node or nodes.
 
@@ -235,14 +235,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Absence of all surgical risks
 - **D.** Less morbidity from extensive lymph node removal
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: D. Less morbidity from extensive lymph node removal**
 
-- **A kyun galat hai:** Lymphedema ka risk kam ho sakta hai lekin zero nahi.
-- **B kyun galat hai:** Regional nodes ki sampling distant metastasis exclude nahi karti.
-- **C kyun galat hai:** Infection, bleeding aur other procedural risks possible hain.
-- **D kyun sahi hai:** Fewer nodes remove karne se lymphatic drainage disruption aur arm-related morbidity kam ho sakti hai. Suitability tumor aur nodal findings se decide hoti hai.
+- **A (Incorrect):** The risk of lymphedema may be lower but is not zero.
+- **B (Incorrect):** Sampling regional lymph nodes does not exclude distant metastasis.
+- **C (Incorrect):** Infection, bleeding and other procedural complications remain possible.
+- **D (Correct):** Removing fewer nodes may reduce disruption of lymphatic drainage and arm-related complications. Suitability depends on tumor and node findings.
 
 **Exam clue:** Less extensive axillary surgery can reduce morbidity.
 
@@ -261,14 +261,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Replace pathology assessment
 - **D.** Prevent all distant metastases by itself
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: A. Reduce recurrence in the treated breast or regional area**
 
-- **A kyun sahi hai:** Radiation microscopic residual tumor cells ko target karke local recurrence ka risk kam karti hai. Indication multidisciplinary team decide karti hai.
-- **B kyun galat hai:** Radiotherapy ka goal lactation improve karna nahi.
-- **C kyun galat hai:** Pathology se margins aur tumor features assess hote hain. Radiation report replace nahi karti.
-- **D kyun galat hai:** Local radiation distant disease ke systemic treatment ka substitute nahi.
+- **A (Correct):** Radiation targets microscopic remaining cancer cells to reduce the risk of local recurrence. The multidisciplinary team decides whether it is indicated.
+- **B (Incorrect):** Improving milk production is not the goal of radiotherapy.
+- **C (Incorrect):** Pathology assesses surgical margins and tumor features. Radiation cannot replace the pathology report.
+- **D (Incorrect):** Local radiation does not replace systemic treatment for distant disease.
 
 **Exam clue:** Adjuvant radiation improves local control.
 
@@ -289,14 +289,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Neoadjuvant therapy
 - **D.** Palliative treatment by definition
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: C. Neoadjuvant therapy**
 
-- **A kyun galat hai:** Adjuvant treatment primary surgery ke baad diya jaata hai.
-- **B kyun galat hai:** Screening asymptomatic disease detect karti hai. Chemotherapy treatment hai.
-- **C kyun sahi hai:** Neoadjuvant treatment operation se pehle diya jaata hai. Selected tumors shrink ho sakte hain aur treatment response assess ho sakta hai.
-- **D kyun galat hai:** Preoperative therapy necessarily palliative nahi hoti. Intent stage aur plan se decide hota hai.
+- **A (Incorrect):** Adjuvant treatment is given after primary surgery.
+- **B (Incorrect):** Screening detects disease in people without symptoms. Chemotherapy is treatment.
+- **C (Correct):** Neoadjuvant therapy is given before surgery. In selected tumors, it may reduce tumor size and help clinicians assess response.
+- **D (Incorrect):** Preoperative treatment is not necessarily palliative. Its purpose depends on disease stage and the treatment plan.
 
 **Exam clue:** Neoadjuvant = before primary surgery.
 
@@ -315,14 +315,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Confirmation of stage IV cancer
 - **D.** Reassurance that recurrence is impossible
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: B. Surgical team assessment of whether further local treatment is needed**
 
-- **A kyun galat hai:** Invasive cells benign finding nahi hain.
-- **B kyun sahi hai:** Inked margin specimen ki cut boundary hai. Tumor edge par milne se residual local disease ka concern hota hai. Surgeon re-excision ya other management individual context mein consider karega.
-- **C kyun galat hai:** Positive margin distant metastasis establish nahi karta.
-- **D kyun galat hai:** Positive margin ke baad permanent cure guarantee nahi kar sakte.
+- **A (Incorrect):** Invasive cancer cells are not a benign finding.
+- **B (Correct):** The inked margin marks the cut edge of the specimen. Cancer at this edge raises concern that some local disease may remain. The surgeon considers further excision or other management based on the individual case.
+- **C (Incorrect):** A positive surgical margin does not establish distant metastasis.
+- **D (Incorrect):** A positive margin cannot guarantee permanent cure.
 
 **Exam clue:** Positive margin affects local treatment planning.
 
@@ -341,14 +341,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Lead shielding at home is required for life
 - **D.** All family contact must be avoided for six months
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: A. The patient does not retain a radioactive source from external-beam treatment**
 
-- **A kyun sahi hai:** External machine treatment ke time radiation deliver karti hai. Session ke baad radioactive source patient ke andar nahi rehta. Internal radiation procedures ki precautions different ho sakti hain.
-- **B kyun galat hai:** External-beam therapy ke reason se permanent isolation required nahi.
-- **C kyun galat hai:** Lifetime home shielding routine instruction nahi hai.
-- **D kyun galat hai:** External-beam treatment ke baad six-month family restriction standard nahi hai.
+- **A (Correct):** An external machine delivers radiation during the treatment session. No radiation source remains inside the patient afterward. Precautions for internal radiation may differ.
+- **B (Incorrect):** Permanent isolation is not required because of external-beam treatment.
+- **C (Incorrect):** Lifelong shielding at home is not a routine instruction.
+- **D (Incorrect):** Six months of family-contact restrictions are not standard after external-beam treatment.
 
 **Exam clue:** External beam does not make the patient radioactive.
 
@@ -367,14 +367,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Stop all cancer treatment without notifying the team
 - **D.** Follow gentle skin-care instructions and report worsening breakdown
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: D. Follow gentle skin-care instructions and report worsening breakdown**
 
-- **A kyun galat hai:** Vigorous scrubbing irritation worsen kar sakti hai.
-- **B kyun galat hai:** Caustic agent skin injury badha sakta hai.
-- **C kyun galat hai:** Treatment adjustment oncology team ke saath discuss karna chahiye.
-- **D kyun sahi hai:** Irradiated skin sensitive ho sakti hai. Gentle cleansing aur prescribed skin care barrier protect karte hain. Worsening pain, open moist skin ya infection concern report karein.
+- **A (Incorrect):** Vigorous scrubbing may worsen irritation.
+- **B (Incorrect):** Caustic agents may damage the skin further.
+- **C (Incorrect):** Discuss any treatment changes with the oncology team.
+- **D (Correct):** Irradiated skin can be sensitive. Gentle cleaning and prescribed skin care protect the skin barrier. Report worsening pain, open moist skin or signs of infection.
 
 **Exam clue:** Use protocol-based gentle skin care.
 
@@ -393,14 +393,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Aspiration always provides complete architecture
 - **D.** Core biopsy determines full stage alone
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: B. Core biopsy provides tissue architecture for histological assessment**
 
-- **A kyun galat hai:** Core sample pathology evaluation ke liye hi bheja jaata hai.
-- **B kyun sahi hai:** Core sample mein tissue ke small cylinders milte hain. Pathologist cell arrangement, invasion aur indicated biomarkers assess kar sakta hai.
-- **C kyun galat hai:** Fine needle aspiration mainly cells collect karti hai. Full tissue architecture hamesha available nahi.
-- **D kyun galat hai:** Diagnosis ke baad staging ke liye other clinical data bhi chahiye.
+- **A (Incorrect):** A core sample is collected for pathological assessment.
+- **B (Correct):** Core biopsy obtains small cylinders of tissue. A pathologist can assess cell arrangement, invasion and indicated biomarkers.
+- **C (Incorrect):** Fine-needle aspiration primarily collects cells. Full tissue structure is not always available.
+- **D (Incorrect):** Staging after diagnosis requires additional clinical information.
 
 **Exam clue:** Core biopsy preserves tissue architecture.
 
@@ -421,14 +421,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Review pregnancy, lactation, medicines and other relevant causes
 - **D.** Arrange immediate surgery for every case
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: C. Review pregnancy, lactation, medicines and other relevant causes**
 
-- **A kyun galat hai:** Colour alone cancer establish nahi karta.
-- **B kyun galat hai:** Repeated nipple stimulation discharge maintain kar sakti hai.
-- **C kyun sahi hai:** Milky discharge pregnancy, lactation, prolactin-related disorders aur medicines se ho sakti hai. Pattern aur associated symptoms assess karke tests decide karo.
-- **D kyun galat hai:** Physiologic ya endocrine discharge mein surgery routine first step nahi.
+- **A (Incorrect):** Discharge color alone does not establish cancer.
+- **B (Incorrect):** Repeated nipple stimulation may maintain the discharge.
+- **C (Correct):** Milky discharge can occur with pregnancy, lactation, prolactin-related conditions or medicines. Assess the pattern and associated symptoms to guide further tests.
+- **D (Incorrect):** Surgery is not the routine first step for physiological or endocrine-related discharge.
 
 **Exam clue:** Discharge assessment depends on pattern and context.
 
@@ -447,14 +447,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Avoid deep aggressive massage and discuss gentle supportive care
 - **D.** Ignore worsening symptoms
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: C. Avoid deep aggressive massage and discuss gentle supportive care**
 
-- **A kyun galat hai:** Bruising tissue damage ka sign hai, goal nahi.
-- **B kyun galat hai:** Excessive pumping supply aur swelling worsen kar sakti hai. Individual feeding advice chahiye.
-- **C kyun sahi hai:** Mastitis spectrum mein inflammation aur tissue edema ho sakte hain. Deep pressure injury aur swelling worsen kar sakta hai. Gentle care aur clinical review appropriate hain.
-- **D kyun galat hai:** Persistent fever, worsening pain ya mass par medical review important hai.
+- **A (Incorrect):** Bruising indicates tissue damage and is not the treatment goal.
+- **B (Incorrect):** Excessive pumping may worsen milk oversupply and swelling. Individual feeding advice is needed.
+- **C (Correct):** Mastitis may involve inflammation and tissue swelling. Deep pressure can worsen tissue damage and swelling. Gentle care and clinical review are appropriate.
+- **D (Incorrect):** Persistent fever, increasing pain or a mass requires medical review.
 
 **Exam clue:** Avoid aggressive massage with inflammatory mastitis.
 
@@ -473,14 +473,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Squeeze the abscess at home
 - **D.** Ignore persistent fever after drainage
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: B. Follow the drainage plan and support feeding as clinically appropriate**
 
-- **A kyun galat hai:** Pus collection mein antibiotics alone sufficient nahi ho sakti.
-- **B kyun sahi hai:** Abscess mein pus collect hota hai. Trained provider drainage se source control karta hai. Feeding often continue ho sakti hai if infant infected drainage se contact na kare aur team advice follow ho.
-- **C kyun galat hai:** Home squeezing injury aur infection worsen kar sakti hai.
-- **D kyun galat hai:** Persistent fever treatment failure ya complication ka sign ho sakta hai.
+- **A (Incorrect):** Antibiotics alone may not adequately treat a collection of pus.
+- **B (Correct):** An abscess contains collected pus. A trained clinician drains it to control the source of infection. Feeding can often continue if the infant does not contact infected drainage and the team’s advice is followed.
+- **C (Incorrect):** Squeezing the area at home may worsen injury and infection.
+- **D (Incorrect):** Persistent fever may indicate treatment failure or a complication.
 
 **Exam clue:** Abscess often needs drainage and individualized lactation support.
 
@@ -499,14 +499,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Diagnose uncomplicated cyclical mastalgia
 - **D.** Prompt specialist assessment for inflammatory breast cancer or other causes
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: D. Prompt specialist assessment for inflammatory breast cancer or other causes**
 
-- **A kyun galat hai:** Bina reassessment repeated antibiotics diagnosis delay kar sakti hain.
-- **B kyun galat hai:** No lump does not exclude inflammatory breast cancer.
-- **C kyun galat hai:** Cyclical mastalgia menstrual pattern follow karti hai, progressive skin edema ko adequately explain nahi karti.
-- **D kyun sahi hai:** Rapid inflammatory changes aur treatment failure concerning hain. Inflammatory cancer lump ke bina bhi present ho sakta hai. Specialist imaging aur indicated biopsy decide karega.
+- **A (Incorrect):** Repeated antibiotics without reassessment can delay diagnosis.
+- **B (Incorrect):** The absence of a lump does not exclude inflammatory breast cancer.
+- **C (Incorrect):** Cyclical breast pain follows a menstrual pattern and does not adequately explain progressive skin swelling.
+- **D (Correct):** Rapid inflammatory changes and failure to improve are concerning. Inflammatory breast cancer may occur without a lump. A specialist decides on imaging and any indicated biopsy.
 
 **Exam clue:** Nonresolving inflammatory changes require diagnostic reassessment.
 
@@ -525,14 +525,14 @@ Stage aur clinical factors bhi treatment selection mein important hain.
 - **C.** Yes. Grade measures breast size
 - **D.** Yes. Every high-grade tumor is stage IV
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: A. No. Grade describes tumor cell features, while stage describes extent using relevant criteria**
 
-- **A kyun sahi hai:** Grade microscope par cells ki abnormal appearance aur growth-related features describe karta hai. Stage extent, regional nodes, distant spread aur relevant staging criteria se determine hoti hai.
-- **B kyun galat hai:** Grade aur stage alag information dete hain.
-- **C kyun galat hai:** Grade breast size ka measurement nahi.
-- **D kyun galat hai:** High grade aggressive biology suggest kar sakta hai, but distant metastasis prove nahi karta.
+- **A (Correct):** Grade describes how abnormal the cells look under a microscope and features of their growth. Stage depends on the extent of disease, regional nodes, distant spread and applicable staging criteria.
+- **B (Incorrect):** Grade and stage provide different information.
+- **C (Incorrect):** Grade is not a measurement of breast size.
+- **D (Incorrect):** High grade may suggest more aggressive tumor biology but does not prove distant metastasis.
 
 **Exam clue:** Grade is not stage.
 
