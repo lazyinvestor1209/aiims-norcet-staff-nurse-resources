@@ -1,6 +1,6 @@
 # Embryonic and Fetal Development — Reported Exam Evidence
 
-Ye third-party reported adaptations hain. Official papers aur answer keys authenticate nahi hui hain. In questions ko original MCQ inventory mein dobara count nahi kiya gaya hai.
+These are third-party reported adaptations. Official papers and answer keys have not been authenticated. These questions have not been counted again in the original MCQ inventory.
 
 [Chapter](../README.md) · [Concepts](../Concepts/04-Embryonic-and-Fetal-Development.md) · [Embryonic practice](../MCQs/04A-Embryonic-Development-20-MCQs.md) · [Fetal practice](../MCQs/04B-Fetal-Growth-and-Maturation-20-MCQs.md)
 
@@ -17,14 +17,14 @@ Ye third-party reported adaptations hain. Official papers aur answer keys authen
 - **C.** Trilaminar embryonic disc
 - **D.** Late fetal stage
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Correct answer and explanation</summary>
 
 **Correct answer: B. Morula**
 
-- **A (Incorrect):** Zygote fertilization ke baad single diploid cell hota hai. Repeated cleavage se multiple blastomeres bante hain, isliye 16-cell cluster ko single-cell zygote nahi bolte.
-- **B (Correct):** Morula early cleavage ke baad compact solid cluster hoti hai. Conventional exam teaching mein approximately 16 cells ek common association hai. Actual morula ko sirf exact cell count se define nahi karte, kyunki compaction aur developmental timing bhi matter karti hain.
-- **C (Incorrect):** Trilaminar disc gastrulation ke dauran develop hoti hai. Ismein ectoderm, mesoderm aur endoderm establish hote hain. Yeh earlier compact morula stage se different hai.
-- **D (Incorrect):** Late fetal stage mein organ growth aur maturation ongoing hoti hai. Yeh early cleavage stage nahi hai.
+- **A (Incorrect):** A zygote is the single diploid cell formed after fertilization. Repeated cleavage produces multiple blastomeres, so a 16-cell cluster is no longer a single-cell zygote.
+- **B (Correct):** A morula is a compact solid cluster after early cleavage. Conventional exam teaching often associates it with approximately 16 cells. In development, a morula is not defined solely by an exact cell count because compaction and timing also matter.
+- **C (Incorrect):** The trilaminar disc develops during gastrulation, when the ectoderm, mesoderm and endoderm form. This is different from the earlier compact morula stage.
+- **D (Incorrect):** During the later fetal stage, organs continue to grow and mature. This is not an early cleavage stage.
 
 **Source:** [DSSSB Nursing Officer 29 August 2019 Shift 3 — retrieved Testbook report](https://testbook.com/question-answer/morula-is-a-stage-of-_______--615d37f4b6032ddfc59ec2c3). Third-party selected answer 16 cells. Official key not verified.
 
@@ -47,14 +47,14 @@ Ye third-party reported adaptations hain. Official papers aur answer keys authen
 - **C.** Around the end of the first trimester
 - **D.** Only after birth
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Correct answer and explanation</summary>
 
 **Correct answer: C. Around the end of the first trimester**
 
-- **A (Incorrect):** Fertilization se pehle fetus ya fetal kidney develop nahi hui hoti. Isliye fetal urine production us stage par possible nahi hai.
-- **B (Incorrect):** Cleavage early cell divisions ka stage hai. Functional kidney structures later develop hoti hain, toh cleavage ko urine production ka stage nahi bolte.
-- **C (Correct):** Fetal renal structures first trimester mein develop hoti hain aur urine production roughly late first trimester ke aas paas establish ho sakti hai. References onset aur ultrasound detection ko different weeks mein describe kar sakti hain. Later gestation mein fetal urine amniotic fluid ka major source ban jati hai.
-- **D (Incorrect):** Fetal kidneys birth se pehle urine produce kar sakti hain. Birth ke baad renal clearance aur other functions further mature hote hain, lekin urine production ki beginning birth par nahi hoti.
+- **A (Incorrect):** Before fertilization, there is no fetus or fetal kidney. Fetal urine production cannot occur at that stage.
+- **B (Incorrect):** Cleavage involves early cell divisions. Functional renal structures develop later, so this is not the stage when fetal urine production begins.
+- **C (Correct):** Fetal renal structures develop during the first trimester, and urine production may be established around the late first trimester. References may give different weeks for onset and ultrasound detection. Later in pregnancy, fetal urine becomes a major source of amniotic fluid.
+- **D (Incorrect):** Fetal kidneys can produce urine before birth. Renal clearance and other functions continue to mature after birth, but urine production does not begin at birth.
 
 **Source:** [ESIC Staff Nurse 19 March 2016 Shift I — retrieved Testbook report](https://testbook.com/question-answer/the-fetal-kidneys-start-producing-urine-at--6241c84a97faa0de329cd029). The reported answer is 12 weeks. Official key not verified.
 

@@ -15,14 +15,14 @@
 - **C.** The heart-rate sensor requires a puncture into the amniotic cavity.
 - **D.** The heart-rate sensor requires the induction of contractions to function.
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Correct answer and explanation</summary>
 
 **Correct answer: A. The heart-rate sensor is attached where fetal cardiac sounds can be detected clearly.**
 
-- **A (Correct):** Fetal cardiac signal jahan clearly milta hai wahan external ultrasound sensor position kiya jata hai. Contraction sensor uterine activity separately record karta hai.
-- **B (Incorrect):** Fundal area contraction sensor ke liye useful ho sakti hai, lekin fetal heart sensor fetal position aur clear cardiac signal ke according adjust hota hai.
-- **C (Incorrect):** Routine NST external noninvasive test hai. Amniotic cavity puncture is procedure ka part nahi hai.
-- **D (Incorrect):** NST deliberately contractions induce nahi karta. CST ka purpose contraction ke saath fetal response assess karna hai.
+- **A (Correct):** Position the external ultrasound sensor where the fetal heart signal is clearly detected. The contraction sensor records uterine activity separately.
+- **B (Incorrect):** The fundal area can be useful for the contraction sensor, but the fetal heart sensor is adjusted according to fetal position and signal clarity.
+- **C (Incorrect):** A routine NST is an external, noninvasive test. It does not require puncturing the amniotic cavity.
+- **D (Incorrect):** An NST does not deliberately induce contractions. A contraction stress test (CST) assesses fetal response to uterine contractions.
 
 **Clinical reference:** [NCBI Antenatal Fetal Surveillance](https://www.ncbi.nlm.nih.gov/sites/books/NBK537123/).
 

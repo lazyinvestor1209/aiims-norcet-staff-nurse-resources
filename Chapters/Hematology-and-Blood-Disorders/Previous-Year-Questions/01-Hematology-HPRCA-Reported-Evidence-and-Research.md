@@ -27,12 +27,12 @@ The retrieved item tests organelle absence in mature blood cells. The following 
 
 **Correct answer: B. Platelet**
 
-- **A (Incorrect):** Mature human erythrocytes mein nucleus aur mitochondria dono absent hote hain. Yeh energy ke liye mainly anaerobic glycolysis par depend karte hain, isliye nucleus absent hone ke bawajood mitochondria retain karne wala option nahi hai.
-- **B (Correct):** Platelets megakaryocytes se nikle anucleate cytoplasmic fragments hote hain. Inmein mitochondria present hote hain, jo metabolic activity aur platelet function mein contribute karte hain.
-- **C (Incorrect):** Mature neutrophil mein segmented nucleus present hota hai. Isliye yeh nucleus absent hone wali condition fulfill nahi karta.
-- **D (Incorrect):** Mature lymphocytes nucleated immune cells hain. Inmein nucleus aur mitochondria dono hote hain, isliye yeh answer nahi hai.
+- **A (Incorrect):** Mature human red blood cells lack both nuclei and mitochondria. They mainly depend on anaerobic glycolysis for energy, so they do not fit the option describing a cell without a nucleus that retains mitochondria.
+- **B (Correct):** Platelets are fragments of megakaryocyte cytoplasm without nuclei. They contain mitochondria, which support metabolic activity and platelet function.
+- **C (Incorrect):** Mature neutrophils have segmented nuclei. They therefore do not meet the requirement of lacking a nucleus.
+- **D (Incorrect):** Mature lymphocytes are nucleated immune cells. They contain both nuclei and mitochondria, so they do not fit this description.
 
-**Exam clue:** Mature RBC aur platelet dono anucleate hain, par mitochondria presence inko distinguish karne mein useful hai.
+**Exam clue:** Both mature red blood cells and platelets lack nuclei, but the presence of mitochondria helps distinguish them.
 
 **Clinical references:** [OpenStax erythrocytes](https://openstax.org/books/anatomy-and-physiology/pages/18-3-erythrocytes), [OpenStax leukocytes and platelets](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets).
 
