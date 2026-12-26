@@ -1,6 +1,7 @@
 # NORCET Mains — Full Mock 001 (incomplete candidate)
 
-**Unreleased authoring checkpoint.** 90 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+**Unreleased authoring checkpoint.** 92 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+
 
 
 
@@ -2165,5 +2166,53 @@ Correct answer: A
 - D. Soap in the eye can irritate the ocular surface.
 
 Clinical reference: [Source](https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion)
+
+</details>
+
+
+## Q91. A patient recovering from recent rectal surgery has an order for a rectal suppository on the medication list. The order was not reviewed after the operation. Which action is most appropriate before administration?
+Chapter: Nursing-Foundations
+Difficulty: Medium
+Priority: High yield
+
+- A. Hold the rectal administration and clarify route suitability with the surgical team
+- B. Insert the suppository farther than usual to bypass the operated region
+- C. Ask the patient to self-administer so the incision is not assessed
+- D. Use greater insertion force because postoperative swelling is expected
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. Rectal medication after recent rectal or bowel surgery can cause injury or perforation. Clarify the order and alternative routes with the team rather than administering automatically.
+- B. Deeper insertion may increase injury risk and does not establish safety.
+- C. Self-administration does not remove the contraindication or nursing responsibility to clarify the order.
+- D. Force can injure healing tissue and must not be used.
+
+Clinical reference: [Source](https://openstax.org/books/clinical-nursing-skills/pages/14-summary)
+
+</details>
+
+
+## Q92. While pouring a prescribed oral liquid medicine from a manufacturer-labelled multi-dose bottle, why is the nurse taught to keep the label against the palm of the hand?
+Chapter: Nursing-Foundations
+Difficulty: Easy
+Priority: High yield
+
+- A. To protect the printed label from liquid running down the bottle
+- B. To prevent the patient's oral absorption of the medicine
+- C. To make the bottle sterile for injection
+- D. To ensure that all medicines can be poured without measuring them
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. Holding the label against the palm helps prevent spilled medicine from washing over the printed information, which must remain readable.
+- B. How the bottle is held does not affect oral drug absorption.
+- C. Oral liquid containers are not made sterile for injection by this technique.
+- D. Accurate measurement is still essential, regardless of how the label is held.
+
+Clinical reference: [Source](https://openstax.org/books/fundamentals-nursing/pages/11-3-the-medication-administration-process)
 
 </details>
