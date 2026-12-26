@@ -11,13 +11,13 @@
 - **C.** Absence of a membrane-bound nucleus
 - **D.** Absence of all genetic material
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Absence of a membrane-bound nucleus**
 
-Bacteria prokaryotic cells hain. Inka DNA ek nucleoid area mein hota hai, lekin uske around nuclear membrane nahi hoti.
+Bacteria are prokaryotic cells. Their DNA lies in a nucleoid region without an enclosing nuclear membrane.
 
-**Baaki options kyun sahi nahi hain?** Bacteria mein DNA hota hai. Nuclear envelope aur mitochondria human jaise eukaryotic cells ki features hain.
+**Why are the other options incorrect?** Bacteria contain DNA. Nuclear envelopes and mitochondria are features of eukaryotic cells, such as human cells.
 
 </details>
 
@@ -30,13 +30,13 @@ Bacteria prokaryotic cells hain. Inka DNA ek nucleoid area mein hota hai, lekin 
 - **C.** Cellulose
 - **D.** Chitin
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Peptidoglycan**
 
-Peptidoglycan bacterial cell ko shape aur mechanical support deta hai. Iski wajah se cell osmotic pressure ko better tolerate kar sakta hai.
+Peptidoglycan gives bacterial cells shape and mechanical support, helping them withstand osmotic pressure.
 
-**Baaki options kyun sahi nahi hain?** Cellulose plant walls mein aur chitin fungi mein hota hai. Cholesterol rigid peptidoglycan framework nahi banata.
+**Why are the other options incorrect?** Cellulose is found in plant walls and chitin in fungi. Cholesterol does not create the rigid peptidoglycan framework.
 
 </details>
 
@@ -49,13 +49,13 @@ Peptidoglycan bacterial cell ko shape aur mechanical support deta hai. Iski waja
 - **C.** Complete absence of cell wall
 - **D.** A chitin-rich wall
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. A thick peptidoglycan layer**
 
-Gram-positive bacteria ki thick peptidoglycan layer primary dye complex ko retain karne mein help karti hai. Isliye cells purple dikhte hain.
+The thick peptidoglycan layer of Gram-positive bacteria retains the primary dye complex, so the cells appear purple.
 
-**Baaki options kyun sahi nahi hain?** LPS-containing outer membrane Gram-negative bacteria mein hoti hai. Wall-less bacteria typical Gram reaction nahi dete. Chitin fungal wall mein hota hai.
+**Why are the other options incorrect?** An LPS-containing outer membrane occurs in Gram-negative bacteria. Wall-less bacteria do not show a typical Gram reaction. Chitin occurs in fungal walls.
 
 </details>
 
@@ -68,13 +68,13 @@ Gram-positive bacteria ki thick peptidoglycan layer primary dye complex ko retai
 - **C.** A nuclear membrane
 - **D.** Outer membrane containing lipopolysaccharide
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Outer membrane containing lipopolysaccharide**
 
-Gram-negative bacteria mein thin peptidoglycan ke bahar ek additional membrane hoti hai. Is outer membrane mein LPS commonly present hota hai.
+Gram-negative bacteria have an additional membrane outside their thin peptidoglycan layer. This outer membrane commonly contains LPS.
 
-**Baaki options kyun sahi nahi hain?** Thick wall with teichoic acids Gram-positive pattern hai. Cellulose capsule universal nahi hai. Bacteria mein true nuclear membrane nahi hoti.
+**Why are the other options incorrect?** A thick wall with teichoic acids is a Gram-positive pattern. A cellulose capsule is not universal. Bacteria lack a true nuclear membrane.
 
 </details>
 
@@ -87,13 +87,13 @@ Gram-negative bacteria mein thin peptidoglycan ke bahar ek additional membrane h
 - **C.** Flagellin
 - **D.** Lipid A
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Lipid A**
 
-LPS ka Lipid A part strong inflammatory response trigger kar sakta hai. Severe infection mein ye systemic inflammation mein contribute karta hai.
+Lipid A in LPS can trigger a strong inflammatory response. In severe infection, it may contribute to systemic inflammation.
 
-**Baaki options kyun sahi nahi hain?** O antigen surface variation mein role rakhta hai. Peptidoglycan aur flagellin LPS ke toxic Lipid A component nahi hain.
+**Why are the other options incorrect?** O antigen contributes to surface variation. Peptidoglycan and flagellin are not the toxic Lipid A component of LPS.
 
 </details>
 
@@ -106,13 +106,13 @@ LPS ka Lipid A part strong inflammatory response trigger kar sakta hai. Severe i
 - **C.** They lack a peptidoglycan cell wall
 - **D.** They have a double nuclear membrane
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. They lack a peptidoglycan cell wall**
 
-Beta-lactam bacterial cell wall synthesis ko target karta hai. Mycoplasma mein ye wall hi nahi hoti, isliye medicine ka usual target absent hai.
+Beta-lactams target bacterial cell wall synthesis. Mycoplasma lack this wall, so the usual drug target is absent.
 
-**Baaki options kyun sahi nahi hain?** Mycoplasma bacteria hain, virus ya fungus nahi. Inmein nuclear membrane bhi nahi hoti.
+**Why are the other options incorrect?** Mycoplasma are bacteria, not viruses or fungi. They also lack a nuclear membrane.
 
 </details>
 
@@ -125,13 +125,13 @@ Beta-lactam bacterial cell wall synthesis ko target karta hai. Mycoplasma mein y
 - **C.** Ribosome
 - **D.** Nucleoid
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Capsule**
 
-Kuch bacteria ke bahar capsule hoti hai jo immune cells ke liye unhe engulf karna difficult bana sakti hai.
+Some bacteria have an outer capsule that can make it harder for immune cells to engulf them.
 
-**Baaki options kyun sahi nahi hain?** Ribosomes protein banate hain. Nucleoid DNA contain karta hai. Cytoplasmic enzyme alone external protective layer nahi hai.
+**Why are the other options incorrect?** Ribosomes make proteins. The nucleoid contains DNA. A cytoplasmic enzyme alone is not an outer protective layer.
 
 </details>
 
@@ -144,13 +144,13 @@ Kuch bacteria ke bahar capsule hoti hai jo immune cells ke liye unhe engulf karn
 - **C.** It becomes a virus
 - **D.** Its DNA automatically doubles in size
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. It may become easier for phagocytes to engulf**
 
-Capsule kuch bacteria ko phagocytosis se protect karti hai. Capsule lose hone par immune cells ke liye engulf karna easier ho sakta hai.
+A capsule protects some bacteria from phagocytosis. Losing it may make engulfment by immune cells easier.
 
-**Baaki options kyun sahi nahi hain?** Ribosomes aur DNA size capsule se directly determine nahi hote. Bacterium virus mein convert nahi hota.
+**Why are the other options incorrect?** Ribosomes and DNA size are not directly determined by the capsule. Bacteria do not turn into viruses.
 
 </details>
 
@@ -163,13 +163,13 @@ Capsule kuch bacteria ko phagocytosis se protect karti hai. Capsule lose hone pa
 - **C.** Capsule
 - **D.** Plasmid
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Flagellum**
 
-Flagellum ek tail-like structure hai jo rotation se bacterium ko move karne mein help kar sakta hai.
+A flagellum is a tail-like structure that may rotate to help a bacterium move.
 
-**Baaki options kyun sahi nahi hain?** Ribosome protein synthesis karta hai. Capsule protection deti hai. Plasmid extra DNA hota hai.
+**Why are the other options incorrect?** Ribosomes make proteins, capsules provide protection and plasmids are extra DNA.
 
 </details>
 
@@ -182,13 +182,13 @@ Flagellum ek tail-like structure hai jo rotation se bacterium ko move karne mein
 - **C.** 70S ribosome
 - **D.** Fimbriae
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Fimbriae**
 
-Fimbriae chhote surface projections hote hain jo bacteria ko tissue ya device par attach karne mein help kar sakte hain.
+Fimbriae are small surface projections that can help bacteria attach to tissue or devices.
 
-**Baaki options kyun sahi nahi hain?** Endospore survival structure hai. Nucleoid DNA rakhta hai aur ribosome protein banata hai. Ye usual surface adhesion structures nahi hain.
+**Why are the other options incorrect?** Endospores are survival structures. The nucleoid contains DNA and ribosomes make proteins. These are not usual surface attachment structures.
 
 </details>
 
@@ -201,13 +201,13 @@ Fimbriae chhote surface projections hote hain jo bacteria ko tissue ya device pa
 - **C.** Plasmid
 - **D.** Lysosome
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Plasmid**
 
-Plasmid chromosome se alag DNA molecule hota hai. Kuch plasmids resistance genes carry karte hain aur doosre bacteria mein transfer ho sakte hain.
+A plasmid is a DNA molecule separate from the chromosome. Some plasmids carry resistance genes and can transfer to other bacteria.
 
-**Baaki options kyun sahi nahi hain?** Lysosome, mitochondrion aur nucleolus typical bacterial structures nahi hain.
+**Why are the other options incorrect?** Lysosomes, mitochondria and nucleoli are not typical bacterial structures.
 
 </details>
 
@@ -220,13 +220,13 @@ Plasmid chromosome se alag DNA molecule hota hai. Kuch plasmids resistance genes
 - **C.** Transformation
 - **D.** Transduction
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Conjugation**
 
-Conjugation mein bacteria direct contact ke through genetic material transfer kar sakte hain. Plasmid transfer iska common example hai.
+During conjugation, bacteria may transfer genetic material through direct contact. Plasmid transfer is a common example.
 
-**Baaki options kyun sahi nahi hain?** Transformation mein free DNA uptake hota hai. Transduction virus-mediated transfer hai. Binary fission cell division hai.
+**Why are the other options incorrect?** Transformation involves taking up free DNA. Transduction is virus-mediated transfer. Binary fission is cell division.
 
 </details>
 
@@ -239,13 +239,13 @@ Conjugation mein bacteria direct contact ke through genetic material transfer ka
 - **C.** Conjugation
 - **D.** Transduction
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Transformation**
 
-Transformation mein bacterium environment se available DNA le sakta hai. Is DNA se kuch new genetic properties mil sakti hain.
+In transformation, bacteria take up available DNA from the environment, possibly gaining new genetic properties.
 
-**Baaki options kyun sahi nahi hain?** Conjugation direct bacterial contact hai. Transduction bacteriophage ke through hoti hai. Sporulation survival structure banane ka process hai.
+**Why are the other options incorrect?** Conjugation involves direct contact. Transduction occurs through bacteriophages. Sporulation creates a survival structure.
 
 </details>
 
@@ -258,13 +258,13 @@ Transformation mein bacterium environment se available DNA le sakta hai. Is DNA 
 - **C.** Transformation
 - **D.** Translation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Transduction**
 
-Bacteriophage bacteria ko infect karne wala virus hai. Jab woh bacterial genetic material transfer karta hai toh is process ko transduction kehte hain.
+A bacteriophage is a virus that infects bacteria. When it transfers bacterial genetic material, the process is called transduction.
 
-**Baaki options kyun sahi nahi hain?** Conjugation direct contact aur transformation free DNA uptake hai. Translation protein banane ka process hai.
+**Why are the other options incorrect?** Conjugation involves direct contact, transformation involves free DNA uptake and translation produces protein.
 
 </details>
 
@@ -277,13 +277,13 @@ Bacteriophage bacteria ko infect karne wala virus hai. Jab woh bacterial genetic
 - **C.** 90S, made of 50S and 40S subunits
 - **D.** 70S, made of 50S and 30S subunits
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 70S, made of 50S and 30S subunits**
 
-Bacterial ribosome 70S hota hai jiske do subunits 50S aur 30S hain. Kuch antibiotics in subunits ko target karti hain.
+The bacterial ribosome is 70S, containing 50S and 30S subunits. Some antibiotics target these subunits.
 
-**Baaki options kyun sahi nahi hain?** 80S human cytoplasmic ribosome ka usual type hai. Baaki combinations bacterial ribosome ko correctly describe nahi karte.
+**Why are the other options incorrect?** The usual human cytoplasmic ribosome is 80S. Other combinations do not correctly describe the bacterial ribosome.
 
 </details>
 
@@ -296,13 +296,13 @@ Bacterial ribosome 70S hota hai jiske do subunits 50S aur 30S hain. Kuch antibio
 - **C.** Protein synthesis
 - **D.** Peptidoglycan cross-linking as the direct target
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Protein synthesis**
 
-Ribosome mRNA ki information use karke protein banata hai. 30S subunit block hone par bacterial protein synthesis disturb hoti hai.
+The ribosome uses mRNA information to produce proteins. Blocking the 30S subunit disrupts bacterial protein synthesis.
 
-**Baaki options kyun sahi nahi hain?** Cell wall cross-linking different target hai. Phagocytosis immune process hai. Human nuclear DNA replication direct 30S target nahi hai.
+**Why are the other options incorrect?** Cell wall cross-linking is a separate target. Phagocytosis is an immune process. Human nuclear DNA replication is not a direct 30S target.
 
 </details>
 
@@ -315,13 +315,13 @@ Ribosome mRNA ki information use karke protein banata hai. 30S subunit block hon
 - **C.** Approximately spherical bacterial cells
 - **D.** Rod-shaped bacterial cells
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Approximately spherical bacterial cells**
 
-Cocci ka shape round ya roughly spherical hota hai. Inka arrangement species ke according pairs, chains ya clusters mein ho sakta hai.
+Cocci are round or roughly spherical. They can form pairs, chains or clusters depending on species.
 
-**Baaki options kyun sahi nahi hain?** Rod-shaped cells bacilli hain. Comma-shaped rods vibrios ho sakte hain. Flexible spiral cells spirochetes hote hain.
+**Why are the other options incorrect?** Bacilli are rods. Vibrios may be comma-shaped rods. Spirochetes are flexible spiral cells.
 
 </details>
 
@@ -334,13 +334,13 @@ Cocci ka shape round ya roughly spherical hota hai. Inka arrangement species ke 
 - **C.** Long chains only
 - **D.** Single curved rods
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Grape-like clusters**
 
-Staphylococci round cells hain jo commonly bunch ya grapes jaise clusters mein dikhte hain.
+Staphylococci are round cells commonly seen in grape-like clusters.
 
-**Baaki options kyun sahi nahi hain?** Chains streptococci se commonly associated hain. Curved rods aur spirochetes different bacterial shapes hain.
+**Why are the other options incorrect?** Chains are commonly associated with streptococci. Curved rods and spirochetes are different bacterial shapes.
 
 </details>
 
@@ -353,13 +353,13 @@ Staphylococci round cells hain jo commonly bunch ya grapes jaise clusters mein d
 - **C.** Straight long filament only
 - **D.** Square cell with a nucleus
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Curved comma-shaped rod**
 
-Vibrio ka shape curved rod jaisa hota hai, jo comma jaisa dikh sakta hai. Vibrio cholerae ek common example hai.
+A Vibrio is a curved rod that may appear comma-shaped. Vibrio cholerae is a common example.
 
-**Baaki options kyun sahi nahi hain?** Tetrad round cells ka arrangement hai. Straight filament different morphology hai. Bacteria mein true nucleus nahi hota.
+**Why are the other options incorrect?** A tetrad is an arrangement of round cells. Straight filaments are a different shape. Bacteria lack true nuclei.
 
 </details>
 
@@ -372,13 +372,13 @@ Vibrio ka shape curved rod jaisa hota hai, jo comma jaisa dikh sakta hai. Vibrio
 - **C.** Endospores are actively multiplying vegetative cells
 - **D.** Bacterial endospores mainly support survival rather than increasing cell number
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Bacterial endospores mainly support survival rather than increasing cell number**
 
-Kuch bacteria difficult conditions mein ek resistant endospore banate hain. Conditions improve hone par ye vegetative cell ban sakta hai, lekin spore formation itself reproduction nahi hai.
+Some bacteria form a resistant endospore in difficult conditions. It can become a vegetative cell when conditions improve, but spore formation itself is not reproduction.
 
-**Baaki options kyun sahi nahi hain?** Har bacterium endospore nahi banata. Endospore dormant survival state hai, actively dividing cell nahi.
+**Why are the other options incorrect?** Not every bacterium forms endospores. An endospore is a dormant survival state, not a dividing cell.
 
 </details>
 
@@ -391,13 +391,13 @@ Kuch bacteria difficult conditions mein ek resistant endospore banate hain. Cond
 - **C.** Mycoplasma and Chlamydia
 - **D.** Bacillus and Clostridium
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Bacillus and Clostridium**
 
-Bacillus aur Clostridium groups mein endospore-forming species hoti hain. Ye adverse conditions mein survival support kar sakti hain.
+The Bacillus and Clostridium groups include endospore-forming species, which can survive adverse conditions.
 
-**Baaki options kyun sahi nahi hain?** Staphylococcus, Streptococcus, Neisseria, Moraxella, Mycoplasma aur Chlamydia classical bacterial endospore formers nahi hain.
+**Why are the other options incorrect?** Staphylococcus, Streptococcus, Neisseria, Moraxella, Mycoplasma and Chlamydia are not classic bacterial endospore formers.
 
 </details>
 
@@ -410,13 +410,13 @@ Bacillus aur Clostridium groups mein endospore-forming species hoti hain. Ye adv
 - **C.** Lag phase
 - **D.** Log phase
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Lag phase**
 
-Naye environment mein bacteria pehle adjust karte hain aur growth ke liye required enzymes banate hain. Is lag phase mein cell number immediately increase nahi hota.
+Bacteria adapt and make enzymes needed for growth in a new environment. Cell numbers may not increase immediately during this lag phase.
 
-**Baaki options kyun sahi nahi hain?** Log phase mein rapid division hoti hai. Stationary phase mein growth aur death balance ho sakte hain. Death phase mein viable cells decrease hote hain.
+**Why are the other options incorrect?** Rapid division occurs in log phase. Growth and death may balance in stationary phase. Viable cells decrease in death phase.
 
 </details>
 
@@ -429,13 +429,13 @@ Naye environment mein bacteria pehle adjust karte hain aur growth ke liye requir
 - **C.** Lag phase
 - **D.** Stationary phase
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Log phase**
 
-Log phase mein bacteria regularly divide karte hain aur population exponentially increase hoti hai.
+Bacteria divide regularly and their population increases exponentially during log phase.
 
-**Baaki options kyun sahi nahi hain?** Lag mein adaptation hoti hai. Stationary mein net increase slow ya absent hota hai. Death phase mein viable count girta hai.
+**Why are the other options incorrect?** Lag involves adaptation. Stationary phase has slow or absent net increase. Viable counts fall during death phase.
 
 </details>
 
@@ -448,13 +448,13 @@ Log phase mein bacteria regularly divide karte hain aur population exponentially
 - **C.** Exponential phase
 - **D.** Complete sterilization
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Stationary phase**
 
-Nutrients kam hone aur waste products badhne se growth slow ho sakti hai. Jab naye cells aur dying cells approximately balance hote hain toh stationary phase dikhai deti hai.
+Decreasing nutrients and increasing waste can slow growth. When new and dying cells approximately balance, stationary phase is observed.
 
-**Baaki options kyun sahi nahi hain?** Lag adaptation ka phase hai. Exponential phase rapid increase dikhati hai. Stable viable count sterility prove nahi karta.
+**Why are the other options incorrect?** Lag is adaptation. Exponential phase shows rapid increase. A stable viable count does not prove sterility.
 
 </details>
 
@@ -467,13 +467,13 @@ Nutrients kam hone aur waste products badhne se growth slow ho sakti hai. Jab na
 - **C.** Exponential phase
 - **D.** Stationary phase with exact net balance
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Death phase**
 
-Death phase mein dying cells ki number naye cells se zyada hoti hai. Isliye viable population decrease hoti hai.
+During death phase, dying cells outnumber new cells, so the viable population decreases.
 
-**Baaki options kyun sahi nahi hain?** Lag mein adaptation hoti hai. Exponential mein growth hoti hai. Exact stationary balance net decline nahi dikhata.
+**Why are the other options incorrect?** Lag involves adaptation. Exponential phase involves growth. A stationary balance does not show net decline.
 
 </details>
 
@@ -486,13 +486,13 @@ Death phase mein dying cells ki number naye cells se zyada hoti hai. Isliye viab
 - **C.** They convert their cell wall into human tissue
 - **D.** They are actively constructing new peptidoglycan during division
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. They are actively constructing new peptidoglycan during division**
 
-Jab bacteria divide karte hain toh new cell wall banani padti hai. Wall synthesis block karne wali medicine is process ko interfere kar sakti hai.
+Bacteria need to make new cell walls when dividing. Medicines that block wall synthesis may interfere with this process.
 
-**Baaki options kyun sahi nahi hain?** Log phase mein wall absent nahi hoti. Metabolism active hota hai. Cell wall human tissue mein convert nahi hoti.
+**Why are the other options incorrect?** The wall is not absent in log phase. Metabolism is active. The wall does not become human tissue.
 
 </details>
 
@@ -505,13 +505,13 @@ Jab bacteria divide karte hain toh new cell wall banani padti hai. Wall synthesi
 - **C.** 800
 - **D.** 200
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 800**
 
-Do hours mein 30 minutes ke four doubling intervals hain. 50 ko 2 ki power 4 se multiply karo. Answer 800 cells hai.
+Two hours contain four 30-minute doubling intervals. Multiply 50 by 2 to the power of 4: 800 cells.
 
-**Baaki options kyun sahi nahi hain?** 200 two doublings, 400 three doublings aur 1600 five doublings ka result hai.
+**Why are the other options incorrect?** 200 represents two doublings, 400 three doublings and 1600 five doublings.
 
 </details>
 
@@ -524,13 +524,13 @@ Do hours mein 30 minutes ke four doubling intervals hain. 50 ko 2 ki power 4 se 
 - **C.** 15 minutes
 - **D.** 45 minutes
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 30 minutes**
 
-100 se 200, phir 400 aur phir 800 tak total three doublings hui hain. 90 minutes ko 3 se divide karo toh 30 minutes milte hain.
+100 increases to 200, then 400, then 800: three doublings. Divide 90 minutes by 3 to get 30 minutes.
 
-**Baaki options kyun sahi nahi hain?** 15 minutes six doublings suggest karta hai. 45 minutes two doublings aur 90 minutes one doubling hoti.
+**Why are the other options incorrect?** 15 minutes suggests six doublings; 45 minutes suggests two and 90 minutes one.
 
 </details>
 
@@ -543,13 +543,13 @@ Do hours mein 30 minutes ke four doubling intervals hain. 50 ko 2 ki power 4 se 
 - **C.** Meiosis
 - **D.** Budding as the universal mechanism
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Binary fission**
 
-Binary fission mein ek bacterial cell DNA copy karke two daughter cells mein divide hota hai.
+In binary fission, one bacterial cell copies its DNA and divides into two daughter cells.
 
-**Baaki options kyun sahi nahi hain?** Meiosis eukaryotic sexual reproduction se related hai. Budding universal nahi hai. Endospores primarily survival structures hain.
+**Why are the other options incorrect?** Meiosis relates to sexual reproduction in eukaryotes. Budding is not universal. Endospores mainly help survival.
 
 </details>
 
@@ -562,13 +562,13 @@ Binary fission mein ek bacterial cell DNA copy karke two daughter cells mein div
 - **C.** Facultative anaerobe
 - **D.** Aerotolerant anaerobe
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Obligate aerobe**
 
-Obligate aerobe ko growth ke liye oxygen chahiye hoti hai. Oxygen energy metabolism mein important role play karti hai.
+Obligate aerobes require oxygen for growth. Oxygen plays an important role in energy metabolism.
 
-**Baaki options kyun sahi nahi hain?** Obligate anaerobe oxygen tolerate nahi kar sakta ya usse inhibited hota hai. Facultative anaerobe dono conditions mein grow kar sakta hai. Aerotolerant anaerobe oxygen use nahi karta but tolerate kar sakta hai.
+**Why are the other options incorrect?** Obligate anaerobes may not tolerate oxygen or are inhibited by it. Facultative anaerobes can grow in both conditions. Aerotolerant anaerobes tolerate but do not use oxygen.
 
 </details>
 
@@ -581,13 +581,13 @@ Obligate aerobe ko growth ke liye oxygen chahiye hoti hai. Oxygen energy metabol
 - **C.** Microaerophile requiring low oxygen
 - **D.** Facultative anaerobe
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Facultative anaerobe**
 
-Facultative anaerobe oxygen available hone par use kar sakta hai. Oxygen absent hone par alternative metabolism se bhi grow kar sakta hai.
+Facultative anaerobes can use oxygen when available and grow through alternative metabolism without it.
 
-**Baaki options kyun sahi nahi hain?** Obligate aerobe oxygen require karta hai. Obligate anaerobe oxygen se inhibited ho sakta hai. Microaerophile ko specific low oxygen level chahiye.
+**Why are the other options incorrect?** Obligate aerobes require oxygen. Obligate anaerobes may be inhibited by oxygen. Microaerophiles need a specific low oxygen level.
 
 </details>
 
@@ -600,13 +600,13 @@ Facultative anaerobe oxygen available hone par use kar sakta hai. Oxygen absent 
 - **C.** Microaerophile
 - **D.** Obligate aerobe requiring atmospheric oxygen levels
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Microaerophile**
 
-Microaerophile ko oxygen chahiye lekin normal atmospheric concentration se lower level par best growth hoti hai.
+Microaerophiles need oxygen but grow best at levels below normal atmospheric concentration.
 
-**Baaki options kyun sahi nahi hain?** Obligate anaerobe oxygen require nahi karta. Psychrophile temperature preference describe karta hai. Atmospheric oxygen requirement is case mein fit nahi hoti.
+**Why are the other options incorrect?** Obligate anaerobes do not need oxygen. Psychrophiles are classified by temperature preference. Normal atmospheric oxygen requirement does not fit.
 
 </details>
 
@@ -619,13 +619,13 @@ Microaerophile ko oxygen chahiye lekin normal atmospheric concentration se lower
 - **C.** Mesophiles
 - **D.** Extreme thermophiles
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Mesophiles**
 
-Mesophiles moderate temperatures par grow karte hain. Human body ke around 37°C par many common pathogens achhi growth karte hain.
+Mesophiles grow at moderate temperatures. Many common pathogens grow well around human body temperature, 37°C.
 
-**Baaki options kyun sahi nahi hain?** Thermophiles high temperatures aur psychrophiles cold conditions prefer karte hain. Hyperthermophiles very high temperatures prefer karte hain.
+**Why are the other options incorrect?** Thermophiles prefer high temperatures, psychrophiles cold and hyperthermophiles very high temperatures.
 
 </details>
 
@@ -638,13 +638,13 @@ Mesophiles moderate temperatures par grow karte hain. Human body ke around 37°C
 - **C.** Refrigeration kills every bacterial spore
 - **D.** Cold converts bacterial DNA into water
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Low temperature slows the metabolism of many organisms, but some survive or grow slowly**
 
-Cold mein many bacteria ki metabolism aur division slow ho jaati hai. Lekin kuch organisms cold tolerate karte hain aur survive ya grow bhi kar sakte hain.
+Cold slows metabolism and division in many bacteria. Some organisms tolerate cold and may survive or grow.
 
-**Baaki options kyun sahi nahi hain?** Refrigeration sterilization nahi hai. DNA water mein convert nahi hota. Sab bacteria cold mein faster grow nahi karte.
+**Why are the other options incorrect?** Refrigeration is not sterilization. DNA does not become water. Not all bacteria grow faster in cold conditions.
 
 </details>
 
@@ -657,13 +657,13 @@ Cold mein many bacteria ki metabolism aur division slow ho jaati hai. Lekin kuch
 - **C.** Free planktonic culture only
 - **D.** Viral capsid
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Biofilm**
 
-Biofilm mein bacteria surface par attach hokar protective matrix ke andar community bana sakte hain. Isse infection management difficult ho sakti hai.
+In biofilms, bacteria attach to a surface and form a community inside a protective matrix. This can complicate infection management.
 
-**Baaki options kyun sahi nahi hain?** Endospore single survival structure hai. Planktonic cells free-floating hote hain. Capsid virus ka protein coat hai.
+**Why are the other options incorrect?** An endospore is a single survival structure. Planktonic cells are free-floating. A capsid is the protein coat of a virus.
 
 </details>
 
@@ -676,13 +676,13 @@ Biofilm mein bacteria surface par attach hokar protective matrix ke andar commun
 - **C.** The catheter converts antibiotics into antibodies
 - **D.** Biofilm conditions can reduce antimicrobial effectiveness and protect persisting cells
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Biofilm conditions can reduce antimicrobial effectiveness and protect persisting cells**
 
-Biofilm ke andar drug penetration, slow growth aur bacterial physiology change ho sakti hai. Isliye laboratory susceptibility ke bawajood device-related infection persist kar sakti hai.
+Drug penetration, slow growth and bacterial physiology may differ in a biofilm. A device-related infection can persist despite laboratory susceptibility.
 
-**Baaki options kyun sahi nahi hain?** Bacteria fungus nahi bante. Susceptibility complete clinical cure guarantee nahi karti. Catheter antibodies nahi banata.
+**Why are the other options incorrect?** Bacteria do not become fungi. Susceptibility does not guarantee complete clinical cure. Catheters do not produce antibodies.
 
 </details>
 
@@ -695,13 +695,13 @@ Biofilm ke andar drug penetration, slow growth aur bacterial physiology change h
 - **C.** All individual cells with guaranteed one-to-one correspondence
 - **D.** Colony-forming units
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Colony-forming units**
 
-Viable plate count mein growing cells ya cell groups colonies bana sakte hain. Result CFU ke form mein report hota hai.
+In viable plate counts, growing cells or groups of cells may form colonies. Results are reported as CFU.
 
-**Baaki options kyun sahi nahi hain?** DNA fragments aur toxins colony nahi banate. Ek CFU single cell ya multiple attached cells se aa sakta hai.
+**Why are the other options incorrect?** DNA fragments and toxins do not form colonies. One CFU may represent one cell or multiple attached cells.
 
 </details>
 
@@ -714,13 +714,13 @@ Viable plate count mein growing cells ya cell groups colonies bana sakte hain. R
 - **C.** Dead cells and cellular debris can still scatter light
 - **D.** Turbidity always proves every cell is alive
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Dead cells and cellular debris can still scatter light**
 
-Turbidity light scattering ko show karti hai. Dead cells ya debris bhi light scatter kar sakte hain, isliye viability confirm karne ke liye suitable additional test chahiye.
+Turbidity demonstrates light scattering. Dead cells or debris may scatter light too, so an appropriate further test is needed to confirm viability.
 
-**Baaki options kyun sahi nahi hain?** Cloudiness all cells alive hone ka proof nahi hai. Dead cells immediately disappear bhi nahi hote.
+**Why are the other options incorrect?** Cloudiness does not prove all cells are alive. Dead cells do not disappear immediately.
 
 </details>
 
@@ -733,13 +733,13 @@ Turbidity light scattering ko show karti hai. Dead cells ya debris bhi light sca
 - **C.** Binary fission
 - **D.** Conjugation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Plasmolysis**
 
-Hypertonic environment mein outside solute concentration zyada hoti hai. Water cell se bahar ja sakta hai aur cytoplasm shrink hokar wall se door ho sakta hai.
+A hypertonic environment has higher solute concentration outside the cell. Water may leave the cell, causing the cytoplasm to shrink away from the wall.
 
-**Baaki options kyun sahi nahi hain?** Binary fission division hai. Conjugation DNA transfer hai. Water influx se osmotic lysis ka mechanism opposite hai.
+**Why are the other options incorrect?** Binary fission is division. Conjugation transfers DNA. Osmotic lysis from water influx is the opposite mechanism.
 
 </details>
 
@@ -752,13 +752,13 @@ Hypertonic environment mein outside solute concentration zyada hoti hai. Water c
 - **C.** Bacteriostatic drugs necessarily kill bacteria faster
 - **D.** Bactericidal drugs can only inhibit growth without killing
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Bacteriostatic activity inhibits multiplication, whereas bactericidal activity kills viable bacteria**
 
-Bacteriostatic medicine bacteria ki multiplication rok sakti hai. Bactericidal activity viable bacteria ko kill karti hai. Actual classification drug, organism aur conditions par depend kar sakti hai.
+Bacteriostatic medicine can inhibit multiplication, while bactericidal activity kills viable bacteria. Classification may depend on drug, organism and conditions.
 
-**Baaki options kyun sahi nahi hain?** Dono terms complete sterilization guarantee nahi karte. Static ka meaning faster killing nahi hai. Cidal activity killing ko describe karti hai.
+**Why are the other options incorrect?** Neither term guarantees complete sterilization. Static does not mean faster killing. Cidal describes killing.
 
 </details>
 

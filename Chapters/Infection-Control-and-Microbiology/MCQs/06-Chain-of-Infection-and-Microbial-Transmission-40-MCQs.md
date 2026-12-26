@@ -11,13 +11,13 @@
 - **C.** Reservoir, entry, agent, host, exit, transmission
 - **D.** Agent, host, entry, reservoir, exit, transmission
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Agent, reservoir, exit, transmission, entry, susceptible host**
 
-Sabse pehle germ kisi jagah rehta hai. Phir woh bahar nikalta hai, doosri jagah pahunchta hai aur naye person ke body mein enter karta hai. Agar us person ki protection kam hai toh infection ho sakti hai.
+A germ first lives in a reservoir, leaves it, travels to another place and enters a new person's body. Infection may develop if the person is susceptible.
 
-**Baaki options kyun sahi nahi hain?** Baaki sequences mein germ ke bahar nikalne aur naye host mein enter karne ka order galat hai.
+**Why are the other options incorrect?** The other sequences place the exit from the source or entry into the new host in the wrong order.
 
 </details>
 
@@ -30,13 +30,13 @@ Sabse pehle germ kisi jagah rehta hai. Phir woh bahar nikalta hai, doosri jagah 
 - **C.** Transmission is impossible without fever
 - **D.** The patient has acquired sterilizing immunity
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Colonization can provide a reservoir for transmission**
 
-MRSA nose mein reh sakta hai bina patient ko sick kiye. Phir bhi ye hands ya equipment ke through doosre patient tak pahunch sakta hai.
+MRSA can live in the nose without making the patient sick. It may still spread to another patient through hands or equipment.
 
-**Baaki options kyun sahi nahi hain?** Invasive infection ke liye clinical evidence chahiye. Fever na hona transmission ko rule out nahi karta. Colonization immunity ka proof nahi hai.
+**Why are the other options incorrect?** Invasive infection requires clinical evidence. Absence of fever does not rule out transmission. Colonization is not proof of immunity.
 
 </details>
 
@@ -49,13 +49,13 @@ MRSA nose mein reh sakta hai bina patient ko sick kiye. Phir bhi ye hands ya equ
 - **C.** Bone marrow
 - **D.** Respiratory tract
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Respiratory tract**
 
-Jab pulmonary TB wala patient cough karta hai toh bacteria respiratory tract se air mein nikal sakte hain.
+When a person with pulmonary TB coughs, bacteria can leave the respiratory tract and enter the air.
 
-**Baaki options kyun sahi nahi hain?** Forearm ki intact skin, bladder aur bone marrow pulmonary TB ke usual exit routes nahi hain.
+**Why are the other options incorrect?** Intact forearm skin, the bladder and bone marrow are not usual exit routes for pulmonary TB.
 
 </details>
 
@@ -68,13 +68,13 @@ Jab pulmonary TB wala patient cough karta hai toh bacteria respiratory tract se 
 - **C.** Portal of entry
 - **D.** Reservoir
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Portal of entry**
 
-Normally skin germs ko body ke andar jaane se rokti hai. Catheter insertion skin barrier cross karta hai aur germs ke entry ka raasta ban sakta hai.
+Skin normally helps keep germs out of the body. Catheter insertion crosses this barrier and can create an entry route.
 
-**Baaki options kyun sahi nahi hain?** Reservoir germ ki rehne ki jagah hai. Exit purane source se bahar nikalne ka raasta hai. Host patient khud hai.
+**Why are the other options incorrect?** A reservoir is where organisms live. An exit is the route out of the original source. The patient is the host.
 
 </details>
 
@@ -87,13 +87,13 @@ Normally skin germs ko body ke andar jaane se rokti hai. Catheter insertion skin
 - **C.** Common vehicle transmission
 - **D.** Direct skin-to-skin contact
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Common vehicle transmission**
 
-Sab patients ne ek hi contaminated water source use kiya. Isliye water common vehicle ban gaya jo germ ko multiple logon tak le gaya.
+All patients used the same contaminated water source. Water was the common vehicle carrying the germ to multiple people.
 
-**Baaki options kyun sahi nahi hain?** Direct contact mein person-to-person touch hota hai. Vertical mother-to-child hota hai. Biological vector mein living carrier involved hota hai.
+**Why are the other options incorrect?** Direct contact involves person-to-person touch. Vertical transmission is mother-to-child. A biological vector involves a living carrier.
 
 </details>
 
@@ -106,13 +106,13 @@ Sab patients ne ek hi contaminated water source use kiya. Isliye water common ve
 - **C.** Cleaning a bed rail
 - **D.** Covering a draining wound
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Hepatitis B vaccination**
 
-Vaccine body ko specific germ ke against protection develop karna sikhati hai. Isse host ki susceptibility kam hoti hai.
+A vaccine teaches the body to develop protection against a specific germ, reducing host susceptibility.
 
-**Baaki options kyun sahi nahi hain?** Bed rail aur thermometer cleaning transmission ko target karti hain. Wound cover exit aur spread ko limit karta hai.
+**Why are the other options incorrect?** Cleaning bed rails and thermometers addresses transmission. Covering a wound limits exit and spread.
 
 </details>
 
@@ -125,13 +125,13 @@ Vaccine body ko specific germ ke against protection develop karna sikhati hai. I
 - **C.** Host genetics
 - **D.** Microbial generation time
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Portal of exit**
 
-Wound se drainage bahar aati hai aur usmein germs ho sakte hain. Dressing drainage ko contain karke germs ke bahar spread hone ka risk kam karti hai.
+Wound drainage can carry germs outside the body. A dressing contains drainage and reduces spread.
 
-**Baaki options kyun sahi nahi hain?** Incubation symptoms aane ka interval hai. Genetics aur generation time dressing se directly change nahi hote.
+**Why are the other options incorrect?** Incubation is the interval before symptoms appear. Genetics and generation time are not directly changed by dressings.
 
 </details>
 
@@ -144,13 +144,13 @@ Wound se drainage bahar aati hai aur usmein germs ho sakte hain. Dressing draina
 - **C.** Vertical
 - **D.** Endogenous
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Endogenous**
 
-Germs patient ke apne body se urinary tract tak pahunch gaye. Isko endogenous source kehte hain.
+Germs traveled from the patient's own body into the urinary tract. This is an endogenous source.
 
-**Baaki options kyun sahi nahi hain?** Exogenous germ bahar se aata hai. Vector living carrier hota hai. Vertical mother-to-child transmission hai.
+**Why are the other options incorrect?** Exogenous germs come from outside. Vectors are living carriers. Vertical transmission is mother-to-child.
 
 </details>
 
@@ -163,13 +163,13 @@ Germs patient ke apne body se urinary tract tak pahunch gaye. Isko endogenous so
 - **C.** A patient's own skin flora entering a surgical wound
 - **D.** Organisms transferred from another patient's contaminated equipment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Organisms transferred from another patient's contaminated equipment**
 
-Exogenous ka matlab germ patient ke bahar ke source se aaya hai. Shared contaminated equipment iska example hai.
+Exogenous means the germ came from an outside source. Shared contaminated equipment is an example.
 
-**Baaki options kyun sahi nahi hain?** Intestinal flora, latent infection aur own skin flora patient ke andar ya body par pehle se present sources hain.
+**Why are the other options incorrect?** Intestinal flora, latent infections and the patient's own skin flora are already present in or on the body.
 
 </details>
 
@@ -182,13 +182,13 @@ Exogenous ka matlab germ patient ke bahar ke source se aaya hai. Shared contamin
 - **C.** Reduced innate immune defenses
 - **D.** A longer bacterial generation time outside the body
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Reduced innate immune defenses**
 
-Neutrophils germs ko destroy karne mein help karte hain. Neutropenia mein ye cells bahut kam hote hain, isliye infection se ladna difficult ho sakta hai.
+Neutrophils help destroy germs. Neutropenia reduces these cells, making it harder to fight infection.
 
-**Baaki options kyun sahi nahi hain?** Bacteria ka generation time aur source ka exit route neutrophil count se define nahi hota. Antibiotic resistance germ ki property hai.
+**Why are the other options incorrect?** Bacterial generation time and the source's exit route are not defined by neutrophil count. Antibiotic resistance is a property of the germ.
 
 </details>
 
@@ -201,13 +201,13 @@ Neutrophils germs ko destroy karne mein help karte hain. Neutropenia mein ye cel
 - **C.** Convalescence
 - **D.** Generation time
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Incubation period**
 
-Germ body mein enter karne ke baad symptoms immediately nahi bhi aa sakte. Beech ka time incubation period hai.
+Symptoms may not start immediately after germs enter the body. This interval is the incubation period.
 
-**Baaki options kyun sahi nahi hain?** Convalescence recovery ka stage hai. Generation time bacterial population ke double hone ka time hai. Recovery symptoms improve hone ka period hai.
+**Why are the other options incorrect?** Convalescence and recovery refer to improvement. Generation time is the time for a bacterial population to double.
 
 </details>
 
@@ -220,13 +220,13 @@ Germ body mein enter karne ke baad symptoms immediately nahi bhi aa sakte. Beech
 - **C.** All asymptomatic persons are noninfectious
 - **D.** Symptoms are required for microbial replication
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Infectiousness may precede symptoms**
 
-Kuch infections mein germ symptoms aane se pehle hi body se bahar nikal sakta hai. Isliye symptom screening alone har infection ko prevent nahi karti.
+Some infections can shed germs before symptoms appear. Symptom screening alone cannot prevent all transmission.
 
-**Baaki options kyun sahi nahi hain?** Incubation mein transmission impossible nahi hoti. Asymptomatic persons bhi infectious ho sakte hain. Germ replication symptoms ke bina bhi ho sakti hai.
+**Why are the other options incorrect?** Transmission during incubation is possible. People without symptoms can also be infectious, and germs may multiply without symptoms.
 
 </details>
 
@@ -239,13 +239,13 @@ Kuch infections mein germ symptoms aane se pehle hi body se bahar nikal sakta ha
 - **C.** Fomite
 - **D.** Sterile host
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Asymptomatic carrier**
 
-Carrier ke body mein germ present hota hai aur woh doosron tak pahunch sakta hai, chahe carrier ko symptoms na hon.
+A carrier has a germ in the body and may pass it to others even without symptoms.
 
-**Baaki options kyun sahi nahi hain?** Mechanical vector usually living transporter hota hai. Fomite nonliving object hai. Sterile host term yahan correct nahi hai.
+**Why are the other options incorrect?** A mechanical vector is usually a living transporter. A fomite is a nonliving object. Sterile host is not the correct term.
 
 </details>
 
@@ -258,13 +258,13 @@ Carrier ke body mein germ present hota hai aur woh doosron tak pahunch sakta hai
 - **C.** Clinical incubation period
 - **D.** Vehicle of transmission
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Vehicle of transmission**
 
-Contaminated fluid germ ko patient tak le ja raha hai. Isliye fluid transmission ka vehicle hai.
+The contaminated fluid carries the germ to the patient, so it is the vehicle of transmission.
 
-**Baaki options kyun sahi nahi hain?** Host patient hai. Recipient ka exit route is situation mein describe nahi hua. Incubation time ka concept hai.
+**Why are the other options incorrect?** The patient is the host. No exit route from the recipient is described. Incubation refers to time.
 
 </details>
 
@@ -277,13 +277,13 @@ Contaminated fluid germ ko patient tak le ja raha hai. Isliye fluid transmission
 - **C.** Malaria transmitted by an infected female Anopheles mosquito
 - **D.** Bacteria transferred by a contaminated BP cuff
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Malaria transmitted by an infected female Anopheles mosquito**
 
-Malaria parasite mosquito ke body mein development karta hai aur bite ke through human tak pahunchta hai. Ye biological vector transmission hai.
+The malaria parasite develops inside the mosquito and reaches humans through its bite. This is biological vector transmission.
 
-**Baaki options kyun sahi nahi hain?** BP cuff fomite hai. Influenza respiratory spread ka example hai. Used needle bloodborne exposure ka example hai.
+**Why are the other options incorrect?** A blood pressure cuff is a fomite. Influenza illustrates respiratory transmission, and a used needle illustrates bloodborne exposure.
 
 </details>
 
@@ -296,13 +296,13 @@ Malaria parasite mosquito ke body mein development karta hai aur bite ke through
 - **C.** Biological vector transmission
 - **D.** Vertical transmission
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Mechanical vector transmission**
 
-Fly apne body par germs lekar food tak transfer kar sakti hai. Germ ko fly ke andar develop hona zaroori nahi hai, isliye mechanical vector kehte hain.
+A fly can carry germs on its body and transfer them to food. The germ need not develop inside it, so the fly is a mechanical vector.
 
-**Baaki options kyun sahi nahi hain?** Biological vector mein pathogen ka development ya multiplication involved hota hai. Vertical mother-to-child hai. Airborne mein infectious particles air se travel karte hain.
+**Why are the other options incorrect?** Biological vectors involve pathogen development or multiplication. Vertical transmission is mother-to-child. Airborne particles travel through air.
 
 </details>
 
@@ -315,13 +315,13 @@ Fly apne body par germs lekar food tak transfer kar sakti hai. Germ ko fly ke an
 - **C.** Routine N95 use while sleeping
 - **D.** Avoiding all vaccinations
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Safe drinking water and handwashing after toileting**
 
-Stool ke germs dirty hands ya water se mouth tak pahunch sakte hain. Safe water aur toilet ke baad handwashing is route ko break karte hain.
+Germs from stool may reach the mouth through dirty hands or water. Safe water and washing hands after toilet use interrupt the route.
 
-**Baaki options kyun sahi nahi hain?** N95 is route ka primary control nahi hai. Vaccination avoid karna protection kam kar sakta hai. Dirty utensils spread badha sakte hain.
+**Why are the other options incorrect?** An N95 is not the primary control. Avoiding vaccination may reduce protection. Dirty utensils increase spread.
 
 </details>
 
@@ -334,13 +334,13 @@ Stool ke germs dirty hands ya water se mouth tak pahunch sakte hain. Safe water 
 - **C.** Vector transmission
 - **D.** Common vehicle foodborne transmission
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Vertical transmission**
 
-Mother se fetus ya infant tak pregnancy, delivery ya breastfeeding ke through certain germs ja sakte hain. Isko vertical transmission kehte hain.
+Certain germs may pass from mother to fetus or infant during pregnancy, birth or breastfeeding. This is vertical transmission.
 
-**Baaki options kyun sahi nahi hain?** Fomite nonliving object hai. Vector living carrier hai. Common vehicle mein shared food ya water jaise sources hote hain.
+**Why are the other options incorrect?** A fomite is a nonliving object and a vector is a living carrier. Common vehicles include shared food and water.
 
 </details>
 
@@ -353,13 +353,13 @@ Mother se fetus ya infant tak pregnancy, delivery ya breastfeeding ke through ce
 - **C.** Autoimmune disorder
 - **D.** Zoonosis
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Zoonosis**
 
-Zoonosis mein pathogen animals aur humans ke beech naturally transmit ho sakta hai. Rabies ek familiar example hai.
+A zoonotic pathogen can spread naturally between animals and humans. Rabies is a familiar example.
 
-**Baaki options kyun sahi nahi hain?** Nosocomial healthcare setting se related hai. Iatrogenic injury treatment se caused harm hai. Autoimmune disorder immune system ki own body ke against reaction hai.
+**Why are the other options incorrect?** Nosocomial infection relates to healthcare. Iatrogenic injury is harm caused by treatment. Autoimmune disease involves the immune system reacting against the body.
 
 </details>
 
@@ -372,13 +372,13 @@ Zoonosis mein pathogen animals aur humans ke beech naturally transmit ho sakta h
 - **C.** Restrict food handling according to occupational health and pathogen-specific policy
 - **D.** Continue food handling if gloves are worn
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Restrict food handling according to occupational health and pathogen-specific policy**
 
-Diarrhea ke germs hands aur food ke through patients tak pahunch sakte hain. Occupational health decide karta hai ki worker kab safely food handling resume kar sakta hai.
+Germs causing diarrhea may spread to patients via hands and food. Occupational health determines when a worker may safely resume food handling.
 
-**Baaki options kyun sahi nahi hain?** Gloves alone risk remove nahi karti. Medicine symptoms hide kar sakti hai. Cold meals bhi contaminate ho sakti hain.
+**Why are the other options incorrect?** Gloves alone do not remove the risk. Medicine may hide symptoms. Cold meals can also be contaminated.
 
 </details>
 
@@ -391,13 +391,13 @@ Diarrhea ke germs hands aur food ke through patients tak pahunch sakte hain. Occ
 - **C.** Reduce emission of infectious respiratory particles from the source
 - **D.** Eliminate the recipient's susceptibility permanently
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Reduce emission of infectious respiratory particles from the source**
 
-Mask patient ke mouth aur nose se bahar aane wale particles ko reduce karne mein help karta hai. Isko source control kehte hain.
+A mask helps reduce particles emitted from the patient's mouth and nose. This is source control.
 
-**Baaki options kyun sahi nahi hain?** Mask immunity nahi banata aur airway sterilize nahi karta. Other precautions bhi needed ho sakti hain.
+**Why are the other options incorrect?** Masks do not create immunity or sterilize the airway. Other precautions may also be needed.
 
 </details>
 
@@ -410,13 +410,13 @@ Mask patient ke mouth aur nose se bahar aane wale particles ko reduce karne mein
 - **C.** Incubation
 - **D.** Colonization
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Pathogenicity**
 
-Pathogenicity germ ki disease cause karne ki ability hai. Har microorganism equally disease cause nahi karta.
+Pathogenicity is the ability of a germ to cause disease. Not all microorganisms cause disease equally.
 
-**Baaki options kyun sahi nahi hain?** Incubation time interval hai. Colonization presence without illness ho sakti hai. Commensalism relationship ka type hai.
+**Why are the other options incorrect?** Incubation is a time interval. Colonization may occur without illness. Commensalism describes a relationship.
 
 </details>
 
@@ -429,13 +429,13 @@ Pathogenicity germ ki disease cause karne ki ability hai. Har microorganism equa
 - **C.** A different portal of exit in every case
 - **D.** Reduced susceptibility of the strain to oxygen alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Greater virulence**
 
-Virulence disease cause karne ki degree ya severity se related property hai. Toxin aur tissue invasion jaise factors ismein contribute kar sakte hain.
+Virulence relates to the degree or severity of disease caused. Toxins and tissue invasion can contribute.
 
-**Baaki options kyun sahi nahi hain?** Convalescence patient ki recovery hai. Exit route aur oxygen requirement alone severity establish nahi karte.
+**Why are the other options incorrect?** Convalescence is recovery. Exit route and oxygen requirement alone do not establish severity.
 
 </details>
 
@@ -448,13 +448,13 @@ Virulence disease cause karne ki degree ya severity se related property hai. Tox
 - **C.** Antisepsis
 - **D.** Infectivity
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Infectivity**
 
-Infectivity batati hai ki germ host mein enter karke infection establish karne mein kitna capable hai.
+Infectivity describes how capable a germ is of entering a host and establishing infection.
 
-**Baaki options kyun sahi nahi hain?** Sterility viable organisms ki absence hai. Convalescence recovery hai. Antisepsis living tissue par germs reduce karna hai.
+**Why are the other options incorrect?** Sterility means absence of viable organisms. Convalescence is recovery. Antisepsis reduces germs on living tissue.
 
 </details>
 
@@ -467,13 +467,13 @@ Infectivity batati hai ki germ host mein enter karke infection establish karne m
 - **C.** The infection necessarily came from an insect
 - **D.** Disruption of normal microbiota and host defenses may permit overgrowth
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Disruption of normal microbiota and host defenses may permit overgrowth**
 
-Normal microbiota kuch harmful germs ke growth ko limit karti hai. Antibiotics bacterial balance disturb kar sakti hain aur fungi ko grow karne ka chance mil sakta hai.
+Normal microbiota may limit harmful organisms. Antibiotics can disrupt bacterial balance and allow fungi to grow.
 
-**Baaki options kyun sahi nahi hain?** Antibiotics fungi create nahi karti. Fungi illness cause kar sakte hain. Insect source necessarily involved nahi hai.
+**Why are the other options incorrect?** Antibiotics do not create fungi. Fungi can cause illness. An insect source is not necessarily involved.
 
 </details>
 
@@ -486,13 +486,13 @@ Normal microbiota kuch harmful germs ke growth ko limit karti hai. Antibiotics b
 - **C.** Infection confined mainly to a specific body site
 - **D.** Infection involving every organ by definition
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Infection confined mainly to a specific body site**
 
-Localized infection ek particular area mein limited hoti hai, jaise small wound infection. Ye progress karke spread bhi kar sakti hai.
+Localized infection is limited to one area, such as a small wound infection. It may later spread.
 
-**Baaki options kyun sahi nahi hain?** Every organ involve hona localized nahi hai. Instrument contamination patient infection nahi hai. Mosquito route location define nahi karta.
+**Why are the other options incorrect?** Involvement of every organ is not localized. Instrument contamination is not patient infection. A mosquito route does not establish infection location.
 
 </details>
 
@@ -505,13 +505,13 @@ Localized infection ek particular area mein limited hoti hai, jaise small wound 
 - **C.** Viremia
 - **D.** Fungemia
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Bacteremia**
 
-Bacteremia ka matlab bloodstream mein bacteria present hain. Clinical context decide karta hai ki sepsis ya other complication bhi present hai ya nahi.
+Bacteremia means bacteria are present in the bloodstream. Clinical context determines whether sepsis or other complications are present.
 
-**Baaki options kyun sahi nahi hain?** Viremia blood mein virus aur fungemia fungi ko describe karti hai. Toxemia circulating toxins se related term hai.
+**Why are the other options incorrect?** Viremia describes viruses in blood, fungemia fungi, and toxemia circulating toxins.
 
 </details>
 
@@ -524,13 +524,13 @@ Bacteremia ka matlab bloodstream mein bacteria present hain. Clinical context de
 - **C.** Fever alone defines the diagnosis
 - **D.** All symptoms can be deferred until culture results
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Possible sepsis requiring urgent assessment**
 
-Infection ke response se body ke organs properly work karna band kar sakte hain. Low BP aur confusion serious warning signs hain, isliye urgent assessment chahiye.
+The response to infection may interfere with proper organ function. Low blood pressure and confusion are serious warning signs that need urgent assessment.
 
-**Baaki options kyun sahi nahi hain?** Colonization alone organ dysfunction explain nahi karti. Fever alone se sepsis diagnose nahi hota. Culture ka wait emergency treatment delay kar sakta hai.
+**Why are the other options incorrect?** Colonization alone does not explain organ dysfunction. Fever alone does not diagnose sepsis. Waiting for culture may delay emergency treatment.
 
 </details>
 
@@ -543,13 +543,13 @@ Infection ke response se body ke organs properly work karna band kar sakte hain.
 - **C.** An organism remaining on an unopened package
 - **D.** A pathogen staying in a sealed waste bag
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Infectious droplets reaching the conjunctiva**
 
-Conjunctiva eye ki mucous membrane hai. Infectious fluid contact se susceptible organisms enter kar sakte hain.
+The conjunctiva is the mucous membrane of the eye. Contact with infectious fluid can allow susceptible organisms to enter.
 
-**Baaki options kyun sahi nahi hain?** Intact forearm skin barrier hai. Package aur waste bag patient ke body mein entry nahi dikhate.
+**Why are the other options incorrect?** Intact forearm skin is a barrier. Packaging and waste bags do not show entry into the patient's body.
 
 </details>
 
@@ -562,13 +562,13 @@ Conjunctiva eye ki mucous membrane hai. Infectious fluid contact se susceptible 
 - **C.** The organism's species identity
 - **D.** Indirect transmission through equipment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Indirect transmission through equipment**
 
-Contaminated device germs ko ek patient se doosre tak le ja sakta hai. Correct processing is transfer pathway ko interrupt karti hai.
+A contaminated device can transfer germs between patients. Correct processing interrupts this route.
 
-**Baaki options kyun sahi nahi hain?** Processing genetics, ongoing incubation aur species identity change nahi karti.
+**Why are the other options incorrect?** Processing does not change genetics, current incubation or species identity.
 
 </details>
 
@@ -581,13 +581,13 @@ Contaminated device germs ko ek patient se doosre tak le ja sakta hai. Correct p
 - **C.** Reservoir
 - **D.** Portal of entry
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Reservoir**
 
-Reservoir germ ka usual ghar samajh lo. Ye human, animal ya environment ho sakta hai jahan germ persist ya multiply kar sakta hai.
+A reservoir is the usual home of a germ. It may be a human, animal or environmental location where the germ persists or multiplies.
 
-**Baaki options kyun sahi nahi hain?** Entry body mein aane ka raasta hai. Fomite contaminated object hai aur hamesha natural reservoir nahi hota. Incubation time hai.
+**Why are the other options incorrect?** Entry is the route into the body. A fomite is a contaminated object and not always a natural reservoir. Incubation is a time period.
 
 </details>
 
@@ -600,13 +600,13 @@ Reservoir germ ka usual ghar samajh lo. Ye human, animal ya environment ho sakta
 - **C.** Aerosols as host and patients as reservoir only
 - **D.** Water system as portal of entry and lungs as agent
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Water system as reservoir and aerosols as transmission route**
 
-Water system mein bacteria reh sakte hain. Contaminated water ke tiny aerosols inhale hone par bacteria lungs tak pahunch sakte hain.
+Bacteria may live in water systems. Inhaling tiny aerosols from contaminated water can carry them into the lungs.
 
-**Baaki options kyun sahi nahi hain?** Patient host hai, fomite nahi. Bacteria agent hai. Lungs entry site ho sakte hain, agent nahi.
+**Why are the other options incorrect?** The patient is the host, not a fomite. The bacteria are the agent. The lungs may be the entry site, not the agent.
 
 </details>
 
@@ -619,13 +619,13 @@ Water system mein bacteria reh sakte hain. Contaminated water ke tiny aerosols i
 - **C.** Vector-borne infection
 - **D.** Vertical infection
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Endogenous source with aspiration as the route into the lower airway**
 
-Mouth ke apne germs secretions ke saath lungs mein pahunch sakte hain. Isliye source endogenous aur aspiration entry mechanism hai.
+Germs from the patient's own mouth may reach the lungs with secretions. This is an endogenous source, with aspiration as the entry mechanism.
 
-**Baaki options kyun sahi nahi hain?** Mosquito ya mother-to-child route involved nahi hai. Aspiration alone outside source prove nahi karti.
+**Why are the other options incorrect?** No mosquito or mother-to-child route is involved. Aspiration alone does not prove an outside source.
 
 </details>
 
@@ -638,13 +638,13 @@ Mouth ke apne germs secretions ke saath lungs mein pahunch sakte hain. Isliye so
 - **C.** Infection only means an unclean object
 - **D.** Both always require antibiotics
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Contamination is the presence of organisms on a site or object, while infection involves establishment in a host**
 
-Contamination mein germs surface par present ho sakte hain bina kisi ko infection hue. Infection mein germ host mein establish hota hai aur symptoms ho bhi sakte hain ya nahi.
+Contamination means germs may be present on a surface without causing infection. Infection means they become established in a host, with or without symptoms.
 
-**Baaki options kyun sahi nahi hain?** Contamination hamesha organ damage nahi karti. Infection sirf dirty object nahi hai. Antibiotics har situation mein needed nahi hain.
+**Why are the other options incorrect?** Contamination does not always damage organs. Infection is not merely a dirty object. Antibiotics are not needed in every case.
 
 </details>
 
@@ -657,13 +657,13 @@ Contamination mein germs surface par present ho sakte hain bina kisi ko infectio
 - **C.** Every recovering patient needs lifelong isolation
 - **D.** Some pathogens may continue to be shed after symptoms resolve
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Some pathogens may continue to be shed after symptoms resolve**
 
-Kuch germs symptoms theek hone ke baad bhi stool mein nikal sakte hain. Work restrictions pathogen aur role ke according decide hoti hain.
+Some germs may continue to be shed in stool after symptoms improve. Work restrictions depend on the pathogen and worker's role.
 
-**Baaki options kyun sahi nahi hain?** Recovery complete clearance ya immunity prove nahi karti. Lifelong isolation routine requirement nahi hai.
+**Why are the other options incorrect?** Recovery does not prove complete clearance or immunity. Lifelong isolation is not routinely required.
 
 </details>
 
@@ -676,13 +676,13 @@ Kuch germs symptoms theek hone ke baad bhi stool mein nikal sakte hain. Work res
 - **C.** Protecting damaged skin with appropriate wound care
 - **D.** Recording the room temperature only
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Protecting damaged skin with appropriate wound care**
 
-Skin body ki protection hai. Wound care damaged area ko protect karke germs ke enter karne ka risk reduce kar sakti hai.
+Skin protects the body. Wound care can protect damaged areas and reduce the risk of germs entering.
 
-**Baaki options kyun sahi nahi hain?** Temperature record, bed count aur identity band entry barrier restore nahi karte.
+**Why are the other options incorrect?** Temperature records, bed counts and name bands do not restore the entry barrier.
 
 </details>
 
@@ -695,13 +695,13 @@ Skin body ki protection hai. Wound care damaged area ko protect karke germs ke e
 - **C.** Investigate the common preparation process and correct unsafe practices while protecting patients
 - **D.** Assume each case is unrelated without review
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Investigate the common preparation process and correct unsafe practices while protecting patients**
 
-Agar cases ek hi preparation area se linked hain toh common source possible hai. Team ko unsafe process stop karke investigation aur infection prevention karni chahiye.
+If cases are linked to one preparation area, a common source is possible. Stop unsafe processes and investigate while maintaining infection prevention.
 
-**Baaki options kyun sahi nahi hain?** Unrelated assumption source miss kar sakta hai. Sharing exposure continue kar sakti hai. Treatment alone ongoing transmission nahi rokta.
+**Why are the other options incorrect?** Assuming cases are unrelated may miss the source. Sharing may continue exposure. Treatment alone does not stop ongoing transmission.
 
 </details>
 
@@ -714,13 +714,13 @@ Agar cases ek hi preparation area se linked hain toh common source possible hai.
 - **C.** Normal immunity guarantees no device-related infection
 - **D.** The catheter is always a biological vector
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The device bypasses normal barriers and provides a route for microorganisms**
 
-Catheter body ke natural barrier ko cross karta hai. Germs device surface par attach hokar body mein enter kar sakte hain even if immunity normal hai.
+A catheter crosses the body's natural barrier. Germs may attach to the device and enter the body even when immunity is normal.
 
-**Baaki options kyun sahi nahi hain?** Normal immunity risk zero nahi karti. Catheter living vector nahi hai. Urine flow device sterilize nahi karta.
+**Why are the other options incorrect?** Normal immunity does not eliminate risk. A catheter is not a living vector. Urine flow does not sterilize it.
 
 </details>
 
@@ -733,13 +733,13 @@ Catheter body ke natural barrier ko cross karta hai. Germs device surface par at
 - **C.** Select a measure based only on the pathogen's name length
 - **D.** Wait for every infection to be laboratory confirmed before taking precautions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Identify the likely source, route and vulnerable host and select measures that interrupt those links**
 
-Har germ ka spread aur host ka risk different ho sakta hai. Likely route samajhkar correct precaution jaldi apply karni chahiye.
+Each germ may spread differently and each host may face different risks. Identify the likely route and apply the correct precautions early.
 
-**Baaki options kyun sahi nahi hain?** Universal airborne policy unnecessary ho sakti hai. Name length irrelevant hai. Confirmation ka wait spread badha sakta hai.
+**Why are the other options incorrect?** Universal airborne precautions may be unnecessary. Name length is irrelevant. Waiting for confirmation may increase spread.
 
 </details>
 
@@ -752,13 +752,13 @@ Har germ ka spread aur host ka risk different ho sakta hai. Likely route samajhk
 - **C.** 60%
 - **D.** 6%
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 6%**
 
-Attack proportion nikalne ke liye new cases ko at-risk logon se divide karke 100 se multiply karo. 18 divided by 300 multiplied by 100 = 6%.
+Calculate attack proportion by dividing new cases by people at risk and multiplying by 100: 18 ÷ 300 × 100 = 6%.
 
-**Baaki options kyun sahi nahi hain?** 18 raw case count hai. 16.7 aur 60 wrong calculation hain.
+**Why are the other options incorrect?** 18 is the raw number of cases. 16.7 and 60 are incorrect calculations.
 
 </details>
 
