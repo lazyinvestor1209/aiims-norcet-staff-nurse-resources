@@ -13,7 +13,7 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 [Chapter](../README.md) · [Original questions](../MCQs/Obstetric-and-Midwifery-Nursing-Topic-Wise-Starter-MCQs.md)
 
 ## Question-level evidence added
-[1 source-linked reported questions with English options and legacy bilingual explanations](Obstetric-and-Midwifery-Nursing-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
+[1 source-linked reported questions with English options and plain-English explanations](Obstetric-and-Midwifery-Nursing-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
 
 - [ANC — two source-linked UP NHM Staff Nurse 2021 Shift II adaptations](01-Antenatal-Care-Reported-PYQs.md). Official paper and key remain unverified. Two older OBG adaptations remain separately preserved.
 - [Physiological Changes During Pregnancy — HPSSC Staff Nurse 1 August 2021 reported hemodilution adaptation](03-Physiological-Changes-Reported-Exam-Practice.md). Third-party question page retrieved, official paper and key pending. HPRCA March 2026 papers remain research leads.
@@ -210,3 +210,8 @@ Total indexed reported adaptations: 5. These are not authenticated verbatim offi
 ## DSSSB Nursing Officer, 27 August 2019 Shift 3
 
 [Open 3 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-27-S3-Source-Based-Practice.md). Official question-bank PDF and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_27th_august_2019_s3.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-27-S3-Dec26-Evidence.md).
+
+
+## DSSSB Nursing Officer, 28 August 2019 Shift 2
+
+[Open 3 independent source-based nursing practice adaptation(s)](DSSSB-Nursing-Officer-2019-08-28-S2-Source-Based-Practice.md). Official index item 62 direct paper cover (Shift 2) and visually displayed answer marks verified; no separate post-objection final key claim. [Source](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s2_1.pdf#page=1). [Evidence and duplicate screening](../../../Drafts/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S2-Dec26-Evidence.md).

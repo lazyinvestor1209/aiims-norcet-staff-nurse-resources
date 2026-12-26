@@ -13,17 +13,17 @@
 - **C.** Prevent all maternal infections
 - **D.** Replace lost red blood cells
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Increase uterine contractions**
 
-Carboprost prostaglandin medicine hai jo uterus ko contract karne mein help karti hai. Firm contraction se blood vessels compress ho sakti hain. Asthma history aur contraindications check karna zaroori hai.
+Carboprost is a prostaglandin medicine that helps the uterus contract. Firm uterine contractions help compress blood vessels and reduce bleeding. Check for a history of asthma and other contraindications before prescribed administration.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect**
 
-- **B.** Uterine relaxation PPH ko worsen kar sakti hai.
-- **C.** Ye antibiotic nahi hai.
-- **D.** Ye blood replacement nahi hai.
+- **B.** Relaxation of the uterus can worsen atonic postpartum hemorrhage.
+- **C.** Carboprost is not an antibiotic.
+- **D.** Carboprost does not replace lost blood cells.
 
 </details>
 

@@ -74,6 +74,7 @@ function mountCompactPanels(){
  function setLibrary(open){setPanel(libraryButton,results,open,'Expand chapter library','Collapse chapter library');if(!open)setPanel(searchButton,filters,false,'Show chapter search and filters','Hide chapter search and filters')}
  function revealAnchor(){if(location.hash==='#bookmarks')$('saved-panel').open=true;if(location.hash==='#daily-study')$('daily-panel').open=true;if(libraryPage)setLibrary(true)}
  setSearch(false);
+ if(libraryPage&&params.get('q')){$('search').value=params.get('q').slice(0,150);setSearch(true)}
  searchButton.addEventListener('click',()=>setSearch(filters.hidden,true));
  libraryButton.addEventListener('click',()=>setLibrary(results.hidden));
  filters.addEventListener('keydown',e=>{if(e.key==='Escape'){setSearch(false);searchButton.focus()}});

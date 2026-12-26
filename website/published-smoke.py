@@ -22,7 +22,7 @@ for c in expected["chapters"]:
 
 # The trusted checkout, not the live page, defines required version declarations.
 # Keep the fixed required asset set so a missing declaration cannot weaken the gate.
-REQUIRED_VERSIONED_ASSETS = {"styles.css","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","media.js","favicon.svg"}
+REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","media.js","favicon.svg"}
 
 class VersionedAssetParser(HTMLParser):
     def __init__(self):
@@ -460,7 +460,7 @@ with sync_playwright() as p:
         personal.route("**/app.js?*", lambda route: route.abort())
         personal.goto(base + "?saved=1")
         expect(personal.locator("html")).to_have_attribute("data-theme","light")
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(247, 246, 242)'")
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(243, 244, 246)'")
         personal.unroute("**/app.js?*")
         personal.goto(base + "?saved=1")
         expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
@@ -471,7 +471,7 @@ with sync_playwright() as p:
         expect(personal.locator("html")).to_have_attribute("data-theme","dark")
         expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
         expect(personal.locator("#home")).to_be_hidden()
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(23, 28, 25)'")
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(20, 23, 29)'")
         personal.unroute("**/app.js?*")
         personal.evaluate("localStorage.removeItem('nursing-theme')")
         personal.emulate_media(color_scheme="light")
@@ -505,7 +505,7 @@ with sync_playwright() as p:
         verify_daily_palette(page)
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
-        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "My Progress", "Library", "Metrics", "More"]
+        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "My Progress", "Metrics", "More"]
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(page.locator("#chapters .chapter")).to_have_count(0)
@@ -536,8 +536,8 @@ with sync_playwright() as p:
         expect(page.locator(".performance-detail")).to_have_count(0)
         expect(page.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("—")
         assert page.locator(".hero").bounding_box()["height"]<=(300 if width<600 else 240)
-        assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
-        assert page.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return a.nextElementSibling===b&&!!(b.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
+        assert page.locator("#performance-panel").bounding_box()["y"]>page.locator("#daily-study").bounding_box()["y"]
+        assert page.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return b.nextElementSibling===a&&!!(a.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
         expect(page.locator(".daily-week-details")).to_have_attribute("open","")
         expect(page.locator(".study-day.today")).to_be_visible()
         expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
