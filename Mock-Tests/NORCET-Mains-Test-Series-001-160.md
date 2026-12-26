@@ -1,6 +1,7 @@
 # NORCET Mains — Full Mock 001 (incomplete candidate)
 
-**Unreleased authoring checkpoint.** 121 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+**Unreleased authoring checkpoint.** 140 of 160 independently authored questions, pending full-paper clinical and semantic review against the current entire board. This is not a complete test and must not be published or scored. No inventory credit. Exam-profile source: [AIIMS NORCET-11 Notice 103/2026](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf). All learner explanations are plain English. No general knowledge or aptitude items.
+
 
 
 
@@ -2913,5 +2914,461 @@ Correct answer: A
 - D. Measles dose two is important, but is not the chosen zero-dose operational measure.
 
 Clinical reference: [Source](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/7792)
+
+</details>
+
+
+## Q122. An immunocompromised hospital patient has confirmed measles. Four days have passed since rash onset, but the illness continues. Under CDC isolation guidance, what should the infection prevention team do about airborne precautions?
+Chapter: Infection-Control-and-Microbiology
+Difficulty: Medium
+Priority: High yield
+
+- A. Continue for the duration of the illness rather than ending automatically on day four
+- B. End precautions because the usual four-day period applies identically to all patients
+- C. Change to standard precautions because the rash is now several days old
+- D. Use contact precautions alone while illness persists
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. CDC recommends maintaining airborne precautions for the duration of measles illness in immunocompromised patients because shedding may be prolonged.
+- B. The usual four-day post-rash period does not apply without modification to severely immunocompromised patients.
+- C. Rash age alone does not establish infectiousness in this group.
+- D. Measles spreads by the airborne route; contact precautions alone do not provide appropriate protection.
+
+Clinical reference: [Source](https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html)
+
+</details>
+
+
+## Q123. A measles-immune nurse with documented MMR vaccination asks whether this immunity changes the respiratory protection requirement when entering a confirmed measles patient's room. Under CDC guidance, which interpretation is correct?
+Chapter: Infection-Control-and-Microbiology
+Difficulty: Easy
+Priority: High yield
+
+- A. The nurse still uses a fit-tested N95 or equivalent or better respirator
+- B. Only nonimmune personnel need a respirator at room entry
+- C. A surgical mask is sufficient for immune staff, even without the required respirator
+- D. Respiratory protection depends solely on the patient's fever
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. CDC requires respiratory protection at least equivalent to an N95 for workers entering the measles care area regardless of their presumptive immunity.
+- B. Documented immunity does not remove the respiratory protection requirement.
+- C. The recommended occupational protection remains a respirator even with documented immunity.
+- D. Respirator selection addresses airborne transmission rather than fever alone.
+
+Clinical reference: [Source](https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html)
+
+</details>
+
+
+## Q124. An asymptomatic nurse exposed to pertussis will have contact with infants at increased risk of severe illness. The nurse declines prescribed postexposure prophylaxis after counselling. Which contact restriction is indicated by CDC occupational guidance?
+Chapter: Infection-Control-and-Microbiology
+Difficulty: Medium
+Priority: High yield
+
+- A. Restrict contact with high-risk persons for 21 days after the last exposure
+- B. Allow unrestricted infant care immediately simply because symptoms are absent
+- C. Restrict contact only until the next day's ward round
+- D. Permit contact after a single negative throat examination without follow-up
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. CDC advises restricting a high-risk-contact exposed worker who does not receive prophylaxis from those at increased risk for 21 days after the last exposure. Reassignment can be considered through occupational health.
+- B. Asymptomatic exposed workers can develop infectious disease during the incubation interval.
+- C. One day does not cover the recommended restriction period.
+- D. A negative observation at one point in time does not rule out later illness.
+
+Clinical reference: [Source](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/pertussis.html)
+
+</details>
+
+
+## Q125. A staff member develops suspected epidemic infectious conjunctivitis while working on a ward. Which work-restriction action is supported by CDC guidance for healthcare personnel?
+Chapter: Infection-Control-and-Microbiology
+Difficulty: Easy
+Priority: High yield
+
+- A. Exclude the affected staff member from work for the duration of symptoms
+- B. Continue bedside care provided they avoid talking to patients
+- C. Use a cloth face covering as the sole measure to prevent transmission
+- D. Allow return immediately when one eye appears less red despite continuing symptoms
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. CDC recommends work exclusion during symptomatic suspected or confirmed infectious conjunctivitis. Occupational health can guide assessment and return.
+- B. Avoiding speech does not prevent spread by hands and contaminated surfaces.
+- C. A cloth face covering alone does not address the main contact contamination risk.
+- D. Improvement in one eye alone does not establish resolution of the infectious symptoms.
+
+Clinical reference: [Source](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/summary-recommendations.html)
+
+</details>
+
+
+## Q126. An allogeneic stem-cell transplant recipient in a protective environment must briefly leave the room during nearby hospital construction. Which additional patient-level measure is advised to reduce exposure to airborne fungal spores if clinically tolerated?
+Chapter: Infection-Control-and-Microbiology
+Difficulty: Medium
+Priority: High yield
+
+- A. A suitable high-efficiency respiratory protection device during the trip, coordinated with IPC
+- B. Remove respiratory protection to make the patient breathe more deeply
+- C. Use only hand gloves because airborne spores cannot be inhaled
+- D. Replace the patient's protective environment permanently with a waiting-area chair
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. CDC advises high-efficiency respiratory protection when severely immunocompromised patients leave a protective environment during dust-generating construction. Coordinate safe travel and environmental controls.
+- B. Deep breathing without protection may increase exposure to airborne particles.
+- C. Gloves help with contact protection but do not prevent inhalation of fungal spores.
+- D. The protective environment remains important; a routine waiting area cannot provide equivalent air controls.
+
+Clinical reference: [Source](https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html)
+
+</details>
+
+
+## Q127. A recently delivered woman is being urgently managed for suspected puerperal sepsis. Her newborn is currently in the same postnatal ward. Which additional action does NICE specifically recommend for the newborn?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. Assess the baby for symptoms and signs of infection and coordinate neonatal review as indicated
+- B. Presume the newborn cannot be infected because symptoms are maternal
+- C. Begin an identical adult antibiotic dose in the baby without assessment
+- D. Delay newborn observation until the mother's complete recovery
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE postnatal care guidance calls for assessment of the baby for infection signs when maternal puerperal sepsis is suspected or confirmed. The neonatal team determines subsequent investigations and treatment.
+- B. Maternal sepsis does not exclude linked neonatal infection.
+- C. Neonatal medication dosing and indications differ substantially from adult treatment; assessment and specialist orders are needed.
+- D. Prompt neonatal assessment should occur while maternal care is continuing.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng194/chapter/recommendations)
+
+</details>
+
+
+## Q128. Three weeks after an assisted vaginal birth, a woman's perineal pain has persisted and affects her sleep, daily activities and intimate relationships. Which additional area should the midwife assess alongside wound healing and physical pain?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Mood, daily functioning and psychosexual wellbeing
+- B. Only the infant's head circumference
+- C. Only the woman's pulse at the next appointment
+- D. Assume all distress will resolve without asking about it
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE notes that persistent or worsening perineal pain in the early weeks can be associated with depression, functional limitations and psychosexual difficulties. Assess these as well as physical causes.
+- B. Infant head circumference does not assess the woman's pain-related wellbeing.
+- C. A pulse alone cannot assess pain impact or psychosocial needs.
+- D. Persistent distress should be explored respectfully rather than assumed to resolve.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng194/chapter/recommendations)
+
+</details>
+
+
+## Q129. A breastfeeding woman reports progressive breast redness and swelling that have persisted for more than 24 hours despite self-management. What should the postnatal nurse advise?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. Seek medical assessment without delay for possible mastitis
+- B. Wait for the next routine review several weeks later
+- C. Assume progressive redness is an expected part of lactation
+- D. Use only a tighter breast support garment and avoid seeking care
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE lists worsening breast redness and swelling persisting beyond 24 hours despite self-management as a possible sign of mastitis requiring prompt advice. Earlier review is warranted if the woman becomes unwell.
+- B. Waiting several weeks can delay diagnosis and treatment.
+- C. Progressive redness and swelling may indicate inflammation or infection rather than normal lactation.
+- D. A support garment does not substitute for clinical assessment.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng194/chapter/recommendations)
+
+</details>
+
+
+## Q130. A recently pregnant patient with suspected sepsis meets two NICE moderate-to-high risk criteria. The venous lactate is 2.7 mmol/L and there is no new documented high-risk sign yet. Which escalation category does NICE NG255 advise?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. Manage as meeting one or more high-risk criteria
+- B. Continue low-risk outpatient monitoring solely because lactate is below 4 mmol/L
+- C. Wait until both lactate above 4 and acute kidney injury appear
+- D. Ignore lactate because risk criteria alone determine every case
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE directs clinicians to manage suspected maternal sepsis with two or more moderate-to-high risk criteria plus lactate above 2 mmol/L or acute kidney injury as high risk. Escalate promptly.
+- B. A lactate below 4 does not make this combination low risk.
+- C. Either lactate above 2 or acute kidney injury with the stated risk findings is sufficient.
+- D. Lactate affects escalation when combined with clinical risk criteria.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng255/chapter/Managing-suspected-sepsis)
+
+</details>
+
+
+## Q131. At seven weeks postpartum, a woman previously treated for pre-eclampsia has normal blood pressure but persistent proteinuria of 1+ on urine testing. Under NICE NG133, what further review should be arranged?
+Chapter: Obstetric-and-Midwifery-Nursing
+Difficulty: Difficult
+Priority: High yield
+
+- A. Review at three months postpartum to assess kidney function
+- B. No further evaluation because blood pressure is normal
+- C. Repeat the urine test only during the woman's next pregnancy
+- D. Wait for visible haematuria before arranging renal assessment
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE recommends review at three months after birth to assess kidney function if proteinuria of 1+ or greater persists at six to eight weeks after pre-eclampsia.
+- B. A normal blood pressure does not remove the need to evaluate continuing proteinuria.
+- C. The recommended kidney review is not delayed until another pregnancy.
+- D. Persistent proteinuria warrants follow-up even without visible blood in urine.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng133/chapter/Recommendations)
+
+</details>
+
+
+## Q132. A correctly diluted normal-saline phenytoin sodium infusion is ready for administration under the product label. Which additional equipment should the nurse confirm is in the infusion line?
+Chapter: Pharmacology
+Difficulty: Medium
+Priority: High yield
+
+- A. An in-line filter with pore size in the specified 0.22–0.55 micron range
+- B. A leukocyte-reduction blood component filter
+- C. A nasogastric feeding connector
+- D. An unfiltered gravity line in every case
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The cited DailyMed phenytoin sodium injection label requires an in-line filter of 0.22–0.55 microns for infusion. Follow approved preparation, rate and monitoring instructions.
+- B. A blood-component leukocyte filter is not the specified medication infusion filter.
+- C. A feeding connector is not compatible with intravenous administration.
+- D. An unfiltered line does not follow the prescribed product instructions.
+
+Clinical reference: [Source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=889dd22c-46f0-48d0-b18e-a3783c5fa653)
+
+</details>
+
+
+## Q133. A child with documented Cockayne syndrome has a new intravenous metronidazole order. Which specific concern under the cited prescribing information requires immediate clarification with the prescriber?
+Chapter: Pharmacology
+Difficulty: Difficult
+Priority: High yield
+
+- A. Risk of severe, potentially fatal liver toxicity; metronidazole injection is contraindicated
+- B. Predictable reversible tooth staining as the only relevant concern
+- C. Absence of any known disease-specific contraindication
+- D. An increased need to administer alcohol-containing preparations
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The label contraindicates metronidazole injection in Cockayne syndrome because severe irreversible hepatotoxicity and acute liver failure, including fatal cases, have occurred. Clarify and arrange an alternative specialist plan.
+- B. Tooth staining does not describe the principal stated safety concern.
+- C. Cockayne syndrome is specifically listed in the contraindications.
+- D. Alcohol-containing preparations have separate interaction warnings; they are not protective.
+
+Clinical reference: [Source](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=df7df946-c83f-4adf-9007-aff4f757a665&type=display)
+
+</details>
+
+
+## Q134. A patient taking prescribed acetazolamide also reports using high-dose aspirin. Which clinically important interaction should the nurse raise with the prescriber?
+Chapter: Pharmacology
+Difficulty: Difficult
+Priority: High yield
+
+- A. Risk of serious metabolic acidosis and neurological toxicity
+- B. Reduced risk of acid-base imbalance due to a protective effect of aspirin
+- C. A guaranteed absence of systemic adverse effects
+- D. A predictable harmless change in hair colour only
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The acetazolamide label warns of serious reactions with concomitant high-dose aspirin, including tachypnoea, lethargy, metabolic acidosis, coma and death. The prescriber must assess the combination.
+- B. Aspirin does not protect against the labelled risk of acidosis.
+- C. Important systemic adverse effects have been reported, so the combination needs review.
+- D. A change in hair colour is not the relevant interaction warning.
+
+Clinical reference: [Source](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f75bbf55-98ac-4f91-b6fd-17b5ac860e55)
+
+</details>
+
+
+## Q135. A patient had normal thyroid function before transsphenoidal pituitary surgery. The endocrine team is planning follow-up for possible central hypothyroidism. Which blood test and interval does the Endocrine Society guidance specifically recommend?
+Chapter: Endocrine-System
+Difficulty: Medium
+Priority: High yield
+
+- A. Free T4 measurement at 6–8 weeks after surgery
+- B. Total cholesterol on the day of surgery only
+- C. Serum calcitonin after 12 months as the sole test
+- D. TSH alone five minutes after surgery
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The Endocrine Society recommends checking free T4 at six to eight weeks postoperatively in patients with intact preoperative thyroid function to assess possible central hypothyroidism.
+- B. Cholesterol is not a sufficient test for pituitary-related thyroid deficiency.
+- C. Calcitonin does not evaluate central hypothyroidism.
+- D. TSH alone may be misleading in central disease, and immediate postoperative testing does not replace the planned interval.
+
+Clinical reference: [Source](https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism)
+
+</details>
+
+
+## Q136. A blood bank prepares a thawed cryoprecipitate pool by entering the component container without a sterile connecting device. Under the AABB Circular of Information, what post-entry interval applies before the component must be transfused?
+Chapter: Hematology-and-Blood-Disorders
+Difficulty: Difficult
+Priority: High yield
+
+- A. Within 4 hours
+- B. Within 24 hours
+- C. Within 7 days
+- D. No expiry after thawing if kept at room temperature
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. The AABB Circular specifies four hours after container entry without a cleared sterile connecting device. Closed-system or sterile-connected products can have different authorised expiry intervals; always check the blood bank label.
+- B. A 24-hour interval exceeds the specified open-system expiry.
+- C. Cryoprecipitate is not stored for seven days after container entry.
+- D. Room-temperature storage does not eliminate contamination risk or the expiry requirement.
+
+Clinical reference: [Source](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf)
+
+</details>
+
+
+## Q137. A student persistently avoids asking questions in class or eating where others can watch because of an intense fear of being negatively judged. The problem impairs daily functioning. Which disorder should be considered during clinical assessment?
+Chapter: Mental-Health-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. Social anxiety disorder
+- B. Specific animal phobia
+- C. Manic episode
+- D. Obsessive-compulsive personality disorder
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. Social anxiety disorder involves persistent fear of scrutiny or negative judgement that causes distress or functional impairment.
+- B. A specific animal phobia is fear of a particular animal rather than evaluation by other people.
+- C. Mania involves abnormal mood elevation or irritability with increased energy, not this typical fear pattern.
+- D. A pervasive perfectionistic personality pattern is different from persistent fear of being watched or judged.
+
+Clinical reference: [Source](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness)
+
+</details>
+
+
+## Q138. A patient with OCD has intrusive thoughts and repeatedly performs silent mental counting to neutralise distress. There are no obvious outward rituals. Which therapy modification is appropriate under NICE guidance?
+Chapter: Mental-Health-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Include exposure to obsessive thoughts and response prevention of mental rituals
+- B. Assume ERP is unsuitable because the compulsions cannot be seen
+- C. Replace the mental counting with a different compulsory mental ritual
+- D. Encourage unlimited reassurance after every intrusive thought
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE describes CBT including exposure to obsessive thoughts and prevention of mental rituals or neutralising strategies for patients without overt compulsions.
+- B. Compulsions can occur mentally, so visible behaviour is not required for a suitable tailored ERP plan.
+- C. Substituting another compulsory ritual does not address the cycle of distress and neutralisation.
+- D. Repeated reassurance can maintain compulsive patterns; treatment is individualised.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)
+
+</details>
+
+
+## Q139. A parent with severe OCD increasingly requires a dependent child to participate in elaborate daily rituals. The child has begun missing activities and appears distressed. Which step is specifically supported in NICE guidance?
+Chapter: Mental-Health-Nursing
+Difficulty: Medium
+Priority: High yield
+
+- A. Request an independent assessment of the child's emotional, social and mental health needs
+- B. Assess only the parent because the child's difficulties will resolve automatically
+- C. Require the child to continue the rituals as the parent's primary treatment
+- D. Disclose the parent's full psychiatric record to the child without consideration
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE recommends independent assessment when a dependent child's wellbeing may be affected by a parent's OCD or involvement in rituals. Coordinate appropriate family and safeguarding support.
+- B. The child's own impairment deserves assessment instead of assuming it will disappear.
+- C. Continuing a distressed child's participation can maintain the problem rather than providing treatment.
+- D. Confidential information should be handled according to age, consent and clinical need.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)
+
+</details>
+
+
+## Q140. A patient continues lithium treatment for bipolar disorder under a stable dose. In addition to renal and thyroid function, which mineral level is specifically included in the routine six-monthly monitoring recommended by NICE?
+Chapter: Mental-Health-Nursing
+Difficulty: Easy
+Priority: High yield
+
+- A. Serum calcium
+- B. Serum zinc only
+- C. Serum copper only
+- D. Serum fluoride
+
+<details><summary>Answer and explanation</summary>
+
+Correct answer: A
+
+- A. NICE recommends monitoring urea, electrolytes including calcium, eGFR and thyroid function at least six-monthly during lithium treatment. Lithium may affect calcium regulation.
+- B. Zinc alone does not meet the specified lithium monitoring programme.
+- C. Copper alone does not meet the required programme.
+- D. Fluoride is not the specified routine lithium-related mineral test.
+
+Clinical reference: [Source](https://www.nice.org.uk/guidance/cg185/chapter/recommendations)
 
 </details>

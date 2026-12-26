@@ -1,6 +1,6 @@
 # Mains mock 001 research and candidate review checkpoint
 
-26 Dec 2026, candidate only: 121/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
+26 Dec 2026, candidate only: 140/160 retained after 38,523-row board comparison of stems and correct answers using word/bigram TF-IDF and manual reading of the five closest records. Active, historical and held rows included. This is a bounded screen, not yet complete semantic certification. Repeat against latest board (including concurrent PRs and other series) for the complete paper. Reject cosmetic rewordings, not simply lexical matches. No score credit and no release manifest digest until the full paper passes.
 
 Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing maternal from fetal pulse, vaccine excursion data, catheter hub contamination, catheter infection risk compared to fistula, pulse oximeter poor signal, chlorhexidine intolerance, transducer repositioning, catheter/ointment compatibility, disinfectant wet contact time, Ballard maturity, sensory aid for delirium, lymphatic overlapping endothelium, prolonged neonatal indirect bilirubin fraction measurement, developmental regression, nutritional oedema hiding weight loss, generic weight-based dose calculation, otic/ophthalmic route mismatch, amiodarone persistence and abrupt antiepileptic discontinuation. Later exclusions: factor XIII cross-linking, chloride shift reversal overlap, cupula deflection, hepatic dual blood supply, C. difficile transfer handover and sporicidal cleaning, assigning dedicated cohort personnel, consent interpretation, nodding language barrier and rabies saliva-to-eye category. Additional exclusions: osilodrostat precursor-related hypertension/hypokalaemia (same objective for metyrapone), routine seven-day backup after prolonged vomiting too close to missed-pill backup, and symptomatic visitor restriction overlap. Further exclusions: underfilled boric-acid urine culture tube, microwave hot spots, and car-seat-to-flat-sleep-surface counselling, all already represented by existing questions. They are excluded because related existing objectives were found. Keep a fresh batch moving without sacrificing distinctness.
 
@@ -15,18 +15,18 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Communicable-and-Tropical-Diseases | 4 | 2 |
 | Community-Health-Nursing | 10 | 10 |
 | Emergency-and-Critical-Care-Nursing | 8 | 8 |
-| Endocrine-System | 5 | 4 |
+| Endocrine-System | 5 | 5 |
 | Eye-and-ENT-Nursing | 2 | 2 |
 | Fluids-Electrolytes-and-Acid-Base | 4 | 1 |
 | Gastrointestinal-System | 4 | 2 |
 | Geriatric-Nursing | 2 | 1 |
 | Gynecological-and-Reproductive-Nursing | 4 | 3 |
-| Hematology-and-Blood-Disorders | 3 | 2 |
+| Hematology-and-Blood-Disorders | 3 | 3 |
 | Hepatobiliary-and-Pancreatic-System | 2 | 2 |
 | Immunology-Allergy-and-Rheumatology | 2 | 0 |
-| Infection-Control-and-Microbiology | 6 | 1 |
+| Infection-Control-and-Microbiology | 6 | 6 |
 | Integumentary-System-and-Burns | 2 | 2 |
-| Mental-Health-Nursing | 7 | 3 |
+| Mental-Health-Nursing | 7 | 7 |
 | Musculoskeletal-System | 3 | 2 |
 | Neonatal-Nursing | 7 | 7 |
 | Nervous-System | 2 | 2 |
@@ -35,15 +35,15 @@ Rejected tasks included PPH measured-volume plus abnormal vitals, distinguishing
 | Nursing-Management-and-Education | 4 | 3 |
 | Nursing-Research-and-Statistics | 2 | 2 |
 | Nutrition-and-Dietetics | 2 | 0 |
-| Obstetric-and-Midwifery-Nursing | 14 | 9 |
+| Obstetric-and-Midwifery-Nursing | 14 | 14 |
 | Oncology-and-Palliative-Care | 2 | 2 |
 | Perioperative-Nursing | 3 | 2 |
-| Pharmacology | 6 | 3 |
+| Pharmacology | 6 | 6 |
 | Professional-Ethics-Law-and-Informatics | 2 | 0 |
 | Psychology-and-Sociology | 2 | 2 |
 | Renal-and-Urinary-System | 5 | 3 |
 | Respiratory-System | 5 | 5 |
-| Total | 160 | 121 |
+| Total | 160 | 140 |
 
 ## Five-provider research log for this preliminary group
 
@@ -88,3 +88,6 @@ Checkpoint 111: child and neonatal allocations completed using India NHM IMNCI/F
 
 
 Checkpoint 121: emergency/critical care completes with 2025 AHA lateral pad positioning, failed jaw-thrust contingency, arterial diastolic perfusion feedback, SSC 2026 high-risk empirical antifungal decision and NICE binder removal timing. Rejected two-person BVM, sepsis arterial line, transport oxygen calculation, family resuscitation presence and CO late-level interpretation as existing/held objectives. Community quota completed with 2026 SSBSK weight-for-age, offline Shaishav operation, young-child joint follow-up at third/sixth months (distinct from neonatal days three/seven), TB tribal outreach and WHO IA2030 DTP1 definition. New standalone history subject aggregates and non-starting catalog ?paper= link are additive; JavaScript syntax verified. Current difficulty {"Easy":33,"Medium":66,"Difficult":22}. Final release audit still pending.
+
+
+Checkpoint 140: IPC (measles immune-HCP protection and extended immunocompromised isolation, pertussis prophylaxis refusal restriction, conjunctivitis staff restriction, protective environment exit during construction); Maternity (maternal sepsis infant review and NG255 lactate escalation, perineal pain psychosocial assessment, mastitis warning, renal review for persistent postpartum proteinuria); Pharmacology (phenytoin filter, metronidazole Cockayne, acetazolamide high-dose aspirin), Endocrine (post-pituitary-surgery free T4), Hematology (open-system cryoprecipitate time), Mental health (social anxiety, internal mental ritual ERP, dependent child's independent assessment, lithium calcium monitoring). Rejected same-day wound breakdown, ultrasound for uncertain presentation, metronidazole alcohol/tinidazole overlap, cold-agglutinin CBC artifact and other prior/held learning tasks. Difficulty {"Easy":38,"Medium":74,"Difficult":28}, 20 still needed. All unreleased.
