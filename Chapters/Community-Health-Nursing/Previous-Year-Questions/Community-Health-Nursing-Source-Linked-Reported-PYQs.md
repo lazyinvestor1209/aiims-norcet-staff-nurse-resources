@@ -13,17 +13,17 @@
 - **C.** Widal test
 - **D.** Schick test
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Shake test**
 
-Kuch adsorbed vaccines freeze hone par particles jaldi settle ho sakte hain. Trained staff shake test ko eligible vaccine aur control sample ke saath protocol se use kar sakta hai.
+When some adsorbed vaccines freeze, the particles may settle more quickly. Trained staff can use the shake test for eligible vaccines with an appropriate control sample, following the cold-chain protocol.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect**
 
-- **B.** Mantoux TB infection assessment mein use hota hai.
-- **C.** Widal enteric fever testing se related hai.
-- **D.** Schick historical diphtheria susceptibility test hai.
+- **B.** The Mantoux test is used to assess tuberculosis infection.
+- **C.** The Widal test is associated with enteric fever testing, not vaccine freeze damage.
+- **D.** The Schick test is a historical test for susceptibility to diphtheria.
 
 </details>
 
@@ -39,17 +39,17 @@ Kuch adsorbed vaccines freeze hone par particles jaldi settle ho sakte hain. Tra
 - **C.** Cold box
 - **D.** Ordinary cotton wool
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Ordinary cotton wool**
 
-Cold chain vaccine ko recommended temperature par rakhne ka system hai. Cotton wool apne aap temperature-maintaining cold-chain equipment nahi hai.
+The cold chain keeps vaccines at the recommended temperatures. Ordinary cotton wool does not independently maintain the required temperature.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect**
 
-- **A.** Vaccine carrier transport mein use hota hai.
-- **B.** Ice-lined refrigerator storage mein use hota hai.
-- **C.** Cold box transport aur storage ke liye use ho sakta hai.
+- **A.** A vaccine carrier is used for vaccine transport.
+- **B.** An ice-lined refrigerator is used for vaccine storage.
+- **C.** A cold box can be used for vaccine transport and temporary storage.
 
 </details>
 

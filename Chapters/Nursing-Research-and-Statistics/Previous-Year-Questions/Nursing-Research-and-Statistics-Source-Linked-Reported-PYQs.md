@@ -13,17 +13,17 @@
 - **C.** Sterilizing instruments
 - **D.** Diagnosing a cardiac rhythm
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Selecting a sample from a population**
 
-Systematic sampling mein fixed interval se participants ya records select kiye jaate hain. Iska use research sample banane mein hota hai.
+Systematic sampling selects participants or records at a fixed interval, usually after a random starting point. It is used to select a research sample.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect**
 
-- **B.** Infusion rate arithmetic calculation hai.
-- **C.** Sterilization infection control ka process hai.
-- **D.** ECG rhythm diagnosis sampling ka meaning nahi hai.
+- **B.** Calculating an infusion rate is a medication arithmetic task.
+- **C.** Sterilization is an infection prevention process.
+- **D.** ECG rhythm interpretation is not the purpose of this sampling method.
 
 </details>
 

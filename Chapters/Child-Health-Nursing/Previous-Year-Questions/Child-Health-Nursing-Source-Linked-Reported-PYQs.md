@@ -13,17 +13,17 @@
 - **C.** Severe dehydration based on these signs alone
 - **D.** Normal hydration because the child can drink
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Some dehydration**
 
-IMNCI mein sunken eyes aur eager drinking some dehydration ke signs hain. Nurse baaki signs bhi assess karti hai aur prescribed rehydration plan follow karti hai.
+In IMNCI, sunken eyes and eager or thirsty drinking support some dehydration. The nurse assesses the other signs as well and follows the prescribed rehydration plan.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect**
 
-- **B.** Do dehydration signs present hain.
-- **C.** Severe category ke specific signs alag hain.
-- **D.** Drinking ability dehydration ko exclude nahi karti.
+- **B.** The child has two signs of dehydration.
+- **C.** Severe dehydration requires the relevant severe-category signs, which are not established by the stated findings alone.
+- **D.** A child who can drink may still be dehydrated.
 
 </details>
 
