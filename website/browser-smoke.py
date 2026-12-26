@@ -907,6 +907,17 @@ try:
         no_overflow(page)
         print("Metrics totals, topic filter, PYQ cards, original explanation and source video links passed.",flush=True)
         # Unified previous-year practice uses the actual published source identities.
+        anatomy_pyq="Chapters/Anatomy-and-Physiology/Previous-Year-Questions/"
+        page.goto(base+"?"+urlencode({"doc":anatomy_pyq}))
+        ready(page)
+        clean_pyq=page.locator("#unified-pyq")
+        slots=int(clean_pyq.get_attribute("data-source-slots"))
+        assert slots==int(clean_pyq.get_attribute("data-interactive"))+int(clean_pyq.get_attribute("data-source-cards"))
+        summary=clean_pyq.locator(".unified-pyq-summary")
+        expect(summary).to_contain_text(str(slots)+" published question slots")
+        assert "matching study items" not in summary.inner_text()
+        clean_pyq.get_by_role("searchbox",name="Search previous year questions").fill("no matching pyq phrase xyz")
+        expect(summary).to_contain_text("0 matching study items · "+str(slots)+" published question slots")
         pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
         pyq_records=[r for r in chapter["records"] if r["category"]=="pyq"]
         page.goto(base+"?"+urlencode({"doc":pyq_folder}))
