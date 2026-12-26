@@ -725,6 +725,9 @@ with sync_playwright() as p:
             assert item["text"]==f"{len(m)} mock test{'s' if len(m)!=1 else ''} · {q:,} question{'s' if q!=1 else ''}",item
         respiratory.get_by_role("link",name="Respiratory System MCQs",exact=True).click()
         ready()
+        expect(page.locator("#unified-mcq .unified-pyq-card[data-mode=interactive]").first).to_be_visible()
+        expect(page.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
+        page.locator(".unified-mcq-resources > summary").click()
         sample="Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md"
         bank=page.locator(".tracked-resource-card").filter(has=page.locator(".file-card strong",has_text="Day 1 — Respiratory Anatomy & Physiology")).first
         expect(bank.locator(".file-count")).to_have_text("44 questions")
@@ -978,6 +981,11 @@ with sync_playwright() as p:
         expect(page.locator(".file-card").first).to_be_visible()
         go({"doc":"Chapters/Cardiovascular-System/MCQs/"})
         ready()
+        mcq=page.locator("#unified-mcq")
+        expect(mcq.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible()
+        assert mcq.locator(".unified-pyq-card").count()<=12
+        expect(mcq.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
+        mcq.locator(".unified-mcq-resources > summary").click()
         for name in mixed_names:
             expect(page.locator(".file-card[href*='"+name+"']")).to_be_visible()
         go({"doc":mixed_prefix+mixed_names[0]})
