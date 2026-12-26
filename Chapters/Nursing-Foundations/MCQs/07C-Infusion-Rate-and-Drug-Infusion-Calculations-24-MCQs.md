@@ -14,18 +14,18 @@ C. 108 mL/hr
 D. 125 mL/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 120 mL/hr**
 
-**Formula aur reasoning:** 2 hours 15 minutes ka matlab 2.25 hours hai. Rate = 270/2.25 = 120 mL/hr. Reverse check mein 120 × 2.25 = 270 mL.
+**Formula and reasoning:** 2 hours 15 minutes equals 2.25 hours. Rate = 270/2.25 = 120 mL/hr. Reverse check: 120 × 2.25 = 270 mL.
 
-- **A (Correct):** 120 × 2.25 se poora 270 mL milta hai.
-- **B (Incorrect):** 135 × 2.25 = 303.75 mL hota hai, jo zyada hai.
-- **C (Incorrect):** 108 × 2.25 = 243 mL hota hai, jo kam hai.
-- **D (Incorrect):** 125 × 2.25 = 281.25 mL hota hai, jo zyada hai.
+- **A (Correct):** 120 × 2.25 delivers the full 270 mL.
+- **B (Incorrect):** 135 × 2.25 = 303.75 mL, which is too much.
+- **C (Incorrect):** 108 × 2.25 = 243 mL, which is too little.
+- **D (Incorrect):** 125 × 2.25 = 281.25 mL, which is too much.
 
-**Exam clue:** Drop factor ka unit gtt/mL aur gravity time minutes mein rakho.
+**Exam clue:** Use gtt/mL for the drop factor and minutes for gravity-infusion duration.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#gravity-and-pump) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -43,18 +43,18 @@ C. 15 gtt/mL
 D. 10 gtt/mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 20 gtt/mL**
 
-**Formula aur reasoning:** 90 mL/hr ko 60 se divide karo toh 1.5 mL/min milta hai. Drop factor = 30/1.5 = 20 gtt/mL. Reverse check: 1.5 × 20 = 30 gtt/min.
+**Formula and reasoning:** Divide 90 mL/hr by 60 to get 1.5 mL/min. Drop factor = 30/1.5 = 20 gtt/mL. Reverse check: 1.5 × 20 = 30 gtt/min.
 
-- **A (Incorrect):** 60 gtt/mL se 90 gtt/min hota hai.
-- **B (Correct):** 20 gtt/mL se dono observations match hote hain.
-- **C (Incorrect):** 15 gtt/mL se 22.5 gtt/min hota hai.
-- **D (Incorrect):** 10 gtt/mL se 15 gtt/min hota hai.
+- **A (Incorrect):** 60 gtt/mL gives 90 gtt/min.
+- **B (Correct):** 20 gtt/mL matches both observations.
+- **C (Incorrect):** 15 gtt/mL gives 22.5 gtt/min.
+- **D (Incorrect):** 10 gtt/mL gives 15 gtt/min.
 
-**Exam clue:** Drop factor ka unit gtt/mL aur gravity time minutes mein rakho.
+**Exam clue:** Use gtt/mL for the drop factor and minutes for gravity-infusion duration.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#gravity-and-pump) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -72,18 +72,18 @@ C. 56 mL
 D. 84 mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 56 mL**
 
-**Formula aur reasoning:** Total drops = 24 × 35 = 840. Har mL mein 15 drops hain, isliye volume = 840/15 = 56 mL. Reverse check: 56 × 15/35 = 24 drops/min.
+**Formula and reasoning:** Total drops = 24 × 35 = 840. Each mL has 15 drops, so volume = 840/15 = 56 mL. Reverse check: 56 × 15/35 = 24 drops/min.
 
-- **A (Incorrect):** 36 mL se 540 drops milte hain, jo kam hain.
-- **B (Incorrect):** 126 mL se 1890 drops milte hain, jo observed count se match nahi karte.
-- **C (Correct):** 56 mL se 840 drops milte hain.
-- **D (Incorrect):** 84 mL se 1260 drops milte hain, jo observed count se zyada hain.
+- **A (Incorrect):** 36 mL gives 540 drops, which is too few.
+- **B (Incorrect):** 126 mL gives 1890 drops, which does not match the observed count.
+- **C (Correct):** 56 mL gives 840 drops.
+- **D (Incorrect):** 84 mL gives 1260 drops, exceeding the observed count.
 
-**Exam clue:** Drop factor ka unit gtt/mL aur gravity time minutes mein rakho.
+**Exam clue:** Use gtt/mL for the drop factor and minutes for gravity-infusion duration.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#gravity-and-pump) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -101,18 +101,18 @@ C. 140 mL
 D. 280 mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 280 mL**
 
-**Formula aur reasoning:** Pump 105 minutes ya 1.75 hours chala. Delivered volume = 80 × 1.75 = 140 mL. Remaining volume = 420 − 140 = 280 mL. Reverse: 280 + 140 = 420 mL.
+**Formula and reasoning:** The pump ran for 105 minutes, or 1.75 hours. Delivered volume = 80 × 1.75 = 140 mL. Remaining volume = 420 − 140 = 280 mL. Reverse: 280 + 140 = 420 mL.
 
-- **A (Incorrect):** 260 mL tab bachta jab pump poore 2 hours chalta.
-- **B (Incorrect):** 300 mL ka matlab sirf 120 mL delivered hua, jo 90 minutes ke barabar hai.
-- **C (Incorrect):** 140 mL delivered volume hai, remaining volume nahi.
-- **D (Correct):** 280 mL remaining hai kyunki pause mein fluid nahi gaya.
+- **A (Incorrect):** 260 mL would remain if the pump ran for the full 2 hours.
+- **B (Incorrect):** 300 mL remaining means only 120 mL was delivered, equivalent to 90 minutes.
+- **C (Incorrect):** 140 mL is the delivered volume, not the remaining volume.
+- **D (Correct):** 280 mL remains because no fluid was delivered during the pause.
 
-**Exam clue:** Actual running time ko total clock time se alag rakho.
+**Exam clue:** Distinguish actual running time from total clock time.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#time-and-volume) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -130,18 +130,18 @@ C. 12:05
 D. 13:20
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 12:45**
 
-**Formula aur reasoning:** 180/60 = 3 hours actual running time chahiye. 09:20 mein 3 hours aur 25-minute pause add karo toh 12:45 hota hai. Isme koi extra speed assume nahi ki gayi.
+**Formula and reasoning:** 180/60 = 3 hours of actual running time is required. Starting at 09:20, add 3 hours and a 25-minute pause to get 12:45. No extra speed is assumed.
 
-- **A (Correct):** 12:45 mein actual running time 3 hours hai aur 25-minute pause bhi count hai.
-- **B (Incorrect):** 12:20 mein pause ignore ho gaya hai.
-- **C (Incorrect):** 12:05 par infusion ka poora running time complete nahi hua hoga.
-- **D (Incorrect):** 13:20 mein total 60-minute delay count hua hai, jabki pause 25 minutes tha.
+- **A (Correct):** 12:45 accounts for 3 hours of running time and the 25-minute pause.
+- **B (Incorrect):** 12:20 ignores the pause.
+- **C (Incorrect):** At 12:05 the full running time would not be complete.
+- **D (Incorrect):** 13:20 allows a full 60-minute delay, but the pause was 25 minutes.
 
-**Exam clue:** Actual running time ko total clock time se alag rakho.
+**Exam clue:** Distinguish actual running time from total clock time.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#time-and-volume) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -159,18 +159,18 @@ C. The nurse must independently increase the rate to 75 mL/hr
 D. The nurse should give 150 mL as an IV push
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. A 75 mL/hr catch-up rate is mathematical only and requires authorized review**
 
-**Formula aur reasoning:** Original rate 200/4 = 50 mL/hr tha. Agar 150 mL ko 2 hours mein finish karna ho toh 75 mL/hr lagega. Lekin ye naya rate patient ki condition aur prescription ke hisaab se authorize hona chahiye. Nurse independently catch-up rate decide nahi karti.
+**Formula and reasoning:** Original rate = 200/4 = 50 mL/hr. To finish 150 mL in 2 hours would require 75 mL/hr. The new rate must be authorized according to the patient's condition and prescription. The nurse does not independently decide a catch-up rate.
 
-- **A (Incorrect):** 200 mL ko 4 hours mein dene ka rate 50 mL/hr hai, 100 nahi.
-- **B (Correct):** 75 mL/hr ka arithmetic sahi hai, lekin use clinical authorization ke bina apply nahi karna chahiye.
-- **C (Incorrect):** Sirf deadline meet karne ke liye rate badhana fluid ya medicine overdose ka risk de sakta hai.
-- **D (Incorrect):** IV push ek alag administration route aur rate hai, jo is order se authorized nahi hai.
+- **A (Incorrect):** The rate for 200 mL over 4 hours is 50 mL/hr, not 100.
+- **B (Correct):** 75 mL/hr is arithmetically correct, but must not be used without clinical authorization.
+- **C (Incorrect):** Increasing the rate just to meet the deadline may cause fluid or medication overdose.
+- **D (Incorrect):** IV push is a different administration route and rate, not authorized by this order.
 
-**Exam clue:** Arithmetic result aur clinical authorization ko alag samjho.
+**Exam clue:** Distinguish an arithmetic result from clinical authorization.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#safety-checks) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -188,18 +188,18 @@ C. 25%
 D. 20%
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 25%**
 
-**Formula aur reasoning:** Difference 80 − 64 = 16 mL/hr hai. Percent error original ordered value se calculate hota hai: 16/64 × 100 = 25%. Reverse check: 64 × 1.25 = 80.
+**Formula and reasoning:** Difference = 80 − 64 = 16 mL/hr. Calculate percentage error from the original ordered value: 16/64 × 100 = 25%. Reverse check: 64 × 1.25 = 80.
 
-- **A (Incorrect):** 16 mL/hr difference hai, percentage nahi.
-- **B (Incorrect):** 125% actual rate ka original rate se ratio hai, excess percentage nahi.
-- **C (Correct):** 25% ordered rate ke relative excess hai.
-- **D (Incorrect):** 20% tab aata hai jab difference ko measured 80 se divide karte hain.
+- **A (Incorrect):** 16 mL/hr is the difference, not the percentage.
+- **B (Incorrect):** 125% expresses the actual-to-original rate ratio, not the excess percentage.
+- **C (Correct):** 25% is the excess relative to the ordered rate.
+- **D (Incorrect):** 20% results from dividing the difference by the measured value of 80.
 
-**Exam clue:** Arithmetic result aur clinical authorization ko alag samjho.
+**Exam clue:** Distinguish an arithmetic result from clinical authorization.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#safety-checks) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -217,18 +217,18 @@ C. 168 mL
 D. 138 mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 138 mL**
 
-**Formula aur reasoning:** Pehle phase mein 40 × 0.75 = 30 mL gaya. Doosre phase mein 72 × 1.5 = 108 mL gaya. Total 30 + 108 = 138 mL.
+**Formula and reasoning:** The first phase delivered 40 × 0.75 = 30 mL. The second phase delivered 72 × 1.5 = 108 mL. Total 30 + 108 = 138 mL.
 
-- **A (Incorrect):** 112 mL dono hourly rates ka sum hai, actual volumes ka nahi.
-- **B (Incorrect):** 144 mL mein phase durations sahi tarah account nahi hote.
-- **C (Incorrect):** 168 mL measured phase volumes se 30 mL zyada hai.
-- **D (Correct):** 138 mL dono phases ka total hai.
+- **A (Incorrect):** 112 mL is the sum of the two hourly rates, not the actual volumes.
+- **B (Incorrect):** 144 mL does not correctly account for the phase durations.
+- **C (Incorrect):** 168 mL exceeds the measured phase volumes by 30 mL.
+- **D (Correct):** 138 mL is the total for both phases.
 
-**Exam clue:** Actual running time ko total clock time se alag rakho.
+**Exam clue:** Distinguish actual running time from total clock time.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#time-and-volume) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -246,18 +246,18 @@ C. 18 mL/hr
 D. 4.5 mL/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 9 mL/hr**
 
-**Formula aur reasoning:** Concentration = 240/120 = 2 mg/mL. Har hour 18 mg dena hai, toh volume = 18/2 = 9 mL/hr. Reverse check: 9 × 2 = 18 mg/hr.
+**Formula and reasoning:** Concentration = 240/120 = 2 mg/mL. The required hourly dose is 18 mg, so volume = 18/2 = 9 mL/hr. Reverse check: 9 × 2 = 18 mg/hr.
 
-- **A (Correct):** 9 mL/hr ordered drug mass deliver karta hai.
-- **B (Incorrect):** 36 mL/hr se 72 mg/hr deliver hoga.
-- **C (Incorrect):** 18 mL/hr se 36 mg/hr deliver hoga.
-- **D (Incorrect):** 4.5 mL/hr se 9 mg/hr deliver hoga.
+- **A (Correct):** 9 mL/hr delivers the ordered drug mass.
+- **B (Incorrect):** 36 mL/hr would deliver 72 mg/hr.
+- **C (Incorrect):** 18 mL/hr would deliver 36 mg/hr.
+- **D (Incorrect):** 4.5 mL/hr would deliver 9 mg/hr.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -275,18 +275,18 @@ C. 48 mg/hr
 D. 24 mg/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 12 mg/hr**
 
-**Formula aur reasoning:** Concentration 150/300 = 0.5 mg/mL hai. Hourly dose = concentration × flow = 0.5 × 24 = 12 mg/hr. Reverse check: 12/0.5 = 24 mL/hr.
+**Formula and reasoning:** Concentration = 150/300 = 0.5 mg/mL. Hourly dose = concentration × flow = 0.5 × 24 = 12 mg/hr. Reverse check: 12/0.5 = 24 mL/hr.
 
-- **A (Incorrect):** 6 mg/hr ke liye flow 12 mL/hr hota.
-- **B (Correct):** 12 mg/hr log ke rate aur concentration se match hota hai.
-- **C (Incorrect):** 48 mg/hr tab aata hai jab galti se flow ko concentration se divide karte hain.
-- **D (Incorrect):** 24 mL/hr volume rate hai, drug mass rate nahi.
+- **A (Incorrect):** 6 mg/hr would require a flow of 12 mL/hr.
+- **B (Correct):** 12 mg/hr matches the logged rate and concentration.
+- **C (Incorrect):** 48 mg/hr results from mistakenly dividing the flow by the concentration.
+- **D (Incorrect):** 24 mL/hr is the volume rate, not the drug mass rate.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -304,18 +304,18 @@ C. 9 mL/hr
 D. 0.15 mL/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 9 mL/hr**
 
-**Formula aur reasoning:** 0.08 mg/mL = 80 mcg/mL. 12 mcg/min × 60 = 720 mcg/hr. Pump rate = 720/80 = 9 mL/hr. Reverse check: 9 × 80/60 = 12 mcg/min.
+**Formula and reasoning:** 0.08 mg/mL = 80 mcg/mL. 12 mcg/min × 60 = 720 mcg/hr. Pump rate = 720/80 = 9 mL/hr. Reverse check: 9 × 80/60 = 12 mcg/min.
 
-- **A (Incorrect):** 90 mL/hr se 120 mcg/min deliver hoga, jo 10 times hai.
-- **B (Incorrect):** 1.5 mL/hr se 2 mcg/min deliver hoga.
-- **C (Correct):** 9 mL/hr dono unit conversions ke baad sahi hai.
-- **D (Incorrect):** 0.15 mL/min numerical value hai, mL/hr nahi.
+- **A (Incorrect):** 90 mL/hr would deliver 120 mcg/min, ten times the required amount.
+- **B (Incorrect):** 1.5 mL/hr would deliver 2 mcg/min.
+- **C (Correct):** 9 mL/hr is correct after both unit conversions.
+- **D (Incorrect):** 0.15 is a numerical value in mL/min, not mL/hr.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -333,18 +333,18 @@ C. 6 mL/hr
 D. 15 mL/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 15 mL/hr**
 
-**Formula aur reasoning:** Pehle 0.4 × 75 = 30 mcg/min nikalo. Hourly mass 30 × 60 = 1800 mcg/hr hai. Concentration 18000/150 = 120 mcg/mL hai. Rate 1800/120 = 15 mL/hr. Reverse: 15 × 120/60/75 = 0.4 mcg/kg/min.
+**Formula and reasoning:** First calculate 0.4 × 75 = 30 mcg/min. Hourly mass = 30 × 60 = 1800 mcg/hr. Concentration = 18000/150 = 120 mcg/mL. Rate = 1800/120 = 15 mL/hr. Reverse: 15 × 120/60/75 = 0.4 mcg/kg/min.
 
-- **A (Incorrect):** 0.25 mL/min hai, hour mein convert nahi hua.
-- **B (Incorrect):** 150 mL/hr se 4 mcg/kg/min hota hai, 10 times zyada.
-- **C (Incorrect):** 6 mL/hr se 0.16 mcg/kg/min hota hai.
-- **D (Correct):** 15 mL/hr se prescribed weight-based rate milta hai.
+- **A (Incorrect):** 0.25 mL/min has not been converted to hours.
+- **B (Incorrect):** 150 mL/hr gives 4 mcg/kg/min, ten times too much.
+- **C (Incorrect):** 6 mL/hr gives 0.16 mcg/kg/min.
+- **D (Correct):** 15 mL/hr provides the prescribed weight-based rate.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#weight-based-drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -362,18 +362,18 @@ C. 0.12 mcg/kg/min
 D. 3.6 mcg/kg/min
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 1.2 mcg/kg/min**
 
-**Formula aur reasoning:** 0.2 mg/mL = 200 mcg/mL. Hourly mass 18 × 200 = 3600 mcg/hr. Per minute 3600/60 = 60 mcg/min. Per kg 60/50 = 1.2 mcg/kg/min. Reverse: 1.2 × 50 × 60/200 = 18 mL/hr.
+**Formula and reasoning:** 0.2 mg/mL = 200 mcg/mL. Hourly mass = 18 × 200 = 3600 mcg/hr. Per minute 3600/60 = 60 mcg/min. Per kg 60/50 = 1.2 mcg/kg/min. Reverse: 1.2 × 50 × 60/200 = 18 mL/hr.
 
-- **A (Correct):** 1.2 mcg/kg/min sahi normalized dose hai.
-- **B (Incorrect):** 72 mcg/kg/hr hourly value hai, per-minute nahi.
-- **C (Incorrect):** 0.12 mcg/kg/min 10 times kam hai.
-- **D (Incorrect):** 3.6 mg/hr hourly drug mass hai, weight-normalized rate nahi.
+- **A (Correct):** 1.2 mcg/kg/min is the correct normalized dose.
+- **B (Incorrect):** 72 mcg/kg/hr is the hourly value, not per minute.
+- **C (Incorrect):** 0.12 mcg/kg/min is one-tenth of the correct dose.
+- **D (Incorrect):** 3.6 mg/hr is the hourly drug mass, not a weight-normalized rate.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#weight-based-drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -391,18 +391,18 @@ C. 64 mL/hr
 D. 16 mL/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 4 mL/hr**
 
-**Formula aur reasoning:** Purani dose 16 × 2 = 32 mg/hr thi. Naye solution mein har mL mein 8 mg hai. Same dose ke liye 32/8 = 4 mL/hr chahiye. Reverse: 4 × 8 = 32 mg/hr. Actual bag change ke time line contents aur pump setup bhi protocol ke hisaab se check hote hain.
+**Formula and reasoning:** Original dose = 16 × 2 = 32 mg/hr. The new solution contains 8 mg per mL. For the same dose, 32/8 = 4 mL/hr is required. Reverse: 4 × 8 = 32 mg/hr. During a real bag change, check line contents and pump setup according to protocol.
 
-- **A (Incorrect):** 8 mL/hr se 64 mg/hr hoga, jo double hai.
-- **B (Correct):** 4 mL/hr par hourly drug mass same rehta hai.
-- **C (Incorrect):** 64 mL/hr se 512 mg/hr deliver hoga.
-- **D (Incorrect):** 16 mL/hr unchanged rakho toh 128 mg/hr ho jayega.
+- **A (Incorrect):** 8 mL/hr would give 64 mg/hr, double the required dose.
+- **B (Correct):** At 4 mL/hr, the hourly drug mass remains the same.
+- **C (Incorrect):** 64 mL/hr would deliver 512 mg/hr.
+- **D (Incorrect):** Keeping 16 mL/hr unchanged would deliver 128 mg/hr.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -420,18 +420,18 @@ C. 15 mL/hr
 D. 37.5 mL/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 15 mL/hr**
 
-**Formula aur reasoning:** Concentration = 12000/240 = 50 units/mL hai. 750 units/hr ko 50 units/mL se divide karo toh 15 mL/hr milta hai. Reverse check: 15 × 50 = 750 units/hr.
+**Formula and reasoning:** Concentration = 12000/240 = 50 units/mL. Divide 750 units/hr by 50 units/mL to get 15 mL/hr. Reverse check: 15 × 50 = 750 units/hr.
 
-- **A (Incorrect):** 7.5 mL/hr se 375 units/hr hoga.
-- **B (Incorrect):** 50 units/mL concentration hai, pump rate nahi.
-- **C (Correct):** 15 mL/hr prescribed units deliver karta hai.
-- **D (Incorrect):** 37.5 mL/hr se 1875 units/hr hoga.
+- **A (Incorrect):** 7.5 mL/hr would give 375 units/hr.
+- **B (Incorrect):** 50 units/mL is the concentration, not the pump rate.
+- **C (Correct):** 15 mL/hr delivers the prescribed units.
+- **D (Incorrect):** 37.5 mL/hr would give 1875 units/hr.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -449,18 +449,18 @@ C. 20 units/kg/hr
 D. 8 units/kg/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 8 units/kg/hr**
 
-**Formula aur reasoning:** 12 × 40 = 480 units/hr hai. Patient ke 60 kg se divide karne par 480/60 = 8 units/kg/hr milta hai. Reverse check: 8 × 60/40 = 12 mL/hr.
+**Formula and reasoning:** 12 × 40 = 480 units/hr. Dividing by the patient's 60 kg gives 480/60 = 8 units/kg/hr. Reverse check: 8 × 60/40 = 12 mL/hr.
 
-- **A (Incorrect):** 480 units/hr total hourly dose hai, per kg nahi.
-- **B (Incorrect):** 0.8 units/kg/hr se sirf 48 units/hr milenge.
-- **C (Incorrect):** 20 units/kg/hr se 1200 units/hr milenge.
-- **D (Correct):** 8 units/kg/hr actual dose hai.
+- **A (Incorrect):** 480 units/hr is the total hourly dose, not per kg.
+- **B (Incorrect):** 0.8 units/kg/hr would give only 48 units/hr.
+- **C (Incorrect):** 20 units/kg/hr would give 1200 units/hr.
+- **D (Correct):** 8 units/kg/hr is the actual dose.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#weight-based-drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -478,18 +478,18 @@ C. 15 mL/hr
 D. 0.1 mL/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 6 mL/hr**
 
-**Formula aur reasoning:** Dose increase 0.2 mcg/kg/min hai. 0.2 × 80 × 60 = 960 mcg/hr extra chahiye. 960/160 = 6 mL/hr increase hai. Purana rate 15 aur naya rate 21 mL/hr hai. Sirf authorized titration protocol follow karna hai.
+**Formula and reasoning:** Dose increase = 0.2 mcg/kg/min. Extra hourly mass required = 0.2 × 80 × 60 = 960 mcg/hr. 960/160 = 6 mL/hr increase. Original rate is 15 and the new rate 21 mL/hr. Follow only an authorized titration protocol.
 
-- **A (Correct):** 6 mL/hr dono rates ka difference hai.
-- **B (Incorrect):** 21 mL/hr final rate hai, increase nahi.
-- **C (Incorrect):** 15 mL/hr original rate hai.
-- **D (Incorrect):** 0.1 mL/min ko mL/hr mein convert karna baaki hai.
+- **A (Correct):** 6 mL/hr is the difference between the two rates.
+- **B (Incorrect):** 21 mL/hr is the final rate, not the increase.
+- **C (Incorrect):** 15 mL/hr is the original rate.
+- **D (Incorrect):** 0.1 mL/min has not yet been converted to mL/hr.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#weight-based-drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -507,18 +507,18 @@ C. 48 mg
 D. 12 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 36 mg**
 
-**Formula aur reasoning:** Actual running time 90 minutes = 1.5 hours hai. Volume 8 × 1.5 = 12 mL. Drug mass 12 × 3 = 36 mg hai. Pause mein additional drug delivery assume nahi karte.
+**Formula and reasoning:** Actual running time = 90 minutes = 1.5 hours. Volume 8 × 1.5 = 12 mL. Drug mass = 12 × 3 = 36 mg. Do not assume extra delivery during the pause.
 
-- **A (Incorrect):** 24 mg sirf 1 hour mein deliver hota.
-- **B (Correct):** 36 mg actual running time se calculate hota hai.
-- **C (Incorrect):** 48 mg tab hota jab pump poore 2 hours chalta.
-- **D (Incorrect):** 12 mL delivered volume hai, mass nahi.
+- **A (Incorrect):** 24 mg would be delivered in only 1 hour.
+- **B (Correct):** 36 mg is calculated from the actual running time.
+- **C (Incorrect):** 48 mg would be delivered if the pump ran for the full 2 hours.
+- **D (Incorrect):** 12 mL is the volume delivered, not the mass.
 
-**Exam clue:** Actual running time ko total clock time se alag rakho.
+**Exam clue:** Distinguish actual running time from total clock time.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#time-and-volume) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -536,18 +536,18 @@ C. 160 mg
 D. 500 mg
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 160 mg**
 
-**Formula aur reasoning:** Concentration = 500/250 = 2 mg/mL. Pump ka volume-to-be-infused 80 mL hai, toh mass 80 × 2 = 160 mg. Reverse: 160/2 = 80 mL. Bag ka total drug amount alag hai.
+**Formula and reasoning:** Concentration = 500/250 = 2 mg/mL. The pump volume-to-be-infused is 80 mL, so mass 80 × 2 = 160 mg. Reverse: 160/2 = 80 mL. Total drug in the whole bag is a different value.
 
-- **A (Incorrect):** 80 mL volume hai, 80 mg drug mass nahi.
-- **B (Incorrect):** 320 mg ke liye 160 mL chahiye.
-- **C (Correct):** 160 mg prescribed volume mein hai.
-- **D (Incorrect):** 500 mg poore 250 mL bag mein hai.
+- **A (Incorrect):** 80 mL is the volume, not 80 mg of drug mass.
+- **B (Incorrect):** 320 mg would require 160 mL.
+- **C (Correct):** 160 mg is contained in the prescribed volume.
+- **D (Incorrect):** 500 mg is contained throughout the 250 mL bag.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -565,18 +565,18 @@ C. 720 minutes
 D. 45 minutes
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 45 minutes**
 
-**Formula aur reasoning:** Time = drug mass/rate = 180/4 = 45 minutes. 45 minutes se kam samay mein average rate 4 mg/min se zyada ho jayega. Real medicine mein drug-specific guidance aur order ke doosre restrictions bhi follow hote hain.
+**Formula and reasoning:** Time = drug mass/rate = 180/4 = 45 minutes. Less than 45 minutes would give an average rate above 4 mg/min. For real medicines, follow drug-specific guidance and all other restrictions in the order.
 
-- **A (Incorrect):** 30 minutes mein rate 6 mg/min hoga, jo limit se zyada hai.
-- **B (Incorrect):** 60 minutes limit ke andar hai, lekin shortest duration nahi hai.
-- **C (Incorrect):** 720 minutes 180 × 4 karne se milta hai, formula ulta ho gaya.
-- **D (Correct):** 45 minutes mein rate 180/45 = 4 mg/min hota hai.
+- **A (Incorrect):** 30 minutes would give 6 mg/min, above the limit.
+- **B (Incorrect):** 60 minutes is within the rate limit but is not the shortest duration.
+- **C (Incorrect):** 720 minutes results from 180 × 4, which reverses the formula.
+- **D (Correct):** Over 45 minutes the rate is 180/45 = 4 mg/min.
 
-**Exam clue:** Arithmetic result aur clinical authorization ko alag samjho.
+**Exam clue:** Distinguish an arithmetic result from clinical authorization.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#safety-checks) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -594,18 +594,18 @@ C. 12.36 mL/hr
 D. 12.0 mL/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 12.3 mL/hr**
 
-**Formula aur reasoning:** Normal nearest tenth rounding se 12.4 aayega, lekin yahan upper limit cross nahi kar sakte. Available settings mein 12.3 sabse bada number hai jo 12.36 se kam hai. Clinical setting mein rounding policy aur authorized order ko confirm karo.
+**Formula and reasoning:** Normal rounding to the nearest tenth gives 12.4, but here the upper limit cannot be exceeded. Of the available settings, 12.3 is the largest below 12.36. In clinical practice, confirm the rounding policy and authorized order.
 
-- **A (Correct):** 12.3 valid increment hai aur upper limit cross nahi karta.
-- **B (Incorrect):** 12.4 limit se 0.04 mL/hr zyada hai.
-- **C (Incorrect):** 12.36 device ka accepted increment nahi hai.
-- **D (Incorrect):** 12.0 limit ke andar hai, lekin largest possible setting nahi hai.
+- **A (Correct):** 12.3 is a valid increment and does not cross the upper limit.
+- **B (Incorrect):** 12.4 exceeds the limit by 0.04 mL/hr.
+- **C (Incorrect):** 12.36 is not an accepted device increment.
+- **D (Incorrect):** 12.0 is within the limit but is not the largest possible setting.
 
-**Exam clue:** Arithmetic result aur clinical authorization ko alag samjho.
+**Exam clue:** Distinguish an arithmetic result from clinical authorization.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#safety-checks) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -623,18 +623,18 @@ C. 60 mL/hr and 30 mL/hr
 D. 60 mL/hr and 120 mL/hr
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 120 mL/hr and 60 mL/hr**
 
-**Formula aur reasoning:** Pehle bag se 90/1.5 = 60 mL chahiye. Doosre se 90/3 = 30 mL chahiye. Half hour mein ye volumes deliver karne ke liye rates 120 aur 60 mL/hr hote hain. Reverse: 120 × 0.5 × 1.5 = 90 aur 60 × 0.5 × 3 = 90 mg.
+**Formula and reasoning:** The first bag requires 90/1.5 = 60 mL. The second requires 90/3 = 30 mL. To deliver these volumes over half an hour, rates are 120 and 60 mL/hr. Reverse: 120 × 0.5 × 1.5 = 90 and 60 × 0.5 × 3 = 90 mg.
 
-- **A (Incorrect):** 135 aur 270 mg-based multiplication se aaye values hain, correct division se nahi.
-- **B (Correct):** Dono rates correct concentration ke hisaab se 90 mg denge.
-- **C (Incorrect):** Ye values required volumes hain, hourly rates nahi.
-- **D (Incorrect):** Rates reverse hain. Zyada concentrated bag ko kam volume chahiye.
+- **A (Incorrect):** 135 and 270 result from multiplication using mg, not the correct division.
+- **B (Correct):** Both rates deliver 90 mg at their respective concentrations.
+- **C (Incorrect):** These are required volumes, not hourly rates.
+- **D (Incorrect):** The rates are reversed. The more concentrated bag requires less volume.
 
-**Exam clue:** Pehle concentration aur ordered dose ki units match karo, phir reverse calculation karo.
+**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -652,18 +652,18 @@ C. 7.2 mL
 D. 8 mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 7.2 mL**
 
-**Formula aur reasoning:** Actual delivered volume 48 × 10/60 = 8 mL hai. Intended 4.8 × 10/60 = 0.8 mL tha. Extra 8 − 0.8 = 7.2 mL hai. Real error mein patient assessment, immediate escalation aur incident policy zaroori hain.
+**Formula and reasoning:** Actual delivered volume = 48 × 10/60 = 8 mL. Intended delivery = 4.8 × 10/60 = 0.8 mL. Extra = 8 − 0.8 = 7.2 mL. In a real error, patient assessment, immediate escalation and incident policy are essential.
 
-- **A (Incorrect):** 0.8 mL intended delivery hai.
-- **B (Incorrect):** 43.2 mL/hr rate difference hai, 10-minute volume nahi.
-- **C (Correct):** 7.2 mL actual aur intended delivery ka difference hai.
-- **D (Incorrect):** 8 mL actual total hai, extra nahi.
+- **A (Incorrect):** 0.8 mL is the intended delivery.
+- **B (Incorrect):** 43.2 mL/hr is the rate difference, not the volume over 10 minutes.
+- **C (Correct):** 7.2 mL is the difference between actual and intended delivery.
+- **D (Incorrect):** 8 mL is the actual total, not the excess.
 
-**Exam clue:** Arithmetic result aur clinical authorization ko alag samjho.
+**Exam clue:** Distinguish an arithmetic result from clinical authorization.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#safety-checks) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 
@@ -681,18 +681,18 @@ C. 36 mg and 72 mL
 D. 36 mg and 18 mL
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 36 mg and 18 mL**
 
-**Formula aur reasoning:** Loading dose pehle diya jaane wala separate authorized amount hai. Yahan 24 mg loading hai. Maintenance 6 × 2 = 12 mg hai. Total 36 mg hua. Concentration 2 mg/mL hai toh 36/2 = 18 mL. Reverse check: 18 × 2 = 36 mg.
+**Formula and reasoning:** A loading dose is a separate authorized amount given first. Here, the loading dose is 24 mg. Maintenance = 6 × 2 = 12 mg. Total = 36 mg. Concentration = 2 mg/mL, giving volume 36/2 = 18 mL. Reverse check: 18 × 2 = 36 mg.
 
-- **A (Incorrect):** 30 mg mein maintenance ke sirf 1 hour ka mass add hua hai.
-- **B (Incorrect):** 48 mg mein 24 mg loading amount double count hua hai.
-- **C (Incorrect):** 36 mg sahi hai, lekin 72 mL ke liye 144 mg chahiye.
-- **D (Correct):** 36 mg total aur 18 mL volume match hote hain.
+- **A (Incorrect):** 30 mg includes only 1 hour of maintenance drug mass.
+- **B (Incorrect):** 48 mg counts the 24 mg loading amount twice.
+- **C (Incorrect):** 36 mg is correct, but 72 mL would require 144 mg.
+- **D (Correct):** 36 mg total and 18 mL of volume match.
 
-**Exam clue:** Actual running time ko total clock time se alag rakho.
+**Exam clue:** Distinguish actual running time from total clock time.
 
 [Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#time-and-volume) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)
 

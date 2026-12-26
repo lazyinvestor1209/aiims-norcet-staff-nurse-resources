@@ -12,16 +12,16 @@ C. Sentinel event indicator
 D. Routine stock turnover indicator
 
 <details>
-<summary>✅ Sahi answer aur explanation dekho</summary>
+<summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Sentinel event indicator**
 
-- **A (Incorrect):** Fertility indicator population mein janm aur reproductive patterns ko measure karta hai. Yeh hospital ke care-related serious harm events ko identify nahi karta.
-- **B (Incorrect):** Attendance indicator staffing availability ke baare mein data deta hai. Kam staffing safety risk badha sakti hai, lekin attendance measure khud sentinel event indicator nahi hai.
-- **C (Correct):** Sentinel event ek particularly serious patient safety event hota hai. Applicable accreditation definition mein death, permanent harm ya severe harm jaise outcomes important hain, aur kuch specified events alag se listed hote hain. Such events ko promptly report karke investigation, system-level corrective action aur follow-up karna chahiye. Har fall ya near miss automatically sentinel event nahi hota. Is adaptation ke liye C sabse appropriate indicator category hai.
-- **D (Incorrect):** Stock turnover inventory kitni jaldi use ya replace ho rahi hai yeh batata hai. Yeh serious patient injury ki event classification nahi hai.
+- **A (Incorrect):** A fertility indicator measures reproductive and birth patterns in a population. It does not identify serious hospital care-related harm events.
+- **B (Incorrect):** Attendance indicators describe staffing availability. Low staffing may increase safety risk, but attendance itself is not a sentinel event indicator.
+- **C (Correct):** A sentinel event is a particularly serious patient safety event. Applicable accreditation definitions emphasize outcomes such as death, permanent harm or severe harm, and list some specified events separately. Report such events promptly and perform investigation, system-level corrective action and follow-up. Not every fall or near miss automatically qualifies as a sentinel event. C is the most appropriate indicator category for this adaptation.
+- **D (Incorrect):** Stock turnover measures how quickly inventory is used or replaced. It does not classify serious patient injury events.
 
-**Exam clue:** Sentinel event indicator serious harm ki monitoring se juda hai. Near miss aur har incident ko sentinel event mat samjho.
+**Exam clue:** Sentinel event indicators monitor serious harm. Do not treat every incident or near miss as a sentinel event.
 
 [Direct reported question](https://testbook.com/question-answer/the-measurement-of-serious-undesirable-and-avoida--616423865eedc18b6bdb1f82) · [Clinical reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/sentinel-event-policy-and-procedures) · [Concept](../Concepts/04D-Incident-Reporting-and-Quality-Management.md#event-classification).
 
