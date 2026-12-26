@@ -141,3 +141,8 @@ Official nutrition curriculum and authoritative medical/academic reference mater
 | NUT-M01-120 | 67 | Difficult | preserved candidate |
 
 The final bank is the only live scoreable resource for this new mock; all candidate draft paths remain excluded. Await exact-head CI and successful production verification before live inventory credit.
+
+
+## Evidence relocation — 26 December 2026
+
+The historical selection statements above remain unchanged. After learner-authorized exact duplicate cleanup PR312, the remaining four original Nutrition Mock01 source files (including the preserved incomplete draft and six explicitly rejected overlapping candidates) were relocated byte-for-byte to [non-learner evidence archive](../../../Evidence/Nutrition-and-Dietetics/). The other wholly exact candidate copies remain recoverable at the immutable original locations recorded in the PR312 audit manifest. No candidate was admitted, regenerated, or deleted in this relocation, and the existing released 120-question mock is unchanged. The original rejected selection decisions and source provenance remain valid. Issue 72 claim 8085122606.

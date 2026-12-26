@@ -12,4 +12,4 @@ Inventory: 952 staged topic originals, 3808 topic rationales, 47 base banks plus
 
 ## Publication-only mock segregation — 29 November 2026
 
-The complete 12-item development draft is preserved byte-for-byte in [GitHub-only draft storage](../../../Drafts/Nutrition-and-Dietetics/Nutrition-Mock-01-Exclusive-Incomplete-Draft.md), outside Chapters and the website question catalog. Original blob `8944e87ad3cfb084d6a097f7fcb56d5c7425c46f` retained. It contributes zero published mock slots and zero completed mocks. All 952 topic originals and 3808 topic rationales remain unchanged. This is not clinical release or certification. No question generation.
+The complete 12-item development draft is preserved byte-for-byte in [GitHub-only evidence archive](../../../Evidence/Nutrition-and-Dietetics/Nutrition-Mock-01-Exclusive-Incomplete-Draft.md), outside Chapters and the website question catalog. Original blob `8944e87ad3cfb084d6a097f7fcb56d5c7425c46f` retained. It contributes zero published mock slots and zero completed mocks. All 952 topic originals and 3808 topic rationales remain unchanged. This is not clinical release or certification. No question generation.
