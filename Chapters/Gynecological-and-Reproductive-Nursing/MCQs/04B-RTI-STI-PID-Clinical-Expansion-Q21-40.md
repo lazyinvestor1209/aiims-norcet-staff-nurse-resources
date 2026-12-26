@@ -1,6 +1,6 @@
 # Reproductive Tract Infections, STIs and PID — Original MCQs Q21–Q40
 
-**Advance-preparation, unattempted.** Ye 20 new original questions hain, historical PYQs nahi. Drug questions named guidance ke context mein hain. Clinical practice mein local Indian protocol, pregnancy aur provider orders check karein.
+**Advance-preparation, unattempted.** These are 20 new original questions, not historical PYQs. Drug questions apply to the named guidance. In clinical practice, check current local Indian protocols, pregnancy status and provider orders.
 
 [Chapter](../README.md) · [Q1–Q20](04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md) · [Topic map](../Concepts/Gynecological-and-Reproductive-Nursing-Topic-Coverage-Map.md) · [Previous Year Questions](../Previous-Year-Questions/Gynecological-and-Reproductive-Nursing-Past-Paper-Research-Register.md)
 
@@ -15,14 +15,14 @@
 - **C.** Stop antibiotics and recommend bed rest alone
 - **D.** Reassure her that worsening fever indicates recovery
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: A. Arrange urgent reassessment for admission and alternative diagnoses**
 
-- **A kyun sahi hai:** PID mein infection aur swelling kam hone par pain aur fever mein improvement aana chahiye. Teen din tak improvement na aaye toh treatment failure ya abscess jaisi complication possible hai. Nurse ko provider se urgent reassessment aur admission arrange karna chahiye.
-- **B kyun galat hai:** Bina reassessment wait karne se infection badh sakta hai. Current therapy ka response check karna zaroori hai.
-- **C kyun galat hai:** Antibiotic bina order band karne se infection untreated reh sakta hai. Rest infection ko khatam nahi karta.
-- **D kyun galat hai:** Persistent fever recovery ka reliable sign nahi hai. Yeh ongoing infection ka warning sign hai.
+- **A (Correct):** Pain and fever should improve as infection and swelling decrease. If there is no improvement after three days, treatment failure or a complication such as an abscess is possible. The nurse should arrange urgent clinician reassessment and possible admission.
+- **B (Incorrect):** Waiting without reassessment may allow infection to worsen. The response to current treatment must be checked.
+- **C (Incorrect):** Stopping antibiotics without an order may leave the infection untreated. Rest alone does not cure infection.
+- **D (Incorrect):** Persistent fever is not a reliable sign of recovery. It may indicate continuing infection.
 
 **Exam clue:** PID follow-up: improvement within 72 hours.
 
@@ -37,7 +37,7 @@ C -->|No| E[Urgent provider reassessment]
 E --> F[Consider admission and alternative diagnoses]
 ```
 
-Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvement nahi hai toh delay mat karo.
+The flow shows why treatment response must be checked. Do not delay reassessment if there is no improvement.
 
 **Clinical reference:** [CDC clinical guidance](https://www.cdc.gov/std/treatment-guidelines/pid.htm)
 
@@ -54,14 +54,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Delay antibiotics until the device is removed
 - **D.** Replace the IUD with a new one during active infection
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: B. Start prescribed PID treatment, retain the IUD initially and reassess in 48–72 hours**
 
-- **A kyun galat hai:** Existing IUD ko har case mein turant remove karna zaroori nahi hai. Patient ki choice aur clinical response matter karte hain.
-- **B kyun sahi hai:** Existing IUD ke saath antibiotic treatment shuru kiya ja sakta hai. Nurse follow-up 48–72 ghante mein arrange kare. Improvement na ho toh provider removal consider kar sakta hai. Yeh new insertion ki eligibility se alag rule hai.
-- **C kyun galat hai:** Antibiotics delay karne se upper reproductive tract mein damage badh sakta hai.
-- **D kyun galat hai:** Active PID mein naya IUD insert karna appropriate nahi hai. Existing device retain karna aur new insertion alag decisions hain.
+- **A (Incorrect):** An existing IUD does not need immediate removal in every case. Patient preference and clinical response matter.
+- **B (Correct):** Antibiotic treatment may begin with an existing IUD in place. Arrange follow-up in 48–72 hours. If there is no improvement, the clinician may consider removal. This differs from eligibility for a new insertion.
+- **C (Incorrect):** Delaying antibiotics can increase damage to the upper reproductive tract.
+- **D (Incorrect):** Inserting a new IUD during active PID is not appropriate. Retaining an existing device and inserting a new one are different decisions.
 
 **Exam clue:** Existing IUD with PID: treat first, reassess.
 
@@ -80,14 +80,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Refer both recent partners for evaluation and presumptive chlamydia and gonorrhea treatment
 - **D.** Treat partners only if they develop a genital ulcer
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: C. Refer both recent partners for evaluation and presumptive chlamydia and gonorrhea treatment**
 
-- **A kyun galat hai:** Chlamydia aur gonorrhea bina symptoms bhi present ho sakte hain. Asymptomatic partner reinfection ka source ban sakta hai.
-- **B kyun galat hai:** Sirf patient ka future test recent partners mein infection ko address nahi karta.
-- **C kyun sahi hai:** PID ke symptoms shuru hone se pehle 60 din ke partners ko evaluation, testing aur presumptive treatment ke liye refer karna hai. Local policy follow karo aur confidential counseling do.
-- **D kyun galat hai:** Genital ulcer ka wait karna zaroori nahi hai. Chlamydia aur gonorrhea commonly ulcer ke bina bhi hote hain.
+- **A (Incorrect):** Chlamydia and gonorrhea can occur without symptoms. An infected partner without symptoms can cause reinfection.
+- **B (Incorrect):** Testing only the patient in the future does not address infection in recent partners.
+- **C (Correct):** Partners who had sexual contact during the 60 days before PID symptoms began should be referred for evaluation, testing and presumptive treatment. Follow local policy and provide confidential counseling.
+- **D (Incorrect):** There is no need to wait for a genital ulcer. Chlamydia and gonorrhea often occur without ulcers.
 
 **Exam clue:** PID partner look-back: 60 days under CDC guidance.
 
@@ -106,14 +106,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Benzathine penicillin alone
 - **D.** Ceftriaxone, doxycycline and metronidazole
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: D. Ceftriaxone, doxycycline and metronidazole**
 
-- **A kyun galat hai:** Fluconazole yeast infection ke liye antifungal hai. PID commonly multiple bacterial organisms se hota hai.
-- **B kyun galat hai:** Acyclovir herpes ke liye antiviral hai aur clotrimazole antifungal hai. Yeh combination typical PID bacteria ko adequately cover nahi karta.
-- **C kyun galat hai:** Benzathine penicillin syphilis ke treatment mein important hai, lekin akela standard outpatient PID coverage nahi deta.
-- **D kyun sahi hai:** Ceftriaxone gonorrhea, doxycycline chlamydia aur metronidazole anaerobic bacteria ke coverage mein madad karte hain. Isliye combined regimen useful hai. Nurse prescribed course, allergy aur pregnancy status verify kare. India mein current local protocol follow karein.
+- **A (Incorrect):** Fluconazole treats fungal yeast infection. PID commonly involves several bacterial organisms.
+- **B (Incorrect):** Acyclovir treats herpes and clotrimazole treats fungal infection. This combination does not adequately cover typical PID bacteria.
+- **C (Incorrect):** Benzathine penicillin is important for syphilis treatment but does not provide standard outpatient PID coverage on its own.
+- **D (Correct):** Ceftriaxone covers gonorrhea, doxycycline helps cover chlamydia and metronidazole helps cover anaerobic bacteria. This is why the combination is useful. Verify the prescribed course, allergies and pregnancy status, and follow current local Indian guidance.
 
 **Exam clue:** PID is often polymicrobial. Match the regimen to its named guideline.
 
@@ -132,14 +132,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Only fungal infection is possible
 - **D.** Antibiotic treatment must always be stopped
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: A. Upper genital tract infection can still be present**
 
-- **A kyun sahi hai:** Cervical sample lower tract se aata hai. Uterus aur tubes mein infection ho sakta hai even when cervical result negative ho. Clinical findings aur differential diagnosis ke basis par provider management decide karega.
-- **B kyun galat hai:** Negative cervical test upper tract infection ko completely rule out nahi karta.
-- **C kyun galat hai:** Negative result ka matlab Candida automatically responsible nahi hai. PID multiple bacteria se ho sakta hai.
-- **D kyun galat hai:** Sirf negative cervical test ki wajah se prescribed PID treatment band karna unsafe ho sakta hai.
+- **A (Correct):** A cervical sample comes from the lower tract. Infection can still be present in the uterus or tubes even when the cervical result is negative. The clinician chooses management based on findings and possible alternative diagnoses.
+- **B (Incorrect):** A negative cervical test cannot completely rule out upper reproductive tract infection.
+- **C (Incorrect):** A negative result does not mean Candida is automatically responsible. PID can involve several bacteria.
+- **D (Incorrect):** Stopping prescribed PID treatment solely because of a negative cervical test can be unsafe.
 
 **Exam clue:** A negative lower-tract NAAT does not rule out PID.
 
@@ -160,14 +160,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Only at the next pregnancy
 - **D.** Never, if symptoms disappear
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: B. Approximately four weeks after treatment completion**
 
-- **A kyun galat hai:** Treatment ke turant baad genetic material detect ho sakta hai. Itni jaldi NAAT misleading positive de sakta hai.
-- **B kyun sahi hai:** Pregnancy mein persistent infection mother aur baby dono ko harm kar sakta hai. Isliye treatment complete hone ke lagbhag chaar hafte baad NAAT se cure check karte hain. Teen mahine par reinfection retest bhi recommend hota hai.
-- **C kyun galat hai:** Next pregnancy tak wait karne se current fetus ya newborn ka risk miss ho sakta hai.
-- **D kyun galat hai:** Symptoms khatam hone se microbiological cure confirm nahi hota. Pregnancy mein test of cure important hai.
+- **A (Incorrect):** Genetic material from the organism may still be detectable soon after treatment. Testing too early may give a misleading positive NAAT.
+- **B (Correct):** Persistent infection during pregnancy may harm the mother and baby. A NAAT around four weeks after completing treatment checks for cure. Retesting after three months is also recommended to detect reinfection.
+- **C (Incorrect):** Waiting until a future pregnancy could miss risks to the current fetus or newborn.
+- **D (Incorrect):** Disappearance of symptoms does not prove microbiological cure. During pregnancy, testing to confirm cure is important.
 
 **Exam clue:** Pregnancy chlamydia: test of cure at about four weeks.
 
@@ -186,14 +186,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** To identify reinfection
 - **D.** To assess renal filtration
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: C. To identify reinfection**
 
-- **A kyun galat hai:** Chlamydia NAAT blood sugar measure nahi karta. Diabetes ke liye alag investigation hoti hai.
-- **B kyun galat hai:** Chlamydia testing infection detect karti hai, ovulation timing nahi.
-- **C kyun sahi hai:** Initial therapy ke baad partner untreated ho ya new exposure ho toh reinfection ho sakta hai. Teen mahine ka retest iska detection karne mein madad karta hai, even if symptoms nahi hain.
-- **D kyun galat hai:** Kidney filtration ke liye creatinine aur eGFR jaise tests use hote hain.
+- **A (Incorrect):** A chlamydia NAAT does not measure blood sugar. Diabetes requires separate testing.
+- **B (Incorrect):** Chlamydia testing detects infection, not the timing of ovulation.
+- **C (Correct):** Reinfection may occur after initial treatment if a partner remains untreated or a new exposure occurs. Retesting after three months can detect this even without symptoms.
+- **D (Incorrect):** Tests such as creatinine and eGFR measure kidney filtration.
 
 **Exam clue:** Three-month retest is for reinfection, not the same as test of cure.
 
@@ -212,14 +212,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Only a blood glucose test after treatment
 - **D.** A test of cure 7–14 days after treatment
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: D. A test of cure 7–14 days after treatment**
 
-- **A kyun galat hai:** Throat gonorrhea ko eradicate karna comparatively difficult ho sakta hai. Is site ke liye specific follow-up recommended hai.
-- **B kyun galat hai:** Pap smear cervical screening ke liye hota hai. Throat mein gonorrhea cure check nahi karta.
-- **C kyun galat hai:** Blood glucose infection clearance confirm nahi karta.
-- **D kyun sahi hai:** Pharyngeal gonorrhea mein culture ya NAAT se 7–14 din mein test of cure recommend hai. Day seven par false-positive NAAT ka chance ho sakta hai, isliye result ko provider context mein interpret kare.
+- **A (Incorrect):** Throat gonorrhea can be comparatively difficult to eradicate. The recommended follow-up differs for this site.
+- **B (Incorrect):** A Pap smear screens for cervical abnormalities. It does not confirm cure of throat gonorrhea.
+- **C (Incorrect):** Blood glucose does not establish infection clearance.
+- **D (Correct):** For pharyngeal gonorrhea, a test of cure by culture or NAAT is recommended after 7–14 days. NAAT at day seven may give a false-positive result, so the clinician interprets it in context.
 
 **Exam clue:** Gonorrhea at the pharynx has a distinct test-of-cure rule.
 
@@ -238,14 +238,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Pregnancy ultrasound alone
 - **D.** Repeat cervical cytology alone
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: A. Culture with antimicrobial susceptibility testing**
 
-- **A kyun sahi hai:** Culture organism ko grow karta hai. Susceptibility testing batati hai ki kaunsi antibiotic bacteria ke against effective ho sakti hai. Suspected treatment failure mein sample aur specialist review important hain.
-- **B kyun galat hai:** Urine glucose antibiotic resistance nahi batata.
-- **C kyun galat hai:** Ultrasound structural problem assess kar sakta hai, lekin bacterial sensitivity nahi batata.
-- **D kyun galat hai:** Cervical cytology abnormal cervical cells detect karti hai. Antibiotic susceptibility ka test nahi hai.
+- **A (Correct):** Culture grows the organism, and susceptibility testing helps identify which antibiotics may be effective. In suspected treatment failure, appropriate sampling and specialist review are important.
+- **B (Incorrect):** Urine glucose does not show antibiotic resistance.
+- **C (Incorrect):** Ultrasound can assess structural problems but does not establish bacterial susceptibility.
+- **D (Incorrect):** Cervical cytology identifies abnormal cervical cells. It is not an antibiotic susceptibility test.
 
 **Exam clue:** Suspected resistant gonorrhea needs culture and susceptibility testing.
 
@@ -264,14 +264,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** A normal ovulatory response
 - **D.** A sign of permanent infertility
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: B. Jarisch-Herxheimer reaction**
 
-- **A kyun galat hai:** Anaphylaxis mein airway, breathing ya circulation ke dangerous signs ho sakte hain. In findings se anaphylaxis establish nahi hota, lekin nurse ko emergency symptoms check karte rehna chahiye.
-- **B kyun sahi hai:** Syphilis ke treatment ke baad pehle 24 ghante mein inflammatory response se fever, headache aur body ache aa sakte hain. Isko Jarisch-Herxheimer reaction kehte hain. Yeh penicillin allergy ke barabar nahi hai. Pregnancy mein prompt obstetric assessment bhi important hai.
-- **C kyun galat hai:** Ovulation syphilis treatment se linked acute febrile reaction explain nahi karta.
-- **D kyun galat hai:** Is reaction se permanent infertility diagnose nahi hoti. Clinical assessment aur monitoring chahiye.
+- **A (Incorrect):** Anaphylaxis can involve dangerous airway, breathing or circulation findings. The described findings do not establish anaphylaxis, but the nurse must continue checking for emergency symptoms.
+- **B (Correct):** Within the first 24 hours after syphilis treatment, an inflammatory response can cause fever, headache and body aches. This is the Jarisch–Herxheimer reaction and is not the same as penicillin allergy. Prompt obstetric assessment is important during pregnancy.
+- **C (Incorrect):** Ovulation does not explain an acute febrile reaction linked to syphilis treatment.
+- **D (Incorrect):** This reaction does not establish permanent infertility. Clinical assessment and monitoring are needed.
 
 **Exam clue:** Jarisch-Herxheimer is treatment-related inflammation, not automatically allergy.
 
@@ -292,14 +292,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Secondary syphilis
 - **D.** Tertiary syphilis exclusively
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: C. Secondary syphilis**
 
-- **A kyun galat hai:** Primary stage mein local chancre common hota hai. Ab systemic rash aaya hai, jo next stage ka clue hai.
-- **B kyun galat hai:** Latent stage mein clinical symptoms absent hote hain. Yahan visible rash hai.
-- **C kyun sahi hai:** Untreated Treponema pallidum body mein spread kar sakta hai. Secondary syphilis mein diffuse rash, including palms aur soles, classic clue hai. Serology aur clinical evaluation se diagnosis confirm karna hai.
-- **D kyun galat hai:** Tertiary complications generally later develop hoti hain. Is classic early rash ko tertiary stage nahi kehte.
+- **A (Incorrect):** A local chancre commonly occurs during primary syphilis. The new widespread rash suggests the next stage.
+- **B (Incorrect):** Latent syphilis has no clinical symptoms. A visible rash is present in this case.
+- **C (Correct):** Untreated Treponema pallidum can spread throughout the body. A widespread rash including palms and soles is a classic clue to secondary syphilis. Confirm diagnosis through clinical evaluation and serology.
+- **D (Incorrect):** Tertiary complications generally occur later. This classic early rash does not indicate tertiary syphilis.
 
 **Exam clue:** Painless sore followed by palm-and-sole rash suggests secondary syphilis.
 
@@ -318,14 +318,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** A fasting glucose test
 - **D.** A treponemal test such as TP-PA
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: D. A treponemal test such as TP-PA**
 
-- **A kyun galat hai:** Hemoglobin anemia assess karta hai. Syphilis screen ka confirmation nahi karta.
-- **B kyun galat hai:** Stool ova test intestinal parasites ke liye hota hai. Syphilis antibodies detect nahi karta.
-- **C kyun galat hai:** Glucose diabetes assess karta hai. Reactive RPR ko confirm nahi karta.
-- **D kyun sahi hai:** RPR nontreponemal antibody test hai aur false-positive ho sakta hai. TP-PA treponemal antibody test hai. Dono test categories aur clinical history ko saath interpret karna chahiye.
+- **A (Incorrect):** Hemoglobin assesses anemia, not confirmation of a syphilis screening result.
+- **B (Incorrect):** Stool ova testing detects intestinal parasites, not syphilis antibodies.
+- **C (Incorrect):** Glucose testing assesses diabetes. It does not confirm a reactive RPR.
+- **D (Correct):** RPR is a nontreponemal antibody test and can give false-positive results. TP-PA detects treponemal antibodies. Interpret both test types together with clinical history.
 
 **Exam clue:** Traditional syphilis algorithm: nontreponemal plus treponemal testing.
 
@@ -344,14 +344,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Antibiotic treatment for every sexual partner
 - **D.** No treatment under any circumstance
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: A. A seven-day topical azole course prescribed by the clinician**
 
-- **A kyun sahi hai:** Candida ek yeast fungus hai. Pregnancy mein recommended topical azole course saat din ka hota hai. Local treatment fungal growth reduce karta hai aur pregnancy-specific guidance follow hoti hai.
-- **B kyun galat hai:** CDC pregnancy mein oral fluconazole use recommend nahi karta, kyunki adverse pregnancy outcome ka concern hai.
-- **C kyun galat hai:** Candidiasis usually STI nahi hoti aur routine antibiotic partner treatment appropriate nahi hai.
-- **D kyun galat hai:** Symptomatic infection ka safe treatment available hai. Pregnancy treatment ko completely prohibit nahi karti.
+- **A (Correct):** Candida is a yeast fungus. During pregnancy, the recommended topical azole course is seven days. Local treatment reduces fungal growth and follows pregnancy-specific guidance.
+- **B (Incorrect):** CDC does not recommend oral fluconazole during pregnancy because of possible adverse pregnancy outcomes.
+- **C (Incorrect):** Candidiasis is usually not an STI, and routine antibiotic treatment of partners is not appropriate.
+- **D (Incorrect):** Safe treatment for symptomatic infection is available. Pregnancy does not prohibit all treatment.
 
 **Exam clue:** Pregnancy VVC: topical azoles for seven days under CDC guidance.
 
@@ -370,14 +370,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** The finding proves gonorrhea
 - **D.** The patient needs emergency surgery
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: B. Asymptomatic colonization does not by itself require antifungal treatment**
 
-- **A kyun galat hai:** Candida vaginal flora mein bina disease ke present ho sakta hai. Culture ko symptoms aur exam findings ke saath interpret karte hain.
-- **B kyun sahi hai:** Colonization ka matlab organism present hai lekin symptoms ya signs nahi hain. Sirf incidental Candida culture ke basis par antifungal treatment indicated nahi hota.
-- **C kyun galat hai:** Candida fungus hai aur gonorrhea bacterial infection hai. Yeh alag organisms hain.
-- **D kyun galat hai:** Bina symptoms Candida isolate hone par surgery indicated nahi hai.
+- **A (Incorrect):** Candida can be present in vaginal flora without causing disease. Interpret culture results together with symptoms and examination findings.
+- **B (Correct):** Colonization means an organism is present without symptoms or signs of disease. An incidental Candida culture alone does not indicate antifungal treatment.
+- **C (Incorrect):** Candida is a fungus, and gonorrhea is a bacterial infection. They are different organisms.
+- **D (Incorrect):** Finding Candida without symptoms does not indicate surgery.
 
 **Exam clue:** Colonization is different from symptomatic infection.
 
@@ -396,14 +396,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Ten percent potassium hydroxide
 - **D.** Hydrogen peroxide
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: C. Ten percent potassium hydroxide**
 
-- **A kyun galat hai:** Saline wet mount mein cells aur motile organisms examine karne mein help milti hai. Whiff test ke liye KOH use hota hai.
-- **B kyun galat hai:** Gram iodine Gram staining ka reagent hai. Yeh standard amine odor test nahi karta.
-- **C kyun sahi hai:** 10% KOH add karne se volatile amines release ho sakti hain aur fishy odor notice hota hai. Yeh bacterial vaginosis ke Amsel criteria mein ek finding hai. Ek test alone se final diagnosis nahi karna chahiye.
-- **D kyun galat hai:** Hydrogen peroxide standard whiff test reagent nahi hai.
+- **A (Incorrect):** A saline wet mount helps examine cells and motile organisms. KOH is used for the whiff test.
+- **B (Incorrect):** Gram iodine is a Gram-staining reagent. It is not the standard reagent for the amine odor test.
+- **C (Correct):** Adding 10% KOH can release volatile amines and produce a fishy odor. This is one Amsel criterion for bacterial vaginosis. Do not diagnose on this one test alone.
+- **D (Incorrect):** Hydrogen peroxide is not the standard whiff-test reagent.
 
 **Exam clue:** Whiff test = 10% KOH, interpret alongside other findings.
 
@@ -424,14 +424,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** A seven-day course is ineffective against Trichomonas
 - **D.** A seven-day oral regimen is preferred in women because it reduces repeat positive results compared with a single dose
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: D. A seven-day oral regimen is preferred in women because it reduces repeat positive results compared with a single dose**
 
-- **A kyun galat hai:** Trichomonas protozoan parasite hai, virus nahi. Metronidazole ka antiprotozoal effect useful hai.
-- **B kyun galat hai:** Men aur women ke regimen recommendations alag ho sakte hain. Women ke liye seven-day regimen preferred hai.
-- **C kyun galat hai:** Clinical trial mein seven-day regimen effective tha. Isliye isko ineffective bolna galat hai.
-- **D kyun sahi hai:** CDC guidance mein women ke liye seven-day oral metronidazole regimen recommend hai. Trial mein single dose ke comparison mein repeat positive results kam mile. Nurse prescribed course complete karne aur partner care ki importance samjhaye.
+- **A (Incorrect):** Trichomonas is a protozoan parasite, not a virus. Metronidazole's antiprotozoal action is useful.
+- **B (Incorrect):** Recommended regimens for men and women may differ. The seven-day course is preferred for women.
+- **C (Incorrect):** Clinical trial evidence found the seven-day course effective. It is not ineffective.
+- **D (Correct):** CDC recommends a seven-day oral metronidazole course for women. Compared with a single dose, the trial found fewer repeat positive results. Explain why completing the prescribed course and partner care matter.
 
 **Exam clue:** Trichomoniasis regimen depends on patient group and guideline.
 
@@ -450,14 +450,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** A routine cervical Pap smear
 - **D.** A serum electrolyte panel
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: A. A lesion swab for HSV NAAT**
 
-- **A kyun sahi hai:** Fresh lesion se sample lene par HSV ka genetic material detect kiya ja sakta hai. NAAT sensitive method hai aur HSV type identify kar sakta hai. Provider clinical findings ke saath result interpret karega.
-- **B kyun galat hai:** Salmonella stool culture gastrointestinal infection detect karne ke liye hota hai.
-- **C kyun galat hai:** Pap smear cervical cell changes assess karta hai. Active genital HSV lesion ko confirm karne ka preferred test nahi hai.
-- **D kyun galat hai:** Electrolytes hydration aur metabolic status assess karte hain. HSV identify nahi karte.
+- **A (Correct):** A sample from a fresh lesion can detect HSV genetic material. NAAT is sensitive and may identify the HSV type. The clinician interprets the result with the clinical findings.
+- **B (Incorrect):** Stool culture for Salmonella detects gastrointestinal infection.
+- **C (Incorrect):** A Pap smear assesses cervical cell changes. It is not the preferred test to confirm an active genital HSV lesion.
+- **D (Incorrect):** Electrolytes assess hydration and metabolic status. They do not identify HSV.
 
 **Exam clue:** Active HSV lesion: lesion NAAT where available.
 
@@ -476,14 +476,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** A blood bank donation counter
 - **D.** A tuberculosis microscopy centre only
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: B. Suraksha Clinic (Designated STI/RTI Clinic)**
 
-- **A kyun galat hai:** Immunization booth preventive vaccines provide karta hai, lekin dedicated STI/RTI management service nahi hai.
-- **B kyun sahi hai:** NACO ki Designated STI/RTI Clinic ko Suraksha Clinic bhi kehte hain. Yahan counseling, syndromic treatment, condoms aur indicated HIV/syphilis screening referral mil sakta hai.
-- **C kyun galat hai:** Blood bank donation aur transfusion services ke liye hota hai. Yeh dedicated STI treatment clinic nahi hai.
-- **D kyun galat hai:** TB microscopy centre tuberculosis diagnosis ke liye hota hai. STI/RTI ke liye dedicated referral Suraksha Clinic hai.
+- **A (Incorrect):** An immunization booth provides preventive vaccination but is not a dedicated STI/RTI service.
+- **B (Correct):** NACO's designated STI/RTI clinic is also called a Suraksha Clinic. It can provide counseling, syndromic treatment, condoms and referral for indicated HIV and syphilis screening.
+- **C (Incorrect):** A blood bank provides donation and transfusion services. It is not a dedicated STI treatment clinic.
+- **D (Incorrect):** A TB microscopy center diagnoses tuberculosis. A Suraksha Clinic is the dedicated STI/RTI referral service.
 
 **Exam clue:** NACO DSRC = Suraksha Clinic.
 
@@ -502,14 +502,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Use assessed symptom/sign patterns and protocol-based treatment, with appropriate testing, counseling and referral
 - **D.** Diagnose all vaginal discharge as sexually transmitted disease
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: C. Use assessed symptom/sign patterns and protocol-based treatment, with appropriate testing, counseling and referral**
 
-- **A kyun galat hai:** Har symptom pattern ke possible organisms alag ho sakte hain. Sabko ek hi medicine dena inappropriate hai.
-- **B kyun galat hai:** Resource-limited setting mein delay se complications ho sakti hain. Protocol-based early assessment aur treatment ka purpose timely care hai.
-- **C kyun sahi hai:** Syndromic approach mein symptoms aur signs ke group ko evaluate karke guideline-based management hota hai. Pregnancy, emergency red flags, testing availability, confidentiality aur referral ko dhyan mein rakhna hai. Yeh organism-specific tests ko completely replace nahi karta.
-- **D kyun galat hai:** Vaginal discharge physiological bhi ho sakta hai aur endogenous infection bhi. Har discharge STI nahi hota.
+- **A (Incorrect):** Different symptom patterns may involve different organisms. Giving the same medicine to everyone is inappropriate.
+- **B (Incorrect):** In resource-limited settings, delayed treatment can lead to complications. Protocol-based early assessment and treatment support timely care.
+- **C (Correct):** Syndromic care evaluates groups of signs and symptoms and follows guideline-based management. Consider pregnancy, urgent warning signs, testing availability, confidentiality and referral. This approach does not completely replace organism-specific testing.
+- **D (Incorrect):** Vaginal discharge may be physiological or due to endogenous infection. Not all discharge is an STI.
 
 **Exam clue:** Syndromic care combines assessment, protocol, prevention and referral.
 
@@ -528,14 +528,14 @@ Is flow ka simple meaning hai ki treatment ke response ko check karo. Improvemen
 - **C.** Physiological vaginal discharge
 - **D.** Iatrogenic infection
 
-<details><summary>✅ Answer aur detailed A–D Hinglish explanation</summary>
+<details><summary>✅ Answer and detailed A–D explanation</summary>
 
 **Correct: D. Iatrogenic infection**
 
-- **A kyun galat hai:** Endogenous infection mein body ke existing organisms ka balance badalta hai. Yahan external procedure se organisms introduce hue hain.
-- **B kyun galat hai:** Medical procedure se acquired infection automatically sexually transmitted nahi hota. Sexual transmission ke liye exposure route relevant hai.
-- **C kyun galat hai:** Physiological discharge normal body secretion hota hai. Contaminated instrument se acquired infection normal secretion nahi hai.
-- **D kyun sahi hai:** Iatrogenic ka matlab healthcare-related cause hai. Contaminated instrument se organisms reproductive tract mein ja sakte hain. Aseptic technique, sterilization aur infection prevention nurse ki important responsibility hai.
+- **A (Incorrect):** An endogenous infection results from a change in the balance of organisms already present in the body. Here the organisms were introduced through an external procedure.
+- **B (Incorrect):** An infection acquired during a medical procedure is not automatically sexually transmitted. The route of exposure matters.
+- **C (Incorrect):** Physiological discharge is a normal body secretion. Infection acquired through a contaminated instrument is not a normal secretion.
+- **D (Correct):** Iatrogenic means caused by healthcare. A contaminated instrument may introduce organisms into the reproductive tract. Aseptic technique, sterilization and infection prevention are important nursing responsibilities.
 
 **Exam clue:** RTIs can be endogenous, sexually transmitted or iatrogenic.
 
