@@ -29,10 +29,10 @@ function Shell(){
  const [collapsed,setCollapsed]=useState(()=>{try{return localStorage.getItem('nursing-studio-rail')==='1'}catch{return false}}),[open,setOpen]=useState(false);const dialog=useRef(null),trigger=useRef(null),opener=useRef(null);
  useLayoutEffect(()=>{document.body.classList.toggle('studio-rail-collapsed',collapsed)},[collapsed]);
  const toggleRail=()=>{const next=!collapsed;setCollapsed(next);try{localStorage.setItem('nursing-studio-rail',next?'1':'0')}catch{}};
- const show=()=>{opener.current=document.activeElement;setOpen(true)};
- const close=()=>{setOpen(false);if(dialog.current?.open)dialog.current.close();const previous=opener.current;if(previous?.isConnected&&previous!==document.body)previous.focus({preventScroll:true});else trigger.current?.focus({preventScroll:true})};
+ const show=()=>{opener.current=document.activeElement;flushSync(()=>setOpen(true))};
+ const close=()=>{flushSync(()=>setOpen(false));if(dialog.current?.open)dialog.current.close();const previous=opener.current;if(previous?.isConnected&&previous!==document.body)previous.focus({preventScroll:true});else trigger.current?.focus({preventScroll:true})};
  useEffect(()=>{const key=e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(dialog.current?.open)close();else show()}};window.addEventListener('keydown',key);return()=>window.removeEventListener('keydown',key)},[]);
- useEffect(()=>{const d=dialog.current;if(open&&!d.open)d.showModal();else if(!open&&d.open)d.close()},[open]);
+ useLayoutEffect(()=>{const d=dialog.current;if(open&&!d.open)d.showModal();else if(!open&&d.open)d.close()},[open]);
  return <MotionConfig reducedMotion="user">
   <div className="topbar-inner studio-topbar-inner">
    <a className="brand studio-brand" href="./"><span className="brand-mark"><Stethoscope size={23} aria-hidden="true"/></span><span>Nursing<span className="brand-accent"> Study</span><small>HUB</small></span></a>
@@ -42,7 +42,7 @@ function Shell(){
    <button id="theme" className="theme-button" type="button" aria-label="Switch color theme">◐ Theme</button>
    <nav className="studio-nav" aria-label="Main navigation">{pages.map(item=><NavLink key={item[0]} item={item}/>)}<details className="nav-more" id="nav-more"><summary title="More"><Ellipsis size={20} aria-hidden="true"/><span>More</span></summary><div className="nav-more-links">{extra.map(item=><NavLink key={item[0]} item={item}/>)}</div></details></nav>
   </div>
-  <dialog ref={dialog} className="studio-search-dialog" onCancel={e=>{e.preventDefault();close()}} onClose={()=>setOpen(false)} onClick={e=>{if(e.target===e.currentTarget)close()}} aria-label="Find study destination">{open&&<QuickFind close={close}/>}</dialog>
+  <dialog ref={dialog} className="studio-search-dialog" onCancel={e=>{e.preventDefault();close()}} onClick={e=>{if(e.target===e.currentTarget)close()}} aria-label="Find study destination">{open&&<QuickFind close={close}/>}</dialog>
  </MotionConfig>
 }
 function Hero(){
