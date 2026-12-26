@@ -18,6 +18,7 @@ Study expansion in progress; no learner completion or independent clinical certi
   - [Rheumatoid arthritis — 24 original MCQs](MCQs/11-Rheumatoid-Arthritis-24-MCQs.md)
   - [Complement function and selected immunodeficiency disorders — 20 original MCQs](MCQs/12-Complement-and-Selected-Immunodeficiency-20-MCQs.md)
   - [Innate immune chemical defenses — 1 recovered original MCQ](MCQs/13-Innate-Immune-Defensins-Recovered-Practice.md)
+  - [Complement deficiency and protective microbiota — 2 recovered original MCQs](MCQs/14-Complement-Deficiency-and-Microbiota-Recovered-Practice.md)
 - **Chapter-only mocks** — [Mock plan](Mock-Tests/Immunology-Allergy-and-Rheumatology-Mock-Test-Plan.md)
   - [Mock 01 — 120 original questions, 48 Easy / 48 Medium / 24 Difficult](Mock-Tests/Immunology-Allergy-and-Rheumatology-Mock-01-120-Questions.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Immunology-Allergy-and-Rheumatology-Past-Paper-Research-Register.md)
