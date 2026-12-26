@@ -470,6 +470,8 @@ try:
         assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         expect(personal.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
         assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
+        assert personal.locator("#recent").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(\' \').length===1"), "Resume should keep a compact reading list"
+        assert personal.locator("#recent .recent-card").first.evaluate("e=>e.getBoundingClientRect().height<=170 && e.scrollWidth<=e.clientWidth+2"), "Resume card should fit its compact row"
         personal.evaluate("localStorage.removeItem('nursing-last')")
         personal.close()
         # The source must be the exact checkout; raw-main outages cannot affect Markdown reading.
