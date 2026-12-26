@@ -2,11 +2,11 @@
 
 # 🩺 AIIMS NORCET & HP Staff Nurse — Study Resources
 
-### Easy Hinglish notes • English MCQs • Previous Year Questions • Diagrams
+### Plain English notes • English MCQs • Previous Year Questions • Diagrams
 
 **AIIMS NORCET • HP Staff Nurse (HPRCA) • All India Staff Nurse / Nursing Officer preparation**
 
-AIIMS NORCET, HP Staff Nurse aur desh bhar ke central, state aur institutional nursing recruitment exams ko barabar priority di jaati hai. Hum existing syllabus gaps aur verified study resources ke hisaab se preparation ko expand karte hain.
+AIIMS NORCET, HP Staff Nurse and central, state and institutional nursing recruitment exams across India receive equal priority. Preparation expands based on syllabus gaps and verified study resources.
 
 **[🚀 Launch Nursing Study Hub](https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/)**
 
@@ -14,11 +14,11 @@ AIIMS NORCET, HP Staff Nurse aur desh bhar ke central, state aur institutional n
 
 ## 📊 Verified question inventory
 
-**23,891 available question slots · 20,669 topic MCQs · 36 chapters**
+**Earlier inventory snapshot before the 25-question update below: 23,891 available question slots · 20,669 topic MCQs · 36 chapters**
 
-**National publication mission: 40,000+ quality-validated live question slots.** The milestone replaces 30,000; progress uses the verified live inventory, not unpublished drafts. AIIMS NORCET, HP Staff Nurse and all India Staff Nurse/Nursing Officer examinations remain equal primary priorities. See [Issue #72](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/issues/72) for the latest verified checkpoint.
+**National publication mission (updated 26 December 2026): 48,000 quality-validated, distinct scoreable question stems live on the website.** This replaces earlier numerical targets. Progress uses the verified live inventory, excluding duplicate stems and unpublished drafts. AIIMS NORCET, HP Staff Nurse and all India Staff Nurse/Nursing Officer examinations remain equal primary priorities. See [Issue #72](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/issues/72) for verified checkpoints.
 
-| Question category | Published slots |
+| Question category | Published slots in the dated snapshot |
 |---|---:|
 | Topic MCQs | 20,693 |
 | Mock questions | 2,610 |
@@ -27,24 +27,24 @@ AIIMS NORCET, HP Staff Nurse aur desh bhar ke central, state aur institutional n
 | Embedded MCQs | 80 |
 | **Total** | **23,916** |
 
-Verified snapshot: 24 December 2026 (IST), [successful production deployment](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/actions/runs/51508805340), source commit `df70147dbafdad31ce30123da307d1a0a4aa0389`. The deployed inventory has 23,150 scoreable occurrences and 22,336 distinct parser keys. A stricter normalized-stem inventory on the exact candidate tree identified 21,179 distinct stems. All 25 additions have new normalized stems. See the [40,000 MCQ milestone](.github/40K-MCQ-MILESTONE.md). The 240 unfinished Eye & ENT draft slots are preserved separately and excluded from the active inventory. Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/).
+Historical verified snapshot: 24 December 2026 (IST), [successful production deployment](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/actions/runs/51508805340), source commit `df70147dbafdad31ce30123da307d1a0a4aa0389`. At that time the deployed inventory had 23,150 scoreable occurrences and 22,336 distinct parser keys. A stricter normalized-stem inventory on the exact candidate tree identified 21,179 distinct stems. All 25 additions had new normalized stems. See the [current MCQ milestone and tracking record](.github/40K-MCQ-MILESTONE.md). The 240 unfinished Eye & ENT draft slots were then preserved separately and excluded from the active inventory. Slots may repeat across categories, so slot totals are not unique-question counts. Reported previous-year questions are not all authenticated official questions. For the latest dynamic inventory and progress toward 48,000, open the [Nursing Study Hub](https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/).
 
-> Ye hamari step-by-step nursing preparation ka repo hai. **Study-ready material bhi publish kiya ja sakta hai jab learner explicitly poora syllabus taiyar karne ko bole.** Medical words English mein, explanation simple Hindi-English mein.
+> This is our step-by-step nursing preparation repository. **Study-ready material can also be published when the learner requests preparation of the full syllabus in advance.** Keep medical terms in English and explain them in simple, everyday English.
 
-## 📌 GitHub par notes kaise add karenge?
+## 📌 How to add notes to GitHub
 
-**Jab bhi hum bolen "push this to GitHub"**, ye rules follow honge: [Nursing Study Publisher SKILL.md](.github/skills/norcet-staff-nurse-github-publisher/SKILL.md). Sirf padhe hue topics, detailed Hinglish Concepts, **unchanged English MCQs/options**, Easy/Medium/Difficult labels, detailed answers, sourced Previous Year Questions, useful YouTube videos aur diagrams add karenge.
+**Whenever the learner says "push this to GitHub"**, follow the [Nursing Study Publisher SKILL.md](.github/skills/norcet-staff-nurse-github-publisher/SKILL.md) and the latest learner instructions. Publish studied material or clearly labeled study-ready material under the full-syllabus expansion. Retain detailed plain-English concepts, **unchanged English MCQs/options**, Easy/Medium/Difficult labels, detailed answers, sourced Previous Year Questions, useful YouTube videos and diagrams.
 
 
-**Extra revision rule:** Agar existing studied chapter mein important concepts/MCQs miss hue hon, toh usi chapter ke **Concepts/** ke andar **ek hi cumulative combined file** mein extra Concepts + 30+ unique English MCQs add karenge. Answers hidden dropdown mein, detailed Hinglish explanations aur diagrams ke saath. Repeated MCQs ya bekaar filler add nahi hoga. [Full skill](.github/skills/norcet-staff-nurse-github-publisher/SKILL.md).
+**Extra revision rule:** If important concepts or questions were missed in an existing studied chapter, use **one cumulative combined file** inside that chapter’s **Concepts/** directory for additional concepts and 30 or more unique English MCQs when enough worthwhile material exists. Keep answers in hidden dropdowns, with detailed plain-English explanations and useful diagrams. Do not add repeated questions or filler. [Full skill](.github/skills/norcet-staff-nurse-github-publisher/SKILL.md).
 
-GitHub agent ke rules: [AGENTS.md](AGENTS.md) · [.github/copilot-instructions.md](.github/copilot-instructions.md).
+GitHub agent rules: [AGENTS.md](AGENTS.md) · [.github/copilot-instructions.md](.github/copilot-instructions.md).
 
-## 🧭 Hamara complete study-to-push workflow
+## 🧭 Complete study-to-publish workflow
 
-Pehle topic ko detail mein padho → doubts clear karo → original English MCQs solve karo → **Push this to GitHub** bolo. Day 1/2 par baad mein wapas aaogi, toh **usi chapter aur existing Day wali files ko update** karenge. Missed points ke liye ek hi `Concepts/Extra-High-Yield-Concepts-and-MCQs.md` file (jab useful ho), aur exam-level Medium/Difficult questions. GK ya next chapter alag rahega, par tabhi active hoga jab padha hoga.
+Study the topic in detail → clarify doubts → solve original English MCQs → say **Push this to GitHub**. When revisiting Day 1 or Day 2, update the same chapter and existing day-specific files. For missed material, use one `Concepts/Extra-High-Yield-Concepts-and-MCQs.md` file when useful, with exam-level Medium and Difficult questions. Keep general knowledge and separate chapters organized independently. Under the latest learner instruction, prioritize nursing chapters before adding general knowledge or aptitude material.
 
-## 📚 Abhi available chapters
+## 📚 Available chapters
 
 **[Day 4 — Last 7 extra high-yield topics: Flail chest to Mantoux](Chapters/Respiratory-System/README.md#day-4--last-7-extra-high-yield-topics-flail-chest-to-mantoux)**
 
@@ -54,11 +54,11 @@ Pehle topic ko detail mein padho → doubts clear karo → original English MCQs
 |---|---|---|---|
 | **🫁 [Respiratory System](Chapters/Respiratory-System/README.md)** | [Day 1 full guide](Chapters/Respiratory-System/Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [Day 2 full guide](Chapters/Respiratory-System/Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [Day 3 diseases](Chapters/Respiratory-System/Concepts/Day-03-Asthma-COPD-Chronic-Bronchitis-Emphysema.md) · [Day 3 nursing care](Chapters/Respiratory-System/Concepts/Day-03-Inhalers-Oxygen-Nebulization-Nursing-Management.md) | [40 Day 1 MCQs](Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [51 Day 2 MCQs](Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | [HP scanned 2022 + NORCET memory-based](Chapters/Respiratory-System/Previous-Year-Questions/README.md) |
 
-### 🫁 [👉 Respiratory System overview kholo](Chapters/Respiratory-System/README.md)
+### 🫁 [👉 Open Respiratory System overview](Chapters/Respiratory-System/README.md)
 
 ### ❤️ [Cardiovascular System — Day 4 started](Chapters/Cardiovascular-System/README.md)
 
-[Heart Anatomy, Pericardium and Cardiac Muscle concepts](Chapters/Cardiovascular-System/Concepts/Day-04-Heart-Anatomy-Pericardium-Cardiac-Muscle.md) · [8 original English MCQs](Chapters/Cardiovascular-System/MCQs/Day-04-Heart-Anatomy-Pericardium-Cardiac-Muscle.md) · [40 additional topic-wise MCQs](Chapters/Cardiovascular-System/Concepts/Extra-High-Yield-Concepts-and-MCQs.md) · [Previous Year Questions evidence](Chapters/Cardiovascular-System/Previous-Year-Questions/README.md) · [Quick revision](Chapters/Cardiovascular-System/Revision/Day-04-Heart-Anatomy-Quick-Revision.md). Sirf actual studied anatomy content; practice in progress.
+[Heart Anatomy, Pericardium and Cardiac Muscle concepts](Chapters/Cardiovascular-System/Concepts/Day-04-Heart-Anatomy-Pericardium-Cardiac-Muscle.md) · [8 original English MCQs](Chapters/Cardiovascular-System/MCQs/Day-04-Heart-Anatomy-Pericardium-Cardiac-Muscle.md) · [40 additional topic-wise MCQs](Chapters/Cardiovascular-System/Concepts/Extra-High-Yield-Concepts-and-MCQs.md) · [Previous Year Questions evidence](Chapters/Cardiovascular-System/Previous-Year-Questions/README.md) · [Quick revision](Chapters/Cardiovascular-System/Revision/Day-04-Heart-Anatomy-Quick-Revision.md). This earlier study checkpoint covered the anatomy material actually studied. Practice was in progress.
 
 **Topic 2 — Chambers, Valves, Septum and Great Vessels:** [Detailed concepts](Chapters/Cardiovascular-System/Concepts/Day-04-Chambers-Valves.md) · [50 topic-wise MCQs](Chapters/Cardiovascular-System/MCQs/Day-04-Chambers-Valves.md) · [30 mixed practice mock](Chapters/Cardiovascular-System/MCQs/Day-04-Cardio-Studied-Topics-Mixed-Mock-30.md) · [Quick revision](Chapters/Cardiovascular-System/Revision/Day-04-Chambers-Valves-Quick-Revision.md).
 
@@ -68,14 +68,14 @@ Pehle topic ko detail mein padho → doubts clear karo → original English MCQs
 
 [Endocrine Master Guide](Chapters/Endocrine-System/Concepts/Endocrine-System-Master-Guide.md) · [113 topic-wise MCQs](Chapters/Endocrine-System/MCQs/Endocrine-Topic-Wise.md) · [25 mock questions](Chapters/Endocrine-System/MCQs/Endocrine-Mixed-Mocks.md) · [Previous Year Questions evidence](Chapters/Endocrine-System/Previous-Year-Questions/Endocrine-Previous-Year-Questions-Index.md) · [Revision](Chapters/Endocrine-System/Revision/Endocrine-Quick-Revision.md). Study-ready, not marked studied; official PYQ authentication pending.
 
-## 🧭 Kaise padhna hai?
+## 🧭 How to study
 
-1. **Concepts** se start karo — long notes mein diagrams, formulas aur Hinglish explanations hain.
-2. **MCQs** solve karo — pehle answer guess karo, phir **why correct / why other options wrong** expand karo.
-3. **Previous Year Questions** mein source-traced older HP paper aur clearly labeled NORCET memory-based questions dekho.
-4. **Revision** sheets aur final mock se apna recall check karo.
+1. Start with **Concepts** — the notes include diagrams, formulas and plain-language explanations.
+2. Solve **MCQs** — choose an answer first, then expand the explanation to learn why it is correct and why the other options are wrong.
+3. Open **Previous Year Questions** for source-traced older HP papers and clearly labeled NORCET memory-based questions.
+4. Use **Revision** sheets and the final mock to test recall.
 
-## ✨ Humara minimal folder structure
+## ✨ Minimal folder structure
 
 ~~~text
 Chapters/
@@ -89,16 +89,16 @@ Chapters/
     └── References.md
 ~~~
 
-**Future chapters:** Learner ne ab poora syllabus advance mein taiyar karne ko kaha hai. Starter-stage ko completed nahi kahenge.
+**Future chapters:** The learner requested preparation of the complete syllabus in advance. Do not mark starter-stage material as completed.
 
-**Source honesty:** Original practice ko *actual official Previous Year Question* nahi bolenge. Scanned historic paper aur memory-based NORCET content mein clear difference rakhenge. Reference ranges clinical context aur altitude se vary hoti hain.
+**Source honesty:** Do not label original practice as an *actual official Previous Year Question*. Clearly distinguish scanned historical papers and memory-based NORCET content. Reference ranges can vary with clinical context and altitude.
 
-[🔎 Medical fact-check sources](Chapters/Respiratory-System/References.md) · [📋 Notes add karne ke rules](CONTRIBUTING.md)
+[🔎 Medical fact-check sources](Chapters/Respiratory-System/References.md) · [📋 Rules for adding notes](CONTRIBUTING.md)
 
 
 ## Day 4 — Pneumonia, TB and pleural disorders
 
-[Detailed Hinglish concepts and quick revision](Chapters/Respiratory-System/Concepts/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md) · [45 original English MCQs (5 earlier attempted)](Chapters/Respiratory-System/MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md) · [Original schematic](Chapters/Respiratory-System/Assets/day-04-alveoli-pleura.svg)
+[Detailed concepts and quick revision](Chapters/Respiratory-System/Concepts/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md) · [45 original English MCQs (5 earlier attempted)](Chapters/Respiratory-System/MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md) · [Original schematic](Chapters/Respiratory-System/Assets/day-04-alveoli-pleura.svg)
 
 Asthma and COPD revision stays in Day 3. Day 4 includes high-yield extensions within the studied diseases; respiratory failure, ARDS and PE theory presented.
 
@@ -113,19 +113,19 @@ Asthma and COPD revision stays in Day 3. Day 4 includes high-yield extensions wi
 **Endocrine resources:** [Exam-wise named Previous Year Questions](Chapters/Endocrine-System/Previous-Year-Questions/Endocrine-Previous-Year-Questions-Index.md) · [Topic-wise teaching and MCQ videos](Chapters/Endocrine-System/Endocrine-YouTube-Teaching-and-MCQ-Practice.md).
 
 
-## Learner's plain-language rule — 26 November 2026
+## Learner’s plain-language rule — updated 26 December 2026
 
-- Teach a beginner who has never heard the medical word before. Use everyday Roman Hindi with common English words. Explain the word immediately, then explain what happens in the body, why it happens, what the nurse sees and what the nurse does. For example: "Insulin ko ek chaabi samjho. Ye glucose ko blood se muscle aur fat cells ke andar jaane mein madad karta hai. Jab insulin kam ho ya kaam na kare, blood mein glucose badh jaata hai."
+- Teach a beginner who has never heard the medical term before. Use simple everyday English. Explain the term immediately, then describe what happens in the body, why it happens, what the nurse observes and what the nurse does. For example: "Think of insulin as a key. It helps glucose move from the blood into muscle and fat cells. When there is too little insulin or it does not work properly, blood glucose rises."
 - Use short complete sentences. One idea per sentence. Use simple headings, numbered steps, comparisons and practical examples. Avoid clipped textbook English, unexplained abbreviations and unnecessarily complex vocabulary. Keep necessary English medical terms for the exam.
 - Never type semicolon punctuation in learner-facing notes, answers, explanations, navigation or new question stems/options. Use a full stop or a new bullet instead. Do not damage existing exact English exam questions, URLs, code, HTML entities or SVG syntax. Preserve old question wording.
 - Group 3–4 related topics in descriptive concept filenames. README is a navigation and rules page, not the actual study bank. Keep actual MCQs and mocks in MCQs, exam-source questions in Previous-Year-Questions, and relevant video links in concept pages.
-- For requested extra practice, add 50+ per requested chapter when enough distinct learning points exist, mainly NORCET-level clinical and numerical Medium/Difficult questions, with a separate named mock. Do not inflate counts with duplicates. Four English options, hidden answers, everyday Hinglish reasoning for each distractor, and a useful exam clue. Mark unattempted. Original practice is not an official Previous Year Question.
+- For requested extra practice, add 50 or more per requested chapter when enough distinct learning points exist, mainly NORCET-level clinical and numerical Medium/Difficult questions, with a separate named mock. Do not inflate counts with duplicates. Provide four English options, hidden answers, plain-English reasoning for each distractor and a useful exam clue. Mark the questions unattempted. Original practice is not an official Previous Year Question.
 - When a learner requests full chapter preparation, clearly label it study-ready and not yet studied. Re-fetch the rules before future GitHub changes.
 
 
 ## New NORCET clinical practice — 156 additional questions
 
-Har chapter mein 32 naye topic-wise questions aur 20-question mixed mock. Sabhi unattempted original practice hain. Medical words English mein, explanation simple daily-use Roman Hinglish mein.
+Each of these chapters received 32 new topic-wise questions and a 20-question mixed mock. These were all unattempted original practice questions. Keep medical terms in English and convert existing explanations into simple everyday English as the retrospective conversion proceeds.
 
 | Chapter | 32 topic-wise MCQs | 20-question mock |
 |---|---|---|
@@ -138,18 +138,18 @@ Har chapter mein 32 naye topic-wise questions aur 20-question mixed mock. Sabhi 
 
 ## Learner rule — complete sentences and conversational teaching
 
-- Write explanations the way a friendly nursing teacher would actually speak to the learner in a one-to-one conversation. Use natural, everyday Roman Hinglish with complete grammatical sentences, including the subject, verb and necessary connecting words. Do not write telegraphic notes, half sentences or strings of disconnected facts.
-- Explain every medical term in simple words when first introduced. Then connect the cause, what happens inside the body, the signs the patient develops, and what the nurse should do. Use words such as "kyunki", "isliye", "jab", "toh" and "iska matlab hai" naturally so the reasoning flows.
+- Write explanations as a friendly nursing teacher would speak in a one-to-one conversation. Use natural everyday English and complete grammatical sentences, including the subject, verb and necessary connecting words. Avoid clipped notes, incomplete sentences and disconnected facts.
+- Explain every medical term in simple words when first introduced. Connect the cause, the changes inside the body, the signs the patient develops and what the nurse should do. Connect ideas naturally using words such as "because," "therefore," "when," "then" and "this means."
 - Use short, connected paragraphs by default for teaching. Bullets or numbered steps are allowed when they help organize information, but each explanatory bullet must still contain complete sentences. Tables, diagram labels, formulas, headings and very short revision mnemonics may remain compact. Never use those as a substitute for the full explanation.
 - Apply this style to all three existing systems, all future chapters, chat teaching, clinical examples, nursing management, MCQ answer rationales, wrong-option explanations and mock-test solutions. Keep English question stems and options intact. Retain detailed NORCET-level medical content, priority labels, diagrams, video links and source evidence. Do not simplify by removing important concepts.
 - Do not use semicolon punctuation in newly authored learner-facing prose. Use full stops and natural transitions instead. Preserve exact sourced question wording and technical syntax when required.
 - Before publishing, read the explanations as if speaking them aloud. If any sentence sounds unfinished, overly compressed or difficult for a beginner, rewrite it. A quick beginner introduction alone does not satisfy this rule. The detailed body of each explanation must also be conversational.
 
-**Example of what to avoid:** "Prolactin milk banata, oxytocin milk let-down. Dopamine normally prolactin inhibit karta hai."
+**Example of what to avoid:** "Prolactin milk production. Oxytocin milk let-down. Dopamine inhibits prolactin."
 
-**Required style:** "Dekho, prolactin ek hormone hai jo delivery ke baad breast mein doodh banne mein madad karta hai. Jab baby doodh peeta hai, tab oxytocin hormone breast ki chhoti muscles ko contract karne ka signal deta hai. Isse bana hua doodh breast se bahar aata hai. Isi process ko milk let-down reflex kehte hain. Ab dopamine ka role samjho. Brain ka hypothalamus dopamine release karta hai, jo normally pituitary gland ko prolactin kam release karne ka signal deta hai. Jab baby breastfeed karta hai, tab dopamine ka ye rokne wala signal kam ho jaata hai. Is wajah se prolactin ka level badh sakta hai aur doodh banne mein madad milti hai. Exam ke liye yaad rakho ki prolactin doodh banane mein madad karta hai aur oxytocin doodh bahar nikalne mein madad karta hai."
+**Required style:** "Prolactin is a hormone that helps the breasts make milk after delivery. When the baby suckles, oxytocin signals the small muscle-like cells around the milk-producing glands to contract. This moves the milk out of the breast. It is called the milk let-down reflex. Dopamine has a different role. The hypothalamus in the brain releases dopamine, which normally reduces the release of prolactin from the pituitary gland. When the baby breastfeeds, this inhibitory signal decreases. Prolactin levels may then rise, helping the breasts make milk. For the exam, remember that prolactin helps make milk and oxytocin helps release it."
 
-This rule strengthens all earlier plain-language and formatting rules. It does not replace them.
+This rule strengthens the earlier plain-language and formatting rules. The current learner instruction requires plain English for all new study material and conversion of existing explanations and concepts while preserving content, links and scoring identity.
 
 
 ## Full NORCET syllabus expansion
@@ -160,7 +160,7 @@ This rule strengthens all earlier plain-language and formatting rules. It does n
 
 ## Learner-approved full NORCET repository expansion
 
-The learner explicitly requests all curriculum chapters prepared in advance. This overrides the earlier studied-only restriction for this expansion. Mark prepared material as study-ready or starter-stage and never as already studied. Organize adult systems and nursing subjects using a curriculum map, not an invented official chapter count. Keep Concepts, MCQs, Mock-Tests and Previous-Year-Questions as sibling directories. Create descriptive named study files. For each actual topic aim for 10–30 or more distinct original exam-style questions, primarily Medium/Difficult, with four English options and full conversational Roman Hinglish explanations of correct and incorrect choices. No semicolons in new prose. For every chapter aim for 5–6 separate 120-question chapter-only mocks with no internal duplicates. The 120-question length is learner-defined practice, not the official NORCET pattern. Preserve older mocks. Research India-wide exams and record question-level source links and evidence status. List actual independently worded question practice with each reference, not just archive links. Never invent exact questions, official years or keys. Add checked teaching and question-solving video links. Verify every published file and report remaining work, not completion claims for an empty directory.
+The learner explicitly requests all curriculum chapters prepared in advance. This overrides the earlier studied-only restriction for this expansion. Mark prepared material as study-ready or starter-stage and never as already studied. Organize adult systems and nursing subjects using a curriculum map, not an invented official chapter count. Keep Concepts, MCQs, Mock-Tests and Previous-Year-Questions as sibling directories. Create descriptive named study files. For each actual topic aim for 10–30 or more distinct original exam-style questions, primarily Medium/Difficult, with four English options and complete conversational plain-English explanations of correct and incorrect choices. No semicolons in new prose. For every chapter aim for 5–6 separate 120-question chapter-only mocks with no internal duplicates. The 120-question length is learner-defined practice, not the official NORCET pattern. Preserve older mocks. Research India-wide exams and record question-level source links and evidence status. List actual independently worded question practice with each reference, not just archive links. Never invent exact questions, official years or keys. Add checked teaching and question-solving video links. Verify every published file and report remaining work, not completion claims for an empty directory.
 
 
 ## Chapter-only 120-question mocks — initial published sets
@@ -188,7 +188,7 @@ The learner explicitly requests all curriculum chapters prepared in advance. Thi
 
 ## Learner rule — topic-first chapter-by-chapter preparation
 
-Start with Applied Anatomy and Physiology and proceed chapter by chapter. Do not scatter small starter sets across unrelated chapters in place of completing a chapter. Map the complete nursing-level syllabus using INC curriculum and staff nurse exam scope. Publish 20–30 or more distinct original English MCQs for every meaningful topic before assembling its five to six 120-question chapter-only mocks. Include Medium and Difficult clinical/application questions and relevant factual questions. Use complete everyday Roman Hinglish answer reasoning and explanations of incorrect options, with no semicolon punctuation. Use descriptive filenames. Keep mock stems distinct between the chapter's five tests where feasible and label topic-bank revision reuse rather than double-counting it. Research question-level NORCET, PGIMER, AIIMS, HPRCA/HPSSC, ESIC, RRB, DSSSB, SGPGI and other Indian staff nurse/CHO papers and coaching/video sources. List questions with answers and references, not just links. Distinguish official evidence, third-party transcripts and recall leads. Report incomplete authentication and theory honestly. Verify published counts before moving to another chapter.
+Start with Applied Anatomy and Physiology and proceed chapter by chapter. Do not scatter small starter sets across unrelated chapters in place of completing a chapter. Map the complete nursing-level syllabus using INC curriculum and staff nurse exam scope. Publish 20–30 or more distinct original English MCQs for every meaningful topic before assembling its five to six 120-question chapter-only mocks. Include Medium and Difficult clinical/application questions and relevant factual questions. Use complete everyday English answer reasoning and explanations of incorrect options, with no semicolon punctuation. Use descriptive filenames. Keep mock stems distinct between the chapter's five tests where feasible and label topic-bank revision reuse rather than double-counting it. Research question-level NORCET, PGIMER, AIIMS, HPRCA/HPSSC, ESIC, RRB, DSSSB, SGPGI and other Indian staff nurse/CHO papers and coaching/video sources. List questions with answers and references, not just links. Distinguish official evidence, third-party transcripts and recall leads. Report incomplete authentication and theory honestly. Verify published counts before moving to another chapter.
 
 
 ## Applied Anatomy and Physiology — topic-first milestone
@@ -207,6 +207,6 @@ Historical five-mock milestone: **17/175 across 6/35 chapters**. Revised target:
 
 ## Updated learner target — 27 November 2026
 
-**Learner override (19 December 2026):** Prioritize the least-covered eligible chapters for chapter mocks and authenticated PYQ sets. Initial milestone: 4–5 mocks and 4–5 authenticated PYQ sets per chapter where evidence permits. Each new 120-question mock contains exactly 48 Easy, 48 Medium and 24 Difficult original questions, capped at NORCET Mains level. The 40,000+ mission counts unique live questions only. Existing higher coverage goals remain long-term targets. See Issue #72 comment 7868027935. Mandatory current-base CI, clinical review, provenance, deduplication and production verification remain required.
+**Learner overrides (19 and 26 December 2026):** Prioritize the least-covered eligible nursing chapters for chapter mocks and authenticated previous-year question sets. The initial milestone was 4–5 mocks and 4–5 authenticated previous-year question sets per chapter where evidence permits. Important subjects should progress toward 7–8 full original mocks. Each new 120-question mock contains exactly 48 Easy, 48 Medium and 24 Difficult original questions, capped at NORCET Mains level. The current mission is 48,000 unique quality-validated scoreable stems live on the website. Higher coverage goals remain long-term targets. See Issue #72 comment 7868027935 for the earlier milestone. Mandatory current-base CI, clinical review, provenance, deduplication and production verification remain required.
 
-This supersedes earlier numerical targets except the learner override above. For every curriculum chapter, publish 30–40 distinct original MCQs per meaningful topic, targeting 40 where possible, before building ten chapter-only mocks of 120 questions each. Aim for 1,200 distinct mock stems per chapter. If topic banks contain fewer than 1,200, author and validate additional chapter-specific questions rather than silently repeating stems or padding with trivial variants. Keep earlier questions and mocks and audit them for quality and coverage. Use plausible distractors, realistic NORCET-style clinical reasoning and medium/difficult questions, plus relevant Indian staff nurse factual concepts. Difficulty and priority are editorial labels. English stems and options, complete natural Roman Hinglish explanations of correct and incorrect options, no semicolon punctuation in newly authored study prose. Deeply research INC curriculum, current clinical guidelines, NORCET, AIIMS, PGIMER, SGPGI, JIPMER, ESIC, RRB, DSSSB, HPSSC/HPRCA, state nursing and CHO exams, coaching and YouTube. List individual source-linked PYQ practice questions with four options and detailed rationales, exam/year/shift where evidenced, and evidence status. Use exact wording only when lawful and supported by the source. Label adaptations, recall and provisional leads honestly. Keep Concepts, MCQs, Mock-Tests and Previous-Year-Questions separate with descriptive filenames. Include detailed plain-language concepts, relevant diagrams and checked video resources. Resume from verified repository progress on every continuation. Commit manageable validated batches to main without force, read back the files, update chapter and global progress, and record the next unfinished task. Do not count incomplete files or claim that exhaustive historical official papers were authenticated. Continue chapter by chapter until all tracked chapters satisfy the achievable targets and document any remaining evidence gaps.
+This historical expansion plan remains subject to the latest learner overrides above. For every curriculum chapter, publish 30–40 distinct original MCQs per meaningful topic, targeting 40 where possible, before building ten chapter-only mocks of 120 questions each. Aim for 1,200 distinct mock stems per chapter. If topic banks contain fewer than 1,200, author and validate additional chapter-specific questions rather than silently repeating stems or padding with trivial variants. Keep earlier questions and mocks and audit them for quality and coverage. Use plausible distractors, realistic NORCET-style clinical reasoning and medium/difficult questions, plus relevant Indian staff nurse factual concepts. Difficulty and priority are editorial labels. English stems and options, complete natural plain-English explanations of correct and incorrect options, no semicolon punctuation in newly authored study prose. Deeply research INC curriculum, current clinical guidelines, NORCET, AIIMS, PGIMER, SGPGI, JIPMER, ESIC, RRB, DSSSB, HPSSC/HPRCA, state nursing and CHO exams, coaching and YouTube. List individual source-linked PYQ practice questions with four options and detailed rationales, exam/year/shift where evidenced, and evidence status. Use exact wording only when lawful and supported by the source. Label adaptations, recall and provisional leads honestly. Keep Concepts, MCQs, Mock-Tests and Previous-Year-Questions separate with descriptive filenames. Include detailed plain-language concepts, relevant diagrams and checked video resources. Resume from verified repository progress on every continuation. Commit manageable validated batches to main without force, read back the files, update chapter and global progress, and record the next unfinished task. Do not count incomplete files or claim that exhaustive historical official papers were authenticated. Continue chapter by chapter until all tracked chapters satisfy the achievable targets and document any remaining evidence gaps.
