@@ -466,30 +466,30 @@
 
 </details>
 
-### Q017. An atlantoaxial injury disrupts the ligament running behind the dens that normally holds it against the anterior arch of the atlas. Which ligament has been injured?
+### Q017. A craniovertebral specimen shows paired ligaments extending from the sides of the dens toward the occipital condyles. Which structures limit excessive rotation of the head at this junction?
 
 **Question ID:** ANAT-M05V2-20261226-017
 **Difficulty:** Difficult
-**Topic:** Atlantoaxial transverse ligament anatomy
+**Topic:** Alar ligament anatomy
 **Priority:** Important (editorial)
 
-- **A.** Transverse ligament of the atlas
+- **A.** Alar ligaments
 - **B.** Anterior longitudinal ligament
-- **C.** Ligamentum flavum
+- **C.** Ligamenta flava
 - **D.** Supraspinous ligament
 
 <details><summary>Answer and explanation</summary>
 
-**Correct: A. Transverse ligament of the atlas**
+**Correct: A. Alar ligaments**
 
-- **A.** Correct: This ligament crosses behind the dens and retains it against the anterior arch of C1.
-- **B.** Incorrect: The anterior longitudinal ligament follows the anterior vertebral bodies.
-- **C.** Incorrect: Ligamenta flava join the laminae of neighboring vertebrae.
+- **A.** Correct: Alar ligaments span the dens and occiput and restrain excessive axial rotation.
+- **B.** Incorrect: The anterior longitudinal ligament mainly follows the front of vertebral bodies.
+- **C.** Incorrect: Ligamenta flava connect vertebral laminae.
 - **D.** Incorrect: The supraspinous ligament connects spinous-process tips.
 
-**Exam clue:** The transverse atlas ligament stabilizes the dens.
+**Exam clue:** Alar ligaments help limit rotation at the craniovertebral junction.
 
-**Clinical reference:** [Guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints).
+**Clinical reference:** [Guidance](https://pubmed.ncbi.nlm.nih.gov/3589810/).
 
 **Coaching video:** Item-level playback and timestamps not verified.
 
