@@ -1,0 +1,37 @@
+name: GovPrep Cloudflare Workers preview (build only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'wrangler.jsonc'
+      - 'deployment/cloudflare/**'
+      - '.github/workflows/govprep-cloudflare-workers-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: govprep-cloudflare-workers-preview-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  workers-preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      CI: 'true'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Verify preview-only config and public packager
+        run: python3 deployment/cloudflare/test_build.py
+      - name: Validate the actual static Worker deployment command (no authentication or upload)
+        run: npx --yes wrangler@4.176.1 deploy --dry-run --outdir "$RUNNER_TEMP/wrangler-dry-run"
+      - name: Exercise the actual Worker locally (no remote execution)
+        shell: bash
+        run: |
+          npx --yes wrangler@4.176.1 dev --local --ip 127.0.0.1 --port 8787 > "$RUNNER_TEMP/worker.log" 2>&1 &
+          worker_pid=$!
+          trap 'kill "$worker_pid" 2>/dev/null || true; cat "$RUNNER_TEMP/worker.log"' EXIT
+          python3 deployment/cloudflare/workers_preview_smoke.py
