@@ -5,7 +5,7 @@
 | Test | Questions | Status |
 |---|---:|---|
 | [Mock 01 v2](Neurological-System-Mock-01-120-v2.md) | 120 | Original-exclusive active mock; 48 Easy, 48 Medium, 24 Difficult |
-| Mock 02 | 120 | Pending |
+| [Mock 02](Neurological-System-Mock-02-120.md) | 120 | Original-exclusive active mock; 48 Easy, 48 Medium, 24 Difficult |
 | Mock 03 | 120 | Pending |
 | Mock 04 | 120 | Pending |
 | Mock 05 | 120 | Pending |
