@@ -77,34 +77,40 @@ function chapterVideoDashboard(){
  const panel=node('details',undefined,'study-panel');panel.id='metrics-video-chapters';
  const head=node('summary');head.append(node('span','Chapter video progress'));
  const body=node('div',undefined,'study-panel-body'),rows=node('div',undefined,'chapter-video-rows');
- body.append(node('p','Videos may belong to more than one chapter. The overall video total counts each video once.','chapter-video-note'),rows);panel.append(head,body);
+ body.append(node('p','Overall totals count each video once.','chapter-video-note'),rows);panel.append(head,body);
  return {panel,draw(chapters,catalog){
   rows.replaceChildren();
   for(const chapter of chapters){
    const videos=catalog?.[chapter.id]||[],total=videoCompletionMetrics(videos,new Set()).total,row=node('div',undefined,'chapter-video-row');row.dataset.chapter=chapter.id;
    const title=node('strong',chapter.name),stats=node('div',undefined,'chapter-video-stats');row.append(title,stats);
-   if(total){const meter=completionMeter(0,chapter.name+' video completion');stats.append(bindVideoProgress(node('small',undefined,'chapter-video-status'),videos,undefined,meter),meter);const link=pendingVideoLink(chapter.id);link.setAttribute('aria-label','Pending videos: '+chapter.name);row.append(link)}
+   if(total){const meter=completionMeter(0,chapter.name+' video completion');stats.append(bindVideoProgress(node('small',undefined,'chapter-video-status'),videos,undefined,meter),meter);const link=pendingVideoLink(chapter.id);link.setAttribute('aria-label','Unwatched videos: '+chapter.name);row.append(link)}
    else stats.append(node('small','No videos added yet.'));
    rows.append(row)
   }
  }};
 }
+function mountMetricsStreak(){
+ const anchor=$('history-panel-toggle');if(!anchor||typeof NursingStreak==='undefined')return;
+ const streak=NursingStreak.renderStudyStreak({getRoutine:loadRoutine,readOnly:true});if(!streak)return;
+ streak.classList.add('metrics-streak');anchor.before(streak);
+ const refresh=()=>streak.refreshStudyStreak?.();
+ liveProgressRefresh(refresh,streak);
+ window.addEventListener('focus',refresh);
+ window.addEventListener('storage',event=>{if(event.key===null||event.key===routineKey||event.key.startsWith(NursingStreak.DAY_PREFIX))refresh()});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+}
 async function showMetrics(){
- $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=false;document.title='Study metrics | Nursing Study Hub';mountStudyHistory();
+ $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=false;document.title='Study metrics | SarkariPe Nursing';mountMetricsStreak();mountStudyHistory();
  const data=await getMetrics();if(!data){$('metrics-status').textContent='Question counts could not load. Your study progress is safe.';const retry=node('button','Try again');retry.type='button';retry.onclick=()=>location.reload();$('metrics-status').after(retry);return}
  progressCatalog=completionRecords(data);const requested=params.get('chapter'),select=$('metrics-chapter'),grid=$('metrics-totals');
  for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;select.append(o)}if(data.chapters.some(c=>c.id===requested))select.value=requested;
  const videoDashboard=chapterVideoDashboard();$('metrics-summary-panel').after(videoDashboard.panel);
- $('metrics-status').textContent='Counts updated '+new Date(data.generatedAt).toLocaleDateString('en-IN',{dateStyle:'medium'});$('metrics-status').title='Source commit '+data.sourceCommit;
- const goal=data.missionGoal;
- if(goal&&Number.isSafeInteger(goal.targetQuestions)&&goal.targetQuestions>0&&Number.isSafeInteger(goal.distinctStems)&&goal.distinctStems>=0&&Number.isSafeInteger(goal.remainingQuestions)&&goal.remainingQuestions>=0&&Number.isSafeInteger(goal.activeSlots)&&Number.isFinite(goal.completionPercent)){
-  const fmt=n=>n.toLocaleString('en-IN'),summary=node('section',undefined,'mission-goal'),heading=node('h2','National question mission'),meter=node('progress');summary.id='mission-goal';summary.setAttribute('aria-label','National publication progress');meter.max=goal.targetQuestions;meter.value=Math.min(goal.distinctStems,goal.targetQuestions);meter.setAttribute('aria-label','Distinct published question stems toward mission');
-  summary.append(heading,node('p',fmt(goal.distinctStems)+' / '+fmt(goal.targetQuestions)+' distinct scoreable stems · '+fmt(goal.completionPercent)+'% · '+fmt(goal.remainingQuestions)+' remaining'),meter,node('small',fmt(goal.activeSlots)+' active question slots. This normalized-stem count excludes drafts and superseded banks but is not proof of semantic uniqueness or clinical validation. Not your personal study progress.','muted'));$('metrics-status').after(summary);
- }
+ // Publication mission data remains in the inventory; it is not learner progress.
+ $('metrics-status').textContent='';$('metrics-status').hidden=true;$('metrics-status').title='Source commit '+data.sourceCommit;
  function draw(){
   const chapters=select.value?data.chapters.filter(c=>c.id===select.value):data.chapters;grid.replaceChildren();videoDashboard.draw(chapters,data.videoCatalog);
   const theory=chapters.flatMap(c=>theoryRecords(data,'Chapters/'+c.id+'/README.md')),theoryTile=metricCard('Theory topics',theory.length);theoryTile.dataset.category='theory';const theoryDone=node('small',undefined,'theory-metric-completed');theoryTile.append(theoryDone);grid.append(theoryTile);liveProgressRefresh(()=>{const ids=new Set(theory.map(r=>r.path)),s=completionSummary(progressCatalog.filter(r=>r.kind==='theory'&&ids.has(r.path)),loadCompletion(),loadRoutine());const x=aggregateProgress(progressCatalog.filter(r=>r.kind==='theory'&&ids.has(r.path)),loadCompletion(),loadRoutine());theoryDone.textContent=s.done+' completed'+(x.percent>0?' · '+x.label+' · '+x.percent+'%':'')},theoryTile);
-  const videos=chapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoTile=metricCard('YouTube videos',videoCompletionMetrics(videos,loadVideoDone()).total),videoMeter=completionMeter(0,'Video completion');videoTile.dataset.category='videos';videoTile.append(bindVideoProgress(node('small',undefined,'video-overall-status'),videos,undefined,videoMeter),videoMeter);const videoLink=node('a','My videos →');videoLink.href='./?progress=1&kind=videos'+(select.value?'&chapter='+encodeURIComponent(select.value):'');videoTile.append(videoLink,pendingVideoLink(select.value));grid.append(videoTile);
+  const videos=chapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoTile=metricCard('YouTube videos',videoCompletionMetrics(videos,loadVideoDone()).total),videoMeter=completionMeter(0,'Video completion');videoTile.dataset.category='videos';videoTile.append(bindVideoProgress(node('small',undefined,'video-overall-status'),videos,undefined,videoMeter),videoMeter);const videoActions=node('div',undefined,'metric-video-actions'),videoLink=node('a','My videos','panel-text-link');videoLink.href='./?progress=1&kind=videos'+(select.value?'&chapter='+encodeURIComponent(select.value):'');videoActions.append(videoLink,pendingVideoLink(select.value));videoTile.append(videoActions);grid.append(videoTile);
   const totals={};for(const key of Object.keys(metricLabels)){totals[key]=chapters.reduce((sum,c)=>sum+(c.totals[key]||0),0);const records=key==='mock'?chapters.flatMap(c=>c.records):null,mock=records?mockSummary(data,records.filter(r=>r.path.includes('/Mock-Tests/'))):null,mini=records?mockSummary(data,records.filter(r=>!r.path.includes('/Mock-Tests/'))):null;const tile=metricCard(mock?'Chapter mocks':metricLabels[key],mock?mock.tests:totals[key]);tile.dataset.category=key;if(mock){tile.append(node('small',countPhrase(mock.questions,'question'),'mock-question-total'));if(mini.tests)tile.append(node('small',countPhrase(mini.tests,'mini mock')+' · '+countPhrase(mini.questions,'question'),'mock-mini-total'));const other=mock.otherQuestions+mini.otherQuestions;if(other)tile.append(node('small',countPhrase(other,'other mock question')))}if(['mcq','mock','pyq'].includes(key)){const ids=new Set(chapters.map(c=>c.id)),status=node('small',undefined,'metric-study-status');const scope=progressCatalog.filter(r=>ids.has(r.chapter)&&studyFolderKind(r.kind)===key);tile.append(status);liveProgressRefresh(()=>{const x=aggregateProgress(scope,loadCompletion(),loadRoutine());status.hidden=x.percent===0;status.textContent=x.percent?x.label+' · '+x.percent+'%':'';status.dataset.studyStatus=x.kind},status)}grid.append(tile)}
 
  }
@@ -190,7 +196,7 @@ function decoratePyq(content,p){
   const label=node('div',undefined,'pyq-card-label');label.append(node('span','QUESTION '+String(++count).padStart(2,'0'),'pyq-number'),node('span','Published source record','muted'));card.append(label);
   if(cursor===first){card.append(cursor);const parent=card.previousElementSibling;let heading=parent;while(heading&&!heading.matches('h2,h3'))heading=heading.previousElementSibling;if(heading&&/20\d{2}|19\d{2}|reported|memory-based/i.test(heading.textContent)){const context=node('p',heading.textContent,'pyq-context');label.after(context)}}
   previous.forEach(n=>{if(n.parentElement===content){if(n.tagName==='UL'||n.tagName==='OL'){const options=[...n.children];if(options.length===4&&options.every((x,i)=>new RegExp('^'+'ABCD'[i]+'[.)]','i').test(x.textContent.trim())))n.classList.add('pyq-options')}card.append(n)}});
-  const examLinks=[...answer.querySelectorAll('a[href]')].filter(a=>/^https?:/.test(a.href)&&/(retrieved|question report|reported question|official (?:paper|booklet)|exam paper|memory.based|historical source)/i.test(a.textContent));if(examLinks.length){const evidence=node('div',undefined,'pyq-exam-source');evidence.append(node('span','Published exam source: '));const l=node('a',examLinks[0].textContent.trim());l.href=examLinks[0].href;l.target='_blank';l.rel='noopener noreferrer';evidence.append(l);card.append(evidence)}card.append(answer);answer.classList.add('pyq-explanation');answer.open=false;
+  const examLinks=[...answer.querySelectorAll('a[href]')].filter(a=>/^https?:/.test(a.href)&&(/(retrieved|question report|reported question|official (?:paper|booklet)|exam paper|memory.based|historical source)/i.test(a.textContent)||(/^official recruitment booklet$/i.test(a.textContent.trim())&&/^https:\/\/gmch\.chdadmnrectt\.in\/pdf\/[^?#]+\.pdf(?:[?#]|$)/i.test(a.href))));if(examLinks.length){const evidence=node('div',undefined,'pyq-exam-source');evidence.append(node('span','Published exam source: '));const l=node('a',examLinks[0].textContent.trim());l.href=examLinks[0].href;l.target='_blank';l.rel='noopener noreferrer';evidence.append(l);card.append(evidence)}card.append(answer);answer.classList.add('pyq-explanation');answer.open=false;
   const references=[...answer.querySelectorAll('a[href]')].filter(a=>/^https?:/.test(a.href)&&a.origin!==location.origin);if(references.length){const links=node('div',undefined,'pyq-source-links');links.append(node('strong','Sources and videos from this explanation'));const used=new Set();for(const source of references){if(used.has(source.href))continue;used.add(source.href);const l=node('a',source.textContent.trim()||'Open source');l.href=source.href;l.target='_blank';l.rel='noopener noreferrer';try{if(/(^|\.)youtube\.com$|^youtu\.be$/.test(new URL(l.href).hostname))l.classList.add('video-link')}catch{}links.append(l)}answer.append(links)}
  }
  if(count){const note=node('p',count+' question cards · Answers are hidden.','pyq-intro');const h=content.querySelector('h1');if(h)h.after(note);else content.prepend(note)}
@@ -219,8 +225,25 @@ async function enrichDirectory(p,content){
 
 // Unified PYQ reading and practice: source files remain the canonical record.
 // Never re-key a question by its position in this chapter or create a synthetic bank.
+// Presentation-only URL policy: never mutate canonical q.extra or attempt signatures.
+function isNonofficialProviderHref(href){
+ try{
+  const u=new URL(href),host=u.hostname.toLowerCase().replace(/\.$/,'');
+  if(!['http:','https:'].includes(u.protocol))return false;
+  const providers=['nextnurse.in','nprep.in','testbook.com','adda247.com','careers360.com','rojgarbee.com','thenursepage.com','nursingacademyhp.com','hpgeneralstudies.com'];
+  if(providers.some(domain=>host===domain||host.endsWith('.'+domain)))return true;
+  return host==='storage.googleapis.com'&&u.pathname.startsWith('/nprep-f64b1.firebasestorage.app/');
+ }catch{return false}
+}
+function providerPlainText(md){
+ return String(md||'').replace(/(?<!!)\[([^\]\n]+)\]\((https?:\/\/[^)\s]+)\)/g,(match,label,url)=>isNonofficialProviderHref(url)?label:match)
+  .replace(/<?https?:\/\/[^\s<>()[\]]+>?/g,match=>isNonofficialProviderHref(match.replace(/^</,'').replace(/>$/,''))?'third-party source locator (not linked)':match);
+}
+// Badges are text, not links: omit Markdown destinations from their visible labels.
+function metadataLabelText(md){return providerPlainText(md).replace(/(?<!!)\[([^\]\n]+)\]\((https?:\/\/[^)\s]+)\)/g,'$1')}
+
 function pyqPresentationMeta(record,sourceMeta,explicit){
- const title=cleanTitle(sourceMeta?.title||record.title||''),prefix=String(explicit||''),lines=prefix.split('\n');
+ const title=cleanTitle(sourceMeta?.title||record.title||''),prefix=metadataLabelText(explicit),lines=prefix.split('\n');
  const field=label=>{const line=lines.find(l=>new RegExp('^\\s*(?:[-*]\\s*)?\\**'+label+'\\**\\s*:','i').test(l));return line?cleanTitle(line.replace(new RegExp('^\\s*(?:[-*]\\s*)?\\**'+label+'\\**\\s*:\\s*','i'),'')):''};
  const evidenceLine=lines.find(l=>/^\s*(?:\*\*)?(?:[🟢🔵🟣⚪]|(?:Reported exam|Exam evidence|Historical source|Source exam|Exam:))/i.test(l))||'';
  const declared=field('(?:Reported exam(?: attribution pending)?|Exam|Source exam)')||cleanTitle(evidenceLine);
@@ -265,9 +288,9 @@ function pyqPromptParts(extra){
 }
 // Compact learner metadata. IDs and topics remain in the canonical question objects.
 function compactQuestionMetadata(q){
- const extra=String(q.extra||''),parts=pyqPromptParts(extra);
- const priority=extra.match(/(?:^|[|·])\s*(?:[-*]\s+)?(?:\*\*)?(?:Editorial\s+)?(?:Priority|Importance)(?:\*\*)?\s*:\s*(?:\*\*)?([^|·\n]+)/im)?.[1]?.replace(/\*\*/g,'').trim();
- const examTags=[...extra.matchAll(/[🟢🔵🟣⚪]\s+[^|·\n]+/gu)].map(m=>m[0].replace(/\*\*/g,'').trim()).filter(t=>/\b(?:NORCET|AIIMS|exam|reported|source|verification|recruitment|officer|PSC|PGIMER|JIPMER|DSSSB|RRB|ESIC)\b/i.test(t)&&!/(?:Priority|Importance|Difficulty)\s*:/i.test(t)&&!/\bpending\b/i.test(t));
+ const extra=providerPlainText(q.extra),labelExtra=metadataLabelText(extra),parts=pyqPromptParts(extra);
+ const priority=labelExtra.match(/(?:^|[|·])\s*(?:[-*]\s+)?(?:\*\*)?(?:Editorial\s+)?(?:Priority|Importance)(?:\*\*)?\s*:\s*(?:\*\*)?([^|·\n]+)/im)?.[1]?.replace(/\*\*/g,'').trim();
+ const examTags=[...labelExtra.matchAll(/[🟢🔵🟣⚪]\s+[^|·\n]+/gu)].map(m=>m[0].replace(/\*\*/g,'').trim()).filter(t=>/\b(?:NORCET|AIIMS|exam|reported|source|verification|recruitment|officer|PSC|PGIMER|JIPMER|DSSSB|RRB|ESIC)\b/i.test(t)&&!/(?:Priority|Importance|Difficulty)\s*:/i.test(t)&&!/\bpending\b/i.test(t));
  const level=questionDifficulty(q),labels={easy:'🟢 Easy',medium:'🟡 Medium',difficult:'🔴 Difficult'};
  const application=/(?:^|[|·])\s*Clinical application\s*(?:[|·\n]|$)/im.test(extra);return {level,difficulty:labels[level],priority,application,examTags:[...new Set(examTags)],prompt:parts.prompt,notes:parts.notes};
 }
@@ -303,8 +326,8 @@ function pyqNormalized(value){return cleanTitle(value).toLowerCase().replace(/[^
 function pyqRecordVerified(record,bank){
  return bank.items.length===record.scoreable&&bankSignature(bank.items)===record.signature&&Array.isArray(record.questionKeys)&&record.questionKeys.length===bank.items.length&&bank.items.every((q,i)=>practiceKey(q)===record.questionKeys[i]);
 }
-function pyqSourceItems(record,md){
- const bank=parseBank(md),verified=pyqRecordVerified(record,bank),meta=getResourceMeta(record.path),result=[];
+function pyqSourceItems(record,md,bank=parseBank(md)){
+ const verified=pyqRecordVerified(record,bank),meta=getResourceMeta(record.path),result=[];
  const sourceKey=record.path;
  if(verified)for(const q of bank.items){
   const display=pyqPresentationMeta(record,meta,q.extra),key=sourceKey+'::'+q.id;
@@ -339,6 +362,16 @@ function pyqSourceItems(record,md){
   }
  }
  return result;
+}
+
+// Prefer a verified compiled bank for fully scoreable active resources only.
+// Mixed/read-only banks and missing, stale or malformed caches retain the raw reader.
+async function loadPyqSourceItems(record,readSource=read,loadCompiled=fetchStructuredBank){
+ if(record.scoreable>0&&record.slots===record.scoreable&&record.cacheFingerprint){
+  let bank=null;try{bank=await loadCompiled(record.path,undefined,record)}catch{}
+  if(bank&&Array.isArray(bank.items)&&pyqRecordVerified(record,bank))return pyqSourceItems(record,undefined,bank);
+ }
+ return pyqSourceItems(record,await readSource(record.path));
 }
 // A bounded queue loads only the active chapter's PYQ sources, not the full site's
 // question bank. Rendering is progressive (12 cards at a time) and filters apply
@@ -424,7 +457,7 @@ async function unifiedPyqDirectory(p,content,files){
  for(const r of records)if(!existing.has(r.path)){const a=node('a',knownTitle(r.path),'unified-pyq-source');a.href=route(r.path);a.append(node('small',r.slots+' questions · '+r.scoreable+' scoreable'));archiveBody.append(a)}
  content.append(root);root.append(help,filters,summary,list,more,archive);
  const chunks=new Array(records.length),failures=[];let next=0;
- async function worker(){while(next<records.length){const i=next++,r=records[i];try{chunks[i]=pyqSourceItems(r,await read(r.path))}catch{failures.push(r);chunks[i]=[{key:r.path+'::failure',record:r,mode:'failure',display:pyqPresentationMeta(r,getResourceMeta(r.path),''),search:r.title}]}}}
+ async function worker(){while(next<records.length){const i=next++,r=records[i];try{chunks[i]=await loadPyqSourceItems(r)}catch{failures.push(r);chunks[i]=[{key:r.path+'::failure',record:r,mode:'failure',display:pyqPresentationMeta(r,getResourceMeta(r.path),''),search:r.title}]}}}
  await Promise.all(Array.from({length:Math.min(6,records.length)},worker));
  const allRows=chunks.flat().filter(Boolean),rows=allRows.filter(row=>row.mode==='interactive');
  rows.sort((a,b)=>Number(b.display.exam==='NORCET')-Number(a.display.exam==='NORCET')||(Number(b.display.year)||0)-(Number(a.display.year)||0)||a.record.path.localeCompare(b.record.path,undefined,{numeric:true}));

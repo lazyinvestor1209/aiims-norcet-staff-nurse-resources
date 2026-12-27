@@ -189,6 +189,14 @@ def verify_compact_theory_card(page):
 def verify_compact_challenges(page):
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
+    history=page.locator("#full-syllabus-history-panel")
+    for panel in (insights,weekly,history):
+        expect(panel.locator(":scope > summary")).to_be_visible(timeout=30000)
+        expect(panel).not_to_have_attribute("open","")
+        expect(panel.locator(":scope > .study-panel-body")).to_be_hidden()
+        assert panel.locator(":scope > summary").bounding_box()["height"]>=44
+    insights.locator(":scope > summary").click()
+    weekly.locator(":scope > summary").click()
     expect(insights.locator(".learning-actions > a")).to_be_visible(timeout=30000)
     expect(insights.locator(".learning-actions > button")).to_be_visible()
     expect(weekly.locator(".panel-text-link")).to_be_visible(timeout=30000)
@@ -203,7 +211,7 @@ def verify_compact_challenges(page):
     width=page.viewport_size["width"]
     if width>600:
         assert insights.locator(".learning-actions").evaluate("e=>{const [a,b]=[...e.children].map(x=>x.getBoundingClientRect());return Math.abs(a.top+a.height/2-b.top-b.height/2)<=3&&a.right<=b.left+2}")
-    # Fresh fixtures must remain compact without concealing either feature.
+    # Expanded fresh fixtures remain compact; both features are discoverable.
     ih,wh=insights.bounding_box()["height"],weekly.bounding_box()["height"]
     print(f"Compact Home challenges at {width}px: insights {ih:.1f}px; weekly {wh:.1f}px",flush=True)
     assert ih <= (350 if width>600 else 450), ih
@@ -215,6 +223,13 @@ def verify_compact_challenges(page):
     expect(method.locator("p")).to_be_hidden()
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
 
+    insights.locator(":scope > summary").click()
+    weekly.locator(":scope > summary").click()
+    history.locator(":scope > summary").click()
+    expect(history.locator(".learning-card").first).to_be_visible()
+    expect(history).to_contain_text("No completed full-syllabus mocks yet.")
+    assert history.locator(".panel-text-link").bounding_box()["height"]>=44
+    history.locator(":scope > summary").click()
     page.evaluate("window.scrollTo(0,0)")
 
 def verify_daily_palette(page):
@@ -314,10 +329,16 @@ def verify_video_folders(page):
             home.goto(page.url.split("?")[0])
             expect(home.locator("#video-resume-panel")).to_be_visible()
             expect(home.locator("#video-resume-panel > summary .youtube-play-icon")).to_be_visible()
+            expect(home.locator("#video-resume-panel")).not_to_have_attribute("open","")
+            expect(home.locator("#home-video-resume")).to_be_hidden()
+            home.locator("#video-resume-panel > summary").click()
+            expect(home.locator("#home-video-resume .video-watch-link")).to_be_visible()
             expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
             expect(home.locator("#home-video-resume .video-watch-link")).to_have_attribute("href","https://www.youtube.com/watch?v="+vid)
             assert home.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
             home.reload()
+            expect(home.locator("#video-resume-panel")).not_to_have_attribute("open","")
+            home.locator("#video-resume-panel > summary").click()
             expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
             home.locator("#home-video-resume .video-done-toggle").click()
             expect(home.locator("#home-video-resume .video-watch-link")).to_have_count(0)
@@ -588,12 +609,30 @@ def verify_master_series(page, inventory):
         expect(exam.locator("#exam .palette button")).to_have_count(40)
         expect(exam.locator("#exam .result-card")).to_have_count(0)
         keys=exam.evaluate("""async p=>parseBank(await (await fetch('./source-cache/'+p)).text()).items.slice(0,2).map(q=>q.key)""",rec["path"])
+        # Isolated local streak: merely starting, navigating, reviewing or failing to
+        # persist an answer must not count a day. Count only an actual saved selection.
+        day_key=exam.evaluate("()=>NursingStreak.DAY_PREFIX+NursingStreak.localStudyDay(new Date())")
+        assert exam.evaluate("k=>localStorage.getItem(k)",day_key) is None
+        exam.get_by_role("button",name="Mark for review").click()
+        exam.get_by_role("button",name="Remove review mark").click()
+        exam.get_by_role("button",name="Next",exact=True).click()
+        exam.get_by_role("button",name="Previous",exact=True).click()
+        assert exam.evaluate("k=>localStorage.getItem(k)",day_key) is None
+        first_wrong=next(k for k in "ABCD" if k!=keys[0])
+        exam.evaluate("""()=>{const original=Storage.prototype.setItem;window.__testMasterSetItem=original;Storage.prototype.setItem=function(k,v){if(k.startsWith('nursing-master-series-v1:active:'))throw new Error('Simulated attempt persistence failure');return original.call(this,k,v)}}""")
+        try:
+            exam.locator("input[name=answer][value="+first_wrong+"]").check()
+            assert exam.evaluate("k=>localStorage.getItem(k)",day_key) is None
+        finally:
+            exam.evaluate("""()=>{Storage.prototype.setItem=window.__testMasterSetItem;delete window.__testMasterSetItem}""")
         exam.locator("input[name=answer][value="+keys[0]+"]").check()
+        assert exam.evaluate("k=>localStorage.getItem(k)",day_key)=="1"
         exam.wait_for_timeout(200)
         exam.get_by_role("button",name="Next",exact=True).click()
         wrong=next(k for k in "ABCD" if k!=keys[1])
         exam.locator("input[name=answer][value="+wrong+"]").check()
         exam.get_by_role("button",name="Mark for review").click()
+        assert exam.evaluate("()=>NursingStreak.readRecordedDays().length")==1
         key="nursing-master-series-v1:active:"+rec["path"]
         exam.get_by_role("button",name="Save and leave").click()
         expect(card.get_by_role("button",name="Resume timed attempt")).to_be_visible()
@@ -667,6 +706,8 @@ def verify_master_series(page, inventory):
         card.locator(".history button").first.click()
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
         expect(exam.locator(".answer-review-card")).to_have_count(20)
+        assert exam.evaluate("()=>NursingStreak.readRecordedDays().length")==1
+        print("Local streak: only successfully persisted selected answers count, no duplicate across navigation/history",flush=True)
         print("Post-submit review: correct/incorrect/unanswered options, explanations, official link, subject rows, pagination and history replay fit at "+str(page.viewport_size),flush=True)
         print("Mains simulator: exact paper, negative score, section locks, timed history, subject accuracy and viewport passed",flush=True)
     finally:
@@ -686,13 +727,15 @@ def verify_mission_goal(page, inventory):
     assert 0<=distinct<=scoreable<=active
     assert goal["remainingQuestions"]==max(0,48000-distinct)
     assert abs(goal["completionPercent"]-distinct*100/48000)<=0.0050001
-    section=page.locator("#mission-goal")
-    expect(section).to_have_count(1)
-    expect(section).to_be_visible()
-    expected_text=page.evaluate("(g)=>[g.distinctStems,g.targetQuestions,g.completionPercent,g.remainingQuestions].map(n=>n.toLocaleString('en-IN'))",goal)
-    expect(section.locator("p")).to_have_text(f"{expected_text[0]} / {expected_text[1]} distinct scoreable stems · {expected_text[2]}% · {expected_text[3]} remaining")
-    meter=section.locator("progress")
-    assert meter.evaluate("e=>[e.max,e.value]")==[48000,min(distinct,48000)]
+    # Publication mission is internal inventory, not personal study progress.
+    expect(page.locator("#mission-goal")).to_have_count(0)
+    expect(page.locator("#metrics-status")).to_be_hidden()
+    streak=page.locator("#metrics .metrics-streak")
+    expect(streak).to_be_visible()
+    expect(streak.locator(".streak-day")).to_have_count(7)
+    expect(streak.locator(".streak-check-in")).to_have_count(0)
+    expect(streak.locator(".streak-stat")).to_have_count(2)
+    expect(page.locator("#metrics-totals [data-category=videos] [data-pending-videos]")).to_have_text("Unwatched videos →")
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
     # Metrics reports the same full-vs-mini split as the chapter Library, both
     # inside the selected chapter and across the whole catalog.
@@ -838,9 +881,9 @@ try:
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
-        for panel_id in ("#performance-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         count = int(page.locator("#chapter-total").text_content())
@@ -856,6 +899,8 @@ try:
         assert page.locator(".study-day-date").first.evaluate("e=>e.textContent===new Date(localDay()+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'})")
         expect(page.locator(".topbar .github-link")).to_have_count(0)
         assert page.evaluate("()=>DOMPurify.version==='3.4.17'")
+        # Presentation-only source link policy: retain evidence labels, official PDFs and videos.
+        assert page.evaluate("""()=>{const holder=document.createElement('div'),raw='[**Provider report**](https://www.nprep.in/example) · [Provider file](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/example.pdf) · [Official PDF](https://www.aiims.edu/example.pdf) · [Video](https://www.youtube.com/watch?v=example) · [Lookalike host](https://nprep.in.example.org/sample)',before=raw;renderQuiz(holder,raw,'Chapters/Respiratory-System/MCQs/Example.md');const links=[...holder.querySelectorAll('a[href]')].map(a=>[a.textContent,a.href]);return raw===before&&holder.querySelector('span strong')?.textContent==='Provider report'&&holder.textContent.includes('Provider file')&&!links.some(([label])=>label.startsWith('Provider'))&&links.some(([label,href])=>label==='Official PDF'&&href==='https://www.aiims.edu/example.pdf')&&links.some(([label,href])=>label==='Video'&&href.startsWith('https://www.youtube.com/'))&&links.some(([label,href])=>label==='Lookalike host'&&href==='https://nprep.in.example.org/sample')}""")
         assert page.evaluate("""()=>{const holder=document.createElement('div');holder.innerHTML=DOMPurify.sanitize('<details><summary>Answer</summary><p>Safe text</p></details><script>unsafe</script><img src=x onerror=unsafe>',{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});return !!holder.querySelector('details summary')&&!holder.querySelector('script,[onerror]')}""")
         assert page.locator(".topbar").evaluate("e=>getComputedStyle(e).position")== "sticky"
         # React shell deliberately changes desktop navigation to a collapsible rail.
@@ -871,6 +916,11 @@ try:
         expect(page.locator("body")).not_to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
         page.locator(".studio-find").click()
         expect(page.locator(".studio-search-dialog")).to_be_visible()
+        assert page.locator(".studio-search-dialog").bounding_box()["width"]<=391
+        expect(page.locator(".studio-search-box > svg")).to_have_count(0)
+        expect(page.locator(".studio-search-box input")).to_be_focused()
+        assert page.locator(".studio-search-box button").bounding_box()["height"]>=44
+        assert page.locator(".topbar .brand .brand-accent").evaluate("e=>parseFloat(getComputedStyle(e).marginInlineStart)>0 && e.textContent==='Pe'")
         page.locator(".studio-search-box input").fill("respiratory")
         expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FREADME.md']")).to_be_visible()
         expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FMCQs%2F']")).to_be_visible()
@@ -891,6 +941,8 @@ try:
         total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
         expect(page.locator("#home-question-inventory")).to_have_count(0)
         expect(page.locator("#library-overview")).to_be_hidden()
+        expect(page.locator("#performance-panel")).not_to_have_attribute("open","")
+        page.locator("#performance-panel > summary").click()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
         verify_ambient_cards(page,".performance-period",3)
@@ -967,9 +1019,9 @@ try:
         page.locator("#home-link").click()
         expect(page.locator("#home")).to_be_visible()
         expect(page.locator("#library")).to_be_hidden()
-        for panel_id in ("#performance-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         page.locator("#library-link").click()
@@ -1122,9 +1174,13 @@ try:
         ready(page)
         expect(page.locator(".pyq-card").first).to_be_visible()
         expect(page.locator(".pyq-card").first.locator(".pyq-options li")).to_have_count(4)
-        expect(page.locator(".pyq-card").first.locator(".pyq-exam-source a")).to_be_visible()
+        official_exam_source=page.locator(".pyq-card").first.locator(".pyq-exam-source a")
+        expect(official_exam_source).to_be_visible()
+        expect(official_exam_source).to_have_attribute("href","https://gmch.chdadmnrectt.in/pdf/qns-ans-booklet-2025.pdf")
+        expect(page.locator(".pyq-card a[href*='testbook.com']")).to_have_count(0)
         expect(page.locator(".pyq-card").first.locator(".pyq-explanation")).not_to_have_attribute("open","")
         page.locator(".pyq-card").first.locator(".pyq-explanation summary").click()
+        expect(page.locator(".pyq-card").first.locator(".pyq-explanation")).to_contain_text("Retrieved source")
         expect(page.locator(".pyq-card").first.locator(".pyq-source-links a.video-link").first).to_be_visible()
         no_overflow(page)
         print("Metrics totals, topic filter, PYQ cards, original explanation and source video links passed.",flush=True)
@@ -1558,7 +1614,8 @@ try:
         assert "questionKey=" in history.locator(".timing-history-row a").first.get_attribute("href")
         history.locator(".timing-history > summary").click()
         history.locator(":scope > summary").click()
-        page.locator("#recent-panel > summary").click()
+        if page.locator("#recent-panel").get_attribute("open") is None:
+            page.locator("#recent-panel > summary").click()
         expect(page.locator("#recent .recent-card").first).to_be_visible()
         expect(page.locator("#recent .recent-continue").first).to_have_text("Resume study →")
         expect(page.locator("#home .recent-labels, #home .recent-entry .study-tag, #home .recent-entry .tracked-resource-status")).to_have_count(0)
@@ -1713,14 +1770,16 @@ try:
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
             expect(mobile.locator("#chapters .chapter")).to_have_count(0)
-            for panel_id in ("#performance-panel","#daily-panel"):
+            for panel_id in ("#recent-panel","#daily-panel"):
                 expect(mobile.locator(panel_id)).to_have_attribute("open","")
-            for panel_id in ("#recent-panel","#saved-panel"):
+            for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
                 expect(mobile.locator(panel_id)).not_to_have_attribute("open","")
                 expect(mobile.locator(panel_id+" > .study-panel-body")).to_be_hidden()
             no_overflow(mobile)
             if width<=600:
                 expect(mobile.locator("#library-overview")).to_be_hidden()
+                expect(mobile.locator("#performance-panel")).not_to_have_attribute("open","")
+                mobile.locator("#performance-panel > summary").tap()
                 expect(mobile.locator("#performance-panel")).to_have_attribute("open","")
                 expect(mobile.locator(".performance-period")).to_have_count(3)
                 verify_ambient_cards(mobile,".performance-period",3)
@@ -1769,6 +1828,15 @@ try:
                     box=mobile.locator(selector).bounding_box()
                     assert bar["y"] <= box["y"] and box["y"]+box["height"] <= bar["y"]+bar["height"]+1
 
+                if width in (320,390):
+                    mobile.locator(".studio-find").tap()
+                    expect(mobile.locator(".studio-search-dialog")).to_be_visible()
+                    assert mobile.locator(".studio-search-dialog").bounding_box()["width"]<=width-19
+                    assert mobile.locator(".studio-search-results a").first.bounding_box()["height"]>=44
+                    assert mobile.locator(".studio-search-box button").bounding_box()["height"]>=44
+                    mobile.keyboard.press("Escape")
+                    expect(mobile.locator(".studio-search-dialog")).to_be_hidden()
+                    expect(mobile.locator(".studio-find")).to_be_focused()
                 mobile.locator("#nav-more>summary").tap()
                 mobile.keyboard.press("Escape")
                 expect(mobile.locator("#saved-link")).not_to_be_visible()

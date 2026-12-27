@@ -1,27 +1,35 @@
-/* Shared compact rhythm for personal Home challenges. Keep all actions at the
-   design-system touch target and all result/availability messages accessible. */
-.studio-react #home :is(#chapter-insights-panel,#weekly-challenge-panel) > .study-panel-body{
-  display:grid;gap:var(--ds-gap,8px);padding:var(--ds-card-pad,10px);min-width:0;
+/* Secondary Home disclosures: native details semantics, shared Recent Study
+   card rhythm, and comfortable touch targets without oversized controls. */
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel):not([open])>.study-panel-body{display:none}
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel)>summary{min-height:44px;cursor:pointer}
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel)>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel)[open]>.study-panel-body{display:grid;gap:var(--ds-gap,8px);padding:var(--ds-card-pad,10px);min-width:0}
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel) :is(h3,p){margin:0;overflow-wrap:anywhere}
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel) h3{font-size:.94rem;line-height:1.35;font-weight:700}
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel) .learning-card{
+ display:grid;align-content:start;gap:5px;min-width:0;padding:9px 10px;border:1px solid var(--line);border-radius:var(--ds-radius,9px);background:var(--paper);
 }
-#chapter-insights-panel :is(.learning-challenge,.learning-analytics){display:grid;gap:var(--ds-gap,8px);min-width:0}
-#chapter-insights-panel .learning-challenge{padding-bottom:var(--ds-gap,8px);border-bottom:1px solid var(--line,currentColor)}
-#chapter-insights-panel .learning-analytics{margin-top:0}
-#chapter-insights-panel .learning-analytics .learning-analytics{margin-top:var(--ds-gap,8px)}
-:is(#chapter-insights-panel,#weekly-challenge-panel) h3,
-:is(#chapter-insights-panel,#weekly-challenge-panel) p{margin:0;overflow-wrap:anywhere}
-:is(#chapter-insights-panel,#weekly-challenge-panel) h3{font-size:1rem;line-height:1.35}
-#chapter-insights-panel .learning-heading-row,
-#chapter-insights-panel .learning-actions{display:flex;align-items:center;gap:var(--ds-gap,8px);flex-wrap:wrap;min-width:0}
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel) .learning-label{justify-self:start;max-width:100%;font-size:.73rem;line-height:1.35;font-weight:700;color:var(--accent);background:var(--accent-bg);border-radius:5px;padding:2px 6px;overflow-wrap:anywhere}
+#chapter-insights-panel :is(.learning-challenge,.learning-analytics){display:grid;gap:8px;min-width:0}
+#chapter-insights-panel .learning-analytics{margin:0}
+#chapter-insights-panel .learning-heading-row,#chapter-insights-panel .learning-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
 #chapter-insights-panel .learning-heading-row{justify-content:space-between}
-#chapter-insights-panel .learning-heading-row > *{min-width:0;max-width:100%}
-#chapter-insights-panel .learning-heading-row > p{flex:0 1 auto}
-#chapter-insights-panel progress{width:100%;height:.65rem;accent-color:var(--accent)}
-#chapter-insights-panel .learning-actions > :is(a,button),
-#weekly-challenge-panel .panel-text-link{min-height:var(--ds-control,44px);min-width:44px;max-width:100%;width:max-content;white-space:normal;justify-self:start}
-#chapter-insights-panel .learning-share-button{padding:7px 12px;font-size:.8rem}
+#chapter-insights-panel .learning-heading-row>*{min-width:0;max-width:100%}
+#chapter-insights-panel .learning-heading-row>p{flex:0 1 auto}
+#chapter-insights-panel progress{width:100%;height:.55rem;accent-color:var(--accent)}
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel) :is(.panel-text-link,.learning-share-button){
+ display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;max-width:100%;width:max-content;white-space:normal;justify-self:start;
+ padding:5px 9px;font-size:.78rem;line-height:1.3;border:1px solid var(--line);border-radius:var(--ds-radius,9px);background:var(--accent-bg);color:var(--accent);text-decoration:none;box-sizing:border-box;
+}
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel) :is(.panel-text-link,.learning-share-button):hover{border-color:var(--accent);text-decoration:none}
+#home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel) :is(.panel-text-link,.learning-share-button):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #chapter-insights-panel .learning-share-status:empty{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-#chapter-insights-panel .learning-method > summary{min-height:var(--ds-control,44px);box-sizing:border-box;padding:10px 0;cursor:pointer;color:var(--muted)}
-#chapter-insights-panel .learning-method[open] > p{padding-bottom:var(--ds-gap,8px)}
-#chapter-insights-panel .insight-copy{min-width:0;width:100%;overflow-wrap:anywhere}
-#chapter-insights-panel .insight-metrics{display:flex;flex-wrap:wrap;gap:.35rem}
-#chapter-insights-panel .learning-recommendation{margin-top:.45rem}
+#chapter-insights-panel .learning-method>summary{min-height:44px;box-sizing:border-box;padding:10px 0;cursor:pointer;color:var(--muted);font-size:.8rem}
+#chapter-insights-panel .learning-method[open]>p{padding-bottom:8px}
+#chapter-insights-panel .insight-copy{display:grid;gap:5px;min-width:0;width:100%;overflow-wrap:anywhere}
+#home :is(#chapter-insights-panel,#full-syllabus-history-panel) .insight-metrics{display:flex;flex-wrap:wrap;gap:4px}
+#chapter-insights-panel .learning-recommendation{margin:0}
+@media(max-width:600px){
+ #home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel) .learning-card{padding:8px;gap:5px}
+ #home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel)>summary{font-size:.9rem}
+}
