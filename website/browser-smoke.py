@@ -1701,7 +1701,7 @@ try:
         expect(page.locator(".quiz-panel")).to_contain_text("44 questions available for practice")
         expect(page.locator("#content h1").first).to_have_text("Day 1 — Respiratory Anatomy & Physiology")
         page.get_by_role("button",name="Learn with instant feedback").click()
-        expect(page.locator(".question-stem .difficulty-label[data-level=easy]")).to_be_visible()
+        expect(page.locator(".question-meta .difficulty-label[data-level=easy]")).to_be_visible()
         expect(page.get_by_role("button",name="Check answer")).to_have_attribute("data-ui-icon","check")
         expect(page.locator(".original-explanation")).to_have_count(0)
         page.locator("input[name=learn-choice][value=B]").check()
@@ -2584,7 +2584,7 @@ try:
             difficulty.select_option("easy")
             audit_page.get_by_role("button",name="Learn with instant feedback").click()
             expect(audit_page.locator(".question-meta h3")).to_have_text(f"Question 1 / {fixture2['counts']['easy']}")
-            expect(audit_page.locator(".question-stem .difficulty-label[data-level=easy]")).to_be_visible()
+            expect(audit_page.locator(".question-meta .difficulty-label[data-level=easy]")).to_be_visible()
             audit_page.get_by_role("button",name="Exit learning").click()
             assert audit_page.evaluate("(p)=>readHistoryRows().filter(r=>r.path===p&&r.completedAt===null&&r.score===1).length",sample)==1
             assert audit_page.evaluate("(p)=>localStorage.getItem('nursing-attempt-v1:'+p)",sample)==fixture2["attempt"]

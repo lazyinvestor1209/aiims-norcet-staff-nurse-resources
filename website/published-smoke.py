@@ -2053,7 +2053,7 @@ with sync_playwright() as p:
         level.select_option("easy")
         page.get_by_role("button",name="Learn with instant feedback").click()
         expect(page.locator(".question-meta h3")).to_have_text(f"Question 1 / {insights_fixture['easy']}")
-        expect(page.locator(".question-stem .difficulty-label[data-level=easy]")).to_be_visible()
+        expect(page.locator(".question-meta .difficulty-label[data-level=easy]")).to_be_visible()
         page.get_by_role("button",name="Exit learning").click()
         page.goto(base+"?build="+commit)
         for theme in ("light","dark"):
