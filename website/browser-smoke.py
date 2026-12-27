@@ -1158,6 +1158,12 @@ try:
         overview_img.scroll_into_view_if_needed()
         page.wait_for_function("Array.from(document.querySelectorAll('#content img')).some(i => i.src.includes('/Chapters/Respiratory-System/Assets/respiratory-tract.svg') && i.complete && i.naturalWidth > 0)",timeout=30000)
         print("Chapter-relative README image resolved and decoded.",flush=True)
+        raw_mock="Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-04-120.md"
+        page.goto(base+"?"+urlencode({"doc":raw_mock}))
+        ready(page)
+        expect(page.locator("#content .difficulty-label").first).to_be_visible()
+        assert page.locator("#content").evaluate("""e=>[...e.querySelectorAll('p')].filter(p=>!p.closest('details')).every(p=>!/\\b(?:Question ID|Topic)\\s*:/.test(p.textContent))""")
+        assert page.evaluate("""async p=>{const original=await read(p),compact=compactRawQuestionMetadata(original),a=parseBank(original).items,b=parseBank(compact).items;const refs=s=>s.match(/\\[[^\\]]+\\]\\([^)]+\\)/g)||[];return a.length===120&&b.length===a.length&&original.includes('Question ID:')&&!compact.includes('Question ID:')&&JSON.stringify(refs(original))===JSON.stringify(refs(compact))&&a.every((q,i)=>q.stem===b[i].stem&&q.key===b[i].key&&JSON.stringify(q.options)===JSON.stringify(b[i].options)&&q.explanation===b[i].explanation)}""",raw_mock)
         page.goto(base + "?" + urlencode({"doc": sample}))
         ready(page)
         expect(page.locator("#content .difficulty-label[data-level=easy]").first).to_be_visible()
