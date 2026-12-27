@@ -957,15 +957,23 @@ try:
         expect(theme_picker).to_be_visible()
         assert theme_picker.bounding_box()["height"]>=44
         assert theme_picker.locator("option").all_text_contents()==["System","Sky","Mint","Warm sand","Midnight","Forest dark"]
-        for preset,scheme,bg in (("sky","light","rgb(238, 244, 251)"),("mint","light","rgb(239, 247, 243)"),("sand","light","rgb(248, 243, 233)"),("midnight","dark","rgb(17, 27, 45)"),("forest","dark","rgb(20, 36, 30)")):
+        # Library is an overview: Sky and Mint intentionally retain the approved mint canvas.
+        # The preset's generic background, accent and action still change independently.
+        for preset,scheme,bg,canvas,accent,root_color in (
+            ("sky","light","#eef4fb","#f2f7f6","#215a9a","rgb(242, 247, 246)"),
+            ("mint","light","#eff7f3","#f2f7f6","#196550","rgb(242, 247, 246)"),
+            ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)"),
+            ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)"),
+            ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)")):
             theme_picker.select_option(preset)
             expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
             expect(page.locator("html")).to_have_attribute("data-theme",scheme)
-            # Wait for the computed style to settle after the native change event.
+            # Wait for the computed overview canvas to settle after the native change event.
             try:
-                page.wait_for_function("(bg)=>getComputedStyle(document.documentElement).backgroundColor===bg",arg=bg,timeout=3000)
+                page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
             finally:
-                assert page.evaluate("getComputedStyle(document.documentElement).backgroundColor")==bg, (preset,bg,page.evaluate("getComputedStyle(document.documentElement).backgroundColor"),page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()"))
+                actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [s.backgroundColor,...['--bg','--workspace-canvas','--accent','--theme-action','--ds-action'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
+                assert actual==[root_color,bg,canvas,accent,accent,accent,scheme], (preset,actual,[root_color,bg,canvas,accent,accent,accent,scheme])
         theme_picker.select_option("sky")
         expect(page.locator("html")).to_have_attribute("data-theme","light")
         hrefs = cards.evaluate_all("(items) => items.map(a => a.href)")
