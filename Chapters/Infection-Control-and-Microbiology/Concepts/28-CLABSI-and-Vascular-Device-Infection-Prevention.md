@@ -4,37 +4,37 @@
 
 ## Basic concept
 
-Central venous catheter (CVC) ek flexible tube hai jiska tip central circulation mein terminate karta hai. Iske through selected medicines, nutrition aur fluids diye ja sakte hain. PICC arm ki vein se insert hota hai lekin tip central location mein hoti hai. Midline ka tip central location mein nahi hota. Isliye har long IV catheter central line nahi hai.
+A central venous catheter (CVC) is a flexible tube whose tip ends in the central circulation. Selected medicines, nutrition and fluids can be administered through it. A peripherally inserted central catheter (PICC) enters through a vein in the arm but ends in a central location. A midline catheter does not have a central tip. Therefore, not every long IV catheter is a central line.
 
-Skin normally microbes ko blood tak pahunchne se rokti hai. Jab catheter insert hota hai toh ye barrier cross hota hai. Microbes skin se catheter ki outer surface ke along ya contaminated connector se lumen ke andar travel kar sakte hain. Biofilm ek microbial community hai jo protective matrix bana kar catheter par persist kar sakti hai. Isliye insertion ke saath har access aur maintenance step important hai.
+The skin normally prevents microbes from reaching the blood. Catheter insertion crosses that protective barrier. Microbes can travel along the outside of the catheter or enter its inner channel (lumen) through a contaminated connector. A biofilm is a microbial community that forms a protective matrix and can persist on the catheter. This is why every step of insertion, access and maintenance is important.
 
-CLABSI standardized surveillance association hai. CRBSI clinical catheter-related bloodstream infection hai jisme catheter source ko establish karne ke liye additional microbiological evidence relevant hota hai. Dono ko identical mat samjho.
+CLABSI is a standardized surveillance association. CRBSI means a clinical catheter-related bloodstream infection, where additional microbiological evidence is relevant to establishing the catheter as the source. They are not identical.
 
 ## Insertion prevention bundle
 
-Patient ki treatment requirement ke according least invasive suitable access aur minimum required lumens choose kiye jaate hain. Adult non-tunneled CVC site selection mein infection risk ke saath mechanical risk bhi consider karo. Advanced kidney disease mein subclavian stenosis future dialysis access compromise kar sakti hai. Site decision trained clinician karta hai.
+Choose the least invasive suitable access and the minimum number of lumens needed for the patient's treatment. For an adult non-tunneled CVC, consider mechanical risks as well as infection risk when selecting the site. In advanced kidney disease, subclavian vein narrowing can compromise future dialysis access. A trained clinician decides the site.
 
-Hand hygiene ke baad cap, mask, sterile gown, sterile gloves aur sterile full-body drape use karo. Ye maximal sterile barrier hai. Ultrasound guidance mein sterile field ke andar sterile probe cover aur sterile gel use karo. Guidewire contaminate ho jaaye toh sterile replacement arrange karo. Adult CVC skin preparation mein CDC alcoholic chlorhexidine above 0.5% recommend karta hai, unless contraindicated. Product ko prescribed drying time do. Allergy mein appropriate alternative use karo. Neonates mein product aur age-specific precautions important hain. Emergency insertion mein asepsis assured nahi thi toh CDC as soon as possible and within 48 hours replacement recommend karta hai.
+After hand hygiene, use a cap, mask, sterile gown, sterile gloves and a sterile full-body drape. This is called maximal sterile barrier protection. For ultrasound guidance, use a sterile probe cover and sterile gel within the sterile field. If the guidewire becomes contaminated, arrange sterile replacement. For adult CVC skin preparation, CDC recommends alcoholic chlorhexidine above 0.5% unless contraindicated. Allow the prescribed product drying time. Use an appropriate alternative if there is an allergy. Product- and age-specific precautions are important in neonates. If asepsis could not be assured during emergency insertion, CDC recommends replacement as soon as possible and within 48 hours.
 
 ## Maintenance
 
 | Care | Why it matters |
 |---|---|
-| Hand hygiene and connector disinfection before access | Microbial entry into lumen kam hoti hai |
-| Sterile site dressing | Skin barrier breach ko protect karti hai |
-| Prompt replacement of wet, loose or soiled dressings | Compromised barrier restore hoti hai |
-| Daily necessity review | Unnecessary line exposure reduce hoti hai |
-| Monitor site and systemic symptoms | Infection ya other complication jaldi detect ho sakti hai |
+| Hand hygiene and connector disinfection before access | Reduces entry of microbes into the lumen |
+| Sterile site dressing | Protects the break in the skin barrier |
+| Prompt replacement of wet, loose or soiled dressings | Restores a compromised barrier |
+| Daily necessity review | Reduces unnecessary line exposure |
+| Monitor site and systemic symptoms | Helps detect infection or another complication earlier |
 
-CDC short-term adult CVC transparent dressings at least every seven days and gauze every two days recommend karta hai. Compromised dressing ka earlier replacement chahiye. Oozing site par sterile gauze useful hai. Pediatric dislodgement risk aur product-specific guidance consider karo. Approved chlorhexidine-impregnated dressings appropriate adults mein recommended hain. Premature neonates mein serious skin reactions ke concern se ye dressings recommended nahi hain.
+CDC recommends changing transparent dressings on short-term adult CVCs at least every seven days and gauze dressings every two days. A compromised dressing must be replaced earlier. Sterile gauze is useful at an oozing site. Consider pediatric dislodgement risks and product-specific guidance. Approved chlorhexidine-impregnated dressings are recommended for appropriate adult patients. They are not recommended for premature neonates because of the risk of serious skin reactions.
 
-Hub ko approved antiseptic method se disinfect karo aur dry hone do. Disinfected hub nonsterile surface touch kare toh repeat disinfection karo. Flush solution, frequency aur volume device-specific protocol se decide hote hain. Resistance aaye toh force mat karo. Cracked ya leaking lumen use stop karke urgent assessment arrange karo. Catheter site ko water mein submerge mat karo. Routine systemic antibiotics ya scheduled central line exchange solely for prevention recommended nahi hai. Selected recurrent CRBSI cases mein specialist antimicrobial lock consider kar sakta hai.
+Disinfect the hub using an approved antiseptic method and allow it to dry. If the disinfected hub touches a nonsterile surface, disinfect it again. Follow device-specific protocol for flush solution, frequency and volume. Do not force a flush if there is resistance. Stop using a cracked or leaking lumen and arrange urgent assessment. Do not submerge the catheter site in water. Routine systemic antibiotics or scheduled central line exchange solely for prevention are not recommended. A specialist may consider an antimicrobial lock in selected cases of recurrent CRBSI.
 
 ## Clinical scenario and diagnostic reasoning
 
-Maan lo patient parenteral nutrition receive kar raha hai aur suddenly rigors aur hypotension develop hote hain. Nurse immediately sepsis assessment aur emergency escalation karti hai. Insertion site clean dikhne par bhi bloodstream infection possible hai. Clinician-directed paired peripheral aur catheter cultures appropriately labeled and timed collect ho sakti hain. Urgent treatment materially delay mat karo.
+Imagine a patient receiving parenteral nutrition suddenly develops rigors and hypotension. The nurse immediately assesses for sepsis and activates emergency escalation. Bloodstream infection is possible even when the insertion site looks clean. Clinician-directed paired peripheral and catheter cultures can be collected with appropriate labeling and timing. Do not materially delay urgent treatment.
 
-Validated paired cultures mein same organism catheter sample se at least two hours earlier positive ho toh catheter source support ho sakta hai. Ye differential time to positivity hai. Full clinical context check karo. Asymptomatic removed catheter tips routinely culture mat karo. Suspected infected non-tunneled line ko same guidewire par exchange karna avoid karo. Fever alone automatic line removal indication nahi hai. Source, severity, organism aur access needs clinician review karta hai.
+With validated paired cultures, growth of the same organism in the catheter sample at least two hours earlier than the peripheral sample may support the catheter as the source. This is called differential time to positivity. Consider the full clinical context. Do not routinely culture removed catheter tips in asymptomatic patients. Avoid exchanging a suspected infected non-tunneled line over the same guidewire. Fever alone is not an automatic indication for line removal. A clinician reviews source, severity, organism and access needs.
 
 ```mermaid
 flowchart TD
@@ -48,9 +48,9 @@ flowchart TD
 
 ## Surveillance and quality
 
-NHSN 2026 CLABSI reporting mein eligible laboratory-confirmed BSI aur eligible central line on event date or previous day required hain. Full access, duration and secondary attribution criteria check karo. Line association alone catheter causation prove nahi karti. Standard inpatient location denominator mein one patient with multiple central lines generally one central line-day count hota hai. Special location/category rules manual se verify karo.
+NHSN 2026 CLABSI reporting requires an eligible laboratory-confirmed bloodstream infection and an eligible central line on the date of event or previous day. Check the complete access, duration and secondary attribution criteria. Association with a line alone does not prove the catheter caused the infection. In the standard inpatient location denominator, one patient with multiple central lines generally counts as one central line-day. Verify special location and category rules in the manual.
 
-Rate = eligible CLABSI events / central line-days × 1000. Example 3 events / 750 line-days × 1000 = 4. Bundle adherence aur infection rate alag indicators hain. Persistent infections mein actual practices, denominator quality, supplies, training aur patient risk review karo.
+Rate = eligible CLABSI events / central line-days × 1000. Example: 3 events / 750 line-days × 1000 = 4. Bundle adherence and infection rate are separate indicators. If infections persist, review actual practices, denominator quality, supplies, training and patient risks.
 
 ## Sources and videos
 
