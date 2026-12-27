@@ -14,13 +14,13 @@ Revisions included the Q8/Q9/Q76/Q111 replacements, every correct explanation ex
 
 | Provider | Public discovery | Scope and limitation |
 |---|---|---|
-| Nursing Wallah by PW | https://www.youtube.com/watch?v=Df7M8SafFoo | Introductory nutrition and dietetics foundation concepts; not verified item-level NORCET paper or matching transcript. |
-| Utkarsh Nursing Classes | https://www.youtube.com/watch?v=8v2RiE-3rCQ | NORCET 10 nutrition revision and MCQ/PYQ video description; no exact playback timestamp or item claim. |
-| NPrep | https://nprep.in/courses/bsc-nursing/1st-year/ | First-year applied nutrition syllabus and nursing clinical integration; no free item-level nutrition clip authenticated. |
-| Adda247 Nursing | https://www.youtube.com/watch?v=LFZdFmcXSk0 | Railway Nursing Officer 2024 nutrition practice; national nursing-exam relevance but not official NORCET question provenance. |
-| Vijay Education | https://www.youtube.com/watch?v=awf-fsFp-Vo | Nutrition unit nursing entrance MCQ class; entrance focus not NORCET-specific, not used to certify exam level. |
+| Nursing Wallah by PW | YouTube video ID Df7M8SafFoo | Introductory nutrition and dietetics foundation concepts; not verified item-level NORCET paper or matching transcript. |
+| Utkarsh Nursing Classes | YouTube video ID 8v2RiE-3rCQ | NORCET 10 nutrition revision and MCQ/PYQ video description; no exact playback timestamp or item claim. |
+| NPrep | Provider first-year BSc Nursing course description | First-year applied nutrition syllabus and nursing clinical integration; no free item-level nutrition clip authenticated. |
+| Adda247 Nursing | YouTube video ID LFZdFmcXSk0 | Railway Nursing Officer 2024 nutrition practice; national nursing-exam relevance but not official NORCET question provenance. |
+| Vijay Education | YouTube video ID awf-fsFp-Vo | Nutrition unit nursing entrance MCQ class; entrance focus not NORCET-specific, not used to certify exam level. |
 
-Search results and channel/video descriptions verified at discovery, but exact playback/transcripts and timestamps not accessible for all providers. Q001–Q120 item-level coaching alignment remains unverified. No copied coaching stems or answers, no invented timestamps, no fabricated question-level exam metadata. These links are internal research only, not learner-facing clinical citations.
+Search results and channel/video descriptions verified at discovery, but exact playback/transcripts and timestamps not accessible for all providers. Q001–Q120 item-level coaching alignment remains unverified. No copied coaching stems or answers, no invented timestamps, no fabricated question-level exam metadata. Provider names and descriptive locators are recorded without external coaching hyperlinks. They are research provenance only, not clinical citations.
 
 ## Primary reference map
 
