@@ -189,6 +189,14 @@ def verify_compact_theory_card(page):
 def verify_compact_challenges(page):
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
+    history=page.locator("#full-syllabus-history-panel")
+    for panel in (insights,weekly,history):
+        expect(panel.locator(":scope > summary")).to_be_visible(timeout=30000)
+        expect(panel).not_to_have_attribute("open","")
+        expect(panel.locator(":scope > .study-panel-body")).to_be_hidden()
+        assert panel.locator(":scope > summary").bounding_box()["height"]>=44
+    insights.locator(":scope > summary").click()
+    weekly.locator(":scope > summary").click()
     expect(insights.locator(".learning-actions > a")).to_be_visible(timeout=30000)
     expect(insights.locator(".learning-actions > button")).to_be_visible()
     expect(weekly.locator(".panel-text-link")).to_be_visible(timeout=30000)
@@ -203,7 +211,7 @@ def verify_compact_challenges(page):
     width=page.viewport_size["width"]
     if width>600:
         assert insights.locator(".learning-actions").evaluate("e=>{const [a,b]=[...e.children].map(x=>x.getBoundingClientRect());return Math.abs(a.top+a.height/2-b.top-b.height/2)<=3&&a.right<=b.left+2}")
-    # Fresh fixtures must remain compact without concealing either feature.
+    # Expanded fresh fixtures remain compact; both features are discoverable.
     ih,wh=insights.bounding_box()["height"],weekly.bounding_box()["height"]
     print(f"Compact Home challenges at {width}px: insights {ih:.1f}px; weekly {wh:.1f}px",flush=True)
     assert ih <= (350 if width>600 else 450), ih
@@ -215,6 +223,13 @@ def verify_compact_challenges(page):
     expect(method.locator("p")).to_be_hidden()
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
 
+    insights.locator(":scope > summary").click()
+    weekly.locator(":scope > summary").click()
+    history.locator(":scope > summary").click()
+    expect(history.locator(".learning-card").first).to_be_visible()
+    expect(history).to_contain_text("No completed full-syllabus mocks yet.")
+    assert history.locator(".panel-text-link").bounding_box()["height"]>=44
+    history.locator(":scope > summary").click()
     page.evaluate("window.scrollTo(0,0)")
 
 def verify_daily_palette(page):

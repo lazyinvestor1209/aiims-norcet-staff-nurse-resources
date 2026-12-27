@@ -62,13 +62,13 @@ const LearningInsights=(()=>{
   const byPrefix=prefix?candidates.filter(([p])=>p.split('/').at(-1).match(/^([0-9]+[A-Z]?)-/i)?.[1]?.toLowerCase()===prefix):[];
   return byPrefix.length===1?byPrefix[0][0]:null;
  }
- function masterSubjects(metrics,store){
-  const totals=new Map(),records=metrics?.masterSeries?.records;
+ function masterHistory(metrics,store){
+  const totals=new Map(),records=metrics?.masterSeries?.records;let papers=0,completedAttempts=0;
   for(const paper of safeArray(records)){
    if(paper.profile!=='norcet-mains-practice'||paper.slots!==160||paper.scoreable!==160||typeof paper.signature!=='string')continue;
    let history=[];try{history=JSON.parse(store.getItem('nursing-master-series-v1:history:'+paper.path)||'[]')}catch{}
-   const latest=safeArray(history).filter(r=>r?.signature===paper.signature&&Number.isFinite(r.finishedAt)&&Array.isArray(r.subjects)).sort((a,b)=>b.finishedAt-a.finishedAt)[0];
-   if(!latest)continue;
+   const valid=safeArray(history).filter(r=>r?.signature===paper.signature&&Number.isFinite(r.finishedAt)&&Array.isArray(r.subjects)).sort((a,b)=>b.finishedAt-a.finishedAt);
+   const latest=valid[0];if(!latest)continue;papers++;completedAttempts+=valid.length;
    for(const s of latest.subjects){
     if(!s||typeof s.chapter!=='string'||!Number.isInteger(s.correct)||!Number.isInteger(s.wrong)||!Number.isInteger(s.skipped)||Math.min(s.correct,s.wrong,s.skipped)<0)continue;
     const row=totals.get(s.chapter)||{chapter:s.chapter,correct:0,wrong:0,skipped:0,activeMs:null,partial:false};row.correct+=s.correct;row.wrong+=s.wrong;row.skipped+=s.skipped;
@@ -76,62 +76,82 @@ const LearningInsights=(()=>{
     row.partial ||= Boolean(s.activeMsPartial)||!Number.isFinite(s.activeMs);totals.set(s.chapter,row);
    }
   }
-  return [...totals.values()].sort((a,b)=>a.chapter.localeCompare(b.chapter));
+  return {papers,completedAttempts,subjects:[...totals.values()].sort((a,b)=>a.chapter.localeCompare(b.chapter))};
  }
+ function masterSubjects(metrics,store){return masterHistory(metrics,store).subjects}
  function savedChallenge(store){try{return JSON.parse(store.getItem(challengeKey)||'null')}catch{return null}}
  function saveChallenge(store,challenge){if(!challenge)return;try{store.setItem(challengeKey,JSON.stringify({day:challenge.day,path:challenge.path}))}catch{}}
  function timingLabel(ms){if(!Number.isFinite(ms))return 'Not recorded';const seconds=Math.round(ms/1000);return seconds>=60?Math.floor(seconds/60)+'m '+seconds%60+'s':seconds+'s'}
  function weakTopics(row){return row.topics.slice(0,3)}
- function shareText(streak,challenge){return 'Nursing Study Hub • Daily challenge: '+challenge.checked+'/'+challenge.target+' questions checked. Study streak: '+streak.current+' day'+(streak.current===1?'':'s')+'.'}
- return {studyStreak,activeBanks,chapterRows,conceptForTopic,masterSubjects,chooseChallenge,savedChallenge,saveChallenge,timingLabel,weakTopics,shareText};
+ function shareText(streak,challenge){return 'SarkariPe Nursing • Daily challenge: '+challenge.checked+'/'+challenge.target+' questions checked. Study streak: '+streak.current+' day'+(streak.current===1?'':'s')+'.'}
+ return {studyStreak,activeBanks,chapterRows,conceptForTopic,masterSubjects,masterHistory,chooseChallenge,savedChallenge,saveChallenge,timingLabel,weakTopics,shareText};
 })();
 function mountLearningInsights(){
  if(document.documentElement.dataset.initialPage==='inner')return;
  const source=document.getElementById('performance-panel');if(!source||document.getElementById('chapter-insights-panel'))return;
  const panel=node('details',undefined,'study-panel'),body=node('div',undefined,'study-panel-body');panel.id='chapter-insights-panel';
- panel.open=true;panel.append(node('summary','My chapter insights & daily challenge'),body);source.after(panel);
+ const historyPanel=node('details',undefined,'study-panel'),historyBody=node('div',undefined,'study-panel-body');historyPanel.id='full-syllabus-history-panel';
+ panel.append(node('summary','Chapter insights & daily challenge'),body);historyPanel.append(node('summary','Full-syllabus mock history'),historyBody);source.after(panel,historyPanel);
  let metrics=null,refreshPending=false;
  const label=p=>typeof knownTitle==='function'?knownTitle(p):p.split('/').at(-1).replace(/\.md$/i,'').replace(/-/g,' ');
  const link=(p,text,mode='')=>{const a=node('a',text,'panel-text-link');a.href='?doc='+encodeURIComponent(p)+mode;return a};
  const pill=(text)=>node('span',text,'insight-metric');
+ const card=(kind,title)=>{const item=node('article',undefined,'learning-card');if(kind)item.append(node('span',kind,'learning-label'));if(title)item.append(node('h3',title));return item};
  function render(){
-  const methodOpen=body.querySelector('.learning-method')?.open??false;body.replaceChildren();if(!metrics){body.append(node('p','Study insights are loading…','muted'));return}
+  const methodOpen=body.querySelector('.learning-method')?.open??false;body.replaceChildren();historyBody.replaceChildren();if(!metrics){body.append(node('p','Study insights are loading…','muted'));historyBody.append(node('p','Mock history is loading…','muted'));return}
   const routine=loadRoutine(),today=localDay(),streak=LearningInsights.studyStreak(routine,today);
   let timings=[];try{if(typeof readQuestionTimings==='function')timings=readQuestionTimings()}catch{}
   const chapterRows=LearningInsights.chapterRows(metrics,routine,latestTopicOutcomes(routine),timings,today);
   const challenge=LearningInsights.chooseChallenge(metrics,routine,today,LearningInsights.savedChallenge(localStorage));LearningInsights.saveChallenge(localStorage,challenge);
-  const daily=node('section',undefined,'learning-challenge'),dailyHeading=node('div',undefined,'learning-heading-row');
+  const daily=card('Daily practice');daily.classList.add('learning-challenge');const dailyHeading=node('div',undefined,'learning-heading-row');
   dailyHeading.append(node('h3','Daily nursing challenge'),node('p','Study streak: '+streak.current+' day'+(streak.current===1?'':'s')+' · Best: '+streak.longest+' days','muted'));daily.append(dailyHeading);
   if(challenge){
    const challengeMeta=node('div',undefined,'learning-heading-row');challengeMeta.append(node('p',label(challenge.path)),node('strong',challenge.checked+' / '+challenge.target+' questions checked today'));daily.append(challengeMeta);
    const progress=node('progress');progress.max=challenge.target;progress.value=challenge.checked;progress.setAttribute('aria-label','Daily nursing challenge progress');daily.append(progress);
    const actions=node('div',undefined,'learning-actions');actions.append(link(challenge.path,challenge.checked===challenge.target?'Practise again →':'Start practice →','&session=quick'));
-   const share=node('button','Share my progress','learning-share-button');share.type='button';const status=node('p','','muted learning-share-status');status.setAttribute('role','status');
+   const share=node('button','Share progress','learning-share-button');share.type='button';const status=node('p','','muted learning-share-status');status.setAttribute('role','status');
    share.onclick=async()=>{const text=LearningInsights.shareText(streak,challenge);try{if(navigator.share){await navigator.share({text});status.textContent='Shared.'}else if(navigator.clipboard){await navigator.clipboard.writeText(text);status.textContent='Progress copied.'}else{status.textContent=text}}catch(e){if(e?.name!=='AbortError')status.textContent='Could not share. '+text}};
    actions.append(share);daily.append(actions,status);
   }else daily.append(node('p','No eligible challenge bank is available.','muted'));
   const analytics=node('section',undefined,'learning-analytics');analytics.append(node('h3','Chapter performance'));
-  if(!chapterRows.length)analytics.append(node('p','Answer questions to see your accuracy, revision priorities and timing.','muted'));
+  if(!chapterRows.length){const empty=card('Your insights');empty.append(node('p','Answer a few questions to see your accuracy, revision priorities and timing.','muted'));analytics.append(empty)}
   const method=node('details',undefined,'learning-method');method.open=methodOpen;method.append(node('summary','How performance is calculated'),node('p','Accuracy uses the latest checked result for each current question. A weak chapter has at least five checked questions and less than 60% accuracy. Time averages use recorded active question-view time, not entire exam elapsed time.','muted'));analytics.append(method);
   for(const row of chapterRows){
-   const card=node('article',undefined,'insight-card'),copy=node('div',undefined,'insight-copy'),tags=node('div',undefined,'insight-metrics');
+   const item=card('Chapter review'),copy=node('div',undefined,'insight-copy'),tags=node('div',undefined,'insight-metrics');
    copy.append(node('strong',row.chapter.replace(/-/g,' ')));
    if(row.attempted>=5&&row.accuracy<60)copy.append(node('span','Needs revision','muted'));
-   tags.append(pill(row.accuracy===null?'Accuracy not recorded':row.accuracy.toFixed(1)+'% accuracy'),pill(row.correct+' / '+row.attempted+' correct'),pill(row.due+' due'),pill('Avg time: '+LearningInsights.timingLabel(row.averageMs)));
+   if(row.attempted)tags.append(pill(row.accuracy.toFixed(1)+'% accuracy'),pill(row.correct+' / '+row.attempted+' correct'));
+   if(row.due)tags.append(pill(row.due+' due'));
+   if(row.timed)tags.append(pill('Avg time: '+LearningInsights.timingLabel(row.averageMs)));
    if(row.timed)tags.append(pill(row.timed+' timed answers'));
    copy.append(tags);
    for(const topic of LearningInsights.weakTopics(row)){const action=node('p',undefined,'learning-recommendation');action.append(link(topic.path,(topic.due?'Revise due: ':'Review mistakes: ')+label(topic.path),topic.due?'&session=review':'&session=weak'));copy.append(action);const concept=LearningInsights.conceptForTopic(metrics,topic.path);if(concept){const review=node('p',undefined,'learning-recommendation');review.append(link(concept,'Review related concept →'));copy.append(review)}}
-   card.append(copy);analytics.append(card);
+   item.append(copy);analytics.append(item);
   }
-  const subjects=LearningInsights.masterSubjects(metrics,localStorage);
-  if(subjects.length){const summary=node('section',undefined,'learning-analytics');summary.append(node('h3','Full-syllabus subject performance'),node('p','Latest completed attempt per released paper. Time is recorded active question time.','muted'));for(const s of subjects){const attempted=s.correct+s.wrong;summary.append(node('p',s.chapter.replace(/-/g,' ')+' · '+(attempted?(100*s.correct/attempted).toFixed(1)+'% accuracy':'No answers')+' · '+s.correct+' correct / '+s.wrong+' incorrect / '+s.skipped+' unanswered · '+LearningInsights.timingLabel(s.activeMs)+(s.partial&&s.activeMs!==null?' (partial)':'')))}analytics.append(summary)}
+  const history=LearningInsights.masterHistory(metrics,localStorage),attempted=history.subjects.filter(s=>s.correct+s.wrong>0);
+  const heading=card('Your completed exams','Full-syllabus subject performance');
+  if(!history.papers){heading.append(node('p','No completed full-syllabus mocks yet. Finish a NORCET Mains mock to see your subject accuracy, correct and incorrect answers, and recorded study time.','muted'))}
+  else{
+   const skipped=history.subjects.reduce((sum,s)=>sum+s.skipped,0);
+   heading.append(node('p',history.completedAttempts+' completed attempt'+(history.completedAttempts===1?'':'s')+' across '+history.papers+' released mock'+(history.papers===1?'':'s')+'. Subject results use the latest completed attempt per paper.','muted'));
+   if(skipped)heading.append(node('p',skipped+' unanswered questions across these latest attempts.','muted'));
+   if(!attempted.length)heading.append(node('p','No questions answered in the latest completed attempts. Try another mock to see subject performance.','muted'));
+  }
+  const seriesLink=node('a',history.papers?'Open mock history →':'Explore full mocks →','panel-text-link');seriesLink.href='./master-series.html';heading.append(seriesLink);historyBody.append(heading);
+  for(const s of attempted){
+   const total=s.correct+s.wrong,item=card('Past mock results',s.chapter.replace(/-/g,' ')),tags=node('div',undefined,'insight-metrics');
+   tags.append(pill((100*s.correct/total).toFixed(1)+'% accuracy'),pill(total+' answered'),pill(s.correct+' correct'),pill(s.wrong+' incorrect'));
+   if(s.skipped)tags.append(pill(s.skipped+' unanswered'));
+   if(s.activeMs!==null)tags.append(pill('Recorded time: '+LearningInsights.timingLabel(s.activeMs)+(s.partial?' (partial)':'')));
+   item.append(tags);historyBody.append(item);
+  }
   body.append(daily,analytics);
  }
  function refresh(){if(refreshPending)return;refreshPending=true;queueMicrotask(()=>{refreshPending=false;render()})}
  for(const ev of ['study-progress-change','study-history-change','study-question-timing-change'])document.addEventListener(ev,refresh);
  window.addEventListener('focus',refresh);window.addEventListener('storage',refresh);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
- render();Promise.resolve(getMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{body.replaceChildren(node('p','Chapter data could not load. Your saved records are safe.','muted'))});
+ render();Promise.resolve(getMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{body.replaceChildren(node('p','Chapter data could not load. Your saved records are safe.','muted'));historyBody.replaceChildren(node('p','Mock history could not load. Your saved records are safe.','muted'))});
 }
 if(typeof module!=='undefined')module.exports=LearningInsights;
 else document.addEventListener('DOMContentLoaded',mountLearningInsights,{once:true});
