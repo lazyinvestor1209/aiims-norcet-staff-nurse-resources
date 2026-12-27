@@ -785,7 +785,8 @@ html[data-theme=dark]{
 .studio-react #reader #content .tracked-resource-card .tracked-resource-status>.completion-control,
 .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status>.completion-control,
 .studio-react #progress-page .completion-category .completion-resource>.completion-control{grid-row:1;grid-column:3;align-self:center;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:0 4px;margin:0;min-width:0;min-height:44px;max-width:none}
-.studio-react #progress-page .completion-category .completion-resource>.completion-control{grid-column:2}
+.studio-react #progress-page .completion-category .completion-resource>.completion-control{grid-column:2;align-self:start}
+.studio-react #progress-page .completion-category .completion-resource>a{align-self:start}
 .studio-react :is(#reader,#progress-page) .completion-control .completion-check{min-height:44px;min-width:44px;max-width:none;display:flex;align-items:center;justify-content:center;gap:5px;margin:0;padding:0 4px;font-size:12px;cursor:pointer}
 .studio-react :is(#reader,#progress-page) .completion-control .completion-check input{width:17px;height:17px;min-width:17px;margin:0;accent-color:var(--ds-action)}
 .studio-react :is(#reader,#progress-page) .completion-control .completion-reset{width:44px;min-width:44px;height:44px;min-height:44px;padding:0;border:0;border-radius:var(--ds-radius);background:transparent;line-height:1}

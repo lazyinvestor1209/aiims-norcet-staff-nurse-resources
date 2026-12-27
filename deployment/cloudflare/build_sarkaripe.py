@@ -16,7 +16,7 @@ OLD_MARK = '<span>Nursing<span class="brand-accent">Study</span><small>H U B</sm
 NEW_MARK = '<span>Sarkari<span class="brand-accent">Pe</span><small>NURSING</small></span>'
 HTML_FILES = (
     "index.html", "about.html", "editorial.html", "privacy.html",
-    "terms.html", "contact.html", "study-backup.html", "404.html",
+    "terms.html", "contact.html", "study-backup.html", "master-series.html", "404.html",
 )
 OLD_PREVIEW = "https://govprep-preview.pages.dev/study-backup.html"
 
@@ -50,8 +50,12 @@ def brand(site):
         rewrite(path, transform)
 
     # Exact display-name substitutions only; preserve app/storage identifiers.
-    for name in ("app.js", "favicon.svg"):
+    for name in ("app.js", "progress.js", "study-ui.js", "learning-insights.js", "favicon.svg"):
         rewrite(site / name, lambda value: value.replace("Nursing Study Hub", "SarkariPe Nursing"))
+    # Backup schema and persisted keys remain compatible with older exports.
+    rewrite(site / "study-backup.js", lambda value: value.replace(
+        "Choose a valid GovPrep JSON backup.", "Choose a valid SarkariPe JSON backup."
+    ))
     # No release-wide change to preview headers or GitHub Pages. Indexing
     # is a deliberate opt-in exclusively for the verified main release.
     if os.environ.get("SARKARIPE_ENABLE_INDEX") == "1":
