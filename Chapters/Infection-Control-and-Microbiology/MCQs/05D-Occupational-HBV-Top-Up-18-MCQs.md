@@ -11,17 +11,17 @@
 - **C.** Repeat vaccination without evaluating either result in every case
 - **D.** Arrange source HBsAg and worker anti-HBs testing concurrently
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Arrange source HBsAg and worker anti-HBs testing concurrently**
 
-**Kyun sahi hai:** Both relevant samples can be arranged without unnecessary sequential delays. Apply the appropriate occupational decision table.
+**Why this is correct:** A worker with a documented complete vaccine series but no recorded response needs anti-HBs testing to assess immunity, while the source's HBsAg test assesses possible infectious exposure. Obtain both promptly and concurrently to avoid delaying indicated hepatitis B prophylaxis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sequential testing can delay indicated management.
-- **B.** HCV testing does not establish HBV vaccine response.
-- **C.** The prophylaxis pathway depends on immune status and source evidence.
+- **A.** Waiting for source testing can delay a decision unnecessarily.
+- **B.** Anti-HCV concerns hepatitis C rather than hepatitis B vaccine response.
+- **C.** Repeating vaccination in every case ignores existing immunity and the source result.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** No HBV prophylaxis is required for this branch regardless of source HBsAg status
 - **D.** HBIG twice because previous testing was absent
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. No HBV prophylaxis is required for this branch regardless of source HBsAg status**
 
-**Kyun sahi hai:** Documented complete vaccination with adequate measured anti-HBs meets this branch of the decision table. Other exposure risks still require review.
+**Why this is correct:** A completed vaccine series with current anti-HBs of at least 10 mIU/mL meets the protective threshold in the CDC occupational algorithm. No HBV postexposure prophylaxis is required for this branch, even when the source HBsAg result is positive or unknown.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** The stated occupational protective threshold is 10 mIU/mL.
-- **B.** HCV evaluation is independent of HBV prophylaxis.
-- **D.** Current adequate anti-HBs after a documented series supports protection.
+- **A.** 100 mIU/mL is not the specified protective threshold in this algorithm.
+- **B.** HCV RNA does not determine hepatitis B immunity.
+- **D.** Absence of an earlier result does not override the documented protective current result.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Two doses of HBIG despite negative source
 - **D.** A third complete vaccine series as emergency treatment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Neither HBIG nor additional vaccine is indicated specifically for this event**
 
-**Kyun sahi hai:** Documented nonresponse is a susceptibility concern, but the negative source branch does not indicate HBV PEP. Assess HIV and HCV separately.
+**Why this is correct:** A person with no protective response after two complete hepatitis B vaccine series remains susceptible, but a confirmed HBsAg-negative source does not present the specified HBV prophylaxis indication in this branch. Continue routine exposure assessment for other possible pathogens and future prevention.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Not the stated occupational algorithm.
-- **C.** That recommendation applies to positive or unknown source status.
-- **D.** Not the standard exposure response for documented two-series nonresponse.
+- **A.** Routine antiviral PEP is not the standard action for this HBV-negative source.
+- **C.** Two HBIG doses are used in this nonresponder branch when the source is positive or unknown, not confirmed negative.
+- **D.** A third complete vaccine series is not the emergency response recommended for this event.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Vaccination alone in every unknown-source occupational exposure
 - **D.** HBIG alone with no vaccination plan
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. One HBIG dose and initiation of hepatitis B vaccination**
 
-**Kyun sahi hai:** For this occupational branch an unknown source is managed as potentially positive. Arrange clinician-directed passive and active prophylaxis.
+**Why this is correct:** An unvaccinated clinician lacks documented vaccine-induced protection. When the source's HBsAg status is unknown after a qualifying occupational exposure, CDC recommends prompt HBIG and initiation of hepatitis B vaccination, followed by completion of the vaccine schedule.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Timely prevention could be lost.
-- **C.** This healthcare algorithm includes HBIG.
-- **D.** Passive antibody does not create durable active protection.
+- **B.** Waiting indefinitely can miss the opportunity for timely prophylaxis.
+- **C.** Vaccination alone is not the specified US healthcare pathway for this unknown-source scenario.
+- **D.** HBIG provides temporary antibodies and does not replace a vaccination plan.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Complete the indicated series without routinely restarting it, with indicated HBIG
 - **D.** Restart all doses automatically
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Complete the indicated series without routinely restarting it, with indicated HBIG**
 
-**Kyun sahi hai:** Incomplete vaccination requires prompt indicated protection and completion of the appropriate product-specific series.
+**Why this is correct:** An interrupted hepatitis B vaccine series generally does not require restarting previously valid doses. Provide indicated HBIG promptly after the positive-source exposure and arrange completion of the vaccine series according to the recommended schedule.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Passive antibodies provide temporary protection.
-- **B.** Active protection would be unnecessarily delayed.
-- **D.** An interrupted series usually needs completion, not repetition.
+- **A.** HBIG does not provide lasting vaccine-induced immunity.
+- **B.** HBIG and vaccine may be given at the same visit in separate anatomical sites.
+- **D.** Repeating every valid previous dose is not routinely required just because the series is incomplete.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Combine the preparations in one syringe
 - **D.** Delay vaccination until the next antibody test
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use separate anatomical injection sites according to product instructions**
 
-**Kyun sahi hai:** HBIG provides passive protection while vaccine stimulates active response. They may be given at the same visit at separate sites.
+**Why this is correct:** HBIG provides immediate passive antibodies, while vaccination stimulates longer-term immune protection. When both are indicated they can be administered during the same visit at separate anatomical sites using the approved route and product instructions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Approved routes are product-specific.
-- **C.** This is not the recommended procedure.
-- **D.** Both forms of protection can be provided promptly.
+- **A.** These preparations are not administered intravenously by default.
+- **C.** They should not be mixed in one syringe.
+- **D.** Waiting for the next antibody test can delay indicated vaccination.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** No clinical evaluation is necessary after seven days
 - **D.** Start an indefinite HBIG course independently
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Effectiveness beyond seven days is uncertain, so seek expert assessment promptly**
 
-**Kyun sahi hai:** CDC describes uncertain effectiveness after seven days for percutaneous or mucosal/nonintact skin exposures. Late presentation still needs evaluation.
+**Why this is correct:** HBIG should be given as soon as possible when indicated after occupational exposure. Its effectiveness when administered more than seven days after a percutaneous, mucosal or nonintact-skin exposure is uncertain, so obtain urgent expert guidance on all remaining management options.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Evidence does not establish this.
-- **C.** Testing, vaccination and expert decisions remain relevant.
-- **D.** Prophylaxis decisions need clinical authorization.
+- **B.** Evidence does not establish equal effectiveness at any interval.
+- **C.** Delayed presentation still requires clinical evaluation, vaccination review and follow-up.
+- **D.** An indefinite self-directed HBIG course is not appropriate exposure management.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** The value is always a laboratory error
 - **D.** The protective response threshold is interpreted after a documented completed vaccine series
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The protective response threshold is interpreted after a documented completed vaccine series**
 
-**Kyun sahi hai:** Review vaccine history alongside the measured response. Incomplete-series management differs from the documented-responder pathway.
+**Why this is correct:** The anti-HBs threshold of at least 10 mIU/mL is interpreted as a reliable correlate of vaccine-induced protection after completion of the recommended vaccine series. A positive result during an incomplete series does not by itself establish the documented-responder category, so use the appropriate exposure pathway.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Partial vaccination can produce antibody.
-- **B.** Anti-HBs generally reflects immunity rather than active infection alone.
-- **C.** It may be valid but needs clinical context.
+- **A.** Antibody may be measurable before completion of the schedule.
+- **B.** Anti-HBs is associated with immunity or passive antibody, not proof of active infection.
+- **C.** A measurable value is not automatically a laboratory error.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Both test panels have identical purposes
 - **D.** Anti-HBs alone confirms new infection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Infection markers assess possible acquisition, whereas anti-HBs documents vaccine response**
 
-**Kyun sahi hai:** Separate the infection follow-up plan from the vaccine response plan. Recent passive antibodies can affect anti-HBs interpretation.
+**Why this is correct:** HBV infection markers such as HBsAg and total anti-HBc assess evidence of infection or acquisition when interpreted with history and timing. Anti-HBs is used to document vaccine response after an appropriate interval, including allowance for passive antibodies from HBIG.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** The vaccine contains surface antigen, not core antigen.
-- **C.** Infection status and immune response are different.
-- **D.** Antibody may reflect vaccination or passive transfer.
+- **A.** Total anti-HBc reflects exposure to the virus, not vaccine-induced response alone.
+- **C.** The panels evaluate different questions and cannot be used interchangeably.
+- **D.** Anti-HBs alone does not confirm new infection.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Ignore every positive HBsAg after vaccination
 - **D.** Use anti-HCV as the only confirmation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Recent vaccination can cause transient antigen positivity, so arrange appropriate clinical and laboratory clarification**
 
-**Kyun sahi hai:** Vaccination timing matters when interpreting HBsAg. Do not assume either infection or harmless transient positivity without assessment.
+**Why this is correct:** Hepatitis B vaccination can produce transient HBsAg reactivity because vaccine antigen is temporarily detectable. In an exposed worker, assess the vaccination timing, other HBV markers and appropriate repeat or confirmatory testing rather than dismissing or overdiagnosing the finding.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Chronicity and test context need evaluation.
-- **C.** True infection is still possible.
-- **D.** Different virus.
+- **B.** Chronic hepatitis requires evidence beyond one result, including appropriate timing and evaluation.
+- **C.** A positive antigen result still needs clarification after a genuine exposure.
+- **D.** Anti-HCV testing cannot confirm or exclude HBV infection.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** No future occupational exposure precautions are needed
 - **D.** Nonresponse indicates inadequate documented vaccine protection, not proof of infection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Nonresponse indicates inadequate documented vaccine protection, not proof of infection**
 
-**Kyun sahi hai:** Occupational health should evaluate infection status and prevention needs without stigmatizing the worker.
+**Why this is correct:** Failure to develop protective anti-HBs after two complete vaccine series identifies inadequate documented vaccine response, not whether a person carries hepatitis B virus. Appropriate HBV infection testing and clinical evaluation can clarify infection status, and occupational precautions remain necessary.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vaccine response is not an infection diagnosis.
-- **B.** Transmission requires relevant infection and exposure.
-- **C.** Susceptibility remains important.
+- **A.** Nonresponse is not a diagnosis of chronic HBV infection.
+- **B.** A nonresponder does not automatically infect patients during ordinary care.
+- **C.** A susceptible worker still requires exposure prevention and assessment for future incidents.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Explain the separate indication for HBIG, document the informed decision and arrange follow-up
 - **D.** Withhold all other care because vaccination was declined
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Explain the separate indication for HBIG, document the informed decision and arrange follow-up**
 
-**Kyun sahi hai:** Offer indicated measures and explain residual susceptibility. Respect informed consent and maintain follow-up.
+**Why this is correct:** Respect an informed refusal of vaccination while explaining that HBIG has a separate short-term protective indication after this exposure. Document the decision, offer other appropriate management and arrange infection follow-up, with opportunities for further vaccination counselling if the worker wishes.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Violates consent.
-- **B.** Passive protection is temporary.
-- **D.** Refusal of one intervention does not negate other indicated care.
+- **A.** Covert administration violates informed consent.
+- **B.** HBIG does not establish lifelong immunity.
+- **D.** Declining one intervention does not justify withholding indicated assessment or other care.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Use the source medication as worker prophylaxis
 - **D.** Classify the source as HBsAg-negative because therapy is prescribed
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Use the applicable source-antigen and worker-response algorithm, with expert review if needed**
 
-**Kyun sahi hai:** Source treatment history can inform expert assessment but does not replace documented HBV status and worker immunity.
+**Why this is correct:** Antiviral treatment can suppress HBV replication but does not automatically make an HBsAg-positive source equivalent to a negative one for the occupational management algorithm. Use documented source findings and the worker's vaccine-response status, requesting specialist review when interpretation is complex.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Treatment does not automatically negate the occupational pathway.
-- **C.** Regimens and indications differ.
-- **D.** Actual test status remains positive.
+- **B.** Treatment alone does not establish that every exposure is risk-free.
+- **C.** The source's medication is not a substitute for indicated occupational prophylaxis.
+- **D.** A prescribed antiviral does not change the recorded antigen result.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Measure only the source's HCV antibody
 - **D.** Interpret infection and immunity markers clinically before applying a prophylaxis pathway
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Interpret infection and immunity markers clinically before applying a prophylaxis pathway**
 
-**Kyun sahi hai:** A full HBV history and appropriate markers help distinguish prior infection, immunity and susceptibility. Qualified review is needed.
+**Why this is correct:** Resolved natural hepatitis B infection may provide immunity even when there is no vaccination record. Review relevant markers such as HBsAg, total anti-HBc and anti-HBs together with clinical history, and obtain specialist advice if the result pattern is unclear.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Prior resolved infection can confer immunity.
-- **B.** Resolved infection is possible.
-- **C.** This does not establish worker HBV immunity.
+- **A.** Absence of vaccine records does not prove susceptibility following a resolved natural infection.
+- **B.** Past infection is not necessarily ongoing active infection.
+- **C.** HCV antibody does not establish the worker's HBV immunity.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Documented vaccine doses and appropriately timed postvaccination anti-HBs result
 - **D.** Only the most recent source patient's bed number
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Documented vaccine doses and appropriately timed postvaccination anti-HBs result**
 
-**Kyun sahi hai:** Reliable accessible records prevent uncertainty and unnecessary prophylaxis. Store health information securely.
+**Why this is correct:** Written documentation of vaccine doses and a correctly timed quantitative anti-HBs result helps distinguish a documented responder, unknown-response recipient and nonresponder. Keeping these records accessible supports fast and appropriate exposure decisions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Documented response is more reliable for the pathway.
-- **B.** It does not establish administration or response.
-- **D.** This does not establish worker immunity.
+- **A.** A verbal assurance may not establish the exact series or response.
+- **B.** Packaging color is not proof of vaccination or immunity.
+- **D.** A source patient's bed number does not describe the worker's immunization status.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Declare every vaccinated worker a documented responder
 - **D.** Stop vaccine provision until every previous record is located
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Improve documentation of indicated response testing and access to exposure management**
 
-**Kyun sahi hai:** Track vaccination completion and response as separate indicators. Maintain urgent access to prophylaxis and follow-up.
+**Why this is correct:** High vaccination coverage is valuable, but workers with anticipated blood exposure also need indicated documentation of vaccine response so their immunity status can guide timely postexposure decisions. Improve response-testing access, recordkeeping and urgent follow-up arrangements.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibiotics do not prevent HBV.
-- **C.** Dose coverage and immune response are distinct.
-- **D.** This could leave susceptible staff unprotected.
+- **A.** Antibiotics do not establish vaccine-induced HBV protection.
+- **C.** Completion of vaccine doses is not the same as a documented protective response.
+- **D.** Stopping vaccine provision would undermine prevention while records are being improved.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** It determines the precise depth of the puncture
 - **D.** It helps identify evidence of pre-existing infection before later acquisition assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. It helps identify evidence of pre-existing infection before later acquisition assessment**
 
-**Kyun sahi hai:** Baseline testing helps distinguish pre-existing findings from later changes. Interpret markers with clinical history and subsequent tests.
+**Why this is correct:** Total anti-HBc indicates prior or current exposure to hepatitis B virus, rather than antibody produced by the vaccine alone. Recording a baseline result helps distinguish evidence already present before this incident from later findings consistent with new acquisition.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Serology cannot identify the historical source alone.
-- **B.** Different antibody marker.
-- **C.** Injury details require clinical assessment.
+- **A.** Antibody results do not identify the exact historical source of an infection.
+- **B.** Vaccine response is documented using anti-HBs under appropriate conditions.
+- **C.** Puncture depth is determined by exposure history and clinical assessment, not serology.
 
 </details>
 
@@ -402,17 +402,19 @@
 - **C.** Timely clinical assessment, appropriate confirmation and linkage to care
 - **D.** Diagnose irreversible liver failure from antigen positivity alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Timely clinical assessment, appropriate confirmation and linkage to care**
 
-**Kyun sahi hai:** New antigen positivity warrants evaluation of infection status and appropriate care. Do not infer severity or chronicity from one marker alone.
+**Why this is correct:** Newly detected HBsAg requires clinical evaluation for possible hepatitis B infection, appropriate confirmation and assessment of additional markers and liver status. Link the worker to appropriate care and counselling rather than assuming severity or duration of infection from one result.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HBV infection can be asymptomatic.
-- **B.** Wrong pathogen and indication.
-- **D.** Disease severity requires separate evaluation.
+- **A.** HBV infection can be present without symptoms.
+- **B.** HCV treatment addresses a different virus and indication.
+- **D.** Antigen positivity alone cannot establish irreversible liver failure.
 
 </details>
 
+## Sources
+[CDC occupational HBV exposure management](https://www.cdc.gov/hepatitis-b/hcp/infection-control/) · [CDC clinical testing and diagnosis](https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/) · [CDC hepatitis B surveillance marker interpretation](https://www.cdc.gov/hepatitis/php/surveillance-guidance/hepatitis-b.html)

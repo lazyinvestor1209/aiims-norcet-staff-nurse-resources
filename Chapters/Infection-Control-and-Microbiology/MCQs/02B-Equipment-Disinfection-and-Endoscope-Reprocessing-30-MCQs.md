@@ -13,17 +13,17 @@
 - **C.** Storage in a clean drawer without processing
 - **D.** High-level disinfection or sterilization as appropriate
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. High-level disinfection or sterilization as appropriate**
 
-**Kyun sahi hai:** Semicritical blade mucosa contact karta hai. At least HLD, or sterilization when compatible and indicated, device IFU se follow karo.
+**Why this is correct:** A reusable blade that contacts mucous membranes is a semicritical device. After thorough cleaning, it requires at least high-level disinfection, or sterilization when indicated and compatible with the device, because ordinary surface wiping does not meet this risk level.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mucous membrane contact requires higher processing level.
-- **B.** Microbial reduction inadequate hai.
-- **C.** Cross-infection risk hai.
+- **A.** Low-level wiping is intended for lower-risk contact surfaces.
+- **B.** Dusting does not provide reliable disinfection.
+- **C.** A clean drawer cannot reprocess contaminated equipment.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Validated ophthalmic device instructions and organism-effective disinfection
 - **D.** Use a generic alcohol wipe regardless of instructions
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Validated ophthalmic device instructions and organism-effective disinfection**
 
-**Kyun sahi hai:** Corneal contact device-specific disinfection requires appropriate product, exposure and rinse steps. Eye tissue sensitive hota hai.
+**Why this is correct:** A tonometer tip contacts the eye, and inappropriate processing can leave microorganisms or damaging chemical residue. Select a method validated for that exact device, effective against relevant organisms, and follow the required rinsing instructions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Validated disinfection not achieved.
-- **B.** Heat may damage equipment.
-- **D.** Efficacy and compatibility may be inadequate.
+- **A.** A brief water rinse is not validated disinfection.
+- **B.** Some tips cannot tolerate steam sterilization and could be damaged.
+- **D.** A generic alcohol wipe may not be effective for relevant organisms or compatible with the tip.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Low-level surface wipe alone
 - **D.** Rinse with cold water only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Validated thermal processing meeting required disinfection or sterilization level**
 
-**Kyun sahi hai:** Compatible heat processing preferred ho sakti hai. Device instructions and validated thermal cycle required hain.
+**Why this is correct:** Reusable respiratory components contacting mucous membranes need the appropriate semicritical-device level of reprocessing. If heat and moisture are compatible, use a validated thermal method that achieves the required level of disinfection or sterilization.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cycle efficacy not established.
-- **C.** Semicritical classification higher level requires karti hai.
-- **D.** Inadequate processing hai.
+- **A.** Household microwave processing is not a validated medical-device method.
+- **C.** Low-level wiping is insufficient for this contact category.
+- **D.** Cold water rinsing does not achieve high-level disinfection.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** Wipe only the cable
 - **D.** Change sheath only and reuse indefinitely
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Clean and perform appropriate high-level disinfection after each use**
 
-**Kyun sahi hai:** Endocavity probe semicritical hai. Protective cover additional barrier hai, HLD substitute nahi.
+**Why this is correct:** A vaginal ultrasound probe contacts mucosal surfaces and is semicritical. Even an apparently intact sheath can fail or allow contamination during removal, so clean and perform the required high-level disinfection after each use.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Sheath failure or contamination possible hai.
-- **C.** Patient-contact surface remains unprocessed.
-- **D.** Sheath does not replace device processing.
+- **B.** Visual sheath integrity cannot replace required reprocessing.
+- **C.** Cleaning only the cable leaves the patient-contacting probe untreated.
+- **D.** Changing the sheath alone does not process contaminated surfaces.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** Sterilization using a validated compatible process
 - **D.** Routine low-level wiping only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Sterilization using a validated compatible process**
 
-**Kyun sahi hai:** Critical use changes required level. If device cannot be sterilized, use approved device/sterile system per manufacturer and facility guidance.
+**Why this is correct:** A probe contacting normally sterile tissue is a critical device. Use a validated, compatible sterilization process and appropriate sterile handling for this intended application.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Critical classification requires sterilization.
-- **B.** Gel is not a sterilization process.
-- **D.** Critical device enters sterile site.
+- **A.** High-level disinfection does not meet the general sterilization requirement for direct sterile tissue contact.
+- **B.** Gel does not replace required equipment reprocessing.
+- **D.** Low-level wiping is insufficient for critical equipment.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** All low-level products automatically have identical bloodborne pathogen claims
 - **D.** Only the fragrance
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Appropriate cleaning and approved product effective for the contamination and device**
 
-**Kyun sahi hai:** Blood contamination requires risk-based product and policy review. Remove soil and follow validated contact time and compatibility.
+**Why this is correct:** Visible blood should be removed safely using the prescribed cleaning procedure, followed by an approved compatible disinfectant effective for the identified contamination. Verify the product's label and required contact conditions rather than assuming all formulations are equivalent.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Chemical damage and exposure possible hain.
-- **C.** Label claims differ.
-- **D.** Fragrance does not indicate efficacy.
+- **A.** Unapproved stronger concentrations may harm users or devices.
+- **C.** Disinfectants have different efficacy claims and usage instructions.
+- **D.** Fragrance provides no evidence of bloodborne pathogen activity.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** Ability to sterilize implants automatically
 - **D.** Suitability for every mucosal device
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Tuberculocidal activity is a key intermediate-level criterion**
 
-**Kyun sahi hai:** Intermediate level mycobactericidal/tuberculocidal activity se characterized hota hai. Spores reliably eliminate nahi hote.
+**Why this is correct:** A key feature of intermediate-level disinfection is activity against mycobacteria under the required test conditions, in addition to many other microorganisms. This level is not equivalent to sterilization and does not reliably destroy bacterial spores.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** That is not assured by intermediate disinfection.
-- **C.** Validated sterilization required hai.
-- **D.** Semicritical devices require HLD or sterilization.
+- **B.** Spore destruction is not guaranteed by intermediate-level disinfection.
+- **C.** Implants require sterilization, not merely intermediate-level processing.
+- **D.** Mucosal devices generally require at least high-level disinfection.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** It works without appropriate concentration or contact time
 - **D.** It eliminates microorganisms except potentially small numbers of bacterial spores
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. It eliminates microorganisms except potentially small numbers of bacterial spores**
 
-**Kyun sahi hai:** HLD semicritical equipment ke liye important hai but critical device sterilization ka routine substitute nahi.
+**Why this is correct:** High-level disinfection inactivates the range of microorganisms expected from a validated process, except that a small number of bacterial spores may remain. Use the required concentration, temperature and exposure time after cleaning.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cleaning is a different process.
-- **B.** HLD is not equivalent to sterilization.
-- **C.** Validated parameters essential hain.
+- **A.** Removing visible debris is cleaning, not high-level disinfection.
+- **B.** Critical implants generally need sterilization.
+- **C.** Incorrect exposure conditions can reduce effectiveness.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Alcohol never acts against any vegetative bacteria
 - **D.** Alcohol sterilizes all devices if visibly dry
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Alcohol does not reliably destroy bacterial spores**
 
-**Kyun sahi hai:** Alcohol vegetative organisms ke against effective ho sakta hai, but spores survive kar sakte hain. Use-specific product choose karo.
+**Why this is correct:** Alcohol can be effective against many vegetative bacteria and some viruses, but it does not reliably destroy bacterial spores. Therefore, it cannot be relied upon as a sporicidal or sterilizing process.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Material compatibility varies.
-- **C.** Many vegetative organisms susceptible hain.
-- **D.** Drying alone sterility proof nahi hai.
+- **A.** Alcohol compatibility varies with materials.
+- **C.** Alcohol has activity against many vegetative bacteria.
+- **D.** A visibly dry surface does not prove sterilization.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** Complete immunity after repeated exposure
 - **D.** No risk if instruments look clean
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Vapor exposure and respiratory or skin irritation/sensitization**
 
-**Kyun sahi hai:** Approved ventilation, closed containers, PPE and occupational safety instructions follow karo. Exposure symptoms promptly report karo.
+**Why this is correct:** Glutaraldehyde exposure can irritate the eyes, airways and skin, and may cause sensitization after repeated contact. Use suitable ventilation, protective equipment and handling procedures to control occupational exposure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Not the defined primary concern.
-- **C.** Sensitization may occur instead.
-- **D.** Chemical exposure independent of visible soil hai.
+- **B.** Every use does not inevitably remove room oxygen.
+- **C.** Repeated exposure can increase sensitization rather than provide immunity.
+- **D.** An instrument's appearance does not indicate worker exposure levels.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Mix it with labeled solution to standardize it
 - **D.** Do not use until identity, concentration and safety labeling are verified
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Do not use until identity, concentration and safety labeling are verified**
 
-**Kyun sahi hai:** Label and safety data correct chemical handling ke liye necessary hain. Unidentified solution approved disposal policy se manage karo.
+**Why this is correct:** An unidentified chemical may have the wrong concentration, hazards or device compatibility. Set it aside until identity and safety information are verified under facility procedures, or arrange safe disposal if verification is not possible.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Visual appearance unreliable hai.
-- **B.** Hazardous exposure possible hai.
-- **C.** Incompatible reaction possible hai.
+- **A.** Color is not a reliable chemical identifier.
+- **B.** Direct smelling can expose staff to harmful vapors.
+- **C.** Mixing unknown chemicals may cause dangerous reactions.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Discard or replace according to approved reuse-life limit
 - **D.** Extend reuse indefinitely because test passed
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Discard or replace according to approved reuse-life limit**
 
-**Kyun sahi hai:** MEC and maximum reuse duration independent requirements hain. Both meet karne chahiye.
+**Why this is correct:** A concentration test checks whether an active solution meets a minimum level under specified conditions, but the labeled reuse limit still applies. Replace the expired solution according to its instructions even if the concentration result appears satisfactory.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unvalidated mixture hai.
-- **B.** Exposure inadequacy risk hai.
-- **D.** MEC does not override maximum reuse life.
+- **A.** Adding concentrate does not reset an approved reuse limit.
+- **B.** Shorter contact may reduce efficacy and is not justified by expiry.
+- **D.** Passing a concentration test does not authorize indefinite use.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Higher temperature is always acceptable
 - **D.** Contact time is irrelevant once temperature measured
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Antimicrobial efficacy may depend on temperature as well as concentration and time**
 
-**Kyun sahi hai:** Product-specific temperature, time and concentration follow karo. Arbitrary adjustments validated process compromise karte hain.
+**Why this is correct:** Some chemical disinfectants have validated combinations of concentration, temperature and exposure time. A solution outside its specified temperature range may not provide the expected antimicrobial effect or may damage equipment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Efficacy conditions may change.
-- **C.** Device and chemical safety limits matter.
-- **D.** All validated parameters required hain.
+- **B.** Temperature affects chemical performance, not merely appearance.
+- **C.** Excess heat may be unsafe or outside validated instructions.
+- **D.** Required contact time still applies.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Air bubbles prove all microorganisms are killed
 - **D.** Air prevents complete disinfectant contact with internal surfaces
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Air prevents complete disinfectant contact with internal surfaces**
 
-**Kyun sahi hai:** Approved filling and flushing method ensure channel contact karti hai. Device and chemical IFU follow karo.
+**Why this is correct:** An air pocket prevents liquid disinfectant from reaching the channel wall. Ensure complete filling and contact of accessible channels by the approved process, because external immersion alone does not establish internal disinfection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Air pockets block wetting.
-- **B.** Internal surfaces may remain unprocessed.
-- **C.** No microbiological evidence hai.
+- **A.** Air separates the liquid from the surface rather than improving contact.
+- **B.** Outer contact does not establish inner contact.
+- **C.** Bubbles indicate air or gas, not proof of microbial killing.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** Perform manufacturer-directed point-of-use precleaning
 - **D.** Store the used scope until the end of the day
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Perform manufacturer-directed point-of-use precleaning**
 
-**Kyun sahi hai:** Point-of-use precleaning subsequent meticulous cleaning facilitate karti hai. Safe contained transport promptly arrange karo.
+**Why this is correct:** Prompt point-of-use precleaning removes initial contamination and helps prevent material from drying inside the scope before full reprocessing. Follow the device instructions and transport it safely to the processing area.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Organic soil impairs processing.
-- **B.** Contaminated device would expose clean stock.
-- **D.** Soil can dry and adhere.
+- **A.** Disinfection cannot replace prior cleaning.
+- **B.** A used scope is not suitable for sterile storage.
+- **D.** Waiting can make dried debris harder to remove.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** Confirm all microbes have been killed
 - **D.** Replace manual brushing and flushing
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Identify damage that could allow fluid ingress or compromise reprocessing**
 
-**Kyun sahi hai:** Leak test damaged scope identify karne mein help karta hai. Failed leak test ko remove from service and follow repair instructions.
+**Why this is correct:** Leak testing checks whether the device has damage or openings that could allow fluids into areas not intended for contact. Detecting leaks before immersion protects the device and identifies reprocessing problems requiring attention.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Device integrity test hai.
-- **C.** Leak testing is not microbial monitoring.
-- **D.** Cleaning steps remain necessary.
+- **A.** Leak testing does not measure oxygenation.
+- **C.** It detects physical defects rather than microbial killing.
+- **D.** Manual channel cleaning remains required where specified.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** Tape visible defects as permanent repair
 - **D.** Remove it from clinical service and follow manufacturer-directed handling and repair
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Remove it from clinical service and follow manufacturer-directed handling and repair**
 
-**Kyun sahi hai:** Damage reprocessing efficacy and device function compromise kar sakta hai. Qualified service assessment needed hai.
+**Why this is correct:** A failed leak test suggests a defect that may compromise device integrity and processing. Remove the scope from patient use, follow its specified handling instructions and obtain qualified assessment or repair.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fluid ingress or internal damage may worsen.
-- **B.** Patient and device risk hai.
-- **C.** Unvalidated repair hai.
+- **A.** Routine immersion could allow fluid damage or compromise cleaning.
+- **B.** Reusing a failed device can expose another patient to risk.
+- **C.** Tape is not validated permanent device repair.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** Complete all validated manual cleaning steps unless the specific system has validated alternative instructions
 - **D.** Skip brushing whenever an automated unit is available
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Complete all validated manual cleaning steps unless the specific system has validated alternative instructions**
 
-**Kyun sahi hai:** Endoscope channels and ports meticulous cleaning require karte hain. Device and reprocessor instructions align karo.
+**Why this is correct:** Manual cleaning steps remove soil from surfaces and channels before the automated disinfection stage. Complete the specific validated procedure unless that exact system has validated instructions providing an alternative process.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Internal channels can retain debris.
-- **B.** Unvalidated process hai.
-- **D.** Automation may not replace manual soil removal.
+- **A.** External wiping leaves inner channels untreated.
+- **B.** Arbitrary concentration changes can damage the device and do not remove soil.
+- **D.** Automated processing is not a universal substitute for required manual cleaning.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** Use any brush that enters the opening
 - **D.** Use an oversized brush with force
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use the specified compatible brush dimensions and condition**
 
-**Kyun sahi hai:** Correct diameter and length surface contact ensure karte hain. Single-use or reusable brush processing instructions follow karo.
+**Why this is correct:** A channel brush must have compatible size, length and condition so it contacts the channel walls without damaging them. Use the specified brush and follow replacement or reprocessing instructions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Not validated for device channels.
-- **C.** Poor fit can miss channel surfaces.
-- **D.** Channel damage possible hai.
+- **A.** A floor brush is not designed for medical-device channels.
+- **C.** A brush that fits the opening may not clean the full channel adequately.
+- **D.** Forcing an oversized brush can damage the channel.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** Close the channel permanently
 - **D.** Assume an alarm will detect every error
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Hold the scope and obtain the correct validated connector/setup**
 
-**Kyun sahi hai:** Correct connectors all required channels mein fluid flow ensure karte hain. Incomplete processing release nahi karna hai.
+**Why this is correct:** The required connector directs processing fluid into a particular channel. Without it, a completed automated cycle may not adequately clean or disinfect that channel, so hold the scope until the validated setup is available.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Affected lumen may not receive disinfectant.
-- **C.** Device function and cleaning affected hai.
-- **D.** Not all setup errors detected automatically.
+- **B.** Running without a required connector can leave an untreated channel.
+- **C.** Permanently closing a channel changes the device and is not approved processing.
+- **D.** A machine alarm cannot be assumed to detect every setup error.
 
 </details>
 
@@ -473,17 +473,17 @@
 - **C.** Remove chemical residues that could injure patients
 - **D.** Restore microbial contamination intentionally
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Remove chemical residues that could injure patients**
 
-**Kyun sahi hai:** Chemical residue mucosal injury cause kar sakti hai. Specified rinse quality and procedure follow karo.
+**Why this is correct:** High-level disinfectant can harm patient tissues if significant residues remain in the scope. Rinse all required surfaces and channels using the specified method and water quality after completing the full disinfection exposure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Rinse occurs after validated exposure.
-- **B.** Residual moisture remains a concern.
-- **D.** Rinse water quality controlled honi chahiye.
+- **A.** Rinsing cannot replace disinfectant contact time.
+- **B.** Drying is still important after rinsing.
+- **D.** The purpose is safe removal of chemical residue, not deliberate contamination.
 
 </details>
 
@@ -496,17 +496,17 @@
 - **C.** Drying replaces all high-level disinfection
 - **D.** Wet channels are always safer for long storage
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Residual moisture can support microbial persistence or growth**
 
-**Kyun sahi hai:** Forced-air or other validated drying procedures reduce residual moisture. Device-specific storage instructions follow karo.
+**Why this is correct:** Moisture left inside channels can support persistence or growth of microorganisms during storage. Follow the validated drying method so the scope enters storage in the required condition.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Drying not a sterility test.
-- **C.** Required HLD still necessary hai.
-- **D.** Moisture can promote growth.
+- **A.** Drying does not certify absolute sterility.
+- **C.** Drying cannot replace high-level disinfection.
+- **D.** Wet channels can promote contamination during storage.
 
 </details>
 
@@ -519,17 +519,17 @@
 - **C.** Damp storage guarantees prolonged safety
 - **D.** Case closure sterilizes the scope
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Inadequate drying and inappropriate storage may permit recontamination or growth**
 
-**Kyun sahi hai:** Clean dry storage designed for endoscopes use karo. Transport case not automatically suitable for routine processed storage.
+**Why this is correct:** A shipping case is not normally designed to dry and store a recently disinfected endoscope. Retained moisture and unsuitable storage conditions may support microbial growth or contamination, so use the validated drying and storage system.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Purpose differs.
-- **C.** Moisture risk remains.
-- **D.** No sterilization process occurs.
+- **B.** Transport cases are not automatically validated drying cabinets.
+- **C.** Damp storage does not guarantee microbiological safety.
+- **D.** Closing the case does not sterilize its contents.
 
 </details>
 
@@ -542,17 +542,17 @@
 - **C.** Only the storage room temperature
 - **D.** Patient/procedure identifier linked to scope and reprocessing cycle
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Patient/procedure identifier linked to scope and reprocessing cycle**
 
-**Kyun sahi hai:** Scope identifier, process records and patient linkage exposure investigation support karte hain. Confidentiality maintain karo.
+**Why this is correct:** Traceability should connect the patient and procedure with the particular endoscope and its reprocessing records. If an infection cluster or processing failure is identified, investigators can then identify relevant exposures and review the processing steps.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Individual exposure cannot be traced.
-- **B.** Scope and patient linkage missing hai.
-- **C.** Insufficient traceability hai.
+- **A.** Monthly totals cannot identify specific exposures.
+- **B.** Product brand alone cannot link an instrument to a procedure.
+- **C.** Room temperature alone cannot reconstruct device use and processing.
 
 </details>
 
@@ -565,17 +565,17 @@
 - **C.** Use automatically if it looks dry
 - **D.** Extend the storage limit arbitrarily
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Follow reprocessing-before-use policy and device instructions**
 
-**Kyun sahi hai:** Storage interval evidence, device and local policy-specific hai. Expired process status resolve karo before patient use.
+**Why this is correct:** A storage limit represents conditions under which a processed scope may be retained according to the validated local policy and device instructions. If the limit is exceeded, follow the required reprocessing procedure before patient use.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Not equivalent to required reprocessing.
-- **C.** Visual appearance alone not sufficient hai.
-- **D.** Validation absent hai.
+- **A.** Tap water rinsing is not full reprocessing.
+- **C.** Visible dryness cannot verify compliance with the storage limit.
+- **D.** An arbitrary extension is not a validated change in policy.
 
 </details>
 
@@ -588,17 +588,17 @@
 - **C.** Choose the strongest concentration without review
 - **D.** Use whichever instructions were printed first
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Do not improvise, resolve the conflict with manufacturers and qualified leadership**
 
-**Kyun sahi hai:** Both device compatibility and chemical efficacy requirements meet karne chahiye. Validated alternative arrange karo.
+**Why this is correct:** Both the device and disinfectant instructions must be respected to achieve safe, effective reprocessing without material damage. Hold the device while qualified staff and the manufacturers resolve the conflict and identify a compatible validated method.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Efficacy may fail.
-- **C.** Device damage and chemical harm possible hain.
-- **D.** Not evidence-based.
+- **B.** Choosing a shorter exposure may result in inadequate disinfection.
+- **C.** Choosing the strongest concentration may damage the device or injure staff.
+- **D.** Printing order has no bearing on clinical validity.
 
 </details>
 
@@ -611,17 +611,17 @@
 - **C.** Wait for a patient to develop infection before acting
 - **D.** Hold it and repeat the correct full reprocessing procedure
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Hold it and repeat the correct full reprocessing procedure**
 
-**Kyun sahi hai:** Processing level mismatch detected ho toh correct reprocessing before use. Incident and cause review karo.
+**Why this is correct:** A semicritical device requires the appropriate high-level disinfection or sterilization after thorough cleaning. If it was processed at the wrong level, remove it from available stock and repeat the full correct process before any patient contact.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Visual cleanliness does not establish required HLD.
-- **B.** False documentation hai.
-- **C.** Preventable exposure risk hai.
+- **A.** A clean appearance does not show that pathogens have been adequately eliminated.
+- **B.** A new label cannot change the process already performed.
+- **C.** Waiting for patient harm defeats infection prevention.
 
 </details>
 
@@ -634,17 +634,17 @@
 - **C.** Evaluate reprocessing adherence, device defects and exposure records while applying justified controls
 - **D.** Assume staff caused every case before investigation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Evaluate reprocessing adherence, device defects and exposure records while applying justified controls**
 
-**Kyun sahi hai:** Multidisciplinary investigation source hypothesis and immediate safety measures coordinate karti hai. Preserve records and avoid unsupported blame.
+**Why this is correct:** Investigate possible common device exposure by reviewing actual reprocessing practices, equipment condition and patient-procedure records. Apply proportionate controls while the risk is being evaluated, and avoid assuming the cause without supporting evidence.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Further exposure possible hai.
-- **B.** Investigation compromised hai.
-- **D.** Causation requires evidence.
+- **A.** Continuing exposure despite a credible risk can allow further cases.
+- **B.** Records are essential for traceability and patient safety.
+- **D.** Assigning blame before investigation can obscure the real cause.
 
 </details>
 
@@ -657,17 +657,17 @@
 - **C.** Observation guarantees zero future infections
 - **D.** Competency assessment replaces product instructions
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. It can detect actual missed steps and incorrect technique**
 
-**Kyun sahi hai:** Direct observation and feedback practical gaps reveal karte hain. Correct technique and documentation periodically verify karo.
+**Why this is correct:** Observed competency assessment checks whether staff can perform required disinfection steps correctly with the actual equipment, products and conditions. It identifies gaps that written instructions alone may not reveal.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Instructions necessary but not sufficient hain.
-- **C.** No guarantee hai.
-- **D.** Validated procedure still guides practice.
+- **B.** Written instructions remain a valuable reference.
+- **C.** Observation helps improve practice but cannot guarantee zero infections.
+- **D.** Device and disinfectant instructions must still be followed.
 
 </details>
 
@@ -680,17 +680,17 @@
 - **C.** Cover residue with a new sheath and ignore
 - **D.** Hold the device and clarify whether cleaning, rinsing or material damage caused the residue
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Hold the device and clarify whether cleaning, rinsing or material damage caused the residue**
 
-**Kyun sahi hai:** Residue process quality and patient safety concern hai. Qualified assessment and appropriate reprocessing required hain.
+**Why this is correct:** Unexpected residue could represent retained soil, chemical residue or material damage that may compromise safe patient contact. Hold the device and investigate with qualified staff until the cause and correct processing response are known.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Residue may indicate process failure or chemical exposure.
-- **B.** Damage or toxicity possible hai.
-- **C.** Underlying risk remains.
+- **A.** A processing label does not override a visible quality concern.
+- **B.** An unapproved solvent may damage equipment or introduce new chemical hazards.
+- **C.** A sheath can conceal residue without correcting the underlying problem.
 
 </details>
 

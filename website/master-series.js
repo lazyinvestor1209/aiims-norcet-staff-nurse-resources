@@ -3,7 +3,7 @@
  const byId=id=>document.getElementById(id);
  const catalog=byId('catalog'),exam=byId('exam'),results=byId('results'),status=byId('status');
  const prefix='nursing-master-series-v1:',labels='ABCD';
- let series=null,bank=null,record=null,profile=null,attempt=null,current=0,timer=null,shownSection=-1,visit=null,lastTimingSave=0,linkedPaper=new URLSearchParams(location.search).get('paper');
+ let opening=false,series=null,bank=null,record=null,profile=null,attempt=null,current=0,timer=null,shownSection=-1,visit=null,lastTimingSave=0,linkedPaper=new URLSearchParams(location.search).get('paper');
  function node(tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
  function btn(txt,cb,cls){const b=node('button',txt,cls);b.type='button';b.addEventListener('click',cb);return b}
  function say(msg,bad=false){status.textContent=msg;status.className=bad?'status-error':''}
@@ -14,7 +14,7 @@
  function updateRing(ring,time,ms,p){
   const left=Math.max(0,ms),fraction=Math.min(1,left/(p.sectionMinutes*60000));ring.style.setProperty('--remaining',String(fraction*100)+'%');ring.dataset.urgent=String(left<=5*60000);time.textContent=clock(left)
  }
- function view(target){catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;document.querySelector('main').dataset.screen=target.id;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
+ function view(target){document.querySelector('main h1').textContent=target===exam?'NORCET timed mock':target===results?'Mock test result':'NORCET mock test series';catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;document.querySelector('main').dataset.screen=target.id;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
  function setTheme(dark){document.documentElement.dataset.theme=dark?'dark':'light';byId('theme').textContent=dark?'Light mode':'Dark mode'}
  try{setTheme(localStorage.getItem('nursing-theme')==='dark')}catch{setTheme(false)}
  byId('theme').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';setTheme(dark);try{localStorage.setItem('nursing-theme',dark?'dark':'light')}catch{}};
@@ -56,27 +56,39 @@
  function drawCatalog(){
   if(timer)clearInterval(timer);timer=null;visit=null;say('');catalog.replaceChildren();view(catalog);
   const list=series.records;if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
-  catalog.append(node('h2',list.length+' available full mock '+(list.length===1?'test':'tests')));
-  const intro=node('p','Stay in the active section; earlier sections lock when time runs out. Saving or leaving does not pause the timer. Scoring: +1 correct, −⅓ incorrect, 0 unanswered.','muted');catalog.append(intro);
+  const mains=list.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160);
+  const ready=node('section',undefined,'series-overview');ready.setAttribute('aria-label','Exam format');
+  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','EXAM SIMULATOR','eyebrow'),node('h2','NORCET Mains'),node('p','Nursing-only full exams · '+mains.length+' available','muted'));ready.append(profileTitle);
+  const metrics=node('div',undefined,'overview-metrics');
+  const p=mains.length?series.profiles[mains[0].profile]:null;
+  if(p){for(const [value,label] of [[String(p.questions),'Questions'],[String(p.minutes)+' min','Duration'],[String(p.sections)+' × '+p.sectionQuestions,'Locked sections'],['−⅓','Wrong answer']]){const metric=node('div',undefined,'overview-metric');metric.append(node('strong',value),node('span',label));metrics.append(metric)}}
+  ready.append(metrics);
+  const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p','Each section locks when its time runs out. Saving or leaving does not pause the timer. +1 correct, −⅓ incorrect, 0 unanswered.','muted'));ready.append(rules);catalog.append(ready);
+  const head=node('div',undefined,'catalog-heading');head.append(node('h2','Full mock tests'),node('span',list.length+' available','count-chip'));catalog.append(head);
   const grid=node('div',undefined,'cards');catalog.append(grid);
   for(const r of list){
-   const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.dataset.paper=r.path;card.append(node('h3',r.title),node('p',format(r),'muted'),node('p',p.general?'80 nursing + 20 general knowledge/aptitude':'Nursing only · Mains simulation'));
-   const buttons=node('div',undefined,'buttons'),saved=get(liveKey(r),null);card.append(buttons);
-   const start=btn('Start new test',()=>open(r,'new'),'primary');buttons.append(start);
-   if(validState(saved,r)&&!saved.finishedAt)buttons.append(btn('Resume timed attempt',()=>open(r,'resume')));
-   if(saved&&!validState(saved,r))card.append(node('p','A saved attempt belongs to an older paper version. Existing saved history will remain available.','muted'));
-   const hist=getHistory(r);if(hist.length){const h=node('div',undefined,'history');h.append(node('strong','Saved results'));for(const row of hist){const score=row.outcome.score.toFixed(2);h.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row)))}card.append(h)}
+   const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.dataset.paper=r.path;
+   const hist=getHistory(r),saved=get(liveKey(r),null),active=validState(saved,r)&&!saved.finishedAt,stillRunning=active&&remaining(saved,p)>0;
+   const cardHead=node('div',undefined,'card-heading'),tag=node('span',p.general?'Staff nurse':'Mains','paper-tag'),state=node('span',stillRunning?'In progress':active?'Time expired':hist.length?'Completed':'Not started',stillRunning?'card-state running':'card-state');cardHead.append(tag,state);
+   card.append(cardHead,node('h3',r.title),node('p',format(r),'card-meta'));
+   if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
+   const buttons=node('div',undefined,'buttons');
+   const start=btn('Start new test',()=>open(r,'new'),active?'':'primary');
+   if(active)buttons.append(btn(stillRunning?'Resume timed attempt':'View expired attempt',()=>open(r,'resume'),'primary'));
+   buttons.append(start);card.append(buttons);
+   if(saved&&!validState(saved,r))card.append(node('p','Saved attempt from an older paper version. Completed results are kept.','muted'));
+   if(hist.length){const h=node('details',undefined,'history'),latest=hist[0];h.append(node('summary','Saved results · '+hist.length),node('p','Latest: '+latest.outcome.score.toFixed(2)+' / '+latest.outcome.total+' · '+historyDuration(latest),'latest-score'));for(const row of hist){const score=row.outcome.score.toFixed(2);h.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row)))}card.append(h)}
    grid.append(card);if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'center'});linkedPaper=null}
   }
  }
  async function open(r,mode,row){
-  say('Loading the approved paper…');
+  if(opening)return;opening=true;say('Loading test…');
   try{await loadPaper(r);say('');if(mode==='history'){if(row.signature!==r.signature){showSummary(row,true);return}showSummary(row);return}
    const saved=get(liveKey(r),null);
    if(mode==='resume'){if(!validState(saved,r)||saved.finishedAt){drawCatalog();return}attempt=saved;initTiming(attempt,true)}
    else{if(validState(saved,r)&&!saved.finishedAt){if(!remaining(saved,profile)){attempt=saved;finish();return}if(!confirm('Replace the current unfinished attempt? Completed results are retained.'))return}const now=Date.now();current=0;attempt={id:globalThis.crypto?.randomUUID?.()||String(now)+'-'+Math.random(),signature:r.signature,start:now,lastSeen:now,answers:{},marked:{}};initTiming(attempt);updateAttempt()}
    shownSection=-1;const sect=sectionAt(attempt,profile);if(!sect){finish();return}current=Number.isInteger(attempt.current)&&attempt.current>=sect.first&&attempt.current<=sect.last?attempt.current:sect.first;view(exam);drawQuestion();timer=setInterval(tick,500)
-  }catch(e){say(e.message||'Unable to open mock test.',true)}
+  }catch(e){say(e.message||'Unable to open mock test.',true)}finally{opening=false}
  }
  function sync(){
   const saved=get(liveKey(record),null);
@@ -96,8 +108,11 @@
   if(!sync())return;
   const s=sectionAt(attempt,profile);if(!s){finish();return}
   if(current<s.first||current>s.last){tick();return}
-  const focused=document.activeElement;const focusedValue=focused?.matches('input[name=answer]')?focused.value:null;
-  endVisit(elapsed(attempt),true);cb(bank[current]);updateAttempt();drawQuestion();if(focusedValue)exam.querySelector('input[name=answer][value='+focusedValue+']')?.focus({preventScroll:true})
+  const q=bank[current];endVisit(elapsed(attempt),true);cb(q);updateAttempt();startVisit(s);
+  for(const input of exam.querySelectorAll('input[name=answer]'))input.checked=attempt.answers[q.id]===input.value;
+  const mark=byId('mark-review');if(mark){mark.textContent=attempt.marked[q.id]?'Remove review mark':'Mark for review';mark.setAttribute('aria-pressed',String(!!attempt.marked[q.id]))}
+  const clear=byId('clear-answer');if(clear)clear.disabled=!attempt.answers[q.id];
+  const palette=exam.querySelector('.palette button[aria-current=true]');if(palette){palette.dataset.state=attempt.marked[q.id]?'review':attempt.answers[q.id]?'answered':'unanswered';palette.setAttribute('aria-label','Question '+(current+1)+' '+palette.dataset.state)}
  }
  function navigate(i){const s=sectionAt(attempt,profile);if(s&&i>=s.first&&i<=s.last){if(!sync())return;endVisit(elapsed(attempt),true);current=i;updateAttempt();drawQuestion()}else tick()}
  function drawQuestion(){
@@ -108,7 +123,7 @@
   const leave=node('div',undefined,'save-leave');const save=btn('Save and leave',()=>{if(!sync())return;endVisit(elapsed(attempt),true);updateAttempt();drawCatalog()});save.setAttribute('aria-describedby','leave-note');const note=node('small','Timer keeps running. Sections still lock.','muted');note.id='leave-note';leave.append(save,note);header.append(section,clocks,leave);exam.append(header);
   const q=bank[current],box=node('article',undefined,'question');box.append(node('p','Question '+(current+1)+' of '+profile.questions,'muted'),node('h3',q.stem));const choices=node('fieldset',undefined,'choices');choices.append(node('legend','Select one answer'));
   for(let i=0;i<4;i++){const lab=node('label',undefined,'choice'),input=node('input');input.type='radio';input.name='answer';input.value=labels[i];input.checked=attempt.answers[q.id]===labels[i];input.onchange=()=>edit(q=>attempt.answers[q.id]=input.value);lab.append(input,node('span',labels[i]+'. '+q.options[i]));choices.append(lab)}box.append(choices);
-  const controls=node('div',undefined,'buttons');const prev=btn('Previous',()=>navigate(current-1));prev.disabled=current===s.first;const next=btn('Next',()=>navigate(current+1),'primary');next.disabled=current===s.last;controls.append(prev,next,btn('Clear answer',()=>edit(q=>delete attempt.answers[q.id])),btn(attempt.marked[q.id]?'Remove review mark':'Mark for review',()=>edit(q=>{if(attempt.marked[q.id])delete attempt.marked[q.id];else attempt.marked[q.id]=true})));box.append(controls);exam.append(box);
+  const controls=node('div',undefined,'buttons');const prev=btn('Previous',()=>navigate(current-1));prev.disabled=current===s.first;const next=btn('Next',()=>navigate(current+1),'primary');next.disabled=current===s.last;const clear=btn('Clear answer',()=>edit(q=>delete attempt.answers[q.id]));clear.id='clear-answer';clear.disabled=!attempt.answers[q.id];const review=btn(attempt.marked[q.id]?'Remove review mark':'Mark for review',()=>edit(q=>{if(attempt.marked[q.id])delete attempt.marked[q.id];else attempt.marked[q.id]=true}));review.id='mark-review';review.setAttribute('aria-pressed',String(!!attempt.marked[q.id]));controls.append(prev,next,clear,review);box.append(controls);exam.append(box);
   const nav=node('details',undefined,'review-panel');nav.open=true;nav.append(node('summary','Question navigation · current section only'),node('p','Green: answered · Dashed: marked for review.','muted'));const palette=node('div',undefined,'palette');for(let i=s.first;i<=s.last;i++){const qi=bank[i],b=btn(String(i+1),()=>navigate(i));b.dataset.state=attempt.marked[qi.id]?'review':attempt.answers[qi.id]?'answered':'unanswered';b.setAttribute('aria-label','Question '+(i+1)+' '+b.dataset.state);if(i===current)b.setAttribute('aria-current','true');palette.append(b)}nav.append(palette);exam.append(nav);
   const foot=node('div',undefined,'buttons');foot.append(btn('Finish entire exam',()=>{if(confirm('Submit the whole exam now? You cannot return to it. Unanswered questions receive zero.')&&sync())finish()},'primary'));exam.append(foot)
  }
@@ -118,7 +133,7 @@
  }
  function showSummary(row,old=false){
   if(timer)clearInterval(timer);timer=null;visit=null;results.replaceChildren();view(results);say('');
-  const score=row.outcome;results.append(node('h2',record.title+' results'),node('p',new Date(row.finishedAt).toLocaleString(),'muted'));
+  const score=row.outcome;results.append(node('h2',record.title),node('p',new Date(row.finishedAt).toLocaleString(),'muted'));
   const top=node('div',undefined,'result-card');top.append(node('h3','Score: '+score.score.toFixed(2)+' / '+score.total),node('p',score.correct+' correct · '+score.wrong+' wrong · '+score.skipped+' unanswered'),btn('Back to mock series',drawCatalog,'primary'));results.append(top);
   if(row.timing&&Number.isFinite(row.timing.durationMs)){
    const t=row.timing,active=Object.values(t.questionMs||{}).reduce((a,b)=>a+b,0),solved=Object.keys(row.answers||{}).map(k=>t.questionMs?.[k]).filter(Number.isFinite);

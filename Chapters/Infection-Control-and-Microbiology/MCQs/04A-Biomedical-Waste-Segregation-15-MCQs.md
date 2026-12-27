@@ -11,17 +11,17 @@
 - **C.** Red contaminated recyclable waste
 - **D.** Blue glassware waste
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Red contaminated recyclable waste**
 
-**Kyun sahi hai:** Used dialyzer contaminated recyclable plastic stream mein listed hai. Authorized treatment zaroori hai.
+**Why this is correct:** The Indian biomedical waste schedule includes used dialyzers with contaminated recyclable plastics in the red category when no separate sharp or exceptional hazard is present. The waste is treated through the authorized process before eligible recycling, rather than entering ordinary recycling untreated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** White contaminated metal sharps ke liye hai.
-- **B.** Blood exposure wala dialyzer ordinary dry waste nahi hai.
-- **D.** Blue glassware aur metallic implants ke liye hai.
+- **A.** White containers are for specified contaminated metal sharps, not the dialyzer itself.
+- **B.** Used dialyzers may be contaminated with patient fluids and are not ordinary dry waste.
+- **D.** Blue is used for specified glassware and metallic body implants, not routine dialyzers.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Loose red plastic bag
 - **D.** Open yellow bag
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Puncture-proof leak-proof container with blue marking**
 
-**Kyun sahi hai:** Contaminated glassware blue-marked puncture-proof leak-proof container mein collect hoti hai.
+**Why this is correct:** Contaminated discarded glass, except cytotoxic-contaminated glass, belongs to the blue biomedical waste stream. Broken slides also create a cut hazard, so use the specified puncture-resistant and leak-resistant blue-marked container under approved local procedures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Paper envelope sharps injury prevent nahi karta.
-- **C.** Plastic bag broken glass puncture se protect nahi karti.
-- **D.** Yellow bag glass stream nahi hai.
+- **A.** A paper envelope can be punctured and does not provide required identification.
+- **C.** A loose red bag may be pierced by broken glass and is the wrong standard stream.
+- **D.** An open yellow bag does not provide appropriate containment for the broken slides.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** The absence of visible blood
 - **D.** Cytotoxic contamination and the authorized hazardous handling protocol
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Cytotoxic contamination and the authorized hazardous handling protocol**
 
-**Kyun sahi hai:** Cytotoxic residue special yellow pharmaceutical pathway aur safe sharps containment require kar sakta hai. Facility protocol follow karo.
+**Why this is correct:** Residual cytotoxic medication creates a hazardous chemical exposure risk in addition to any biological or sharp hazard. Follow the authorized cytotoxic disposal and sharp-containment procedure rather than selecting the bin based only on the syringe material.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Plastic alone hazard classification decide nahi karta.
-- **B.** Size drug hazard remove nahi karti.
-- **C.** Blood absent hone par bhi cytotoxic risk hai.
+- **A.** Plastic alone cannot determine the correct pathway for cytotoxic-contaminated material.
+- **B.** Syringe size does not remove the cytotoxic hazard.
+- **C.** The absence of blood does not make residual hazardous drug safe.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** White sharps solely because it held a medical product
 - **D.** Yellow anatomical waste
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Applicable non-biomedical solid waste stream**
 
-**Kyun sahi hai:** Clean uncontaminated packaging general solid waste stream mein ja sakti hai under local rules.
+**Why this is correct:** A clean wrapper that has not contacted patients or infectious material generally belongs in the applicable ordinary solid waste segregation stream, according to local recycling or refuse rules. Being used in a hospital does not automatically make packaging biomedical waste.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Every plastic item red BMW nahi hai.
-- **C.** Wrapper metal sharp nahi hai.
-- **D.** Anatomical waste human tissue se related hai.
+- **B.** Red is for specified contaminated recyclable healthcare materials, not every plastic object.
+- **C.** White is for specified waste sharps, not ordinary wrappers.
+- **D.** Yellow anatomical waste concerns tissues and other designated biomedical materials, not clean packaging.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Yellow
 - **D.** Red
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Yellow**
 
-**Kyun sahi hai:** Body fluid contaminated plaster cast yellow soiled waste mein listed hai.
+**Why this is correct:** A cast contaminated with wound exudate belongs to the yellow soiled-waste category under Indian biomedical waste rules. The contamination and type of material determine its handling, rather than the color of the cast itself.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Blue glassware category hai.
-- **B.** White sharps category hai.
-- **D.** Red specified contaminated recyclable material ke liye hai.
+- **A.** Blue covers specified contaminated glassware and metallic implants.
+- **B.** White is for specified sharps, not a soiled plaster cast.
+- **D.** Red is for specified contaminated recyclable materials rather than soiled casts.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Break the glass by hand before discarding it
 - **D.** Put the assembly into general waste because no needle is attached
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Separate compatible components if this can be done safely under the approved protocol**
 
-**Kyun sahi hai:** Different materials different streams mein ja sakte hain. Unsafe manipulation avoid karke approved separation procedure follow karo.
+**Why this is correct:** Glass and plastic tubing normally follow different regulated streams, so separate them only where the facility's procedure permits safe separation without spills or injury. If safe separation is not possible, consult the waste officer for the authorized composite-device pathway.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Glass ko plastic ke saath automatically red mein nahi daalna chahiye.
-- **C.** Manual breakage injury risk create karti hai.
-- **D.** Contamination without needle bhi biomedical waste ho sakti hai.
+- **B.** Tubing does not automatically determine the disposal of every attached component.
+- **C.** Hand-breaking glass creates cut and contamination risks.
+- **D.** The absence of a needle does not make used contaminated tubing ordinary waste.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Yellow for the tube and red for the swab
 - **D.** Blue for both
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Red for the tube and yellow for the swab**
 
-**Kyun sahi hai:** Contaminated recyclable tubing red aur blood-soiled absorbent cotton yellow stream hai.
+**Why this is correct:** Contaminated disposable suction tubing generally belongs in the red recyclable biomedical waste stream. A blood-soaked cotton swab is soiled material in the yellow stream, so segregate the two at the point of generation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dono metal sharps nahi hain.
-- **C.** Reverse allocation material-specific categories confuse karti hai.
-- **D.** Dono glassware nahi hain.
+- **A.** White is not the correct stream for either nonsharp item.
+- **C.** Reversing the colors assigns both materials incorrectly.
+- **D.** Blue is not the standard category for contaminated tubing or soaked cotton.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Incinerate it on the ward
 - **D.** Send reusable linen through the approved laundry pathway rather than discard it as BMW
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Send reusable linen through the approved laundry pathway rather than discard it as BMW**
 
-**Kyun sahi hai:** Reusable linen disposal ke liye intended nahi hai. Laundry protocol contamination status ke according follow karo.
+**Why this is correct:** Reusable linen intended for laundering is not automatically discarded as biomedical waste. Contain and transport it through the approved laundry procedure, using appropriate precautions based on actual contamination and infection risk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** All used linen automatically waste nahi hoti.
-- **B.** Linen metal sharp nahi hai.
-- **C.** Ward incineration authorized disposal nahi hai.
+- **A.** Yellow is for specified waste requiring disposal, not every reusable sheet.
+- **B.** A sharps container is inappropriate for reusable linen.
+- **C.** Ward-level incineration is not an approved laundering or disposal process.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Shred it with red plastic waste
 - **D.** Incinerate it with anatomical waste
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Isolate the hazard and follow the separate mercury spill and hazardous waste procedure**
 
-**Kyun sahi hai:** Mercury chemical hazard hai aur separate approved handling require karti hai.
+**Why this is correct:** Mercury can expose workers through toxic vapor and environmental contamination. Isolate the area and follow the facility's separate mercury spill response and authorized hazardous-waste pathway, without handling it as ordinary infectious plastic.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Drain disposal environment contaminate kar sakti hai.
-- **C.** Shredding mercury spread kar sakti hai.
-- **D.** Incineration toxic emissions cause kar sakti hai.
+- **A.** Washing mercury into drains can contaminate water systems.
+- **C.** Shredding can disperse mercury and contaminate equipment.
+- **D.** Heating or incinerating mercury may release toxic vapor.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Follow applicable atomic energy radiation safety and radioactive waste rules
 - **D.** Assign yellow simply because it originated in a hospital
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Follow applicable atomic energy radiation safety and radioactive waste rules**
 
-**Kyun sahi hai:** Radioactive waste special regulatory framework mein handle hoti hai. Radiation safety officer se guidance lo.
+**Why this is correct:** Radioactive contamination requires radiation-specific assessment, storage and disposal in accordance with India's applicable atomic energy and AERB requirements. Any concurrent biological or chemical hazards also need appropriate management under the authorized procedure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Autoclaving radioactivity eliminate nahi karti.
-- **B.** Uncontrolled recycling exposure risk hai.
-- **D.** Hospital origin alone BMW category decide nahi karta.
+- **A.** Autoclaving can reduce microorganisms but does not eliminate radioisotope activity.
+- **B.** Ordinary recycling is unsafe unless release criteria have been met under radiation safety procedures.
+- **D.** Hospital origin alone cannot determine radioactive waste classification.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Place it in whichever bin is nearest
 - **D.** Open a sealed waste bag to compare similar objects
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Consult the facility waste officer and product-specific disposal instructions before segregation**
 
-**Kyun sahi hai:** Composite product mein different hazards ho sakte hain. Approved instructions verify karo.
+**Why this is correct:** A composite device can contain plastics, metal, glass, sharps, residual medication or other hazards requiring different handling. Consult the designated waste officer and applicable instructions to determine a safe authorized route before discarding.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Device color waste code nahi hai.
-- **C.** Convenience classification criterion nahi hai.
-- **D.** Sealed bags open karna unnecessary exposure hai.
+- **B.** Device color is not a reliable disposal classification.
+- **C.** The nearest bin may be inappropriate for the actual hazard.
+- **D.** Opening sealed bags exposes staff to potentially infectious materials and hidden sharps.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Send the bag for shredding without notifying anyone
 - **D.** Stop handling and arrange safe correction by trained staff using the approved incident procedure
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Stop handling and arrange safe correction by trained staff using the approved incident procedure**
 
-**Kyun sahi hai:** Misplaced sharp bag puncture kar sakta hai. Trained response aur incident review required hain.
+**Why this is correct:** A misplaced scalpel blade can puncture a red bag and injure workers. Stop further handling, secure the waste as directed and arrange safe correction through the approved incident procedure using trained staff and appropriate equipment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Compression injury risk badhati hai.
-- **B.** Bare-hand retrieval unsafe hai.
-- **C.** Unreported sharp downstream injury cause kar sakta hai.
+- **A.** Compressing the bag may push the blade through and cause injury.
+- **B.** Bare-hand retrieval creates a serious cut and bloodborne exposure risk.
+- **C.** Sending a known hazardous missegregation onward exposes other workers to injury.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** The biomedical code is specific to regulated healthcare waste and should not be confused with municipal codes
 - **D.** All blue bins accept identical materials
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. The biomedical code is specific to regulated healthcare waste and should not be confused with municipal codes**
 
-**Kyun sahi hai:** BMW color codes regulated streams ke liye hain. Municipal labels aur rules separate hain.
+**Why this is correct:** Biomedical waste color coding belongs to a specialized healthcare waste system with defined categories, treatment and authorized disposal routes. Municipal bins may use similar colors but are governed by different rules and accept different materials.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Treatment aur authorization necessary ho sakti hain.
-- **B.** Municipal rules regulated BMW replace nahi karte.
-- **D.** Same color different systems mein different meaning rakh sakta hai.
+- **A.** Color does not establish that a contaminated item is safe for ordinary recycling.
+- **B.** Municipal rules do not replace regulated biomedical waste procedures.
+- **D.** Identical bin colors do not mean identical accepted waste.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Use color alone even when visibility is poor
 - **D.** Write only the ward name on every bin
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Add the required category and hazard identification according to the approved system**
 
-**Kyun sahi hai:** Labels aur hazard symbols correct segregation support karte hain. Required marking complete karo.
+**Why this is correct:** Correct labels help staff identify the category and hazard, support segregation and reduce confusion during internal transport and collection. Add the applicable identification and required hazard markings before use.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sign removal staff guidance reduce karti hai.
-- **C.** Color alone confusion prevent nahi karti.
-- **D.** Ward name category identify nahi karta.
+- **A.** Removing signs makes identification more difficult.
+- **C.** Color alone may not provide all required information.
+- **D.** Ward identity alone does not specify the waste category or hazards.
 
 </details>
 
@@ -333,19 +333,19 @@
 - **C.** Use only ordinary waste bins for patients without HIV
 - **D.** Stop segregating to avoid stigma
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Apply the material and hazard-specific waste categories rather than diagnosis-based universal yellow disposal**
 
-**Kyun sahi hai:** BMW category actual waste type aur hazard se decide hoti hai. HIV diagnosis universal yellow rule create nahi karta.
+**Why this is correct:** Biomedical waste is classified according to the material and its actual contamination or hazard, not the patient's HIV status. Apply the same segregation rules to every patient, protecting worker safety and avoiding stigmatizing practices.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Universal yellow segregation treatment burden badhata hai.
-- **C.** Unrecognized infection possible hai.
-- **D.** Correct segregation patient dignity aur safety dono support karti hai.
+- **B.** Using yellow for everything increases inappropriate treatment and wastes resources.
+- **C.** Patients without known HIV may still generate infectious waste or sharps.
+- **D.** Correct segregation is essential and can be carried out without discrimination.
 
 </details>
 
 ## Sources
-[MPCB biomedical waste rules and CPCB guidance](https://mpcb.gov.in/index.php/en/waste-management/biomedical-waste) · [Government of India BMW overview](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1805789&lang=2&reg=48) · [2026 solid waste rules portal](https://swm.cpcb.gov.in/)
+[MPCB biomedical waste rules and CPCB guidance](https://mpcb.gov.in/index.php/en/waste-management/biomedical-waste) · [Government of India BMW overview](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1805789&lang=2&reg=48) · [2026 solid waste rules portal](https://swm.cpcb.gov.in/) · [BMW Management Rules 2016, official Schedule I PDF](https://mpcb.gov.in/sites/default/files/biomedical-waste/rules/BMW_Rules_2016.pdf) · [AERB radioactive waste regulations](https://aerb.gov.in/english/regulatory-facilities/radioactive-waste-management)

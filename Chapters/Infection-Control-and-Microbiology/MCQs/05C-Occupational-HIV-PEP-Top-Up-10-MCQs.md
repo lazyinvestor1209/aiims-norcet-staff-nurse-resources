@@ -11,17 +11,17 @@
 - **C.** Repeat only source testing at six months
 - **D.** Require daily HIV antibody tests
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Reevaluate within 72 hours after exposure for counselling and PEP tolerability**
 
-**Kyun sahi hai:** Early review helps reassess the indication, counsel the worker and manage adverse effects before they disrupt adherence.
+**Why this is correct:** The 2025 US occupational HIV guidance recommends reassessment within 72 hours of exposure even when PEP has already begun. This provides an opportunity to review the indication, discuss adherence and side effects, and address problems before the worker misses doses.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Early adverse effects and adherence barriers may be missed.
-- **C.** This does not address early worker needs.
-- **D.** Repeated daily testing does not address the diagnostic window or tolerability.
+- **B.** Waiting until the entire course is finished may miss early intolerance or other adherence barriers.
+- **C.** Source testing at six months does not provide early support for the exposed worker.
+- **D.** Daily antibody tests are not a recommended substitute for clinical follow-up.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Chest radiograph alone
 - **D.** Serum creatinine, AST and ALT
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Serum creatinine, AST and ALT**
 
-**Kyun sahi hai:** Renal and liver function affect safe regimen selection. Baseline testing should be arranged without delaying indicated prophylaxis.
+**Why this is correct:** Serum creatinine helps assess kidney function, while AST and ALT are liver enzymes that can indicate liver injury. These baseline tests help evaluate medication safety and provide a comparison if clinically significant toxicity develops during PEP.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** These do not establish renal and hepatic function.
-- **B.** Blood type does not guide drug clearance or liver safety.
-- **C.** It cannot substitute for these laboratory parameters.
+- **A.** Widal and stool tests investigate unrelated infections or symptoms.
+- **B.** Blood group information does not assess kidney or liver function.
+- **C.** A chest radiograph does not provide the required organ-function laboratory results.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** HIV nucleic acid testing
 - **D.** Routine urine microscopy as the only additional test
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. HIV nucleic acid testing**
 
-**Kyun sahi hai:** The named occupational guideline specifies additional baseline NAT in workers who received cabotegravir-based PrEP within the past 12 months. Expert assessment is needed.
+**Why this is correct:** Long-acting cabotegravir can persist in the body and complicate early HIV detection. The 2025 US occupational guidance specifically recommends additional baseline HIV NAT, with expert consultation, for workers who received cabotegravir-based PrEP within the previous 12 months.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** This concerns a different pathogen.
-- **B.** Long-acting antiretroviral exposure can complicate HIV diagnosis.
-- **D.** It cannot detect HIV genetic material.
+- **A.** A hepatitis B antibody titre does not detect HIV.
+- **B.** Earlier PrEP use does not eliminate the need to assess a new exposure.
+- **D.** Urine microscopy is not the specified HIV diagnostic test.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Assume all symptoms are PEP toxicity
 - **D.** Wait for the final scheduled test
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Arrange prompt clinical evaluation and appropriate laboratory HIV testing for possible acute infection**
 
-**Kyun sahi hai:** Acute retroviral syndrome is a differential, not a diagnosis from symptoms alone. Timely review and virological testing support assessment.
+**Why this is correct:** Fever, rash and sore throat may occur in acute HIV infection but also have many other causes, including medication-related illness. Arrange clinical assessment and appropriate laboratory testing promptly instead of waiting for the routine test schedule.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Symptoms are nonspecific and testing is required.
-- **C.** Acute infection and unrelated illnesses can present similarly.
-- **D.** Compatible symptoms warrant evaluation regardless of interval.
+- **A.** Symptoms alone are not diagnostic of HIV.
+- **C.** Assuming side effects can delay identification of a new infection or another illness.
+- **D.** Acute compatible symptoms require earlier review regardless of the scheduled final test.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Donate only on days when PEP is taken
 - **D.** Avoid blood or tissue donation during the relevant follow-up period
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Avoid blood or tissue donation during the relevant follow-up period**
 
-**Kyun sahi hai:** Prevention of possible secondary transmission is part of postexposure counselling. Follow the applicable occupational protocol.
+**Why this is correct:** HIV infection may not be detectable during the early follow-up interval after exposure. Avoid blood and tissue donation until the relevant final HIV assessment, as advised by the occupational guidance, to reduce the possibility of secondary transmission.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Donation is not a substitute for diagnostic follow-up.
-- **B.** Early infection may be asymptomatic.
-- **C.** Antiretroviral prophylaxis does not establish donation eligibility.
+- **A.** Blood donation is not an appropriate personal diagnostic strategy.
+- **B.** People with early HIV infection may have no symptoms.
+- **C.** Taking PEP on a donation day does not establish that donation is safe.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Urgent PEP assessment with expert individualized breastfeeding counselling
 - **D.** Refuse indicated PEP solely because of breastfeeding
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Urgent PEP assessment with expert individualized breastfeeding counselling**
 
-**Kyun sahi hai:** Seek timely specialist support for treatment and breastfeeding decisions. Do not delay indicated PEP while obtaining advice.
+**Why this is correct:** Breastfeeding does not remove the need for urgent exposure assessment or indicated prophylaxis. Obtain expert advice on the benefits and risks of PEP and continuing or temporarily interrupting breastfeeding, because acute HIV infection could expose the infant through breast milk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Delay can reduce preventive benefit.
-- **B.** Infant and maternal implications require individualized review.
-- **D.** Lactation alone does not exclude appropriate prophylaxis.
+- **A.** Waiting until weaning can delay time-sensitive prophylaxis.
+- **B.** Permanent cessation is not an automatic recommendation for every exposure.
+- **D.** Breastfeeding alone is not a reason to deny clinically indicated PEP.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Stop automatically after any negative screening result
 - **D.** Continue PEP indefinitely in every such case
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Expert review of the possible window-period infection and appropriate additional source testing**
 
-**Kyun sahi hai:** A negative screening result needs clinical context. Qualified clinicians assess whether concern for acute infection alters management.
+**Why this is correct:** Most confirmed HIV-negative source results permit stopping PEP, but clinical suspicion of very recent acute infection raises a possible window-period concern. Expert assessment and appropriate additional source testing help establish whether the negative screening result is reliable for the exposure decision.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** CBC cannot exclude acute HIV.
-- **C.** Acute infection can require further assessment.
-- **D.** Course and indication require review.
+- **A.** A normal blood count cannot exclude acute HIV.
+- **C.** A negative screening test alone may not resolve strong suspicion of very recent infection.
+- **D.** PEP is a time-limited regimen and should not continue indefinitely without an indication.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Skip reporting because previous follow-up was negative
 - **D.** Restart the old prescription independently
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Perform a fresh risk assessment for the new event**
 
-**Kyun sahi hai:** Each new exposure requires separate assessment and appropriate prevention decisions. Address recurrent workplace hazards.
+**Why this is correct:** PEP is a temporary intervention for a particular exposure, not vaccination or lifelong protection. A new incident requires immediate first aid, reporting and a fresh assessment of the source, route, timing and any indicated prophylaxis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** PEP is not a vaccine.
-- **C.** The new event carries a separate risk.
-- **D.** The indication and regimen need qualified review.
+- **B.** Previous PEP does not confer lasting HIV immunity.
+- **C.** Prior negative tests do not rule out acquisition from a new event.
+- **D.** Restarting an old prescription without assessment risks inappropriate or delayed care.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Establish an urgent referral and medication-access pathway for all shifts
 - **D.** Ask exposed night-shift workers to wait until morning
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Establish an urgent referral and medication-access pathway for all shifts**
 
-**Kyun sahi hai:** Occupational exposures occur at any hour. A functioning referral and prescribing pathway reduces avoidable delays.
+**Why this is correct:** HIV PEP is time-sensitive and exposures can happen on any shift. An authorized urgent referral and medication-access pathway provides clinical assessment and prompt initiation when indicated, including nights, weekends and holidays.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unsupervised medication use is unsafe.
-- **B.** Knowledge alone cannot ensure timely treatment.
-- **D.** This may delay time-sensitive prophylaxis.
+- **A.** Sharing personal antiretroviral prescriptions is not a safe access system.
+- **B.** A poster alone cannot provide medication or urgent evaluation.
+- **D.** Waiting until morning can delay indicated prophylaxis.
 
 </details>
 
@@ -218,17 +218,19 @@
 - **C.** To supply ready-made vaccine antibodies
 - **D.** To guarantee eradication of all latent HIV reservoirs
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. To inhibit viral replication at different stages before infection becomes established**
 
-**Kyun sahi hai:** Combination prophylaxis targets viral replication. It is not lifelong immunity or a replacement for primary prevention.
+**Why this is correct:** Combination antiretroviral prophylaxis uses agents that interfere with key processes required for HIV replication, helping prevent infection from becoming established after exposure. It is a time-sensitive medication strategy used together with exposure assessment and follow-up.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Local wound cleansing serves a separate purpose.
-- **C.** Antiretroviral medicines are not immunoglobulins.
-- **D.** PEP does not establish such a guarantee.
+- **A.** Local wound cleansing is separate first aid and the drugs do not disinfect the puncture directly.
+- **C.** Antiretrovirals are not vaccine antibodies or immunoglobulin.
+- **D.** PEP does not guarantee elimination of every latent viral reservoir.
 
 </details>
 
+## Sources
+[2025 US Public Health Service occupational HIV guidelines, official PDF](https://stacks.cdc.gov/view/cdc/258795/cdc_258795_DS1.pdf) · [WHO HIV postexposure prophylaxis guidance](https://www.who.int/publications/i/item/9789240095137)

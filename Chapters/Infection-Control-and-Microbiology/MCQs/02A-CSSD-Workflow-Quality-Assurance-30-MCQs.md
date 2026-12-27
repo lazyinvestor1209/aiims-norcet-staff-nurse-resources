@@ -13,17 +13,17 @@
 - **C.** Wrap instruments in dry absorbent towels
 - **D.** Apply a surface disinfectant and regard instruments as processed
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Use the approved method to prevent soil from drying**
 
-**Kyun sahi hai:** Blood and protein dry hone par cleaning difficult hoti hai. Manufacturer-approved point-of-use pretreatment and safe transfer follow karo.
+**Why this is correct:** Blood and tissue become more difficult to remove when they dry on instruments. Use the approved point-of-use treatment to keep soil from drying and arrange safe transport so thorough cleaning can be performed before sterilization.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Saline may promote corrosion and is not a universal holding solution.
-- **C.** Soil can dry and adhere.
-- **D.** Subsequent validated cleaning and reprocessing are still required.
+- **B.** Saline can damage some instruments and is not suitable for every device.
+- **C.** Dry absorbent towels may permit organic material to dry onto surfaces.
+- **D.** Surface disinfectant does not replace thorough cleaning and validated reprocessing.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Unsealed linen bag
 - **D.** Closed, leak-resistant and puncture-resistant transport container as appropriate
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Closed, leak-resistant and puncture-resistant transport container as appropriate**
 
-**Kyun sahi hai:** Contained dirty transport staff aur environment protect karta hai. Sharps orientation and approved handling protocol follow karo.
+**Why this is correct:** Used sharp instruments can puncture packaging and leak body fluids during transport. A suitably closed, leak-resistant and puncture-resistant transport container protects workers and prevents contamination along the route.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Staff can be exposed to contaminated sharps.
-- **B.** Clean transport area contaminate ho sakta hai.
-- **C.** Sharp puncture and fluid leakage possible hain.
+- **A.** An open basket leaves sharp items exposed.
+- **B.** Sterile storage trolleys should not be contaminated with used instruments.
+- **C.** An unsealed linen bag may leak or be punctured.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Negative pressure relative to adjacent clean areas
 - **D.** Positive pressure relative to clean preparation area
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Negative pressure relative to adjacent clean areas**
 
-**Kyun sahi hai:** Decontamination room ko negative pressure mein maintain karna dirty air ko clean zones mein spread hone se rokne mein help karta hai. Engineering specification follow karo.
+**Why this is correct:** Negative pressure means air tends to flow into the decontamination room from adjacent cleaner areas rather than out of it. This helps contain microorganisms and aerosols released while handling used instruments.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Designed pressure separation matters.
-- **B.** Stable engineered pressure relationships are required.
-- **D.** Contaminated air clean zone mein move kar sakti hai.
+- **A.** Different processing areas need airflow patterns matched to their contamination risk.
+- **B.** Uncontrolled changes in pressure cannot provide stable containment.
+- **D.** Positive pressure could drive contaminated air toward clean preparation areas.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** To sterilize wrapped packs by pressure alone
 - **D.** To permit uncontained dirty instrument transport
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. To limit inward flow of contaminated air**
 
-**Kyun sahi hai:** Positive pressure clean zone protect karne mein help karta hai. It is not a substitute for packaging integrity and cleaning.
+**Why this is correct:** Positive pressure in clean storage helps direct airflow toward adjacent less clean spaces and reduces entry of potentially contaminated air. The storage area still requires suitable environmental controls and intact sterile packaging.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Environmental conditions still matter.
-- **C.** Sterilization separate validated process hai.
-- **D.** Dirty traffic remains inappropriate.
+- **A.** Temperature and humidity monitoring remain relevant.
+- **C.** Air pressure alone cannot sterilize stored instruments.
+- **D.** Dirty instruments need separately controlled transport.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** Clean apron without gloves
 - **D.** Heavy-duty utility gloves and splash protection according to risk
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Heavy-duty utility gloves and splash protection according to risk**
 
-**Kyun sahi hai:** Decontamination mein puncture and splash risk hota hai. Task-specific gloves, protective clothing and eye/face protection use karo.
+**Why this is correct:** Manual brushing can splash fluids and expose staff to contaminated sharps. Wear suitable heavy-duty utility gloves and protection such as eye or face protection and an apron or gown according to the procedure and exposure risk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Thin gloves may not protect adequately against sharps and splashes.
-- **B.** Hands and eyes remain exposed.
-- **C.** Contaminated sharps and chemicals can injure hands.
+- **A.** Sterile examination gloves alone are not adequate protection against splash and mechanical injury.
+- **B.** A mask alone does not protect the hands or eyes.
+- **C.** An apron does not protect hands against contaminated material.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** Reduce splashing and aerosolization
 - **D.** Make the water sterile
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Reduce splashing and aerosolization**
 
-**Kyun sahi hai:** Submerged brushing splash reduce kar sakti hai. Device instructions and worker protection follow karo.
+**Why this is correct:** Keeping suitable instruments below the water surface while brushing can limit droplets and particles from being released into the air. This reduces worker exposure while mechanical cleaning removes debris.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Inspection still necessary hai.
-- **B.** All accessible surfaces require cleaning.
-- **D.** Water remains contaminated.
+- **A.** Inspection is still needed after cleaning.
+- **B.** Internal areas must also be cleaned according to the device instructions.
+- **D.** Water does not become sterile simply because brushing occurs beneath its surface.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** Keep it assembled to preserve alignment
 - **D.** Disassemble only after sterilization
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Disassemble according to the manufacturer's instructions**
 
-**Kyun sahi hai:** Device-specific disassembly hidden surfaces accessible banati hai. Parts traceability maintain karo.
+**Why this is correct:** Disassembly exposes otherwise hidden joints, channels and connecting surfaces to the cleaning process. Follow the manufacturer's instructions so all parts are cleaned without damaging the device.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Damage and loss of function possible hai.
-- **C.** Hidden surfaces may remain soiled.
-- **D.** Cleaning access and sterilant penetration compromise ho sakte hain.
+- **A.** Forceful or arbitrary disassembly can damage the instrument.
+- **C.** Keeping a required multipart device assembled can leave hidden soil behind.
+- **D.** Disassembly after sterilization is too late to ensure thorough cleaning.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** Use a longer cycle as sole correction
 - **D.** Skip washing and inspect after sterilization
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Open the hinge and unlock the ratchet as directed**
 
-**Kyun sahi hai:** Open position water and detergent ko surfaces tak reach karne mein help karti hai. Follow washer and device IFU.
+**Why this is correct:** A locked ratchet can prevent water and detergent reaching the inner surfaces of a hinge. Open the instrument as directed so the validated wash and subsequent sterilization processes can reach all required surfaces.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Cleaning access reduce hota hai.
-- **C.** Closed contact surfaces may remain inaccessible.
-- **D.** Sterilization cannot compensate for incomplete cleaning.
+- **B.** Tightening the ratchet further reduces access.
+- **C.** A longer cycle cannot compensate for surfaces that are not exposed correctly.
+- **D.** Inspection after sterilization does not correct missed cleaning.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Internal channel may not receive validated cleaning flow
 - **D.** External appearance guarantees internal cleanliness
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Internal channel may not receive validated cleaning flow**
 
-**Kyun sahi hai:** Channel-specific flow cleaning effectiveness ke liye important hai. Incompatible setup ko correct karke reprocess karo.
+**Why this is correct:** Some lumen instruments require a specific adapter to direct cleaning solution through their internal channel. Without the required connection, the washer may clean outside surfaces while leaving debris inside.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Adapter cleaning flow provide karta hai.
-- **B.** Drying soil removal nahi hai.
-- **D.** Lumen hidden hota hai.
+- **A.** The adapter affects fluid delivery, not merely identification.
+- **B.** Drying cannot remove hidden internal contamination.
+- **D.** External appearance does not confirm that a lumen is clean.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** All detergents perform identically
 - **D.** Detergent selection matters only for floor cleaning
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Incompatible chemistry can damage the device or impair cleaning**
 
-**Kyun sahi hai:** Approved concentration, temperature, contact time and compatibility check karo. Manufacturer instructions conflict ho toh resolve karo.
+**Why this is correct:** Cleaning products must be compatible with both the instrument material and the validated reprocessing method. Inappropriate detergent can damage surfaces, leave harmful residue or fail to remove soil adequately.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cleaning and sterilization distinct hain.
-- **C.** Formulations and compatibility differ.
-- **D.** Device materials require compatible chemistry.
+- **A.** Ordinary detergent is not a sterilization process.
+- **C.** Different detergents have different chemical properties and uses.
+- **D.** Selection matters especially for reusable patient-care instruments.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Package and rely on steam to remove soil
 - **D.** Wipe residue after the sterile cycle
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Reject the items for additional validated cleaning and investigate the cause**
 
-**Kyun sahi hai:** Visual inspection failed ho toh item clean zone release mat karo. Cleaning process, loading and chemistry review karo.
+**Why this is correct:** A finished cycle does not guarantee effective cleaning when residue remains visible. Reject the affected instruments, reprocess them using the validated cleaning method and examine possible loading, equipment or detergent problems.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Cycle completion visible soil problem override nahi karti.
-- **C.** Sterilization soil removal process nahi hai.
-- **D.** Postcycle handling contamination risk hai.
+- **B.** A completion signal does not override failed physical inspection.
+- **C.** Steam sterilization is not a substitute for removal of organic soil.
+- **D.** Wiping after sterilization compromises the processed state and leaves cleaning defects unaddressed.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Apply extra sterilizer exposure to repair it
 - **D.** Segregate for qualified assessment, repair or replacement
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Segregate for qualified assessment, repair or replacement**
 
-**Kyun sahi hai:** Damaged surface soil retain kar sakti hai and patient safety compromise kar sakti hai. Device service protocol follow karo.
+**Why this is correct:** Pitting and corrosion may trap contamination, weaken an instrument or make validated cleaning difficult. Remove it from routine processing for qualified assessment and approved repair or replacement.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Damage may affect cleaning and performance.
-- **B.** Surface damage may worsen.
-- **C.** Sterilization does not repair material defects.
+- **A.** Closing properly does not establish that all surfaces can be safely cleaned.
+- **B.** Unapproved abrasion can damage the finish and worsen defects.
+- **C.** Extra sterilization cannot repair corrosion.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Household petroleum oil
 - **D.** Any hand cream
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. A compatible product designed for the intended reprocessing process**
 
-**Kyun sahi hai:** Approved instrument lubricant compatibility and timing manufacturer specify karta hai. Unverified product use mat karo.
+**Why this is correct:** Instrument lubricants should be compatible with the device and sterilization process, with application according to the manufacturer's instructions. An inappropriate lubricant can interfere with sterilant contact, leave residue or damage the instrument.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sterile barrier may be breached.
-- **C.** May interfere with sterilant contact or device function.
-- **D.** Not validated for instruments.
+- **A.** Handling processed instruments with bare hands can contaminate them.
+- **C.** Household petroleum oils are not approved substitutes.
+- **D.** Hand cream is not designed for validated instrument processing.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Need to add extra mass to improve steam access
 - **D.** Nothing if the tray fits physically
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Damage risk and validated tray configuration**
 
-**Kyun sahi hai:** Weight, arrangement and protection according to validated packaging system follow karo. Delicate devices damage se protect karo.
+**Why this is correct:** A tray configuration must protect delicate devices and permit effective sterilant contact, drainage and drying. Review loading instructions and weight limits so heavy instruments do not cause damage or compromise processing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Packing configuration matters.
-- **C.** Excess mass may impair processing.
-- **D.** Physical fit does not establish validated configuration.
+- **B.** Label appearance is not the principal processing concern.
+- **C.** Extra weight can worsen drying and instrument damage risk.
+- **D.** Physical fit alone does not show that the load is validated.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** Impermeable household plastic is always ideal
 - **D.** It must permit sterilant passage and maintain the intended microbial barrier afterward
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. It must permit sterilant passage and maintain the intended microbial barrier afterward**
 
-**Kyun sahi hai:** Packaging method-specific validated system hai. Steam and low-temperature processes different material requirements rakh sakte hain.
+**Why this is correct:** Sterilization packaging needs to allow the selected sterilant to reach the device and maintain the microbial barrier during handling and storage afterward. Use materials and configurations validated for the specific sterilization method.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Compatibility differs.
-- **B.** Sterilization cycle required hai.
-- **C.** Sterilant penetration may fail.
+- **A.** Packaging materials differ in compatibility with heat, chemical and low-temperature methods.
+- **B.** The packaging does not perform the sterilization itself.
+- **C.** Household plastic may block sterilant contact and is not validated for this purpose.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** Repackage with a complete validated seal before processing
 - **D.** Use adhesive tape over any gap as an unvalidated repair
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Repackage with a complete validated seal before processing**
 
-**Kyun sahi hai:** Seal integrity microbial barrier maintain karti hai. Sealing method and inspection protocol follow karo.
+**Why this is correct:** An incomplete seal creates a possible route for microorganisms to enter after processing. Replace or repackage the pouch using the validated sealing method before the sterilization cycle.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Seal defect remains possible.
-- **B.** No validated sterile barrier hai.
-- **D.** Barrier reliability not established.
+- **A.** A sterilization cycle cannot be assumed to repair an improper seal.
+- **B.** An unprocessed package is not sterile stock.
+- **D.** Unvalidated adhesive repairs cannot establish barrier integrity.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** Only the door closing matters
 - **D.** Load size changes the instrument's classification
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Air removal, sterilant contact and drying may be impaired**
 
-**Kyun sahi hai:** Load configuration validated conditions ka part hai. Manufacturer loading instructions follow karo.
+**Why this is correct:** A sterilizer needs a validated load configuration to permit air removal, sterilant access throughout the load and effective drying. Packing too tightly can obstruct these conditions even when the cycle starts normally.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Opposite may occur.
-- **C.** Cycle performance depends on load.
-- **D.** Spaulding class depends on intended use.
+- **B.** Overloading can obstruct contact rather than improve it.
+- **C.** A closed door does not prove processing conditions reach every item.
+- **D.** Device classification is based on intended patient contact, not load size.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** Repeat only the external tape test
 - **D.** Quarantine the implant until the biological result is acceptable whenever possible
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Quarantine the implant until the biological result is acceptable whenever possible**
 
-**Kyun sahi hai:** Implant loads mein biological monitoring and quarantine until negative result preferred hai. Exceptional emergencies documented authorized policy ke according handle hote hain.
+**Why this is correct:** Implant loads require particular care because a failed process can introduce organisms into normally sterile tissue. Where possible, keep implants quarantined until the required biological monitoring result is acceptable, following facility policy for exceptional urgent release.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Implant load requires additional safeguards.
-- **B.** Pending result is not confirmed failure.
-- **C.** Tape cannot replace biological challenge.
+- **A.** Mechanical and chemical results alone do not replace the required biological result.
+- **B.** An acceptable load does not require automatic disposal of every implant.
+- **C.** External tape indicates exposure to a process but does not replace biological monitoring.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** The test result is invalid pending investigation
 - **D.** The sterilizer definitely passed
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. The test result is invalid pending investigation**
 
-**Kyun sahi hai:** Positive control growth expected hoti hai to confirm viable spores and incubation conditions. Invalid control requires investigation and appropriate repeat testing.
+**Why this is correct:** The positive control should show that unprocessed test organisms can grow under the incubation conditions. When the control fails to grow, a negative test result cannot reliably demonstrate successful sterilization, so investigate the indicator lot, handling and testing conditions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Invalid control prevents reliable conclusion.
-- **B.** Other monitoring remains required.
-- **D.** Control viability not demonstrated.
+- **A.** Control failure alone does not establish sterilizer failure.
+- **B.** Chemical monitoring remains relevant.
+- **D.** A negative result with a failed control cannot establish a successful cycle.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** Release after checking the power switch alone
 - **D.** Use the first patient load as the only trial
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Requalification with the specified test cycles and acceptable results**
 
-**Kyun sahi hai:** Major repair ke baad validated qualification before routine use required hai. Sterilizer type-specific test protocol follow karo.
+**Why this is correct:** Major repairs can change a sterilizer's performance. Verify its operation through the required qualification and monitoring cycles with acceptable results before using it for routine patient-care loads.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Repair may alter performance.
-- **C.** Functional power does not prove cycle performance.
-- **D.** Patient safety risk hai.
+- **A.** Older test records do not demonstrate performance after repair.
+- **C.** Power alone does not establish correct sterilization conditions.
+- **D.** A patient load is not an appropriate sole qualification trial.
 
 </details>
 
@@ -473,17 +473,17 @@
 - **C.** Use the immediate-use item as long-term stored stock
 - **D.** Address inventory and planning rather than use immediate-use cycles for routine convenience
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Address inventory and planning rather than use immediate-use cycles for routine convenience**
 
-**Kyun sahi hai:** Immediate-use steam sterilization limited justified circumstances mein use hoti hai, not substitute for sufficient inventory. Validated process and aseptic transport required hain.
+**Why this is correct:** Immediate-use steam sterilization is intended for appropriate urgent situations rather than overcoming routine inventory shortages. Plan sufficient instrument availability and ensure all necessary cleaning, validated processing and safe transfer steps occur.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Routine convenience use inappropriate hai.
-- **B.** Cleaning remains essential.
-- **C.** Process may not support sterile storage.
+- **A.** Routine reliance on immediate-use processing can create avoidable risk.
+- **B.** Cleaning remains essential before sterilization, including in urgent circumstances.
+- **C.** Processed items intended for immediate use are not long-term packaged sterile inventory.
 
 </details>
 
@@ -496,17 +496,17 @@
 - **C.** Use promptly as directed, not as wrapped long-term sterile inventory
 - **D.** Store indefinitely in open cupboard
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Use promptly as directed, not as wrapped long-term sterile inventory**
 
-**Kyun sahi hai:** Liquid immersion processed critical items generally immediate use ke liye hote hain because sterile storage barrier absent ho sakta hai. System instructions follow karo.
+**Why this is correct:** Liquid immersion processing of a compatible device does not provide a wrapped sterile storage barrier when the device is removed from the system. Follow the specific instructions for handling and prompt use, rather than treating it as long-term sterile stock.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Aseptic integrity compromised hai.
-- **B.** Contamination risk hai.
-- **D.** Recontamination possible hai.
+- **A.** A used towel would contaminate the device.
+- **B.** Moving it uncovered through a dirty area increases contamination risk.
+- **D.** Open storage cannot maintain a sterile microbial barrier indefinitely.
 
 </details>
 
@@ -519,17 +519,17 @@
 - **C.** Continue storage if printed expiry dates are valid
 - **D.** Wipe only the shelf and release all wet packs
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Move stock to appropriate dry protected storage and assess affected packs**
 
-**Kyun sahi hai:** Event-related contamination moisture, tears and handling se ho sakti hai. Storage environment and pack integrity protect karo.
+**Why this is correct:** Water exposure may compromise sterile packaging and allow microorganisms to enter. Move stock to suitable dry, protected storage, investigate the leak and assess potentially affected packages before use.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Exposure increases.
-- **C.** Moisture can compromise packs.
-- **D.** Wet packs require rejection.
+- **A.** Adding stock under a leak increases exposure.
+- **C.** A printed valid date cannot override packaging damage or contamination.
+- **D.** Wet packages cannot be released solely because the shelf has been wiped.
 
 </details>
 
@@ -542,17 +542,17 @@
 - **C.** Open it to check sterility then reseal
 - **D.** Extend its expiry date because it fell
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Evaluate packaging system integrity and facility event-related policy**
 
-**Kyun sahi hai:** Drop event ke baad system-specific assessment needed hai. If integrity uncertain, reprocess according to policy.
+**Why this is correct:** A dropped container may or may not have suffered loss of package integrity depending on its design and conditions. Inspect the barrier according to facility policy and manufacturer instructions, and reprocess if integrity or sterility cannot be assured.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Seal or lock may be compromised.
-- **C.** Opening breaches sterile barrier.
-- **D.** No basis hai.
+- **B.** A fall requires appropriate assessment rather than automatic release.
+- **C.** Opening and resealing outside a validated process compromises the barrier.
+- **D.** Dropping a package does not justify extending its expiry.
 
 </details>
 
@@ -565,17 +565,17 @@
 - **C.** Use the earlier-expiring suitable stock first
 - **D.** Always use newest stock first
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Use the earlier-expiring suitable stock first**
 
-**Kyun sahi hai:** Stock rotation waste reduce karti hai. Event-related integrity and assigned time limits both consider karo.
+**Why this is correct:** When an intact suitable package has a facility-defined expiry date, use earlier-expiring stock before later-expiring stock to reduce waste. Inspect packaging integrity and check all applicable conditions before use.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Time-related policy still applies where used.
-- **B.** Traceability and policy violation hai.
-- **D.** Older stock may expire unused.
+- **A.** Assigned dates must be respected where applicable.
+- **B.** Changing the label does not extend validated storage life.
+- **D.** Always choosing new stock leaves older eligible stock unused.
 
 </details>
 
@@ -588,17 +588,17 @@
 - **C.** Place sterile packs beside used instruments
 - **D.** Open packs for inspection while moving
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use a clean protected transport system and designated route**
 
-**Kyun sahi hai:** Protected distribution and separation of dirty and clean traffic sterile barrier maintain karte hain.
+**Why this is correct:** Processed sterile goods need a clean protected transport system separated from contaminated instruments and routes as far as feasible. Maintain package integrity throughout transport and follow designated traffic arrangements.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Contamination transfer possible hai.
-- **C.** Cross contamination risk hai.
-- **D.** Barrier breached hoti hai.
+- **A.** A dirty cart may contaminate the processed packs.
+- **C.** Transporting sterile and used instruments together increases cross-contamination risk.
+- **D.** Opening packs during transport compromises the barrier.
 
 </details>
 
@@ -611,17 +611,17 @@
 - **C.** Only the technician's shift schedule
 - **D.** Only total instrument inventory
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Load identifiers linked to distribution and patient/procedure records**
 
-**Kyun sahi hai:** Traceability recall scope and clinical risk assessment support karti hai. IPC and risk management team coordinate kare.
+**Why this is correct:** Traceability connects sterilization load records with instrument distribution and procedure or patient records. These details help identify which items are affected and which recipients may need evaluation when a failure is discovered.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Specific load and recipients identify nahi honge.
-- **C.** Distribution trace incomplete hai.
-- **D.** Patient linkage missing hai.
+- **B.** The sterilizer brand does not identify specific load recipients.
+- **C.** A shift schedule does not provide instrument distribution records.
+- **D.** Total inventory cannot show which patients received a particular load.
 
 </details>
 
@@ -634,17 +634,17 @@
 - **C.** Destroy the load records
 - **D.** Notify designated clinical, IPC and risk-management leaders for exposure assessment and follow-up
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Notify designated clinical, IPC and risk-management leaders for exposure assessment and follow-up**
 
-**Kyun sahi hai:** Exposure assessment, communication and follow-up authorized multidisciplinary protocol se karo. Preserve records and correct system cause.
+**Why this is correct:** A used recalled instrument set requires prompt escalation through the facility's clinical and safety reporting channels. The team assesses the specific processing failure, patient exposure and appropriate communication, investigation and follow-up.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Patient safety and transparency compromised hain.
-- **B.** Exposure risk and treatment need individualized hain.
-- **C.** Investigation obstruct hoti hai.
+- **A.** Concealing the event delays appropriate safety action.
+- **B.** Antibiotics are not automatically appropriate for every exposure.
+- **C.** Destroying records prevents accurate traceability and investigation.
 
 </details>
 
@@ -657,17 +657,17 @@
 - **C.** Written knowledge alone for every device
 - **D.** Independent use without supervision
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Documented device-specific training and demonstrated competency**
 
-**Kyun sahi hai:** Competency includes actual setup, monitoring, release and safety. Supervised assessment before independent work karo.
+**Why this is correct:** Knowledge of general sterilization principles does not establish competency on a specific device. The trainee needs documented instruction, supervised practice and demonstrated ability according to facility and manufacturer procedures before independent operation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Prevention opportunity missed hai.
-- **C.** Practical skill required hai.
-- **D.** Process errors possible hain.
+- **A.** Training should occur before unsafe use, not after failure.
+- **C.** Written knowledge alone cannot confirm practical competency.
+- **D.** Unsupervised use before competency creates avoidable processing risks.
 
 </details>
 
@@ -680,17 +680,17 @@
 - **C.** Stop reporting rejected trays
 - **D.** Reduce inspection to meet time targets
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Review balancing indicators and correct process defects before pursuing speed**
 
-**Kyun sahi hai:** Turnaround improvement quality and safety ke saath balance honi chahiye. Root cause, staffing and workflow evaluate karo.
+**Why this is correct:** Faster turnaround is valuable only if instrument safety and process quality are maintained. Review rejection reasons, cleaning failures, equipment problems and staffing or workload factors, then correct defects and track balancing measures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Patient safety compromised ho sakti hai.
-- **C.** Quality data lost hai.
-- **D.** Defects may reach patient care.
+- **B.** Speed alone can conceal declining quality.
+- **C.** Stopping reporting hides safety information needed for improvement.
+- **D.** Reducing inspection risks releasing defective trays.
 
 </details>
 

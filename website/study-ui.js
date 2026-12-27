@@ -248,10 +248,17 @@ function pyqPresentationMeta(record,sourceMeta,explicit){
  const topic=field('Topic')||title;
  return {exam,year,evidence,topic,label};
 }
+// Presentation-only: preserve canonical source metadata, but omit missing-field placeholders.
+function missingQuestionSourceNote(line){
+ const plain=String(line||'').replace(/^\s*(?:[-*]\s+)?/,'').replace(/\*\*/g,'').trim();
+ return /^(?:Reported exam attribution pending|Year (?:not stated|not specified|unknown))\b/i.test(plain)||
+  /^(?:Source status|Reported exam|Exam evidence|Source locator|Provenance|Year)\s*:\s*(?:(?:attribution|verification)\s+)?(?:pending|not stated|not specified|unknown)\b/i.test(plain)||
+  /^Source status\b[^\n]*\bpending\b/i.test(plain);
+}
 function pyqPromptParts(extra){
  const notes=[],prompt=[];
  for(const line of String(extra||'').split('\n')){
-  if(/^\s*(?:[-*]\s+)?(?:\*\*)?(?:Question ID|Difficulty|Priority|Topic|Reported exam|Exam focus|Exam evidence|Historical qualification|Source locator|Source status|Source|Provenance)\b/i.test(line)||/^\s*(?:\*\*)?[🟢🔵🟣⚪]\s/.test(line)||/^\s*\[(?:Question source|Official (?:paper|key)|Source)\]/i.test(line))notes.push(line);
+  if(missingQuestionSourceNote(line)||/^\s*(?:[-*]\s+)?(?:\*\*)?(?:Question ID|Difficulty|Priority|Topic|Reported exam|Exam focus|Exam evidence|Historical qualification|Source locator|Source status|Source|Provenance)\b/i.test(line)||/^\s*(?:\*\*)?[🟢🔵🟣⚪]\s/.test(line)||/^\s*\[(?:Question source|Official (?:paper|key)|Source)\]/i.test(line))notes.push(line);
   else prompt.push(line);
  }
  return {notes:notes.join('\n').trim(),prompt:prompt.join('\n').trim()};
@@ -261,11 +268,11 @@ function compactQuestionMetadata(q){
  const extra=String(q.extra||''),parts=pyqPromptParts(extra);
  const priority=extra.match(/(?:^|[|·])\s*(?:[-*]\s+)?(?:\*\*)?Priority(?:\*\*)?\s*:\s*(?:\*\*)?([^|·\n]+)/im)?.[1]?.replace(/\*\*/g,'').trim();
  const examTags=[...extra.matchAll(/[🟢🔵🟣⚪]\s+[^|·\n]+/gu)].map(m=>m[0].replace(/\*\*/g,'').trim()).filter(t=>/\b(?:NORCET|AIIMS|exam|reported|source|verification|recruitment|officer|PSC|PGIMER|JIPMER|DSSSB|RRB|ESIC)\b/i.test(t)&&!/(?:Priority|Difficulty)\s*:/i.test(t)&&!/\bpending\b/i.test(t));
- const level=questionDifficulty(q),labels={easy:'🟢 Easy',medium:'🟡 Medium',difficult:'🔴 Difficult',unknown:'Unlabelled'};
+ const level=questionDifficulty(q),labels={easy:'🟢 Easy',medium:'🟡 Medium',difficult:'🔴 Difficult'};
  const application=/(?:^|[|·])\s*Clinical application\s*(?:[|·\n]|$)/im.test(extra);return {level,difficulty:labels[level],priority,application,examTags:[...new Set(examTags)],prompt:parts.prompt,notes:parts.notes};
 }
 function appendCompactQuestionTags(host,q){
- const info=compactQuestionMetadata(q),difficulty=node('span',undefined,'difficulty-label unified-pyq-difficulty question-tag');difficulty.dataset.difficulty=info.level;difficulty.dataset.level=info.level;const icon={easy:'🟢',medium:'🟡',difficult:'🔴'}[info.level];if(icon){const marker=node('span',icon,'difficulty-icon');marker.setAttribute('aria-hidden','true');difficulty.append(marker,document.createTextNode(' '+info.difficulty.replace(icon,'').trim()))}else difficulty.textContent=info.difficulty;host.append(difficulty);
+ const info=compactQuestionMetadata(q),icon={easy:'🟢',medium:'🟡',difficult:'🔴'}[info.level];if(icon){const difficulty=node('span',undefined,'difficulty-label unified-pyq-difficulty question-tag');difficulty.dataset.difficulty=info.level;difficulty.dataset.level=info.level;const marker=node('span',icon,'difficulty-icon');marker.setAttribute('aria-hidden','true');difficulty.append(marker,document.createTextNode(' '+info.difficulty.replace(icon,'').trim()));host.append(difficulty)}
  if(info.priority&&info.priority.replace(/[🔴🟡🟢🟠🔵⚪]/gu,'').replace(/\s*\(editorial\)\s*$/i,'').trim().toLowerCase()!==info.level)host.append(node('span','Priority: '+info.priority,'question-tag question-priority-tag'));
  if(info.application)host.append(node('span','Clinical application','question-tag'));
  for(const tag of info.examTags)host.append(node('span',tag,'question-tag question-exam-tag'));
@@ -273,7 +280,7 @@ function appendCompactQuestionTags(host,q){
 }
 function appendCompactQuestionSource(host,info,path){
  // Keep question-level official/provenance text visible without repetitive ID/topic/priority rows.
- const notes=info.notes.split('\n').filter(line=>/^\s*(?:[-*]\s+)?(?:\*\*)?(?:Historical qualification|Source locator|Source status|Source|Provenance|Reported exam|Exam evidence)\b/i.test(line)||/^\s*\[(?:Official (?:paper|key)|Question source)\]/i.test(line)).filter(line=>!/^\s*(?:\*\*)?Source status\b[^\n]*\bpending\b/i.test(line)).join('\n').trim();
+ const notes=info.notes.split('\n').filter(line=>/^\s*(?:[-*]\s+)?(?:\*\*)?(?:Historical qualification|Source locator|Source status|Source|Provenance|Reported exam|Exam evidence)\b/i.test(line)||/^\s*\[(?:Official (?:paper|key)|Question source)\]/i.test(line)).flatMap(line=>missingQuestionSourceNote(line)?(line.match(/\[(?:Official (?:paper|key)|Question source)[^\]]*\]\([^)]+\)/gi)||[]):[line]).join('\n').trim();
  if(!notes)return;
  const source=node('div',undefined,'question-source-compact');renderQuiz(source,notes,path);host.append(source);
 }
