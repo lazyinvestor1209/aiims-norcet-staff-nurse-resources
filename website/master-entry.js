@@ -3,8 +3,8 @@
  const entry=document.getElementById('master-series-entry');
  if(!entry)return;
  const name='NORCET mock test series',links=[entry];
- function addLink(parent,cls,label){if(!parent||parent.querySelector('a[href*="master-series"]'))return;const link=document.createElement('a');link.href=entry.getAttribute('href');link.textContent=label;link.className=cls;parent.append(link);links.push(link)}
- addLink(document.querySelector('.hero-actions'),'hero-secondary',name);
+ function addLink(parent,cls,label,before=null){if(!parent||parent.querySelector('a[href*="master-series"]'))return;const link=document.createElement('a');link.href=entry.getAttribute('href');link.textContent=label;link.className=cls;if(before)parent.insertBefore(link,before);else parent.append(link);links.push(link)}
+ const daily=document.getElementById('daily-panel');addLink(daily?.parentElement,'studio-action',name+' ›',daily);
  addLink(document.querySelector('#nav-more .nav-more-links'),'',name);
  entry.hidden=false;entry.textContent=name+' ›';
  fetch('./study-metrics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()}).then(data=>{
