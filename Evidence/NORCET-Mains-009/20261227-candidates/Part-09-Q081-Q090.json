@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-081",
+    "d": "E",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Radiographic recovery during pediatric TB treatment",
+    "stem": "A child with tuberculosis is gaining weight and symptoms have improved after successful treatment, but a radiograph still shows residual changes. What general principle does WHO pediatric TB guidance emphasize?",
+    "opts": [
+      "Radiographic abnormalities can persist despite a satisfactory clinical response",
+      "Every residual radiographic finding proves treatment failure",
+      "Persistent imaging changes always mean a new contagious infection",
+      "Clinical improvement and nutrition findings should be ignored"
+    ],
+    "rationales": [
+      "Children may show slower radiographic resolution than clinical recovery. The team should interpret imaging alongside symptoms, growth and appropriate microbiological findings.",
+      "Residual images do not independently establish treatment failure.",
+      "Imaging changes can represent ongoing recovery and do not always establish transmissible infection.",
+      "Clinical and nutritional response are important elements of treatment assessment."
+    ],
+    "src": "https://hth-ksp.who.int/tb/operational-handbooks/children-and-adolescents/module-5-management-of-tuberculosis-in-children-and-adolescents/content?id=2159"
+  },
+  {
+    "id": "NM09-082",
+    "d": "M",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "Drug-resistant TB monitoring after successful treatment",
+    "stem": "A patient completes a drug-resistant TB regimen with a documented successful outcome. Which post-treatment follow-up duration is described as ideal in WHO's operational guidance?",
+    "opts": [
+      "At least twelve months to monitor for recurrence",
+      "Only until the next day after the final dose",
+      "No follow-up unless an unrelated illness occurs",
+      "Every month for life regardless of individual clinical context"
+    ],
+    "rationales": [
+      "WHO encourages follow-up for recurrence for at least 12 months after treatment completion. Patients should also seek evaluation if symptoms return.",
+      "One day of follow-up would not detect many later recurrences.",
+      "A structured follow-up plan has value even after a successful outcome.",
+      "Lifelong monthly review for everyone is not the stated operational approach."
+    ],
+    "src": "https://tbksp.who.int/en/node/3040"
+  },
+  {
+    "id": "NM09-083",
+    "d": "D",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Breastfeeding during shorter MDR/RR-TB regimen infant monitoring",
+    "stem": "A breastfeeding woman receives a specialist-selected shorter regimen for multidrug-resistant tuberculosis. The mother is clinically monitored and asks whether assessment of the infant is also important. According to WHO operational guidance, which addition is appropriate?",
+    "opts": [
+      "Extra vigilance for infant health and potential medication exposure through breast milk",
+      "Assume the infant has no possible exposure because treatment is oral",
+      "Monitor only maternal weight and exclude the infant from follow-up",
+      "Stop all maternal treatment without clinical evaluation"
+    ],
+    "rationales": [
+      "The WHO handbook recommends extra vigilance for the infant during shorter maternal treatment regimens, including possible drug exposure in milk. Specialist assessment guides monitoring and feeding decisions.",
+      "Medicines taken orally can enter breast milk depending on their properties.",
+      "The infant's wellbeing is a separate important consideration.",
+      "Discontinuing treatment without expert assessment could harm maternal health and infection control."
+    ],
+    "src": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=180"
+  },
+  {
+    "id": "NM09-084",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Vestibular rehabilitation in MS limited standing balance",
+    "stem": "An adult with multiple sclerosis reports fatigue and mobility problems linked to difficulty maintaining standing balance. Which specific rehabilitation option is described in NICE NG220?",
+    "opts": [
+      "Consider vestibular rehabilitation",
+      "Avoid all balance-related therapies permanently",
+      "Prescribe prolonged bed rest as the only treatment",
+      "Use hearing amplification as the primary treatment of balance dysfunction"
+    ],
+    "rationales": [
+      "NICE suggests considering vestibular rehabilitation when fatigue or mobility difficulties are associated with limited standing balance in MS. Suitability is assessed individually.",
+      "Avoiding appropriate rehabilitation can restrict function and safety unnecessarily.",
+      "Prolonged immobility does not address all balance problems and may worsen deconditioning.",
+      "Hearing aids address hearing impairment, not all vestibular or balance dysfunction."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng220/resources/multiple-sclerosis-in-adults-manage%20ment-pdf-66143828948677#page=19"
+  },
+  {
+    "id": "NM09-085",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "MS pain not all neuropathic",
+    "stem": "An adult with multiple sclerosis develops shoulder pain that occurs with transfers and is related to posture. The team considers prescribing neuropathic pain medicine solely because of the MS diagnosis. Which assessment principle should the nurse advocate?",
+    "opts": [
+      "Evaluate the actual pain cause, including musculoskeletal strain from posture or immobility",
+      "Assume every pain symptom is from nerve injury",
+      "Ignore movement-related features and treat all pain identically",
+      "Conclude no clinical assessment is necessary if MS is confirmed"
+    ],
+    "rationales": [
+      "MS-related pain may arise from nerve injury, spasticity, altered posture, immobility or unrelated conditions. Identifying the mechanism helps select suitable treatment and avoid unnecessary adverse effects.",
+      "A diagnosis of MS does not make every pain symptom neuropathic.",
+      "Movement-related features can help distinguish musculoskeletal from other pain causes.",
+      "New symptoms still require appropriate assessment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng220/resources/multiple-sclerosis-in-adults-manage%20ment-pdf-66143828948677#page=50"
+  },
+  {
+    "id": "NM09-086",
+    "d": "E",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Accessible respiratory hygiene instructions",
+    "stem": "An outpatient service places respiratory infection instructions at its entrance. Several patients have low vision or difficulty reading printed text. Which adaptation is supported by CDC prevention guidance?",
+    "opts": [
+      "Provide instructions in appropriate languages and accessible formats",
+      "Remove all instructions because some patients cannot read the original sign",
+      "Use smaller text to fit more infection-control information",
+      "Require every patient to read a single written notice without support"
+    ],
+    "rationales": [
+      "CDC recommends adjusting instructions to language needs and accessibility, including visual impairment and learning disabilities. Clear communication improves ability to follow precautions.",
+      "Accessible alternatives can preserve the value of the guidance rather than removing it.",
+      "Smaller text may create an additional access barrier.",
+      "A single format is unlikely to meet every patient's communication needs."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/viral-respiratory-prevention/"
+  },
+  {
+    "id": "NM09-087",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Suspected cancer referral non-diagnostic counseling",
+    "stem": "A patient has been referred to a specialist cancer service for investigation and believes the referral proves cancer is already diagnosed. According to NICE referral guidance, which explanation should the nurse provide?",
+    "opts": [
+      "The referral is for evaluation; many patients referred do not have cancer, and other diagnoses may be possible",
+      "Referral means malignancy has been proven before testing",
+      "No information should be offered about the planned investigation",
+      "The patient should cancel the referral if feeling well"
+    ],
+    "rationales": [
+      "The referral aims to investigate a concern, not communicate a definitive diagnosis. NICE advises explaining the purpose, possible alternative diagnoses and information according to the patient's wishes.",
+      "A specialist referral can occur before a diagnosis is confirmed.",
+      "Information about the process can reduce uncertainty and support informed participation.",
+      "Feeling well does not remove the clinical reason for appropriate investigation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=40"
+  },
+  {
+    "id": "NM09-088",
+    "d": "D",
+    "chapter": "Pharmacology",
+    "topic": "Modafinil contraceptive interaction in MS fatigue treatment",
+    "stem": "A woman with multiple sclerosis is being evaluated for specialist-directed fatigue treatment using modafinil. She takes a hormonal contraceptive pill. Which counseling issue does NICE highlight?",
+    "opts": [
+      "Modafinil may reduce the effectiveness of steroidal contraceptives; discuss effective contraception",
+      "Modafinil increases contraceptive reliability in every patient",
+      "The contraceptive pill can always be stopped without pregnancy risk",
+      "Pregnancy planning is irrelevant for this medication"
+    ],
+    "rationales": [
+      "NICE refers to MHRA safety advice, including possible reduced effectiveness of steroidal contraception and the need for effective contraceptive planning. The specialist must assess pregnancy risks and suitable methods.",
+      "The interaction may reduce, not improve, effectiveness.",
+      "Stopping contraception without an appropriate alternative can result in unintended pregnancy.",
+      "Pregnancy status and plans are important because the medicine is not recommended for this indication in pregnancy."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng220/resources/multiple-sclerosis-in-adults-manage%20ment-pdf-66143828948677#page=17"
+  },
+  {
+    "id": "NM09-089",
+    "d": "E",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Delirium prevention familiar care team",
+    "stem": "An older person at risk of delirium has become anxious in an unfamiliar hospital environment. Which staffing principle is recommended by NICE prevention guidance?",
+    "opts": [
+      "Provide care from a team familiar to the person where feasible",
+      "Rotate staff at every interaction to prevent familiarity",
+      "Avoid communicating staff identity to the patient",
+      "Restrict all orientation support until delirium develops"
+    ],
+    "rationales": [
+      "A familiar care team can reduce disorientation and promote continuity. Preventive measures are used before delirium develops and should reflect the person's risk factors.",
+      "Frequent unnecessary changes may increase confusion.",
+      "Introducing staff and supporting orientation can improve understanding and comfort.",
+      "Prevention does not require waiting until delirium is established."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg103/resources/delirium-prevention-diagnosis-and-management-35109327290821#page=7"
+  },
+  {
+    "id": "NM09-090",
+    "d": "M",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Pediatric four-month TB treatment follow-up",
+    "stem": "A child with drug-susceptible tuberculosis successfully completes a four-month regimen. WHO's pediatric operational handbook notes an optional follow-up contact to review possible recurrence. At what time can this be considered?",
+    "opts": [
+      "At six months after treatment completion",
+      "Only within the first six hours",
+      "At ten years with no interim advice",
+      "Only after automatic repeat anti-tuberculosis treatment"
+    ],
+    "rationales": [
+      "Following the four-month regimen, a visit or telephone contact at six months may be considered to assess symptom recurrence. Caregivers should also seek care if symptoms return earlier.",
+      "A six-hour contact does not provide the intended later recurrence check.",
+      "Waiting ten years would not support timely review if recurrence occurs.",
+      "Repeat treatment is not initiated automatically without assessment."
+    ],
+    "src": "https://hth-ksp.who.int/tb/operational-handbooks/children-and-adolescents/module-5-management-of-tuberculosis-in-children-and-adolescents/content?id=2160"
+  }
+]

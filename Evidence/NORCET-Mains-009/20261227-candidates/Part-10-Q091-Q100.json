@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-091",
+    "d": "M",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "WHO guided psychological self-help support",
+    "stem": "A primary-care service introduces WHO's 2026 guided psychological self-help programme for people with suitable mental health needs. Which arrangement distinguishes guided from unguided self-help?",
+    "opts": [
+      "Brief regular support from a trained, supervised non-specialist or existing clinician",
+      "Mandatory long-term psychiatric admission for every participant",
+      "An untrained helper independently prescribing psychiatric treatment",
+      "Providing only unstructured reassurance without a defined intervention"
+    ],
+    "rationales": [
+      "Guided self-help uses a structured intervention supplemented by brief support from appropriately trained and supervised staff. This can increase access while preserving pathways for more intensive care when needed.",
+      "Such programmes are designed to expand access in communities and primary care, not require routine admission.",
+      "Training, supervision and referral boundaries are essential; no independent prescribing authority follows from a helper role.",
+      "Evidence-based self-help uses organized techniques and exercises rather than reassurance alone."
+    ],
+    "src": "https://www.who.int/news/item/01-06-2026-who-launches-new-guide-to-help-scale-psychological-self-help"
+  },
+  {
+    "id": "NM09-092",
+    "d": "M",
+    "chapter": "Immunology-Allergy-and-Rheumatology",
+    "topic": "Measles immune amnesia after clinical recovery",
+    "stem": "A child recovering from measles has no longer any fever or rash. The caregiver asks why later unrelated infections may still occur more easily than before. Which mechanism is described by CDC?",
+    "opts": [
+      "Measles can disrupt pre-existing immune protection for months or longer",
+      "Measles permanently strengthens immunity against every organism",
+      "Resolution of rash proves the immune system cannot be affected",
+      "Measles only affects skin cells and cannot influence immune function"
+    ],
+    "rationales": [
+      "Measles can damage immunologic memory, sometimes called immune amnesia, increasing vulnerability to other infections even after clinical recovery. Clinical follow-up and vaccination remain important.",
+      "Measles does not strengthen protection against every unrelated pathogen.",
+      "Clinical signs can resolve while consequences for immune memory persist.",
+      "Measles affects the immune system as well as other organs."
+    ],
+    "src": "https://www.cdc.gov/measles/about/questions.html"
+  },
+  {
+    "id": "NM09-093",
+    "d": "D",
+    "chapter": "Nursing-Foundations",
+    "topic": "Glucose meter previous identifier persistence",
+    "stem": "A nurse using an affected Nova StatStrip hospital glucose meter scans a new patient barcode but notices the previously tested patient's identifier still appears. According to the 2026 FDA correction, what is the main danger if the old information is accepted?",
+    "opts": [
+      "A glucose result may be recorded against the wrong patient's record, leading to inappropriate treatment",
+      "The meter will necessarily produce a correct new patient identifier automatically",
+      "The glucose value will always become zero, preventing any treatment error",
+      "Only billing totals can be affected, with no clinical consequences"
+    ],
+    "rationales": [
+      "The correction describes previous information remaining on the meter and possible misassignment of results. This can cause inappropriate insulin or failure to treat the intended patient. Staff should verify identifiers and follow the corrected procedure.",
+      "The alert exists because automatic replacement of previous information may fail in the affected circumstances.",
+      "A displayed value is not guaranteed to become zero; incorrect assignment can still look plausible.",
+      "The problem can directly affect patient treatment and safety."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hospital-glucose-meter-correction-nova-biomedical-updates-use-instructions-statstrip-glucose"
+  },
+  {
+    "id": "NM09-094",
+    "d": "M",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Falls concern persistent after exercise",
+    "stem": "An older adult continues to avoid leaving home because of fear of falling despite participating in a suitable strength and balance exercise programme. What additional intervention does NICE NG249 suggest considering?",
+    "opts": [
+      "Cognitive behavioural intervention addressing concern about falling",
+      "Stopping all activity permanently because fear indicates unavoidable falls",
+      "Increasing sedative therapy without assessment",
+      "Ignoring anxiety because only muscle strength matters"
+    ],
+    "rationales": [
+      "NICE suggests considering cognitive behavioural interventions when concerns about falling persist despite exercise. They can help address fear-related patterns and increase confidence within a safe care plan.",
+      "Avoiding all activity may worsen deconditioning and independence.",
+      "Sedating medicines can increase fall risk and should not be added without assessment.",
+      "Fear, confidence, function and physical risks can all influence falls-related disability."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-095",
+    "d": "D",
+    "chapter": "Neurological-System",
+    "topic": "Antiseizure withdrawal duration benzodiazepine barbiturate",
+    "stem": "A seizure-free patient is planning specialist-supervised withdrawal of antiseizure therapy. One medicine is a barbiturate used long term. Compared with many other antiseizure medicines, what withdrawal principle is emphasized in NICE NG217?",
+    "opts": [
+      "A longer gradual reduction is typically needed to reduce drug-related withdrawal symptoms",
+      "Stop the barbiturate abruptly because withdrawal is harmless",
+      "All antiseizure medicines must be reduced over exactly the same period",
+      "Replace the whole regimen with self-directed intermittent dosing"
+    ],
+    "rationales": [
+      "NICE identifies benzodiazepines and barbiturates as medicines that commonly require longer withdrawal schedules because of withdrawal symptoms. A specialist-tailored plan avoids unnecessary risk.",
+      "Abrupt cessation can cause dangerous withdrawal and seizures.",
+      "Withdrawal timing varies by medicine and individual circumstances.",
+      "Intermittent self-directed dosing can worsen seizure control and is not an appropriate taper."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng217/chapter/principles-of-treatment-safety-monitoring-and-withdrawal"
+  },
+  {
+    "id": "NM09-096",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Vaccine partial dose from syringe leak",
+    "stem": "During administration of an injectable vaccine, a syringe leak means the patient received less than the full recommended dose. What does the CDC general vaccine administration guidance specify?",
+    "opts": [
+      "Repeat the incomplete dose according to the relevant clinical protocol",
+      "Record the partial dose as a completed full dose",
+      "Assume any amount provides the same protection",
+      "Discontinue all future vaccines for this patient"
+    ],
+    "rationales": [
+      "CDC states that a dose given incompletely because of leakage should be repeated. Staff should document the event and follow the applicable product and local programme instructions.",
+      "Recording an incomplete dose as complete can result in an inaccurate immunization record.",
+      "Vaccines require the recommended dose for expected effectiveness.",
+      "A single administration problem does not justify stopping all future vaccination."
+    ],
+    "src": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/vaccine-administration.htmlprint"
+  },
+  {
+    "id": "NM09-097",
+    "d": "M",
+    "chapter": "Neonatal-Nursing",
+    "topic": "Expressed milk feeding during maternal influenza",
+    "stem": "A mother with influenza expresses breast milk because she is temporarily too unwell to feed directly. What additional practical measure is recommended by CDC when another caregiver is available?",
+    "opts": [
+      "Have a healthy caregiver who does not have influenza feed the expressed milk if possible",
+      "Discard breast milk solely because the mother has respiratory influenza",
+      "Ask the ill mother to feed every time even when unsuitable",
+      "Give water instead of expressed milk to a newborn"
+    ],
+    "rationales": [
+      "Influenza is spread mainly through respiratory routes rather than breast milk. A healthy caregiver can feed the expressed milk and reduce direct exposure while the mother recovers, with appropriate hygiene.",
+      "Breast milk remains recommended unless a separate medical contraindication exists.",
+      "A mother who cannot safely feed directly needs appropriate help and lactation support.",
+      "Water is not an appropriate nutritional substitute for newborn breast milk."
+    ],
+    "src": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/flu.html"
+  },
+  {
+    "id": "NM09-098",
+    "d": "E",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Gastrostomy and jejunostomy external length checks",
+    "stem": "A patient receiving enteral nutrition through a gastrostomy has the tube marked at its external fixation point. Which routine observation is included in NICE nutrition monitoring?",
+    "opts": [
+      "Check the external tube length daily to identify possible migration",
+      "Measure the tube only once at discharge regardless of later changes",
+      "Cut the external length to a fixed value without assessment",
+      "Ignore tube position as long as the feed pump is operating"
+    ],
+    "rationales": [
+      "Checking the external length helps identify changes in position that may require clinical evaluation. It is part of routine monitoring, not a substitute for other required checks.",
+      "A tube can migrate after placement, so ongoing assessment is useful.",
+      "Unapproved manipulation can harm the patient and should not be undertaken.",
+      "A functioning pump does not confirm that the feeding tube is correctly positioned."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg32/resources/guidance-nutrition-support-in-adults-pdf-975383198917#page=20"
+  },
+  {
+    "id": "NM09-099",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Osteoarthritis orthotic device clinical criteria",
+    "stem": "A patient with knee osteoarthritis asks for a brace. There is documented joint instability, and therapeutic exercise has been unsuitable without additional support. Which principle in NICE NG226 supports considering an aid or device?",
+    "opts": [
+      "Instability or abnormal loading combined with difficulty using therapeutic exercise without support",
+      "All people with osteoarthritis must routinely use a brace regardless of function",
+      "An aid is appropriate only when exercise is already fully effective without one",
+      "Orthotic devices are intended to replace every form of rehabilitation"
+    ],
+    "rationales": [
+      "NICE advises against routine devices for all patients but allows consideration when instability or abnormal loading is present and therapeutic exercise is ineffective or unsuitable without a device, with likely improvement in movement and function.",
+      "A universal brace recommendation ignores individual findings.",
+      "One purpose of support is to facilitate activity when exercise alone is not sufficient.",
+      "Devices can complement rehabilitation but do not universally replace exercise, education or clinical assessment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-and-management-pdf-66143839026373#page=11"
+  },
+  {
+    "id": "NM09-100",
+    "d": "E",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "WHO children sodium recommendation adjusted to energy",
+    "stem": "A parent asks whether a healthy eight-year-old should have exactly the same maximum daily sodium intake as an adult. What principle is stated in WHO sodium-reduction advice for children aged 2–15 years?",
+    "opts": [
+      "Adjust the adult maximum downward according to the child's energy requirements",
+      "Use the full adult maximum as a minimum intake for every child",
+      "Double the adult limit during school years",
+      "Calculate intake solely from the number of meals regardless of energy needs"
+    ],
+    "rationales": [
+      "WHO states that the adult recommendation should be adjusted downward based on children's energy needs. This supports age-appropriate dietary guidance.",
+      "The adult limit is not a minimum requirement and should not be imposed as the same target for all children.",
+      "There is no recommendation to double the adult limit for school-age children.",
+      "Meal frequency alone does not determine sodium needs or the recommended limit."
+    ],
+    "src": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction"
+  }
+]

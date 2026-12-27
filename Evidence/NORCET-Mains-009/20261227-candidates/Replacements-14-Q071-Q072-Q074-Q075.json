@@ -1,0 +1,82 @@
+[
+  {
+    "id": "NM09-071",
+    "d": "E",
+    "chapter": "Anatomy-and-Physiology",
+    "topic": "Palpebral conjunctiva location",
+    "stem": "During eye assessment, a nurse gently examines the inner lining of the lower eyelid. What anatomical structure is this membrane?",
+    "opts": [
+      "Palpebral conjunctiva",
+      "Corneal epithelium",
+      "Choroid",
+      "Retinal pigment epithelium"
+    ],
+    "rationales": [
+      "The palpebral conjunctiva is the thin membrane lining the inner surface of the eyelids. It continues onto the front of the eyeball as the bulbar conjunctiva.",
+      "The cornea is the transparent anterior surface of the eye, not the inner eyelid lining.",
+      "The choroid is a vascular layer inside the eyeball beneath the sclera.",
+      "Retinal pigment epithelium lies within the eye and is not visible on the eyelid's inner surface."
+    ],
+    "src": "https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception"
+  },
+  {
+    "id": "NM09-072",
+    "d": "D",
+    "chapter": "Endocrine-System",
+    "topic": "Pasireotide discontinuation glucose treatment monitoring",
+    "stem": "A patient with Cushing disease developed hyperglycemia while taking subcutaneous pasireotide and began prescribed insulin. Pasireotide is now stopped by the specialist. Which follow-up safety issue requires attention according to its U.S. label?",
+    "opts": [
+      "Closer glucose monitoring because diabetes treatment may now cause hypoglycemia",
+      "Automatically double insulin because stopping pasireotide always raises glucose",
+      "Stop every diabetes medicine without monitoring",
+      "Monitor only liver tests because glucose is unaffected after cessation"
+    ],
+    "rationales": [
+      "Pasireotide-associated hyperglycemia may improve when the medicine is stopped. Patients started on glucose-lowering treatment because of pasireotide therefore require closer monitoring, particularly with drugs that can cause hypoglycemia.",
+      "An automatic dose increase could cause hypoglycemia if glucose improves after cessation.",
+      "Medication adjustments should be individualized and guided by glucose results and the treating team.",
+      "Glucose remains clinically important even when pasireotide has been discontinued."
+    ],
+    "src": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a09a25fc-a5a3-0c82-e053-2995a90a5d74&type=display"
+  },
+  {
+    "id": "NM09-074",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Oral cancer workup audiometry",
+    "stem": "A patient undergoing assessment for oral cancer is told that hearing will also be checked as part of the ICMR pretreatment evaluation. Which examination is listed in the workflow?",
+    "opts": [
+      "Pure-tone audiometry",
+      "Electroencephalography",
+      "Visual field perimetry",
+      "Spirometric forced vital capacity only"
+    ],
+    "rationales": [
+      "Pure-tone audiometry is explicitly included in ICMR's evaluation pathway. Hearing assessment can establish useful baseline information before treatments that may affect hearing.",
+      "An EEG assesses brain electrical activity rather than hearing thresholds.",
+      "Perimetry measures visual fields rather than hearing.",
+      "Spirometry assesses pulmonary function and does not provide hearing information."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568903_lip_and_oral_cancer.pdf#page=1"
+  },
+  {
+    "id": "NM09-075",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Poor peritoneal dialysis flow omental wrapping",
+    "stem": "A person receiving peritoneal dialysis repeatedly experiences poor dialysate flow despite basic checks of external tubing and positioning. Imaging suggests the catheter tip has migrated and omentum has wrapped around it. Under ICMR's July 2026 pathway, what further management is relevant?",
+    "opts": [
+      "Refer for specialist evaluation because surgical correction may be needed",
+      "Increase dialysate volume without considering catheter position",
+      "Use forceful nonprescribed flushing to detach tissue",
+      "Dismiss the mechanical problem if effluent remains clear"
+    ],
+    "rationales": [
+      "ICMR identifies tip migration and omental wrapping as causes of poor flow that commonly require surgical management. Appropriate specialist review is needed rather than unsafe independent manipulation.",
+      "Larger fill volumes do not reliably correct internal mechanical obstruction and may create further problems.",
+      "Unapproved forceful manipulation risks damage and is not a safe bedside response.",
+      "Clear dialysate does not exclude a mechanical catheter complication."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170716_nephrology.pdf#page=12"
+  }
+]
