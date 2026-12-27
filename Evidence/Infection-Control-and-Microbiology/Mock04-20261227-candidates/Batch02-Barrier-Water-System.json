@@ -1,0 +1,385 @@
+{
+  "status": "provisional non-scoring candidates; full-board, internal and peer review pending",
+  "questions": [
+    {
+      "id": "IPC-M04-20261227-021",
+      "d": "E",
+      "topic": "CDC EBP isolated hair combing",
+      "stem": "A resident qualifies for Enhanced Barrier Precautions (EBP). A nurse only briefly combs the resident’s hair, separate from bundled hygiene and with no expected body-fluid exposure. What does CDC clarify?",
+      "opts": [
+        "The isolated combing generally does not require gown and gloves under EBP",
+        "Gown and gloves are mandatory for every room entry",
+        "A respirator is required solely for combing hair",
+        "EBP must be permanently discontinued after combing"
+      ],
+      "rationales": [
+        "The FAQ distinguishes isolated combing from bundled high-contact hygiene. Standard Precautions still apply to the actual exposure.",
+        "EBP is activity based, unlike Contact Precautions requiring PPE for room entry.",
+        "Hair combing alone does not create an airborne-isolation indication.",
+        "A low-contact activity does not change the resident's overall EBP status."
+      ],
+      "src": "https://www.cdc.gov/long-term-care-facilities/hcp/prevent-mdro/faqs.html"
+    },
+    {
+      "id": "IPC-M04-20261227-022",
+      "d": "M",
+      "topic": "CDC EBP fully implanted pacemaker not indication",
+      "stem": "A nursing-home resident has a fully implanted pacemaker, intact skin and no MDRO history. There is no other precaution indication. Which conclusion follows the CDC EBP definition?",
+      "opts": [
+        "The pacemaker alone is not an EBP indication because it has no external communicating component",
+        "Any implanted device automatically requires EBP",
+        "A pacemaker requires gown and gloves on every room entry",
+        "The resident must receive a screening culture before any care"
+      ],
+      "rationales": [
+        "A completely internal device does not create a direct pathway from the environment like an indwelling external catheter. Other risk factors would still need assessment.",
+        "The guidance distinguishes fully embedded from externally communicating devices.",
+        "A pacemaker alone is not a Contact Precautions indication.",
+        "Routine MDRO screening is not required simply to determine EBP eligibility."
+      ],
+      "src": "https://www.cdc.gov/long-term-care-facilities/hcp/prevent-mdro/faqs.html"
+    },
+    {
+      "id": "IPC-M04-20261227-023",
+      "d": "E",
+      "topic": "CDC EBP peripheral device exclusion midline distinction",
+      "stem": "Which of these is an exception to the CDC's general statement that peripheral IVs are not currently considered an Enhanced Barrier Precautions indication?",
+      "opts": [
+        "A midline catheter",
+        "An ordinary short peripheral cannula",
+        "A fully implanted pacemaker",
+        "An external continuous glucose monitor"
+      ],
+      "rationales": [
+        "The FAQ expressly excludes midlines from its statement about ordinary peripheral IVs. Other qualifying wound or MDRO factors are assessed separately.",
+        "An ordinary peripheral IV alone is not currently an EBP indication.",
+        "A fully embedded pacemaker alone is not an indication.",
+        "Continuous glucose monitors alone are not currently included."
+      ],
+      "src": "https://www.cdc.gov/long-term-care-facilities/hcp/prevent-mdro/faqs.html"
+    },
+    {
+      "id": "IPC-M04-20261227-024",
+      "d": "M",
+      "topic": "CDC EBP C auris negative retesting not discontinue",
+      "stem": "A nursing-home resident with previously documented Candida auris colonization is now asymptomatic. A follow-up swab is negative. Should the facility stop Enhanced Barrier Precautions on this result alone?",
+      "opts": [
+        "No; keep EBP for the stay because colonization may persist and tests may be falsely negative",
+        "Yes; one negative swab demonstrates permanent clearance",
+        "Yes; only symptomatic residents qualify",
+        "Yes; replace EBP with airborne isolation because the swab is negative"
+      ],
+      "rationales": [
+        "CDC does not advise routine retesting or stopping EBP after a negative result in residents with prior novel or targeted MDRO colonization. Intermittent detection is possible.",
+        "A negative swab is not proof of durable clearance.",
+        "Asymptomatic colonization can still spread organisms.",
+        "Airborne isolation is not triggered by a negative swab."
+      ],
+      "src": "https://www.cdc.gov/long-term-care-facilities/hcp/prevent-mdro/faqs.html"
+    },
+    {
+      "id": "IPC-M04-20261227-025",
+      "d": "D",
+      "topic": "CDC EBP transition after sole indication wound resolved",
+      "stem": "A resident was placed on Enhanced Barrier Precautions solely for a long-term wound. The wound has fully healed; no indwelling device, MDRO history or other isolation condition is present. What change may be appropriate?",
+      "opts": [
+        "Return to Standard Precautions alone after assessment",
+        "Continue EBP automatically for life despite resolution of the sole risk factor",
+        "Escalate to Contact Precautions because the wound has healed",
+        "Stop performing Standard Precautions as the wound is closed"
+      ],
+      "rationales": [
+        "CDC allows transition back to Standard Precautions when the only EBP risk factor has resolved. Review other indications before changing the plan.",
+        "Long-term EBP is intended for persistent risk factors or MDRO history, not necessarily after the sole wound has healed.",
+        "Wound healing does not create a new Contact Precautions indication.",
+        "Standard Precautions remain essential for every resident."
+      ],
+      "src": "https://www.cdc.gov/long-term-care-facilities/hcp/prevent-mdro/faqs.html"
+    },
+    {
+      "id": "IPC-M04-20261227-026",
+      "d": "M",
+      "topic": "CDC EBP shared room spatial separation",
+      "stem": "Two residents on Enhanced Barrier Precautions share a room under an approved placement plan. What minimum distance between beds does the CDC FAQ recommend as one part of reducing inadvertent sharing and contact?",
+      "opts": [
+        "At least three feet",
+        "At least three inches",
+        "Exactly one foot",
+        "No separation when curtains are present"
+      ],
+      "rationales": [
+        "The FAQ lists at least three feet between beds as one of several roommate transmission-prevention measures, together with curtain use, equipment disinfection and hand hygiene.",
+        "Three inches is much too close for the stated spatial separation.",
+        "One foot is shorter than the advised minimum.",
+        "Privacy curtains complement spatial separation; they do not replace it."
+      ],
+      "src": "https://www.cdc.gov/long-term-care-facilities/hcp/prevent-mdro/faqs.html"
+    },
+    {
+      "id": "IPC-M04-20261227-027",
+      "d": "E",
+      "topic": "CDC EBP MDRO outbreak facility across units",
+      "stem": "A nursing home has not identified any targeted MDRO yet. Residents with indwelling urinary catheters are present in several units. Where should eligible residents receive Enhanced Barrier Precautions when no Contact Precautions indication exists?",
+      "opts": [
+        "Across all units according to resident risk factors",
+        "Only on the unit where an MDRO outbreak has already occurred",
+        "Only if a resident has a positive surveillance test",
+        "Only in an intensive care unit"
+      ],
+      "rationales": [
+        "EBP is intended for qualifying nursing-home residents across the facility, even without a known targeted MDRO case.",
+        "The preventive approach is not restricted to an outbreak unit.",
+        "Risk factors such as an indwelling catheter can qualify without known colonization.",
+        "It is a nursing-home guidance, not a policy restricted to ICUs."
+      ],
+      "src": "https://www.cdc.gov/long-term-care-facilities/hcp/prevent-mdro/faqs.html"
+    },
+    {
+      "id": "IPC-M04-20261227-028",
+      "d": "M",
+      "topic": "CDC EBP local epidemiologic flexibility additional MDRO",
+      "stem": "A local nursing-home IPC programme wishes to use EBP for MRSA colonization because the organism is epidemiologically important in that community. How does CDC describe this approach?",
+      "opts": [
+        "Facilities may include additional locally important MDROs beyond the minimum targeted organisms",
+        "MRSA is always excluded from EBP policies",
+        "Only carbapenemase-producing organisms can ever qualify for EBP",
+        "Local epidemiology must never influence an infection-control policy"
+      ],
+      "rationales": [
+        "CDC permits local expansion for epidemiologically significant MDROs. Current minimum targeted organisms do not exhaust possible local priorities.",
+        "MRSA is specifically given as an example that might be locally important.",
+        "The approach also includes other organisms and residents with relevant risk factors.",
+        "Local transmission patterns, outcomes and public health targets influence selection."
+      ],
+      "src": "https://www.cdc.gov/long-term-care-facilities/hcp/prevent-mdro/faqs.html"
+    },
+    {
+      "id": "IPC-M04-20261227-029",
+      "d": "D",
+      "topic": "CDC EBP paediatric care activity adaptation scope",
+      "stem": "A nursing home that cares for children is adapting an adult high-contact activity list for its EBP protocol. Which statement follows CDC's FAQ?",
+      "opts": [
+        "Facilities may need to redefine high-contact activities according to developmental needs and degree of physical assistance",
+        "The adult list is automatically exhaustive for all children",
+        "Children are exempt from infection-control measures",
+        "Every brief interaction must be treated as high-contact regardless of developmental ability"
+      ],
+      "rationales": [
+        "The studies defining these care activities focused on adults. Pediatric settings should assess developmental abilities and contact involved when adapting the list.",
+        "Adult data do not settle every pediatric care scenario.",
+        "Children also need protection from transmission.",
+        "The guidance calls for a risk-based adaptation, not categorizing all brief contact equally."
+      ],
+      "src": "https://www.cdc.gov/long-term-care-facilities/hcp/prevent-mdro/faqs.html"
+    },
+    {
+      "id": "IPC-M04-20261227-030",
+      "d": "E",
+      "topic": "CDC EBP ostomy alone without device exclusion",
+      "stem": "A resident in a nursing home has an uncomplicated ostomy, no associated indwelling device, no qualifying wound and no MDRO history. Does the ostomy itself indicate EBP under CDC's definition?",
+      "opts": [
+        "No; an ostomy alone is not the specified indwelling device indication",
+        "Yes; every ostomy requires EBP regardless of all other factors",
+        "Yes; permanent airborne precautions are required",
+        "No, and body-fluid precautions are never needed for ostomy care"
+      ],
+      "rationales": [
+        "The FAQ explicitly says an ostomy without an associated indwelling device is not itself an EBP indication. Care must still follow Standard Precautions.",
+        "Other risk factors are needed for the EBP indication in this case.",
+        "An ostomy does not itself create an airborne-transmission risk.",
+        "Stool or other body-fluid contact still requires appropriate infection-prevention measures."
+      ],
+      "src": "https://www.cdc.gov/long-term-care-facilities/hcp/prevent-mdro/faqs.html"
+    },
+    {
+      "id": "IPC-M04-20261227-031",
+      "d": "E",
+      "topic": "CDC boil-water alert ice use prohibition",
+      "stem": "A hospital is experiencing a formal municipal boil-water alert. Patients ask for ice from the ordinary facility ice machine. What is the correct immediate instruction under CDC guidance?",
+      "opts": [
+        "Do not use the ice for drinks or other procedures during the alert",
+        "Ice remains safe because freezing sterilizes water",
+        "Serve the ice after rinsing it with tap water",
+        "Use the ice only for patients on antibiotic treatment"
+      ],
+      "rationales": [
+        "Ice made from potentially unsafe water can contain pathogens. CDC advises against its use during the alert.",
+        "Freezing does not reliably sterilize contaminated water.",
+        "Rinsing with potentially unsafe tap water does not resolve the problem.",
+        "Antibiotic treatment does not make unsafe ice acceptable."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-032",
+      "d": "M",
+      "topic": "CDC boil water alert bathing no evidence contamination vs demonstrated",
+      "stem": "A boil-water advisory is in effect without evidence of microbial or chemical contamination. An immunocompetent adult has intact skin and needs a shower. Which approach is stated by CDC?",
+      "opts": [
+        "Tap-water bathing may be used for this particular patient, with stricter precautions if contamination is established",
+        "Every patient must shower in sterile water in every advisory",
+        "Tap water should be used for infants and immunocompromised patients in the same way",
+        "Demonstrated contamination does not alter shower precautions"
+      ],
+      "rationales": [
+        "The guidance distinguishes an advisory without evidence of contamination and patients with healthy immune systems. Demonstrated contamination requires avoiding tap-water bathing.",
+        "The stated guidance does not require sterile water for every immunocompetent patient in this specific situation.",
+        "Infants and susceptible patients need bottled or boiled water under the advisory.",
+        "Evidence of microbial or chemical contamination changes the recommendation."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-033",
+      "d": "E",
+      "topic": "CDC boil alert water for humidifying CPAP",
+      "stem": "During a boil-water alert, what water type does CDC specify for a continuous positive airway pressure (CPAP) machine's humidification reservoir?",
+      "opts": [
+        "Sterile or distilled bottled water according to the equipment instructions",
+        "Unboiled tap water",
+        "Water directly from the ice machine",
+        "Water collected from the shower hose"
+      ],
+      "rationales": [
+        "CDC specifies sterile or distilled bottled water for CPAP during the advisory. Follow the device instructions for safe handling.",
+        "Tap water may be contaminated during an advisory.",
+        "Ice is not suitable for this purpose and may be contaminated.",
+        "Shower-hose water is not a validated humidifier source."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-034",
+      "d": "D",
+      "topic": "CDC boil alert sterile processing treated supply decision",
+      "stem": "A hospital's sterile processing unit loses safe municipal water during an advisory. The validated supplemental treatment system is unavailable and no water source meets the required equipment standards. Which decision aligns with CDC guidance?",
+      "opts": [
+        "Suspend processing until a safe supply or suitable validated point-of-use treatment is available",
+        "Continue reprocessing with contaminated water and rely on the sterilizer indicator",
+        "Use any bottled drinking water without verifying equipment standards",
+        "Continue washing with unsafe water if devices later appear visibly clean"
+      ],
+      "rationales": [
+        "Reprocessing can continue only when water treatment meets applicable standards. Without suitable treatment the operation should stop until safe conditions are restored, or validated point-of-use treatment is established.",
+        "A sterilizer cycle indicator does not verify the quality of water used earlier.",
+        "Drinking water alone is not automatically suitable for every reprocessing step.",
+        "Visual appearance does not establish microbiological or chemical water safety."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-035",
+      "d": "M",
+      "topic": "CDC water disruption surveillance dual data sources",
+      "stem": "During an extended healthcare water disruption, the IPC team enhances surveillance for waterborne healthcare-associated infection. Which combination does CDC advise?",
+      "opts": [
+        "Review both clinical syndrome patterns and microbiology laboratory data",
+        "Use only water bills as the surveillance data",
+        "Use only the sterilizer load count",
+        "Review only reported patient complaints about tap-water taste"
+      ],
+      "rationales": [
+        "Clinical patterns can reveal possible cases while laboratory data help identify pathogens. Using both improves recognition and investigation.",
+        "Bills describe consumption or cost, not infection events.",
+        "Sterilizer load counts do not identify patient infections.",
+        "Taste complaints alone do not reliably detect healthcare-associated infections."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-036",
+      "d": "E",
+      "topic": "CDC post-advisory ice machine remediation",
+      "stem": "The local authority has lifted the boil-water advisory. What should the facility do with ice already stored in its ice machine before restarting it?",
+      "opts": [
+        "Discard the old ice and clean and sanitize the machine according to manufacturer instructions",
+        "Mix the old ice with new ice to dilute any contamination",
+        "Keep serving it because the advisory has ended",
+        "Rinse the old ice with cold tap water and retain it"
+      ],
+      "rationales": [
+        "Previously made ice may have been contaminated. Drain or discard it and restore the machine using validated manufacturer procedures.",
+        "Mixing does not establish safe ice quality.",
+        "Lifted advisories do not make previously produced ice safe.",
+        "Rinsing ice is not a validated decontamination process."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-037",
+      "d": "M",
+      "topic": "CDC post-advisory point-of-use filter replacement sequence",
+      "stem": "A hospital has disposable point-of-use filters on selected outlets. The boil-water alert has been lifted and the management team has approved restoration. What sequence is specified?",
+      "opts": [
+        "Remove the old filters, flush the outlets for several minutes, then install new filters",
+        "Install new filters first and never flush the outlets",
+        "Keep the old filters and briefly flush through them only",
+        "Remove the old filters and return the outlets permanently to use without reassessment"
+      ],
+      "rationales": [
+        "CDC identifies removal, flushing and replacement as a sequence intended to restore outlets while avoiding contaminated retained filters.",
+        "A new filter should not be installed before flushing the potentially contaminated outlet.",
+        "The old filters may retain contamination and are to be removed.",
+        "Return to use should follow the restoration plan, including replacing filters where required."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-038",
+      "d": "D",
+      "topic": "CDC post-disruption hot water chlorine resistant organism",
+      "stem": "After a prolonged healthcare plumbing interruption, a water-management team suspects a highly chlorine-resistant organism such as Cryptosporidium in the water. What remediation distinction does CDC describe?",
+      "opts": [
+        "A thorough flushing approach rather than chlorination alone for this suspected contaminant",
+        "Increase routine chlorine alone without considering resistance",
+        "Use the water in all patient-care devices immediately",
+        "Rely only on a visual check that the tap water is clear"
+      ],
+      "rationales": [
+        "The guidance distinguishes highly chlorine-resistant organisms: very thorough system flushing is preferred instead of chlorination for the stated circumstance, within the specialist remediation plan.",
+        "Resistance means chlorine alone may not be effective for this organism.",
+        "Reopening requires the approved remediation and safety criteria.",
+        "Clear appearance does not demonstrate absence of organisms."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-039",
+      "d": "M",
+      "topic": "CDC post disruption softener regeneration",
+      "stem": "When restoring healthcare water systems after a boil-water alert, the water-management team includes water softeners in its checklist. What procedure does CDC specify for these devices?",
+      "opts": [
+        "Run the water softeners through a regeneration cycle",
+        "Bypass them permanently without reviewing water specifications",
+        "Fill the softener with hand sanitizer",
+        "Restart all connected devices without checking the softener"
+      ],
+      "rationales": [
+        "A regeneration cycle is specifically listed in CDC restoration measures. The water-management team and manufacturer guidance determine how to perform it.",
+        "Permanent bypass may compromise treatment specifications.",
+        "Hand sanitizer is not a validated water-softener chemical.",
+        "Connected equipment should be restored under the system plan."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-040",
+      "d": "E",
+      "topic": "CDC boil water advisory dental patient rinsing",
+      "stem": "A dental clinic is authorized to continue procedures using an isolated approved water supply during a boil-water advisory. What should it provide for the patient's oral rinse until the advisory is canceled?",
+      "opts": [
+        "Bottled or distilled water",
+        "Untreated municipal tap water",
+        "Melted ice from the municipal-water machine",
+        "Water from an unverified storage tank"
+      ],
+      "rationales": [
+        "CDC advises bottled or distilled water for patient rinsing during the advisory. The dental unit itself must meet the independent supply requirements.",
+        "The municipal supply is under advisory.",
+        "Ice from that supply may also be contaminated.",
+        "Unverified stored water is not a safe alternative."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    }
+  ]
+}
