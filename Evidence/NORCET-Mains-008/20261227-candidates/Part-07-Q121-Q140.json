@@ -1,0 +1,402 @@
+[
+  {
+    "id": "NM08-121",
+    "d": "E",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Scripted debriefing in life support training",
+    "stem": "A novice BLS instructor wants the feedback discussion to follow a consistent set of topics across several student groups. Which method is supported as a reasonable option by the 2025 AHA education guideline?",
+    "opts": [
+      "Use a written debriefing script that guides discussion while allowing appropriate feedback",
+      "Replace all practical feedback with a final attendance sheet",
+      "Avoid structured prompts because instructors must always improvise",
+      "Provide the script as a substitute for learner practice"
+    ],
+    "rationales": [
+      "Scripted debriefing can support a consistent discussion framework, especially for inexperienced instructors. Actual performance feedback should still be relevant to the learners and the scenario.",
+      "An attendance record cannot provide clinical learning feedback.",
+      "The guideline allows structured debriefing rather than requiring improvisation.",
+      "A script supports debriefing, not replacement of skill practice."
+    ],
+    "src": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/resuscitation-education-science"
+  },
+  {
+    "id": "NM08-122",
+    "d": "M",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Manikin features matched to learning objective",
+    "stem": "A hospital has limited funds for simulation. Its immediate goal is to teach correct chest compression depth and recoil rather than advanced physical examination. Under AHA 2025 resuscitation education guidance, which manikin selection principle is appropriate?",
+    "opts": [
+      "Choose features realistically supporting the specific learning task, such as a compressible chest wall",
+      "Purchase the most expensive manikin regardless of the learning objective",
+      "Use a rigid display mannequin that cannot be compressed for practical CPR feedback",
+      "Exclude lower-cost equipment even when it can support the skill objective"
+    ],
+    "rationales": [
+      "The guideline supports using realistic simulator features that fit the learning objective. A compressible chest wall is relevant to compression skill; additional realism should be considered for its educational value and resources.",
+      "Higher cost alone does not establish better learning.",
+      "A rigid manikin cannot support meaningful chest compression practice.",
+      "Appropriate lower-cost equipment may still support the essential skill."
+    ],
+    "src": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/resuscitation-education-science"
+  },
+  {
+    "id": "NM08-123",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Lay rescuer cognitive aid during arrest",
+    "stem": "During community first-aid education, a trainee proposes that every lay rescuer should stop to open a detailed smartphone algorithm before calling for help or beginning CPR. What does AHA 2025 education guidance indicate regarding cognitive aids during lay resuscitation?",
+    "opts": [
+      "They are not recommended for lay rescuers because delays in critical actions may outweigh demonstrated benefits",
+      "Every lay rescuer must consult a detailed algorithm before any emergency action",
+      "The same recommendation applies automatically to trained healthcare teams and lay people",
+      "Cognitive aids establish that calling for help can be delayed without risk"
+    ],
+    "rationales": [
+      "The guideline distinguishes trained healthcare providers from lay rescuers. Studies found that lay cognitive aids could delay emergency activation and compression initiation; rapid recognition, emergency call, dispatcher guidance and CPR remain priorities.",
+      "Opening a tool must not delay urgent actions.",
+      "The guideline makes different recommendations for trained clinicians and lay people.",
+      "Delay in emergency activation or CPR can worsen outcomes."
+    ],
+    "src": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/resuscitation-education-science"
+  },
+  {
+    "id": "NM08-124",
+    "d": "M",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "CDC incremental-dose single-procedure syringe exception",
+    "stem": "An anesthetist administers several small additional doses from one prepared syringe to the same patient during a single procedure as an integral part of care. No vial re-entry with used equipment is involved. What is the limited exception described in the current CDC injection guidance when avoiding reuse for same-patient incremental dosing is not feasible?",
+    "opts": [
+      "The same syringe and needle may be used only for that single patient's single procedure with strict aseptic technique",
+      "The syringe can then be used on another patient if the needle is exchanged",
+      "The syringe may be kept for another unrelated procedure the following day",
+      "Used equipment may be inserted into shared medication vials"
+    ],
+    "rationales": [
+      "CDC identifies a narrowly limited exception for incremental doses to the same patient as part of a single procedure when a new syringe and needle each time is not feasible. Strict aseptic technique and single-patient boundaries remain essential.",
+      "Changing only the needle does not eliminate cross-patient contamination risk.",
+      "The exception is restricted to the same procedure, not later encounters.",
+      "Used syringes and needles must not enter shared medication supplies."
+    ],
+    "src": "https://www.cdc.gov/injection-safety/hcp/clinical-safety/"
+  },
+  {
+    "id": "NM08-125",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Dalysis medication preparation water source contamination",
+    "stem": "A dialysis team plans a clean injectable medication preparation surface immediately next to a sink. Why does the CDC Dialysis Assessment and Response Tool advise separating such areas from water sources?",
+    "opts": [
+      "Splash and droplets can contaminate items beyond the sink itself",
+      "Sink water automatically sterilizes prepared injection equipment",
+      "Only visible blood contamination can pose an infection risk",
+      "Medication preparation must always occur inside a sink basin"
+    ],
+    "rationales": [
+      "Water droplets can travel from sinks and contaminate nearby clean supplies. The dialysis medication area needs separation from potential water and body-fluid contamination sources.",
+      "Ordinary sink water is not a sterilizing process.",
+      "Contamination may be invisible and need not involve blood.",
+      "Medication preparation requires an appropriate clean area, not a sink."
+    ],
+    "src": "https://www.cdc.gov/dialysis-safety/media/pdfs/DART-InjectionSafetyModule-form-508.pdf"
+  },
+  {
+    "id": "NM08-126",
+    "d": "M",
+    "chapter": "Community-Health-Nursing",
+    "topic": "WHO data system evidence gaps context",
+    "stem": "A district health report has very little reliable information on disability among rural older residents. The team proposes treating the missing data as evidence that no disability issue exists. What response reflects WHO's 2026 data-gap analysis?",
+    "opts": [
+      "Identify barriers to information collection and improve coverage so overlooked needs can be assessed",
+      "Interpret missing data as zero disease prevalence",
+      "Exclude remote communities from future surveys to simplify reporting",
+      "Only report individuals already attending tertiary hospitals"
+    ],
+    "rationales": [
+      "WHO highlights that data shortages can obscure the needs of older people, people with disabilities and remote populations. Improve information system coverage and explicitly report limitations rather than assuming absence.",
+      "Missing data do not establish zero prevalence.",
+      "Exclusion may perpetuate underrepresentation.",
+      "Hospital-only data can miss people with limited access to care."
+    ],
+    "src": "https://www.who.int/europe/news/item/01-05-2026-persistent-data-gaps-undermine-key-health-related-goals--new-study-finds"
+  },
+  {
+    "id": "NM08-127",
+    "d": "D",
+    "chapter": "Anatomy-and-Physiology",
+    "topic": "Gaucher disease and blood-brain barrier substrate reduction",
+    "stem": "A family asks how an oral substrate reduction medicine can address neurological type 3 Gaucher disease manifestations. According to the Infilbray prescribing information, which pharmacologic feature supports that intended role?",
+    "opts": [
+      "Venglustat crosses the blood-brain barrier and inhibits glucosylceramide synthase",
+      "Venglustat cannot enter the central nervous system and increases glucosylceramide synthesis",
+      "The medicine acts only within the intestinal lumen",
+      "The medicine permanently replaces all neuronal lysosomal enzymes"
+    ],
+    "rationales": [
+      "Type 3 Gaucher disease involves deficient glucocerebrosidase with substrate accumulation. Venglustat crosses the blood-brain barrier and reduces substrate synthesis through glucosylceramide synthase inhibition, rather than directly replacing the missing enzyme.",
+      "This reverses the label-described property and action.",
+      "The medicine has systemic and central nervous system effects.",
+      "It is a substrate-reduction agent, not universal enzyme replacement."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221144s000lbl.pdf"
+  },
+  {
+    "id": "NM08-128",
+    "d": "M",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Venglustat underlying psychiatric risk assessment",
+    "stem": "Before an adult with neurological Gaucher disease begins Infilbray, the nurse learns of a past depressive illness and suicidal thoughts. Under the US label, which specific pretreatment action is relevant?",
+    "opts": [
+      "Assess underlying psychiatric risk and inform the experienced treating team before starting treatment",
+      "Ignore psychiatric history because the medicine is for a metabolic disorder",
+      "Tell the patient past symptoms guarantee the same event will recur",
+      "Replace all mental-health follow-up with a medication blood-level test"
+    ],
+    "rationales": [
+      "The prescribing information includes pretreatment assessment of psychiatric disorder risk. Reporting relevant history supports informed clinical decisions, appropriate monitoring and prompt response to new symptoms.",
+      "Psychiatric risk is specifically relevant to this medicine.",
+      "A history increases concern but does not guarantee recurrence.",
+      "Laboratory testing alone cannot assess emotional wellbeing or suicide risk."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221144s000lbl.pdf"
+  },
+  {
+    "id": "NM08-129",
+    "d": "E",
+    "chapter": "Pharmacology",
+    "topic": "Sodium dichloroacetate formulation concentration",
+    "stem": "A nurse is using the US prescribing information for Kindosys sodium dichloroacetate oral solution while checking a medicine order. Which stated concentration should be verified against the product label?",
+    "opts": [
+      "50 mg/mL",
+      "5 mg/L",
+      "500 mg/mL",
+      "50 micrograms/L"
+    ],
+    "rationales": [
+      "Kindosys is supplied as sodium dichloroacetate oral solution containing 50 mg/mL. The nurse must verify the actual product, prescription and patient-specific dose before measuring or administering it.",
+      "This is not the approved formulation concentration.",
+      "A tenfold concentration discrepancy can create a serious dosing error.",
+      "This unit and concentration differ markedly from the labeled product."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218679Orig1s000lbl.pdf"
+  },
+  {
+    "id": "NM08-130",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Bezuclastinib interaction rifampin UGT1A1",
+    "stem": "A patient taking Ekitna is referred for a new rifampin prescription. The oncology nurse checks the interaction because the drug is primarily metabolized by UGT1A1. What direction of effect is described in US pharmacokinetic data?",
+    "opts": [
+      "Rifampin reduces bezuclastinib exposure through UGT1A1 induction",
+      "Rifampin always doubles bezuclastinib exposure",
+      "The interaction proves rifampin and bezuclastinib are interchangeable agents",
+      "Rifampin removes all need for liver monitoring"
+    ],
+    "rationales": [
+      "The label reports reduced bezuclastinib exposure with rifampin, an inducer of UGT1A1. This can affect effectiveness; the prescriber and pharmacist should review the regimen before coadministration.",
+      "The documented change is a reduction rather than a doubling.",
+      "These agents have entirely different intended therapeutic roles.",
+      "Potential interactions do not remove the independent hepatotoxicity monitoring requirement."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221283s000lbl.pdf"
+  },
+  {
+    "id": "NM08-131",
+    "d": "M",
+    "chapter": "Nursing-Foundations",
+    "topic": "New heat exposure first-day work duration",
+    "stem": "A hospital laundry worker is new to a hot work area. According to the CDC/NIOSH July 2026 workplace heat recommendations, what initial proportion of the usual heat-exposure work duration should generally not be exceeded on day one for a new worker?",
+    "opts": [
+      "20%",
+      "60%",
+      "80%",
+      "100%"
+    ],
+    "rationales": [
+      "NIOSH suggests a gradual schedule starting new workers at no more than 20% of usual heat-work duration on the first day and increasing gradually with supervision. Acclimatization, rest, water and monitoring reduce heat-related risk.",
+      "This is above the suggested initial limit for a new worker.",
+      "This is too much initial exposure before adaptation develops.",
+      "Immediate full-duration heat exposure does not allow gradual acclimatization."
+    ],
+    "src": "https://www.cdc.gov/niosh/heat-stress/recommendations/"
+  },
+  {
+    "id": "NM08-132",
+    "d": "D",
+    "chapter": "Anatomy-and-Physiology",
+    "topic": "Heat acclimatization and sweat electrolyte conservation",
+    "stem": "A staff nurse participates in a medically appropriate gradual heat acclimatization programme. Which physiological adaptation described by NIOSH helps conserve electrolytes during sweating?",
+    "opts": [
+      "Earlier and more efficient sweating with reduced electrolyte loss in sweat",
+      "Complete cessation of sweat production during heat exposure",
+      "An inability to dissipate metabolic heat",
+      "Permanent rise in core body temperature at the same work intensity"
+    ],
+    "rationales": [
+      "Repeated gradual exposure can improve sweating efficiency, with earlier sweating and reduced electrolyte losses. Other adaptations can lower heart rate and core temperature at a given workload; rest and hydration remain important.",
+      "Sweating supports evaporative heat loss and does not normally cease as a beneficial adaptation.",
+      "Acclimatization helps rather than prevents heat dissipation.",
+      "A sustained higher core temperature is not the intended adaptation."
+    ],
+    "src": "https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html"
+  },
+  {
+    "id": "NM08-133",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Heat acclimatization and air-conditioned rest",
+    "stem": "Outdoor outreach staff are following a staged heat-acclimatization schedule. A colleague claims that taking scheduled rest in an air-conditioned room will undo the accumulated adaptation. According to NIOSH, what is correct?",
+    "opts": [
+      "Cooling breaks in air conditioning do not undo acclimatization and remain useful for safety",
+      "All staff must avoid cool rest areas during acclimatization",
+      "Each short air-conditioned break resets adaptation to day one",
+      "Cooling is allowed only after a worker develops severe heat illness"
+    ],
+    "rationales": [
+      "NIOSH states that air-conditioned breaks do not affect acclimatization. Scheduled cooling and hydration help manage heat load while gradual adaptation proceeds.",
+      "Avoiding cool rest areas can increase risk.",
+      "Short cooling breaks do not erase the established adaptation.",
+      "Cooling breaks are preventive and should not wait until severe illness."
+    ],
+    "src": "https://www.cdc.gov/niosh/heat-stress/recommendations/"
+  },
+  {
+    "id": "NM08-134",
+    "d": "M",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Heat action plans integrate service triggers",
+    "stem": "During a regional heat warning, a hospital's emergency plan describes surveillance signals but no corresponding operational response. What does WHO's 2026 heat-health action plan guidance recommend adding?",
+    "opts": [
+      "Defined actions linking alert triggers to service adjustments, staff protection and intensified care for high-risk patients",
+      "Only a public announcement without changes to health-service operations",
+      "A rule to close every health facility regardless of local need",
+      "A response delayed until the full heat season has ended"
+    ],
+    "rationales": [
+      "WHO emphasizes translating warnings into practical actions, including maintaining safe services, protecting workers and intensifying support for people at increased risk. Predetermined responsibilities help the system respond promptly.",
+      "Announcements alone do not organize a clinical response.",
+      "Health facilities must plan continuity of essential care rather than blanket closure.",
+      "Waiting until the season ends misses opportunities to prevent harm during heat events."
+    ],
+    "src": "https://www.who.int/docs/librariesprovider2/default-document-library/who-hhap-guidance-exec-summary-eng-2026.pdf"
+  },
+  {
+    "id": "NM08-135",
+    "d": "M",
+    "chapter": "Psychology-and-Sociology",
+    "topic": "Risk communication competing air pollution and activity benefits",
+    "stem": "An adult with stable cardiovascular disease asks whether the presence of air pollution means every form of exercise should permanently stop. According to the WHO personal intervention evidence summary, what should the nurse explain?",
+    "opts": [
+      "Air pollution can diminish activity benefits without necessarily eliminating them; tailor exposure and activity choices",
+      "Any air pollution destroys all physical activity benefits permanently",
+      "Exercise removes all effects of inhaled pollution regardless of exposure",
+      "People with heart disease must always be completely inactive whenever outdoors"
+    ],
+    "rationales": [
+      "WHO notes that short-term air pollution can reduce, but need not eliminate, beneficial effects of physical activity. Adaptation to local advisories, clinical condition, environment and available options supports individualized advice.",
+      "A blanket permanent rule is not evidence based.",
+      "Exercise does not neutralize pollution exposure.",
+      "Heart disease does not automatically prohibit all outdoor activity; individual guidance matters."
+    ],
+    "src": "https://www.who.int/news-room/questions-and-answers/item/air-pollution-personal-interventions-and-risk-communication"
+  },
+  {
+    "id": "NM08-136",
+    "d": "E",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Air quality within dementia risk reduction",
+    "stem": "A community nurse is asked whether environmental factors have been added to WHO's updated dementia prevention guidance. Which modifiable exposure is specifically addressed in the 2026 edition?",
+    "opts": [
+      "Household and outdoor air pollution",
+      "Eye color",
+      "Inherited blood group",
+      "Hand dominance"
+    ],
+    "rationales": [
+      "WHO's updated dementia risk-reduction guidance includes reducing air pollution exposure as a modifiable environmental factor. The recommendation is part of a broader life-course prevention strategy.",
+      "Eye color is not the specified modifiable environmental factor.",
+      "Inherited blood group is not modifiable through this care advice.",
+      "Hand dominance is not the cited risk-reduction exposure."
+    ],
+    "src": "https://www.who.int/news/item/15-07-2026-new-who-guidelines--up-to-45--of-dementia-risk-could-be-prevented-or-delayed"
+  },
+  {
+    "id": "NM08-137",
+    "d": "D",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Air pollution dementia evidence certainty and recommendations",
+    "stem": "A nurse appraises WHO's 2026 recommendation to reduce household and ambient air pollution as part of dementia risk reduction. Which explanation accounts for the conditional recommendation despite low or very-low certainty evidence?",
+    "opts": [
+      "Consistent observational findings, high exposure burden and potential modifiability were weighed despite uncertainty",
+      "Every observational study was treated as conclusive randomized evidence",
+      "Low certainty requires ignoring plausible modifiable public-health risks",
+      "The guideline asserts certain prevention for every individual"
+    ],
+    "rationales": [
+      "WHO considered observational consistency, the prevalence and modifiability of air pollution, and its disease burden while acknowledging uncertainty. A conditional public-health recommendation is not proof of assured individual benefit.",
+      "Observational evidence is not equivalent to randomized evidence.",
+      "Guideline decisions balance evidence certainty with benefits, risks and feasibility.",
+      "No recommendation guarantees dementia prevention for every exposed person."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/air-pollution-documents/air-quality-and-health/m-7-brain-mental-health.pdf?download=true"
+  },
+  {
+    "id": "NM08-138",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Heat effects on orthopaedic bone cement workflow",
+    "stem": "During a prolonged hospital heatwave, the orthopaedic theatre team notices that the timing of bone-cement preparation may be affected by excessive room temperature. What is the appropriate process described in WHO's health-system resilience discussion?",
+    "opts": [
+      "Assess whether temperature is affecting the intended setting time and delay or adapt the clinical procedure under specialist safety guidance",
+      "Assume heat has no effect on material handling under any conditions",
+      "Accelerate all procedures regardless of setting characteristics",
+      "Independently add unapproved liquid to change the cement properties"
+    ],
+    "rationales": [
+      "WHO identifies orthopaedic cement setting as an example of a clinical procedure affected by heat. Qualified staff should follow material instructions, assess safe conditions and adjust clinical timing if needed.",
+      "Excess heat can change the conditions under which a material sets.",
+      "Speeding a procedure can compromise safety.",
+      "Unapproved changes to material composition are unsafe."
+    ],
+    "src": "https://www.who.int/ukraine/feature-stories/item/feeling-the-heat--how-do-we-keep-health-systems-fully-functional-during-heatwaves"
+  },
+  {
+    "id": "NM08-139",
+    "d": "E",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Vitamin A source absorption range",
+    "stem": "A nursing student compares absorption of retinol and food-derived beta-carotene. Which general pattern is described by NIH ODS?",
+    "opts": [
+      "Retinol is usually absorbed at a higher proportion than beta-carotene from foods",
+      "All food beta-carotene is absorbed completely",
+      "Retinol is never absorbed from foods",
+      "The two forms have identical absorption under all dietary circumstances"
+    ],
+    "rationales": [
+      "NIH ODS describes substantially higher typical fractional absorption of retinol than food beta-carotene. Actual absorption depends on the dietary context, nutrient formulation and individual physiology.",
+      "Beta-carotene absorption is variable and frequently substantially lower than complete absorption.",
+      "Retinol can be efficiently absorbed from foods.",
+      "The forms differ in absorption and metabolic conversion."
+    ],
+    "src": "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+  },
+  {
+    "id": "NM08-140",
+    "d": "M",
+    "chapter": "Hematology-and-Blood-Disorders",
+    "topic": "Sickle cell Indian guideline leukocytosis without infection diagnosis",
+    "stem": "A pregnant patient with sickle cell disease has leukocytosis during a painful episode. The clinical team assesses possible triggers. What caution in India's technical guideline helps avoid misinterpretation of this laboratory finding?",
+    "opts": [
+      "White cell counts may be raised in sickle cell disease and do not by themselves establish infection",
+      "Any rise in white cells proves bloodstream infection in sickle cell disease",
+      "Normal white cell count excludes all possible infection",
+      "A raised white cell count means pain cannot arise from vaso-occlusion"
+    ],
+    "rationales": [
+      "The Indian guideline notes that white cell counts can be raised in sickle cell disease without necessarily indicating infection. Clinical assessment and appropriate investigation are important because infection may still trigger or complicate a crisis.",
+      "Leukocytosis alone is not definitive evidence of bloodstream infection.",
+      "A normal count cannot exclude infection.",
+      "Vaso-occlusive pain and elevated white cell count can occur together."
+    ],
+    "src": "https://sickle.nhm.gov.in/uploads/user_manual/Guidelines_for_Screening_and_Management_of_Sickle_Cell_Disease_in_Pregnancy.pdf"
+  }
+]
