@@ -17,16 +17,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Corn starch
 - **D.** Sodium acid pyrophosphate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Sodium acid pyrophosphate**
 
-- **A.** Galat: Sucrose table sugar hai, phosphate additive nahi.
-- **B.** Galat: Citric acid acidity adjust kar sakta hai, par is naam se added phosphorus identify nahi hota.
-- **C.** Galat: Corn starch carbohydrate ingredient hai. Yeh specific phosphate additive nahi hai.
-- **D.** Sahi: Pyrophosphate naam mein phosphate group hai. CKD mein prescribed phosphorus restriction ho toh additive ki presence dietitian ko review karni chahiye.
+- **A.** Incorrect: Sucrose is table sugar, not a phosphate additive.
+- **B.** Incorrect: Citric acid may regulate food acidity, but its name does not identify added phosphorus.
+- **C.** Incorrect: Corn starch is mainly a carbohydrate ingredient and not the specific phosphate additive.
+- **D.** Correct: Pyrophosphate contains phosphate; patients with prescribed phosphorus restriction should review such additives with their dietitian.
 
-**Exam clue / memory trick:** Ingredient list mein phos-related terms check karo.
+**Exam clue / memory trick:** Look for phosphate-related ingredient names on packaged foods.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease) (direct source text checked, original practice).
 
@@ -43,16 +43,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** About 0.13%, below target
 - **D.** About 0.9%, below target
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. About 1.16%, above target**
 
-- **A.** Galat: 2.7 g actual mass hai, percent energy nahi. Total calorie denominator required hai.
-- **B.** Sahi: Trans fat 2.7 x 9 = 24.3 kcal. 24.3/2,100 x100 = 1.157%, about 1.16%. Yeh stated target se above hai.
-- **C.** Galat: 0.13% mass ko energy denominator se directly compare karne par aata hai. Units incompatible hain.
-- **D.** Galat: 0.9% calculation stated amounts se nahi milti. Correct energy conversion apply karo.
+- **A.** Incorrect: The gram amount cannot be treated directly as a percentage of total caloric intake.
+- **B.** Correct: Trans fat supplies 2.7 × 9 = 24.3 kcal; 24.3 ÷ 2,100 × 100 ≈ 1.16%, above the WHO target of less than 1%.
+- **C.** Incorrect: Dividing the gram amount by energy without converting grams to calories gives an incorrect percentage.
+- **D.** Incorrect: The calculated energy contribution exceeds 1%, rather than falling below it.
 
-**Exam clue / memory trick:** Trans fat energy percentage = grams x9 / daily kcal x100.
+**Exam clue / memory trick:** Convert grams to calories before calculating percentage of total energy.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news-room/fact-sheets/detail/trans-fat) (source text checked, original practice).
 
@@ -69,16 +69,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Manganese
 - **D.** Chromium
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Cobalt**
 
-- **A.** Sahi: Cobalamin mein cobalt atom hota hai. Isi mineral se vitamin B12 family ka naam juda hai.
-- **B.** Galat: Selenium selenoproteins mein milta hai. Vitamin B12 ka structural mineral cobalt hai.
-- **C.** Galat: Manganese kuch enzyme systems ka cofactor hai, par vitamin B12 ka central atom nahi hai.
-- **D.** Galat: Chromium alag trace mineral hai. Cobalamin ke centre mein chromium nahi hota.
+- **A.** Correct: Vitamin B12 is called cobalamin because its molecule contains cobalt.
+- **B.** Incorrect: Selenium is part of selected antioxidant enzymes, not the central element in cobalamin.
+- **C.** Incorrect: Manganese is involved in enzyme activity but is not the cobalamin mineral.
+- **D.** Incorrect: Chromium is a distinct trace element and not the central mineral in B12.
 
-**Exam clue / memory trick:** Cobalamin naam mein cobalt yaad rakho.
+**Exam clue / memory trick:** Cobalamin contains cobalt.
 
 **Clinical or academic reference:** [NIH ODS VitaminB12 health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -95,16 +95,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Nicotinic acid and nicotinamide invariably have identical flushing effects
 - **D.** Flushing proves vitamin C deficiency
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Nicotinic acid can cause flushing, but other serious reaction signs must still be assessed**
 
-- **A.** Galat: Dose doubling adverse effects worsen kar sakta hai. Prescribed therapy independently modify karne ke bajay clinician se review karna chahiye.
-- **B.** Sahi: Nicotinic acid vasodilatory flushing cause kar sakta hai. Patient ki vital signs aur associated symptoms assess karo aur reaction document/report karo. Severe symptoms ko routine flush assume nahi karna chahiye.
-- **C.** Galat: Nicotinamide usual doses par characteristic nicotinic acid flushing cause nahi karti. Chemical form aur actual prescribed preparation verify karna important hai.
-- **D.** Galat: Vitamin C deficiency connective tissue findings se associated hai. Dosing-related warmth and redness alone scurvy establish nahi karte.
+- **A.** Incorrect: Do not increase the medication dose because of a reaction; review treatment with the prescriber.
+- **B.** Correct: Nicotinic acid can cause flushing through skin blood-vessel dilation. Assess the patient for signs of a serious reaction, including breathing difficulty or circulatory instability.
+- **C.** Incorrect: Nicotinamide usually does not have the same flushing effect as nicotinic acid.
+- **D.** Incorrect: Flushing alone does not establish vitamin C deficiency.
 
-**Exam clue / memory trick:** Nicotinic acid flushing cause kar sakta hai, but serious reactions rule out karo.
+**Exam clue / memory trick:** Nicotinic acid can cause flushing, but screen for serious reaction signs.
 
 **Clinical or academic reference:** [NIH ODS or CDC topic reference](https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/) (indexed source text checked).
 
@@ -121,16 +121,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Add lemon juice and eat the sprouts raw
 - **D.** Chill the sprouts and assume all bacteria are killed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Choose thoroughly cooked sprouts instead**
 
-- **A.** Sahi: Sprouting conditions microbial growth support kar sakti hain aur contamination washing se fully remove nahi hoti. Pregnancy mein thoroughly cooked sprouts safer option hain.
-- **B.** Galat: Seed coat remove karne se internal ya surface contamination reliably eliminate nahi hoti. Thorough cooking better protection provide karti hai.
-- **C.** Galat: Lemon juice taste aur acidity change karta hai, lekin routine household addition reliable pathogen-killing process nahi hai.
-- **D.** Galat: Refrigeration microbial growth slow kar sakti hai, bacteria eliminate karne ki guarantee nahi. Raw sprout risk remain kar sakta hai.
+- **A.** Correct: Thoroughly cooking sprouts helps reduce pathogens that may be present inside or on the sprouts even after washing.
+- **B.** Incorrect: Removing seed coats alone cannot reliably eliminate microbes.
+- **C.** Incorrect: Lemon juice is not a validated replacement for thorough cooking.
+- **D.** Incorrect: Chilling can slow microbial growth but does not reliably kill bacteria already present.
 
-**Exam clue / memory trick:** Raw sprouts ko washing alone se pregnancy ke liye safe assume mat karo.
+**Exam clue / memory trick:** Pregnant patients should choose thoroughly cooked sprouts.
 
 **Clinical or academic reference:** [NIH ODS or CDC topic reference](https://www.cdc.gov/food-safety/foods/pregnant-women.html) (indexed source text checked).
 
@@ -147,16 +147,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Protein Group Serum Globulin Analysis
 - **D.** Patient-Generated Subjective Global Assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Patient-Generated Subjective Global Assessment**
 
-- **A.** Galat: Gait aur strength functional assessment items ho sakte hain, lekin PG-SGA ka expanded name different hai.
-- **B.** Galat: Plasma glucose diabetes assessment mein important hai, par PG-SGA ka full form nahi.
-- **C.** Galat: Serum globulin lab parameter ho sakta hai, lekin is tool ka naam nahi.
-- **D.** Sahi: PG-SGA = Patient-Generated Subjective Global Assessment. Patient ki nutrition symptoms aur history collect karne mein useful tool hai.
+- **A.** Incorrect: This does not describe the established oncology nutrition instrument.
+- **B.** Incorrect: The tool is a nutrition assessment, not a blood glucose algorithm.
+- **C.** Incorrect: PG-SGA is not a serum-protein group test.
+- **D.** Correct: PG-SGA stands for Patient-Generated Subjective Global Assessment, used to assess nutritional risk and status in oncology.
 
-**Exam clue / memory trick:** PG-SGA is a validated oncology nutrition tool.
+**Exam clue / memory trick:** PG-SGA is Patient-Generated Subjective Global Assessment.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq) (direct source text checked, original practice).
 
@@ -173,16 +173,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The full planned oral menu even when the patient leaves food uneaten
 - **D.** Both actual oral intake and delivered enteral feed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Both actual oral intake and delivered enteral feed**
 
-- **A.** Galat: Prescribed volume aur delivered volume different ho sakte hain. Interruptions record karna zaroori hai.
-- **B.** Galat: Enteral feed nutrients provide karta hai, isliye omit karne se total intake underestimate hoga.
-- **C.** Galat: Planned menu aur consumed amount same nahi hote. Uneaten portions record karna useful hai.
-- **D.** Sahi: Actual consumed food aur actual delivered tube feed dono calories, protein aur fluid contribute karte hain. Inko add karke accurate intake report banti hai.
+- **A.** Incorrect: Prescribed volume alone may overestimate intake when feeds were paused or not fully delivered.
+- **B.** Incorrect: Enteral formula provides nutrients and contributes to total intake.
+- **C.** Incorrect: The planned oral menu can differ from what the patient actually consumed.
+- **D.** Correct: Record actual oral intake plus the volume of enteral nutrition delivered, including relevant interruptions, so the dietitian can assess total intake.
 
-**Exam clue / memory trick:** Count actual delivered nutrition from all routes.
+**Exam clue / memory trick:** Record nutrition actually received from every feeding route.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.nice.org.uk/guidance/cg32/chapter/Recommendations) (source text checked, no past-paper claim).
 
@@ -199,16 +199,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 18:00 Tuesday
 - **D.** 18:00 Wednesday
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 18:00 Tuesday**
 
-- **A.** Galat: Two-hour limit room-temperature formula ke liye hai. Immediately refrigerated unused bottle ki separate 24-hour window hai.
-- **B.** Galat: Thursday 72h hai, cited limit exceed hoti hai.
-- **C.** Sahi: Unused immediately refrigerated formula CDC guidance ke mutabik 24 hours within use hoti hai. Monday 18:00 + 24h = Tuesday 18:00. Product and clinician-specific stricter instructions follow karo.
-- **D.** Galat: Wednesday tak 48h ho jaate hain, cited limit se longer.
+- **A.** Incorrect: The two-hour room-temperature limit is not the relevant limit for the immediately refrigerated unused bottle.
+- **B.** Incorrect: Thursday evening is 72 hours later and exceeds the cited guidance.
+- **C.** Correct: An unused prepared bottle kept refrigerated should be used within 24 hours under CDC home guidance, making Tuesday 18:00 the deadline.
+- **D.** Incorrect: Wednesday evening is 48 hours after preparation and exceeds the stated storage interval.
 
-**Exam clue / memory trick:** Unused promptly refrigerated formula: maximum 24h in this guidance.
+**Exam clue / memory trick:** Unused immediately refrigerated formula: use within 24 hours under the cited CDC guidance.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html) (source text checked, original practice).
 
@@ -225,16 +225,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Wait until treatment is finished for every patient
 - **D.** Screen only when an inpatient bed becomes available
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Screen before treatment and repeat screening at planned intervals during treatment**
 
-- **A.** Galat: Severe weight loss ka wait early screening ka purpose miss karta hai.
-- **B.** Sahi: Treatment se pehle baseline screen aur therapy ke dauran planned rescreening nutrition risk early detect kar sakti hai. Referral process clear hona chahiye.
-- **C.** Galat: Treatment finish hone tak wait karne se preventable nutrition decline miss ho sakta hai.
-- **D.** Galat: Outpatient screen ke liye inpatient admission always required nahi hai.
+- **A.** Incorrect: Waiting until severe weight loss misses opportunities to assess and intervene earlier.
+- **B.** Correct: Screen before treatment and repeat at suitable intervals because disease and therapy may change appetite, intake and body composition.
+- **C.** Incorrect: Finishing treatment first delays necessary nutrition support.
+- **D.** Incorrect: Outpatient cancer patients also require nutrition risk screening and can be referred without hospital admission.
 
-**Exam clue / memory trick:** Baseline and interval oncology nutrition screening.
+**Exam clue / memory trick:** Screen nutritional risk before and throughout cancer treatment.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq) (direct source text checked, original practice).
 
@@ -251,16 +251,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Ordinary raw eggs mixed with extra sugar
 - **D.** Ordinary raw eggs with clean-looking shells
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Commercially pasteurized eggs intended for such preparation**
 
-- **A.** Galat: Chilling growth slow kar sakti hai, lekin raw egg ke germs reliably eliminate nahi hote.
-- **B.** Sahi: CDC raw-egg-containing uncooked recipes mein pasteurized eggs ko safer option batati hai. Pasteurization harmful microorganisms reduce karne ke liye use hoti hai.
-- **C.** Galat: Sugar routine dessert recipe mein raw egg ko pathogen-free nahi banati.
-- **D.** Galat: Shell clean dikhne se egg ke andar ya surface par pathogen-free hona prove nahi hota.
+- **A.** Incorrect: Refrigeration slows microbial growth but does not reliably remove Salmonella from raw eggs.
+- **B.** Correct: Pasteurized eggs are safer for foods that will not be cooked to a safe temperature, helping reduce foodborne infection risk in pregnancy.
+- **C.** Incorrect: Extra sugar does not reliably eliminate pathogens in raw eggs.
+- **D.** Incorrect: A clean-looking shell cannot establish that an egg is free of harmful bacteria.
 
-**Exam clue / memory trick:** Uncooked egg recipe: choose pasteurized eggs, especially in pregnancy.
+**Exam clue / memory trick:** Use pasteurized eggs for uncooked egg-containing preparations in pregnancy.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.cdc.gov/food-safety/foods/pregnant-women.html) (source text checked, no past-paper claim).
 
@@ -277,16 +277,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 11:00
 - **D.** 10:40
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 11:00**
 
-- **A.** Galat: 12:00 preparation se three hours hai. Dono limits breach hoti hain.
-- **B.** Galat: 11:40 feeding-start rule alone meet karta hai, preparation limit exceed karta hai.
-- **C.** Sahi: Preparation limit 09:00 + 2h = 11:00. Feeding-start limit 10:40 + 1h = 11:40. Dono satisfy karne ke liye earlier deadline 11:00 hai. Feed finish hua toh leftover discard before reuse.
-- **D.** Galat: 10:40 feeding start time hai, deadline nahi. Room-temperature preparation limit still 11:00 hai.
+- **A.** Incorrect: Noon exceeds both the preparation and feeding-start limits.
+- **B.** Incorrect: 11:40 is one hour after feeding began but exceeds the two-hour preparation limit of 11:00.
+- **C.** Correct: The preparation limit ends at 11:00, earlier than the feeding-start limit of 11:40. Discard remaining formula at the earlier deadline.
+- **D.** Incorrect: 10:40 is the start time, not the latest time allowed by the two stated limits.
 
-**Exam clue / memory trick:** Use the earlier deadline when two formula time limits apply.
+**Exam clue / memory trick:** Apply the earlier of the two formula-use deadlines.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html) (source text checked, original practice).
 
@@ -303,16 +303,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Eliminate all protein foods indefinitely
 - **D.** Require meals to be eaten only while food is actively cooking
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Arrange safe ready-prepared meals or keep the kitchen ventilated**
 
-- **A.** Galat: Strong smell same trigger ko badha sakti hai.
-- **B.** Sahi: Cooked food ki smell nausea trigger kar rahi hai. Safe ready food ya ventilation smell exposure kam kar sakta hai, nutrition plan preserve karte hue.
-- **C.** Galat: Protein eliminate karna cause-specific intervention nahi hai aur malnutrition badh sakta hai.
-- **D.** Galat: Cooking ke time hi feeding impose karne se nausea aur intake problem increase ho sakti hai.
+- **A.** Incorrect: Strong cooking smells may worsen nausea and further reduce intake.
+- **B.** Correct: Safe ready-prepared meals, ventilation or having someone cook elsewhere can reduce exposure to nausea-triggering odors while supporting intake.
+- **C.** Incorrect: Protein remains important during cancer treatment; excluding it indefinitely without indication can impair nutrition.
+- **D.** Incorrect: Eating during active cooking increases exposure to the smell that triggers nausea.
 
-**Exam clue / memory trick:** Reduce cooking odour exposure rather than restricting whole nutrient groups.
+**Exam clue / memory trick:** Reduce cooking odors rather than unnecessarily restricting nutritious foods.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cancer.gov/about-cancer/treatment/side-effects/nutrition) (direct source text checked, original practice).
 
@@ -329,16 +329,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Ergocalciferol
 - **D.** Calcidiol
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Ergocalciferol**
 
-- **A.** Galat: Cholecalciferol vitamin D3 hai, D2 nahi.
-- **B.** Galat: Calcitriol 1,25-dihydroxyvitamin D hai. Ye hormonally active metabolite hai.
-- **C.** Sahi: Ergocalciferol ko vitamin D2 kehte hain. Ye D3 se chemically alag form hai.
-- **D.** Galat: Calcidiol 25-hydroxyvitamin D hai. Ye vitamin D processing ka metabolite hai.
+- **A.** Incorrect: Cholecalciferol is vitamin D3.
+- **B.** Incorrect: Calcitriol is the active hormonal form of vitamin D.
+- **C.** Correct: Ergocalciferol is vitamin D2, commonly derived from fungal or plant-associated sources.
+- **D.** Incorrect: Calcidiol is 25-hydroxyvitamin D, a circulating metabolite.
 
-**Exam clue / memory trick:** D2 = ergocalciferol, D3 = cholecalciferol.
+**Exam clue / memory trick:** Vitamin D2 is ergocalciferol.
 
 **Clinical or academic reference:** [NIH ODS VitaminD health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -355,16 +355,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 135 mg
 - **D.** 165 mg
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 45 mg**
 
-- **A.** Sahi: Breakfast aur lunch 75 + 90 = 165 mg hain. Given regular-food allowance 210 - 165 = 45 mg remaining. This is prescribed-example accounting, universal PKU allowance nahi.
-- **B.** Galat: 120 mg only lunch subtract karne par aata hai. Breakfast missing hai.
-- **C.** Galat: 135 mg breakfast alone subtract karne se aata hai. Lunch bhi included hai.
-- **D.** Galat: 165 mg consumed amount hai, remaining nahi.
+- **A.** Correct: The day allowance remaining is 210 − 75 − 90 = 45 mg of phenylalanine from regular foods.
+- **B.** Incorrect: 120 mg only subtracts the lunch amount and overlooks breakfast.
+- **C.** Incorrect: 135 mg only subtracts breakfast, not lunch.
+- **D.** Incorrect: 165 mg is the total already consumed, not the remaining allowance.
 
-**Exam clue / memory trick:** Reconcile actual phenylalanine against individual prescribed allowance.
+**Exam clue / memory trick:** Subtract all consumed phenylalanine from the prescribed allowance.
 
 **Clinical or academic reference:** [Academic or clinical source](https://medlineplus.gov/genetics/condition/phenylketonuria/) (source text checked, original practice).
 
@@ -381,16 +381,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The specified amount of safe water
 - **D.** Extra powder before estimating water
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The specified amount of safe water**
 
-- **A.** Galat: Do formula products mix karne se prescribed composition alter ho sakti hai. Instructions follow karna zaroori hai.
-- **B.** Galat: Extra sugar formula ki composition change karti hai aur routine addition recommended nahi hai.
-- **C.** Sahi: CDC guidance mein pehle required clean water measure karte hain, phir exact powder quantity add karte hain. Isse intended concentration maintain hoti hai.
-- **D.** Galat: Powder pehle daalne se final water measurement inaccurate ho sakta hai.
+- **A.** Incorrect: Adding unmeasured milk from another formula changes the prescribed nutrient and fluid balance.
+- **B.** Incorrect: Extra sugar is not part of standardized formula preparation unless medically directed.
+- **C.** Correct: Measure the safe water volume stated on the label first and then add the specified powder amount; follow extra precautions for higher-risk infants if applicable.
+- **D.** Incorrect: Adding powder before estimating water may lead to incorrect concentration.
 
-**Exam clue / memory trick:** Measure water first, then exact formula powder.
+**Exam clue / memory trick:** Measure the exact specified water volume before formula powder.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html) (source text checked, original practice).
 
@@ -407,16 +407,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Introduce permitted new foods gradually and record individual effects
 - **D.** Remain on a highly restricted diet forever despite clinical recovery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Introduce permitted new foods gradually and record individual effects**
 
-- **A.** Galat: Multiple foods ek saath try karne se specific trigger identify karna difficult ho sakta hai.
-- **B.** Galat: Postoperative recommendations depend on surgery type and status. Team ki instructions ko ignore nahi karna chahiye.
-- **C.** Sahi: Recovery ke baad team ki dietary instructions ke andar new foods gradually try karna tolerance identify karne mein help karta hai. Symptoms record karna useful hai.
-- **D.** Galat: Permanent severe restriction unnecessary nutritional gap create kar sakti hai. Individual recovery plan follow karo.
+- **A.** Incorrect: Introducing several foods together makes it difficult to identify the cause of new symptoms.
+- **B.** Incorrect: An abrupt increase in fiber may not suit the individual recovery plan.
+- **C.** Correct: Introduce permitted new foods one at a time or gradually, recording changes in stool, gas or discomfort so tolerance can be assessed.
+- **D.** Incorrect: An unnecessarily restrictive diet may impair nutritional variety and should be revised with the care team as recovery allows.
 
-**Exam clue / memory trick:** Gradual reintroduction supports individualized ostomy tolerance.
+**Exam clue / memory trick:** Gradual introduction helps identify individual ostomy food tolerance.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.niddk.nih.gov/health-information/digestive-diseases/ostomy-surgery-bowel/after) (direct source text checked, original practice).
 
@@ -433,16 +433,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Alpha-carotene
 - **D.** Lycopene
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Lycopene**
 
-- **A.** Galat: Beta-carotene ko body vitamin A mein badal sakti hai, isliye yeh non-provitamin pigment nahi hai.
-- **B.** Galat: Beta-cryptoxanthin bhi vitamin A ka precursor hai. Isliye iska role lycopene se alag hai.
-- **C.** Galat: Alpha-carotene bhi provitamin A hai. Isse kuch vitamin A ban sakta hai.
-- **D.** Sahi: Lycopene ka laal rang tomato mein hota hai, lekin body ise retinol mein convert nahi karti.
+- **A.** Incorrect: Beta-carotene is a provitamin A carotenoid that can be converted into vitamin A.
+- **B.** Incorrect: Beta-cryptoxanthin can contribute to vitamin A activity.
+- **C.** Incorrect: Alpha-carotene also has provitamin A activity.
+- **D.** Correct: Lycopene is a red carotenoid in tomatoes but has no provitamin A activity in humans.
 
-**Exam clue / memory trick:** Tomato ka lycopene aur provitamin A carotenoids alag rakho.
+**Exam clue / memory trick:** Lycopene does not become vitamin A.
 
 **Clinical or academic reference:** [NIH ODS VitaminA health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -459,16 +459,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Washing replaces the need for thorough cooking
 - **D.** Running water converts bacterial toxins into harmless nutrients
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Splashing can spread microorganisms onto nearby food and surfaces**
 
-- **A.** Sahi: Raw poultry par bacteria ho sakte hain. Running water splashes sink aur nearby surfaces ko contaminate kar sakte hain. Proper cooking aur surface cleaning important hain.
-- **B.** Galat: Ordinary water rinse sterilization nahi karti. Bacteria present reh sakte hain.
-- **C.** Galat: Rinsing safe internal cooking temperature achieve karne ka substitute nahi hai.
-- **D.** Galat: Water running hone se bacterial toxins nutrients mein convert nahi hote. Ye unsupported safety claim hai.
+- **A.** Correct: Washing raw poultry can splash organisms onto countertops, utensils and other foods; prevent cross-contamination and cook thoroughly.
+- **B.** Incorrect: Rinsing with water does not reliably eliminate harmful microbes.
+- **C.** Incorrect: Washing does not substitute for safe cooking temperatures.
+- **D.** Incorrect: Running water does not convert bacterial toxins into nutrients.
 
-**Exam clue / memory trick:** Avoid splashing contamination when handling raw poultry.
+**Exam clue / memory trick:** Avoid washing raw poultry to reduce splash contamination.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.cdc.gov/food-safety/prevention/) (source text checked, no past-paper claim).
 
@@ -485,16 +485,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Calcitriol
 - **D.** Cobalamin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Phylloquinone**
 
-- **A.** Sahi: Phylloquinone vitamin K1 hai aur green leafy vegetables important dietary sources hain. Vitamin K family mein menaquinones bhi hote hain.
-- **B.** Galat: Retinol preformed vitamin A ka form hai. K1 ka chemical name retinol nahi hai.
-- **C.** Galat: Calcitriol vitamin D ka hormonally active form hai. Vitamin K1 se alag metabolic role hai.
-- **D.** Galat: Cobalamin vitamin B12 ka naam hai. Phylloquinone vitamin K1 ko identify karta hai.
+- **A.** Correct: Phylloquinone is vitamin K1, commonly present in green leafy plant foods.
+- **B.** Incorrect: Retinol is a form of vitamin A.
+- **C.** Incorrect: Calcitriol is active vitamin D.
+- **D.** Incorrect: Cobalamin is vitamin B12.
 
-**Exam clue / memory trick:** Vitamin K1 ka naam phylloquinone hai.
+**Exam clue / memory trick:** Vitamin K1 is phylloquinone.
 
 **Clinical or academic reference:** [NIH ODS or CDC topic reference](https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/) (indexed source text checked).
 
@@ -511,16 +511,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Use rice cereal as the only grain indefinitely
 - **D.** Rotate age-appropriate fortified grain cereals such as oat and barley where safe
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Rotate age-appropriate fortified grain cereals such as oat and barley where safe**
 
-- **A.** Galat: Uncooked hard grains choking risk ho sakte hain. Age-appropriate texture essential hai.
-- **B.** Galat: All grains avoid karna routine advice nahi hai. Individual allergy and medical diet considerations alag hain.
-- **C.** Galat: Only rice cereal repeated exposure aur limited diversity create kar sakti hai.
-- **D.** Sahi: CDC rice cereal ko only infant cereal banane se arsenic exposure concern batati hai. Appropriate different grains use karne se diversity improve hoti hai.
+- **A.** Incorrect: Uncooked whole rice grains are not appropriate infant cereal and may pose choking or digestion concerns.
+- **B.** Incorrect: Age-appropriate complementary grains can provide useful nutrients and need not be universally avoided.
+- **C.** Incorrect: Exclusive long-term reliance on rice cereal can reduce dietary variety and increase arsenic exposure.
+- **D.** Correct: Rotate age-appropriate fortified cereals such as oats and barley, considering allergies and swallowing safety, to diversify grain sources.
 
-**Exam clue / memory trick:** Offer varied suitable grain cereals, not only rice cereal.
+**Exam clue / memory trick:** Offer varied appropriate grains rather than relying solely on infant rice cereal.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html) (source text checked, original practice).
 
@@ -539,16 +539,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 40 IU
 - **D.** 1,000 IU
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 1,000 IU**
 
-- **A.** Galat: 625 micrograms ko square karne se aata hai. IU conversion factor 40 hai.
-- **B.** Galat: 0.625 divide karne se milta hai. Micrograms se IU ke liye multiply karte hain.
-- **C.** Galat: 40 IU sirf ek microgram ke barabar hai. Yahan 25 micrograms hain.
-- **D.** Sahi: Ek microgram ke 40 IU hote hain. 25 x 40 = 1,000 IU. Ye unit conversion hai, dose decide karna nahi.
+- **A.** Incorrect: 625 IU would result from a different conversion, not 40 IU per microgram.
+- **B.** Incorrect: 0.625 IU incorrectly divides rather than multiplies by the specified factor.
+- **C.** Incorrect: 40 IU is the activity of one microgram, not 25 micrograms.
+- **D.** Correct: 25 micrograms × 40 IU/microgram = 1,000 IU.
 
-**Exam clue / memory trick:** Vitamin D mcg se IU = x40.
+**Exam clue / memory trick:** Vitamin D conversion: 1 microgram = 40 IU.
 
 **Clinical or academic reference:** [NIH ODS VitaminD health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -565,16 +565,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Alpha-tocopherol
 - **D.** Beta-carotene
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Alpha-tocopherol**
 
-- **A.** Galat: Nicotinamide vitamin B3 ka form hai. Alpha-tocopherol vitamin E reference form hai.
-- **B.** Galat: Thiamine hydrochloride vitamin B1 preparation hai. Vitamin E family ka chemical form nahi hai.
-- **C.** Sahi: Alpha-tocopherol vitamin E ka form hai jiske basis par cited reference human requirement express karti hai. Other tocopherols bhi exist karte hain.
-- **D.** Galat: Beta-carotene provitamin A hai. Iski amount vitamin E requirement express nahi karti.
+- **A.** Incorrect: Nicotinamide is a form of vitamin B3, not vitamin E.
+- **B.** Incorrect: Thiamine is vitamin B1.
+- **C.** Correct: Alpha-tocopherol is the vitamin E form used to express the human dietary requirement in the cited NIH reference.
+- **D.** Incorrect: Beta-carotene is a carotenoid with provitamin A activity.
 
-**Exam clue / memory trick:** Human vitamin E requirements alpha-tocopherol ke basis par express hote hain.
+**Exam clue / memory trick:** Vitamin E dietary requirements are expressed as alpha-tocopherol.
 
 **Clinical or academic reference:** [NIH ODS or CDC topic reference](https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/) (indexed source text checked).
 
@@ -591,16 +591,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 6.25% loss, exceeds the cited severe weight-loss threshold
 - **D.** The threshold cannot be assessed without BMI even for this weight-loss criterion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 6.25% loss, exceeds the cited severe weight-loss threshold**
 
-- **A.** Galat: 6.67% current weight denominator se aata hai. Usual weight baseline hona chahiye.
-- **B.** Galat: 4 kg loss ko 4% assume karna correct conversion nahi.
-- **C.** Sahi: Weight loss 4 kg hai. Usual weight 64 denominator use karo: 4/64 x100 = 6.25%. Cited table ke one-month severe threshold se above hai. Full malnutrition diagnosis ke liye broader assessment chahiye.
-- **D.** Galat: BMI wider assessment mein useful hai, lekin given percentage loss criterion calculate karne ke liye weight history sufficient hai.
+- **A.** Incorrect: Using current weight as the denominator gives 6.67%, which is not the standard percentage loss from usual weight.
+- **B.** Incorrect: A 4 kg loss is not the same as 4%.
+- **C.** Correct: Percentage loss = (64 − 60) ÷ 64 × 100 = 6.25%, exceeding the cited one-month severe weight-loss threshold of greater than 5%; assess nutrition status comprehensively.
+- **D.** Incorrect: BMI is useful in nutritional assessment but not required to calculate this weight-loss percentage.
 
-**Exam clue / memory trick:** Weight-loss percentage uses usual weight and specified time window.
+**Exam clue / memory trick:** Use usual weight as the denominator for percentage weight loss.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq) (direct source text checked, original practice).
 
@@ -617,16 +617,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Calcitriol
 - **D.** Flavin mononucleotide
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Flavin mononucleotide**
 
-- **A.** Galat: Retinol vitamin A ka form hai. B6 activation ke flavin-dependent enzyme ka required coenzyme nahi.
-- **B.** Galat: Ascorbic acid vitamin C hai. FMN ki specific enzyme role ko replace nahi karta.
-- **C.** Galat: Calcitriol vitamin D ka active metabolite hai. B6 activation ki specific reaction se ye answer match nahi karta.
-- **D.** Sahi: Riboflavin se FMN banta hai. Vitamin B6 ko active PLP form mein convert karne wale reaction mein FMN ki requirement hoti hai, isliye severe B2 deficiency B6 metabolism bhi affect kar sakti hai.
+- **A.** Incorrect: Retinol is vitamin A and is not a flavin coenzyme.
+- **B.** Incorrect: Ascorbic acid is vitamin C.
+- **C.** Incorrect: Calcitriol is active vitamin D and does not supply the flavin coenzyme needed for this reaction.
+- **D.** Correct: Riboflavin forms flavin mononucleotide (FMN), which helps enzymes convert vitamin B6 precursors into their active form.
 
-**Exam clue / memory trick:** B2-derived FMN helps B6 activation.
+**Exam clue / memory trick:** Riboflavin provides FMN for vitamin B6 activation.
 
 **Clinical or academic reference:** [NIH ODS Riboflavin health professional fact sheet](https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -643,16 +643,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Dry toast
 - **D.** A dry chapati
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Ice cream**
 
-- **A.** Galat: Dry crackers mainly dry solid hain. Is comparison mein melting fluid contribution nahi hai.
-- **B.** Sahi: Ice cream room temperature par melt hoti hai. Iska fluid contribution prescribed limit mein count hota hai.
-- **C.** Galat: Dry toast fluid ka obvious liquid source nahi hai. Specific dietitian plan alag instructions de sakta hai.
-- **D.** Galat: Dry chapati liquid at room temperature nahi hai. Fluid allowance ka specified item ice cream hai.
+- **A.** Incorrect: Dry crackers are not normally counted as a food that melts into fluid.
+- **B.** Correct: Ice cream melts into liquid, so it contributes to a prescribed fluid allowance; follow the renal dietitian's measurement plan.
+- **C.** Incorrect: Dry toast does not meet this particular fluid-counting criterion.
+- **D.** Incorrect: A dry chapati is not counted as a melting liquid food.
 
-**Exam clue / memory trick:** Foods that melt into liquid count toward fluid allowance.
+**Exam clue / memory trick:** Foods that melt to liquid may count toward dialysis fluid allowance.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis/eating-nutrition) (direct source text checked, original practice).
 
@@ -669,16 +669,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Record packaging colour instead of protein and energy
 - **D.** Delineate the products and nutritional profiles according to beneficiary needs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Delineate the products and nutritional profiles according to beneficiary needs**
 
-- **A.** Galat: Raw grain alone THR product formulation plan replace nahi karta. Named guidance THR ko raw ration se distinguish karti hai.
-- **B.** Galat: Registration system similar ho sakta hai, lekin toddlers aur pregnant women ki nutritional needs same nahi hain.
-- **C.** Galat: Packet colour se nutrient profile verify nahi hoti. Calories, protein aur micronutrients ki relevant information chahiye.
-- **D.** Sahi: 2022 guidance states ko target beneficiary groups ke hisaab se THR products clearly identify karne aur nutrient profiles specify karne ko kehti hai. Different groups ki requirements alag ho sakti hain.
+- **A.** Incorrect: Providing only grain without product planning does not meet the diverse nutritional needs of beneficiaries.
+- **B.** Incorrect: Registration in a program does not mean toddlers, severely malnourished children and pregnant women require identical nutrition profiles.
+- **C.** Incorrect: Energy and protein content are relevant to nutrition standards, unlike packaging color alone.
+- **D.** Correct: Use the applicable product and nutrition requirements for each beneficiary group rather than assuming identical formulations.
 
-**Exam clue / memory trick:** Match THR nutrient profile to the target beneficiary group.
+**Exam clue / memory trick:** Take-home ration products should reflect beneficiary-specific nutrition needs.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://wcd.gov.in/documents/uploaded/Mission%20Saksham%20Anganwadi%20and%20Poshan%202.0%20scheme%20guidelines.pdf?v=1) (direct source text checked, not a historical question claim).
 
@@ -695,16 +695,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Sweetened energy drink
 - **D.** Unpasteurized milk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Plain pasteurized unsweetened whole cow's milk**
 
-- **A.** Sahi: Age 12 months ke baad plain pasteurized whole milk balanced diet ka part ho sakta hai. It is not a replacement for all foods.
-- **B.** Galat: Cola added sugar and possibly caffeine provide karti hai, healthy toddler drink nahi.
-- **C.** Galat: Energy drinks caffeine aur added sugar contain kar sakte hain. Young children ke liye suitable nahi.
-- **D.** Galat: Unpasteurized milk harmful microbes carry kar sakta hai.
+- **A.** Correct: Plain pasteurized unsweetened whole cow's milk can be part of a varied balanced diet after 12 months for a healthy child without milk allergy.
+- **B.** Incorrect: Cola adds sugar or sweeteners and is not a suitable routine toddler beverage.
+- **C.** Incorrect: Energy drinks are inappropriate for young children because of stimulant and other ingredient concerns.
+- **D.** Incorrect: Unpasteurized milk carries avoidable foodborne infection risk.
 
-**Exam clue / memory trick:** At 12 months onward, appropriate pasteurized unsweetened milk can be offered.
+**Exam clue / memory trick:** After 12 months, suitable pasteurized whole milk can be part of a healthy toddler diet.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/cows-milk-and-milk-alternatives.html) (source text checked, original practice).
 
@@ -721,16 +721,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Extra powder always provides a safer feed without consequences
 - **D.** The infant's kidneys instantly remove any additional solute without risk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Overconcentrated formula can increase renal solute burden and dehydration risk**
 
-- **A.** Sahi: Too little water relative to powder formula concentrated bana deta hai. Infant kidneys aur digestive system ko extra burden ho sakta hai aur dehydration risk badh sakta hai. Exact preparation verify karo.
-- **B.** Galat: ORS specified fluid-electrolyte composition solution hai. Concentrated formula uske equivalent nahi.
-- **C.** Galat: Extra powder nutritional concentration alter karti hai aur safe assume nahi kar sakte.
-- **D.** Galat: Infant kidney reserve limited ho sakti hai, so excess solute harmless nahi.
+- **A.** Correct: Adding extra powder reduces available water relative to solute and can increase renal and digestive stress, raising dehydration risk.
+- **B.** Incorrect: Overconcentrated milk formula is not equivalent to correctly prepared oral rehydration solution.
+- **C.** Incorrect: Additional powder can cause unsafe nutrient or electrolyte concentration rather than guarantee safety.
+- **D.** Incorrect: Infants have limited ability to handle excessive solute and water imbalance.
 
-**Exam clue / memory trick:** Use exact labelled water-to-powder proportions.
+**Exam clue / memory trick:** Do not change formula powder-to-water ratios without medical direction.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html) (source text checked, original practice).
 
@@ -747,16 +747,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** First trimester
 - **D.** Third trimester
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. First trimester**
 
-- **A.** Galat: All trimesters ki requirements identical nahi hain. Fetal growth aur maternal adaptation ke saath changes hote hain.
-- **B.** Galat: Second trimester mein general extra energy need stated hai, so this is not the answer.
-- **C.** Sahi: CDC general guidance first trimester mein additional daily calorie requirement nahi batati. Individual health and undernutrition status separately assess hota hai.
-- **D.** Galat: Third trimester mein extra energy demand more ho sakti hai.
+- **A.** Incorrect: Typical calorie needs change with pregnancy stage and are individualized.
+- **B.** Incorrect: Under the cited general CDC guidance, additional energy is commonly needed in the second trimester.
+- **C.** Correct: The first trimester generally does not require extra daily calories above the prepregnancy baseline in the cited guidance.
+- **D.** Incorrect: The third trimester commonly requires additional energy compared with baseline.
 
-**Exam clue / memory trick:** General CDC reference: no extra calories first trimester.
+**Exam clue / memory trick:** First-trimester general calorie needs may remain at the baseline.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/maternal-infant-health/pregnancy-weight/) (source text checked, original practice).
 
@@ -773,16 +773,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Both 200 mg
 - **D.** N 90 mg and S 134 mg
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. N 134 mg and S 90 mg**
 
-- **A.** Galat: 134 mg natural form se milta hai. Synthetic label ke liye 0.45 mg/IU ka factor use karna hai.
-- **B.** Sahi: Natural form ke liye 200 x 0.67 = 134 mg aur synthetic form ke liye 200 x 0.45 = 90 mg. Historical IU labels compare karte waqt form identify karna padta hai.
-- **C.** Galat: 200 IU automatically 200 mg nahi hota. IU aur mg ke beech specified conversion chahiye.
-- **D.** Galat: Is option mein natural aur synthetic conversion factors ulte lage hain. Form-specific values follow karo.
+- **A.** Incorrect: Natural and synthetic labeled IU have different milligram conversion factors, so they are not both 134 mg.
+- **B.** Correct: N: 200 × 0.67 = 134 mg; S: 200 × 0.45 = 90 mg, using the specified NIH factors.
+- **C.** Incorrect: IU and milligrams are not interchangeable one-for-one.
+- **D.** Incorrect: This reverses the natural and synthetic conversion factors.
 
-**Exam clue / memory trick:** Vitamin E old IU label conversion depends on natural or synthetic form.
+**Exam clue / memory trick:** Use the correct vitamin E conversion factor for each form.
 
 **Clinical or academic reference:** [NIH ODS VitaminE health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -799,16 +799,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** A record of shoe size
 - **D.** A household electricity bill
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. A food and symptom diary**
 
-- **A.** Sahi: Food diary mein khana aur uske baad symptoms record karne se individual tolerance pattern explore kiya ja sakta hai. Team ke saath review useful hai.
-- **B.** Galat: Parking charges care expense ho sakte hain par symptom-food relation evaluate nahi karte.
-- **C.** Galat: Shoe size diet aur output ke relation ko record nahi karta.
-- **D.** Galat: Electricity bill food tolerance information nahi deta.
+- **A.** Correct: A diary documenting foods eaten and the timing and type of symptoms helps identify individual associations with gas or stool output.
+- **B.** Incorrect: Parking charges do not describe nutrition or bowel response.
+- **C.** Incorrect: Shoe size is unrelated to assessing ostomy food tolerance.
+- **D.** Incorrect: Electricity use does not identify symptom-linked foods.
 
-**Exam clue / memory trick:** Track specific food and output symptoms over time.
+**Exam clue / memory trick:** A food-and-symptom diary helps guide ostomy dietary review.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.niddk.nih.gov/health-information/digestive-diseases/ostomy-surgery-bowel/after) (direct source text checked, original practice).
 
@@ -825,16 +825,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Within six hours
 - **D.** Only when a bad smell develops
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Within one hour**
 
-- **A.** Galat: Next meal ka time uncertain hai. Elapsed time aur temperature monitor karna important hai.
-- **B.** Sahi: High environmental temperature mein bacteria fast multiply kar sakte hain. CDC above 90°F par one-hour limit use karti hai. Proper cooling arrange karna chahiye.
-- **C.** Galat: Six hours warm exposure food safety risk badha sakti hai. High-temperature limit isse bahut shorter hai.
-- **D.** Galat: Food dangerous ho sakta hai even without unusual smell. Smell safety test nahi hai.
+- **A.** Incorrect: The timing should depend on temperature and elapsed time, not when the next meal occurs.
+- **B.** Correct: At temperatures above 90°F (about 32°C), CDC guidance advises refrigerating perishables or keeping them in an appropriately iced cooler within one hour.
+- **C.** Incorrect: Six hours is too long under the specified hot-weather safety guidance.
+- **D.** Incorrect: Food may contain harmful organisms without an obvious odor.
 
-**Exam clue / memory trick:** Above 90°F, use one-hour CDC perishables limit.
+**Exam clue / memory trick:** In temperatures above 90°F, refrigerate perishables within one hour.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.cdc.gov/food-safety/prevention/) (source text checked, no past-paper claim).
 
@@ -851,16 +851,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Keep at room temperature for an hour before eating
 - **D.** Rinse briefly with tap water
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Reheat until steaming hot or 165°F before eating**
 
-- **A.** Galat: Short freezing bacteria ko reliably eliminate nahi karti. Cold serve karne se relevant hazard remain kar sakta hai.
-- **B.** Sahi: Ready-to-eat deli meat Listeria risk carry kar sakta hai. CDC pregnancy guidance reheating until steaming hot ya 165°F suggest karti hai.
-- **C.** Galat: Room temperature holding microbial growth support kar sakti hai. Safety ke liye heating ka substitute nahi.
-- **D.** Galat: Rinsing ready-to-eat meat reliably pathogen kill nahi karta aur contamination spread ho sakti hai.
+- **A.** Incorrect: Brief freezing does not reliably remove Listeria or other risk from unheated deli meat.
+- **B.** Correct: Heating deli meat to 165°F or until steaming hot before eating reduces the risk under the cited CDC pregnancy advice.
+- **C.** Incorrect: Room-temperature storage can allow bacterial growth rather than improve safety.
+- **D.** Incorrect: Rinsing deli meat does not reliably make it safe.
 
-**Exam clue / memory trick:** Deli meat pregnancy guidance: heat thoroughly before eating.
+**Exam clue / memory trick:** Reheat deli meat until steaming hot or 165°F during pregnancy if choosing to eat it.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.cdc.gov/food-safety/foods/pregnant-women.html) (source text checked, no past-paper claim).
 
@@ -877,16 +877,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 150 g
 - **D.** 2 kg
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 400 g**
 
-- **A.** Sahi: WHO general target 400 g per day hai for those older than 10 years. Individual dietary restrictions ya clinical condition mein adapted plan appropriate hai.
-- **B.** Galat: 100 g guideline ke stated combined fruit-vegetable target se kam hai.
-- **C.** Galat: 150 g bhi stated minimum 400 g nahi hai.
-- **D.** Galat: 2 kg is target ka specified minimum nahi. Guideline ka number 400 g hai.
+- **A.** Correct: WHO general healthy-diet guidance recommends at least 400 g per day of fruits and vegetables for people older than 10 years.
+- **B.** Incorrect: 100 g is below the cited general target.
+- **C.** Incorrect: 150 g is insufficient to reach the stated guidance.
+- **D.** Incorrect: Two kilograms is not the specified minimum general target.
 
-**Exam clue / memory trick:** WHO healthy diet: 400 g fruit and vegetables for age over 10.
+**Exam clue / memory trick:** WHO's general fruit and vegetable target for older children and adults is at least 400 g/day.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) (source text checked, original practice).
 
@@ -903,16 +903,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The short form uses the patient-completed section, while the full tool includes practitioner assessment
 - **D.** The short form is a radiological staging examination
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The short form uses the patient-completed section, while the full tool includes practitioner assessment**
 
-- **A.** Galat: Tool nutrition history aur symptoms use karta hai. Yeh blood-test-only measure nahi.
-- **B.** Galat: Full tool mein nutrition symptoms included hote hain, so option ulta hai.
-- **C.** Sahi: PG-SGA short form patient-completed weight, intake, symptoms aur function information use karta hai. Full version mein practitioner physical assessment bhi hota hai.
-- **D.** Galat: Radiological staging cancer extent evaluate karti hai. PG-SGA nutrition assessment ke liye hai.
+- **A.** Incorrect: PG-SGA includes reported intake, symptoms, weight and functional features, not just blood tests.
+- **B.** Incorrect: Nutrition-impact symptoms are important components of the assessment.
+- **C.** Correct: The short form uses patient-completed information; the full PG-SGA adds practitioner assessment, including relevant physical findings.
+- **D.** Incorrect: PG-SGA is a nutrition assessment tool, not radiological staging.
 
-**Exam clue / memory trick:** PG-SGA short form and full tool have distinct components.
+**Exam clue / memory trick:** PG-SGA short form is patient-completed; the full form also includes clinician assessment.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq) (direct source text checked, original practice).
 
@@ -929,16 +929,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 75% of intended concentration
 - **D.** About 133% of intended powder per mL of water
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. About 133% of intended powder per mL of water**
 
-- **A.** Galat: 44% given concentrations ka ratio nahi hai. Actual mixture more concentrated hai, diluted nahi.
-- **B.** Galat: Scoop size correct hone se wrong water volume correct nahi ho jaata.
-- **C.** Galat: 75% water amount ka ratio hai, powder per water concentration ka inverse.
-- **D.** Sahi: Correct ratio 1/30 scoop per mL hai. Actual 4/90 = 1/22.5 scoop per mL. Actual/correct = 120/90 = 1.33, about 133%. Incorrect batch ko feed na karke proper instructions follow karo.
+- **A.** Incorrect: The stated mixture is more concentrated, not 44% of intended concentration.
+- **B.** Incorrect: Correct scoop size alone does not make an incorrect water ratio safe.
+- **C.** Incorrect: 75% describes the water proportion compared with the intended amount, not the relative powder concentration.
+- **D.** Correct: Four scoops should be mixed with 120 mL. Four in 90 mL has relative concentration (4/90)/(4/120) = 120/90 ≈ 1.33 or 133%.
 
-**Exam clue / memory trick:** Compare powder-to-water ratio, not powder alone.
+**Exam clue / memory trick:** Compare the actual powder-to-water ratio with the prescribed ratio.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html) (source text checked, original practice).
 
@@ -955,16 +955,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 9 kcal/g
 - **D.** 4 kcal/g in every fibre type
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 2 kcal/g**
 
-- **A.** Galat: 7 kcal/g ethanol ke liye conventional figure hai. Fibre par apply nahi hota.
-- **B.** Sahi: Kuch fibre colon bacteria ferment karte hain aur short-chain fatty acids bana sakte hain. Is convention mein average 2 kcal/g estimate hota hai, har fibre exactly same nahi.
-- **C.** Galat: 9 kcal/g fat ka common factor hai. Fibre ka factor itna nahi hai.
-- **D.** Galat: 4 kcal/g available carbohydrate ke liye common estimate hai. Fibre ka conventional factor yahan 2 diya gaya hai.
+- **A.** Incorrect: Seven kcal/g is the conventional energy factor for alcohol, not the cited fiber factor.
+- **B.** Correct: The cited extended general Atwater energy convention assigns dietary fiber about 2 kcal/g, with actual availability varying.
+- **C.** Incorrect: Nine kcal/g is the general factor for fat.
+- **D.** Incorrect: Four kcal/g is often used for digestible carbohydrate and is not the cited factor for all fiber.
 
-**Exam clue / memory trick:** FAO extended factor for dietary fibre is about 2 kcal/g.
+**Exam clue / memory trick:** Under the specified convention, dietary fiber contributes about 2 kcal/g.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.fao.org/fileadmin/templates/food_composition/documents/Guidelines_data_checking_02.pdf) (source text checked, no past-paper claim).
 
@@ -981,16 +981,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Add an appropriate moist sauce
 - **D.** Dry the cooked rice further
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Add an appropriate moist sauce**
 
-- **A.** Galat: Dry biscuits balanced meals replace nahi karte aur swallowing comfort worse ho sakta hai.
-- **B.** Galat: Crunchy toppings dry mouth ya sensitive oral tissues ko irritate kar sakte hain.
-- **C.** Sahi: Saliva kam hone se dry food chew aur swallow karna difficult ho sakta hai. Suitable sauce moisture deta hai, texture plan ke andar.
-- **D.** Galat: Food aur dry karne se patient ko aur difficulty ho sakti hai.
+- **A.** Incorrect: Dry biscuits can worsen discomfort when the mouth is dry.
+- **B.** Incorrect: Sharp or crunchy toppings may irritate the mouth and are not a moisture intervention.
+- **C.** Correct: An appropriate moist sauce makes rice softer and easier to manage when the swallowing plan allows.
+- **D.** Incorrect: Further drying the rice increases the problem.
 
-**Exam clue / memory trick:** Dry mouth: moisten food within the prescribed texture plan.
+**Exam clue / memory trick:** Moisten suitable foods to help patients with dry mouth.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cancer.gov/about-cancer/treatment/side-effects/nutrition) (direct source text checked, original practice).
 
@@ -1007,16 +1007,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Unpasteurized juice served in a clean glass only
 - **D.** A sealed pasteurized juice from an appropriate source
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. A sealed pasteurized juice from an appropriate source**
 
-- **A.** Galat: Ice unknown water source se additional contamination aa sakta hai. Raw juice ka inherent risk bhi rehta hai.
-- **B.** Galat: Sugar add karne se normal juice pathogens reliably kill nahi hote.
-- **C.** Galat: Clean glass helpful hai par juice already contaminated ho toh glass risk remove nahi karta.
-- **D.** Sahi: Pasteurization harmful microorganisms ko reduce karne ka controlled process hai. Safe source aur sealed product unpasteurized juice ke hazard se better address karta hai.
+- **A.** Incorrect: Unknown-source ice may add microbial risk and does not pasteurize the juice.
+- **B.** Incorrect: Extra sugar does not eliminate pathogens.
+- **C.** Incorrect: A clean glass cannot establish safety of the unpasteurized juice itself.
+- **D.** Correct: A sealed pasteurized juice from a safe source reduces the risk from organisms associated with unpasteurized juice.
 
-**Exam clue / memory trick:** Pregnancy mein pasteurized juice safer choice hai.
+**Exam clue / memory trick:** Choose pasteurized juice when pregnancy-associated foodborne risk is a concern.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.cdc.gov/food-safety/foods/pregnant-women.html) (source text checked, no past-paper claim).
 
@@ -1033,16 +1033,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Conclude the studies proved every raw food safe for all transplant recipients
 - **D.** Mandate universal avoidance of all fresh produce as a proven mortality intervention
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Avoid assuming blanket restrictions confer proven benefit, retain safe handling and local high-risk food guidance**
 
-- **A.** Sahi: Review mein routine restrictive diet ki clear superiority establish nahi hui. Safe food handling, high-risk items avoid karna aur individual transplant/clinical protocols phir bhi important hain.
-- **B.** Galat: Neutropenia infection risk increase karti hai. Restriction evidence uncertain hone ka matlab basic precautions unnecessary nahi.
-- **C.** Galat: Study comparison se all raw foods safe for every immunocompromised person conclude nahi karte. Clinical risk context important hai.
-- **D.** Galat: Reviewed evidence universal mortality benefit prove nahi karti. Broad restriction patient intake affect kar sakti hai.
+- **A.** Correct: The reviewed evidence does not establish that blanket neutropenic dietary restriction prevents infection or death; retain food safety practices and risk-specific local recommendations.
+- **B.** Incorrect: Neutropenia may increase infection risk and does not justify abandoning safe handling.
+- **C.** Incorrect: The evidence does not show that every raw food is safe for every severely immunocompromised person.
+- **D.** Incorrect: Universal avoidance of all fresh produce is not a proven mortality intervention in the cited synthesis.
 
-**Exam clue / memory trick:** Evidence of no clear blanket-diet advantage is not evidence against food safety.
+**Exam clue / memory trick:** Do not replace evidence-based safe food handling with unsupported blanket restrictions.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq) (direct source text checked, original practice).
 
@@ -1061,16 +1061,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Plain drinking water
 - **D.** Refined table sugar
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Milk and meat from cattle and sheep**
 
-- **A.** Galat: Salt sodium chloride hai, lipid source nahi.
-- **B.** Sahi: Ruminant animals ke digestive microorganisms fatty acids ko convert kar sakte hain. Isliye milk aur meat mein naturally occurring trans fatty acids mil sakte hain.
-- **C.** Galat: Drinking water lipid source nahi. Trans fatty acids fat-containing foods mein hote hain.
-- **D.** Galat: Refined sugar carbohydrate hai, trans fatty acid nahi.
+- **A.** Incorrect: Plain salt contains sodium chloride but not naturally occurring animal fats.
+- **B.** Correct: Ruminant animals such as cattle and sheep produce small quantities of trans fatty acids through microbial activity, so their meat and milk can contain them.
+- **C.** Incorrect: Water contains no fatty acids.
+- **D.** Incorrect: Refined table sugar is carbohydrate, not a source of ruminant fat.
 
-**Exam clue / memory trick:** Trans fat may be industrial or naturally ruminant-derived.
+**Exam clue / memory trick:** Naturally occurring trans fat can be found in ruminant meat and dairy.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news-room/fact-sheets/detail/trans-fat) (source text checked, original practice).
 
@@ -1087,16 +1087,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 0.625, a deficiency-range coefficient
 - **D.** 30, the coefficient equals the absolute difference
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 1.6, consistent with a deficiency-range coefficient but not a standalone clinical diagnosis**
 
-- **A.** Galat: 1.0 tab hota jab dono activities same hoti. Yahan FAD addition se activity increase hui.
-- **B.** Sahi: Coefficient FAD-added activity divided by baseline activity hai. 80/50 = 1.6. NIH example mein 1.4 se upar deficiency range ho sakti hai, lekin thresholds aur clinical context ko review karna zaroori hai.
-- **C.** Galat: 0.625 ulta division hai. Coefficient mein FAD-added value numerator hoti hai.
-- **D.** Galat: 30 absolute difference hai, ratio nahi. EGRAC calculate karne ke liye divide karte hain.
+- **A.** Incorrect: The coefficient is a ratio of enzyme activity, not fixed at one because FAD is present.
+- **B.** Correct: EGRAC = activity with FAD divided by activity without FAD = 80/50 = 1.6. This is in the deficiency range under the cited example cutoffs, but requires clinical interpretation.
+- **C.** Incorrect: 0.625 reverses the correct numerator and denominator.
+- **D.** Incorrect: 30 units is the difference between activities, not their coefficient.
 
-**Exam clue / memory trick:** EGRAC = activity with FAD / without FAD.
+**Exam clue / memory trick:** Calculate EGRAC as FAD-supplemented activity divided by baseline activity.
 
 **Clinical or academic reference:** [NIH ODS Riboflavin health professional fact sheet](https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1113,16 +1113,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 1,260 micrograms RAE
 - **D.** 230 micrograms RAE
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 250 micrograms RAE**
 
-- **A.** Sahi: Retinol 180 RAE deta hai. Beta-carotene 600/12 = 50 aur alpha-carotene 480/24 = 20 deta hai. Total 180 + 50 + 20 = 250 micrograms RAE.
-- **B.** Galat: 270 mein alpha-carotene ko beta-carotene jaisa factor dene se 40 milta hai. Yahan alpha ke liye 24 factor hai.
-- **C.** Galat: 1,260 raw masses add karne se milta hai. Ye different biological activity factors apply nahi karta.
-- **D.** Galat: 230 mein retinol aur beta-carotene ka contribution hai, lekin alpha-carotene ka 20 chhoot gaya.
+- **A.** Correct: Retinol contributes 180, dietary beta-carotene contributes 600/12 = 50, and alpha-carotene contributes 480/24 = 20 micrograms RAE. Total = 250 micrograms RAE.
+- **B.** Incorrect: 270 mg-equivalent arithmetic does not follow the specified carotenoid conversion factors.
+- **C.** Incorrect: Adding all raw microgram amounts as if their vitamin A activity were identical overestimates the total.
+- **D.** Incorrect: 230 counts retinol and beta-carotene but omits alpha-carotene activity.
 
-**Exam clue / memory trick:** Mixed sources ko separately convert, phir add karo.
+**Exam clue / memory trick:** Apply each RAE conversion before adding vitamin A activity.
 
 **Clinical or academic reference:** [NIH ODS VitaminA health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1139,16 +1139,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Pumping and discarding does not accelerate alcohol clearance from milk
 - **D.** Pumping once immediately removes all alcohol exposure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Pumping and discarding does not accelerate alcohol clearance from milk**
 
-- **A.** Galat: New bottle maternal blood and milk alcohol level change nahi karti. Appropriate time and safe infant care important hain.
-- **B.** Galat: Milk boil karna recommended clearance method nahi hai aur milk quality affect kar sakta hai.
-- **C.** Sahi: Alcohol blood level ke saath milk level change hota hai. Pump and dump clearance faster nahi karta. Not drinking is safest, and feeding plan should follow clinical guidance.
-- **D.** Galat: Pumping once maternal blood alcohol eliminate nahi karta. Subsequent milk mein alcohol still present ho sakta hai.
+- **A.** Incorrect: A fresh bottle does not change the alcohol level in the mother's milk.
+- **B.** Incorrect: Boiling expressed milk is not a recommended way to speed alcohol clearance from the mother.
+- **C.** Correct: Alcohol levels in breast milk fall as levels in the blood fall. Pumping and discarding may be useful for comfort or maintaining supply but does not accelerate alcohol clearance.
+- **D.** Incorrect: One pumping session cannot instantly remove alcohol from subsequently produced milk.
 
-**Exam clue / memory trick:** Pump and dump does not speed alcohol elimination.
+**Exam clue / memory trick:** Pumping and discarding does not make alcohol leave breast milk faster.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/breastfeeding-special-circumstances/hcp/vaccine-medication-drugs/alcohol.html) (source text checked, original practice).
 
@@ -1165,16 +1165,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 100%
 - **D.** 45%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 75%**
 
-- **A.** Galat: 90% planned service ke 1,350 child-days hote. Actual 1,125 hain.
-- **B.** Sahi: Planned beneficiary-days 60 x 25 = 1,500 hain. Actual 1,125 / 1,500 x100 = 75%. Enrollment aur actual service receipt ko separate report karna chahiye.
-- **C.** Galat: All 60 registered hone se har service day meal receive karna prove nahi hota. Actual delivery records use karo.
-- **D.** Galat: 45% given actual and planned child-days ka correct ratio nahi hai. 1,125 ko 1,500 se divide karna hai.
+- **A.** Incorrect: 90% would represent 1,350 received child-days, not the recorded total.
+- **B.** Correct: Planned child-days = 60 × 25 = 1,500; 1,125/1,500 × 100 = 75%.
+- **C.** Incorrect: 100% would require all 1,500 planned child-days to have been reached.
+- **D.** Incorrect: 45% would represent 675 actual child-days, not 1,125.
 
-**Exam clue / memory trick:** Coverage = actual beneficiary-days / planned beneficiary-days x100.
+**Exam clue / memory trick:** Coverage = actual eligible beneficiary-days reached divided by planned beneficiary-days.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://wcd.gov.in/documents/uploaded/Mission%20Saksham%20Anganwadi%20and%20Poshan%202.0%20scheme%20guidelines.pdf?v=1) (direct source text checked, not a historical question claim).
 
@@ -1191,16 +1191,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Coronary sinus
 - **D.** Hepatic portal circulation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Hepatic portal circulation**
 
-- **A.** Galat: Pulmonary artery blood ko lungs tak le jaati hai. Gut se liver nutrient route nahi hai.
-- **B.** Galat: Thoracic duct mainly lymph ko venous circulation mein return karta hai. Most amino acids ka initial route portal blood hai.
-- **C.** Galat: Coronary sinus heart muscle ka venous blood collect karta hai. Amino acids ka intestinal route nahi.
-- **D.** Sahi: Amino acids intestinal capillaries mein enter karke hepatic portal vein se liver tak pahunchte hain. Liver nutrient processing karta hai.
+- **A.** Incorrect: The pulmonary artery carries blood from the heart to the lungs.
+- **B.** Incorrect: Most dietary amino acids enter blood capillaries, not the lymphatic thoracic duct.
+- **C.** Incorrect: The coronary sinus drains blood from heart muscle into the right atrium.
+- **D.** Correct: Most absorbed amino acids travel in intestinal venous blood through the hepatic portal circulation to the liver.
 
-**Exam clue / memory trick:** Amino acids enter portal blood rather than chylomicron lymph.
+**Exam clue / memory trick:** Amino acids absorbed from the intestine usually reach the liver through portal blood.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look) (source text checked, no past-paper claim).
 
@@ -1217,16 +1217,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Individual teachers' personal bank balances
 - **D.** Names of pupils with food insecurity only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Per-meal entitlements of children**
 
-- **A.** Sahi: School ko per-meal entitlement information prominent place par display karni chahiye so community ko pata rahe ki children kis contribution ke entitled hain.
-- **B.** Galat: Confidential medical diagnosis public display ke liye suitable nahi hai. Privacy preserve karni chahiye.
-- **C.** Galat: Teachers ke personal bank balances meal entitlement transparency ka required information nahi hain.
-- **D.** Galat: Food insecurity wale children ko publicly single out karna stigma cause kar sakta hai. Guideline public entitlement information par focus karti hai.
+- **A.** Correct: The PM POSHAN guidelines require public visibility of meal entitlements, supporting awareness and accountability.
+- **B.** Incorrect: Individual medical diagnoses are confidential, not an appropriate public display.
+- **C.** Incorrect: Teachers' personal balances are private and unrelated to meal entitlements.
+- **D.** Incorrect: Naming food-insecure pupils risks stigma and inappropriate disclosure.
 
-**Exam clue / memory trick:** Publicly display the entitlement, not private learner information.
+**Exam clue / memory trick:** Display children's per-meal entitlements, not personal information.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=84) (direct source text checked, not a historical question claim).
 
@@ -1243,16 +1243,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Mix it into the original unused formula container
 - **D.** Discard the used-bottle remainder because saliva can promote bacterial growth
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Discard the used-bottle remainder because saliva can promote bacterial growth**
 
-- **A.** Galat: Repeatedly warming bacteria growth ko support kar sakta hai. Remainder discard karna safe hai.
-- **B.** Galat: Refrigeration used bottle ko safe next-day feed nahi banati. Unused prepared formula ki storage rule alag hai.
-- **C.** Galat: Used formula ko fresh stock mein add karne se contamination spread ho sakti hai.
-- **D.** Sahi: Bottle mein infant ki saliva enter ho sakti hai aur bacteria grow kar sakte hain. Feed ke baad remaining formula discard karna chahiye.
+- **A.** Incorrect: Repeated warming does not make leftover formula safe once the infant has fed from it.
+- **B.** Incorrect: Refrigerating a partially consumed bottle for later does not remove microbes introduced by saliva.
+- **C.** Incorrect: Mixing leftovers into fresh formula may contaminate the entire unused supply.
+- **D.** Correct: Discard formula remaining after a feed because saliva can introduce bacteria that may multiply in the milk.
 
-**Exam clue / memory trick:** Used formula bottle leftovers are discarded, unlike unused refrigerated formula.
+**Exam clue / memory trick:** Do not save or reuse formula left in a bottle after feeding.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html) (source text checked, original practice).
 
@@ -1269,16 +1269,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Biliary excretion
 - **D.** Urinary glucose excretion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Biliary excretion**
 
-- **A.** Galat: Lungs gas exchange karte hain. Copper ka major elimination exhalation se nahi hota.
-- **B.** Galat: Hair mein trace minerals mil sakte hain, lekin ye copper regulation ka main pathway nahi hai.
-- **C.** Sahi: Liver excess copper ko bile mein release karta hai. Bile intestine mein jaati hai aur copper feces ke through nikal sakta hai.
-- **D.** Galat: Glucose urine mein aana copper homeostasis ka normal elimination mechanism nahi hai.
+- **A.** Incorrect: Copper is not mainly eliminated by breathing it out.
+- **B.** Incorrect: Hair loss accounts for only small trace amounts rather than primary copper elimination.
+- **C.** Correct: The liver removes much of excess copper into bile, which then passes into the intestine.
+- **D.** Incorrect: Urinary glucose excretion does not represent the main copper elimination route.
 
-**Exam clue / memory trick:** Copper homeostasis mein liver aur bile important hain.
+**Exam clue / memory trick:** Copper is mainly excreted through bile.
 
 **Clinical or academic reference:** [NIH ODS Copper health professional fact sheet](https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1295,16 +1295,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Total water
 - **D.** Total nitrogen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Total nitrogen**
 
-- **A.** Galat: Ash total mineral residue ko represent karta hai, crude protein estimate nahi.
-- **B.** Galat: Dietary fat mass se nitrogen-based protein estimate directly nahi nikalte.
-- **C.** Galat: Water mass protein nitrogen amount indicate nahi karti. Isliye is factor se water multiply nahi hota.
-- **D.** Sahi: Protein nitrogen contain karta hai. Common general conversion mein nitrogen amount ko 6.25 se multiply karte hain, though specific foods ke factors alag ho sakte hain.
+- **A.** Incorrect: Ash estimates mineral content rather than total protein.
+- **B.** Incorrect: Fat is a separate macronutrient and not the quantity multiplied by the crude-protein factor.
+- **C.** Incorrect: Water is unrelated to nitrogen-based crude-protein calculation.
+- **D.** Correct: The general 6.25 factor estimates protein from total nitrogen, based on the simplified assumption that protein contains roughly 16% nitrogen.
 
-**Exam clue / memory trick:** General crude protein estimate = nitrogen x 6.25.
+**Exam clue / memory trick:** Estimated crude protein = total nitrogen × 6.25 under the general convention.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.fao.org/4/y4705e/y4705e12.htm) (source text checked, no past-paper claim).
 
@@ -1321,16 +1321,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Orange juice
 - **D.** Tomato juice
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Apple juice**
 
-- **A.** Galat: Prune juice potassium contribute kar sakta hai. Hypoglycaemia aur potassium restriction dono consider karo.
-- **B.** Sahi: Apple juice orange ya prune juice ke comparison mein lower-potassium choice ho sakta hai. Prescribed hypoglycaemia treatment promptly dena hai aur glucose recheck protocol follow karna hai.
-- **C.** Galat: Orange juice rapid carbohydrate de sakta hai par potassium comparatively zyada ho sakta hai. Given restriction mein alternate reviewed choice better hai.
-- **D.** Galat: Tomato juice potassium-rich ho sakta hai aur rapid-carb content also varies. Protocol-specific carbohydrate dose zaroori hai.
+- **A.** Incorrect: Prune juice commonly contains more potassium and may be unsuitable for the prescribed restriction.
+- **B.** Correct: Apple juice can provide rapidly available carbohydrate with less potassium than the listed alternatives, if allowed by the existing hypoglycemia treatment plan.
+- **C.** Incorrect: Orange juice is generally higher in potassium than apple juice.
+- **D.** Incorrect: Tomato juice may contain substantial potassium and is not the preferred lower-potassium option here.
 
-**Exam clue / memory trick:** Treat hypoglycaemia promptly using protocol-approved lower-potassium choice.
+**Exam clue / memory trick:** Treat hypoglycemia promptly using the approved protocol, with potassium-aware choices when appropriate.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease) (direct source text checked, original practice).
 
@@ -1347,16 +1347,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Avidin converts vitamin D into calcium
 - **D.** Raw egg whites block iron absorption by producing intrinsic factor
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Avidin binds biotin and reduces its intestinal absorption**
 
-- **A.** Galat: Cooking avidin ki binding activity ko kam karti hai. Is option mein effect ulta bataya gaya hai.
-- **B.** Sahi: Raw egg white mein avidin naam ka protein hota hai, jo biotin se strongly bind karta hai. Cooking avidin ko denature karti hai aur is binding effect ko remove karti hai.
-- **C.** Galat: Avidin vitamin D se calcium nahi banata. Calcium ek mineral hai aur vitamin D absorption regulation mein help karta hai.
-- **D.** Galat: Intrinsic factor stomach se release hota hai aur B12 absorption mein help karta hai. Raw egg white ka biotin par effect avidin ke through hai.
+- **A.** Incorrect: Heat generally denatures avidin and reduces its ability to bind biotin.
+- **B.** Correct: Avidin in raw egg white binds biotin, reducing its absorption when large amounts of raw egg white are consumed over time.
+- **C.** Incorrect: Avidin does not convert vitamin D into calcium.
+- **D.** Incorrect: Intrinsic factor is a gastric protein involved in vitamin B12 absorption, not produced by raw egg white.
 
-**Exam clue / memory trick:** Cooked egg white avoids avidin-mediated interference with biotin.
+**Exam clue / memory trick:** Prolonged high intake of raw egg whites can reduce biotin availability.
 
 **Clinical or academic reference:** [NIH ODS Biotin health professional fact sheet](https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1373,16 +1373,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 25–35 lb
 - **D.** 50–62 lb
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 25–35 lb**
 
-- **A.** Galat: 15–25 lb cited table mein overweight category se linked hai.
-- **B.** Galat: 11–20 lb cited table mein obesity BMI category ka reference hai.
-- **C.** Sahi: Normal prepregnancy BMI aur one baby ke liye CDC general reference 25–35 lb hai. Ye US reference hai, universal individualized Indian prescription nahi.
-- **D.** Galat: 50–62 lb cited twin pregnancy underweight category ka range hai, singleton normal-weight ka nahi.
+- **A.** Incorrect: 15–25 lb is the cited singleton range for overweight prepregnancy BMI, not normal BMI.
+- **B.** Incorrect: 11–20 lb is the cited singleton range for obesity.
+- **C.** Correct: The named CDC reference gives 25–35 lb total weight gain for singleton pregnancy with normal prepregnancy BMI; individual recommendations depend on the patient's clinical context.
+- **D.** Incorrect: 50–62 lb is not the stated singleton normal-BMI range.
 
-**Exam clue / memory trick:** Use the named BMI- and pregnancy-type-specific reference.
+**Exam clue / memory trick:** Use the named pregnancy weight-gain range appropriate to prepregnancy BMI.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/maternal-infant-health/pregnancy-weight/) (source text checked, original practice).
 
@@ -1399,16 +1399,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Every polyol has zero energy and cannot affect digestion
 - **D.** Polyols and aspartame have exactly the same classification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Caloric polyols are excluded from that guideline's definition of non-sugar sweeteners**
 
-- **A.** Sahi: WHO guideline sugar alcohols ya polyols ko sugars or derivatives containing calories ke roop mein distinguish karti hai. They are excluded from this specific definition.
-- **B.** Galat: Guideline NSS use address karti hai, sirf table sugar nahi.
-- **C.** Galat: Polyols ki energy aur digestion effects vary kar sakte hain. All zero energy and no digestive effect incorrect hai.
-- **D.** Galat: Aspartame NSS example hai, while polyols separate class hain.
+- **A.** Correct: WHO's 2023 guideline excludes caloric polyols from its definition of non-sugar sweeteners covered by that recommendation.
+- **B.** Incorrect: The guideline covers non-sugar sweeteners, not table sugar alone.
+- **C.** Incorrect: Many polyols provide some energy and can have gastrointestinal effects.
+- **D.** Incorrect: Sugar alcohols and aspartame are different ingredient groups under the cited definition.
 
-**Exam clue / memory trick:** WHO NSS guideline excludes caloric polyols.
+**Exam clue / memory trick:** Caloric sugar alcohols are excluded from the specified WHO non-sugar sweetener guideline.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline) (source text checked, original practice).
 
@@ -1425,16 +1425,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Vitamin B12 must be converted into vitamin D in the stomach
 - **D.** Acid and gastric enzymes normally help release B12 from food proteins
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Acid and gastric enzymes normally help release B12 from food proteins**
 
-- **A.** Galat: B12 ka intrinsic-factor dependent uptake distal ileum mein hota hai. Stomach mainly preparation steps mein help karta hai.
-- **B.** Galat: Cobalt vitamin B12 ki structure ka part hai. Gastric acid calcium ko cobalt mein convert nahi karta.
-- **C.** Galat: B12 aur D alag vitamins hain. Stomach mein B12 ka D mein conversion nahi hota.
-- **D.** Sahi: Food mein vitamin B12 protein se bound ho sakta hai. Gastric acid aur enzymes ise release karne mein help karte hain, phir aage absorption process hoti hai.
+- **A.** Incorrect: Most B12 absorption occurs in the terminal ileum rather than entirely in the stomach.
+- **B.** Incorrect: Cobalt is already part of vitamin B12 and is not made from calcium.
+- **C.** Incorrect: Vitamin B12 does not turn into vitamin D in the stomach.
+- **D.** Correct: Gastric acid and digestive enzymes help free B12 from food proteins before it can bind transport proteins and eventually intrinsic factor.
 
-**Exam clue / memory trick:** Food-bound B12 needs release from protein before absorption.
+**Exam clue / memory trick:** Reduced gastric acid can impair release of food-bound vitamin B12.
 
 **Clinical or academic reference:** [NIH ODS VitaminB12 health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1451,16 +1451,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Six days of little intake is too short to contribute under every NICE criterion
 - **D.** BMI alone must be below 16 for any high-risk classification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Multiple listed secondary criteria are met, so high refeeding risk warrants specialist planning**
 
-- **A.** Sahi: NICE criteria mein BMI below 18.5, weight loss over 10% in 3–6 months aur little/no intake over five days listed secondary criteria hain. Do ya zyada se high risk ho sakta hai, normal initial electrolytes ise exclude nahi karte. Specialist plan aur monitoring chahiye.
-- **B.** Galat: Initial normal electrolytes starvation ke total cellular deficits exclude nahi karte. Feeding ke baad shifts ho sakte hain.
-- **C.** Galat: Five days se zyada little intake combined criteria mein count hota hai. Ten days ka separate standalone criterion bhi hai.
-- **D.** Galat: BMI below 16 ek standalone high-risk criterion hai, lekin combined lower-threshold criteria se bhi high risk identify hota hai.
+- **A.** Correct: BMI below 18.5, unintentional weight loss above 10% over 3–6 months and little intake for more than five days each meet secondary criteria; two or more identify high risk under NICE CG32.
+- **B.** Incorrect: Normal baseline electrolytes do not exclude high refeeding risk because intracellular depletion can be present.
+- **C.** Incorrect: More than five days of little intake is one of the listed secondary criteria.
+- **D.** Incorrect: A BMI below 16 is one primary high-risk criterion, but multiple secondary criteria can also identify high risk.
 
-**Exam clue / memory trick:** NICE high risk: one major or two secondary criteria.
+**Exam clue / memory trick:** High refeeding risk can be present despite normal baseline electrolytes.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.nice.org.uk/guidance/cg32/chapter/Recommendations) (source text checked, no past-paper claim).
 
@@ -1477,16 +1477,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Begin with plain water until completely full
 - **D.** Eat the protein-rich portion while appetite is strongest
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Eat the protein-rich portion while appetite is strongest**
 
-- **A.** Galat: Protein end mein postpone karne se early satiety wali patient ise finish nahi kar paayegi.
-- **B.** Galat: Large low-nutrient drinks se fullness badh sakti hai aur protein portion chhoot sakta hai.
-- **C.** Galat: Water hydration ke liye important hai, lekin meal se pehle completely full hona poor intake ko worsen kar sakta hai.
-- **D.** Sahi: Appetite meal ki shuruat mein better ho sakti hai. Protein-rich items pehle lene se limited bites mein nutritional benefit mil sakta hai.
+- **A.** Incorrect: Protein eaten last may be left uneaten if the patient becomes full quickly.
+- **B.** Incorrect: Filling up on low-nutrient drinks before meals can worsen the already low food intake.
+- **C.** Incorrect: Large amounts of water before food may reduce available appetite.
+- **D.** Correct: Eating the protein-rich portion first can help the patient meet the prescribed priority before appetite or satiety limits intake.
 
-**Exam clue / memory trick:** Use strongest appetite window for protein-rich food.
+**Exam clue / memory trick:** When appetite is poor, prioritize important nutrient-rich foods while the patient can eat.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq) (direct source text checked, original practice).
 
@@ -1503,16 +1503,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 100% fruit juice
 - **D.** Breast milk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 100% fruit juice**
 
-- **A.** Galat: When needed, suitable infant formula infant nutritional needs support karti hai.
-- **B.** Galat: Complementary feeding ke dauran appropriate small water amounts guidance ke andar ho sakte hain. Juice rule isse different hai.
-- **C.** Sahi: CDC infants younger than 12 months mein juice recommend nahi karti. Whole suitable fruit later complementary food ka part ho sakta hai.
-- **D.** Galat: Breast milk infant ka important nutrition source hai. Is age par appropriate hai.
+- **A.** Incorrect: Appropriate infant formula may be used as a milk feed when indicated.
+- **B.** Incorrect: Small amounts of safe water with complementary foods may be appropriate after around six months under age-specific guidance.
+- **C.** Correct: CDC guidance advises not introducing fruit juice before 12 months, even those without added sugar; juice does not replace whole fruit or infant milk feeds.
+- **D.** Incorrect: Breast milk remains a valuable source of infant nutrition.
 
-**Exam clue / memory trick:** No routine juice before 12 months under this guidance.
+**Exam clue / memory trick:** Avoid routine fruit juice before 12 months.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html) (source text checked, original practice).
 
@@ -1529,16 +1529,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Acidic lemon wedges
 - **D.** Hot chilli pickle
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Soft cooled porridge**
 
-- **A.** Sahi: Soft thanda ya room-temperature khana painful lining ko less irritate karta hai. Porridge suitable texture mein energy contribute kar sakta hai.
-- **B.** Galat: Sharp dry toast sores ko scrape kar sakta hai.
-- **C.** Galat: Acidic lemon mouth ulcers ko irritate kar sakta hai. Tolerance aur clinician advice follow karo.
-- **D.** Galat: Hot spicy pickle inflamed mucosa mein burning badha sakta hai.
+- **A.** Correct: Soft, cooled porridge is less likely to scrape or irritate painful mouth tissue and can provide energy when swallowing is safe.
+- **B.** Incorrect: Dry, sharp toast may injure or irritate sensitive oral sores.
+- **C.** Incorrect: Acidic lemon can cause stinging in inflamed oral tissue.
+- **D.** Incorrect: Hot spicy pickle may worsen mouth pain.
 
-**Exam clue / memory trick:** Mucositis: soft, cool and non-irritating.
+**Exam clue / memory trick:** Choose soft, moist and nonirritating foods for oral mucositis.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cancer.gov/about-cancer/treatment/side-effects/nutrition) (direct source text checked, original practice).
 
@@ -1555,16 +1555,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Taxation of sugar-sweetened beverages
 - **D.** Providing one-to-one dental brushing demonstrations
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Taxation of sugar-sweetened beverages**
 
-- **A.** Galat: Food diary individual behavior assess kar sakti hai, fiscal policy nahi.
-- **B.** Galat: Height measurement growth monitoring hai. Beverage purchase conditions change nahi karti.
-- **C.** Sahi: Taxation fiscal policy hai jo sugary beverage purchasing environment influence kar sakti hai. WHO isse broader healthy-diet policy package mein include karta hai.
-- **D.** Galat: Brushing demonstration oral care skill hai, beverage prices par fiscal intervention nahi.
+- **A.** Incorrect: Food diaries are an individual behavioral tool, not a population fiscal policy.
+- **B.** Incorrect: Height measurement is anthropometric monitoring, not taxation.
+- **C.** Correct: Taxes on sugar-sweetened beverages are a fiscal policy included in WHO's healthy-diet policy options to reduce consumption.
+- **D.** Incorrect: Dental brushing education addresses personal oral care, not a price-based beverage intervention.
 
-**Exam clue / memory trick:** Fiscal nutrition intervention: sugar-sweetened beverage taxation.
+**Exam clue / memory trick:** Sugar-sweetened beverage taxes are a fiscal healthy-diet policy.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries) (source text checked, original practice).
 
@@ -1583,16 +1583,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Vitamin D
 - **D.** Choline
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Choline**
 
-- **A.** Galat: Calcium mineral signaling aur bone strength ke liye important hai, lekin betaine ke through methyl donor nahi banta.
-- **B.** Galat: Fluoride dental mineralization se related hai. Ye betaine ka precursor nahi.
-- **C.** Galat: Vitamin D calcium regulation mein kaam karta hai. Iska betaine se methyl donation wala role nahi hai.
-- **D.** Sahi: Choline se betaine ban sakta hai jo methyl group transfer mein participate karta hai. Methyl group ek chhota chemical unit hai jo metabolism mein useful hota hai.
+- **A.** Incorrect: Calcium is a structural mineral and signaling ion, not a betaine precursor.
+- **B.** Incorrect: Fluoride supports tooth and bone mineral physiology but does not act through betaine.
+- **C.** Incorrect: Vitamin D regulates calcium and phosphate metabolism rather than producing betaine.
+- **D.** Correct: Choline can be oxidized to betaine, which supplies methyl groups in metabolic pathways.
 
-**Exam clue / memory trick:** Choline se betaine aur methyl-group metabolism link hota hai.
+**Exam clue / memory trick:** Choline contributes to methyl metabolism through betaine.
 
 **Clinical or academic reference:** [NIH ODS Choline health professional fact sheet](https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1609,16 +1609,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** At least 25 g
 - **D.** At least 2 g
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. At least 25 g**
 
-- **A.** Galat: 5 g bhi 25 g target ke barabar nahi hai.
-- **B.** Galat: 100 g WHO general minimum nahi hai. Excessive abrupt increase intolerance cause kar sakta hai.
-- **C.** Sahi: WHO naturally occurring food fibre ka general target at least 25 g daily deti hai. Clinical bowel and fluid restrictions ho toh individualized adjustment chahiye.
-- **D.** Galat: 2 g adult-age guidance ke specified target se much lower hai.
+- **A.** Incorrect: Five grams is far below the specified WHO target for people older than 10 years.
+- **B.** Incorrect: 100 g is not the cited general daily minimum.
+- **C.** Correct: WHO recommends at least 25 g/day of naturally occurring dietary fiber for people older than 10 years.
+- **D.** Incorrect: Two grams does not match the cited general healthy-diet guidance.
 
-**Exam clue / memory trick:** Age over 10: at least 25 g naturally occurring dietary fibre in WHO guidance.
+**Exam clue / memory trick:** Aim for at least 25 g of naturally occurring fiber in the named age group.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) (source text checked, original practice).
 
@@ -1635,16 +1635,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Glucose and fructose
 - **D.** Glucose and galactose
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Glucose and fructose**
 
-- **A.** Galat: Sucrose mein ek glucose unit bhi hota hai, isliye do fructose units nahi bante.
-- **B.** Galat: Galactose pair sucrose ki composition nahi hai. Sucrose mein glucose aur fructose hote hain.
-- **C.** Sahi: Sucrose table sugar hai. Sucrase ise glucose aur fructose mein split karta hai.
-- **D.** Galat: Glucose aur galactose lactose ke digestion products hain, sucrose ke nahi.
+- **A.** Incorrect: Sucrose is not formed from two fructose molecules.
+- **B.** Incorrect: Two galactose molecules are not the digestion products of sucrose.
+- **C.** Correct: Intestinal sucrase splits sucrose into glucose and fructose, which can then be absorbed.
+- **D.** Incorrect: Glucose and galactose are the products of lactose digestion.
 
-**Exam clue / memory trick:** Sucrose = glucose + fructose.
+**Exam clue / memory trick:** Sucrose yields glucose plus fructose.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look) (source text checked, no past-paper claim).
 
@@ -1661,16 +1661,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** −14 g nitrogen/day
 - **D.** +2 g nitrogen/day
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. −2 g nitrogen/day**
 
-- **A.** Sahi: Nitrogen intake 100/6.25 = 16 g hai. Estimated loss 14 + 4 = 18 g. Balance 16 - 18 = −2 g nitrogen/day, yaani estimated loss intake se greater hai. Clinical context aur accuracy of urine collection review karna chahiye.
-- **B.** Galat: 16 g nitrogen intake hai, balance nahi. Estimated excretion subtract karni hai.
-- **C.** Galat: 14 g urinary urea nitrogen loss ka component hai. Total losses aur intake dono account karne hain.
-- **D.** Galat: +2 g sign ulta karne se aata hai. Balance intake minus losses hota hai.
+- **A.** Correct: Nitrogen intake is 100/6.25 = 16 g. Estimated losses = 14 + 4 = 18 g. Balance = 16 − 18 = −2 g nitrogen/day under the stated simplified assumptions.
+- **B.** Incorrect: 16 g is the estimated nitrogen intake, not the net balance after losses.
+- **C.** Incorrect: This is not the net result because it fails to account correctly for intake and the additional 4 g losses.
+- **D.** Incorrect: Losses exceed intake by 2 g, making the balance negative, not positive.
 
-**Exam clue / memory trick:** Nitrogen balance = nitrogen intake − estimated total nitrogen losses.
+**Exam clue / memory trick:** Nitrogen balance = intake minus estimated total nitrogen losses.
 
 **Clinical or academic reference:** [Clinical practice guideline nutritional assessment and monitoring](https://pmc.ncbi.nlm.nih.gov/articles/PMC11043647/) (direct formula text checked, stable example assumes no meaningful change in urea pool).
 
@@ -1687,16 +1687,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The infant should continue ordinary dairy milk until symptoms appear
 - **D.** All lactose-free dairy is automatically galactose-free
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Hydrolysed lactose can release galactose, so use only specialist-approved formula**
 
-- **A.** Sahi: Lactase lactose ko glucose aur galactose mein split karta hai. Lactose-free dairy necessarily galactose-free nahi hoti. Classic galactosemia mein specialist-approved formula aur diet essential hai.
-- **B.** Galat: Sugar addition galactose remove nahi karti. Formula chemistry aur approved product check zaroori hai.
-- **C.** Galat: Symptoms wait karna dangerous ho sakta hai, kyunki classic galactosemia early severe complications cause kar sakti hai.
-- **D.** Galat: Lactose-free ka label intact lactose kam hone ko describe kar sakta hai. Galactose already free form mein ho sakti hai.
+- **A.** Correct: Lactase splits lactose into glucose and galactose. A lactose-free dairy product made this way can still contain galactose and is not automatically appropriate for classic galactosemia; use specialist-approved formula.
+- **B.** Incorrect: Adding sugar does not remove the galactose content.
+- **C.** Incorrect: Waiting for symptoms in confirmed galactosemia risks serious illness and should not delay specialist feeding.
+- **D.** Incorrect: Lactose-free does not necessarily mean galactose-free.
 
-**Exam clue / memory trick:** Classic galactosemia is not ordinary lactose intolerance.
+**Exam clue / memory trick:** Classic galactosemia requires specialist-approved feeds; lactase-treated dairy may still contain galactose.
 
 **Clinical or academic reference:** [Academic or clinical source](https://medlineplus.gov/genetics/condition/galactosemia/) (source text checked, original practice).
 
@@ -1713,16 +1713,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Replace immunization with a high-protein snack
 - **D.** Stop supplementary nutrition until every child completes vaccination
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Connect immunization, health check-up and referral through NHM and public health infrastructure**
 
-- **A.** Sahi: Scheme ke six services mein immunization, health check-up aur referral health-related services hain jo NHM aur public health infrastructure se coordinate hote hain.
-- **B.** Galat: Preschool education centre ki distinct service hai. Health coordination ke liye sab preschool classes hospital transfer karna necessary nahi.
-- **C.** Galat: Food nutrition support karta hai, lekin vaccine ke specific immune protection ko replace nahi karta.
-- **D.** Galat: Nutrition entitlement ko vaccination completion par arbitrarily stop nahi karna chahiye. Dono services coordinate karna goal hai.
+- **A.** Correct: Link the eligible children to health check-ups, immunization and referral through NHM and public health infrastructure as described by the scheme.
+- **B.** Incorrect: Preschool education is not meant to be transferred entirely to hospitals.
+- **C.** Incorrect: Nutrition supplements cannot replace effective immunization.
+- **D.** Incorrect: Supplementary nutrition should not be stopped solely because vaccination is incomplete.
 
-**Exam clue / memory trick:** Anganwadi health service linkage involves NHM/public health system.
+**Exam clue / memory trick:** Anganwadi services coordinate health activities with the public health system.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://wcd.gov.in/offerings/nutrition-mission-saksham-anganwadi-and-poshan-2-0-mission-saksham-anganwadi-poshan-2-0) (direct source text checked, not a historical question claim).
 
@@ -1739,16 +1739,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** District Magistrate
 - **D.** Anganwadi Helper
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Anganwadi Helper**
 
-- **A.** Galat: Invigilator exam conduct karta hai. Anganwadi food preparation uska assigned role nahi.
-- **B.** Galat: Pharmacist medicines dispense karta hai. Food cooking and serving ka specific role Anganwadi Helper ka hai.
-- **C.** Galat: District Magistrate monitoring aur administration level par kaam karta hai, daily meal cooking role nahi.
-- **D.** Sahi: Anganwadi Helper centre ke daily operation, food cooking aur serving mein directly help karta hai. Is role ko district oversight se alag samjho.
+- **A.** Incorrect: An examination invigilator supervises exams rather than running Anganwadi food services.
+- **B.** Incorrect: A pharmacist handles medicines and is not the role described.
+- **C.** Incorrect: A District Magistrate has administrative responsibilities, not these daily center tasks.
+- **D.** Correct: The Anganwadi Helper supports operation of the center, including opening, food preparation and serving to beneficiaries.
 
-**Exam clue / memory trick:** Anganwadi Helper = daily centre and food service support.
+**Exam clue / memory trick:** Opening the center and supporting meal preparation/service are Anganwadi Helper responsibilities.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://wcd.gov.in/pregnant-lactating-women-children/poshan--abhiyaan) (direct source text checked, not a historical question claim).
 
@@ -1765,16 +1765,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Potassium iodide
 - **D.** Calcium carbonate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Selenomethionine**
 
-- **A.** Sahi: Selenomethionine ek selenium-containing amino acid hai. Ye dietary selenium ka organic form hai.
-- **B.** Galat: Sodium chloride normal salt hai. Us formula mein selenium nahi hota.
-- **C.** Galat: Potassium iodide iodine provide kar sakta hai. Selenium ke organic amino acid form se iska sambandh nahi.
-- **D.** Galat: Calcium carbonate calcium ka compound hai, selenium ka nahi.
+- **A.** Correct: Selenomethionine is an organic form of selenium present in foods.
+- **B.** Incorrect: Sodium chloride is ordinary salt and contains no selenium.
+- **C.** Incorrect: Potassium iodide is an iodine-containing compound.
+- **D.** Incorrect: Calcium carbonate is a calcium compound rather than an organic selenium form.
 
-**Exam clue / memory trick:** Selenomethionine mein selenium amino acid ka hissa hai.
+**Exam clue / memory trick:** Selenomethionine is an organic dietary selenium compound.
 
 **Clinical or academic reference:** [NIH ODS Selenium health professional fact sheet](https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1791,16 +1791,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Homemade cereal water
 - **D.** Unpasteurized cow's milk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Commercial ready-to-feed liquid formula**
 
-- **A.** Galat: Powdered infant formula sterile nahi hoti. Dry form ke germs safe preparation considerations create kar sakte hain.
-- **B.** Sahi: Commercial ready-to-feed liquid formula sterile manufacture hoti hai. High-risk infant ke liye clinician product select kare. Opening ke baad safe handling still required hai.
-- **C.** Galat: Homemade cereal water nutritionally complete formula nahi hai aur sterile bhi assume nahi karte.
-- **D.** Galat: Raw cow's milk infection risk carry karta hai aur infant formula ka suitable replacement nahi.
+- **A.** Incorrect: Powdered formula is not sterile and requires correct preparation, especially for vulnerable infants.
+- **B.** Correct: Commercial ready-to-feed liquid formula is manufactured sterile until opened and may reduce preparation contamination risk for high-risk infants when approved by the clinical team.
+- **C.** Incorrect: Homemade cereal water is not nutritionally equivalent to infant formula.
+- **D.** Incorrect: Unpasteurized cow's milk is unsafe and nutritionally inappropriate as an infant formula substitute.
 
-**Exam clue / memory trick:** Ready-to-feed sterile manufacture differs from powdered formula.
+**Exam clue / memory trick:** Ready-to-feed liquid formula is sterile before opening.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/cronobacter/prevention/) (source text checked, original practice).
 
@@ -1817,16 +1817,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Provide only a growth chart without any entitlement information
 - **D.** Wait until the first missed ration before explaining eligibility
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Explain the child's entitlement and the distribution schedule at registration**
 
-- **A.** Galat: Private supplier official Anganwadi entitlement ka primary information point nahi hai.
-- **B.** Sahi: Registration ke time beneficiary ko supplementary nutrition entitlement aur THR distribution timing explain karni chahiye. Clear schedule access improve karne mein help karta hai.
-- **C.** Galat: Growth chart monitoring ke liye useful hai, lekin food entitlement aur timing bhi communicate karni chahiye.
-- **D.** Galat: First missed ration ka wait karna access problem create kar sakta hai. Information registration se hi deni chahiye.
+- **A.** Incorrect: A private supplier does not replace the program's responsibility to inform beneficiaries.
+- **B.** Correct: At registration, the caregiver should receive information about the child's entitlement and when distribution occurs under the cited guidance.
+- **C.** Incorrect: A growth chart is useful but does not communicate the food entitlement or schedule.
+- **D.** Incorrect: Waiting for missed distribution leaves the family without timely information needed to access services.
 
-**Exam clue / memory trick:** Notify the entitlement and service schedule during registration.
+**Exam clue / memory trick:** Communicate entitlements and ration distribution timing at registration.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://wcd.gov.in/documents/uploaded/Mission%20Saksham%20Anganwadi%20and%20Poshan%202.0%20scheme%20guidelines.pdf?v=1) (direct source text checked, not a historical question claim).
 
@@ -1843,16 +1843,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Facilitated diffusion through a carrier
 - **D.** Phagocytosis of whole starch granules
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Facilitated diffusion through a carrier**
 
-- **A.** Galat: Insulin glucose handling mein important hormone hai, par fructose ke intestinal apical transport ka direct carrier nahi hai.
-- **B.** Galat: Intrinsic factor vitamin B12 absorption ke liye relevant hai. Fructose ko intrinsic factor nahi chahiye.
-- **C.** Sahi: Fructose carrier ke through facilitated diffusion se cell mein enter karta hai. Is transport ko sodium-glucose cotransport jaisa direct sodium coupling nahi chahiye.
-- **D.** Galat: Intestine dietary starch ko pehle digest karta hai. Fructose ko whole granule phagocytosis se absorb nahi karte.
+- **A.** Incorrect: Insulin is not the primary apical transporter of intestinal fructose.
+- **B.** Incorrect: Intrinsic factor is necessary for normal vitamin B12 absorption, not fructose.
+- **C.** Correct: Fructose is absorbed through facilitated diffusion across intestinal epithelial cells, particularly via GLUT5.
+- **D.** Incorrect: Whole starch particles are not taken into these cells by phagocytosis as the normal fructose pathway.
 
-**Exam clue / memory trick:** Fructose uptake is carrier-mediated facilitated diffusion.
+**Exam clue / memory trick:** Intestinal fructose uses carrier-mediated facilitated diffusion.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look) (source text checked, no past-paper claim).
 
@@ -1869,16 +1869,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Iodine
 - **D.** Vitamin K
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Choline**
 
-- **A.** Galat: Fluoride exposure dental aur skeletal findings se linked hai. Liver fat aur muscle damage ka yeh known choline depletion pattern nahi.
-- **B.** Sahi: Choline deficiency se liver mein fat collect ho sakta hai aur muscle damage bhi ho sakta hai. Study context mein ye combination documented deficiency pattern se fit hota hai.
-- **C.** Galat: Iodine deficiency thyroid hormone synthesis ko affect karti hai. Given controlled depletion pattern choline se better match hota hai.
-- **D.** Galat: Vitamin K deficiency clotting protein function disturb karti hai. Liver fat plus muscle injury ka defining deficiency pattern nahi.
+- **A.** Incorrect: Fluoride deficiency mainly affects dental caries protection and does not fit this depletion pattern.
+- **B.** Correct: Choline is involved in lipid transport from the liver and membrane function; low intake can produce hepatic fat accumulation and muscle injury in depletion studies.
+- **C.** Incorrect: Iodine deficiency primarily affects thyroid hormone synthesis.
+- **D.** Incorrect: Vitamin K deficiency primarily impairs clotting-related protein activation.
 
-**Exam clue / memory trick:** Choline depletion can affect liver and muscle.
+**Exam clue / memory trick:** Choline deficiency can cause liver fat accumulation and muscle injury.
 
 **Clinical or academic reference:** [NIH ODS Choline health professional fact sheet](https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1895,16 +1895,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 6 mg NE
 - **D.** 15 mg NE
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 15 mg NE**
 
-- **A.** Galat: 21 tab aata agar galat factor ke saath 12 NE add karte. Yahan conversion 60:1 hai, 30:1 nahi.
-- **B.** Galat: 369 raw masses ka sum hai. Tryptophan ko NE mein convert nahi kiya gaya.
-- **C.** Galat: 6 mg sirf tryptophan-derived estimate hai. Preformed niacin ka 9 mg include nahi hua.
-- **D.** Sahi: Tryptophan ka estimated niacin contribution 360/60 = 6 mg NE hai. Isko 9 mg preformed niacin mein add karo, toh 15 mg NE milta hai. Actual conversion individuals mein vary kar sakti hai.
+- **A.** Incorrect: 21 mg NE is not obtained from the specified factors and quantities.
+- **B.** Incorrect: Tryptophan milligrams cannot be added one-for-one to niacin milligrams.
+- **C.** Incorrect: 6 mg NE is only the conversion contribution from tryptophan and excludes preformed niacin.
+- **D.** Correct: 360/60 = 6 mg NE from tryptophan; plus 9 mg preformed niacin = 15 mg NE.
 
-**Exam clue / memory trick:** Niacin equivalents = preformed niacin plus estimated tryptophan conversion.
+**Exam clue / memory trick:** Total NE includes preformed niacin plus tryptophan converted at the specified ratio.
 
 **Clinical or academic reference:** [NIH ODS Niacin health professional fact sheet](https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1921,16 +1921,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** About 18.4%, above the target
 - **D.** About 5.8%, below the target
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. About 10.2%, slightly above the target**
 
-- **A.** Galat: 2.6% grams ko kcal denominator se directly compare karne par close figure milta hai. Units convert karni hain.
-- **B.** Sahi: Total free sugars 26 + 20 = 46 g. 46 x 4 = 184 kcal. 184/1,800 x100 = 10.22%, jo less-than-10 target se above hai.
-- **C.** Galat: 18.4% mein denominator incorrectly 1,000 kcal use kiya gaya hai. Actual stated total 1,800 hai.
-- **D.** Galat: 5.8% food sugar alone ka approximate fraction hai. Beverage contribution omit ho gaya.
+- **A.** Incorrect: 2.6% is the approximate number obtained from grams divided by calories without applying the 4 kcal/g energy factor.
+- **B.** Correct: Total free sugars = 46 g × 4 = 184 kcal; 184/1,800 × 100 ≈ 10.22%, just above the WHO target of less than 10%.
+- **C.** Incorrect: 18.4% does not use the stated 1,800 kcal denominator correctly.
+- **D.** Incorrect: 5.8% does not account for all measured free sugars.
 
-**Exam clue / memory trick:** Include food and beverage free sugar calories and use actual total energy.
+**Exam clue / memory trick:** Add free sugars from all sources, convert to kcal and divide by daily energy.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) (source text checked, original practice).
 
@@ -1947,16 +1947,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Reassure that these symptoms prove optimal choline status
 - **D.** Classify the symptoms as diagnostic of vitamin K deficiency
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Recognize possible excess choline effects and arrange clinical supplement review**
 
-- **A.** Sahi: Excess choline fishy body odour aur sweating cause kar sakta hai. Symptoms aur total supplement amount assess karo aur treatment team ko report karo.
-- **B.** Galat: Dose double karne se adverse effects badh sakte hain. Supplement review pehle karna appropriate hai.
-- **C.** Galat: Odour aur sweating adequate status ka reliable sign nahi. Excess possibility ko ignore nahi karna chahiye.
-- **D.** Galat: Vitamin K deficiency bleeding risk se related hai. Yeh symptoms uska diagnostic pattern nahi hain.
+- **A.** Correct: Excess choline can cause fishy body odor, sweating and other adverse effects; review supplement dose and clinical symptoms with the care team.
+- **B.** Incorrect: Doubling intake can worsen possible adverse effects.
+- **C.** Incorrect: These symptoms are not evidence of optimal nutritional status.
+- **D.** Incorrect: Vitamin K deficiency primarily affects coagulation and does not specifically explain excess choline symptoms.
 
-**Exam clue / memory trick:** Fishy odour plus excessive choline exposure warrants review.
+**Exam clue / memory trick:** Fishy body odor and sweating can occur with excessive choline intake.
 
 **Clinical or academic reference:** [NIH ODS Choline health professional fact sheet](https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1973,16 +1973,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The result rules out any nutritional problem
 - **D.** The result proves all hepatic vitamin A stores are empty
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Inflammation can lower circulating retinol independently of established liver-store depletion**
 
-- **A.** Galat: High-dose preformed vitamin A toxicity kar sakta hai. Bina appropriate indication aur clinician review dose start nahi karna chahiye.
-- **B.** Sahi: Infection ke dauran circulating retinol kam ho sakta hai. Isliye ek low result se liver stores completely depleted prove nahi hote. Overall nutrition aur clinical context bhi assess karo.
-- **C.** Galat: Low result ko poori tarah ignore nahi karte. Infection aur nutritional history dono evaluate karna zaroori hai.
-- **D.** Galat: Liver mein vitamin A stored hota hai, aur blood level infection se bhi change hota hai. Ek test se complete depletion confirm nahi hoti.
+- **A.** Incorrect: A single retinol result during acute illness is not sufficient justification for unsupervised high-dose supplementation.
+- **B.** Correct: Inflammation can lower circulating retinol through changes in transport and acute-phase response even when liver stores are not completely depleted; use broader assessment.
+- **C.** Incorrect: An inflammatory effect does not exclude a genuine nutritional problem.
+- **D.** Incorrect: Serum retinol during infection cannot prove that all hepatic vitamin A stores are empty.
 
-**Exam clue / memory trick:** Serum retinol interpretation mein acute inflammation consider karo.
+**Exam clue / memory trick:** Interpret serum retinol in the context of inflammation and nutritional risk.
 
 **Clinical or academic reference:** [NIH ODS VitaminA health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -1999,16 +1999,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 240 mL
 - **D.** 750 mL
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 240 mL**
 
-- **A.** Galat: 540 mL sirf water aur tea count karne par milta hai. Soup aur ice bhi fluid contribute karte hain.
-- **B.** Galat: 360 mL ice contribution ignore karne par milta hai.
-- **C.** Sahi: Total 450 + 210 + 180 + 120 = 960 mL hai. 1,200 - 960 = 240 mL remaining. Soup aur melted ice fluid count mein include hote hain.
-- **D.** Galat: 750 mL sirf water subtract karne se milta hai. Baaki intake bhi record karna hai.
+- **A.** Incorrect: 540 mL overlooks some of the recorded fluid intake.
+- **B.** Incorrect: 360 mL is not the remaining allowance after including all four sources.
+- **C.** Correct: Total = 450 + 210 + 180 + 120 = 960 mL; remaining allowance = 1,200 − 960 = 240 mL.
+- **D.** Incorrect: 750 mL only subtracts 450 mL water and ignores other liquids.
 
-**Exam clue / memory trick:** Count all measured fluid sources against the prescribed allowance.
+**Exam clue / memory trick:** Count drinks, soup and melted ice toward the prescribed fluid allowance.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis/eating-nutrition) (direct source text checked, original practice).
 
@@ -2025,16 +2025,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Bottle cleaning is unnecessary if water looks clear
 - **D.** Powdered formula may contain Cronobacter and this young infant is at higher risk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Powdered formula may contain Cronobacter and this young infant is at higher risk**
 
-- **A.** Galat: Infants particularly vulnerable ho sakte hain, so adult-only claim false hai.
-- **B.** Galat: Sterility powder mein guaranteed nahi hai. Safe preparation important hai.
-- **C.** Galat: Clear water germ-free hone ka guarantee nahi. Hands, bottles aur surfaces bhi properly clean karne chahiye.
-- **D.** Sahi: Powdered formula sterile nahi hai. Very young infants, premature infants aur weak immunity wale infants mein Cronobacter serious infection cause kar sakta hai. Current clinician and local preparation guidance follow karo.
+- **A.** Incorrect: Cronobacter can cause serious illness in infants, particularly those very young or otherwise vulnerable.
+- **B.** Incorrect: Powdered formula is not guaranteed sterile.
+- **C.** Incorrect: Clear water does not guarantee that bottles or powder are free of contamination.
+- **D.** Correct: Powdered formula can contain Cronobacter, and infants younger than two months are at increased risk; follow the approved extra preparation and hygiene precautions.
 
-**Exam clue / memory trick:** High-risk infants require extra formula preparation precautions.
+**Exam clue / memory trick:** Very young infants need additional safety precautions when powdered formula is necessary.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/cronobacter/prevention/) (source text checked, original practice).
 
@@ -2051,16 +2051,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The weight of the empty serving plate
 - **D.** The weight of the edible banana flesh
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. The weight of the edible banana flesh**
 
-- **A.** Galat: Discarded peel consumed portion nahi hai. Peel add karne se intake overestimate ho sakta hai.
-- **B.** Galat: Entire bag mein other bananas aur discarded parts ho sakte hain. Patient ki actual edible portion chahiye.
-- **C.** Galat: Plate weight food mass ka part nahi hai. Tare ya subtraction use karke edible weight calculate karte hain.
-- **D.** Sahi: Edible portion ka matlab food ka woh hissa hai jo consume hota hai. Agar table 100 g edible portion ke basis par hai, peeled banana ka flesh weigh karna chahiye.
+- **A.** Incorrect: The discarded peel is not part of the edible amount actually consumed.
+- **B.** Incorrect: The bag weight includes packaging or inedible portions, so it does not match edible-portion values.
+- **C.** Incorrect: An empty plate does not measure edible food.
+- **D.** Correct: Use the weight of the peeled edible banana flesh to apply composition values per 100 g edible portion.
 
-**Exam clue / memory trick:** Match food composition denominator to edible consumed weight.
+**Exam clue / memory trick:** Food composition values per edible portion use the weight actually eaten.
 
 **Clinical or academic reference:** [FAO food composition data, modes of expression](https://www.fao.org/4/y4705e/y4705e14.htm) (direct text checked).
 
@@ -2077,16 +2077,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 200 micrograms DFE
 - **D.** 20 micrograms DFE
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 200 micrograms DFE**
 
-- **A.** Galat: 120 micrograms actual folic acid quantity hai. Different bioavailability convention ke under DFE numerical value different hai.
-- **B.** Galat: 72 multiplication se aata hai. Given factor folic acid per DFE hai, so DFE calculate karne ke liye divide karna hai.
-- **C.** Sahi: 120 micrograms folic acid ko 0.6 micrograms per DFE se divide karo. 120 ÷ 0.6 = 200 micrograms DFE. Yeh named conversion convention hai, dose recommendation nahi.
-- **D.** Galat: 20 incorrect decimal calculation hai. Given factor aur units apply karne par 200 DFE aata hai.
+- **A.** Incorrect: 120 micrograms is the folic acid intake, not the equivalent DFE under the provided conversion.
+- **B.** Incorrect: Multiplying by 0.6 reverses the stated relationship.
+- **C.** Correct: 1 microgram DFE corresponds to 0.6 micrograms folic acid with food. Therefore, 120/0.6 = 200 micrograms DFE.
+- **D.** Incorrect: 20 DFE is not the result of the given conversion factor.
 
-**Exam clue / memory trick:** Folic acid consumed with food ka DFE conversion named factor se karo.
+**Exam clue / memory trick:** For folic acid consumed with food, divide its microgram amount by 0.6 to estimate DFE.
 
 **Clinical or academic reference:** [NIH ODS or CDC topic reference](https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/) (indexed source text checked).
 
@@ -2105,16 +2105,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** District Magistrate
 - **D.** Village postmaster
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. District Magistrate**
 
-- **A.** Galat: Bank manager finance-related duties karta hai, scheme monitoring authority nahi.
-- **B.** Galat: Class monitor classroom activities mein help karta hai. District nutrition oversight ka official nodal role nahi hai.
-- **C.** Sahi: District Magistrate district monitoring aur coordination ke nodal point ke roop mein described hai. Local staff implementation support karte hain.
-- **D.** Galat: Postmaster postal services manage karta hai. District nutrition status aur quality monitoring ka role nahi.
+- **A.** Incorrect: A bank manager oversees banking services, not district nutrition administration.
+- **B.** Incorrect: A school class monitor has a classroom role rather than responsibility for district quality standards.
+- **C.** Correct: The Ministry's Poshan 2.0 description identifies the District Magistrate as the district nodal point for nutrition status and quality monitoring.
+- **D.** Incorrect: A postmaster is not responsible for district-level nutrition program oversight.
 
-**Exam clue / memory trick:** Poshan 2.0 district nodal point: District Magistrate.
+**Exam clue / memory trick:** District Magistrate is the nodal point for district nutrition and quality monitoring.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://wcd.gov.in/pregnant-lactating-women-children/poshan--abhiyaan) (direct source text checked, not a historical question claim).
 
@@ -2131,16 +2131,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** A teacher
 - **D.** The school bus driver
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. A teacher**
 
-- **A.** Galat: Absent supplier onsite tasting aur register documentation perform nahi kar sakta.
-- **B.** Galat: Pupil ko safety check ke liye pehle serve karna guideline ka required safeguard nahi hai.
-- **C.** Sahi: Guideline teacher ko serving se pehle meal taste karne aur register maintain karne ke liye responsible batati hai. Ye operational check hai, laboratory testing ka replacement nahi.
-- **D.** Galat: Bus driver ka role transport se related hai. Meal tasting duty teacher ki hai.
+- **A.** Incorrect: An absent supplier cannot perform and document the on-site taste check before service.
+- **B.** Incorrect: A random pupil does not replace the required adult staff taste check.
+- **C.** Correct: A teacher must taste the cooked meal before it is served and document it under section 6.6; other designated participants may also be involved under local arrangements.
+- **D.** Incorrect: A school bus driver is not the designated teacher for tasting documentation.
 
-**Exam clue / memory trick:** PM POSHAN section 6.6: teacher tasting before serving and register.
+**Exam clue / memory trick:** A teacher tastes the cooked PM POSHAN meal before serving and records the check.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=84) (direct source text checked, not a historical question claim).
 
@@ -2157,16 +2157,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Recommend high doses because vitamin C blocks iron absorption
 - **D.** Discuss the supplement with the treating team because chronic high doses can aggravate iron overload
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Discuss the supplement with the treating team because chronic high doses can aggravate iron overload**
 
-- **A.** Galat: Water solubility se iron interactions disappear nahi hote. Vitamin C ki reducing properties iron absorption affect karti hain.
-- **B.** Galat: Ordinary fruit intake aur high-dose supplements separate exposures hain. Blanket permanent fruit exclusion without individual assessment appropriate nahi hai.
-- **C.** Galat: Vitamin C iron absorption block nahi karta. Is context mein enhanced absorption concern ho sakti hai.
-- **D.** Sahi: Vitamin C non-haem iron absorption enhance kar sakta hai. Haemochromatosis mein chronic high supplemental doses iron overload worsen kar sakti hain. Individual dietary plan treating team se review karna chahiye.
+- **A.** Incorrect: Vitamin C can enhance nonheme iron absorption despite being a water-soluble vitamin.
+- **B.** Incorrect: Ordinary fruits do not need automatic permanent exclusion; individualized dietitian advice is important.
+- **C.** Incorrect: Vitamin C generally increases rather than blocks nonheme iron absorption.
+- **D.** Correct: Chronic high-dose vitamin C supplementation can worsen iron overload risk in hereditary hemochromatosis; the treating team should review supplement use and iron status.
 
-**Exam clue / memory trick:** Iron overload mein high-dose vitamin C supplement ko routine harmless mat samjho.
+**Exam clue / memory trick:** Review high-dose vitamin C supplements in hereditary iron overload.
 
 **Clinical or academic reference:** [NIH ODS or CDC topic reference](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/) (indexed source text checked).
 
@@ -2183,16 +2183,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Two glucose molecules
 - **D.** Two amino acids
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Two glucose molecules**
 
-- **A.** Galat: Glucose aur fructose sucrose ko identify karte hain. Maltose ke products different hain.
-- **B.** Galat: Glucose aur galactose lactose ke digestion se bante hain, maltose se nahi.
-- **C.** Sahi: Maltose do glucose units se bana hai. Maltase bond todkar dono glucose molecules release karta hai.
-- **D.** Galat: Amino acids proteins ke building blocks hain. Maltose carbohydrate hai.
+- **A.** Incorrect: Glucose and fructose are the digestion products of sucrose.
+- **B.** Incorrect: Glucose and galactose are produced from lactose.
+- **C.** Correct: Maltase splits maltose into two glucose molecules.
+- **D.** Incorrect: Amino acids are produced from protein digestion, not maltose.
 
-**Exam clue / memory trick:** Maltose = glucose + glucose.
+**Exam clue / memory trick:** Maltose yields two glucose molecules.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look) (source text checked, no past-paper claim).
 
@@ -2209,16 +2209,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The liver converts all dietary choline to glucose
 - **D.** Choline is never absorbed from the intestine
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Endogenous synthesis is usually insufficient for total needs**
 
-- **A.** Galat: Human cells ko bhi choline-derived phospholipids ki zaroorat hoti hai. Ye sirf plants ke liye nahi hai.
-- **B.** Sahi: Liver kuch choline bana sakta hai, lekin normal total requirement ke liye woh amount kaafi nahi hoti. Isliye food se bhi choline chahiye.
-- **C.** Galat: Choline ka main role glucose banana nahi hai. Ye membrane lipids aur methyl-group metabolism mein kaam karta hai.
-- **D.** Galat: Choline intestine se absorb hota hai. Isliye food sources meaningful hain.
+- **A.** Incorrect: Humans also require choline for membranes and other metabolic functions.
+- **B.** Correct: Although the liver can synthesize choline, endogenous production is usually insufficient to meet all requirements, so dietary intake contributes.
+- **C.** Incorrect: Choline has several metabolic roles and is not all converted into glucose.
+- **D.** Incorrect: Choline-containing compounds can be digested and absorbed from the intestine.
 
-**Exam clue / memory trick:** Body kuch banati hai, phir bhi dietary choline essential hai.
+**Exam clue / memory trick:** Choline is an essential nutrient because endogenous production is insufficient.
 
 **Clinical or academic reference:** [NIH ODS Choline health professional fact sheet](https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -2235,16 +2235,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The result excludes any selenium-related issue because selenoproteins contain no selenium
 - **D.** Inflammation may influence functional selenium markers, so review additional evidence
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Inflammation may influence functional selenium markers, so review additional evidence**
 
-- **A.** Galat: Ek biomarker inflammation mein specific nahi hota. Sirf isse dietary deficiency har case mein prove nahi hoti.
-- **B.** Galat: Excess selenium toxicity kar sakta hai. Low marker automatically high-dose supplement authorize nahi karta.
-- **C.** Galat: Selenoproteins selenium-containing proteins hain. Result relevant hai, lekin context ke saath interpret karna chahiye.
-- **D.** Sahi: Inflammation aur oxidative stress plasma selenoprotein levels affect kar sakte hain. Isliye intake, clinical findings aur relevant tests ko saath dekhna chahiye.
+- **A.** Incorrect: Inflammation may influence certain circulating nutrient markers, so a low value does not always establish dietary deficiency.
+- **B.** Incorrect: High selenium intake can cause toxicity, and a single low marker does not establish that unlimited supplementation is safe.
+- **C.** Incorrect: Selenoproteins contain selenium, which contributes to their functional activity.
+- **D.** Correct: Interpret reduced plasma selenoproteins in the context of inflammation, intake, other tests and clinical findings rather than assuming a specific deficiency.
 
-**Exam clue / memory trick:** Selenium biomarkers can be confounded by inflammation.
+**Exam clue / memory trick:** Functional selenium markers may be affected by systemic inflammation.
 
 **Clinical or academic reference:** [NIH ODS Selenium health professional fact sheet](https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -2261,16 +2261,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The gap between recommended dietary allowance and average daily intake
 - **D.** The gap between the household's rent and income
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The gap between recommended dietary allowance and average daily intake**
 
-- **A.** Galat: Age aur school grade ka difference nutrition allowance ka measure nahi hai.
-- **B.** Galat: Sodium aur potassium lab values nutrient allowance versus intake ke comparison ko describe nahi karte.
-- **C.** Sahi: Supplementary nutrition ka purpose diet se mil rahi average nutrition aur recommended allowance ke beech ki kami ko kam karna hai. Ye home diet ka replacement hona zaroori nahi.
-- **D.** Galat: Rent aur income affordability influence karte hain, lekin guideline mein defined nutrient gap ye nahi hai.
+- **A.** Incorrect: Age and school grade are educational variables, not the nutritional gap identified by the scheme.
+- **B.** Incorrect: Serum sodium and potassium are electrolytes, not the program's stated target gap.
+- **C.** Correct: Supplementary nutrition is intended to help bridge the difference between recommended dietary allowance and average daily nutrient intake for eligible beneficiaries.
+- **D.** Incorrect: The program provides nutrition support rather than covering rent-to-income differences.
 
-**Exam clue / memory trick:** Supplementary food bridges dietary intake gaps.
+**Exam clue / memory trick:** Supplementary nutrition bridges the gap between recommended and actual dietary intake.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://wcd.gov.in/documents/uploaded/Mission%20Saksham%20Anganwadi%20and%20Poshan%202.0%20scheme%20guidelines.pdf?v=1) (direct source text checked, not a historical question claim).
 
@@ -2287,16 +2287,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Calcitriol
 - **D.** Retinyl palmitate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 7-Dehydrocholesterol**
 
-- **A.** Sahi: Skin mein 7-dehydrocholesterol par UVB light padne se previtamin D3 banta hai. Aage ye vitamin D3 mein badalta hai.
-- **B.** Galat: Ergocalciferol vitamin D2 hai. Ye human skin mein D3 banane ka starting substrate nahi.
-- **C.** Galat: Calcitriol vitamin D ka active hormone hai. Ye synthesis ke shuru mein nahi, baad ke conversion se milta hai.
-- **D.** Galat: Retinyl palmitate vitamin A ka storage ester hai, D3 ka precursor nahi.
+- **A.** Correct: UVB acts on 7-dehydrocholesterol in skin, forming previtamin D3, which then converts to vitamin D3.
+- **B.** Incorrect: Ergocalciferol is vitamin D2 and not the skin precursor acted on by UVB.
+- **C.** Incorrect: Calcitriol is active vitamin D, formed later through metabolic conversion.
+- **D.** Incorrect: Retinyl palmitate is a vitamin A-related compound.
 
-**Exam clue / memory trick:** UVB + skin 7-dehydrocholesterol = previtamin D3.
+**Exam clue / memory trick:** UVB converts skin 7-dehydrocholesterol into previtamin D3.
 
 **Clinical or academic reference:** [NIH ODS VitaminD health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -2313,16 +2313,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 4.375%
 - **D.** 57.1%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 17.5%**
 
-- **A.** Galat: 28% 280 calories ko 1,000 denominator se compare karne par milta. Actual total 1,600 hai.
-- **B.** Sahi: Protein energy 70 x 4 = 280 kcal hai. Total 1,600 se divide karke x100 karte hain, toh 17.5% milta hai. Ye plan description hai, target recommendation nahi.
-- **C.** Galat: 4.375% mein protein grams ko kcal total se directly divide kiya gaya hai. Units pehle convert karni chahiye.
-- **D.** Galat: 57.1% wrong ratio se aata hai. Protein-derived calories total calories ka fraction nikalna hai.
+- **A.** Incorrect: 28% does not correctly divide the protein energy by total meal-plan energy.
+- **B.** Correct: Protein contributes 70 × 4 = 280 kcal. 280/1,600 × 100 = 17.5% of energy.
+- **C.** Incorrect: 4.375% divides the protein gram weight by total calories without using the specified energy factor.
+- **D.** Incorrect: 57.1% is not the protein-energy percentage from the values given.
 
-**Exam clue / memory trick:** Percent energy = nutrient kcal / total kcal x100.
+**Exam clue / memory trick:** Protein energy percentage = protein g × 4 ÷ total kcal × 100.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.fao.org/4/y5686e/y5686e04.htm) (source text checked, no past-paper claim).
 
@@ -2339,16 +2339,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Retinoic acid
 - **D.** Methylcobalamin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Thiamin diphosphate**
 
-- **A.** Sahi: Thiamin diphosphate, jise TPP bhi kehte hain, vitamin B1 ka active coenzyme form hai. Ye energy metabolism ke reactions mein kaam karta hai.
-- **B.** Galat: Pyridoxal phosphate vitamin B6 se banta hai. B1 ki jagah B6 ka coenzyme batana galat hai.
-- **C.** Galat: Retinoic acid vitamin A ka signaling metabolite hai, thiamin ka active form nahi.
-- **D.** Galat: Methylcobalamin vitamin B12 ka active form hai, B1 ka nahi.
+- **A.** Correct: Thiamin diphosphate, also called thiamin pyrophosphate, is the major metabolically active thiamin coenzyme.
+- **B.** Incorrect: Pyridoxal phosphate is an active coenzyme of vitamin B6.
+- **C.** Incorrect: Retinoic acid is a metabolite of vitamin A.
+- **D.** Incorrect: Methylcobalamin is an active form of vitamin B12.
 
-**Exam clue / memory trick:** B1 ka major active form TDP ya TPP hai.
+**Exam clue / memory trick:** Thiamin diphosphate is the major active vitamin B1 coenzyme.
 
 **Clinical or academic reference:** [NIH ODS Thiamin health professional fact sheet](https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -2365,16 +2365,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 465 g/day
 - **D.** 625 g/day
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 465 g/day**
 
-- **A.** Galat: 525 g all 25 children ko 21 g se count karta hai. Younger group ka distinct target ignore hua.
-- **B.** Galat: 375 g sab children ko 15 g reference se count karta hai, older group omit ho gaya.
-- **C.** Sahi: 10 x 15 = 150 g/day aur 15 x 21 = 315 g/day. Combined 465 g/day hai. Actual individual meals and fibre tolerance age-specific plan mein assessed hoti hai.
-- **D.** Galat: 625 g all 25 children ko 25 g older-age benchmark dene se aata hai. Given age groups different hain.
+- **A.** Incorrect: 525 g would result from applying the 21 g target to all 25 children.
+- **B.** Incorrect: 375 g would result from assigning 15 g to all 25 children.
+- **C.** Correct: 10 × 15 = 150 g and 15 × 21 = 315 g. Add both groups for 465 g/day.
+- **D.** Incorrect: 625 g would correspond to 25 g for each child, not the specified age-group targets.
 
-**Exam clue / memory trick:** Use age-specific benchmarks for each group then sum.
+**Exam clue / memory trick:** Multiply each age group by its own fiber target before adding.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) (source text checked, original practice).
 
@@ -2391,16 +2391,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Glass increases UVB exposure beyond outdoor levels
 - **D.** Visible light itself converts dietary calcium to vitamin D
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Ordinary window glass blocks the UVB required for skin synthesis**
 
-- **A.** Galat: Indoor sunlight se requirement meet hona guaranteed nahi. Nurse diet, individual risks aur clinician ke plan ka assessment kare.
-- **B.** Sahi: Normal glass UVB ko block karta hai. Skin mein vitamin D synthesis ke liye UVB chahiye, isliye bright indoor sunlight ko adequate source assume nahi karna chahiye.
-- **C.** Galat: Ordinary glass UVB ko badhata nahi, balki relevant radiation rokta hai.
-- **D.** Galat: Visible light dietary calcium ko vitamin D mein convert nahi karti. Vitamin D aur calcium alag substances hain.
+- **A.** Incorrect: Bright light through a window does not guarantee enough skin vitamin D synthesis.
+- **B.** Correct: Ordinary glass blocks much of the UVB needed to start skin synthesis of vitamin D; clinical needs may require assessment of diet, supplements or other sources.
+- **C.** Incorrect: Ordinary window glass does not increase outdoor UVB exposure.
+- **D.** Incorrect: Visible light does not convert dietary calcium into vitamin D.
 
-**Exam clue / memory trick:** Visible sunshine behind glass is not reliable UVB exposure.
+**Exam clue / memory trick:** Sunshine through ordinary window glass does not reliably provide the UVB needed for vitamin D synthesis.
 
 **Clinical or academic reference:** [NIH ODS VitaminD health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -2417,16 +2417,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 606 kcal
 - **D.** 478 kcal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 550 kcal**
 
-- **A.** Sahi: Carbohydrate 52 x 4 = 208, protein 24 x 4 = 96, fat 18 x 9 = 162 aur ethanol 12 x 7 = 84 kcal. Total 550 kcal hai. Ye accounting calculation hai, alcohol advice nahi.
-- **B.** Galat: 466 kcal food sources ka sum hai. Ethanol ka 84 kcal omit ho gaya.
-- **C.** Galat: 606 kcal given factors ka sum nahi hai. Har component separate multiply karke verify karo.
-- **D.** Galat: 478 kcal correct factors se nahi milta. Alcohol ko protein jaisa 4 kcal/g bhi nahi count karte.
+- **A.** Correct: Carbohydrate 52 × 4 = 208 kcal, protein 24 × 4 = 96 kcal, fat 18 × 9 = 162 kcal, ethanol 12 × 7 = 84 kcal; total = 550 kcal.
+- **B.** Incorrect: 466 kcal includes the three macronutrients but omits ethanol energy.
+- **C.** Incorrect: 606 kcal is not obtained from the specified general energy factors.
+- **D.** Incorrect: 478 kcal omits most of the ethanol contribution.
 
-**Exam clue / memory trick:** All metabolizable energy sources count, including alcohol.
+**Exam clue / memory trick:** Include alcohol energy as well as carbohydrate, protein and fat.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.fao.org/4/y5686e/y5686e04.htm) (source text checked, no past-paper claim).
 
@@ -2443,16 +2443,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Wait for the next routine appointment because the child already follows a diet
 - **D.** Stop all energy intake until vomiting ends without clinical input
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Contact the metabolic team urgently and follow the individualized sick-day plan**
 
-- **A.** Galat: Unsupervised high-protein intake branched-chain amino acid load increase kar sakta hai.
-- **B.** Sahi: Illness aur fasting MSUD mein catabolism aur harmful amino acid accumulation trigger kar sakte hain. Urgent metabolic assessment aur prescribed emergency plan follow karna important hai.
-- **C.** Galat: Routine follow-up ka wait deterioration risk badha sakta hai.
-- **D.** Galat: Energy deprivation catabolism worsen kar sakti hai. Specialist treatment promptly chahiye.
+- **A.** Incorrect: Unsupervised high-protein feeding can worsen branched-chain amino acid accumulation in MSUD.
+- **B.** Correct: Illness and poor intake can trigger metabolic decompensation; contact the metabolic team urgently and follow the child's prescribed sick-day plan.
+- **C.** Incorrect: Waiting for routine review risks delayed treatment of a metabolic emergency.
+- **D.** Incorrect: Stopping all energy intake can worsen catabolism and should not be advised without specialist assessment.
 
-**Exam clue / memory trick:** MSUD illness/poor intake needs urgent specialist guidance.
+**Exam clue / memory trick:** MSUD illness with vomiting and poor intake requires urgent metabolic-team guidance.
 
 **Clinical or academic reference:** [Academic or clinical source](https://medlineplus.gov/ency/article/000373.htm) (source text checked, original practice).
 
@@ -2469,16 +2469,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The child must permanently avoid every calcium-containing food
 - **D.** Excess milk may displace nutrient-rich meals and affect iron nutrition
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Excess milk may displace nutrient-rich meals and affect iron nutrition**
 
-- **A.** Galat: Milk iron requirements ko alone meet nahi karta. Balanced food intake bhi important hai.
-- **B.** Galat: Water restriction underlying milk-related meal displacement ko address nahi karti.
-- **C.** Galat: Calcium foods completely eliminate karne se new nutritional problems create ho sakti hain. Individual plan appropriate hai.
-- **D.** Sahi: Bahut milk peene se child ka stomach full ho sakta hai aur iron-rich complementary food ke liye appetite kam ho sakti hai. Overall milk and food intake assess karna chahiye.
+- **A.** Incorrect: Large milk intake does not guarantee adequate iron, because milk can provide relatively little iron and replace other foods.
+- **B.** Incorrect: Reducing water does not address milk-related displacement of iron-rich meals.
+- **C.** Incorrect: Calcium foods need not all be permanently removed; adjust feeding pattern with professional guidance.
+- **D.** Correct: Excess milk can reduce appetite for iron-rich foods, contributing to low iron intake in toddlers.
 
-**Exam clue / memory trick:** Excess milk can crowd out iron-rich foods.
+**Exam clue / memory trick:** Excess milk can displace iron-rich complementary and family foods.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/cows-milk-and-milk-alternatives.html) (source text checked, original practice).
 
@@ -2495,16 +2495,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Recommend further fasting before clinical evaluation
 - **D.** Stop glucose monitoring if urine ketones are detected
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Promptly report the result and review nutritional adequacy and glucose management with the maternity team**
 
-- **A.** Sahi: Inadequate intake ya high glucose dono ketosis contribute kar sakte hain. Pregnancy mein ketones warrant clinical assessment, so food restriction and glucose records review promptly karo. DKA concern ho toh urgent evaluation zaroori hai.
-- **B.** Galat: Ketones always good glucose control prove nahi karte. Pregnancy mein uncontrolled ketosis concerning ho sakti hai.
-- **C.** Galat: More fasting inadequate intake aur ketone production worsen kar sakta hai.
-- **D.** Galat: Glucose monitoring still necessary hai. Ketone finding glucose assessment ko replace nahi karti.
+- **A.** Correct: Ketones during significant food restriction in gestational diabetes need prompt assessment of nutritional intake, glucose control and clinical status, including urgent safety review if the patient is unwell.
+- **B.** Incorrect: Ketone production is not proof of good diabetes control and may indicate inadequate energy intake or dangerous metabolic disturbance.
+- **C.** Incorrect: Further fasting could worsen energy deficit or ketone production.
+- **D.** Incorrect: Glucose monitoring remains important when ketones are detected.
 
-**Exam clue / memory trick:** Ketones in pregnancy warrant team review, not praise for food restriction.
+**Exam clue / memory trick:** Raised ketones with severe dietary restriction in pregnancy require maternity-team review.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/management-treatment) (source text checked, original practice).
 
@@ -2521,16 +2521,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Refined sugar only
 - **D.** Drinking water from a verified safe source
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Raw flour**
 
-- **A.** Sahi: Ordinary flour raw agricultural food ho sakti hai aur harmful bacteria contain kar sakti hai. Baking se pehle dough taste karna safe assume nahi karte.
-- **B.** Galat: Salt suitable food-grade ingredient hai, par dough mein salt add karne se uncooked flour safe nahi ban jaata.
-- **C.** Galat: Sugar ingredient hone se raw flour ka microbial risk remove nahi hota. Given choices mein CDC specifically raw flour ko concern batata hai.
-- **D.** Galat: Verified safe water raw flour ke contamination ko eliminate nahi karti. Proper cooking required hai unless product explicitly safe-to-eat-raw ho.
+- **A.** Correct: Raw flour may contain organisms such as E. coli or Salmonella because flour is not necessarily heat-treated before sale.
+- **B.** Incorrect: Ordinary food-grade salt is not the major uncooked dough ingredient risk described.
+- **C.** Incorrect: Refined sugar is not the main specific raw-flour concern.
+- **D.** Incorrect: Water from a verified safe source is not the ingredient identified in this example.
 
-**Exam clue / memory trick:** Egg-free raw dough bhi ordinary raw flour ke kaaran unsafe ho sakta hai.
+**Exam clue / memory trick:** Raw flour can carry harmful bacteria; do not taste ordinary uncooked dough.
 
 **Clinical or academic reference:** [NIH ODS or CDC topic reference](https://www.cdc.gov/food-safety/foods/no-raw-dough.html) (indexed source text checked).
 
@@ -2547,16 +2547,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Assume tasting alone proves protein content and microbial safety
 - **D.** Evaluation and certification by a government food research or law-recognized accredited laboratory
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Evaluation and certification by a government food research or law-recognized accredited laboratory**
 
-- **A.** Galat: Children ka feedback food acceptability improve kar sakta hai, lekin calorie ya protein content scientifically establish nahi karta.
-- **B.** Galat: Colour food composition ka reliable quantitative measure nahi hai. Appropriate lab evidence chahiye.
-- **C.** Galat: Taste acceptable hona laboratory certification replace nahi karta. Food unsafe hote hue bhi normal taste kar sakta hai.
-- **D.** Sahi: Laboratory testing food ki actual nutrient quality aur safety standards evaluate karne mein help karti hai. Teacher tasting se chemical aur microbial findings prove nahi hote.
+- **A.** Incorrect: Children's preferences do not establish the meal's laboratory nutrient content or microbiological quality.
+- **B.** Incorrect: Color alone cannot accurately establish nutrient composition.
+- **C.** Incorrect: Tasting checks acceptability and some obvious food problems, but cannot prove nutrient or microbial compliance.
+- **D.** Correct: The cited section requires evaluation and certification by a government food research or law-recognized accredited laboratory to assess nutritional and quality standards.
 
-**Exam clue / memory trick:** Tasting and laboratory verification serve different purposes.
+**Exam clue / memory trick:** PM POSHAN meal tasting does not replace prescribed laboratory testing.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=84) (direct source text checked, not a historical question claim).
 
@@ -2573,16 +2573,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Iodine
 - **D.** Calcium
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Riboflavin**
 
-- **A.** Galat: Sodium electrolyte hai. Light se B2 jaisa photochemical inactivation iska specific risk nahi hai.
-- **B.** Sahi: Riboflavin light sensitive hai. Prolonged phototherapy B2 ko degrade kar sakti hai, isliye feeding aur nutrition adequacy team ko review karni chahiye. Zaroori phototherapy khud se band nahi karni.
-- **C.** Galat: Iodine thyroid hormone ka component hai. Is question mein light-dependent nutrient inactivation ka specific evidence riboflavin ke liye hai.
-- **D.** Galat: Calcium mineral hai. Phototherapy ke nutritional effects alag ho sakte hain, par light-sensitive B vitamin wala mechanism calcium nahi.
+- **A.** Incorrect: Sodium is not the vitamin particularly sensitive to light.
+- **B.** Correct: Riboflavin is sensitive to light, and prolonged phototherapy can increase concern for deficiency; appropriate nutrition monitoring is relevant.
+- **C.** Incorrect: Iodine is a trace element, not the vitamin described.
+- **D.** Incorrect: Calcium requires clinical monitoring when indicated but is not the specific light-sensitive nutrient in this question.
 
-**Exam clue / memory trick:** Prolonged light exposure and riboflavin sensitivity.
+**Exam clue / memory trick:** Riboflavin is light-sensitive.
 
 **Clinical or academic reference:** [NIH ODS Riboflavin health professional fact sheet](https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -2599,16 +2599,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 1,140 kcal
 - **D.** 240 kcal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 240 kcal**
 
-- **A.** Galat: 900 full day-one ceiling hai. Already delivered 660 account nahi hua.
-- **B.** Galat: 330 delivered amount ka half hai. Calculation target ceiling minus actual delivery hai.
-- **C.** Galat: 1,140 complete 1,800 target se subtract karne par aata hai. Day-one ceiling 900 hai.
-- **D.** Sahi: Given initial plan maximum 1,800 x 0.50 = 900 kcal hai. Already delivered 660 subtract karo, toh 240 kcal remaining ceiling hai. Isko independently order nahi karna, prescribed plan follow karna hai.
+- **A.** Incorrect: 50% of 1,800 is 900 kcal, representing the day-one maximum, not the remaining amount.
+- **B.** Incorrect: 330 kcal does not follow from subtracting the 660 kcal already delivered from the 900 kcal maximum.
+- **C.** Incorrect: 1,140 kcal subtracts the delivered amount from the unrestricted daily requirement, not the specified safe initial ceiling.
+- **D.** Correct: The stated maximum is 900 kcal; 900 − 660 = 240 kcal remains within the prescribed day-one plan.
 
-**Exam clue / memory trick:** Use the prescribed initial ceiling, not the eventual full target.
+**Exam clue / memory trick:** Subtract energy already delivered from the stated initial maximum.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.nice.org.uk/guidance/cg32/chapter/Recommendations) (source text checked, no past-paper claim).
 
@@ -2627,16 +2627,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** That population was excluded from the recommendation's stated scope
 - **D.** It proves all sweeteners are unsafe at any exposure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. That population was excluded from the recommendation's stated scope**
 
-- **A.** Galat: Recommendation specifically diabetes-only nahi thi. General population scope alag hai.
-- **B.** Galat: Diabetes meal plan individualized hota hai. WHO scope exclusion added sugar start karne ka instruction nahi hai.
-- **C.** Sahi: WHO 2023 recommendation pre-existing diabetes wale individuals ko stated scope se exclude karti hai. Isse diabetes patient ke liye opposite recommendation automatically establish nahi hoti. Individual advice team ke saath discuss karo.
-- **D.** Galat: Conditional weight-control recommendation all safety thresholds ka decision nahi hai.
+- **A.** Incorrect: The WHO 2023 weight-control recommendation was not designed only for people with diabetes.
+- **B.** Incorrect: It does not direct people with diabetes to consume sugar in place of non-sugar sweeteners.
+- **C.** Correct: People with pre-existing diabetes were excluded from the stated scope of this recommendation; individualized diabetes advice should use appropriate additional guidance.
+- **D.** Incorrect: The conditional recommendation is not a finding that all sweeteners are toxic at any exposure.
 
-**Exam clue / memory trick:** Read the population scope before applying a guideline.
+**Exam clue / memory trick:** WHO's 2023 non-sugar sweetener weight-control recommendation excludes pre-existing diabetes.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline) (source text checked, original practice).
 
@@ -2653,16 +2653,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 104%, leucine
 - **D.** 280%, combined amino acids
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 82%, lysine**
 
-- **A.** Galat: Threonine 0.94 bhi lower than one hai, lekin lysine ka 0.82 aur lower hai.
-- **B.** Sahi: DIAAS lowest indispensable amino acid reference ratio se calculate hota hai. Lowest 0.82 lysine ka hai, so score 82% aur limiting lysine hai.
-- **C.** Galat: Leucine ratio 1.04 requirement pattern se above hai. Lowest nahi, isliye limiting nahi.
-- **D.** Galat: Ratios sum nahi karte. Minimum ratio protein quality ko define karta hai.
+- **A.** Incorrect: Threonine has a lower-than-reference ratio of 0.94 but is not the lowest ratio in the example.
+- **B.** Correct: DIAAS uses the lowest digestible indispensable amino acid reference ratio multiplied by 100. Lysine has the lowest ratio of 0.82, giving 82%.
+- **C.** Incorrect: Leucine is above the reference amount and is not the limiting amino acid.
+- **D.** Incorrect: The ratios are not added together to calculate DIAAS.
 
-**Exam clue / memory trick:** DIAAS = 100 times minimum digestible reference ratio.
+**Exam clue / memory trick:** DIAAS is based on the lowest digestible indispensable amino acid ratio.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.fao.org/4/i3124e/i3124e.pdf) (source text checked, no past-paper claim).
 
@@ -2679,16 +2679,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** At least 100 g/day
 - **D.** Exactly 400 g/day for every age
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. At least 350 g/day**
 
-- **A.** Galat: 1,000 g is age-specific target in guidance nahi hai.
-- **B.** Sahi: WHO 6–9 years ke liye at least 350 g daily reference deti hai. 2–5 years ka benchmark lower hai, age over 10 target 400 g hai. Individual clinical needs consider karo.
-- **C.** Galat: 100 g named target se lower hai.
-- **D.** Galat: 400 g older-than-10 age group target hai, not exactly universal every age.
+- **A.** Incorrect: 1,000 g/day is not the stated age-specific WHO target.
+- **B.** Correct: The cited WHO healthy-diet guidance recommends at least 350 g/day fruits and vegetables for children aged 6–9 years.
+- **C.** Incorrect: 100 g/day is below this age-specific target.
+- **D.** Incorrect: The WHO targets vary by age, so 400 g/day should not be applied as an exact minimum for every child.
 
-**Exam clue / memory trick:** WHO produce benchmark varies by age group.
+**Exam clue / memory trick:** Children aged 6–9 years: at least 350 g fruit and vegetables daily under the cited guidance.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) (source text checked, original practice).
 
@@ -2705,16 +2705,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Vitamin B5
 - **D.** Vitamin B6
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Vitamin B6**
 
-- **A.** Galat: B2 se flavin coenzymes FAD aur FMN bante hain, PLP nahi.
-- **B.** Galat: B3 niacin se NAD aur NADP bante hain. Ye PLP se alag hain.
-- **C.** Galat: B5 pantothenic acid hai, jo coenzyme A ka hissa hota hai.
-- **D.** Sahi: PLP vitamin B6 ka active coenzyme form hai. Amino acid metabolism mein kai enzymes ko iski madad chahiye.
+- **A.** Incorrect: Vitamin B2 forms FMN and FAD.
+- **B.** Incorrect: Vitamin B3 contributes to NAD and NADP coenzymes.
+- **C.** Incorrect: Vitamin B5 is part of coenzyme A.
+- **D.** Correct: Pyridoxal 5'-phosphate is an important active form of vitamin B6, supporting many amino acid metabolism reactions.
 
-**Exam clue / memory trick:** PLP ka sambandh pyridoxine family B6 se hai.
+**Exam clue / memory trick:** PLP is the active vitamin B6 coenzyme.
 
 **Clinical or academic reference:** [NIH ODS VitaminB6 health professional fact sheet](https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/) (source text checked, not historic exam attribution).
 
@@ -2731,16 +2731,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Additional energy is never needed during lactation.
 - **D.** Energy needs depend solely on the infant's birth weight.
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. The general additional range is about 330–400 kcal/day, but feeding pattern and individual factors influence needs.**
 
-- **A.** Galat: Intake double karna general lactation guideline nahi hai. Maternal nutritional status aur activity consider karna chahiye.
-- **B.** Sahi: Named CDC guidance well-nourished breastfeeding mothers ke liye about 330–400 additional kcal/day batati hai. Age, BMI, activity aur exclusive ya mixed feeding se actual requirement change ho sakti hai.
-- **C.** Galat: Milk production extra energy demand create kar sakti hai. Additional need universally zero nahi hoti.
-- **D.** Galat: Infant birth weight eklauta determining factor nahi hai. Maternal needs aur current feeding pattern assessment zaroori hai.
+- **A.** Incorrect: Doubling baseline calories is not the general recommendation and may be inappropriate.
+- **B.** Correct: The cited CDC general additional range is about 330–400 kcal/day for well-nourished breastfeeding mothers, adjusted for individual characteristics and feeding pattern.
+- **C.** Incorrect: Lactation can increase energy needs, so declaring that additional energy is never needed is incorrect.
+- **D.** Incorrect: Maternal intake requirements depend on more than the infant's birth weight.
 
-**Exam clue / memory trick:** Lactation energy needs vary with exclusive or mixed feeding and maternal factors.
+**Exam clue / memory trick:** Additional lactation energy is individualized, commonly around 330–400 kcal/day in the cited guidance.
 
 **Clinical or academic reference:** [CDC maternal diet and breastfeeding](https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html) (direct source checked, individual dietary plans differ).
 
@@ -2757,16 +2757,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 0 kcal
 - **D.** 7 kcal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 7 kcal**
 
-- **A.** Galat: 4 kcal/g common carbohydrate aur protein factor hai. Ethanol ka factor alag hai.
-- **B.** Galat: 9 kcal/g fat ka conventional factor hai.
-- **C.** Galat: Alcohol energy contribute karta hai, isliye 0 kcal/g calculation wrong hai.
-- **D.** Sahi: Ethanol se metabolism ke through approximately 7 kcal per gram milta hai. Energy milna alcohol ko necessary nutrient nahi banata.
+- **A.** Incorrect: Four kcal/g is commonly assigned to carbohydrate and protein.
+- **B.** Incorrect: Nine kcal/g is the general energy factor for fat.
+- **C.** Incorrect: Ethanol supplies energy rather than zero calories.
+- **D.** Correct: The general mixed-diet energy factor for ethanol is 7 kcal per gram.
 
-**Exam clue / memory trick:** Ethanol energy factor 7 kcal/g, not a dietary recommendation.
+**Exam clue / memory trick:** Alcohol contributes approximately 7 kcal/g.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.fao.org/4/y5686e/y5686e04.htm) (source text checked, no past-paper claim).
 
@@ -2783,16 +2783,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** A whole raw carrot
 - **D.** Plain unsweetened milk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 100% fruit juice**
 
-- **A.** Sahi: Fruit juice mein naturally present sugars WHO ke free sugars definition mein included hain. Added sugar label zero hone se free sugars zero nahi ho jaate.
-- **B.** Galat: Intact orange ke cellular structure mein sugar naturally present hai. WHO's free sugar definition intact fruit ko include nahi karti.
-- **C.** Galat: Whole carrot ka naturally contained sugar intact vegetable ke context mein free sugars nahi hai.
-- **D.** Galat: Plain milk mein naturally occurring lactose free sugars category mein included nahi hai.
+- **A.** Correct: Free sugars include naturally occurring sugars in fruit juices, even when the manufacturer adds none.
+- **B.** Incorrect: The naturally occurring sugars enclosed in the structure of whole fruit are not classified as free sugars by WHO.
+- **C.** Incorrect: Sugars naturally present in intact vegetables are not free sugars under the cited definition.
+- **D.** Incorrect: Naturally occurring lactose in plain milk is not included in this definition of free sugars.
 
-**Exam clue / memory trick:** Free sugars include juice, honey and syrups, not intact fruit sugars.
+**Exam clue / memory trick:** Fruit juice sugars count as free sugars even without added sugar.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) (source text checked, original practice).
 
@@ -2809,16 +2809,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Enter the recommended daily allowance as the iron content of the dish.
 - **D.** Missing data always prove the food contains no iron.
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Flag the missing value or use a justified, clearly identified estimate rather than treating it as verified zero.**
 
-- **A.** Sahi: Missing iron data ko flag karo aur suitable reliable value search karo. Agar estimate use karna necessary ho, source aur limitation document karo. Otherwise total dietary iron estimate falsely low ho sakta hai.
-- **B.** Galat: Sodium aur iron different nutrients hain. Ek value ko doosre nutrient ki quantity ke roop mein enter karna inaccurate hai.
-- **C.** Galat: RDA reference human need batati hai, dish ka analyzed nutrient content nahi.
-- **D.** Galat: Blank value ka matlab reliable measurement unavailable ho sakti hai. Zero measured amount ka evidence nahi hota.
+- **A.** Correct: A missing value means unknown, not verified zero. Mark it as missing or use a justified estimate transparently with its source and limitation.
+- **B.** Incorrect: Sodium content cannot be used as a substitute for unknown iron content.
+- **C.** Incorrect: A daily dietary target is not a measurement of nutrient content in a particular food.
+- **D.** Incorrect: No reliable reported data do not establish that a nutrient is absent.
 
-**Exam clue / memory trick:** Missing nutrient data are not measured zero.
+**Exam clue / memory trick:** Unknown food composition values must not be silently treated as zero.
 
 **Clinical or academic reference:** [FAO food composition data, uses and missing values](https://www.fao.org/4/y4705e/y4705e06.htm) · [FAO INFOODS data interchange handbook](https://www.fao.org/uploads/media/Klensin_1992_INFOODS_Data_Interchange_Handbook_02.pdf#page=23) (direct text checked).
 
@@ -2835,16 +2835,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** In a wet sink-side container
 - **D.** In a cool dry place with the lid tightly closed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. In a cool dry place with the lid tightly closed**
 
-- **A.** Galat: Car temperature high ho sakta hai aur safe storage conditions maintain nahi hoti.
-- **B.** Galat: CDC opened powder ko fridge mein rakhne se mana karti hai. Khula lid contamination risk badhata hai.
-- **C.** Galat: Wet surface se moisture aur germs powder mein enter kar sakte hain.
-- **D.** Sahi: Dry powder ko cool dry place mein tightly closed rakhna chahiye. Moisture aur contamination avoid karna important hai. Product label ki use window follow karo.
+- **A.** Incorrect: High temperatures in a parked car can affect product quality.
+- **B.** Incorrect: Ordinary opened powder is generally stored tightly closed in a cool dry place, not in an open refrigerated container.
+- **C.** Incorrect: Wet storage may introduce moisture and contamination.
+- **D.** Correct: Follow product instructions; without conflicting directions, store ordinary opened powdered formula sealed in a cool dry area.
 
-**Exam clue / memory trick:** Opened powdered formula: cool, dry, closed lid.
+**Exam clue / memory trick:** Keep ordinary powdered formula containers tightly closed in a cool dry place.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html) (source text checked, original practice).
 
@@ -2861,16 +2861,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 450 kcal/day
 - **D.** 790 kcal/day
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 110 kcal/day**
 
-- **A.** Sahi: Second trimester reference 1,900 + 340 = 2,240, third 1,900 + 450 = 2,350. Difference 110 kcal/day hai. This is reference arithmetic, not an individual pregnancy prescription.
-- **B.** Galat: 2,350 third trimester total hai. Difference calculate nahi hua.
-- **C.** Galat: 450 third trimester increment hai, change from second trimester nahi.
-- **D.** Galat: 790 dono increments ka sum hai. Asked difference between totals hai.
+- **A.** Correct: Second trimester = 1,900 + 340 = 2,240 kcal/day; third = 1,900 + 450 = 2,350 kcal/day. Difference = 110 kcal/day.
+- **B.** Incorrect: 2,350 kcal is the third-trimester reference total, not the difference.
+- **C.** Incorrect: 450 kcal is the third-trimester increment relative to baseline, not the difference between trimesters.
+- **D.** Incorrect: 790 kcal adds both increments instead of subtracting them.
 
-**Exam clue / memory trick:** Compare both reference totals, not the sum of increments.
+**Exam clue / memory trick:** The difference is 450 − 340 = 110 kcal/day.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cdc.gov/maternal-infant-health/pregnancy-weight/) (source text checked, original practice).
 
@@ -2887,16 +2887,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Increase the recorded beneficiary count to offset the deficiency
 - **D.** Escalate the result and arrange corrective review before relying on the batch as compliant
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Escalate the result and arrange corrective review before relying on the batch as compliant**
 
-- **A.** Galat: Invoices procurement record hain. Wo laboratory nutrient result ko invalidate nahi karte.
-- **B.** Galat: Clean packaging quality ka ek visual factor hai, lekin actual nutrient content prove nahi karta.
-- **C.** Galat: Beneficiary count change karne se batch ka nutrient quality issue resolve nahi hota.
-- **D.** Sahi: Quality oversight nutrient composition aur food safety dono ko check karti hai. Standard fail ho toh authorized programme team ko promptly inform karke corrective action karna chahiye.
+- **A.** Incorrect: Invoices do not establish that the food meets prescribed nutrient standards.
+- **B.** Incorrect: Clean packaging does not compensate for below-standard nutrient composition.
+- **C.** Incorrect: Changing recorded beneficiary numbers would not correct the tested quality deficiency.
+- **D.** Correct: Escalate the laboratory finding and arrange corrective review under program quality-assurance procedures; do not treat the noncompliant batch as satisfactory.
 
-**Exam clue / memory trick:** Correct verified quality failures, rather than adjusting records.
+**Exam clue / memory trick:** A failed nutrition-standard test requires corrective quality review.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://wcd.gov.in/documents/uploaded/Mission%20Saksham%20Anganwadi%20and%20Poshan%202.0%20scheme%20guidelines.pdf?v=1) (direct source text checked, not a historical question claim).
 
@@ -2913,16 +2913,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 55 mg/day
 - **D.** 125 mg/day
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 125 mg/day**
 
-- **A.** Galat: 3,150 mg multiplication se aata hai. Provision fixed 35 mg add karti hai, multiply nahi.
-- **B.** Galat: 90 mg initial nonsmoking target hai. Additional 35 mg account nahi hua.
-- **C.** Galat: 55 mg 90 se 35 subtract karke aata hai. Reference additional intake specify karti hai, reduction nahi.
-- **D.** Sahi: Given reference smoking ke liye 35 mg extra specify karti hai. 90 + 35 = 125 mg/day. Yeh named reference calculation hai, individualized prescription nahi.
+- **A.** Incorrect: Multiplication does not apply to the stated additional fixed 35 mg/day allowance.
+- **B.** Incorrect: 90 mg is the nonsmoker baseline and omits the additional provision.
+- **C.** Incorrect: 55 mg subtracts instead of adding the specified extra intake.
+- **D.** Correct: The named US reference adds 35 mg/day for smokers: 90 + 35 = 125 mg/day.
 
-**Exam clue / memory trick:** Named reference ka increment base target mein add karo.
+**Exam clue / memory trick:** Add the specified 35 mg to the stated nonsmoking vitamin C target.
 
 **Clinical or academic reference:** [NIH ODS or CDC topic reference](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/) (indexed source text checked).
 
@@ -2939,16 +2939,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Spinach
 - **D.** Plain white rice
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Spinach**
 
-- **A.** Galat: Milk calcium source hai. Calcium oxalate stones mein calcium completely eliminate karna routine advice nahi.
-- **B.** Galat: Egg animal protein source hai, spinach jaisa significant oxalate example nahi.
-- **C.** Sahi: Spinach oxalate-rich food example hai. Patient-specific stone plan mein portion aur alternatives review kiye ja sakte hain.
-- **D.** Galat: Plain rice spinach jaisa high-oxalate leafy vegetable nahi hai.
+- **A.** Incorrect: Plain milk is not a particularly high-oxalate food; adequate dietary calcium may be useful in certain stone-prevention plans.
+- **B.** Incorrect: Boiled egg is not a typical major source of dietary oxalate.
+- **C.** Correct: Spinach is a high-oxalate food that may need portion or frequency adjustment in an individualized oxalate reduction plan.
+- **D.** Incorrect: Plain white rice is not the characteristic high-oxalate option listed.
 
-**Exam clue / memory trick:** Spinach is an important high-oxalate food example.
+**Exam clue / memory trick:** Spinach is high in oxalate and may require review in calcium oxalate stone prevention.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition/) (direct source text checked, original practice).
 
@@ -2965,16 +2965,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Avoid all essential protein without specialist supervision
 - **D.** Restart dietary treatment only after delivery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Arrange metabolic-team review and phenylalanine control before conception**
 
-- **A.** Sahi: Maternal high phenylalanine fetus ko harm kar sakta hai even when fetus does not have PKU. Pregnancy se pehle specialist metabolic plan aur monitoring important hai.
-- **B.** Galat: Maternal exposure fetal development ko affect karti hai irrespective of fetal PKU inheritance.
-- **C.** Galat: Phenylalanine restriction individualized hoti hai. All protein eliminate karne se deficiency aur malnutrition risks hain.
-- **D.** Galat: Early embryonic development ke dauran exposure already harmful ho sakta hai, so postpartum start too late hai.
+- **A.** Correct: High maternal phenylalanine levels can harm the developing fetus even if the baby does not inherit PKU. Arrange specialist dietary and metabolic review before conception.
+- **B.** Incorrect: Fetal risk depends on maternal phenylalanine exposure, not only whether the child inherits PKU.
+- **C.** Incorrect: Avoiding all protein without supervision may cause serious nutrient inadequacy.
+- **D.** Incorrect: Waiting until after delivery misses the key prenatal prevention period.
 
-**Exam clue / memory trick:** Maternal PKU: manage before conception with metabolic team.
+**Exam clue / memory trick:** Maternal PKU needs specialist phenylalanine control before conception and during pregnancy.
 
 **Clinical or academic reference:** [Academic or clinical source](https://medlineplus.gov/genetics/condition/phenylketonuria/) (source text checked, original practice).
 
@@ -2991,16 +2991,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Comfort and symptom relief aligned with the patient's preferences
 - **D.** Maintain a fixed calorie target regardless of distress or goals
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Comfort and symptom relief aligned with the patient's preferences**
 
-- **A.** Galat: Forced feeding discomfort cause kar sakti hai aur underlying disease reversal guarantee nahi karti.
-- **B.** Galat: Mouth care dryness aur discomfort relieve kar sakti hai. Calories eklauta goal nahi hain.
-- **C.** Sahi: End-of-life nutrition ka goal comfort aur symptom relief ho sakta hai. Patient preferences, safety aur goals-of-care team ke saath align karna chahiye.
-- **D.** Galat: Fixed numerical target har stage par appropriate nahi hota, especially jab distress badh raha ho.
+- **A.** Incorrect: Forcing meals may increase distress and is not guaranteed to reverse disease-related nutritional changes at end of life.
+- **B.** Incorrect: Mouth care remains valuable for symptom relief even if food intake is small.
+- **C.** Correct: Review nutrition goals to prioritize comfort, enjoyment and symptom relief in line with the patient's informed preferences and care plan.
+- **D.** Incorrect: Fixed calorie targets should not override distress or patient-centered goals.
 
-**Exam clue / memory trick:** End-of-life nutrition is preference- and comfort-oriented.
+**Exam clue / memory trick:** At end of life, nutrition goals may shift toward comfort and personal preferences.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.cancer.gov/about-cancer/treatment/side-effects/nutrition) (direct source text checked, original practice).
 
@@ -3017,16 +3017,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** 0.875
 - **D.** 1.14
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 0.875**
 
-- **A.** Galat: 1.04 raw 50/48 se aata hai. Digestibility adjust nahi hui.
-- **B.** Galat: 0.84 digestive coefficient hai. Reference protein comparator se divide abhi nahi kiya.
-- **C.** Sahi: Digestible lysine 50 x 0.84 = 42 mg/g hai. Reference ratio 42/48 = 0.875. Yeh sirf lysine ratio hai, full DIAAS nahi jab tak baaki amino acids check na karein.
-- **D.** Galat: 1.14 approximate 48/42 hai, ratio ka direction ulta hai.
+- **A.** Incorrect: 50/48 ≈ 1.04 would be the ratio without applying digestibility.
+- **B.** Incorrect: 0.84 is the digestibility coefficient, not the reference ratio.
+- **C.** Correct: Digestible lysine = 50 × 0.84 = 42 mg/g; reference ratio = 42/48 = 0.875.
+- **D.** Incorrect: 1.14 approximately reverses the adapted numerator and denominator.
 
-**Exam clue / memory trick:** Digestible amount first, then divide by reference requirement.
+**Exam clue / memory trick:** Apply true ileal digestibility to amino acid content, then divide by the reference amount.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.fao.org/4/i3124e/i3124e.pdf) (source text checked, no past-paper claim).
 
@@ -3043,16 +3043,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Respiratory exchange ratio
 - **D.** Basal metabolic rate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Gross energy**
 
-- **A.** Galat: Physical activity level expenditure aur BMR ka ratio hota hai, food gross energy nahi.
-- **B.** Sahi: Bomb calorimeter laboratory mein food completely burn karke heat measure karta hai. Is measured heat ko gross energy kehte hain, jo usable metabolizable energy se different ho sakti hai.
-- **C.** Galat: Respiratory exchange ratio gas exchange ka ratio hai. Food combustion ki heat nahi.
-- **D.** Galat: BMR resting body ki energy expenditure estimate hai, food sample combustion ka measure nahi.
+- **A.** Incorrect: Physical activity level describes energy expenditure related to activity.
+- **B.** Correct: Gross energy is the heat released by complete combustion of food in a bomb calorimeter; it differs from the metabolizable energy available to humans.
+- **C.** Incorrect: Respiratory exchange ratio compares carbon dioxide production and oxygen consumption.
+- **D.** Incorrect: Basal metabolic rate is resting biological energy expenditure.
 
-**Exam clue / memory trick:** Bomb calorimetry gives gross combustion energy.
+**Exam clue / memory trick:** Bomb calorimetry measures gross combustion energy.
 
 **Clinical or academic reference:** [Source guidance or academic reference](https://www.fao.org/4/AA040E/AA040E08.htm) (source text checked, no past-paper claim).
 
@@ -3069,16 +3069,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Ordinary table salt
 - **D.** Sucrose
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Aspartame**
 
-- **A.** Sahi: Aspartame phenylalanine release kar sakta hai. PKU mein phenylalanine handling impaired hoti hai, isliye specialist diet mein is ingredient ko avoid karte hain.
-- **B.** Galat: Steviol glycosides aspartame se chemically alag sweetening ingredients hain. Individual diet instructions still follow karo.
-- **C.** Galat: Salt sodium chloride hai, phenylalanine-containing sweetener nahi.
-- **D.** Galat: Sucrose glucose aur fructose se bana sugar hai, phenylalanine-containing aspartame nahi.
+- **A.** Correct: Aspartame is broken down partly into phenylalanine, so people with PKU must identify it and follow their specialist plan.
+- **B.** Incorrect: Steviol glycosides do not provide phenylalanine from aspartame's breakdown pathway.
+- **C.** Incorrect: Salt is sodium chloride rather than a phenylalanine-containing sweetener.
+- **D.** Incorrect: Sucrose is a carbohydrate made from glucose and fructose.
 
-**Exam clue / memory trick:** PKU label alert: aspartame contains phenylalanine.
+**Exam clue / memory trick:** People with PKU should identify aspartame on food labels.
 
 **Clinical or academic reference:** [Academic or clinical source](https://medlineplus.gov/genetics/condition/phenylketonuria/) (source text checked, original practice).
 
@@ -3095,16 +3095,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** Haemoglobin
 - **D.** Bile salts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Acids**
 
-- **A.** Galat: Calcium minerals enamel structure ka part hain. Plaque fermentation ka damaging product acid hai.
-- **B.** Sahi: Plaque bacteria sugars ko ferment karke acids produce karte hain. Acid enamel ki mineral loss ko promote kar sakta hai, especially repeated exposure mein.
-- **C.** Galat: Haemoglobin blood oxygen-carrying protein hai. Sugar fermentation se tooth par haemoglobin nahi banta.
-- **D.** Galat: Bile salts intestinal lipid digestion help karte hain, dental plaque ka relevant product nahi.
+- **A.** Incorrect: Calcium mineral loss from enamel is a consequence of acid exposure, not the microbial product from sugars.
+- **B.** Correct: Plaque bacteria metabolize fermentable sugars into acids, lowering local pH and contributing to tooth enamel demineralization.
+- **C.** Incorrect: Hemoglobin is a red-cell protein, not a plaque fermentation product.
+- **D.** Incorrect: Bile salts help digest fats rather than cause this microbial acid production.
 
-**Exam clue / memory trick:** Plaque turns free sugars into acids that demineralize enamel.
+**Exam clue / memory trick:** Plaque bacteria produce acids from free sugars that demineralize teeth.
 
 **Clinical or academic reference:** [Academic or clinical source](https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries) (source text checked, original practice).
 
@@ -3121,16 +3121,16 @@ All questions are independently authored, source-supported practice. Named refer
 - **C.** The skipped months are not corrected merely by sending extra samples in April
 - **D.** Testing is needed only if a teacher refuses to taste food
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The skipped months are not corrected merely by sending extra samples in April**
 
-- **A.** Galat: Total number four hona monthly cadence meet hone ka proof nahi hai. Distribution over time important hai.
-- **B.** Galat: Survey acceptability assess kar sakta hai, lab nutrient aur quality evidence replace nahi karta.
-- **C.** Sahi: Guideline randomly selected schools ya centralized kitchens se samples at least once a month collect karne ki baat karti hai. February aur March mein sampling missing thi, April mein extra samples se time-specific gap erase nahi hota.
-- **D.** Galat: Teacher tasting aur lab sampling independent safeguards hain. Teacher taste kar le toh lab cadence cancel nahi hota.
+- **A.** Incorrect: A total number of samples does not establish compliance with a stated monthly cadence when months were missed.
+- **B.** Incorrect: A pupil survey cannot substitute for prescribed laboratory quality testing.
+- **C.** Correct: Under a monthly minimum, missing February and March is not corrected by sending additional samples in April; address missed cadence and preventive corrective action.
+- **D.** Incorrect: Laboratory testing is a separate quality requirement regardless of whether teachers taste meals.
 
-**Exam clue / memory trick:** Monthly minimum means actual monthly sample cadence.
+**Exam clue / memory trick:** Monthly sampling requires adherence to timing, not merely the total number of samples.
 
 **Clinical or academic reference:** [Government scheme guideline or official programme description](https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=84) (direct source text checked, not a historical question claim).
 
