@@ -54,6 +54,10 @@ assert not theme_source_assets or theme_source_assets == THEME_ASSETS, "Partial 
 THEME_PRESETS_EXPECTED = theme_source_assets == THEME_ASSETS
 if THEME_PRESETS_EXPECTED:
     REQUIRED_VERSIONED_ASSETS |= THEME_ASSETS
+theme_menu_js = THEME_PRESETS_EXPECTED and "theme-preset-trigger" in (site/"theme-presets.js").read_text(encoding="utf-8")
+theme_menu_css = THEME_PRESETS_EXPECTED and ".theme-preset-trigger" in (site/"theme-presets.css").read_text(encoding="utf-8")
+assert theme_menu_js == theme_menu_css, "Expected theme menu assets disagree"
+THEME_MENU_EXPECTED = theme_menu_js and theme_menu_css
 
 def capture_theme(page):
     if THEME_PRESETS_EXPECTED:
@@ -73,6 +77,49 @@ def restore_test_theme(page, previous):
         page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
 
 def verify_native_theme_picker(page, selector, old_toggle):
+    if THEME_MENU_EXPECTED:
+        host=selector.removesuffix(" select")
+        picker=page.locator(host+" .theme-preset-trigger")
+        menu=page.locator(host+" .theme-preset-menu")
+        expect(picker).to_have_count(1)
+        expect(picker).to_be_visible()
+        expect(page.get_by_role("button",name="Theme",exact=True)).to_have_count(1)
+        expect(page.locator(selector)).to_have_count(0)
+        expect(page.locator(old_toggle)).to_have_count(0)
+        expect(picker).to_have_attribute("aria-haspopup","menu")
+        expect(picker).to_have_attribute("aria-expanded","false")
+        expect(menu).to_be_hidden()
+        assert picker.bounding_box()["width"]==44 and picker.bounding_box()["height"]==44
+        header=page.locator("header").first.bounding_box()
+        picker.click()
+        expect(picker).to_have_attribute("aria-expanded","true")
+        expect(menu).to_be_visible()
+        expect(menu).to_have_attribute("role","menu")
+        expect(menu).to_have_attribute("id",picker.get_attribute("aria-controls"))
+        items=menu.locator("[role=menuitemradio]")
+        expect(items).to_have_count(6)
+        ids=["system","sky","mint","sand","midnight","forest"]
+        labels=["System","Sky","Mint","Warm sand","Midnight","Forest dark"]
+        assert items.evaluate_all("els=>els.map(e=>e.dataset.themeOption)")==ids
+        for label in labels:
+            expect(menu.get_by_role("menuitemradio",name=label,exact=True)).to_have_count(1)
+        expect(menu.locator('[role=menuitemradio][aria-checked=true]')).to_have_count(1)
+        assert items.evaluate_all("els=>els.every(e=>e.getBoundingClientRect().height>=44)")
+        assert menu.evaluate("e=>{const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&r.bottom<=innerHeight+1}")
+        assert page.locator("header").first.bounding_box()==header
+        items.first.press("Home")
+        expect(items.first).to_be_focused()
+        items.first.press("End")
+        expect(items.last).to_be_focused()
+        items.last.press("ArrowDown")
+        expect(items.first).to_be_focused()
+        items.first.press("Escape")
+        expect(menu).to_be_hidden()
+        expect(picker).to_be_focused()
+        picker.click()
+        page.locator("main h1").first.click()
+        expect(menu).to_be_hidden()
+        return picker
     picker=page.locator(selector)
     expect(picker).to_have_count(1)
     expect(picker).to_be_visible()
@@ -83,8 +130,32 @@ def verify_native_theme_picker(page, selector, old_toggle):
     assert picker.locator("option").evaluate_all("els=>els.map(e=>e.value)")==["system","sky","mint","sand","midnight","forest"]
     return picker
 
+def theme_control(page, host):
+    return page.locator(host+(" .theme-preset-trigger" if THEME_MENU_EXPECTED else " select"))
+
+def select_theme(page, picker, preset):
+    if THEME_MENU_EXPECTED:
+        picker.click()
+        menu=page.locator("#"+picker.get_attribute("aria-controls"))
+        expect(menu).to_be_visible()
+        option=menu.locator(f'[role=menuitemradio][data-theme-option="{preset}"]')
+        option.click()
+        expect(option).to_have_attribute("aria-checked","true")
+        expect(menu).to_be_hidden()
+        expect(picker).to_be_focused()
+    else:
+        picker.select_option(preset)
+
+def expect_theme_preference(page, host, preset):
+    if THEME_MENU_EXPECTED:
+        menu=page.locator(host+" .theme-preset-menu")
+        expect(menu.locator('[role=menuitemradio][aria-checked=true]')).to_have_count(1)
+        expect(menu.locator(f'[role=menuitemradio][data-theme-option="{preset}"]')).to_have_attribute("aria-checked","true")
+    else:
+        expect(page.locator(host+" select")).to_have_value(preset)
+
 def verify_picker_palette(page, picker, preset, scheme, bg, accent):
-    picker.select_option(preset)
+    select_theme(page,picker,preset)
     expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
     expect(page.locator("html")).to_have_attribute("data-theme",scheme)
     actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [...['--bg','--accent','--theme-action','--ds-action'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
@@ -513,10 +584,10 @@ def verify_master_series(page, inventory):
             assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(33, 90, 154)"
             verify_picker_palette(exam,picker,"midnight","dark","#111b2d","#a7ceff")
             assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(167, 206, 255)"
-            picker.select_option("sky")
+            select_theme(exam,picker,"sky")
             exam.reload(wait_until="domcontentloaded")
             expect(card).to_be_visible(timeout=30000)
-            expect(exam.locator("#theme-slot select")).to_have_value("sky")
+            expect_theme_preference(exam,"#theme-slot","sky")
             expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
         card.get_by_role("button",name="Start new test").click()
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
@@ -672,7 +743,7 @@ with sync_playwright() as p:
             personal.goto(base + "?saved=1")
             expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
             expect(personal.locator("html")).to_have_attribute("data-theme","dark")
-            expect(personal.locator("#theme select")).to_have_value("system")
+            expect_theme_preference(personal,"#theme","system")
             personal.evaluate("localStorage.setItem('nursing-theme','light')")
             personal.route("**/app.js?*", lambda route: route.abort())
             personal.goto(base + "?resume=1")
@@ -681,7 +752,7 @@ with sync_playwright() as p:
             expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
             expect(personal.locator("#home")).to_be_hidden()
             assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(238, 244, 251)'")
-            expect(personal.locator("#theme select")).to_have_value("sky")
+            expect_theme_preference(personal,"#theme","sky")
             assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
             personal.unroute("**/app.js?*")
             personal.emulate_media(color_scheme="light")
@@ -692,7 +763,7 @@ with sync_playwright() as p:
             expect(personal.locator("html")).to_have_attribute("data-theme-preset","midnight")
             expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
             expect(personal.locator("#home")).to_be_hidden()
-            expect(personal.locator("#theme select")).to_have_value("midnight")
+            expect_theme_preference(personal,"#theme","midnight")
             assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(17, 27, 45)'")
             assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
             personal.unroute("**/app.js?*")
@@ -756,27 +827,32 @@ with sync_playwright() as p:
             assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
             for preset,scheme,bg,canvas,accent,root_color in (
                 ("sky","light","#eef4fb","#f2f7f6","#215a9a","rgb(242, 247, 246)"),
-                ("mint","light","#eff7f3","#f2f7f6","#196550","rgb(242, 247, 246)"),
+                ("mint","light","#eff7f3","#eaf6ef" if THEME_MENU_EXPECTED else "#f2f7f6","#196550","rgb(234, 246, 239)" if THEME_MENU_EXPECTED else "rgb(242, 247, 246)"),
                 ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)"),
                 ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)"),
                 ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)")):
                 verify_picker_palette(page,picker,preset,scheme,bg,accent)
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
                 assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--workspace-canvas').trim().toLowerCase()")==canvas
+                if THEME_MENU_EXPECTED:
+                    tokens={"sky":("#ffffff","#f7fbff","#e1edfa"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d")}
+                    paper,nav,tint=tokens[preset]
+                    assert page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return ['--paper','--theme-nav-surface','--accent-bg'].map(v=>s.getPropertyValue(v).trim().toLowerCase())}""")==[paper,nav,tint]
+                    assert page.evaluate("""()=>{const resolve=value=>{const p=document.createElement('span');p.style.color=value;document.body.append(p);const r=getComputedStyle(p).color;p.remove();return r};const n=document.querySelector('.studio-nav'),a=n.querySelector('a[aria-current=page]'),card=document.querySelector('#home .performance-period'),button=document.querySelector('#home .hero-actions .cta');return getComputedStyle(n).backgroundColor===resolve('var(--theme-nav-surface)')&&getComputedStyle(a).backgroundColor===resolve('var(--accent-bg)')&&getComputedStyle(a).color===resolve('var(--accent)')&&getComputedStyle(a).borderTopColor===resolve('var(--theme-action)')&&getComputedStyle(card).backgroundColor===resolve('var(--paper)')&&getComputedStyle(button).backgroundColor===resolve('var(--theme-action)')}""")
             page.reload(wait_until="domcontentloaded")
             expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
             picker=verify_native_theme_picker(page,"#theme select","button#theme")
-            expect(picker).to_have_value("forest")
+            expect_theme_preference(page,"#theme","forest")
             expect(page.locator("html")).to_have_attribute("data-theme-preset","forest")
             page.emulate_media(color_scheme="light")
-            picker.select_option("system")
+            select_theme(page,picker,"system")
             expect(page.locator("html")).to_have_attribute("data-theme-preset","sky")
             assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')")=="system"
             page.emulate_media(color_scheme="dark")
             expect(page.locator("html")).to_have_attribute("data-theme-preset","midnight")
             page.emulate_media(color_scheme="light")
             expect(page.locator("html")).to_have_attribute("data-theme-preset","sky")
-            picker.select_option("sky")
+            select_theme(page,picker,"sky")
         else:
             assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         # Match the same responsive navigation contract as the pre-deploy browser gate.
@@ -1629,7 +1705,7 @@ with sync_playwright() as p:
         second.close()
         # Test genuine dark mode and reduced-motion CSS without changing study data.
         if THEME_PRESETS_EXPECTED:
-            page.locator("#theme select").select_option("midnight")
+            select_theme(page,theme_control(page,"#theme"),"midnight")
             expect(page.locator("html")).to_have_attribute("data-theme-preset","midnight")
         elif page.locator("html").get_attribute("data-theme")!="dark":
             page.locator("#theme").click()
@@ -1686,9 +1762,9 @@ with sync_playwright() as p:
         for theme in ("light","dark"):
             if THEME_PRESETS_EXPECTED:
                 preset="midnight" if theme=="dark" else "sky"
-                page.locator("#theme select").select_option(preset)
+                select_theme(page,theme_control(page,"#theme"),preset)
                 page.reload(wait_until="domcontentloaded")
-                expect(page.locator("#theme select")).to_have_value(preset)
+                expect_theme_preference(page,"#theme",preset)
                 expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
             else:
                 page.evaluate("(t)=>localStorage.setItem('nursing-theme',t)",theme)
