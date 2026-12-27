@@ -1,0 +1,128 @@
+# SarkariPe Nursing — scheduled carousel publisher
+
+This is a standalone publisher for the previously approved sky-blue five-slide
+carousel design. It reads only the existing nursing question bank and does not
+modify learner files, the website, existing CI, deployment configuration, or
+any study automations. It uses no paid model, paid image generator, or paid
+scheduler. A public repository with the standard GitHub-hosted runner and
+Meta's official Instagram API are required.
+
+## Schedule
+
+| IST | GitHub cron (UTC) |
+|---|---|
+| 06:00 | `30 0 * * *` |
+| 10:00 | `30 4 * * *` |
+| 14:00 | `30 8 * * *` |
+| 19:00 | `30 13 * * *` |
+| 21:00 | `30 15 * * *` |
+
+GitHub's schedule is best-effort, not a precise real-time guarantee. The script
+skips a slot if execution starts over 90 minutes late. Scheduled reruns and
+manual publishing are disabled. Manual runs are read-only account checks or
+preview renders, not live posts. Only scheduled executions can send a post, and
+only when the explicit activation variable is true.
+
+## One-time authorization and activation (owner)
+
+1. Open [Meta for Developers](https://developers.facebook.com/apps/) and create
+   or select an app owned by the SarkariPe account. Set up Instagram API with
+   Instagram Login. Authorize the professional account **@sarkaripe.nursing**
+   with the basic and content-publishing permissions documented by Meta,
+   currently `instagram_business_basic` and
+   `instagram_business_content_publishing`. App role/access and any required
+   Meta review or business verification depend on the app configuration.
+2. In the official Meta dashboard, obtain a suitable long-lived Instagram
+   access token. Never share it in chat, paste it into code, or commit it.
+   A vidIQ token is not interchangeable with a separate Meta app token.
+3. In this repository's **Settings → Secrets and variables → Actions**, add
+   repository **secret** `IG_ACCESS_TOKEN`. Add repository **variable**
+   `IG_API_VERSION` set to a currently supported API version shown by Meta
+   (format `vNN.0`). Leave `IG_PUBLISH_ENABLED` unset or false.
+4. Merge the reviewed workflow, then open Actions → **SarkariPe Nursing
+   Instagram carousels** → Run workflow. First run a dry preview with
+   `verify_account` false. Inspect the five images and source evidence.
+   Then choose `verify_account` true to check that the independently issued
+   token identifies the exact intended account. That check creates no post.
+5. After the dry run and authorization check succeed, set repository **variable**
+   `IG_PUBLISH_ENABLED` to the literal `true`. The next scheduled slot will
+   publish without interactive per-post confirmation. Disable this variable
+   immediately if you want to pause the live pipeline. Do not publish queued
+   vidIQ drafts for the same slots; preserve the existing separate editorial
+   automation as review-only. No workflow should publish twice to this account.
+
+The Instagram access token can expire or be revoked; renew the long-lived token
+in the secret store before expiry. No token or credential is printed to logs
+or written to Git. An expired token, wrong account, absent permission, or
+failed validation stops publication.
+
+## Content and rendering
+
+- The delivered layout adapts the actual approved sky-blue template with
+  Inter typography, original open-book logo, mint correct answer, Instagram
+  handle on question/answer slides, and the promotional end card.
+- Two independent source-based or recall-based questions are preferred,
+  with exam attribution from the published question-level source record.
+  If insufficient, the publisher may use existing original clinical-reference
+  practice marked **NORCET-style practice** (not a past-paper claim).
+  Unlabelled, unverified, unsupported, mismatched, lengthy or non-fitting
+  questions are excluded. This is deterministic reuse of existing authored
+  educational material, not a medical LLM or new clinical validation.
+- All questions have four distinct options; the answer must match the
+  labelled key. The explanation and takeaway are extracted from the
+  source record without generating unsupported claims. The source links
+  and question IDs are recorded for traceability, not advertised as
+  official verbatim exam questions.
+- Numerical promotion uses a dated verified snapshot only for seven days,
+  then falls back to non-numerical, truthful feature descriptions until
+  updated. No invented platform counts.
+- The selection rotates chapters, prioritizes attributed practice, and
+  never automatically selects a reserved/published exact stem or question
+  ID again. Two previously published Pediatrics stems are seeded; the
+  cardiovascular bank is excluded initially because the earlier cardiac
+  carousel's exact stems are not available for reconciliation. External
+  legacy/manual publications and semantic duplicates need additional
+  review; this is not a guarantee against all paraphrases.
+
+## State, public assets, and failure recovery
+
+A separate orphan branch `sarkaripe-social-publisher-state` records non-secret
+slot, question, evidence and publication IDs. The scheduler publishes five
+public JPEGs on a short-lived orphan ref under
+`sarkaripe-social-media/YYYY-MM-DD-HH`, then provides their public image URLs to
+Meta. After a confirmed publication it deletes only the temporary ref it
+created. Only the ledger remains in the durable branch. Uncertain or failed
+uploads intentionally retain the media ref for investigation; prune manually
+after reconciliation. GitHub may retain unreachable objects for a period.
+No image assets are committed to the website's default branch. A separate
+external deployment service may notice newly pushed branches; ensure its
+production branch stays main and exclude these prefixes from preview builds
+if needed. No deployment settings are modified by this change.
+
+Before sending `media_publish`, the publisher commits a write-ahead
+`publishing` marker. A lost response or crash is not retried blindly. A
+repeated or ambiguous slot refuses to create a second public post, and a
+missing access token cannot create anything. Inspect the account, Meta's
+container and media history and the state branch before manually reconciling
+an ambiguous status. Do not delete the state branch or remove used hashes to
+force a retry. A successful API response records the media ID and attempts
+a permalink lookup; a permalink lookup error does not trigger republishing.
+Git push operations never force-push the durable ledger or touch main.
+
+## Local / CI dry run
+
+Install Pillow, Inkscape, fontconfig and Inter (on Ubuntu, `python3-pil`,
+`inkscape`, `fonts-inter`). From repository root:
+```sh
+python3 -m unittest discover -s social_carousel -p 'test_*.py' -v
+python3 social_carousel/verify_daily.py
+python3 social_carousel/publisher.py --dry-run --slot 6
+```
+This creates five portrait JPEGs, caption and evidence in `social-preview/`.
+No network publishing, repository mutation, or secret is needed for a preview.
+The GitHub pull-request job validates the real bank across all five slots.
+
+Official setup references:
+- https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/content-publishing
+- https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login
+- https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule
