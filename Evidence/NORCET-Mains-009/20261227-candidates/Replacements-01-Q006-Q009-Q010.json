@@ -1,0 +1,62 @@
+[
+  {
+    "id": "NM09-006",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Open fracture wound photography clinical governance",
+    "stem": "A trauma nurse is asked to send an open-fracture wound image to an orthoplastic clinician at night. Which institutional arrangement is specified by NICE complex-fracture guidance?",
+    "opts": [
+      "An approved information-governance process for clinical wound photography available around the clock",
+      "A policy that permits clinical photos only during routine outpatient hours",
+      "Routine posting of wound photographs in public teaching groups",
+      "A policy allowing all personal messaging apps without patient-data safeguards"
+    ],
+    "rationales": [
+      "NICE recommends information-governance policies enabling staff to take and use open-fracture wound photographs for clinical decision-making 24 hours a day. This requires secure approved handling and clinical purpose.",
+      "Restricting the process to daytime clinics may delay necessary assessment.",
+      "Public posting is not the appropriate clinical image-sharing route and can compromise privacy.",
+      "Unrestricted personal messaging is not a substitute for approved clinical information governance."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng37/chapter/recommendations"
+  },
+  {
+    "id": "NM09-009",
+    "d": "M",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "AMD certification while treatment ongoing",
+    "stem": "An adult with age-related macular degeneration meets the eligibility criteria for certification of visual impairment but is receiving ongoing ophthalmic treatment. Which guidance-supported advice should the nurse give?",
+    "opts": [
+      "Arrange certification now rather than waiting until active treatment ends",
+      "Delay all certification until every planned injection has been completed",
+      "Certification is unavailable to anyone with AMD",
+      "Only certify impairment if the patient refuses further treatment"
+    ],
+    "rationales": [
+      "NICE recommends offering certification of visual impairment once an eligible person with AMD meets the criteria, even during active treatment. Access to support need not wait for treatment completion.",
+      "Ongoing treatment is not a reason to delay certification when criteria have already been met.",
+      "AMD may result in eligible visual impairment.",
+      "Accepting treatment does not remove eligibility for support."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng82/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-010",
+    "d": "M",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Cisplatin-lowered selenium and uncertain supplementation benefit",
+    "stem": "A patient receiving cisplatin asks whether a selenium supplement is proven to prevent the medicine's side effects because selenium levels can fall during treatment. What is the most accurate counselling?",
+    "opts": [
+      "Cisplatin can lower selenium levels, but evidence for selenium supplements preventing chemotherapy adverse effects is insufficient",
+      "All patients on cisplatin require high-dose selenium as standard toxicity prophylaxis",
+      "A reduction in selenium establishes that antineoplastic therapy has failed",
+      "Selenium supplementation can replace the prescribed toxicity-monitoring plan"
+    ],
+    "rationales": [
+      "NIH ODS notes cisplatin can reduce selenium in serum and hair. Evidence that selenium supplements reliably lessen chemotherapy side effects remains insufficient, so any supplementation should be discussed with the treating team.",
+      "A consistent indication and high-dose preventive regimen are not established.",
+      "Selenium levels alone do not establish cancer-treatment response.",
+      "Supplement use does not replace laboratory monitoring and supportive oncology care."
+    ],
+    "src": "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "NM09-017",
+    "d": "E",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Birth Waiting Home end of stay and postpartum location",
+    "stem": "A woman staying at an NHM Birth Waiting Home asks whether she and her newborn should return to the home after childbirth for routine postnatal care. What does the 2026 Indian guidance specify?",
+    "opts": [
+      "Birth Waiting Home stay ends at transfer for delivery; postnatal care is provided by the health facility",
+      "All mothers and newborns must return to the waiting home immediately after birth",
+      "The waiting home replaces postnatal clinical assessment",
+      "The waiting home is the designated site for all emergency newborn treatment"
+    ],
+    "rationales": [
+      "The 2026 NHM guidelines describe the home as a pre-delivery accommodation linked to a health facility. Stay ends when the woman transfers for delivery; the mother and newborn receive postpartum care at the health facility under applicable programmes.",
+      "Return after birth is not the stated routine postnatal care arrangement.",
+      "Birth Waiting Homes do not replace facility-based postnatal clinical care.",
+      "Emergency newborn treatment requires the appropriate clinical facility and skilled personnel."
+    ],
+    "src": "https://nhm.gov.in/pdf/2026/Guidelines-%20MH/BWH-Book.pdf"
+  },
+  {
+    "id": "NM09-018",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Birth Waiting Home transfer travel time",
+    "stem": "A district is considering a Birth Waiting Home outside a delivery facility, in a location with seasonal road closures. Under India's 2026 operational guidance, which transport condition should be satisfied?",
+    "opts": [
+      "Transfer to the linked delivery point within 30 minutes in all weather conditions",
+      "Transfer within two hours only during dry weather",
+      "Transfer within 24 hours if a relative can provide a vehicle",
+      "No specific transfer linkage is needed beyond a phone contact"
+    ],
+    "rationales": [
+      "The guidelines require an outside-premises Birth Waiting Home to have a transfer arrangement reaching its linked delivery point within 30 minutes under all weather conditions. This supports timely obstetric access.",
+      "Dry-weather performance alone does not meet the all-weather requirement.",
+      "A 24-hour arrangement would not support urgent maternal access.",
+      "A phone contact alone does not demonstrate a reliable transport pathway."
+    ],
+    "src": "https://nhm.gov.in/pdf/2026/Guidelines-%20MH/BWH-Book.pdf"
+  },
+  {
+    "id": "NM09-019",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Stroke rehabilitation longitudinal re-engagement",
+    "stem": "A stroke survivor completed initial rehabilitation several months ago but now reports declining ability to perform a task that was previously manageable. Which care principle is emphasized in the 2026 AHA/ASA rehabilitation guidance?",
+    "opts": [
+      "Periodically reassess function and re-engage therapy when new needs arise",
+      "Exclude the patient from rehabilitation because the first course is complete",
+      "Restart the exact original plan without clinical reassessment",
+      "Wait for a new stroke before offering any rehabilitation referral"
+    ],
+    "rationales": [
+      "AHA/ASA emphasizes periodic reassessment and re-engagement in rehabilitation at different points to address new goals and prevent functional decline. The plan is tailored to current needs.",
+      "Completion of early rehabilitation does not rule out later benefit.",
+      "Reusing the identical plan without assessment may miss the changed needs.",
+      "Functional deterioration can justify reassessment even without another stroke."
+    ],
+    "src": "https://professional.heart.org/en/science-news/2026-guideline-for-adult-stroke-rehabilitation-and-recovery/top-things-to-know"
+  },
+  {
+    "id": "NM09-020",
+    "d": "D",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Galleri study sensitivity interpretation by stage",
+    "stem": "A nurse reads the FDA assessment of a multi-cancer detection test and notes that sensitivity tended to be higher for advanced cancer than for earlier cancer. Which interpretation should be included when describing its screening limitations?",
+    "opts": [
+      "A negative result may miss earlier-stage cancers; sensitivity is not constant across stages",
+      "Every cancer stage has identical detection probability because the test uses one blood draw",
+      "Higher detection in advanced-stage disease establishes that the test prevents all cancer deaths",
+      "Sensitivity is the proportion of cancer-free people with a negative test"
+    ],
+    "rationales": [
+      "FDA states that sensitivity varied by cancer type and stage, tending to increase at more advanced stages. Negative screening results cannot rule out cancer, and other recommended screening and assessment remain important.",
+      "The test method does not guarantee equal sensitivity across disease stages.",
+      "Detection performance alone does not establish a mortality benefit.",
+      "That definition describes specificity, not sensitivity."
+    ],
+    "src": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+  }
+]
