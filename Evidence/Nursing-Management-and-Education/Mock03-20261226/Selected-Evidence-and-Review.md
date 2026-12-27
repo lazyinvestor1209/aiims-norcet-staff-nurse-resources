@@ -13,14 +13,14 @@ Isolated draft checkpoint 0b7b8834b1320d1109a9740be6bc5be683017bfd. Candidate fi
 - Clinical/source review of all directions and correct keys, expanded previous 60 candidate distractor rationales; no external protected question copying.
 - Public bank is selected final only. Candidate archive non-scoring and must not be blindly promoted.
 
-## Topic-level coaching research (internal evidence, not clinical citation)
+## Topic-level coaching research (non-scoring audit, not clinical citation)
 
-Five-provider searches for Nursing Management/Education NORCET practice. Public metadata inspected; no item-level playback or timestamps verified:
-- Nursing Wallah/PW public latest free nursing MCQ videos and management-topic education catalogue: https://www.youtube.com/watch?v=q4pI8nzTclw and https://www.pw.live/nursing/exams/top-5-videos-nursing-management-medical-surgical-nursing-norcet. General relevance, no verified item match.
-- Utkarsh public nursing channel feed/MCQ offering: https://t.me/s/utkarshnursingclasses and https://utkarsh.com/courses/details/norcet-11-mcqs-batch-from-studio-23226. General nursing practice; no chapter-specific item playback verified.
-- NPrep study-topic guide https://nprep.in/blogs/nursing-research-management-for-norcet: coverage of management exam domains only; no copying or item timestamp.
-- Adda247 Nursing management topic session https://www.youtube.com/watch?v=Zyu4mJZkULU: mixed microbiology/nutrition/management; description supports relevant topic-level practice, no match to exact questions.
-- Vijay Education channel https://www.youtube.com/channel/UC21CWNbgiZhbNhNP2E4C_JA: primarily nursing entrance content; no equivalent chapter management/education item-level coverage located.
+Five-provider searches for Nursing Management/Education NORCET practice. Public metadata inspected; no item-level playback or timestamps verified. Provider names are retained for audit transparency without external links:
+- Nursing Wallah/PW: public free nursing MCQ videos and management-topic education catalogue; video identifier q4pI8nzTclw. General relevance, no verified item match.
+- Utkarsh: public nursing channel feed and NORCET 11 MCQs batch description. General nursing practice; no chapter-specific item playback verified.
+- NPrep: nursing research and management exam-domain study-topic guide. Topic coverage only; no copying or item timestamp.
+- Adda247 Nursing: mixed microbiology, nutrition and management session by Vivek Sir, video identifier Zyu4mJZkULU. Description supports relevant topic-level practice, no exact item match.
+- Vijay Education: channel identifier UC21CWNbgiZhbNhNP2E4C_JA. Primarily nursing entrance preparation; no equivalent chapter management/education item-level coverage found.
 
 ## Final selected source
 
