@@ -1,0 +1,102 @@
+[
+  {
+    "id": "NM08-072",
+    "d": "M",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Primary versus secondary vision rehabilitation functions",
+    "stem": "A district eye-care network is implementing WHO's 2026 integrated vision rehabilitation planning guide. Which function can be included at the primary-care level for people with irreversible visual impairment?",
+    "opts": [
+      "Functional screening and simple non-optical aids such as bold-line writing pens",
+      "Complex optical device prescription for every patient without specialist assessment",
+      "Retinal surgery independent of a trained surgeon",
+      "Excluding all assistive aids until a tertiary service is available"
+    ],
+    "rationales": [
+      "The WHO planning example places screening, functional assessment and simple non-optical aids at primary care. More specialized assessments and optical prescriptions may be arranged at higher levels.",
+      "More complex optical needs may require specialist evaluation.",
+      "Retinal surgery is not a primary-care rehabilitation function.",
+      "Simple aids and triage can improve access while referral is arranged."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/blindness-and-visual-impairment/info-sheet_integrated-vision-rehabilitation_web.pdf"
+  },
+  {
+    "id": "NM08-074",
+    "d": "M",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Semantic negation in clinical data extraction",
+    "stem": "A nurse researcher derives a history-of-falls variable from free-text records. The electronic extractor codes both 'fallen twice' and 'denies any falls' as positive because both contain the word falls. Under NICE's real-world evidence framework, what should be improved and documented?",
+    "opts": [
+      "Rules that account for semantic context such as negation before extracting a variable",
+      "Removing all notes containing the word falls regardless of meaning",
+      "Increasing the sample size without correcting the classification rule",
+      "Treating each word occurrence as an additional clinical fall event"
+    ],
+    "rationales": [
+      "A reproducible extraction rule should distinguish affirmative statements from negation and consider the time context. Otherwise, a text mention can be interpreted incorrectly as a real clinical event.",
+      "Removal of all relevant notes loses potential accurate information.",
+      "More observations do not remove systematic classification error.",
+      "Repeated mentions can describe the same event or deny that it occurred."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ecd9/resources/nice-realworld-evidence-framework-pdf-1124020816837"
+  },
+  {
+    "id": "NM08-077",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Paclitaxel transient diffuse musculoskeletal pain",
+    "stem": "A person receiving paclitaxel for cancer reports new diffuse aches in the back, hips and legs beginning about two days after infusion. There are no focal emergency symptoms. Which recognized toxicity should the nurse consider while notifying the treatment team and checking other possible causes?",
+    "opts": [
+      "Paclitaxel-associated diffuse arthralgia and myalgia syndrome",
+      "A definitive bone metastasis in every patient with these symptoms",
+      "A skin reaction limited to the infusion site",
+      "An established diagnosis of bacterial joint infection without assessment"
+    ],
+    "rationales": [
+      "Paclitaxel can cause a characteristic diffuse musculoskeletal pain syndrome that begins one or two days after infusion and usually lasts several days. Clinical assessment is necessary, particularly for severe, persistent or focal symptoms.",
+      "Timing and diffuse pain support a drug effect but do not by themselves exclude or diagnose cancer spread.",
+      "The described distribution is not localized to an infusion site.",
+      "Joint infection cannot be diagnosed solely from generalized aching."
+    ],
+    "src": "https://www.cancer.gov/about-cancer/treatment/side-effects/pain/pain-hp-pdq"
+  },
+  {
+    "id": "NM08-079",
+    "d": "E",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Excess zinc and magnesium absorption",
+    "stem": "An adult reports using an unusually high-dose zinc supplement supplying 142 mg daily without professional advice. Besides the well-known risk to copper status, which mineral balance may be disturbed at this very high intake according to NIH ODS?",
+    "opts": [
+      "Magnesium",
+      "Chloride as the sole established effect",
+      "Iodine through permanent destruction of the thyroid",
+      "Fluoride exclusively"
+    ],
+    "rationales": [
+      "NIH ODS notes that very high supplemental zinc intake may interfere with magnesium absorption and balance. High-dose supplementation needs review because adverse effects can occur; the quantity described is not a recommended supplement dose.",
+      "Chloride depletion is not the additional interaction identified here.",
+      "This intake does not establish irreversible thyroid destruction.",
+      "Fluoride is not the cited mineral interaction."
+    ],
+    "src": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+  },
+  {
+    "id": "NM08-080",
+    "d": "M",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "Hepatitis A immune globulin repeat interval for longer travel",
+    "stem": "A patient for whom hepatitis A immune globulin is clinically indicated as pre-exposure protection is planning a stay lasting longer than two months. Which repeat-dose interval does the CDC October 2026 clinical-care guidance specify for this situation?",
+    "opts": [
+      "Repeat the 0.2 mL/kg dose every two months as indicated",
+      "Repeat the 0.2 mL/kg dose every 24 hours throughout travel",
+      "A single 0.1 mL/kg dose provides permanent protection regardless of travel length",
+      "Repeat the dose only ten years later"
+    ],
+    "rationales": [
+      "For longer travel, the CDC table specifies 0.2 mL/kg repeated every two months for immune globulin pre-exposure prophylaxis. Individual indications and vaccination options should be reviewed by the travel-health clinician.",
+      "Daily injections are not the recommended regimen.",
+      "Passive immunoglobulin provides temporary protection, and the lower dose is for shorter travel in this table.",
+      "A ten-year interval does not address short-lived passive protection."
+    ],
+    "src": "https://www.cdc.gov/hepatitis-a/hcp/clinical-care/"
+  }
+]
