@@ -231,7 +231,7 @@ def verify_compact_challenges(page):
     expect(page.locator("#home .hero-exam-category")).not_to_contain_text("HPRCA")
     brand=page.locator(".topbar .brand")
     assert brand.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)") >= (18 if page.viewport_size["width"]>700 else 15)
-    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===(document.documentElement.dataset.theme==='dark'?'rgb(143, 209, 255)':'rgb(29, 113, 184)')")
+    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===getComputedStyle(document.querySelector('#home .hero-actions .cta')).backgroundColor")
     daily=page.locator("#daily-study")
     expect(daily.locator(".study-streak")).to_be_visible(timeout=30000)
     if page.viewport_size["width"]>=1100:
@@ -264,6 +264,7 @@ def verify_compact_challenges(page):
     action_ref=insights.locator(".learning-actions > a")
     face=lambda loc: loc.evaluate("e=>{const s=getComputedStyle(e,'::before'),a=getComputedStyle(e);return [s.backgroundColor,s.borderRadius,s.top,s.bottom,a.fontSize,a.fontWeight,a.lineHeight]}")
     reference_face=face(action_ref)
+    assert reference_face[2:4]==['6px','6px'], 'Ordinary actions must draw a compact 32px face inside a 44px hit area'
     for action in (weekly.locator(".panel-text-link"),page.locator("#recent-panel .personal-preview-link")):
         expect(action).to_be_visible()
         assert action.bounding_box()["height"]>=44 and face(action)==reference_face
@@ -681,7 +682,7 @@ def verify_master_series(page, inventory):
             expect(more.locator(".nav-more-links")).to_be_hidden()
         start=card.get_by_role("button",name="Start new test")
         assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
-        assert start.evaluate("e=>getComputedStyle(e,'::before').top")=="3px"
+        assert start.evaluate("e=>{const s=getComputedStyle(e,'::before');return [s.top,s.bottom]}")==["6px","6px"]
         assert exam.locator(".series-overview").evaluate("e=>getComputedStyle(e).backgroundColor")==card.evaluate("e=>getComputedStyle(e).backgroundColor")
         theme_picker=exam.locator("#theme-slot .theme-preset-trigger")
         theme_menu=exam.locator("#theme-slot .theme-preset-menu")
