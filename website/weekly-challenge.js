@@ -28,19 +28,19 @@ function mountWeeklyChallenge(){
  if(document.documentElement.dataset.initialPage==='inner')return;
  const source=document.getElementById('chapter-insights-panel')||document.getElementById('performance-panel');
  if(!source||document.getElementById('weekly-challenge-panel'))return;
- const panel=node('details',undefined,'study-panel');panel.id='weekly-challenge-panel';panel.open=true;
+ const panel=node('details',undefined,'study-panel');panel.id='weekly-challenge-panel';
  const body=node('div',undefined,'study-panel-body');panel.append(node('summary','Weekly NORCET practice challenge'),body);source.after(panel);
  let metrics=null;
  function render(){
   body.replaceChildren();const window=WeeklyChallenge.weekWindow(),paper=WeeklyChallenge.choose(metrics,window,WeeklyChallenge.readChoice(localStorage));
   const fmt=n=>new Date(n).toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short'});
-  body.append(node('p','Week of '+fmt(window.start)+' – '+fmt(window.end-1)+' (India time)','muted'),node('p','Personal results stay on this browser. Shared national leaderboard and percentile are not available yet.','muted'));
-  if(!paper){body.append(node('p',metrics?'A released full-syllabus Mains mock is not available for this week yet.':'Checking the released mock series…','muted'));return}
+  const card=node('article',undefined,'learning-card');card.append(node('span','Week of '+fmt(window.start)+' – '+fmt(window.end-1)+' · IST','learning-label'));body.append(card);
+  if(!paper){card.append(node('p',metrics?'A released full-syllabus Mains mock is not available for this week yet.':'Checking the released mock series…','muted'));return}
   WeeklyChallenge.remember(localStorage,paper,window);const rows=WeeklyChallenge.attempts(localStorage,paper,window);
-  body.append(node('h3',paper.title||'NORCET Mains practice mock'),node('p','160 questions · 180 minutes · Four timed sections · Negative marking','muted'));
-  if(rows.length){const best=rows[0];body.append(node('strong','Best this week: '+best.outcome.score.toFixed(2)+' / 160'),node('p',rows.length+' completed attempt'+(rows.length===1?'':'s')+' on this paper','muted'))}
-  else body.append(node('p','No completed attempts this week.','muted'));
-  const link=node('a','Open full-syllabus mock series →','panel-text-link');link.href='./master-series.html?paper='+encodeURIComponent(paper.path);body.append(link);
+  card.append(node('h3',paper.title||'NORCET Mains practice mock'),node('p','160 questions · 180 minutes · Four timed sections · Negative marking','muted'));
+  if(rows.length){const best=rows[0];card.append(node('strong','Best this week: '+best.outcome.score.toFixed(2)+' / 160'),node('p',rows.length+' completed attempt'+(rows.length===1?'':'s')+' on this paper','muted'))}
+  else card.append(node('p','No completed attempts this week.','muted'));
+  const link=node('a','Open full-syllabus mock series →','panel-text-link');link.href='./master-series.html?paper='+encodeURIComponent(paper.path);card.append(link);card.append(node('p','Personal results stay on this browser. Shared national leaderboard and percentile are not available yet.','muted'));
  }
  render();Promise.resolve(getMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{metrics={};render()});
  document.addEventListener('study-history-change',render);window.addEventListener('focus',render);window.addEventListener('storage',render);

@@ -31,13 +31,15 @@
   if(!Number.isFinite(d.getTime())||d.getUTCFullYear()<1000||d.getUTCFullYear()>9999)return null;
   return d.toISOString().slice(0,10);
  }
- function answerCount(routine,day){
+ function answerCount(routine,day,forStreak=false){
   const row=routine?.days?.[day];
   if(!row||typeof row!=='object'||Array.isArray(row))return 0;
   let count=0;
-  for(const ids of Object.values(row)){
+  for(const [bank,ids] of Object.entries(row)){
    if(!Array.isArray(ids))continue;
-   count+=new Set(ids.filter(id=>typeof id==='string'&&id.trim())).size;
+   const excluded=routine?.streakDeferred?.[day]?.[bank];
+   const deferred=forStreak&&Array.isArray(excluded)?new Set(excluded):null;
+   count+=new Set(ids.filter(id=>typeof id==='string'&&id.trim()&&!deferred?.has(id))).size;
   }
   return count;
  }
@@ -75,7 +77,7 @@
   const dates=new Set(readRecordedDays(store));
   const days=routine?.days;
   if(days&&typeof days==='object'&&!Array.isArray(days)){
-   for(const day of Object.keys(days))if(dayOrdinal(day)!==null&&answerCount(routine,day)>0)dates.add(day);
+   for(const day of Object.keys(days))if(dayOrdinal(day)!==null&&answerCount(routine,day,true)>0)dates.add(day);
   }
   // Accept one recorded future civil day to preserve a streak after westbound date-line travel.
   // Do not accept distant future records or invent missing days.
@@ -92,7 +94,7 @@
   });
   return {current,longest,today,todayDone:unique.has(todayOrd),solvedToday:answerCount(routine,today),recentDays,travelAhead:latest===todayOrd+1};
  }
- function renderStudyStreak({routine={},getRoutine,store,now}={}){
+ function renderStudyStreak({routine={},getRoutine,store,now,readOnly=false}={}){
   const doc=typeof document==='object'?document:null;if(!doc)return null;
   const el=(tag,text,cls)=>{const n=doc.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
   const section=el('section',undefined,'study-streak');section.setAttribute('aria-label','Daily study streak');
@@ -103,8 +105,8 @@
   const week=el('ol',undefined,'streak-week');week.setAttribute('aria-label','Last seven local calendar days');section.append(week);
   const detail=el('p',undefined,'streak-detail'),status=el('p',undefined,'streak-status');
   status.setAttribute('role','status');status.setAttribute('aria-live','polite');status.setAttribute('aria-atomic','true');
-  const action=el('button','I studied today','streak-check-in');action.type='button';
-  section.append(detail,action,status);
+  const action=readOnly?null:el('button','I studied today','streak-check-in');
+  section.append(detail);if(action){action.type='button';section.append(action)}section.append(status);
   const fmtDay=new Intl.DateTimeFormat('en-IN',{weekday:'short',timeZone:'UTC'});
   const fmtDate=new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'short',timeZone:'UTC'});
   const dayDate=day=>new Date(dayOrdinal(day)*DAY_MS);
@@ -125,11 +127,10 @@
     week.append(item);
    }
    detail.textContent=state.solvedToday.toLocaleString('en-IN')+' '+(state.solvedToday===1?'answer':'answers')+' recorded today.';
-   action.textContent=state.todayDone?'Today counted ✓':'I studied today';
-   action.setAttribute('aria-disabled',String(state.todayDone));
-   status.textContent=state.todayDone?'You studied today. Keep your routine going at your own pace.':state.travelAhead?'Your previously recorded study date is preserved. Check in after studying on your local date.':state.current?'Study a question or check in after studying to keep your streak.':'Start with one question or check in after studying.';
+   if(action){action.textContent=state.todayDone?'Today counted ✓':'I studied today';action.setAttribute('aria-disabled',String(state.todayDone))}
+   status.textContent=readOnly?(state.todayDone?'Study recorded today.':state.travelAhead?'Previously recorded local study date preserved.':'No study recorded for today.'):state.todayDone?'You studied today. Keep your routine going at your own pace.':state.travelAhead?'Your previously recorded study date is preserved. Check in after studying on your local date.':state.current?'Study a question or check in after studying to keep your streak.':'Start with one question or check in after studying.';
   }
-  action.onclick=()=>{
+  if(action)action.onclick=()=>{
    refresh();
    if(state?.todayDone)return;
    const result=recordStudyDay('check-in',{store,now:typeof now==='function'?now():now||new Date()});

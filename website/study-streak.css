@@ -10,7 +10,7 @@
 .study-streak .streak-day[aria-current="date"]{border-color:var(--accent,#4f46e5)}
 .study-streak .streak-weekday,.study-streak .streak-date{font-size:10px;line-height:1.15;color:var(--muted,#64748b);white-space:nowrap}
 .study-streak .streak-symbol{display:grid;place-items:center;min-width:22px;min-height:22px;font-size:16px;line-height:1;border-radius:50%;font-weight:700}
-.study-streak .streak-day[data-status="done"] .streak-symbol{color:var(--good,#166534);background:var(--good-bg,#e5f5e9)}
+.study-streak .streak-day[data-status="done"] .streak-symbol{color:#fff;background:#008000}
 .study-streak .streak-day[data-status="today"] .streak-symbol{color:var(--accent,#4f46e5)}
 .study-streak .streak-detail,.study-streak .streak-status{margin:6px 0 0;font-size:12px;line-height:1.45;color:var(--muted,#64748b)}
 .study-streak .streak-check-in{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:7px 12px;margin-top:8px;border-radius:8px;border:1px solid transparent;background:var(--ambient-primary,var(--accent,#4f46e5));color:var(--ambient-primary-ink,#fff);font:inherit;font-size:13px;font-weight:650;cursor:pointer;transition:filter .15s ease}
@@ -19,3 +19,11 @@
 .study-streak .streak-check-in:focus-visible{outline:2px solid var(--accent,#4f46e5);outline-offset:3px}
 @media (pointer:coarse){.study-streak .streak-check-in{min-height:44px}}
 @media (prefers-reduced-motion:reduce){.study-streak .streak-check-in{transition:none}}
+
+/* Metrics uses the same read-only streak card and one compact row of video controls. */
+#metrics .metrics-streak{margin:8px 0 10px;padding:12px}
+#metrics .metric-video-actions{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:6px;min-width:0}
+#metrics .metric-video-actions>.panel-text-link,.studio-react #metrics .metric-video-actions>.panel-text-link{min-height:36px;width:auto;max-width:100%;padding:4px 7px;font-size:11px;margin:0}
+#metrics .chapter-video-row>.panel-text-link,.studio-react #metrics .chapter-video-row>.panel-text-link{min-height:36px;padding:4px 7px;font-size:11px}
+#metrics .chapter-video-note{margin:0 0 6px}
+@media (max-width:600px),(pointer:coarse){#metrics .metric-video-actions>.panel-text-link,.studio-react #metrics .metric-video-actions>.panel-text-link,#metrics .chapter-video-row>.panel-text-link,.studio-react #metrics .chapter-video-row>.panel-text-link{min-height:44px}}

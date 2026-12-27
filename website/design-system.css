@@ -22,9 +22,9 @@
   --ds-priority-important-bg:#eaf3ff;
   --ds-priority-important-ink:#1d4f91;
   --ds-priority-important-border:#a7c8ef;
-  --ds-priority-high-bg:#fff1d6;
-  --ds-priority-high-ink:#8c4a0e;
-  --ds-priority-high-border:#e5bc79;
+  --ds-priority-high-bg:#f0ebfa;
+  --ds-priority-high-ink:#5b4188;
+  --ds-priority-high-border:#cabeeb;
   --ds-radius:9px;
   --ds-gap:8px;
   --ds-card-pad:10px;
@@ -43,9 +43,9 @@ html[data-theme=dark]{
   --ds-priority-important-bg:#253953;
   --ds-priority-important-ink:#b7d6ff;
   --ds-priority-important-border:#5477aa;
-  --ds-priority-high-bg:#48331b;
-  --ds-priority-high-ink:#ffdda1;
-  --ds-priority-high-border:#9e7138;
+  --ds-priority-high-bg:#362b4d;
+  --ds-priority-high-ink:#d8c6fa;
+  --ds-priority-high-border:#745d9f;
 }
 /* Share the same blue with existing CSS and progressively mounted React shell.
    Do not redefine success, error, difficulty or exam timing colors. */
@@ -932,14 +932,38 @@ html.studio-react{
   content:"";
   display:inline-block;
   flex:none;
-  width:6px;
-  height:6px;
+  box-sizing:border-box;
+  width:8px;
+  height:8px;
   border:1.5px solid currentColor;
   border-radius:50%;
 }
-.studio-react .study-tag[data-kind="priority-important"]::before{border-radius:2px;background:currentColor}
-.studio-react .study-tag[data-kind="priority-high"]::before{border-radius:1px;transform:rotate(45deg);background:currentColor}
-.studio-react .study-tag[data-kind="priority-most"]::before{border-radius:1px;transform:rotate(45deg);background:currentColor;outline:1px solid currentColor;outline-offset:1px}
+.studio-react .study-tag[data-kind="priority-important"]::before{
+  border:0;border-radius:0;background:currentColor;
+  clip-path:polygon(12% 0,88% 0,88% 100%,50% 72%,12% 100%);
+}
+.studio-react .study-tag[data-kind="priority-high"]::before{
+  border:0;border-radius:0;background:currentColor;
+  clip-path:polygon(0 58%,50% 8%,100% 58%,82% 76%,50% 44%,18% 76%);
+}
+.studio-react .study-tag[data-kind="priority-most"]::before{
+  width:9px;height:9px;border:0;border-radius:0;background:currentColor;
+  clip-path:polygon(50% 0,64% 34%,100% 38%,73% 62%,81% 100%,50% 80%,19% 100%,27% 62%,0 38%,36% 34%);
+}
+/* Chapter heading and priority are independent readable items. Keep the title
+   and badge adjacent where space permits; multiline progress goes below. */
+.studio-react #progress-page #progress-list .completion-chapter>summary>div{
+  display:flex;flex-wrap:wrap;align-items:center;column-gap:7px;row-gap:3px;min-width:0;
+}
+.studio-react #progress-page #progress-list .completion-chapter>summary>div>strong{
+  flex:0 1 auto;min-width:0;overflow-wrap:anywhere;
+}
+.studio-react #progress-page #progress-list .completion-chapter>summary>div>.study-tag[data-role="priority"]{
+  flex:0 0 auto;margin:0;max-width:100%;align-self:center;
+}
+.studio-react #progress-page #progress-list .completion-chapter>summary>div>small{
+  order:2;flex:1 0 100%;margin:0;
+}
 
 /* Compact pointer-only study actions. Mobile retains the existing 44px targets;
    timed quiz answer rows, navigation, mode selection and timer are unchanged. */
@@ -986,3 +1010,72 @@ html.studio-react{
     .completion-check,.video-done-toggle,.collection-tool
   ){transition:background-color var(--ds-transition),border-color var(--ds-transition),color var(--ds-transition)}
 }
+
+/* Small routine CTAs: keep the previously tested 44px clickable box while
+   drawing a 36px compact button face. No change to timed-test UI or search inputs. */
+.studio-react #home #chapter-insights-panel .learning-actions > :is(a,button){
+  position:relative;isolation:isolate;box-sizing:border-box;
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:var(--ds-control);min-width:var(--ds-control);
+  padding:3px 10px;gap:5px;margin:0;
+  border:1px solid transparent;border-radius:var(--ds-radius);
+  background:transparent;box-shadow:none;
+  font-size:12px;font-weight:650;line-height:1.25;
+  color:var(--ink);text-decoration:none;transform:none;
+}
+.studio-react #home #chapter-insights-panel .learning-actions > :is(a,button)::before{
+  content:"";position:absolute;inset:3px 0;z-index:-1;pointer-events:none;
+  border:1px solid var(--line);border-radius:8px;background:var(--paper);
+}
+.studio-react #home #chapter-insights-panel .learning-actions > a{
+  color:var(--ds-on-action);
+}
+.studio-react #home #chapter-insights-panel .learning-actions > a::before{
+  background:var(--ds-action);border-color:var(--ds-action);
+}
+.studio-react #home #chapter-insights-panel .learning-actions > :is(a,button):is(:active,:hover){
+  background:transparent;border-color:transparent;transform:none;
+}
+@media(hover:hover) and (pointer:fine){
+  .studio-react #home #chapter-insights-panel .learning-actions > a:hover{
+    color:var(--ds-on-action);
+  }
+  .studio-react #home #chapter-insights-panel .learning-actions > a:hover::before{
+    background:var(--ds-action-hover);border-color:var(--ds-action-hover);
+  }
+  .studio-react #home #chapter-insights-panel .learning-actions > button:hover::before{
+    background:var(--ds-action-subtle);border-color:var(--ds-action);
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  .studio-react #home #chapter-insights-panel .learning-actions > :is(a,button)::before{
+    transition:background-color var(--ds-transition),border-color var(--ds-transition);
+  }
+}
+@media(forced-colors:active){
+  .studio-react #home #chapter-insights-panel .learning-actions > :is(a,button){
+    color:ButtonText;border-color:ButtonBorder;background:ButtonFace;
+  }
+  .studio-react #home #chapter-insights-panel .learning-actions > :is(a,button)::before{
+    display:none;
+  }
+}
+/* Secondary overview toggles and pending-video links can be compact on a
+   fine-pointer desktop. Mobile filter rows and their 44px targets stay intact. */
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  .studio-react #library .library-toolbar :is(#library-search-toggle,#library-panel-toggle),
+  .studio-react #progress-page #progress-filter-toggle,
+  .studio-react #metrics #metrics-filter-toggle{
+    width:var(--ds-control-compact);height:var(--ds-control-compact);
+    min-width:var(--ds-control-compact);min-height:var(--ds-control-compact);
+    flex:0 0 var(--ds-control-compact);padding:0;transform:none;
+  }
+  .studio-react :is(#library,#progress-page,#metrics) .filter-summary .quiet-action,
+  .studio-react :is(#home,#library,#progress-page,#metrics,#reader) .panel-text-link[data-pending-videos]{
+    min-height:var(--ds-control-compact);padding:4px 9px;font-size:12px;
+    line-height:1.25;transform:none;
+  }
+}
+.studio-react :is(#library,#progress-page,#metrics) .filter-summary .quiet-action:active,
+.studio-react :is(#library,#progress-page,#metrics) :is(#library-search-toggle,#library-panel-toggle,#progress-filter-toggle,#metrics-filter-toggle):active,
+.studio-react .panel-text-link[data-pending-videos]:active{transform:none}
