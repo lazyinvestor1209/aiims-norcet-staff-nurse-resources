@@ -1,0 +1,385 @@
+{
+  "status": "provisional non-scoring candidates; full-board, internal and peer review pending",
+  "questions": [
+    {
+      "id": "IPC-M04-20261227-061",
+      "d": "E",
+      "topic": "NHSN AU completed administration not incomplete",
+      "stem": "During an IV antibiotic infusion the line fails after a small amount enters the patient. The medication record documents an incomplete administration. Does NHSN AU count this administration in its completed antimicrobial days data?",
+      "opts": [
+        "No, an incomplete infusion is excluded under the AU reporting rule",
+        "Yes, every ordered antibiotic is counted",
+        "Yes, record it as two completed days",
+        "Yes, count the remaining amount as a later administration even if never given"
+      ],
+      "rationales": [
+        "The FAQ excludes incomplete doses and orders not administered. Clinicians must still document actual exposure and manage the interrupted treatment appropriately.",
+        "An order does not establish completed administration.",
+        "A partial dose is not two complete antimicrobial days.",
+        "Counting a dose that was never given produces inaccurate surveillance data."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-au.html"
+    },
+    {
+      "id": "IPC-M04-20261227-062",
+      "d": "M",
+      "topic": "NHSN AU same agent multiple route one total day",
+      "stem": "A patient receives a fully administered dose of ciprofloxacin intravenously in the morning and another orally in the evening in the same inpatient unit. How does NHSN AU count that calendar day?",
+      "opts": [
+        "One total ciprofloxacin day, with one IV and one digestive-route day",
+        "Two total ciprofloxacin days and no route entries",
+        "Only one oral-route day and zero IV days",
+        "No total day because the route changed"
+      ],
+      "rationales": [
+        "The same agent counts once in the total for the patient and location per day, while each eligible route actually used can be recorded separately.",
+        "Adding routes together would double-count the drug's total day.",
+        "The IV dose also contributes to the route-specific count.",
+        "A route change does not remove the completed drug administration."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-au.html"
+    },
+    {
+      "id": "IPC-M04-20261227-063",
+      "d": "D",
+      "topic": "NHSN AU same agent different wards facility total",
+      "stem": "An inpatient receives one completed meropenem dose on Ward A, then transfers to ICU and receives another meropenem dose on the same date. How should the NHSN AU record count the drug?",
+      "opts": [
+        "One antimicrobial day in each location and one facility-wide inpatient antimicrobial day",
+        "Two facility-wide antimicrobial days, one in the ICU only",
+        "One ward day plus one ICU day and zero facility-wide days",
+        "Two antimicrobial days per location and four facility-wide days"
+      ],
+      "rationales": [
+        "Location-level counts recognize the actual administration in both locations. Facility-wide reporting deduplicates the same patient and antimicrobial on the calendar date.",
+        "The facility-wide count should not double-count the same drug-day.",
+        "The facility-wide count still includes one eligible drug-day.",
+        "Neither duplicate dose nor transfer multiplies the day count in this way."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-au.html"
+    },
+    {
+      "id": "IPC-M04-20261227-064",
+      "d": "E",
+      "topic": "NHSN AU source eMAR BCMA only",
+      "stem": "A ward stewardship analyst is asked to use the most appropriate source for NHSN records of administered antimicrobial days. Which data should they extract?",
+      "opts": [
+        "Completed antimicrobial administration documented in eMAR or barcode medication administration records",
+        "Pharmacy orders even when the medication was never administered",
+        "The number of boxes delivered by a supplier",
+        "Patients' recalled use rather than medication administration records"
+      ],
+      "rationales": [
+        "The AU Option is based on electronically documented administration, not merely orders or dispensing.",
+        "Orders can be cancelled or withheld.",
+        "Supply quantities do not establish use by an individual patient.",
+        "Recall is not the specified validated electronic administration source."
+      ],
+      "src": "https://www.cdc.gov/nhsn/pdfs/pscmanual/11pscaurcurrent.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-065",
+      "d": "M",
+      "topic": "NHSN AU zero vs NA electronic capture distinction",
+      "stem": "The electronic system reliably captures a specific antibiotic route, but no doses were administered this month. Another route cannot be captured electronically. Which reporting distinction is correct?",
+      "opts": [
+        "Record zero for measured no use; report NA only for unavailable capture",
+        "Use NA in both situations because neither has a positive count",
+        "Leave both fields blank",
+        "Report one day for each to avoid a missing value"
+      ],
+      "rationales": [
+        "Zero represents an observed absence of administration when capture is reliable. NA means the relevant data cannot be collected, not that absence was observed.",
+        "This would confuse true zero with missing data.",
+        "The protocol requires a defined value rather than a blank.",
+        "Invented values distort surveillance."
+      ],
+      "src": "https://www.cdc.gov/nhsn/pdfs/pscmanual/11pscaurcurrent.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-066",
+      "d": "E",
+      "topic": "NHSN AU topical eye ear route exclusion",
+      "stem": "A patient receives an antibiotic ointment applied to the skin only. Should this be included in NHSN's AU reporting of antimicrobial days?",
+      "opts": [
+        "No; the AU Option excludes topical administration",
+        "Yes; all topical treatments are counted as IV days",
+        "Yes; count each application as a separate total day",
+        "Yes; topical and oral administration are the same route"
+      ],
+      "rationales": [
+        "NHSN accepts intravenous, intramuscular, digestive and respiratory routes in this option. Topical treatment is outside its scope.",
+        "A topical dose is not an intravenous administration.",
+        "The topical route is excluded, not converted to a dose count.",
+        "Topical and digestive routes are distinct."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-au.html"
+    },
+    {
+      "id": "IPC-M04-20261227-067",
+      "d": "M",
+      "topic": "NHSN AU observation patient physically inpatient location",
+      "stem": "A hospital has no separate observation unit. A patient recorded as observation status physically stays on an inpatient medical ward and receives a completed eligible antibiotic dose. How should NHSN AU data handle the dose?",
+      "opts": [
+        "Include it in the inpatient location and facility-wide inpatient records based on physical location",
+        "Exclude it solely because the billing status is observation",
+        "Count it only in a nonexistent separate observation unit",
+        "Count it as an outpatient clinic treatment without checking location"
+      ],
+      "rationales": [
+        "The AU FAQ bases eligibility on where the patient physically resides. Observation status does not exclude treatment given in an inpatient location.",
+        "Billing status alone is not the reporting rule.",
+        "A nonexistent unit cannot receive an actual administration record.",
+        "Incorrect location attribution distorts comparison."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-au.html"
+    },
+    {
+      "id": "IPC-M04-20261227-068",
+      "d": "D",
+      "topic": "NHSN AU days present versus daily census transfer",
+      "stem": "A patient spends the morning in ICU, moves to the medical ward and is there when the hospital conducts its once-daily census at midnight. Which NHSN AU count follows the definition?",
+      "opts": [
+        "One day present for each location; one conventional patient day in the census location",
+        "One day present only in the ICU and one patient day in both locations",
+        "Two patient days and two days present in the medical ward",
+        "Zero days present because a transfer occurred"
+      ],
+      "rationales": [
+        "Days present count presence at any time in each location; a patient day uses the once-daily census. Both location exposure and census attribution can therefore differ.",
+        "The patient was present in the ward as well, but the census occurred in only one location.",
+        "The patient cannot contribute two days present to the same location on one calendar date.",
+        "A transfer is explicitly captured in the days-present count."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-au.html"
+    },
+    {
+      "id": "IPC-M04-20261227-069",
+      "d": "E",
+      "topic": "NHSN AU facility-wide inpatient exclusion outpatient ED",
+      "stem": "A hospital also submits antibiotic use from its eligible separately mapped outpatient emergency department. Is the ED included in the NHSN facility-wide inpatient AU record?",
+      "opts": [
+        "No; submit eligible ED location data separately from the facility-wide inpatient record",
+        "Yes; every outpatient clinic is part of this inpatient summary",
+        "Yes; count each ED visit as two inpatient admissions",
+        "No; ED antimicrobial use must never be reported to NHSN"
+      ],
+      "rationales": [
+        "The facility-wide inpatient record includes inpatient locations only. Eligible ED data can be submitted separately as a location-specific record.",
+        "Other outpatient locations are not automatically included.",
+        "An outpatient visit is not two inpatient admissions.",
+        "Eligible outpatient ED use may be reported separately."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-au.html"
+    },
+    {
+      "id": "IPC-M04-20261227-070",
+      "d": "M",
+      "topic": "NHSN AU long half life only day administered",
+      "stem": "A prolonged-action antibiotic is prescribed and fully administered on Monday, with no doses on Tuesday or Wednesday. The drug remains in the patient's body throughout. How many antimicrobial days from these three dates enter NHSN AU for that specific agent?",
+      "opts": [
+        "One",
+        "Two",
+        "Three",
+        "Zero"
+      ],
+      "rationales": [
+        "The metric counts calendar dates of administration, not days when drug remains detectable. The same principle applies to longer-acting agents.",
+        "Residual drug on Tuesday is not a separate administration.",
+        "Drug exposure over three days is not three administrations under this measure.",
+        "The completed Monday dose contributes one day."
+      ],
+      "src": "https://www.cdc.gov/nhsn/pdfs/pscmanual/11pscaurcurrent.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-071",
+      "d": "E",
+      "topic": "NHSN AU location reporting SAAR capability",
+      "stem": "The stewardship team wants individual ward SAAR analysis, but only facility-wide inpatient antimicrobial-use totals have been submitted. What missing data does the team need?",
+      "opts": [
+        "Location-specific antimicrobial-use data",
+        "Only the hospital’s annual drug purchasing cost",
+        "Only the hospital’s patient satisfaction scores",
+        "A list of suppliers for each medication"
+      ],
+      "rationales": [
+        "NHSN SAAR models use location-level information. Facility-wide aggregate values cannot be separated back into individual ward records.",
+        "Costs cannot replace risk-adjusted use data.",
+        "Satisfaction scores do not measure antimicrobial exposure.",
+        "Supplier identity does not provide ward-level antimicrobial use."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-au.html"
+    },
+    {
+      "id": "IPC-M04-20261227-072",
+      "d": "M",
+      "topic": "NHSN target SAAR no national fixed goal",
+      "stem": "A hospital manager insists every ward must reach a SAAR of exactly 1.000 because this is a universal appropriate-use target. What is the correct stewardship interpretation?",
+      "opts": [
+        "There is no universal national SAAR goal; choose targets with clinical judgment and local priorities",
+        "A SAAR of 1.000 proves each prescription is appropriate",
+        "Any SAAR below 1.000 proves all treatment is insufficient",
+        "Every value above 1.000 is evidence of a prescribing error"
+      ],
+      "rationales": [
+        "SAAR compares observed with predicted use, not individual antibiotic appropriateness. Local stewardship goals and clinical context matter.",
+        "The ratio may equal the predicted amount even when some prescriptions are inappropriate.",
+        "Lower use can reflect beneficial stewardship or a different patient mix.",
+        "Higher values can identify areas for investigation but do not prove wrongdoing."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-au-2.html"
+    },
+    {
+      "id": "IPC-M04-20261227-073",
+      "d": "M",
+      "topic": "NHSN AU-CAD positive interpretation",
+      "stem": "The stewardship report shows a positive cumulative attributable difference (AU-CAD) for an antibiotic category. How should the team interpret the direction of this indicator?",
+      "opts": [
+        "It estimates the number of antimicrobial days to reduce to reach the selected SAAR target",
+        "It is the number of patients confirmed to have a healthcare infection",
+        "It is the number of days every individual treatment must be shortened",
+        "It shows the number of antimicrobial days to add to reach the target"
+      ],
+      "rationales": [
+        "A positive AU-CAD estimates how much aggregate use would need to decrease to reach the chosen target. It supports investigation, not automatic individual treatment changes.",
+        "AU-CAD measures use, not confirmed infection counts.",
+        "It cannot prescribe a specific reduction for every individual patient.",
+        "Adding days is the interpretation of a negative, not positive, AU-CAD."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-au-2.html"
+    },
+    {
+      "id": "IPC-M04-20261227-074",
+      "d": "D",
+      "topic": "NHSN AR different specimens noninvasive one monthly patient organism",
+      "stem": "A patient has the same reportable organism identified from urine on May 3, a wound on May 18 and a lower respiratory specimen on May 26. All are noninvasive sources. How many AR events for that patient-organism are ordinarily reported for that calendar month?",
+      "opts": [
+        "One noninvasive AR event",
+        "Three separate AR events solely because sources differ",
+        "Two AR events because respiratory specimens are always counted separately",
+        "Zero because more than one specimen exists"
+      ],
+      "rationales": [
+        "The AR Option limits noninvasive reports to one per patient per organism per calendar month across those sources. Clinical care may still use all appropriate results.",
+        "Separate sample sites do not automatically permit additional events within the same month.",
+        "Lower respiratory samples are part of the noninvasive grouping.",
+        "The first qualifying noninvasive result should still be reported."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-ar.html"
+    },
+    {
+      "id": "IPC-M04-20261227-075",
+      "d": "E",
+      "topic": "NHSN AR noninvasive duplicate reset by month boundary",
+      "stem": "A patient has a reportable same-organism noninvasive culture at the end of April and another eligible noninvasive culture at the beginning of May. What does the NHSN AR calendar-month rule allow?",
+      "opts": [
+        "A new event in May because the noninvasive duplicate rule does not carry across calendar months",
+        "Suppress the May result automatically for fourteen days after April",
+        "Never report the same organism again in that patient",
+        "Report three events for the two specimens"
+      ],
+      "rationales": [
+        "The noninvasive duplicate rule is calendar-month based; a qualifying specimen in a new month can be reported.",
+        "The rolling fourteen-day approach concerns invasive specimens, not this noninvasive rule.",
+        "There is no lifetime suppression of this organism.",
+        "Two specimens cannot create three events under the stated rule."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-ar.html"
+    },
+    {
+      "id": "IPC-M04-20261227-076",
+      "d": "M",
+      "topic": "NHSN AR same day noninvasive source selection priority",
+      "stem": "A patient's first eligible noninvasive AR cultures of the month identify the same organism from a urine sample and a lower respiratory specimen on the same date. Which source has priority in NHSN's source selection order?",
+      "opts": [
+        "The lower respiratory specimen",
+        "The urine sample in every case",
+        "A wound sample that was never collected",
+        "Both sources as two independent events"
+      ],
+      "rationales": [
+        "The FAQ lists lower respiratory before urine, then skin/soft tissue/wound/musculoskeletal categories. Only one eligible noninvasive event is ordinarily selected for each patient-organism-month.",
+        "Urine follows lower respiratory in that source ordering.",
+        "An uncollected sample cannot be reported.",
+        "Reporting both violates the one-event monthly rule for that organism."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-ar.html"
+    },
+    {
+      "id": "IPC-M04-20261227-077",
+      "d": "E",
+      "topic": "NHSN AR invasive prior other facility exclusion calculation",
+      "stem": "A patient transfers to a new hospital with a positive blood culture result from the referring hospital. When the new hospital determines its own NHSN AR invasive duplicate window, what applies to the result from the other facility?",
+      "opts": [
+        "It is not included in this reporting facility's duplicate-window calculation",
+        "It is automatically the new hospital’s first reportable AR event",
+        "It permanently prevents any local AR reporting of that organism",
+        "It must be counted as two prior local positive specimens"
+      ],
+      "rationales": [
+        "The AR protocol limits this duplicate logic to eligible specimens collected within the reporting facility. The outside culture remains clinically relevant but is not a local collection.",
+        "The outside specimen was not collected within the reporting facility.",
+        "There is no permanent suppression based on an external result.",
+        "Duplicating an external result creates false surveillance data."
+      ],
+      "src": "https://www.cdc.gov/nhsn/pdfs/pscmanual/11pscaurcurrent.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-078",
+      "d": "M",
+      "topic": "NHSN AR data suppression low percent tested investigation",
+      "stem": "A stewardship analyst sees unexpectedly low percent-tested values for a routinely tested antibiotic in resistance surveillance. The laboratory selectively suppresses some susceptibility results from clinical display. What is a suitable next action?",
+      "opts": [
+        "Verify whether selective reporting is hiding results and arrange complete surveillance data extraction with laboratory and IT teams",
+        "Assume all unreported results are resistant",
+        "Stop testing that antibiotic to make the report consistent",
+        "Replace hidden results with susceptible values without verification"
+      ],
+      "rationales": [
+        "Selective or cascade reporting can suppress available results from the clinical view. Complete data should be extracted for surveillance while retaining appropriate clinician-facing stewardship practices.",
+        "Missing display values are not automatically resistant.",
+        "Stopping indicated testing would not repair the reporting issue.",
+        "Invented susceptible results bias resistance estimates."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-ar.html"
+    },
+    {
+      "id": "IPC-M04-20261227-079",
+      "d": "E",
+      "topic": "NHSN AR report resistance without onsite testing",
+      "stem": "A small hospital sends susceptibility testing to a contracted reference laboratory instead of testing on site. What is the key requirement for NHSN AR submission?",
+      "opts": [
+        "Have electronic access to the required complete data and submit them using the approved reporting format",
+        "The facility is automatically ineligible if testing is off-site",
+        "Manually estimate resistant isolates from pharmacy consumption",
+        "Submit only the referring clinician’s impression of each susceptibility result"
+      ],
+      "rationales": [
+        "The AR option requires electronic access to necessary data and standardized submission. Testing can be conducted elsewhere when these reporting requirements are met.",
+        "On-site laboratory testing is not an automatic prerequisite.",
+        "Consumption data cannot establish microbiological susceptibility.",
+        "A clinician’s impression cannot replace verified testing results."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-ar.html"
+    },
+    {
+      "id": "IPC-M04-20261227-080",
+      "d": "D",
+      "topic": "NHSN AR waiting seven days after reporting month",
+      "stem": "The month has ended and an AR analyst wants to submit all susceptibility surveillance data immediately, but several recent isolates still have pending final susceptibility reports. What interval does NHSN recommend before submitting AR event data?",
+      "opts": [
+        "Wait at least seven calendar days after month-end so final susceptibility testing can be completed",
+        "Submit before month-end without waiting for any results",
+        "Wait a full year before every submission",
+        "Enter provisional susceptibility guesses for unfinished testing"
+      ],
+      "rationales": [
+        "The FAQ recommends waiting at least seven days after month-end to allow testing and EHR reporting to finish, while overall timely submission remains important.",
+        "Submission before the final results may omit information.",
+        "A full year is inconsistent with monthly reporting.",
+        "Guessing laboratory findings produces invalid surveillance."
+      ],
+      "src": "https://www.cdc.gov/nhsn/faqs/faq-ar.html"
+    }
+  ]
+}
