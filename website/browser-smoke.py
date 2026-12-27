@@ -325,7 +325,8 @@ def verify_video_folders(page):
         if page.viewport_size["width"]<=600:
             assert folder.locator(":scope > summary strong").evaluate("e=>e.getBoundingClientRect().width>=70&&getComputedStyle(e).wordBreak==='normal'")
             assert group.locator(":scope > summary .section-video-count").evaluate("e=>getComputedStyle(e.lastElementChild).whiteSpace==='nowrap'")
-        expect(folder.locator(f':scope > summary .study-tag[data-kind="video-{kind}"]')).to_be_visible()
+        expect(folder.locator(":scope > summary strong")).to_have_text({"theory":"YouTube video lectures","mcq":"MCQ practice videos","pyq":"PYQ discussion videos"}[kind])
+        expect(folder.locator(f':scope > summary .study-tag[data-kind="video-{kind}"]')).to_have_count(0)
         folder.locator(":scope > summary").click()
         topic=folder.locator(".progress-video-topic").first
         expect(topic).to_be_visible()
