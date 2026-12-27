@@ -258,7 +258,7 @@ function missingQuestionSourceNote(line){
 function pyqPromptParts(extra){
  const notes=[],prompt=[];
  for(const line of String(extra||'').split('\n')){
-  if(missingQuestionSourceNote(line)||/^\s*(?:[-*]\s+)?(?:\*\*)?(?:Question ID|Difficulty|Priority|Topic|Reported exam|Exam focus|Exam evidence|Historical qualification|Source locator|Source status|Source|Provenance)\b/i.test(line)||/^\s*(?:\*\*)?[🟢🔵🟣⚪]\s/.test(line)||/^\s*\[(?:Question source|Official (?:paper|key)|Source)\]/i.test(line))notes.push(line);
+  if(missingQuestionSourceNote(line)||/^\s*(?:[-*]\s+)?(?:\*\*)?(?:Question ID|Difficulty|(?:Editorial\s+)?(?:Priority|Importance)|Topic|Reported exam|Exam focus|Exam evidence|Historical qualification|Source locator|Source status|Source|Provenance)\b/i.test(line)||/^\s*(?:\*\*)?[🟢🔵🟣⚪]\s/.test(line)||/^\s*\[(?:Question source|Official (?:paper|key)|Source)\]/i.test(line))notes.push(line);
   else prompt.push(line);
  }
  return {notes:notes.join('\n').trim(),prompt:prompt.join('\n').trim()};
@@ -266,14 +266,28 @@ function pyqPromptParts(extra){
 // Compact learner metadata. IDs and topics remain in the canonical question objects.
 function compactQuestionMetadata(q){
  const extra=String(q.extra||''),parts=pyqPromptParts(extra);
- const priority=extra.match(/(?:^|[|·])\s*(?:[-*]\s+)?(?:\*\*)?Priority(?:\*\*)?\s*:\s*(?:\*\*)?([^|·\n]+)/im)?.[1]?.replace(/\*\*/g,'').trim();
- const examTags=[...extra.matchAll(/[🟢🔵🟣⚪]\s+[^|·\n]+/gu)].map(m=>m[0].replace(/\*\*/g,'').trim()).filter(t=>/\b(?:NORCET|AIIMS|exam|reported|source|verification|recruitment|officer|PSC|PGIMER|JIPMER|DSSSB|RRB|ESIC)\b/i.test(t)&&!/(?:Priority|Difficulty)\s*:/i.test(t)&&!/\bpending\b/i.test(t));
+ const priority=extra.match(/(?:^|[|·])\s*(?:[-*]\s+)?(?:\*\*)?(?:Editorial\s+)?(?:Priority|Importance)(?:\*\*)?\s*:\s*(?:\*\*)?([^|·\n]+)/im)?.[1]?.replace(/\*\*/g,'').trim();
+ const examTags=[...extra.matchAll(/[🟢🔵🟣⚪]\s+[^|·\n]+/gu)].map(m=>m[0].replace(/\*\*/g,'').trim()).filter(t=>/\b(?:NORCET|AIIMS|exam|reported|source|verification|recruitment|officer|PSC|PGIMER|JIPMER|DSSSB|RRB|ESIC)\b/i.test(t)&&!/(?:Priority|Importance|Difficulty)\s*:/i.test(t)&&!/\bpending\b/i.test(t));
  const level=questionDifficulty(q),labels={easy:'🟢 Easy',medium:'🟡 Medium',difficult:'🔴 Difficult'};
  const application=/(?:^|[|·])\s*Clinical application\s*(?:[|·\n]|$)/im.test(extra);return {level,difficulty:labels[level],priority,application,examTags:[...new Set(examTags)],prompt:parts.prompt,notes:parts.notes};
 }
+// Only map explicitly supplied priority labels; difficulty is an independent axis.
+// Unknown non-placeholder descriptions stay neutral, and absent metadata stays absent.
+function compactPriorityValue(raw){
+ const label=String(raw||'').replace(/^[\s🔴🟠🟡🟢🔵⚪]+/u,'').replace(/\s*\(editorial\)\s*$/i,'').trim();
+ if(!label||/^(?:(?:unknown|not (?:stated|specified|available|applicable)|pending|verification pending)\b|(?:n\/?a|none|[-—])$)/i.test(label))return null;
+ const key=label.toLowerCase().replace(/\s+/g,' ');
+ const levels={'most important':'most','very important':'high','high yield':'high','high':'high','important':'important','medium':'important','foundation':'foundation','basic':'foundation','low':'foundation'};
+ return {label,level:Object.hasOwn(levels,key)?levels[key]:null};
+}
 function appendCompactQuestionTags(host,q){
  const info=compactQuestionMetadata(q),icon={easy:'🟢',medium:'🟡',difficult:'🔴'}[info.level];if(icon){const difficulty=node('span',undefined,'difficulty-label unified-pyq-difficulty question-tag');difficulty.dataset.difficulty=info.level;difficulty.dataset.level=info.level;const marker=node('span',icon,'difficulty-icon');marker.setAttribute('aria-hidden','true');difficulty.append(marker,document.createTextNode(' '+info.difficulty.replace(icon,'').trim()));host.append(difficulty)}
- if(info.priority&&info.priority.replace(/[🔴🟡🟢🟠🔵⚪]/gu,'').replace(/\s*\(editorial\)\s*$/i,'').trim().toLowerCase()!==info.level)host.append(node('span','Priority: '+info.priority,'question-tag question-priority-tag'));
+ const priority=compactPriorityValue(info.priority);
+ if(priority){
+  const badge=priority.level&&typeof priorityTag==='function'?priorityTag(priority.level):null;
+  if(badge){badge.title='Editorial priority: '+priority.label;host.append(badge)}
+  else host.append(node('span','Priority: '+priority.label,'question-tag question-priority-tag'));
+ }
  if(info.application)host.append(node('span','Clinical application','question-tag'));
  for(const tag of info.examTags)host.append(node('span',tag,'question-tag question-exam-tag'));
  return info;

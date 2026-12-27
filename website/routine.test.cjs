@@ -134,3 +134,5 @@ assert.equal(rollingYearStudyStats(calendarStudyStats(monthOutcomes,{},'2026-12-
 assert.equal(rollingYearStudyStats(calendarStudyStats(emptyRoutine(),{},'2026-11-30')).total.accuracy,null);
 assert.equal(JSON.stringify(monthOutcomes),historyBefore);
 console.log('Newest-first seven days, rolling twelve month boundaries, weighted annual outcomes and retained history passed.');
+
+require('./study-streak.test.cjs');

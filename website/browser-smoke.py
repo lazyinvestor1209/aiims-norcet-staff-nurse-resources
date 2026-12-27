@@ -766,7 +766,14 @@ try:
         expect(page.locator(".hero-library")).to_have_attribute("href","./?library=1")
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
-        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "My Progress", "Metrics", "More"]
+        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"]
+        expect(page.locator("#nav-more")).to_have_count(0)
+        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./master-series.html")
+        expect(page.locator(".hero-mock-series")).to_be_visible()
+        expect(page.locator(".topbar .brand-mark img")).to_have_attribute("src","./favicon.svg?v=2-sarkaripe")
+        expect(page.locator("footer a[href*=study-backup]")).to_have_count(0)
+        assert page.locator(".hero-mock-series").bounding_box()["height"] >= 44
+        expect(page.locator("#home > a[href*=master-series]")).to_have_count(0)
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
@@ -845,7 +852,7 @@ try:
         expect(page.locator(".performance-period[data-period=monthly] strong")).to_have_text("2")
         page.evaluate("()=>{localStorage.removeItem(routineKey);document.dispatchEvent(new CustomEvent('study-progress-change'))}")
         expect(page.locator(".performance-period[data-period=daily] strong")).to_have_text("0")
-        assert page.locator(".hero").bounding_box()["height"]<=240
+        assert page.locator(".hero").bounding_box()["height"]<=240, f"Desktop Home hero exceeds 240px: {page.locator('.hero').bounding_box()['height']:.1f}px"
         assert page.locator("#performance-panel").bounding_box()["y"]>page.locator("#daily-study").bounding_box()["y"]
         assert page.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return b.nextElementSibling===a&&!!(a.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
         expect(page.locator(".daily-week-details")).to_have_attribute("open","")
@@ -1596,7 +1603,9 @@ try:
             verify_daily_palette(mobile)
             assert mobile.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName==='none'")
             assert mobile.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
-            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "My Progress", "Metrics", "More"]
+            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
+            expect(mobile.locator(".hero-mock-series")).to_be_visible()
+            assert mobile.locator(".hero-mock-series").bounding_box()["height"] >= 44
             expect(mobile.locator("#home-question-inventory")).to_have_count(0)
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)

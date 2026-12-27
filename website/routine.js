@@ -144,7 +144,7 @@ function updateRoutine(d,p,items,answers,day=localDay(),submitted=false){
  if(answered){bank.total=items.length;bank.last=day;d.banks[p]=bank;(d.days[day]||={})[p]=[...ids]}if(changed)(outcomes[day]||={})[p]=results;
  return {changed,before,after:routineCount(d,day),goal:d.goal};
 }
-function recordRoutine(p,items,answers,submitted=false){const d=loadRoutine(),marks=currentStudyMarks(),day=localDay(),before=dailyStudyStats(d,marks,day).total,result=updateRoutine(d,p,items,answers,day,submitted);const saved=!result.changed||saveRoutine(d);if(result.changed&&saved&&typeof document!=='undefined')document.dispatchEvent(new CustomEvent('study-progress-change'));return {...result,goal:DAILY_MCQ_GOAL,before,after:dailyStudyStats(d,marks,day).total,saved}}
+function recordRoutine(p,items,answers,submitted=false){const now=new Date(),d=loadRoutine(),marks=currentStudyMarks(),day=localDay(now),before=dailyStudyStats(d,marks,day).total,result=updateRoutine(d,p,items,answers,day,submitted);const saved=!result.changed||saveRoutine(d);if(saved&&typeof NursingStreak!=='undefined'&&items.some(q=>['A','B','C','D'].includes(answers[q.id])))NursingStreak.recordStudyDay('answer',{now});if(result.changed&&saved&&typeof document!=='undefined')document.dispatchEvent(new CustomEvent('study-progress-change'));return {...result,goal:DAILY_MCQ_GOAL,before,after:dailyStudyStats(d,marks,day).total,saved}}
 function bankProgress(d,p,day=localDay()){const b=d.banks[p];if(!b)return {checked:0,total:0,due:0};const entries=Object.values(b.questions||{});return {checked:entries.length,total:b.total,due:entries.filter(x=>x.due<=day).length,last:b.last}}
 function missedItems(d,p,items){const known=d.banks[p]?.questions||{};return items.filter(q=>known[practiceKey(q)]?.right===false)}
 function quickItems(d,p,items,mode,day=localDay()){
@@ -168,6 +168,7 @@ function drawRoutine(data){
  const milestone=node('div',undefined,'daily-milestones');for(const n of [10,25,40,50]){const step=node('span',(count>=n?'✓ ':'')+n+' MCQs','daily-milestone');step.dataset.reached=String(count>=n);step.dataset.milestone=String(n);milestone.append(step)}stats.append(milestone);
  const status=node('p',feedback.percent+'% of daily goal'+(completed?' · Goal completed':''),'daily-goal-status');status.dataset.level=feedback.level;stats.append(status);
  const detail=node('div',undefined,'daily-count-breakdown');detail.append(node('span',daily.answered.toLocaleString('en-IN')+' answered here'),node('span',daily.extra.toLocaleString('en-IN')+' more marked done'));if(daily.topics)detail.append(node('span',daily.topics+' '+(daily.topics===1?'topic':'topics')+' marked done today'));stats.append(detail);panel.append(stats);
+ if(typeof NursingStreak!=='undefined'){const streak=NursingStreak.renderStudyStreak({routine:d,getRoutine:loadRoutine});if(streak)panel.append(streak)}
  const weekly=node('details',undefined,'daily-week-details');weekly.open=weeklyWasOpen;
  const history=rollingStudyStats(d,marks,today),fmt=n=>n.toLocaleString('en-IN'),week=node('div',undefined,'study-week'),tot=history.total;
  const summary=node('summary',undefined,'daily-week-total'),summaryText=node('span',undefined,'week-summary-text'),summaryMeta=node('span',undefined,'week-summary-meta');
@@ -205,5 +206,10 @@ function drawRoutine(data){
  else{const card=node('a',undefined,'daily-action');card.dataset.actionKind='revision';card.href='./?saved=1';card.append(node('strong','Review saved questions'),node('small','No revision due today'));actions.append(card)}
  const mistakes=reviewRecords.map(f=>({f,n:(f.questionKeys||[]).filter(k=>d.banks[f.path]?.questions?.[k]?.right===false).length})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);if(mistakes.length){const card=node('a',undefined,'daily-action mistakes-action');card.dataset.actionKind='mistakes';card.href=route(mistakes[0].f.path)+'&session=mistakes';card.append(node('strong','Learn from your mistakes'),node('span',knownTitle(mistakes[0].f.path)),node('small',mistakes[0].n+' questions to try again →'));actions.append(card)}
  const progressLink=node('a','View my chapter and topic progress →','daily-progress-link');progressLink.href='./?progress=1';panel.append(actions,weekly,progressLink);
+}
+if(typeof window!=='undefined'&&typeof document!=='undefined'){
+ const refreshStudyStreak=()=>document.querySelector('#daily-study .study-streak')?.refreshStudyStreak?.();
+ window.addEventListener('storage',event=>{if(typeof NursingStreak!=='undefined'&&(event.key===null||event.key.startsWith(NursingStreak.DAY_PREFIX)))refreshStudyStreak()});
+ window.addEventListener('focus',refreshStudyStreak);
 }
 if(typeof module!=='undefined')module.exports={localDay,offsetDay,emptyRoutine,routineCount,updateRoutine,bankProgress,quickItems,practiceKey,missedItems,dailyStudyStats,dailyGoalFeedback,DAILY_MCQ_GOAL,loadRoutine,saveRoutine,currentRevisionCount,calendarStudyStats,performanceStudyStats,rollingStudyStats,rollingMonthKeys,rollingYearStudyStats,recoverLegacyOutcomes,outcomePercent};
