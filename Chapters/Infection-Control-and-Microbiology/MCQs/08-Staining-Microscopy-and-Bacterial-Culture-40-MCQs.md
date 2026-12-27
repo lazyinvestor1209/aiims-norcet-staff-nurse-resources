@@ -11,13 +11,13 @@ Original practice, not official PYQs. Difficulty and priority are editorial esti
 - **C.** Carbol fuchsin
 - **D.** Methylene blue
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Crystal violet**
 
-Crystal violet pehla stain hai jo bacteria ko purple karta hai.
+Crystal violet is the first stain, which makes bacteria purple.
 
-**Baaki options kyun sahi nahi hain?** Safranin counterstain hai. Carbol fuchsin acid-fast stain mein use hota hai. Methylene blue simple stain ho sakta hai.
+**Why are the other options incorrect?** Safranin is the counterstain. Carbol fuchsin is used for acid-fast staining. Methylene blue can be a simple stain.
 
 </details>
 
@@ -30,13 +30,13 @@ Crystal violet pehla stain hai jo bacteria ko purple karta hai.
 - **C.** Fixative
 - **D.** Mordant
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Mordant**
 
-Iodine crystal violet ke saath complex banata hai.
+Iodine forms a complex with crystal violet.
 
-**Baaki options kyun sahi nahi hain?** Alcohol decolorizer hai. Safranin counterstain hai. Fixation alag step hai.
+**Why are the other options incorrect?** Alcohol is the decolorizer, safranin is the counterstain and fixation is a separate step.
 
 </details>
 
@@ -49,13 +49,13 @@ Iodine crystal violet ke saath complex banata hai.
 - **C.** False Gram-negative appearance
 - **D.** False acid-fast positivity
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. False Gram-negative appearance**
 
-Excess alcohol purple complex hata sakta hai aur cells pink dikh sakte hain.
+Excess alcohol can remove the purple complex, making cells appear pink.
 
-**Baaki options kyun sahi nahi hain?** Acid-fast reaction alag test hai. Capsule size aur spores staining error se create nahi hote.
+**Why are the other options incorrect?** Acid-fast staining is a separate test. This staining error does not create capsules or spores.
 
 </details>
 
@@ -68,13 +68,13 @@ Excess alcohol purple complex hata sakta hai aur cells pink dikh sakte hain.
 - **C.** All cells become invisible
 - **D.** Cells become acid-fast
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Cells appear falsely Gram-positive**
 
-Purple dye retain ho sakta hai aur result falsely positive lagta hai.
+Purple dye may be retained, making the result look falsely Gram-positive.
 
-**Baaki options kyun sahi nahi hain?** Cells invisible hona zaroori nahi. Acid-fast property aur DNA loss is error ka expected result nahi hai.
+**Why are the other options incorrect?** Cells do not necessarily become invisible. Acid-fastness and DNA loss are not expected consequences.
 
 </details>
 
@@ -87,13 +87,13 @@ Purple dye retain ho sakta hai aur result falsely positive lagta hai.
 - **C.** Iodine
 - **D.** Alcohol
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Safranin**
 
-Safranin decolorized cells ko pink karta hai.
+Safranin colors decolorized cells pink.
 
-**Baaki options kyun sahi nahi hain?** Iodine mordant hai. Alcohol dye remove karta hai. Malachite green spore stain hai.
+**Why are the other options incorrect?** Iodine is a mordant, alcohol removes dye, and malachite green is a spore stain.
 
 </details>
 
@@ -106,13 +106,13 @@ Safranin decolorized cells ko pink karta hai.
 - **C.** Cellulose
 - **D.** Chitin
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Mycolic acids**
 
-Mycolic acids waxy wall banate hain jo acid alcohol ke baad bhi dye retain karti hai.
+Mycolic acids form a waxy wall that retains dye even after acid alcohol treatment.
 
-**Baaki options kyun sahi nahi hain?** Teichoic acids Gram-positive wall se related hain. Cellulose aur chitin different structural materials hain.
+**Why are the other options incorrect?** Teichoic acids relate to the Gram-positive wall. Cellulose and chitin are different structural materials.
 
 </details>
 
@@ -125,13 +125,13 @@ Mycolic acids waxy wall banate hain jo acid alcohol ke baad bhi dye retain karti
 - **C.** India ink
 - **D.** Carbol fuchsin
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Carbol fuchsin**
 
-Carbol fuchsin waxy wall mein penetrate karta hai.
+Carbol fuchsin penetrates the waxy wall.
 
-**Baaki options kyun sahi nahi hain?** Crystal violet Gram stain ka primary dye hai. Safranin counterstain hai. India ink negative stain hai.
+**Why are the other options incorrect?** Crystal violet is the Gram stain's primary dye. Safranin is a counterstain. India ink is a negative stain.
 
 </details>
 
@@ -144,13 +144,13 @@ Carbol fuchsin waxy wall mein penetrate karta hai.
 - **C.** Continue indicated molecular testing and clinical evaluation
 - **D.** Exclude TB permanently
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Continue indicated molecular testing and clinical evaluation**
 
-Smear ki sensitivity limited hai. Negative result TB exclude nahi karta.
+Smear sensitivity is limited. A negative result does not exclude TB.
 
-**Baaki options kyun sahi nahi hain?** Permanent exclusion aur fungal diagnosis justified nahi hain. Precautions clinical risk aur policy par depend karti hain.
+**Why are the other options incorrect?** Permanent exclusion of TB or a fungal diagnosis is not justified. Precautions depend on clinical risk and policy.
 
 </details>
 
@@ -163,13 +163,13 @@ Smear ki sensitivity limited hai. Negative result TB exclude nahi karta.
 - **C.** Malachite green
 - **D.** India ink
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Malachite green**
 
-Malachite green heat-assisted method mein spores stain karta hai.
+Malachite green stains spores in the heat-assisted method.
 
-**Baaki options kyun sahi nahi hain?** India ink capsule background ke liye hai. Iodine Gram mordant hai. Eosin routine spore dye nahi hai.
+**Why are the other options incorrect?** India ink stains the capsule background. Iodine is the Gram stain mordant. Eosin is not a routine spore dye.
 
 </details>
 
@@ -182,13 +182,13 @@ Malachite green heat-assisted method mein spores stain karta hai.
 - **C.** The capsule is dissolved before observation
 - **D.** All bacteria are converted to spores
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The background is stained while the capsule remains a clear halo**
 
-Background dark hone se capsule clear halo ki tarah dikh sakta hai.
+A dark background can reveal the capsule as a clear halo.
 
-**Baaki options kyun sahi nahi hain?** Capsule dissolve karna visualization kharab karega. Spores aur DNA fluorescence different concepts hain.
+**Why are the other options incorrect?** Dissolving the capsule would impair visualization. Spores and DNA fluorescence are separate concepts.
 
 </details>
 
@@ -201,13 +201,13 @@ Background dark hone se capsule clear halo ki tarah dikh sakta hai.
 - **C.** 100x
 - **D.** 10000x
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 1000x**
 
-Ocular aur objective multiply karo. 10 times 100 = 1000.
+Multiply the eyepiece and objective magnifications: 10 × 100 = 1000.
 
-**Baaki options kyun sahi nahi hain?** 110 addition hai. 100 sirf objective hai. 10000 extra multiplication hai.
+**Why are the other options incorrect?** 110 is their sum, 100 is the objective alone and 10,000 applies an extra multiplication.
 
 </details>
 
@@ -220,13 +220,13 @@ Ocular aur objective multiply karo. 10 times 100 = 1000.
 - **C.** Replace the condenser
 - **D.** Reduce light refraction and improve resolution
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Reduce light refraction and improve resolution**
 
-Oil refractive index match karke light collection improve karta hai.
+Oil matches refractive indices and improves light collection.
 
-**Baaki options kyun sahi nahi hain?** Ocular power change nahi hoti. Oil sterilant nahi hai aur condenser replace nahi karta.
+**Why are the other options incorrect?** The eyepiece power does not change. Oil is not a sterilant and does not replace the condenser.
 
 </details>
 
@@ -239,13 +239,13 @@ Oil refractive index match karke light collection improve karta hai.
 - **C.** Incubation duration
 - **D.** Resolution
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Resolution**
 
-Resolution do close points ko separately distinguish karne ki ability hai.
+Resolution is the ability to distinguish two close points separately.
 
-**Baaki options kyun sahi nahi hain?** Volume, culture selectivity aur incubation optical separation define nahi karte.
+**Why are the other options incorrect?** Volume, culture selectivity and incubation do not define optical separation.
 
 </details>
 
@@ -258,13 +258,13 @@ Resolution do close points ko separately distinguish karne ki ability hai.
 - **C.** Phase contrast
 - **D.** Routine heat-fixed Gram stain
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Phase contrast**
 
-Phase contrast transparent live cells mein contrast improve karta hai.
+Phase contrast improves contrast in transparent living cells.
 
-**Baaki options kyun sahi nahi hain?** Baaki listed staining methods generally prepared fixed specimens use karte hain.
+**Why are the other options incorrect?** The other listed staining methods generally use prepared fixed specimens.
 
 </details>
 
@@ -277,13 +277,13 @@ Phase contrast transparent live cells mein contrast improve karta hai.
 - **C.** Plain nutrient broth
 - **D.** MacConkey agar
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Blood agar**
 
-Blood agar nutrients provide karta hai aur RBC breakdown pattern show karta hai.
+Blood agar supplies nutrients and shows the pattern of red blood cell breakdown.
 
-**Baaki options kyun sahi nahi hain?** Broth solid hemolysis zones nahi dikhata. MacConkey enteric selection ke liye hai. Saline culture agar nahi hai.
+**Why are the other options incorrect?** Broth does not show solid hemolysis zones. MacConkey selects enteric organisms. Saline is not culture agar.
 
 </details>
 
@@ -296,13 +296,13 @@ Blood agar nutrients provide karta hai aur RBC breakdown pattern show karta hai.
 - **C.** Gamma
 - **D.** No hemolysis
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Beta**
 
-Beta hemolysis complete RBC breakdown se clear zone banati hai.
+Beta hemolysis produces a clear zone through complete red blood cell breakdown.
 
-**Baaki options kyun sahi nahi hain?** Alpha greenish partial change hai. Gamma aur no hemolysis mein clear zone absent hota hai.
+**Why are the other options incorrect?** Alpha is greenish partial change. Gamma or no hemolysis lacks a clear zone.
 
 </details>
 
@@ -315,13 +315,13 @@ Beta hemolysis complete RBC breakdown se clear zone banati hai.
 - **C.** Gamma hemolysis
 - **D.** Lactose fermentation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Alpha hemolysis**
 
-Alpha hemolysis greenish discoloration produce karti hai.
+Alpha hemolysis produces greenish discoloration.
 
-**Baaki options kyun sahi nahi hain?** Beta clear zone hai. Gamma no hemolysis hai. Lactose fermentation alag test hai.
+**Why are the other options incorrect?** Beta produces a clear zone and gamma means no hemolysis. Lactose fermentation is a separate test.
 
 </details>
 
@@ -334,13 +334,13 @@ Alpha hemolysis greenish discoloration produce karti hai.
 - **C.** Sabouraud agar
 - **D.** MacConkey agar
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. MacConkey agar**
 
-MacConkey bile salts aur crystal violet se selection karta hai aur lactose indicator se differentiation karta hai.
+MacConkey uses bile salts and crystal violet for selection, and a lactose indicator for differentiation.
 
-**Baaki options kyun sahi nahi hain?** Chocolate enriched hai. Blood agar hemolysis dikhata hai. Sabouraud fungi ke liye common hai.
+**Why are the other options incorrect?** Chocolate agar is enriched, blood agar shows hemolysis, and Sabouraud is common for fungi.
 
 </details>
 
@@ -353,13 +353,13 @@ MacConkey bile salts aur crystal violet se selection karta hai aur lactose indic
 - **C.** Lactose fermentation
 - **D.** Acid-fastness
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Lactose fermentation**
 
-Lactose fermentation acid banati hai aur indicator pink hota hai.
+Lactose fermentation produces acid, turning the indicator pink.
 
-**Baaki options kyun sahi nahi hain?** Acid-fastness, spores aur oxygen requirement colony color se establish nahi hote.
+**Why are the other options incorrect?** Colony color does not establish acid-fastness, spore formation or oxygen needs.
 
 </details>
 
@@ -372,13 +372,13 @@ Lactose fermentation acid banati hai aur indicator pink hota hai.
 - **C.** Add cocoa as the main nutrient
 - **D.** Select only fungi
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Release growth factors from red blood cells**
 
-Heating RBC lyse karke growth factors release karti hai jo fastidious organisms ko support karte hain.
+Heating lyses red blood cells, releasing growth factors that support fastidious organisms.
 
-**Baaki options kyun sahi nahi hain?** Cocoa ingredient nahi hai. Ye exclusively fungal medium nahi hai. Nutrients remove nahi hote.
+**Why are the other options incorrect?** Cocoa is not an ingredient. It is not exclusively a fungal medium. Nutrients are not removed.
 
 </details>
 
@@ -391,13 +391,13 @@ Heating RBC lyse karke growth factors release karti hai jo fastidious organisms 
 - **C.** MacConkey agar
 - **D.** Lowenstein-Jensen medium
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Sabouraud dextrose agar**
 
-Sabouraud fungal growth support karta hai.
+Sabouraud medium supports fungal growth.
 
-**Baaki options kyun sahi nahi hain?** MacConkey enteric bacteria, Lowenstein-Jensen mycobacteria aur Thayer-Martin pathogenic Neisseria ke liye use hote hain.
+**Why are the other options incorrect?** MacConkey is used for enteric bacteria, Lowenstein-Jensen for mycobacteria and Thayer-Martin for pathogenic Neisseria.
 
 </details>
 
@@ -410,13 +410,13 @@ Sabouraud fungal growth support karta hai.
 - **C.** Mannitol salt agar
 - **D.** Blood agar alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Lowenstein-Jensen**
 
-Lowenstein-Jensen egg-based medium mycobacteria ke liye classical choice hai.
+The egg-based Lowenstein-Jensen medium is a classic choice for mycobacteria.
 
-**Baaki options kyun sahi nahi hain?** MacConkey enteric bacteria ke liye hai. Mannitol salt staphylococci select karta hai. Routine blood agar standard TB culture medium nahi hai.
+**Why are the other options incorrect?** MacConkey is for enteric bacteria. Mannitol salt agar selects staphylococci. Routine blood agar is not standard TB culture medium.
 
 </details>
 
@@ -429,13 +429,13 @@ Lowenstein-Jensen egg-based medium mycobacteria ke liye classical choice hai.
 - **C.** Nutrient broth
 - **D.** Mannitol salt agar
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Mannitol salt agar**
 
-High salt many other bacteria inhibit karta hai aur staphylococci tolerate kar sakte hain.
+High salt inhibits many other bacteria, which staphylococci can tolerate.
 
-**Baaki options kyun sahi nahi hain?** Chocolate enriched hai. Sabouraud fungal medium hai. Nutrient broth high salt selection define nahi karta.
+**Why are the other options incorrect?** Chocolate agar is enriched, Sabouraud is fungal medium, and nutrient broth is not defined by high-salt selection.
 
 </details>
 
@@ -448,13 +448,13 @@ High salt many other bacteria inhibit karta hai aur staphylococci tolerate kar s
 - **C.** Transport medium
 - **D.** Enrichment broth
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Transport medium**
 
-Transport medium specimen ko lab tak viable rakhne ke liye designed hai.
+Transport medium keeps a specimen viable on its way to the laboratory.
 
-**Baaki options kyun sahi nahi hain?** Enrichment growth promote karta hai. Differential agar properties distinguish karta hai. Selective enrichment target multiplication promote karta hai.
+**Why are the other options incorrect?** Enrichment promotes growth. Differential agar distinguishes properties. Selective enrichment promotes target organism multiplication.
 
 </details>
 
@@ -467,13 +467,13 @@ Transport medium specimen ko lab tak viable rakhne ke liye designed hai.
 - **C.** Obtain isolated colonies
 - **D.** Measure blood pressure
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Obtain isolated colonies**
 
-Streaking organisms ko surface par dilute karta hai jisse separate colonies mil sakti hain.
+Streaking dilutes organisms over a surface to allow separate colonies to form.
 
-**Baaki options kyun sahi nahi hain?** BP aur viral load unrelated measurements hain. Streaking sterilization nahi hai.
+**Why are the other options incorrect?** Blood pressure and viral load are unrelated measurements. Streaking does not sterilize.
 
 </details>
 
@@ -486,13 +486,13 @@ Streaking organisms ko surface par dilute karta hai jisse separate colonies mil 
 - **C.** Assume every isolate requires treatment
 - **D.** Discard the report without informing the team
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Review collection quality and arrange repeat specimen if indicated**
 
-Mixed growth contamination suggest kar sakti hai. Clinical team collection aur repeat need assess karti hai.
+Mixed growth may suggest contamination. The clinical team assesses collection and whether another sample is needed.
 
-**Baaki options kyun sahi nahi hain?** Har isolate treatment demand nahi karta. Report hide nahi karni chahiye. Urine alone bacteremia prove nahi karta.
+**Why are the other options incorrect?** Not every isolate requires treatment. Do not conceal reports. Urine alone does not prove bacteremia.
 
 </details>
 
@@ -505,13 +505,13 @@ Mixed growth contamination suggest kar sakti hai. Clinical team collection aur r
 - **C.** Collect cultures only after recovery
 - **D.** Use a nonsterile container
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Collect indicated cultures before antibiotics if this does not substantially delay urgent treatment**
 
-Antibiotics culture yield reduce kar sakti hain. Cultures pehle lena useful hai lekin urgent treatment delay nahi hona chahiye.
+Antibiotics may reduce culture yield. Obtaining cultures beforehand is useful, but urgent treatment should not be delayed.
 
-**Baaki options kyun sahi nahi hain?** Final result ka wait dangerous hai. Recovery tak delay diagnostic yield kam karta hai. Nonsterile container contamination badhata hai.
+**Why are the other options incorrect?** Waiting for final results is dangerous. Waiting until recovery reduces diagnostic yield. Nonsterile containers increase contamination.
 
 </details>
 
@@ -524,13 +524,13 @@ Antibiotics culture yield reduce kar sakti hain. Cultures pehle lena useful hai 
 - **C.** Replace correct blood volume
 - **D.** Reduce contamination by skin flora
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Reduce contamination by skin flora**
 
-Skin flora sample mein enter karke false positive result de sakti hai.
+Skin flora can enter the sample and produce a false-positive result.
 
-**Baaki options kyun sahi nahi hain?** Negative result guarantee nahi hota. Patient mein growth increase goal nahi hai. Correct volume still important hai.
+**Why are the other options incorrect?** A negative result is not guaranteed. Increasing growth in the patient is not the goal. Correct sample volume remains important.
 
 </details>
 
@@ -543,13 +543,13 @@ Skin flora sample mein enter karke false positive result de sakti hai.
 - **C.** Used dressing left at room temperature
 - **D.** Properly collected deep aspirate or tissue in suitable transport
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Properly collected deep aspirate or tissue in suitable transport**
 
-Deep sample actual infection site represent karta hai aur suitable transport oxygen exposure reduce karta hai.
+A deep sample represents the actual infection site, and suitable transport reduces oxygen exposure.
 
-**Baaki options kyun sahi nahi hain?** Surface swab flora mix kar sakta hai. Saliva unrelated ho sakti hai. Old dressing poor specimen hai.
+**Why are the other options incorrect?** A surface swab may include mixed flora. Saliva may be unrelated. An old dressing is a poor specimen.
 
 </details>
 
@@ -562,13 +562,13 @@ Deep sample actual infection site represent karta hai aur suitable transport oxy
 - **C.** Oxygen bubbles
 - **D.** A clear hemolytic zone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Oxygen bubbles**
 
-Catalase peroxide break karke oxygen release karta hai.
+Catalase breaks down peroxide and releases oxygen.
 
-**Baaki options kyun sahi nahi hain?** Hemolysis blood agar par dekhi jaati hai. Acid-fast aur lactose reactions separate tests hain.
+**Why are the other options incorrect?** Hemolysis is seen on blood agar. Acid-fast staining and lactose reactions are separate tests.
 
 </details>
 
@@ -581,13 +581,13 @@ Catalase peroxide break karke oxygen release karta hai.
 - **C.** Indole alone
 - **D.** Urease alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Coagulase**
 
-Coagulase S aureus identification mein useful hai, confirmatory methods lab policy par depend karte hain.
+Coagulase helps identify S. aureus; confirmation methods depend on laboratory policy.
 
-**Baaki options kyun sahi nahi hain?** Indole aur urease other biochemical properties hain. Acid-fast stain mycobacteria ke liye relevant hai.
+**Why are the other options incorrect?** Indole and urease assess other biochemical properties. Acid-fast staining is relevant for mycobacteria.
 
 </details>
 
@@ -600,13 +600,13 @@ Coagulase S aureus identification mein useful hai, confirmatory methods lab poli
 - **C.** Visible gas in a Durham tube only
 - **D.** A red capsule halo
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Rapid dark purple color within the specified reading time**
 
-Oxidase reagent enzyme activity se color change karta hai. Timing important hai.
+The oxidase reagent changes color with enzyme activity. Timing matters.
 
-**Baaki options kyun sahi nahi hain?** Clear agar hemolysis ho sakta hai. Durham gas fermentation se related hai. Capsule halo separate stain hai.
+**Why are the other options incorrect?** A clear agar zone may indicate hemolysis. Gas in a Durham tube relates to fermentation. A capsule halo is a separate stain.
 
 </details>
 
@@ -619,13 +619,13 @@ Oxidase reagent enzyme activity se color change karta hai. Timing important hai.
 - **C.** Resistance to all antibiotics
 - **D.** Presence of a capsule in every cell
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Ability to produce indole from tryptophan**
 
-Tryptophan breakdown se indole produce hota hai jo reagent detect karta hai.
+Tryptophan breakdown produces indole, which is detected by the reagent.
 
-**Baaki options kyun sahi nahi hain?** Spores, resistance aur capsule indole test se establish nahi hote.
+**Why are the other options incorrect?** The indole test does not establish spores, resistance or capsules.
 
 </details>
 
@@ -638,13 +638,13 @@ Tryptophan breakdown se indole produce hota hai jo reagent detect karta hai.
 - **C.** Chocolate agar for every isolate
 - **D.** Mueller-Hinton agar
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Mueller-Hinton agar**
 
-Mueller-Hinton standardized diffusion testing support karta hai.
+Mueller-Hinton agar supports standardized diffusion testing.
 
-**Baaki options kyun sahi nahi hain?** Sabouraud fungi ke liye hai. Lowenstein-Jensen mycobacteria ke liye hai. Chocolate universal disk diffusion medium nahi hai.
+**Why are the other options incorrect?** Sabouraud is for fungi, Lowenstein-Jensen for mycobacteria, and chocolate agar is not the universal disk diffusion medium.
 
 </details>
 
@@ -657,13 +657,13 @@ Mueller-Hinton standardized diffusion testing support karta hai.
 - **C.** Use organism-specific and drug-specific validated breakpoints
 - **D.** Choose the largest zone regardless of drug
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Use organism-specific and drug-specific validated breakpoints**
 
-Different drugs ki diffusion aur breakpoints different hote hain. Standard criteria se result interpret hota hai.
+Different medicines have different diffusion characteristics and breakpoints. Interpret results using standard criteria.
 
-**Baaki options kyun sahi nahi hain?** Largest zone alone comparison valid nahi hai. Visible zone susceptibility guarantee nahi karta. Incubation conditions important hain.
+**Why are the other options incorrect?** Comparing only the largest zone is invalid. A visible zone does not guarantee susceptibility. Incubation conditions matter.
 
 </details>
 
@@ -676,13 +676,13 @@ Different drugs ki diffusion aur breakpoints different hote hain. Standard crite
 - **C.** Highest concentration that causes fever
 - **D.** Lowest dose that always cures every patient
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Lowest tested drug concentration preventing visible growth under standardized conditions**
 
-MIC lab mein visible growth inhibit karne wali lowest tested concentration hai.
+MIC is the lowest tested concentration that inhibits visible growth in the laboratory.
 
-**Baaki options kyun sahi nahi hain?** Fever aur clinical cure MIC definition nahi hain. Disk diameter different measurement hai.
+**Why are the other options incorrect?** Fever and clinical cure are not the MIC definition. Disk diameter is a separate measurement.
 
 </details>
 
@@ -695,13 +695,13 @@ MIC lab mein visible growth inhibit karne wali lowest tested concentration hai.
 - **C.** 80000 CFU/mL
 - **D.** 8000 CFU/mL
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 800000 CFU/mL**
 
-80 ko 0.1 se divide karke 1000 se multiply karo. Answer 800000 hai.
+Divide 80 by 0.1 and multiply by 1,000: the answer is 800,000.
 
-**Baaki options kyun sahi nahi hain?** Baaki values dilution ya plated volume ka factor miss karti hain.
+**Why are the other options incorrect?** The other values omit a dilution or plated-volume factor.
 
 </details>
 
@@ -714,13 +714,13 @@ MIC lab mein visible growth inhibit karne wali lowest tested concentration hai.
 - **C.** All pathogens are viral
 - **D.** The sample was certainly sterile at collection
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Interpret with specimen quality, prior antibiotics and organism requirements**
 
-No growth limited conditions mein result hai. Prior antibiotics aur fastidious organisms yield affect karte hain.
+No growth describes the result under limited conditions. Previous antibiotics and fastidious organisms affect yield.
 
-**Baaki options kyun sahi nahi hain?** Infection exclude nahi hoti. Viral cause automatically prove nahi hota. Collection sterility confirm nahi hoti.
+**Why are the other options incorrect?** This does not rule out infection, automatically prove a viral cause or establish collection sterility.
 
 </details>
 
@@ -733,13 +733,13 @@ No growth limited conditions mein result hai. Prior antibiotics aur fastidious o
 - **C.** Guaranteed absence of bacteria
 - **D.** Salivary contamination and poor lower respiratory specimen quality
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Salivary contamination and poor lower respiratory specimen quality**
 
-Squamous cells mouth contamination suggest kar sakte hain. Lab criteria aur clinical context se quality assess hoti hai.
+Squamous cells may indicate oral contamination. Assess sample quality using laboratory criteria and clinical context.
 
-**Baaki options kyun sahi nahi hain?** TB aur bacteremia is finding se confirm nahi hote. Bacteria absent hona guarantee nahi hai.
+**Why are the other options incorrect?** This finding does not confirm TB or bacteremia, or guarantee absence of bacteria.
 
 </details>
 
@@ -752,13 +752,13 @@ Squamous cells mouth contamination suggest kar sakte hain. Lab criteria aur clin
 - **C.** Follow specimen rejection and identification policy and contact the clinical team
 - **D.** Guess the identity from the ward number
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Follow specimen rejection and identification policy and contact the clinical team**
 
-Correct identification patient safety ke liye essential hai. Policy ke according resolve ya recollect karna chahiye.
+Correct identification is essential for patient safety. Resolve the discrepancy or recollect according to policy.
 
-**Baaki options kyun sahi nahi hain?** Guessing, arbitrary labeling aur random reporting wrong patient treatment cause kar sakte hain.
+**Why are the other options incorrect?** Guessing, arbitrary labeling and random reporting may lead to treatment of the wrong patient.
 
 </details>
 

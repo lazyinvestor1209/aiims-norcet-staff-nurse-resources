@@ -13,17 +13,17 @@
 - **C.** Lipid A of lipopolysaccharide
 - **D.** Teichoic acid
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Lipid A of lipopolysaccharide**
 
-**Kyun sahi hai:** Lipid A innate immune response activate kar sakta hai. Severe infection mein vasodilation aur capillary leak se perfusion gir sakti hai.
+**Why this is correct:** Lipid A may activate the innate immune response. In severe infection, vasodilation and capillary leakage may reduce perfusion.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye fungal membrane ka component hai.
-- **B.** Ye fungal wall mein milta hai.
-- **D.** Ye gram-positive wall se associated hai.
+- **A.** It is a fungal membrane component.
+- **B.** It occurs in fungal walls.
+- **D.** It is associated with the Gram-positive wall.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -38,17 +38,17 @@
 - **C.** Vitamin K deficiency
 - **D.** Lactase deficiency
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Terminal complement components C5–C9**
 
-**Kyun sahi hai:** Terminal complement membrane attack complex banata hai. Iski deficiency Neisseria ke against defence impair kar sakti hai.
+**Why this is correct:** The terminal complement components form the membrane attack complex. Deficiency can impair defense against Neisseria.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye specific recurrent Neisseria risk explain nahi karti.
-- **C.** Ye coagulation affect karti hai.
-- **D.** Ye lactose digestion affect karti hai.
+- **B.** It does not explain the specific risk of recurrent Neisseria infection.
+- **C.** It affects coagulation.
+- **D.** It affects lactose digestion.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -63,17 +63,17 @@
 - **C.** Glucose only
 - **D.** Lactose only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Glucose and maltose**
 
-**Kyun sahi hai:** Meningococcus glucose aur maltose utilize kar sakta hai. Modern identification mein validated laboratory methods use hote hain.
+**Why this is correct:** Meningococci can use glucose and maltose. Validated laboratory methods are used in modern identification.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye typical identification clue nahi hai.
-- **C.** Ye classical gonococcus pattern hai.
-- **D.** Ye meningococcus ka classical pattern nahi hai.
+- **A.** It is not a typical identification clue.
+- **C.** This is the classical gonococcus pattern.
+- **D.** It is not the classical meningococcus pattern.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -88,17 +88,17 @@
 - **C.** Send the patient home if neck stiffness is absent
 - **D.** Activate emergency sepsis care and appropriate droplet precautions
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Activate emergency sepsis care and appropriate droplet precautions**
 
-**Kyun sahi hai:** Meningococcal bloodstream infection rapidly shock de sakti hai. ABC, urgent antibiotics as ordered aur isolation priority hain.
+**Why this is correct:** Meningococcal bloodstream infection can rapidly cause shock. Airway, breathing, circulation, urgent prescribed antibiotics and isolation take priority.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Delay severe deterioration ka risk badhata hai.
-- **B.** Systemic bacterial emergency treat nahi hoti.
-- **C.** Meningococcal sepsis neck stiffness ke bina bhi ho sakti hai.
+- **A.** Delay increases risk of severe deterioration.
+- **B.** It does not treat a systemic bacterial emergency.
+- **C.** Meningococcal sepsis can occur without neck stiffness.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -113,17 +113,17 @@
 - **C.** Assume a surgical cap prevented exposure
 - **D.** Give prophylaxis to every person who passed the ward
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Prompt occupational health assessment for chemoprophylaxis**
 
-**Kyun sahi hai:** Direct unprotected airway secretion exposure meaningful risk ho sakta hai. Occupational health exposure evaluate karke indicated prophylaxis arrange karti hai.
+**Why this is correct:** Direct, unprotected exposure to airway secretions may carry meaningful risk. Occupational health evaluates the exposure and arranges indicated prophylaxis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Prevention ka time miss ho sakta hai.
-- **C.** Cap mucosal exposure prevent nahi karti.
-- **D.** Casual contact usually same exposure category nahi hai.
+- **B.** The opportunity for prevention may be missed.
+- **C.** A cap does not prevent mucous membrane exposure.
+- **D.** Casual contact is usually not the same exposure category.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -138,17 +138,17 @@
 - **C.** Widal agglutination
 - **D.** Acid-fast microscopy
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Nucleic acid amplification testing**
 
-**Kyun sahi hai:** NAAT organism ka genetic material detect karta hai. Suspected treatment failure mein culture aur susceptibility assessment bhi important ho sakte hain.
+**Why this is correct:** NAAT detects the organism's genetic material. Culture and susceptibility testing may also matter if treatment failure is suspected.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye fungal elements identify karne mein use hoti hai.
-- **C.** Ye typhoid-related serology hai.
-- **D.** Ye mycobacteria se associated hai.
+- **A.** It is used to identify fungal elements.
+- **C.** It is serology related to typhoid.
+- **D.** It is associated with mycobacteria.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -163,17 +163,17 @@
 - **C.** Use only a stool ova examination
 - **D.** Clinical reassessment and culture with susceptibility testing as indicated
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Clinical reassessment and culture with susceptibility testing as indicated**
 
-**Kyun sahi hai:** Treatment failure concern mein resistant isolate identify karna important hai. Clinician culture aur susceptibility testing arrange kar sakta hai.
+**Why this is correct:** When treatment failure is suspected, identifying a resistant isolate matters. A clinician may arrange culture and susceptibility testing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Resistance ya alternative diagnosis miss ho sakti hai.
-- **B.** Persistent symptoms reassessment maangte hain.
-- **C.** Ye gonococcal treatment failure ka appropriate investigation nahi hai.
+- **A.** Resistance or another diagnosis may be missed.
+- **B.** Persistent symptoms need reassessment.
+- **C.** It is not an appropriate test for gonococcal treatment failure.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -188,17 +188,17 @@
 - **C.** Untreated partners may remain infected and cause reinfection
 - **D.** Partner care replaces the patient's own treatment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Untreated partners may remain infected and cause reinfection**
 
-**Kyun sahi hai:** Gonorrhea asymptomatic reh sakti hai. Partner evaluation aur treatment reinfection aur onward spread reduce karte hain.
+**Why this is correct:** Gonorrhea may be asymptomatic. Evaluating and treating partners reduces reinfection and onward spread.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Asymptomatic infection possible hai.
-- **B.** Sexual risk reduction aur partner management bhi important hain.
-- **D.** Patient ko bhi appropriate treatment chahiye.
+- **A.** Asymptomatic infection is possible.
+- **B.** Sexual risk reduction and partner management matter too.
+- **D.** The patient also needs appropriate treatment.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -213,17 +213,17 @@
 - **C.** Salmonella Typhi
 - **D.** Shigella sonnei
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Escherichia coli**
 
-**Kyun sahi hai:** E. coli common urinary pathogen hai aur classical lab pattern lactose fermentation with indole positivity hai.
+**Why this is correct:** E. coli is a common urinary pathogen; its classic lab pattern is lactose fermentation and indole positivity.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye usually lactose nonfermenter aur indole negative hai.
-- **C.** Ye typically lactose nonfermenter hai.
-- **D.** Ye commonly late lactose fermentation dikha sakti hai par classic indole-positive urinary pattern nahi hai.
+- **A.** It is usually a lactose nonfermenter and indole-negative.
+- **C.** It is typically a lactose nonfermenter.
+- **D.** It may show late lactose fermentation but is not the classic indole-positive urinary pattern.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -238,17 +238,17 @@
 - **C.** Salmonella
 - **D.** Proteus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Proteus**
 
-**Kyun sahi hai:** Proteus motility aur urease classical identification clues hain. Urease urine alkalinize kar sakti hai.
+**Why this is correct:** Proteus motility and urease are classical identification clues. Urease can make urine alkaline.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye nonmotile organism hai.
-- **B.** Ye cocci hain.
-- **C.** Ye typical swarming urease-positive clue nahi hai.
+- **A.** It is nonmotile.
+- **B.** These are cocci.
+- **C.** It is not the typical swarming, urease-positive clue.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -263,17 +263,17 @@
 - **C.** Urease activity increases urinary pH
 - **D.** Lactose fermentation makes urine sterile
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Urease activity increases urinary pH**
 
-**Kyun sahi hai:** Urease urea ko break karke ammonia banati hai. Alkaline urine magnesium ammonium phosphate precipitation support kar sakta hai.
+**Why this is correct:** Urease breaks down urea to form ammonia. Alkaline urine may support magnesium ammonium phosphate precipitation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Capsule ka ye effect nahi hai.
-- **B.** Urease ammonia produce karti hai aur urine alkaline hota hai.
-- **D.** Fermentation urine sterilize nahi karti.
+- **A.** The capsule does not produce this effect.
+- **B.** Urease produces ammonia and the urine becomes alkaline.
+- **D.** Fermentation does not sterilize urine.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -288,17 +288,17 @@
 - **C.** Salmonella enterica
 - **D.** Vibrio cholerae
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Klebsiella pneumoniae**
 
-**Kyun sahi hai:** Klebsiella prominent capsule ki wajah se mucoid colonies bana sakti hai. Culture result clinical features ke saath interpret karo.
+**Why this is correct:** Klebsiella can form mucoid colonies due to its prominent capsule. Interpret culture results with clinical findings.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye motile aur lactose nonfermenting hai.
-- **C.** Ye usually motile aur lactose nonfermenting hai.
-- **D.** Ye curved motile rod hai.
+- **B.** It is motile and lactose-nonfermenting.
+- **C.** It is usually motile and lactose-nonfermenting.
+- **D.** It is a curved motile rod.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -313,17 +313,17 @@
 - **C.** Ignore susceptibility because organism name is known
 - **D.** Use susceptibility-guided therapy and review infection-control needs
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Use susceptibility-guided therapy and review infection-control needs**
 
-**Kyun sahi hai:** ESBL beta-lactam resistance mechanism hai. Clinician site, severity aur susceptibility ke according antibiotic select karta hai.
+**Why this is correct:** ESBL is a mechanism of beta-lactam resistance. Clinicians choose antibiotics based on site, severity and susceptibility.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** ESBL many extended-spectrum cephalosporins hydrolyze kar sakta hai.
-- **B.** Colonization aur disease different hain.
-- **C.** Resistance same species mein vary kar sakti hai.
+- **A.** ESBL can hydrolyze many extended-spectrum cephalosporins.
+- **B.** Colonization and disease are different.
+- **C.** Resistance can vary within a species.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -338,17 +338,17 @@
 - **C.** Blood culture
 - **D.** Hair sample
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Blood culture**
 
-**Kyun sahi hai:** Typhoid mein bacteremia ho sakti hai. Blood culture main diagnostic approach hai aur antibiotics se pehle sample when feasible useful hota hai.
+**Why this is correct:** Typhoid may cause bacteremia. Blood culture is a main diagnostic approach; collecting before antibiotics is helpful when feasible.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye fungal skin disease ke liye useful ho sakti hai.
-- **B.** Ye enteric fever ka standard confirmation test nahi hai.
-- **D.** Ye bacteremia confirm nahi karta.
+- **A.** It may help diagnose fungal skin disease.
+- **B.** It is not the standard confirmation test for enteric fever.
+- **D.** It does not confirm bacteremia.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -363,17 +363,17 @@
 - **C.** It identifies antimicrobial susceptibility
 - **D.** It rules out all other fever causes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. It does not independently establish acute typhoid fever**
 
-**Kyun sahi hai:** Widal antibody response measure karta hai. Single result ki specificity limited ho sakti hai. Culture aur clinical assessment important hain.
+**Why this is correct:** Widal measures an antibody response. A single result may have limited specificity. Culture and clinical assessment are important.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Background antibodies aur cross-reactions possible hain.
-- **C.** Serology resistance profile nahi batati.
-- **D.** Other causes assess karne chahiye.
+- **B.** Background antibodies and cross-reactions are possible.
+- **C.** Serology does not show an antibiotic resistance profile.
+- **D.** Other causes should be assessed.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -388,17 +388,17 @@
 - **C.** All recovered patients permanently lose immunity
 - **D.** Typhoid spreads only through coughing
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Persistent carriage may allow fecal-oral transmission**
 
-**Kyun sahi hai:** Kuch patients recovery ke baad organisms shed kar sakte hain. Public health clearance local rules ke according hoti hai.
+**Why this is correct:** Some people may shed organisms after recovery. Public health clearance follows local rules.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Contamination food se spread kar sakti hai.
-- **C.** Ye follow-up ka reason nahi hai.
-- **D.** Fecal-oral route important hai.
+- **A.** Food contamination can spread the infection.
+- **C.** It is not the reason for follow-up.
+- **D.** Fecal-oral transmission is important.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -413,17 +413,17 @@
 - **C.** Intestinal perforation with peritonitis
 - **D.** Uncomplicated lactose intolerance
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Intestinal perforation with peritonitis**
 
-**Kyun sahi hai:** Enteric fever intestinal lymphoid tissue damage kar sakta hai. Perforation peritonitis aur sepsis de sakti hai. Urgent escalation karo.
+**Why this is correct:** Enteric fever can damage intestinal lymphoid tissue. Perforation may cause peritonitis and sepsis. Escalate urgently.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Abdominal emergency nahi hai.
-- **B.** Acute deterioration carriage se explain nahi hoti.
-- **D.** Guarding aur shock explain nahi karta.
+- **A.** It is not an abdominal emergency.
+- **B.** Carriage does not explain acute deterioration.
+- **D.** It does not explain guarding and shock.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -438,17 +438,17 @@
 - **C.** O antigen
 - **D.** Kell antigen
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Vi antigen**
 
-**Kyun sahi hai:** Vi capsular polysaccharide hai. O aur H antigens different bacterial structures represent karte hain.
+**Why this is correct:** Vi is a capsular polysaccharide. The O and H antigens represent different bacterial structures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye flagellar antigen hai.
-- **C.** Ye somatic LPS antigen hai.
-- **D.** Ye red-cell blood group system hai.
+- **B.** It is the flagellar antigen.
+- **C.** It is the somatic LPS antigen.
+- **D.** It is the red-cell blood group system.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -463,17 +463,17 @@
 - **C.** Neisseria meningitidis
 - **D.** Corynebacterium diphtheriae
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Nontyphoidal Salmonella**
 
-**Kyun sahi hai:** Nontyphoidal Salmonella contaminated eggs aur poultry se spread kar sakti hai. Safe cooking aur cross-contamination prevention important hain.
+**Why this is correct:** Nontyphoidal Salmonella may spread from contaminated eggs and poultry. Safe cooking and prevention of cross-contamination are important.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye syphilis cause karta hai.
-- **C.** Ye respiratory secretion spread se associated hai.
-- **D.** Ye toxigenic respiratory disease se related hai.
+- **A.** It causes syphilis.
+- **C.** It is associated with respiratory secretion spread.
+- **D.** It relates to toxigenic respiratory disease.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -488,17 +488,17 @@
 - **C.** Use meningococcal prophylaxis for family members
 - **D.** Supportive hydration with antibiotics reserved for indicated cases
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Supportive hydration with antibiotics reserved for indicated cases**
 
-**Kyun sahi hai:** Most uncomplicated cases supportive care se recover kar sakte hain. Severe illness aur invasive risk mein clinician antibiotics consider karta hai.
+**Why this is correct:** Most uncomplicated cases recover with supportive care. Clinicians consider antibiotics for severe illness or invasive infection risk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Routine antibiotics har uncomplicated patient mein needed nahi hain.
-- **B.** Dehydration worsen ho sakti hai.
-- **C.** Ye Salmonella care ka standard nahi hai.
+- **A.** Routine antibiotics are not needed for every uncomplicated case.
+- **B.** Dehydration may worsen.
+- **C.** It is not standard Salmonella care.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -513,17 +513,17 @@
 - **C.** Klebsiella pneumoniae
 - **D.** Legionella pneumophila
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Shigella**
 
-**Kyun sahi hai:** Shigella colon mucosa mein inflammation aur dysentery cause kar sakti hai. Low infectious dose se person-to-person spread easy ho sakta hai.
+**Why this is correct:** Shigella may inflame the colon and cause dysentery. Its low infectious dose can make person-to-person spread easier.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye genital infection se associated hai.
-- **C.** Ye classical dysentery outbreak cause nahi hai.
-- **D.** Ye respiratory disease se associated hai.
+- **B.** It is associated with genital infection.
+- **C.** It is not a classic cause of dysentery outbreaks.
+- **D.** It is associated with respiratory disease.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -538,17 +538,17 @@
 - **C.** Sabouraud agar
 - **D.** Lowenstein–Jensen medium
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Xylose lysine deoxycholate agar**
 
-**Kyun sahi hai:** XLD enteric pathogens differentiate karne mein help karta hai. Final identification additional tests se hoti hai.
+**Why this is correct:** XLD helps differentiate enteric pathogens. Further testing establishes final identification.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye fastidious respiratory/genital bacteria ke liye useful hai.
-- **C.** Ye fungi ke liye commonly use hota hai.
-- **D.** Ye mycobacteria ke liye use hota hai.
+- **A.** It is useful for fastidious respiratory or genital bacteria.
+- **C.** It is commonly used for fungi.
+- **D.** It is used for mycobacteria.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -563,17 +563,17 @@
 - **C.** Motile in every species
 - **D.** Nonmotile
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Nonmotile**
 
-**Kyun sahi hai:** Shigella motility testing mein usually negative hoti hai. Salmonella generally motile hota hai, though exceptions exist.
+**Why this is correct:** Shigella is usually negative for motility. Salmonella is generally motile, although exceptions exist.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye Proteus ka clue hai.
-- **B.** Ye some Vibrio species se associated hai.
-- **C.** Shigella classically nonmotile hai.
+- **A.** It is a Proteus clue.
+- **B.** It is associated with some Vibrio species.
+- **C.** Shigella is classically nonmotile.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -588,17 +588,17 @@
 - **C.** Seek clinician guidance and avoid routine antimotility use in dysentery
 - **D.** Use it freely regardless of fever or blood
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Seek clinician guidance and avoid routine antimotility use in dysentery**
 
-**Kyun sahi hai:** Bloody diarrhea invasive infection ka clue ho sakta hai. Antimotility medicines symptoms worsen ya complications contribute kar sakti hain.
+**Why this is correct:** Bloody diarrhea may suggest invasive infection. Antimotility medicines may worsen symptoms or contribute to complications.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fluid loss compensate karna zaroori hai.
-- **B.** Systemic deterioration assess karna chahiye.
-- **D.** Invasive diarrhea mein harm ho sakta hai.
+- **A.** Fluid loss needs replacement.
+- **B.** Assess systemic deterioration.
+- **D.** Harm may occur in invasive diarrhea.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -613,17 +613,17 @@
 - **C.** Acute rheumatic fever
 - **D.** Myasthenic crisis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Hemolytic uremic syndrome**
 
-**Kyun sahi hai:** Shiga toxin endothelial injury kar sakta hai. Hemolysis, low platelets aur acute kidney injury HUS ka classic combination hai.
+**Why this is correct:** Shiga toxin can damage endothelial cells. Hemolysis, low platelet count and acute kidney injury are the classic HUS combination.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Acute thrombocytopenia aur renal injury explain nahi hoti.
-- **C.** Ye poststreptococcal complication hai.
-- **D.** Ye neuromuscular weakness emergency hai.
+- **A.** It does not explain acute thrombocytopenia and kidney injury.
+- **C.** It is a post-streptococcal complication.
+- **D.** It is a neuromuscular weakness emergency.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -638,17 +638,17 @@
 - **C.** Treat with antifungal monotherapy
 - **D.** Avoid routine antibiotics and antimotility agents pending appropriate assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Avoid routine antibiotics and antimotility agents pending appropriate assessment**
 
-**Kyun sahi hai:** STEC mein antibiotics aur antimotility drugs complication risk badha sakti hain. Hydration aur urgent assessment as indicated important hain.
+**Why this is correct:** In STEC infection, antibiotics and antimotility medicines may increase complication risk. Hydration and urgent assessment as indicated matter.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** STEC mein HUS risk badh sakta hai.
-- **B.** Fluid support important hai.
-- **C.** Ye bacterial infection ko target nahi karta.
+- **A.** HUS risk may increase in STEC.
+- **B.** Fluid support is important.
+- **C.** It does not target bacterial infection.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -663,17 +663,17 @@
 - **C.** Enterotoxins stimulate intestinal fluid secretion
 - **D.** Primary invasion of spinal motor neurons
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Enterotoxins stimulate intestinal fluid secretion**
 
-**Kyun sahi hai:** ETEC toxins intestinal signaling pathways activate karke water aur electrolytes lumen mein increase karte hain.
+**Why this is correct:** ETEC toxins activate intestinal signaling pathways, increasing water and electrolytes in the bowel lumen.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye ETEC ka defining mechanism nahi hai.
-- **B.** Ye secretory diarrhea explain nahi karta.
-- **D.** Ye diarrhea mechanism nahi hai.
+- **A.** It is not the defining ETEC mechanism.
+- **B.** It does not explain secretory diarrhea.
+- **D.** It is not a diarrhea mechanism.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -688,17 +688,17 @@
 - **C.** Enteroinvasive E. coli
 - **D.** Uropathogenic E. coli
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Enteropathogenic E. coli**
 
-**Kyun sahi hai:** EPEC enterocyte surface attachment aur microvilli loss kar sakta hai. Isse absorptive surface function disturb hota hai.
+**Why this is correct:** EPEC can attach to enterocytes and cause loss of microvilli, disrupting absorption.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye heat-labile ya heat-stable toxin pattern se associated hai.
-- **C.** Ye colonic invasion se associated hai.
-- **D.** Ye urinary tract infection se linked hai.
+- **B.** It is associated with heat-labile or heat-stable toxin patterns.
+- **C.** It is associated with colon invasion.
+- **D.** It relates to urinary tract infection.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -713,17 +713,17 @@
 - **C.** Give only a dietary supplement
 - **D.** Rapid fluid and electrolyte replacement according to severity
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Rapid fluid and electrolyte replacement according to severity**
 
-**Kyun sahi hai:** Cholera mein fluid loss bahut rapid ho sakta hai. Oral rehydration ya severe cases mein prescribed IV fluids lifesaving hain.
+**Why this is correct:** Cholera can cause rapid fluid loss. Oral rehydration, or prescribed IV fluids for severe cases, can be lifesaving.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Delay shock worsen kar sakta hai.
-- **B.** Dehydration badhegi.
-- **C.** Acute fluid deficit correct nahi hoga.
+- **A.** Delay may worsen shock.
+- **B.** Dehydration may worsen.
+- **C.** It does not correct the acute fluid deficit.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -738,17 +738,17 @@
 - **C.** Increased cyclic AMP in enterocytes
 - **D.** Permanent blockade of DNA replication in every host cell
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Increased cyclic AMP in enterocytes**
 
-**Kyun sahi hai:** Cholera toxin G protein signaling alter karke cAMP badhata hai. Chloride aur water secretion increase hoti hai.
+**Why this is correct:** Cholera toxin changes G protein signaling to increase cAMP, increasing chloride and water secretion.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cholera secretion increase karta hai.
-- **B.** Ye botulinum toxin mechanism hai.
-- **D.** Ye cholera toxin ka main mechanism nahi hai.
+- **A.** Cholera increases secretion.
+- **B.** This is the botulinum toxin mechanism.
+- **D.** It is not the main cholera toxin mechanism.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -763,17 +763,17 @@
 - **C.** ORS stops all intestinal motility
 - **D.** ORS prevents all future infection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Sodium-glucose cotransport remains functional**
 
-**Kyun sahi hai:** Glucose ke saath sodium absorption water uptake support karti hai. Secretory diarrhea mein bhi ye transport useful rehta hai.
+**Why this is correct:** Sodium absorption together with glucose supports water uptake. This transport remains useful during secretory diarrhea.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** ORS antibiotic nahi hai.
-- **C.** Ye main mechanism nahi hai.
-- **D.** Safe water aur prevention measures separately chahiye.
+- **B.** ORS is not an antibiotic.
+- **C.** It is not the main mechanism.
+- **D.** Safe water and preventive measures are needed separately.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -788,17 +788,17 @@
 - **C.** Lowenstein–Jensen medium
 - **D.** Sabouraud dextrose agar
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Thiosulfate citrate bile salts sucrose agar**
 
-**Kyun sahi hai:** TCBS high pH aur selective components ki help se Vibrio recovery support karta hai. V. cholerae sucrose fermentation se yellow colonies de sakta hai.
+**Why this is correct:** TCBS supports Vibrio recovery using high pH and selective substances. V. cholerae can produce yellow colonies by fermenting sucrose.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Blood agar specific Vibrio selective medium nahi hai.
-- **C.** Ye mycobacteria se related hai.
-- **D.** Ye fungi ke liye hai.
+- **A.** Blood agar is not a specific Vibrio selective medium.
+- **C.** It relates to mycobacteria.
+- **D.** It is used for fungi.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -813,17 +813,17 @@
 - **C.** Safe drinking water, sanitation and hand hygiene
 - **D.** Routine airborne respirators as the only intervention
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Safe drinking water, sanitation and hand hygiene**
 
-**Kyun sahi hai:** Contaminated water aur food transmission ka major route hain. Safe water, sanitation aur case management outbreak control support karte hain.
+**Why this is correct:** Contaminated food and water are major transmission routes. Safe water, sanitation and case management support outbreak control.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vaccination selected public health strategies mein useful ho sakti hai.
-- **B.** Cholera severe watery diarrhea without fever bhi de sakta hai.
-- **D.** Cholera mainly fecal-oral spread hota hai.
+- **A.** Vaccination may help in selected public health strategies.
+- **B.** Cholera can cause severe watery diarrhea without fever.
+- **D.** Cholera spreads mainly by the fecal-oral route.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -838,17 +838,17 @@
 - **C.** Klebsiella pneumoniae
 - **D.** Proteus mirabilis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Campylobacter jejuni**
 
-**Kyun sahi hai:** Campylobacter infection ke baad immune cross-reactivity peripheral nerve injury trigger kar sakti hai. New weakness urgent neurological evaluation maangti hai.
+**Why this is correct:** Immune cross-reactivity after Campylobacter infection can trigger peripheral nerve injury. New weakness requires urgent neurological assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye meningitis aur sepsis se associated hai.
-- **C.** Ye classical postinfectious GBS trigger nahi hai.
-- **D.** Ye urinary pathogen hai.
+- **B.** It is associated with meningitis and sepsis.
+- **C.** It is not the classic postinfectious GBS trigger.
+- **D.** It is a urinary pathogen.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -863,17 +863,17 @@
 - **C.** Strictly anaerobic in every condition
 - **D.** Obligately intracellular without culture possibility
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Microaerophilic**
 
-**Kyun sahi hai:** Microaerophilic ka matlab atmospheric oxygen se lower concentration mein growth preference hai. Laboratory appropriate conditions use karti hai.
+**Why this is correct:** Microaerophiles prefer growth at oxygen concentrations below atmospheric levels. Laboratories use suitable conditions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye human enteric pathogen ka mechanism nahi hai.
-- **C.** Campylobacter reduced oxygen prefer karta hai.
-- **D.** Specialized culture possible hai.
+- **A.** It is not a mechanism of a human enteric pathogen.
+- **C.** Campylobacter prefers reduced oxygen.
+- **D.** Specialized culture is possible.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -888,17 +888,17 @@
 - **C.** Coagulase test
 - **D.** Urea breath test
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Urea breath test**
 
-**Kyun sahi hai:** H. pylori urease urea ko break karti hai. Urea breath test active infection assess kar sakta hai, medicines timing affect kar sakti hain.
+**Why this is correct:** H. pylori urease breaks down urea. The urea breath test can assess active infection; medicine timing may affect results.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye enteric fever-related serology hai.
-- **B.** Ye TB infection assessment se related hai.
-- **C.** Ye staphylococcal differentiation test hai.
+- **A.** It is serology related to enteric fever.
+- **B.** It relates to assessment of TB infection.
+- **C.** It differentiates staphylococci.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -913,17 +913,17 @@
 - **C.** The test measures blood glucose only
 - **D.** Medication timing has no effect on test accuracy
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Acid suppressants and antibiotics may cause false-negative results**
 
-**Kyun sahi hai:** PPI aur antibiotics test sensitivity reduce kar sakte hain. Clinician recommended washout aur test timing decide karta hai.
+**Why this is correct:** PPIs and antibiotics can reduce test sensitivity. The clinician decides recommended medication washout and test timing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye expected effect nahi hai.
-- **C.** Ye urease activity assess karta hai.
-- **D.** Some drugs bacterial load suppress kar sakti hain.
+- **B.** It is not the expected effect.
+- **C.** The test assesses urease activity.
+- **D.** Some medicines can suppress bacterial load.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -938,17 +938,17 @@
 - **C.** Vibrio cholerae
 - **D.** Neisseria gonorrhoeae
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Yersinia enterocolitica**
 
-**Kyun sahi hai:** Yersinia terminal ileum aur mesenteric lymph nodes inflame kar sakti hai. Appendicitis-like pain ko urgent assessment chahiye.
+**Why this is correct:** Yersinia may inflame the terminal ileum and mesenteric lymph nodes. Appendicitis-like pain needs urgent assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye device-associated pathogen ho sakta hai.
-- **C.** Ye profuse secretory diarrhea se associated hai.
-- **D.** Ye STI pathogen hai.
+- **A.** It may be a device-associated pathogen.
+- **C.** It is associated with profuse secretory diarrhea.
+- **D.** It is a sexually transmitted infection pathogen.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -963,17 +963,17 @@
 - **C.** Acid-fast mycolic acid wall
 - **D.** K1 polysaccharide capsule
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. K1 polysaccharide capsule**
 
-**Kyun sahi hai:** K1 capsule immune clearance se protection contribute kar sakti hai. Neonatal sepsis aur meningitis emergency management maangte hain.
+**Why this is correct:** The K1 capsule may contribute to protection against immune clearance. Neonatal sepsis and meningitis require emergency management.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye specific K1 capsule clue nahi hai.
-- **B.** E. coli endospores nahi banata.
-- **C.** E. coli acid-fast bacillus nahi hai.
+- **A.** It is not the specific K1 capsule clue.
+- **B.** E. coli does not form endospores.
+- **C.** E. coli is not an acid-fast bacillus.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 
@@ -988,17 +988,17 @@
 - **C.** Further identification is needed because several enteric pathogens may show this pattern
 - **D.** The report alone confirms Salmonella Typhi
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Further identification is needed because several enteric pathogens may show this pattern**
 
-**Kyun sahi hai:** MacConkey colony pattern initial differentiation deta hai. Species identification aur susceptibility clinically indicated tests se confirm hoti hain.
+**Why this is correct:** The MacConkey colony pattern gives an initial distinction. Species identification and susceptibility are confirmed through clinically indicated testing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Bacterial colony growth viral diagnosis prove nahi karta.
-- **B.** Fermentation se susceptibility determine nahi hoti.
-- **D.** Several organisms lactose nonferment karte hain.
+- **A.** Bacterial colony growth does not prove a viral diagnosis.
+- **B.** Fermentation does not determine susceptibility.
+- **D.** Several organisms do not ferment lactose.
 
 [Related concept](../Concepts/10-Gram-Negative-Cocci-and-Enteric-Bacilli.md)
 

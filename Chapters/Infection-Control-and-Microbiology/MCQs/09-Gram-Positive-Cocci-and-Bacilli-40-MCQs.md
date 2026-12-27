@@ -13,17 +13,17 @@
 - **C.** Staphylococcus
 - **D.** Streptococcus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Staphylococcus**
 
-**Kyun sahi hai:** Staphylococci irregular clusters bana sakte hain aur catalase hydrogen peroxide ko break karti hai.
+**Why this is correct:** Staphylococci can form irregular clusters, and catalase breaks down hydrogen peroxide.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye usually catalase negative hai.
-- **B.** Ye rod-shaped hota hai.
-- **D.** Ye usually catalase negative hai.
+- **A.** It is usually catalase-negative.
+- **B.** It is rod-shaped.
+- **D.** It is usually catalase-negative.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -38,17 +38,17 @@
 - **C.** Staphylococcus saprophyticus
 - **D.** Streptococcus pyogenes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Staphylococcus aureus**
 
-**Kyun sahi hai:** S. aureus ki coagulase plasma clot banne mein help karti hai. Lab identification mein additional tests bhi use hote hain.
+**Why this is correct:** S. aureus coagulase helps form a plasma clot. Additional laboratory identification tests are also used.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye generally coagulase negative hai.
-- **C.** Ye generally coagulase negative hai.
-- **D.** Ye staphylococcus nahi hai.
+- **B.** It is generally coagulase-negative.
+- **C.** It is generally coagulase-negative.
+- **D.** It is not a staphylococcus.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -63,17 +63,17 @@
 - **C.** Streptococcus pneumoniae
 - **D.** Streptococcus agalactiae
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Staphylococcus epidermidis**
 
-**Kyun sahi hai:** S. epidermidis prosthetic surface par biofilm bana sakta hai. Repeated concordant cultures clinical context mein true infection suggest kar sakte hain.
+**Why this is correct:** S. epidermidis can form a biofilm on prosthetic surfaces. Repeated concordant cultures may suggest true infection in context.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye diphtheria ka cause hai.
-- **C.** Ye respiratory infection se associated hai.
-- **D.** Ye neonatal infection se associated hai.
+- **A.** It causes diphtheria.
+- **C.** It is associated with respiratory infection.
+- **D.** It is associated with neonatal infection.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -88,17 +88,17 @@
 - **C.** Streptococcus pyogenes
 - **D.** Staphylococcus saprophyticus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Staphylococcus saprophyticus**
 
-**Kyun sahi hai:** S. saprophyticus young women ke UTI mein recognized pathogen hai. Novobiocin resistance classical differentiation clue hai.
+**Why this is correct:** S. saprophyticus is a recognized UTI pathogen in young women. Novobiocin resistance is a classic distinguishing clue.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye classically novobiocin sensitive hai.
-- **B.** Ye typically coagulase positive hai.
-- **C.** Ye group A streptococcus hai.
+- **A.** It is classically novobiocin-sensitive.
+- **B.** It is typically coagulase-positive.
+- **C.** It is group A streptococcus.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -113,17 +113,17 @@
 - **C.** Absence of peptidoglycan
 - **D.** Increased host antibody formation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Altered penicillin-binding protein PBP2a**
 
-**Kyun sahi hai:** mecA gene PBP2a encode kar sakta hai. Is protein ki many beta-lactams ke liye affinity kam hoti hai.
+**Why this is correct:** The mecA gene can encode PBP2a, a protein with reduced affinity for many beta-lactams.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ribosomes protein synthesis ke liye essential hain.
-- **C.** Staphylococcus ki cell wall mein peptidoglycan hota hai.
-- **D.** Host antibodies bacterial resistance mechanism nahi hain.
+- **B.** Ribosomes are essential for protein synthesis.
+- **C.** The staphylococcal cell wall contains peptidoglycan.
+- **D.** Host antibodies are not a bacterial resistance mechanism.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -138,17 +138,17 @@
 - **C.** Bloodstream infection is proven
 - **D.** Antibiotics are always required
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Organism is present without signs of active infection**
 
-**Kyun sahi hai:** Colonization mein organism body site par present hota hai without tissue infection signs. IPC precautions local protocol ke hisaab se follow karo.
+**Why this is correct:** Colonization means an organism is present at a body site without signs of tissue infection. Follow IPC precautions according to local protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Colonized patient se spread possible hai.
-- **C.** Positive colonization swab bacteremia prove nahi karta.
-- **D.** Treatment indication patient aur policy par depend karti hai.
+- **A.** A colonized patient can also spread organisms.
+- **C.** A positive colonization swab does not prove bacteremia.
+- **D.** Treatment indication depends on patient and policy.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -163,17 +163,17 @@
 - **C.** Replication of a respiratory virus
 - **D.** Ingestion of preformed enterotoxin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Ingestion of preformed enterotoxin**
 
-**Kyun sahi hai:** Food mein pehle se bana staphylococcal enterotoxin symptoms rapidly trigger kar sakta hai. Hydration aur clinical assessment important hain.
+**Why this is correct:** Preformed staphylococcal enterotoxin in food can rapidly trigger symptoms. Hydration and clinical assessment are important.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye typical food poisoning mechanism nahi hai.
-- **B.** Ye acute vomiting explain nahi karta.
-- **C.** Food-linked rapid onset se ye less consistent hai.
+- **A.** It is not a typical food poisoning mechanism.
+- **B.** It does not explain acute vomiting.
+- **C.** It is less consistent with a rapid food-linked onset.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -188,17 +188,17 @@
 - **C.** Superantigen-mediated immune activation
 - **D.** Direct destruction of myelin only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Superantigen-mediated immune activation**
 
-**Kyun sahi hai:** Superantigen excessive T-cell activation aur cytokine release trigger kar sakta hai. Shock urgent medical management maangta hai.
+**Why this is correct:** A superantigen can trigger excessive T-cell activation and cytokine release. Shock requires urgent medical management.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye shock aur rash explain nahi karta.
-- **B.** Ye botulinum toxin mechanism hai.
-- **D.** Ye toxic shock ka main mechanism nahi hai.
+- **A.** It does not explain shock and rash.
+- **B.** It is the botulinum toxin mechanism.
+- **D.** It is not the main mechanism of toxic shock.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -213,17 +213,17 @@
 - **C.** Hemoglobin
 - **D.** Myosin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Desmoglein 1**
 
-**Kyun sahi hai:** Exfoliative toxin epidermal cell adhesion disrupt karta hai. Isse superficial skin separation ho sakti hai.
+**Why this is correct:** Exfoliative toxin disrupts adhesion between epidermal cells, which may cause superficial skin separation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye basement membrane component hai.
-- **C.** Ye oxygen carrier hai.
-- **D.** Ye muscle contraction protein hai.
+- **A.** It is a basement membrane component.
+- **C.** It carries oxygen.
+- **D.** It is a muscle contraction protein.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -238,17 +238,17 @@
 - **C.** Staphylococcus aureus
 - **D.** Streptococcus pyogenes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Streptococcus pyogenes**
 
-**Kyun sahi hai:** Group A streptococcus S. pyogenes hai. Ye pharyngitis aur skin infections cause kar sakta hai.
+**Why this is correct:** Group A streptococcus is S. pyogenes. It can cause pharyngitis and skin infections.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye usually alpha hemolytic hai.
-- **B.** Ye group B hai.
-- **C.** Ye Lancefield group A streptococcus nahi hai.
+- **A.** It is usually alpha-hemolytic.
+- **B.** It belongs to group B.
+- **C.** It is not a Lancefield group A streptococcus.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -263,17 +263,17 @@
 - **C.** Acute rheumatic fever
 - **D.** Botulism
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Acute rheumatic fever**
 
-**Kyun sahi hai:** GAS pharyngitis ke baad cross-reactive immune response heart aur joints ko affect kar sakta hai. Timely appropriate treatment rheumatic fever risk kam karta hai.
+**Why this is correct:** A cross-reactive immune response after GAS pharyngitis may affect the heart and joints. Timely appropriate treatment lowers rheumatic fever risk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye C. tetani toxin se hota hai.
-- **B.** Ye toxigenic Corynebacterium se associated hai.
-- **D.** Ye botulinum toxin se hota hai.
+- **A.** It results from C. tetani toxin.
+- **B.** It is associated with toxigenic Corynebacterium.
+- **D.** It results from botulinum toxin.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -288,17 +288,17 @@
 - **C.** Acute botulism
 - **D.** Pulmonary embolism
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Poststreptococcal glomerulonephritis**
 
-**Kyun sahi hai:** Streptococcal infection ke baad immune inflammation glomeruli ko affect kar sakti hai. BP aur urine output monitor karna important hai.
+**Why this is correct:** Immune inflammation after streptococcal infection may affect the glomeruli. Monitor blood pressure and urine output.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye neuromuscular junction disorder hai.
-- **C.** Ye flaccid paralysis de sakta hai.
-- **D.** Ye described renal pattern ka classic cause nahi hai.
+- **B.** It is a neuromuscular junction disorder.
+- **C.** It may cause flaccid paralysis.
+- **D.** It is not the classic cause of this kidney pattern.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -313,17 +313,17 @@
 - **C.** Give only topical antiseptic
 - **D.** Urgent sepsis and surgical escalation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Urgent sepsis and surgical escalation**
 
-**Kyun sahi hai:** Invasive GAS rapidly progress kar sakta hai. ABC, sepsis assessment aur urgent multidisciplinary care priority hain.
+**Why this is correct:** Invasive GAS can progress rapidly. Airway, breathing, circulation, sepsis assessment and urgent multidisciplinary care take priority.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Delay dangerous ho sakta hai.
-- **B.** Ye source control nahi hai.
-- **C.** Deep infection ko adequate treat nahi karta.
+- **A.** Delay may be dangerous.
+- **B.** It is not source control.
+- **C.** It does not adequately treat deep infection.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -338,17 +338,17 @@
 - **C.** Streptococcus agalactiae
 - **D.** Streptococcus mutans
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Streptococcus agalactiae**
 
-**Kyun sahi hai:** Group B streptococcus delivery ke around newborn tak transmit ho sakta hai. Screening aur indicated intrapartum prophylaxis local guideline follow karti hai.
+**Why this is correct:** Group B streptococci can pass to a newborn around delivery. Screening and indicated intrapartum prevention follow local guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye group A hai.
-- **B.** Ye classical maternal GBS colonization organism nahi hai.
-- **D.** Ye dental caries se linked hai.
+- **A.** It belongs to group A.
+- **B.** It is not the classic organism for maternal GBS colonization.
+- **D.** It is associated with dental caries.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -363,17 +363,17 @@
 - **C.** Acid-fast staining
 - **D.** Oxidase-positive gram-negative diplococci
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Positive CAMP reaction**
 
-**Kyun sahi hai:** CAMP reaction enhanced hemolysis dikhati hai. Modern laboratories additional identification methods use kar sakti hain.
+**Why this is correct:** The CAMP reaction shows enhanced hemolysis. Modern laboratories may use additional identification methods.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye S. aureus clue hai.
-- **C.** Ye mycobacteria se related hai.
-- **D.** Ye Neisseria pattern ho sakta hai.
+- **B.** It is an S. aureus clue.
+- **C.** It relates to mycobacteria.
+- **D.** It may be a Neisseria pattern.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -388,17 +388,17 @@
 - **C.** Staphylococcus epidermidis
 - **D.** Enterococcus faecalis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Streptococcus pneumoniae**
 
-**Kyun sahi hai:** Pneumococcus ka classical morphology lancet-shaped paired cocci hai. Clinical specimen quality aur lab confirmation zaroori hain.
+**Why this is correct:** Pneumococcus classically appears as lancet-shaped paired cocci. Clinical specimen quality and laboratory confirmation are necessary.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye pleomorphic rod hai.
-- **C.** Ye clusters mein cocci ho sakte hain.
-- **D.** Ye classic lancet diplococcus clue nahi hai.
+- **A.** It is a pleomorphic rod.
+- **C.** These may be cocci in clusters.
+- **D.** This is not the classic lancet-shaped diplococcus clue.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -413,17 +413,17 @@
 - **C.** Optochin susceptibility and bile solubility
 - **D.** Coagulase and novobiocin resistance
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Optochin susceptibility and bile solubility**
 
-**Kyun sahi hai:** Pneumococcus usually optochin susceptible aur bile soluble hota hai. Viridans streptococci usually opposite pattern dete hain.
+**Why this is correct:** Pneumococcus is usually optochin-susceptible and bile-soluble. Viridans streptococci usually show the opposite pattern.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye standard pneumococcal distinction nahi hain.
-- **B.** Pneumococcus endospore nahi banata.
-- **D.** Ye staphylococcal differentiation mein useful hain.
+- **A.** These are not standard distinguishing tests for pneumococcus.
+- **B.** Pneumococcus does not form endospores.
+- **D.** These help differentiate staphylococci.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -438,17 +438,17 @@
 - **C.** Loss of gastric acid alone
 - **D.** Failure of skeletal muscle contraction
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Reduced clearance of encapsulated bacteria**
 
-**Kyun sahi hai:** Spleen opsonized encapsulated organisms clear karne mein important hai. Vaccination aur fever action plan clinician se discuss karo.
+**Why this is correct:** The spleen is important for clearing opsonized encapsulated organisms. Discuss vaccination and a fever action plan with the clinician.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Host spleen loss spores induce nahi karta.
-- **C.** Ye asplenia mechanism nahi hai.
-- **D.** Ye immunity se direct related nahi hai.
+- **B.** Losing the host's spleen does not induce spores.
+- **C.** This is not the mechanism of asplenia.
+- **D.** It does not directly relate to immunity.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -463,17 +463,17 @@
 - **C.** Listeria monocytogenes
 - **D.** Clostridium tetani
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Streptococcus mutans**
 
-**Kyun sahi hai:** S. mutans sugars metabolize karke acid bana sakta hai. Acid enamel demineralization contribute karta hai.
+**Why this is correct:** S. mutans may metabolize sugar to produce acid, contributing to enamel demineralization.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye UTI se associated hai.
-- **C.** Ye invasive foodborne disease se associated hai.
-- **D.** Ye tetanus cause karta hai.
+- **A.** It is associated with urinary infection.
+- **C.** It is associated with invasive foodborne disease.
+- **D.** It causes tetanus.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -488,17 +488,17 @@
 - **C.** Bacillus cereus
 - **D.** Viridans streptococci
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Viridans streptococci**
 
-**Kyun sahi hai:** Oral viridans streptococci bloodstream mein aakar susceptible valve surface par adhere kar sakte hain. Blood cultures aur clinical assessment needed hain.
+**Why this is correct:** Oral viridans streptococci may enter blood and attach to susceptible valve surfaces. Blood cultures and clinical assessment are needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye toxigenic pharyngeal disease se related hai.
-- **B.** Ye neurotoxin disease cause karta hai.
-- **C.** Ye commonly food poisoning se associated hai.
+- **A.** It relates to toxigenic pharyngeal disease.
+- **B.** It causes neurotoxin-mediated disease.
+- **C.** It is commonly associated with food poisoning.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -513,17 +513,17 @@
 - **C.** Mycobacterium
 - **D.** Treponema
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Enterococcus**
 
-**Kyun sahi hai:** Enterococci bile esculin hydrolyze aur high salt tolerate kar sakte hain. Final identification lab se confirm hoti hai.
+**Why this is correct:** Enterococci can hydrolyze bile esculin and tolerate high salt. The laboratory confirms final identification.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye gram-negative diplococci hain.
-- **C.** Ye acid-fast bacilli hain.
-- **D.** Ye spirochete hai.
+- **B.** These are Gram-negative diplococci.
+- **C.** These are acid-fast bacilli.
+- **D.** It is a spirochete.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -538,17 +538,17 @@
 - **C.** Stop hand hygiene because antibiotics are ineffective
 - **D.** Use airborne isolation for every case
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Follow facility MDRO precautions and communicate the result**
 
-**Kyun sahi hai:** VRE colonization ya infection dono transmission concern ho sakte hain. Local IPC policy aur appropriate communication follow karo.
+**Why this is correct:** Both VRE colonization and infection can pose transmission concerns. Follow local IPC policy and communicate appropriately.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Colonization bhi IPC significance rakh sakti hai.
-- **C.** Hand hygiene transmission control ka key part hai.
-- **D.** VRE usually contact spread concern hai.
+- **A.** Colonization can also matter for infection prevention.
+- **C.** Hand hygiene is a key part of transmission control.
+- **D.** VRE is usually a contact transmission concern.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -563,17 +563,17 @@
 - **C.** Encourage unprotected close contact
 - **D.** Urgently isolate and escalate airway and public health assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Urgently isolate and escalate airway and public health assessment**
 
-**Kyun sahi hai:** Diphtheria membrane airway obstruct kar sakti hai. Droplet precautions aur prompt antitoxin/antibiotic evaluation important hain.
+**Why this is correct:** A diphtheria membrane may obstruct the airway. Droplet precautions and prompt evaluation for antitoxin and antibiotics are important.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Bleeding aur airway harm ho sakta hai.
-- **B.** Time-critical management delay ho sakta hai.
-- **C.** Transmission risk badhta hai.
+- **A.** Bleeding and airway injury may occur.
+- **B.** Time-critical treatment may be delayed.
+- **C.** Transmission risk increases.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -588,17 +588,17 @@
 - **C.** Inactivation of elongation factor 2
 - **D.** Activation of acetylcholinesterase
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Inactivation of elongation factor 2**
 
-**Kyun sahi hai:** Toxin EF-2 inhibit karke host protein synthesis disrupt karta hai. Heart aur nerves affect ho sakte hain.
+**Why this is correct:** The toxin inhibits EF-2, disrupting host protein synthesis. The heart and nerves may be affected.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye some antibiotics ka target hai.
-- **B.** Ye host protein synthesis injury explain nahi karta.
-- **D.** Ye diphtheria toxin mechanism nahi hai.
+- **A.** It is a target of some antibiotics.
+- **B.** It does not explain injury to host protein synthesis.
+- **D.** It is not the mechanism of diphtheria toxin.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -613,17 +613,17 @@
 - **C.** Simple dental caries
 - **D.** Isolated carpal tunnel syndrome
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Toxin-associated myocarditis**
 
-**Kyun sahi hai:** Diphtheria toxin cardiac muscle damage kar sakta hai. ECG aur hemodynamic monitoring with escalation needed hai.
+**Why this is correct:** Diphtheria toxin can damage heart muscle. ECG and hemodynamic monitoring with escalation are needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye characteristic toxin complication nahi hai.
-- **C.** Ye acute arrhythmia explain nahi karta.
-- **D.** Ye peripheral compression disorder hai.
+- **A.** It is not a characteristic toxin complication.
+- **C.** It does not explain acute arrhythmia.
+- **D.** It is a peripheral compression disorder.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -638,17 +638,17 @@
 - **C.** Widal test
 - **D.** Elek immunodiffusion test
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Elek immunodiffusion test**
 
-**Kyun sahi hai:** Elek test toxin-antitoxin precipitation demonstrate karta hai. Reference lab molecular aur phenotypic testing use kar sakti hai.
+**Why this is correct:** The Elek test shows toxin-antitoxin precipitation. Reference laboratories may use molecular and phenotypic testing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye GBS identification clue hai.
-- **B.** Ye staphylococci differentiate karta hai.
-- **C.** Ye enteric fever serology se related hai.
+- **A.** It is a GBS identification clue.
+- **B.** It differentiates staphylococci.
+- **C.** It relates to enteric fever serology.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -663,17 +663,17 @@
 - **C.** Listeria monocytogenes
 - **D.** Streptococcus mutans
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Listeria monocytogenes**
 
-**Kyun sahi hai:** Listeria foodborne infection pregnancy mein fetal aur neonatal complications de sakti hai. Safe food handling aur pasteurized products important hain.
+**Why this is correct:** Foodborne Listeria infection during pregnancy may cause fetal and neonatal complications. Safe food handling and pasteurized products are important.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye skin flora aur device infection se linked hai.
-- **B.** Ye usually respiratory/contact transmission se related hai.
-- **D.** Ye dental plaque se associated hai.
+- **A.** It is associated with skin flora and device infection.
+- **B.** It is usually associated with respiratory or contact transmission.
+- **D.** It is associated with dental plaque.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -688,17 +688,17 @@
 - **C.** Coagulase-positive coccal clusters
 - **D.** Nonmotile lancet-shaped diplococci
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Tumbling motility**
 
-**Kyun sahi hai:** Listeria small gram-positive rods hain aur characteristic tumbling motility show kar sakte hain. Species identification confirm karna hota hai.
+**Why this is correct:** Listeria are small Gram-positive rods and may show characteristic tumbling motility. Confirm the species.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye Listeria ka classic stain nahi hai.
-- **C.** Ye S. aureus clue hai.
-- **D.** Ye pneumococcus clue hai.
+- **B.** It is not a classic Listeria stain.
+- **C.** It is an S. aureus clue.
+- **D.** It is a pneumococcus clue.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -713,17 +713,17 @@
 - **C.** Listeria has no cell wall
 - **D.** Listeria is intrinsically resistant to cephalosporins
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Listeria is intrinsically resistant to cephalosporins**
 
-**Kyun sahi hai:** Listeria ko standard cephalosporin-only coverage miss kar sakti hai. Appropriate empiric therapy clinician local protocol se decide karta hai.
+**Why this is correct:** Standard cephalosporin-only treatment may miss Listeria. The clinician chooses suitable empirical therapy according to local protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Susceptibility species-specific hoti hai.
-- **B.** Some drugs therapeutic CSF levels achieve kar sakti hain.
-- **C.** Ye cell wall-bearing bacterium hai.
+- **A.** Susceptibility depends on species.
+- **B.** Some drugs may achieve therapeutic levels in cerebrospinal fluid.
+- **C.** It is a bacterium with a cell wall.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -738,17 +738,17 @@
 - **C.** Bacillus cereus
 - **D.** Streptococcus agalactiae
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Bacillus cereus**
 
-**Kyun sahi hai:** B. cereus preformed emetic toxin food mein accumulate kar sakta hai. Safe cooling aur storage prevention mein important hain.
+**Why this is correct:** B. cereus can produce an emetic toxin that accumulates in food. Safe cooling and storage are important for prevention.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye respiratory diphtheria cause karta hai.
-- **B.** Ye rice-associated emetic syndrome ka classic cause nahi hai.
-- **D.** Ye neonatal disease se linked hai.
+- **A.** It causes respiratory diphtheria.
+- **B.** It is not the classic cause of rice-associated emetic syndrome.
+- **D.** It is associated with neonatal disease.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -763,17 +763,17 @@
 - **C.** Absence of DNA
 - **D.** Exclusive intracellular growth
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Endospore formation**
 
-**Kyun sahi hai:** Endospore dormant resistant structure hai. Ye survival ke liye hai, multiplication ke liye nahi.
+**Why this is correct:** An endospore is a dormant resistant structure for survival, not multiplication.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Bacteria viral capsid nahi banate.
-- **C.** Bacterial chromosome hota hai.
-- **D.** Bacillus ka defining property ye nahi hai.
+- **B.** Bacteria do not form viral capsids.
+- **C.** Bacteria have chromosomes.
+- **D.** This is not the defining feature of Bacillus.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -788,17 +788,17 @@
 - **C.** Actinomyces
 - **D.** Streptococcus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Nocardia**
 
-**Kyun sahi hai:** Nocardia cell wall mycolic acids ki wajah se modified acid-fast stain par weak positivity show kar sakti hai.
+**Why this is correct:** Mycolic acids in the Nocardia cell wall may produce weak positivity on modified acid-fast staining.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye nonbranching short rods hain.
-- **C.** Ye typically non-acid-fast hai.
-- **D.** Ye cocci hain.
+- **A.** These are nonbranching short rods.
+- **C.** It is typically not acid-fast.
+- **D.** These are cocci.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -813,17 +813,17 @@
 - **C.** Actinomyces israelii
 - **D.** Staphylococcus saprophyticus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Actinomyces israelii**
 
-**Kyun sahi hai:** Actinomyces chronic invasive infection with sinus tracts de sakta hai. Dental source aur tissue evaluation useful hain.
+**Why this is correct:** Actinomyces may cause chronic invasive infection with sinus tracts. Dental source and tissue assessment are useful.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye respiratory pathogen hai.
-- **B.** Ye foodborne illness se linked hai.
-- **D.** Ye urinary infection se linked hai.
+- **A.** It is a respiratory pathogen.
+- **B.** It is associated with foodborne illness.
+- **D.** It is associated with urinary infection.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -838,17 +838,17 @@
 - **C.** All isolates must be ignored
 - **D.** Every isolate requires the same antibiotic
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Assess clinical context and repeat cultures if indicated before deciding contamination**
 
-**Kyun sahi hai:** Skin flora contamination possible hai lekin device infection ya repeated isolation true disease suggest kar sakti hai.
+**Why this is correct:** Skin flora contamination is possible, but device infection or repeated isolation may suggest true disease.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Species aur toxin status matter karte hain.
-- **C.** True infection possible hai, especially devices ke saath.
-- **D.** Treatment organism aur patient par depend karta hai.
+- **B.** Species and toxin status matter.
+- **C.** True infection is possible, particularly with devices.
+- **D.** Treatment depends on the organism and patient.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -863,17 +863,17 @@
 - **C.** Remove all dressings during transfer
 - **D.** Use the same unclean equipment for every patient
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Contain drainage, perform hand hygiene and communicate required precautions**
 
-**Kyun sahi hai:** Wound containment, hand hygiene aur contact precautions where indicated spread reduce karte hain. Receiving team ko status communicate karo.
+**Why this is correct:** Wound containment, hand hygiene and contact precautions when indicated reduce spread. Communicate the patient's status to the receiving team.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Receiving team ko timely precautions chahiye.
-- **C.** Drainage spread ho sakti hai.
-- **D.** Indirect transmission risk badhta hai.
+- **A.** The receiving team needs timely precautions.
+- **C.** Drainage can spread.
+- **D.** The risk of indirect transmission increases.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -888,17 +888,17 @@
 - **C.** Simple otitis externa
 - **D.** Infective endocarditis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Infective endocarditis**
 
-**Kyun sahi hai:** S. aureus bloodstream se valves infect kar sakta hai. Prompt team assessment aur appropriate cultures/imaging important hain.
+**Why this is correct:** S. aureus can infect heart valves through the bloodstream. Prompt team assessment with suitable cultures and imaging matters.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Bacteremia aur murmur ka explanation nahi hai.
-- **B.** Valve infection explain nahi karta.
-- **C.** New cardiac finding ko explain nahi karta.
+- **A.** It does not explain bacteremia with a murmur.
+- **B.** It does not explain valve infection.
+- **C.** It does not explain the new cardiac finding.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -913,17 +913,17 @@
 - **C.** Production of endospores
 - **D.** Flagellar motility
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Polysaccharide capsule**
 
-**Kyun sahi hai:** Capsule phagocytic clearance reduce kar sakti hai. Opsonization aur anticapsular immunity protective role rakhte hain.
+**Why this is correct:** A capsule may reduce phagocytic clearance. Opsonization and anticapsular immunity play a protective role.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Bacteria mein genetic material hota hai.
-- **C.** Pneumococcus spores nahi banata.
-- **D.** Pneumococcus nonmotile hai.
+- **B.** Bacteria contain genetic material.
+- **C.** Pneumococcus does not form spores.
+- **D.** Pneumococcus is nonmotile.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -938,17 +938,17 @@
 - **C.** Monitoring perfusion
 - **D.** Preparing for urgent specialist review
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Delaying urgent escalation until a routine wound swab returns**
 
-**Kyun sahi hai:** Necrotizing infection rapidly tissue damage aur shock cause kar sakti hai. Urgent source control evaluation ko culture result tak delay nahi karna chahiye.
+**Why this is correct:** Necrotizing infection may rapidly damage tissue and cause shock. Do not delay urgent evaluation for source control until culture results are available.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye diagnosis support kar sakta hai.
-- **C.** Ye sepsis assessment ka part hai.
-- **D.** Ye appropriate hai.
+- **A.** It can support diagnosis.
+- **C.** It is part of sepsis assessment.
+- **D.** It is appropriate.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -963,17 +963,17 @@
 - **C.** Acid-fast staining of colonies
 - **D.** Complete red-cell lysis around colonies
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Complete red-cell lysis around colonies**
 
-**Kyun sahi hai:** Beta hemolysis blood agar par clear zone create karti hai. Species identification ke liye further testing chahiye.
+**Why this is correct:** Beta hemolysis creates a clear zone on blood agar. Further tests are needed to identify the species.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye alpha hemolysis hai.
-- **B.** Ye gamma/nonhemolytic pattern hai.
-- **C.** Hemolysis blood agar observation hai.
+- **A.** This is alpha hemolysis.
+- **B.** This is a gamma or nonhemolytic pattern.
+- **C.** Hemolysis is an observation on blood agar.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 
@@ -988,17 +988,17 @@
 - **C.** Morphology guides identification but species and clinical significance require further assessment
 - **D.** All gram-positive rods cause diphtheria
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Morphology guides identification but species and clinical significance require further assessment**
 
-**Kyun sahi hai:** Gram stain initial clue deti hai. Culture, molecular identification, specimen quality aur clinical picture ko saath interpret karna chahiye.
+**Why this is correct:** Gram staining provides an initial clue. Interpret culture, molecular identification, specimen quality and clinical findings together.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Listeria aur Corynebacterium spores nahi banate.
-- **B.** Precautions transmission route aur disease par depend karti hain.
-- **D.** Multiple genera gram-positive rods hain.
+- **A.** Listeria and Corynebacterium do not form spores.
+- **B.** Precautions depend on the transmission route and disease.
+- **D.** Several genera are Gram-positive rods.
 
 **Revision:** [Related concepts](../Concepts/09-Gram-Positive-Cocci-and-Bacilli.md)
 

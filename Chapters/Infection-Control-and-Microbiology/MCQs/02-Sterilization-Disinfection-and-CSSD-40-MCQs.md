@@ -11,13 +11,13 @@
 - **C.** Semicritical
 - **D.** Noncritical
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Critical**
 
-Scalpel sterile tissue ko cut karta hai, isliye critical item hai aur validated sterilization required hai.
+A scalpel cuts sterile tissue, so it is a critical item and requires validated sterilization.
 
-**Baaki options kyun sahi nahi hain?** Semicritical items mucosa touch karte hain. Noncritical items intact skin touch karte hain. Environmental surfaces separate group hain.
+**Why are the other options incorrect?** Semicritical items contact mucous membranes. Noncritical items touch intact skin. Environmental surfaces are a separate group.
 
 </details>
 
@@ -30,13 +30,13 @@ Scalpel sterile tissue ko cut karta hai, isliye critical item hai aur validated 
 - **C.** Water rinsing only
 - **D.** Alcohol hand rub
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. High-level disinfection according to the device instructions**
 
-Mucosa contact karne wala endoscope semicritical item hai. Thorough cleaning ke baad device-compatible high-level disinfection minimum requirement hoti hai.
+An endoscope contacting mucous membranes is semicritical. After thorough cleaning, device-compatible high-level disinfection is the minimum requirement.
 
-**Baaki options kyun sahi nahi hain?** Low-level disinfection aur rinsing sufficient nahi hain. Hand rub instrument reprocessing product nahi hai.
+**Why are the other options incorrect?** Low-level disinfection and rinsing are insufficient. Hand rub is not an instrument reprocessing product.
 
 </details>
 
@@ -49,13 +49,13 @@ Mucosa contact karne wala endoscope semicritical item hai. Thorough cleaning ke 
 - **C.** Sterile implant
 - **D.** Noncritical
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Noncritical**
 
-Intact skin normal protective barrier hai. BP cuff noncritical item hai aur appropriate cleaning-disinfection policy follow hoti hai.
+Intact skin is a natural protective barrier. A blood pressure cuff is noncritical; follow appropriate cleaning and disinfection policy.
 
-**Baaki options kyun sahi nahi hain?** Critical items sterile tissue enter karte hain. Semicritical mucosa touch karte hain. Cuff implant nahi hai.
+**Why are the other options incorrect?** Critical items enter sterile tissue, and semicritical items touch mucous membranes. A cuff is not an implant.
 
 </details>
 
@@ -68,13 +68,13 @@ Intact skin normal protective barrier hai. BP cuff noncritical item hai aur appr
 - **C.** Sterilization after cleaning
 - **D.** The same minimum disinfection as the endoscope regardless of instructions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Sterilization after cleaning**
 
-Forceps tissue penetrate karti hai, isliye critical instrument hai. Reusable item ko manufacturer ke according sterilize karna hota hai.
+Forceps penetrate tissue, making them a critical instrument. Reusable items must be sterilized according to manufacturer instructions.
 
-**Baaki options kyun sahi nahi hain?** Endoscope ki classification forceps ko automatically apply nahi hoti. Rinsing aur low-level disinfection insufficient hain.
+**Why are the other options incorrect?** Endoscope classification does not automatically apply to forceps. Rinsing and low-level disinfection are insufficient.
 
 </details>
 
@@ -87,13 +87,13 @@ Forceps tissue penetrate karti hai, isliye critical instrument hai. Reusable ite
 - **C.** Cleaning
 - **D.** Sterilization alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Cleaning**
 
-Cleaning mein soil aur organic material physically remove kiya jaata hai. Ye subsequent reprocessing ko effective banane mein help karti hai.
+Cleaning physically removes soil and organic material. It helps make subsequent reprocessing effective.
 
-**Baaki options kyun sahi nahi hain?** Sterilization cleaning ka substitute nahi hai. Skin antisepsis aur storage different steps hain.
+**Why are the other options incorrect?** Sterilization does not replace cleaning. Skin antisepsis and storage are different steps.
 
 </details>
 
@@ -106,13 +106,13 @@ Cleaning mein soil aur organic material physically remove kiya jaata hai. Ye sub
 - **C.** Blood improves steam penetration
 - **D.** The hinge automatically becomes sterile before the cycle
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Organic material can shield organisms and interfere with reprocessing**
 
-Dried blood germs ko protect kar sakta hai aur sterilant ka contact limit kar sakta hai. Instrument cleaning aur inspection cycle se pehle important hai.
+Dried blood can protect germs and limit contact with sterilant. Clean and inspect instruments before the cycle.
 
-**Baaki options kyun sahi nahi hain?** Blood penetration improve nahi karta. Hinge automatically sterile nahi hoti. Pressure cleaning replace nahi karta.
+**Why are the other options incorrect?** Blood does not improve penetration. Hinges are not automatically sterile. Pressure does not replace cleaning.
 
 </details>
 
@@ -125,13 +125,13 @@ Dried blood germs ko protect kar sakta hai aur sterilant ka contact limit kar sa
 - **C.** Antisepsis
 - **D.** Sanitization
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Sterilization**
 
-Sterilization ka target bacterial spores samet viable microorganisms eliminate karna hai. Validated process aur monitoring zaroori hain.
+Sterilization aims to eliminate viable microorganisms, including bacterial spores. A validated process and monitoring are needed.
 
-**Baaki options kyun sahi nahi hain?** Disinfection ka level variable hota hai. Antisepsis living skin par use hoti hai. Sanitization microbial load reduce karti hai.
+**Why are the other options incorrect?** Disinfection levels vary. Antisepsis is used on living skin. Sanitization reduces microbial load.
 
 </details>
 
@@ -144,13 +144,13 @@ Sterilization ka target bacterial spores samet viable microorganisms eliminate k
 - **C.** Dry heat sterilization
 - **D.** Antisepsis
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Antisepsis**
 
-Antiseptic product skin ya suitable living tissue ke liye designed hota hai. Product aur site instructions follow karni chahiye.
+An antiseptic is designed for skin or suitable living tissue. Follow product and site instructions.
 
-**Baaki options kyun sahi nahi hain?** Steam aur dry heat living tissue ko damage karenge. Environmental disinfectant skin use ke liye suitable nahi ho sakta.
+**Why are the other options incorrect?** Steam and dry heat damage living tissue. Environmental disinfectants may be unsuitable for skin.
 
 </details>
 
@@ -163,13 +163,13 @@ Antiseptic product skin ya suitable living tissue ke liye designed hota hai. Pro
 - **C.** Low-level chemical disinfection
 - **D.** Saturated steam under pressure
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Saturated steam under pressure**
 
-Steam instrument surfaces par condense hokar heat transfer karti hai. Validated autoclave cycle spores bhi inactivate kar sakti hai.
+Steam condenses on instrument surfaces and transfers heat. A validated autoclave cycle can also inactivate spores.
 
-**Baaki options kyun sahi nahi hain?** Boiling reliable sterilization nahi hai. UV shadows mein ineffective ho sakti hai. Low-level disinfection critical item ke liye inadequate hai.
+**Why are the other options incorrect?** Boiling is not reliable sterilization. UV may be ineffective in shadows. Low-level disinfection is inadequate for critical items.
 
 </details>
 
@@ -182,13 +182,13 @@ Steam instrument surfaces par condense hokar heat transfer karti hai. Validated 
 - **C.** Protein denaturation and coagulation
 - **D.** Mechanical crushing of all cells
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Protein denaturation and coagulation**
 
-Moist heat proteins aur enzymes ki structure damage karti hai. Isse organisms essential functions lose karte hain.
+Moist heat damages proteins and enzymes, causing organisms to lose essential functions.
 
-**Baaki options kyun sahi nahi hain?** Pressure mechanical crushing ka main mechanism nahi hai. Oxygen removal aur freezing steam sterilization explain nahi karte.
+**Why are the other options incorrect?** Mechanical crushing by pressure is not the main mechanism. Oxygen removal and freezing do not explain steam sterilization.
 
 </details>
 
@@ -201,13 +201,13 @@ Moist heat proteins aur enzymes ki structure damage karti hai. Isse organisms es
 - **C.** Pressure alone kills all spores without heat
 - **D.** It cools the chamber below room temperature
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. It permits saturated steam to reach temperatures above the normal boiling point of water**
 
-Pressure increase hone se steam higher temperature par exist kar sakti hai. Microbial killing adequate steam contact, temperature aur time se hoti hai.
+Increased pressure allows steam to exist at a higher temperature. Killing depends on adequate steam contact, temperature and time.
 
-**Baaki options kyun sahi nahi hain?** Pressure alone sterilization nahi karta. Cooling aur exposure time omit karna incorrect hai.
+**Why are the other options incorrect?** Pressure alone does not sterilize. Cooling and omitting exposure time are incorrect.
 
 </details>
 
@@ -220,13 +220,13 @@ Pressure increase hone se steam higher temperature par exist kar sakti hai. Micr
 - **C.** 63°C
 - **D.** 37°C
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 121°C**
 
-121°C common autoclave temperature hai. Exact exposure time load, packaging aur validated cycle ke according vary karti hai.
+121°C is a common autoclave temperature. Exact exposure time varies according to load, packaging and validated cycle.
 
-**Baaki options kyun sahi nahi hain?** 100°C boiling temperature hai. 63°C pasteurization example hai. 37°C incubation ke liye common hai.
+**Why are the other options incorrect?** 100°C is boiling temperature. 63°C is a pasteurization example, and 37°C is common for incubation.
 
 </details>
 
@@ -239,13 +239,13 @@ Pressure increase hone se steam higher temperature par exist kar sakti hai. Micr
 - **C.** Time is irrelevant once pressure reaches 15 psi
 - **D.** Only the chamber temperature determines sterility
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Exposure requirements depend on the validated cycle, load and device instructions**
 
-Wrapped instruments, liquids aur other loads steam penetration ke hisaab se different cycle demand kar sakte hain. Validated parameters follow karne chahiye.
+Wrapped instruments, liquids and other loads may require different cycles based on steam penetration. Follow validated parameters.
 
-**Baaki options kyun sahi nahi hain?** Fixed time, pressure alone aur temperature alone all loads ki sterility guarantee nahi karte.
+**Why are the other options incorrect?** A fixed time, pressure alone or temperature alone cannot guarantee sterility for all loads.
 
 </details>
 
@@ -258,13 +258,13 @@ Wrapped instruments, liquids aur other loads steam penetration ke hisaab se diff
 - **C.** Staphylococcus aureus
 - **D.** Geobacillus stearothermophilus
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Geobacillus stearothermophilus**
 
-G. stearothermophilus spores moist heat resistant hote hain aur steam biological indicator mein use hote hain.
+G. stearothermophilus spores resist moist heat and are used in steam biological indicators.
 
-**Baaki options kyun sahi nahi hain?** B. atrophaeus dry heat aur ethylene oxide ke liye common hai. E. coli aur S. aureus standard steam spore indicators nahi hain.
+**Why are the other options incorrect?** B. atrophaeus is common for dry heat and ethylene oxide. E. coli and S. aureus are not standard steam spore indicators.
 
 </details>
 
@@ -277,13 +277,13 @@ G. stearothermophilus spores moist heat resistant hote hain aur steam biological
 - **C.** Bacillus atrophaeus
 - **D.** Geobacillus stearothermophilus as the usual dry-heat indicator
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Bacillus atrophaeus**
 
-B. atrophaeus spores dry heat aur ETO processes ke monitoring mein use hote hain. Specific device ke indicator instructions follow karne hain.
+B. atrophaeus spores are used to monitor dry heat and ethylene oxide. Follow the indicator instructions for the device.
 
-**Baaki options kyun sahi nahi hain?** G. stearothermophilus steam aur some low-temperature systems mein common hai. C. difficile aur TB standard indicators nahi hain.
+**Why are the other options incorrect?** G. stearothermophilus is common for steam and some low-temperature systems. C. difficile and tuberculosis bacteria are not standard indicators.
 
 </details>
 
@@ -296,13 +296,13 @@ B. atrophaeus spores dry heat aur ETO processes ke monitoring mein use hote hain
 - **C.** All organisms inside the package are proven dead
 - **D.** The biological indicator is no longer needed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Exposure to one or more process conditions, not proof of sterility by itself**
 
-Chemical indicator certain process parameters ke exposure ko show karta hai. Ye direct microbial kill test nahi hai.
+A chemical indicator shows exposure to certain process parameters. It is not a direct test of microbial killing.
 
-**Baaki options kyun sahi nahi hain?** Color change alone sterility prove nahi karta. Biological aur mechanical checks applicable policy ke according still required hain.
+**Why are the other options incorrect?** Color change alone does not prove sterility. Biological and mechanical checks remain necessary according to applicable policy.
 
 </details>
 
@@ -315,13 +315,13 @@ Chemical indicator certain process parameters ke exposure ko show karta hai. Ye 
 - **C.** External process tape alone
 - **D.** Pressure gauge alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Biological indicator**
 
-Biological indicator resistant spores use karta hai aur cycle ki microbial killing ability assess karne mein help karta hai.
+A biological indicator uses resistant spores to help assess the cycle's ability to kill microorganisms.
 
-**Baaki options kyun sahi nahi hain?** Tape chemical exposure show karti hai. Gauge physical pressure batata hai. Label traceability deta hai, kill ability nahi.
+**Why are the other options incorrect?** Tape shows chemical exposure, a gauge shows pressure, and a label provides traceability rather than killing ability.
 
 </details>
 
@@ -334,13 +334,13 @@ Biological indicator resistant spores use karta hai aur cycle ki microbial killi
 - **C.** Use longer packaging tape
 - **D.** Ignore it if the previous day's test passed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Do not use the sterilizer until the air-removal problem is evaluated and resolved**
 
-Bowie-Dick test air removal aur steam penetration problem detect karta hai. Failed test par equipment ko policy ke according service se hold karna chahiye.
+The Bowie-Dick test detects problems with air removal and steam penetration. Hold failed equipment out of service according to policy.
 
-**Baaki options kyun sahi nahi hain?** Temperature alone trapped air problem solve nahi karti. Tape aur previous result current failure override nahi karte.
+**Why are the other options incorrect?** Temperature alone does not solve trapped air. Tape and prior results do not override a current failure.
 
 </details>
 
@@ -353,13 +353,13 @@ Bowie-Dick test air removal aur steam penetration problem detect karta hai. Fail
 - **C.** Package expiry label alone
 - **D.** Recorded time, temperature and pressure
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Recorded time, temperature and pressure**
 
-Mechanical monitoring cycle ke time, temperature aur pressure record karti hai. Ye process conditions assess karne mein useful hai.
+Mechanical monitoring records time, temperature and pressure during the cycle. This helps assess process conditions.
 
-**Baaki options kyun sahi nahi hain?** Spore result biological aur color change chemical monitoring hai. Expiry label physical cycle record nahi hai.
+**Why are the other options incorrect?** Spore results are biological monitoring; color changes are chemical. An expiry label is not a physical cycle record.
 
 </details>
 
@@ -372,13 +372,13 @@ Mechanical monitoring cycle ke time, temperature aur pressure record karti hai. 
 - **C.** Hold affected items and follow sterilization failure investigation and recall policy
 - **D.** Release all items because external tape changed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Hold affected items and follow sterilization failure investigation and recall policy**
 
-Spore growth possible sterilization failure indicate karta hai. Affected items ko hold karke infection control aur CSSD team appropriate investigation karti hai.
+Spore growth indicates possible sterilization failure. Hold affected items and have IPC and CSSD teams investigate appropriately.
 
-**Baaki options kyun sahi nahi hain?** Tape result failure dismiss nahi karta. Distribution without review aur record disposal unsafe hain.
+**Why are the other options incorrect?** A tape result does not dismiss failure. Distribution without review and discarding records are unsafe.
 
 </details>
 
@@ -391,13 +391,13 @@ Spore growth possible sterilization failure indicate karta hai. Affected items k
 - **C.** Treat the compromised package as unsuitable for sterile use and reprocess according to policy
 - **D.** Dry it on a nonsterile surface and use
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Treat the compromised package as unsuitable for sterile use and reprocess according to policy**
 
-Wet packaging microbial transfer ka risk badha sakti hai. Sterile barrier compromised ho sakta hai, isliye appropriate reprocessing required hai.
+Wet packaging can increase microbial transfer risk. The sterile barrier may be compromised; appropriate reprocessing is needed.
 
-**Baaki options kyun sahi nahi hain?** Air drying, tape aur previous steam exposure compromised barrier restore nahi karte.
+**Why are the other options incorrect?** Air drying, tape and previous steam exposure cannot restore a compromised barrier.
 
 </details>
 
@@ -410,13 +410,13 @@ Wet packaging microbial transfer ka risk badha sakti hai. Sterile barrier compro
 - **C.** 63°C for 30 minutes
 - **D.** 100°C for 5 minutes
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 170°C for 60 minutes under validated conditions**
 
-Dry heat steam ke comparison mein generally higher temperature aur longer exposure maangti hai. 170°C for 60 minutes ek conventional example hai.
+Dry heat generally needs higher temperatures and longer exposure than steam. 170°C for 60 minutes is a conventional example.
 
-**Baaki options kyun sahi nahi hain?** 63°C pasteurization example hai. 100°C short heating aur 37°C incubation sterilization cycles nahi hain.
+**Why are the other options incorrect?** 63°C is a pasteurization example. Brief heating at 100°C and incubation at 37°C are not sterilization cycles.
 
 </details>
 
@@ -429,13 +429,13 @@ Dry heat steam ke comparison mein generally higher temperature aur longer exposu
 - **C.** A living skin surface
 - **D.** A water-filled sealed container without compatibility assessment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. A heat-resistant oil or powder that steam cannot penetrate effectively**
 
-Oil aur powder mein steam penetration difficult ho sakti hai. Compatible items ke liye validated dry heat useful ho sakti hai.
+Steam may penetrate oils and powders poorly. Validated dry heat may be useful for compatible items.
 
-**Baaki options kyun sahi nahi hain?** Heat-sensitive plastic damage ho sakti hai. Living skin sterilize nahi karte. Sealed container unassessed heating unsafe hai.
+**Why are the other options incorrect?** Heat-sensitive plastic can be damaged. Living skin is not sterilized. Unassessed heating of sealed containers is unsafe.
 
 </details>
 
@@ -448,13 +448,13 @@ Oil aur powder mein steam penetration difficult ho sakti hai. Compatible items k
 - **C.** Routine low-level wiping for every critical device
 - **D.** An approved low-temperature sterilization system
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. An approved low-temperature sterilization system**
 
-Heat-sensitive critical items ko compatible validated low-temperature process chahiye. ETO ya hydrogen peroxide systems examples hain depending on device.
+Heat-sensitive critical items need a compatible validated low-temperature process. Ethylene oxide or hydrogen peroxide systems are examples depending on the device.
 
-**Baaki options kyun sahi nahi hain?** Hot-air oven material damage kar sakta hai. Boiling aur low-level wiping critical items sterilize nahi karte.
+**Why are the other options incorrect?** A hot-air oven may damage material. Boiling and low-level wiping do not sterilize critical items.
 
 </details>
 
@@ -467,13 +467,13 @@ Heat-sensitive critical items ko compatible validated low-temperature process ch
 - **C.** To increase residual gas for patient protection
 - **D.** To reduce potentially toxic residual gas in the processed material
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. To reduce potentially toxic residual gas in the processed material**
 
-ETO material mein absorb ho sakta hai aur toxic residue leave kar sakta hai. Approved aeration residual exposure reduce karti hai.
+Ethylene oxide may be absorbed by materials and leave toxic residues. Approved aeration reduces residual exposure.
 
-**Baaki options kyun sahi nahi hain?** Aeration bacteria add nahi karti aur sterilization exposure replace nahi karti. Residue increase desired nahi hai.
+**Why are the other options incorrect?** Aeration does not add bacteria or replace sterilization exposure. Increasing residue is not desired.
 
 </details>
 
@@ -486,13 +486,13 @@ ETO material mein absorb ho sakta hai aur toxic residue leave kar sakta hai. App
 - **C.** Hydrogen peroxide sterilization
 - **D.** Pasteurization
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Hydrogen peroxide sterilization**
 
-Hydrogen peroxide-based system compatible devices ke liye low-temperature sterilization provide kar sakta hai.
+Hydrogen peroxide-based systems can provide low-temperature sterilization for compatible devices.
 
-**Baaki options kyun sahi nahi hain?** Pasteurization aur boiling reliable sterilization nahi hain. Ultrasonic cleaning soil remove karti hai.
+**Why are the other options incorrect?** Pasteurization and boiling are not reliable sterilization. Ultrasonic cleaning removes soil.
 
 </details>
 
@@ -505,13 +505,13 @@ Hydrogen peroxide-based system compatible devices ke liye low-temperature steril
 - **C.** Use the hydrogen peroxide cycle regardless of restrictions
 - **D.** Shorten the cycle to protect the instrument
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Use an alternative validated compatible processing method after specialist review**
 
-Device material aur lumen dimensions sterilant access aur compatibility affect kar sakte hain. CSSD approved alternative select karti hai.
+Device material and lumen dimensions can affect sterilant access and compatibility. CSSD selects an approved alternative.
 
-**Baaki options kyun sahi nahi hain?** Ignoring restrictions ya shortening cycle inadequate processing cause kar sakte hain. Wiping sterility prove nahi karti.
+**Why are the other options incorrect?** Ignoring restrictions or shortening a cycle may cause inadequate processing. Wiping does not prove sterility.
 
 </details>
 
@@ -524,13 +524,13 @@ Device material aur lumen dimensions sterilant access aur compatibility affect k
 - **C.** Replace biological monitoring
 - **D.** Sterilize living tissue
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Dislodge soil from difficult-to-reach surfaces during cleaning**
 
-Ultrasonic waves cavitation create karti hain jo soil loosen karne mein help karti hain. Subsequent disinfection ya sterilization item category par depend karti hai.
+Ultrasonic waves create cavitation that helps loosen soil. The subsequent final process depends on item classification.
 
-**Baaki options kyun sahi nahi hain?** Ultrasonic cleaning alone sterilization nahi hai. Monitoring aur appropriate final process still needed hain.
+**Why are the other options incorrect?** Ultrasonic cleaning alone does not sterilize. Monitoring and appropriate final processing remain necessary.
 
 </details>
 
@@ -543,13 +543,13 @@ Ultrasonic waves cavitation create karti hain jo soil loosen karne mein help kar
 - **C.** Concentration cannot change after opening
 - **D.** Color of the container guarantees activity
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Repeated use or dilution may reduce active concentration below the effective level**
 
-Reusable solution dilution aur repeated use se active concentration lose kar sakti hai. Product-specific test aur reuse limits verify karne hain.
+Reusable solutions may lose active concentration through dilution and repeated use. Check product-specific tests and reuse limits.
 
-**Baaki options kyun sahi nahi hain?** Strength automatically increase nahi hoti. Container color concentration measure nahi karta.
+**Why are the other options incorrect?** Strength does not automatically increase. Container color does not measure concentration.
 
 </details>
 
@@ -562,13 +562,13 @@ Reusable solution dilution aur repeated use se active concentration lose kar sak
 - **C.** Increase concentration later without repeating the cycle
 - **D.** Repeat processing according to the complete validated instructions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Repeat processing according to the complete validated instructions**
 
-Disinfectant ko required contact time chahiye. Incomplete exposure microbial inactivation insufficient kar sakti hai.
+A disinfectant needs the required contact time. Incomplete exposure may cause insufficient microbial inactivation.
 
-**Baaki options kyun sahi nahi hain?** Smell aur appearance effectiveness prove nahi karte. Later concentration change missing exposure correct nahi karta.
+**Why are the other options incorrect?** Smell and appearance do not prove effectiveness. A later change in concentration cannot correct missed exposure.
 
 </details>
 
@@ -581,13 +581,13 @@ Disinfectant ko required contact time chahiye. Incomplete exposure microbial ina
 - **C.** It may kill many vegetative organisms but does not reliably sterilize critical instruments
 - **D.** It always destroys all bacterial spores
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. It may kill many vegetative organisms but does not reliably sterilize critical instruments**
 
-Boiling many germs reduce kar sakti hai, lekin resistant spores survive kar sakte hain. Critical instruments ke liye validated sterilization required hai.
+Boiling reduces many microorganisms, but resistant spores can survive. Critical instruments require validated sterilization.
 
-**Baaki options kyun sahi nahi hain?** Boiling autoclave equivalent nahi hai aur implants ke liye sufficient nahi hai.
+**Why are the other options incorrect?** Boiling is not equivalent to autoclaving and is insufficient for implants.
 
 </details>
 
@@ -600,13 +600,13 @@ Boiling many germs reduce kar sakti hai, lekin resistant spores survive kar sakt
 - **C.** Autoclaving
 - **D.** Dry heat sterilization
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Pasteurization**
 
-Pasteurization controlled heat se disease-causing organisms reduce karti hai. Product completely sterile hona aim nahi hai.
+Pasteurization uses controlled heat to reduce disease-causing organisms. Complete sterility is not the goal.
 
-**Baaki options kyun sahi nahi hain?** Autoclaving aur dry heat sterilization processes hain. Incineration material destroy karti hai.
+**Why are the other options incorrect?** Autoclaving and dry heat are sterilization processes. Incineration destroys material.
 
 </details>
 
@@ -619,13 +619,13 @@ Pasteurization controlled heat se disease-causing organisms reduce karti hai. Pr
 - **C.** Guaranteed destruction of all microbial toxins
 - **D.** Thermal denaturation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Physical removal of particles and organisms according to filter retention characteristics**
 
-Filter specified size ke particles retain karta hai. Heat-sensitive solution processing mein useful ho sakta hai if validated.
+A filter retains particles of specified size. This can help process heat-sensitive solutions when validated.
 
-**Baaki options kyun sahi nahi hain?** Filtration toxins aur every virus automatically remove nahi karti. Ye heating mechanism nahi hai.
+**Why are the other options incorrect?** Filtration does not automatically remove toxins and every virus. It is not a heating mechanism.
 
 </details>
 
@@ -638,13 +638,13 @@ Filter specified size ke particles retain karta hai. Heat-sensitive solution pro
 - **C.** UV guarantees sterilization inside every opaque lumen
 - **D.** UV removes visible blood mechanically
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Shadowing and poor penetration can leave surfaces inadequately exposed**
 
-UV effectiveness direct exposure par depend karti hai. Shadows aur complex lumen mein adequate exposure nahi mil sakta.
+UV effectiveness depends on direct exposure. Shadows and complex lumens may not receive adequate exposure.
 
-**Baaki options kyun sahi nahi hain?** Universal penetration aur lumen sterility claim incorrect hai. UV mechanical cleaning nahi karti.
+**Why are the other options incorrect?** Claims of universal penetration or lumen sterility are incorrect. UV does not mechanically clean.
 
 </details>
 
@@ -657,13 +657,13 @@ UV effectiveness direct exposure par depend karti hai. Shadows aur complex lumen
 - **C.** Neutralization of all toxicity
 - **D.** Potential release of hazardous chlorine gas
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Potential release of hazardous chlorine gas**
 
-Chlorine-containing products acids ke saath react karke toxic gas release kar sakte hain. Chemicals ko manufacturer directions ke bina mix nahi karna chahiye.
+Chlorine-containing products can react with acids and release toxic gas. Do not mix chemicals unless manufacturer directions authorize it.
 
-**Baaki options kyun sahi nahi hain?** Mixing hand antisepsis ya sterilization ka safe method nahi hai. Toxicity increase ho sakti hai.
+**Why are the other options incorrect?** Mixing is not a safe method of hand antisepsis or sterilization. Toxicity may increase.
 
 </details>
 
@@ -676,13 +676,13 @@ Chlorine-containing products acids ke saath react karke toxic gas release kar sa
 - **C.** Do not independently reprocess it for reuse, and follow applicable regulations and facility policy
 - **D.** Autoclave and reuse all such devices automatically
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Do not independently reprocess it for reuse, and follow applicable regulations and facility policy**
 
-Single-use device repeated processing ke liye designed ya validated nahi ho sakti. Approved regulatory pathway ke bina reuse risk create karta hai.
+A single-use device may not be designed or validated for repeated processing. Reuse without an approved regulatory pathway creates risk.
 
-**Baaki options kyun sahi nahi hain?** Autoclaving, wiping aur visual inspection alone safe reuse prove nahi karte.
+**Why are the other options incorrect?** Autoclaving, wiping and visual inspection alone do not establish safe reuse.
 
 </details>
 
@@ -695,13 +695,13 @@ Single-use device repeated processing ke liye designed ya validated nahi ho sakt
 - **C.** Unidirectional movement from dirty receipt through cleaning to clean processing and sterile storage
 - **D.** Store dirty and sterile instruments together
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Unidirectional movement from dirty receipt through cleaning to clean processing and sterile storage**
 
-Dirty-to-clean workflow processed instruments ko recontamination se protect karta hai. Physical separation aur staff practice dono important hain.
+A dirty-to-clean workflow protects processed instruments from recontamination. Physical separation and staff practice both matter.
 
-**Baaki options kyun sahi nahi hain?** Mixed storage aur reverse movement contamination risk badhate hain.
+**Why are the other options incorrect?** Mixed storage and reverse movement increase contamination risk.
 
 </details>
 
@@ -714,13 +714,13 @@ Dirty-to-clean workflow processed instruments ko recontamination se protect kart
 - **C.** Use it because the date has not passed
 - **D.** Tape the tear and assume sterility
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Remove it from sterile stock and reprocess or replace it appropriately**
 
-Package integrity sterility maintain karne ka key factor hai. Tear hone se microorganisms enter kar sakte hain regardless of date.
+Package integrity is key to maintaining sterility. A tear may allow microorganisms to enter regardless of date.
 
-**Baaki options kyun sahi nahi hain?** Valid date, tape aur short procedure contamination risk remove nahi karte.
+**Why are the other options incorrect?** A valid date, tape and brief procedure do not remove contamination risk.
 
 </details>
 
@@ -733,13 +733,13 @@ Package integrity sterility maintain karne ka key factor hai. Tear hone se micro
 - **C.** It proves sterility without process monitoring
 - **D.** It is needed only for disposable items
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. It helps identify affected instruments and patients if a processing failure is discovered**
 
-Load identifiers, processing records aur distribution details failure investigation aur recall mein help karte hain.
+Load identifiers, processing records and distribution details help investigate failures and conduct recalls.
 
-**Baaki options kyun sahi nahi hain?** Traceability indicator tests replace nahi karti. Record alone sterility prove nahi karta.
+**Why are the other options incorrect?** Traceability does not replace indicator tests. Records alone do not prove sterility.
 
 </details>
 
@@ -752,13 +752,13 @@ Load identifiers, processing records aur distribution details failure investigat
 - **C.** Ignore the internal result if the package looks dry
 - **D.** Do not use it and follow the facility's failed-indicator procedure
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Do not use it and follow the facility's failed-indicator procedure**
 
-Internal indicator pack ke andar exposure conditions assess karne mein help karta hai. Failure par item hold karke appropriate alternative aur investigation arrange karni hai.
+An internal indicator helps assess exposure conditions inside a pack. Hold the item if it fails and arrange an appropriate alternative and investigation.
 
-**Baaki options kyun sahi nahi hain?** External tape, urgency aur dry appearance failed internal result override nahi karte.
+**Why are the other options incorrect?** External tape, urgency and dry appearance do not override a failed internal result.
 
 </details>
 

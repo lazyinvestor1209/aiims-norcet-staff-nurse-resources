@@ -11,17 +11,17 @@
 - **C.** Prodigiosin
 - **D.** Melanin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Pyocyanin**
 
-**Kyun sahi hai:** Pyocyanin Pseudomonas ka characteristic pigment hai. Culture confirmation chahiye.
+**Why this is correct:** Pyocyanin is a characteristic Pseudomonas pigment. Culture confirmation is needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye pyocyanin nahi hai.
-- **C.** Serratia ka classical pigment hai.
-- **D.** Ye specific blue-green clue nahi hai.
+- **A.** It is not pyocyanin.
+- **C.** It is a classic Serratia pigment.
+- **D.** It is not the specific blue-green clue.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Gram-positive clusters
 - **D.** Acid-fast rod
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Oxidase positive, nonfermenting rod**
 
-**Kyun sahi hai:** Pseudomonas glucose ka oxidative use kar sakta hai, fermentation nahi karta.
+**Why this is correct:** Pseudomonas can use glucose oxidatively without fermentation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Enteric bacteria ka pattern ho sakta hai.
-- **C.** Staphylococci ka pattern hai.
-- **D.** Mycobacteria ka clue hai.
+- **B.** It may be a pattern of enteric bacteria.
+- **C.** It is a staphylococcal pattern.
+- **D.** It is a mycobacteria clue.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Shigella
 - **D.** Pseudomonas aeruginosa
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Pseudomonas aeruginosa**
 
-**Kyun sahi hai:** Pseudomonas skull base infection tak progress kar sakta hai. Urgent ENT assessment chahiye.
+**Why this is correct:** Pseudomonas infection can progress to the skull base. Urgent ENT assessment is needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dental caries se linked hai.
-- **B.** Enteric fever cause karta hai.
-- **C.** Dysentery se related hai.
+- **A.** It relates to dental caries.
+- **B.** It causes enteric fever.
+- **C.** It relates to dysentery.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Urgent ophthalmic evaluation
 - **D.** Continue lenses
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Urgent ophthalmic evaluation**
 
-**Kyun sahi hai:** Microbial keratitis including Pseudomonas possible hai. Vision-threatening emergency evaluate karo.
+**Why this is correct:** Microbial keratitis, including Pseudomonas, is possible. Evaluate this vision-threatening emergency.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vision risk badhta hai.
-- **B.** Infection worsen ho sakti hai.
-- **D.** Corneal damage worsen ho sakta hai.
+- **A.** Risk to vision increases.
+- **B.** Infection may worsen.
+- **D.** Corneal damage may worsen.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** N. gonorrhoeae
 - **D.** S. Typhi
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. P. aeruginosa**
 
-**Kyun sahi hai:** Poorly maintained water Pseudomonas folliculitis ka source ho sakta hai.
+**Why this is correct:** Poorly maintained water can be a source of Pseudomonas folliculitis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Leprosy se linked hai.
-- **C.** STI pathogen hai.
-- **D.** Enteric fever cause karta hai.
+- **B.** It is associated with leprosy.
+- **C.** It is a sexually transmitted pathogen.
+- **D.** It causes enteric fever.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Shiga toxin
 - **D.** Exotoxin A
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Exotoxin A**
 
-**Kyun sahi hai:** Exotoxin A host protein synthesis disrupt karta hai.
+**Why this is correct:** Exotoxin A disrupts host protein synthesis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** cAMP increase karta hai.
-- **B.** Inhibitory neurotransmitter release block karta hai.
-- **C.** Ribosomal target affect karta hai.
+- **A.** It increases cAMP.
+- **B.** It blocks inhibitory neurotransmitter release.
+- **C.** It affects a ribosomal target.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Alginate
 - **D.** Chitin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Alginate**
 
-**Kyun sahi hai:** Alginate protective matrix formation support karta hai aur persistence facilitate kar sakta hai.
+**Why this is correct:** Alginate supports a protective matrix and may help the organism persist.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mycobacterial envelope se related hai.
-- **B.** Fungal membrane component hai.
-- **D.** Fungal wall component hai.
+- **A.** It relates to the mycobacterial envelope.
+- **B.** It is a fungal membrane component.
+- **D.** It is a fungal wall component.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Melasma
 - **D.** Comedones
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Ecthyma gangrenosum with possible invasive infection**
 
-**Kyun sahi hai:** Pseudomonas bacteremia classic association hai, lekin other pathogens bhi possible hain. Urgent sepsis care chahiye.
+**Why this is correct:** Pseudomonas bacteremia is a classic association, but other pathogens are possible. Urgent sepsis care is needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Typical necrotic sepsis lesion nahi hai.
-- **C.** Fever aur necrosis explain nahi karta.
-- **D.** Systemic toxicity ka clue nahi hai.
+- **A.** It is not a typical necrotic sepsis lesion.
+- **C.** It does not explain fever and necrosis.
+- **D.** It is not a clue of systemic toxicity.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Always prescribe antibiotics
 - **D.** Assess infection criteria before treating
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Assess infection criteria before treating**
 
-**Kyun sahi hai:** Artificial airway colonization possible hai. Oxygenation, imaging aur symptoms assess karo.
+**Why this is correct:** Colonization of an artificial airway is possible. Assess oxygenation, imaging and symptoms.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Clinical evidence required hai.
-- **B.** Colonization possible hai.
-- **C.** Unnecessary treatment harm de sakta hai.
+- **A.** Clinical evidence is required.
+- **B.** Colonization is possible.
+- **C.** Unnecessary treatment may cause harm.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Move clean patient supplies away from sink
 - **D.** Keep sterile dressings beside drain
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Move clean patient supplies away from sink**
 
-**Kyun sahi hai:** Water-associated bacteria splash se supplies contaminate kar sakte hain. IPC water plan follow karo.
+**Why this is correct:** Water-associated bacteria may contaminate supplies through splashing. Follow the IPC water management plan.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Transmission prevention compromise hogi.
-- **B.** Drain contamination increase ho sakti hai.
-- **D.** Splash contaminate kar sakta hai.
+- **A.** Transmission prevention would be compromised.
+- **B.** Drain contamination may increase.
+- **D.** Splashes may cause contamination.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Use clear tap water
 - **D.** Share leftover reservoir water
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use specified sterile water and aseptic handling**
 
-**Kyun sahi hai:** Manufacturer instructions water type aur replacement schedule guide karti hain.
+**Why this is correct:** Manufacturer instructions guide water type and replacement schedule.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Biofilm risk badh sakta hai.
-- **C.** Clear water sterile nahi hai.
-- **D.** Cross contamination possible hai.
+- **A.** Biofilm risk may increase.
+- **C.** Clear water is not sterile.
+- **D.** Cross-contamination is possible.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** N. meningitidis
 - **D.** Proteus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Acinetobacter baumannii**
 
-**Kyun sahi hai:** Acinetobacter ka classical phenotype identification guide karta hai, confirmation required hai.
+**Why this is correct:** The classic Acinetobacter phenotype guides identification, which still needs confirmation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Generally motile oxidase positive hai.
-- **C.** Oxidase-positive diplococcus hai.
-- **D.** Motile enteric rod hai.
+- **B.** It is generally motile and oxidase-positive.
+- **C.** It is an oxidase-positive diplococcus.
+- **D.** It is a motile enteric rod.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Survival on dry surfaces
 - **D.** Exclusive intracellular growth
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Survival on dry surfaces**
 
-**Kyun sahi hai:** Dry surfaces aur shared equipment reservoirs ho sakte hain. Cleaning important hai.
+**Why this is correct:** Dry surfaces and shared equipment may act as reservoirs. Cleaning is important.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Environmental survival possible hai.
-- **B.** Hospital spread vector require nahi karta.
-- **D.** Ye defining feature nahi hai.
+- **A.** Environmental survival is possible.
+- **B.** Hospital spread does not require a vector.
+- **D.** It is not the defining feature.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Wait for monthly report
 - **D.** Erase transfer documentation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Notify receiving team and IPC promptly**
 
-**Kyun sahi hai:** Timely result communication infection prevention aur evaluation support karti hai.
+**Why this is correct:** Timely communication supports infection prevention and evaluation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Prescriber assessment required hai.
-- **C.** Precautions delay ho sakti hain.
-- **D.** Traceability lose hogi.
+- **A.** Prescriber assessment is needed.
+- **C.** Precautions may be delayed.
+- **D.** Traceability would be lost.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Community respiratory anaerobic bacteria
 - **D.** Cephalosporin-resistant aerobic Bacillus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Carbapenem-resistant Acinetobacter baumannii**
 
-**Kyun sahi hai:** CRAB organism aur carbapenem resistance describe karta hai.
+**Why this is correct:** CRAB describes the organism and its resistance to carbapenems.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ye accepted expansion nahi hai.
-- **C.** Ye resistance label nahi hai.
-- **D.** Ye different organism hai.
+- **B.** It is not the accepted expansion.
+- **C.** It is not a resistance designation.
+- **D.** It is a different organism.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Reuse contaminated leads
 - **D.** Disinfect patient-contact surfaces between uses
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Disinfect patient-contact surfaces between uses**
 
-**Kyun sahi hai:** Shared equipment ko validated facility procedure se clean/disinfect karo.
+**Why this is correct:** Clean and disinfect shared equipment using the facility's validated procedure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Between-use transmission possible hai.
-- **B.** Cleaning replace nahi hoti.
-- **C.** Cross transmission risk badhta hai.
+- **A.** Transmission between uses is possible.
+- **B.** It does not replace cleaning.
+- **C.** The risk of cross-transmission increases.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Assume unrelated infections
 - **D.** Discharge all patients
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Notify IPC and establish case definitions**
 
-**Kyun sahi hai:** IPC team patient exposures aur microbiology review karke response coordinate karti hai.
+**Why this is correct:** The IPC team reviews patient exposures and microbiology and coordinates the response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Colonization ko unnecessarily treat kiya ja sakta hai.
-- **C.** Cluster investigate karna chahiye.
-- **D.** Unsafe ho sakta hai.
+- **A.** Colonization may be treated unnecessarily.
+- **C.** The cluster should be investigated.
+- **D.** It may be unsafe.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** All cultures are false
 - **D.** IPC is unnecessary
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. They may select further resistance and cause adverse effects**
 
-**Kyun sahi hai:** Antibiotic indication clinical infection assessment par depend karti hai.
+**Why this is correct:** Whether antibiotics are indicated depends on clinical assessment for infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Progression possible hai.
-- **C.** True colonization possible hai.
-- **D.** Colonization transmission concern ho sakti hai.
+- **B.** Progression is possible.
+- **C.** True colonization is possible.
+- **D.** Colonization can be a transmission concern.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Contaminated products cannot spread it
 - **D.** Transmission to other susceptible CF patients
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Transmission to other susceptible CF patients**
 
-**Kyun sahi hai:** CF-specific segregation and hygiene protocols cross-transmission reduce karte hain.
+**Why this is correct:** CF-specific segregation and hygiene protocols reduce cross-transmission.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Typical route nahi hai.
-- **B.** Other routes possible hain.
-- **C.** Aqueous products outbreaks cause kar sakte hain.
+- **A.** It is not a typical route.
+- **B.** Other routes are possible.
+- **C.** Aqueous products can cause outbreaks.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Burkholderia cepacia complex
 - **D.** Taenia saginata
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Burkholderia cepacia complex**
 
-**Kyun sahi hai:** Burkholderia aqueous products contaminate kar sakta hai. IPC team suspect lots investigate karti hai.
+**Why this is correct:** Burkholderia can contaminate aqueous products. The IPC team investigates suspected lots.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mosquito-associated parasite hai.
-- **B.** Typical product contamination pathogen nahi hai.
-- **D.** Helminth hai.
+- **A.** It is a mosquito-associated parasite.
+- **B.** It is not a typical product contamination organism.
+- **D.** It is a helminth.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** Fungal classification
 - **D.** Universal susceptibility
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Intrinsic carbapenem resistance**
 
-**Kyun sahi hai:** Intrinsic resistance mechanisms ki wajah se susceptibility-guided management zaroori hai.
+**Why this is correct:** Intrinsic resistance mechanisms make susceptibility-guided management necessary.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Bacterial genome present hai.
-- **C.** Ye bacterium hai.
-- **D.** Organism-specific resistance possible hai.
+- **B.** A bacterial genome is present.
+- **C.** It is a bacterium.
+- **D.** Organism-specific resistance is possible.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Removal of unnecessary devices
 - **D.** Prolonged invasive device use
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Prolonged invasive device use**
 
-**Kyun sahi hai:** Devices body barriers bypass karte hain aur critically ill patients vulnerable hote hain.
+**Why this is correct:** Devices bypass body barriers and critically ill people are vulnerable.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Major risk factor nahi hai.
-- **B.** Preventive practice hai.
-- **C.** Risk reduce karta hai.
+- **A.** It is not a major risk factor.
+- **B.** It is a preventive practice.
+- **C.** It reduces risk.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** Prompt removal under protocol
 - **D.** Keep for convenience
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prompt removal under protocol**
 
-**Kyun sahi hai:** Device duration reduce karna important IPC intervention hai.
+**Why this is correct:** Reducing time with a device in place is an important IPC intervention.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Closed system compromise hota hai.
-- **B.** Contamination risk hai.
-- **D.** Unnecessary exposure badhta hai.
+- **A.** It compromises the closed system.
+- **B.** It carries contamination risk.
+- **D.** It increases unnecessary exposure.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** To prove all fever is catheter related
 - **D.** To replace sepsis assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. To support catheter-source evaluation**
 
-**Kyun sahi hai:** Differential time to positivity source assessment support kar sakti hai. Sample labels accurate rakho.
+**Why this is correct:** Differential time to positivity can support source assessment. Keep sample labels accurate.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Susceptibility separate testing hai.
-- **C.** Clinical correlation chahiye.
-- **D.** ABC essential hai.
+- **A.** Susceptibility requires separate testing.
+- **C.** Clinical correlation is needed.
+- **D.** Airway, breathing and circulation assessment is essential.
 
 </details>
 
@@ -563,17 +563,17 @@
 - **C.** LJ
 - **D.** BCYE agar
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. BCYE agar**
 
-**Kyun sahi hai:** Buffered charcoal yeast extract specialized growth requirements meet karta hai.
+**Why this is correct:** Buffered charcoal yeast extract meets specialized growth requirements.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Routine enteric medium hai.
-- **B.** Fungal medium hai.
-- **C.** Mycobacterial medium hai.
+- **A.** It is a routine enteric medium.
+- **B.** It is a fungal medium.
+- **C.** It is a mycobacterial medium.
 
 </details>
 
@@ -586,17 +586,17 @@
 - **C.** Inhalation of contaminated water aerosols
 - **D.** Fecal-oral route
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Inhalation of contaminated water aerosols**
 
-**Kyun sahi hai:** Legionella water systems se aerosolize ho sakti hai.
+**Why this is correct:** Legionella can become airborne in aerosols from water systems.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vector usual nahi hai.
-- **B.** Salmonella concern hai.
-- **D.** Primary Legionella route nahi hai.
+- **A.** Vectors are not the usual route.
+- **B.** It is a Salmonella concern.
+- **D.** It is not the main Legionella route.
 
 </details>
 
@@ -609,17 +609,17 @@
 - **C.** Uncomplicated cystitis
 - **D.** Tinea corporis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Legionnaires disease**
 
-**Kyun sahi hai:** Ye features Legionella ke clues hain but microbiological confirmation chahiye.
+**Why this is correct:** These features suggest Legionella but require microbiological confirmation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Systemic pneumonia explain nahi karti.
-- **C.** Pneumonia explain nahi karti.
-- **D.** Skin fungal disease hai.
+- **A.** It does not explain systemic pneumonia.
+- **C.** It does not explain pneumonia.
+- **D.** It is fungal skin disease.
 
 </details>
 
@@ -632,17 +632,17 @@
 - **C.** It detects every species equally
 - **D.** It proves environmental source
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Common assays mainly detect L. pneumophila serogroup 1**
 
-**Kyun sahi hai:** Additional respiratory culture or molecular testing indicated ho sakti hai.
+**Why this is correct:** Additional respiratory culture or molecular testing may be indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Antigen test hai.
-- **C.** Coverage limited hai.
-- **D.** Source investigation separate hai.
+- **B.** It is an antigen test.
+- **C.** Its coverage is limited.
+- **D.** Source investigation is separate.
 
 </details>
 
@@ -655,17 +655,17 @@
 - **C.** Legionella
 - **D.** C. tetani
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Legionella**
 
-**Kyun sahi hai:** Pontiac fever flu-like illness without pneumonia ho sakti hai.
+**Why this is correct:** Pontiac fever may be a flu-like illness without pneumonia.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Leprosy cause karta hai.
-- **B.** Dysentery cause karti hai.
-- **D.** Tetanus cause karta hai.
+- **A.** It causes leprosy.
+- **B.** It causes dysentery.
+- **D.** It causes tetanus.
 
 </details>
 
@@ -678,17 +678,17 @@
 - **C.** Universal prophylactic antibiotics
 - **D.** Perfuming rooms
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Facility water management programme**
 
-**Kyun sahi hai:** Water flow, temperature aur maintenance programme ke under control hote hain.
+**Why this is correct:** Control water flow, temperature and maintenance through the management program.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Growth risk badh sakta hai.
-- **C.** Appropriate prevention nahi hai.
-- **D.** Water risk address nahi hota.
+- **A.** Growth risk may increase.
+- **C.** It is not suitable prevention.
+- **D.** It does not address the water risk.
 
 </details>
 
@@ -701,17 +701,17 @@
 - **C.** Cohorting cannot spread bacteria
 - **D.** Morphology proves species
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Species have differing transmission and clinical implications**
 
-**Kyun sahi hai:** Correct identification IPC placement aur treatment decisions guide karti hai.
+**Why this is correct:** Accurate identification guides IPC placement and treatment decisions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Species differences matter karte hain.
-- **C.** Incorrect grouping risk badha sakti hai.
-- **D.** Confirmation required hai.
+- **B.** Species differences matter.
+- **C.** Incorrect grouping can increase risk.
+- **D.** Confirmation is needed.
 
 </details>
 
@@ -724,17 +724,17 @@
 - **C.** Legionella
 - **D.** Haemophilus influenzae
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Haemophilus influenzae**
 
-**Kyun sahi hai:** Hemin aur NAD X/V factors hain. H. influenzae typical nonfermenter nahi hai.
+**Why this is correct:** Hemin and NAD are X and V growth factors. H. influenzae is not a typical nonfermenter.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** X/V requirement nahi hai.
-- **B.** Ye typical requirement nahi hai.
-- **C.** BCYE se associated hai.
+- **A.** It does not require X and V factors.
+- **B.** This is not its typical requirement.
+- **C.** It is associated with BCYE.
 
 </details>
 
@@ -747,17 +747,17 @@
 - **C.** BCG
 - **D.** OPV
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Hib conjugate**
 
-**Kyun sahi hai:** Hib conjugate vaccine severe type b infection prevent karne mein help karti hai.
+**Why this is correct:** Hib conjugate vaccine helps prevent severe type b infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Hepatitis B vaccine hai.
-- **C.** TB vaccine hai.
-- **D.** Polio vaccine hai.
+- **A.** It is a hepatitis B vaccine.
+- **C.** It is a TB vaccine.
+- **D.** It is a polio vaccine.
 
 </details>
 
@@ -770,17 +770,17 @@
 - **C.** Give food
 - **D.** Routine discharge
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Urgent controlled airway assessment with minimal agitation**
 
-**Kyun sahi hai:** Airway specialist evaluation priority hai. Child ko unnecessarily agitate mat karo.
+**Why this is correct:** Specialist airway assessment takes priority. Avoid unnecessarily upsetting the child.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Obstruction worsen ho sakti hai.
-- **C.** Aspiration risk hai.
-- **D.** Airway emergency delay hogi.
+- **B.** Obstruction may worsen.
+- **C.** There is aspiration risk.
+- **D.** Airway emergency care would be delayed.
 
 </details>
 
@@ -793,17 +793,17 @@
 - **C.** Pneumococcus
 - **D.** Moraxella catarrhalis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Moraxella catarrhalis**
 
-**Kyun sahi hai:** Moraxella respiratory infection cause kar sakti hai. Laboratory confirmation required hai.
+**Why this is correct:** Moraxella can cause respiratory infection. Laboratory confirmation is required.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Rod hai.
-- **B.** Gram-positive rod hai.
-- **C.** Gram-positive diplococcus hai.
+- **A.** It is a rod.
+- **B.** It is a Gram-positive rod.
+- **C.** It is a Gram-positive diplococcus.
 
 </details>
 
@@ -816,17 +816,17 @@
 - **C.** Nasopharyngeal swab or aspirate
 - **D.** Urine
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Nasopharyngeal swab or aspirate**
 
-**Kyun sahi hai:** Bordetella respiratory epithelium infect karti hai. Correct sampling test yield improve karta hai.
+**Why this is correct:** Bordetella infects the respiratory epithelium. Correct sampling improves test yield.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Pertussis specimen nahi hai.
-- **B.** Respiratory pathogen detect nahi karta.
-- **D.** Respiratory detection ke liye standard sample nahi hai.
+- **A.** It is not a pertussis specimen.
+- **B.** It does not detect the respiratory pathogen.
+- **D.** It is not a standard specimen for respiratory detection.
 
 </details>
 
@@ -839,17 +839,17 @@
 - **C.** Apnea is normal recovery
 - **D.** Only adults get pertussis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Pertussis remains possible and apnea needs urgent care**
 
-**Kyun sahi hai:** Infants mein classic whoop absent ho sakti hai. Respiratory assessment priority hai.
+**Why this is correct:** The classic whoop may be absent in infants. Respiratory assessment is the priority.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Infants atypical present karte hain.
-- **C.** Dangerous finding hai.
-- **D.** Infants severe risk mein hain.
+- **B.** Infants may present atypically.
+- **C.** It is a dangerous finding.
+- **D.** Infants are at high risk of severe illness.
 
 </details>
 
@@ -862,17 +862,17 @@
 - **C.** Cheapest antibiotic alone
 - **D.** Infection site, severity and validated susceptibility
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Infection site, severity and validated susceptibility**
 
-**Kyun sahi hai:** Specialist-guided treatment susceptibility aur clinical status integrate karta hai.
+**Why this is correct:** Specialist-guided treatment combines susceptibility results and clinical status.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Drug activity prove nahi hoti.
-- **B.** Individual context different hai.
-- **C.** Safety aur activity assess karni hai.
+- **A.** Drug activity is not established.
+- **B.** Individual circumstances differ.
+- **C.** Safety and activity need assessment.
 
 </details>
 
@@ -885,17 +885,17 @@
 - **C.** Track new cases using consistent definitions over time
 - **D.** Count repeat cultures as new cases
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Track new cases using consistent definitions over time**
 
-**Kyun sahi hai:** Consistent case definitions trend evaluation support karti hain.
+**Why this is correct:** Consistent case definitions support evaluation of trends.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Insufficient evidence hai.
-- **B.** Intervention evaluation required hai.
-- **D.** Incidence inflate hogi.
+- **A.** The evidence is insufficient.
+- **B.** Interventions need evaluation.
+- **D.** Incidence would be inflated.
 
 </details>
 
@@ -908,17 +908,17 @@
 - **C.** Wait for pigment testing
 - **D.** Apply moisturizer only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Emergency sepsis assessment and surgical escalation**
 
-**Kyun sahi hai:** Invasive burn infection shock cause kar sakti hai. ABC and source control evaluation priority hain.
+**Why this is correct:** Invasive burn infection can cause shock. Airway, breathing, circulation and source control evaluation take priority.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Deterioration miss ho sakti hai.
-- **C.** Urgent care delay hogi.
-- **D.** Invasive infection treat nahi hoti.
+- **A.** Deterioration may be missed.
+- **C.** Urgent care would be delayed.
+- **D.** It does not treat invasive infection.
 
 </details>
 
