@@ -1,0 +1,157 @@
+{
+  "status": "provisional second-pass superseding eight previously excluded equivalent objectives",
+  "questions": [
+    {
+      "id": "IPC-M04-20261227-002",
+      "d": "M",
+      "topic": "CDC post-flood hidden insulation moisture assessment",
+      "stem": "A hospital flood has ended, and the walls look dry. Insulation behind the wall is not directly visible. How should the IPC and engineering team assess the risk of hidden dampness before renovation proceeds?",
+      "opts": [
+        "Use appropriate moisture-detection equipment to assess inaccessible building materials",
+        "Assume no moisture remains because the wall surface looks dry",
+        "Use only the patient's room temperature as evidence",
+        "Cover the wall without assessment so the damage is no longer visible"
+      ],
+      "rationales": [
+        "CDC identifies moisture-detection equipment for hidden structural materials. Mold growth can continue in retained moisture even when the visible wall looks dry.",
+        "A dry-looking surface cannot establish internal dryness.",
+        "Room temperature does not determine moisture in insulation.",
+        "Covering damaged material without assessment can conceal the problem."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    },
+    {
+      "id": "IPC-M04-20261227-008",
+      "d": "D",
+      "topic": "CDC flood damage structural moisture removal threshold",
+      "stem": "After prolonged flooding, a hospital's structural material cannot be dried within 48–72 hours and retains moisture above 20%. Under CDC recovery guidance, which decision is appropriate?",
+      "opts": [
+        "Remove and replace the affected structural material rather than retain it",
+        "Keep it because mold has not yet been seen",
+        "Paint over it without further drying",
+        "Reopen the area after a routine surface wipe"
+      ],
+      "rationales": [
+        "The CDC guidance identifies removal/replacement when structural material cannot be adequately dried within the stated period to the target moisture content. This limits ongoing microbial growth.",
+        "Mold can be concealed or develop later in moisture-retaining material.",
+        "Painting does not remove retained water or contamination.",
+        "A surface wipe does not address the internal structural moisture."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    },
+    {
+      "id": "IPC-M04-20261227-010",
+      "d": "M",
+      "topic": "CDC post-flood HVAC ductwork even if not submerged",
+      "stem": "The hospital has restored water and power after a flood. Some ventilation ductwork was never submerged. What infection control step does CDC identify before reactivating the affected HVAC system?",
+      "opts": [
+        "Include the ductwork in the appropriate cleaning and disinfection assessment because contaminants can disperse when the system restarts",
+        "Assume all non-submerged ductwork is sterile",
+        "Leave all existing ventilation filters in place without inspection",
+        "Restart the system while other remediation activities generate dust throughout occupied areas"
+      ],
+      "rationales": [
+        "CDC identifies cleaning/disinfection of HVAC components including those not submerged, to prevent dispersing bacteria and mold on operation. Professional assessment guides remediation.",
+        "Airborne contamination can occur without submersion.",
+        "Filters and other components may require replacement or repair after the event.",
+        "Restarting without containment and review can spread dust and contamination."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    },
+    {
+      "id": "IPC-M04-20261227-011",
+      "d": "E",
+      "topic": "CDC post-flood particle board furnishings disposal",
+      "stem": "Which type of patient-care-area furniture does CDC specifically advise discarding during extensive flood recovery rather than treating it as salvageable nonporous furniture?",
+      "opts": [
+        "Furniture made of particle board",
+        "Intact cleanable stainless-steel furniture",
+        "Intact cleanable hard plastic furniture",
+        "An undamaged waterproof reusable item assessed as safe"
+      ],
+      "rationales": [
+        "Particle board can retain water and is difficult to clean and dry reliably. CDC specifically identifies it for disposal.",
+        "Nonporous stainless steel may be salvageable after appropriate cleaning and safety assessment.",
+        "Hard cleanable plastic may likewise be salvageable.",
+        "An intact item with appropriate assessment is not equivalent to water-damaged particle board."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    },
+    {
+      "id": "IPC-M04-20261227-014",
+      "d": "D",
+      "topic": "CDC post-flood clean patient care instruments regional mutual support",
+      "stem": "A flood-damaged hospital cannot safely operate its central sterile supply department, but urgent regional clinical services need instruments while repairs proceed. What contingency does CDC describe?",
+      "opts": [
+        "Use established regional agreements with unaffected hospitals for validated sterile processing support",
+        "Reuse contaminated instruments until the local department reopens",
+        "Send unprocessed instruments directly to community volunteers",
+        "Operate the damaged sterilizer without checking it because supplies are urgently needed"
+      ],
+      "rationales": [
+        "The guidance suggests regional mutual-assistance arrangements for CSSD and laundry while affected facilities restore validated reprocessing. Safe care needs a confirmed clean supply.",
+        "Clinical urgency does not justify using contaminated equipment.",
+        "Instrument reprocessing needs trained staff and validated procedures.",
+        "A damaged sterilization unit must be assessed and validated before use."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    },
+    {
+      "id": "IPC-M04-20261227-097",
+      "d": "E",
+      "topic": "CDC post-flood microbiological service referral contingency",
+      "stem": "During hospital disaster recovery, the on-site clinical microbiology laboratory remains unsafe for routine work. What contingency does CDC recommend until safe conditions are restored?",
+      "opts": [
+        "Refer microbiology specimens to an appropriate external laboratory under the disaster plan",
+        "Perform routine testing at the flooded site if the instruments switch on",
+        "Destroy all requested microbiology specimens to avoid workload",
+        "Replace microbiological reports with estimates based only on symptoms"
+      ],
+      "rationales": [
+        "CDC advises arranging referral laboratory testing while the damaged clinical laboratory is restored. Safe collection and transport remain necessary.",
+        "Equipment power alone does not establish a safe working environment.",
+        "Requested specimens may be clinically important and should follow approved contingency pathways.",
+        "Symptoms cannot reliably replace indicated microbiological testing."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    },
+    {
+      "id": "IPC-M04-20261227-098",
+      "d": "M",
+      "topic": "CDC post-flood biological safety cabinet recertification",
+      "stem": "A hospital microbiology laboratory has cleaned its biological safety cabinets following flood repair. What further step does CDC specify before those cabinets are returned to safe routine operation?",
+      "opts": [
+        "Arrange appropriate recertification after cleaning and disinfection",
+        "Reconnect them immediately and assume their airflow remains safe",
+        "Assess only the external paint finish",
+        "Use them without inspection while waiting for the workroom to dry"
+      ],
+      "rationales": [
+        "The recovery guidance lists cleaning, disinfection and recertification of biological safety cabinets. Their protective performance must be confirmed before use.",
+        "Powering a cabinet does not verify containment and airflow.",
+        "External appearance does not establish safe performance.",
+        "An incompletely remediated environment can compromise safe operation."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    },
+    {
+      "id": "IPC-M04-20261227-065",
+      "d": "M",
+      "topic": "CDC post-flood healthcare-associated environmental infection surveillance",
+      "stem": "A previously flooded hospital has reopened after professional restoration. Which infection-surveillance activity does CDC identify as necessary after patients return?",
+      "opts": [
+        "Monitor clinical and laboratory data for unusual clusters of infections associated with environmental organisms",
+        "Limit surveillance to pre-flood surgical-site infection cases",
+        "Wait for another flood before examining infection trends",
+        "Track structural repair expenses as a substitute for infection data"
+      ],
+      "rationales": [
+        "CDC advises ongoing clinical and laboratory surveillance for unusual groups of infections caused by environmental organisms after reopening. This complements continuing building inspections because contamination and mold can remain a concern after restoration.",
+        "Routine surgical surveillance alone may miss unusual environmental infections.",
+        "Early recognition should continue after reopening, not wait for another disaster.",
+        "Financial data do not show whether patients are developing infections."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    }
+  ]
+}
