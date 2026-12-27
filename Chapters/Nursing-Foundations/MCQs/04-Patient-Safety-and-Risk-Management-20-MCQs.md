@@ -13,21 +13,21 @@
 - **C.** Ask the neighboring patient to identify the person
 - **D.** Use the bed location if the wristband is missing
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Verify two approved identifiers against the order**
 
 <!-- job5-rationale -->
-Socho ward mein do patients ka surname same hai. Agar nurse sirf surname ya bed dekhkar procedure karegi, toh galat patient ko treatment mil sakta hai. Isliye nurse do approved person-specific identifiers, jaise full name aur hospital registration number ya date of birth, current order se match karti hai. Patient jawab de sakta hai toh usse identifiers khud batane ko kehti hai. Wristband ya record mismatch ho toh approved process se resolve karne tak nonurgent procedure rokna chahiye.
+Two patients can have identical names, and room or bed assignments can change. Match two approved identifiers, such as full name and registration number or date of birth, to the current order using the approved process. Resolve discrepancies before a nonurgent procedure.
 
 **Option-by-option reasoning**
 
-- **A:** Do approved identifiers match karne se nurse same surname wale patients ko differentiate kar sakti hai aur intended order confirm kar sakti hai.
-- **B:** Room number badal sakta hai aur surname do patients ka same ho sakta hai. Dono milkar reliable identification nahi dete.
-- **C:** Neighboring patient se milne wali information authorized verification ki jagah nahi le sakti. Usse khud bhi galat pehchan ho sakti hai.
-- **D:** Bed location change ho sakti hai. Missing wristband ko approved policy se resolve karna zaruri hai, bed ke basis par guess karna nahi.
+- **A:** Two person-specific identifiers distinguish the patients and confirm the intended order.
+- **B:** Room number can change and surname alone is not unique.
+- **C:** Another patient's recognition does not replace formal identification.
+- **D:** Bed location is not a reliable person-specific identifier.
 
-**Exam clue:** Do patient-specific identifiers match karo. Room aur bed number ko identity mat samjho.
+**Exam clue:** Use two approved patient identifiers, not bed or room number.
 
 [Concept reference](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463)
 <!-- /job5-rationale -->
@@ -56,27 +56,27 @@ Socho ward mein do patients ka surname same hai. Agar nurse sirf surname ya bed 
 - **C.** Encourage the patient to walk alone to improve confidence
 - **D.** Assess the cause, arrange supervision and implement individualized fall precautions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assess the cause, arrange supervision and implement individualized fall precautions**
 
 <!-- job5-rationale -->
-Sedative medicine alertness, balance aur reaction time kam kar sakti hai. Confused patient baar-baar uth raha hai toh nurse pehle immediate fall hazard dekhti hai aur restlessness ka cause assess karti hai, jaise pain, toileting need, delirium, hypoxia ya medicine effect. Phir supervision, safe assistance aur individualized precautions arrange karti hai. Least restrictive approach use hoti hai aur restraint sirf applicable authorization aur safety criteria meet hone par consider hota hai.
+Sedatives and confusion can impair balance, awareness and judgment. Assess possible causes of the behavior, arrange appropriate observation or assistance and adapt fall-prevention measures to the patient's risk while maintaining dignity. Restraints are not the automatic first response.
 
 **Option-by-option reasoning**
 
-- **A:** Bina assessment four-point restraint lagane se patient ki freedom restrict hoti hai aur injury ya distress ka risk badh sakta hai. Yeh routine fall prevention nahi hai.
-- **B:** Saare side rails upar karna akela sufficient nahi hai. Patient rail ke upar chadh sakta hai, entrapment ho sakti hai aur circumstances mein rails restraint ban sakte hain.
-- **C:** Sedation aur confusion ke dauran akele chalne se balance bigadne ka risk zyada hai. Confidence ke naam par unsafe mobility encourage nahi karni chahiye.
-- **D:** Cause assess karke supervision aur actual risk ke hisaab se precautions dene se patient ki immediate safety aur underlying need dono address hote hain.
+- **A:** Immediate four-point restraints without assessment are unnecessarily restrictive and may cause harm.
+- **B:** Fully raised rails alone may create additional hazards and do not replace supervision.
+- **C:** Walking alone may be unsafe after sedation and confusion.
+- **D:** Assessment and tailored supervision address the immediate fall risk while preserving safety.
 
-**Exam clue:** Pehle cause aur immediate safety assess karo. Routine restraint ke bajay least restrictive prevention choose karo.
+**Exam clue:** Assess cause and use individualized least-restrictive safety measures.
 
 [Concept reference](https://www.ahrq.gov/patient-safety/settings/hospital/fall-tips/index.html)
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
-**Exam evidence:** [AIIMS Bhopal Nursing Officer, 23 May 2018, Shift II](https://testbook.com/question-answer/fall-risk-interventions-do-not-include--6295d3038df0620303a3f97e) — retrieved reported fall-prevention question. Related concept only, not an authenticated exact PYQ. The reported options are ambiguous about sedation. Neither sedation nor routine restraint is a fall-prevention intervention.
+**Exam evidence:** AIIMS Bhopal Nursing Officer, 23 May 2018, Shift II — retrieved reported fall-prevention question. Related concept only, not an authenticated exact PYQ. The reported options are ambiguous about sedation. Neither sedation nor routine restraint is a fall-prevention intervention.
 
 **YouTube MCQ practice: verification pending** — specific question coverage not confirmed.
 
@@ -99,27 +99,27 @@ Sedative medicine alertness, balance aur reaction time kam kar sakti hai. Confus
 - **C.** Low locked bed, accessible call bell and clear well-lit walking path
 - **D.** High unlocked bed with slippers out of reach
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Low locked bed, accessible call bell and clear well-lit walking path**
 
 <!-- job5-rationale -->
-Older patient ke liye fall prevention ka matlab surroundings ko aisa banana hai ki transfer aur walking ke dauran unnecessary hazard kam ho. Low locked bed stability deta hai, reachable call bell se patient help maang sakta hai aur clear well-lit path se obstacles dikhte hain. Nurse suitable footwear, prescribed mobility aid aur individual risk plan bhi check karti hai. Sirf environment improve karna har fall ko prevent karne ki guarantee nahi hai.
+An older person who can walk needs a safe environment and access to assistance. A low locked bed, accessible call bell and clear well-lit pathway reduce common fall hazards, alongside suitable footwear and an individualized mobility plan.
 
 **Option-by-option reasoning**
 
-- **A:** Dark corridor mein patient ko obstacles kam dikhte hain, isliye walking ke dauran trip ya fall ka risk badhta hai.
-- **B:** Furniture baar-baar move karne se patient ko familiar pathway ka andaaza nahi rehta. Walkway mein unexpected obstacles aa sakte hain.
-- **C:** Low locked bed, reachable call bell aur clear well-lit route milkar safe transfer aur assisted walking ko support karte hain.
-- **D:** High unlocked bed transfer ko unstable bana sakta hai aur footwear reach mein na ho toh patient unsafe tareeke se uthne ki koshish kar sakta hai.
+- **A:** Darkness reduces visibility and increases tripping risk.
+- **B:** Furniture placed across the walking path creates obstacles.
+- **C:** The listed measures reduce avoidable hazards and help the patient request assistance.
+- **D:** A high unlocked bed and inaccessible footwear increase injury risk.
 
-**Exam clue:** Bed low aur locked rakho, pathway lit aur clear rakho, call bell reachable rakho.
+**Exam clue:** Reduce environmental hazards and make help easy to request.
 
 [Concept reference](https://www.ahrq.gov/patient-safety/settings/hospital/fall-tips/index.html)
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
-**Exam evidence:** [AIIMS Bhopal Nursing Officer, 23 May 2018, Shift II](https://testbook.com/question-answer/fall-risk-interventions-do-not-include--6295d3038df0620303a3f97e) — retrieved reported fall-prevention question. Related concept only, not an authenticated exact PYQ. The reported options are ambiguous about sedation. Neither sedation nor routine restraint is a fall-prevention intervention.
+**Exam evidence:** AIIMS Bhopal Nursing Officer, 23 May 2018, Shift II — retrieved reported fall-prevention question. Related concept only, not an authenticated exact PYQ. The reported options are ambiguous about sedation. Neither sedation nor routine restraint is a fall-prevention intervention.
 
 **YouTube MCQ practice: verification pending** — specific question coverage not confirmed.
 
@@ -142,21 +142,21 @@ Older patient ke liye fall prevention ka matlab surroundings ko aisa banana hai 
 - **C.** Lift the patient immediately without checking for injury
 - **D.** Complete an incident report before examining the patient
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assess responsiveness, airway, breathing, circulation and possible injury before moving**
 
 <!-- job5-rationale -->
-Unwitnessed fall ke baad nurse ko pata nahi hota ki patient kaise gira aur head injury, fracture ya acute illness hui hai ya nahi. Isliye pehle responsiveness, airway, breathing aur circulation assess ki jaati hai aur zarurat par emergency help bulayi jaati hai. Pain, bleeding, neurological status aur injury ke signs dekhe jaate hain. Immediate danger ya resuscitation ki need ho toh trained emergency protocol ke hisaab se movement ki jaati hai. Routine lifting aur paperwork patient assessment ke baad aate hain.
+After an unwitnessed fall, do not move the patient unnecessarily before checking for injury and acute deterioration. Assess responsiveness, airway, breathing, circulation, pain and possible head, neck or limb injury, call for appropriate help and follow the post-fall protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Unsupported standing se injured bone ya joint par load pad sakta hai aur patient dobara gir sakta hai. Isse fracture rule out nahi hota.
-- **B:** ABC aur possible injury assess karna priority hai, kyunki life-threatening problems aur unsafe movement dono pehle identify karne hote hain.
-- **C:** Bina injury check kiye lift karna suspected fracture ya spinal injury ko worsen kar sakta hai.
-- **D:** Incident report zaruri hai lekin patient ko assess aur emergency care dene se pehle paperwork karna unsafe delay hai.
+- **A:** Standing unsupported may worsen an injury or cause another fall.
+- **B:** Assessment and stabilization must precede routine movement.
+- **C:** Immediate lifting without assessment may worsen an occult injury.
+- **D:** Reporting is important after immediate clinical needs are addressed.
 
-**Exam clue:** Fall ke baad patient first. ABC aur injury assess karo, phir reporting complete karo.
+**Exam clue:** Assess and stabilize a fallen patient before routine movement.
 
 [Concept reference](https://www.ahrq.gov/patient-safety/settings/long-term-care/resource/injuries/fallspx/man2.html)
 <!-- /job5-rationale -->
@@ -185,21 +185,21 @@ Unwitnessed fall ke baad nurse ko pata nahi hota ki patient kaise gira aur head 
 - **C.** Confirmed adverse drug reaction
 - **D.** Expected therapeutic response
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Near miss**
 
 <!-- job5-rationale -->
-Near miss mein safety incident patient tak pahunchne se pehle pakda jaata hai. Yahan wrong dose prepare hui thi, lekin nurse ne administration se pehle mistake detect kar li. Patient expose nahi hua, isliye yeh near miss hai. Agar error patient tak pahunch jaata aur harm detect nahi hota, toh woh alag category hoti. Near miss reporting se labeling, interruptions aur workflow ki problems identify karke future harm reduce kiya ja sakta hai.
+A near miss is an error or unsafe event that does not reach the patient but had the potential to cause harm. Catching a wrong dose before administration provides an opportunity to investigate contributing workflow factors and prevent recurrence.
 
 **Option-by-option reasoning**
 
-- **A:** Har near miss sentinel injury nahi hota. Is situation mein patient ko injury hui hi nahi aur sentinel criteria establish nahi hue.
-- **B:** Wrong dose patient tak pahunchne se pehle intercept hui hai, jo near miss ki defining feature hai.
-- **C:** Adverse drug reaction medicine exposure ke baad unwanted reaction hoti hai. Yahan dose administer hi nahi hui.
-- **D:** Wrong dose prepare hona therapeutic effect nahi hai. Yeh medication safety process ki error hai.
+- **A:** The patient did not receive the wrong dose, so a sentinel injury is not established.
+- **B:** The error was intercepted before reaching the patient, making this a near miss.
+- **C:** An adverse drug reaction requires an actual medication exposure and reaction.
+- **D:** An incorrect prepared dose is not an expected treatment effect.
 
-**Exam clue:** Near miss mein incident patient tak nahi pahunchta. No-harm incident mein patient tak pahunch chuka hota hai.
+**Exam clue:** An error stopped before reaching the patient is a near miss.
 
 [Concept reference](https://psnet.ahrq.gov/web-mm/near-miss-bedside-medications)
 <!-- /job5-rationale -->
@@ -228,21 +228,21 @@ Near miss mein safety incident patient tak pahunchne se pehle pakda jaata hai. Y
 - **C.** Deleting all event records
 - **D.** Ignoring equipment and workflow factors
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Root cause analysis**
 
 <!-- job5-rationale -->
-Root cause analysis ya RCA serious safety event ke baad structured retrospective investigation hoti hai. Team timeline, communication, equipment, staffing, human factors aur process gaps review karti hai. Goal sirf ek person ko blame karna nahi, balki yeh samajhna hai ki system mein kaun se factors ne error possible banayi. RCA and Action mein corrective actions implement karna aur baad mein unka effect measure karna bhi important hai.
+Root cause analysis systematically examines the sequence and contributing conditions behind a serious safety event, looking beyond individual actions to system factors such as processes, equipment, communication and staffing. The purpose is to identify effective corrective actions and prevent recurrence.
 
 **Option-by-option reasoning**
 
-- **A:** RCA event ke baad contributing system factors identify karti hai aur future recurrence reduce karne ke liye corrective action guide karti hai.
-- **B:** Bina investigation pehle worker ko punish karne se actual cause samajh nahi aata. System hazard waise hi reh sakta hai.
-- **C:** Event records delete karne se investigation ka evidence khatam hota hai aur team future prevention ke liye seekh nahi paati.
-- **D:** Equipment aur workflow problems safety event mein contribute kar sakti hain. Unko ignore karne se investigation incomplete rahegi.
+- **A:** Root cause analysis investigates causes and system vulnerabilities before developing improvements.
+- **B:** Punishment without investigation may conceal the true causes and discourage reporting.
+- **C:** Deleting records prevents meaningful reconstruction of the event.
+- **D:** Equipment and workflow factors may be central contributors and must be examined.
 
-**Exam clue:** RCA past event investigate karti hai. Findings se corrective action aur follow-up hona chahiye.
+**Exam clue:** Root cause analysis asks why the event occurred and how recurrence can be prevented.
 
 [Concept reference](https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events)
 <!-- /job5-rationale -->
@@ -271,21 +271,21 @@ Root cause analysis ya RCA serious safety event ke baad structured retrospective
 - **C.** Increase oxygen flow before smoking
 - **D.** Prevent smoking near oxygen and explain the fire hazard
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Prevent smoking near oxygen and explain the fire hazard**
 
 <!-- job5-rationale -->
-Oxygen khud fuel nahi hai, lekin combustion ko support karta hai. Oxygen-enriched surroundings mein cigarette ki spark ya flame se materials aasani se ignite ho sakte hain aur tezi se jal sakte hain. Low flow par bhi smoking safe nahi hai. Nurse smoking prevent karti hai, fire safety policy follow karti hai aur patient ko risk samjhati hai. Required oxygen therapy ko bina clinical assessment arbitrarily band nahi karna chahiye.
+Oxygen supports combustion and can make materials ignite more easily and burn more intensely. Smoking or open flames near oxygen equipment are serious fire hazards at any flow rate. Explain the risk, enforce the facility's smoke-free safety procedure and assist with appropriate alternatives.
 
 **Option-by-option reasoning**
 
-- **A:** Low oxygen flow combustion hazard ko eliminate nahi karta. Smoking phir bhi fire cause kar sakti hai.
-- **B:** Blanket se equipment cover karna fire safety ka solution nahi hai. Isse equipment access aur safety bhi compromise ho sakti hai.
-- **C:** Smoking se pehle oxygen flow badhana oxygen enrichment badha sakta hai aur fire hazard ko aur serious bana sakta hai.
-- **D:** Smoking rokna aur patient ko combustion hazard samjhana direct preventive action hai.
+- **A:** Even low-flow oxygen can enrich the area and increase fire risk.
+- **B:** Covering equipment with a blanket can introduce additional hazards.
+- **C:** Increasing oxygen flow can worsen combustion risk.
+- **D:** Prevent smoking near oxygen and explain why this safety limit is necessary.
 
-**Exam clue:** Oxygen fuel nahi hai, combustion support karta hai. Oxygen ke paas smoking allowed nahi honi chahiye.
+**Exam clue:** Oxygen supports combustion; keep smoking and ignition sources away.
 
 [Concept reference](https://www.nhs.uk/tests-and-treatments/home-oxygen-treatment/)
 <!-- /job5-rationale -->
@@ -314,21 +314,21 @@ Oxygen khud fuel nahi hai, lekin combustion ko support karta hai. Oxygen-enriche
 - **C.** Protect the patient and isolate the power source if it is safe to do so, then summon help
 - **D.** Touch exposed wiring with bare wet hands
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Protect the patient and isolate the power source if it is safe to do so, then summon help**
 
 <!-- job5-rationale -->
-Sparking device patient aur staff ko electric shock, burn ya fire ke danger mein daal sakta hai. Nurse ki priority further exposure se bachana hai. Energized equipment ya patient se unsafe direct contact avoid karo aur power ko sirf safe authorized method se isolate karo. Emergency help bulayi jaati hai aur zaruri therapy ke liye safe alternative arrange hota hai. Faulty device ko policy ke hisaab se service se remove kiya jaata hai.
+Sparking equipment near a patient presents electrical injury, burn and fire risks. Protect the patient, arrange an alternative for essential treatment, isolate power only when safe to do so, and summon emergency or engineering assistance under facility procedures. Avoid direct contact with energized parts.
 
 **Option-by-option reasoning**
 
-- **A:** Energized equipment par water daalne se electric shock ka danger badh sakta hai. Yeh safe response nahi hai.
-- **B:** Sparking device ko use karte rehne se shock aur fire ka ongoing risk bana rehta hai. Maintenance visit ka wait karna unsafe hai.
-- **C:** Patient ko protect karna, safe power isolation aur emergency help lena immediate hazard ko address karte hain.
-- **D:** Wet bare hands se exposed wiring touch karna current ke contact ka risk badhata hai aur staff ko bhi injury ho sakti hai.
+- **A:** Water can conduct electricity and worsen the hazard.
+- **B:** Continued use could cause further injury or fire.
+- **C:** Patient protection, safe isolation of power and qualified assistance address the immediate hazard.
+- **D:** Bare wet hands near exposed wiring create serious electrical injury risk.
 
-**Exam clue:** Energized hazard ko unsafe tareeke se touch mat karo. Safe isolation aur emergency help priority hain.
+**Exam clue:** Do not touch live equipment; protect the patient and call trained help.
 
 **Dedicated electrical equipment safety reference:** [OSHA hospital electrical safety](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/electrical-safety) · Supports removal of damaged equipment from service, avoidance of wet-hand electrical contact and electrical hazard controls. This is a US occupational safety reference, not an Indian statutory rule. Follow facility emergency and electrical safety procedures.
 <!-- /job5-rationale -->
@@ -357,21 +357,21 @@ Sparking device patient aur staff ko electric shock, burn ya fire ke danger mein
 - **C.** Identify the allergy and arrange latex-safe equipment before care
 - **D.** Use latex gloves if contact is brief
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Identify the allergy and arrange latex-safe equipment before care**
 
 <!-- job5-rationale -->
-Severe latex allergy wale sensitized patient mein natural rubber latex proteins reaction trigger kar sakte hain, jisme anaphylaxis bhi possible hai. Nurse allergy alert verify aur team ko communicate karti hai. Procedure se pehle gloves, devices aur other products ka material check karke appropriate latex-safe alternatives arrange karti hai. Agar reaction develop ho toh emergency protocol follow hota hai. Prevention exposure se pehle shuru hoti hai.
+A severe latex allergy can cause serious reactions after contact with natural rubber latex in gloves or devices. Confirm and communicate the documented allergy before care, arrange latex-safe equipment for the procedure and follow the facility prevention and emergency plan.
 
 **Option-by-option reasoning**
 
-- **A:** Allergy alert hataane se important safety information agle staff member tak nahi pahunch sakti aur accidental exposure ho sakta hai.
-- **B:** Reaction ka wait karna avoidable exposure create karta hai. Severe allergy mein reaction dangerous ho sakta hai.
-- **C:** Allergy identify karke care se pehle latex-safe equipment arrange karna exposure prevent karta hai.
-- **D:** Brief contact bhi sensitized patient mein reaction trigger kar sakta hai. Contact duration kam hone se latex safe nahi ban jaata.
+- **A:** Removing the alert prevents others from recognizing the hazard.
+- **B:** Waiting for a reaction exposes the patient to preventable harm.
+- **C:** Early identification and latex-safe alternatives reduce the risk of exposure.
+- **D:** Brief contact can still trigger a severe allergic reaction.
 
-**Exam clue:** Known severe allergy mein exposure prevent karo. Reaction hone ka wait mat karo.
+**Exam clue:** Known latex allergy requires preventive planning, not a trial exposure.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/6-4-infection-control-and-patient-safety)
 <!-- /job5-rationale -->
@@ -400,27 +400,27 @@ Severe latex allergy wale sensitized patient mein natural rubber latex proteins 
 - **C.** Tie the restraint to a moving side rail
 - **D.** Leave the patient unobserved until the next shift
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Use the least restrictive effective option with authorization, reassessment and monitoring**
 
 <!-- job5-rationale -->
-Physical restraint patient ki voluntary movement restrict karta hai aur skin injury, poor circulation, distress aur entrapment ka risk ho sakta hai. Nurse aur trained authorized team pehle alternatives assess karte hain aur applicable policy ke under clinically necessary least restrictive effective option consider karte hain. Patient ki comfort, skin, circulation, basic needs aur ongoing necessity reassess hoti hai. Jab indication safely resolve ho, restraint ko jitni jaldi possible ho discontinue karna goal hai.
+Physical restraint can cause injury, distress and other complications. When necessary and permitted under applicable law and policy, use the least restrictive effective method after assessing alternatives, obtain required authorization, monitor closely and reassess the ongoing need. Document care and release as indicated.
 
 **Option-by-option reasoning**
 
-- **A:** Staff convenience patient ko restrict karne ka valid clinical indication nahi hai. Isse unnecessary harm aur rights violation ho sakti hai.
-- **B:** Least restrictive effective approach, required authorization aur ongoing monitoring safety aur patient rights ko support karte hain.
-- **C:** Moving side rail ke movement se attached restraint ka tension badal sakta hai aur injury ho sakti hai. Authorized facility safety procedures follow hone chahiye.
-- **D:** Next shift tak patient ko unobserved chhodne se breathing, circulation ya skin complications miss ho sakti hain.
+- **A:** Convenience is not an acceptable routine indication.
+- **B:** Least-restrictive authorized care, monitoring and ongoing reassessment minimize avoidable harm.
+- **C:** A moving side rail can place unsafe tension on a restraint; use only approved securement methods.
+- **D:** Unobserved restraint risks physical and psychological complications.
 
-**Exam clue:** Least restrictive authorized care choose karo, ongoing need reassess karo aur earliest safe discontinuation aim rakho.
+**Exam clue:** Restraint is exceptional, least restrictive, authorized and monitored.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices)
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
-**Exam evidence:** [AIIMS Bhopal Nursing Officer, 23 May 2018, Shift II](https://testbook.com/question-answer/fall-risk-interventions-do-not-include--6295d3038df0620303a3f97e) — retrieved reported fall-prevention question. Related concept only, not an authenticated exact PYQ. The reported options are ambiguous about sedation. Neither sedation nor routine restraint is a fall-prevention intervention.
+**Exam evidence:** AIIMS Bhopal Nursing Officer, 23 May 2018, Shift II — retrieved reported fall-prevention question. Related concept only, not an authenticated exact PYQ. The reported options are ambiguous about sedation. Neither sedation nor routine restraint is a fall-prevention intervention.
 
 **YouTube MCQ practice: verification pending** — specific question coverage not confirmed.
 
@@ -443,21 +443,21 @@ Physical restraint patient ki voluntary movement restrict karta hai aur skin inj
 - **C.** Medication belonging to another patient
 - **D.** A trailing electrical cable
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Call bell**
 
 <!-- job5-rationale -->
-Jis patient ko bed se chair transfer karne ke liye help chahiye, uske paas staff ko bulane ka accessible tareeka hona zaruri hai. Nurse call bell ko functional aur reach mein rakhti hai, patient ko use karna dikhati hai aur timely response arrange karti hai. Agar patient cognition, movement ya communication difficulty ke kaaran bell use nahi kar sakta, toh alternate assistance plan chahiye. Walking path se hazards bhi hataaye jaate hain.
+A patient who needs help transferring should be able to summon staff without attempting unsafe movement. Place the call bell within easy reach, explain its use and check that the patient can operate it. Use additional supervision where their condition requires it.
 
 **Option-by-option reasoning**
 
-- **A:** Reachable call bell patient ko uthne se pehle help maangne deta hai. Timely staff response unsafe independent transfer ka risk kam karta hai.
-- **B:** Unsecured sharp instrument se cut ya other injury ka risk hai. Yeh transfer mein help nahi deta.
-- **C:** Doosre patient ki medicine wrong-drug exposure ka risk hai aur assisted transfer ke liye useful nahi hai.
-- **D:** Trailing cable walking path mein trip hazard ban sakti hai. Use reach mein rakhna patient ko unsafe bana sakta hai.
+- **A:** A reachable call bell helps the patient request transfer assistance.
+- **B:** An unsecured sharp object creates an injury risk.
+- **C:** Another patient's medication must not be accessible.
+- **D:** A trailing cable creates a trip hazard.
 
-**Exam clue:** Call bell reachable aur functional rakho. Patient ko use samjhao aur timely help arrange karo.
+**Exam clue:** Place the call bell where the patient can actually reach and use it.
 
 [Concept reference](https://www.ahrq.gov/patient-safety/settings/hospital/fall-tips/index.html)
 <!-- /job5-rationale -->
@@ -486,21 +486,21 @@ Jis patient ko bed se chair transfer karne ke liye help chahiye, uske paas staff
 - **C.** Administer first and verify later
 - **D.** Stop administration and resolve the mismatch using the approved verification process
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Stop administration and resolve the mismatch using the approved verification process**
 
 <!-- job5-rationale -->
-Barcode mismatch ka matlab ho sakta hai ki identity, drug, dose, current order ya scanning process mein problem hai. Nurse administration pause karti hai aur approved patient identifiers, current order aur medication package label compare karti hai. Pharmacy ya authorized team se discrepancy resolve ki jaati hai. Emergency mein approved alternate verification protocol follow karo, lekin alert bypass karne ke liye random workaround use nahi karo.
+A barcode mismatch may indicate the wrong patient, product, dose or documentation problem. Stop before administration and resolve the discrepancy using approved verification with the correct patient identifiers and order, escalating unresolved issues rather than bypassing the safety check.
 
 **Option-by-option reasoning**
 
-- **A:** Familiar package dekhkar drug correct maan lena reliable verification nahi hai. Similar packaging mein different medicine ya strength ho sakti hai.
-- **B:** Kisi doosre patient ka wristband scan karne se false verification hoti hai. Isse wrong-patient medication error ka risk badhta hai.
-- **C:** Mismatch resolve karne se pehle medicine dene par wrong dose ya wrong patient exposure ho sakta hai. Baad mein check karna prevention nahi hai.
-- **D:** Administration rok kar approved process se mismatch resolve karna barcode safety barrier ko maintain karta hai.
+- **A:** A familiar-looking package does not prove that an alert is incorrect.
+- **B:** Scanning another patient's identifier defeats the safety system and may give the wrong medicine.
+- **C:** Administering before verification can harm the patient.
+- **D:** Stopping and resolving the mismatch supports safe administration.
 
-**Exam clue:** Barcode alert aate hi ruk kar verify karo. Alert bypass karna solution nahi hai.
+**Exam clue:** A barcode mismatch is a stop-and-verify signal, not an invitation to bypass.
 
 [Concept reference](https://psnet.ahrq.gov/primer/medication-administration-errors)
 <!-- /job5-rationale -->
@@ -527,21 +527,21 @@ Barcode mismatch ka matlab ho sakta hai ki identity, drug, dose, current order y
 - **C.** Complete it once and never reassess
 - **D.** Combine the score with clinical judgment and patient-specific interventions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Combine the score with clinical judgment and patient-specific interventions**
 
 <!-- job5-rationale -->
-Fall-risk tool structured screening aur assessment mein madad karta hai, lekin patient ka risk time ke saath badal sakta hai. New sedation, delirium, weakness, standing dizziness ya environment change hone par reassessment ki need ho sakti hai. Nurse individual risk factors ko targeted interventions se link karti hai aur clinical judgment use karti hai. Low score ka matlab zero fall risk nahi hai.
+Fall-risk tools help identify vulnerabilities but cannot predict every fall. Combine the score with current clinical findings, patient preferences and individual risk factors such as medication changes, mobility or cognition. Reassess as circumstances change and maintain suitable preventive measures.
 
 **Option-by-option reasoning**
 
-- **A:** Low score future mein hone wale saare falls rule out nahi karta. Patient ki condition baad mein badal sakti hai.
-- **B:** Sab patients ke liye same plan use karne se actual individual risk factors aur changing needs miss ho sakti hain.
-- **C:** Sirf ek baar assessment karne se new weakness, sedation ya deterioration ke baad badha hua risk detect nahi hoga.
-- **D:** Score ke saath clinical judgment aur patient-specific interventions use karna assessment ko practical prevention se jodta hai.
+- **A:** A low score cannot rule out all future falls.
+- **B:** Prevention needs to reflect individual and changing circumstances.
+- **C:** Risk can change during admission, so reassessment is necessary.
+- **D:** Using the score with clinical judgment supports tailored prevention rather than relying on the score alone.
 
-**Exam clue:** Risk score care guide karta hai, clinical judgment replace nahi karta. Change ke baad reassess karo.
+**Exam clue:** Risk tools guide judgment; reassess when the patient's condition changes.
 
 [Concept reference](https://www.ahrq.gov/patient-safety/settings/hospital/fall-tips/index.html)
 <!-- /job5-rationale -->
@@ -570,21 +570,21 @@ Fall-risk tool structured screening aur assessment mein madad karta hai, lekin p
 - **C.** Assess the patient and infusion, seek competent help and follow device protocol
 - **D.** Silence the alarm and leave the infusion unassessed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Assess the patient and infusion, seek competent help and follow device protocol**
 
 <!-- job5-rationale -->
-High-alert medicine ke infusion pump ka alarm blockage, battery issue, air detection, programming problem ya device failure indicate kar sakta hai. Nurse pehle patient ki condition assess karti hai aur medication order, infusion line aur pump status check karti hai. Unfamiliar device ho toh competent assistance lekar device-specific protocol follow karti hai. Faulty device ko safely isolate karte waqt replacement aur essential therapy continuity ka plan zaruri hai. Rate ko bina verification change mat karo.
+A high-alert medicine can cause serious harm if the infusion stops unexpectedly or is delivered at the wrong rate. Assess the patient, inspect the infusion and alarm information within competence, obtain trained assistance and follow the approved device and medication procedure. Preserve essential therapy through an authorized safe plan.
 
 **Option-by-option reasoning**
 
-- **A:** Unverified rate increase se high-alert medicine ki overdose ho sakti hai. Alarm ka cause check kiye bina rate badhana unsafe hai.
-- **B:** Saari lines disconnect karne se essential medicines ya fluids achanak ruk sakte hain. Patient ki clinical need assess karni chahiye.
-- **C:** Patient aur infusion assessment ke saath qualified help lena alarm ka cause safely identify aur manage karne ka appropriate approach hai.
-- **D:** Sirf alarm silence karne se underlying obstruction ya programming problem resolve nahi hoti. Hazard unnoticed reh sakta hai.
+- **A:** Increasing the rate without identifying the alarm could deliver an unsafe dose.
+- **B:** Disconnecting every line may unnecessarily interrupt critical treatment.
+- **C:** Patient assessment and competent device troubleshooting are essential before changing treatment.
+- **D:** Silencing the alarm without investigation leaves the safety issue unresolved.
 
-**Exam clue:** Patient assess karo, infusion check karo aur device-specific protocol aur qualified help use karo.
+**Exam clue:** Alarm plus high-alert infusion requires assessment, verification and competent help.
 
 [Concept reference](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 <!-- /job5-rationale -->
@@ -613,21 +613,21 @@ High-alert medicine ke infusion pump ka alarm blockage, battery issue, air detec
 - **C.** Rely solely on the patient's bed label
 - **D.** Mark any site that is easiest to access
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Participate in the required preprocedure verification and team time-out**
 
 <!-- job5-rationale -->
-Wrong-site surgery prevent karne ke liye pre-procedure verification, applicable site marking aur active team time-out important barriers hain. Procedure shuru hone se pehle team patient ki identity, intended procedure aur correct site ko confirm karti hai. Agar information match nahi karti, toh discrepancy resolve hone tak planned procedure pause hota hai. Patient aur staff se familiarity formal safety checks replace nahi kar sakti.
+Wrong-site procedures can result from identification, communication or documentation errors. Participate in preprocedure verification, appropriate site marking and the team time-out to confirm the correct patient, procedure and site before starting. Resolve any discrepancy under the safety protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Familiar staff bhi galti kar sakte hain, isliye team ki jaan-pehchan verification skip karne ka reason nahi hai.
-- **B:** Required verification aur active team time-out wrong patient, wrong procedure aur wrong site ka risk kam karte hain.
-- **C:** Bed label permanent person-specific identifier nahi hai. Bed change hone se identification error ho sakta hai.
-- **D:** Convenient site mark karna correct planned anatomical site ki verification nahi hai aur wrong-site procedure ka risk create karta hai.
+- **A:** Familiarity with the patient is not a substitute for verification.
+- **B:** The required verification and team time-out help identify inconsistencies before the procedure.
+- **C:** A bed label alone cannot confirm the correct patient and operative site.
+- **D:** Site marking must correspond to the planned procedure and authorized protocol.
 
-**Exam clue:** Time-out mein right patient, right procedure aur right site ko actively confirm karo.
+**Exam clue:** Correct patient, procedure and site must be confirmed by the team.
 
 [Concept reference](https://www.who.int/teams/integrated-health-services/quality-of-care-and-patient-safety/patient-safety-guidance-and-tools/safe-surgery/tool-and-resources)
 <!-- /job5-rationale -->
@@ -656,21 +656,21 @@ Wrong-site surgery prevent karne ke liye pre-procedure verification, applicable 
 - **C.** Add water to all foods without checking the plan
 - **D.** Allow the patient to eat while lying flat
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Withhold the unsafe tray and obtain the correct meal after verification**
 
 <!-- job5-rationale -->
-Dysphagia mein swallowing coordination ya airway protection impaired ho sakti hai. Patient ka food texture aur liquid consistency plan individual swallowing assessment ke basis par decide hota hai. Agar tray prescribed plan se match nahi karti, toh nurse use withhold karti hai aur plan verify karke correct meal arrange karti hai. Feeding position, assistance aur pace bhi prescribed plan ke hisaab se maintain hote hain. Texture modification aspiration risk ko completely eliminate nahi karti.
+A patient with dysphagia may aspirate foods or liquids that do not match their swallowing plan. Withhold the incorrect tray, verify the prescribed texture and fluid consistency, obtain a suitable replacement and follow positioning and assistance precautions.
 
 **Option-by-option reasoning**
 
-- **A:** Unsafe tray withhold karke correct prescribed texture arrange karne se swallowing safety plan maintain hota hai.
-- **B:** Rapid eating mein patient ko swallow karne ka sufficient time nahi mil sakta aur aspiration risk badh sakta hai.
-- **C:** Bina verification water add karne se food ki texture ya liquid consistency badal sakti hai. Yeh prescribed plan ke against ho sakta hai.
-- **D:** Flat lying mein feeding generally swallowing safety compromise kar sakti hai. Individual prescribed position follow karni chahiye.
+- **A:** Correcting the tray before feeding minimizes preventable aspiration risk.
+- **B:** Rapid eating can increase choking or aspiration risk.
+- **C:** Adding water may change the consistency and make food less safe for the patient's specific needs.
+- **D:** Feeding flat can increase aspiration risk when upright positioning is appropriate.
 
-**Exam clue:** Feeding se pehle food texture aur swallowing plan verify karo. Galat tray ko serve mat karo.
+**Exam clue:** Verify texture and fluid consistency before feeding a patient with dysphagia.
 
 [Concept reference](https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/)
 <!-- /job5-rationale -->
@@ -697,21 +697,21 @@ Dysphagia mein swallowing coordination ya airway protection impaired ho sakti ha
 - **C.** Conceal errors to protect the organization
 - **D.** Assign blame before collecting evidence
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Encourage reporting and distinguish human error from reckless behavior**
 
 <!-- job5-rationale -->
-Just culture ka goal safety incidents se seekhna aur fair accountability maintain karna hai. Team unintentional error, at-risk choices aur reckless behavior mein difference evidence aur context se samajhti hai. System design, workload, training aur individual decisions sab review hote hain. Staff ko openly report karne ka support milta hai, lekin iska matlab har unsafe action ignore karna nahi hai.
+A just culture encourages timely reporting so healthcare teams can learn from human error and system weaknesses, while distinguishing ordinary mistakes, at-risk choices and reckless conduct. It balances learning and fair accountability instead of either automatic punishment or blanket immunity.
 
 **Option-by-option reasoning**
 
-- **A:** Reporting encourage karna aur behavior ke context ko fair tareeke se assess karna systems learning aur accountability dono support karta hai.
-- **B:** Sabko accountability se immunity dena just culture nahi hai. Reckless behavior ki proportionate review zaruri ho sakti hai.
-- **C:** Incident chhupane se hazards identify nahi hote aur future patients ko wahi harm ho sakta hai.
-- **D:** Evidence examine karne se pehle blame karna unfair hai aur actual system problems identify karne mein madad nahi karta.
+- **A:** Encouraging reporting and distinguishing different behaviors supports fair learning and accountability.
+- **B:** A just culture still reviews unsafe conduct and takes appropriate action.
+- **C:** Concealment prevents improvement and can expose patients to repeat harm.
+- **D:** Blame before investigation undermines a fair assessment of contributing factors.
 
-**Exam clue:** Just culture mein learning aur fair accountability dono important hain.
+**Exam clue:** Just culture supports learning and fair accountability, not automatic blame or immunity.
 
 [Concept reference](https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events)
 <!-- /job5-rationale -->
@@ -740,21 +740,21 @@ Just culture ka goal safety incidents se seekhna aur fair accountability maintai
 - **C.** Delay assistance until the chart is complete
 - **D.** Activate the facility escalation pathway or rapid response team
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Activate the facility escalation pathway or rapid response team**
 
 <!-- job5-rationale -->
-Patient ki condition achanak deteriorate ho toh timely response important hai. Agar primary clinician reachable nahi hai, toh nurse facility ke approved escalation pathway, rapid response team ya emergency team ko clinical need ke hisaab se activate karti hai. ABC assessment aur authorized immediate interventions continue hote hain. Nurse relevant findings aur urgency clearly communicate karti hai. Routine calls ya documentation complete hone ka wait urgent help ko delay nahi karna chahiye.
+Acute deterioration calls for prompt assessment, stabilization and escalation. If the responsible clinician is unavailable, use the facility's escalation pathway or rapid response team so appropriate help arrives without waiting indefinitely. Communicate key findings and continue indicated care within scope.
 
 **Option-by-option reasoning**
 
-- **A:** Primary clinician ka indefinitely wait karne se patient ki condition aur worsen ho sakti hai. Timely escalation ki need hai.
-- **B:** Doosra patient clinical severity assess karne ke liye appropriate qualified person nahi hai. Nurse approved emergency team se help leti hai.
-- **C:** Chart complete karna important hai lekin acute deterioration mein emergency assistance ki priority zyada hai.
-- **D:** Approved escalation pathway activate karne se timely qualified help aur urgent patient assessment arrange hoti hai.
+- **A:** Waiting for one particular clinician can delay essential treatment.
+- **B:** Another patient is not an appropriate person to decide the severity of clinical deterioration.
+- **C:** Documentation must not delay urgent assistance.
+- **D:** Activating the approved rapid response or escalation system ensures timely clinical review.
 
-**Exam clue:** Deterioration unresolved ho aur clinician unavailable ho toh approved escalation pathway use karo.
+**Exam clue:** If the first clinician cannot be reached during deterioration, escalate immediately.
 
 [Concept reference](https://psnet.ahrq.gov/primer/rapid-response-systems)
 <!-- /job5-rationale -->
@@ -781,21 +781,21 @@ Patient ki condition achanak deteriorate ho toh timely response important hai. A
 - **C.** Lock wheelchair brakes and assess transfer assistance needs
 - **D.** Keep the wheelchair moving throughout transfer
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Lock wheelchair brakes and assess transfer assistance needs**
 
 <!-- job5-rationale -->
-Bed se wheelchair transfer se pehle nurse patient ki strength, balance, weight-bearing status, dizziness, attached lines aur required assistance assess karti hai. Wheelchair stable position mein rakhi jaati hai, brakes lock hote hain aur footrests appropriately move kiye jaate hain. Suitable footwear, approved transfer aid aur safe technique use ki jaati hai. Patient ko uski mobility limitations ke against force nahi karna chahiye.
+Transfers require assessment of the patient's strength, cognition, balance, lines, weight-bearing restrictions and needed assistance. Position the wheelchair safely and lock its brakes before moving the patient, using suitable footwear and approved assistive equipment.
 
 **Option-by-option reasoning**
 
-- **A:** Loose IV pole patient ka body weight support karne ke liye designed nahi hai. Iske move ya tip hone se fall ho sakta hai.
-- **B:** Slippery floor par footwear remove karne se grip kam ho sakti hai. Suitable footwear safe mobility support karta hai.
-- **C:** Wheelchair brakes lock karna aur patient ko kitni assistance chahiye yeh assess karna stable transfer mein madad karta hai.
-- **D:** Moving wheelchair transfer ke waqt stable support nahi deti. Patient balance lose karke gir sakta hai.
+- **A:** A loose IV pole may tip or move and is not a reliable support device.
+- **B:** Removing all footwear on a slippery floor may increase fall risk.
+- **C:** Locked brakes provide a stable destination, and assessment determines appropriate transfer assistance.
+- **D:** A moving wheelchair creates an unstable transfer surface.
 
-**Exam clue:** Transfer se pehle assess karo, wheelchair position karo, brakes lock karo aur suitable assistance do.
+**Exam clue:** Secure the destination and assess the level of assistance before transfer.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients)
 <!-- /job5-rationale -->
@@ -824,21 +824,21 @@ Bed se wheelchair transfer se pehle nurse patient ki strength, balance, weight-b
 - **C.** Wait for symptoms before informing anyone
 - **D.** Change the record to match the dose given
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assess the patient and arrange prompt clinical review and required reporting**
 
 <!-- job5-rationale -->
-Medication error patient tak pahunch chuki hai, chahe abhi symptoms nahi dikh rahe hon. Nurse actual drug, dose, route, timing aur patient ki clinical condition promptly assess karti hai. Appropriate clinical team ko inform karke indicated monitoring aur treatment arrange hota hai, kyunki kuch drug effects delayed ho sakte hain. Actual facts accurately document kiye jaate hain aur approved reporting aur disclosure process follow hota hai. Patient assessment paperwork se pehle aati hai.
+Once a medication error has reached a patient, immediate priority is to assess for actual or potential harm, check the drug and dose, and arrange prompt clinical review and appropriate monitoring. Then document and report through the required safety pathway, ensuring accurate information for follow-up.
 
 **Option-by-option reasoning**
 
-- **A:** Package discard karne se drug aur dose identify karne ke liye useful evidence lose ho sakta hai. Patient ko assess karna pehle zaruri hai.
-- **B:** Prompt assessment, clinical review aur required reporting patient ki immediate safety aur future prevention dono address karte hain.
-- **C:** Symptoms ka wait karne se delayed toxicity detect karne aur timely management ka opportunity miss ho sakta hai.
-- **D:** Record badal kar event chhupana inaccurate documentation hai aur patient safety aur further review ko compromise karta hai.
+- **A:** Destroying the packaging can prevent investigation and identification of the medication.
+- **B:** Patient assessment and prompt clinical review address the immediate risk even before symptoms develop.
+- **C:** Waiting for symptoms can delay necessary observation or treatment.
+- **D:** Changing the record to conceal the error undermines safe care and accountability.
 
-**Exam clue:** Error patient tak pahunch gaya ho toh assess, notify, monitor aur report karo. Symptoms ka wait mat karo.
+**Exam clue:** After an error reaches the patient, assess and escalate before administrative reporting.
 
 [Concept reference](https://psnet.ahrq.gov/primer/medication-administration-errors)
 <!-- /job5-rationale -->
