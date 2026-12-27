@@ -1,0 +1,385 @@
+{
+  "status": "provisional non-scoring candidates; full-board, internal and peer review pending",
+  "questions": [
+    {
+      "id": "IPC-M04-20261227-041",
+      "d": "E",
+      "topic": "WHO 2026 specimen routine culture peripheral catheter tip inappropriate",
+      "stem": "A peripheral intravenous catheter is removed after routine completion of therapy. A new request asks for microbiological culture of its distal tip without another indication. Under the WHO 2026 example specimen SOP, what is the appropriate response?",
+      "opts": [
+        "Clarify the request because non-central catheter tips are unsuitable under that SOP",
+        "Send every removed peripheral tip for routine culture",
+        "Place it in a nonsterile kidney dish for transport",
+        "Submit it as a blood culture specimen"
+      ],
+      "rationales": [
+        "The example SOP lists catheter tips other than central lines among specimens to reject. Clinical exceptions should be discussed with the responsible laboratory team.",
+        "Routine culture of all removed peripheral tips is not the described procedure.",
+        "A nonsterile container compromises specimen quality.",
+        "A catheter tip is not a blood culture specimen."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-042",
+      "d": "M",
+      "topic": "WHO 2026 CSF first tube avoid microbiology when possible",
+      "stem": "During a lumbar puncture, three separate CSF tubes are available for requested studies. Which precaution does the WHO specimen SOP describe when selecting the microbiology tube?",
+      "opts": [
+        "Avoid the first collected tube for direct smear and culture when possible because of potential skin-flora contamination",
+        "Always use the first tube exclusively for microbiology",
+        "Combine all samples into one open container before sending",
+        "Refrigerate the microbiology tube overnight before delivery"
+      ],
+      "rationales": [
+        "The first collected tube has the highest potential for skin-flora contamination. The laboratory should receive a suitable separate microbiology specimen promptly.",
+        "Using the first tube alone increases the contamination concern identified by the guidance.",
+        "Combining samples destroys separation and increases contamination risk.",
+        "The source instructs immediate delivery at room temperature for bacterial microbiology, not refrigeration."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-043",
+      "d": "E",
+      "topic": "WHO 2026 ear external swab adequate depth",
+      "stem": "A clinician requests a specimen for microbiology from a patient with otitis externa. A trainee plans to sample only the visible outer ear surface. What limitation is specifically noted in the WHO example SOP?",
+      "opts": [
+        "Surface swabbing alone may miss the organism from the infected area",
+        "A shallow skin swab always identifies the middle-ear pathogen",
+        "The swab must be dry with no transport medium",
+        "The affected ear does not need sampling if the other ear looks healthy"
+      ],
+      "rationales": [
+        "Appropriate sampling of the external ear infection requires collecting material from the relevant site. Superficial sampling may miss it.",
+        "An outer skin swab cannot reliably identify a middle-ear organism.",
+        "The procedure specifies a suitable transport medium for swabs.",
+        "The appearance of the unaffected ear does not provide a specimen from the infection."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-044",
+      "d": "M",
+      "topic": "WHO 2026 ocular swab site restrictions",
+      "stem": "A patient is being assessed for suspected infection involving the aqueous or vitreous fluid of the eye. Why should the team not substitute a conjunctival swab for the specialist-requested intraocular specimen?",
+      "opts": [
+        "A superficial swab represents a different anatomical site and may not reflect the intraocular infection",
+        "A conjunctival swab always matches organisms present inside the eye",
+        "The superficial swab and intraocular fluid are identical specimens for the laboratory",
+        "Any eye specimen should first be mixed with tap water"
+      ],
+      "rationales": [
+        "The SOP describes superficial swabs for eyelids, conjunctiva and superficial lacrimal tissues. Intraocular fluid is a separate specimen requiring specialist collection.",
+        "Different anatomical sites can contain different organisms.",
+        "The specimen types cannot be assumed interchangeable.",
+        "Mixing with tap water can introduce contaminants and dilute the specimen."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-045",
+      "d": "E",
+      "topic": "WHO 2026 contact lens case microbiology specimen",
+      "stem": "A specialist asks for microbiology specimens from the contact-lens equipment of a patient with suspected lens-associated keratitis. Which surface should the nurse identify for the requested case swab?",
+      "opts": [
+        "The interior surfaces of the contact lens case",
+        "Only the unopened external retail carton",
+        "A clean wall beside the patient's bed",
+        "The outside of the patient's spectacle frame"
+      ],
+      "rationales": [
+        "The lens case interior contacts the lenses and solution. The SOP specifies an appropriate sample from this surface when requested.",
+        "The retail carton is not where the lenses are stored during use.",
+        "A nearby wall does not represent the lens care equipment.",
+        "The spectacle frame is unrelated to the contact-lens storage case."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-046",
+      "d": "D",
+      "topic": "WHO 2026 CRE screening unsuitable perianal site",
+      "stem": "A high-risk adult needs rectal screening for carbapenem-resistant Enterobacterales under an approved IPC protocol. The clinician requests a rectal swab, but a superficial perianal swab was collected instead. What should the nurse recognize?",
+      "opts": [
+        "The perianal sample is unsuitable for this WHO example SOP because diagnostic sensitivity and specificity are low",
+        "The two sample sites are equivalent for this screening",
+        "Perianal sampling is favored over the requested rectal sample",
+        "Any negative perianal result proves absence of colonization"
+      ],
+      "rationales": [
+        "The SOP notes limited sensitivity and specificity for a superficial perianal sample for CRE screening. The correct specimen should be discussed with the clinical team.",
+        "Rectal and perianal samples are not equivalent in the cited procedure.",
+        "The source specifically identifies perianal samples as unsuitable for that indication.",
+        "An unsuitable negative specimen cannot reliably exclude colonization."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-047",
+      "d": "M",
+      "topic": "WHO 2026 CRE supplementary high-risk sample consultation",
+      "stem": "An IPC-approved rectal swab has been arranged for CRE screening. The high-risk patient also has a draining wound and a tracheal tube. How should supplementary CRE screening specimens be selected under WHO’s example SOP?",
+      "opts": [
+        "Discuss whether additional wound or tracheal specimens are appropriate with microbiology or the IPC unit",
+        "Always submit every bodily fluid without a specific request",
+        "Replace the rectal swab with a superficial perianal swab",
+        "Ignore all risk-specific sites because only blood can detect CRE"
+      ],
+      "rationales": [
+        "The SOP lists certain additional sample options in high-risk patients, with decisions discussed with the microbiologist or IPC unit.",
+        "Unnecessary tests may complicate interpretation and use resources without benefit.",
+        "Perianal swabs have poor performance for this screening purpose.",
+        "Blood is not the standard screening specimen for intestinal CRE carriage."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-048",
+      "d": "E",
+      "topic": "WHO 2026 sinus aspirate not nasal swab substitute",
+      "stem": "A specialist requests a sample from the involved sinus in an adult with suspected sinus infection. Which specimen should not be substituted under the WHO example SOP merely because it is convenient to collect?",
+      "opts": [
+        "An ordinary nasal swab",
+        "An appropriately collected sinus aspirate",
+        "A suitable antral washout specimen",
+        "A specialist-collected sample in the correct container"
+      ],
+      "rationales": [
+        "An ordinary nasal swab does not necessarily represent organisms inside the involved sinus. The cited SOP specifies sinus aspirate or washout rather than nasal swabbing.",
+        "A sinus aspirate samples the relevant anatomical area.",
+        "Antral washout is listed in the specimen options.",
+        "A correctly collected specialist sample preserves the intended site information."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-049",
+      "d": "M",
+      "topic": "WHO 2026 sputum delayed recovery of fastidious pathogens",
+      "stem": "A sputum sample for bacterial investigation remains at room temperature for several hours beyond the two-hour transport target. Why should the nurse inform the laboratory of that delay?",
+      "opts": [
+        "Some relevant bacteria may be harder to recover while other upper-airway organisms may overgrow",
+        "The delay automatically increases the accuracy of all bacterial tests",
+        "Room-temperature delay always sterilizes sputum",
+        "The laboratory can determine the original collection time from sample appearance"
+      ],
+      "rationales": [
+        "The SOP describes reduced recovery of fastidious organisms and possible overgrowth of easier-to-grow organisms with delayed transport. Collection time is essential for interpretation.",
+        "Delayed transport can instead distort the microbiology result.",
+        "The delay does not sterilize the material.",
+        "Sample appearance cannot establish its exact collection time."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-050",
+      "d": "D",
+      "topic": "WHO 2026 sterile body fluid from drainage bag invalid for culture",
+      "stem": "A patient with a pleural drain has a new request to evaluate infection in the pleural space. A nurse suggests taking culture fluid from the collection bag. What is the correct distinction under WHO's example SOP?",
+      "opts": [
+        "Drainage-bag fluid is unsuitable as a representative sterile-space culture specimen; obtain a clinician-directed appropriate sample",
+        "Collection-bag fluid is identical to a fresh aseptic pleural sample",
+        "The older the fluid in the bag, the more accurate the culture",
+        "Pleural-space samples always require a superficial skin swab instead"
+      ],
+      "rationales": [
+        "Fluid in a drainage bag may be contaminated or have changed with time and handling. The SOP favors appropriately collected sterile body-fluid specimens.",
+        "A collection bag cannot guarantee the same specimen integrity as a fresh appropriate sample.",
+        "Long storage increases the risk of alteration and contamination.",
+        "A superficial skin swab does not represent a pleural-space infection."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-051",
+      "d": "E",
+      "topic": "WHO 2026 tissue sample avoid formalin for microbiology",
+      "stem": "A biopsy is needed for both histopathology and microbiological culture. Which arrangement protects the requested microbiology portion?",
+      "opts": [
+        "Send the designated culture portion in the appropriate sterile specimen container, not formalin fixative",
+        "Place the whole sample in formalin and request live bacterial culture afterward",
+        "Use routine household paper as the culture container",
+        "Combine it with a used dressing to increase the microorganism yield"
+      ],
+      "rationales": [
+        "Formalin is suitable for some histology processes but can prevent recovery of viable organisms for microbiology. Separate samples and instructions are required.",
+        "The fixed tissue is unsuitable for the requested live culture.",
+        "An improvised container introduces contamination and safety risks.",
+        "A used dressing does not reliably represent the biopsy site."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-052",
+      "d": "M",
+      "topic": "WHO 2026 tissue culture moisture protection",
+      "stem": "A surgical team has obtained a small tissue specimen intended for routine microbiology. Transport conditions have been agreed with the laboratory. Which measure is described by the WHO specimen SOP to help prevent drying?",
+      "opts": [
+        "Maintain suitable moisture with sterile saline as directed and send promptly",
+        "Leave the specimen exposed to air until completely dry",
+        "Soak it in tap water overnight",
+        "Place it in formalin for bacterial culture"
+      ],
+      "rationales": [
+        "The SOP describes keeping tissue or bone specimens moist with saline and sending promptly. Specific organisms may require special transport media.",
+        "Drying can impair recovery of organisms.",
+        "Tap water can introduce contaminants and is not validated tissue transport.",
+        "Formalin can make the specimen unsuitable for microbiological recovery."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-053",
+      "d": "M",
+      "topic": "WHO 2026 urine boric acid container volume mark",
+      "stem": "The laboratory supplies a urine culture container containing a fixed amount of boric-acid preservative because delivery will be delayed. Why should the nurse ensure the urine reaches the marked fill volume?",
+      "opts": [
+        "The preservative concentration depends on the correct urine-to-preservative ratio",
+        "Underfilling always makes the preservative more effective without affecting results",
+        "The mark is only a billing label",
+        "Any amount can be used if the urine appears clear"
+      ],
+      "rationales": [
+        "The fixed preservative is designed for a particular volume. Underfilling can increase its concentration and suppress organisms, while overfilling can reduce preservation.",
+        "Too much preservative relative to urine may affect viable bacteria.",
+        "The line is intended to guide suitable specimen volume.",
+        "Visual appearance does not verify the preservative ratio."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-054",
+      "d": "D",
+      "topic": "WHO 2026 dry swab result caveat when irreplaceable",
+      "stem": "An irreplaceable specimen swab arrives dry without the required transport medium. After consultation, the laboratory processes it under an exceptional local policy. Which reporting limitation is stated in the WHO example SOP?",
+      "opts": [
+        "Organisms recovered may not represent the actual microbiota because specimen transport was unsuitable",
+        "A negative culture definitively rules out disease",
+        "The sample can be reported without mentioning the deviation",
+        "The dry swab is always diagnostically superior to transport medium"
+      ],
+      "rationales": [
+        "A dry swab can alter survival of organisms, so results may not reflect the original specimen. The SOP describes rejection ordinarily and caveated reporting if processing is necessary.",
+        "A negative result from a compromised sample cannot reliably exclude infection.",
+        "Omitting the deviation prevents appropriate clinical interpretation.",
+        "Transport medium is used to protect specimen integrity; drying is not superior."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-055",
+      "d": "E",
+      "topic": "WHO 2026 duplicate daily nonsterile same type specimen handling",
+      "stem": "Two identical-type specimens from the same nonsterile site of one patient arrive in the same day, with no separate clinical justification. What action does the WHO example SOP describe?",
+      "opts": [
+        "Normally process one and notify the requester about rejection of the redundant specimen",
+        "Report both as independent confirmed infections",
+        "Combine samples from different patients to save resources",
+        "Discard both without discussing the request"
+      ],
+      "rationales": [
+        "The example rejection criteria specify only one of repeated same-type daily nonsterile specimens ordinarily being processed, with communication to the requester.",
+        "A second specimen does not automatically show a second infection.",
+        "Mixing patient specimens is unsafe and destroys identity.",
+        "Both should not be discarded without considering that one appropriately collected sample may be usable."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-056",
+      "d": "M",
+      "topic": "WHO 2026 absent specimen source request clarification",
+      "stem": "An accurately labeled microbiology container arrives with the patient's identifiers but no anatomical source or specimen type on the request. What should staff do under WHO’s example SOP?",
+      "opts": [
+        "Contact the requesting clinician for the missing information",
+        "Guess the site based on the sample color",
+        "Automatically report it as a blood culture",
+        "Use the previous patient's specimen source to complete the request"
+      ],
+      "rationales": [
+        "The specimen source affects test selection and interpretation. The SOP requires contacting the requester for missing source or type information.",
+        "Sample appearance does not reliably determine the site.",
+        "There is no basis to label an unknown specimen as blood.",
+        "Reusing another patient's details creates a serious identification error."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-057",
+      "d": "E",
+      "topic": "WHO SCK 2026 naso-oropharyngeal module update",
+      "stem": "What major addition distinguishes the WHO 2026 Sample Collection Kit from its predecessor?",
+      "opts": [
+        "A naso-oropharyngeal sampling module with transport medium and protective equipment",
+        "A module for dispensing oral antibiotics",
+        "A module for storing surgical implants",
+        "A module for sterilizing hospital linen"
+      ],
+      "rationales": [
+        "The update adds supplies for naso-oropharyngeal specimen collection, including universal transport medium and PPE for collectors.",
+        "The kit is designed for specimen collection and transport, not treatment dispensing.",
+        "Implant storage is not this kit's purpose.",
+        "Hospital laundry is unrelated to the new sample collection module."
+      ],
+      "src": "https://www.who.int/emergencies/emergency-health-kits/sample-collection-kit"
+    },
+    {
+      "id": "IPC-M04-20261227-058",
+      "d": "M",
+      "topic": "WHO 2026 inappropriate microbiology specimen prior treatment reporting",
+      "stem": "A patient received prescribed antimicrobials before the only available microbiology specimen could be collected. What additional information should accompany the request to support interpretation?",
+      "opts": [
+        "The current antimicrobial treatment because it may affect organism recovery",
+        "Only the patient's meal preference",
+        "A statement that the specimen must be culture-positive",
+        "Leave out treatment information to avoid influencing the laboratory"
+      ],
+      "rationales": [
+        "Prior antimicrobial therapy can suppress recovery. The WHO SOP notes current antimicrobial information as useful alongside required specimen details.",
+        "Meal preference does not describe the relevant treatment exposure.",
+        "A positive result cannot be assumed.",
+        "Treatment information helps interpret a negative or limited result and should not be withheld."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-059",
+      "d": "D",
+      "topic": "WHO 2026 rejected urine previously stored over 24h",
+      "stem": "An unpreserved urine culture specimen has been left in the refrigerator for more than 24 hours before submission. The patient's care team cannot immediately recollect. What result-handling principle follows the WHO example SOP?",
+      "opts": [
+        "Discuss rejection and recollection; if exceptionally processed, document improper handling and interpret with caution",
+        "Refrigeration makes any duration acceptable without a report note",
+        "Warm the sample and report a definitive culture result without qualification",
+        "Dilute with sterile water so prolonged storage is irrelevant"
+      ],
+      "rationales": [
+        "The SOP lists refrigeration beyond 24 hours as an inappropriate specimen condition. If processing is necessary after consultation, the deviation must be identified in the report.",
+        "Refrigeration slows some changes but does not guarantee quality indefinitely.",
+        "Rewarming cannot undo prolonged storage effects.",
+        "Dilution does not restore the original specimen quality."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-060",
+      "d": "E",
+      "topic": "WHO 2026 sample collection request clinical suspected organism",
+      "stem": "A clinician suspects an unusual organism requiring a special laboratory test. Which information should the nurse ensure is included in the microbiology request in addition to patient identity and specimen details?",
+      "opts": [
+        "The suspected organism or special diagnostic request when known",
+        "The previous patient's result",
+        "The brand of the nurse's wristwatch",
+        "A request for the laboratory to use the same method for every specimen"
+      ],
+      "rationales": [
+        "The WHO SOP recommends informing the laboratory of suspected organisms when relevant because special processing or referral may be needed.",
+        "A different patient's result is not relevant and must not be used.",
+        "Personal equipment brands do not guide microbiology testing.",
+        "Different organisms and specimens can require different validated tests."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g01-specimen-collection-transport-and-processing.pdf"
+    }
+  ]
+}
