@@ -29,6 +29,12 @@ def learner_hidden_resource(path, meta):
     if not re.fullmatch(r"Chapters/[^/]+/.+\.md", path, re.I) or meta.get("slots") != 0 or meta.get("draft") or meta.get("historical"):
         return False
     name = path.rsplit("/", 1)[-1]
+    if meta.get("type") == "Research and evidence notes" and path in {
+        "Chapters/Infection-Control-and-Microbiology/Concepts/Individual-Topic-Expansion-Audit.md",
+        "Chapters/Infection-Control-and-Microbiology/Concepts/Individual-Topic-Coverage-and-Quality-Audit.md",
+        "Chapters/Child-Health-Nursing/Concepts/Batch-04-Developmental-and-Family-Care-Audit.md"
+    }:
+        return True
     if re.fullmatch(r"Chapters/[^/]+/Concepts/(?:[^/]+-)?Individual-Topic-Coverage-Audit\.md", path, re.I):
         return True
     if meta.get("type") == "Study guide" and re.fullmatch(r"Chapters/[^/]+/Concepts/[^/]+-(?:Topic-Coverage-Map|Cross-Chapter-Allocation)\.md", path, re.I):
@@ -1533,6 +1539,20 @@ with sync_playwright() as p:
         assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p&&isArchivalEvidenceDoc(p)&&!isEditorialCoverageMap(p)", archive_fixture)
         expect(page.locator("#content h1").first).to_contain_text("evidence and curriculum checkpoint")
         expect(page.locator("#content")).to_contain_text("Publication gates")
+        for evidence_path,phrase in (
+            ("Chapters/Infection-Control-and-Microbiology/Concepts/Individual-Topic-Expansion-Audit.md","provisional working inventory"),
+            ("Chapters/Infection-Control-and-Microbiology/Concepts/Individual-Topic-Coverage-and-Quality-Audit.md","structural check"),
+            ("Chapters/Child-Health-Nursing/Concepts/Batch-04-Developmental-and-Family-Care-Audit.md","Actual corrections")
+        ):
+            folder=evidence_path.rsplit("/",1)[0]+"/"
+            go({"doc":folder})
+            ready()
+            assert evidence_path not in page.locator(".file-card[href]").evaluate_all("els=>els.map(a=>new URL(a.href).searchParams.get('doc'))")
+            assert page.evaluate("p=>{const m=getResourceMeta(p);return m.slots===0&&m.type==='Research and evidence notes'&&isArchivalEvidenceDoc(p,m)&&!isLearnerHiddenDoc(p,{...m,slots:1})&&!isLearnerHiddenDoc(p,{...m,type:'Theory'})}",evidence_path)
+            go({"doc":evidence_path})
+            ready()
+            assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p",evidence_path)
+            expect(page.locator("#content")).to_contain_text(phrase)
         go({"doc":"Chapters/Respiratory-System/Revision/"})
         ready()
         expect(page.locator(".file-card").first).to_be_visible()

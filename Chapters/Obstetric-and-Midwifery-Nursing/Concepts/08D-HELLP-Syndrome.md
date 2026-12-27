@@ -1,14 +1,16 @@
 # 08D — HELLP syndrome: mechanism, laboratory recognition, differential diagnosis and nursing care
 
-**Study-ready, not studied.** Dekho, HELLP pregnancy ka serious multisystem disorder hai. Is guide mein hum red cells, liver aur platelets ki abnormalities ko connect karenge. Ye nursing exam preparation hai, self-diagnosis ya self-treatment protocol nahi.
+**Study-ready, not studied.** HELLP is a serious pregnancy-related disorder that can affect several organs. This guide explains how red-cell breakdown, liver injury and low platelet counts are connected. It is for nursing exam preparation, not a protocol for self-diagnosis or self-treatment.
 
 [Chapter](../README.md) · [20 original MCQs](../MCQs/08D-HELLP-Syndrome-20-MCQs.md) · [Reported adaptation and evidence](../Previous-Year-Questions/08D-HELLP-Syndrome-Evidence.md) · [08B Pre-eclampsia](08B-Pre-eclampsia.md) · [08C Eclampsia](08C-Eclampsia.md)
 
-## 1. HELLP ka meaning aur mechanism
+<a name="1-hellp-ka-meaning-aur-mechanism"></a>
 
-H ka matlab hemolysis, EL ka matlab elevated liver enzymes aur LP ka matlab low platelet count hai. Hemolysis mein red blood cells tootne lagte hain. Liver enzymes rise hone se liver cell injury ka clue milta hai. Platelets blood clot formation ke early phase mein help karte hain. Jab circulating platelets kam hote hain, toh bleeding aur procedure-related risk badh sakta hai.
+## 1. What HELLP means and how it develops
 
-Normal blood vessel ki inner lining ko endothelium kehte hain. Ye lining blood flow aur clotting ko regulate karne mein help karti hai. HELLP mein endothelial dysfunction aur small-vessel injury develop ho sakti hai. Platelets activate aur consume hote hain. Red cells narrow injured channels se guzarte waqt fragment ho sakte hain. Isi mechanical breakdown ko microangiopathic hemolysis kehte hain. Liver microcirculation affect hone par tissue injury, elevated enzymes aur kabhi hepatic bleeding ho sakti hai. Syndrome commonly pre-eclampsia se associated hai, lekin kuch women mein obvious hypertension ya proteinuria initially absent ho sakte hain. Isliye full assessment zaroori hai.
+H means hemolysis, EL means elevated liver enzymes and LP means low platelet count. Hemolysis is the breakdown of red blood cells. Raised liver enzymes can indicate liver-cell injury. Platelets help form the initial blood clot. When the circulating platelet count falls, bleeding and procedure-related risks can increase.
+
+The inner lining of a blood vessel is called the endothelium. It helps regulate blood flow and clotting. In HELLP, this lining may become damaged and small blood vessels may be injured. Platelets can become activated and used up. Red cells may fragment as they pass through narrow, injured vessels. This mechanical breakdown is called microangiopathic hemolysis. Damage to the liver's small blood vessels can cause liver injury, increased liver enzymes and occasionally bleeding within or around the liver. HELLP is closely associated with pre-eclampsia, but obvious hypertension or proteinuria may initially be absent in some women. A complete assessment is therefore essential.
 
 ```mermaid
 flowchart TD
@@ -20,22 +22,24 @@ flowchart TD
  D --> G[Elevated liver enzymes and hepatic complications]
 ```
 
-Yeh original simplified teaching diagram hai. Har individual case mein mechanism aur severity identical nahi hoti.
+This is an original simplified teaching diagram. The exact mechanism and severity can vary between individuals.
 
-## 2. Laboratory results ko samjho
+<a name="2-laboratory-results-ko-samjho"></a>
+
+## 2. Understanding laboratory results
 
 | Investigation | Meaning |
 |---|---|
-| Peripheral smear | Schistocytes fragmented red cells hain. Ye microangiopathic hemolysis ko support karte hain, lekin HELLP ke liye exclusive nahi hain. |
-| LDH | Lactate dehydrogenase tissue injury aur hemolysis mein rise kar sakta hai. Isolated LDH alone cause establish nahi karta. |
-| Haptoglobin | Ye free hemoglobin bind karta hai. Intravascular hemolysis mein clearance ki wajah se level low ho sakta hai. |
-| Bilirubin | Heme breakdown se unconjugated bilirubin rise ho sakta hai. Liver dysfunction bhi bilirubin pattern affect kar sakti hai. |
-| AST and ALT | Ye liver cell injury ke markers hain. AST other tissues mein bhi milta hai, isliye complete context dekho. |
-| Platelets | Low count platelet consumption ka clue ho sakta hai. Trend aur bleeding signs important hain. |
-| Creatinine and urine output | Ye renal involvement ko assess karne mein help karte hain. Pregnancy-specific reference aur trend consider karo. |
-| PT, aPTT and fibrinogen | Ye clotting factor abnormalities ko identify karne mein help karte hain. HELLP mein initially normal ho sakte hain. New prolongation aur falling fibrinogen DIC ka concern raise karte hain. |
+| Peripheral smear | Schistocytes are fragmented red cells. They support microangiopathic hemolysis, but also occur in conditions other than HELLP. |
+| LDH | Lactate dehydrogenase may rise during tissue injury and hemolysis. A raised LDH result alone does not establish the cause. |
+| Haptoglobin | This protein binds free hemoglobin. Its level may fall when hemoglobin is released into the circulation and the bound protein is cleared. |
+| Bilirubin | Unconjugated bilirubin may rise as heme breaks down. Liver dysfunction can also affect the pattern of bilirubin results. |
+| AST and ALT | These enzymes help identify liver-cell injury. AST also occurs in other tissues, so interpret it alongside the clinical findings and other tests. |
+| Platelets | A low count may indicate platelet consumption. The trend and signs of bleeding are important. |
+| Creatinine and urine output | These help assess kidney involvement. Consider pregnancy-specific reference values, urine output and changes over time. |
+| PT, aPTT and fibrinogen | These tests help identify clotting abnormalities. They may initially be normal in HELLP. Newly prolonged clotting times and falling fibrinogen can raise concern for DIC. |
 
-**Classic Tennessee framework:** INASL–FOGSI 2019 position statement aur other reviews complete syndrome mein hemolysis, platelet count below 100,000/µL, AST above 70 U/L aur LDH above 600 U/L jaise named thresholds describe karte hain. Kuch descriptions boundary par greater-than ke bajay greater-than-or-equal use karti hain, aur modern criteria enzyme rise ko laboratory upper limit ke relative define kar sakti hain. Isliye named source aur exact inequalities use karo. Borderline values ko clinically reassuring assume mat karo.
+**Classic Tennessee framework:** The INASL–FOGSI 2019 position statement and other reviews describe complete HELLP using hemolysis, a platelet count below 100,000/µL, AST above 70 U/L and LDH above 600 U/L as named thresholds. Some descriptions use inclusive cutoffs rather than strict greater-than cutoffs, and more recent criteria may use the laboratory's upper normal limit for liver enzyme elevation. Use the exact criteria of the named source. Borderline results should not be assumed reassuring when concerning clinical findings are present.
 
 | Mississippi classic class | Platelet count | Associated enzyme framework |
 |---|---|---|
@@ -43,21 +47,21 @@ Yeh original simplified teaching diagram hai. Har individual case mein mechanism
 | II | >50 to ≤100 × 10⁹/L | Similar enzyme framework to class I |
 | III | >100 to ≤150 × 10⁹/L | AST or ALT around 40 U/L or greater and LDH around 600 U/L or greater |
 
-Class definitions source-specific hain. 1 × 10⁹/L equals 1,000/µL. Example mein platelets 42 × 10⁹/L, AST 112 aur LDH 900 ho toh classic Mississippi Class I fit karta hai. Classification se automatic procedure ya transfusion order nahi milta. Partial HELLP mein kuch components present ho sakte hain aur syndrome progress kar sakta hai. Nurse complete criteria ka wait karke concerning findings ki escalation delay nahi karti.
+The class definitions are source-specific. One × 10⁹/L equals 1,000/µL. For example, a platelet count of 42 × 10⁹/L, AST of 112 and LDH of 900 fits classic Mississippi Class I. A classification does not automatically establish the need for a particular procedure or transfusion. In partial HELLP, some components may be present before the condition progresses. The nurse should escalate worrying findings without waiting for every diagnostic criterion to appear.
 
 ## 3. Important competing diagnoses
 
-Thrombotic microangiopathy (TMA) ka matlab small blood vessels ke andar injury aur thrombosis se red cells fragment hona, platelets consume hona aur organs affect hona hai. HELLP TMA-like presentation de sakta hai. Har low platelet count HELLP nahi hota.
+Thrombotic microangiopathy (TMA) is a group of disorders involving injury or clot formation in small vessels, red-cell fragmentation, platelet consumption and possible organ damage. HELLP can resemble this presentation. A low platelet count alone does not mean that a patient has HELLP.
 
 | Differential | Important recognition clue |
 |---|---|
-| Acute fatty liver of pregnancy (AFLP) | Hypoglycemia, impaired liver synthetic function, coagulopathy, jaundice aur sometimes encephalopathy prominent ho sakte hain. HELLP se overlap possible hai. FIGO 2025 multidisciplinary assessment, correction of metabolic/coagulation abnormalities and prompt delivery support karta hai. |
-| TTP | Severe ADAMTS13 deficiency typically below 10% TTP support karti hai. Neurological signs aur severe thrombocytopenia important clues ho sakte hain. Suspected TTP mein emergency hematology review aur treatment assessment result ka wait karke delay nahi karte. |
-| Complement-mediated TMA / aHUS | Severe renal injury especially postpartum prominent ho sakti hai. Persistent severe abnormalities beyond roughly 72 hours after delivery alternate TMA ka concern raise karti hain. Is diagnosis ko specialist evaluate karta hai. |
-| ITP | Longstanding isolated platelet reduction with absent hemolysis and liver injury ITP se fit ho sakti hai. New organ findings par additional causes evaluate karo. |
-| DIC | Widespread clotting activation se clotting factors aur platelets consume hote hain. Oozing, prolonged clotting times aur falling fibrinogen concerning findings hain. DIC HELLP ke saath coexist kar sakta hai. |
+| Acute fatty liver of pregnancy (AFLP) | Low blood glucose, reduced liver synthetic function, clotting problems, jaundice and sometimes encephalopathy can be prominent. Findings can overlap with HELLP. FIGO 2025 supports multidisciplinary care, correction of metabolic or clotting abnormalities and prompt delivery. |
+| TTP | A severe ADAMTS13 deficiency, typically below 10%, supports thrombotic thrombocytopenic purpura. Neurological changes and severe thrombocytopenia can be important clues. Urgent hematology assessment and appropriate treatment planning should not wait for the specialist test result when TTP is strongly suspected. |
+| Complement-mediated TMA / aHUS | Severe kidney injury may be prominent, particularly after birth. Continued severe abnormalities beyond approximately 72 hours postpartum raise concern for an alternative TMA. Diagnosis needs specialist evaluation. |
+| ITP | Longstanding isolated low platelets without hemolysis or liver injury may fit immune thrombocytopenia. Newly affected organs require assessment for other causes. |
+| DIC | Widespread clotting activation consumes clotting factors and platelets. Oozing, prolonged clotting times and falling fibrinogen are concerning findings. DIC may occur alongside HELLP. |
 
-Koi single lab result in disorders ko perfectly separate nahi karta. Clinical history, timing, blood film, serial labs, specialist testing aur response after birth ko saath mein interpret karo. TTP aur complement-mediated disease ke treatment pathways HELLP se different hain. Nurse urgent specialist review facilitate karti hai, independent treatment prescribe nahi karti.
+No single laboratory result reliably separates all these disorders. Review the clinical history, timing, blood film, repeated laboratory findings, specialist testing and response after delivery together. Treatment pathways for TTP and complement-mediated disease differ from HELLP. The nurse facilitates urgent specialist review rather than independently prescribing treatment.
 
 ```mermaid
 flowchart TD
@@ -70,33 +74,33 @@ flowchart TD
  E --> F
 ```
 
-Original diagram simultaneous differential assessment dikhata hai. Isse rigid diagnostic algorithm ya diagnosis delay ka instruction mat samjho.
+This original diagram shows that several possible diagnoses should be assessed in parallel. It is not a rigid diagnostic algorithm or an instruction to delay emergency care.
 
 ## 4. Symptoms, hepatic complications and nursing action
 
-Upper abdominal ya right upper quadrant pain, nausea, vomiting, malaise aur headache possible symptoms hain. Woman ka BP normal lagne par bhi abnormal liver, hematology ya other organ findings assess karni hain. Nurse pain ki onset, severity, location, bleeding, mental status, BP, oxygen saturation aur urine output document karti hai. Sudden severe hepatic pain, hypotension, pallor ya collapse possible subcapsular liver hematoma/rupture aur concealed hemorrhage ke warning signs hain. Vaginal bleeding absent hone se internal hemorrhage exclude nahi hota. Emergency team ko immediately involve karo, circulation support karo aur appropriate imaging or intervention coordinate karo. Stable patient mein specialist-directed ultrasound ya cross-sectional imaging useful ho sakti hai. Unstable patient mein resuscitation delay mat karo.
+Possible symptoms include upper abdominal or right upper quadrant pain, nausea, vomiting, feeling generally unwell and headache. Even if blood pressure seems normal, abnormal liver, blood or other organ findings need assessment. The nurse documents pain onset, severity and location, bleeding, mental status, blood pressure, oxygen saturation and urine output. Sudden severe pain over the liver, low blood pressure, pallor or collapse may signal bleeding beneath the liver capsule or liver rupture with concealed hemorrhage. Lack of vaginal bleeding does not exclude internal hemorrhage. Involve the emergency team immediately, support circulation and coordinate appropriate investigation or intervention. Specialist-directed ultrasound or cross-sectional imaging may be useful in a stable patient. Resuscitation of an unstable patient must not be delayed.
 
-Thrombocytopenia aur DIC ke context mein IV sites, mucosal bleeding aur surgical bleeding observe karo. Unnecessary invasive procedures avoid karo. Blood group testing, crossmatch aur prescribed component availability coordinate karo. Platelets, red cells, plasma ya cryoprecipitate ki actual need bleeding, lab profile, underlying diagnosis aur procedure par depend karti hai. Transfusion independently prescribe mat karo. TTP mein platelet transfusion ke risks different ho sakte hain, isliye uncertain diagnosis mein specialist advice important hai.
+When low platelet counts or DIC are present, observe intravenous sites, mucous membranes and surgical sites for bleeding. Avoid unnecessary invasive procedures. Coordinate blood grouping, compatibility testing and prescribed blood component availability. Whether platelets, red cells, plasma or cryoprecipitate are needed depends on bleeding, test results, the underlying condition and the planned procedure. Do not independently prescribe transfusion. Platelet transfusion may carry different risks in TTP, so uncertain cases require specialist advice.
 
-Neuraxial anesthesia mein low platelets ke saath bleeding risk assess karte hain. SOAP 2021 consensus selected obstetric thrombocytopenia cases mein low risk estimates discuss karta hai, lekin HELLP mein count rapidly fall kar sakta hai. Neuraxial procedure ya catheter removal se pehle six hours ke andar platelet result verify karna reasonable ho sakta hai. Anaesthesiologist etiology, bleeding risk, trend aur urgency evaluate karke decision leta hai. Nurse updated count aur relevant orders communicate karti hai.
+For neuraxial anesthesia, assess bleeding risk alongside the platelet count. SOAP's 2021 consensus statement discusses low-risk estimates in selected obstetric patients with thrombocytopenia, but platelet counts can fall rapidly in HELLP. Checking a platelet result within six hours of a planned neuraxial procedure or catheter removal may be reasonable. The anesthesiologist makes the decision based on the cause, bleeding risk, platelet trend and clinical urgency. The nurse communicates recent results and relevant orders.
 
 ## 5. Treatment, delivery and postpartum safety
 
-Maternal stabilization aur prompt birth planning HELLP care ke central components hain. Preterm stable situation mein management qualified obstetric team individualized risk review se decide karti hai. Active hemorrhage, worsening coagulopathy, organ failure ya fetal compromise mein fixed gestational age achieve karne ke liye urgent intervention delay nahi karte. Mode of birth bhi individualized decision hai. Severe hypertension aur seizure prophylaxis ka management 08C aur next 08E mein separately padho.
+Stabilizing the mother and planning birth promptly are central to HELLP care. In stable preterm cases, a qualified obstetric team makes individualized decisions about risks and benefits. Active hemorrhage, worsening clotting problems, organ failure or fetal compromise may require urgent action without waiting for a fixed gestational age. The method of birth also depends on the clinical circumstances. Management of severe hypertension and seizure prevention is covered separately in 08C and the next 08E section.
 
-NICE specifically dexamethasone ya betamethasone ko maternal HELLP syndrome treatment ke liye recommend nahi karta. Fetal lung maturation ke prescribed antenatal corticosteroids separate indication hain. Maternal or fetal emergency mein urgent delivery ko course complete karne ke liye delay mat karo.
+NICE specifically recommends against dexamethasone or betamethasone as maternal treatment for HELLP itself. Prescribed antenatal corticosteroids for fetal lung maturation have a separate indication. In a maternal or fetal emergency, do not delay an indicated urgent birth solely to complete the steroid course.
 
-Delivery ke baad platelet count aur liver findings turant normal hona necessary nahi. Pehle 24–48 hours mein worsening possible hai. Clinical status, CBC, hemolysis markers, hepatic enzymes, coagulation aur creatinine ko ordered schedule ke according monitor karo. Severe ongoing hemolysis, thrombocytopenia ya AKI especially beyond 72 hours par alternate TMA evaluation zaroori hai. Yeh time marker earlier deterioration ignore karne ka rule nahi hai. Discharge ke baad new severe abdominal pain, bleeding, headache, breathlessness ya reduced urine output par urgent assessment chahiye. Future pregnancy aur long-term maternal health ke liye risk-based follow-up discuss karo.
+Platelet counts and liver test results do not necessarily normalize immediately after delivery. They may worsen during the first 24–48 hours. Follow the ordered assessment schedule for clinical condition, CBC, hemolysis markers, liver enzymes, clotting results and creatinine. Ongoing severe hemolysis, thrombocytopenia or acute kidney injury, especially beyond 72 hours after birth, requires investigation for other forms of TMA. Earlier deterioration must also be assessed urgently; do not wait for the time marker. After discharge, new severe abdominal pain, bleeding, headache, breathlessness or reduced urine output needs urgent assessment. Discuss follow-up based on future pregnancy risk and long-term maternal health.
 
 ## 6. Worked cases and exam revision
 
-**Case A:** Platelets 85,000/µL, AST 115 U/L, LDH 820 U/L aur smear par schistocytes. Classic Tennessee framework mein ye complete HELLP support karta hai. Nurse findings urgently report karti hai aur maternal-fetal condition assess karti hai.
+**Case A:** A woman has platelets of 85,000/µL, AST of 115 U/L, LDH of 820 U/L and schistocytes on her blood film. These findings support complete HELLP under the classic Tennessee framework. Report the findings urgently and assess the condition of both mother and baby.
 
-**Case B:** Thirty-five weeks ki woman ko jaundice, vomiting, hypoglycemia aur coagulopathy hai. AFLP ko differential mein strongly consider karo, even if HELLP features overlap. Metabolic abnormalities ko correct karna aur prompt multidisciplinary care important hai.
+**Case B:** A woman at 35 weeks has jaundice, vomiting, low blood glucose and a clotting disorder. Acute fatty liver of pregnancy is an important possibility, even if some HELLP features overlap. Correct metabolic abnormalities and arrange prompt multidisciplinary care.
 
-**Case C:** Birth ke chaar din baad severe renal injury aur hemolysis persist karte hain. Is pattern ko physiological recovery mat samjho. TTP ya complement-mediated TMA ke liye urgent specialist review chahiye.
+**Case C:** Severe kidney injury and hemolysis continue four days after birth. Do not assume this is normal recovery. Obtain urgent specialist assessment for TTP or complement-mediated TMA.
 
-**Yaad rakho:** Schistocytes hemolysis ka clue hain, low haptoglobin supportive hai, raised AST liver injury ka clue hai aur low platelets consumption se related ho sakte hain. HELLP alone normal PT ko allow kar sakta hai, jabki coexisting DIC clotting factors consume kar sakta hai. AFLP, TTP aur complement-mediated TMA ko serious competing diagnoses samjho.
+**Remember:** Schistocytes suggest red-cell fragmentation. Low haptoglobin supports hemolysis, raised AST may indicate liver injury and low platelets may reflect consumption. PT may remain normal when HELLP occurs without DIC; accompanying DIC can consume clotting factors. AFLP, TTP and complement-mediated TMA are important alternative diagnoses.
 
 ## 7. References and learning media
 

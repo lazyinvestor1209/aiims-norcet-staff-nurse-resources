@@ -20,20 +20,20 @@ Suggested time: 135 minutes
 - **C.** Increased mature cells with normal morphology
 - **D.** Temporary loss of plasma water
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Abnormal cellular development and appearance**
 
-- **A.** Sahi: Dysplasia mein cells ki growth aur shape normal nahi hoti. Marrow cells bana sakta hai par unki maturation defective hoti hai.
-- **B.** Galat: Yeh sequestration describe karta hai.
-- **C.** Galat: Normal appearance dysplasia ka feature nahi hai.
-- **D.** Galat: Isse hemoconcentration hoti hai, cell maturation nahi badalti.
+- **A.** Correct: Dysplasia means cells develop and mature abnormally, often visible as unusual shapes or structures under the microscope.
+- **B.** Incorrect: Sequestration is trapping or removal of circulating cells by the spleen, not abnormal maturation.
+- **C.** Incorrect: Normal morphology is the opposite of the abnormal appearance described in dysplasia.
+- **D.** Incorrect: Loss of plasma water concentrates circulating cells without changing how they mature.
 
-**Exam clue:** Dysplasia = abnormal maturation.
+**Exam clue:** Dysplasia refers to abnormal cell development and appearance.
 
 **Academic references:** [NCI myelodysplastic syndromes](https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -49,20 +49,20 @@ Suggested time: 135 minutes
 - **C.** Reduced absorption of iron with depleted marrow iron stores
 - **D.** Selective antibody-mediated destruction of circulating mature platelets
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Clonal overproduction of one or more myeloid blood-cell lineages**
 
-- **A.** Sahi: Ek abnormal marrow stem cell se clone banta hai jo blood cells excessively produce kar sakta hai.
-- **B.** Galat: Yeh vitamin B12 absorption disturb karta hai.
-- **C.** Galat: Yeh iron deficiency ka cause hai, clonal proliferation nahi.
-- **D.** Galat: Yeh immune thrombocytopenia ke mechanism se zyada related hai.
+- **A.** Correct: A clone of abnormal blood-forming cells produces excessive numbers of one or more myeloid lineages.
+- **B.** Incorrect: Loss of intrinsic factor causes specific vitamin B12 malabsorption, not myeloid proliferation.
+- **C.** Incorrect: Low iron absorption produces iron deficiency rather than a neoplastic excess of cells.
+- **D.** Incorrect: Antibodies destroying mature platelets cause a low platelet count rather than clonal overproduction.
 
-**Exam clue:** MPN = clonal myeloid proliferation.
+**Exam clue:** Myeloproliferative means excessive production by a marrow-cell clone.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms 1](https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq), [NCI chronic myeloproliferative neoplasms 2](https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -78,20 +78,20 @@ Suggested time: 135 minutes
 - **C.** Neuropathic paresthesia
 - **D.** Urticarial whealing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Aquagenic pruritus**
 
-- **A.** Galat: Dermatitis mein skin inflammation aur rash expected hote hain.
-- **B.** Sahi: Water contact ke baad itching ko aquagenic pruritus kehte hain. PV mein yeh common symptom ho sakta hai.
-- **C.** Galat: Paresthesia tingling aur pins-and-needles ko describe karta hai.
-- **D.** Galat: Urticaria mein raised wheals dikhte hain, yahan rash nahi hai.
+- **A.** Incorrect: Contact dermatitis usually follows skin exposure to an irritant or allergen and can produce visible inflammation.
+- **B.** Correct: Aquagenic pruritus is itching after water exposure, often without a rash, and is a recognized PV symptom.
+- **C.** Incorrect: Paresthesia describes altered nerve sensations such as tingling, not the characteristic water-triggered itch.
+- **D.** Incorrect: Urticaria produces raised wheals, which the stem specifically excludes.
 
-**Exam clue:** Aquagenic pruritus follows water contact.
+**Exam clue:** Water-triggered itching without rash suggests aquagenic pruritus.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms 1](https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq), [NCI chronic myeloproliferative neoplasms 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC6519221/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -107,20 +107,20 @@ Suggested time: 135 minutes
 - **C.** Fibrous expansion of bone marrow
 - **D.** Replacement of normal marrow spaces by cartilage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Fibrous expansion of bone marrow**
 
-- **A.** Galat: Splenic capsule damage marrow fibrosis nahi hai.
-- **B.** Galat: Yeh hepatic iron overload hai.
-- **C.** Sahi: Marrow mein fibrous supporting tissue badh jaata hai. Normal blood-cell production obstruct ho sakti hai.
-- **D.** Galat: Bone remodeling alag structural process hai.
+- **A.** Incorrect: Splenic capsule injury does not define the name or marrow pathology of this disorder.
+- **B.** Incorrect: Liver iron overload is hemosiderosis or related iron deposition, not marrow fibrosis.
+- **C.** Correct: Fibrous tissue accumulates inside marrow and can interfere with normal blood-cell production.
+- **D.** Incorrect: Cartilage replacement is not the characteristic pathological change.
 
-**Exam clue:** Myelofibrosis = fibrotic marrow.
+**Exam clue:** Myelofibrosis refers to fibrous scarring of marrow.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms 1](https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq), [NCI chronic myeloproliferative neoplasms 2](https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -136,20 +136,20 @@ Suggested time: 135 minutes
 - **C.** Splenic mature-cell sequestration
 - **D.** Relative hemoconcentration of blood
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Extramedullary hematopoiesis**
 
-- **A.** Galat: Ismein circulating red cells toot te hain.
-- **B.** Sahi: Hematopoiesis ka matlab blood-cell formation hai. Jab marrow ke bahar hoti hai toh extramedullary kehte hain.
-- **C.** Galat: Sequestration mein mature cells retain hote hain, new cells produce nahi hote.
-- **D.** Galat: Plasma water kam hone se concentration badhti hai.
+- **A.** Incorrect: Hemolysis is red-cell destruction within the circulation, not formation of new blood cells.
+- **B.** Correct: Blood-cell formation outside bone marrow, such as in the enlarged spleen, is extramedullary hematopoiesis.
+- **C.** Incorrect: Sequestration describes cells being retained in the spleen, not new formation there.
+- **D.** Incorrect: Hemoconcentration is a relative increase in measured cell concentration after plasma loss.
 
-**Exam clue:** Extramedullary = outside marrow.
+**Exam clue:** Extramedullary means outside the marrow.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms 1](https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq), [NCI chronic myeloproliferative neoplasms 2](https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -165,20 +165,20 @@ Suggested time: 135 minutes
 - **C.** Cleavage of unusually large von Willebrand factor multimers
 - **D.** Oxygen carriage by erythrocytes in circulating blood
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Transmitting growth signals inside blood-forming cells**
 
-- **A.** Sahi: JAK2 ek signaling kinase hai. Abnormal activation se marrow growth control disturb ho sakta hai.
-- **B.** Galat: Transferrin iron transport karta hai.
-- **C.** Galat: Yeh ADAMTS13 enzyme ka role hai.
-- **D.** Galat: Oxygen hemoglobin carry karta hai.
+- **A.** Correct: JAK2 is an intracellular signaling protein that helps transmit growth messages from receptors in blood-forming cells.
+- **B.** Incorrect: Transferrin carries iron in plasma, rather than JAK2.
+- **C.** Incorrect: ADAMTS13 cleaves large VWF multimers, a different process.
+- **D.** Incorrect: Hemoglobin carries oxygen inside red cells, not JAK2.
 
-**Exam clue:** JAK2 is a signaling kinase.
+**Exam clue:** JAK2 helps transmit signals for cell growth.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms 1](https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq), [NCI chronic myeloproliferative neoplasms 2](https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -194,20 +194,20 @@ Suggested time: 135 minutes
 - **C.** Basophilic cells
 - **D.** Eosinophilic cells
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Monocytic cells**
 
-- **A.** Sahi: CMML mein persistent monocyte increase characteristic hota hai. Diagnosis ke liye specialist additional criteria assess karta hai.
-- **B.** Galat: CLL mein clonal B lymphocytes important hain.
-- **C.** Galat: Basophilia CML mein prominent ho sakti hai.
-- **D.** Galat: Eosinophilia doosre myeloid disorders mein mil sakti hai.
+- **A.** Correct: The term monocytic highlights persistent abnormal expansion of cells of the monocyte lineage in CMML.
+- **B.** Incorrect: B-cell expansion characterizes lymphoid disorders rather than chronic myelomonocytic leukemia.
+- **C.** Incorrect: Basophilia may occur in other myeloid disease, but is not the population named here.
+- **D.** Incorrect: Eosinophilic neoplasms involve an eosinophil lineage, not the monocytic population.
 
-**Exam clue:** CMML clue = sustained monocytosis.
+**Exam clue:** CMML prominently involves monocytes.
 
 **Academic references:** [NCI MDS/MPN](https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -223,20 +223,20 @@ Suggested time: 135 minutes
 - **C.** Increase platelet production within the bone marrow
 - **D.** Reduce circulating red-cell mass and hematocrit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Reduce circulating red-cell mass and hematocrit**
 
-- **A.** Galat: Repeated blood removal se iron stores kam ho sakte hain.
-- **B.** Galat: Factor replacement infusion se ki jaati hai.
-- **C.** Galat: Blood removal ka direct therapeutic goal platelet production badhana nahi hai.
-- **D.** Sahi: Controlled blood removal se excessive red cells kam hote hain. Blood viscosity aur thrombosis risk manage karne mein madad milti hai.
+- **A.** Incorrect: Phlebotomy may remove iron from the body; replacing iron is not its immediate purpose.
+- **B.** Incorrect: Plasma factor replacement requires suitable clotting products, not blood removal.
+- **C.** Incorrect: Blood removal is not intended to increase platelets.
+- **D.** Correct: Removing prescribed amounts of blood reduces red-cell mass and hematocrit, helping lower viscosity and thrombotic risk.
 
-**Exam clue:** PV phlebotomy reduces red-cell mass.
+**Exam clue:** Therapeutic phlebotomy reduces red-cell mass.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms 1](https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq), [NCI chronic myeloproliferative neoplasms 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10435696/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -252,20 +252,20 @@ Suggested time: 135 minutes
 - **C.** Hematocrit below 45%
 - **D.** Hematocrit below 25%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Hematocrit below 45%**
 
-- **A.** Galat: High hematocrit viscosity aur clot risk badha sakta hai.
-- **B.** Galat: Yeh trial-supported target nahi hai.
-- **C.** Sahi: PV mein treatment se hematocrit 45% se neeche maintain karne ka target thrombosis risk kam karne se associated hai. Prescriber plan review karega.
-- **D.** Galat: Itna low target severe anemia cause kar sakta hai.
+- **A.** Incorrect: A target above 50% leaves the hematocrit higher than the evidence-supported PV target.
+- **B.** Incorrect: Exactly 55% does not match the studied lower-risk target.
+- **C.** Correct: Maintaining hematocrit below 45% is supported by CYTO-PV evidence for reducing cardiovascular death and major thrombosis.
+- **D.** Incorrect: A target below 25% is unnecessarily low and could imply substantial anemia.
 
-**Exam clue:** PV usual treatment target Hct <45%.
+**Exam clue:** PV treatment commonly targets hematocrit below 45%.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms](https://www.nejm.org/doi/10.1056/NEJMoa1208500).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -281,20 +281,20 @@ Suggested time: 135 minutes
 - **C.** An isolated inherited defect in platelet granule secretion
 - **D.** A pathogenic JAK2 mutation with suppressed erythropoietin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Inappropriately elevated erythropoietin for the red-cell mass**
 
-- **A.** Galat: Yeh myelofibrosis ko suggest karta hai.
-- **B.** Sahi: Hypoxia kidneys ko EPO release ka signal deti hai. EPO marrow ko RBC banane ko stimulate karta hai.
-- **C.** Galat: Yeh platelet function problem hai, RBC mass nahi samjhata.
-- **D.** Galat: Yeh primary clonal PV ko support karta hai.
+- **A.** Incorrect: Marrow fibrosis and teardrop cells suggest a marrow disorder, not straightforward hypoxia-driven erythrocytosis.
+- **B.** Correct: Low oxygen can stimulate the kidney to increase erythropoietin, which supports a secondary response rather than autonomous marrow production.
+- **C.** Incorrect: A platelet granule defect affects platelet function rather than explaining red-cell overproduction.
+- **D.** Incorrect: A pathogenic JAK2 mutation with suppressed erythropoietin supports primary PV.
 
-**Exam clue:** EPO driven erythrocytosis can reflect hypoxia.
+**Exam clue:** Hypoxia can stimulate erythropoietin and secondary red-cell production.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms 1](https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment), [NCI chronic myeloproliferative neoplasms 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC6519221/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -310,20 +310,20 @@ Suggested time: 135 minutes
 - **C.** Peripheral neuropathy
 - **D.** Pitting edema
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Erythromelalgia**
 
-- **A.** Galat: Raynaud mein cold exposure par pallor ya cyanosis common hoti hai.
-- **B.** Sahi: Erythromelalgia mein burning pain, redness aur warmth hoti hai. MPN ke microvascular symptoms mein yeh mil sakta hai.
-- **C.** Galat: Neuropathy burning kar sakti hai par warmth aur redness ka episodic pattern explain nahi karta.
-- **D.** Galat: Edema swelling describe karta hai, burning red toes nahi.
+- **A.** Incorrect: Raynaud phenomenon typically involves cold-related color changes and reduced blood flow, unlike hot burning red toes.
+- **B.** Correct: Erythromelalgia causes burning pain, redness and warmth, often in the extremities; document and escalate the symptom for review.
+- **C.** Incorrect: Neuropathy may cause burning or tingling but does not fully explain the characteristic warmth and redness.
+- **D.** Incorrect: Pitting edema is swelling that leaves an indentation after pressure, not this symptom complex.
 
-**Exam clue:** Erythromelalgia = burning red warm extremities.
+**Exam clue:** Hot, red, burning extremities suggest erythromelalgia.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms](https://pmc.ncbi.nlm.nih.gov/articles/PMC10435696/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -339,20 +339,20 @@ Suggested time: 135 minutes
 - **C.** Use the iron supplement when the hematocrit is above its target
 - **D.** Discuss the supplement with the hematology team before starting
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Discuss the supplement with the hematology team before starting**
 
-- **A.** Galat: Self-dosing se erythrocytosis worsen ho sakti hai.
-- **B.** Galat: PV treatment abruptly stop karna clot risk badha sakta hai.
-- **C.** Galat: High hematocrit iron self-use ka indication nahi hai.
-- **D.** Sahi: Iron se RBC production stimulate ho sakti hai aur PV ka hematocrit control badal sakta hai. Symptoms aur iron deficiency ko specialist balance kare.
+- **A.** Incorrect: Routine iron replacement can increase red-cell production and interfere with hematocrit control in PV.
+- **B.** Incorrect: Iron alone does not treat the underlying clonal disorder and should not replace prescribed therapy.
+- **C.** Incorrect: A hematocrit above target is not an indication to self-start iron.
+- **D.** Correct: Discuss symptoms, ferritin and iron treatment with the hematology team because replacement may be appropriate only after individualized risk review.
 
-**Exam clue:** PV iron deficiency management is individualized.
+**Exam clue:** Do not self-start iron during PV treatment without review.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6519221/), [NCI chronic myeloproliferative neoplasms 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10435696/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -368,20 +368,20 @@ Suggested time: 135 minutes
 - **C.** Accelerated iron absorption in the duodenum
 - **D.** Loss of platelet adhesion at the gastric wall
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. An enlarged spleen may compress the stomach**
 
-- **A.** Sahi: Splenomegaly mein spleen ka size badhta hai aur stomach ko pressure mil sakta hai. Early satiety aur weight loss assess karo.
-- **B.** Galat: Intrinsic factor B12 absorption help karta hai, early fullness explain nahi karta.
-- **C.** Galat: Iron absorption se stomach compression nahi hota.
-- **D.** Galat: Platelet adhesion bleeding se related hai.
+- **A.** Correct: A large spleen can press on the stomach, making the patient feel full after a small meal.
+- **B.** Incorrect: Intrinsic factor helps vitamin B12 absorption rather than causing physical compression.
+- **C.** Incorrect: Increased iron absorption would not explain unusually early fullness.
+- **D.** Incorrect: Platelet adhesion defects relate to bleeding rather than early satiety.
 
-**Exam clue:** Early satiety can reflect splenomegaly.
+**Exam clue:** Splenomegaly can cause early satiety through stomach compression.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms 1](https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq), [NCI chronic myeloproliferative neoplasms 2](https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -397,20 +397,20 @@ Suggested time: 135 minutes
 - **C.** Substitute iron supplementation for the disease-directed therapy
 - **D.** Communicate the count trend for a protocol-based review of the upcoming cycle
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Communicate the count trend for a protocol-based review of the upcoming cycle**
 
-- **A.** Galat: Earlier treatment independently decide karna unsafe hai.
-- **B.** Galat: Therapy response aur schedule specialist assess karega.
-- **C.** Galat: Iron MDS-directed therapy ka substitute nahi hai.
-- **D.** Sahi: Azacitidine ke dauran cytopenias ho sakti hain aur MDS khud bhi counts gira sakta hai. Team trend aur clinical condition se cycle decide kare.
+- **A.** Incorrect: Bringing treatment forward without assessment may expose the patient to unsafe toxicity.
+- **B.** Incorrect: Discontinuing all future cycles independently is not justified by one count trend.
+- **C.** Incorrect: Iron does not substitute for azacitidine's disease-directed action.
+- **D.** Correct: Communicate declining counts for protocol-based assessment of toxicity, recovery and whether treatment timing or dose needs specialist adjustment.
 
-**Exam clue:** Review new cytopenias before treatment.
+**Exam clue:** Review new cytopenias before the next prescribed cycle.
 
 **Academic references:** [NCI myelodysplastic syndromes](https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -426,20 +426,20 @@ Suggested time: 135 minutes
 - **C.** Desmopressin
 - **D.** Lenalidomide
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Lenalidomide**
 
-- **A.** Galat: Yeh vitamin B12 replacement hai.
-- **B.** Galat: Yeh selected PK deficiency ke liye use hota hai.
-- **C.** Galat: Yeh selected bleeding disorders mein VWF release badhata hai.
-- **D.** Sahi: Selected lower-risk del(5q) MDS mein lenalidomide response de sakta hai. Eligibility aur cytopenias specialist monitor karta hai.
+- **A.** Incorrect: Hydroxocobalamin treats vitamin B12 deficiency, not the specific MDS cytogenetic subtype.
+- **B.** Incorrect: Mitapivat activates red-cell pyruvate kinase and has different indications.
+- **C.** Incorrect: Desmopressin helps release stored hemostatic factors in suitable bleeding disorders.
+- **D.** Correct: Lenalidomide is associated with treatment of selected MDS patients with del(5q), based on specialist eligibility and risk assessment.
 
-**Exam clue:** del(5q) MDS and lenalidomide association.
+**Exam clue:** Deletion of 5q in MDS is a treatment-linked clue for lenalidomide.
 
 **Academic references:** [NCI myelodysplastic syndromes](https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -455,20 +455,20 @@ Suggested time: 135 minutes
 - **C.** The earlier chemotherapy and radiation exposure
 - **D.** The color of the previous infusion tubing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The earlier chemotherapy and radiation exposure**
 
-- **A.** Galat: Meal timing therapy-related history explain nahi karta.
-- **B.** Galat: Supplement list useful hai par earlier cytotoxic exposure specifically important hai.
-- **C.** Sahi: Prior cytotoxic treatment se therapy-related myeloid neoplasm ka risk ho sakta hai. Drug names aur dates record karo.
-- **D.** Galat: Tubing color late marrow disorder ka risk marker nahi hai.
+- **A.** Incorrect: Meal timing may inform nutrition care but does not identify therapy-related marrow disease.
+- **B.** Incorrect: A supplement brand alone is not the major etiological clue.
+- **C.** Correct: Previous cytotoxic chemotherapy and radiotherapy can increase risk of subsequent therapy-related myeloid neoplasms, even years later.
+- **D.** Incorrect: Infusion tubing color has no relevance to later marrow pathology.
 
-**Exam clue:** Prior cytotoxic exposure can matter years later.
+**Exam clue:** Prior chemotherapy or radiotherapy is relevant to new persistent cytopenias.
 
 **Academic references:** [NCI myelodysplastic syndromes](https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -484,20 +484,20 @@ Suggested time: 135 minutes
 - **C.** Risk assessment includes blast burden and genetics as well as cytopenias
 - **D.** Cytogenetics helps select transfusion products but does not affect prognosis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Risk assessment includes blast burden and genetics as well as cytopenias**
 
-- **A.** Galat: Blast burden badhna generally adverse hai, lekin full risk evaluation chahiye.
-- **B.** Galat: Same Hb ke bawajood disease biology alag ho sakti hai.
-- **C.** Sahi: MDS risk sirf Hb se decide nahi hota. Blast percentage aur chromosome changes progression ka risk modify karte hain, isliye care plan alag ho sakta hai.
-- **D.** Galat: Genetics prognosis aur disease-directed treatment selection mein important hai.
+- **A.** Incorrect: Lower blasts alone do not predict greater risk of leukemia transformation.
+- **B.** Incorrect: Similar hemoglobin does not mean equal prognosis because other marrow and genetic features differ.
+- **C.** Correct: Risk tools integrate cytopenias, blast percentage and genetic or chromosomal findings to guide prognosis and treatment decisions.
+- **D.** Incorrect: Cytogenetics affects disease risk and treatment selection, not merely blood-product choice.
 
-**Exam clue:** MDS risk is multidimensional.
+**Exam clue:** MDS risk depends on more than the hemoglobin value.
 
 **Academic references:** [NCI myelodysplastic syndromes](https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -513,20 +513,20 @@ Suggested time: 135 minutes
 - **C.** Expansion of mature lymphocytes defines the disorder despite the monocytosis
 - **D.** The marrow fails without production of a proliferating abnormal cell clone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Abnormal maturation coexists with excessive production of a myeloid lineage**
 
-- **A.** Galat: Hemolysis alone CMML ko explain nahi karti.
-- **B.** Sahi: CMML mein dysplasia aur proliferation dono ho sakte hain. Monocyte expansion ke saath defective blood-cell formation fit karta hai.
-- **C.** Galat: CMML monocytic myeloid disease hai, lymphoid neoplasm nahi.
-- **D.** Galat: Cellularity aur clonal criteria ko assess karna padta hai, monocytosis ignore nahi kar sakte.
+- **A.** Incorrect: Peripheral red-cell destruction does not account for the characteristic monocytic expansion with abnormal myeloid maturation.
+- **B.** Correct: CMML has elements of dysplasia and proliferation, explaining its overlap classification.
+- **C.** Incorrect: Mature lymphocyte expansion would suggest a lymphoid disorder rather than explaining the described monocytosis.
+- **D.** Incorrect: The stem describes abnormal proliferation as well as disordered maturation, not marrow failure alone.
 
-**Exam clue:** CMML combines dysplastic and proliferative features.
+**Exam clue:** CMML combines myeloid dysplasia with proliferative features.
 
 **Academic references:** [NCI MDS/MPN](https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -542,20 +542,20 @@ Suggested time: 135 minutes
 - **C.** Smaller cells may offset rising cell number in the measured packed-cell volume
 - **D.** The elevated count should be interpreted as a direct measure of platelet mass
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Smaller cells may offset rising cell number in the measured packed-cell volume**
 
-- **A.** Galat: Ek measure se remission establish nahi hoti.
-- **B.** Galat: Cell size aur count independent measurements hain.
-- **C.** Sahi: Hematocrit RBC count aur cell volume dono se related hai. Microcytosis ke saath RBC count rise hematocrit mein utna show nahi ho sakta. Team full trend review kare.
-- **D.** Galat: CBC mein RBC aur platelet measures alag hote hain.
+- **A.** Incorrect: Hematocrit alone does not establish remission when other counts or clinical findings change.
+- **B.** Incorrect: Small red cells are still detected by appropriate automated methods; their reduced volume influences hematocrit.
+- **C.** Correct: Hematocrit reflects red-cell volume in blood, so smaller cells can offset a greater number of cells and mask the trend.
+- **D.** Incorrect: Erythrocyte count measures red cells, not platelet mass.
 
-**Exam clue:** Hct reflects both count and cell volume.
+**Exam clue:** Hematocrit depends on both red-cell number and average cell size.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms](https://pmc.ncbi.nlm.nih.gov/articles/PMC10435696/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -571,20 +571,20 @@ Suggested time: 135 minutes
 - **C.** Uncomplicated secondary erythrocytosis
 - **D.** Possible post-PV myelofibrotic evolution
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Possible post-PV myelofibrotic evolution**
 
-- **A.** Galat: Iron deficiency RBC production affect kar sakti hai, par growing spleen aur immature myeloid cells ka full pattern explain nahi karti.
-- **B.** Galat: Treatment cytopenia possible hai, par progressive splenomegaly aur immature cells ko separately investigate karna zaroori hai.
-- **C.** Galat: Secondary erythrocytosis mein RBC mass badh sakta hai, anemia aur evolving marrow film ka grouped pattern nahi.
-- **D.** Sahi: PV ke course mein fibrotic marrow evolution ho sakti hai. New anemia, splenic enlargement aur leukoerythroblastic film specialist evaluation demand karte hain.
+- **A.** Incorrect: Iron deficiency may cause anemia, but it does not adequately explain worsening splenomegaly and immature myeloid cells together.
+- **B.** Incorrect: A transient count reduction is insufficient to explain the pattern and requires review rather than assumption.
+- **C.** Incorrect: Secondary erythrocytosis does not fit a patient with established PV developing this new picture.
+- **D.** Correct: New anemia, enlarging spleen and a leukoerythroblastic blood film can suggest progression to post-PV myelofibrosis; specialist assessment is required.
 
-**Exam clue:** New cytopenias and spleen growth in PV need review.
+**Exam clue:** New anemia plus splenomegaly in PV can indicate fibrotic progression.
 
 **Academic references:** [NCI chronic myeloproliferative neoplasms 1](https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq), [NCI chronic myeloproliferative neoplasms 2](https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment), [NCI chronic myeloproliferative neoplasms 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10435696/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -602,20 +602,20 @@ Suggested time: 135 minutes
 - **C.** 1% to 5% of normal
 - **D.** Less than 1% of normal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Less than 1% of normal**
 
-- **A.** Galat: Yeh conventional mild category hai.
-- **B.** Galat: Yeh generally normal range hai, severe deficiency nahi.
-- **C.** Galat: Yeh moderate hemophilia ki category hai.
-- **D.** Sahi: Severe hemophilia mein baseline factor VIII ya IX activity 1% se kam hoti hai. Bleeding history bhi clinical planning mein important hai.
+- **A.** Incorrect: Activity above 5% and below 40% fits conventional mild hemophilia.
+- **B.** Incorrect: Activity within the usual normal range does not classify severe hemophilia.
+- **C.** Incorrect: Activity from 1% to 5% describes moderate hemophilia.
+- **D.** Correct: Activity below 1% of normal defines conventional severe hemophilia before treatment, although bleeding phenotype also guides care.
 
-**Exam clue:** Severe hemophilia baseline factor activity <1%.
+**Exam clue:** Severe conventional hemophilia: factor activity below 1%.
 
 **Academic references:** [WFH hemophilia guidelines and CDC](https://www.cdc.gov/hemophilia/testing/index.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -631,20 +631,20 @@ Suggested time: 135 minutes
 - **C.** Factor VII
 - **D.** Factor XI
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Factor IX**
 
-- **A.** Galat: Factor XIII formed fibrin clot ko stabilize karta hai.
-- **B.** Sahi: Hemophilia B factor IX deficiency hai. Prescribed concentrate missing factor activity restore karta hai.
-- **C.** Galat: Factor VII deficiency extrinsic pathway ko affect karti hai.
-- **D.** Galat: Factor XI deficiency alag disorder hai.
+- **A.** Incorrect: Factor XIII deficiency is a separate rare bleeding disorder.
+- **B.** Correct: Hemophilia B involves deficient factor IX; conventional replacement supplies the missing factor.
+- **C.** Incorrect: Factor VII is not the specific missing factor in hemophilia B.
+- **D.** Incorrect: Factor XI deficiency causes a different inherited bleeding condition.
 
-**Exam clue:** Hemophilia B = factor IX.
+**Exam clue:** Hemophilia A is factor VIII; hemophilia B is factor IX.
 
 **Academic references:** [WFH hemophilia guidelines and CDC 1](https://www.cdc.gov/hemophilia/about/), [WFH hemophilia guidelines and CDC 2](https://www.cdc.gov/hemophilia/treatment/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -660,20 +660,20 @@ Suggested time: 135 minutes
 - **C.** Diagnose a new bleeding inhibitor
 - **D.** Treat only a current visible wound
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Prevent future bleeding episodes**
 
-- **A.** Galat: Prophylaxis ka target dietary absorption nahi hai.
-- **B.** Sahi: Prophylaxis regular preventive treatment hai. Isse spontaneous bleeds aur joint damage kam ho sakte hain.
-- **C.** Galat: Inhibitors laboratory assays se detect hote hain.
-- **D.** Galat: Current bleed ke treatment ko episodic treatment kehte hain.
+- **A.** Incorrect: Prophylactic therapy does not work by increasing vitamin K absorption.
+- **B.** Correct: Scheduled preventive treatment aims to avoid future bleeding and protect joints even when no bleed is present.
+- **C.** Incorrect: Inhibitors require appropriate laboratory testing when suspected; routine preventive dosing is not a diagnostic test.
+- **D.** Incorrect: Treatment only in response to current bleeding is on-demand rather than prophylaxis.
 
-**Exam clue:** Prophylaxis prevents bleeding.
+**Exam clue:** Prophylaxis prevents bleeding before it happens.
 
 **Academic references:** [WFH hemophilia guidelines and CDC 1](https://www1.wfh.org/publications/files/pdf-1863.pdf), [WFH hemophilia guidelines and CDC 2](https://www.cdc.gov/hemophilia/treatment/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -689,20 +689,20 @@ Suggested time: 135 minutes
 - **C.** An enzyme responsible for synthesizing vitamin K in plasma
 - **D.** A red-cell population carrying abnormally high hemoglobin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. A neutralizing antibody against factor activity**
 
-- **A.** Sahi: Body kabhi replacement factor ke against antibody banati hai. Isse factor ka expected effect kam ho sakta hai.
-- **B.** Galat: Platelets clot formation support karte hain, inhibitor antibody alag hai.
-- **C.** Galat: Vitamin K enzyme se manufacture nahi hota.
-- **D.** Galat: RBC composition replacement factor inhibition nahi hai.
+- **A.** Correct: An inhibitor is an antibody that interferes with the therapeutic factor's clotting activity, potentially reducing treatment response.
+- **B.** Incorrect: Platelets can contribute to clot formation, but are not this neutralizing antibody.
+- **C.** Incorrect: Vitamin K-dependent protein synthesis is a different physiological process.
+- **D.** Incorrect: Red-cell hemoglobin content does not define a clotting-factor inhibitor.
 
-**Exam clue:** Inhibitors neutralize factor activity.
+**Exam clue:** A factor inhibitor neutralizes or interferes with replacement factor.
 
 **Academic references:** [WFH hemophilia guidelines and CDC](https://elearning.wfh.org/elearning-centres/inhibitors/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -718,20 +718,20 @@ Suggested time: 135 minutes
 - **C.** Supports platelet attachment to the injured vessel surface
 - **D.** Clearance of antiplatelet antibodies from the circulation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Supports platelet attachment to the injured vessel surface**
 
-- **A.** Galat: Fibrinolysis plasmin karta hai.
-- **B.** Galat: Oxygen delivery hemoglobin se hoti hai.
-- **C.** Sahi: VWF platelets ko exposed vessel tissue se attach karne mein help karta hai. Yeh primary hemostasis ka important step hai.
-- **D.** Galat: VWF antibody clearance ka primary protein nahi hai.
+- **A.** Incorrect: Fibrin breakdown is fibrinolysis, largely mediated by plasmin.
+- **B.** Incorrect: Oxygen delivery is mainly a hemoglobin function inside red cells.
+- **C.** Correct: VWF helps platelets attach to exposed structures at a damaged vessel, initiating primary hemostasis.
+- **D.** Incorrect: Removing antiplatelet antibodies is not the primary function of VWF.
 
-**Exam clue:** VWF supports platelet adhesion.
+**Exam clue:** VWF helps platelets adhere at injured blood vessels.
 
 **Academic references:** [CDC VWD and ASH/ISTH/NHF/WFH management](https://www.cdc.gov/von-willebrand/about/index.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -747,20 +747,20 @@ Suggested time: 135 minutes
 - **C.** Near absence of von Willebrand factor
 - **D.** Acquired excess of plasma fibrinogen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Near absence of von Willebrand factor**
 
-- **A.** Galat: Yeh hemophilia B ka main defect hai.
-- **B.** Galat: Yeh type 1 pattern hai.
-- **C.** Sahi: Type 3 mein VWF bahut kam ya virtually absent hota hai. Isliye bleeding often severe ho sakti hai.
-- **D.** Galat: High fibrinogen VWD type classify nahi karta.
+- **A.** Incorrect: Factor IX deficiency is hemophilia B, not type 3 VWD.
+- **B.** Incorrect: A partial quantitative reduction of VWF characterizes type 1 disease.
+- **C.** Correct: Type 3 disease involves very little or virtually absent VWF, often with severe bleeding and low factor VIII.
+- **D.** Incorrect: Excess fibrinogen does not define the inherited VWF deficiency.
 
-**Exam clue:** Type 3 VWD has near-absent VWF.
+**Exam clue:** Type 3 VWD is a severe, near-complete VWF deficiency.
 
 **Academic references:** [CDC VWD and ASH/ISTH/NHF/WFH management 1](https://www.cdc.gov/von-willebrand/about/index.html), [CDC VWD and ASH/ISTH/NHF/WFH management 2](https://www.hematology.org/-/media/hematology/files/clinicians/guidelines/update-vwd-resources-01_2024/management-executive-summary/vwd-guidelines_management-summary_english_nov-2023.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -776,20 +776,20 @@ Suggested time: 135 minutes
 - **C.** Virtually absent VWF in circulation
 - **D.** Isolated inherited factor IX deficiency
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Qualitative abnormality of VWF function**
 
-- **A.** Sahi: Type 2 mein VWF ki quality yani functioning abnormal hoti hai. Subtypes alag platelet binding ya multimers defects show kar sakte hain.
-- **B.** Galat: Yeh mainly type 1 ka conventional pattern hai.
-- **C.** Galat: Yeh type 3 ka typical pattern hai.
-- **D.** Galat: Yeh hemophilia B hai, VWD subtype nahi.
+- **A.** Correct: In type 2 VWD the protein is present but works abnormally, depending on subtype.
+- **B.** Incorrect: A mainly quantitative partial deficiency is type 1 VWD.
+- **C.** Incorrect: Virtually absent VWF corresponds to type 3 disease.
+- **D.** Incorrect: Isolated factor IX deficiency is hemophilia B.
 
-**Exam clue:** Type 2 VWD = qualitative dysfunction.
+**Exam clue:** Type 2 VWD is a qualitative problem with VWF function.
 
 **Academic references:** [CDC VWD and ASH/ISTH/NHF/WFH management](https://www.cdc.gov/von-willebrand/about/index.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -805,20 +805,20 @@ Suggested time: 135 minutes
 - **C.** Thalassemia major
 - **D.** Hemophilia B
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Hemophilia A**
 
-- **A.** Galat: ITP platelet destruction ka disorder hai.
-- **B.** Sahi: Emicizumab factor VIII ka function mimic karta hai aur selected A patients mein bleeding prevention help karta hai.
-- **C.** Galat: Thalassemia globin synthesis disorder hai.
-- **D.** Galat: Factor IX deficiency emicizumab ka standard indication nahi hai.
+- **A.** Incorrect: Immune thrombocytopenia is immune-mediated platelet destruction, not the specific indication for this factor VIII mimic.
+- **B.** Correct: Emicizumab bridges activated factor IX and factor X to mimic the clotting function of factor VIII in hemophilia A prophylaxis.
+- **C.** Incorrect: Thalassemia is a hemoglobin synthesis disorder, not a factor VIII deficiency.
+- **D.** Incorrect: Hemophilia B lacks factor IX; emicizumab is not conventional replacement for this deficiency.
 
-**Exam clue:** Emicizumab is non-factor prophylaxis for hemophilia A.
+**Exam clue:** Emicizumab is preventive nonfactor therapy for hemophilia A.
 
 **Academic references:** [WFH hemophilia guidelines and CDC 1](https://www.cdc.gov/hemophilia/treatment/), [WFH hemophilia guidelines and CDC 2](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2483adba-fab6-4d1b-96c5-c195577ed071).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -834,20 +834,20 @@ Suggested time: 135 minutes
 - **C.** Female carriers retain normal factor VIII activity irrespective of bleeding history
 - **D.** Some carriers have low factor VIII activity and clinically significant bleeding
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Some carriers have low factor VIII activity and clinically significant bleeding**
 
-- **A.** Galat: Heavy periods bleeding phenotype ka important clue ho sakte hain.
-- **B.** Galat: Hemophilia factor disorder hai, platelet count zaroor low nahi.
-- **C.** Galat: Factor level har carrier mein identical nahi hota.
-- **D.** Sahi: X-linked inheritance ke bawajood female carriers mein factor activity variable ho sakti hai. Bleeding history aur testing clinically relevant hain.
+- **A.** Incorrect: Heavy menstrual bleeding can occur from low factor VIII activity and does not exclude an inherited bleeding disorder.
+- **B.** Incorrect: Carrier status does not necessarily reduce the platelet count.
+- **C.** Incorrect: Factor VIII activity in carriers can vary, including clinically low levels.
+- **D.** Correct: Some female carriers have reduced factor VIII and can experience heavy menstrual bleeding or other bleeding symptoms; individualized assessment is appropriate.
 
-**Exam clue:** Women can have clinically significant hemophilia bleeding.
+**Exam clue:** Female carriers may have clinically important bleeding.
 
 **Academic references:** [WFH hemophilia guidelines and CDC 1](https://www.cdc.gov/hemophilia/about/information-for-women.html), [WFH hemophilia guidelines and CDC 2](https://www.cdc.gov/hemophilia/testing/index.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -863,20 +863,20 @@ Suggested time: 135 minutes
 - **C.** Half of sons and half of daughters
 - **D.** No daughters or sons
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. All daughters and no sons**
 
-- **A.** Galat: Sons father ka Y receive karte hain.
-- **B.** Sahi: Father daughters ko X aur sons ko Y deta hai. Affected paternal X isliye daughters ko milta hai.
-- **C.** Galat: Yeh autosomal pattern jaisa hai, paternal X transmission nahi.
-- **D.** Galat: Daughters paternal X inherit karti hain.
+- **A.** Incorrect: Sons receive the father's Y chromosome, not his affected X chromosome.
+- **B.** Correct: Every daughter receives her father's X chromosome, while sons receive his Y; with the stated noncarrier mother, daughters inherit the family variant.
+- **C.** Incorrect: A 50% pattern is not the paternal transmission pattern when all daughters receive his affected X.
+- **D.** Incorrect: The father's affected X must be passed to each daughter under ordinary XX/XY inheritance.
 
-**Exam clue:** Affected paternal X passes to daughters.
+**Exam clue:** An affected father gives his X chromosome to every daughter.
 
 **Academic references:** [WFH hemophilia guidelines and CDC 1](https://www1.wfh.org/publications/files/pdf-1863.pdf), [WFH hemophilia guidelines and CDC 2](https://www.cdc.gov/hemophilia/about/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -892,20 +892,20 @@ Suggested time: 135 minutes
 - **C.** Possible early hemarthrosis requiring the prescribed bleed plan
 - **D.** Confirmed septic arthritis without reassessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Possible early hemarthrosis requiring the prescribed bleed plan**
 
-- **A.** Galat: Massage suspected bleed ko worsen kar sakta hai.
-- **B.** Galat: New warmth aur pain active bleed ke clues ho sakte hain.
-- **C.** Sahi: Hemarthrosis joint ke andar bleeding hai. Early tingling, warmth aur pain swelling se pehle aa sakte hain, isliye delay mat karo.
-- **D.** Galat: Infection bhi differential hai par confirmation nahi hui hai.
+- **A.** Incorrect: Massaging a possible joint bleed may worsen injury and is not an appropriate initial response.
+- **B.** Incorrect: New warmth and tingling in hemophilia can precede visible swelling, so should not be dismissed.
+- **C.** Correct: The symptoms may be early hemarthrosis; follow the prescribed bleed plan and contact the treatment team as indicated.
+- **D.** Incorrect: Septic arthritis is a possible differential in relevant circumstances, but is not confirmed by these symptoms alone.
 
-**Exam clue:** Joint bleed can begin before visible swelling.
+**Exam clue:** Joint warmth or tingling can be an early bleed warning.
 
 **Academic references:** [WFH hemophilia guidelines and CDC](https://www1.wfh.org/publications/files/pdf-1863.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -921,20 +921,20 @@ Suggested time: 135 minutes
 - **C.** Prescription date without product batch
 - **D.** Record the actual dose, product lot, bleeding site, clinical outcome and any adverse effects
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Record the actual dose, product lot, bleeding site, clinical outcome and any adverse effects**
 
-- **A.** Galat: Preference useful hai par administered product traceability nahi deta.
-- **B.** Galat: Actual dose aur administered product document hona chahiye.
-- **C.** Galat: Prescription date alone product batch aur treatment outcome identify nahi karta.
-- **D.** Sahi: Home treatment record mein dose aur lot identify karne se adverse events, efficacy aur future regimen review mein help milti hai. Bleeding site aur date bhi record karo.
+- **A.** Incorrect: The preferred timing does not document the actual administered product or outcome.
+- **B.** Incorrect: An intended dose is not a substitute for the real amount infused.
+- **C.** Incorrect: A prescription date alone does not allow identification of the particular product batch.
+- **D.** Correct: Recording actual dose, product lot, bleeding site, response and adverse effects improves recall traceability and treatment assessment.
 
-**Exam clue:** Document administered dose, lot, indication and response.
+**Exam clue:** A home infusion diary should document actual treatment and response.
 
 **Academic references:** [WFH hemophilia guidelines and CDC](https://www1.wfh.org/publications/files/pdf-1866.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -950,20 +950,20 @@ Suggested time: 135 minutes
 - **C.** Measure individual VWF and factor VIII responses to a supervised desmopressin trial
 - **D.** Confirm persistent thrombocytopenia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Measure individual VWF and factor VIII responses to a supervised desmopressin trial**
 
-- **A.** Galat: VWF aur factor VIII response relevant hain, factor IX deficiency nahi.
-- **B.** Galat: Trial results procedural hemostatic plan ko inform karte hain, replace nahi karte.
-- **C.** Sahi: Baseline low VWF mein desmopressin response guaranteed nahi hota. Trial ke baad measured response future hemostatic plan inform karta hai.
-- **D.** Galat: Type 1 VWD platelet count necessarily low nahi hota.
+- **A.** Incorrect: Desmopressin releases stored VWF and factor VIII, not factor IX.
+- **B.** Incorrect: A successful trial does not remove the need to plan hemostasis for procedures.
+- **C.** Correct: At this low baseline VWF level, a supervised trial measures whether VWF and factor VIII rise sufficiently before depending on the drug for treatment.
+- **D.** Incorrect: The trial evaluates clotting-factor response, not primarily platelet counts.
 
-**Exam clue:** Confirm DDAVP responsiveness in suitable low-baseline VWF patients.
+**Exam clue:** At baseline VWF below 0.30 IU/mL, assess desmopressin response before relying on it in eligible type 1 patients.
 
 **Academic references:** [CDC VWD and ASH/ISTH/NHF/WFH management](https://www.hematology.org/-/media/hematology/files/clinicians/guidelines/update-vwd-resources-01_2024/management-executive-summary/vwd-guidelines_management-summary_english_nov-2023.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -979,20 +979,20 @@ Suggested time: 135 minutes
 - **C.** It neutralizes infused factor IX
 - **D.** It always reduces platelets in every subtype
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. There is very little endogenous VWF available for release**
 
-- **A.** Sahi: Desmopressin stored VWF release karta hai. Type 3 mein stores virtually absent hote hain, replacement plan needed ho sakta hai.
-- **B.** Galat: Desmopressin fibrinolytic drug nahi hai.
-- **C.** Galat: Drug factor IX inhibitor nahi hai.
-- **D.** Galat: Yeh universal effect nahi hai. Type 2B mein specific caution hota hai.
+- **A.** Correct: Type 3 VWD has almost no stored endogenous VWF for desmopressin to release, so replacement strategies may be needed.
+- **B.** Incorrect: The medication is not generally unsuitable because it enhances fibrinolysis.
+- **C.** Incorrect: Desmopressin does not neutralize infused factor IX.
+- **D.** Incorrect: Thrombocytopenia is a particular concern in type 2B, not an inevitable effect across subtypes.
 
-**Exam clue:** Type 3 VWD generally requires VWF replacement rather than DDAVP.
+**Exam clue:** Type 3 VWD cannot depend on release of virtually absent VWF.
 
 **Academic references:** [CDC VWD and ASH/ISTH/NHF/WFH management](https://www.hematology.org/-/media/hematology/files/clinicians/guidelines/update-vwd-resources-01_2024/management-executive-summary/vwd-guidelines_management-summary_english_nov-2023.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1008,20 +1008,20 @@ Suggested time: 135 minutes
 - **C.** Serum ferritin alone
 - **D.** Urine specific gravity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. A factor inhibitor assay such as the Bethesda method**
 
-- **A.** Sahi: Inhibitor antibody infused factor ko neutralize kar sakti hai. Bethesda assay inhibitor activity quantify karne mein help karta hai.
-- **B.** Galat: Yeh factor response measure nahi karta.
-- **C.** Galat: Ferritin iron stores assess karta hai, neutralizing antibodies nahi.
-- **D.** Galat: Yeh hydration estimate karta hai.
+- **A.** Correct: A Bethesda or appropriate modified inhibitor assay may identify neutralizing antibodies when factor replacement unexpectedly fails; coordinate suitable testing with hematology.
+- **B.** Incorrect: Stool culture evaluates gastrointestinal infection rather than a specific factor inhibitor.
+- **C.** Incorrect: Ferritin assesses iron stores and cannot confirm a neutralizing antibody.
+- **D.** Incorrect: Urine specific gravity reflects urine concentration, not factor activity.
 
-**Exam clue:** Poor factor response warrants inhibitor assessment.
+**Exam clue:** Unexpected poor response to factor infusion raises concern for inhibitors.
 
 **Academic references:** [WFH hemophilia guidelines and CDC 1](https://elearning.wfh.org/elearning-centres/inhibitors/), [WFH hemophilia guidelines and CDC 2](https://www1.wfh.org/publications/files/pdf-1863.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1037,20 +1037,20 @@ Suggested time: 135 minutes
 - **C.** Take aspirin before the extraction
 - **D.** Arrange a coordinated hemostatic plan before dental extraction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Arrange a coordinated hemostatic plan before dental extraction**
 
-- **A.** Galat: Prevention ka opportunity miss ho jayega.
-- **B.** Galat: Prophylaxis schedule specialist adjust karta hai.
-- **C.** Galat: Aspirin platelet function reduce kar sakti hai.
-- **D.** Sahi: Dental extraction se mucosal bleeding ho sakti hai. Dentist aur hematology local measures, factor ya antifibrinolytic plan coordinate karte hain.
+- **A.** Incorrect: Waiting for bleeding delays risk prevention before an invasive procedure.
+- **B.** Incorrect: Stopping prescribed prophylaxis without advice can increase bleeding risk.
+- **C.** Incorrect: Aspirin impairs platelet function and should not be self-started for extraction.
+- **D.** Correct: Inform the dental and hematology teams before extraction so they can arrange appropriate hemostatic treatment and local measures.
 
-**Exam clue:** Plan invasive dental care before bleeding occurs.
+**Exam clue:** Plan procedural hemostasis before dental extraction.
 
 **Academic references:** [CDC VWD and ASH/ISTH/NHF/WFH management](https://www.hematology.org/-/media/hematology/files/clinicians/guidelines/update-vwd-resources-01_2024/management-executive-summary/vwd-guidelines_management-summary_english_nov-2023.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1066,20 +1066,20 @@ Suggested time: 135 minutes
 - **C.** An aPTT within range establishes adequate hemostasis despite symptoms
 - **D.** aPTT may be misleading because emicizumab alters clotting-based assays
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. aPTT may be misleading because emicizumab alters clotting-based assays**
 
-- **A.** Galat: Drug platelet count restore karne ke liye nahi hai.
-- **B.** Galat: Factor inhibitor testing specialized method se hoti hai.
-- **C.** Galat: Drug-related interference ki wajah se yeh conclusion unsafe hai.
-- **D.** Sahi: Emicizumab aPTT shorten karta hai. Normal result actual factor VIII activity ya bleed control reliably show nahi karta, specialist assay needed hai.
+- **A.** Incorrect: aPTT measures aspects of clotting, not platelet numbers.
+- **B.** Incorrect: A near-normal aPTT on emicizumab cannot exclude clinically significant inhibitors.
+- **C.** Incorrect: A normal result can be misleading during emicizumab therapy and does not exclude a dangerous bleed.
+- **D.** Correct: Emicizumab shortens aPTT and interferes with certain clotting-based factor assays; the team must use suitable tests and clinical assessment.
 
-**Exam clue:** Emicizumab interferes with aPTT-based tests.
+**Exam clue:** Emicizumab makes routine aPTT unreliable for bleeding assessment.
 
 **Academic references:** [WFH hemophilia guidelines and CDC](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2483adba-fab6-4d1b-96c5-c195577ed071).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1095,20 +1095,20 @@ Suggested time: 135 minutes
 - **C.** Activate urgent hemophilia-directed care while diagnostic workup proceeds
 - **D.** Wait for visible trauma findings before arranging specialist hemostatic review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Activate urgent hemophilia-directed care while diagnostic workup proceeds**
 
-- **A.** Galat: Aspirin platelet function impair kar sakti hai.
-- **B.** Galat: Closed injury bhi intracranial bleeding cause kar sakti hai.
-- **C.** Sahi: Head injury ke baad internal bleed possible hai. WFH suspected CNS bleeding mein urgent hemostatic care support karta hai aur imaging ke liye treatment delay nahi karna chahiye.
-- **D.** Galat: Intracranial bleeding bina skin bruise ke ho sakti hai.
+- **A.** Incorrect: Aspirin may worsen bleeding risk and does not treat possible intracranial hemorrhage.
+- **B.** Incorrect: Internal bleeding can occur without an external wound; observation alone is unsafe.
+- **C.** Correct: Head trauma with possible internal bleeding needs immediate emergency hemophilia-directed assessment and treatment while imaging proceeds, per the bleeding plan.
+- **D.** Incorrect: Visible external injury is not necessary for a dangerous intracranial bleed.
 
-**Exam clue:** Suspected CNS bleed in hemophilia is an emergency.
+**Exam clue:** Possible head bleeding in severe hemophilia requires urgent treatment, not waiting for imaging.
 
 **Academic references:** [WFH hemophilia guidelines and CDC](https://www1.wfh.org/publications/files/pdf-1863.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1124,20 +1124,20 @@ Suggested time: 135 minutes
 - **C.** Withhold any rescue treatment until the patient's next routine clinic visit
 - **D.** Use vitamin K as a temporary substitute for the prior factor-inhibitor rescue plan
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Promptly clarify the updated specialist rescue plan before administering aPCC**
 
-- **A.** Galat: Previous plan current interaction ko consider nahi karta.
-- **B.** Sahi: Emicizumab ke saath certain aPCC exposure se thrombosis aur thrombotic microangiopathy ka serious risk hota hai. Current approved plan verify karo.
-- **C.** Galat: Active bleed urgent assessment demand karta hai.
-- **D.** Galat: Vitamin K emicizumab interaction ya inhibitor ko address nahi karta.
+- **A.** Incorrect: An older aPCC plan may no longer be safe once emicizumab is used, given thrombosis and thrombotic microangiopathy risks.
+- **B.** Correct: Clarify the current specialist rescue plan urgently and arrange effective treatment; aPCC combinations require particular precautions and alternatives may be preferred.
+- **C.** Incorrect: Waiting until routine follow-up leaves a current bleed untreated.
+- **D.** Incorrect: Vitamin K does not replace a factor-inhibitor bypass treatment.
 
-**Exam clue:** Check rescue agents with emicizumab urgently.
+**Exam clue:** Emicizumab plus aPCC requires urgent specialist review of the rescue plan.
 
 **Academic references:** [WFH hemophilia guidelines and CDC](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2483adba-fab6-4d1b-96c5-c195577ed071).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1153,20 +1153,20 @@ Suggested time: 135 minutes
 - **C.** Desmopressin supplies factor IX, which can interfere with VWF measurements
 - **D.** Type 2B responses can be assumed identical to those in responsive type 1 disease
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Increased abnormal VWF-platelet binding can worsen existing thrombocytopenia**
 
-- **A.** Sahi: Type 2B mein VWF platelets se overly bind kar sakta hai. Desmopressin release badha kar platelet count further reduce kar sakta hai.
-- **B.** Galat: Platelet production increase iska action nahi hai.
-- **C.** Galat: Yeh factor IX concentrate nahi hai.
-- **D.** Galat: Subtype aur platelet response alag ho sakte hain.
+- **A.** Correct: In type 2B VWD abnormal VWF can bind platelets excessively; desmopressin may make thrombocytopenia worse.
+- **B.** Incorrect: The drug is not a reliable way to raise platelets in type 2B and may worsen the count.
+- **C.** Incorrect: It does not supply factor IX.
+- **D.** Incorrect: Response and safety differ by subtype; responsive type 1 assumptions cannot be applied to type 2B.
 
-**Exam clue:** Type 2B VWD generally avoids desmopressin.
+**Exam clue:** Type 2B VWD generally requires avoiding desmopressin because of platelet-binding and count concerns.
 
 **Academic references:** [CDC VWD and ASH/ISTH/NHF/WFH management](https://www.hematology.org/-/media/hematology/files/clinicians/guidelines/update-vwd-resources-01_2024/management-executive-summary/vwd-guidelines_management-summary_english_nov-2023.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1184,20 +1184,20 @@ Suggested time: 135 minutes
 - **C.** Beta oxidation
 - **D.** Heme oxygenase pathway
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Glycolysis**
 
-- **A.** Galat: Urea cycle primarily liver nitrogen removal mein help karta hai.
-- **B.** Sahi: Mature RBC glycolysis se ATP banate hain. Pyruvate kinase ki activity kam ho toh ATP shortage hoti hai aur cell survival reduce hota hai.
-- **C.** Galat: Mature RBC mein mitochondria nahi hote, fatty acid oxidation main energy source nahi hai.
-- **D.** Galat: Yeh heme breakdown se related hai, glycolytic ATP production nahi.
+- **A.** Incorrect: The urea cycle removes nitrogen waste in the liver, not the red-cell energy pathway.
+- **B.** Correct: Pyruvate kinase catalyzes a step of glycolysis that helps generate ATP, which red cells rely on to maintain membrane function.
+- **C.** Incorrect: Beta oxidation breaks down fatty acids mainly in mitochondria; mature red cells lack mitochondria.
+- **D.** Incorrect: Heme oxygenase breaks down heme rather than producing ATP through glycolysis.
 
-**Exam clue:** PK deficiency affects glycolytic energy production.
+**Exam clue:** Red cells depend on glycolysis; PK deficiency reduces usable energy.
 
 **Academic references:** [MedlinePlus and PK consensus](https://medlineplus.gov/genetics/condition/pyruvate-kinase-deficiency/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1213,20 +1213,20 @@ Suggested time: 135 minutes
 - **C.** X-linked dominant
 - **D.** Autosomal recessive
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Autosomal recessive**
 
-- **A.** Galat: PKLR nuclear gene hai, maternally transmitted mitochondrial DNA nahi.
-- **B.** Galat: Female aur male dono affected ho sakte hain.
-- **C.** Galat: PKLR autosomal gene hai, X chromosome pattern nahi hai.
-- **D.** Sahi: Affected child generally dono parents se altered PKLR copies inherit karta hai. Carriers often asymptomatic hote hain.
+- **A.** Incorrect: The PKLR gene is nuclear, not inherited exclusively through maternal mitochondria.
+- **B.** Incorrect: The disease is not linked to the Y chromosome.
+- **C.** Incorrect: PKLR-related deficiency is not inherited as an X-linked dominant trait.
+- **D.** Correct: Affected individuals usually inherit a pathogenic variant from each parent, consistent with autosomal recessive inheritance.
 
-**Exam clue:** PK deficiency is usually autosomal recessive.
+**Exam clue:** PKLR deficiency usually follows autosomal recessive inheritance.
 
 **Academic references:** [MedlinePlus and PK consensus](https://medlineplus.gov/genetics/condition/pyruvate-kinase-deficiency/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1242,20 +1242,20 @@ Suggested time: 135 minutes
 - **C.** Crescent-shaped sickle cells
 - **D.** Small round spherocytes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Elongated oval erythrocytes**
 
-- **A.** Sahi: Elliptocytes normal round disk ke badle elongated oval shape lete hain. Inherited membrane defect deformability affect kar sakta hai.
-- **B.** Galat: Schistocytes mechanical or microangiopathic damage se ho sakte hain.
-- **C.** Galat: Yeh deoxygenated HbS polymerization se associated hai.
-- **D.** Galat: Yeh spheroidal shape hereditary spherocytosis mein common hai.
+- **A.** Correct: Elliptocytes are elongated oval red cells, produced by inherited membrane-skeleton abnormalities in hereditary elliptocytosis.
+- **B.** Incorrect: Helmet-shaped fragments are schistocytes and suggest mechanical fragmentation.
+- **C.** Incorrect: Crescent-shaped cells are associated with sickling.
+- **D.** Incorrect: Spherocytes are round cells lacking normal central pallor, associated with other disorders.
 
-**Exam clue:** Elliptocyte = elongated oval cell.
+**Exam clue:** Elliptocytosis is named for elongated oval red cells.
 
 **Academic references:** [MedlinePlus hereditary elliptocytosis and review](https://medlineplus.gov/ency/article/000563.htm).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1271,20 +1271,20 @@ Suggested time: 135 minutes
 - **C.** Membrane phospholipid alone
 - **D.** Beta-globin protein
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Beta-globin protein**
 
-- **A.** Galat: Yeh glycolytic enzyme hai, HbC structural protein variant hai.
-- **B.** Galat: Platelet receptor erythrocyte hemoglobin ka component nahi.
-- **C.** Galat: Membrane disorder alag mechanism hai.
-- **D.** Sahi: HbC beta-globin gene variant hai. Hemoglobin structure change se RBC survival kam ho sakti hai.
+- **A.** Incorrect: Pyruvate kinase is an enzyme and is not the inherited hemoglobin variant in HbC.
+- **B.** Incorrect: Platelet glycoproteins affect platelet adhesion or aggregation, not globin structure.
+- **C.** Incorrect: Membrane lipid defects do not define HbC disease.
+- **D.** Correct: Hemoglobin C arises from an inherited change in the beta-globin component of hemoglobin.
 
-**Exam clue:** HbC is a beta-globin structural variant.
+**Exam clue:** HbC is an inherited beta-globin variant.
 
 **Academic references:** [MedlinePlus hemoglobin C disease](https://medlineplus.gov/ency/article/000572.htm).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1300,20 +1300,20 @@ Suggested time: 135 minutes
 - **C.** Hemoglobin present in urine
 - **D.** Glucose present in urine
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Hemoglobin present in urine**
 
-- **A.** Galat: Yeh pyuria kehlata hai.
-- **B.** Galat: Yeh albuminuria hai.
-- **C.** Sahi: RBC breakdown se free hemoglobin urine mein aa sakta hai. Hemoglobinuria ka meaning urine mein hemoglobin hai.
-- **D.** Galat: Yeh glycosuria hai.
+- **A.** Incorrect: White cells in urine are called pyuria.
+- **B.** Incorrect: Albumin in urine is albuminuria.
+- **C.** Correct: Hemoglobinuria means free hemoglobin is present in urine, which can occur during intravascular hemolysis.
+- **D.** Incorrect: Glucose in urine is glycosuria.
 
-**Exam clue:** Hemoglobinuria refers to urinary hemoglobin.
+**Exam clue:** Hemoglobinuria is hemoglobin in the urine, not necessarily intact red cells.
 
 **Academic references:** [PNH consensus and review 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8446255/), [PNH consensus and review 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7879566/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1329,20 +1329,20 @@ Suggested time: 135 minutes
 - **C.** Red-cell pyruvate kinase activity
 - **D.** Serum creatine kinase activity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Red-cell pyruvate kinase activity**
 
-- **A.** Galat: Yeh different enzyme aur clinical indications ke liye hai.
-- **B.** Galat: Amylase starch digestion se related hai.
-- **C.** Sahi: Lab RBC mein PK enzyme activity measure kar sakta hai. Genetic testing ke saath result confirm kiya ja sakta hai.
-- **D.** Galat: Creatine kinase muscle injury ka marker hai.
+- **A.** Incorrect: Cholinesterase testing addresses different biochemical processes, including certain poisonings or anesthetic concerns.
+- **B.** Incorrect: Amylase is mainly measured in pancreatic or salivary disorders.
+- **C.** Correct: Measuring red-cell pyruvate kinase activity supports evaluation of suspected inherited PK deficiency, with attention to recent transfusion and reticulocytes.
+- **D.** Incorrect: Creatine kinase is mainly a muscle injury enzyme marker.
 
-**Exam clue:** PK activity and PKLR testing support diagnosis.
+**Exam clue:** Suspected PK deficiency requires red-cell enzyme testing and appropriate confirmation.
 
 **Academic references:** [MedlinePlus and PK consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7344868/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1358,20 +1358,20 @@ Suggested time: 135 minutes
 - **C.** Platelet glycoprotein IIb/IIIa
 - **D.** Coagulation factor II
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Complement C3**
 
-- **A.** Sahi: Pegcetacoplan proximal complement C3 ko inhibit karta hai. Selected PNH patients mein complement-mediated hemolysis kam karne mein help mil sakti hai.
-- **B.** Galat: C5 eculizumab aur ravulizumab ka target hai.
-- **C.** Galat: Yeh platelet aggregation receptor hai.
-- **D.** Galat: Yeh prothrombin hai, complement component nahi.
+- **A.** Correct: Pegcetacoplan binds complement C3 and related activation products, inhibiting complement-mediated red-cell injury.
+- **B.** Incorrect: C5 is the target of other PNH medicines, such as eculizumab, rather than the specific target here.
+- **C.** Incorrect: Glycoprotein IIb/IIIa is a platelet aggregation receptor.
+- **D.** Incorrect: Factor II is prothrombin, a coagulation protein, not the drug target.
 
-**Exam clue:** Pegcetacoplan acts at C3.
+**Exam clue:** Pegcetacoplan inhibits complement at C3.
 
 **Academic references:** [Pegcetacoplan US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c23d89e9-b00b-4520-e053-2995a90a95af).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1387,20 +1387,20 @@ Suggested time: 135 minutes
 - **C.** Ruxolitinib
 - **D.** Romiplostim
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Mitapivat**
 
-- **A.** Sahi: Mitapivat PK enzyme activity badhane wala drug hai. Selected patients mein hemolytic anemia improve ho sakti hai.
-- **B.** Galat: Yeh complement C5 inhibitor hai.
-- **C.** Galat: Yeh JAK signaling inhibitor hai.
-- **D.** Galat: Yeh thrombopoietin receptor agonist hai.
+- **A.** Correct: Mitapivat activates pyruvate kinase in red cells and is prescribed for eligible adults with PK-deficiency hemolytic anemia.
+- **B.** Incorrect: Eculizumab blocks complement C5 rather than activating glycolysis.
+- **C.** Incorrect: Ruxolitinib is a JAK inhibitor, used in selected other diseases.
+- **D.** Incorrect: Romiplostim stimulates platelet production through thrombopoietin receptor signaling.
 
-**Exam clue:** Mitapivat activates PK.
+**Exam clue:** Mitapivat is a red-cell pyruvate kinase activator.
 
 **Academic references:** [Mitapivat US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ccee896-e313-4c6c-9674-b4746ada0a90).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1416,20 +1416,20 @@ Suggested time: 135 minutes
 - **C.** Normal platelets exclude iron overload
 - **D.** MCV alone measures organ iron burden
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Iron accumulation can occur even without regular transfusions**
 
-- **A.** Galat: PK deficiency mein nontransfused patients bhi affected ho sakte hain.
-- **B.** Sahi: PK deficiency mein iron loading transfusion history se disproportionate ho sakti hai. Ferritin aur indicated iron assessment specialist plan kare.
-- **C.** Galat: Platelet count iron stores measure nahi karta.
-- **D.** Galat: MCV cell size batata hai, iron burden nahi.
+- **A.** Incorrect: PK deficiency can cause iron loading even in people who do not receive regular transfusions.
+- **B.** Correct: Disease-related changes in iron regulation can accumulate iron; surveillance is individualized using appropriate tests.
+- **C.** Incorrect: A normal platelet count does not exclude tissue iron overload.
+- **D.** Incorrect: MCV indicates average red-cell size, not organ iron burden.
 
-**Exam clue:** PK deficiency can cause nontransfusional iron overload.
+**Exam clue:** Iron overload surveillance remains relevant even with limited transfusions.
 
 **Academic references:** [MedlinePlus and PK consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC6355506/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1445,20 +1445,20 @@ Suggested time: 135 minutes
 - **C.** Only the child's current temperature
 - **D.** Only the caregiver's blood pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. The transfusion date and product history**
 
-- **A.** Galat: Position enzyme result interpret karne ka relevant history nahi hai.
-- **B.** Sahi: Donor RBC mein normal PK activity ho sakti hai. Recent transfusion assay interpretation affect kar sakta hai, lab ko history chahiye.
-- **C.** Galat: Temperature useful clinical information hai, lekin donor cell effect explain nahi karta.
-- **D.** Galat: Caregiver BP cell enzyme activity ka context nahi hai.
+- **A.** Incorrect: Draw position may help comfort, but does not explain potentially altered enzyme results.
+- **B.** Correct: Donor cells can contribute normal enzyme activity and mask a deficiency, so report timing and transfusion history for accurate interpretation.
+- **C.** Incorrect: Temperature alone does not reveal the fraction of donor red cells in the sample.
+- **D.** Incorrect: The caregiver's blood pressure is unrelated to enzyme interpretation.
 
-**Exam clue:** Recent donor cells can affect RBC enzyme assays.
+**Exam clue:** Recent transfusion can mask reduced red-cell enzyme activity.
 
 **Academic references:** [MedlinePlus and PK consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7344868/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1474,20 +1474,20 @@ Suggested time: 135 minutes
 - **C.** Vitamin C supplementation is equivalent to a prescribed PK activator
 - **D.** Only platelet count surveillance is required after medication discontinuation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Stopping can cause acute hemolysis and requires a prescriber-directed plan**
 
-- **A.** Galat: Drug inherited defect permanently correct nahi karta.
-- **B.** Sahi: Mitapivat interruption se acute hemolysis report hua hai. Team taper ya monitoring decide karegi, khud se abruptly stop mat karo.
-- **C.** Galat: Vitamin C PK activation ka substitute nahi hai.
-- **D.** Galat: Hemoglobin aur hemolysis markers relevant hain.
+- **A.** Incorrect: Stopping the medicine does not repair the inherited PKLR variant.
+- **B.** Correct: Abrupt interruption may trigger acute hemolysis; coordinate a prescriber-directed taper or other safe plan and monitoring.
+- **C.** Incorrect: Vitamin C cannot replace the prescribed enzyme activator.
+- **D.** Incorrect: Monitoring only platelets would miss hemolysis, anemia and related symptoms.
 
-**Exam clue:** Avoid unsupervised abrupt mitapivat discontinuation.
+**Exam clue:** Avoid sudden mitapivat discontinuation without medical review.
 
 **Academic references:** [Mitapivat US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ccee896-e313-4c6c-9674-b4746ada0a90).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1503,20 +1503,20 @@ Suggested time: 135 minutes
 - **C.** Assume breast milk jaundice without considering hemolysis
 - **D.** Begin iron without assessing bilirubin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Support prompt neonatal jaundice care and targeted evaluation for inherited PK deficiency**
 
-- **A.** Galat: PK deficiency birth se present ho sakti hai.
-- **B.** Sahi: Unconjugated bilirubin severe ho toh brain injury risk hota hai. Jaundice management ke saath inherited hemolysis ki evaluation important hai.
-- **C.** Galat: Hemolysis aur family history significant clues hain.
-- **D.** Galat: Iron acute neonatal jaundice ko correct nahi karta.
+- **A.** Incorrect: Severe newborn jaundice requires timely treatment and investigation; do not delay until childhood.
+- **B.** Correct: Treat and monitor bilirubin urgently according to neonatal guidance while investigating inherited hemolysis, including PK deficiency when indicated.
+- **C.** Incorrect: Family history and evidence of hemolysis make a simple breast-milk jaundice assumption unsafe.
+- **D.** Incorrect: Iron without assessment does not treat severe bilirubin elevation or the underlying enzyme defect.
 
-**Exam clue:** PK deficiency may present with neonatal jaundice.
+**Exam clue:** Manage neonatal jaundice promptly while investigating hemolysis.
 
 **Academic references:** [MedlinePlus and PK consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7344868/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1532,20 +1532,20 @@ Suggested time: 135 minutes
 - **C.** HbCC is caused by dietary folate deficiency rather than an inherited variant
 - **D.** Many patients need supportive follow-up rather than routine intensive transfusions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Many patients need supportive follow-up rather than routine intensive transfusions**
 
-- **A.** Galat: Inherited gene variant contagious nahi hota.
-- **B.** Galat: HbCC aur HbSS disease pattern identical nahi hai.
-- **C.** Galat: HbC inherited globin variant hai, nutritional cause nahi.
-- **D.** Sahi: HbCC mein usually mild hemolytic anemia hoti hai. Clinical severity ke according supportive care aur monitoring hoti hai.
+- **A.** Incorrect: HbCC is inherited and cannot be spread by respiratory contact.
+- **B.** Incorrect: HbCC and HbSS have different phenotypes; severe sickle vaso-occlusion is not inevitable in HbCC.
+- **C.** Incorrect: HbCC results from inherited beta-globin variants, although nutritional needs can coexist.
+- **D.** Correct: Many with HbCC have mild chronic hemolysis and need supportive monitoring rather than routine intensive transfusions; assess individual severity.
 
-**Exam clue:** HbCC is often mild but individualized follow-up matters.
+**Exam clue:** HbCC often requires supportive individualized follow-up.
 
 **Academic references:** [MedlinePlus hemoglobin C disease](https://medlineplus.gov/ency/article/000572.htm).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1561,20 +1561,20 @@ Suggested time: 135 minutes
 - **C.** Abnormal erythrocyte shape prevents normal antibody production by red cells
 - **D.** Loss of membrane elasticity makes healthy red cells stop filtering through the kidneys
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Defective cytoskeletal support reduces red-cell flexibility in circulation**
 
-- **A.** Sahi: Membrane ke neeche supporting proteins RBC ko bend aur recover karne dete hain. Defect se splenic clearance aur hemolysis ho sakti hai.
-- **B.** Galat: Platelet function membrane RBC shape ka cause nahi.
-- **C.** Galat: RBC antibody-producing cells nahi hote.
-- **D.** Galat: Healthy RBC normally urine mein filter nahi hote.
+- **A.** Correct: Defective membrane-skeleton proteins can reduce flexibility, increasing mechanical stress and splenic clearance of abnormal red cells.
+- **B.** Incorrect: The mechanism concerns red cells, not platelet fibrinogen synthesis.
+- **C.** Incorrect: Red cells do not produce antibodies; this does not explain their shortened lifespan.
+- **D.** Incorrect: The spleen's filtration of red cells is especially relevant; healthy cells do not normally pass into urine.
 
-**Exam clue:** Elliptocytosis affects membrane mechanics.
+**Exam clue:** Reduced membrane flexibility can shorten red-cell survival.
 
 **Academic references:** [MedlinePlus hereditary elliptocytosis and review](https://medlineplus.gov/ency/article/000563.htm).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1590,20 +1590,20 @@ Suggested time: 135 minutes
 - **C.** Excess intrinsic factor causes obstruction
 - **D.** Free hemoglobin scavenges nitric oxide and may disturb smooth muscle relaxation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Free hemoglobin scavenges nitric oxide and may disturb smooth muscle relaxation**
 
-- **A.** Galat: Dietary calcium is pattern ko establish nahi karta.
-- **B.** Galat: Platelet adhesion dysphagia explanation nahi hai.
-- **C.** Galat: Intrinsic factor B12 absorption mein help karta hai, swallowing obstruction nahi.
-- **D.** Sahi: Intravascular hemolysis se free Hb nitric oxide bind karta hai. Smooth muscle relaxation disturb ho sakti hai aur dysphagia possible hai.
+- **A.** Incorrect: Dietary calcium is not the established explanation for recurrent swallowing problems associated with PNH hemolysis.
+- **B.** Incorrect: Platelet dysfunction does not explain the described smooth-muscle symptom.
+- **C.** Incorrect: Intrinsic factor assists B12 absorption and does not explain hemolysis-associated dysphagia.
+- **D.** Correct: Free hemoglobin released by hemolysis can bind nitric oxide, altering smooth-muscle relaxation and contributing to esophageal spasm or swallowing difficulty.
 
-**Exam clue:** PNH free Hb can reduce nitric oxide availability.
+**Exam clue:** Intravascular hemolysis can reduce nitric oxide availability.
 
 **Academic references:** [PNH consensus and review 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8446255/), [PNH consensus and review 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7955407/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1619,20 +1619,20 @@ Suggested time: 135 minutes
 - **C.** Classical complement activation through C1s
 - **D.** DNA replication in marrow precursors
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Classical complement activation through C1s**
 
-- **A.** Galat: Iron handling iska therapeutic target nahi hai.
-- **B.** Galat: Yeh thrombopoietin pathway hai.
-- **C.** Sahi: Sutimlimab C1s ko inhibit karta hai. Complement-mediated RBC destruction kam karne mein help kar sakta hai.
-- **D.** Galat: Drug general cytotoxic therapy nahi hai.
+- **A.** Incorrect: Ferroportin regulates iron export, not the targeted complement pathway.
+- **B.** Incorrect: Thrombopoietin signaling controls platelet production, not sutimlimab action.
+- **C.** Correct: Sutimlimab inhibits C1s in the classical complement pathway, reducing complement-driven hemolysis in cold agglutinin disease.
+- **D.** Incorrect: It is not a DNA replication chemotherapy agent.
 
-**Exam clue:** Sutimlimab inhibits classical complement C1s.
+**Exam clue:** Sutimlimab targets C1s of the classical complement pathway.
 
 **Academic references:** [Sutimlimab US prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a25363a-7781-d9f8-cb1c-be22987bf03b).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1648,20 +1648,20 @@ Suggested time: 135 minutes
 - **C.** Defer assessment until the next scheduled review if the patient can still walk
 - **D.** Escalate recurrent hemolysis symptoms and arrange urgent assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Escalate recurrent hemolysis symptoms and arrange urgent assessment**
 
-- **A.** Galat: Urinary infection possible differential hai par PNH hemolysis ignore nahi kar sakte.
-- **B.** Galat: Unsupervised dose adjustment unsafe hai aur active hemolysis delay ho sakti hai.
-- **C.** Galat: New symptoms clinically important hain, annual review tak wait nahi karna chahiye.
-- **D.** Sahi: Complement inhibition interrupt hone par hemolysis recur ho sakti hai. Dark urine aur fatigue ke saath Hb, LDH aur other markers urgent review chahiye.
+- **A.** Incorrect: Dark urine may arise from hemoglobin released during PNH hemolysis, so infection is not the only possibility.
+- **B.** Incorrect: Do not independently double doses; urgent clinical and product-specific dosing review is necessary.
+- **C.** Incorrect: Walking ability does not rule out serious recurrence of hemolysis.
+- **D.** Correct: New dark urine and fatigue after treatment interruption warrant prompt assessment for hemolysis and related complications.
 
-**Exam clue:** Missed complement therapy plus hemolysis symptoms merits urgent review.
+**Exam clue:** Escalate recurrent PNH hemolysis symptoms after interruption.
 
 **Academic references:** [Pegcetacoplan US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c23d89e9-b00b-4520-e053-2995a90a95af).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1677,20 +1677,20 @@ Suggested time: 135 minutes
 - **C.** Review transfusion and reticulocyte history and seek PKLR testing
 - **D.** Infer the exact PKLR genotype from the negative direct antiglobulin result
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Review transfusion and reticulocyte history and seek PKLR testing**
 
-- **A.** Galat: PK deficiency mein morphology often nonspecific hoti hai.
-- **B.** Galat: Anemia alone specific gene ya enzyme defect establish nahi karti.
-- **C.** Sahi: Enzyme assay donor cells aur younger RBC population se affected ho sakta hai. Molecular evidence aur clinical phenotype together interpret karna useful hai.
-- **D.** Galat: DAT immune coating evaluate karta hai, genotype nahi.
+- **A.** Incorrect: A nonspecific smear does not exclude a red-cell enzyme disorder.
+- **B.** Incorrect: Anemia severity alone cannot diagnose the inherited enzymatic cause.
+- **C.** Correct: Transfusions and increased reticulocytes can alter enzyme activity results; review the context and seek appropriate PKLR genetic confirmation.
+- **D.** Incorrect: A negative direct antiglobulin test supports nonimmune evaluation but does not identify a gene variant.
 
-**Exam clue:** PK diagnosis integrates assay context and genetics.
+**Exam clue:** Integrate enzyme results with sample history and genetic testing.
 
 **Academic references:** [MedlinePlus and PK consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7344868/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1706,20 +1706,20 @@ Suggested time: 135 minutes
 - **C.** Rifampicin is likely to correct the causal PKLR abnormality over the treatment course
 - **D.** Increasing either medicine without prescriber review can reliably remove the interaction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Rifampicin may reduce mitapivat exposure through strong CYP3A induction, requiring review**
 
-- **A.** Sahi: Rifampicin CYP3A activity induce kar sakta hai. Mitapivat exposure reduce ho sakti hai aur clinical efficacy affect ho sakti hai.
-- **B.** Galat: Aisa direct neutralization established nahi hai.
-- **C.** Galat: Antibiotic inherited gene variant correct nahi karta.
-- **D.** Galat: Dose adjustment prescriber hi decide karega.
+- **A.** Correct: Rifampicin strongly induces CYP3A and can markedly reduce mitapivat exposure; clarify with the prescriber and pharmacist before combining.
+- **B.** Incorrect: Mitapivat does not directly neutralize rifampicin in the bloodstream.
+- **C.** Incorrect: Rifampicin is an antimicrobial and does not repair the PKLR variant.
+- **D.** Incorrect: Unsupervised dose escalation is unsafe and does not reliably manage this interaction.
 
-**Exam clue:** Review strong CYP3A inducers with mitapivat.
+**Exam clue:** Strong CYP3A inducers can reduce mitapivat exposure.
 
 **Academic references:** [Mitapivat US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ccee896-e313-4c6c-9674-b4746ada0a90).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1735,20 +1735,20 @@ Suggested time: 135 minutes
 - **C.** Complement blockade can suppress hemolysis without eradicating the abnormal clone
 - **D.** Once symptoms resolve, serum calcium monitoring alone establishes long-term PNH control
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Complement blockade can suppress hemolysis without eradicating the abnormal clone**
 
-- **A.** Galat: Clinical improvement clone eradication establish nahi karti.
-- **B.** Galat: Complement inhibitor gene correction therapy nahi hai.
-- **C.** Sahi: Drug complement-mediated destruction reduce karti hai. Abnormal stem-cell clone remain kar sakta hai, isliye counts, symptoms aur complications ki follow-up needed hai.
-- **D.** Galat: PNH mein blood counts aur hemolysis trends directly relevant hain.
+- **A.** Incorrect: Clinical improvement does not establish disappearance of the abnormal stem-cell clone.
+- **B.** Incorrect: Complement inhibition does not repair the underlying acquired marrow clone's genetic defect.
+- **C.** Correct: Complement blockade can reduce red-cell destruction while the PNH clone persists, requiring ongoing clinical monitoring.
+- **D.** Incorrect: Calcium alone does not assess hemolysis, thrombosis or marrow complications.
 
-**Exam clue:** Disease control is not proof of clone eradication.
+**Exam clue:** Control of PNH hemolysis is not the same as eradicating its clone.
 
 **Academic references:** [PNH consensus and review 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8446255/), [PNH consensus and review 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7955407/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1766,20 +1766,20 @@ Suggested time: 135 minutes
 - **C.** Cervical spinal cord
 - **D.** Posterior iliac bone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Posterior iliac bone**
 
-- **A.** Galat: Tendon muscle ko bone se connect karta hai, marrow cavity nahi.
-- **B.** Galat: Cartilage joint surface tissue hai, standard marrow harvest site nahi.
-- **C.** Galat: Spinal cord nervous tissue hai, donor marrow collection site nahi.
-- **D.** Sahi: Marrow pelvic bone ke posterior iliac region se aspiration ke through collect ki ja sakti hai. Yeh spinal cord removal nahi hai.
+- **A.** Incorrect: The patellar tendon is not a standard marrow collection site.
+- **B.** Incorrect: Articular cartilage is joint tissue rather than the intended marrow source.
+- **C.** Incorrect: The spinal cord is nervous tissue and is not the donor site.
+- **D.** Correct: Surgical marrow donation commonly uses the posterior iliac crest of the pelvis, under anesthesia by trained teams.
 
-**Exam clue:** Marrow harvest commonly uses posterior iliac bones.
+**Exam clue:** Bone marrow harvest is commonly from posterior iliac bone.
 
 **Academic references:** [NMDP donor resources](https://www.nmdp.org/en/get-involved/join-the-registry/donate-bone-marrow).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1795,20 +1795,20 @@ Suggested time: 135 minutes
 - **C.** Autologous donor
 - **D.** Fully HLA-matched unrelated donor
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Haploidentical donor**
 
-- **A.** Galat: Identical twin genetically same donor hota hai.
-- **B.** Sahi: Haploidentical donor half-match hota hai, jaise biological parent ya child. Transplant team suitability decide karti hai.
-- **C.** Galat: Autologous cells patient ke own hote hain.
-- **D.** Galat: Fully matched unrelated donor half-match ki distinct category nahi hai.
+- **A.** Incorrect: Syngeneic donors are genetically identical, commonly identical twins.
+- **B.** Correct: A haploidentical donor shares one HLA haplotype inherited from a parent; this can permit transplantation using suitable protocols.
+- **C.** Incorrect: Autologous transplantation uses the patient's own cells.
+- **D.** Incorrect: A fully HLA-matched unrelated donor is not defined by sharing one haplotype.
 
-**Exam clue:** Haploidentical = shared HLA haplotype.
+**Exam clue:** Haploidentical means sharing one inherited HLA haplotype.
 
 **Academic references:** [NMDP donor resources](https://www.nmdp.org/patients/understanding-transplant/haploidentical-transplant).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1824,20 +1824,20 @@ Suggested time: 135 minutes
 - **C.** CD20
 - **D.** CD34
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. CD34**
 
-- **A.** Galat: CD3 mature T cells se strongly associated marker hai.
-- **B.** Galat: CD41 platelet aur megakaryocyte lineage marker hai.
-- **C.** Galat: CD20 B-cell marker hai.
-- **D.** Sahi: CD34 marker se collected hematopoietic progenitor cells quantify kiye jaate hain. Cell dose planning mein useful hai.
+- **A.** Incorrect: CD3 identifies T cells rather than the standard stem/progenitor cell enumeration marker.
+- **B.** Incorrect: CD41 is associated with megakaryocytes and platelets.
+- **C.** Incorrect: CD20 is mainly a B-cell marker.
+- **D.** Correct: CD34 is commonly used to enumerate hematopoietic stem and progenitor cells in collection products.
 
-**Exam clue:** CD34 count is relevant to stem cell collection yield.
+**Exam clue:** CD34 is a key marker for quantifying stem/progenitor cell collections.
 
 **Academic references:** [NCI HCT and EBMT nursing handbook](https://www.ebmt.org/sites/default/files/2024-04/978-3-031-44080-9.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1853,20 +1853,20 @@ Suggested time: 135 minutes
 - **C.** Primary hemostatic plug formation
 - **D.** Graft-versus-leukemia effect
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Graft-versus-leukemia effect**
 
-- **A.** Galat: Ismein recipient immune system donor cells ko reject kar sakta hai.
-- **B.** Galat: Yeh excess fluid load se related reaction hai.
-- **C.** Galat: Yeh early platelet clot formation hai.
-- **D.** Sahi: Donor immune cells residual leukemia cells ko recognize aur attack kar sakte hain. Yeh graft-versus-leukemia effect hai.
+- **A.** Incorrect: Host-versus-graft rejection means recipient immunity attacks donor graft, the opposite direction.
+- **B.** Incorrect: Circulatory overload is a transfusion complication, not antitumor immunity.
+- **C.** Incorrect: Platelet plug formation is primary hemostasis, not donor-cell tumor recognition.
+- **D.** Correct: Donor immune cells can attack residual leukemic cells, producing a graft-versus-leukemia effect.
 
-**Exam clue:** GVL targets residual malignant cells.
+**Exam clue:** Graft-versus-leukemia is donor immune activity against malignant cells.
 
 **Academic references:** [NCI HCT and EBMT nursing handbook](https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1882,20 +1882,20 @@ Suggested time: 135 minutes
 - **C.** Mature erythrocytes and no other circulating blood cells
 - **D.** Circulating platelets but neither erythrocytes nor leukocytes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Erythrocytes, leukocytes and megakaryocyte-derived platelets**
 
-- **A.** Sahi: Blood-forming stem cells multiple lineages mein differentiate kar sakte hain. Megakaryocytes se platelets release hote hain.
-- **B.** Galat: Yeh normal hematopoietic stem cell lineages nahi hain.
-- **C.** Galat: Stem cell RBC lineage tak limited nahi hota.
-- **D.** Galat: Platelet production ek lineage hai, entire capacity nahi.
+- **A.** Correct: Hematopoietic stem cells can develop into red cells, multiple white-cell lineages and megakaryocytes that produce platelets.
+- **B.** Incorrect: Liver, skeletal muscle and neurons are not normal mature blood-cell descendants of these stem cells.
+- **C.** Incorrect: Hematopoietic stem cells generate more than erythrocytes.
+- **D.** Incorrect: White and red cells are also produced, not merely platelets.
 
-**Exam clue:** HSCs produce all major blood-cell lineages.
+**Exam clue:** Hematopoietic stem cells produce all major blood-cell lineages.
 
 **Academic references:** [NCI HCT and EBMT nursing handbook](https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1911,20 +1911,20 @@ Suggested time: 135 minutes
 - **C.** Painless enamel discoloration from a food dye
 - **D.** Isolated tooth displacement after traumatic injury
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Persistent oral sensitivity and dryness**
 
-- **A.** Sahi: Chronic GVHD mouth mucosa aur salivary glands affect kar sakta hai. Dryness aur spicy food sensitivity ho sakti hai.
-- **B.** Galat: Exercise ke baad temporary thirst persistent GVHD manifestation nahi.
-- **C.** Galat: Food dye stain immune mucosal injury nahi batata.
-- **D.** Galat: Trauma-related displacement specific GVHD sign nahi hai.
+- **A.** Correct: Chronic oral GVHD can involve mucosal sensitivity and dry mouth due to immune injury affecting oral tissues or salivary glands.
+- **B.** Incorrect: Brief thirst after exertion is not a characteristic persistent oral GVHD manifestation.
+- **C.** Incorrect: Food staining alone is not the typical immune-related oral symptom.
+- **D.** Incorrect: Traumatic tooth displacement is explained by injury, not GVHD.
 
-**Exam clue:** Chronic oral GVHD can cause dry sensitive mouth.
+**Exam clue:** Persistent oral sensitivity or dryness warrants transplant-team evaluation.
 
 **Academic references:** [NMDP chronic GVHD resources](https://www.nmdp.org/patients/transplant-support/life-after-transplant/physical-recovery/graft-versus-host-disease/gvhd-of-the-mouth).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1940,20 +1940,20 @@ Suggested time: 135 minutes
 - **C.** Epoetin alfa
 - **D.** Romiplostim
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Filgrastim**
 
-- **A.** Galat: Yeh VWF release aur water balance affect karta hai.
-- **B.** Sahi: Filgrastim G-CSF hai. Yeh stem aur progenitor cell mobilization mein help karta hai taa ki peripheral blood se collection ho sake.
-- **C.** Galat: Yeh red-cell production support karta hai, standard PBSC mobilizer nahi.
-- **D.** Galat: Yeh platelet production stimulate karta hai.
+- **A.** Incorrect: Desmopressin releases stored hemostatic factors, not stem-cell mobilization growth factors.
+- **B.** Correct: Filgrastim is a granulocyte colony-stimulating factor used in many healthy PBSC donor protocols to mobilize cells for collection.
+- **C.** Incorrect: Epoetin stimulates red-cell formation rather than routine PBSC mobilization.
+- **D.** Incorrect: Romiplostim stimulates platelet formation, not standard PBSC donor mobilization.
 
-**Exam clue:** Filgrastim is used for PBSC donor mobilization.
+**Exam clue:** Filgrastim mobilizes blood stem cells for peripheral collection.
 
 **Academic references:** [NMDP donor resources](https://www.nmdp.org/en/get-involved/join-the-registry/donate-pbsc/transplant-timeline-donor).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1969,20 +1969,20 @@ Suggested time: 135 minutes
 - **C.** Allogeneic transplantation
 - **D.** Syngeneic transplantation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Allogeneic transplantation**
 
-- **A.** Galat: Ismein patient ke own harvested cells use hote hain.
-- **B.** Galat: Yeh blood component procedure hai, stem-cell transplant category nahi.
-- **C.** Sahi: Allogeneic transplant mein genetically different person ke stem cells use hote hain.
-- **D.** Galat: Yeh genetically identical twin se donor graft hota hai.
+- **A.** Incorrect: Autologous transplantation uses cells collected from the same patient.
+- **B.** Incorrect: Red-cell exchange is a different transfusion procedure.
+- **C.** Correct: Allogeneic transplantation uses cells from another genetically distinct person selected according to donor suitability and matching.
+- **D.** Incorrect: Syngeneic transplantation uses genetically identical donor cells.
 
-**Exam clue:** Allogeneic = another genetically nonidentical donor.
+**Exam clue:** A genetically distinct donor provides an allogeneic graft.
 
 **Academic references:** [NCI HCT and EBMT nursing handbook](https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1998,20 +1998,20 @@ Suggested time: 135 minutes
 - **C.** Tell the donor they cannot withdraw before collection
 - **D.** Ask relatives to consent for the donor
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Arrange confidential assessment and respect the donor's voluntary informed consent**
 
-- **A.** Galat: Donor concerns aur timing ko team ethically handle karti hai, blanket prohibition nahi.
-- **B.** Sahi: Donation voluntary hona chahiye. Independent counseling se donor free decision le sakta hai, family pressure consent replace nahi karta.
-- **C.** Galat: Registry sign-up specific informed procedure consent ka substitute nahi hai.
-- **D.** Galat: Competent donor ka own consent zaroori hai.
+- **A.** Incorrect: Registry enrollment does not replace informed consent for donation and related procedures.
+- **B.** Correct: A private, confidential discussion protects donor autonomy and allows voluntary decisions free from family pressure.
+- **C.** Incorrect: A potential donor must not be told they are irrevocably committed; additional timing consequences should be discussed honestly by the donor team.
+- **D.** Incorrect: Relatives cannot substitute their wishes for a competent donor's consent.
 
-**Exam clue:** Donor consent must be voluntary and informed.
+**Exam clue:** Donation must be voluntary and informed, including confidential assessment.
 
 **Academic references:** [NMDP donor resources 1](https://www.nmdp.org/get-involved/join-the-registry/donate-pbsc/donor-requirements-faqs), [NMDP donor resources 2](https://www.nmdp.org/en/get-involved/join-the-registry/matching-with-a-patient/decide-to-donate/talking-about-donating).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2027,20 +2027,20 @@ Suggested time: 135 minutes
 - **C.** Advise that subsequent new symptoms need no contact with the donor team
 - **D.** It can occur after harvest, but worsening pain or new concerning symptoms need review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. It can occur after harvest, but worsening pain or new concerning symptoms need review**
 
-- **A.** Galat: Marrow naturally regenerate karta hai, soreness permanent failure ka proof nahi.
-- **B.** Galat: Harvest pelvis se hoti hai aur mild soreness spinal cord injury establish nahi karti.
-- **C.** Galat: Donor safety follow-up important hai.
-- **D.** Sahi: Iliac region mein aspiration se soreness ho sakti hai. Severe ya persistent changes donor team ko report karne chahiye.
+- **A.** Incorrect: Temporary soreness does not by itself indicate permanent loss of marrow regeneration.
+- **B.** Incorrect: Pelvic harvest-site pain does not automatically imply spinal cord damage.
+- **C.** Incorrect: New severe or worsening symptoms should be reported to the donor team.
+- **D.** Correct: Short-term soreness around the pelvic site can occur; give individualized aftercare and instructions for concerning changes.
 
-**Exam clue:** Expected donor discomfort still needs safety-netting.
+**Exam clue:** Expected harvest tenderness differs from worsening or unusual symptoms.
 
 **Academic references:** [NMDP donor resources](https://www.nmdp.org/en/get-involved/join-the-registry/donate-bone-marrow).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2056,20 +2056,20 @@ Suggested time: 135 minutes
 - **C.** Reassure that loss of wrist movement is cosmetic and requires no review
 - **D.** Begin forceful independent joint stretching without evaluating the constriction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Possible sclerotic skin or fascia GVHD requiring transplant and rehabilitation review**
 
-- **A.** Sahi: Chronic GVHD skin aur fascia ko tight kar sakta hai. Early ROM assessment aur approved therapy contracture prevent karne mein help karti hai.
-- **B.** Galat: Progressive skin tightness normal recovery marker nahi hai.
-- **C.** Galat: Reduced ROM daily function affect kar sakta hai.
-- **D.** Galat: Forceful stretch tissue injury cause kar sakta hai, individualized plan needed hai.
+- **A.** Correct: Chronic GVHD can cause tightening or scarring of skin and fascia, reducing joint motion; early transplant and rehabilitation assessment may preserve function.
+- **B.** Incorrect: Progressive restriction is not a normal intended endpoint of recovery.
+- **C.** Incorrect: Loss of motion can impair daily function and deserves attention.
+- **D.** Incorrect: Forceful stretching without assessment could injure tissue; coordinate safe rehabilitation.
 
-**Exam clue:** Chronic GVHD can affect fascia and joints.
+**Exam clue:** Skin tightening and reduced motion can signal sclerotic chronic GVHD.
 
 **Academic references:** [NMDP chronic GVHD resources 1](https://www.nmdp.org/patients/transplant-support/life-after-transplant/physical-recovery/graft-versus-host-disease/gvhd-of-the-skin), [NMDP chronic GVHD resources 2](https://network.nmdp.org/services-support/hematology-oncology/post-transplant-care/gvhd-screening/screening-muscles-fascia-and-joints-for-chronic-gvhd).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2085,20 +2085,20 @@ Suggested time: 135 minutes
 - **C.** Use only serum calcium results to assess possible small-airway disease
 - **D.** Delay reporting the symptoms until the patient demonstrates visible cyanosis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Pulmonary function testing with transplant-team respiratory assessment**
 
-- **A.** Galat: Eye assessment pulmonary symptoms explain nahi karti.
-- **B.** Sahi: Bronchiolitis obliterans syndrome chronic GVHD ka pulmonary form ho sakta hai. PFT airflow obstruction identify karne mein help karti hai, infection bhi evaluate karo.
-- **C.** Galat: Calcium alone airflow limitation assess nahi karta.
-- **D.** Galat: Early symptoms report karna important hai.
+- **A.** Incorrect: Retinal examination does not assess the reported respiratory symptoms.
+- **B.** Correct: Pulmonary function testing and transplant respiratory review can identify airflow obstruction and other causes, including possible bronchiolitis obliterans syndrome.
+- **C.** Incorrect: Calcium cannot establish the cause or severity of airway obstruction.
+- **D.** Incorrect: Waiting for visible cyanosis risks delayed recognition of serious lung disease.
 
-**Exam clue:** Lung GVHD may cause obstructive PFT changes.
+**Exam clue:** New persistent cough or breathlessness after transplant needs pulmonary evaluation.
 
 **Academic references:** [NMDP chronic GVHD resources](https://www.nmdp.org/patients/transplant-support/life-after-transplant/physical-recovery/graft-versus-host-disease/gvhd-symptoms).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2114,20 +2114,20 @@ Suggested time: 135 minutes
 - **C.** Coordinate gentle oral care, suitable tolerated foods and nutrition referral
 - **D.** Avoid oral fluids permanently
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Coordinate gentle oral care, suitable tolerated foods and nutrition referral**
 
-- **A.** Galat: Alcohol rinse dryness aur mucosal pain worsen kar sakta hai.
-- **B.** Galat: Oral GVHD counts normal hone par bhi occur ho sakta hai.
-- **C.** Sahi: Mucosal irritation eating difficulty cause kar sakti hai. Soft non-irritating foods aur gentle oral care intake support karte hain.
-- **D.** Galat: Fluid avoid karne se dehydration risk badhta hai.
+- **A.** Incorrect: Alcohol-based concentrated rinses can aggravate sore or dry oral tissues.
+- **B.** Incorrect: Normal blood counts do not exclude mucosal GVHD.
+- **C.** Correct: Gentle oral care, foods that do not irritate the mouth, and nutrition support can maintain intake while the transplant team evaluates symptoms.
+- **D.** Incorrect: Permanent avoidance of fluids risks dehydration and worsens discomfort.
 
-**Exam clue:** Oral GVHD care supports nutrition and mucosal comfort.
+**Exam clue:** Support oral comfort and nutrition in patients with oral GVHD.
 
 **Academic references:** [NMDP chronic GVHD resources](https://www.nmdp.org/patients/transplant-support/life-after-transplant/physical-recovery/graft-versus-host-disease/gvhd-of-the-mouth).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2143,20 +2143,20 @@ Suggested time: 135 minutes
 - **C.** Provide a written urgent-contact plan and instructions for local clinical assessment
 - **D.** Omit transplant history from local clinicians
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Provide a written urgent-contact plan and instructions for local clinical assessment**
 
-- **A.** Galat: Acute symptoms appointment tak wait nahi kar sakte.
-- **B.** Galat: Peer information emergency clinical care replace nahi karti.
-- **C.** Sahi: Transplant complications rapidly evolve kar sakti hain. Patient aur caregiver ko pata hona chahiye kise contact karna hai aur emergency care kab leni hai.
-- **D.** Galat: Transplant history local assessment ke liye crucial hai.
+- **A.** Incorrect: Routine follow-up is insufficient for new urgent symptoms after transplantation.
+- **B.** Incorrect: Peer forums cannot replace clinical assessment or urgent contact with the transplant team.
+- **C.** Correct: Provide a written plan identifying warning signs, transplant contact details and how local clinicians can arrange urgent evaluation.
+- **D.** Incorrect: Local clinicians need accurate transplant and medicine history for safe care.
 
-**Exam clue:** Discharge requires a clear urgent-contact plan.
+**Exam clue:** Discharge planning should include clear escalation and local emergency pathways.
 
 **Academic references:** [NCI HCT and EBMT nursing handbook](https://www.ebmt.org/sites/default/files/2023-04/978-3-031-23394-4.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2172,20 +2172,20 @@ Suggested time: 135 minutes
 - **C.** Every case before day 100 is acute
 - **D.** Classification depends only on ABO group
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Current classification depends on clinical phenotype rather than a fixed calendar cutoff**
 
-- **A.** Galat: Late acute GVHD bhi ho sakti hai.
-- **B.** Sahi: Acute aur chronic GVHD classification manifestations par based hoti hai. Calendar day alone definitive boundary nahi hai.
-- **C.** Galat: Chronic manifestations early bhi ho sakti hain.
-- **D.** Galat: ABO group alone diagnosis establish nahi karta.
+- **A.** Incorrect: Late acute GVHD can occur beyond day 100, so not every late case is chronic.
+- **B.** Correct: Diagnosis is now guided by clinical features that distinguish acute and chronic GVHD rather than a rigid day-100 rule.
+- **C.** Incorrect: Chronic manifestations can appear before day 100.
+- **D.** Incorrect: ABO compatibility does not determine this clinical classification.
 
-**Exam clue:** GVHD phenotype matters more than a rigid day cutoff.
+**Exam clue:** GVHD phenotype, rather than the calendar alone, determines the classification.
 
 **Academic references:** [NMDP chronic GVHD resources](https://www.nmdp.org/patients/transplant-support/life-after-transplant/physical-recovery/graft-versus-host-disease/gvhd-symptoms).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2201,20 +2201,20 @@ Suggested time: 135 minutes
 - **C.** Wait until the recipient has completed conditioning before disclosure
 - **D.** Notify the donor coordinator for prompt health and scheduling review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Notify the donor coordinator for prompt health and scheduling review**
 
-- **A.** Galat: Self-medication infection ka clinical assessment replace nahi karti.
-- **B.** Galat: Previous clearance new illness cover nahi karti.
-- **C.** Galat: Delayed disclosure transplant planning ko disrupt kar sakti hai.
-- **D.** Sahi: Current illness donor aur recipient safety affect kar sakti hai. Donor team evaluation aur transplant scheduling coordinate karegi.
+- **A.** Incorrect: Independent antibiotic treatment is unsafe and could conceal illness without proper evaluation.
+- **B.** Incorrect: Earlier clearance may no longer apply when the donor develops new symptoms.
+- **C.** Incorrect: Delaying disclosure may jeopardize donor and recipient safety, especially during recipient conditioning.
+- **D.** Correct: Notify the coordinator promptly so clinicians can assess infection, donation safety and any timing implications.
 
-**Exam clue:** New donor illness needs immediate coordination.
+**Exam clue:** Report new donor illness before collection immediately.
 
 **Academic references:** [NMDP donor resources](https://www.nmdp.org/en/get-involved/join-the-registry/matching-with-a-patient/decide-to-donate/talking-about-donating).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2230,20 +2230,20 @@ Suggested time: 135 minutes
 - **C.** Escalate home immunosuppression for presumed GVHD before assessing the fever
 - **D.** Interpret worsening oxygenation solely as progression of the previous lung GVHD
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Urgently assess infection and other pulmonary causes alongside potential GVHD**
 
-- **A.** Sahi: Immunosuppression infection risk badhati hai aur GVHD lungs ko affect kar sakti hai. Acute hypoxemia emergency assessment demand karti hai, diagnosis assume mat karo.
-- **B.** Galat: Acute hypoxemia outpatient scheduled testing tak wait nahi karni chahiye.
-- **C.** Galat: Infection worsen ho sakti hai, therapy specialist review chahiye.
-- **D.** Galat: New rapid change multiple treatable causes se ho sakti hai.
+- **A.** Correct: Acute fever, cough and falling oxygen saturation require urgent assessment for infection and other pulmonary complications as well as GVHD.
+- **B.** Incorrect: Routine spirometry should not delay stabilization and urgent evaluation of hypoxemia.
+- **C.** Incorrect: Increasing immunosuppression without assessing infection could be dangerous.
+- **D.** Incorrect: Previous pulmonary GVHD does not prove the cause of acute deterioration.
 
-**Exam clue:** Acute hypoxemia after transplant requires broad urgent assessment.
+**Exam clue:** Fever and acute hypoxemia after transplant require urgent broad assessment.
 
 **Academic references:** [NMDP chronic GVHD resources](https://www.nmdp.org/patients/transplant-support/life-after-transplant/physical-recovery/graft-versus-host-disease/gvhd-symptoms).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2259,20 +2259,20 @@ Suggested time: 135 minutes
 - **C.** Independently cancel the intended recipient's transplant because venous access is difficult
 - **D.** Proceed with central access using the registry consent as sufficient procedure authorization
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Explain available collection-access choices and arrange donor-team consent and risk review**
 
-- **A.** Sahi: Central access invasive hai aur bleeding/infection risk ho sakta hai. Donor ko options aur risks clearly samajhna chahiye.
-- **B.** Galat: Repeated attempts injury aur distress badha sakte hain.
-- **C.** Galat: Collection approach aur timing multidisciplinary team decide karti hai.
-- **D.** Galat: Registry registration specific invasive access approval nahi hai.
+- **A.** Correct: Explain possible access options and their risks, and arrange donor-team evaluation and procedure-specific consent rather than assuming agreement.
+- **B.** Incorrect: Repeated unsuccessful attempts can cause harm and do not address the access concern safely.
+- **C.** Incorrect: Access problems need coordinated planning and do not authorize independent cancellation of another patient's transplant.
+- **D.** Incorrect: Registry consent alone does not authorize placement of a central venous catheter.
 
-**Exam clue:** Donor access planning requires informed individualized consent.
+**Exam clue:** Discuss venous access and obtain appropriate informed consent before PBSC collection.
 
 **Academic references:** [NMDP donor resources](https://www.nmdp.org/get-involved/join-the-registry/donate-pbsc/donor-requirements-faqs).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2288,20 +2288,20 @@ Suggested time: 135 minutes
 - **C.** Therapy balances graft-related immune injury, infection risk and disease control
 - **D.** Donor-derived immune activity has no clinical relevance once engraftment occurs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Therapy balances graft-related immune injury, infection risk and disease control**
 
-- **A.** Galat: Excess immune suppression serious infections aur other harms badha sakti hai.
-- **B.** Galat: Immune protection kam hone se infection risk badh sakta hai.
-- **C.** Sahi: Immunosuppression GVHD control help karti hai par infection risk badha sakti hai. Donor immunity antitumor effect bhi de sakti hai, isliye team balance individualize karti hai.
-- **D.** Galat: Donor-derived immune cells GVHD aur GVL dono mein role play karte hain.
+- **A.** Incorrect: Maximum immunosuppression is not always safest because infection, relapse risk and adverse effects must be considered.
+- **B.** Incorrect: Immunosuppressive medicines can increase susceptibility to infection.
+- **C.** Correct: The clinical team balances control of graft-related injury against infection risk and preservation of useful immune effects on disease.
+- **D.** Incorrect: Donor immune function may remain relevant to disease control and complications after engraftment.
 
-**Exam clue:** Transplant immune suppression is risk-balanced.
+**Exam clue:** Immunosuppression is adjusted to balance GVHD, infection and disease risks.
 
 **Academic references:** [NCI HCT and EBMT nursing handbook 1](https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant), [NCI HCT and EBMT nursing handbook 2](https://www.ebmt.org/sites/default/files/2024-04/978-3-031-44080-9.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2317,20 +2317,20 @@ Suggested time: 135 minutes
 - **C.** Evaluate infection and oral GVHD together before attributing symptoms to a single cause
 - **D.** Treat presumed candidiasis as sufficient evidence to exclude coexisting mucosal GVHD
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Evaluate infection and oral GVHD together before attributing symptoms to a single cause**
 
-- **A.** Galat: Weight loss aur poor intake already concern hain.
-- **B.** Galat: White plaques candidiasis bhi ho sakti hain aur self-adjustment unsafe hai.
-- **C.** Sahi: Immunosuppression fungal infection risk badhati hai aur GVHD bhi mucosa affect karti hai. Dono coexist kar sakte hain, assessment aur targeted care chahiye.
-- **D.** Galat: Multiple causes coexist kar sakte hain.
+- **A.** Incorrect: Poor intake and weight loss justify prompt oral and nutritional review without waiting for a laboratory threshold.
+- **B.** Incorrect: White plaques are not specific for GVHD and could indicate infection; treatment escalation needs clinical assessment.
+- **C.** Correct: Assess oral GVHD and infection, such as candidiasis, together; both can coexist, and nutritional status also needs support.
+- **D.** Incorrect: Finding candidiasis does not rule out coexisting mucosal GVHD.
 
-**Exam clue:** Oral changes after HCT need differential assessment.
+**Exam clue:** Oral plaques after transplant require evaluation for both infection and GVHD.
 
 **Academic references:** [NMDP chronic GVHD resources](https://www.nmdp.org/patients/transplant-support/life-after-transplant/physical-recovery/graft-versus-host-disease/gvhd-of-the-mouth).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2348,20 +2348,20 @@ Suggested time: 135 minutes
 - **C.** Increase collection yield even from clinically unwell donors
 - **D.** Identify the recipient's nutritional and food preferences
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Protect both donor and recipient**
 
-- **A.** Sahi: Screening donor ki health aur recipient ke transfusion safety dono protect karti hai. Product quality bhi important hai.
-- **B.** Galat: Staffing separate administrative matter hai.
-- **C.** Galat: Unwell donor se collection donor aur recipient risk badha sakta hai.
-- **D.** Galat: Dietary preference donor eligibility ka main purpose nahi hai.
+- **A.** Correct: Screening helps prevent donation-related harm to the donor and reduces risk of transmitting unsuitable blood to recipients.
+- **B.** Incorrect: Collection staffing is operational and is not the medical purpose of donor screening.
+- **C.** Incorrect: Collecting from unwell or ineligible donors may endanger both donor and recipient.
+- **D.** Incorrect: Recipient food preferences are not determined by donor eligibility screening.
 
-**Exam clue:** Donor selection protects donor and recipient.
+**Exam clue:** Donor screening protects both people involved in transfusion.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2377,20 +2377,20 @@ Suggested time: 135 minutes
 - **C.** 10.0 g/dL
 - **D.** 14.5 g/dL
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 12.5 g/dL**
 
-- **A.** Galat: Yeh cited standard se kam hai.
-- **B.** Sahi: 2023 manual dono categories ke liye 12.5 g/dL ya 38% hematocrit specify karta hai. Current eligibility blood centre latest criteria se confirm kare.
-- **C.** Galat: Yeh manual ka minimum nahi hai.
-- **D.** Galat: Yeh 2023 minimum se unnecessarily high hai.
+- **A.** Incorrect: This is below the specified minimum in the cited 2023 manual.
+- **B.** Correct: The stated Indian manual specifies a minimum of 12.5 g/dL for both male and female whole-blood donors; actual eligibility follows the applicable current service policy.
+- **C.** Incorrect: This is not the specified minimum and is too low under that manual.
+- **D.** Incorrect: The cited manual does not set this as the universal minimum for both groups.
 
-**Exam clue:** 2023 manual: Hb 12.5 g/dL or Hct 38%.
+**Exam clue:** For this historical 2023 manual question, remember 12.5 g/dL.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2406,20 +2406,20 @@ Suggested time: 135 minutes
 - **C.** Donor hemovigilance
 - **D.** Drug pharmacokinetics
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Donor hemovigilance**
 
-- **A.** Galat: Grouping blood antigen identity determine karta hai.
-- **B.** Galat: Staging disease extent categorize karta hai.
-- **C.** Sahi: Hemovigilance blood donation ya transfusion adverse events ki monitoring hai. Donor side analysis se safety improve hoti hai.
-- **D.** Galat: Yeh drug body mein absorb, distribute aur eliminate hone ka study hai.
+- **A.** Incorrect: Blood grouping identifies ABO and other blood group characteristics, not donor adverse-event monitoring.
+- **B.** Incorrect: Clinical staging classifies disease extent or severity.
+- **C.** Correct: Donor hemovigilance systematically records, analyzes and learns from donation-related adverse events to improve safety.
+- **D.** Incorrect: Pharmacokinetics describes how medicines move through the body.
 
-**Exam clue:** Donor hemovigilance tracks donor adverse events.
+**Exam clue:** Donor hemovigilance monitors adverse events affecting blood donors.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2435,20 +2435,20 @@ Suggested time: 135 minutes
 - **C.** Packed red cells
 - **D.** Plasma
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Plasma**
 
-- **A.** Galat: Plateletpheresis platelets collect karta hai.
-- **B.** Galat: Stem-cell apheresis mein progenitor cells collect hote hain.
-- **C.** Galat: Red-cell apheresis mein RBC select karke collect hote hain.
-- **D.** Sahi: Plasmapheresis mein liquid plasma separate hota hai aur RBC jaise cellular components mainly return hote hain.
+- **A.** Incorrect: Plateletpheresis specifically collects platelets rather than plasma.
+- **B.** Incorrect: Stem-cell collection removes targeted hematopoietic cells, not plasma as its main product.
+- **C.** Incorrect: Red-cell apheresis collects erythrocytes as its main component.
+- **D.** Correct: Plasmapheresis donation collects plasma while returning most cellular components to the donor.
 
 **Exam clue:** Plasmapheresis collects plasma and returns most cells.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2464,20 +2464,20 @@ Suggested time: 135 minutes
 - **C.** A private and confidential interview
 - **D.** An open queue with other donors listening
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. A private and confidential interview**
 
-- **A.** Galat: Group discussion private medical screening ka substitute nahi hai.
-- **B.** Galat: Public list sensitive health answers protect nahi karti.
-- **C.** Sahi: Private interview honest information dene mein help karta hai. Donor dignity aur recipient safety preserve hoti hai.
-- **D.** Galat: Public interview confidentiality compromise karta hai.
+- **A.** Incorrect: A public online group would expose sensitive personal health information.
+- **B.** Incorrect: An openly visible sign-up list cannot provide confidential clinical history-taking.
+- **C.** Correct: A private interview protects confidentiality and encourages honest discussion that supports safe eligibility assessment.
+- **D.** Incorrect: Other donors should not overhear private medical risk information.
 
-**Exam clue:** Donor risk interview must be confidential.
+**Exam clue:** Conduct sensitive donor screening in a confidential setting.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2493,20 +2493,20 @@ Suggested time: 135 minutes
 - **C.** Reduce laboratory grouping costs regardless of clinical decisions
 - **D.** Focus on the speed of blood delivery without changing clinical use
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Correct anemia, coagulopathy and avoidable blood loss**
 
-- **A.** Sahi: PBM patient-centered approach hai. Anemia treat karna, clotting optimize karna aur unnecessary blood loss reduce karna important hai.
-- **B.** Galat: Recruitment supply se related hai, clinical blood management broader hai.
-- **C.** Galat: Cost alone PBM ka primary clinical target nahi hai.
-- **D.** Galat: Transport speed PBM ka entire purpose nahi hai.
+- **A.** Correct: Patient blood management addresses anemia, bleeding risk and avoidable blood loss while using transfusion only when clinically justified.
+- **B.** Incorrect: Donor recruitment alone does not optimize anemia care or recipient transfusion decisions.
+- **C.** Incorrect: Grouping costs are not PBM's principal clinical aim.
+- **D.** Incorrect: Rapid delivery can be important but does not replace appropriate indications and prevention of blood loss.
 
-**Exam clue:** PBM treats anemia and reduces avoidable blood loss.
+**Exam clue:** PBM improves the patient's blood health and reduces avoidable transfusion.
 
 **Academic references:** [WHO patient blood management](https://www.who.int/publications/i/item/9789240035744).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2522,20 +2522,20 @@ Suggested time: 135 minutes
 - **C.** Written informed consent
 - **D.** A recipient's transfusion chart
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Written informed consent**
 
-- **A.** Galat: Inventory document stock track karta hai.
-- **B.** Galat: Tube donor authorization establish nahi karti.
-- **C.** Sahi: Donor ko process, risks aur tests samjhane ke baad signed consent record kiya jaata hai.
-- **D.** Galat: Recipient record donor consent nahi hai.
+- **A.** Incorrect: Inventory records track stock, not a donor's voluntary informed agreement.
+- **B.** Incorrect: A sample tube label is for identification, not consent.
+- **C.** Correct: Written informed consent documents the donor's voluntary agreement after relevant information is explained.
+- **D.** Incorrect: The recipient's transfusion chart does not substitute for consent from the donor.
 
-**Exam clue:** Informed donor consent precedes collection.
+**Exam clue:** Document informed agreement before donation and screening procedures.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2551,20 +2551,20 @@ Suggested time: 135 minutes
 - **C.** Maintain a validated anticoagulant-to-blood ratio
 - **D.** Correct the donor's nutritional iron deficiency during the procedure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Maintain a validated anticoagulant-to-blood ratio**
 
-- **A.** Galat: ABO antigen testing se determine hota hai.
-- **B.** Galat: Ratio infection screening replace nahi karta.
-- **C.** Sahi: Bag mein anticoagulant volume fixed hota hai. Collected blood volume controlled rahe toh ratio safe validated limit mein rehta hai.
-- **D.** Galat: Anticoagulant donor nutrition treat nahi karta.
+- **A.** Incorrect: ABO typing requires validated testing; anticoagulant ratio cannot determine blood group.
+- **B.** Incorrect: The correct ratio does not eliminate infection or replace donor and product testing.
+- **C.** Correct: A validated ratio prevents clotting and supports product quality; severe under- or overcollection can make components unsuitable for their intended use.
+- **D.** Incorrect: Collection anticoagulant does not treat nutritional iron deficiency.
 
-**Exam clue:** Collection volume affects anticoagulant ratio.
+**Exam clue:** Correct volume preserves the validated anticoagulant-to-blood ratio.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2580,20 +2580,20 @@ Suggested time: 135 minutes
 - **C.** Continue blood collection at the usual rate without assessing the donor
 - **D.** Administer an unprescribed sedative before assessing the donor's blood pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Pause or stop collection and manage the donor safely in a reclined position**
 
-- **A.** Galat: Standing se syncope aur fall injury ho sakti hai.
-- **B.** Sahi: Vasovagal reaction mein blood pressure gir sakta hai. Collection stop ya pause karke staff airway, circulation aur recovery assess karte hain.
-- **C.** Galat: Symptoms ignore karne se donor safety risk badhta hai.
-- **D.** Galat: Sedative hypotension worsen kar sakta hai aur unauthorized hai.
+- **A.** Incorrect: Standing suddenly may worsen faintness and cause a fall.
+- **B.** Correct: Pause or stop collection, recline the donor safely, assess vital signs and treat according to the donor reaction protocol.
+- **C.** Incorrect: Continuing blood removal without assessment risks worsening the reaction.
+- **D.** Incorrect: An unprescribed sedative does not address the probable vasovagal reaction and may create harm.
 
-**Exam clue:** Vasovagal reaction requires immediate donor support.
+**Exam clue:** Pallor, sweating and faintness during donation suggest a vasovagal reaction.
 
 **Academic references:** [Australian Red Cross Lifeblood donor safety](https://www.lifeblood.com.au/donors/blood-plasma-platelets/making-a-donation/prepare-and-aftercare/know-the-risks).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2609,20 +2609,20 @@ Suggested time: 135 minutes
 - **C.** Assess possible hematoma and stop the collection when indicated
 - **D.** A routine change requiring faster collection flow
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Assess possible hematoma and stop the collection when indicated**
 
-- **A.** Galat: Localized swelling hematoma suggest karta hai aur standing fall risk badha sakti hai.
-- **B.** Galat: Rapid swelling aur pain local puncture complication evaluate karne ke clues hain.
-- **C.** Sahi: Blood surrounding tissue mein leak ho toh hematoma form ho sakta hai. Collection stop karke pressure aur site assessment donor safety support karte hain.
-- **D.** Galat: Faster flow site injury worsen kar sakta hai.
+- **A.** Incorrect: An enlarging needle-site swelling suggests local bleeding rather than a typical vasovagal reaction.
+- **B.** Incorrect: The collection site needs assessment for hematoma, not blind treatment as allergy.
+- **C.** Correct: Assess for blood leaking into tissue, stop collection as indicated, manage pressure and follow the service's hematoma procedure.
+- **D.** Incorrect: Faster collection may worsen local injury.
 
-**Exam clue:** Painful enlarging swelling at donation site may be hematoma.
+**Exam clue:** Painful expanding puncture-site swelling suggests hematoma.
 
 **Academic references:** [Australian Red Cross Lifeblood donor safety](https://www.lifeblood.com.au/donors/blood-plasma-platelets/making-a-donation/prepare-and-aftercare/know-the-risks).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2638,20 +2638,20 @@ Suggested time: 135 minutes
 - **C.** Reopen the needle site
 - **D.** Lift heavy objects immediately
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Apply firm direct pressure and contact the service if bleeding persists**
 
-- **A.** Galat: Rubbing clot disturb karke bleeding badha sakta hai.
-- **B.** Sahi: Needle site se bleeding par direct pressure hemostasis help karta hai. Persistent bleeding medical assessment demand karti hai.
-- **C.** Galat: Puncture worsen hoga aur infection risk badhega.
-- **D.** Galat: Strain bleeding aur bruising worsen kar sakta hai.
+- **A.** Incorrect: Rubbing can disrupt clotting and worsen bleeding.
+- **B.** Correct: Firm direct pressure can help stop bleeding; if persistent, obtain advice from the blood service or urgent care as severity warrants.
+- **C.** Incorrect: Reopening the puncture would worsen bleeding and increase infection risk.
+- **D.** Incorrect: Heavy lifting can increase the chance of further bleeding.
 
-**Exam clue:** Direct pressure supports puncture-site hemostasis.
+**Exam clue:** Use firm direct pressure for renewed bleeding at the donation site.
 
 **Academic references:** [Australian Red Cross Lifeblood donor safety](https://www.lifeblood.com.au/donors/blood-plasma-platelets/making-a-donation/prepare-and-aftercare/know-the-risks).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2667,20 +2667,20 @@ Suggested time: 135 minutes
 - **C.** Inform only the other volunteers
 - **D.** Report illness at the next donation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Notify the blood centre promptly for appropriate tracing and assessment of the donation**
 
-- **A.** Sahi: Donation ke baad infection symptoms product safety affect kar sakte hain. Centre tracing, quarantine aur notification process decide karega.
-- **B.** Galat: Window period mein tests negative ho sakte hain.
-- **C.** Galat: Blood centre ko donation identify karne ke liye information chahiye.
-- **D.** Galat: Delayed report se unused product transfuse hone ka risk ho sakta hai.
+- **A.** Correct: Prompt notification allows the centre to assess postdonation infection information and trace or quarantine components as appropriate.
+- **B.** Incorrect: Predonation tests do not exclude every infection, particularly very recent infections.
+- **C.** Incorrect: Telling other volunteers does not enable the blood centre to manage the product.
+- **D.** Incorrect: Waiting until the next donation could delay action on blood already collected.
 
-**Exam clue:** Post-donation illness should be reported to the centre.
+**Exam clue:** Report a new illness promptly after donating.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2696,20 +2696,20 @@ Suggested time: 135 minutes
 - **C.** Collect despite the safety criterion
 - **D.** Explain the specific deferral reason confidentially and arrange appropriate return or follow-up advice
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Explain the specific deferral reason confidentially and arrange appropriate return or follow-up advice**
 
-- **A.** Galat: Confidentiality aur dignity protect karni chahiye.
-- **B.** Galat: Temporary deferral ki duration criterion-specific hoti hai.
-- **C.** Galat: Travel inconvenience safety criteria override nahi karta.
-- **D.** Sahi: Temporary deferral donor ya recipient safety ke liye hota hai. Respectful counseling donor ko understand aur follow-up karne mein help karti hai.
+- **A.** Incorrect: Public disclosure violates donor confidentiality.
+- **B.** Incorrect: Some reasons for deferral are temporary and may resolve.
+- **C.** Incorrect: Collecting despite a safety criterion can harm the donor or recipient.
+- **D.** Correct: Explain the specific reason privately and provide suitable follow-up or advice about possible future eligibility.
 
-**Exam clue:** Deferral requires respectful confidential counseling.
+**Exam clue:** A deferral should be explained respectfully and confidentially.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2725,20 +2725,20 @@ Suggested time: 135 minutes
 - **C.** Risk history serves only to establish the ABO group of a blood donor
 - **D.** A recently acquired infection may be below the test's detection threshold
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. A recently acquired infection may be below the test's detection threshold**
 
-- **A.** Galat: Anemia aur infection assay separate findings hain.
-- **B.** Galat: History recent exposure identify kar sakti hai jo test miss kare.
-- **C.** Galat: ABO typing lab test se hoti hai.
-- **D.** Sahi: Window period mein infection acquired ho sakta hai lekin marker detectable level tak nahi pahuncha. Screening aur risk history complementary hain.
+- **A.** Incorrect: Screening tests target particular infections, not all types of anemia.
+- **B.** Incorrect: A negative test cannot replace confidential risk assessment.
+- **C.** Incorrect: Risk history is about donor and recipient safety, not ABO typing.
+- **D.** Correct: A recent infection can be within a window when the marker is not yet detectable, so screening history remains valuable.
 
-**Exam clue:** Testing and history address different safety gaps.
+**Exam clue:** A nonreactive infection screen does not exclude all recent infections.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2754,20 +2754,20 @@ Suggested time: 135 minutes
 - **C.** Ignore anemia because blood can be supplied if needed
 - **D.** Timely anemia evaluation and optimization with the surgical team
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Timely anemia evaluation and optimization with the surgical team**
 
-- **A.** Galat: Anemia cause confirm hona chahiye, iron sab types mein appropriate nahi.
-- **B.** Galat: Transfusion indication patient-specific hai, automatic stocking treatment nahi hai.
-- **C.** Galat: PBM preventable anemia aur blood loss address karta hai.
-- **D.** Sahi: Preoperative anemia adverse outcomes aur transfusion need increase kar sakti hai. Team cause assess karke correction aur timing decide karti hai.
+- **A.** Incorrect: Anemia has several causes, and self-starting high-dose iron before assessment can be inappropriate.
+- **B.** Incorrect: The presence of anemia alone does not justify ordering multiple red-cell units.
+- **C.** Incorrect: Ignoring treatable anemia risks avoidable perioperative complications and transfusion.
+- **D.** Correct: Arrange timely investigation and treatment with the surgical team, allowing optimization before elective surgery when possible.
 
-**Exam clue:** PBM begins before elective surgery.
+**Exam clue:** Identify and optimize anemia before planned surgery.
 
 **Academic references:** [WHO patient blood management](https://iris.who.int/bitstream/handle/10665/380784/9789240104662-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2783,20 +2783,20 @@ Suggested time: 135 minutes
 - **C.** Cancel required clinical laboratory surveillance regardless of the patient's condition
 - **D.** Routinely repeat the same CBC at a different laboratory without a clinical indication
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Coordinate necessary tests and use validated lower-volume collection when appropriate**
 
-- **A.** Sahi: Repeated sampling se cumulative blood loss ho sakta hai. Approved small-volume tubes aur coordinated tests loss reduce kar sakte hain.
-- **B.** Galat: Overcollection unnecessary blood loss badhata hai.
-- **C.** Galat: Essential tests skip karna unsafe hai.
-- **D.** Galat: Duplicate tests avoidable sampling increase karte hain.
+- **A.** Correct: Coordinate clinically necessary tests, avoid unnecessary repeats and use validated small-volume sampling where suitable to reduce cumulative blood loss.
+- **B.** Incorrect: Overfilling tubes can invalidate required additive ratios and increases unnecessary blood removal.
+- **C.** Incorrect: Essential tests should not be withheld regardless of clinical condition.
+- **D.** Incorrect: Routine duplicate tests without indication increase blood loss without clear benefit.
 
-**Exam clue:** Minimize diagnostic blood loss without compromising essential monitoring.
+**Exam clue:** Minimize avoidable sampling while preserving clinically necessary monitoring.
 
 **Academic references:** [WHO patient blood management](https://iris.who.int/bitstream/handle/10665/380784/9789240104662-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2812,20 +2812,20 @@ Suggested time: 135 minutes
 - **C.** Both are within their ideal ranges because each is less than its target
 - **D.** Both are low-volume units requiring the same component restrictions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. The first is low volume and the second is within ideal limits**
 
-- **A.** Galat: 310 mL lower side par hai, over-collection nahi. 410 mL ideal lower limit 405 mL se above hai.
-- **B.** Sahi: The 350 mL bag ka ideal range 315–385 mL hai, isliye 310 mL cited low-volume range 233–314 mL mein hai. 450 mL bag ka ideal range 405–495 mL hai, 410 mL acceptable ideal range mein hai. Low-volume RBC use aur plasma/platelet disposition SOP ke according hoga.
-- **C.** Galat: Less than target hona enough nahi hai. Lower tolerance limit check karna zaroori hai.
-- **D.** Galat: 410 mL 450 mL target ke 10% range mein aata hai. Dono classifications same nahi hain.
+- **A.** Incorrect: A 310 mL unit is below the ideal 350 mL range, while 410 mL lies within the ideal 450 mL range.
+- **B.** Correct: The cited manual gives 315–385 mL and 405–495 mL as ideal ranges; 310 mL is low volume for 350 mL, and 410 mL is ideal for 450 mL, subject to SOP disposition.
+- **C.** Incorrect: Both being below their targets does not make them both within allowed ideal limits.
+- **D.** Incorrect: The second unit is not low volume under the cited range.
 
-**Exam clue:** Calculate each bag-specific 10% range before volume classification.
+**Exam clue:** Apply the bag-specific ideal range, then follow the blood centre's disposition procedure.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2841,20 +2841,20 @@ Suggested time: 135 minutes
 - **C.** Only platelet preparation is affected because the FFP limit is 15 minutes for this bag
 - **D.** Neither component is affected because the blood was collected within 20 minutes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. The draw exceeds the 350 mL time limits for both platelet concentrate and FFP preparation**
 
-- **A.** Sahi: Manual 350 mL bag mein platelet preparation ke liye draw 10 min se zyada aur FFP ke liye 13 min se zyada unsuitable batata hai. 14 min dono limits cross karta hai, local SOP follow karo.
-- **B.** Galat: 350 mL platelet limit shorter hai, dono limits exceeded hain.
-- **C.** Galat: Manual 15 min FFP threshold 450 mL bag ke liye hai, 350 mL ke liye 13 min.
-- **D.** Galat: Cited thresholds 10 aur 13 min hain, 20 min nahi.
+- **A.** Correct: For a 350 mL bag, the manual's platelet collection-time limit is 10 minutes and FFP limit 13 minutes; a 14-minute draw exceeds both.
+- **B.** Incorrect: Both components have limits below 14 minutes for the specified bag.
+- **C.** Incorrect: The 15-minute FFP figure pertains to the 450 mL bag in the cited manual, not the 350 mL case.
+- **D.** Incorrect: A 20-minute figure does not match these component-specific preparation limits.
 
-**Exam clue:** Use the bag-specific collection-time criteria in the cited manual.
+**Exam clue:** Use the 2023 manual's bag-specific collection-time criteria for component preparation.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2870,20 +2870,20 @@ Suggested time: 135 minutes
 - **C.** Disclose the specific donor and screening result to the camp organizers for safety
 - **D.** Explain that the reactive screen establishes the diagnosis without further referral
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Use confidential donor notification, specialist referral and product disposition**
 
-- **A.** Galat: Reactive screen aur product safety protocol symptoms se override nahi hote.
-- **B.** Sahi: Reactive screening donor ke private medical record ka part hai. Authorized team counseling, testing aur product safety manage karti hai, friend ko detail disclose nahi.
-- **C.** Galat: Public disclosure confidentiality breach hai.
-- **D.** Galat: Screening result ko appropriate confirmatory evaluation chahiye.
+- **A.** Incorrect: Being asymptomatic does not authorize release of a product with a reactive screen.
+- **B.** Correct: Manage the product under safety procedures, arrange confidential donor notification and appropriate confirmatory testing or referral.
+- **C.** Incorrect: A camp organizer is not entitled to the donor's sensitive screening result.
+- **D.** Incorrect: A reactive screening result is not by itself a confirmed diagnosis and needs appropriate follow-up.
 
-**Exam clue:** Reactive screening requires confidential follow-up and safe product handling.
+**Exam clue:** Protect confidentiality and ensure proper reactive-product disposition.
 
 **Academic references:** [India DGHS/NBTC Transfusion Medicine Technical Manual third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2899,20 +2899,20 @@ Suggested time: 135 minutes
 - **C.** Rule out all future transfusion even if the patient develops critical surgical bleeding
 - **D.** Review anemia cause, symptom burden, blood-loss risk and the transfusion indication
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Review anemia cause, symptom burden, blood-loss risk and the transfusion indication**
 
-- **A.** Galat: Transfusion adverse events aur individual thresholds matter karte hain.
-- **B.** Galat: Inflammation aur iron availability diagnostic assessment demand karte hain.
-- **C.** Galat: PBM clinically indicated transfusion ko forbid nahi karta.
-- **D.** Sahi: PBM sirf numerical Hb normalize nahi karta. Stable patient mein cause-specific anemia care aur risk-benefit assessment transfusion decisions support karti hai.
+- **A.** Incorrect: Normalizing hemoglobin by routine transfusion irrespective of clinical need is not appropriate PBM.
+- **B.** Incorrect: Diet advice alone does not replace evaluation of anemia cause, iron availability, symptoms or operative bleeding risk.
+- **C.** Incorrect: Necessary transfusion may become appropriate for major bleeding or instability; PBM does not prohibit it.
+- **D.** Correct: Review the anemia mechanism, symptoms and expected blood loss with the team, then base transfusion on the patient's clinical need.
 
-**Exam clue:** PBM balances cause-directed care and appropriate transfusion.
+**Exam clue:** PBM individualizes anemia treatment and transfusion decisions.
 
 **Academic references:** [WHO patient blood management 1](https://www.who.int/publications/i/item/9789240035744), [WHO patient blood management 2](https://iris.who.int/bitstream/handle/10665/380784/9789240104662-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2930,20 +2930,20 @@ Suggested time: 135 minutes
 - **C.** All three major blood-cell lineages equally
 - **D.** Mature lymphocytes only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Erythroid precursors**
 
-- **A.** Galat: Megakaryocyte loss platelet production affect karta hai.
-- **B.** Sahi: Pure red cell aplasia mein RBC precursor cells markedly reduced hote hain. White cell aur platelet production relatively preserved ho sakti hai.
-- **C.** Galat: Yeh broader aplastic marrow failure ka pattern ho sakta hai.
-- **D.** Galat: Yeh lymphocyte issue hai, red-cell precursor failure nahi.
+- **A.** Incorrect: Megakaryocytes produce platelets and are not selectively depleted in pure red cell aplasia.
+- **B.** Correct: PRCA selectively reduces marrow erythroid precursors, producing anemia and very low reticulocytes while other lineages may be preserved.
+- **C.** Incorrect: Global reduction of all major lineages suggests broader marrow failure rather than pure red cell aplasia.
+- **D.** Incorrect: Mature lymphocytes are not the selectively affected precursor population.
 
-**Exam clue:** PRCA selectively impairs erythropoiesis.
+**Exam clue:** PRCA primarily affects red-cell precursor production.
 
 **Academic references:** [Pure red cell aplasia review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6142432/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2959,20 +2959,20 @@ Suggested time: 135 minutes
 - **C.** Fragmented erythrocytes circulating after microvascular mechanical injury
 - **D.** Perinuclear iron-containing granules in erythroblasts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Perinuclear iron-containing granules in erythroblasts**
 
-- **A.** Galat: Yeh hypersegmented neutrophil describe karta hai.
-- **B.** Galat: Platelets normally nucleus nahi rakhte.
-- **C.** Galat: Yeh schistocytes describe karta hai.
-- **D.** Sahi: Abnormal mitochondrial iron deposits nucleus ke around ring form karte hain. Yeh abnormal erythroid precursor finding hai.
+- **A.** Incorrect: Excessively segmented neutrophils are a different morphology, often associated with megaloblastic changes.
+- **B.** Incorrect: Mature platelets lack nuclei, so this description does not define a ring sideroblast.
+- **C.** Incorrect: Circulating fragments are schistocytes, not iron-loaded marrow precursors.
+- **D.** Correct: Ring sideroblasts are erythroblasts with iron accumulated in mitochondria around the nucleus, demonstrated by appropriate staining.
 
-**Exam clue:** Ring sideroblast has perinuclear mitochondrial iron.
+**Exam clue:** Ring sideroblasts have iron-containing granules arranged around the erythroblast nucleus.
 
 **Academic references:** [Acquired sideroblastic anemia review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9498732/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2988,20 +2988,20 @@ Suggested time: 135 minutes
 - **C.** Periodic acid-Schiff alone
 - **D.** Ziehl-Neelsen stain
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Perls Prussian blue stain**
 
-- **A.** Sahi: Perls reaction ferric iron blue stain karti hai. Marrow iron aur sideroblasts assess karne mein helpful hai.
-- **B.** Galat: Bacteria ko Gram reaction se categorize karta hai.
-- **C.** Galat: PAS carbohydrates aur glycogen highlight karta hai, specific marrow iron stain nahi.
-- **D.** Galat: Yeh acid-fast organisms detect karne mein use hota hai.
+- **A.** Correct: Perls Prussian blue demonstrates stored iron, including iron granules in marrow erythroid cells.
+- **B.** Incorrect: Gram stain helps identify bacterial morphology and staining properties.
+- **C.** Incorrect: Periodic acid-Schiff detects carbohydrate-rich structures rather than the specific iron stain.
+- **D.** Incorrect: Ziehl-Neelsen is used to identify acid-fast organisms, not marrow iron.
 
-**Exam clue:** Perls stain demonstrates ferric iron.
+**Exam clue:** Perls Prussian blue is the classic marrow iron stain.
 
 **Academic references:** [GFHC Perls stain guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9318570/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3017,20 +3017,20 @@ Suggested time: 135 minutes
 - **C.** Heme synthesis
 - **D.** Production of intrinsic factor only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Heme synthesis**
 
-- **A.** Galat: Lead-related anemia ka primary mechanism platelet adhesion defect nahi hai.
-- **B.** Galat: Yeh lead-induced impaired Hb formation explain nahi karta.
-- **C.** Sahi: Lead heme synthesis ke enzymes inhibit kar sakta hai. Hb formation disturb hoti hai aur anemia develop ho sakti hai.
-- **D.** Galat: Intrinsic factor deficiency B12 malabsorption cause karti hai.
+- **A.** Incorrect: Lead-related anemia is not limited to platelet adhesion.
+- **B.** Incorrect: Vitamin K activation is relevant to clotting-factor synthesis rather than the main lead anemia mechanism.
+- **C.** Correct: Lead interferes with enzymes of heme production and may shorten red-cell survival, contributing to anemia.
+- **D.** Incorrect: Intrinsic factor enables B12 absorption and is not the defining lead toxicity pathway.
 
-**Exam clue:** Lead can disrupt heme synthesis.
+**Exam clue:** Lead can impair heme synthesis.
 
 **Academic references:** [ATSDR archived diagnostic and physiological assessment](https://archive.cdc.gov/www_atsdr_cdc_gov/csem/leadtoxicity/physiological_effects.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3046,20 +3046,20 @@ Suggested time: 135 minutes
 - **C.** Polycythemia vera
 - **D.** Essential thrombocythemia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Diamond-Blackfan anemia**
 
-- **A.** Galat: Yeh platelet count reduction ka immune disorder hai.
-- **B.** Sahi: Diamond-Blackfan anemia inherited marrow disorder hai. Infancy mein erythroid production fail hone se anemia aur pallor develop ho sakte hain.
-- **C.** Galat: Yeh red cells ke excess production ka clonal disorder hai.
-- **D.** Galat: Yeh clonal platelet overproduction disorder hai.
+- **A.** Incorrect: Immune thrombocytopenia affects platelets rather than selectively failing infant red-cell production.
+- **B.** Correct: Diamond-Blackfan anemia is an inherited marrow failure syndrome commonly presenting early in life with reduced erythroid production.
+- **C.** Incorrect: Polycythemia vera causes excess red cells rather than congenital red-cell aplasia.
+- **D.** Incorrect: Essential thrombocythemia involves excessive platelets, not selective infant erythroid failure.
 
-**Exam clue:** Diamond-Blackfan anemia commonly presents in infancy.
+**Exam clue:** Diamond-Blackfan anemia causes early selective red-cell production failure.
 
 **Academic references:** [MedlinePlus Diamond-Blackfan anemia](https://medlineplus.gov/genetics/condition/diamond-blackfan-anemia/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3075,20 +3075,20 @@ Suggested time: 135 minutes
 - **C.** ALAS2
 - **D.** PKLR
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. ALAS2**
 
-- **A.** Galat: HBB beta globin encode karta hai, thalassemia aur structural Hb variants se related hai.
-- **B.** Galat: F9 factor IX encode karta hai aur hemophilia B se associated hai.
-- **C.** Sahi: ALAS2 erythroid mitochondria mein heme synthesis ka initial enzyme encode karta hai. Variant se heme production aur iron incorporation disturb ho sakti hai.
-- **D.** Galat: PKLR pyruvate kinase encode karta hai, inherited enzyme-related hemolysis se associated hai.
+- **A.** Incorrect: HBB encodes beta-globin and is involved in hemoglobinopathies.
+- **B.** Incorrect: F9 encodes factor IX; pathogenic variants are associated with hemophilia B.
+- **C.** Correct: ALAS2 encodes the erythroid-specific first enzyme of heme synthesis and is classically implicated in X-linked sideroblastic anemia.
+- **D.** Incorrect: PKLR encodes red-cell/liver pyruvate kinase, a glycolysis enzyme.
 
-**Exam clue:** ALAS2 variants cause classic X-linked sideroblastic anemia.
+**Exam clue:** ALAS2 is a classic gene for X-linked sideroblastic anemia.
 
 **Academic references:** [MedlinePlus ALAS2 and X-linked sideroblastic anemia](https://medlineplus.gov/genetics/gene/alas2/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3104,20 +3104,20 @@ Suggested time: 135 minutes
 - **C.** Persistent autoimmune inflammatory disease
 - **D.** A healed congenital external-ear anomaly without inflammatory disease
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Persistent autoimmune inflammatory disease**
 
-- **A.** Galat: Brief uncomplicated injury usually chronic inflammation anemia ka setting nahi hai.
-- **B.** Galat: Vision refractive defect systemic inflammatory anemia cause nahi karta.
-- **C.** Sahi: Chronic inflammatory signals RBC production aur iron availability affect kar sakte hain. Underlying autoimmune disease ek recognized setting hai.
-- **D.** Galat: Structural ear anomaly anemia of inflammation ka common cause nahi.
+- **A.** Incorrect: A healed simple ankle sprain does not normally create the persistent systemic inflammatory setting described.
+- **B.** Incorrect: Stable refractive error is unrelated to chronic inflammatory anemia.
+- **C.** Correct: Long-lasting systemic autoimmune inflammation can restrict iron availability and suppress red-cell production.
+- **D.** Incorrect: A healed external-ear anomaly without inflammation is not the usual setting.
 
-**Exam clue:** Chronic inflammatory conditions can cause anemia.
+**Exam clue:** Chronic systemic inflammation can limit erythropoiesis and available iron.
 
 **Academic references:** [NIDDK anemia of inflammation](https://www.niddk.nih.gov/health-information/blood-diseases/anemia-inflammation-chronic-disease).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3133,20 +3133,20 @@ Suggested time: 135 minutes
 - **C.** Human papillomavirus
 - **D.** Parvovirus B19
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Parvovirus B19**
 
-- **A.** Galat: HAV acute liver infection cause karta hai.
-- **B.** Galat: Rabies neuronal infection se related hai, classic cause PRCA nahi.
-- **C.** Galat: HPV mainly epithelial infection se related hai.
-- **D.** Sahi: B19 erythroid progenitor cells infect kar sakta hai. Immunocompromised patients persistent infection se PRCA develop kar sakte hain.
+- **A.** Incorrect: Hepatitis A primarily causes acute liver infection and is not the classic virus associated with this mechanism.
+- **B.** Incorrect: Rabies primarily affects the nervous system.
+- **C.** Incorrect: Human papillomavirus infects epithelial tissues and is not the usual cause of persistent erythroid suppression.
+- **D.** Correct: Parvovirus B19 infects erythroid precursors and may cause persistent aplasia in immunocompromised patients.
 
-**Exam clue:** B19 targets erythroid precursors.
+**Exam clue:** Parvovirus B19 can suppress red-cell precursor production.
 
 **Academic references:** [Pure red cell aplasia review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6142432/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3162,20 +3162,20 @@ Suggested time: 135 minutes
 - **C.** Alcohol-related sideroblastic change is a potentially reversible cause to assess
 - **D.** Classify all patients with ring sideroblasts as having an inherited disease
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Alcohol-related sideroblastic change is a potentially reversible cause to assess**
 
-- **A.** Galat: Sideroblastic anemia mein iron loading ho sakti hai, iron automatically indicated nahi.
-- **B.** Galat: Clinical team ko underlying cause identify karna hoga.
-- **C.** Sahi: Alcohol erythroid heme synthesis disturb kar sakta hai. Medication, nutrient aur clonal causes ke saath exposure history investigate karo.
-- **D.** Galat: Acquired aur hereditary dono causes possible hain.
+- **A.** Incorrect: Ring sideroblasts contain excess misplaced intracellular iron, so iron should not be given automatically without assessing status.
+- **B.** Incorrect: Alcohol exposure does not exclude other medicines, nutritional issues or clonal disorders.
+- **C.** Correct: Alcohol-related changes may improve if the causal exposure is addressed; investigate the full differential and nutritional status.
+- **D.** Incorrect: Ring sideroblasts may occur with acquired as well as inherited disorders.
 
-**Exam clue:** Review potentially reversible exposures when ring sideroblasts are found.
+**Exam clue:** Alcohol can cause potentially reversible sideroblastic change.
 
 **Academic references:** [Acquired sideroblastic anemia review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9498732/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3191,20 +3191,20 @@ Suggested time: 135 minutes
 - **C.** Loss of vitamin K-dependent clotting factors
 - **D.** Citrate-related calcium chelation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Interference with pyridoxine-dependent heme synthesis in erythroid precursors**
 
-- **A.** Galat: Intrinsic factor B12 absorption se related hai, isoniazid B6 interaction different hai.
-- **B.** Sahi: Isoniazid vitamin B6 metabolism interfere kar sakta hai. Heme synthesis ke enzyme ko pyridoxine cofactor chahiye.
-- **C.** Galat: Isoniazid ka classic nutrient association B6 hai.
-- **D.** Galat: Yeh citrate-related procedure reaction hai.
+- **A.** Incorrect: Isoniazid's association with sideroblastic anemia is not mainly due to intrinsic-factor deficiency.
+- **B.** Correct: Isoniazid can interfere with pyridoxine metabolism; active vitamin B6 supports an enzyme in erythroid heme synthesis, so discuss evaluation and appropriate management.
+- **C.** Incorrect: Vitamin K-related factor deficiency causes bleeding rather than this heme-production mechanism.
+- **D.** Incorrect: Citrate-related calcium binding is unrelated to the described medicine effect.
 
-**Exam clue:** Isoniazid can interfere with pyridoxine-dependent heme synthesis.
+**Exam clue:** Isoniazid can affect vitamin B6-dependent heme synthesis.
 
 **Academic references:** [Acquired sideroblastic anemia review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9498732/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3220,20 +3220,20 @@ Suggested time: 135 minutes
 - **C.** Urine protein dipstick
 - **D.** Fasting glucose
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. A validated blood lead concentration measurement**
 
-- **A.** Sahi: Blood lead level exposure assessment ka direct test hai. CBC aur symptoms nonspecific ho sakte hain, occupational history communicate karo.
-- **B.** Galat: Yeh lead body burden quantify nahi karta.
-- **C.** Galat: Proteinuria kidney issue assess kar sakti hai, lead concentration establish nahi karti.
-- **D.** Galat: Glucose metabolic assessment hai, lead measurement nahi.
+- **A.** Correct: A validated blood lead level is the direct, appropriate test of lead exposure; arrange clinical assessment and exposure management.
+- **B.** Incorrect: Platelet aggregation does not measure a lead burden.
+- **C.** Incorrect: Urine protein is nonspecific and cannot establish lead exposure.
+- **D.** Incorrect: Fasting glucose assesses blood sugar, not lead concentration.
 
-**Exam clue:** Blood lead measurement is more specific than smear alone.
+**Exam clue:** Measure blood lead to evaluate suspected clinically significant exposure.
 
 **Academic references:** [ATSDR archived diagnostic and physiological assessment](https://archive.cdc.gov/www_atsdr_cdc_gov/csem/leadtoxicity/diagnostic_testing.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3249,20 +3249,20 @@ Suggested time: 135 minutes
 - **C.** Serum cholesterol alone
 - **D.** Serum copper and appropriate copper-status evaluation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Serum copper and appropriate copper-status evaluation**
 
-- **A.** Galat: Vitamin K coagulation factor synthesis se related hai, this combination explain nahi karta.
-- **B.** Galat: Sodium water balance assess karta hai, copper-related marrow pattern nahi.
-- **C.** Galat: Lipid panel anemia-neutropenia cause clarify nahi karta.
-- **D.** Sahi: Copper deficiency hematologic aur neurologic symptoms cause kar sakti hai. Malabsorptive surgery risk factor hai, copper evaluation warranted hai.
+- **A.** Incorrect: Vitamin K chiefly supports coagulation and does not explain this combination as well as copper deficiency.
+- **B.** Incorrect: Serum sodium alone cannot diagnose a trace-element problem.
+- **C.** Incorrect: Cholesterol does not assess copper stores or related marrow findings.
+- **D.** Correct: Copper deficiency after malabsorptive surgery can produce anemia, neutropenia and neurological impairment even when B12 is adequate.
 
-**Exam clue:** Copper deficiency may mimic B12-related neurological changes.
+**Exam clue:** Consider copper deficiency with cytopenias and neurological findings after malabsorptive surgery.
 
 **Academic references:** [Copper deficiency clinical studies 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12040334/), [Copper deficiency clinical studies 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7167525/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3278,20 +3278,20 @@ Suggested time: 135 minutes
 - **C.** Chest-wall lipoma
 - **D.** Thymoma
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Thymoma**
 
-- **A.** Galat: Pleural fluid itself classic PRCA association nahi hai.
-- **B.** Galat: Old fracture marrow-lineage selective aplasia explain nahi karta.
-- **C.** Galat: Superficial lipoma erythroid aplasia ka typical associated tumor nahi hai.
-- **D.** Sahi: Thymoma thymus tumor hai jo autoimmune disorders aur PRCA se associated ho sakta hai. Specialist chest evaluation consider kar sakta hai.
+- **A.** Incorrect: Pleural effusion is fluid in the pleural space and is not the classic associated disorder.
+- **B.** Incorrect: A healed rib fracture is not the usual cause of acquired selective marrow aplasia.
+- **C.** Incorrect: A chest-wall lipoma does not have the classic association with PRCA.
+- **D.** Correct: Thymoma has a recognized association with acquired pure red cell aplasia and may warrant investigation.
 
-**Exam clue:** Acquired PRCA can be associated with thymoma.
+**Exam clue:** An acquired PRCA workup may include evaluation for thymoma.
 
 **Academic references:** [Pure red cell aplasia review 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6142432/), [Pure red cell aplasia review 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC3981205/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3307,20 +3307,20 @@ Suggested time: 135 minutes
 - **C.** Recovery from inflammation cannot improve anemia without red-cell transfusion
 - **D.** High-dose folate supplementation is the only effective treatment for this anemia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Controlling the underlying condition may improve erythropoiesis and iron availability**
 
-- **A.** Sahi: Inflammatory signals kam honge toh iron availability aur marrow response improve ho sakti hai. Persistent anemia ke additional causes bhi review karo.
-- **B.** Galat: Inflammatory signals erythropoiesis disturb kar sakte hain.
-- **C.** Galat: Underlying disease treatment se improvement possible hai, transfusion automatic nahi.
-- **D.** Galat: Folate deficiency alag cause hai aur supplement universal treatment nahi hai.
+- **A.** Correct: Controlling inflammation can reduce inflammatory suppression of erythropoiesis and help restore iron availability, although other causes may coexist.
+- **B.** Incorrect: Inflammation can affect marrow response and iron regulation through cytokines and hepcidin.
+- **C.** Incorrect: Improvement may occur without transfusion when the underlying cause is addressed.
+- **D.** Incorrect: Folate only helps folate deficiency and is not the sole treatment for anemia of inflammation.
 
-**Exam clue:** Treat the underlying inflammatory condition when possible.
+**Exam clue:** Treating the underlying inflammation may improve anemia.
 
 **Academic references:** [NIDDK anemia of inflammation](https://www.niddk.nih.gov/health-information/blood-diseases/anemia-inflammation-chronic-disease).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3336,20 +3336,20 @@ Suggested time: 135 minutes
 - **C.** Label the patient as permanently resistant without evaluating iron status and inflammation
 - **D.** Discontinue all anemia-related laboratory monitoring for the duration of dialysis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Review potentially reversible causes such as iron deficiency and inflammation with the renal team**
 
-- **A.** Galat: Excessive dose harms ka risk badha sakti hai.
-- **B.** Sahi: ESA response kam ho toh iron availability, infection/inflammation aur other anemia causes evaluate kiye jaate hain. Dose independently escalate mat karo.
-- **C.** Galat: Reversible factors identify karna zaroori hai.
-- **D.** Galat: Hemoglobin trend aur iron monitoring treatment decisions ke liye important hain.
+- **A.** Incorrect: Repeated automatic dose escalation without evaluation can increase treatment risks.
+- **B.** Correct: Review iron availability, inflammation and other reversible causes with the renal team before further ESA decisions.
+- **C.** Incorrect: ESA hyporesponsiveness may be transient or treatable and should not be declared permanent without assessment.
+- **D.** Incorrect: Ongoing appropriate anemia monitoring is necessary in dialysis.
 
-**Exam clue:** Investigate reversible ESA hyporesponsiveness.
+**Exam clue:** Evaluate reversible causes of ESA hyporesponsiveness.
 
 **Academic references:** [KDIGO 2026 CKD anemia guideline](https://kdigo.org/wp-content/uploads/2026/01/KDIGO-2026-Anemia-in-CKD-Guideline.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3365,20 +3365,20 @@ Suggested time: 135 minutes
 - **C.** Lead exposure is excluded whenever stippling is absent
 - **D.** Absence of stippling does not rule out lead toxicity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Absence of stippling does not rule out lead toxicity**
 
-- **A.** Galat: Yeh finding copper deficiency diagnose nahi karti.
-- **B.** Galat: Specific blood lead measurement useful ho sakti hai.
-- **C.** Galat: Smear alone reliable exclusion nahi hai.
-- **D.** Sahi: Basophilic stippling kuch lead-exposed patients mein dikh sakta hai par sensitivity limited hai. Blood lead testing clinical context ke according needed hai.
+- **A.** Incorrect: Absent stippling is not diagnostic of copper deficiency.
+- **B.** Incorrect: A normal blood smear does not exclude lead exposure; targeted testing remains useful.
+- **C.** Incorrect: Stippling is neither universally present nor specific for lead toxicity.
+- **D.** Correct: A blood lead measurement and exposure assessment are needed when suspicion is significant, even without stippling.
 
-**Exam clue:** Normal smear does not exclude lead toxicity.
+**Exam clue:** Absence of basophilic stippling does not exclude lead toxicity.
 
 **Academic references:** [ATSDR archived diagnostic and physiological assessment](https://archive.cdc.gov/www_atsdr_cdc_gov/csem/leadtoxicity/diagnostic_testing.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3394,20 +3394,20 @@ Suggested time: 135 minutes
 - **C.** Possible ESA-associated PRCA requiring specialist-directed discontinuation and workup
 - **D.** Assume isolated anemia indicates iron overload and arrange immediate therapeutic phlebotomy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Possible ESA-associated PRCA requiring specialist-directed discontinuation and workup**
 
-- **A.** Galat: Stable other lineages selective erythroid problem exclude nahi karti.
-- **B.** Galat: Effective response mein erythropoiesis improve honi chahiye, profound reticulocyte fall expected nahi.
-- **C.** Sahi: Selective erythroid failure aur low reticulocytes PRCA suggest kar sakte hain. KDIGO 2026 suspected ESA-related PRCA mein ESA discontinue aur specialist review support karta hai.
-- **D.** Galat: Anemic patient mein phlebotomy without diagnosis harmful ho sakti hai.
+- **A.** Incorrect: Preserved other cell lines with severe isolated anemia does not establish general marrow recovery.
+- **B.** Incorrect: A profound reticulocyte fall is not the desired ESA response and should not prompt automatic dose escalation.
+- **C.** Correct: Rapid isolated anemia with very low reticulocytes raises concern for ESA-associated pure red cell aplasia; arrange urgent specialist workup and directed discontinuation rather than simply switching or increasing ESA.
+- **D.** Incorrect: Iron overload does not explain this pattern sufficiently and phlebotomy could aggravate the anemia.
 
-**Exam clue:** ESA-treated selective erythroid failure may indicate PRCA.
+**Exam clue:** Severe isolated anemia and reticulocytopenia during ESA treatment warrant PRCA evaluation.
 
 **Academic references:** [KDIGO 2026 CKD anemia guideline](https://kdigo.org/wp-content/uploads/2026/01/KDIGO-2026-Anemia-in-CKD-Guideline.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3423,20 +3423,20 @@ Suggested time: 135 minutes
 - **C.** Exclude trace-element deficiency because the patient is already using high-dose zinc supplements
 - **D.** Attribute the anemia and marrow morphology to isolated vitamin K deficiency without further testing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Copper deficiency can resemble a myelodysplastic disorder and is potentially correctable**
 
-- **A.** Sahi: Zinc excess copper absorption reduce karta hai. Copper deficiency mein marrow vacuolization aur dysplastic-like changes mil sakte hain, so nutrient assessment useful hai.
-- **B.** Galat: Nonclonal nutritional mimics possible hain.
-- **C.** Galat: Excess zinc copper deficiency ka cause ho sakta hai.
-- **D.** Galat: Vitamin K deficiency primarily coagulation factors affect karti hai.
+- **A.** Correct: Excess zinc can hinder intestinal copper absorption; copper deficiency may produce reversible cytopenias and marrow changes resembling MDS.
+- **B.** Incorrect: Dysplasia can occur with nutrient deficiencies, so morphology alone does not establish an irreversible clonal disease.
+- **C.** Incorrect: High-dose zinc can increase, rather than exclude, risk of copper depletion.
+- **D.** Incorrect: Vitamin K affects clotting-factor activity and does not adequately explain this marrow pattern.
 
-**Exam clue:** Copper deficiency is a reversible MDS mimic.
+**Exam clue:** High-dose zinc can cause copper deficiency that mimics MDS.
 
 **Academic references:** [Copper deficiency clinical studies 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12040334/), [Copper deficiency clinical studies 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7167525/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3452,20 +3452,20 @@ Suggested time: 135 minutes
 - **C.** Exclude medication-related or toxic etiologies once ring sideroblasts are identified
 - **D.** Classify the case as SF3B1-mutated MDS on the ring sideroblast finding alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. The finding requires integration of clinical history, genetics and other marrow findings**
 
-- **A.** Galat: Iron deposits dysfunctional heme formation ko reflect karte hain, with possible iron loading.
-- **B.** Sahi: Ring sideroblasts MDS-associated ho sakte hain par drug, alcohol aur trace nutrient causes bhi possible hain. Single morphological finding cause prove nahi karti.
-- **C.** Galat: Toxic exposure actually differential mein relevant hai.
-- **D.** Galat: Mutation absent bhi ho sakti hai aur non-neoplastic causes documented hain.
+- **A.** Incorrect: Ring sideroblasts indicate misplaced intracellular iron, not proof of depleted total iron stores.
+- **B.** Correct: Integrate ring sideroblast morphology with medicines, toxins, nutrition, genetics and other marrow findings before classifying disease.
+- **C.** Incorrect: Drug-related and toxic causes remain possible.
+- **D.** Incorrect: The SF3B1 genetic subtype requires appropriate diagnostic assessment; morphology alone cannot prove a specific mutation.
 
-**Exam clue:** Ring sideroblasts are not specific to one etiology.
+**Exam clue:** Ring sideroblasts are a finding, not a diagnosis on their own.
 
 **Academic references:** [GFHC Perls stain guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9318570/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3481,19 +3481,19 @@ Suggested time: 135 minutes
 - **C.** Proceed after checking oral tolerance, irrespective of the recent stroke
 - **D.** Substitute vitamin K without reassessing the underlying renal anemia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Clarify the HIF-PHI order in view of the recent cardiovascular event**
 
-- **A.** Sahi: HIF-PHI anemia treatment option ho sakta hai par guideline recent cardiovascular event mein use avoid karne ko kehti hai. Renal team alternative risk-benefit review kare.
-- **B.** Galat: Dose escalation adverse risk badha sakti hai.
-- **C.** Galat: Oral route cardiovascular risk eliminate nahi karti.
-- **D.** Galat: Vitamin K anemia treatment ya recent stroke safety issue solve nahi karta.
+- **A.** Correct: KDIGO 2026 advises caution with HIF-PHI therapy around cardiovascular events, including stroke; a recent stroke calls for renal-team review before initiation or continuation.
+- **B.** Incorrect: Faster hemoglobin increase does not remove the cardiovascular safety concern.
+- **C.** Incorrect: Oral tolerance alone cannot determine whether the proposed therapy is appropriate after a recent stroke.
+- **D.** Incorrect: Vitamin K is not a substitute for appropriate CKD anemia evaluation and treatment.
 
-**Exam clue:** KDIGO 2026 cautions against HIF-PHI with recent cardiovascular events.
+**Exam clue:** A recent stroke requires review of proposed HIF-PHI therapy under KDIGO 2026.
 
 **Academic references:** [KDIGO 2026 CKD anemia guideline](https://kdigo.org/wp-content/uploads/2026/01/KDIGO-2026-Anemia-in-CKD-Guideline.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
