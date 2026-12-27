@@ -171,10 +171,24 @@ def verify_ambient_cards(page,selector,count,distinct=True):
         finally:
             page.evaluate("preference=>SarkariPeThemes.set(preference)",previous)
 
+def verify_video_row_geometry(row):
+    icon=row.locator(".video-watch-link > .youtube-play-icon")
+    title=row.locator(".video-watch-link > .video-watch-title")
+    expect(icon).to_have_count(1)
+    expect(title).to_be_visible()
+    assert title.inner_text().strip()
+    ib,tb,wb=icon.bounding_box(),title.bounding_box(),row.locator(".video-watch-link").bounding_box()
+    assert 18<=ib["width"]<=22 and 12<=ib["height"]<=16, (ib,tb,wb)
+    assert tb["width"]>20 and tb["x"]>=ib["x"]+ib["width"], (ib,tb,wb)
+    assert tb["x"]+tb["width"]<=wb["x"]+wb["width"]+2, (ib,tb,wb)
+    assert row.locator(".video-done-toggle").bounding_box()["height"]>=44
+    assert row.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
+
 def verify_compact_theory_card(page):
     card=page.locator("#content .tracked-resource-card[data-resource-kind=theory]").filter(has=page.locator('a[href*="Day-01-Complete-Respiratory-Anatomy-Physiology.md"]'))
     expect(card).to_have_count(1)
     expect(card.locator(".resource-question-count [data-role=theory-count]")).to_have_text("1 theory topic")
+    expect(card.locator(".file-card [data-role=type][data-kind=theory]")).to_have_count(0)
     expect(card.locator(".resource-question-count [data-kind=video-theory]")).to_be_visible()
     expect(card.locator(".resource-question-count [data-kind=video-mcq]")).to_be_visible()
     expect(card.locator(".tracked-resource-status [data-role=status]")).to_have_text("Not started")
@@ -445,6 +459,7 @@ def verify_video_folders(page):
         assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")==saved_before
 
         expect(topic.locator(f'.video-item-labels .study-tag[data-kind="video-{kind}"]').first).to_be_visible()
+        verify_video_row_geometry(topic.locator(".progress-video-item").first)
         expect(folder.locator('a[href*="youtube.com/results"]')).to_have_count(0)
         expect(folder.locator(".progress-video-discovery,.video-evidence-note")).to_have_count(0)
         expect(folder.get_by_text("Existing topic-linked reference",exact=False)).to_have_count(0)
@@ -1712,6 +1727,7 @@ try:
         expect(videos).not_to_have_attribute("open","")
         videos.locator(":scope > summary").click()
         expect(videos.locator(".video-watch-link").first).to_be_visible()
+        verify_video_row_geometry(videos.locator(".progress-video-item").first)
         videos.locator(":scope > summary").click()
         expect(page.locator("#sections [aria-current=page]")).to_contain_text("Theory")
         expect(page.locator("#sections [aria-current=page] [data-role=theory-count]")).to_be_visible()
@@ -1786,6 +1802,10 @@ try:
                 mobile.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/Concepts/"}))
                 ready(mobile)
                 verify_compact_theory_card(mobile)
+                mobile.locator("#reader-concept-videos > summary").tap()
+                verify_video_row_geometry(mobile.locator("#reader-concept-videos .progress-video-item").first)
+                no_overflow(mobile)
+                mobile.locator("#reader-concept-videos > summary").tap()
                 no_overflow(mobile)
                 mobile.evaluate("v=>{if(v===null)localStorage.removeItem('nursing-last');else localStorage.setItem('nursing-last',v)}",restore_last)
                 mobile.goto(base)
