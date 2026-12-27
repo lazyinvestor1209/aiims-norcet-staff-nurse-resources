@@ -72,7 +72,6 @@ lucide-react/dist/esm/icons/panel-left-close.js:
 lucide-react/dist/esm/icons/panel-left-open.js:
 lucide-react/dist/esm/icons/play.js:
 lucide-react/dist/esm/icons/search.js:
-lucide-react/dist/esm/icons/stethoscope.js:
 lucide-react/dist/esm/icons/x.js:
 lucide-react/dist/esm/lucide-react.js:
   /**
