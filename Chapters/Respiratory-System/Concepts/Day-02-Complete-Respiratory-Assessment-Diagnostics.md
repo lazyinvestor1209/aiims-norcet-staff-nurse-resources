@@ -381,7 +381,7 @@ pH high, HCO₃⁻ high. **Answer: Metabolic alkalosis**.
 | **FVC** | Total volume of air that can be forcibly breathed out after full inspiration |
 | **FEV₁** | Volume exhaled in the first second of forced expiration |
 | **FEV₁/FVC** | Proportion of total forced expiratory volume exhaled during the first second |
-| **PEF** | Forced expiration ke dauran **peak flow** |
+| **PEF** | **Peak flow** during forced expiration |
 
 <a name="ratio-calculate-karna"></a>
 
