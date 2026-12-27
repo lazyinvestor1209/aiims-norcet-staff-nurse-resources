@@ -1,0 +1,402 @@
+[
+  {
+    "id": "NM08-141",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Joint stroke rehabilitation for communication need",
+    "stem": "During inpatient stroke rehabilitation, a patient's significant communication difficulty limits participation in separate physiotherapy sessions. What adaptation does NICE NG236 give as an example of supporting the person's needs?",
+    "opts": [
+      "Arrange joint speech and language therapy and physiotherapy sessions when appropriate",
+      "Exclude the patient from mobility practice until speech fully returns",
+      "Require all communication to be in writing even when reading is impaired",
+      "Stop multidisciplinary therapy because one discipline is difficult"
+    ],
+    "rationales": [
+      "NICE advises making special arrangements for cognitive or communication needs and specifically gives joint speech and language therapy and physiotherapy as an example. This can help the patient participate meaningfully in movement goals.",
+      "Communication difficulty should not automatically remove access to physical rehabilitation.",
+      "Written communication may be inaccessible for some patients and must be individualized.",
+      "Coordination between disciplines can support participation rather than stopping treatment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations"
+  },
+  {
+    "id": "NM08-142",
+    "d": "E",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Stroke orthoptist assessment before discharge",
+    "stem": "A hospitalised patient recovering from stroke has not been able to receive the recommended specialist orthoptist assessment before discharge. What follow-up should be arranged according to NICE NG236?",
+    "opts": [
+      "An urgent outpatient orthoptist appointment",
+      "No assessment unless the patient becomes completely blind",
+      "A routine appointment several years later",
+      "Only a hearing test with no visual assessment"
+    ],
+    "rationales": [
+      "NICE recommends an early specialist orthoptist assessment in hospital after stroke, or an urgent outpatient appointment if it cannot be completed before discharge. Visual difficulties can affect safe rehabilitation and daily living.",
+      "Partial field or eye movement problems can be important even when vision is not completely lost.",
+      "Delaying years may adversely affect recovery and safety.",
+      "Hearing assessment does not replace specialist visual evaluation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations"
+  },
+  {
+    "id": "NM08-143",
+    "d": "D",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Seated ischial pressure injury tilt",
+    "stem": "A wheelchair user has an existing ischial pressure injury and is assessed for an individualized seated care plan. The clinician selects a tilt-in-space strategy to reduce pressure at the ischial tuberosities. According to the 2026 International Guideline, what minimum tilt is described for clinically significant pressure reduction at this location?",
+    "opts": [
+      "30 degrees",
+      "5 degrees",
+      "10 degrees",
+      "No tilt; fully erect positioning is always preferable"
+    ],
+    "rationales": [
+      "The guideline describes at least 30 degrees of tilt to achieve a clinically meaningful reduction in pressure at the ischial tuberosities. Foot support, posture, skin response and individual seating specialist assessment remain necessary.",
+      "A small five-degree tilt is below the cited threshold.",
+      "Ten degrees is below the cited threshold.",
+      "Fully erect seating on an ischial injury can increase pressure and is not universally appropriate."
+    ],
+    "src": "https://www.internationalguideline.com/seating"
+  },
+  {
+    "id": "NM08-144",
+    "d": "M",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Progressive sitting after flap and skin monitoring",
+    "stem": "A patient with an ischial pressure injury chooses a progressive sitting plan under a seating specialist. After each session, the nurse assesses the wound and surrounding skin. What should determine a change in subsequent sitting duration?",
+    "opts": [
+      "Individual tissue response, including improvement or deterioration after sitting",
+      "A fixed increase in time irrespective of new wound deterioration",
+      "The chair color rather than tissue tolerance",
+      "Only the date of purchase of the seating cushion"
+    ],
+    "rationales": [
+      "The 2026 guideline advises checking skin and wound responses after each sitting period and modifying the schedule according to tolerance and tissue status. The aim is to support activity without worsening injury.",
+      "A fixed increase despite deterioration can be harmful.",
+      "Appearance of the equipment does not determine tissue tolerance.",
+      "Equipment age may matter for condition but does not replace assessment."
+    ],
+    "src": "https://www.internationalguideline.com/seating"
+  },
+  {
+    "id": "NM08-145",
+    "d": "M",
+    "chapter": "Nursing-Foundations",
+    "topic": "Pressure injury assessment obesity skin folds",
+    "stem": "A patient with obesity has inflammation and moisture damage in deep abdominal folds. The nurse is assessing possible pressure and moisture-related skin disorders. What point is highlighted in the 2026 skin assessment guideline?",
+    "opts": [
+      "Deep skin folds can develop intertriginous dermatitis and maceration, and skin changes require differentiation from pressure injury",
+      "All skin fold inflammation is automatically a Stage 4 pressure injury",
+      "Moist skin folds cannot develop skin injury",
+      "Fungal or bacterial problems cannot occur in a skin fold"
+    ],
+    "rationales": [
+      "The guideline describes maceration and intertriginous dermatitis among obesity-related skin concerns. Evaluate the cause and contributing pressure, moisture and infection risk rather than classifying every lesion identically.",
+      "Staging requires a confirmed pressure injury and appropriate assessment; inflammation alone does not establish full-thickness loss.",
+      "Moisture can damage vulnerable skin.",
+      "Folds may provide conditions that increase fungal or bacterial infection risk."
+    ],
+    "src": "https://www.internationalguideline.com/assessment"
+  },
+  {
+    "id": "NM08-146",
+    "d": "E",
+    "chapter": "Nervous-System",
+    "topic": "Post-stroke fatigue assessment timing",
+    "stem": "A stroke nurse updates the routine rehabilitation review schedule. NICE NG236 suggests standardized fatigue assessment at which two points?",
+    "opts": [
+      "Early in the rehabilitation programme and at the six-month review",
+      "Only at the moment of emergency admission",
+      "Only after the patient has returned to full-time employment",
+      "Never after discharge from hospital"
+    ],
+    "rationales": [
+      "NICE suggests considering a standardized fatigue assessment early in rehabilitation and again at the six-month stroke review. Reassess sooner or later when clinically relevant as fatigue can change through recovery.",
+      "Hyperacute symptoms may fluctuate, and an admission assessment alone is insufficient.",
+      "Fatigue can affect rehabilitation before a person returns to work.",
+      "Post-discharge assessment is explicitly part of the recommendation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations"
+  },
+  {
+    "id": "NM08-147",
+    "d": "M",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Post-stroke emotional adjustment long-term review",
+    "stem": "At an annual stroke review a caregiver reports the patient has persistent new emotional difficulties. The team previously focused mainly on physical recovery. What does NICE NG236 recommend when new or persistent mood changes are identified at such reviews?",
+    "opts": [
+      "Refer for detailed assessment and appropriate treatment",
+      "Ignore emotional functioning after physical recovery",
+      "Diagnose a specific psychiatric disorder from the caregiver report alone",
+      "Wait until the next annual review regardless of need"
+    ],
+    "rationales": [
+      "The guideline recommends assessment and treatment referral when new or continuing emotional problems are identified at six-month or annual review. A detailed evaluation accounts for individual history, cognitive status and clinical needs.",
+      "Psychological needs may continue or change after physical improvement.",
+      "A caregiver's report informs assessment but does not alone establish a definitive diagnosis.",
+      "Earlier support may be important and should not be delayed automatically."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations"
+  },
+  {
+    "id": "NM08-148",
+    "d": "D",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "DART water-associated pathogens investigation",
+    "stem": "A dialysis facility identifies a cluster of bloodstream infections with Gram-negative organisms that commonly inhabit wet biofilms. Under the CDC DART water-exposure assessment module, which environmental reservoir should the team include in its investigation?",
+    "opts": [
+      "Dialysis wall boxes and other associated water or drain components",
+      "Only staff locker labels regardless of the organism",
+      "Exclude every wet environmental site because dialysis water is treated",
+      "Only food service utensils without reviewing patient-area sources"
+    ],
+    "rationales": [
+      "CDC describes wall-box drain biofilms as possible reservoirs of water-associated opportunistic organisms. A relevant cluster warrants coordinated IPC and public-health investigation, including patient environmental water reservoirs and appropriate precautions.",
+      "Labels alone do not address a plausible source of transmission.",
+      "Treated dialysis fluid does not exclude contamination elsewhere in drains or wall boxes.",
+      "Food sources can be considered when indicated but should not displace investigation of relevant dialysis reservoirs."
+    ],
+    "src": "https://www.cdc.gov/dialysis-safety/media/pdfs/DART-WaterModule-form-508.pdf"
+  },
+  {
+    "id": "NM08-149",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Dialysis DART new named toolkit",
+    "stem": "A district infection-prevention nurse retrieves an older archived ICAR tool for assessing outpatient dialysis settings. What did CDC's November 2026 dialysis safety page identify as the replacement for that specific dialysis assessment tool?",
+    "opts": [
+      "The Dialysis Assessment and Response Tool (DART)",
+      "The Glasgow Coma Scale",
+      "The Apgar neonatal score",
+      "The home peak-flow diary"
+    ],
+    "rationales": [
+      "CDC explains that DART replaced the dialysis-setting ICAR assessment and contains modules for systematic evaluation and quality improvement. This is a facility IPC assessment tool, not a patient severity scale.",
+      "GCS measures level of consciousness.",
+      "Apgar describes newborn transition.",
+      "A peak-flow diary helps monitor respiratory function and is not the facility assessment tool."
+    ],
+    "src": "https://www.cdc.gov/dialysis-safety/php/dart-toolkit/index.html"
+  },
+  {
+    "id": "NM08-150",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Pressure repositioning frequency palliative preferences",
+    "stem": "A patient receiving palliative care is distressed by frequent repositioning because movement worsens pain. The patient understands the risks of less frequent repositioning and wishes to prioritize comfort. What approach does the 2026 International Guideline advise?",
+    "opts": [
+      "Individualize intervals according to comfort goals and informed preference, while discussing skin risks and achievable prevention",
+      "Require an identical two-hour schedule for every terminally ill patient regardless of wishes",
+      "Stop all discussion of pressure injury risks because palliative care excludes preventive care",
+      "Ignore pain and use physical force to maintain the schedule"
+    ],
+    "rationales": [
+      "The guideline supports palliative or end-of-life repositioning choices that align with comfort and goals after informed discussion of the associated pressure injury risk. Continue feasible prevention and reassess as needed.",
+      "A fixed schedule may not respect individual comfort and clinical circumstances.",
+      "Risk awareness can support informed choices even in palliative care.",
+      "Forced painful movement is not appropriate; care should respect preferences and safety."
+    ],
+    "src": "https://www.internationalguideline.com/repositioning"
+  },
+  {
+    "id": "NM08-151",
+    "d": "M",
+    "chapter": "Psychology-and-Sociology",
+    "topic": "HAT caregiver support facilitator supervision",
+    "stem": "A frontline worker will facilitate a group programme for caregivers of adolescents using the WHO-UNICEF 2026 guide. Which implementation arrangement is important to preserve?",
+    "opts": [
+      "Regular supervision and integrated safeguarding measures",
+      "Allow untrained facilitators to deliver unsupervised individual psychiatric treatment",
+      "Exclude caregivers' views from programme adaptation",
+      "Collect confidential family information without any safeguards"
+    ],
+    "rationales": [
+      "The guide is designed for trained facilitators including frontline workers, with regular supervision and safeguards. It supports caregivers' skills and relationships without replacing specialist mental-health care when needed.",
+      "Group facilitation does not authorize independent psychiatric treatment outside competence.",
+      "The programme aims to support caregivers and families; their context matters.",
+      "Protection of participants and information is an essential part of safe delivery."
+    ],
+    "src": "https://www.who.int/india/publications/i/item/9789240121065"
+  },
+  {
+    "id": "NM08-152",
+    "d": "E",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Child mental health service quality audit participation",
+    "stem": "A clinic uses the 2026 WHO/Europe mental-health clinical audit tool to improve care for children and adolescents. Whose engagement is particularly emphasized when planning a sustainable audit and improvement process?",
+    "opts": [
+      "Adolescents and caregivers alongside health professionals",
+      "Only the hospital's financial officer",
+      "Exclude young service users from all stages of review",
+      "Only visitors who have never used the service"
+    ],
+    "rationales": [
+      "WHO's audit tool promotes adolescent and caregiver engagement, ethical data practice and integration of improvement into ordinary services. These perspectives can help identify meaningful quality gaps.",
+      "Financial input is not a substitute for people with direct care experience.",
+      "Removing adolescents from quality improvement would conflict with the approach.",
+      "People who have used the service and their caregivers have relevant experience to contribute."
+    ],
+    "src": "https://www.who.int/europe/publications/i/item/WHO-EURO-2026-13229-53003-82665"
+  },
+  {
+    "id": "NM08-153",
+    "d": "D",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "ICMR reassessment before stopping AKI dialysis",
+    "stem": "An adult with acute kidney injury is recovering after temporary dialysis. Urine output is now above one litre daily, serum creatinine is stable or falling, and the patient has no ongoing uremic symptoms. Which clinician-directed reassessment does the July 2026 ICMR workflow describe?",
+    "opts": [
+      "Assess whether dialysis can be stopped, considering the full clinical situation and renal recovery",
+      "Continue dialysis indefinitely based only on the first peak creatinine",
+      "Stop dialysis solely if the patient requests it without clinical review",
+      "Exclude improvement in urine output from the reassessment"
+    ],
+    "rationales": [
+      "ICMR's AKI workflow identifies urine output above one litre, stable/falling creatinine and absence of symptoms as supporting consideration of stopping dialysis. The treating nephrology team must confirm safety, current indications, electrolytes and recovery before changing treatment.",
+      "An earlier abnormal result does not by itself establish a lifelong indication.",
+      "Patient preferences matter but dialysis discontinuation requires appropriate clinical assessment.",
+      "Urine output is a relevant recovery marker alongside other findings."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170716_nephrology.pdf"
+  },
+  {
+    "id": "NM08-154",
+    "d": "E",
+    "chapter": "Geriatric-Nursing",
+    "topic": "ICOPE hearing social physical surroundings assessment",
+    "stem": "An older patient with hearing impairment reports understanding conversation well in quiet rooms but struggling in a crowded home. Under WHO's ICOPE hearing training, which additional assessment is directly relevant to a personalized care plan?",
+    "opts": [
+      "Evaluate the social and physical environment for communication barriers",
+      "Record the audiogram only and ignore the surroundings",
+      "Assess solely the patient's ability to write with the dominant hand",
+      "Advise the patient never to communicate with other people"
+    ],
+    "rationales": [
+      "ICOPE includes evaluation of the physical and social environment in hearing care. Background noise, lighting, placement and communication support can change how well someone participates, even with the same underlying hearing function.",
+      "Audiometry remains important but does not capture every functional barrier.",
+      "Writing handedness does not address the stated difficulty.",
+      "Social isolation is not a therapeutic goal; support participation."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/mca-documents/ageing/icope-training-programme/revised-modules-19-may-2025/who-icope_m12_hearing_fg.pdf"
+  },
+  {
+    "id": "NM08-155",
+    "d": "M",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "VHF disposable filtering facepiece preference and reprocessing exposure",
+    "stem": "A trained special-pathogen unit prepares for an essential aerosol-generating procedure in a patient with a listed viral haemorrhagic fever. Under CDC hospital guidance, why are disposable filtering facepiece respirators preferred when feasible within appropriate PPE selection?",
+    "opts": [
+      "Reprocessing reusable respirators could create additional exposure risks for personnel",
+      "Disposable respirators remove the need for other required PPE",
+      "A respirator makes an aerosol-generating procedure risk-free",
+      "Disposable equipment eliminates the need to assess correct fit"
+    ],
+    "rationales": [
+      "CDC notes potential risk to individuals reprocessing reusable respirators, which supports a preference for disposable filtering facepieces in the stated context. Appropriate PPE selection, fit, safe procedure planning and other precautions remain required.",
+      "Other PPE and IPC measures are still essential.",
+      "No respirator eliminates every exposure risk.",
+      "Appropriate fit and correct use remain important."
+    ],
+    "src": "https://www.cdc.gov/viral-hemorrhagic-fevers/hcp/infection-control/"
+  },
+  {
+    "id": "NM08-156",
+    "d": "M",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "CCHF high risk HCW exposure surveillance period",
+    "stem": "A healthcare worker has had a high-risk exposure to confirmed Crimean-Congo haemorrhagic fever. Under the September 2026 CDC hospital infection guidance, which pathogen-specific period is specified in place of the commonly used 21-day monitoring period?",
+    "opts": [
+      "14 days",
+      "Three days",
+      "Six months",
+      "No monitoring after a high-risk exposure"
+    ],
+    "rationales": [
+      "The guidance specifies 14 days for CCHF, reflecting its incubation-period upper limit, rather than the 21 days listed for several other viral hemorrhagic fevers. Occupational health and public health should direct evaluation, monitoring and work restrictions.",
+      "Three days is shorter than the specified period.",
+      "Six months is not the monitoring period described.",
+      "High-risk exposures require timely occupational evaluation and follow-up."
+    ],
+    "src": "https://www.cdc.gov/viral-hemorrhagic-fevers/hcp/infection-control/"
+  },
+  {
+    "id": "NM08-157",
+    "d": "D",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "VHF patient isolation presumptive test caution",
+    "stem": "A patient with high epidemiological risk for a listed viral hemorrhagic fever has a negative presumptive fever-panel result. A clinician proposes ending special-pathogen precautions solely on that result. What principle is supported by the September 2026 CDC hospital guidance?",
+    "opts": [
+      "A presumptive negative alone cannot clear isolation; confirmatory testing, timing, risk and clinical course must be considered",
+      "Any presumptive negative automatically overrides the public-health assessment",
+      "Awaiting confirmation justifies discontinuing all precautions",
+      "A negative result confirms that no other condition can require isolation"
+    ],
+    "rationales": [
+      "CDC states that isolation decisions should take account of confirmatory reference testing, specimen timing, epidemiological risk, clinical course and public-health guidance. A single presumptive negative is not sufficient in isolation.",
+      "This bypasses the risk assessment explicitly required.",
+      "Precautions should continue as directed while the case is evaluated.",
+      "Other transmissible illnesses can independently require precautions."
+    ],
+    "src": "https://www.cdc.gov/viral-hemorrhagic-fevers/hcp/infection-control/"
+  },
+  {
+    "id": "NM08-158",
+    "d": "E",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "TAP user guide blended learning audience",
+    "stem": "A nurse educator plans to use WHO's Learning on TAP for a group of community workers. Which group is the user guide specifically intended to support?",
+    "opts": [
+      "People organising group learning with TAP modules, including health managers and educators",
+      "Only specialist surgeons working in operating rooms",
+      "Only patients buying assistive products independently",
+      "Only engineers developing the software platform"
+    ],
+    "rationales": [
+      "WHO describes the user guide for people planning group delivery of TAP modules, including managers, educators and community-sector coordinators. The platform strengthens workforce knowledge close to people's homes.",
+      "It is not limited to operating-room education.",
+      "It is primarily aimed at people organizing workforce learning rather than product purchases.",
+      "No software engineering role is required to use the learning guidance."
+    ],
+    "src": "https://www.who.int/publications/i/item/9789240118348"
+  },
+  {
+    "id": "NM08-159",
+    "d": "M",
+    "chapter": "Fluids-Electrolytes-and-Acid-Base",
+    "topic": "ICMR AKI electrolyte review expanded minerals",
+    "stem": "A patient has acute kidney injury of uncertain cause with concern about metabolic abnormalities. When arranging the clinical biochemical review, which additional measurements does ICMR's July 2026 AKI workflow include alongside the usual electrolyte and acid-base assessment?",
+    "opts": [
+      "Serum calcium, phosphate and uric acid",
+      "Hair keratin and tear film thickness",
+      "Skin melanin and salivary amylase only",
+      "An audiogram and corneal curvature alone"
+    ],
+    "rationales": [
+      "The ICMR pathway includes calcium, phosphate and uric acid as part of the broader metabolic assessment. These can identify relevant derangements and support investigation; treatment depends on the full clinical picture.",
+      "Hair and tear measurements are not the cited metabolic assessment.",
+      "Skin pigmentation and saliva alone are not adequate renal biochemical assessment.",
+      "Audiological and corneal tests do not measure these metabolic abnormalities."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170716_nephrology.pdf"
+  },
+  {
+    "id": "NM08-160",
+    "d": "M",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "WHO TAP guide public learning access",
+    "stem": "A nursing education team wants to adopt a primary-care learning module but some trainees cannot access expensive paid programmes. Which access characteristic does WHO identify for Learning on TAP?",
+    "opts": [
+      "It is an openly accessible online modular platform",
+      "Only fee-paying specialist physicians can access it",
+      "It is available exclusively as a commercial hardware purchase",
+      "It cannot be used for community-level topics"
+    ],
+    "rationales": [
+      "WHO describes Learning on TAP as an open-access online platform with modular courses for primary and community health workers. This can help improve equitable access to selected learning materials while practical competency still requires appropriate training.",
+      "Access is not restricted to fee-paying specialist physicians.",
+      "It is an online educational platform, not a required commercial hardware purchase.",
+      "Community-level topics are central to its purpose."
+    ],
+    "src": "https://www.who.int/publications/i/item/9789240118348"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM08-086",
+    "d": "E",
+    "chapter": "Perioperative-Nursing",
+    "topic": "Olympus electrosurgical snare coil deformity",
+    "stem": "Before an endoscopic procedure, a perioperative nurse reviews the December 2026 FDA removal record for certain reusable Olympus electrosurgical snares. What device problem is identified?",
+    "opts": [
+      "Possible misalignment or deformation of the coil within the snare tube",
+      "Failure of the patient's native cardiac pacemaker",
+      "Incorrect positioning of the patient's ocular lens",
+      "Loss of oxygen in the room air supply"
+    ],
+    "rationales": [
+      "FDA records the removal for a potential mechanical problem involving the snare coil. Staff should identify and quarantine affected devices according to the recall and use appropriate alternatives.",
+      "The device is a surgical snare, not a pacemaker.",
+      "No ocular lens problem is described.",
+      "The issue concerns the snare mechanism rather than the facility oxygen infrastructure."
+    ],
+    "src": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=224121"
+  },
+  {
+    "id": "NM08-108",
+    "d": "M",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Choline status observational fibrosis and steatosis findings",
+    "stem": "A nurse reads the NIH ODS discussion of a cross-sectional choline intake study in postmenopausal women with steatohepatitis. Which distinction is reported for very low estimated choline intake in that group?",
+    "opts": [
+      "It was associated with more severe liver fibrosis, but the study did not show a relationship with degree of steatosis",
+      "It proved choline supplementation reverses every case of fatty liver",
+      "It established that liver fibrosis and hepatic fat are identical outcomes",
+      "It showed that the women could not develop fibrosis"
+    ],
+    "rationales": [
+      "NIH describes an observational association between very low choline intake and fibrosis severity in this particular group, without a reported relationship with the degree of steatosis. The study cannot establish that supplementation cures the condition.",
+      "Cross-sectional association cannot prove a therapeutic effect.",
+      "Fibrosis is scarring, while steatosis is fat accumulation; they are distinct findings.",
+      "The report identifies an association with worse fibrosis, not immunity from it."
+    ],
+    "src": "https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/"
+  },
+  {
+    "id": "NM08-114",
+    "d": "E",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "FDA accelerated pathway status directly in patient labeling",
+    "stem": "A nurse educator wants to help a patient locate information about a medicine's accelerated US approval status. Under the FDA November 2026 communication, where will this program information now appear directly?",
+    "opts": [
+      "In the medicine's patient labeling or information sheet",
+      "Only in an unpublished internal hospital note",
+      "Only in a commercial online advertisement",
+      "Only on the packaging of devices unrelated to the medicine"
+    ],
+    "rationales": [
+      "The FDA communication describes adding accelerated approval details directly to patient labeling so patients can discuss the evidence and confirmatory obligations with their healthcare provider.",
+      "The information is intended to be accessible to patients, not restricted to internal notes.",
+      "Commercial advertising is not a substitute for approved labeling.",
+      "The change concerns the approved drug or biological product's information."
+    ],
+    "src": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-start-including-accelerated-approval-program-information-patient-labeling"
+  },
+  {
+    "id": "NM08-120",
+    "d": "M",
+    "chapter": "Gastrointestinal-System",
+    "topic": "Ekitna liver test moderate elevation monitoring cadence",
+    "stem": "A patient receiving bezuclastinib with sunitinib for gastrointestinal stromal tumor has newly increased ALT to four times the upper reference limit, with no other abnormal results or relevant signs. What monitoring change does the US Ekitna label describe for this isolated range?",
+    "opts": [
+      "Increase liver laboratory monitoring to weekly and assess for symptoms until recovery to baseline",
+      "Stop all liver monitoring because the result is below ten times normal",
+      "Continue monitoring only once annually",
+      "Immediately double the medicine dose rather than review the result"
+    ],
+    "rationales": [
+      "The label's table for ALT or AST greater than three to five times the upper limit, in the absence of more severe or other concerning criteria, specifies weekly laboratory monitoring and monitoring for signs of liver injury until baseline recovery. The prescriber should review the entire clinical context.",
+      "A fourfold elevation requires closer rather than less monitoring.",
+      "Annual testing is not the specified response.",
+      "Dose escalation is not the indicated response to suspected toxicity."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221283s000lbl.pdf"
+  },
+  {
+    "id": "NM08-089",
+    "d": "E",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Adrabetadex approved weight and onset context",
+    "stem": "A child currently aged seven years has Niemann-Pick disease type C with neurological manifestations that began at age four. The specialist is reviewing adrabetadex (Lembaz) under the US approval. Which labeled characteristic of the indication is relevant?",
+    "opts": [
+      "Neurological symptom onset before age six, with current weight at least seven kilograms",
+      "Current age must always be below six years even if symptoms started earlier",
+      "The disease must have begun after adulthood",
+      "Only patients weighing at least 70 kilograms can be eligible"
+    ],
+    "rationales": [
+      "The labeled indication is for reducing mortality risk in Niemann-Pick type C patients weighing at least 7 kg whose neurological manifestations began before age 6. Current age can be above six, and specialist assessment remains necessary.",
+      "The label describes age at neurological onset, not an upper current age of six.",
+      "Onset after adulthood does not meet the stated onset criterion.",
+      "The specified minimum weight is 7 kg, not 70 kg."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220996s000lbl.pdf"
+  },
+  {
+    "id": "NM08-124",
+    "d": "M",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "DART collection facility infrastructure before assessment",
+    "stem": "A dialysis infection-prevention team schedules an on-site review using the November 2026 CDC DART toolkit. What preparation is specifically recommended for the facility demographics module?",
+    "opts": [
+      "Complete facility demographics and relevant infrastructure information in advance whenever possible",
+      "Collect these data only after every inspection task has ended",
+      "Exclude infrastructure information from all dialysis IPC reviews",
+      "Complete only staff names and omit equipment and facility details"
+    ],
+    "rationales": [
+      "CDC advises advance completion of demographic and infrastructure information when feasible, because staff may need to look up details. The facilitator then clarifies responses and plans appropriate assessment.",
+      "Leaving all information until after the inspection prevents it from informing the visit.",
+      "Facility configuration and infrastructure can affect IPC practices.",
+      "The module concerns the site and its critical infrastructure, not just personnel names."
+    ],
+    "src": "https://www.cdc.gov/dialysis-safety/php/dart-toolkit/index.html"
+  },
+  {
+    "id": "NM08-125",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "DART environmental assessment options if direct care observation not feasible",
+    "stem": "An infection prevention assessor cannot directly observe dialysis staff performing required IPC tasks at the available time. Under the CDC DART water-exposure module, what method may be used to obtain information in this circumstance?",
+    "opts": [
+      "Ask staff about their procedures when they are not providing direct patient care",
+      "Invent observations and mark tasks compliant",
+      "Interrupt a critical procedure for a long interview",
+      "Assume a written policy proves every staff member's behavior"
+    ],
+    "rationales": [
+      "The module allows staff input outside direct patient care if observations cannot be collected. The assessment should distinguish reported information from what was directly seen and avoid distracting staff during clinical care.",
+      "False documented observations undermine surveillance and improvement.",
+      "Interviews should not interfere with urgent patient care.",
+      "A written policy is not direct proof of implementation."
+    ],
+    "src": "https://www.cdc.gov/dialysis-safety/media/pdfs/DART-WaterModule-form-508.pdf"
+  },
+  {
+    "id": "NM08-129",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Prevention of pressure injury objects under body",
+    "stem": "During assisted repositioning, a nurse discovers that a mobile phone has been trapped between a patient with reduced sensation and the mattress. What action follows the 2026 International Pressure Injury Guideline?",
+    "opts": [
+      "Remove the object and assess the affected skin and tissue for pressure injury",
+      "Leave it in place because it does not form part of a medical device",
+      "Put a thicker object beneath the same pressure area",
+      "Reposition the patient onto the phone to keep it readily accessible"
+    ],
+    "rationales": [
+      "The guideline advises checking for objects underneath the individual during repositioning and removing sources of avoidable pressure. Reduced sensation can mask tissue injury, so inspect and document affected areas appropriately.",
+      "Non-medical objects can exert harmful pressure.",
+      "Additional objects may increase local pressure and shear.",
+      "Intentionally positioning the patient on an object can cause tissue damage."
+    ],
+    "src": "https://www.internationalguideline.com/repositioning"
+  },
+  {
+    "id": "NM08-131",
+    "d": "M",
+    "chapter": "Nursing-Foundations",
+    "topic": "Heat workplace previously acclimatized day two duration",
+    "stem": "An employee has prior experience of hot work and is beginning the staged NIOSH return-to-heat schedule after a period away. Under the July 2026 workplace recommendations, what upper proportion of usual heat-work duration is listed for day two of the previously experienced-worker schedule?",
+    "opts": [
+      "60%",
+      "20%",
+      "100%",
+      "140%"
+    ],
+    "rationales": [
+      "NIOSH gives a gradual experienced-worker schedule of up to 50% on day one, 60% on day two, 80% on day three and 100% on day four, with individualized review and monitoring. This differs from the new-worker 20% start.",
+      "Twenty percent is the initial maximum in the separate new-worker schedule.",
+      "The experienced-worker example reaches full duration on day four, not day two.",
+      "Exposure beyond the usual full duration is not part of this schedule."
+    ],
+    "src": "https://www.cdc.gov/niosh/heat-stress/recommendations/"
+  },
+  {
+    "id": "NM08-134",
+    "d": "M",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Heatwave technology cooling continuity",
+    "stem": "A hospital's heatwave preparedness review shows that a computer server used for patient records and sensitive clinical equipment can overheat during sustained high temperatures. Under WHO's 2026 resilience guidance, what planning priority is relevant?",
+    "opts": [
+      "Include technology cooling, service continuity and safe downtime arrangements in heat preparedness",
+      "Consider only room temperature for visitors and ignore medical equipment",
+      "Wait for irreversible equipment failure before developing backups",
+      "Transfer emergency patient information to unapproved services to avoid planning"
+    ],
+    "rationales": [
+      "WHO describes how extreme heat can overwhelm record-keeping systems and sensitive medical equipment, potentially interrupting care. Plans should maintain safe infrastructure and approved continuity procedures, including suitable backup workflows.",
+      "Patient-care technology is part of health-system resilience.",
+      "Preparation before failure supports continuity and safety.",
+      "Unauthorized patient-data transfer is not a safe substitute for approved downtime planning."
+    ],
+    "src": "https://www.who.int/ukraine/feature-stories/item/feeling-the-heat--how-do-we-keep-health-systems-fully-functional-during-heatwaves"
+  }
+]
