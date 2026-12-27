@@ -121,8 +121,15 @@ def verify_native_theme_picker(page, selector, old_toggle):
         expect(menu).to_be_hidden()
         expect(picker).to_be_focused()
         picker.click()
-        page.locator("main h1").first.click()
+        expect(menu).to_be_visible()
+        expect(picker).to_have_attribute("aria-expanded","true")
+        # A mobile menu can cover the centre of the heading. Click a genuinely
+        # exposed, non-interactive point in main instead of forcing that click.
+        exterior=page.evaluate("""()=>{const main=document.querySelector('main'),menu=document.querySelector('.theme-preset-menu:not([hidden])');if(!main||!menu)return null;const a=main.getBoundingClientRect(),b=menu.getBoundingClientRect();for(let y=Math.max(8,a.top+8);y<Math.min(innerHeight-8,a.bottom-8);y+=20)for(let x=Math.max(8,a.left+8);x<Math.min(innerWidth-8,a.right-8);x+=20){if(x>=b.left&&x<=b.right&&y>=b.top&&y<=b.bottom)continue;const e=document.elementFromPoint(x,y);if(e&&main.contains(e)&&!e.closest('a,button,input,select,textarea,label,summary,[role=button],[role=menuitemradio]'))return {x,y}}return null}""")
+        assert exterior is not None, "Theme menu must leave a genuinely clickable exterior point"
+        page.mouse.click(exterior["x"],exterior["y"])
         expect(menu).to_be_hidden()
+        expect(picker).to_have_attribute("aria-expanded","false")
         return picker
     picker=page.locator(selector)
     expect(picker).to_have_count(1)
