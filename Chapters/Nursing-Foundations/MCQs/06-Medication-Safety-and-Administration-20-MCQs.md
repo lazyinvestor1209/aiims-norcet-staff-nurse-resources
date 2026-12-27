@@ -40,7 +40,7 @@ An unusual medication dose may reflect a patient-specific indication or a prescr
 
 ### Q2. Which check addresses the right patient during drug administration?
 
-**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · **🟣 AIIMS NORCET 6 Prelims 2024 — related tested concept only**
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · **[🟣 AIIMS NORCET 6 Prelims 2024 — related tested concept only](https://testbook.com/question-answer/while-administering-medication-to-prevent-error-pa--662a49c56624fd068ec30a62)**
 
 - **A.** Ask a visitor whether the tablet looks familiar
 - **B.** Match two approved patient identifiers to the medication record
@@ -384,7 +384,7 @@ A capable patient may refuse a medication after receiving appropriate informatio
 
 ### Q12. When should an administered medication normally be documented?
 
-**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · **🟣 HSSC Staff Nurse 2019, held 25 July 2021 — related tested concept only**
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · **[🟣 HSSC Staff Nurse 2019, held 25 July 2021 — related tested concept only](https://testbook.com/question-answer/the-six-rights-for-medication-administration-are-a--62c299abec23ce2463d1d92c)**
 
 - **A.** Only if the patient experiences an adverse effect
 - **B.** After actual administration according to the facility process
@@ -522,7 +522,7 @@ Wheezing, facial swelling and hypotension immediately after IV medication sugges
 
 ### Q16. Which medication order element identifies how a drug is delivered into the body?
 
-**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · **🟣 NHM MP CHO 27 Jan 2021 Shift 1 — related tested concept only**
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · **[🟣 NHM MP CHO 27 Jan 2021 Shift 1 — related tested concept only](https://testbook.com/question-answer/nurses-must-consider-the-following-five-rights-whi--62e80544dc9b900c1485fb02/amp)**
 
 - **A.** Manufacturer logo
 - **B.** Patient's room temperature
