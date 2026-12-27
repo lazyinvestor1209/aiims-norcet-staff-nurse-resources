@@ -1497,6 +1497,22 @@ try:
         page.goto(base+"?"+urlencode({"doc":audit_path}))
         ready(page)
         assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p",audit_path)
+        # Three reviewed zero-slot editorial notes are excluded from learner
+        # navigation but their direct original source routes remain readable.
+        for evidence_path,phrase in (
+            ("Chapters/Infection-Control-and-Microbiology/Concepts/Individual-Topic-Expansion-Audit.md","provisional working inventory"),
+            ("Chapters/Infection-Control-and-Microbiology/Concepts/Individual-Topic-Coverage-and-Quality-Audit.md","structural check"),
+            ("Chapters/Child-Health-Nursing/Concepts/Batch-04-Developmental-and-Family-Care-Audit.md","Actual corrections")
+        ):
+            folder=evidence_path.rsplit("/",1)[0]+"/"
+            page.goto(base+"?"+urlencode({"doc":folder}))
+            ready(page)
+            assert evidence_path not in page.locator(".file-card[href]").evaluate_all("els=>els.map(a=>new URL(a.href).searchParams.get('doc'))")
+            assert page.evaluate("p=>{const m=getResourceMeta(p);return m.slots===0&&m.type==='Research and evidence notes'&&isArchivalEvidenceDoc(p,m)&&!isLearnerHiddenDoc(p,{...m,slots:1})&&!isLearnerHiddenDoc(p,{...m,type:'Theory'})}",evidence_path)
+            page.goto(base+"?"+urlencode({"doc":evidence_path}))
+            ready(page)
+            assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p",evidence_path)
+            expect(page.locator("#content")).to_contain_text(phrase)
         theory_path="Chapters/Nursing-Foundations/Concepts/01A-Nursing-Process-and-Care-Planning.md"
         page.goto(base+"?"+urlencode({"doc":theory_path}))
         ready(page)

@@ -15,6 +15,9 @@ function isEditorialCoverageMap(p,meta=getResourceMeta(p)){
 // the source archive rather than topic navigation or progress completion.
 function isArchivalEvidenceDoc(p,meta=getResourceMeta(p)){
  if(!zeroSlotPublicRecord(p,meta))return false;
+ // Individually verified non-scoring editorial audits stay available by direct URL.
+ // Do not infer that any other subject-audit or clinical quality guide is archival.
+ if(meta.type==='Research and evidence notes'&&["Chapters/Infection-Control-and-Microbiology/Concepts/Individual-Topic-Expansion-Audit.md","Chapters/Infection-Control-and-Microbiology/Concepts/Individual-Topic-Coverage-and-Quality-Audit.md","Chapters/Child-Health-Nursing/Concepts/Batch-04-Developmental-and-Family-Care-Audit.md"].includes(p))return true;
  const file=p.split('/').at(-1);
  return /^Chapters\/[^/]+\/Concepts\/(?:[^/]+-)?Individual-Topic-Coverage-Audit\.md$/i.test(p)||/^Batch-\d+-.+(?:Evidence-Ledger|Corrective-Audit(?:-and-Evidence)?|Curriculum-and-Evidence-Ledger|Evidence-and-Curriculum-Ledger)\.md$/i.test(file)||/-Mock-?\d+-Evidence-and-Release-Register\.md$/i.test(file)||/-Past-Paper-Research-Register\.md$/i.test(file)
 }

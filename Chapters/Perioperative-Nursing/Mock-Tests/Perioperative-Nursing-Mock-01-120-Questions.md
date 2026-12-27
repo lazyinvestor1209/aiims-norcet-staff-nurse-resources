@@ -1,6 +1,6 @@
 # Perioperative Nursing Mock 01 — 120 questions
 
-**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20; Suggested time: 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom NORCET-style practice, not an official paper or official exam distribution. All answer explanations in Roman Hinglish. [Evidence and source register](../Previous-Year-Questions/Perioperative-Mock-01-Evidence-and-Release-Register.md).
+**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20; Suggested time: 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom NORCET-style practice, not an official paper or official exam distribution. All answer explanations in clear English. [Evidence and source register](../Previous-Year-Questions/Perioperative-Mock-01-Evidence-and-Release-Register.md).
 
 ## Practice block 1 — 20 questions
 
@@ -13,16 +13,16 @@
 - **C.** Anaphylaxis is excluded by absence of urticaria
 - **D.** Wait until skin swelling occurs before activating the emergency response
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Perioperative anaphylaxis remains possible despite absent skin signs**
 
-- **A.** Sahi: Severe anaphylaxis mein skin signs absent ho sakte hain; sudden circulatory/respiratory change urgent team assessment maangta hai.
-- **B.** Galat: Lab confirmation initial emergency recognition ke liye necessary nahi.
-- **C.** Galat: Rash absent hone se diagnosis exclude nahi hota.
-- **D.** Galat: Waiting deterioration ka risk hai.
+- **A.** Correct: Sudden unexplained low blood pressure and bronchospasm after induction can indicate severe anaphylaxis even without a rash; activate emergency assessment promptly.
+- **B.** Incorrect: Laboratory tests can support later evaluation but cannot be required before treating a severe suspected reaction.
+- **C.** Incorrect: Skin changes may be absent in severe reactions, especially during anesthesia.
+- **D.** Incorrect: Waiting for swelling delays emergency care during dangerous circulatory and breathing changes.
 
-**Exam clue:** No rash does not exclude severe anaphylaxis.
+**Exam clue:** Absence of rash does not exclude perioperative anaphylaxis.
 
 **Academic reference:** [Direct source](https://www.resus.org.uk/sites/default/files/2024-01/2526%20AAP%20RCUK%20periop%20anaphylaxis-8C.pdf)
 
@@ -39,16 +39,16 @@
 - **C.** Routine allergy skin testing for every food
 - **D.** Nutritional screening
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Nutritional screening**
 
-- **A.** Galat: Colour perception nutrition risk tool nahi.
-- **B.** Galat: Audiometry hearing evaluate karti hai.
-- **C.** Galat: Universal food allergy tests indicated nahi.
-- **D.** Sahi: Nutritional screen inadequate intake aur weight loss jaise risks identify karne mein help karta hai.
+- **A.** Incorrect: Colour perception testing does not assess nutrition or malnutrition risk.
+- **B.** Incorrect: Audiometry assesses hearing rather than nutritional reserves.
+- **C.** Incorrect: Universal food allergy testing is not a nutrition assessment and is unnecessary without indications.
+- **D.** Correct: Nutritional screening can identify patients at risk of malnutrition before significant surgery and support optimization and referral.
 
-**Exam clue:** Nutrition screen before major surgery.
+**Exam clue:** Screen nutritional risk before intermediate or major elective surgery.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng180/chapter/Recommendations)
 
@@ -65,16 +65,16 @@
 - **C.** Artery forceps
 - **D.** Bone rongeur
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Trocar and cannula assembly**
 
-- **A.** Galat: Stapler tissue closure device hai.
-- **B.** Sahi: Trocar/cannula access port banata hai for laparoscopic instruments.
-- **C.** Galat: Artery forceps grasp/clamp karta hai.
-- **D.** Galat: Rongeur bone remove karne ke liye hai.
+- **A.** Incorrect: A skin stapler closes skin rather than providing an access route into an operative cavity.
+- **B.** Correct: A trocar with cannula establishes a port through which laparoscopic instruments may be introduced.
+- **C.** Incorrect: Artery forceps clamp tissues or vessels; they are not laparoscopic access ports.
+- **D.** Incorrect: A bone rongeur removes small pieces of bone, not abdominal access.
 
-**Exam clue:** Cannula is the access port.
+**Exam clue:** A trocar and cannula provide laparoscopic access.
 
 **Academic reference:** [Direct source](https://www.sages.org/laparoscopy-preparation-and-troubleshooting-guide/)
 
@@ -91,16 +91,16 @@
 - **C.** Clear fluid if served cold
 - **D.** Clear fluid if sugar-free
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Not a clear fluid**
 
-- **A.** Galat: Liquid hona aur clear fluid hona same nahi.
-- **B.** Sahi: Milk-containing drink clear-fluid category mein nahi aata; anesthesia-specific instructions follow karo.
-- **C.** Galat: Temperature classification determine nahi karta.
-- **D.** Galat: Sugar-free hone se milk content nahi badalta.
+- **A.** Incorrect: Tea containing milk is not clear merely because it is liquid.
+- **B.** Correct: Milk-containing drinks are not classed as clear fluids under conventional fasting guidance because they differ in gastric emptying from clear liquids.
+- **C.** Incorrect: Temperature does not make the milk-containing drink a clear fluid.
+- **D.** Incorrect: Removing sugar does not change the presence of milk.
 
-**Exam clue:** Milk in tea changes fasting category.
+**Exam clue:** Tea with milk is not a clear fluid; follow the individualized fasting plan.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng180/chapter/Recommendations)
 
@@ -117,16 +117,16 @@
 - **C.** ASA class directly dictates the exact same anesthetic technique
 - **D.** ASA class is a surgical wound classification, not a patient classification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. ASA class describes physical status but surgical magnitude and other risk factors still require separate assessment**
 
-- **A.** Sahi: ASA PS comorbidities communicate karta hai; operation magnitude, frailty, functional capacity aur individualized factors independent risk planning influence karte hain.
-- **B.** Galat: ASA VI brain-dead organ retrieval category hai, duration se defined nahi.
-- **C.** Galat: Anesthetic technique case-specific hoti hai.
-- **D.** Galat: ASA PS patient's medical health describe karta hai.
+- **A.** Correct: ASA physical status describes a patient's systemic health, not all procedural risk; surgical magnitude, urgency, comorbidities and other factors still need assessment.
+- **B.** Incorrect: ASA VI is assigned to a declared brain-dead organ donor rather than automatically to long operations.
+- **C.** Incorrect: Identical ASA class does not dictate identical anesthesia or risk management.
+- **D.** Incorrect: ASA physical status is a patient classification, not a surgical wound class.
 
-**Exam clue:** Same ASA does not imply same operative risk.
+**Exam clue:** ASA class contributes to, but does not replace, individualized risk assessment.
 
 **Academic reference:** [Direct source](https://esaic.org/wp-content/uploads/2023/12/Final-Part-II-Study-specific-instructions-09APR25.pdf#page=5)
 
@@ -143,16 +143,16 @@
 - **C.** Awareness can be expected with regional anesthesia; report pain or distress promptly
 - **D.** Every anesthetic must produce complete unconsciousness
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Awareness can be expected with regional anesthesia; report pain or distress promptly**
 
-- **A.** Galat: Awake hona LAST diagnosis nahi.
-- **B.** Galat: Communication monitoring mein useful hai unless specific safety context.
-- **C.** Sahi: Regional block localized sensation interrupt kar sakta hai without unconsciousness; pain ya distress report karna important hai.
-- **D.** Galat: General aur regional anesthesia different techniques hain.
+- **A.** Incorrect: Remaining conscious does not establish local anesthetic toxicity.
+- **B.** Incorrect: Patients can generally communicate under awake regional anesthesia and should report concerning sensations.
+- **C.** Correct: Regional anesthesia can numb an area while the patient stays awake; pain, distress or unexpected symptoms should be reported to the team.
+- **D.** Incorrect: Not all anesthesia techniques produce unconsciousness.
 
-**Exam clue:** Regional anesthesia can preserve consciousness.
+**Exam clue:** Regional anesthesia can be effective while the patient remains conscious.
 
 **Academic reference:** [Direct source](https://madeforthismoment.asahq.org/anesthesia-101/anesthesia-care-team/)
 
@@ -169,16 +169,16 @@
 - **C.** Apply topical antibiotic indefinitely to all closed incisions
 - **D.** Replace hand hygiene with topical antibiotic
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Do not routinely use topical antimicrobials for this purpose**
 
-- **A.** Sahi: Uncomplicated primary intention wound mein topical antimicrobial prophylaxis routinely recommended nahi.
-- **B.** Galat: Healthy closure ko disturb karna harm kar sakta hai.
-- **C.** Galat: Indefinite indiscriminate antibiotic use unnecessary exposure hai.
-- **D.** Galat: Hand hygiene fundamental hai aur ointment substitute nahi.
+- **A.** Correct: NICE advises against routine topical antimicrobial treatment solely to prevent infection in wounds healing by primary intention.
+- **B.** Incorrect: Opening a closed incision unnecessarily can harm healing and introduce complications.
+- **C.** Incorrect: Indefinite antibiotic use has no routine prevention indication and can cause irritation or resistance.
+- **D.** Incorrect: Topical medication cannot substitute for hand hygiene.
 
-**Exam clue:** Primary closure: no routine topical antimicrobial prophylaxis.
+**Exam clue:** Do not routinely apply topical antimicrobials to prevent infection in uncomplicated primarily closed wounds.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng125/chapter/Recommendations)
 
@@ -195,16 +195,16 @@
 - **C.** Label the event a normal dream without assessment
 - **D.** Take the account seriously, document it and notify the anesthesia team for assessment and support
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Take the account seriously, document it and notify the anesthesia team for assessment and support**
 
-- **A.** Galat: Accidental awareness rare hai par possible hai.
-- **B.** Galat: Disclosure discourage karna trust aur safety ko harm karta hai.
-- **C.** Galat: Dream conclusion bina assessment premature hai.
-- **D.** Sahi: Patient report ko respectfully listen karo; anesthesia team details review aur follow-up support arrange kar sakti hai.
+- **A.** Incorrect: Dismissing the patient's account prevents appropriate assessment and support.
+- **B.** Incorrect: The patient should be encouraged to share details with the care team, not silenced.
+- **C.** Incorrect: Dreams may occur, but the specific report requires assessment rather than assumption.
+- **D.** Correct: Listen and acknowledge distress, document the patient's account, inform anesthesia and arrange appropriate follow-up and support.
 
-**Exam clue:** Reported recall: listen, document, escalate.
+**Exam clue:** Suspected accidental awareness requires a respectful documented response.
 
 **Academic reference:** [Direct source](https://madeforthismoment.asahq.org/preparing-for-surgery/risks/waking-up-during-surgery/)
 
@@ -221,16 +221,16 @@
 - **C.** Video laryngoscope
 - **D.** Nasopharyngeal airway
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Video laryngoscope**
 
-- **A.** Galat: Face mask ventilation interface hai.
-- **B.** Galat: Nasal cannula oxygen supply karti hai.
-- **C.** Sahi: Video laryngoscope camera image se larynx visualize karne mein aid karta hai.
-- **D.** Galat: Nasopharyngeal airway patency aid hai, camera nahi.
+- **A.** Incorrect: A face mask delivers ventilation or oxygen externally; it does not contain a laryngeal viewing camera.
+- **B.** Incorrect: A nasal cannula supplies oxygen, not airway visualization.
+- **C.** Correct: A video laryngoscope uses a camera and display to help the clinician view the larynx during airway management.
+- **D.** Incorrect: A nasopharyngeal airway maintains a passage through the nose but does not visualize vocal cords.
 
-**Exam clue:** Video laryngoscope = visual view.
+**Exam clue:** A video laryngoscope provides camera-assisted laryngeal visualization.
 
 **Academic reference:** [Direct source](https://pubs.asahq.org/anesthesiology/article-pdf/136/1/31/528523/20220100.0-00011.pdf)
 
@@ -247,16 +247,16 @@
 - **C.** Oral paracetamol is preferred when the oral route is suitable
 - **D.** IV medicines always have fewer adverse effects
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Oral paracetamol is preferred when the oral route is suitable**
 
-- **A.** Galat: Pain hona alone IV route indication nahi.
-- **B.** Galat: Oral paracetamol postoperative analgesia mein useful hai.
-- **C.** Sahi: NICE oral route recommend karti hai aur IV paracetamol tab reserve karti hai jab oral medicine possible na ho.
-- **D.** Galat: IV route ke apne risks hain, universal safety advantage nahi.
+- **A.** Incorrect: IV paracetamol is not mandatory solely because postoperative pain is present.
+- **B.** Incorrect: Oral paracetamol can provide effective analgesia when absorption and swallowing are adequate.
+- **C.** Correct: NICE recommends oral administration when suitable; IV formulation is reserved for situations in which oral treatment is not appropriate.
+- **D.** Incorrect: IV administration is not inherently safer and has its own practical and dosing risks.
 
-**Exam clue:** Use oral route when appropriate.
+**Exam clue:** Use oral paracetamol when the oral route is suitable.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng180/chapter/Recommendations)
 
@@ -273,16 +273,16 @@
 - **C.** Bile from the gallbladder
 - **D.** Swabs from the instrument tray
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Red cells from shed operative blood**
 
-- **A.** Sahi: Cell salvage surgical blood collect karke red cells process karta hai, suitability case-specific hai.
-- **B.** Galat: Urine blood replacement nahi.
-- **C.** Galat: Bile transfusable blood source nahi.
-- **D.** Galat: Swabs instrument accounting mein aate hain, cell salvage medium nahi.
+- **A.** Correct: Cell salvage collects blood lost during surgery, processes the red cells and may return them to the same patient when appropriate.
+- **B.** Incorrect: Urine is waste fluid and is not processed for red-cell reinfusion.
+- **C.** Incorrect: Bile is not a source of red cells for cell salvage.
+- **D.** Incorrect: Used swabs are not the intended processed red-cell product.
 
-**Exam clue:** Cell salvage = patient's shed red cells.
+**Exam clue:** Cell salvage recovers the patient's own shed red cells.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng24/resources/blood-transfusion-1837331897029)
 
@@ -299,16 +299,16 @@
 - **C.** Home nursing
 - **D.** Only local infiltration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Nonoperating room anesthesia**
 
-- **A.** Galat: Ward observation anesthesia service definition nahi.
-- **B.** Sahi: NORA term conventional OR ke bahar anesthesia services ko describe karta hai.
-- **C.** Galat: Home nursing different care setting hai.
-- **D.** Galat: Local infiltration ek technique hai, location-based term nahi.
+- **A.** Incorrect: Ward observation does not describe specialist anesthesia services for procedures outside theatre.
+- **B.** Correct: Nonoperating room anesthesia refers to anesthesia care in locations such as imaging and interventional suites.
+- **C.** Incorrect: Home nursing is a different care setting.
+- **D.** Incorrect: The term can cover multiple anesthesia techniques; it is not restricted to local infiltration.
 
-**Exam clue:** NORA = anesthesia outside OR.
+**Exam clue:** NORA means anesthesia provided in nonoperating room locations.
 
 **Academic reference:** [Direct source](https://madeforthismoment.asahq.org/wp-content/uploads/2024/11/NORA-White-Paper_Oct_2024_Digital-FINAL.pdf)
 
@@ -325,16 +325,16 @@
 - **C.** The site needs hemorrhage response equipment appropriate to its procedures
 - **D.** Wait for a major bleed to occur before arranging equipment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The site needs hemorrhage response equipment appropriate to its procedures**
 
-- **A.** Galat: Oral hydration acute major hemorrhage response substitute nahi.
-- **B.** Galat: Remote site bhi serious emergencies handle karta hai.
-- **C.** Sahi: Vascular interventional cases severe hemorrhage involve kar sakte hain; immediate suitable equipment and trained response required hai.
-- **D.** Galat: Proactive readiness safer hai.
+- **A.** Incorrect: Oral hydration is not a sufficient initial plan for major hemorrhage and may be unsafe during procedures.
+- **B.** Incorrect: Emergency bleeding equipment must be available according to risk wherever a procedure is delivered.
+- **C.** Correct: The team should escalate readiness for major bleeding, including appropriate warming, infusion equipment and emergency response arrangements.
+- **D.** Incorrect: Waiting for hemorrhage leaves avoidable risk unaddressed.
 
-**Exam clue:** Match emergency equipment to case risk.
+**Exam clue:** Match hemorrhage preparedness to the risks of the procedure location.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/sites/default/files/documents/2026-02/GPAS-%2007%20ANTE%202026.pdf)
 
@@ -351,16 +351,16 @@
 - **C.** MRI control room
 - **D.** Sterile instrument cupboard
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. MRI control room**
 
-- **A.** Galat: Cafeteria clinical observation station nahi.
-- **B.** Galat: Home remote transport monitoring site nahi.
-- **C.** Sahi: Control room remote screen continuous observation allow karta hai jab team magnetic field se outside ho.
-- **D.** Galat: Instrument cupboard screen useful location nahi.
+- **A.** Incorrect: A cafeteria cannot support continuous clinical monitoring of the anesthetized patient.
+- **B.** Incorrect: Monitoring must be accessible to the clinical team at the imaging site, not at home.
+- **C.** Correct: An additional display in the MRI control room enables monitoring while personnel remain outside the magnetic field when required.
+- **D.** Incorrect: An instrument cupboard is not an appropriate monitoring location.
 
-**Exam clue:** Secondary screen in control room.
+**Exam clue:** Provide an accessible monitoring display in the MRI control room.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/sites/default/files/documents/2026-02/GPAS-%2007%20ANTE%202026.pdf)
 
@@ -377,16 +377,16 @@
 - **C.** Remove written information to prevent inconsistencies
 - **D.** Direct the patient to contact whichever surgeon happens to be on duty
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Provide a named perioperative contact or clearly identified contact team**
 
-- **A.** Galat: Clarification delay surgery preparation risk badhata hai.
-- **B.** Sahi: Perioperative point of contact information aur support before/after procedure coordinate karta hai.
-- **C.** Galat: Written instructions remove karna access reduce karta hai, consistency improve karni chahiye.
-- **D.** Galat: Random clinician ko contact karne se continuity gap remain ho sakta hai.
+- **A.** Incorrect: Waiting until admission may leave the patient unprepared and increase anxiety or cancellations.
+- **B.** Correct: A clear named contact or designated perioperative team can coordinate preparation information and resolve conflicting advice.
+- **C.** Incorrect: Written guidance should be accurate and consistent, not removed.
+- **D.** Incorrect: An unspecified surgeon may not know the patient's full preparation plan and makes access unreliable.
 
-**Exam clue:** Give a clear point of contact.
+**Exam clue:** Give the patient a clear perioperative contact for preparation questions.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng180/chapter/Recommendations)
 
@@ -403,16 +403,16 @@
 - **C.** Apply an adult fasting chart without checking the child's plan
 - **D.** Contact the anesthesia team to review revised fasting timing and document the updated individualized instructions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Contact the anesthesia team to review revised fasting timing and document the updated individualized instructions**
 
-- **A.** Galat: Prolonged fasting unnecessarily discomfort/dehydration risk badha sakta hai.
-- **B.** Galat: Unapproved meal may violate anesthesia fasting interval.
-- **C.** Galat: Pediatric local plan follow karna important hai.
-- **D.** Sahi: Delay se unnecessary fasting and discomfort ho sakte hain; anesthesia team schedule and aspiration risk review karke instructions update kare.
+- **A.** Incorrect: Prolonged fasting unnecessarily risks discomfort, thirst and dehydration and should be reviewed.
+- **B.** Incorrect: Unplanned feeding may conflict with anesthesia safety, even after a delay.
+- **C.** Incorrect: Pediatric instructions differ from adult plans and depend on the procedure and patient.
+- **D.** Correct: Ask the anesthesia team to revise the child-specific fasting plan if indicated, then document and communicate it clearly.
 
-**Exam clue:** Delay: recheck the authorized pediatric fasting plan.
+**Exam clue:** When a child's procedure is delayed, seek individualized fasting review.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-10)
 
@@ -429,16 +429,16 @@
 - **C.** Assume every beta-lactam will cause anaphylaxis
 - **D.** Obtain detailed reaction history and request prescriber/allergy review when indicated
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Obtain detailed reaction history and request prescriber/allergy review when indicated**
 
-- **A.** Galat: Unauthorized challenge harmful ho sakta hai.
-- **B.** Galat: Unilateral deletion unsafe.
-- **C.** Galat: Allergy mechanism case-specific hai.
-- **D.** Sahi: Reaction details distinguish possible allergy from intolerance and support risk-based review; nurse independently de-label nahi kare.
+- **A.** Incorrect: An unauthorized test dose risks an adverse reaction and exceeds routine nursing authority.
+- **B.** Incorrect: Independently deleting an allergy record may remove safety-critical information.
+- **C.** Incorrect: A history of nausea alone does not prove an IgE-mediated allergy or predict anaphylaxis to all beta-lactams.
+- **D.** Correct: Clarify the original reaction, timing and severity, then request appropriate prescriber or allergy review to support safe antibiotic selection.
 
-**Exam clue:** Clarify reaction, do not self-de-label.
+**Exam clue:** Clarify vague allergy labels before changing perioperative prophylaxis.
 
 **Academic reference:** [Direct source](https://stacks.cdc.gov/view/cdc/155079/cdc_155079_DS1.pdf)
 
@@ -455,16 +455,16 @@
 - **C.** Collect only an HbA1c sample the next morning
 - **D.** Use only one sample before any treatment and discard all subsequent results
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Sample once stable, obtain a further sample 1–4 hours after onset and a later sample at least 24 hours after onset**
 
-- **A.** Sahi: Serial tryptase acute rise ko later baseline se compare karne mein aid karta hai; resuscitation delay nahi honi chahiye.
-- **B.** Galat: Three-week delay acute elevation measure nahi karta.
-- **C.** Galat: HbA1c mast cell marker nahi.
-- **D.** Galat: Single early sample may miss rise and no baseline comparison.
+- **A.** Correct: Under the stated perioperative algorithm, obtain an initial tryptase when stable, a further sample 1–4 hours from onset and a later baseline sample at least 24 hours later; record times and never delay emergency treatment.
+- **B.** Incorrect: Waiting weeks alone misses the transient rise associated with the suspected reaction.
+- **C.** Incorrect: HbA1c measures longer-term glucose exposure, not acute mast-cell activity.
+- **D.** Incorrect: A single pre-treatment sample is less informative and must not delay resuscitation.
 
-**Exam clue:** RCUK serial tryptase: stable, 1–4h, >=24h.
+**Exam clue:** Timed serial tryptase samples support later evaluation of perioperative anaphylaxis.
 
 **Academic reference:** [Direct source](https://www.resus.org.uk/sites/default/files/2024-01/2526%20AAP%20RCUK%20periop%20anaphylaxis-8C.pdf)
 
@@ -481,16 +481,16 @@
 - **C.** Ask for unrestricted gas flow until the abdomen expands
 - **D.** Stop and notify the surgical team to assess cannula or needle position and other causes before proceeding
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Stop and notify the surgical team to assess cannula or needle position and other causes before proceeding**
 
-- **A.** Galat: Powered monitor correct anatomic placement prove nahi karta.
-- **B.** Galat: Alarm override without review may cause harm.
-- **C.** Galat: Unrestricted flow unsafe hai.
-- **D.** Sahi: High pressure without adequate space can indicate incorrect entry position or obstruction. Surgeon confirms placement before further insufflation.
+- **A.** Incorrect: Power to the monitor does not confirm safe placement of the access needle or cannula.
+- **B.** Incorrect: Bypassing a pressure warning can worsen injury or unsafe insufflation.
+- **C.** Incorrect: Increasing gas delivery without identifying the cause can be hazardous.
+- **D.** Correct: Stop the unsafe progression and alert the surgical team to assess placement, obstruction or other causes before restarting according to procedure.
 
-**Exam clue:** High pressure + no space: check position with team.
+**Exam clue:** High pressure without expected working space requires stopping and checking the cause.
 
 **Academic reference:** [Direct source](https://www.sages.org/laparoscopy-preparation-and-troubleshooting-guide/)
 
@@ -507,16 +507,16 @@
 - **C.** Capnometer
 - **D.** Stethoscope
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Personal dosimeter**
 
-- **A.** Galat: Pulse oximeter arterial oxygen saturation estimate karta hai.
-- **B.** Sahi: Dosimeter radiation exposure record karta hai for occupational monitoring.
-- **C.** Galat: Capnometer exhaled CO2 measure karta hai.
-- **D.** Galat: Stethoscope sounds auscultate karta hai.
+- **A.** Incorrect: Pulse oximetry assesses oxygen saturation rather than accumulated occupational radiation dose.
+- **B.** Correct: A personal dosimeter measures or records exposure to ionizing radiation for occupational safety monitoring.
+- **C.** Incorrect: A capnometer measures carbon dioxide in breathing gases.
+- **D.** Incorrect: A stethoscope helps assess body sounds, not radiation dose.
 
-**Exam clue:** Dosimeter = radiation exposure measurement.
+**Exam clue:** Staff working with ionizing radiation use personal dosimetry.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/sites/default/files/documents/2026-02/GPAS-%2007%20ANTE%202026.pdf)
 
@@ -535,16 +535,16 @@
 - **C.** Use an approved MR-compatible configuration such as an MR-conditional pump or safely arranged long giving set under local protocol
 - **D.** Place the standard pump beside the magnet without checking
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Use an approved MR-compatible configuration such as an MR-conditional pump or safely arranged long giving set under local protocol**
 
-- **A.** Galat: Essential medicine interruption clinical harm create kar sakta hai.
-- **B.** Galat: Blanket magnetic safety provide nahi karti.
-- **C.** Sahi: MRI-specific pump or approved remote configuration essential infusion continue karne mein help karta hai; device conditions follow karo.
-- **D.** Galat: MR Unsafe equipment magnetic environment mein dangerous ho sakta hai.
+- **A.** Incorrect: Stopping an essential infusion without review could harm the patient.
+- **B.** Incorrect: An ordinary covering does not make unsafe equipment suitable for a magnetic environment.
+- **C.** Correct: Use equipment that is MR-safe or MR-conditional under the specified conditions, or an approved configuration arranged with the MRI and anesthesia teams.
+- **D.** Incorrect: Standard pumps can pose serious magnetic or functional hazards and cannot be brought beside the magnet unchecked.
 
-**Exam clue:** Plan safe pump configuration before entering.
+**Exam clue:** Maintain essential therapy using an approved MRI-compatible setup.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/sites/default/files/documents/2026-02/GPAS-%2007%20ANTE%202026.pdf)
 
@@ -561,16 +561,16 @@
 - **C.** Withhold glucose assessment from nondiabetic patients entirely
 - **D.** Replace the type 1 diabetes perioperative protocol with this blanket rule
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Do not pursue that tight target routinely in type 2 diabetes or nondiabetic patients; individualize management**
 
-- **A.** Sahi: NG180 tight 4–6 target achieve karne ke liye glucose-lowering medicine type 2 ya non-diabetic patients mein use na karne ko kehti hai; type 1 separate pathway follow karta hai.
-- **B.** Galat: Without monitoring hypoglycemia risk badh sakta hai.
-- **C.** Galat: Nondiabetic patient mein clinical indication par testing useful ho sakti hai.
-- **D.** Galat: Type 1 management individualized insulin and safety plan maangta hai.
+- **A.** Correct: NICE advises not using glucose-lowering medicine solely to force this tight range in type 2 diabetes or people without diabetes undergoing surgery; individual assessment still applies.
+- **B.** Incorrect: A universal target and unmonitored treatment risk hypoglycemia and inappropriate management.
+- **C.** Incorrect: People without diabetes may still need glucose assessment depending on surgery and clinical circumstances.
+- **D.** Incorrect: Type 1 diabetes requires its own individualized perioperative insulin and glucose plan.
 
-**Exam clue:** Avoid routine tight 4–6 target.
+**Exam clue:** Do not routinely pursue 4–6 mmol/L with glucose-lowering drugs in the specified groups.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng180/chapter/Recommendations)
 
@@ -587,16 +587,16 @@
 - **C.** Use the site mark from another patient on the same list
 - **D.** Repeat the required block-side safety confirmation with the operator and assistant immediately before proceeding
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Repeat the required block-side safety confirmation with the operator and assistant immediately before proceeding**
 
-- **A.** Galat: Verification after block wrong-side event prevent nahi kar sakti.
-- **B.** Galat: Incomplete check accurate laterality establish nahi karta.
-- **C.** Galat: Another patient's mark irrelevant and dangerous hai.
-- **D.** Sahi: Prep–Stop–Block final check actual operator/assistant ko involve karta hai immediately before needle insertion; interrupted check repeat karo.
+- **A.** Incorrect: Verifying the side after injection is too late to prevent a wrong-side block.
+- **B.** Incorrect: An interrupted, incomplete check cannot substitute for an effective immediate preblock pause.
+- **C.** Incorrect: Another patient's marking is never acceptable evidence of the correct site.
+- **D.** Correct: Repeat the required side and site confirmation with the current operator and assistant immediately before insertion, per the block safety protocol.
 
-**Exam clue:** Reconfirm at actual block moment.
+**Exam clue:** Repeat an interrupted block safety check before proceeding.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-8)
 
@@ -615,16 +615,16 @@
 - **C.** Extended use makes all pathogens permanently susceptible
 - **D.** Unnecessary antimicrobial exposure can increase resistance, C. difficile infection and kidney injury
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Unnecessary antimicrobial exposure can increase resistance, C. difficile infection and kidney injury**
 
-- **A.** Galat: Medication adverse effects possible hain.
-- **B.** Galat: Surveillance still necessary hai.
-- **C.** Galat: Resistance select ho sakti hai, susceptibility guarantee nahi.
-- **D.** Sahi: 2022 guidance closure ke baad unnecessary prophylaxis se resistance and adverse-event risk note karti hai; actual infection treatment distinct hai.
+- **A.** Incorrect: Antibiotics can cause allergic reactions and other adverse effects, even when used for prophylaxis.
+- **B.** Incorrect: Continuing antibiotics does not replace postoperative assessment for infection.
+- **C.** Incorrect: Extended use can encourage antimicrobial resistance rather than prevent it.
+- **D.** Correct: Prolonged prophylaxis beyond the indicated period may increase resistance, C. difficile infection and kidney injury without routine benefit for clean procedures.
 
-**Exam clue:** Antibiotic exposure has stewardship costs.
+**Exam clue:** Review unnecessary postclosure prophylaxis against current SSI guidance.
 
 **Academic reference:** [Direct source](https://stacks.cdc.gov/view/cdc/155079/cdc_155079_DS1.pdf)
 
@@ -641,16 +641,16 @@
 - **C.** Increased nerve conduction from extra insulin
 - **D.** Mechanical closure of the trachea
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Reduced oxygen delivery from impaired blood supply**
 
-- **A.** Galat: Impaired perfusion oxygen delivery reduce kar sakti hai.
-- **B.** Sahi: Nerve ke blood supply ko damage hone se tissue ischemia aur injury risk ho sakta hai.
-- **C.** Galat: Insulin this mechanism explain nahi karta.
-- **D.** Galat: Tracheal closure unrelated neural blood supply issue hai.
+- **A.** Incorrect: Impaired vessel function does not ensure increased oxygen supply.
+- **B.** Correct: Injury to vessels supplying a nerve can reduce perfusion and cause ischemic nerve injury.
+- **C.** Incorrect: Insulin is not the mechanism described by damage to the nerve's blood vessels.
+- **D.** Incorrect: The damaged peripheral nerve vessels do not mechanically close the trachea.
 
-**Exam clue:** Nerve needs blood flow and oxygen.
+**Exam clue:** Peripheral nerves need adequate blood supply; vessel injury can cause ischemia.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-regional-anaesthesia/nerve-damage-after-peripheral-nerve-block)
 
@@ -667,16 +667,16 @@
 - **C.** Increased blood glucose from an aqueous povidone dressing alone
 - **D.** Immediate bone fracture caused by sterile saline
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Chemical injury from chlorhexidine products**
 
-- **A.** Galat: Soap hearing loss ka usual surgical prep mechanism nahi.
-- **B.** Sahi: Preterm skin immature hoti hai aur chlorhexidine se chemical burn ka risk hai, formulation ke bawajood cautious protocol chahiye.
-- **C.** Galat: Given glucose change specific expected risk nahi.
-- **D.** Galat: Saline bone fracture cause nahi karti.
+- **A.** Incorrect: Soap use does not usually produce the stated direct hearing injury from skin preparation.
+- **B.** Correct: Preterm newborn skin is especially vulnerable to chemical injury from chlorhexidine products; use age-appropriate protocols and avoid solution pooling.
+- **C.** Incorrect: An aqueous povidone dressing is not a usual direct cause of the stated glucose rise.
+- **D.** Incorrect: Sterile saline does not directly fracture bone.
 
-**Exam clue:** Preterm skin is especially vulnerable.
+**Exam clue:** Preterm neonatal skin is vulnerable to chlorhexidine-related chemical injury.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng125/chapter/Recommendations)
 
@@ -693,16 +693,16 @@
 - **C.** Shoulder
 - **D.** External ear
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Shoulder**
 
-- **A.** Galat: Finger symptoms peripheral issues suggest kar sakte hain.
-- **B.** Galat: Jaw pain separate assessment require kar sakta hai.
-- **C.** Sahi: Diaphragm irritation phrenic sensory pathway se shoulder pain refer kar sakti hai.
-- **D.** Galat: Ear not typical site for this referral.
+- **A.** Incorrect: Finger discomfort is not the typical referred pain pattern from the diaphragm.
+- **B.** Incorrect: Jaw pain can have other causes and is not the classic referral site here.
+- **C.** Correct: Irritation of the diaphragm from residual gas may refer pain to the shoulder through shared nerve pathways.
+- **D.** Incorrect: External ear pain does not represent this mechanism.
 
-**Exam clue:** Diaphragm irritation can refer to shoulder.
+**Exam clue:** Residual insufflation gas may cause referred shoulder pain.
 
 **Academic reference:** [Direct source](https://www.sages.org/wiki/laparoscopic-surgery-postoperative-care/)
 
@@ -719,16 +719,16 @@
 - **C.** Proceed without assessment because the symptoms occur only with exertion
 - **D.** Obtain a resting ECG and discuss the findings with the anesthetist before considering resting echocardiography
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Obtain a resting ECG and discuss the findings with the anesthetist before considering resting echocardiography**
 
-- **A.** Galat: Echo har patient ke liye routine recommended nahi.
-- **B.** Galat: Normal SpO2 structural valve disease exclude nahi karti.
-- **C.** Galat: Presyncope relevant cardiac symptom hai, ignore karna unsafe.
-- **D.** Sahi: Murmur plus cardiac symptom echo consideration support karta hai; resting ECG aur anesthetist discussion pehle recommendation mein specified hain.
+- **A.** Incorrect: Routine echocardiography for every patient is not supported and should be targeted to clinical indications.
+- **B.** Incorrect: Normal oxygen saturation does not exclude a significant structural heart lesion.
+- **C.** Incorrect: Exertional presyncope with a newly identified murmur warrants assessment before elective major surgery.
+- **D.** Correct: Obtain a resting ECG and discuss findings with the anesthetist before considering echocardiography, as indicated by NICE NG45 for suspected cardiac disease.
 
-**Exam clue:** Murmur + symptom: ECG, discussion, consider echo.
+**Exam clue:** A murmur with cardiac symptoms needs targeted perioperative cardiac assessment.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
 
@@ -745,16 +745,16 @@
 - **C.** Defibrillator
 - **D.** Infusion warmer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Insufflator**
 
-- **A.** Sahi: Insufflator gas flow and pressure regulate karta hai under surgical team settings.
-- **B.** Galat: Microscope magnification provide karta hai.
-- **C.** Galat: Defibrillator cardiac electrical treatment device hai.
-- **D.** Galat: Warmer IV fluid temperature manage karta hai.
+- **A.** Correct: The insufflator controls gas pressure and delivery to create the laparoscopic working space.
+- **B.** Incorrect: A microscope magnifies tissues rather than delivering insufflation gas.
+- **C.** Incorrect: A defibrillator treats specific life-threatening cardiac rhythms.
+- **D.** Incorrect: An infusion warmer heats prescribed fluids, not CO2.
 
-**Exam clue:** Insufflator regulates gas.
+**Exam clue:** The insufflator regulates laparoscopic carbon dioxide delivery.
 
 **Academic reference:** [Direct source](https://www.sages.org/laparoscopy-preparation-and-troubleshooting-guide/)
 
@@ -771,16 +771,16 @@
 - **C.** Awake intubation is equivalent to performing the whole operation without anesthesia
 - **D.** The patient will be intentionally deprived of oxygen to improve view
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. The technique can preserve spontaneous ventilation while the airway is secured by the specialist team**
 
-- **A.** Sahi: Selected patients mein awake technique airway secure hone tak spontaneous breathing preserve karne mein help karti hai; specialist plan explain kare.
-- **B.** Galat: Backup airway planning still required.
-- **C.** Galat: Airway step aur whole operation anesthesia plan separate hain.
-- **D.** Galat: Oxygen deprivation unsafe hai.
+- **A.** Correct: Awake tracheal intubation allows the specialist team to secure the airway while spontaneous breathing can be maintained, using appropriate oxygenation and anesthesia.
+- **B.** Incorrect: A rescue plan remains important because airway management may still become difficult.
+- **C.** Incorrect: Awake intubation is a method of securing the airway, not an entire operation without anesthesia.
+- **D.** Incorrect: Oxygen deprivation is unsafe and is not a technique to improve the view.
 
-**Exam clue:** Awake approach may preserve ventilation.
+**Exam clue:** Awake airway management can preserve spontaneous ventilation.
 
 **Academic reference:** [Direct source](https://pubs.asahq.org/anesthesiology/article-pdf/136/1/31/528523/20220100.0-00011.pdf)
 
@@ -797,16 +797,16 @@
 - **C.** Absorption of insufflated CO2 into the circulation and altered respiratory mechanics
 - **D.** A reduction in inspired carbon dioxide that necessarily raises blood CO2
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Absorption of insufflated CO2 into the circulation and altered respiratory mechanics**
 
-- **A.** Galat: Anesthesia metabolism completely stop nahi karta.
-- **B.** Galat: External gas loss circulating CO2 rise explain nahi karta.
-- **C.** Sahi: Pneumoperitoneum CO2 absorption aur respiratory mechanics changes cause kar sakta hai; anesthesia team ventilation and other causes assess kare.
-- **D.** Galat: Inspired reduction automatically hypercarbia cause nahi karti.
+- **A.** Incorrect: The patient's metabolism continues during laparoscopy.
+- **B.** Incorrect: Gas absorption, rather than simply loss through a port, can increase circulating CO2.
+- **C.** Correct: Carbon dioxide can be absorbed into blood while abdominal pressure changes respiratory mechanics; the anesthesia team assesses ventilation and other possible causes.
+- **D.** Incorrect: Less inspired CO2 does not necessarily cause an increase in blood CO2.
 
-**Exam clue:** Pneumoperitoneum can increase CO2 load.
+**Exam clue:** CO2 absorption and changed ventilation can raise end-tidal CO2 during laparoscopy.
 
 **Academic reference:** [Direct source](https://www.sages.org/wiki/laparoscopic-surgery-postoperative-care/)
 
@@ -823,16 +823,16 @@
 - **C.** A policy that all emergencies wait for routine discharge transport
 - **D.** Available emergency equipment and a trained response team appropriate to the setting
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Available emergency equipment and a trained response team appropriate to the setting**
 
-- **A.** Galat: Reception size clinical emergency readiness prove nahi karti.
-- **B.** Galat: Dressings alone airway/circulatory emergencies manage nahi karte.
-- **C.** Galat: Routine transport emergency response delay kar sakta hai.
-- **D.** Sahi: Office procedure bhi adverse event create kar sakta hai; emergency equipment aur trained staff readiness critical hai.
+- **A.** Incorrect: Reception size does not determine clinical emergency readiness.
+- **B.** Incorrect: Dressings alone cannot address major unexpected medical emergencies.
+- **C.** Incorrect: Emergency care should not wait for routine discharge arrangements.
+- **D.** Correct: Appropriate emergency equipment, staff training and an effective response plan are essential even for small office-based procedures.
 
-**Exam clue:** Small procedure still needs emergency readiness.
+**Exam clue:** Every procedure setting needs emergency readiness fitted to its risks.
 
 **Academic reference:** [Direct source](https://madeforthismoment.asahq.org/preparing-for-surgery/procedures/outpatient-surgery/)
 
@@ -849,16 +849,16 @@
 - **C.** Confirm that postoperative oxygen is unnecessary
 - **D.** Certify that future anesthesia needs no assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Communicate significant prior airway difficulty for future care**
 
-- **A.** Sahi: Alert future anesthetist ko prior problem aur planning need batata hai.
-- **B.** Galat: Consent procedural agreement hai, airway alert nahi.
-- **C.** Galat: Oxygen requirement clinical status se decide hoti hai.
-- **D.** Galat: Assessment still required.
+- **A.** Correct: A written alert communicates previous difficult airway events to help future anesthesia teams plan safely.
+- **B.** Incorrect: It does not replace consent for a future procedure.
+- **C.** Incorrect: It cannot establish that oxygen is unnecessary.
+- **D.** Incorrect: Future airway and anesthetic assessment is still needed.
 
-**Exam clue:** Prior difficulty: carry written alert.
+**Exam clue:** Document and communicate significant previous airway difficulty.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-general-anaesthesia/damage-teeth-lips-tongue)
 
@@ -875,16 +875,16 @@
 - **C.** Replace the blood pressure cuff instead
 - **D.** Continue until the device runs out of gas
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Notify the team and correct the tubing configuration according to equipment procedure**
 
-- **A.** Galat: Blindly pressure increase root cause address nahi karta.
-- **B.** Sahi: Kink flow obstruct kar sakta hai; safe correction and check under team communication appropriate hai.
-- **C.** Galat: BP cuff unrelated tubing hai.
-- **D.** Galat: Delay procedure and patient safety affect kar sakta hai.
+- **A.** Incorrect: Increasing pressure against an obstructed line can cause unsafe device behavior.
+- **B.** Correct: Alert the team and restore the tubing configuration according to equipment instructions, verifying safe function before use.
+- **C.** Incorrect: The blood pressure cuff is unrelated to a visibly kinked gas delivery tube.
+- **D.** Incorrect: Continuing without correction delays safe delivery and may compromise workflow.
 
-**Exam clue:** Insufflation failure: check tubing patency.
+**Exam clue:** Visible gas tubing obstruction requires safe troubleshooting, not increased pressure.
 
 **Academic reference:** [Direct source](https://www.sages.org/laparoscopy-preparation-and-troubleshooting-guide/)
 
@@ -901,16 +901,16 @@
 - **C.** Pulse oximetry
 - **D.** Ultrasound
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Ultrasound**
 
-- **A.** Galat: Capnography exhaled CO2 monitor karti hai.
-- **B.** Galat: ECG cardiac electrical activity record karta hai.
-- **C.** Galat: Oximetry oxygen saturation estimate karti hai.
-- **D.** Sahi: Ultrasound real-time nerve aur surrounding structures visualize karne mein aid karta hai.
+- **A.** Incorrect: Capnography measures exhaled carbon dioxide, not nerve anatomy.
+- **B.** Incorrect: ECG records electrical cardiac activity, not the structures around a peripheral nerve.
+- **C.** Incorrect: Pulse oximetry measures oxygen saturation and does not image tissues.
+- **D.** Correct: Ultrasound can show nerves, nearby vessels and surrounding structures to guide a trained clinician during regional block.
 
-**Exam clue:** Ultrasound guides nerve location.
+**Exam clue:** Ultrasound provides real-time imaging of structures during regional anesthesia.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-regional-anaesthesia/nerve-damage-after-peripheral-nerve-block)
 
@@ -927,16 +927,16 @@
 - **C.** Tracheostomy tube
 - **D.** Tracheal tube
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Supraglottic airway**
 
-- **A.** Galat: Endobronchial tube bronchus mein position ho sakta hai.
-- **B.** Sahi: Supraglottic airway laryngeal inlet ke upar seal provide karta hai.
-- **C.** Galat: Tracheostomy tube neck stoma se trachea access karta hai.
-- **D.** Galat: Tracheal tube cords cross karke trachea mein hota hai.
+- **A.** Incorrect: An endobronchial tube passes into the bronchial airway.
+- **B.** Correct: A supraglottic airway sits above the glottis and may permit ventilation without a tube passing through the vocal cords.
+- **C.** Incorrect: A tracheostomy tube enters the trachea through a neck opening.
+- **D.** Incorrect: A tracheal tube passes through the vocal cords into the trachea.
 
-**Exam clue:** Supra = above glottis.
+**Exam clue:** Supraglottic means positioned above the laryngeal opening.
 
 **Academic reference:** [Direct source](https://pubs.asahq.org/anesthesiology/article-pdf/136/1/31/528523/20220100.0-00011.pdf)
 
@@ -953,16 +953,16 @@
 - **C.** 5 minutes
 - **D.** No observation once injection ends
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 1 hour**
 
-- **A.** Galat: Fifteen minutes ED-specific post-block minimum complete nahi karte. Other regional workflows have different requirements.
-- **B.** Sahi: Cited RCoA pathway ED block ke during close observation aur after procedure minimum one hour monitoring specify karta hai for local anesthetic toxicity and other analgesic sedation effects.
-- **C.** Galat: Five minutes specified minimum se kam hain; delayed adverse effects possible hain.
-- **D.** Galat: Injection complete hone se adverse effect risk immediately disappear nahi hota.
+- **A.** Incorrect: Fifteen minutes is shorter than the minimum specified in the cited guidance.
+- **B.** Correct: RCoA 2025 specifies close monitoring during and for at least one hour after these ED blocks, including possible local anesthetic toxicity and other analgesia-related sedation.
+- **C.** Incorrect: Five minutes is insufficient under the cited recommendation.
+- **D.** Incorrect: Finishing injection does not eliminate toxicity or sedation risk.
 
-**Exam clue:** RCoA ED fascial plane/peripheral block observation: at least one hour.
+**Exam clue:** The cited RCoA ED block guidance requires at least one hour of monitoring.
 
 **Academic reference:** [RCoA regional anaesthesia services](https://www.rcoa.ac.uk/gpas/chapter-8)
 
@@ -979,16 +979,16 @@
 - **C.** Whether targeted vancomycin prophylaxis is appropriate in addition to the procedure-specific plan
 - **D.** No prophylaxis because colonization is not clinical infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Whether targeted vancomycin prophylaxis is appropriate in addition to the procedure-specific plan**
 
-- **A.** Galat: Universal vancomycin recommendation nahi.
-- **B.** Galat: Antihistamine antimicrobial prevention nahi.
-- **C.** Sahi: Known MRSA colonization especially prosthetic surgery mein vancomycin consideration support karti hai; regimen prescriber decides.
-- **D.** Galat: Prophylaxis prevents infection; existing infection not required.
+- **A.** Incorrect: Vancomycin should not automatically become the routine choice for every later surgery.
+- **B.** Incorrect: An antihistamine is not a substitute for appropriate antimicrobial prophylaxis.
+- **C.** Correct: Known MRSA colonization, particularly with implanted prosthetic material, may justify targeted vancomycin under the relevant procedure-specific plan; clarify with the prescriber.
+- **D.** Incorrect: Colonization may influence prophylactic choices even without active clinical infection.
 
-**Exam clue:** Known MRSA + prosthesis: discuss targeted coverage.
+**Exam clue:** Known MRSA colonization can change prophylaxis planning for selected procedures.
 
 **Academic reference:** [Direct source](https://stacks.cdc.gov/view/cdc/155079/cdc_155079_DS1.pdf)
 
@@ -1005,16 +1005,16 @@
 - **C.** Avoid all conservation strategies until hypotension occurs
 - **D.** Routine collection of pleural fluid for reinfusion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Intraoperative cell salvage with tranexamic acid**
 
-- **A.** Sahi: Very high anticipated loss mein cell salvage plus TXA consider ho sakta hai; patient-specific contraindications and blood plan review karo.
-- **B.** Galat: Thrombolysis bleeding badha sakti hai.
-- **C.** Galat: Anticipated major loss mein proactive planning necessary hai.
-- **D.** Galat: Pleural fluid red cell salvage equivalent nahi.
+- **A.** Correct: For operations expected to involve very high blood loss, NICE recommends considering cell salvage with tranexamic acid when suitable.
+- **B.** Incorrect: Thrombolytics dissolve clots and are not routine blood-conservation agents before surgery.
+- **C.** Incorrect: Planning blood conservation in advance can reduce avoidable losses and should not wait for shock.
+- **D.** Incorrect: Pleural fluid is not the intended red-cell source for intraoperative cell salvage.
 
-**Exam clue:** High blood loss: plan salvage and TXA.
+**Exam clue:** Consider cell salvage plus tranexamic acid for suitable very-high-loss surgery.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng24/resources/blood-transfusion-1837331897029)
 
@@ -1031,16 +1031,16 @@
 - **C.** Provide a quieter low-stimulation area with a familiar carer when appropriate
 - **D.** Suppress distress without assessing pain or physiology
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Provide a quieter low-stimulation area with a familiar carer when appropriate**
 
-- **A.** Galat: Extra noise distress worsen kar sakta hai.
-- **B.** Galat: Familiar support helpful ho sakta hai.
-- **C.** Sahi: Lower noise/light and familiar presence sensory distress reduce kar sakte hain; physiological monitoring still necessary hai.
-- **D.** Galat: Pain/physiological causes check karna essential hai.
+- **A.** Incorrect: Increasing noise can worsen sensory distress.
+- **B.** Incorrect: Separation from trusted support may increase anxiety unless a clinical reason requires it.
+- **C.** Correct: A quieter, low-stimulation recovery space and appropriate familiar-carer support can reduce distress while clinical monitoring continues.
+- **D.** Incorrect: Distress may reflect pain, hypoxia or other clinical problems and should be assessed rather than merely suppressed.
 
-**Exam clue:** Adapt environment to individual sensory needs.
+**Exam clue:** Adapt recovery surroundings to the child's individual sensory and communication needs.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-2)
 
@@ -1059,16 +1059,16 @@
 - **C.** Shivering always proves malignant hyperthermia
 - **D.** Shivering is possible only with spinal anesthesia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Shivering can occur after anesthesia even without measured hypothermia**
 
-- **A.** Galat: Normal temperature monitoring stop karne ka sufficient reason nahi.
-- **B.** Sahi: Post-anesthetic shivering hypothermia ke bina bhi ho sakti hai; clinical condition reassess karna important hai.
-- **C.** Galat: Isolated shivering malignant hyperthermia diagnose nahi karti.
-- **D.** Galat: General aur regional dono ke baad ho sakti hai.
+- **A.** Incorrect: A normal temperature does not remove the need to assess other vital signs and possible causes of shivering.
+- **B.** Correct: Postanesthetic shivering can occur even without measured hypothermia, although assessment for other causes remains important.
+- **C.** Incorrect: Shivering alone does not establish malignant hyperthermia; other clinical features and trends must be evaluated.
+- **D.** Incorrect: Shivering can occur after both general and regional anesthesia.
 
-**Exam clue:** Shivering has multiple mechanisms.
+**Exam clue:** Postanesthetic shivering is not always due to low body temperature.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-general-anaesthesia/shivering)
 
@@ -1085,16 +1085,16 @@
 - **C.** Assume aspiration risk disappears once the patient fasts
 - **D.** Induce anesthesia routinely because difficult intubation is already known
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Discuss whether awake airway management is appropriate before inducing general anesthesia**
 
-- **A.** Sahi: Difficult airway with aspiration risk or inability to tolerate apnea awake approach consider karne ke factors hain; individualized specialist decision chahiye.
-- **B.** Galat: Rescue preparation essential hai.
-- **C.** Galat: Fasting risk reduce kar sakti hai but eliminate nahi.
-- **D.** Galat: Known difficulty alone induction ko safe nahi banati.
+- **A.** Correct: Anticipated difficult intubation, aspiration risk and inability to tolerate apnea are important reasons to consider an awake airway strategy with the anesthetist.
+- **B.** Incorrect: An oxygenation rescue strategy is particularly important when difficult airway management is anticipated.
+- **C.** Incorrect: Fasting may reduce but does not eliminate aspiration risk.
+- **D.** Incorrect: Known difficult intubation and inability to tolerate apnea require individualized planning rather than ordinary induction by default.
 
-**Exam clue:** Anticipated difficulty plus risk: discuss awake strategy.
+**Exam clue:** Consider awake airway management when difficult intubation combines with major aspiration or apnea risk.
 
 **Academic reference:** [Direct source](https://pubs.asahq.org/anesthesiology/article-pdf/136/1/31/528523/20220100.0-00011.pdf)
 
@@ -1111,16 +1111,16 @@
 - **C.** Normal bowel sounds before admission
 - **D.** Required lower limb immobilization
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Required lower limb immobilization**
 
-- **A.** Galat: Vision aid prophylaxis indication nahi.
-- **B.** Galat: Hearing test VTE risk criterion nahi.
-- **C.** Galat: Bowel sounds foot immobilization risk determine nahi karte.
-- **D.** Sahi: Immobilization venous stasis risk badha sakti hai; foot/ankle operations mein prophylaxis consider karne ka criterion hai.
+- **A.** Incorrect: Reading glasses do not alter the venous thromboembolism risk after foot surgery.
+- **B.** Incorrect: Normal hearing is unrelated to venous stasis.
+- **C.** Incorrect: Normal bowel sounds do not identify postoperative mobility restriction.
+- **D.** Correct: Lower limb immobilization can increase venous stasis; consider pharmacological prophylaxis if indicated after assessing bleeding and VTE risks.
 
-**Exam clue:** Foot surgery + immobilization = consider VTE risk.
+**Exam clue:** Foot or ankle immobilization can justify VTE prophylaxis assessment.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng89/chapter/recommendations)
 
@@ -1137,16 +1137,16 @@
 - **C.** Attribute the damage to the patient before reviewing baseline findings
 - **D.** Promise it will heal without dental review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Assess and document the injury, inform anesthesia team and arrange appropriate dental review**
 
-- **A.** Galat: Known complication bhi communication and care maangti hai.
-- **B.** Sahi: New dental injury assess aur document karo, anesthesia team aur dental review arrange karo.
-- **C.** Galat: Blame before assessment inappropriate hai.
-- **D.** Galat: Chipped tooth self-healing guarantee nahi.
+- **A.** Incorrect: Known risk does not excuse failing to assess and document actual dental injury.
+- **B.** Correct: Assess the injury, record the patient's report and relevant findings, notify the anesthesia team and arrange suitable dental assessment.
+- **C.** Incorrect: Do not assign blame without reviewing the clinical circumstances and preoperative dental findings.
+- **D.** Incorrect: A chipped tooth may require treatment and should not be promised to heal without review.
 
-**Exam clue:** Known risk still requires follow-up.
+**Exam clue:** Dental injury after anesthesia requires assessment, documentation and referral.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-general-anaesthesia/damage-teeth-lips-tongue)
 
@@ -1163,16 +1163,16 @@
 - **C.** Medical records archive
 - **D.** Hospital housekeeping
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Hospital pharmacy**
 
-- **A.** Galat: Linen store textiles provide karta hai.
-- **B.** Sahi: Pharmacy controlled preparation, labeling aur checking support kar sakti hai.
-- **C.** Galat: Medical records archive documentation manage karta hai.
-- **D.** Galat: Housekeeping cleaning service hai, drug preparation nahi.
+- **A.** Incorrect: The linen store supplies textiles rather than quality-assured medication preparations.
+- **B.** Correct: Hospital pharmacy can prepare or supply appropriately labeled ready-to-administer syringes under medication quality standards.
+- **C.** Incorrect: Medical records hold documentation rather than supplying prepared medicines.
+- **D.** Incorrect: Housekeeping does not prepare sterile anesthetic medicines.
 
-**Exam clue:** Quality-assured preparation: pharmacy.
+**Exam clue:** Pharmacy supports standardized, quality-assured medicine preparation.
 
 **Academic reference:** [Direct source](https://www.apsf.org/article/medication-administration-in-anesthesia/)
 
@@ -1189,16 +1189,16 @@
 - **C.** Alcohol-based povidone-iodine regardless of site suitability
 - **D.** Plain water as the only surgical antiseptic
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Aqueous chlorhexidine solution**
 
-- **A.** Galat: Alcohol contraindication ignore karna injury risk create karta hai.
-- **B.** Sahi: Mucous membrane ke paas aqueous chlorhexidine listed option hai where appropriate; product site instructions follow karo.
-- **C.** Galat: Alcohol-based iodine bhi alcohol restriction resolve nahi karta.
-- **D.** Galat: Water alone surgical antiseptic substitute nahi.
+- **A.** Incorrect: Alcohol-based chlorhexidine is unsuitable at some sites such as near mucous membranes.
+- **B.** Correct: NICE lists aqueous chlorhexidine as an option when chlorhexidine is appropriate but alcohol-based solution is unsuitable near a mucous membrane.
+- **C.** Incorrect: An alcohol-based iodine preparation still carries site-related alcohol concerns.
+- **D.** Incorrect: Plain water alone is not the specified alternative surgical antiseptic.
 
-**Exam clue:** Adjacent mucosa: consider aqueous preparation.
+**Exam clue:** Use the appropriate aqueous preparation when alcohol is unsuitable and chlorhexidine is otherwise suitable.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng125/chapter/Recommendations)
 
@@ -1215,16 +1215,16 @@
 - **C.** Assess oxygenation, pain, other clinical causes and safety, then apply pediatric recovery criteria
 - **D.** Remove monitoring to eliminate agitation before assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Assess oxygenation, pain, other clinical causes and safety, then apply pediatric recovery criteria**
 
-- **A.** Galat: Behavior improvement alone adequate recovery prove nahi karta.
-- **B.** Galat: Age alone diagnosis establish nahi karta.
-- **C.** Sahi: Emergence delirium possible hai, lekin hypoxia, pain and other contributors assess karna necessary hai. Discharge recovery criteria based hona chahiye.
-- **D.** Galat: Monitoring remove karna physiological causes hide kar sakta hai.
+- **A.** Incorrect: Stopping agitation alone does not establish that a child is ready for discharge.
+- **B.** Incorrect: Age does not establish emergence delirium; assess physiological and other possible causes.
+- **C.** Correct: Evaluate oxygenation, pain and other causes of distress, prevent injury, and apply pediatric recovery and discharge requirements.
+- **D.** Incorrect: Removing monitoring before assessment can obscure dangerous changes.
 
-**Exam clue:** Agitation: assess clinical causes before labeling.
+**Exam clue:** Emergence agitation requires clinical assessment before attributing it to delirium.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-10)
 
@@ -1241,16 +1241,16 @@
 - **C.** Tell the patient such pain must never be reported
 - **D.** Encourage the patient to report it immediately and inform the anesthetist before further injection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Encourage the patient to report it immediately and inform the anesthetist before further injection**
 
-- **A.** Galat: Transient symptom alone permanent injury confirm nahi karti.
-- **B.** Galat: Unexpected movement during needle procedure can risk injury.
-- **C.** Galat: Reporting is a safety signal.
-- **D.** Sahi: Needle contact can cause shooting pain; report to anesthetist immediately so technique can be reassessed. It does not automatically prove injury.
+- **A.** Incorrect: Sharp pain does not establish permanent injury, but needs immediate reassessment.
+- **B.** Incorrect: Abrupt unplanned movement during needle placement can be unsafe.
+- **C.** Incorrect: The patient should report unexpected shooting pain rather than remain silent.
+- **D.** Correct: Encourage immediate communication and alert the anesthetist before continuing injection to support safe assessment.
 
-**Exam clue:** Sharp needle-related sensation: report immediately.
+**Exam clue:** Unexpected sharp or shooting pain during block placement must be reported promptly.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-regional-anaesthesia/nerve-damage-after-peripheral-nerve-block)
 
@@ -1267,16 +1267,16 @@
 - **C.** Recall of instructions before the anesthetic begins
 - **D.** A dream with no evidence of intraoperative recall
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Recall of events during the period when unconsciousness was intended**
 
-- **A.** Sahi: Intended general anesthesia mein patient unconscious rehna chahiye; kabhi rare intraoperative events ya sounds recall ho sakte hain.
-- **B.** Galat: Regional anesthesia with wakefulness expected ho sakta hai.
-- **C.** Galat: Pre-induction memory normal hai.
-- **D.** Galat: Dream alone accidental awareness establish nahi karta.
+- **A.** Correct: Accidental awareness refers to recall of intraoperative events while unconsciousness under general anesthesia was intended.
+- **B.** Incorrect: Wakefulness during planned unsedated spinal anesthesia is expected and not accidental awareness.
+- **C.** Incorrect: Recall of events before induction is outside the intended unconscious period.
+- **D.** Incorrect: A dream alone does not establish recall of events during intended general anesthesia.
 
-**Exam clue:** Awareness is recall during intended unconsciousness.
+**Exam clue:** Accidental awareness means recall during intended general anesthesia.
 
 **Academic reference:** [Direct source](https://madeforthismoment.asahq.org/preparing-for-surgery/risks/waking-up-during-surgery/)
 
@@ -1293,16 +1293,16 @@
 - **C.** Soap
 - **D.** Surgical adhesive
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Soap**
 
-- **A.** Galat: Bleach skin injury kar sakta hai aur routine bath agent nahi.
-- **B.** Galat: Lubricant cleansing substitute nahi.
-- **C.** Sahi: Soap se skin cleansing hoti hai; shower ya bath day before ya day of surgery recommended hai.
-- **D.** Galat: Adhesive dressing fixation ke liye hai.
+- **A.** Incorrect: Undiluted bleach can cause chemical injury and is not normal preoperative bathing advice.
+- **B.** Incorrect: Lubricant is not a standard cleansing agent.
+- **C.** Correct: Ordinary soap is suitable for preoperative bathing or showering unless a different preparation is prescribed.
+- **D.** Incorrect: Surgical adhesive is used for specific closure or dressing purposes, not bathing.
 
-**Exam clue:** Preop bath: soap.
+**Exam clue:** Use soap for ordinary preoperative bathing when no special product is indicated.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng125/chapter/Recommendations)
 
@@ -1319,16 +1319,16 @@
 - **C.** Plastic shoe cover alone
 - **D.** Standard cotton sheet alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Appropriate lead shielding**
 
-- **A.** Sahi: Lead shielding scatter radiation exposure reduce karti hai; distance and time bhi matter karte hain.
-- **B.** Galat: Gauze wound use ke liye hai.
-- **C.** Galat: Shoe cover infection-control footwear barrier ho sakta hai, radiation shield nahi.
-- **D.** Galat: Cotton sheet radiation shielding equivalent nahi.
+- **A.** Correct: Properly positioned lead shielding can reduce exposure from scattered ionizing radiation alongside time and distance precautions.
+- **B.** Incorrect: Gauze is a dressing material rather than suitable radiation shielding.
+- **C.** Incorrect: A plastic shoe cover protects against contamination, not meaningful radiation exposure.
+- **D.** Incorrect: An ordinary cotton sheet is not suitable shielding against fluoroscopy radiation.
 
-**Exam clue:** Fluoroscopy: shield against scatter.
+**Exam clue:** Use approved radiation shielding, distance and exposure-time controls.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/sites/default/files/documents/2026-02/GPAS-%2007%20ANTE%202026.pdf)
 
@@ -1345,16 +1345,16 @@
 - **C.** A specific unambiguous action
 - **D.** A surgeon's personal preference without defined action
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. A specific unambiguous action**
 
-- **A.** Galat: Policy quote alone action clarify nahi karta.
-- **B.** Galat: Billing code safety task nahi.
-- **C.** Sahi: Actionable item clearly batata hai kaun sa safety action complete karna hai.
-- **D.** Galat: Personal preference without defined action unreliable hai.
+- **A.** Incorrect: Policy quotations alone do not tell the team exactly what to check.
+- **B.** Incorrect: A billing code does not specify a safety action.
+- **C.** Correct: A checklist item should be tied to a clear, specific action so team members know what completion means.
+- **D.** Incorrect: Personal preference does not establish a standardized safety action.
 
-**Exam clue:** Actionable checklist item = clear action.
+**Exam clue:** Each checklist item should prompt a specific clear action.
 
 **Academic reference:** [Direct source](https://www.who.int/docs/default-source/patient-safety/9789241598590-eng.pdf#page=15)
 
@@ -1371,16 +1371,16 @@
 - **C.** Clearly communicate elapsed attempts and oxygenation trend and support alternative airway readiness
 - **D.** Turn off the pulse oximeter to reduce distraction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Clearly communicate elapsed attempts and oxygenation trend and support alternative airway readiness**
 
-- **A.** Galat: Backup devices accessible rehna chahiye.
-- **B.** Galat: Repeated attempts without adjustment trauma aur hypoxia risk badha sakte hain.
-- **C.** Sahi: Time, attempt count aur oxygenation awareness team ko reassessment/alternative strategy mein help karta hai.
-- **D.** Galat: Monitoring remove karna unsafe hai.
+- **A.** Incorrect: Backup devices should remain ready when initial airway management is difficult.
+- **B.** Incorrect: Repeating identical attempts without reassessing oxygenation risks trauma and hypoxia.
+- **C.** Correct: Communicate attempts, elapsed time and oxygenation deterioration, and support readiness for alternative airway and rescue equipment.
+- **D.** Incorrect: Pulse oximetry provides critical oxygenation information and should not be disabled.
 
-**Exam clue:** Track time, attempts and oxygenation.
+**Exam clue:** Escalate declining oxygenation and support the planned alternative airway strategy.
 
 **Academic reference:** [Direct source](https://pubs.asahq.org/anesthesiology/article-pdf/136/1/31/528523/20220100.0-00011.pdf)
 
@@ -1397,16 +1397,16 @@
 - **C.** Staff may transfer any unstable patient without the anesthetist's review
 - **D.** No anesthesia professional is needed after every peripheral block
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. The anesthetist must remain immediately available during the initial 15 minutes and meet the pathway's subsequent availability requirements**
 
-- **A.** Galat: Procedure-time response availability crucial hai.
-- **B.** Sahi: Block-room model mein first 15 minutes immediate availability specified hai, then immediate contact and ability to attend within 2 minutes during procedure. Local protocol comply karo.
-- **C.** Galat: Unstable transfer without review unsafe hai.
-- **D.** Galat: Block complications can occur; qualified availability remains important.
+- **A.** Incorrect: Availability immediately after block placement matters because complications may occur early.
+- **B.** Correct: RCoA's block-room model specifies immediate availability for the initial 15 minutes, followed by immediately contactable attendance within the specified two-minute limit during the procedure.
+- **C.** Incorrect: Unstable patients require appropriate assessment and support before transfer.
+- **D.** Incorrect: The block pathway requires continuing access to trained anesthesia support.
 
-**Exam clue:** Block room: 15-minute immediate availability.
+**Exam clue:** In the RCoA block-room model, the anesthetist must be immediately available for the initial 15 minutes.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-8)
 
@@ -1423,16 +1423,16 @@
 - **C.** An alternate-day oral iron regimen
 - **D.** Replace iron with routine postoperative sedatives
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. An alternate-day oral iron regimen**
 
-- **A.** Galat: Treatable deficiency ko ignore karna optimization miss karta hai.
-- **B.** Galat: Higher dose adverse effects worsen kar sakta hai.
-- **C.** Sahi: Daily oral iron tolerate na ho to alternate-day schedule consider kiya ja sakta hai under prescriber review.
-- **D.** Galat: Sedative iron deficiency treat nahi karta.
+- **A.** Incorrect: Stopping indefinitely without assessment leaves potentially treatable anemia unresolved.
+- **B.** Incorrect: Doubling doses without review may worsen side effects.
+- **C.** Correct: NICE allows consideration of alternate-day oral iron when daily treatment is not tolerated, with review of progress and other options.
+- **D.** Incorrect: Sedatives do not correct iron deficiency.
 
-**Exam clue:** Intolerance: discuss alternate-day regimen.
+**Exam clue:** Alternate-day oral iron may improve tolerability when daily treatment is unsuitable.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng180/chapter/Recommendations)
 
@@ -1449,16 +1449,16 @@
 - **C.** Use nasal decolonisation exclusively for treatment of deep abdominal abscess
 - **D.** Use a locally determined strategy considering procedure, patient risk, likely S. aureus infection and potential impact
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Use a locally determined strategy considering procedure, patient risk, likely S. aureus infection and potential impact**
 
-- **A.** Galat: Universal use guideline ka approach nahi; unnecessary drug exposure avoid karo.
-- **B.** Galat: Skin cleansing independent prevention step hai.
-- **C.** Galat: Deep abscess ke liye source control aur appropriate treatment chahiye; nasal decolonisation substitute nahi.
-- **D.** Sahi: Mupirocin plus chlorhexidine wash selected S. aureus-risk procedures mein consider hota hai, local decision and individual risk ke hisab se.
+- **A.** Incorrect: Universal mupirocin irrespective of procedure and individual risk is not the recommended targeted approach.
+- **B.** Incorrect: Skin cleansing remains an important preventive measure.
+- **C.** Incorrect: Nasal decolonization is a preventive strategy for selected risk settings, not treatment solely for deep abdominal abscess.
+- **D.** Correct: Consider local evidence, likelihood of S. aureus-associated infection, patient and procedure risk and infection consequences before selecting a strategy.
 
-**Exam clue:** Decolonisation: procedure and patient risk.
+**Exam clue:** Nasal decolonization should reflect patient and procedure risk and local policy.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng125/chapter/Recommendations)
 
@@ -1475,16 +1475,16 @@
 - **C.** Any device with a rechargeable battery
 - **D.** Unlabelled metallic equipment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. MR Safe or MR Conditional**
 
-- **A.** Sahi: MR Safe ya MR Conditional equipment applicable conditions ke under use ho sakta hai.
-- **B.** Galat: MR Unsafe device scanner room mein use nahi karna.
-- **C.** Galat: Battery power magnetic safety prove nahi karta.
-- **D.** Galat: Unlabelled equipment safety verified nahi.
+- **A.** Correct: MR-safe devices may be used appropriately, and MR-conditional devices only under their specified conditions.
+- **B.** Incorrect: MR-unsafe equipment must not be used in the scanner room under ordinary conditions.
+- **C.** Incorrect: A rechargeable battery does not establish magnetic or operational safety.
+- **D.** Incorrect: Unlabeled metallic equipment must not be assumed safe.
 
-**Exam clue:** Check MR safety designation.
+**Exam clue:** Check formal MR safety designation and conditions for each device.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/sites/default/files/documents/2026-02/GPAS-%2007%20ANTE%202026.pdf)
 
@@ -1501,16 +1501,16 @@
 - **C.** The hospital's annual operation count
 - **D.** The brand of anesthetic equipment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. The child's age and level of understanding**
 
-- **A.** Sahi: Child-friendly explanation developmental level ke hisab se adapt karo; questions encourage karo.
-- **B.** Galat: Parent qualification child understanding ka substitute nahi.
-- **C.** Galat: Annual operations information complexity decide nahi karte.
-- **D.** Galat: Equipment brand unrelated hai.
+- **A.** Correct: Information should match the child's developmental age, comprehension and communication needs.
+- **B.** Incorrect: The parent's education does not determine what the child can understand.
+- **C.** Incorrect: Annual operation volume does not guide individual communication.
+- **D.** Incorrect: Equipment brand is irrelevant to the age-appropriate explanation.
 
-**Exam clue:** Explain at child's developmental level.
+**Exam clue:** Explain anesthesia to the individual child in language they can understand.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-10)
 
@@ -1527,16 +1527,16 @@
 - **C.** Choose concentrated antiseptic without checking product compatibility
 - **D.** Clarify which locally approved evidence-based protocol applies to the procedure rather than assume the guidelines are interchangeable
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Clarify which locally approved evidence-based protocol applies to the procedure rather than assume the guidelines are interchangeable**
 
-- **A.** Galat: Intraoperative irrigation question postoperative cleansing abolish nahi karta.
-- **B.** Galat: Antibiotic irrigation routinely recommended nahi.
-- **C.** Galat: Concentrated antiseptic can harm tissue; suitability needs check.
-- **D.** Sahi: WHO/Indian and NICE recommendations may differ by intervention context; follow approved procedure-specific guidance and verify with team.
+- **A.** Incorrect: Different recommendations about intraoperative irrigation do not forbid appropriate postoperative wound care.
+- **B.** Incorrect: Guidelines should not be extrapolated to universal antibiotic irrigation, which carries risks.
+- **C.** Incorrect: Unverified concentrated antiseptic can damage tissue or be incompatible with the procedure.
+- **D.** Correct: Clarify the locally approved evidence-based intervention and indication; guideline recommendations differ in their scope and evidence base.
 
-**Exam clue:** Distinguish guideline context and intervention.
+**Exam clue:** Resolve differing wound-irrigation recommendations through the applicable approved protocol.
 
 **Academic reference:** [Direct source](https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf)
 
@@ -1555,16 +1555,16 @@
 - **C.** Assume BMI cannot affect instrument reach
 - **D.** Confirm availability of procedure-appropriate longer trocars with the surgical team
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Confirm availability of procedure-appropriate longer trocars with the surgical team**
 
-- **A.** Galat: Anesthetized patient ko active cooperation nahi karaya ja sakta.
-- **B.** Galat: Extra scissors trocar length issue resolve nahi karta.
-- **C.** Galat: BMI/reach relationship relevant ho sakta hai.
-- **D.** Sahi: Body habitus appropriate port/instrument length influence kar sakta hai; team-specific availability confirm karo.
+- **A.** Incorrect: Patient movement cannot safely solve instrument reach during general anesthesia.
+- **B.** Incorrect: More standard scissors do not address the needed access length.
+- **C.** Incorrect: Abdominal wall thickness and body habitus can affect laparoscopic instrument reach.
+- **D.** Correct: Check suitable longer access equipment with the surgical team before beginning the procedure.
 
-**Exam clue:** Check bariatric-length access equipment.
+**Exam clue:** Plan laparoscopic instrument length according to patient and procedure needs.
 
 **Academic reference:** [Direct source](https://www.sages.org/laparoscopy-preparation-and-troubleshooting-guide/)
 
@@ -1583,16 +1583,16 @@
 - **C.** An automatic test without informing her
 - **D.** Waiting until the induction drugs have been administered
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Her consent**
 
-- **A.** Galat: Other tests ke decisions individualized hain.
-- **B.** Sahi: Pregnancy test doubt hone par patient ki consent se karo; result may affect procedure planning.
-- **C.** Galat: Uninformed testing consent requirement violate karti hai.
-- **D.** Galat: Induction ke baad test preventive planning ke liye too late.
+- **A.** Incorrect: A blanket waiver is not required for considering the appropriate pregnancy test.
+- **B.** Correct: Discuss possible pregnancy and test with the patient's consent when pregnancy status is uncertain.
+- **C.** Incorrect: Automatic testing without informing or obtaining consent is inappropriate.
+- **D.** Incorrect: Determining relevant pregnancy status after induction delays the safety assessment.
 
-**Exam clue:** Pregnancy test with consent.
+**Exam clue:** A preoperative pregnancy test requires the patient's consent when pregnancy is uncertain.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
 
@@ -1609,16 +1609,16 @@
 - **C.** Hip adduction
 - **D.** Wrist pronation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Neck movement**
 
-- **A.** Galat: Ankle motion airway access directly describe nahi karta.
-- **B.** Sahi: Neck mobility airway positioning ko affect karti hai.
-- **C.** Galat: Hip range limb positioning ke liye useful hai.
-- **D.** Galat: Wrist movement laryngoscopy position ka relevant joint nahi.
+- **A.** Incorrect: Ankle movement is not the relevant measurement for cervical airway positioning.
+- **B.** Correct: Neck range of motion helps identify limitations in positioning for airway management and prompts planning without forcing movement.
+- **C.** Incorrect: Hip movement does not directly identify cervical mobility restrictions.
+- **D.** Incorrect: Wrist pronation is not the relevant movement.
 
-**Exam clue:** Neck movement matters for airway.
+**Exam clue:** Assess neck mobility when airway positioning may be difficult.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-general-anaesthesia/damage-teeth-lips-tongue)
 
@@ -1635,16 +1635,16 @@
 - **C.** Prevent a wrong-sided nerve block
 - **D.** Check the final specimen transport temperature
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Prevent a wrong-sided nerve block**
 
-- **A.** Galat: Urine output recovery assessment hai.
-- **B.** Galat: Suture count separate item-accounting process hai.
-- **C.** Sahi: Prep–Stop–Block laterality check wrong-side block risk reduce karta hai; site mark and consent reconcile karo.
-- **D.** Galat: Specimen temperature separate process hai.
+- **A.** Incorrect: Urine output monitoring is not the aim of the immediate side-check procedure.
+- **B.** Incorrect: Counting sutures is unrelated to verifying the nerve-block side.
+- **C.** Correct: Prep–Stop–Block is a structured safety check to confirm the correct side and prevent a wrong-sided block.
+- **D.** Incorrect: Specimen transport checks are separate procedural safety tasks.
 
-**Exam clue:** Block pause checks side and site.
+**Exam clue:** Prep–Stop–Block prevents wrong-side regional anesthesia.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-8)
 
@@ -1661,16 +1661,16 @@
 - **C.** A routine blood glucose log for everyone
 - **D.** A post-discharge feedback survey
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. MRI safety screening questionnaire**
 
-- **A.** Galat: Wound class exposure suitability establish nahi karta.
-- **B.** Sahi: MRI exclusion screening implants, metal and contraindications check karta hai.
-- **C.** Galat: Glucose screening MRI compatibility test nahi.
-- **D.** Galat: Feedback after procedure safety clearance replace nahi karta.
+- **A.** Incorrect: Staff do not need a surgical wound classification to enter MRI.
+- **B.** Correct: Formal screening identifies implants, devices, metallic objects and other relevant risks before anyone enters the magnetic environment.
+- **C.** Incorrect: Blood glucose tests are not universally required for MRI entry.
+- **D.** Incorrect: Feedback surveys do not establish MRI safety.
 
-**Exam clue:** MR screening before entry.
+**Exam clue:** Screen both patients and personnel before entering the MRI magnetic environment.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/sites/default/files/documents/2026-02/GPAS-%2007%20ANTE%202026.pdf)
 
@@ -1687,16 +1687,16 @@
 - **C.** Label every drug given as a confirmed lifelong allergy
 - **D.** Delete the allergy warning because the patient recovered
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. A clear chronology of suspected exposures and reaction, with investigation and specialist referral arranged**
 
-- **A.** Sahi: Chronology aur suspected status preserve karna allergy service ko investigation mein help karta hai; patient ko follow-up advice milna chahiye.
-- **B.** Galat: Last drug causal proof nahi hai.
-- **C.** Galat: Har exposure ko confirmed allergy kehna inaccurate hai.
-- **D.** Galat: Recovery future exposure risk negate nahi karti.
+- **A.** Correct: Document the time course, all relevant exposures, observed reaction and measures taken; arrange specialist investigation and provide clear interim advice.
+- **B.** Incorrect: The most recent medication is not always the cause; premature certainty can mislabel the patient.
+- **C.** Incorrect: All agents should not be permanently labeled confirmed allergens without evidence.
+- **D.** Incorrect: Recovery does not establish the trigger or remove future reaction risk.
 
-**Exam clue:** Document uncertainty and exposure sequence.
+**Exam clue:** Preserve the exposure chronology and arrange proper allergy investigation.
 
 **Academic reference:** [Direct source](https://www.resus.org.uk/sites/default/files/2024-01/2526%20AAP%20RCUK%20periop%20anaphylaxis-8C.pdf)
 
@@ -1713,16 +1713,16 @@
 - **C.** Contact the anesthesia service for review using the discharge contact information
 - **D.** Wait indefinitely because all nerve symptoms are expected after blocks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Contact the anesthesia service for review using the discharge contact information**
 
-- **A.** Galat: Forceful massage cause assess nahi karta and injury risk ho sakta hai.
-- **B.** Galat: Heat injury ho sakti hai while sensation reduced.
-- **C.** Sahi: Worsening numbness or block not worn off after two days evaluation require karta hai. Prompt advice contact karo; severe or progressive deficit urgent assessment maang sakta hai.
-- **D.** Galat: Indefinite waiting may delay care.
+- **A.** Incorrect: Forceful massage may cause harm and does not evaluate worsening nerve symptoms.
+- **B.** Incorrect: Heat applied to a numb area can burn skin and does not establish the cause.
+- **C.** Correct: Contact the anesthetic service promptly using discharge instructions, especially when numbness worsens instead of resolving.
+- **D.** Incorrect: Persistent or worsening symptoms should not be dismissed as routinely expected.
 
-**Exam clue:** Worsening or persistent block symptoms: contact team.
+**Exam clue:** Report worsening or unexpectedly persistent numbness after a peripheral block.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/patient-information-leaflets-video-resources/peripheral-nerve-blocks)
 
@@ -1739,16 +1739,16 @@
 - **C.** ASA I
 - **D.** ASA VI
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. ASA IV**
 
-- **A.** Sahi: Constant threat to life with severe systemic disease ASA IV ko define karta hai.
-- **B.** Galat: ASA II mild systemic disease hai.
-- **C.** Galat: ASA I healthy patient hai.
-- **D.** Galat: ASA VI organ retrieval from declared brain-dead donor hai.
+- **A.** Correct: ASA IV describes severe systemic disease posing a constant threat to life.
+- **B.** Incorrect: ASA II describes mild systemic disease.
+- **C.** Incorrect: ASA I describes a healthy patient.
+- **D.** Incorrect: ASA VI describes a declared brain-dead organ donor.
 
-**Exam clue:** Constant threat to life: IV.
+**Exam clue:** A constant threat to life from severe systemic disease fits ASA IV.
 
 **Academic reference:** [Direct source](https://esaic.org/wp-content/uploads/2023/12/Final-Part-II-Study-specific-instructions-09APR25.pdf#page=5)
 
@@ -1765,16 +1765,16 @@
 - **C.** Claim all arthroplasty infections can be eliminated by airflow alone
 - **D.** Do not promote laminar airflow specifically as an SSI-reduction intervention for total arthroplasty
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Do not promote laminar airflow specifically as an SSI-reduction intervention for total arthroplasty**
 
-- **A.** Galat: Ventilation requirements remain important.
-- **B.** Galat: Airflow hand hygiene substitute nahi.
-- **C.** Galat: Multiple factors infection risk determine karte hain.
-- **D.** Sahi: National guideline laminar airflow ko total arthroplasty SSI reduction ke purpose se recommend nahi karti; safe environmental standards still matter.
+- **A.** Incorrect: Required operating-room ventilation and filtration should not be removed.
+- **B.** Incorrect: Ventilation cannot replace hand hygiene, asepsis and other proven preventive measures.
+- **C.** Incorrect: Airflow alone cannot eliminate all surgical site infections.
+- **D.** Correct: The guideline cautions against using laminar airflow specifically to reduce SSI risk in total arthroplasty; maintain other required safety measures.
 
-**Exam clue:** Specific SSI benefit is not automatic.
+**Exam clue:** Do not equate laminar airflow with proven SSI prevention in total arthroplasty.
 
 **Academic reference:** [Direct source](https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf)
 
@@ -1791,16 +1791,16 @@
 - **C.** Pupillary distance
 - **D.** Body temperature
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Body temperature**
 
-- **A.** Galat: Waist size immediate assessment nahi.
-- **B.** Galat: Grip alone thermal state nahi batata.
-- **C.** Galat: Pupil distance shivering cause identify nahi karti.
-- **D.** Sahi: Temperature measure karke hypothermia identify kar sakte hain; vitals aur clinical status bhi assess karo.
+- **A.** Incorrect: Waist circumference is not an acute measure relevant to shivering assessment.
+- **B.** Incorrect: Grip strength alone does not assess thermoregulation.
+- **C.** Incorrect: Pupil distance does not establish whether the patient is cold.
+- **D.** Correct: Measure body temperature and review other clinical findings before assuming shivering is uncomplicated.
 
-**Exam clue:** Assess temperature before attributing shivering.
+**Exam clue:** Check temperature when postoperative shivering occurs.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-general-anaesthesia/shivering)
 
@@ -1817,16 +1817,16 @@
 - **C.** Facial swelling guarantees that the airway is patent
 - **D.** Only peripheral leg swelling has implications for anesthesia recovery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Head-down position and venous congestion can contribute to upper-airway tissue edema**
 
-- **A.** Galat: Head-down upper-body congestion increase kar sakta hai.
-- **B.** Sahi: Steep head-down position venous pressure/edema increase kar sakti hai; airway risk assess before extubation.
-- **C.** Galat: Facial swelling airway edema risk exclude nahi karti.
-- **D.** Galat: Upper airway swelling especially relevant to emergence hai.
+- **A.** Incorrect: Head-down positioning can contribute to increased venous pressure and congestion in the upper body.
+- **B.** Correct: Prolonged steep Trendelenburg and venous congestion may cause facial and upper-airway edema, which can affect extubation safety.
+- **C.** Incorrect: Facial swelling does not guarantee a patent airway and warrants assessment.
+- **D.** Incorrect: Upper-airway and facial edema are especially relevant in the described situation.
 
-**Exam clue:** Head-down edema: consider airway implications.
+**Exam clue:** Prolonged head-down surgery can cause upper-airway edema.
 
 **Academic reference:** [Direct source](https://www.apsf.org/article/obesity-and-robotic-surgery/)
 
@@ -1843,16 +1843,16 @@
 - **C.** Localized collection of blood
 - **D.** Collection of intraperitoneal gas
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Localized collection of blood**
 
-- **A.** Galat: Glucose rise hematoma definition nahi.
-- **B.** Galat: CSF collection alag complication hai.
-- **C.** Sahi: Blood vessel injury se localized blood collection ban sakti hai, jo nerve compress kar sakti hai.
-- **D.** Galat: Intraperitoneal gas laparoscopy se related hai.
+- **A.** Incorrect: High blood glucose is not a localized bleeding collection.
+- **B.** Incorrect: A cerebrospinal-fluid collection is not a hematoma.
+- **C.** Correct: A hematoma is a localized collection of blood that can compress nearby nerves and tissues.
+- **D.** Incorrect: Intraperitoneal gas is a different finding unrelated to this definition.
 
-**Exam clue:** Hematoma = localized blood collection.
+**Exam clue:** A hematoma is a localized collection of blood.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-regional-anaesthesia/nerve-damage-after-peripheral-nerve-block)
 
@@ -1869,16 +1869,16 @@
 - **C.** Serum amylase
 - **D.** Most recent HbA1c
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Most recent HbA1c**
 
-- **A.** Galat: ESR nonspecific inflammation marker hai.
-- **B.** Galat: Uric acid purine metabolism se linked hai.
-- **C.** Galat: Amylase pancreatic enzyme hai, chronic glucose marker nahi.
-- **D.** Sahi: HbA1c pichhle lagbhag 2–3 mahine ki glycemic exposure reflect karta hai, isliye referral mein recent result useful hai.
+- **A.** Incorrect: ESR is an inflammatory marker and not a measure of recent average glucose.
+- **B.** Incorrect: Uric acid addresses different metabolic conditions.
+- **C.** Incorrect: Amylase may be relevant in pancreatic disease but does not assess long-term glycemic control.
+- **D.** Correct: The most recent HbA1c helps assess longer-term glucose control and informs planned perioperative diabetes management.
 
-**Exam clue:** Diabetes surgical referral: recent HbA1c.
+**Exam clue:** HbA1c reflects average glucose over recent months.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
 
@@ -1895,16 +1895,16 @@
 - **C.** Elective operation
 - **D.** Emergency operation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Emergency operation**
 
-- **A.** Galat: Endoscopy procedure type hai, E ka meaning nahi.
-- **B.** Galat: Epidural technique classification suffix nahi.
-- **C.** Galat: Elective procedure E modifier se indicate nahi hoti.
-- **D.** Sahi: E modifier emergency ko denote karta hai jab delay life ya body part ke threat ko significantly badha sakta hai.
+- **A.** Incorrect: Endoscopic surgery is a technique, not the meaning of the E suffix.
+- **B.** Incorrect: Epidural is an anesthesia technique and does not determine this suffix.
+- **C.** Incorrect: Elective surgery is not what the suffix denotes.
+- **D.** Correct: The E suffix identifies an emergency operation in the ASA physical status classification.
 
-**Exam clue:** E = emergency.
+**Exam clue:** ASA suffix E means emergency surgery.
 
 **Academic reference:** [Direct source](https://esaic.org/wp-content/uploads/2023/12/Final-Part-II-Study-specific-instructions-09APR25.pdf#page=5)
 
@@ -1921,16 +1921,16 @@
 - **C.** Standard clotting tests provide the exact remaining drug concentration
 - **D.** No medication history is necessary if routine clotting time is normal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Routine coagulation tests cannot reliably measure DOAC effects; seek a medicine-specific perioperative plan**
 
-- **A.** Sahi: NG45 routine tests DOAC effects accurately measure nahi karte. Last dose, renal function, bleeding/procedure risk and specialist plan relevant hain.
-- **B.** Galat: Normal PT clearance prove nahi karta.
-- **C.** Galat: Routine tests exact concentration report nahi karte.
-- **D.** Galat: Medication history essential hai.
+- **A.** Correct: Routine PT and other ordinary coagulation tests do not reliably quantify or exclude DOAC activity; use a drug-specific plan considering timing, renal function and procedure risk.
+- **B.** Incorrect: A normal PT does not ensure complete drug clearance.
+- **C.** Incorrect: Standard clotting times do not yield an exact residual DOAC concentration.
+- **D.** Incorrect: Medication history and last dose remain essential despite normal routine tests.
 
-**Exam clue:** Normal routine clotting tests do not exclude DOAC effect.
+**Exam clue:** Normal routine coagulation tests cannot reliably exclude DOAC effects.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
 
@@ -1947,16 +1947,16 @@
 - **C.** Discard all instruments before checking the setup
 - **D.** Raise insufflation pressure without checking the leak
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Identify the open port as a possible gas leak and request confirmation and correction**
 
-- **A.** Galat: Monitoring should continue.
-- **B.** Sahi: Open port gas escape explain kar sakta hai; team verify and correct leak.
-- **C.** Galat: All instruments discard karne ka evidence nahi.
-- **D.** Galat: Pressure raise without assessment unsafe/unnecessary ho sakta hai.
+- **A.** Incorrect: Physiological monitoring should remain in place while the equipment issue is addressed.
+- **B.** Correct: A visibly open accessory port may allow gas leakage; inform the team so it can assess and correct the setup safely.
+- **C.** Incorrect: Discarding instruments without investigating the observed leak is not targeted.
+- **D.** Incorrect: Raising pressure without assessing a leak can create unnecessary risk.
 
-**Exam clue:** Lost space: check obvious gas escape.
+**Exam clue:** Communicate a visible potential gas leak before escalating insufflation settings.
 
 **Academic reference:** [Direct source](https://www.sages.org/laparoscopy-preparation-and-troubleshooting-guide/)
 
@@ -1973,16 +1973,16 @@
 - **C.** Substitute it for every prescribed diabetes medication
 - **D.** Classify any milk-based nutritional drink as a clear fluid
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Consider the drink for major or complex abdominal surgery only after individual suitability and fasting instructions are assessed**
 
-- **A.** Sahi: NICE major/complex abdominal surgery mein carbohydrate drinks consider karti hai, universal policy nahi; patient aspiration risk aur anesthetic plan matter karte hain.
-- **B.** Galat: Universal policy individualized contraindication ignore karti hai.
-- **C.** Galat: Drink diabetes medicine ka substitute nahi.
-- **D.** Galat: Milk-containing drink standard clear fluid category nahi.
+- **A.** Correct: NICE supports consideration for major or complex abdominal surgery when suitable, not automatic use without reviewing aspiration risk and individualized fasting instructions.
+- **B.** Incorrect: Universal administration ignores important patient-specific contraindications or precautions.
+- **C.** Incorrect: A carbohydrate drink cannot substitute for prescribed diabetes medicines.
+- **D.** Incorrect: A milk-containing nutrition drink is not conventionally a clear fluid.
 
-**Exam clue:** Consider, not universal carbohydrate loading.
+**Exam clue:** Consider carbohydrate drinks only for appropriate individuals and procedures under the fasting plan.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng180/chapter/Recommendations)
 
@@ -1999,16 +1999,16 @@
 - **C.** Strategy for rescue or reintubation if airway difficulty recurs
 - **D.** Confirmation that oxygen monitoring can be omitted
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Strategy for rescue or reintubation if airway difficulty recurs**
 
-- **A.** Galat: Corridor extubation inadequately equipped ho sakti hai.
-- **B.** Galat: Procedure name alone airway plan describe nahi karta.
-- **C.** Sahi: Difficult airway recovery mein extubation strategy aur reintubation readiness important hai.
-- **D.** Galat: Monitoring should continue as clinically indicated.
+- **A.** Incorrect: A corridor is not a routine safe location for a planned difficult-airway extubation.
+- **B.** Incorrect: Operation name alone does not communicate airway risk or contingency plans.
+- **C.** Correct: Communicate the planned location, required personnel, monitoring and rescue or reintubation strategy in case difficulty recurs.
+- **D.** Incorrect: Oxygen monitoring is particularly important during recovery from difficult airway management.
 
-**Exam clue:** Difficult airway includes extubation planning.
+**Exam clue:** Difficult-airway extubation needs a planned rescue strategy.
 
 **Academic reference:** [Direct source](https://pubs.asahq.org/anesthesiology/article-pdf/136/1/31/528523/20220100.0-00011.pdf)
 
@@ -2025,16 +2025,16 @@
 - **C.** Midstream urine microscopy and culture
 - **D.** Routine urine dipstick as the sole decision test
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Midstream urine microscopy and culture**
 
-- **A.** Galat: Throat swab urinary pathogen evaluate nahi karta.
-- **B.** Galat: Blood group transfusion planning ke liye hai.
-- **C.** Sahi: Jab UTI presence operation decision change kare, midstream urine microscopy aur culture consider karo.
-- **D.** Galat: Routine dipstick standing screening recommendation nahi, culture decision context mein more informative hai.
+- **A.** Incorrect: Throat swab culture does not evaluate suspected urinary infection.
+- **B.** Incorrect: Blood grouping is relevant to transfusion planning, not urinary microbiology.
+- **C.** Correct: Consider midstream urine microscopy and culture if urinary infection would influence the decision to operate.
+- **D.** Incorrect: Routine dipsticks alone may not establish the necessary information in this scenario.
 
-**Exam clue:** If UTI changes decision, consider urine culture.
+**Exam clue:** When UTI affects surgical decisions, consider a midstream urine sample for microscopy and culture.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
 
@@ -2051,16 +2051,16 @@
 - **C.** Require that the teenager send concerns only through a written form
 - **D.** Facilitate an appropriate private discussion while respecting consent and safeguarding requirements
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Facilitate an appropriate private discussion while respecting consent and safeguarding requirements**
 
-- **A.** Galat: Absolute secrecy promise safeguarding limits ignore karti hai.
-- **B.** Galat: Adolescents ko participate karne dena important hai.
-- **C.** Galat: Written-only method unnecessary barrier ho sakta hai.
-- **D.** Sahi: Young person ko private discussion ka opportunity dena appropriate hai, capacity/confidentiality/safeguarding rules follow karo.
+- **A.** Incorrect: Privacy is important but confidentiality has limits when safety or safeguarding concerns arise.
+- **B.** Incorrect: Young people should be offered appropriate opportunities to ask questions directly.
+- **C.** Incorrect: An exclusively written method may obstruct the teenager's communication needs.
+- **D.** Correct: Arrange an age-appropriate private discussion while following consent, confidentiality and safeguarding requirements.
 
-**Exam clue:** Respect young person's voice and confidentiality limits.
+**Exam clue:** Respect an adolescent's need for private discussion within safeguarding limits.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-10)
 
@@ -2077,16 +2077,16 @@
 - **C.** Use a personal dosimeter as a replacement for patient vital signs
 - **D.** Remain beside the radiation source at all times regardless of necessity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Maintain remote physiological monitoring and immediate appropriate access while using shielding and distance**
 
-- **A.** Sahi: Remote monitor, protective shielding and access balance staff exposure with patient surveillance. Dedicated skilled team remains responsible.
-- **B.** Galat: Disconnecting monitoring risks missing deterioration.
-- **C.** Galat: Dosimeter staff exposure measure karta hai, vital signs nahi.
-- **D.** Galat: Unnecessary close exposure avoid karna chahiye.
+- **A.** Correct: Maintain suitable clinical monitoring from a protected location and ensure prompt safe patient access as required by the procedure.
+- **B.** Incorrect: Disconnecting monitoring leaves the anesthetized patient inadequately observed.
+- **C.** Incorrect: A dosimeter measures staff radiation exposure, not the patient's heart rate, oxygenation or other vital signs.
+- **D.** Incorrect: Staff exposure should be minimized where clinically possible using shielding and distance.
 
-**Exam clue:** Shield staff without sacrificing patient monitoring.
+**Exam clue:** Protect staff from radiation without compromising patient monitoring or immediate access.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/sites/default/files/documents/2026-02/GPAS-%2007%20ANTE%202026.pdf)
 
@@ -2105,16 +2105,16 @@
 - **C.** HbA1c
 - **D.** Creatine kinase alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Mast cell tryptase**
 
-- **A.** Sahi: Tryptase mast cell activation ka marker hai; samples treatment delay kiye bina liye jate hain.
-- **B.** Galat: Lipase pancreatic injury se linked hai.
-- **C.** Galat: HbA1c glucose exposure reflect karta hai.
-- **D.** Galat: CK muscle injury marker hai.
+- **A.** Correct: Mast-cell tryptase can rise after anaphylaxis, and appropriately timed samples help specialist investigation; obtaining them must not delay resuscitation.
+- **B.** Incorrect: Lipase assesses pancreatic injury rather than the mast-cell reaction.
+- **C.** Incorrect: HbA1c reflects longer-term glucose control, not an acute allergic event.
+- **D.** Incorrect: Creatine kinase may indicate muscle injury, but is not the specific marker for investigating anaphylaxis.
 
-**Exam clue:** Tryptase supports follow-up investigation.
+**Exam clue:** Collect timed tryptase samples after stabilization in suspected perioperative anaphylaxis.
 
 **Academic reference:** [Direct source](https://www.resus.org.uk/sites/default/files/2024-01/2526%20AAP%20RCUK%20periop%20anaphylaxis-8C.pdf)
 
@@ -2131,16 +2131,16 @@
 - **C.** Arrange personnel trained in MRI-specific monitoring and anesthesia safety
 - **D.** Remove all monitoring during the transfer to simplify the task
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Arrange personnel trained in MRI-specific monitoring and anesthesia safety**
 
-- **A.** Galat: Magnetic field hazards hours ke saath disappear nahi hote.
-- **B.** Galat: Training before exposure required hai.
-- **C.** Sahi: MRI environment mein device restrictions and patient rescue unique challenges hain; trained staff needed hai.
-- **D.** Galat: Monitoring clinical safety ke liye maintain karo using appropriate equipment.
+- **A.** Incorrect: MRI magnetic and equipment hazards remain present regardless of staffing hours.
+- **B.** Incorrect: Learning safety requirements only after entry could expose the employee and patient to unacceptable hazards.
+- **C.** Correct: Anesthetized patients require appropriately trained personnel familiar with MRI equipment, monitoring and emergency procedures.
+- **D.** Incorrect: Removing essential monitoring does not make an unsafe transfer acceptable.
 
-**Exam clue:** MRI requires trained personnel.
+**Exam clue:** Use staff trained for MRI-specific anesthesia and monitoring safety.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/sites/default/files/documents/2026-02/GPAS-%2007%20ANTE%202026.pdf)
 
@@ -2157,16 +2157,16 @@
 - **C.** Anesthesiologist
 - **D.** Radiographer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Anesthesiologist**
 
-- **A.** Galat: Physiotherapist mobility aur rehabilitation support karta hai.
-- **B.** Galat: Histotechnologist tissue processing karta hai.
-- **C.** Sahi: Anesthesiologist physician anesthesia planning, delivery, physiology aur recovery management mein specialist hota hai.
-- **D.** Galat: Radiographer diagnostic imaging perform karta hai.
+- **A.** Incorrect: Physiotherapists specialize in movement and rehabilitation rather than medical anesthesia management.
+- **B.** Incorrect: Histotechnologists prepare tissue specimens for laboratory examination.
+- **C.** Correct: An anesthesiologist is a physician with specialist training in anesthetic and perioperative physiological care.
+- **D.** Incorrect: Radiographers operate appropriate imaging equipment rather than provide specialist physician anesthesia care.
 
-**Exam clue:** Specialist anesthesia physician = anesthesiologist.
+**Exam clue:** An anesthesiologist is the physician specializing in anesthesia.
 
 **Academic reference:** [Direct source](https://madeforthismoment.asahq.org/anesthesia-101/anesthesia-care-team/)
 
@@ -2183,16 +2183,16 @@
 - **C.** Delay all emergency support until an allergist arrives
 - **D.** Administer any concentration directly IV because adrenaline is first-line
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Activate emergency support, prepare and verify medicines within competence and assist the specialist-led pathway**
 
-- **A.** Galat: Oral antihistamine shock first-line treatment nahi.
-- **B.** Sahi: Perioperative IV adrenaline experienced specialist protocol ke under titrated hoti hai; nurse emergency activation and safe assistance kare, scope exceed nahi.
-- **C.** Galat: Acute shock mein allergy specialist wait unsafe hai.
-- **D.** Galat: Wrong concentration or dose serious harm kar sakte hain.
+- **A.** Incorrect: An oral antihistamine does not substitute for adrenaline during life-threatening anaphylactic shock.
+- **B.** Correct: Call for emergency help, assist the specialist-led emergency response and safely prepare/check medicines within approved competence and instructions.
+- **C.** Incorrect: Emergency care must begin promptly rather than awaiting an allergy specialist.
+- **D.** Incorrect: Adrenaline concentration, dose and route are critical; unsupervised specialist IV administration outside competence can cause serious harm.
 
-**Exam clue:** First-line drug still requires appropriate route and expertise.
+**Exam clue:** Support the emergency pathway and administer specialist medicines only within authorized competence.
 
 **Academic reference:** [Direct source](https://www.resus.org.uk/sites/default/files/2024-01/2526%20AAP%20RCUK%20periop%20anaphylaxis-8C.pdf)
 
@@ -2209,16 +2209,16 @@
 - **C.** Yes, if the patient is having a skin biopsy
 - **D.** No, routine universal testing is not recommended
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. No, routine universal testing is not recommended**
 
-- **A.** Galat: Postoperative testing not universal preoperative safety measure.
-- **B.** Galat: Every operation rule nahi.
-- **C.** Galat: Skin biopsy alone testing reason nahi.
-- **D.** Sahi: NG45 universal routine sickle testing recommend nahi karti; individual history and relevant indications still assess karo.
+- **A.** Incorrect: Testing after every operation is not recommended.
+- **B.** Incorrect: NICE does not advise universal testing solely because surgery is planned.
+- **C.** Incorrect: A skin biopsy alone does not establish an indication.
+- **D.** Correct: Routine universal screening is not recommended; assess relevant personal/family history and liaise with specialist care when appropriate.
 
-**Exam clue:** No blanket sickle cell screening under NG45.
+**Exam clue:** Preoperative sickle cell testing is not automatically ordered for every patient.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
 
@@ -2235,16 +2235,16 @@
 - **C.** ASA VI
 - **D.** ASA II
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. ASA II**
 
-- **A.** Galat: ASA V moribund without operation survival unlikely hai.
-- **B.** Galat: ASA IV severe systemic disease constant threat to life hai.
-- **C.** Galat: ASA VI brain-dead organ donor hai.
-- **D.** Sahi: Mild systemic disease without substantive limitation ASA II definition se match hoti hai.
+- **A.** Incorrect: ASA V describes a moribund patient unlikely to survive without the operation.
+- **B.** Incorrect: ASA IV is reserved for severe disease that continually threatens life, unlike the mild controlled illness described.
+- **C.** Incorrect: ASA VI describes a declared brain-dead donor.
+- **D.** Correct: ASA II usually corresponds to mild systemic disease without substantial functional limitation, subject to final clinical assessment.
 
-**Exam clue:** Mild stable disease: ASA II.
+**Exam clue:** Mild well-controlled systemic disease usually fits ASA II.
 
 **Academic reference:** [Direct source](https://esaic.org/wp-content/uploads/2023/12/Final-Part-II-Study-specific-instructions-09APR25.pdf#page=5)
 
@@ -2261,16 +2261,16 @@
 - **C.** Permit any trolley inside the scanner room during emergencies
 - **D.** Establish an MRI-specific emergency response and safe location for standard equipment under local protocol
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Establish an MRI-specific emergency response and safe location for standard equipment under local protocol**
 
-- **A.** Galat: Scanner operator anesthesia rescue substitute nahi.
-- **B.** Galat: Preplanned response critical hai.
-- **C.** Galat: Emergency does not remove magnetic hazard.
-- **D.** Sahi: MRI-specific emergency planning equipment hazards address karti hai and suitable rescue location define karti hai. Standard equipment safety bina verification assume mat karo.
+- **A.** Incorrect: The scanner operator alone does not substitute for a prepared anesthesia emergency team.
+- **B.** Incorrect: Waiting until an emergency leaves equipment safety unresolved.
+- **C.** Incorrect: Standard resuscitation equipment may be unsafe in the magnetic field and must not be brought in unchecked.
+- **D.** Correct: An MRI-specific emergency plan should specify safe removal or treatment locations and equipment that can be used under local protocol.
 
-**Exam clue:** MR emergency plan must address equipment compatibility.
+**Exam clue:** Plan MRI emergency response and equipment compatibility in advance.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/sites/default/files/documents/2026-02/GPAS-%2007%20ANTE%202026.pdf)
 
@@ -2287,16 +2287,16 @@
 - **C.** Remove all trace of the original source
 - **D.** Publish a modified checklist without local review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Acknowledge the source in the specified manner without using the WHO logo on the modified checklist**
 
-- **A.** Galat: Modified version unchanged WHO source nahi hai.
-- **B.** Sahi: WHO modified version par logo use na karne aur source acknowledge karne ko kehta hai; local consultation and testing appropriate hai.
-- **C.** Galat: Attribution preserve karna necessary hai.
-- **D.** Galat: Local review functionality and safety check karta hai.
+- **A.** Incorrect: A modified checklist must not be represented as the unmodified WHO resource using its logo.
+- **B.** Correct: WHO requires appropriate source acknowledgement without displaying its logo on a modified checklist; follow the actual prescribed attribution.
+- **C.** Incorrect: Removing all attribution is inappropriate for an adaptation.
+- **D.** Incorrect: Local review is important for effective, safe implementation of a modified checklist.
 
-**Exam clue:** Adapted checklist: acknowledge origin, no WHO logo.
+**Exam clue:** Adapted WHO checklists require source acknowledgement without the WHO logo.
 
 **Academic reference:** [Direct source](https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources)
 
@@ -2313,16 +2313,16 @@
 - **C.** Do not order these tests routinely in this scenario; assess individual indications
 - **D.** Replace both with routine resting echocardiography
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Do not order these tests routinely in this scenario; assess individual indications**
 
-- **A.** Galat: Renal ultrasound routine prerequisite nahi.
-- **B.** Galat: Universal order guideline se match nahi karta.
-- **C.** Sahi: NICE minor surgery mein FBC and haemostasis routine nahi recommend karti when no clinical indication. Individual history assess karni hai.
-- **D.** Galat: Resting echo bhi routine test nahi.
+- **A.** Incorrect: Renal ultrasound is not a universal prerequisite for minor surgery.
+- **B.** Incorrect: Tests should reflect clinical indication and procedure risk rather than being ordered automatically.
+- **C.** Correct: In the described healthy adult undergoing minor surgery, routine full blood count and coagulation tests are not recommended without an individual indication.
+- **D.** Incorrect: Routine resting echocardiography is also not justified solely by minor surgery.
 
-**Exam clue:** Minor elective surgery: avoid routine low-value tests.
+**Exam clue:** Avoid routine blood tests without indication in healthy minor-surgery patients.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
 
@@ -2339,16 +2339,16 @@
 - **C.** Prophylaxis is used only after infection is microbiologically confirmed
 - **D.** Prophylaxis always requires weeks of treatment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Prophylaxis aims to prevent a surgical infection before it occurs**
 
-- **A.** Sahi: Prophylaxis indicated surgery mein infection risk reduce karti hai, treatment established infection manage karta hai.
-- **B.** Galat: Duration clinical indication par depend karti hai.
-- **C.** Galat: Confirmed infection treatment decision se linked hai.
-- **D.** Galat: Long duration routine prophylaxis nahi.
+- **A.** Correct: Prophylaxis reduces the risk of infection before it develops and is given according to appropriate procedure and timing.
+- **B.** Incorrect: Treatment and prevention have different aims and may require different durations.
+- **C.** Incorrect: Treatment of established infection differs from prophylaxis, which does not require confirmed infection.
+- **D.** Incorrect: Prophylaxis is typically time-limited and not automatically continued for weeks.
 
-**Exam clue:** Prevention is not treatment.
+**Exam clue:** Prophylaxis prevents an infection; treatment addresses an existing infection.
 
 **Academic reference:** [Direct source](https://iris.who.int/bitstream/handle/10665/330071/WHO-HIS-SDS-2018.18-eng.pdf)
 
@@ -2365,16 +2365,16 @@
 - **C.** Avoid protectors because they necessarily spread bacteria
 - **D.** Treat its use as proof that aseptic technique can be omitted
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Consider a wound protector in appropriate contaminated or clean-contaminated abdominal procedures**
 
-- **A.** Galat: It complements rather than replaces indicated prophylaxis.
-- **B.** Sahi: Indian IPC guideline selected clean-contaminated, contaminated and dirty abdominal procedures mein wound protector suggest karti hai.
-- **C.** Galat: It is designed as barrier; necessarily spreading bacteria assertion unsupported.
-- **D.** Galat: Asepsis still required.
+- **A.** Incorrect: Wound protectors do not replace indicated antimicrobial prophylaxis.
+- **B.** Correct: The Indian national IPC guideline suggests suitable wound protectors in selected clean-contaminated, contaminated and dirty abdominal operations to reduce contamination of wound edges.
+- **C.** Incorrect: The devices are intended to protect wound edges when used appropriately, not necessarily spread organisms.
+- **D.** Incorrect: Other aseptic measures remain essential even if a wound protector is used.
 
-**Exam clue:** Wound protector is an adjunct.
+**Exam clue:** Consider wound-edge protectors in appropriate abdominal procedures with contamination risk.
 
 **Academic reference:** [Direct source](https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf)
 
@@ -2391,16 +2391,16 @@
 - **C.** Permanent inferior vena cava filter
 - **D.** No risk reassessment because the incisions are small
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Postoperative LMWH prophylaxis according to the arthroscopy recommendation**
 
-- **A.** Galat: Thrombolysis prophylaxis nahi aur bleeding risk hai.
-- **B.** Sahi: Total anesthesia above 90 minutes arthroscopic knee surgery mein LMWH consideration criterion hai; timing aur prescription clinician confirm kare.
-- **C.** Galat: Filter routine prophylaxis nahi.
-- **D.** Galat: Small incision anesthesia duration risk negate nahi karta.
+- **A.** Incorrect: Therapeutic thrombolysis is not prophylaxis and can cause serious bleeding.
+- **B.** Correct: NICE recommends considering LMWH 6–12 hours after knee arthroscopy for 14 days when total anesthesia exceeds 90 minutes or VTE risk outweighs bleeding risk; the 120-minute case meets the time criterion.
+- **C.** Incorrect: Routine permanent vena cava filter placement is not recommended for this scenario.
+- **D.** Incorrect: Small incisions do not remove risk from prolonged anesthesia and other factors.
 
-**Exam clue:** Knee arthroscopy: >90 min prompts consideration.
+**Exam clue:** Knee arthroscopy over 90 minutes can justify considering postoperative LMWH.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng89/chapter/recommendations)
 
@@ -2417,16 +2417,16 @@
 - **C.** Treat successful scanning as proof that an unlabeled syringe contains the right drug
 - **D.** Scan every syringe in the morning and skip checks during surgery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Scan the syringe at the point of administration and verify its displayed identity**
 
-- **A.** Sahi: Point-of-administration scanning actual selected product verify karne mein assist karta hai; clinician check still needed.
-- **B.** Galat: Alerts silence karne se warning function lose hota hai.
-- **C.** Galat: Unverified contents ko barcode validate nahi kar sakta.
-- **D.** Galat: Earlier scanning current selection mismatch detect nahi kar sakta.
+- **A.** Correct: Scan the prepared syringe at the point of administration and check the displayed or audible identity against the actual order and label.
+- **B.** Incorrect: Silencing alerts without investigation removes a safety safeguard.
+- **C.** Incorrect: Scanning cannot establish an unlabeled syringe's identity reliably and does not replace proper labeling.
+- **D.** Incorrect: Morning scans cannot capture subsequent drug mix-ups at administration.
 
-**Exam clue:** Scan at use, then verify.
+**Exam clue:** Barcode support complements, rather than replaces, point-of-use medicine verification.
 
 **Academic reference:** [Direct source](https://www.apsf.org/article/medication-administration-in-anesthesia/)
 
@@ -2443,16 +2443,16 @@
 - **C.** A higher flow setting should automatically be requested without assessment
 - **D.** Incision size excludes serious hemodynamic effects
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. The temporal relationship to insufflation because pressure-related hemodynamic changes may contribute**
 
-- **A.** Sahi: Pneumoperitoneum intraabdominal pressure affect karke venous return and cardiac output alter kar sakta hai; deterioration prompt team assessment maangta hai.
-- **B.** Galat: Camera view circulatory stability establish nahi karta.
-- **C.** Galat: Flow adjustment without patient assessment unsafe ho sakta hai.
-- **D.** Galat: Small incisions serious physiologic effect exclude nahi karti.
+- **A.** Correct: Report the timing immediately because increased intra-abdominal pressure and other insufflation-related changes may affect circulation; urgent assessment of multiple possible causes is needed.
+- **B.** Incorrect: An adequate camera image does not establish stable perfusion.
+- **C.** Incorrect: Increasing flow without evaluation may worsen the situation.
+- **D.** Incorrect: Small skin incisions do not exclude significant physiological consequences of pneumoperitoneum.
 
-**Exam clue:** Insufflation timing can reveal hemodynamic mechanism.
+**Exam clue:** Escalate new hypotension associated with insufflation rather than assuming it is ordinary.
 
 **Academic reference:** [Direct source](https://www.sages.org/wiki/laparoscopic-surgery-postoperative-care/)
 
@@ -2469,16 +2469,16 @@
 - **C.** Verbal instruction only after induction
 - **D.** Written instructions for parents after discharge
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Both verbal and written instructions tailored to the list**
 
-- **A.** Sahi: Families ko written and verbal fasting timing provide karo; local pediatric instructions individualized honi chahiye.
-- **B.** Galat: Adult rules automatically pediatric context apply nahi hote.
-- **C.** Galat: After induction fasting clarification too late.
-- **D.** Galat: After discharge preoperative instruction useful nahi.
+- **A.** Correct: Provide both verbal and written instructions tailored to the child's procedure list and individual plan.
+- **B.** Incorrect: A generic adult chart may not be suitable for children.
+- **C.** Incorrect: Instructions after induction are too late to guide safe preparation.
+- **D.** Incorrect: Postdischarge instructions do not substitute for preoperative fasting guidance.
 
-**Exam clue:** Give clear pediatric fasting instructions in two formats.
+**Exam clue:** Give families clear individualized fasting instructions verbally and in writing.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-10)
 
@@ -2495,16 +2495,16 @@
 - **C.** Anesthetic gas scavenging
 - **D.** Surgical drain suction as the only control
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Anesthetic gas scavenging**
 
-- **A.** Galat: Wound protector incision barrier hai.
-- **B.** Galat: Urine culture gas exposure assess nahi karta.
-- **C.** Sahi: Scavenging waste anesthetic gases remove karne ke liye designed hai; remote room mein appropriate arrangement needed hai.
-- **D.** Galat: Surgical suction localized operative fluids ke liye hai, scavenging equivalent nahi.
+- **A.** Incorrect: Wound-edge protectors do not manage waste anesthetic gas.
+- **B.** Incorrect: Urine culture detects urinary infection, not occupational gas exposure.
+- **C.** Correct: A suitable scavenging system helps remove waste anesthetic gases in remote procedure areas where inhaled agents are used.
+- **D.** Incorrect: Surgical drain suction alone is not a validated anesthetic gas scavenging system.
 
-**Exam clue:** Inhaled agents: check waste-gas scavenging.
+**Exam clue:** Remote anesthetizing locations need appropriate waste-gas control.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/chapter-7)
 
@@ -2521,16 +2521,16 @@
 - **C.** Separate look-alike drugs and use standardized clearly labelled locations
 - **D.** Keep a single unsegregated drawer to save time
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Separate look-alike drugs and use standardized clearly labelled locations**
 
-- **A.** Galat: Written labels remove karna critical check eliminate karta hai.
-- **B.** Galat: Random storage predictable identification worsen karta hai.
-- **C.** Sahi: Similar ampoules physically separate aur clearly labelled storage selection errors reduce kar sakta hai.
-- **D.** Galat: Unsegregated storage same hazard maintain karta hai.
+- **A.** Incorrect: Cap color alone cannot safely distinguish medicines or dose strengths.
+- **B.** Incorrect: Random storage may impair locating medication and does not reliably prevent selection errors.
+- **C.** Correct: Separate look-alike medicines and use clearly labeled standardized storage locations to reduce selection confusion.
+- **D.** Incorrect: Unsegregated storage preserves the known error hazard.
 
-**Exam clue:** Reduce look-alike selection by layout.
+**Exam clue:** Reduce look-alike medicine errors through separation and consistent labeling.
 
 **Academic reference:** [Direct source](https://www.apsf.org/article/medication-administration-in-anesthesia/)
 
@@ -2547,16 +2547,16 @@
 - **C.** Repeat the identical drug sequence as a diagnostic challenge
 - **D.** Arrange anesthesia and allergy review of the reaction record before elective re-exposure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Arrange anesthesia and allergy review of the reaction record before elective re-exposure**
 
-- **A.** Galat: Successful recovery reaction ko disprove nahi karti.
-- **B.** Galat: Different packaging active ingredient safety guarantee nahi.
-- **C.** Galat: Unsupervised re-exposure to suspected agents dangerous ho sakta hai.
-- **D.** Sahi: Past severe reaction ka exposure record specialists ko suspected trigger and safe alternative assess karne mein help karta hai.
+- **A.** Incorrect: Recovery after the previous operation does not identify safe or unsafe future exposures.
+- **B.** Incorrect: Package appearance does not establish different active ingredients or allergy safety.
+- **C.** Incorrect: Repeating suspected exposures deliberately without specialist planning risks severe anaphylaxis.
+- **D.** Correct: Arrange anesthesia and allergy investigation before planned re-exposure, sharing the recorded timeline and all suspected agents.
 
-**Exam clue:** Investigate before elective re-exposure.
+**Exam clue:** Investigate prior severe perioperative hypersensitivity before future elective anesthesia.
 
 **Academic reference:** [Direct source](https://www.resus.org.uk/sites/default/files/2024-01/2526%20AAP%20RCUK%20periop%20anaphylaxis-8C.pdf)
 
@@ -2573,16 +2573,16 @@
 - **C.** Targeted test for an established clinical indication
 - **D.** Urine dipstick
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Urine dipstick**
 
-- **A.** Galat: History essential preoperative assessment hai.
-- **B.** Galat: Medication review care planning mein necessary hai.
-- **C.** Galat: Targeted clinically indicated testing unnecessary routine test nahi.
-- **D.** Sahi: NG45 routine urine dipstick advise nahi karti; specific indications separately assess hote hain.
+- **A.** Incorrect: Anesthesia history is part of appropriate preassessment, not the unnecessary routine urine test.
+- **B.** Incorrect: Current medication review is essential to safe perioperative planning.
+- **C.** Incorrect: A targeted test for a specific clinical indication may be appropriate.
+- **D.** Correct: Routine urine dipstick is not recommended without an indication under NICE NG45.
 
-**Exam clue:** No routine urine dipstick.
+**Exam clue:** Do not routinely dipstick urine before surgery without a relevant indication.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
 
@@ -2599,16 +2599,16 @@
 - **C.** After discharge only
 - **D.** During the anesthesia induction only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Before, during and after surgery**
 
-- **A.** Galat: Closure intraoperative care ka ek chhota part hai.
-- **B.** Sahi: Enhanced recovery teenon perioperative phases ko coordinate karta hai; sirf early discharge nahi.
-- **C.** Galat: Discharge ke baad support useful hai par pre/intra phases bhi chahiye.
-- **D.** Galat: Induction tak programme restrict karna incomplete hai.
+- **A.** Incorrect: Enhanced recovery encompasses much more than skin closure.
+- **B.** Correct: Enhanced recovery is a coordinated approach covering preoperative preparation, intraoperative care and postoperative recovery.
+- **C.** Incorrect: It starts before admission or surgery as appropriate, not just after discharge.
+- **D.** Incorrect: It is not limited to induction of anesthesia.
 
-**Exam clue:** ERP spans three phases.
+**Exam clue:** Enhanced recovery spans the entire perioperative pathway.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng180/chapter/Recommendations)
 
@@ -2627,16 +2627,16 @@
 - **C.** ASA II
 - **D.** ASA VI
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. ASA VI**
 
-- **A.** Galat: ASA IV severe disease with constant threat to life hai, donor definition nahi.
-- **B.** Galat: ASA I normal healthy patient hai.
-- **C.** Galat: ASA II mild systemic disease category hai.
-- **D.** Sahi: ASA VI declared brain-dead donor ke organ retrieval ko represent karti hai.
+- **A.** Incorrect: ASA IV refers to severe systemic disease that threatens life, not the declared brain-dead organ donor category.
+- **B.** Incorrect: ASA I applies to otherwise healthy patients, not the special organ-donation category.
+- **C.** Incorrect: ASA II describes mild systemic illness.
+- **D.** Correct: ASA VI is specifically for declared brain-dead donors whose organs are being removed for donation.
 
-**Exam clue:** ASA VI = organ donor after declaration of brain death.
+**Exam clue:** ASA VI denotes a declared brain-dead organ donor.
 
 **Academic reference:** [Direct source](https://esaic.org/wp-content/uploads/2023/12/Final-Part-II-Study-specific-instructions-09APR25.pdf#page=5)
 
@@ -2653,16 +2653,16 @@
 - **C.** Remove a fixed bridge without authorization
 - **D.** Document and communicate dental condition before airway management
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Document and communicate dental condition before airway management**
 
-- **A.** Galat: Postoperative report preventive opportunity miss karta hai.
-- **B.** Galat: Fixed crowns/bridges damage se immune nahi.
-- **C.** Galat: Fixed bridge removal appropriate dental assessment ke bina injury kar sakti hai.
-- **D.** Sahi: Dental baseline aur fragile structures anesthesia team ko airway plan personalize karne mein help karte hain.
+- **A.** Incorrect: Waiting until recovery prevents the anesthesia team from planning around the dental risk.
+- **B.** Incorrect: Fixed dental work and loose teeth can be vulnerable to airway manipulation.
+- **C.** Incorrect: Removing fixed dental work without authorization is not appropriate.
+- **D.** Correct: Document the bridge and loose tooth and inform the anesthesia team before airway management so precautions can be considered.
 
-**Exam clue:** Identify vulnerable teeth before induction.
+**Exam clue:** Document and communicate fragile dental work before anesthesia.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-general-anaesthesia/damage-teeth-lips-tongue)
 
@@ -2679,16 +2679,16 @@
 - **C.** Yes, for every operation
 - **D.** Yes, whenever a regional block is planned
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. No, order according to clinical indication**
 
-- **A.** Sahi: Routine X-ray bina indication recommended nahi; symptoms aur clinical assessment se targeted test decide hota hai.
-- **B.** Galat: Age under 40 khud X-ray indication nahi.
-- **C.** Galat: Har operation ke liye imaging ka universal rule nahi.
-- **D.** Galat: Regional anesthesia ka plan akela imaging justify nahi karta.
+- **A.** Correct: NICE advises against a routine chest X-ray solely for elective surgery; order when a relevant clinical indication exists.
+- **B.** Incorrect: Being under 40 does not create a universal chest X-ray requirement.
+- **C.** Incorrect: A chest radiograph is not routinely needed for every operation.
+- **D.** Incorrect: A planned regional block alone does not establish an indication.
 
-**Exam clue:** Routine imaging != indicated imaging.
+**Exam clue:** Preoperative chest radiography should be clinically indicated rather than routine.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
 
@@ -2705,16 +2705,16 @@
 - **C.** Use regardless of product suitability or clinical protocol
 - **D.** Apply only after skin closure to replace all dressings
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Do not use antimicrobial sealants routinely for that sole purpose**
 
-- **A.** Galat: Standard skin antisepsis replace nahi hoti.
-- **B.** Sahi: WHO antimicrobial sealants ko skin prep ke after SSI prevention ke purpose se recommend nahi karti.
-- **C.** Galat: Product suitability and evidence still matter.
-- **D.** Galat: Sealant and postoperative dressings separate uses hain.
+- **A.** Incorrect: An antimicrobial sealant should not replace established skin antisepsis.
+- **B.** Correct: WHO guidance advises against routine use of antimicrobial skin sealants solely to prevent surgical-site infection.
+- **C.** Incorrect: Compatibility and clinical protocol must always be assessed before using a product.
+- **D.** Incorrect: Postclosure dressings have a separate purpose and are not universally replaced by skin sealants.
 
-**Exam clue:** WHO: no antimicrobial sealant for SSI prevention.
+**Exam clue:** Do not routinely use antimicrobial sealants solely for SSI prevention.
 
 **Academic reference:** [Direct source](https://iris.who.int/bitstream/handle/10665/330071/WHO-HIS-SDS-2018.18-eng.pdf)
 
@@ -2731,16 +2731,16 @@
 - **C.** Replace all surgical retraction devices
 - **D.** Provide permanent postoperative oxygen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Create working and viewing space by distending the abdominal cavity**
 
-- **A.** Galat: Insufflation sterilization nahi karti.
-- **B.** Sahi: Pneumoperitoneum abdominal wall lift karke viewing/workspace create karta hai.
-- **C.** Galat: Retraction and visualization still may need instruments.
-- **D.** Galat: Gas surgical cavity mein hoti hai, respiratory oxygen support nahi.
+- **A.** Incorrect: Insufflation does not sterilize the abdominal cavity.
+- **B.** Correct: Pneumoperitoneum distends the abdomen, providing space and a clearer view for laparoscopic surgery.
+- **C.** Incorrect: Retraction or other instruments may still be needed.
+- **D.** Incorrect: Insufflated carbon dioxide is not permanent postoperative oxygen therapy.
 
-**Exam clue:** Pneumoperitoneum creates space.
+**Exam clue:** Pneumoperitoneum creates laparoscopic working and viewing space.
 
 **Academic reference:** [Direct source](https://www.sages.org/wiki/laparoscopic-surgery-postoperative-care/)
 
@@ -2757,16 +2757,16 @@
 - **C.** Prescribe treatment-dose anticoagulation solely because of operation duration
 - **D.** Use the local-anesthetic no-prophylaxis statement without evaluating the general anesthetic plan
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Consider VTE prophylaxis because total general anesthesia exceeds 90 minutes, balancing patient risk**
 
-- **A.** Galat: Never is too broad; duration can change recommendation.
-- **B.** Sahi: Upper-limb surgery with GA >90 min is a consideration criterion even if mobilization possible; bleeding and VTE risk guide plan.
-- **C.** Galat: Treatment-dose therapy is not automatically appropriate for prevention.
-- **D.** Galat: Local/regional pathway criterion is not the same as prolonged GA.
+- **A.** Incorrect: Upper-limb surgery is not an automatic exemption from prophylaxis assessment.
+- **B.** Correct: NICE recommends considering VTE prophylaxis when general anesthesia exceeds 90 minutes or mobility will be difficult; 105 minutes meets the time criterion and patient bleeding risk still matters.
+- **C.** Incorrect: Treatment-dose anticoagulation is not indicated solely by the duration of general anesthesia.
+- **D.** Incorrect: The local or regional anesthesia recommendation does not apply automatically to a prolonged general anesthetic.
 
-**Exam clue:** Upper-limb GA >90 min: consider prophylaxis.
+**Exam clue:** Upper-limb surgery over 90 minutes of general anesthesia requires prophylaxis consideration.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng89/chapter/recommendations)
 
@@ -2783,16 +2783,16 @@
 - **C.** Preprocedure anesthesia assessment and selection of an appropriate staffed setting
 - **D.** Cancel all remote procedures irrespective of health and resources
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Preprocedure anesthesia assessment and selection of an appropriate staffed setting**
 
-- **A.** Galat: Assessment aur monitoring plan sedation se pehle ready hona chahiye.
-- **B.** Galat: Remote location monitoring needs reduce nahi karti.
-- **C.** Sahi: NORA mein patient/procedure risk assess karke appropriate team aur site choose karna important hai.
-- **D.** Galat: Every remote procedure cancel karna individualized decision nahi.
+- **A.** Incorrect: Starting sedation before establishing monitoring risks missing deterioration.
+- **B.** Incorrect: Remote procedures can have the same or greater physiological risks than conventional theatre.
+- **C.** Correct: A preprocedure assessment helps choose a suitably staffed and equipped setting according to comorbidity, procedure risk and rescue capability.
+- **D.** Incorrect: Remote procedures can be safe with appropriate resources and patient selection; blanket cancellation is unnecessary.
 
-**Exam clue:** NORA needs risk-based assessment and setting.
+**Exam clue:** Plan an appropriate setting and resources before anesthesia outside theatre.
 
 **Academic reference:** [Direct source](https://madeforthismoment.asahq.org/wp-content/uploads/2024/11/NORA-White-Paper_Oct_2024_Digital-FINAL.pdf)
 
@@ -2809,16 +2809,16 @@
 - **C.** The name of a theatre equipment manufacturer
 - **D.** Only the hospital billing address
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Clear contact number available for urgent advice according to the pathway**
 
-- **A.** Sahi: Pediatric recovery instructions analgesia and what to do/who to contact include karti hain, 24-hour advice contact important hai.
-- **B.** Galat: Urgent symptoms routine clinic wait nahi karne chahiye.
-- **C.** Galat: Equipment manufacturer recovery contact nahi.
-- **D.** Galat: Billing address clinical help nahi provide karta.
+- **A.** Correct: Provide a clear contact number and guidance for urgent concerns, including outside usual hours, according to the discharge pathway.
+- **B.** Incorrect: Waiting for routine clinic may be unsafe when warning signs occur.
+- **C.** Incorrect: Equipment manufacturer identity does not support access to clinical care.
+- **D.** Incorrect: Billing address does not provide urgent clinical contact.
 
-**Exam clue:** Discharge: give clear out-of-hours contact.
+**Exam clue:** Pediatric discharge instructions should include how to obtain urgent clinical help.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-10)
 
@@ -2835,16 +2835,16 @@
 - **C.** Concentrated hydrogen peroxide
 - **D.** Mercury-containing antiseptic
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Tap water**
 
-- **A.** Sahi: Guideline separated ya pus drainage ke liye opened wound mein 48 hours ke baad tap water allow karti hai; local water quality and wound plan matter.
-- **B.** Galat: Alcohol wound tissue irritate kar sakta hai.
-- **C.** Galat: Concentrated peroxide viable tissue damage kar sakta hai.
-- **D.** Galat: Mercuric preparations recommended wound care nahi.
+- **A.** Correct: NICE permits tap water for cleansing after 48 hours when a wound has separated or been surgically opened to drain pus, if clinically appropriate.
+- **B.** Incorrect: Undiluted alcohol can irritate and injure viable wound tissue.
+- **C.** Incorrect: Concentrated peroxide can damage healing tissue and is not the specified choice.
+- **D.** Incorrect: Mercury-containing antiseptics are not the recommended routine cleansing agent.
 
-**Exam clue:** Opened wound after 48 h: tap water may be used.
+**Exam clue:** After 48 hours, tap water may be suitable for a surgically opened wound under NICE NG125.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng125/chapter/Recommendations)
 
@@ -2861,16 +2861,16 @@
 - **C.** Avoid giving the child any information until induction
 - **D.** Tell the child that being afraid is unacceptable
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Allow age-appropriate demonstration and play with safe teaching materials**
 
-- **A.** Sahi: Play and simple explanation familiarization provide karte hain, child ki fear acknowledge karo.
-- **B.** Galat: Adult technical lecture level inappropriate ho sakta hai.
-- **C.** Galat: No information may increase unfamiliarity.
-- **D.** Galat: Invalidating fear anxiety worsen kar sakta hai.
+- **A.** Correct: Demonstration and play using safe materials can help a young child understand what will happen and reduce fear.
+- **B.** Incorrect: A detailed adult lecture does not match the developmental needs of a five-year-old.
+- **C.** Incorrect: Withholding information until induction may intensify anxiety.
+- **D.** Incorrect: Criticizing fear can reduce trust and does not help understanding.
 
-**Exam clue:** Mask fear: familiarization through play.
+**Exam clue:** Use developmentally appropriate play and demonstration to prepare children.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-10)
 
@@ -2887,16 +2887,16 @@
 - **C.** The drain should be removed immediately solely to terminate medication
 - **D.** All drains require treatment-dose antibiotics throughout use
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Drain presence alone is not a reason to prolong perioperative prophylaxis**
 
-- **A.** Sahi: WHO evidence drain presence ke basis par prophylaxis continue nahi karne ko support karta hai; clinical infection separate hai.
-- **B.** Galat: Antibiotic suction mechanism nahi badalta.
-- **C.** Galat: Removal clinically indicated criteria par based hai.
-- **D.** Galat: Drain presence alone treatment indication nahi.
+- **A.** Correct: The presence of a drain alone does not justify extending preventive antibiotics in an otherwise uninfected patient; clarify duration and indications.
+- **B.** Incorrect: Antibiotics do not mechanically alter drain suction.
+- **C.** Incorrect: Drain removal should follow clinical indications, not be done solely to stop antibiotics.
+- **D.** Incorrect: Routine treatment-dose antibiotics for every drain expose patients to unnecessary risk.
 
-**Exam clue:** Drain alone does not justify extended prophylaxis.
+**Exam clue:** A surgical drain alone is not an indication for prolonged prophylaxis.
 
 **Academic reference:** [Direct source](https://iris.who.int/bitstream/handle/10665/330071/WHO-HIS-SDS-2018.18-eng.pdf)
 
@@ -2913,16 +2913,16 @@
 - **C.** Reduced chest wall compliance and increased intra-abdominal pressure may compound ventilatory difficulty
 - **D.** Head-down positioning always improves respiratory mechanics in obesity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Reduced chest wall compliance and increased intra-abdominal pressure may compound ventilatory difficulty**
 
-- **A.** Galat: Robotic surgical precision pulmonary risks eliminate nahi karti.
-- **B.** Galat: Pressure alone gas exchange and lung recruitment fully describe nahi karta.
-- **C.** Sahi: Obesity, pneumoperitoneum and head-down posture respiratory mechanical load compound kar sakte hain; anesthesia team individual monitoring and ventilation plan adapt kare.
-- **D.** Galat: Trendelenburg diaphragmatic displacement worsen kar sakti hai.
+- **A.** Incorrect: Robotic equipment does not remove respiratory effects of obesity and positioning.
+- **B.** Incorrect: Peak airway pressure by itself cannot establish adequate lung recruitment or ventilation.
+- **C.** Correct: Obesity may reduce chest-wall compliance, while increased abdominal pressure and position can further restrict lung expansion; the anesthesia team must evaluate and adjust support.
+- **D.** Incorrect: Head-down positioning may worsen respiratory mechanics rather than always improve them.
 
-**Exam clue:** Combined obesity + position + pressure affects ventilation.
+**Exam clue:** Obesity, abdominal insufflation and position can combine to impair ventilation.
 
 **Academic reference:** [Direct source](https://www.apsf.org/article/obesity-and-robotic-surgery/)
 
@@ -2939,16 +2939,16 @@
 - **C.** One hundred or more
 - **D.** Exactly twenty-five
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Five to nine**
 
-- **A.** Galat: Blank signature safety actions guide nahi karti.
-- **B.** Sahi: WHO manual five to nine items ideal describe karta hai to focus critical gaps and fit workflow; not a universal fixed requirement.
-- **C.** Galat: Hundred items brevity and focus lose kar sakte hain.
-- **D.** Galat: Exactly twenty-five specified ideal nahi.
+- **A.** Incorrect: An empty checklist cannot prompt meaningful safety actions.
+- **B.** Correct: The WHO implementation manual suggests approximately five to nine key items per section for focus and usability.
+- **C.** Incorrect: Hundreds of items would obscure critical checks and hinder use.
+- **D.** Incorrect: Twenty-five is not the cited ideal range.
 
-**Exam clue:** WHO design: concise 5–9 items ideal.
+**Exam clue:** Keep checklist sections concise and action-focused.
 
 **Academic reference:** [Direct source](https://www.who.int/docs/default-source/patient-safety/9789241598590-eng.pdf#page=15)
 
@@ -2965,16 +2965,16 @@
 - **C.** Colour demonstrates both syringes contain the same dose
 - **D.** Same class colour can conceal different drug identities and doses, so read each actual label
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Same class colour can conceal different drug identities and doses, so read each actual label**
 
-- **A.** Galat: Point-of-use check still necessary.
-- **B.** Galat: Drug effects and concentrations differ; substitution unsafe hai.
-- **C.** Galat: Colour dose proof nahi.
-- **D.** Sahi: Same drug class colour specific molecule aur concentration identify nahi karta; actual label and dose verification crucial hai.
+- **A.** Incorrect: Color coding is a supplementary aid, not a substitute for verifying the actual medicine.
+- **B.** Incorrect: Medicines within a therapeutic class have different actions, strengths and dose requirements.
+- **C.** Incorrect: Same color does not establish dose or medicine identity.
+- **D.** Correct: Class-colored labels may look alike; read and verify the actual name, concentration and intended dose of each syringe.
 
-**Exam clue:** Class colour is not medication identity.
+**Exam clue:** Never rely on syringe color alone for drug identification.
 
 **Academic reference:** [Direct source](https://www.apsf.org/article/medication-administration-in-anesthesia/)
 
@@ -2991,16 +2991,16 @@
 - **C.** Routine oral fluids alone are sufficient without reassessment
 - **D.** The instability requires urgent surgical evaluation for complications, including concealed injury or bleeding
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. The instability requires urgent surgical evaluation for complications, including concealed injury or bleeding**
 
-- **A.** Galat: Small external incisions internal injury exclude nahi karti.
-- **B.** Galat: Referred gas pain shock ko automatically explain nahi karti.
-- **C.** Galat: Oral fluids alone urgent evaluation replace nahi karte.
-- **D.** Sahi: Unexpected pain with hemodynamic instability serious complication suggest kar sakti hai; airway/circulation assess and urgent escalation karo.
+- **A.** Incorrect: Small incisions do not exclude serious internal injury or hemorrhage.
+- **B.** Incorrect: Referred shoulder pain after insufflation does not explain circulatory instability safely.
+- **C.** Incorrect: Routine oral fluids and observation alone are insufficient when shock is possible.
+- **D.** Correct: Increasing pain with tachycardia and hypotension requires urgent assessment for internal bleeding, organ injury or other serious complications.
 
-**Exam clue:** Physiologic deterioration overrides benign explanation.
+**Exam clue:** Severe worsening pain plus instability after laparoscopy is an emergency warning.
 
 **Academic reference:** [Direct source](https://www.sages.org/wiki/laparoscopic-surgery-postoperative-care/)
 
@@ -3017,16 +3017,16 @@
 - **C.** Radial head
 - **D.** Lip and tongue tissue
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Lip and tongue tissue**
 
-- **A.** Galat: Knee meniscus airway contact site nahi.
-- **B.** Galat: Achilles tendon ankle region mein hai.
-- **C.** Galat: Radial head elbow structure hai.
-- **D.** Sahi: Oral airway instruments lips aur tongue contact karte hain, minor cuts/bruises possible hain.
+- **A.** Incorrect: The knee meniscus is unrelated to oral airway instrumentation.
+- **B.** Incorrect: The Achilles tendon is not exposed to a laryngoscope.
+- **C.** Incorrect: The radial head is near the elbow, outside the airway.
+- **D.** Correct: Lips and tongue may be bruised or injured during oral airway placement or laryngoscopy; assess and document any injury.
 
-**Exam clue:** Airway equipment contacts oral tissues.
+**Exam clue:** Airway instruments can injure oral soft tissues.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-general-anaesthesia/damage-teeth-lips-tongue)
 
@@ -3043,16 +3043,16 @@
 - **C.** Under the eyelid
 - **D.** Directly into the incision
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Behind the ear**
 
-- **A.** Galat: Patch IV medication nahi.
-- **B.** Sahi: Transdermal patch behind ear skin par apply kiya jata hai per product directions.
-- **C.** Galat: Under eyelid unsafe and inappropriate hai.
-- **D.** Galat: Incision placement not indicated.
+- **A.** Incorrect: The transdermal patch is not an intravenous medicine or device.
+- **B.** Correct: Scopolamine patches for appropriate perioperative nausea prevention are generally applied to suitable skin behind the ear per product directions.
+- **C.** Incorrect: The patch is not intended for the eyelid and eye exposure can cause adverse effects.
+- **D.** Incorrect: An incision is not an appropriate patch application site.
 
-**Exam clue:** Scopolamine patch: behind ear.
+**Exam clue:** Scopolamine transdermal patches are commonly applied behind the ear.
 
 **Academic reference:** [Direct source](https://madeforthismoment.asahq.org/preparing-for-surgery/procedures/mastectomy/)
 
@@ -3069,16 +3069,16 @@
 - **C.** A peripheral nerve or nerve group
 - **D.** The surgical skin surface only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. A peripheral nerve or nerve group**
 
-- **A.** Galat: Pulmonary artery injection intended method nahi.
-- **B.** Galat: General anesthesia cortex-related consciousness affect karti hai, peripheral nerve block target nahi.
-- **C.** Sahi: Local anesthetic nerve ya group ke around diya jata hai to specific area ki sensation block kare.
-- **D.** Galat: Skin surface application topical anesthesia hai, different method.
+- **A.** Incorrect: The pulmonary artery is not the target of localized peripheral nerve anesthesia.
+- **B.** Incorrect: A peripheral block does not directly anesthetize the entire cerebral cortex.
+- **C.** Correct: Local anesthetic is delivered near a peripheral nerve or nerve group to interrupt sensation within its supplied region, by trained clinicians.
+- **D.** Incorrect: A skin-only injection may provide local infiltration but is not the defining target of a nerve block.
 
-**Exam clue:** Peripheral block targets nerve supply.
+**Exam clue:** Peripheral blocks target nerves supplying a particular body region.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/patients/patient-information-resources/anaesthesia-risk/risks-associated-regional-anaesthesia/nerve-damage-after-peripheral-nerve-block)
 
@@ -3095,16 +3095,16 @@
 - **C.** Supplementary sedation when clinically appropriate
 - **D.** Routine general anesthesia in every regional case
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Supplementary sedation when clinically appropriate**
 
-- **A.** Galat: Sedatives trained monitoring and prescribed administration require karte hain.
-- **B.** Galat: Anticoagulation sedation option nahi.
-- **C.** Sahi: Selected regional cases mein supplementary sedation option discuss kar sakte hain, risk and benefit assess karo.
-- **D.** Galat: General anesthesia every case mandatory nahi.
+- **A.** Incorrect: Unmonitored self-administration of strong sedatives can be dangerous.
+- **B.** Incorrect: Anticoagulation is unrelated to treating anxiety and may introduce bleeding concerns in regional anesthesia.
+- **C.** Correct: Appropriate supplementary sedation may reduce anxiety and awareness when planned by the anesthesia team, with necessary monitoring and consent.
+- **D.** Incorrect: General anesthesia is not mandatory for every regional block.
 
-**Exam clue:** Regional block may be supplemented by appropriate sedation.
+**Exam clue:** Supplementary sedation can accompany selected regional anesthesia when clinically suitable.
 
 **Academic reference:** [Direct source](https://www.rcoa.ac.uk/gpas/chapter-8)
 
@@ -3121,16 +3121,16 @@
 - **C.** Offer repeat HbA1c testing
 - **D.** Accept the old result regardless of interval
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Offer repeat HbA1c testing**
 
-- **A.** Galat: Surgery ke pehle optimization opportunity miss hogi.
-- **B.** Galat: Calcium glucose exposure ka substitute nahi.
-- **C.** Sahi: Guideline diabetes patients ke liye last three months mein test na hua ho to repeat offer karti hai.
-- **D.** Galat: Five months result specified window se purana hai.
+- **A.** Incorrect: Waiting until after surgery misses relevant information for planning.
+- **B.** Incorrect: Calcium testing does not replace recent glucose-control assessment.
+- **C.** Correct: NICE NG45 advises offering HbA1c to patients with diabetes if no result is available within the preceding three months; five months exceeds that interval.
+- **D.** Incorrect: Accepting the older result regardless of time conflicts with the stated recommendation.
 
-**Exam clue:** NICE NG45: 3-month recency.
+**Exam clue:** Repeat HbA1c when the patient with diabetes has no result from the last three months.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997)
 
