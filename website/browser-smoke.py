@@ -1655,6 +1655,20 @@ try:
         expect(page.locator("#content > .raw-choice-options")).to_have_count(28)
         assert page.locator("#content > .raw-choice-options").evaluate_all("""lists=>lists.every(list=>{const rows=[...list.children].map(e=>e.getBoundingClientRect());return rows.length===4&&rows.every((r,i)=>r.height>0&&(i===0||r.top>=rows[i-1].bottom-1))})"""),"Raw A–D options must be separate vertical rows"
         assert page.evaluate("""async p=>{const original=await read(p),bank=parseBank(original);return bank.items.length===28&&original.includes('A. Hospital record number')}""",raw_choices)
+        expect(page.locator('.reader-chapter-context')).to_have_text('Nursing Foundations')
+        page.get_by_role('button',name='Quick 5-question practice').click()
+        expect(page.locator('#reader-completion')).to_be_hidden()
+        expect(page.locator('.quiz-bank-progress')).to_be_hidden()
+        expect(page.locator('.question-meta h3')).to_have_text('Question 1 / 5')
+        star=page.get_by_role('button',name='Bookmark',exact=True)
+        expect(star).to_have_text('☆')
+        assert star.bounding_box()['width']>=44 and star.bounding_box()['height']>=44
+        expect(page.locator('#back-top')).to_be_hidden()
+        expect(page.locator('.quiz-controls .practice-top')).to_be_visible()
+        print('Compact direct 04B practice question y:',page.locator('.question-stem').bounding_box()['y'],flush=True)
+        page.get_by_role('button',name='Exit learning').click()
+        expect(page.locator('#reader-completion')).to_be_visible()
+        expect(page.locator('.quiz-bank-progress')).to_be_visible()
         raw_mock="Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-04-120.md"
         page.goto(base+"?"+urlencode({"doc":raw_mock}))
         ready(page)
@@ -1730,7 +1744,7 @@ try:
         expect(clock_ring).to_have_attribute("data-urgency","normal")
         expect(clock_ring).to_have_attribute("role","timer")
         expect(clock_ring).to_have_attribute("aria-live","off")
-        assert clock_ring.evaluate("e=>{const r=e.getBoundingClientRect();return Math.abs(r.width-r.height)<1&&r.width>=63&&getComputedStyle(e).backgroundImage.includes('conic-gradient')}")
+        assert clock_ring.evaluate("e=>{const r=e.getBoundingClientRect();return Math.abs(r.width-r.height)<1&&r.width>=47&&r.width<=49&&getComputedStyle(e).backgroundImage.includes('conic-gradient')}")
         expect(page.locator("#content")).to_be_hidden()
         expect(page.locator(".original-explanation")).to_have_count(0)
         page.locator(".quiz-option input[value=B]").check()
@@ -2272,7 +2286,7 @@ try:
             ring=mobile.locator(".quiz-timer-ring")
             expect(ring).to_be_visible()
             expect(ring).to_have_attribute("data-urgency","critical")
-            assert ring.evaluate("e=>{const r=e.getBoundingClientRect();return Math.abs(r.width-r.height)<1&&r.width>=55}")
+            assert ring.evaluate("e=>{const r=e.getBoundingClientRect();return Math.abs(r.width-r.height)<1&&r.width>=47&&r.width<=49}")
             assert mobile.locator(".quiz-option").first.bounding_box()["height"] >= 51
             assert mobile.locator(".quiz-option").first.evaluate("e=>parseFloat(getComputedStyle(e).lineHeight)/parseFloat(getComputedStyle(e).fontSize)>=1.5")
             no_overflow(mobile)
