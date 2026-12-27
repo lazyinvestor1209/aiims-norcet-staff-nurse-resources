@@ -29,7 +29,7 @@
 
 **Exam clue:** A documented BCG dose need not be repeated solely because a scar is absent.
 
-**Source locator:** [NextNurse Q57 BCG site response](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q57 BCG site response. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported site follow-up timing; adaptation tests evidence-based scar interpretation.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** INAP targets single-digit neonatal mortality and stillbirth rates by 2030.
 
-**Source locator:** [NextNurse Q100 INAP programme](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q100 INAP programme. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported plan-name topic; adaptation tests its stated national outcome targets rather than acronym.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Nitrates interact with more vasodilators than the commonly tested PDE-5 inhibitors.
 
-**Source locator:** [NextNurse Q117 nitroglycerin adverse effects](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q117 nitroglycerin adverse effects. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported adverse effects of nitroglycerin; independent riociguat-specific medication reconciliation.
 

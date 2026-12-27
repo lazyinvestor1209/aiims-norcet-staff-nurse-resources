@@ -29,7 +29,7 @@
 
 **Exam clue:** Current NHM JSSK entitlement page gives standard free diet 3 days normal delivery and 7 days C-section.
 
-**Source locator:** [NextNurse NORCET8 Mains reported Q32 JSSK entitlements](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported Q32 JSSK entitlements. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical or programme application inspired by a reported national NORCET8 Mains topic; neither official wording nor an official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** NHM JSSK programme extension in 2014 to eligible sick infants through one year.
 
-**Source locator:** [NextNurse NORCET8 Mains reported JSSK sick child entitlements](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported JSSK sick child entitlements. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical or programme application inspired by a reported national NORCET8 Mains topic; neither official wording nor an official answer key.
 

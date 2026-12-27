@@ -29,7 +29,7 @@
 
 **Exam clue:** The deaths counted must come from the same set of cases used as the denominator.
 
-**Source locator:** [NextNurse Q72 case fatality](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q72 case fatality. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported indicator of severity; independently tests denominator-numerator cohort alignment.
 

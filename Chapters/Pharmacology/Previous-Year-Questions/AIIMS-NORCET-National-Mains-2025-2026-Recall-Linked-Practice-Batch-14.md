@@ -29,7 +29,7 @@
 
 **Exam clue:** Localized pain may allow a topical approach, but cream and high-strength patches are different products.
 
-**Source locator:** [NextNurse Q129 neuropathic pain therapy](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q129 neuropathic pain therapy. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported first-line medication; distinct route and localized indication.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Distinguish permitted adult sequential administration from simultaneous mixing and neonatal restrictions.
 
-**Source locator:** [NextNurse Q133 intravenous calcium safety](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q133 intravenous calcium safety. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported calcium administration hazard; independently tests adult drug compatibility.
 

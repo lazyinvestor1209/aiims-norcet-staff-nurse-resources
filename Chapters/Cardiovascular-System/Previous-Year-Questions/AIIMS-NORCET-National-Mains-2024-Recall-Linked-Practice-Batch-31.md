@@ -29,7 +29,7 @@
 
 **Exam clue:** 2023 AF guideline section 8.2.1, recommendation 3.
 
-**Source locator:** [NextNurse reported NORCET7 Q123 anticoagulation in atrial fibrillation](https://nextnurse.in/pyq/norcet/norcet-norcet-7-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET7 Q123 anticoagulation in atrial fibrillation. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET7 Mains reported topic; not actual exam wording or official answer key.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** CDC US MEC 2024, gastrointestinal conditions and symptomatic gallbladder disease.
 
-**Source locator:** [NextNurse reported NORCET4 Q175 combined oral contraception adverse effects](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q175 combined oral contraception adverse effects. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** CDC US MEC 2024, history of cholestasis.
 
-**Source locator:** [NextNurse reported NORCET4 Q175 combined oral contraception adverse effects](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q175 combined oral contraception adverse effects. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

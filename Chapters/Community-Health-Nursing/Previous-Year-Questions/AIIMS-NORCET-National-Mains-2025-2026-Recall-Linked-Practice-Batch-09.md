@@ -29,7 +29,7 @@
 
 **Exam clue:** Syncope risk calls for seated or supine vaccination and observation.
 
-**Source locator:** [NextNurse Q107 immediate vaccine reaction preparedness](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q107 immediate vaccine reaction preparedness. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported vaccine emergency preparation; independent prevention item focuses on syncope-related injury rather than emergency drug identification.
 

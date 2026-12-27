@@ -29,7 +29,7 @@
 
 **Exam clue:** National professional laboratory recommendations on blood gas testing, anticoagulant section 3.2.2.
 
-**Source locator:** [NextNurse reported NORCET6 Q9 ABG heparinized syringe](https://nextnurse.in/pyq/norcet/norcet-norcet-6-mains-2024). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET6 Q9 ABG heparinized syringe. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET6 Mains reported topic; not actual exam wording or official answer key.
 

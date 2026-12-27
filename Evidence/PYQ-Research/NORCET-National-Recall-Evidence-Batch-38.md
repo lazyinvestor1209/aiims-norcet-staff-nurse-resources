@@ -4,31 +4,31 @@ Five independently written nursing items across three chapters. NextNurse NORCET
 
 ## 01 — Combined contraception and medically treated gallbladder disease
 - [Chapter practice bank](../../Chapters/Gynecological-and-Reproductive-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-2023-Recall-Linked-Practice-Batch-38.md).
-- Reported exam: NORCET 4 (2023); [NextNurse reported NORCET4 Q175 combined oral contraception adverse effects](https://nextnurse.in/pyq/norcet/norcet-norcet-4).
+- Reported exam: NORCET 4 (2023); NextNurse reported NORCET4 Q175 combined oral contraception adverse effects.
 - Clinical source: [Independent reference](https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html).
 - Adaptation: Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
 ## 02 — Previous contraceptive-related cholestasis and CHC eligibility
 - [Chapter practice bank](../../Chapters/Gynecological-and-Reproductive-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-2023-Recall-Linked-Practice-Batch-38.md).
-- Reported exam: NORCET 4 (2023); [NextNurse reported NORCET4 Q175 combined oral contraception adverse effects](https://nextnurse.in/pyq/norcet/norcet-norcet-4).
+- Reported exam: NORCET 4 (2023); NextNurse reported NORCET4 Q175 combined oral contraception adverse effects.
 - Clinical source: [Independent reference](https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html).
 - Adaptation: Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
 ## 03 — Dengue maintenance fluids in obesity
 - [Chapter practice bank](../../Chapters/Communicable-and-Tropical-Diseases/Previous-Year-Questions/AIIMS-NORCET-National-2023-Recall-Linked-Practice-Batch-38.md).
-- Reported exam: NORCET 4 (2023); [NextNurse reported NORCET4 Q78 dengue hemorrhagic fever](https://nextnurse.in/pyq/norcet/norcet-norcet-4).
+- Reported exam: NORCET 4 (2023); NextNurse reported NORCET4 Q78 dengue hemorrhagic fever.
 - Clinical source: [Independent reference](https://cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/dengue.html).
 - Adaptation: Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
 ## 04 — Household mosquito protection after dengue diagnosis
 - [Chapter practice bank](../../Chapters/Communicable-and-Tropical-Diseases/Previous-Year-Questions/AIIMS-NORCET-National-2023-Recall-Linked-Practice-Batch-38.md).
-- Reported exam: NORCET 4 (2023); [NextNurse reported NORCET4 Q78 dengue hemorrhagic fever](https://nextnurse.in/pyq/norcet/norcet-norcet-4).
+- Reported exam: NORCET 4 (2023); NextNurse reported NORCET4 Q78 dengue hemorrhagic fever.
 - Clinical source: [Independent reference](https://www.cdc.gov/dengue/hcp/clinical-care/).
 - Adaptation: Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
 ## 05 — Separate sleeping surfaces for twins
 - [Chapter practice bank](../../Chapters/Neonatal-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-2023-Recall-Linked-Practice-Batch-38.md).
-- Reported exam: NORCET 4 (2023); [NextNurse reported NORCET4 Q111 SIDS risk](https://nextnurse.in/pyq/norcet/norcet-norcet-4).
+- Reported exam: NORCET 4 (2023); NextNurse reported NORCET4 Q111 SIDS risk.
 - Clinical source: [Independent reference](https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304/Sleep-Related-Infant-Deaths-Updated-2022/).
 - Adaptation: Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

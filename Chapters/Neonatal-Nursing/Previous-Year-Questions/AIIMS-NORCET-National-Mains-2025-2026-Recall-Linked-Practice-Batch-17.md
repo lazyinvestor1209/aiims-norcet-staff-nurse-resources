@@ -29,7 +29,7 @@
 
 **Exam clue:** Absence of a previous reaction does not remove an established high-risk prevention indication.
 
-**Source locator:** [Careers360 topic 2 myelomeningocele](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** Careers360 topic 2 myelomeningocele. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported myelomeningocele topic; independent allergy-prevention decision.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Consider population-specific limits when using an estimated maturity score.
 
-**Source locator:** [Careers360 topic 8 Ballard scoring](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** Careers360 topic 8 Ballard scoring. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported Ballard scoring; independent interpretation of an Indian validation study.
 

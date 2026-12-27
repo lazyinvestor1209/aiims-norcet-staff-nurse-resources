@@ -29,7 +29,7 @@
 
 **Exam clue:** Identify the guideline and risk category before selecting a screening interval.
 
-**Source locator:** [Adda247 PDF p1 mammography topic](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** Adda247 PDF p1 mammography topic. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported interval topic is broad; adaptation explicitly identifies USPSTF age range and average risk rather than claiming universal guidance.
 

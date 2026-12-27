@@ -29,7 +29,7 @@
 
 **Exam clue:** US NARCAN nasal spray administration instructions.
 
-**Source locator:** [NextNurse reported NORCET5 Q59 opioid overdose](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q59 opioid overdose. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 

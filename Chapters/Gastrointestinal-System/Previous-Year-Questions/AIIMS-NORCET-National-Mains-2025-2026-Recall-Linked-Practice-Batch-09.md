@@ -29,7 +29,7 @@
 
 **Exam clue:** Reduction requiring manual assistance distinguishes grade III from grade II.
 
-**Source locator:** [NextNurse Q50 hemorrhoid grade](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q50 hemorrhoid grade. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported grade II spontaneous resolution; adaptation contrasts grade III, a different category.
 

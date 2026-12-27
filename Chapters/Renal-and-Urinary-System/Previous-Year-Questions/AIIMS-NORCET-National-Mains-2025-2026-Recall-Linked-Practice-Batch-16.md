@@ -29,7 +29,7 @@
 
 **Exam clue:** Stable graft function does not remove the rationale for scheduled viral surveillance.
 
-**Source locator:** [NextNurse Q51 kidney transplant rejection monitoring](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q51 kidney transplant rejection monitoring. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported kidney graft dysfunction recognition; independent viral surveillance counseling.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Uncertain digoxin absorption after vomiting is not an indication to repeat the dose independently.
 
-**Source locator:** [NextNurse Q4 pediatric digoxin monitoring](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q4 pediatric digoxin monitoring. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported apical pulse monitoring; adaptation tests separate caregiver dose safety.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Rest pain and tissue loss are severe access-induced ischemia findings.
 
-**Source locator:** [NextNurse Q9 AV fistula distal ischemia](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q9 AV fistula distal ischemia. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported access-related hand symptoms; independent case tests severity category and urgent escalation.
 

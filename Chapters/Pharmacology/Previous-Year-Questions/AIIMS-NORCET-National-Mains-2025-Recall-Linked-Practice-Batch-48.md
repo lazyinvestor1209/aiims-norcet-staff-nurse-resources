@@ -29,7 +29,7 @@
 
 **Exam clue:** Adverse effects of atypical antipsychotics.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q42 — Adverse effects of atypical antipsychotics.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q42 — Adverse effects of atypical antipsychotics.. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** New repeat-injection monitoring objective; no protected mental health chapter editing.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Myasthenia gravis and treatment.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q90 — Myasthenia gravis and treatment.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q90 — Myasthenia gravis and treatment.. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** New product-specific treatment scheduling; not original neurotransmission question.
 

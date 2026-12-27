@@ -29,7 +29,7 @@
 
 **Exam clue:** DailyMed sumatriptan contraindications: concurrent or recent MAO-A inhibitor use.
 
-**Source locator:** [NextNurse reported NORCET6 Q24 migraine medicine](https://nextnurse.in/pyq/norcet/norcet-norcet-6-mains-2024). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET6 Q24 migraine medicine. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET6 Mains reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** DailyMed alendronate use in renal impairment.
 
-**Source locator:** [NextNurse reported NORCET6 Q25 oral bisphosphonate](https://nextnurse.in/pyq/norcet/norcet-norcet-6-mains-2024). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET6 Q25 oral bisphosphonate. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET6 Mains reported topic; not actual exam wording or official answer key.
 

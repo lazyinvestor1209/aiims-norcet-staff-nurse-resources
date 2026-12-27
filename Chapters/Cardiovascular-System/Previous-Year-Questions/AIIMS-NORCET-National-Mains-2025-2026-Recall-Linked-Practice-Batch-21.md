@@ -29,7 +29,7 @@
 
 **Exam clue:** Normal office blood pressure does not rule out elevated pressure in daily life.
 
-**Source locator:** [NextNurse Q22 coarctation](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q22 coarctation. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported coarctation pulse changes; independent post-repair ambulatory surveillance.
 

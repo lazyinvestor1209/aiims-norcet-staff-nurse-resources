@@ -29,7 +29,7 @@
 
 **Exam clue:** NICE NG235 intrapartum care rationale for oxytocin restart after CTG abnormality.
 
-**Source locator:** [NextNurse reported NORCET4 Q173 oxytocin induction](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q173 oxytocin induction. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Magnesium sulfate in D5W US label, drug incompatibilities section 2.4.
 
-**Source locator:** [NextNurse reported NORCET4 Q166 magnesium sulfate for preeclampsia](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q166 magnesium sulfate for preeclampsia. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -95,7 +95,7 @@
 
 **Exam clue:** NICE NG133 postnatal management during breastfeeding.
 
-**Source locator:** [NextNurse reported NORCET4 Q166 labetalol and hypertension](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q166 labetalol and hypertension. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -128,7 +128,7 @@
 
 **Exam clue:** India NHM revised CEmONC curriculum 2024, special needs in pregnancy, IV iron sucrose precautions.
 
-**Source locator:** [NextNurse reported NORCET4 Q167 pregnancy anemia management](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q167 pregnancy anemia management. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

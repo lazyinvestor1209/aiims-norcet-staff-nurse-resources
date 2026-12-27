@@ -29,7 +29,7 @@
 
 **Exam clue:** CDC U.S. SPR 2024, follow-up when no withdrawal bleed occurs within three weeks after emergency contraception.
 
-**Source locator:** [NextNurse reported NORCET6 Q38 emergency contraception](https://nextnurse.in/pyq/norcet/norcet-norcet-6-mains-2024). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET6 Q38 emergency contraception. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET6 Mains reported topic; not actual exam wording or official answer key.
 

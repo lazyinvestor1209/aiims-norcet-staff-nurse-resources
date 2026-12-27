@@ -29,7 +29,7 @@
 
 **Exam clue:** Acid reducers can decrease absorption of atazanavir; check the patient-specific interaction before adding therapy.
 
-**Source locator:** [NextNurse reported Q41 (atazanavir-ritonavir)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q41 (atazanavir-ritonavir). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported drug mechanism topic; adaptation tests independent drug interaction recognition rather than mechanism.
 

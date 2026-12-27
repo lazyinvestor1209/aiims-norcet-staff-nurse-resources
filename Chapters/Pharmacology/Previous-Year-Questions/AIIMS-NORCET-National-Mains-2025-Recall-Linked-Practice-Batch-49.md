@@ -29,7 +29,7 @@
 
 **Exam clue:** Lithium toxicity risk.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q80 — Lithium toxicity risk.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q80 — Lithium toxicity risk.. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** New specific interacting medicine and laboratory pair, not original electrolyte association.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** ACE inhibitor adverse effects.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q81 — ACE inhibitor adverse effects.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q81 — ACE inhibitor adverse effects.. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** New organ-specific presentation, not original drug class identification.
 
@@ -95,7 +95,7 @@
 
 **Exam clue:** Chloramphenicol adverse effects.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q82 — Chloramphenicol adverse effects.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q82 — Chloramphenicol adverse effects.. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** New pattern recognition and distinction from delayed aplastic anemia.
 

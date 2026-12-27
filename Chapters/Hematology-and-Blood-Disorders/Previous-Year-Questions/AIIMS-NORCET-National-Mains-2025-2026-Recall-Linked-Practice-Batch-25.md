@@ -29,7 +29,7 @@
 
 **Exam clue:** Published clinical report of leukocyte-related spurious hypoxemia; discordance warrants evaluation, not automatic dismissal of true hypoxemia.
 
-**Source locator:** [NextNurse NORCET8 Mains reported arterial blood gas sample delay](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported arterial blood gas sample delay. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application of a reported NORCET8 Mains nursing topic, not verbatim and not an official AIIMS key.
 

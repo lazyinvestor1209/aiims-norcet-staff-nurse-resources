@@ -29,7 +29,7 @@
 
 **Exam clue:** Do not use absent cyanosis as proof of adequate oxygen delivery in severe anemia.
 
-**Source locator:** [NextNurse Q115 clinical hypoxia](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q115 clinical hypoxia. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported cyanosis as a late sign; adaptation tests a specific limitation of physical assessment.
 

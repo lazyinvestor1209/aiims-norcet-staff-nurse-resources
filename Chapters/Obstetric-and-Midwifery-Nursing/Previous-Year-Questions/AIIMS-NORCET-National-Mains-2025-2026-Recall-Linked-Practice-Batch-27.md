@@ -29,7 +29,7 @@
 
 **Exam clue:** ABM Protocol 36, bacterial mastitis recommendations: consider milk culture when no improvement after 48 hours of first-line therapy.
 
-**Source locator:** [NextNurse reported NORCET8 Q112 lactational mastitis](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q112 lactational mastitis. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** WHO maternal peripartum infection recommendations, postpartum endometritis treatment duration.
 
-**Source locator:** [NextNurse reported NORCET8 Q111 puerperal infection](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q111 puerperal infection. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 

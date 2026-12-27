@@ -29,7 +29,7 @@
 
 **Exam clue:** CF Foundation Sweat Test Clinical Care Guidelines, newborn screen-positive readiness.
 
-**Source locator:** [NextNurse reported NORCET6 Q68 cystic fibrosis diagnostic testing](https://nextnurse.in/pyq/norcet/norcet-norcet-6-mains-2024). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET6 Q68 cystic fibrosis diagnostic testing. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET6 Mains reported topic; not actual exam wording or official answer key.
 

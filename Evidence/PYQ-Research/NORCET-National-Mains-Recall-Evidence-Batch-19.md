@@ -6,37 +6,37 @@ Clinical or programme sources were checked independently. Stems, options and rat
 
 ## 01 — Phenelzine sudden withdrawal recognition
 - [Chapter practice bank](../../Chapters/Mental-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-19.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q42 phenelzine dietary advice](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q42 phenelzine dietary advice.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40483372-448f-4284-976c-8462ef256661).
 - Adaptation: Reported phenelzine food interactions; independent abrupt-withdrawal recognition.
 
 ## 02 — Nicotine gum starting strength by morning smoking timing
 - [Chapter practice bank](../../Chapters/Pharmacology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-19.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q43 nicotine gum](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q43 nicotine gum.
 - Clinical source: [Independent reference](https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/quit-smoking-medications/how-to-use-quit-smoking-medicines/how-to-use-nicotine-gum.html).
 - Adaptation: Reported nicotine gum chewing technique; independent dose selection.
 
 ## 03 — Rabies PEP immune response confirmation after immunosuppression
 - [Chapter practice bank](../../Chapters/Communicable-and-Tropical-Diseases/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-19.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q41 inactivated vaccines](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q41 inactivated vaccines.
 - Clinical source: [Independent reference](https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html).
 - Adaptation: Reported killed vaccine example; independent rabies post-exposure serologic follow-up.
 
 ## 04 — Ponseti brace maintenance phase duration
 - [Chapter practice bank](../../Chapters/Child-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-19.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q97 clubfoot corrective treatment](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q97 clubfoot corrective treatment.
 - Clinical source: [Independent reference](https://publications.aap.org/pediatrics/article/149/2/e2021055555/184569/).
 - Adaptation: Reported clubfoot correction options; independent phase-specific parent counseling.
 
 ## 05 — Isoniazid interaction and phenytoin monitoring
 - [Chapter practice bank](../../Chapters/Pharmacology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-19.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q44 isoniazid adverse effects](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q44 isoniazid adverse effects.
 - Clinical source: [Independent reference](https://www.cdc.gov/tb/hcp/treatment/adverse-events.html).
 - Adaptation: Reported isoniazid peripheral neuropathy; independent phenytoin safety monitoring.
 
 ## 06 — Conduct disorder individual parent programme when group unavailable
 - [Chapter practice bank](../../Chapters/Mental-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-19.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q67 conduct disorder](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q67 conduct disorder.
 - Clinical source: [Independent reference](https://www.nice.org.uk/guidance/cg158/chapter/Recommendations).
 - Adaptation: Reported conduct disorder definition; independent programme-access decision.
 

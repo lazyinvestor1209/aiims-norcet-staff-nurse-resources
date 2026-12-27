@@ -29,7 +29,7 @@
 
 **Exam clue:** Ribavirin inhalation US label: mechanically ventilated infants; specialist use only.
 
-**Source locator:** [NextNurse reported NORCET5 Q46 ribavirin for RSV](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q46 ribavirin for RSV. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 

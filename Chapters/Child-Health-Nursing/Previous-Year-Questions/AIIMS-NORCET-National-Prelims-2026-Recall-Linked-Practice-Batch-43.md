@@ -29,7 +29,7 @@
 
 **Exam clue:** Recognition and assessment of suspected child physical abuse.
 
-**Source locator:** [NextNurse NORCET-11 Prelims (reported 2026), Q10 (current listing; earlier snapshot Q16) — Recognition and assessment of suspected child physical abuse.](https://nextnurse.in/pyq/norcet/norcet-norcet-11-prelims). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-11 Prelims (reported 2026), Q10 (current listing; earlier snapshot Q16) — Recognition and assessment of suspected child physical abuse.. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** New household-contact screening objective, not the reported findings in a symptomatic injured child. Original practice, not actual exam wording or official answer key.
 

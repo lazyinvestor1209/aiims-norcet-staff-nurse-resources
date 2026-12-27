@@ -29,7 +29,7 @@
 
 **Exam clue:** Stable maintenance does not eliminate monitoring needs in a high-risk patient.
 
-**Source locator:** [NextNurse Q2 lithium dietary instruction](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q2 lithium dietary instruction. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported lithium dietary interaction; independent age-specific surveillance.
 

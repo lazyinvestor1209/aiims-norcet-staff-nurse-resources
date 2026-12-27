@@ -29,7 +29,7 @@
 
 **Exam clue:** DailyMed clozapine label sections 2.7 and 7.1: strong CYP1A2 inhibitors.
 
-**Source locator:** [NextNurse reported NORCET8 Q120 clozapine adverse effects](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q120 clozapine adverse effects. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 

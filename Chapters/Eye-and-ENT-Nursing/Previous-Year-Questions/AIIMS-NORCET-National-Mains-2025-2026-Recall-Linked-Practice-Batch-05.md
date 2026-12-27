@@ -29,7 +29,7 @@
 
 **Exam clue:** Corneal pigment spindle and iris transillumination defects suggest pigment dispersion; monitor for glaucoma.
 
-**Source locator:** [NextNurse Q137](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q137. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported Q137 focuses on a Krukenberg spindle and glaucoma type; this adaptation tests the linked outflow mechanism.
 

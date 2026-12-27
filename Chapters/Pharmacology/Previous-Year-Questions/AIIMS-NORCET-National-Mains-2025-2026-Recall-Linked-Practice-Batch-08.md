@@ -29,7 +29,7 @@
 
 **Exam clue:** Apply the named pediatric algorithm cap, not only weight multiplication.
 
-**Source locator:** [NextNurse Q71 pediatric adenosine administration](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q71 pediatric adenosine administration. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported administration technique; independent dosage-cap exercise within named monitored pediatric protocol.
 

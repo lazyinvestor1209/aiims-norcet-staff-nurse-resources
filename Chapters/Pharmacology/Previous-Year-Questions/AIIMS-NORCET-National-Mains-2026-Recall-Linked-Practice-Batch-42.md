@@ -29,7 +29,7 @@
 
 **Exam clue:** Adenosine nursing administration.
 
-**Source locator:** [NextNurse NORCET-11 Mains (reported 2026) Q71 (current listing; previous snapshot Q81) — Adenosine nursing administration.](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-11 Mains (reported 2026) Q71 (current listing; previous snapshot Q81) — Adenosine nursing administration.. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** New drug-interaction objective, not the reported administration-route item. Original practice, not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Clozapine safety assessment.
 
-**Source locator:** [NextNurse NORCET-11 Mains (reported 2026) Q28 (current listing) — Clozapine safety assessment.](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-11 Mains (reported 2026) Q28 (current listing) — Clozapine safety assessment.. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Separate one-day missed-dose restart objective, not reported neuroleptic malignant syndrome. Original practice, not actual exam wording or official answer key.
 

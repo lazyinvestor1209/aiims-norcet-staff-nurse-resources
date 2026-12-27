@@ -29,7 +29,7 @@
 
 **Exam clue:** An adaptive volume target can mask worsening respiratory mechanics; monitor pressure and the whole patient.
 
-**Source locator:** [NextNurse reported Q79 (PRVC ventilation)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q79 (PRVC ventilation). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported PRVC deterioration context; adaptation focuses on a specific adaptive-mode monitoring hazard.
 

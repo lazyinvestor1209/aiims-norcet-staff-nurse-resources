@@ -29,7 +29,7 @@
 
 **Exam clue:** For children, EMDR is a conditional option rather than automatically the first treatment.
 
-**Source locator:** [NextNurse Q92 EMDR](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q92 EMDR. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported EMDR indication; distinct guideline-specific pediatric selection.
 

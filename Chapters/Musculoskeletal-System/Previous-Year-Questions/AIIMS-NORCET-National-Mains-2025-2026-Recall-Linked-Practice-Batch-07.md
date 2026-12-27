@@ -29,7 +29,7 @@
 
 **Exam clue:** Valgus testing in full extension and flexion can help identify more extensive stabilizer injury.
 
-**Source locator:** [NextNurse reported Q88 (valgus stress test)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q88 (valgus stress test). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported test recognition; adaptation tests meaning of a combined finding rather than naming the maneuver.
 

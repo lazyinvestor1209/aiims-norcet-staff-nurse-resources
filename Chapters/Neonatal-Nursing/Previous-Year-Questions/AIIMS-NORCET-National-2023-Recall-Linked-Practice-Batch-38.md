@@ -29,7 +29,7 @@
 
 **Exam clue:** AAP 2022 infant safe-sleep policy, separate surfaces for multiples.
 
-**Source locator:** [NextNurse reported NORCET4 Q111 SIDS risk](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q111 SIDS risk. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

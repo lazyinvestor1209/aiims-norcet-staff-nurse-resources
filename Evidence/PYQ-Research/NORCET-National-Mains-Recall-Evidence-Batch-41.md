@@ -4,31 +4,31 @@ Five independently written nursing items across four chapters. NextNurse NORCET1
 
 ## 01 — Atazanavir plus ritonavir H2 blocker dose limit in treatment-experienced patients
 - [Chapter practice bank](../../Chapters/Pharmacology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2026-Recall-Linked-Practice-Batch-41.md).
-- Reported exam: NORCET 11 Mains (2026); [NextNurse reported NORCET11 Mains Q61 atazanavir and ritonavir](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains).
+- Reported exam: NORCET 11 Mains (2026); NextNurse reported NORCET11 Mains Q61 atazanavir and ritonavir.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=654b7e08-33d8-47e7-b37f-3681e79c7b8b).
 - Adaptation: Original clinical application inspired by a national NORCET11 Mains 2026 reported topic; not actual exam wording or official answer key.
 
 ## 02 — Activated charcoal filter replacement during active MH crisis
 - [Chapter practice bank](../../Chapters/Perioperative-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2026-Recall-Linked-Practice-Batch-41.md).
-- Reported exam: NORCET 11 Mains (2026); [NextNurse reported NORCET11 Mains Q60 malignant hyperthermia susceptible anesthesia](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains).
+- Reported exam: NORCET 11 Mains (2026); NextNurse reported NORCET11 Mains Q60 malignant hyperthermia susceptible anesthesia.
 - Clinical source: [Independent reference](https://www.mhaus.org/healthcare-professionals/managing-a-crisis/).
 - Adaptation: Original clinical application inspired by a national NORCET11 Mains 2026 reported topic; not actual exam wording or official answer key.
 
 ## 03 — Resorbable nasal packing and removal counseling
 - [Chapter practice bank](../../Chapters/Eye-and-ENT-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2026-Recall-Linked-Practice-Batch-41.md).
-- Reported exam: NORCET 11 Mains (2026); [NextNurse reported NORCET11 Mains Q130 epistaxis](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains).
+- Reported exam: NORCET 11 Mains (2026); NextNurse reported NORCET11 Mains Q130 epistaxis.
 - Clinical source: [Independent reference](https://www.entnet.org/wp-content/uploads/2021/04/epistaxis_nasal_packing_faqsnosebleedpatients_final.pdf).
 - Adaptation: Original clinical application inspired by a national NORCET11 Mains 2026 reported topic; not actual exam wording or official answer key.
 
 ## 04 — Sepsis antipyretic guideline exception for symptom control
 - [Chapter practice bank](../../Chapters/Emergency-and-Critical-Care-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2026-Recall-Linked-Practice-Batch-41.md).
-- Reported exam: NORCET 11 Mains (2026); [NextNurse reported NORCET11 Mains Q125 septic shock vasopressor escalation](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains).
+- Reported exam: NORCET 11 Mains (2026); NextNurse reported NORCET11 Mains Q125 septic shock vasopressor escalation.
 - Clinical source: [Independent reference](https://www.survivingsepsis.org/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines).
 - Adaptation: Original clinical application inspired by a national NORCET11 Mains 2026 reported topic; not actual exam wording or official answer key.
 
 ## 05 — Leucovorin reconstitution for doses exceeding 10 mg/m²
 - [Chapter practice bank](../../Chapters/Pharmacology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2026-Recall-Linked-Practice-Batch-41.md).
-- Reported exam: NORCET 11 Mains (2026); [NextNurse reported NORCET11 Mains Q59 folinic acid rescue](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains).
+- Reported exam: NORCET 11 Mains (2026); NextNurse reported NORCET11 Mains Q59 folinic acid rescue.
 - Clinical source: [Independent reference](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82c445f5-4cb7-4457-af19-3b5b8a121b4f).
 - Adaptation: Original clinical application inspired by a national NORCET11 Mains 2026 reported topic; not actual exam wording or official answer key.
 

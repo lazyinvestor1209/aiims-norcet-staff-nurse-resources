@@ -29,7 +29,7 @@
 
 **Exam clue:** Repair does not eliminate need for congenital cardiac follow-up.
 
-**Source locator:** [NextNurse Q13 coarctation](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q13 coarctation. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported examination of limb pulses; independent item tests long-term structural surveillance.
 

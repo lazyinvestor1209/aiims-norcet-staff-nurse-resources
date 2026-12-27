@@ -29,7 +29,7 @@
 
 **Exam clue:** Use consistent validated coronary Z-score equations over time.
 
-**Source locator:** [NextNurse Q93 coronary aneurysm](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q93 coronary aneurysm. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported raw-diameter threshold; adaptation uses current AHA emphasis on consistent Z-scores without endorsing a universal fixed diameter.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** A previous episode of intussusception matters at rotavirus immunization review.
 
-**Source locator:** [NextNurse Q58 rotavirus vaccine route](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q58 rotavirus vaccine route. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported oral route; independent case asks a specific contraindication instead of vaccine route.
 

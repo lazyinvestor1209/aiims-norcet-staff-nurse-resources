@@ -29,7 +29,7 @@
 
 **Exam clue:** Anti-D immunoglobulin administration.
 
-**Source locator:** [NextNurse NORCET-9 Prelims (reported 2025) Q67 (current listing; earlier Q68) — Anti-D immunoglobulin administration.](https://nextnurse.in/pyq/norcet/norcet-norcet-9-prelims). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-9 Prelims (reported 2025) Q67 (current listing; earlier Q68) — Anti-D immunoglobulin administration.. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** New transfusion-related surveillance objective, not original obstetric dose. Original current-guidance practice.
 

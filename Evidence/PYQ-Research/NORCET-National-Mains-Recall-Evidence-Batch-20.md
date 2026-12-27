@@ -6,43 +6,43 @@ Clinical or programme sources were checked independently. Stems, options and rat
 
 ## 01 — Visceral leishmaniasis relapse confirmation
 - [Chapter practice bank](../../Chapters/Communicable-and-Tropical-Diseases/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-20.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q81 kala-azar vector](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q81 kala-azar vector.
 - Clinical source: [Independent reference](https://www.afro.who.int/sites/default/files/2026-08/WHO%20guidelines%20on%20leishmaniasis%20treatment-VL%20and%20PKDL-July%202026.pdf).
 - Adaptation: Reported kala-azar vector; independent relapse-testing interpretation under updated WHO guidance.
 
 ## 02 — Non-live vaccine given during chemotherapy
 - [Chapter practice bank](../../Chapters/Immunology-Allergy-and-Rheumatology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-20.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q82 inactivated vaccines](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q82 inactivated vaccines.
 - Clinical source: [Independent reference](https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html).
 - Adaptation: Reported inactivated vaccine properties; independent treatment-related revaccination plan.
 
 ## 03 — Atropine bronchial secretion thickening risk
 - [Chapter practice bank](../../Chapters/Pharmacology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-20.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q84 preoperative atropine use](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q84 preoperative atropine use.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c82cb295-ffce-47d6-97ad-a8aa723f4e4f).
 - Adaptation: Reported atropine secretion effect; independent drug-specific respiratory safety recognition.
 
 ## 04 — Nitroglycerin and riociguat contraindication
 - [Chapter practice bank](../../Chapters/Cardiovascular-System/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-20.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q117 nitroglycerin adverse effects](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q117 nitroglycerin adverse effects.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5265648f-3062-48a2-a4e3-fea1207807a8).
 - Adaptation: Reported adverse effects of nitroglycerin; independent riociguat-specific medication reconciliation.
 
 ## 05 — Calcium gluconate local calcium deposition warning
 - [Chapter practice bank](../../Chapters/Child-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-20.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q133 IV calcium administration](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q133 IV calcium administration.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b2470072-f443-4596-ae33-1b8b0d05bc9d).
 - Adaptation: Reported IV calcium rate safety; independent post-infusion lesion recognition.
 
 ## 06 — Cord prolapse avoid redundant decompression delay
 - [Chapter practice bank](../../Chapters/Obstetric-and-Midwifery-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-20.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q110 cord prolapse maternal position](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q110 cord prolapse maternal position.
 - Clinical source: [Independent reference](https://www.rcog.org.uk/media/3wykswng/gtg-50-umbilicalcordprolapse-2014.pdf).
 - Adaptation: Reported cord prolapse position; independent evaluation of proposed added bladder filling.
 
 ## 07 — Prompt infant NAT after maternal viremia during breastfeeding
 - [Chapter practice bank](../../Chapters/Child-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-20.md).
-- Reported exam: NORCET 9 Mains 2025; [NextNurse Q140 HIV prevention of vertical transmission](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9 Mains 2025; NextNurse Q140 HIV prevention of vertical transmission.
 - Clinical source: [Independent reference](https://clinicalinfo.hiv.gov/en/guidelines/perinatal/management-infants-diagnosis-hiv-infection-children).
 - Adaptation: Reported vertical HIV prevention; independent maternal-viremia-triggered infant assessment under named guideline.
 

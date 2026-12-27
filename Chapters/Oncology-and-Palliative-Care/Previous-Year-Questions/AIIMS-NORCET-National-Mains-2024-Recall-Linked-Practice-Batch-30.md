@@ -29,7 +29,7 @@
 
 **Exam clue:** NCI Wilms tumor PDQ, surveillance after treatment in predisposition.
 
-**Source locator:** [NextNurse reported NORCET7 Q22 Wilms tumor](https://nextnurse.in/pyq/norcet/norcet-norcet-7-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET7 Q22 Wilms tumor. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET7 Mains reported topic; not actual exam wording or official answer key.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Specialized charcoal filters are used in both circuit limbs under the trained anesthesia team’s protocol.
 
-**Source locator:** [NextNurse Q38 malignant hyperthermia trigger](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q38 malignant hyperthermia trigger. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported anesthetic drug trigger; independent equipment preparation detail.
 

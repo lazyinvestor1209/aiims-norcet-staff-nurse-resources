@@ -29,7 +29,7 @@
 
 **Exam clue:** NICE CG185 recommendation 1.10.18 on avoiding NSAIDs where possible and monitoring when prescribed.
 
-**Source locator:** [NextNurse reported NORCET8 Q80 Lithium NSAID necessary related topic](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q80 Lithium NSAID necessary related topic. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** A short specialist-directed acute intervention is not equivalent to an extended maintenance infusion.
 
-**Source locator:** [NextNurse Q31 beta-agonist tocolysis](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q31 beta-agonist tocolysis. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported contraindication in maternal cardiovascular disease; independent prolonged injectable use safety.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Do not equate a trained transvaginal scan with a contraindicated blind digital examination.
 
-**Source locator:** [Adda247 PDF page 4 placenta previa](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** Adda247 PDF page 4 placenta previa. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported digital-examination contraindication; independent patient explanation distinguishing ultrasound.
 

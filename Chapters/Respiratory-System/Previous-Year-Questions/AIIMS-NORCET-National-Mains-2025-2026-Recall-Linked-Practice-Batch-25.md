@@ -29,7 +29,7 @@
 
 **Exam clue:** British Thoracic Society pleural procedures statement, post-insertion care and handover for small-bore drains.
 
-**Source locator:** [NextNurse NORCET8 Mains reported Q5 chest drainage system interruption](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported Q5 chest drainage system interruption. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application of a reported NORCET8 Mains nursing topic, not verbatim and not an official AIIMS key.
 

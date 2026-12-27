@@ -29,7 +29,7 @@
 
 **Exam clue:** Completion of a vaccine course does not always guarantee a sufficient immune response.
 
-**Source locator:** [NextNurse Q41 inactivated vaccines](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q41 inactivated vaccines. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported killed vaccine example; independent rabies post-exposure serologic follow-up.
 

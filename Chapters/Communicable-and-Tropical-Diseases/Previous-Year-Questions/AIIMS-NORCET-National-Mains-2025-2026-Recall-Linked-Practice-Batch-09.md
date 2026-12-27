@@ -29,7 +29,7 @@
 
 **Exam clue:** Identify the specific product and jurisdiction before applying age eligibility.
 
-**Source locator:** [NextNurse Q5 chikungunya vaccine](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q5 chikungunya vaccine. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported vaccine platform; adaptation tests specific US product age indication, not general immunogenicity.
 

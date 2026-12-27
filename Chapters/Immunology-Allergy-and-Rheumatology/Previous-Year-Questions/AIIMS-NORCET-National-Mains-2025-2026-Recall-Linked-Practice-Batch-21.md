@@ -29,7 +29,7 @@
 
 **Exam clue:** Sjögren disease can affect renal tubules as well as the eyes and mouth.
 
-**Source locator:** [NextNurse Q1 Sjogren diagnosis](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q1 Sjogren diagnosis. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported Sjögren diagnostic scenario with acidosis; independent renal complication awareness.
 

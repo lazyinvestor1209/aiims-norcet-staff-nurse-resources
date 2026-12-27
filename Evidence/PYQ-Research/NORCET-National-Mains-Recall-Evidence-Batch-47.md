@@ -4,25 +4,25 @@ Four original nursing items across four chapters. Reported NextNurse NORCET8 Mai
 
 ## 01 — Wilms tumor biopsy-first staging COG
 - [Chapter practice bank](../../Chapters/Child-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-Recall-Linked-Practice-Batch-47.md).
-- [NORCET-8 Mains (reported 2025) Q18 — Precautions in assessment of Wilms tumour.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains).
+- NORCET-8 Mains (reported 2025) Q18 — Precautions in assessment of Wilms tumour..
 - Source: NCI Wilms Tumor PDQ, biopsy/staging considerations: [Independent reference](https://www.cancer.gov/types/kidney/hp/wilms-treatment-pdq)
 - Adaptation: New staging consequence, not reported palpation precaution.
 
 ## 02 — Neonatal early RDS avoiding routine budesonide added to surfactant
 - [Chapter practice bank](../../Chapters/Neonatal-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-Recall-Linked-Practice-Batch-47.md).
-- [NORCET-8 Mains (reported 2025) Q138 — Surfactant treatment effects.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains).
+- NORCET-8 Mains (reported 2025) Q138 — Surfactant treatment effects..
 - Source: European RDS Consensus 2025, surfactant therapy: [Independent reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC13038240/)
 - Adaptation: New current guidance on adjunct drug, not original expected response.
 
 ## 03 — Confirmed maternal parvovirus B19 serial ultrasound schedule
 - [Chapter practice bank](../../Chapters/Obstetric-and-Midwifery-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-Recall-Linked-Practice-Batch-47.md).
-- [NORCET-8 Mains (reported 2025) Q141 — Congenital infection associated with hydrops; parvovirus listed among reported possibilities.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains).
+- NORCET-8 Mains (reported 2025) Q141 — Congenital infection associated with hydrops; parvovirus listed among reported possibilities..
 - Source: ISUOG role of ultrasound in congenital infection, parvovirus surveillance: [Independent reference](https://www.isuog.org/static/48f5e156-a27b-4155-b551dd026fcc2a32/df97246b-5c9b-498c-a464793cb5a24a1f/ISUOG-Practice-Guidelines-role-of-ultrasound-in-congenital-infection.pdf#page=13)
 - Adaptation: Independent maternal parvovirus care objective; no assertion about correctness of original recalled options.
 
 ## 04 — FBNC sick newborn mother's diet JSSK
 - [Chapter practice bank](../../Chapters/Community-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-Recall-Linked-Practice-Batch-47.md).
-- [NORCET-8 Mains (reported 2025) Q62 — JSSK sick newborn entitlements.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains).
+- NORCET-8 Mains (reported 2025) Q62 — JSSK sick newborn entitlements..
 - Source: NHM FBNC Operational Guidelines 2025, JSSK: [Independent reference](https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=69)
 - Adaptation: New outborn newborn mother's admission diet application, not general infant service entitlement.
 

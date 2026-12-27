@@ -29,7 +29,7 @@
 
 **Exam clue:** Do not use a single negative specimen to shorten indicated sexual precautions.
 
-**Source locator:** [NextNurse Q4 Zika transmission](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q4 Zika transmission. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported vector question; independent item tests a different transmission route and limitation of testing.
 

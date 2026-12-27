@@ -29,7 +29,7 @@
 
 **Exam clue:** AHA/ACC 2024 HCM guideline, device-detected AF anticoagulation.
 
-**Source locator:** [NextNurse reported NORCET5 Q25 hypertrophic cardiomyopathy medicines](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q25 hypertrophic cardiomyopathy medicines. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** AHA/ACC HCM guidance on disopyramide and AV nodal blocking agents.
 
-**Source locator:** [NextNurse reported NORCET5 Q25 hypertrophic cardiomyopathy medicines](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q25 hypertrophic cardiomyopathy medicines. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 
