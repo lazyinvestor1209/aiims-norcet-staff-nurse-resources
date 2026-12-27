@@ -1,0 +1,322 @@
+[
+  {
+    "id": "NM09-001",
+    "d": "D",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Influenza outbreak prophylaxis threshold",
+    "stem": "Two residents of the same nursing-home unit develop acute influenza-like symptoms 60 hours apart. One has laboratory-confirmed influenza. The remaining residents are currently well, and most have been vaccinated. Under CDC's nursing-home guidance, what should the infection-control team coordinate?",
+    "opts": [
+      "Antiviral prophylaxis for well residents of the affected unit, even if vaccinated",
+      "Prophylaxis only for the unvaccinated well residents",
+      "Wait until three residents have laboratory confirmation",
+      "Offer prophylaxis only to the two people already symptomatic"
+    ],
+    "rationales": [
+      "CDC recommends clinician-directed prophylaxis for non-ill residents on an affected ward when at least two residents become ill within 72 hours and at least one is laboratory-confirmed. Vaccination does not remove this outbreak-management indication.",
+      "Vaccination reduces risk but does not exempt a well resident from indicated outbreak prophylaxis.",
+      "The specified trigger has already been met; three confirmations are not required.",
+      "Symptomatic residents need evaluation for treatment, not prophylaxis alone."
+    ],
+    "src": "https://www.cdc.gov/long-term-care-facilities/hcp/respiratory-virus-toolkit/"
+  },
+  {
+    "id": "NM09-002",
+    "d": "M",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Time-limited restrictions in nursing-home outbreaks",
+    "stem": "A residential nursing facility proposes restricting communal dining after a respiratory virus outbreak. Residents with dementia have become distressed by isolation during previous outbreaks. Which element should be included before extra restrictions are implemented?",
+    "opts": [
+      "A review of benefits and harms, with a plan to reduce restrictions when appropriate",
+      "An indefinite prohibition on group activities until the next annual inspection",
+      "An automatic restriction until every resident receives another vaccine dose",
+      "A decision based solely on staffing convenience"
+    ],
+    "rationales": [
+      "CDC advises that additional restrictions should be time-limited and assessed for benefits and risks to residents, with an explicit de-escalation plan. The plan should balance transmission control with psychosocial well-being.",
+      "Indefinite restrictions can create avoidable harm and lack a reassessment trigger.",
+      "Vaccination is important, but universal repeat vaccination is not a criterion for ending all extra restrictions.",
+      "Staffing alone does not determine the clinical and psychosocial appropriateness of restricting residents."
+    ],
+    "src": "https://www.cdc.gov/long-term-care-facilities/hcp/respiratory-virus-toolkit/"
+  },
+  {
+    "id": "NM09-003",
+    "d": "E",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Resident Vaccination Program Assessment Tool",
+    "stem": "A nursing-home manager wants to learn whether front-line staff understand current respiratory-vaccine policies and how they perceive the facility's vaccination practices. Which CDC assessment tool is designed for this purpose?",
+    "opts": [
+      "Resident Vaccination Program Assessment Tool (VPAT)",
+      "National Early Warning Score 2",
+      "Hospital Anxiety and Depression Scale",
+      "Braden risk assessment scale"
+    ],
+    "rationales": [
+      "CDC's VPAT asks healthcare staff about their awareness and views of vaccination policies and practices, identifying areas for improvement. This differs from measuring one patient's vaccine status.",
+      "NEWS2 is used to assess physiological deterioration.",
+      "HADS screens for symptoms of anxiety and depression; it is not a facility vaccine-programme assessment.",
+      "The Braden scale assesses pressure-injury risk."
+    ],
+    "src": "https://www.cdc.gov/long-term-care-facilities/hcp/vpat/nursing-home.html"
+  },
+  {
+    "id": "NM09-004",
+    "d": "M",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Laboratory reduced susceptibility versus clinical resistance",
+    "stem": "An influenza isolate shows reduced inhibition by an antiviral drug during a surveillance laboratory assay. A new nurse describes this single finding as proof that the medicine will fail in every infected patient. What should the infection specialist clarify?",
+    "opts": [
+      "Reduced inhibition can indicate potential resistance but is not always sufficient to label the virus clinically resistant",
+      "The result directly proves failure of all influenza antivirals",
+      "Laboratory susceptibility findings never relate to clinical treatment",
+      "Reduced inhibition proves the patient has a bacterial infection"
+    ],
+    "rationales": [
+      "CDC distinguishes laboratory reduced susceptibility from resistance when evidence is insufficient to establish the clinical consequences. Resistance interpretation depends on the drug, viral change and available evidence.",
+      "A change affecting one drug does not establish resistance to all available drugs.",
+      "Laboratory results can help identify resistance and guide specialist decisions; they are not irrelevant.",
+      "Influenza is a viral infection; an antiviral susceptibility result does not diagnose a bacterial infection."
+    ],
+    "src": "https://www.cdc.gov/flu/treatment/antiviralresistance.html"
+  },
+  {
+    "id": "NM09-005",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Adamantane seasonal influenza resistance",
+    "stem": "A patient asks whether an old prescription for amantadine should be reused for suspected seasonal influenza A. Which explanation reflects current CDC antiviral guidance?",
+    "opts": [
+      "Widespread resistance makes adamantanes unsuitable for routine seasonal influenza treatment",
+      "Amantadine is the preferred treatment for every modern influenza A strain",
+      "Adamantanes are effective against influenza B but not influenza A",
+      "Amantadine is a neuraminidase inhibitor interchangeable with oseltamivir"
+    ],
+    "rationales": [
+      "Amantadine and rimantadine are M2-channel blockers with historical activity against influenza A, but contemporary circulating seasonal A viruses have widespread resistance. They are not recommended for treatment under current CDC guidance.",
+      "Past activity does not establish current effectiveness against resistant circulating strains.",
+      "Adamantanes do not have clinical activity against influenza B.",
+      "Amantadine is not a neuraminidase inhibitor; oseltamivir acts at a different viral target."
+    ],
+    "src": "https://www.cdc.gov/flu/treatment/antiviralresistance.html"
+  },
+  {
+    "id": "NM09-006",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Definitive fracture radiograph report before discharge",
+    "stem": "An adult with a suspected ankle fracture has an emergency-department X-ray. The preliminary verbal interpretation is reassuring, and discharge is being arranged. Under NICE non-complex fracture guidance, what should the nurse verify before discharge?",
+    "opts": [
+      "The definitive written X-ray report from a trained reporter is available",
+      "All images have been removed from the electronic record",
+      "The patient has independently interpreted the film",
+      "Only the original verbal interpretation has been recorded"
+    ],
+    "rationales": [
+      "NICE recommends a definitive written emergency-department radiograph report from a trained reporter before discharge for suspected fractures. This supports safe communication and reduces missed diagnoses.",
+      "Removing images would not provide a verified interpretation and could compromise continuity.",
+      "Patients may view or discuss their images, but they are not responsible for formal radiographic interpretation.",
+      "A provisional verbal opinion is not a replacement for the documented definitive report."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng38/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-007",
+    "d": "E",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Family stays within eyesight when appropriate during fracture care",
+    "stem": "A frightened seven-year-old needs assessment for a closed forearm fracture in the emergency department. The child's mother is calm and wishes to remain nearby. Which care arrangement is supported by NICE?",
+    "opts": [
+      "Let the mother remain within the child's sight when clinically appropriate",
+      "Require the mother to leave solely because the injury is a fracture",
+      "Ask the mother to physically hold the injured arm in alignment",
+      "Do not discuss the assessment process with either the child or parent"
+    ],
+    "rationales": [
+      "NICE advises enabling family members or carers to remain within eyesight of children and vulnerable adults with fractures when appropriate. This supports reassurance and communication while preserving clinical safety.",
+      "A blanket exclusion is not advised and can increase distress.",
+      "Maintaining alignment and immobilization are clinical tasks performed according to the injury and care plan.",
+      "Age-appropriate explanations to the child and parent are important."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng38/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-008",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Patient opportunity to view fracture images",
+    "stem": "A patient asks whether the X-ray images before and after fracture treatment can be explained during discharge teaching. What is the nurse's appropriate response?",
+    "opts": [
+      "Offer an opportunity to view the images with an appropriate clinical explanation",
+      "Refuse because patients must never see their own medical images",
+      "Tell the patient to identify the fracture without professional explanation",
+      "Give the patient another person's images for comparison"
+    ],
+    "rationales": [
+      "NICE advises offering people with fractures an opportunity to see images of their own injury before and after treatment. A qualified explanation can help the patient understand the injury and care.",
+      "A blanket refusal contradicts the guidance.",
+      "The patient should not be expected to interpret clinical images without support.",
+      "Sharing another person's identifiable clinical information would be inappropriate."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng38/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-009",
+    "d": "M",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Rotational dizziness in comprehensive falls assessment",
+    "stem": "An older patient undergoing a comprehensive falls assessment describes brief episodes in which the room seems to rotate when turning in bed. Which relevant assessment does NICE suggest considering by an appropriately trained professional?",
+    "opts": [
+      "Dix–Hallpike manoeuvre",
+      "Allen test",
+      "Phalen manoeuvre",
+      "Straight-leg raise test"
+    ],
+    "rationales": [
+      "NICE falls guidance recommends asking about the nature of dizziness and considering Dix–Hallpike when rotational vertigo is reported. This positional manoeuvre helps assess suspected benign positional vertigo in an appropriate clinical setting.",
+      "The Allen test assesses hand arterial circulation, not positional vertigo.",
+      "Phalen's manoeuvre may provoke symptoms of median nerve compression at the wrist.",
+      "Straight-leg raising assesses selected causes of leg or back symptoms."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-010",
+    "d": "M",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Vitamin D hospital falls indication distinction",
+    "stem": "An inpatient has low dietary vitamin D intake. A nurse says vitamin D supplementation alone has been proven to prevent hospital falls in everyone. Which statement best reflects NICE falls guidance?",
+    "opts": [
+      "Evidence is insufficient for supplementation specifically to reduce inpatient falls; follow appropriate vitamin D advice for bone and muscle health",
+      "Every inpatient must receive high-dose vitamin D solely to prevent an immediate fall",
+      "Vitamin D is unnecessary for all bone and muscle health purposes",
+      "Vitamin D replaces individualized falls assessment and safe mobility"
+    ],
+    "rationales": [
+      "NICE distinguishes vitamin D's contribution to bone and muscle health from insufficient evidence to recommend it specifically as a hospital falls prevention intervention. Individual risk measures remain important.",
+      "High-dose treatment requires an appropriate individualized indication and is not a universal falls measure.",
+      "Vitamin D has important roles in bone and muscle health.",
+      "Supplements do not replace assessment and multifactorial prevention."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-011",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Xylazine preliminary urine screen confirmation",
+    "stem": "A patient treated for suspected mixed-drug overdose has a positive point-of-care Instanosis xylazine urine test. Which interpretation is appropriate while emergency treatment continues?",
+    "opts": [
+      "The positive screen is preliminary; arrange a specific confirmatory chemical test",
+      "The screen alone establishes the exact dose and timing of exposure",
+      "The positive result makes an opioid component impossible",
+      "No further clinical assessment is needed if the result is positive"
+    ],
+    "rationales": [
+      "FDA describes these authorized urine screens as preliminary. A positive result requires confirmation using a more specific chemical method, such as LC-MS/MS. Emergency care is guided by clinical findings and must not wait for the test.",
+      "The strip does not establish dose taken or the time of exposure.",
+      "Xylazine is often mixed with opioids, so a positive screen does not exclude opioid toxicity.",
+      "The result cannot replace ongoing airway, breathing, circulation and clinical monitoring."
+    ],
+    "src": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use"
+  },
+  {
+    "id": "NM09-012",
+    "d": "E",
+    "chapter": "Biochemistry-and-Pathology",
+    "topic": "Quantitative laboratory xylazine assay estimate purpose",
+    "stem": "A laboratory using the ARK Xylazine Assay obtains a preliminary estimate of xylazine amount in a urine specimen. What is the stated purpose of this estimate in the FDA authorization?",
+    "opts": [
+      "Sample preparation and laboratory quality control, not directing clinical treatment alone",
+      "Determining a patient's exact severity of overdose",
+      "Calculating an individualized naloxone dose directly from the urine level",
+      "Estimating the exact time the drug entered the body"
+    ],
+    "rationales": [
+      "FDA states the assay's estimate helps laboratory procedures, including preparation for confirmatory testing and quality control. Clinical overdose management relies on the patient and appropriate confirmed interpretation.",
+      "A urine estimate alone does not determine clinical severity.",
+      "Xylazine is not an opioid and is not reversed by naloxone; opioid overdose care is based on clinical assessment, not this estimate.",
+      "A preliminary urine estimate does not establish the precise time of use."
+    ],
+    "src": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use"
+  },
+  {
+    "id": "NM09-013",
+    "d": "M",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "BIXLENVO initiation schedule",
+    "stem": "An adult with virologically suppressed HIV is switched by the specialist to the prescribed bictegravir/lenacapavir combination BIXLENVO. During medication teaching, what is the distinct initiation requirement specified by its US label?",
+    "opts": [
+      "Two days of oral initiation with BIXLENVO plus SUNLENCA, then daily BIXLENVO maintenance",
+      "Start maintenance SUNLENCA alone and omit BIXLENVO",
+      "Inject BIXLENVO intramuscularly for the first two doses",
+      "Use BIXLENVO only when HIV symptoms recur"
+    ],
+    "rationales": [
+      "The US BIXLENVO label describes a two-day oral initiation using BIXLENVO tablets and SUNLENCA tablets, followed by once-daily oral BIXLENVO maintenance. The patient follows the prescribed regimen and specialist monitoring.",
+      "SUNLENCA is not used alone for BIXLENVO maintenance.",
+      "BIXLENVO is an oral tablet, not an intramuscular injection.",
+      "HIV treatment requires adherence, not symptom-triggered intermittent dosing."
+    ],
+    "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=072a3c7e-33fb-4a87-ba21-3d8dad3f5c48"
+  },
+  {
+    "id": "NM09-014",
+    "d": "D",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Multi-cancer detection test molecular mechanism",
+    "stem": "An adult asks why a recently approved multi-cancer blood test can suggest the likely tissue of origin even though cancer cells are not seen on a blood smear. Which molecular signal does the December 2026 FDA-approved Galleri test examine?",
+    "opts": [
+      "Cancer-associated methylation patterns in circulating cell-free DNA",
+      "Serum sodium concentration specific to each solid tumour",
+      "The size of mature red blood cells on microscopy",
+      "Total serum immunoglobulin as a universal cancer marker"
+    ],
+    "rationales": [
+      "Galleri analyzes cell-free DNA fragments released by cells and uses next-generation sequencing to detect distinctive chemical methylation patterns. A predicted tissue origin can guide further diagnostic workup but does not itself establish cancer.",
+      "Sodium levels do not provide a cancer-specific tissue signal.",
+      "Routine red-cell size is not the molecular basis of the test.",
+      "Total immunoglobulin is not the universal cancer-specific signal used by Galleri."
+    ],
+    "src": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+  },
+  {
+    "id": "NM09-015",
+    "d": "E",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "Unresolved sepsis donor tissue eligibility",
+    "stem": "A tissue-donation coordinator reviewing the most recent hospital records finds a documented sepsis diagnosis with no evidence that it resolved before donation. What is the appropriate eligibility interpretation under the December 2026 FDA human-cell and tissue guidance?",
+    "opts": [
+      "The donor is ineligible; documented unresolved sepsis cannot be overridden",
+      "The donor is automatically eligible if the next of kin consented",
+      "A normal temperature alone overrides the unresolved diagnosis",
+      "The donor is eligible if the tissue is intended for non-urgent surgery"
+    ],
+    "rationales": [
+      "FDA's December 2026 tissue-safety guidance identifies a documented sepsis diagnosis not recorded as resolved during the donor's most recent stay as an ineligibility criterion. The unresolved diagnosis cannot be overridden.",
+      "Consent does not remove infection-related eligibility criteria.",
+      "Normal temperature does not establish that sepsis has resolved.",
+      "The urgency of the recipient's operation does not cancel the donor safety standard."
+    ],
+    "src": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transmission-disease-agents-associated-sepsis-human-cells-tissues-and"
+  },
+  {
+    "id": "NM09-016",
+    "d": "M",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Deinstitutionalization community participation continuity",
+    "stem": "A psychiatric service plans to move adults who have lived for years in hospital into supported community living. Which principle does the 2026 WHO practical guide emphasize?",
+    "opts": [
+      "Plan supported discharge and ongoing community services with the person and care network",
+      "Close beds immediately and leave patients to locate their own support",
+      "Transfer everyone to another long-stay institution without individual review",
+      "End follow-up when a resident first moves into community housing"
+    ],
+    "rationales": [
+      "WHO frames the transition as system-wide reform with planning, preparation and provision of support, including continuity and community participation. A change of address alone is not sufficient.",
+      "Sudden discharge without housing and appropriate care may threaten health and autonomy.",
+      "Moving people to another institution does not necessarily achieve meaningful community inclusion.",
+      "Ongoing support and appropriate follow-up are central to sustained community living."
+    ],
+    "src": "https://www.who.int/publications/i/item/9789240124134"
+  }
+]
