@@ -15,7 +15,7 @@
   const left=Math.max(0,ms),fraction=Math.min(1,left/(p.sectionMinutes*60000));ring.style.setProperty('--remaining',String(fraction*100)+'%');ring.dataset.urgent=String(left<=5*60000);time.textContent=clock(left)
  }
  function seriesLabel(){return series?.records?.length&&series.records.every(r=>String(r.profile).startsWith('norcet-'))?'NORCET':'Exam practice'}
- function view(target){const name=seriesLabel();document.querySelector('main h1').textContent=target===exam?name+' timed mock':target===results?'Mock test result':name==='NORCET'?'NORCET mock test series':'Full mock test series';catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;document.querySelector('main').dataset.screen=target.id;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
+ function view(target){const name=seriesLabel();document.querySelector('main h1').textContent=target===exam?name+' timed mock':target===results?'Mock test result':name==='NORCET'?'NORCET mock test series':'Full mock test series';catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;document.querySelector('main').dataset.screen=target.id;document.body.dataset.masterScreen=target.id;const more=document.querySelector('.master-mobile-nav');if(more)more.open=false;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
  function setTheme(dark){document.documentElement.dataset.theme=dark?'dark':'light';const fallback=byId('theme');if(fallback)fallback.textContent=dark?'Light mode':'Dark mode'}
  const themeSlot=byId('theme-slot'),sharedThemes=window.SarkariPeThemes;
  if(themeSlot&&typeof sharedThemes?.mount==='function'){
@@ -24,6 +24,15 @@
   try{setTheme(localStorage.getItem('nursing-theme')==='dark')}catch{setTheme(false)}
   byId('theme').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';setTheme(dark);try{localStorage.setItem('nursing-theme',dark?'dark':'light')}catch{}}
  }
+
+ // Keep the same navigation preference as the Study Studio. No attempt keys or
+ // timer state are touched. On the timed screen navigation remains intentionally
+ // hidden until Save and leave or the result screen.
+ const railToggle=byId('master-rail-toggle'),mobileMore=document.querySelector('.master-mobile-nav');
+ function setRail(collapsed){document.body.classList.toggle('studio-rail-collapsed',collapsed);if(railToggle){railToggle.setAttribute('aria-pressed',String(collapsed));railToggle.setAttribute('aria-label',collapsed?'Expand navigation':'Collapse navigation');const arrow=railToggle.querySelector('path');if(arrow)arrow.setAttribute('d',collapsed?'M9 3v18m4-12 3 3-3 3':'M9 3v18m7-12-3 3 3 3')}}
+ let railCollapsed=false;try{railCollapsed=localStorage.getItem('nursing-studio-rail')==='1'}catch{}setRail(railCollapsed);
+ if(railToggle)railToggle.onclick=()=>{railCollapsed=!railCollapsed;setRail(railCollapsed);try{localStorage.setItem('nursing-studio-rail',railCollapsed?'1':'0')}catch{}};
+ if(mobileMore){document.addEventListener('pointerdown',e=>{if(mobileMore.open&&!mobileMore.contains(e.target))mobileMore.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mobileMore.open){e.preventDefault();mobileMore.open=false;mobileMore.querySelector('summary')?.focus()}})}
  function liveKey(r){return prefix+'active:'+r.path}
  function historyKey(r){return prefix+'history:'+r.path}
  function safePath(p){return /^Mock-Tests\/(?:NORCET-Mains-Test-Series-\d{3}-160|NORCET-12-Staff-Nurse-Test-Series-\d{3}-100)\.md$/.test(p)}
@@ -61,7 +70,7 @@
  function format(r){const p=series.profiles[r.profile];return p.questions+' questions · '+p.minutes+' min · '+p.sections+' locked sections'}
  function drawCatalog(){
   if(timer)clearInterval(timer);timer=null;visit=null;say('');catalog.replaceChildren();view(catalog);
-  const list=series.records;byId('exam-context').textContent=seriesLabel()==='NORCET'?'NORCET · Nursing':'Exam practice';document.title=(seriesLabel()==='NORCET'?'NORCET mock test series':'Full mock test series')+' · SarkariPe';if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
+  const list=series.records;byId('exam-context').textContent=seriesLabel()==='NORCET'?'NURSING':'EXAM PRACTICE';document.title=(seriesLabel()==='NORCET'?'NORCET mock test series':'Full mock test series')+' · SarkariPe';if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
   const mains=list.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160),allMains=mains.length===list.length;
   const ready=node('section',undefined,'series-overview');ready.setAttribute('aria-label','Exam format');
   const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','PRACTICE EXAM','eyebrow'),node('h2',mains.length?'NORCET Mains · Stage II':'Full exam practice'),node('p',mains.length?'Nursing-only · '+mains.length+' full tests':list.length+' available tests','muted'));ready.append(profileTitle);

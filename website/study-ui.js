@@ -91,7 +91,7 @@ function chapterVideoDashboard(){
 }
 function mountMetricsStreak(){
  const anchor=$('history-panel-toggle');if(!anchor||typeof NursingStreak==='undefined')return;
- const streak=NursingStreak.renderStudyStreak({getRoutine:loadRoutine,readOnly:true});if(!streak)return;
+ const streak=NursingStreak.renderStudyStreak({getRoutine:loadRoutine,readOnly:true,annual:true});if(!streak)return;
  streak.classList.add('metrics-streak');anchor.before(streak);
  const refresh=()=>streak.refreshStudyStreak?.();
  liveProgressRefresh(refresh,streak);
