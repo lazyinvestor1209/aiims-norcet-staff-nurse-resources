@@ -35,9 +35,11 @@ def brand(site):
 
         def transform(value):
             if name == "index.html":
-                if value.count(OLD_MARK) != 1:
+                old_count, new_count = value.count(OLD_MARK), value.count(NEW_MARK)
+                if old_count + new_count != 1:
                     raise RuntimeError("Review the changed home brand markup before launch")
-                value = value.replace(OLD_MARK, NEW_MARK)
+                if old_count:
+                    value = value.replace(OLD_MARK, NEW_MARK)
                 value = value.replace(
                     "<title>Nursing Study Hub | Study workspace</title>",
                     "<title>SarkariPe Nursing | NORCET &amp; Staff Nurse Practice</title>",
