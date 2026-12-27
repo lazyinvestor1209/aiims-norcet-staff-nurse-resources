@@ -8,6 +8,7 @@ The public video titles and descriptions were checked, and the procedure links a
 |---|---|
 | [Aarogyam Prime NORCET 11 FON MCQ Part 1](https://www.youtube.com/watch?v=q4pI8nzTclw) | Mixed question practice |
 | [Aarogyam Prime NORCET 11 FON MCQ Part 3](https://www.youtube.com/watch?v=xZ3swc0zCeM) | Mixed question practice |
+| [Concept RNA Nursing Coaching — NORCET 11 and 12 mixed nursing MCQ practice](https://www.youtube.com/watch?v=FEQ2SnUTFUw) | The public YouTube title and publisher were indexed on 27 December 2026. The description includes Nursing Foundations and other nursing subjects. Use for supplementary practice, not as an official exam paper. Runtime, playback and question-level matches are not verified. |
 | [NPrep recent fundamentals updates](https://www.youtube.com/watch?v=SDrOtCmBxis) | Revision of procedures and recent updates, cross-check with clinical guidance |
 | [Pari Ma'am FON concept lecture](https://www.youtube.com/watch?v=td6n7bkBW1I) | Mixed concepts and exam preparation |
 | [UPSMF digital thermometer](https://youtu.be/Gf2YsIhEk98) | Hindi procedure demonstration |

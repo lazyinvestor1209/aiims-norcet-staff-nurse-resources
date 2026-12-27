@@ -178,10 +178,8 @@ def verify_compact_theory_card(page):
     expect(card.locator(".tracked-resource-line")).to_contain_text("0 / 1 topic done")
     expect(card.locator(".tracked-resource-line strong")).to_have_text("0%")
     expect(card.locator("progress")).to_have_attribute("value","0")
-    expect(card.locator(".completion-reset")).to_have_attribute("title","Reset topic completion")
-    expect(card.locator(".completion-reset")).to_be_disabled()
+    expect(card.locator(".completion-reset")).to_have_count(0)
     assert card.locator(".completion-check").bounding_box()["height"]>=44
-    assert card.locator(".completion-reset").bounding_box()["height"]>=44
     assert card.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
     print(f"Compact theory card at {page.viewport_size['width']}px: {card.bounding_box()['height']:.1f}px, one inventory count and one progress status",flush=True)
 
@@ -233,7 +231,7 @@ def verify_inventory_donut(page):
     donut=page.locator(".inventory-donut")
     expect(donut).to_be_visible()
     expect(page.locator(".inventory-distribution")).to_have_count(0)
-    assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(e.querySelector('strong').textContent.replace(/,/g,''))===sum&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
+    assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(document.querySelector('.progress-inventory .inventory-heading strong').textContent.replace(/,/g,''))===sum&&!e.querySelector('strong')&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
     assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
 
 def verify_video_folders(page):
@@ -243,7 +241,7 @@ def verify_video_folders(page):
     page.evaluate("""async()=>{const d=await getMetrics();window.__donutTotals=d.chapters.map(c=>[c,c.totals]);for(const c of d.chapters)c.totals=Object.fromEntries(Object.keys(c.totals).map(k=>[k,0]));document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
     try:
         expect(page.locator(".inventory-donut")).to_have_attribute("data-empty","true")
-        expect(page.locator(".inventory-donut-center strong")).to_have_text("0")
+        expect(page.locator(".progress-inventory .inventory-heading strong")).to_have_text("0")
         expect(page.locator(".inventory-donut")).to_have_attribute("aria-label","No available questions")
         verify_inventory_donut(page)
     finally:
@@ -270,7 +268,8 @@ def verify_video_folders(page):
         assert group.evaluate("e=>{const s=getComputedStyle(e),key={theory:'blue',mcq:'violet',pyq:'amber'}[e.dataset.kind];return s.getPropertyValue('--surface-edge').trim()===s.getPropertyValue('--edge-'+key).trim()}")
         video_count=page.evaluate("async kind=>{const d=await getMetrics();return new Set(d.videoCatalog['Nursing-Foundations'].filter(v=>v.kind===kind).map(v=>v.id)).size}",kind)
         count_label={"theory":"YouTube theory lecture","mcq":"YouTube MCQ practice video","pyq":"YouTube PYQ discussion video"}[kind]
-        expect(group.locator(":scope > summary .section-count-title .study-tag")).to_have_text({"theory":"Theory","mcq":"MCQ","pyq":"PYQ"}[kind])
+        expect(group.locator(":scope > summary .section-count-title .study-tag")).to_have_count(0)
+        expect(group.locator(":scope > summary .section-count-title strong")).to_be_visible()
         expect(group.locator(":scope > summary .section-video-count")).to_have_attribute("aria-label",f"{video_count} {count_label}{'s' if video_count!=1 else ''}")
         expect(group.locator(":scope > summary .section-video-count")).to_contain_text(f"{video_count} video")
         expect(group.locator(":scope > summary .section-video-count .youtube-play-icon")).to_be_visible()
@@ -1060,6 +1059,19 @@ try:
         expect(mcq.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible()
         assert mcq.locator(".unified-pyq-card").count()<=12
         expect(mcq.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
+        # Compact reader: filters start closed and remain keyboard-reversible.
+        expect(mcq.locator("#chapter-question-filters")).to_be_hidden()
+        toggle=mcq.get_by_role("button",name="Show question filters")
+        toggle.click()
+        expect(mcq.get_by_role("searchbox",name="Search chapter MCQs")).to_be_visible()
+        mcq.get_by_role("searchbox",name="Search chapter MCQs").press("Escape")
+        expect(mcq.locator("#chapter-question-filters")).to_be_hidden()
+        expect(mcq.get_by_role("button",name="Start timer")).to_be_visible()
+        mcq.get_by_role("button",name="Start timer").click()
+        expect(mcq.get_by_role("button",name="Pause timer")).to_be_visible()
+        mcq.get_by_role("button",name="Pause timer").click()
+        expect(mcq.get_by_role("button",name="Resume timer")).to_be_visible()
+        expect(mcq.locator(".unified-pyq-card[data-mode=interactive] .unified-pyq-source-link")).to_have_count(0)
         # An indexed practice answer must retain the original bank identity and timing.
         item=mcq.locator(".unified-pyq-card[data-mode=interactive]").first
         item_path,item_key=item.get_attribute("data-source-path"),item.get_attribute("data-question-key")
@@ -1071,6 +1083,7 @@ try:
             item.locator("input[type=radio][value='"+answer+"']").check()
             item.get_by_role("button",name="Check answer").click()
             expect(item).to_have_attribute("data-outcome","correct")
+            expect(item.locator(".question-outcome-label")).to_have_text("✓ Correct")
             assert page.evaluate("([p,k])=>loadRoutine().banks[p].questions[k].right",[item_path,item_key])
             times=page.evaluate("([p,k,b])=>readQuestionTimings(p,k).filter(r=>!b.includes(questionTimingKey(r)))",[item_path,item_key,saved_timing])
             assert len(times)==1 and times[0]["mode"]=="learning" and times[0]["durationMs"] is not None,times
