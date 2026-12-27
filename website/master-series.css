@@ -202,3 +202,45 @@ html[data-theme=dark] .top .brand-accent{color:#A5CCFF}
 
 /* Sky keeps the established blue action token while sharing the calm overview wash. */
 html[data-theme-preset="sky"] .series-overview{background:var(--workspace-canvas-wash,var(--paper))}
+
+/* Catalog and result navigation use the same Study Studio rail, links and theme
+ * tokens as the rest of SarkariPe; timed papers retain their distraction-free
+ * screen and explicit Save and leave action. No saved attempt state is changed. */
+.studio-react .master-series-page .master-topbar{z-index:50}
+.studio-react .master-series-page .master-topbar .brand{font-size:18px;text-decoration:none;line-height:1.1}
+.studio-react .master-series-page .master-topbar .brand-accent{display:inline-block;margin-inline-start:.06em;color:#1d71b8}
+html[data-theme=dark] .master-series-page .master-topbar .brand-accent{color:#8fd1ff}
+.studio-react .master-series-page .master-topbar .brand small{font-size:9px;letter-spacing:.12em}
+.master-series-page .master-find{text-decoration:none;min-width:136px}
+.master-skip{position:fixed;top:8px;left:8px;z-index:100;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);transform:translateY(-180%)}
+.master-skip:focus{transform:none}
+.studio-react .master-series-page .studio-nav>.master-mobile-nav{display:none}
+.studio-react .master-series-page #main{width:calc(100% - var(--effective-rail));max-width:1420px;margin:0 0 0 var(--effective-rail);padding:clamp(12px,2vw,28px);min-height:calc(100dvh - var(--studio-top))}
+.studio-react .master-series-page .series-footer{margin:0 0 0 var(--effective-rail);width:calc(100% - var(--effective-rail));max-width:1420px;padding:8px clamp(12px,2vw,28px) 12px}
+.master-series-page .card .buttons{gap:4px}
+.master-series-page .card .buttons button{position:relative;isolation:isolate;min-height:44px;max-width:100%;width:max-content;padding:3px 10px;border:0;background:transparent;box-shadow:none;border-radius:8px;font:650 12px/1.25 var(--ui-font);color:var(--ink)}
+.master-series-page .card .buttons button::before{content:"";position:absolute;inset:3px 0;z-index:-1;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.master-series-page .card .buttons button.primary{color:var(--ds-on-action)}
+.master-series-page .card .buttons button.primary::before{background:var(--ds-action);border-color:var(--ds-action)}
+.master-series-page .card .buttons button:hover:not(:disabled)::before{background:var(--ds-action-subtle);border-color:var(--ds-action-border)}
+.master-series-page .card .buttons button.primary:hover:not(:disabled){color:var(--ds-on-action)}
+.master-series-page .card .buttons button.primary:hover:not(:disabled)::before{background:var(--ds-action-hover);border-color:var(--ds-action-hover)}
+.master-series-page .exam-header{top:var(--studio-top)}
+.studio-react .master-series-page[data-master-screen=exam]{--effective-rail:0px}
+.studio-react .master-series-page[data-master-screen=exam] .studio-nav,.studio-react .master-series-page[data-master-screen=exam] .studio-rail-toggle,.studio-react .master-series-page[data-master-screen=exam] .master-find{display:none!important}
+.studio-react .master-series-page[data-master-screen=exam] .studio-route-title{flex:1}
+.studio-react .master-series-page[data-master-screen=exam] #main{width:100%;max-width:1040px;margin:0 auto;padding:12px;min-height:calc(100dvh - var(--studio-top))}
+@media(min-width:701px){.studio-react .master-series-page .studio-nav{overflow-y:auto}}
+@media(max-width:700px){
+ .studio-react .master-series-page .master-topbar .brand{font-size:16px}
+ .studio-react .master-series-page .master-topbar .brand small{font-size:8px}
+ .studio-react .master-series-page .master-topbar .master-find{min-width:44px;min-height:44px;width:44px}
+ .studio-react .master-series-page .studio-nav>.master-desktop-nav{display:none}
+ .studio-react .master-series-page .studio-nav>.master-mobile-nav{display:block}
+ .studio-react .master-series-page #main{width:100%;margin:0;padding:10px 11px 12px;min-height:calc(100dvh - var(--studio-top) - 70px)}
+ .studio-react .master-series-page .series-footer{width:100%;margin:0;padding:8px 11px calc(82px + env(safe-area-inset-bottom))}
+ .studio-react .master-series-page[data-master-screen=exam] #main{padding:10px 11px 18px}
+ .studio-react .master-series-page .master-topbar .brand-mark{width:34px;height:34px}
+ .studio-react .master-series-page .master-topbar .brand-mark img{width:34px;height:34px}
+}
+@media(max-width:340px){.master-series-page .exam-header{position:static}}

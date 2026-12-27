@@ -8,7 +8,7 @@ const pages=[['home-link','./','Home',Home],['library-link','./?library=1','Libr
 const mockSeries=['master-series-nav','./master-series.html','Mock series',ListChecks];
 const extra=[mockSeries,['saved-link','./?saved=1','Saved',Bookmark],['resume','./?resume=1','Resume',History]];
 // Only link implemented categories. Future exams are added here without changing the main navigation.
-const examCategories=[{id:'nursing',name:'Nursing',href:'./',label:'NORCET · HPRCA · STAFF NURSE'},{id:'ssc',name:'SSC',href:null}];
+const examCategories=[{id:'nursing',name:'Nursing',href:'./',label:'NORCET · STAFF NURSE'},{id:'ssc',name:'SSC',href:null}];
 const params=new URLSearchParams(location.search);
 const legacyLibrary=!params.get('doc')&&!params.has('progress')&&!params.has('metrics')&&location.hash==='#library',legacySaved=!params.get('doc')&&params.get('progress')!=='1'&&params.get('metrics')!=='1'&&!params.has('library')&&!params.has('resume')&&location.hash==='#bookmarks';
 const current=params.get('doc')?'Study':params.get('library')==='1'||legacyLibrary?'Library':params.get('progress')==='1'?'My progress':params.get('metrics')==='1'?'Metrics':params.get('saved')==='1'||legacySaved?'Saved questions':params.get('resume')==='1'?'Resume study':'Home';
