@@ -1,0 +1,125 @@
+{
+  "status": "provisional; original alternatives; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-001",
+      "d": "M",
+      "chapter": "Nursing-Foundations",
+      "topic": "FDA Tablo hemodialysis connector overheating warning",
+      "stem": "A nurse preparing a Tablo dialysis console notices a hot-plastic smell and discoloration around the power inlet. Under the December 2026 FDA correction notice, what significance should these findings have?",
+      "opts": [
+        "Treat them as potential power-connection overheating and promptly follow the device safety escalation procedure",
+        "Consider them normal after a long treatment and continue without assessment",
+        "Document only the dialysate temperature because the inlet is part of the dialysate pathway",
+        "Increase the machine flow setting to cool the power connection"
+      ],
+      "rationales": [
+        "The FDA identifies odor, discoloration and heat at the power connection as possible overheating warnings. Keep the patient safe and follow the manufacturer's and facility's device procedures; electrical hazards require prompt qualified review.",
+        "These are not expected findings to ignore when equipment safety is uncertain.",
+        "The power inlet is an electrical connection rather than a dialysate component.",
+        "Changing therapy flow is not an approved solution for suspected overheating."
+      ],
+      "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-system-correction-outset-medical-updates-use-instructions-tablo-console-and-tablocart"
+    },
+    {
+      "id": "NM08-002",
+      "d": "D",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "FDA Impella controller unreliable button/selection safety",
+      "stem": "A patient is supported by an Impella system. The console operator notices that the selection button does not reliably register the intended menu confirmation. Which concern is identified in the FDA November 2026 Automated Impella Controller recall?",
+      "opts": [
+        "The unreliable control could prevent dependable selection or confirmation of therapy settings, potentially affecting console control",
+        "A sticking button always indicates successful purge-cassette recognition",
+        "A button fault cannot affect therapy because all controller inputs are redundant",
+        "The nurse should repeatedly change therapy settings until the control responds"
+      ],
+      "rationales": [
+        "FDA identifies unreliable or sticking buttons as one of the controller quality issues that may interfere with selection or confirmation and potentially affect control of the console. The nurse should maintain patient monitoring and promptly obtain specialist/device support under the facility procedure.",
+        "Purge-cassette recognition is a separate potential problem; a sticking button does not confirm safe operation.",
+        "A controller defect may affect device operation and cannot be dismissed as harmless.",
+        "Repeatedly attempting unverified therapy changes risks unintended effects; use approved escalation and backup arrangements."
+      ],
+      "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/heart-pump-controller-recall-abiomed-removes-automated-impella-controllers-aic"
+    },
+    {
+      "id": "NM08-003",
+      "d": "E",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "WHO Self-care Wheel support level and autonomy",
+      "stem": "During a health-education session, a nurse shows a person the WHO 2026 Self-care Wheel. The selected intervention is marked red. Which explanation supports an informed decision consistent with the tool?",
+      "opts": [
+        "It should not be undertaken without supervision or formal health training",
+        "It is recommended for independent use without any support",
+        "It means the intervention has only limited stand-alone evidence, regardless of supervision",
+        "It indicates insufficient evidence, rather than a level of required supervision"
+      ],
+      "rationales": [
+        "WHO uses red to identify interventions that require supervision or formal health training. The wheel supports informed participation while preserving appropriate links with professional care.",
+        "Independent interventions are represented by a different color; red denotes a supervision requirement.",
+        "WHO uses orange for limited evidence as a stand-alone self-care option.",
+        "Grey indicates insufficient evidence; red instead communicates the level of support needed."
+      ],
+      "src": "https://www.who.int/news/item/02-12-2026-who-releases-self-care-wheel-to-bring-evidence-based-health-guidance-closer-to-people"
+    },
+    {
+      "id": "NM08-007",
+      "d": "M",
+      "chapter": "Geriatric-Nursing",
+      "topic": "ZUNVEYL interrupted treatment restart",
+      "stem": "An older adult taking prescribed benzgalantamine delayed-release tablets misses five consecutive days of treatment while unwell. The family asks whether to resume the former maintenance dose. What should the nurse discuss with the prescriber under the ZUNVEYL label?",
+      "opts": [
+        "Restart at the lowest dose and titrate toward the previous dose under the prescription",
+        "Resume the previous maintenance dose immediately regardless of interruption duration",
+        "Administer two maintenance doses together to make up missed tablets",
+        "Permanently stop the medicine solely because five days were missed"
+      ],
+      "rationales": [
+        "The ZUNVEYL label calls for restarting at the lowest dosage and increasing gradually after an interruption exceeding three days. Coordinating the prescription helps reduce avoidable adverse effects on resumption.",
+        "Immediate return to the maintenance dose is not the labeled restart plan after a gap of this duration.",
+        "Doubling doses is not an appropriate way to replace several missed days.",
+        "The medicine is not automatically discontinued permanently; a supervised restart may be appropriate."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af47bf67-1f07-4650-8064-24c38afc4656"
+    },
+    {
+      "id": "NM08-009",
+      "d": "M",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "Maternal caffeine intake and slower breakdown in preterm infants",
+      "stem": "A breastfeeding mother of a young preterm infant consumes several caffeinated drinks daily. The infant is unusually jittery and sleeps poorly, and the neonatal team is assessing other possible causes. Which diet-related point reflects the CDC December 2026 guidance?",
+      "opts": [
+        "Young and preterm infants break down caffeine more slowly, so further reducing maternal intake may be appropriate",
+        "Preterm infants eliminate caffeine faster than adults, so maternal intake cannot be relevant",
+        "Caffeine passes into breast milk only if the mother also drinks alcohol",
+        "A single caffeine-free drink permanently prevents all caffeine transfer"
+      ],
+      "rationales": [
+        "CDC notes that young newborns and preterm infants metabolize caffeine more slowly. Maternal intake can contribute to infant exposure through breast milk; the team can review intake while evaluating other causes of symptoms.",
+        "The guidance describes slower breakdown, not faster elimination.",
+        "Caffeine can pass into breast milk independently of alcohol intake.",
+        "Avoiding one drink does not establish absence of exposure from other caffeine sources."
+      ],
+      "src": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html"
+    },
+    {
+      "id": "NM08-010",
+      "d": "D",
+      "chapter": "Gastrointestinal-System",
+      "topic": "AGA IBD and C difficile ongoing diarrhea selective loperamide",
+      "stem": "A patient with inflammatory bowel disease and confirmed C. difficile infection is receiving appropriate treatment. The inflammation and infection are improving, but diarrhea persists; there is no fulminant disease or systemic toxicity. Which 2026 AGA practice advice should be discussed with the treating clinician?",
+      "opts": [
+        "Loperamide may be considered selectively in this improving, clinically stable situation",
+        "Loperamide should be given routinely at presentation even in fulminant colitis",
+        "All anti-inflammatory treatment must be stopped whenever diarrhea persists",
+        "Persistent diarrhea always proves antibiotic failure and requires an immediate switch without assessment"
+      ],
+      "rationales": [
+        "The AGA expert review allows selective consideration of loperamide in people with improving infection and inflammation who continue to have diarrhea. It is not universal advice and depends on clinical safety, ongoing appropriate therapy and the treating team's judgement.",
+        "Routine use in fulminant disease or systemic toxicity is not supported and may be unsafe.",
+        "Ongoing IBD care should be reviewed individually, not automatically stopped because symptoms persist.",
+        "Persistent symptoms can have several causes, including active IBD, and should be evaluated rather than assumed to indicate antibiotic failure."
+      ],
+      "src": "https://pubmed.ncbi.nlm.nih.gov/42138670/"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "status": "provisional; original alternatives; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-013",
+      "d": "E",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Group A streptococcal impetigo and rheumatic fever risk",
+      "stem": "A parent asks whether untreated group A streptococcal impetigo is important even though the infection is on the skin rather than in the throat. Which potential delayed complication does CDC now recognize?",
+      "opts": [
+        "Acute rheumatic fever",
+        "Acute appendicitis",
+        "Type 1 diabetes caused by direct bacterial invasion of the pancreas",
+        "Congenital hip dysplasia"
+      ],
+      "rationales": [
+        "CDC identifies evidence that acute rheumatic fever can follow group A streptococcal skin infection, including impetigo. Timely diagnosis and appropriate antibiotic treatment are important even when the original site is not the throat.",
+        "Appendicitis is not the recognized immune-mediated complication in this setting.",
+        "Type 1 diabetes is not a direct bacterial complication of impetigo.",
+        "Hip dysplasia is a developmental musculoskeletal disorder, not a post-streptococcal complication."
+      ],
+      "src": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html"
+    },
+    {
+      "id": "NM08-014",
+      "d": "E",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "YUVEZZI single-dose vial administration both eyes",
+      "stem": "An adult using prescribed YUVEZZI eye drops asks whether two unopened single-dose vials are needed for the routine daily administration. What does the product label specify?",
+      "opts": [
+        "One single-dose vial may be used to administer the prescribed dose to both eyes",
+        "A separate vial is required for each eye even during the same administration",
+        "The vial should be kept open for several days for future use",
+        "The solution should be transferred into a shared multi-patient dispenser"
+      ],
+      "rationales": [
+        "The YUVEZZI label permits one single-dose vial to be used for both eyes during the same administration. Use clean technique and discard the vial after use as instructed.",
+        "The label does not require one vial per eye for the same patient and administration.",
+        "Keeping a single-dose vial open for later use risks contamination and is not the labeled method.",
+        "A single-patient ophthalmic product must not be made into a shared dispenser."
+      ],
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68198098-0f33-458f-83b8-eb2a5ec69012"
+    },
+    {
+      "id": "NM08-015",
+      "d": "M",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "ZURZUVAE postpartum depression concurrent antidepressant therapy",
+      "stem": "A patient prescribed zuranolone for postpartum depression already takes a stable oral antidepressant. She is worried that the new medicine means she must immediately discontinue the previous treatment. What does the ZURZUVAE label indicate?",
+      "opts": [
+        "Zuranolone may be prescribed alone or added to an existing oral antidepressant regimen",
+        "All current oral antidepressants must be abruptly discontinued at the first zuranolone dose",
+        "The medicine is approved only for patients who have never received depression treatment",
+        "Two oral treatments for postpartum depression can never be prescribed together"
+      ],
+      "rationales": [
+        "The US ZURZUVAE label permits treatment as monotherapy or as an adjunct to oral antidepressant treatment. The prescriber should review the existing regimen, interactions and adverse effects; the nurse should not advise abrupt independent discontinuation.",
+        "Abruptly stopping an antidepressant may cause withdrawal or symptom recurrence and is not an automatic labeled requirement.",
+        "The indication is not restricted to people without previous depression treatment.",
+        "Combined treatment can be appropriate under clinical supervision, although safety and interactions still require review."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29"
+    },
+    {
+      "id": "NM08-016",
+      "d": "D",
+      "chapter": "Gastrointestinal-System",
+      "topic": "AGA refractory constipation surgical selection upper GI dysmotility",
+      "stem": "An adult with refractory constipation and confirmed slow colonic transit is being assessed for a possible surgical option. The patient also has severe symptomatic gastric emptying delay. According to the AGA clinical practice update, why is that additional finding relevant?",
+      "opts": [
+        "Clinically significant upper gastrointestinal dysmotility is a relative contraindication to surgery for refractory constipation and requires specialist assessment",
+        "Confirmed slow colonic transit makes all upper gastrointestinal symptoms irrelevant",
+        "Surgery is automatically indicated because both the stomach and colon are slow",
+        "Upper gastrointestinal motility problems are reliably cured by removing the colon"
+      ],
+      "rationales": [
+        "The AGA identifies significant upper gastrointestinal dysmotility as a relative contraindication to surgical treatment of refractory constipation. The team should weigh the full pattern of motility, other causes and treatment response before selection.",
+        "The presence of slow transit alone does not establish that surgery is suitable.",
+        "Multiple affected gut regions can reduce the likelihood of benefit from a procedure directed at one region.",
+        "Colon surgery does not reliably correct stomach motility, so additional assessment is necessary."
+      ],
+      "src": "https://pubmed.ncbi.nlm.nih.gov/41504675/"
+    },
+    {
+      "id": "NM08-017",
+      "d": "M",
+      "chapter": "Community-Health-Nursing",
+      "topic": "WHO Self-care Wheel local adaptation and evidence preservation",
+      "stem": "A primary care team wants to translate the WHO 2026 Self-care Wheel into a local language and redesign its visual examples. Which requirement must the adaptation retain?",
+      "opts": [
+        "Preserve the evidence-based WHO recommendations underlying the tool while adapting local presentation",
+        "Change intervention recommendations freely according to local advertising preferences",
+        "Remove information about when trained health-worker support is required",
+        "Treat the adapted wheel as a replacement for all professional assessment"
+      ],
+      "rationales": [
+        "WHO permits contextual changes to the wheel's language, visual design and relevant content while requiring preservation of the underlying evidence-based recommendations. Links between self-care and health-worker support remain central.",
+        "Marketing preferences do not justify changing the evidence underlying health recommendations.",
+        "The level of needed professional support is essential for safe use.",
+        "Self-care complements professional care; it does not replace it."
+      ],
+      "src": "https://www.who.int/news/item/02-12-2026-who-releases-self-care-wheel-to-bring-evidence-based-health-guidance-closer-to-people"
+    },
+    {
+      "id": "NM08-018",
+      "d": "E",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Vitreous floaters drifting after eye movement",
+      "stem": "A patient describes longstanding small drifting specks that continue to move briefly after the eyes stop moving. Which normal anatomical structure usually gives rise to this phenomenon with aging?",
+      "opts": [
+        "The vitreous gel within the eye",
+        "The external auditory canal",
+        "The ciliary muscle outside the eyeball",
+        "The tear drainage duct"
+      ],
+      "rationales": [
+        "NEI explains that aging-related changes within the vitreous gel can produce tiny strands that cast shadows onto the retina. The specks may keep drifting after eye movement stops. Sudden new floaters or flashes require urgent assessment.",
+        "The auditory canal is part of the ear and does not generate visual floaters.",
+        "Accommodation muscles change lens shape, but the described drifting specks are generally related to vitreous changes.",
+        "Tear drainage drains fluid from the ocular surface and is not the typical source of vitreous floaters."
+      ],
+      "src": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters"
+    },
+    {
+      "id": "NM08-019",
+      "d": "D",
+      "chapter": "Pharmacology",
+      "topic": "ZURZUVAE dose adjustment with strong CYP3A4 inhibitor",
+      "stem": "A patient receiving a strong CYP3A4 inhibitor starts treatment for postpartum depression with zuranolone. Which labeled dose regimen should the nurse verify with the prescriber for the interaction, assuming no other factors require modification?",
+      "opts": [
+        "30 mg orally once nightly for 14 days",
+        "50 mg twice daily for 14 days",
+        "50 mg nightly indefinitely",
+        "A single dose of 100 mg with no subsequent therapy"
+      ],
+      "rationales": [
+        "The US ZURZUVAE label specifies 30 mg nightly for 14 days when a strong CYP3A4 inhibitor is used concurrently. Inhibition can increase drug exposure and sedation; verify the prescription and monitor for adverse effects.",
+        "Twice-daily 50 mg dosing is not the labeled interaction-adjusted regimen and would increase exposure.",
+        "The treatment course is time limited, and the standard dose needs reduction with this interaction.",
+        "A single 100 mg dose does not follow the recommended course and may cause excessive exposure."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29"
+    },
+    {
+      "id": "NM08-020",
+      "d": "M",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Dialysis access preservation before fistula creation",
+      "stem": "A patient with progressive kidney disease has not yet had a fistula created but is being prepared for possible hemodialysis. Under NIDDK guidance, what venous-access preference can help preserve possible future fistula sites?",
+      "opts": [
+        "When feasible and clinically appropriate, use veins below the wrist, such as those on the back of the hand",
+        "Prefer repeated blood draws from the upper arm veins proposed for fistula formation",
+        "Request an upper-arm IV line for every routine blood specimen",
+        "Avoid all indicated vascular access regardless of clinical need"
+      ],
+      "rationales": [
+        "NIDDK advises people preparing for dialysis to protect arm veins that may be needed for access creation, for example by using suitable veins below the wrist for routine blood drawing or IV insertion where feasible. The local renal access preservation plan and clinical urgency guide decisions.",
+        "Repeated upper-arm puncture can damage veins that may be needed for a future access.",
+        "Routine upper-arm access may unnecessarily compromise future sites.",
+        "Urgent or necessary treatment must still occur; venous preservation is integrated into appropriate clinical planning."
+      ],
+      "src": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis"
+    }
+  ]
+}

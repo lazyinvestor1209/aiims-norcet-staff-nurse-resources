@@ -1,0 +1,125 @@
+{
+  "status": "provisional; original alternatives; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-007",
+      "d": "M",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Unexplained falls and carotid sinus investigation",
+      "stem": "An older adult reports repeated sudden falls without a clear trip or balance-related explanation. The initial comprehensive assessment has not established a cause. Which specific possibility does NICE identify for further evaluation?",
+      "opts": [
+        "Cardioinhibitory carotid sinus hypersensitivity",
+        "Vitamin D deficiency as a confirmed cause without evaluation",
+        "Ordinary age-related changes as the sole explanation",
+        "A diagnosis of positional vertigo even though rotational symptoms are absent"
+      ],
+      "rationales": [
+        "NICE identifies cardioinhibitory carotid sinus hypersensitivity as a possible cause of unexplained falls and recommends appropriate investigation. A specialist can determine whether rhythm-related management is indicated.",
+        "Vitamin D status can matter for bone health but cannot be presumed to explain these episodes.",
+        "Aging alone does not establish why an older adult is suddenly falling.",
+        "Positional vertigo is assessed in people with compatible symptoms rather than assumed from an unexplained fall."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+    },
+    {
+      "id": "NM08-008",
+      "d": "E",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "Fall reporting when patient found on floor",
+      "stem": "During an early-morning round, a nurse finds a patient on the floor beside the bed. No one observed the event and no injury is visible. Under NICE's safe nursing indicator definition, how should the occurrence be recorded while assessment proceeds?",
+      "opts": [
+        "Record a fall unless evidence confirms that the descent was intentional",
+        "Do not record a fall unless there is bruising or a fracture",
+        "Record the occurrence only if a staff member saw the patient descend",
+        "Classify the episode as a near miss rather than a fall"
+      ],
+      "rationales": [
+        "For an unexplained patient found on the floor, NICE treats the occurrence as a fall unless confirmed intentional. Immediate assessment, appropriate escalation and factual incident reporting remain necessary even without an apparent injury.",
+        "A fall can happen without visible injury; harm severity is recorded separately.",
+        "An unwitnessed descent can still be a fall and must be assessed.",
+        "A near miss generally means harm was avoided before the incident occurred; this patient had already reached the floor."
+      ],
+      "src": "https://www.nice.org.uk/guidance/sg1/chapter/Safe-nursing-indicators"
+    },
+    {
+      "id": "NM08-009",
+      "d": "M",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "Gastroparesis liquid nutrition when solid food poorly tolerated",
+      "stem": "A patient with diagnosed moderate-to-severe gastroparesis continues to have marked fullness and nausea despite the prescribed plan. Solid food is poorly tolerated. Which dietary adaptation might the clinician and dietitian recommend?",
+      "opts": [
+        "Liquid nutrient meals or soft cooked food blended to a suitable texture",
+        "Increase whole raw vegetables with tough skins to promote gastric emptying",
+        "Replace meals with fizzy drinks only",
+        "Continue large solid meals and reduce fluid intake"
+      ],
+      "rationales": [
+        "NIDDK suggests that people with more substantial gastroparesis symptoms may need liquid meals or solid food processed into a smooth, fine texture. The team should ensure adequate fluid, calories and nutrients and address any glucose-related needs.",
+        "Tough, high-fiber foods may be harder to empty from the stomach and worsen symptoms.",
+        "Fizzy drinks are not a complete nutrition plan and may worsen symptoms.",
+        "Large meals may increase fullness, and restricting fluids could increase dehydration."
+      ],
+      "src": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/eating-diet-nutrition"
+    },
+    {
+      "id": "NM08-010",
+      "d": "D",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Celiac serology in selective IgA deficiency",
+      "stem": "An adult with suspected celiac disease has a negative tTG-IgA result and documented IgA deficiency. Which testing consideration should the nurse discuss with the diagnosing clinician?",
+      "opts": [
+        "IgG-based celiac serology may be useful because the IgA-based test can be falsely reassuring",
+        "The negative IgA-based result excludes celiac disease regardless of IgA status",
+        "A gluten-free diet for several months is needed before repeating diagnostic serology",
+        "A routine liver enzyme test identifies the gluten-specific antibody response"
+      ],
+      "rationales": [
+        "NIDDK explains that IgA deficiency can reduce the diagnostic usefulness of IgA-based celiac tests. IgG-based tests may be appropriate in this setting, alongside clinician-directed investigation and a gluten-containing diet until testing is completed.",
+        "A low IgA level can impair the test's ability to detect the expected antibody response, so a negative result does not reliably exclude disease.",
+        "Avoiding gluten before testing can alter serology and complicate diagnosis.",
+        "Liver enzymes are not a substitute for celiac-specific serologic or intestinal evaluation."
+      ],
+      "src": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/digestive-diseases/celiac-disease-health-care-professionals"
+    },
+    {
+      "id": "NM08-011",
+      "d": "M",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "CONSORT distinction between reporting guidance and quality grading",
+      "stem": "A nurse reviews a randomized trial and sees that all items in the CONSORT 2025 checklist were reported. A colleague concludes that the trial must therefore have a low risk of bias. Which interpretation is correct?",
+      "opts": [
+        "Complete reporting facilitates appraisal but does not prove that trial methods were free from bias",
+        "A completed CONSORT checklist certifies the trial's clinical results",
+        "CONSORT is a risk-of-bias classification system that replaces methodological assessment",
+        "A well-reported trial requires no consideration of missing data or allocation"
+      ],
+      "rationales": [
+        "CONSORT 2025 provides minimum reporting guidance for clear accounts of randomized trials. Transparent descriptions enable readers to examine methodological limitations, but they do not establish that the design and conduct were unbiased.",
+        "Reporting completeness does not certify the strength or truth of results.",
+        "A separate appropriate risk-of-bias approach is needed to assess methodological validity.",
+        "Missing data, allocation, deviations from the protocol and other features may still affect trustworthiness."
+      ],
+      "src": "https://www.bmj.com/content/389/bmj-2024-081123"
+    },
+    {
+      "id": "NM08-012",
+      "d": "E",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Immediate reliability of abdominal tubal contraception",
+      "stem": "A patient has completed an uncomplicated interval laparoscopic tubal contraceptive procedure and the clinician confirms successful completion. According to CDC's U.S. guidance, what additional contraception is required solely while waiting for this method to become effective?",
+      "opts": [
+        "No additional contraceptive protection is required for the completed laparoscopic tubal procedure",
+        "Use a barrier method for 16 weeks until the patient's semen test is normal",
+        "Wait for two full menstrual cycles before relying on the procedure",
+        "Use additional contraception for one year regardless of procedural confirmation"
+      ],
+      "rationales": [
+        "CDC states that completed laparoscopic and abdominal tubal methods can be relied on immediately for contraception. Explain that no contraceptive method prevents every pregnancy and condoms remain useful for STI prevention.",
+        "The post-vasectomy confirmation interval applies to a different method.",
+        "Two subsequent cycles are not required under this guidance for a completed laparoscopic tubal procedure.",
+        "A fixed one-year waiting period is not indicated for this method."
+      ],
+      "src": "https://www.cdc.gov/contraception/hcp/usspr/permanent-contraception.html"
+    }
+  ]
+}
