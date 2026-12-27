@@ -1204,6 +1204,8 @@ with sync_playwright() as p:
         expect(page.locator(".completion-resource .completion-reset")).to_have_count(0)
         page.locator(".completion-resource input[type=checkbox]").uncheck()
         expect(page.locator(".completion-resource")).to_have_count(0)
+        page.locator("#progress-filter").select_option("")
+        expand_folders(page,"progress","mcq")
         page.once("dialog",lambda d:d.accept())
         page.locator(".completion-chapter-actions .completion-reset").click()
         go({"doc":sample})
