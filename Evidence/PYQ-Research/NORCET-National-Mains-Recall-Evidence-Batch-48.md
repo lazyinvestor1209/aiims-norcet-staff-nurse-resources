@@ -4,25 +4,25 @@ Four original nursing items across three chapters. Reported NextNurse NORCET8 Ma
 
 ## 01 — IM olanzapine orthostatic assessment before repeat dose
 - [Chapter practice bank](../../Chapters/Pharmacology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-Recall-Linked-Practice-Batch-48.md).
-- [NORCET-8 Mains (reported 2025) Q42 — Adverse effects of atypical antipsychotics.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains).
+- NORCET-8 Mains (reported 2025) Q42 — Adverse effects of atypical antipsychotics..
 - Source: DailyMed olanzapine IM injection label, Dosage and Administration: [Independent reference](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c44a96cc-817d-4eb5-a13a-00977f76e666&type=display)
 - Adaptation: New repeat-injection monitoring objective; no protected mental health chapter editing.
 
 ## 02 — VYVGART HYTRULO missed scheduled treatment dose window
 - [Chapter practice bank](../../Chapters/Pharmacology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-Recall-Linked-Practice-Batch-48.md).
-- [NORCET-8 Mains (reported 2025) Q90 — Myasthenia gravis and treatment.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains).
+- NORCET-8 Mains (reported 2025) Q90 — Myasthenia gravis and treatment..
 - Source: DailyMed VYVGART HYTRULO, dosage and administration: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6)
 - Adaptation: New product-specific treatment scheduling; not original neurotransmission question.
 
 ## 03 — Mastitis early milk culture risk infant immunocompromised NICU
 - [Chapter practice bank](../../Chapters/Obstetric-and-Midwifery-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-Recall-Linked-Practice-Batch-48.md).
-- [NORCET-8 Mains (reported 2025) Q112 — Mastitis recognition.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains).
+- NORCET-8 Mains (reported 2025) Q112 — Mastitis recognition..
 - Source: Academy of Breastfeeding Medicine Clinical Protocol 36, 2022: [Independent reference](https://www.bfmed.org/assets/ABM%20Protocol%20%2336.pdf?fs=e&s=cl#page=13)
 - Adaptation: New special-risk microbiological assessment objective, not diagnostic recognition.
 
 ## 04 — Hemophilia post-bleed synovitis ultrasound assessment
 - [Chapter practice bank](../../Chapters/Hematology-and-Blood-Disorders/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-Recall-Linked-Practice-Batch-48.md).
-- [NORCET-8 Mains (reported 2025) Q88 — Hemarthrosis management.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains).
+- NORCET-8 Mains (reported 2025) Q88 — Hemarthrosis management..
 - Source: WFH Guidelines 3rd edition, musculoskeletal complications: [Independent reference](https://www1.wfh.org/publications/files/pdf-1874.pdf#page=2)
 - Adaptation: New post-bleed assessment objective, distinct from original acute treatment.
 

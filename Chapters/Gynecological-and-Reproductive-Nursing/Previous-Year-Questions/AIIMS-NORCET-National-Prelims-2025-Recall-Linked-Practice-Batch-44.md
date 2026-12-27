@@ -29,7 +29,7 @@
 
 **Exam clue:** Centchroman contraceptive option.
 
-**Source locator:** [NextNurse NORCET-9 Prelims (reported 2025), Q13 (current listing; earlier snapshot Q2) — Centchroman contraceptive option.](https://nextnurse.in/pyq/norcet/norcet-norcet-9-prelims). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-9 Prelims (reported 2025), Q13 (current listing; earlier snapshot Q2) — Centchroman contraceptive option.. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** New missed-dose restart objective, not reported drug identification. Original current-guidance practice, not actual exam wording or official answer key.
 

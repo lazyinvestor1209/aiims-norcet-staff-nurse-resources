@@ -29,7 +29,7 @@
 
 **Exam clue:** SSC 2026 adult recommendations on fever-lowering therapy.
 
-**Source locator:** [NextNurse reported NORCET11 Mains Q125 septic shock vasopressor escalation](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET11 Mains Q125 septic shock vasopressor escalation. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET11 Mains 2026 reported topic; not actual exam wording or official answer key.
 

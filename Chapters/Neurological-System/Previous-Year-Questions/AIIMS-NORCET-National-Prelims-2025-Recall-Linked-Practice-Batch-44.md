@@ -29,7 +29,7 @@
 
 **Exam clue:** Acute stroke monitoring and nursing care.
 
-**Source locator:** [NextNurse NORCET-9 Prelims (reported 2025), Q57 (current listing; earlier snapshot Q73) — Acute stroke monitoring and nursing care.](https://nextnurse.in/pyq/norcet/norcet-norcet-9-prelims). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-9 Prelims (reported 2025), Q57 (current listing; earlier snapshot Q73) — Acute stroke monitoring and nursing care.. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** New thrombolysis complication drug-hold objective, not the reported early assessment item. Original current-guidance practice, not actual exam wording or official answer key.
 

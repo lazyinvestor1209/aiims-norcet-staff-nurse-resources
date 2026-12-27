@@ -29,7 +29,7 @@
 
 **Exam clue:** Liver biopsy bleeding-risk assessment.
 
-**Source locator:** [NextNurse NORCET-11 Prelims (reported 2026), Q79 (current listing) — Liver biopsy bleeding-risk assessment.](https://nextnurse.in/pyq/norcet/norcet-norcet-11-prelims). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-11 Prelims (reported 2026), Q79 (current listing) — Liver biopsy bleeding-risk assessment.. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** New drug-specific preparation objective rather than the reported laboratory test item. Original practice, not actual exam wording or official answer key.
 

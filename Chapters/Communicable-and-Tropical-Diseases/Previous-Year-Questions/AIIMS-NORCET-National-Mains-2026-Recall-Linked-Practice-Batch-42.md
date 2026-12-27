@@ -29,7 +29,7 @@
 
 **Exam clue:** Leprosy classification and treatment.
 
-**Source locator:** [NextNurse NORCET-11 Mains (reported 2026) Q20 (current listing) — Leprosy classification and treatment.](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-11 Mains (reported 2026) Q20 (current listing) — Leprosy classification and treatment.. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Separate paediatric formulation/logistics objective, not original reported PB classification. Original practice, not actual exam wording or official answer key.
 

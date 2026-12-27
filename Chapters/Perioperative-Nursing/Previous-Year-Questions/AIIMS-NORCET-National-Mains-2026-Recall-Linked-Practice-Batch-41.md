@@ -29,7 +29,7 @@
 
 **Exam clue:** MHAUS active crisis procedure, activated charcoal filter changes.
 
-**Source locator:** [NextNurse reported NORCET11 Mains Q60 malignant hyperthermia susceptible anesthesia](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET11 Mains Q60 malignant hyperthermia susceptible anesthesia. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET11 Mains 2026 reported topic; not actual exam wording or official answer key.
 

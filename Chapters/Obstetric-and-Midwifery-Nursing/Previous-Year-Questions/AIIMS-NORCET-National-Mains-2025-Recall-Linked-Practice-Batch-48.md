@@ -29,7 +29,7 @@
 
 **Exam clue:** Mastitis recognition.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q112 — Mastitis recognition.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q112 — Mastitis recognition.. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** New special-risk microbiological assessment objective, not diagnostic recognition.
 

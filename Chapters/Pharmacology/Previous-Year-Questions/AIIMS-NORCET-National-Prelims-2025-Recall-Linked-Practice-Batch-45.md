@@ -29,7 +29,7 @@
 
 **Exam clue:** Lithium toxicity assessment.
 
-**Source locator:** [NextNurse NORCET-9 Prelims (reported 2025) Q46 (current listing; earlier Q43) — Lithium toxicity assessment.](https://nextnurse.in/pyq/norcet/norcet-norcet-9-prelims). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-9 Prelims (reported 2025) Q46 (current listing; earlier Q43) — Lithium toxicity assessment.. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** New monitoring trigger, not original toxicity symptoms. Original current-guidance practice.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** IV hydrocortisone nursing safety.
 
-**Source locator:** [NextNurse NORCET-9 Prelims (reported 2025) Q77 (current listing; earlier Q92) — IV hydrocortisone nursing safety.](https://nextnurse.in/pyq/norcet/norcet-norcet-9-prelims). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-9 Prelims (reported 2025) Q77 (current listing; earlier Q92) — IV hydrocortisone nursing safety.. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** New specific formulation stability objective, not original glucose monitoring. Original current-guidance practice.
 

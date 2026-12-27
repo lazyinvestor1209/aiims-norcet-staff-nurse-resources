@@ -29,7 +29,7 @@
 
 **Exam clue:** PCOS assessment and care.
 
-**Source locator:** [NextNurse NORCET-8 Prelims (reported 2025) Q14 — PCOS assessment and care.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-prelims). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Prelims (reported 2025) Q14 — PCOS assessment and care.. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** New comparison of professional treatment fluence and pain, not reported menstrual symptom or hair-colour counseling.
 

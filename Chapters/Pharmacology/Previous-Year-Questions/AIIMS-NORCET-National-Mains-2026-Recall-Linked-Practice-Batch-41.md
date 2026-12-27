@@ -29,7 +29,7 @@
 
 **Exam clue:** Atazanavir label drug interactions table, H2-receptor antagonists.
 
-**Source locator:** [NextNurse reported NORCET11 Mains Q61 atazanavir and ritonavir](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET11 Mains Q61 atazanavir and ritonavir. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET11 Mains 2026 reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Leucovorin calcium injection label, benzyl alcohol diluent precaution.
 
-**Source locator:** [NextNurse reported NORCET11 Mains Q59 folinic acid rescue](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET11 Mains Q59 folinic acid rescue. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET11 Mains 2026 reported topic; not actual exam wording or official answer key.
 
