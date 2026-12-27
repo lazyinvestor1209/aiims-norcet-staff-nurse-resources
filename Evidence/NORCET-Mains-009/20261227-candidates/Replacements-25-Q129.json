@@ -1,0 +1,22 @@
+[
+  {
+    "id": "NM09-129",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "SSBSK referral facility logistics at review meetings",
+    "stem": "A community team is updating the referral directory for at-risk newborns under India's SSBSK programme. What practical information should frontline workers receive with the facility list at monthly review meetings?",
+    "opts": [
+      "Distance and estimated travel time from each village, with the National Ambulance Service call centre number",
+      "Only the names of the hospitals, without any transport details",
+      "Only the number of beds listed in the district headquarters",
+      "Only the private mobile numbers of parents of previously referred newborns"
+    ],
+    "rationales": [
+      "The 2026 SSBSK operational guideline specifies sharing facility lists with distance, estimated travel times and the ambulance service number to support prompt appropriate referral. The information helps families and frontline workers plan transport.",
+      "Facility names alone do not help estimate travel or arrange emergency transport.",
+      "Bed count alone does not address village-level referral logistics.",
+      "Private phone numbers of other families are not a substitute for authorized referral and transport information."
+    ],
+    "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=80"
+  }
+]

@@ -1,0 +1,176 @@
+# NORCET Mains 009 — non-scoring assembled review candidate (28 Dec 2026)
+
+This evidence is not a release or live count. Original and replacement parts remain immutable. 160 nursing-only items, 48 Easy, 80 Medium, 32 Difficult, each section 12/20/8 and 10 keys of each A/B/C/D. 640 individual rationales; 160 clinical references; 35 nursing scopes; no GK/aptitude; no adjacent same chapter or exact source URL, no three identical consecutive keys.
+
+Official AIIMS NORCET-11 Notice 103/2026 pages 10–11: 160 questions / 180 minutes / four locked 40-question sections of 45 minutes. +1 correct, −1/3 wrong, zero unanswered. Difficulty and coverage are editorial choices, not official weightage. Independent practice, not authentic PYQs.
+
+Research included mandatory EdTech/coaching-provider searches for NPrep, Utkarsh, Adda247, Vijay Education, Nursing Wallah/PW and additional Concept RN. Relevant public descriptions supported general clinical/medical-surgical practice style but no exact question-level video timestamps or official chapter weights were confirmed. Provider gaps remain explicit; no coaching questions copied, no competitor URLs placed in learner content. Clinical sources are official regulators, national programmes, disease-control guidance and professional society publications. Clinical source review and difficult distractor realism remain separate release gates; no independent clinician signoff claimed.
+
+Duplicate screen: approved #737 Pages artifact18005436103 run52182155978 (37,167 parsed cache rows including active/historical). Full active stems+correct option search using normalized exact and IDF weighted token comparison found no exact stem overlaps in provisional 160. Manual review excluded overlapping objectives, including sanitizer resistance, incomplete partial-opioid reversal, several CDC occupational infection guidelines, neonatal meningitis review, sepsis pump capacity, and prior archived/peer learning objectives. All latest replacements independently screened against the same cache after substitution. Reconstructed non-live comparison board: 661 main Evidence files (7,738 question-heading rows), 62 main Drafts files (352), 193 altered source files across six protected/original branch snapshots (1,618), three protected PRs #165/#198/#276 (260), EyeENT #156 old source 16 files (240), held national PR398 (9), Foundations06 original/replacement and exact assembled peer (154+120). Total 10,491 additional heading occurrences, including repeated historical occurrences. Combined cache plus heading rows 47,658; not a unique count. Zero normalized exact heading overlaps. The remaining near stem candidate Q039 has a different assessment objective (autonomic neuropathy atypical MI vs IVIG reaction). This is a conservative, practical stem and keyed-answer screen, not full option-key semantic proof for every archived row. Prior branch inventories not guaranteed complete. No held files changed. Peer owner screened Foundations06 and reciprocally found no clear overlap. New CV06 provisional scope also checked at objective level; no overlap reported. National recall candidates considered separately. No count or deployment claim.
+
+Parser: exact canonical website/quiz.js blob44d6ebb6ae3966c6f003b29e2243c8bacba2a30e from main inventory, 160 accepted, zero rejected, 160/160 stem/option/key readback matched assembly. Signature 15dbfd56-160. Exact source PR not opened; final source review/CI and root publication gate remain outstanding.
+
+## Final candidate trace
+
+| Question | Candidate ID | Difficulty | Key |
+|---:|---|---|---|
+| 1 | NM09-049 | E | C |
+| 2 | NM09-090 | M | D |
+| 3 | NM09-131 | M | D |
+| 4 | NM09-020 | D | C |
+| 5 | NM09-019 | M | B |
+| 6 | NM09-105 | M | B |
+| 7 | NM09-068 | D | A |
+| 8 | NM09-007 | E | D |
+| 9 | NM09-110 | M | C |
+| 10 | NM09-022 | M | B |
+| 11 | NM09-096 | E | B |
+| 12 | NM09-024 | M | D |
+| 13 | NM09-011 | D | D |
+| 14 | NM09-071 | E | A |
+| 15 | NM09-023 | E | A |
+| 16 | NM09-121 | M | C |
+| 17 | NM09-054 | D | B |
+| 18 | NM09-158 | D | D |
+| 19 | NM09-051 | E | A |
+| 20 | NM09-086 | E | D |
+| 21 | NM09-057 | M | A |
+| 22 | NM09-006 | M | D |
+| 23 | NM09-102 | E | C |
+| 24 | NM09-078 | D | B |
+| 25 | NM09-005 | M | C |
+| 26 | NM09-025 | M | C |
+| 27 | NM09-013 | M | A |
+| 28 | NM09-116 | M | A |
+| 29 | NM09-070 | M | B |
+| 30 | NM09-115 | E | B |
+| 31 | NM09-132 | E | A |
+| 32 | NM09-127 | M | B |
+| 33 | NM09-029 | E | D |
+| 34 | NM09-034 | M | A |
+| 35 | NM09-107 | D | C |
+| 36 | NM09-050 | M | D |
+| 37 | NM09-061 | M | A |
+| 38 | NM09-133 | D | C |
+| 39 | NM09-155 | E | B |
+| 40 | NM09-002 | M | C |
+| 41 | NM09-084 | M | C |
+| 42 | NM09-125 | E | D |
+| 43 | NM09-001 | D | D |
+| 44 | NM09-042 | M | C |
+| 45 | NM09-099 | M | C |
+| 46 | NM09-152 | M | A |
+| 47 | NM09-046 | M | C |
+| 48 | NM09-159 | E | B |
+| 49 | NM09-089 | E | C |
+| 50 | NM09-067 | M | A |
+| 51 | NM09-154 | M | D |
+| 52 | NM09-122 | E | C |
+| 53 | NM09-126 | M | C |
+| 54 | NM09-123 | D | D |
+| 55 | NM09-111 | E | A |
+| 56 | NM09-119 | E | B |
+| 57 | NM09-093 | D | A |
+| 58 | NM09-139 | E | D |
+| 59 | NM09-109 | E | B |
+| 60 | NM09-064 | M | D |
+| 61 | NM09-101 | M | A |
+| 62 | NM09-120 | M | A |
+| 63 | NM09-137 | M | C |
+| 64 | NM09-118 | D | A |
+| 65 | NM09-085 | M | D |
+| 66 | NM09-114 | M | A |
+| 67 | NM09-160 | M | A |
+| 68 | NM09-033 | D | B |
+| 69 | NM09-027 | M | B |
+| 70 | NM09-113 | D | D |
+| 71 | NM09-045 | E | B |
+| 72 | NM09-041 | E | B |
+| 73 | NM09-077 | M | A |
+| 74 | NM09-079 | E | B |
+| 75 | NM09-147 | M | D |
+| 76 | NM09-047 | M | C |
+| 77 | NM09-026 | E | D |
+| 78 | NM09-148 | D | B |
+| 79 | NM09-075 | M | B |
+| 80 | NM09-103 | D | C |
+| 81 | NM09-017 | E | C |
+| 82 | NM09-138 | D | D |
+| 83 | NM09-012 | E | B |
+| 84 | NM09-065 | E | A |
+| 85 | NM09-092 | M | B |
+| 86 | NM09-157 | M | B |
+| 87 | NM09-008 | E | D |
+| 88 | NM09-043 | M | B |
+| 89 | NM09-151 | E | A |
+| 90 | NM09-098 | E | A |
+| 91 | NM09-048 | D | C |
+| 92 | NM09-145 | E | C |
+| 93 | NM09-072 | D | D |
+| 94 | NM09-082 | M | A |
+| 95 | NM09-134 | M | D |
+| 96 | NM09-066 | M | C |
+| 97 | NM09-117 | M | A |
+| 98 | NM09-129 | E | D |
+| 99 | NM09-037 | M | A |
+| 100 | NM09-142 | E | C |
+| 101 | NM09-141 | M | D |
+| 102 | NM09-156 | M | C |
+| 103 | NM09-056 | M | A |
+| 104 | NM09-104 | M | D |
+| 105 | NM09-058 | D | C |
+| 106 | NM09-036 | D | A |
+| 107 | NM09-052 | M | B |
+| 108 | NM09-095 | D | B |
+| 109 | NM09-074 | M | A |
+| 110 | NM09-091 | M | C |
+| 111 | NM09-035 | M | B |
+| 112 | NM09-081 | E | D |
+| 113 | NM09-021 | D | D |
+| 114 | NM09-060 | M | C |
+| 115 | NM09-150 | M | C |
+| 116 | NM09-040 | M | B |
+| 117 | NM09-100 | E | B |
+| 118 | NM09-030 | D | D |
+| 119 | NM09-108 | M | B |
+| 120 | NM09-055 | E | A |
+| 121 | NM09-083 | D | A |
+| 122 | NM09-136 | E | D |
+| 123 | NM09-053 | M | D |
+| 124 | NM09-144 | M | C |
+| 125 | NM09-016 | M | C |
+| 126 | NM09-143 | D | B |
+| 127 | NM09-014 | D | A |
+| 128 | NM09-044 | D | B |
+| 129 | NM09-088 | D | C |
+| 130 | NM09-015 | E | B |
+| 131 | NM09-146 | M | A |
+| 132 | NM09-039 | E | C |
+| 133 | NM09-004 | M | B |
+| 134 | NM09-018 | M | D |
+| 135 | NM09-028 | M | C |
+| 136 | NM09-003 | E | A |
+| 137 | NM09-031 | M | B |
+| 138 | NM09-076 | E | A |
+| 139 | NM09-069 | E | C |
+| 140 | NM09-032 | E | A |
+| 141 | NM09-059 | E | D |
+| 142 | NM09-063 | D | B |
+| 143 | NM09-038 | E | C |
+| 144 | NM09-010 | M | D |
+| 145 | NM09-124 | M | D |
+| 146 | NM09-135 | M | A |
+| 147 | NM09-128 | D | D |
+| 148 | NM09-073 | M | C |
+| 149 | NM09-149 | E | B |
+| 150 | NM09-062 | E | B |
+| 151 | NM09-140 | M | D |
+| 152 | NM09-087 | M | A |
+| 153 | NM09-130 | M | C |
+| 154 | NM09-112 | M | D |
+| 155 | NM09-094 | M | D |
+| 156 | NM09-097 | M | A |
+| 157 | NM09-153 | D | C |
+| 158 | NM09-009 | M | B |
+| 159 | NM09-106 | E | B |
+| 160 | NM09-080 | M | A |
