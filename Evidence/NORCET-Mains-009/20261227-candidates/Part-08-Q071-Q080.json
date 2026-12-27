@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-071",
+    "d": "E",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "Diabetes device workplace accommodation",
+    "stem": "A nursing student uses an insulin pump and glucose sensor during clinical placements. Under ADA 2027 diabetes technology guidance, what reasonable adjustment supports safe study and work?",
+    "opts": [
+      "Allow sufficient time to manage the device and respond to glucose changes",
+      "Require the student to disconnect the device for the entire shift",
+      "Prohibit responding to low glucose until scheduled breaks",
+      "Request disclosure of glucose data to every colleague"
+    ],
+    "rationales": [
+      "Adequate time for device management and response to low or high glucose is a reasonable accommodation that supports safe participation. Appropriate privacy should be respected.",
+      "Disconnecting necessary treatment without a clinical plan can cause dangerous glucose problems.",
+      "Hypoglycemia requires timely management and cannot be safely postponed solely for a break schedule.",
+      "Individual health data should be shared only when appropriate and with required safeguards."
+    ],
+    "src": "https://diabetesjournals.org/care/article-split/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in"
+  },
+  {
+    "id": "NM09-072",
+    "d": "D",
+    "chapter": "Endocrine-System",
+    "topic": "Continuous ketone monitoring evidence limits",
+    "stem": "A patient with type 1 diabetes asks whether an emerging continuous ketone monitor eliminates the need for an established diabetic ketoacidosis prevention and sick-day plan. According to the ADA 2027 technology update, what should the nurse explain?",
+    "opts": [
+      "Evidence for preventing DKA with this technology remains limited; established safety plans remain necessary",
+      "Continuous ketone monitoring has established complete prevention of DKA",
+      "The technology permanently replaces insulin during illness",
+      "Any ketone reading can safely be ignored while wearing the device"
+    ],
+    "rationales": [
+      "ADA identifies continuous ketone monitoring as an emerging technology with limited evidence for clinical outcomes including DKA prevention. It should not replace insulin, sick-day guidance or urgent assessment when needed.",
+      "Complete protection has not been demonstrated.",
+      "Monitoring cannot replace the insulin needed to prevent ketoacidosis.",
+      "Ketone results and symptoms can indicate serious deterioration and require action under the care plan."
+    ],
+    "src": "https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035"
+  },
+  {
+    "id": "NM09-073",
+    "d": "M",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Self-reported vaccine record exceptions",
+    "stem": "A public-health nurse in a U.S. immunization clinic reviews an adult's history without written vaccination records. Which named vaccine is among CDC's exceptions to the usual written dated record requirement?",
+    "opts": [
+      "Pneumococcal polysaccharide vaccine (PPSV23)",
+      "Tetanus-diphtheria-acellular pertussis vaccine",
+      "Hepatitis A vaccine",
+      "Measles-mumps-rubella vaccine"
+    ],
+    "rationales": [
+      "CDC permits self-reported PPSV23 doses as an exception to the usual documentary rule. The clinician still reviews eligibility and the applicable schedule.",
+      "Tdap is not listed among the exceptions in the referenced CDC guidance.",
+      "Hepatitis A vaccination normally requires the standard record evidence when assessing history.",
+      "The named MMR history is not one of the listed self-report exceptions."
+    ],
+    "src": "https://www.cdc.gov/vaccines/hcp/administration/before.html"
+  },
+  {
+    "id": "NM09-074",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Primary oral cancer evaluation second primary",
+    "stem": "A patient with biopsy-confirmed oral cancer is scheduled for additional examination of the upper aerodigestive tract. According to the ICMR oral cancer workflow, what reason should the nurse explain?",
+    "opts": [
+      "To evaluate for a possible second primary malignancy",
+      "To determine whether oral cancer is contagious",
+      "To exclude any future need for nutritional care",
+      "To establish that every visible mucosal lesion is metastatic"
+    ],
+    "rationales": [
+      "ICMR includes checking the upper aerodigestive tract for another primary cancer as part of the evaluation. This helps the multidisciplinary team develop an appropriate staging and treatment plan.",
+      "Cancer itself is not transmitted between patients by casual contact.",
+      "An evaluation does not remove the need for nutritional assessment and support.",
+      "Different mucosal findings may have diverse causes and require suitable diagnostic evaluation."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568903_lip_and_oral_cancer.pdf#page=1"
+  },
+  {
+    "id": "NM09-075",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Peritoneal catheter leak rest pathway",
+    "stem": "An adult begins peritoneal dialysis and develops a confirmed peri-catheter fluid leak. According to ICMR's July 2026 clinical pathway, what plan may the nephrology team consider?",
+    "opts": [
+      "Rest the catheter for two to four weeks under supervised management",
+      "Increase every fill volume immediately to force the tract to seal",
+      "Continue the same exchange volumes indefinitely without review",
+      "Remove all clinical follow-up because leakage is expected"
+    ],
+    "rationales": [
+      "The workflow identifies catheter rest for two to four weeks when a peri-catheter leak occurs. The nephrology team must assess alternative dialysis and ensure adequate fluid and solute management.",
+      "Increasing intra-abdominal pressure could aggravate a leak.",
+      "Persistent leakage requires clinical reassessment rather than unchanged treatment.",
+      "Ongoing dialysis and complication monitoring remain essential."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=11"
+  },
+  {
+    "id": "NM09-076",
+    "d": "E",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Interfacility temperature resilience of supplies",
+    "stem": "A critically ill patient requires transport during extreme outdoor temperatures. In addition to maintaining the patient's body temperature, what equipment check is specified in WHO's transport checklist?",
+    "opts": [
+      "Verify that required equipment and medicines can withstand temperature fluctuations",
+      "Store all medications against the hottest vehicle surface",
+      "Use equipment without checking its specified operating conditions",
+      "Assume travel temperature affects the patient but never the supplies"
+    ],
+    "rationales": [
+      "WHO asks transporters to consider heat or cold stress and confirm that necessary equipment and medicines remain suitable across expected temperature changes. This helps ensure reliable treatment during the journey.",
+      "Excessive heat can damage certain medicines and equipment.",
+      "Operating and storage requirements can influence safety and functionality.",
+      "Temperature fluctuations can affect patients, medications and devices."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/prehospital/interfacility-transfer-checklist.pdf#page=1"
+  },
+  {
+    "id": "NM09-077",
+    "d": "M",
+    "chapter": "Respiratory-System",
+    "topic": "Pulmonary rehabilitation maintenance review",
+    "stem": "An adult with COPD completed supervised pulmonary rehabilitation several months ago and now returns for review. Which specific follow-up activity is emphasized in GOLD 2027?",
+    "opts": [
+      "Assess the ongoing maintenance exercise programme and barriers to participation",
+      "Assume the benefits will remain without any ongoing activity",
+      "Stop exercise permanently after completing initial rehabilitation",
+      "Review only prescription medicines because rehabilitation is completed"
+    ],
+    "rationales": [
+      "GOLD recommends assessing participation in a maintenance exercise programme, including frequency, intensity, activity type and obstacles. Continued suitable activity helps preserve rehabilitation gains.",
+      "Benefits may diminish when activity stops, so follow-up remains useful.",
+      "Completion of supervised rehabilitation is not a reason to stop appropriate physical activity.",
+      "Non-drug care is a continuing component of COPD management."
+    ],
+    "src": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf#page=58"
+  },
+  {
+    "id": "NM09-078",
+    "d": "D",
+    "chapter": "Hematology-and-Blood-Disorders",
+    "topic": "Anitocabtagene autoleucel timing after lymphodepletion",
+    "stem": "An adult with relapsed multiple myeloma is scheduled for anitocabtagene autoleucel following a completed lymphodepleting chemotherapy regimen. Which interval was used in the supporting FDA December 2026 study and should be checked against the authorized treatment protocol?",
+    "opts": [
+      "Two to four days after completion",
+      "Six months after completion",
+      "During the first lymphodepleting infusion without waiting",
+      "Only after the patient develops a new untreated infection"
+    ],
+    "rationales": [
+      "The FDA approval notification describes a single infusion two to four days after lymphodepleting chemotherapy ended. Cellular therapy timing must be checked against the treating centre's exact authorized protocol.",
+      "A six-month wait is not the interval described in the supporting study.",
+      "The cellular infusion follows preparation rather than occurring simultaneously with the first lymphodepleting treatment.",
+      "A new infection is not a requirement for infusion and could affect safety assessment."
+    ],
+    "src": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma"
+  },
+  {
+    "id": "NM09-079",
+    "d": "E",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Trial outcome duration of response",
+    "stem": "An oncology treatment trial reports the percentage of participants whose cancer responds and separately how long the response lasts. What does the duration-of-response endpoint measure?",
+    "opts": [
+      "Time a documented treatment response persists",
+      "Number of people screened before trial entry",
+      "Time spent preparing every medication dose",
+      "Percentage of participants who experience any side effect"
+    ],
+    "rationales": [
+      "Duration of response measures the persistence of response among participants who respond, using the study's specified definitions. It is distinct from the proportion who respond.",
+      "The screening count describes recruitment rather than efficacy duration.",
+      "Preparation time is an operational measure, not a tumour-response endpoint.",
+      "Adverse-event frequency describes safety rather than persistence of benefit."
+    ],
+    "src": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma"
+  },
+  {
+    "id": "NM09-080",
+    "d": "M",
+    "chapter": "Nursing-Foundations",
+    "topic": "Ambulance handover caution last adrenaline dose",
+    "stem": "A patient received emergency intramuscular adrenaline before arrival in hospital. During structured handover, which detail is specifically useful for the receiving team according to WHO Basic Emergency Care?",
+    "opts": [
+      "Time of the last adrenaline dose and observation needs for returning symptoms",
+      "Only the color of the injection packaging",
+      "The name of the ambulance manufacturer",
+      "Only the original complaint without details of treatment"
+    ],
+    "rationales": [
+      "The timing of administered emergency medication and cautions for recurrence help the receiving clinicians plan continued assessment and treatment. Relevant details should accompany the written and verbal handover.",
+      "Package color alone does not provide the timing or clinical effects of prior medication.",
+      "Vehicle manufacturer is not relevant to assessment of treatment response.",
+      "A handover must communicate interventions and assessment findings, not simply the initial complaint."
+    ],
+    "src": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=208"
+  }
+]

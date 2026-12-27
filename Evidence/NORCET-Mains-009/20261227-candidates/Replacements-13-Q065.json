@@ -1,0 +1,22 @@
+[
+  {
+    "id": "NM09-065",
+    "d": "E",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Hydrophilic guidewire coating detachment risk",
+    "stem": "A hospital safety alert identifies certain Arrow spring-wire guide components with a hydrophilic coating that may clump and detach. Which clinical risk should the emergency nursing team understand if coating material enters the blood circulation?",
+    "opts": [
+      "Released particles can cause vascular inflammation or ischemic injury",
+      "Coating material reliably improves blood oxygen content",
+      "Coating detachment prevents clot formation in every patient",
+      "The issue can affect only the external appearance of the guidewire"
+    ],
+    "rationales": [
+      "The 2026 FDA recall describes possible coating material release into blood, with risks including inflammation, thrombosis, ischemia and tissue injury. Affected products require action under the device recall process.",
+      "Foreign coating particles do not improve oxygen carriage and may compromise blood flow.",
+      "Detachment does not prevent thrombosis; it can instead contribute to vascular complications.",
+      "The potential harm extends beyond a cosmetic defect because material could enter the bloodstream."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide"
+  }
+]

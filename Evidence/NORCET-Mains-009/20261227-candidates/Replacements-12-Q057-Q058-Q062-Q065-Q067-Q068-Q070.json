@@ -1,0 +1,142 @@
+[
+  {
+    "id": "NM09-057",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Post-stroke telerehabilitation monitoring mood",
+    "stem": "An adult who agreed to remote stroke rehabilitation participates in supervised home sessions. The nurse notices increasing withdrawal and low mood despite adequate technology access. Which review is identified in NICE NG236 for participants in telerehabilitation?",
+    "opts": [
+      "Check whether the person is benefiting and assess for emerging depression",
+      "Continue the remote programme without evaluating mood because it takes place at home",
+      "Switch to self-guided exercise without any clinical follow-up",
+      "Assess only internet speed because emotional symptoms are unrelated"
+    ],
+    "rationales": [
+      "NICE recommends monitoring both benefit from remote rehabilitation and signs of depression. This supports timely review of whether the format continues to meet the person's needs.",
+      "The location of therapy does not remove the need for clinical monitoring.",
+      "A person developing low mood may need clinical reassessment rather than less support.",
+      "Internet connectivity is only one aspect; mood can influence recovery and participation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-058",
+    "d": "D",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Measured GFR choice in extensive third spacing",
+    "stem": "A patient with extensive third-spacing of fluid needs measured GFR to clarify renal function. When discussing the external filtration-marker method, which methodological preference is identified by KDIGO 2024 for this situation?",
+    "opts": [
+      "Prefer urinary clearance methods over plasma clearance methods",
+      "Prefer plasma methods solely because extensive edema always improves their accuracy",
+      "Use urinary glucose concentration as measured GFR",
+      "Use spot urine color as a substitute for measured GFR"
+    ],
+    "rationales": [
+      "KDIGO notes a preference for urinary clearance in people with extensive third spacing, because distribution of an external marker can complicate interpretation of plasma clearance. The nephrology team selects a validated approach.",
+      "Extensive third spacing can affect marker distribution; plasma clearance is not automatically more accurate.",
+      "Urinary glucose does not measure glomerular filtration directly.",
+      "Urine appearance does not provide a quantitative clearance measurement."
+    ],
+    "src": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=67"
+  },
+  {
+    "id": "NM09-062",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Alcohol handrub dispenser test after refill",
+    "stem": "A new refill has been installed in an automatic alcohol hand-rub dispenser on a ward. According to the CDC guidance summarizing applicable U.S. fire safety standards, which maintenance check is specified?",
+    "opts": [
+      "Test the dispenser according to manufacturer guidance every time a new refill is installed",
+      "Wait until the next annual inspection even if a malfunction is suspected",
+      "Set the dispenser to release repeatedly when an object remains in sensor range",
+      "Ignore the mechanism because alcohol hand rub is never flammable"
+    ],
+    "rationales": [
+      "Checking function after a new refill helps identify an unsafe or ineffective dispenser before routine use. This is part of the referenced U.S. safety requirements.",
+      "An annual check cannot replace the specified refill-time test where that standard applies.",
+      "Repeated activation from one stationary object may cause unsafe unnecessary discharge and is not the intended operation.",
+      "Alcohol-based products can be flammable; safe storage and dispenser operation matter."
+    ],
+    "src": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+  },
+  {
+    "id": "NM09-065",
+    "d": "E",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Patient packaging with critical assessment access",
+    "stem": "A critically ill adult is being secured on a stretcher for interfacility ambulance transfer. Which preparation is recommended in WHO's transport-team checklist to balance monitoring and prevention of injury?",
+    "opts": [
+      "Secure the patient while preserving access to critical assessment sites and minimizing pressure injury",
+      "Wrap the patient so monitoring leads and important sites cannot be reached",
+      "Remove all protective padding to make transfer quicker",
+      "Cover all circulation assessment sites and postpone checks until arrival"
+    ],
+    "rationales": [
+      "WHO advises preparing the patient so important sites remain accessible for assessment during transport while reducing pressure injury. Safe securing and appropriate padding support both goals.",
+      "Inaccessible monitoring sites can delay recognition of deterioration.",
+      "Protective padding can prevent pressure and friction injury, and removing it is not inherently safer.",
+      "Circulation must be monitored during transfer; covering sites in a way that prevents timely assessment creates avoidable risk."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/prehospital/interfacility-transfer-checklist.pdf#page=1"
+  },
+  {
+    "id": "NM09-067",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Kybella prior dysphagia risk",
+    "stem": "An adult requests prescribed deoxycholic acid injection for submental fat reduction and reports a previous history of difficulty swallowing. What specific caution appears in the FDA prescribing information?",
+    "opts": [
+      "Avoid use in patients with current or prior dysphagia because the condition may worsen",
+      "Previous dysphagia is the main indication for this injection",
+      "Prior swallowing problems require an increased dose",
+      "Swallowing history is irrelevant to counselling"
+    ],
+    "rationales": [
+      "The product may cause or worsen difficulty swallowing related to reactions in the submental region. Its U.S. label advises avoiding use in people with current or previous dysphagia.",
+      "The treatment is intended for a specific cosmetic indication, not for managing dysphagia.",
+      "A higher dose would not correct swallowing dysfunction and may increase adverse effects.",
+      "Swallowing history is clinically relevant and should be communicated before the procedure."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/206333s007lbl.pdf#page=5"
+  },
+  {
+    "id": "NM09-068",
+    "d": "D",
+    "chapter": "Respiratory-System",
+    "topic": "Dry powder inhaler capsule loading and poor dexterity",
+    "stem": "An adult with COPD and hand tremor uses a capsule-based dry powder inhaler. During supervised demonstration, the patient cannot load the capsule reliably and frequently loses its contents. Which interpretation supports an individualized device review under GOLD 2027?",
+    "opts": [
+      "Reduced manual dexterity can impair loading and lead to dose loss",
+      "Dry powder inhalers eliminate the need for any manual preparation",
+      "Tremor guarantees a greater delivered dose",
+      "A written leaflet alone confirms device competence"
+    ],
+    "rationales": [
+      "GOLD describes dexterity limitations affecting capsule extraction, loading and preparation; tremor may lead to dose loss. Device selection and hands-on teaching should reflect the patient's ability.",
+      "Some capsule-based devices require several preparation steps.",
+      "Unsteady handling can result in lost rather than increased medication delivery.",
+      "Observed technique is necessary to confirm practical competence; written information alone is not sufficient."
+    ],
+    "src": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=86"
+  },
+  {
+    "id": "NM09-070",
+    "d": "M",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Assistive product follow-up after provision",
+    "stem": "During a home visit, an older adult reports that a previously well-fitted walking aid no longer feels suitable since mobility has changed. Under WHO ICOPE assistive-product service guidance, what should the community nurse arrange?",
+    "opts": [
+      "Reassessment of changing needs and appropriate maintenance or repair when indicated",
+      "Automatic permanent discontinuation of all assistive devices",
+      "Replacement without assessing fit or new needs",
+      "No further review once a product has been issued"
+    ],
+    "rationales": [
+      "Assistive-product provision is not a one-time transaction. WHO includes ongoing review of changing needs and maintenance or repair, with reassessment and referral when appropriate.",
+      "A changed need calls for evaluation, not automatic loss of support.",
+      "Replacement should be based on assessment, fit and suitability.",
+      "Ongoing monitoring is necessary because mobility and equipment condition can change."
+    ],
+    "src": "https://iris.who.int/bitstream/handle/10665/380175/9789240103726-eng.pdf#page=59"
+  }
+]
