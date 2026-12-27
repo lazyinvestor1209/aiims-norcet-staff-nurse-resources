@@ -680,9 +680,16 @@ def verify_master_series(page, inventory):
             expect(more.get_by_role("link",name="Mock series")).to_have_count(0)
             more.get_by_role("link",name="Saved").press("Escape")
             expect(more.locator(".nav-more-links")).to_be_hidden()
+        weekly=exam.locator(".weekly-feature")
+        expect(weekly.get_by_role("heading",name="This week's mock")).to_be_visible()
+        expect(weekly.locator(".weekly-available")).to_have_text("Available now")
+        expect(weekly.locator(".card[data-paper]")).to_have_count(1)
+        expect(exam.get_by_role("heading",name="Past mocks")).to_be_visible()
+        assert exam.locator("#catalog .card[data-paper]").evaluate_all("els=>new Set(els.map(e=>e.dataset.paper)).size===els.length")
         start=card.get_by_role("button",name="Start new test")
         assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
         assert start.evaluate("e=>{const s=getComputedStyle(e,'::before');return [s.top,s.bottom]}")==["6px","6px"]
+        assert start.evaluate("e=>getComputedStyle(e).backgroundColor==='rgba(0, 0, 0, 0)'"), "Full hit area must stay transparent"
         assert exam.locator(".series-overview").evaluate("e=>getComputedStyle(e).backgroundColor")==card.evaluate("e=>getComputedStyle(e).backgroundColor")
         theme_picker=exam.locator("#theme-slot .theme-preset-trigger")
         theme_menu=exam.locator("#theme-slot .theme-preset-menu")
@@ -715,7 +722,7 @@ def verify_master_series(page, inventory):
         assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(167, 206, 255)"
         theme_picker.click()
         theme_menu.locator('[data-theme-option="sky"]').click()
-        if len(records)<50:
+        if len(records)<100:
             expect(exam.locator(".series-upcoming")).to_contain_text("More Mains mocks in preparation")
             expect(exam.locator(".series-upcoming a,.series-upcoming button")).to_have_count(0)
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
