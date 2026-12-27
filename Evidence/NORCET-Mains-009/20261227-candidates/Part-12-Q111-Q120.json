@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-111",
+    "d": "E",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Dialysis catheter access competency intervals",
+    "stem": "A new nurse joins a dialysis unit. According to CDC core interventions, when should the nurse's catheter access skills be formally evaluated?",
+    "opts": [
+      "On joining and again every 6 to 12 months",
+      "Only after the first bloodstream infection",
+      "Once during the nurse's entire career",
+      "At the end of every treatment without an initial assessment"
+    ],
+    "rationales": [
+      "The CDC recommends an assessment at hire and recurring evaluations every 6 to 12 months. These assessments help identify gaps in safe catheter handling.",
+      "Waiting for an infection delays preventive training.",
+      "Skills require periodic review, not a single lifetime assessment.",
+      "Routine bedside checks are useful, but do not replace an initial and periodic formal competency review."
+    ],
+    "src": "https://www.cdc.gov/dialysis-safety/hcp/infection-control/bloodstream-infection.html"
+  },
+  {
+    "id": "NM09-112",
+    "d": "M",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Dialysis catheter access process measurement",
+    "stem": "A dialysis centre wants to measure adherence to aseptic catheter connection and disconnection, rather than count infections. Which CDC core intervention directly measures this practice?",
+    "opts": [
+      "Quarterly observation of vascular access care and catheter access",
+      "Monthly counting of catheter-related blood infections alone",
+      "Annual inventory of sterile dressings",
+      "Recording total dialysis hours for every patient"
+    ],
+    "rationales": [
+      "Direct observation assesses whether staff actually follow the required technique. The quarterly interval is specified in CDC's core interventions.",
+      "Counting infections assesses outcomes, not the individual steps of aseptic practice.",
+      "Inventory measures stock availability rather than performance.",
+      "Treatment hours measure activity and cannot establish aseptic adherence."
+    ],
+    "src": "https://www.cdc.gov/dialysis-safety/hcp/infection-control/bloodstream-infection.html"
+  },
+  {
+    "id": "NM09-113",
+    "d": "D",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Osteoarthritis selective support device criteria",
+    "stem": "A patient with knee osteoarthritis asks for a brace. Assessment shows abnormal joint loading, and therapeutic exercise has been ineffective without support. The physiotherapist expects the brace to improve movement. What is the appropriate NICE approach?",
+    "opts": [
+      "Consider a brace as an adjunct in this selected situation",
+      "Offer braces routinely to every person with osteoarthritis",
+      "Replace exercise and weight management permanently with a brace",
+      "Refuse any device despite instability or abnormal loading"
+    ],
+    "rationales": [
+      "NICE identifies selected patients with instability or altered joint loading who cannot exercise effectively without support. A device may be considered as an adjunct when it is likely to improve movement and function.",
+      "Routine bracing is not recommended because benefit is not established for every patient.",
+      "A device should support core treatment rather than replace it.",
+      "The identified mechanical problem is a reason for individual assessment instead of automatic refusal."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-and-management-pdf-66143839026373#page=11"
+  },
+  {
+    "id": "NM09-114",
+    "d": "M",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Sepsis NEWS2 single parameter escalation",
+    "stem": "A patient with suspected infection has only one abnormal NEWS2 parameter contributing three points, and the remaining observations contribute zero. What should the nurse request under the NICE adult sepsis risk pathway?",
+    "opts": [
+      "High-priority clinician review to determine risk",
+      "Routine discharge based only on the total score",
+      "Repeat observations the next day without escalation",
+      "Automatically determine the person has septic shock from this parameter alone"
+    ],
+    "rationales": [
+      "NICE recommends a high-priority clinician review when any single parameter scores three. The clinician combines observations with clinical judgment to determine risk.",
+      "A low overall total does not exclude significant deterioration in one variable.",
+      "Delaying review can miss developing severe illness.",
+      "One abnormal parameter alone does not establish septic shock."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng253/chapter/Evaluating-risk"
+  },
+  {
+    "id": "NM09-115",
+    "d": "E",
+    "chapter": "Neonatal-Nursing",
+    "topic": "Neonatal care area infrastructure",
+    "stem": "A small newborn care unit is being commissioned. Which infrastructure requirement directly supports hygiene and safe continuity of neonatal care under WHO patient safety goals?",
+    "opts": [
+      "Reliable water, sanitation and energy supply",
+      "A central television for every cot",
+      "A locked supply cabinet with no emergency access",
+      "A ward designed without waste disposal facilities"
+    ],
+    "rationales": [
+      "WHO identifies dependable water, sanitation, waste management and energy as necessary infrastructure for safe newborn care.",
+      "Televisions are not an essential requirement for neonatal safety.",
+      "Essential supplies must be accessible to authorized staff in emergencies.",
+      "Safe waste disposal is part of infection prevention."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/patient-safety/wpsd/2025-goals-5.pdf#page=1"
+  },
+  {
+    "id": "NM09-116",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Post-meningitis school communication",
+    "stem": "A school-age child is discharged following bacterial meningitis. Under NICE recommendations, which additional communication step supports safe follow-up?",
+    "opts": [
+      "Inform the relevant school nurse as well as primary care and health visiting services when applicable",
+      "Tell only the pharmacy regardless of ongoing needs",
+      "Wait for permanent school problems before communicating",
+      "Share confidential records publicly with all students"
+    ],
+    "rationales": [
+      "NICE recommends telling the GP and school nurse or health visitor where relevant, explaining follow-up arrangements. This assists recognition of later functional or educational concerns.",
+      "The pharmacy cannot coordinate educational and pediatric follow-up alone.",
+      "Early coordination allows difficulties to be identified and managed sooner.",
+      "Information should be shared appropriately with relevant professionals, not disclosed publicly."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-117",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Dialysis outpatient catheter reduction barriers",
+    "stem": "A dialysis patient continues using a catheter because vascular surgery appointments were repeatedly missed during transport disruptions. Which approach best supports CDC catheter reduction efforts?",
+    "opts": [
+      "Identify and address practical barriers to permanent vascular access with the care coordinator",
+      "Remove the catheter immediately without alternative access",
+      "Continue catheter use indefinitely without discussing alternatives",
+      "Increase dialysis duration without exploring access barriers"
+    ],
+    "rationales": [
+      "The CDC recommends actively reducing catheter use through education and coordination that addresses barriers to permanent access and catheter removal. Transportation can be a practical barrier.",
+      "Removing essential access without an alternative is unsafe.",
+      "Ongoing catheter use warrants discussion of feasible alternatives.",
+      "Dialysis duration does not solve missed vascular access appointments."
+    ],
+    "src": "https://www.cdc.gov/dialysis-safety/hcp/infection-control/bloodstream-infection.html"
+  },
+  {
+    "id": "NM09-118",
+    "d": "D",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Home BP readings observation schedule",
+    "stem": "A community nurse reviews a seven-day home blood pressure diary. The patient measured once daily immediately after activity. Which change aligns with NICE diagnostic home monitoring technique?",
+    "opts": [
+      "Obtain two seated measurements at least one minute apart morning and evening",
+      "Obtain only one standing measurement immediately after exercise",
+      "Record readings only during symptoms",
+      "Add several readings taken at random times without a consistent method"
+    ],
+    "rationales": [
+      "NICE recommends two measurements separated by at least a minute while seated, taken twice daily. A consistent technique helps produce a reliable average.",
+      "Exercise and standing can alter readings, making them unsuitable for this standard protocol.",
+      "Hypertension is often asymptomatic, so symptom-based readings can bias the average.",
+      "Random inconsistent measurements are less useful than standardized repeated readings."
+    ],
+    "src": "https://www.nice.org.uk/guidance/qs28/chapter/Quality-statement-1-Diagnosis-ambulatory-blood-pressure-monitoring"
+  },
+  {
+    "id": "NM09-119",
+    "d": "E",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Single room priority uncontained drainage",
+    "stem": "Two patients need admission and one single room is free. One patient has a wound with drainage that cannot be contained under the current dressing. Which placement is supported by CDC isolation guidance?",
+    "opts": [
+      "Prioritize a single room for the patient with uncontained drainage if available",
+      "Place this patient next to another patient's open wound",
+      "Choose solely by date of birth",
+      "Use no placement precautions if the patient is afebrile"
+    ],
+    "rationales": [
+      "Uncontained drainage presents a risk of contamination and spread. CDC recommends prioritizing a single room for patients who may transmit infectious material when available.",
+      "Placing another vulnerable patient nearby can increase exposure risk.",
+      "Date of birth does not determine transmission risk.",
+      "Absence of fever does not remove the need for infection control measures."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/recommendations.html"
+  },
+  {
+    "id": "NM09-120",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Osteoarthritis oral NSAID gastroprotection",
+    "stem": "A person with knee osteoarthritis has not benefited from a suitable topical anti-inflammatory medicine. The prescriber decides that an oral NSAID is appropriate. Which accompanying measure is recommended by NICE?",
+    "opts": [
+      "Offer gastroprotection while taking the oral NSAID",
+      "Automatically combine two oral NSAIDs for better effect",
+      "Stop reviewing possible adverse effects after one dose",
+      "Add an opioid as a compulsory companion medicine"
+    ],
+    "rationales": [
+      "NICE recommends gastroprotective treatment alongside oral NSAIDs because these medicines can damage the gastrointestinal lining and increase bleeding risk.",
+      "Combining NSAIDs increases adverse effects without a routine indication.",
+      "Adverse effects and individual risk should be reviewed throughout treatment.",
+      "An opioid is not a mandatory companion to an NSAID."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng226/resources/visual-summary-on-the-management-of-osteoarthritis-pdf-11251842157#page=1"
+  }
+]
