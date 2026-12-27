@@ -566,8 +566,38 @@ def verify_master_series(page, inventory):
         entry.click()
         card=exam.locator("[data-paper]").filter(has_text=rec["title"])
         expect(card).to_be_visible(timeout=30000)
-        expect(exam.locator(".top .brand img")).to_be_visible()
-        expect(exam.locator(".top .brand img")).to_have_attribute("src","./favicon.svg?v=2-sarkaripe")
+        expect(exam.locator(".master-topbar .brand img")).to_be_visible()
+        expect(exam.locator(".master-topbar .brand img")).to_have_attribute("src","./favicon.svg?v=2-sarkaripe")
+        nav=exam.locator(".master-topbar .studio-nav")
+        expect(nav).to_be_visible()
+        if exam.viewport_size["width"]>=701:
+            active=nav.locator(":scope > a[aria-current=page]")
+            expect(active).to_be_visible()
+            expect(active).to_have_text("Mock series")
+            assert active.locator("svg").inner_html()!=nav.get_by_role("link",name="My Progress").locator("svg").inner_html()
+            expect(nav.get_by_role("link",name="Home")).to_have_attribute("href","./")
+            toggle=exam.locator("#master-rail-toggle")
+            if toggle.is_visible():
+                initial=toggle.get_attribute("aria-pressed")
+                toggle.click()
+                expect(toggle).to_have_attribute("aria-pressed","false" if initial=="true" else "true")
+                exam.reload(wait_until="domcontentloaded")
+                expect(card).to_be_visible(timeout=30000)
+                expect(toggle).to_have_attribute("aria-pressed","false" if initial=="true" else "true")
+                toggle.click()
+                expect(toggle).to_have_attribute("aria-pressed",initial)
+        else:
+            more=nav.locator(".master-mobile-nav")
+            expect(more.locator("summary")).to_be_visible()
+            more.locator("summary").click()
+            active=more.get_by_role("link",name="Mock series")
+            expect(active).to_be_visible()
+            expect(active).to_have_attribute("aria-current","page")
+            active.press("Escape")
+            expect(more.locator(".nav-more-links")).to_be_hidden()
+        start=card.get_by_role("button",name="Start new test")
+        assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
+        assert start.evaluate("e=>getComputedStyle(e,'::before').top")=="3px"
         theme_picker=exam.locator("#theme-slot .theme-preset-trigger")
         theme_menu=exam.locator("#theme-slot .theme-preset-menu")
         expect(theme_picker).to_be_visible()
@@ -590,13 +620,13 @@ def verify_master_series(page, inventory):
         expect(theme_picker).to_have_attribute("aria-expanded","false")
         expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
         expect(exam.locator("html")).to_have_attribute("data-theme","light")
-        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")== "rgb(33, 90, 154)"
+        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(33, 90, 154)"
         theme_picker.click()
         expect(theme_menu.locator('[data-theme-option="sky"]')).to_have_attribute("aria-checked","true")
         theme_menu.locator('[data-theme-option="midnight"]').click()
         expect(exam.locator("html")).to_have_attribute("data-theme-preset","midnight")
         expect(exam.locator("html")).to_have_attribute("data-theme","dark")
-        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")== "rgb(167, 206, 255)"
+        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(167, 206, 255)"
         theme_picker.click()
         theme_menu.locator('[data-theme-option="sky"]').click()
         if len(records)<50:
@@ -605,6 +635,7 @@ def verify_master_series(page, inventory):
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
         card.get_by_role("button",name="Start new test").click()
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
+        expect(nav).to_be_hidden()
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
         expect(exam.locator("#section-ring")).to_be_visible()
         expect(exam.locator("#leave-note")).to_have_text("Timer keeps running. Sections still lock.")
@@ -640,6 +671,7 @@ def verify_master_series(page, inventory):
         assert exam.evaluate("()=>NursingStreak.readRecordedDays().length")==1
         key="nursing-master-series-v1:active:"+rec["path"]
         exam.get_by_role("button",name="Save and leave").click()
+        expect(nav).to_be_visible()
         expect(card.get_by_role("button",name="Resume timed attempt")).to_be_visible()
         expect(exam.locator("#catalog")).to_contain_text("Saving or leaving does not pause the timer.")
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+45*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
@@ -666,6 +698,7 @@ def verify_master_series(page, inventory):
         expect(exam.locator("#exam .palette button")).to_have_count(40)
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+180*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
         expect(exam.locator("#results")).to_be_visible(timeout=10000)
+        expect(nav).to_be_visible()
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
         expect(exam.locator("#results")).to_contain_text("Exam duration: 3h 0m 0s")
         expect(exam.locator("#results")).to_contain_text("Subject performance")

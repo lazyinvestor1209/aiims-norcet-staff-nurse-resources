@@ -627,12 +627,30 @@ def verify_master_series(page, inventory):
         entry.click()
         card=exam.locator("[data-paper]").filter(has_text=rec["title"])
         expect(card).to_be_visible(timeout=30000)
+        nav=exam.locator(".master-topbar .studio-nav")
+        expect(nav).to_be_visible()
+        if exam.viewport_size["width"]>=701:
+            active=nav.locator(":scope > a[aria-current=page]")
+            expect(active).to_be_visible()
+            expect(active).to_have_text("Mock series")
+            assert active.locator("svg").inner_html()!=nav.get_by_role("link",name="My Progress").locator("svg").inner_html()
+        else:
+            more=nav.locator(".master-mobile-nav")
+            more.locator("summary").click()
+            active=more.get_by_role("link",name="Mock series")
+            expect(active).to_be_visible()
+            expect(active).to_have_attribute("aria-current","page")
+            active.press("Escape")
+            expect(more.locator(".nav-more-links")).to_be_hidden()
+        start=card.get_by_role("button",name="Start new test")
+        assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
+        assert start.evaluate("e=>getComputedStyle(e,'::before').top")=="3px"
         if THEME_PRESETS_EXPECTED:
             picker=verify_native_theme_picker(exam,"#theme-slot select","button#theme")
             verify_picker_palette(exam,picker,"sky","light","#eef4fb","#215a9a")
-            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(33, 90, 154)"
+            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(33, 90, 154)"
             verify_picker_palette(exam,picker,"midnight","dark","#111b2d","#a7ceff")
-            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(167, 206, 255)"
+            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(167, 206, 255)"
             select_theme(exam,picker,"sky")
             exam.reload(wait_until="domcontentloaded")
             expect(card).to_be_visible(timeout=30000)
@@ -640,6 +658,7 @@ def verify_master_series(page, inventory):
             expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
         card.get_by_role("button",name="Start new test").click()
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
+        expect(nav).to_be_hidden()
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
         expect(exam.locator("#section-ring")).to_be_visible()
         expect(exam.locator("#exam .palette button")).to_have_count(40)
@@ -660,6 +679,7 @@ def verify_master_series(page, inventory):
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+180*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
         expect(exam.locator("#results")).to_be_visible(timeout=10000)
+        expect(nav).to_be_visible()
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
         expect(exam.locator("#results")).to_contain_text("Exam duration: 3h 0m 0s")
         expect(exam.locator("#results")).to_contain_text("Subject performance")
