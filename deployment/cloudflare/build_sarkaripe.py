@@ -12,6 +12,8 @@ from pathlib import Path
 import build
 
 PUBLIC_HOST = "https://sarkaripe.pages.dev"
+# Public HTML ownership proof issued by Google Search Console for this URL prefix.
+SEARCH_CONSOLE_TAG = '<meta name="google-site-verification" content="MGR2S4-n0xnEVecUZwgQdTa2IpsklqxaPng351V5Qoc" />'
 OLD_MARK = '<span>Nursing<span class="brand-accent">Study</span><small>H U B</small></span>'
 NEW_MARK = '<span>Sarkari<span class="brand-accent">Pe</span><small>NURSING</small></span>'
 HTML_FILES = (
@@ -67,9 +69,26 @@ def brand(site):
             raise RuntimeError("Indexing is only allowed for the main Cloudflare build")
 
 
+def add_search_console_verification(site):
+    """Add ownership proof only to the main Cloudflare artifact, not source HTML."""
+    if os.environ.get("CF_PAGES") != "1" or os.environ.get("CF_PAGES_BRANCH") != "main":
+        return
+
+    def transform(html):
+        if html.count("</head>") != 1:
+            raise RuntimeError("Expected one homepage head closing tag")
+        head, rest = html.split("</head>", 1)
+        if SEARCH_CONSOLE_TAG in head:
+            return html
+        return head + "  " + SEARCH_CONSOLE_TAG + "\n</head>" + rest
+
+    rewrite(Path(site) / "index.html", transform)
+
+
 def main():
     build.main()
     brand(build.OUTPUT)
+    add_search_console_verification(build.OUTPUT)
     print("SarkariPe presentation applied; question inventory and IDs unchanged.")
 
 

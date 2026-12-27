@@ -2,8 +2,10 @@
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 from build import package, REQUIRED
+from build_sarkaripe import add_search_console_verification, SEARCH_CONSOLE_TAG
 
 
 class PackagingTest(unittest.TestCase):
@@ -50,6 +52,27 @@ class PackagingTest(unittest.TestCase):
             (site / REQUIRED[-1]).unlink()
             with self.assertRaisesRegex(RuntimeError, "Missing required"):
                 package(site, output, "candidate")
+
+
+class SearchConsoleTest(unittest.TestCase):
+    def test_production_only_and_idempotent(self):
+        with tempfile.TemporaryDirectory() as temp:
+            site = Path(temp)
+            homepage = site / "index.html"
+            original = "<html><head><title>Home</title></head><body>Practice</body></html>"
+            homepage.write_text(original, encoding="utf-8")
+            for env in ({}, {"CF_PAGES": "1", "CF_PAGES_BRANCH": "preview"},
+                        {"CF_PAGES_BRANCH": "main"}):
+                with patch.dict("os.environ", env, clear=True):
+                    add_search_console_verification(site)
+                self.assertEqual(homepage.read_text(encoding="utf-8"), original)
+            with patch.dict("os.environ", {"CF_PAGES": "1", "CF_PAGES_BRANCH": "main"}, clear=True):
+                add_search_console_verification(site)
+                add_search_console_verification(site)
+                result = homepage.read_text(encoding="utf-8")
+                self.assertEqual(result.count(SEARCH_CONSOLE_TAG), 1)
+                self.assertIn(SEARCH_CONSOLE_TAG, result.split("</head>")[0])
+                self.assertEqual(result.replace("  " + SEARCH_CONSOLE_TAG + "\n", ""), original)
 
 
 if __name__ == "__main__":
