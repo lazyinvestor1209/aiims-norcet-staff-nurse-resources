@@ -1,0 +1,386 @@
+{
+  "status": "provisional replacements; no published scores; final peer and calibration review pending",
+  "excluded": "20 prior objectives superseded for conservative semantic uniqueness",
+  "questions": [
+    {
+      "id": "PERI-M04-20261227-006",
+      "d": "M",
+      "topic": "NatSSIPs implant retrieval staffing responsibility",
+      "stem": "During a joint replacement, a company representative offers to fetch the surgeon’s requested implant from a nearby stockroom. The assigned runner is available. According to NatSSIPs, who should obtain and hand over the implant?",
+      "opts": [
+        "The named regular member of the operating team",
+        "The company representative because they know the product range",
+        "Whichever visitor is closest to the stockroom",
+        "The patient’s accompanying relative"
+      ],
+      "rationales": [
+        "The designated team member receives the request and retrieves the implant. A manufacturer representative may provide product information but must not carry out this verification-sensitive task.",
+        "The representative is outside the regular clinical team and should not retrieve or hand over the implant.",
+        "Proximity does not replace a trained, accountable staff member.",
+        "A relative has no clinical role in retrieving sterile implants."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-008",
+      "d": "D",
+      "topic": "CPOC OSA urgent surgery risk mitigation versus investigation",
+      "stem": "An adult needs urgent abdominal surgery and has a high-risk obstructive sleep apnoea screening result but no formal diagnosis. There is no time for sleep testing. Which plan best follows the CPOC perioperative guidance?",
+      "opts": [
+        "Do not delay the urgent procedure solely for sleep testing; manage the risks as known OSA and arrange assessment after surgery",
+        "Cancel urgent surgery until a sleep study confirms the diagnosis",
+        "Proceed as low risk because there is no confirmed diagnosis",
+        "Delay surgery until the patient completes the full elective CPAP preparation"
+      ],
+      "rationales": [
+        "Urgent surgery should not be delayed only to investigate suspected OSA. A high-risk screening result is enough to trigger appropriate anaesthetic and recovery precautions, with formal assessment arranged afterward.",
+        "Waiting for sleep testing could cause harm from delaying urgently needed surgery.",
+        "The absence of a diagnosis does not mean a high-risk patient is safe without precautions.",
+        "Elective preparation timelines are not a requirement for delaying urgently needed surgery."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2025-03/Sleep-Apnea-Guidance.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-015",
+      "d": "M",
+      "topic": "NatSSIPs count-board horizontal standard notation",
+      "stem": "An audit finds different surgical teams writing vertical tallies, initials and unrelated notes inside the running count totals. What change best supports safe reconciliation?",
+      "opts": [
+        "Use the same visible, legible horizontal count notation throughout the organization",
+        "Let each team invent a private tally code",
+        "Erase counted-out entries before completing the procedure",
+        "Move the entire count record outside the operating room"
+      ],
+      "rationales": [
+        "A standard, legible horizontal tally makes the current and removed totals easy for both staff to understand. Unrelated markings in the running total increase error risk.",
+        "Private codes make handover and checking harder.",
+        "Removing entries obscures the record rather than reconciling it.",
+        "The board must be readily visible to staff while they work."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-016",
+      "d": "E",
+      "topic": "NatSSIPs non-radiopaque green gauze airway restriction",
+      "stem": "Which item should not be used to steady an airway tube in the mouth under the NatSSIPs standard?",
+      "opts": [
+        "Green gauze without a radiopaque marker",
+        "A purpose-designed soft-band tube tie",
+        "An appropriate commercial airway tube holder",
+        "A suitable securing device selected by the anaesthesia team"
+      ],
+      "rationales": [
+        "Green gauze lacks the radiopaque strip needed for reliable X-ray detection and can be left in the mouth. The standard advises against using it to stabilize an airway.",
+        "A purpose-designed tie is intended for securing the tube and avoids loose gauze near the mouth.",
+        "An appropriate holder is designed for this task.",
+        "An approved securing device chosen for that tube and patient is not the prohibited loose gauze."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-033",
+      "d": "D",
+      "topic": "NatSSIPs proportionate count documentation after small puncture",
+      "stem": "A radiologist completes a needle-based procedure through a tiny puncture outside theatre, with no swabs placed in a cavity. The local risk assessment supports an abbreviated count; the devices are intact and the wire removed. How should this be documented?",
+      "opts": [
+        "Record completed integrity and wire checks in the patient notes; a separate count board is not required for this proportionate process",
+        "No documentation is needed because there was no surgical wound",
+        "Record only the number of external gauze dressings",
+        "Require a full cavity-surgery count board even when the agreed risk assessment supports abbreviated counting"
+      ],
+      "rationales": [
+        "Proportionate checks focus on retained wires and instrument parts when an opening is too small to retain other objects. The checks still need a patient record.",
+        "A small puncture does not eliminate the risk of retained device components.",
+        "External dressings do not verify removal of wire and equipment integrity.",
+        "A full board is not mandatory for this specified low-retention-risk process; larger cavities require fuller counting."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-039",
+      "d": "D",
+      "topic": "AORN critical water final rinse and trend",
+      "stem": "The sterile processing team finds repeated mineral residue after washing a complex surgical instrument. Which water-quality action aligns with the updated AORN instrument cleaning recommendation?",
+      "opts": [
+        "Use critical water for the final rinse and monitor water-quality measurements over time",
+        "Use tap water for the final rinse and stop testing if the instrument looks clean",
+        "Add disinfectant to the final rinse without consulting the device instructions",
+        "Rely only on the sterilizer cycle indicator to judge cleaning-water quality"
+      ],
+      "rationales": [
+        "Critical water is treated to reduce contaminants. Monitoring results over time helps detect deteriorating water quality before residue and equipment damage occur.",
+        "Visual inspection alone cannot establish whether water meets the required quality.",
+        "Unauthorized chemicals can damage devices or leave residue and do not replace water-quality control.",
+        "The sterilizer indicator checks the sterilization process, not the cleanliness of rinse water."
+      ],
+      "src": "https://www.aorn.org/article/key-takeaways-3-new-instrument-cleaning-guideline-updates-to-improve-sterilization-safety"
+    },
+    {
+      "id": "PERI-M04-20261227-040",
+      "d": "M",
+      "topic": "AORN dried soil delayed cleaning device-specific instructions",
+      "stem": "A loaned surgical instrument arrives late for reprocessing with visible soil that has dried in a joint. What should the nurse arrange before sterilization?",
+      "opts": [
+        "Follow the manufacturer’s validated delayed-cleaning method for that instrument and verify cleaning",
+        "Use the normal quick rinse because sterilization removes all dried material",
+        "Scrape with any available sharp metal tool",
+        "Skip cleaning and increase sterilization exposure time"
+      ],
+      "rationales": [
+        "Dried soil is harder to remove and may shield microorganisms. The manufacturer’s validated instructions specify how to deal with delayed cleaning and protect the device.",
+        "A brief rinse may leave dried contamination in the joint.",
+        "An improvised sharp tool could damage the instrument surface.",
+        "Sterilization is not a replacement for effective cleaning."
+      ],
+      "src": "https://www.aorn.org/article/key-takeaways-3-new-instrument-cleaning-guideline-updates-to-improve-sterilization-safety"
+    },
+    {
+      "id": "PERI-M04-20261227-054",
+      "d": "E",
+      "topic": "BYFAVO severe dextran hypersensitivity contraindication",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f",
+      "stem": "An adult booked for short procedural sedation reports a documented severe allergic reaction to dextran 40. What should the nurse flag if remimazolam (BYFAVO) is prescribed?",
+      "opts": [
+        "The product is contraindicated in this patient",
+        "Only the timing of fasting needs changing",
+        "Use a higher first dose to overcome the allergy",
+        "The allergy is relevant only to oral medications"
+      ],
+      "rationales": [
+        "BYFAVO contains dextran 40 and its label contraindicates use after severe hypersensitivity to this ingredient or its products. Notify the sedation team before administration.",
+        "Fasting may matter independently but does not remove the contraindication.",
+        "Increasing a dose cannot prevent an allergic reaction and may add harm.",
+        "An intravenously administered ingredient can cause a serious allergy."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-055",
+      "d": "M",
+      "topic": "BYFAVO minimum interval between supplemental doses",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f",
+      "stem": "An adult receives a supplemental dose of IV remimazolam for procedural sedation. Another is requested 45 seconds later because the patient remains responsive. What should the nurse clarify under this product’s dosing guidance?",
+      "opts": [
+        "Wait until at least two minutes have elapsed before any further supplemental dose",
+        "Give repeated supplemental doses every 15 seconds",
+        "Wait exactly 30 minutes after every supplemental dose",
+        "Give the next supplemental dose immediately as a rapid bolus regardless of response"
+      ],
+      "rationales": [
+        "The label requires at least two minutes between supplemental doses; effect develops over time and premature dosing can increase sedation and cardiorespiratory risks.",
+        "The stated 15 seconds is the injection duration of a maintenance dose, not an interval between doses.",
+        "Thirty minutes describes the labeled procedure duration, not a mandatory dose interval.",
+        "Immediate dosing ignores the minimum interval and individual response."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-056",
+      "d": "E",
+      "topic": "BYFAVO labeled short adult procedural sedation indication",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f",
+      "stem": "For which situation is BYFAVO specifically labeled in its US prescribing information?",
+      "opts": [
+        "Induction and maintenance of procedural sedation in an adult having a procedure lasting no more than 30 minutes",
+        "Daily treatment of chronic insomnia at home",
+        "Long-term continuous intensive care sedation without a procedure",
+        "Routine oral premedication in a child"
+      ],
+      "rationales": [
+        "The drug label defines the adult short-procedure indication. It is an intravenous benzodiazepine administered under appropriate procedural monitoring.",
+        "The product is not a home insomnia treatment.",
+        "Long-term intensive care sedation is not the stated indication.",
+        "Its labeling describes adult intravenous use, not routine oral pediatric premedication."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-058",
+      "d": "E",
+      "topic": "MHAUS access window dantrolene after treatment decision",
+      "src": "https://www.mhaus.org/faqs/how-quickly-must-dantrolene-be-accessible/",
+      "stem": "A theatre safety exercise checks emergency access to dantrolene where triggering anaesthetics are used. According to the MHAUS recommendation, how quickly should it be available after deciding to treat malignant hyperthermia?",
+      "opts": [
+        "Within 10 minutes",
+        "Within 45 minutes",
+        "By the end of the surgery",
+        "Within 24 hours"
+      ],
+      "rationales": [
+        "Malignant hyperthermia can progress very quickly. MHAUS recommends availability within ten minutes of the decision to treat at every anaesthetizing location.",
+        "Forty-five minutes is too long in this emergency.",
+        "The patient cannot safely wait until the operation is over.",
+        "A day-long delay is incompatible with emergency treatment."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-064",
+      "d": "E",
+      "topic": "NatSSIPs swab bundle tag accounting",
+      "stem": "In a theatre using NatSSIPs standard swab bundles of five, what additional small item should be included in the count?",
+      "opts": [
+        "The red bundling tag",
+        "A sterile tray’s external shipping label",
+        "The patient’s printed admission wristband",
+        "The disposable wrapper kept outside the procedural field"
+      ],
+      "rationales": [
+        "The red tag is a small item associated with the swab bundle. Counting it helps ensure it is not unintentionally retained in the procedural field.",
+        "The outer shipping label is not the swab-bundle tag.",
+        "The identity wristband is not part of the surgical swab inventory.",
+        "A wrapper kept outside the field is not the specified tag."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-078",
+      "d": "E",
+      "topic": "AORN cooling water-source device under protective equipment",
+      "stem": "A sterile processing nurse wears an approved water-containing personal cooling device under protective clothing. Where should staff check the suitable water type and cleaning frequency?",
+      "opts": [
+        "The cooling device manufacturer’s instructions for use",
+        "The theatre case schedule",
+        "The patient’s medication chart",
+        "The sterilizer load sticker"
+      ],
+      "rationales": [
+        "The cooling device instructions specify water requirements, replacement, cleaning and disinfection. Following them reduces contamination and equipment-related risk.",
+        "The operating list does not give equipment-care instructions.",
+        "The patient medication list has no relevant information about this device.",
+        "A sterilizer sticker describes a load, not cooling-device maintenance."
+      ],
+      "src": "https://www.aorn.org/article/key-takeaways-3-new-instrument-cleaning-guideline-updates-to-improve-sterilization-safety"
+    },
+    {
+      "id": "PERI-M04-20261227-079",
+      "d": "M",
+      "topic": "NatSSIPs swab dry-weight measurement prior to blood loss estimation",
+      "stem": "A theatre team estimates blood loss by weighing blood-soaked swabs. What measurement must be known to avoid counting the material itself as blood loss?",
+      "opts": [
+        "The dry weight of the swabs and packs",
+        "Only the weight of the empty operating table",
+        "The patient’s weight from the previous visit",
+        "Only the dry weight of the surgeon’s gloves"
+      ],
+      "rationales": [
+        "Subtracting the original dry weight helps estimate the weight attributable to fluid on a swab; other fluids must also be considered when estimating blood loss.",
+        "Operating table weight is unrelated to fluid held by the swab.",
+        "Body weight is not the material baseline for weighed swabs.",
+        "Glove weight does not represent the dry swab or pack weight."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-090",
+      "d": "E",
+      "topic": "AORN cleaning verification manufacturer-defined test sites",
+      "stem": "When checking cleaning effectiveness of a complex surgical device with a protein test, which location selection is most appropriate?",
+      "opts": [
+        "The hard-to-clean sites specified in its manufacturer’s instructions, such as a lumen or joint",
+        "Only the largest smooth outer surface because it is easy to reach",
+        "Only the packaging label",
+        "Any two surfaces selected solely by their color"
+      ],
+      "rationales": [
+        "Manufacturer-specified sites identify areas where residues may remain, such as lumens, crevices and articulations. Testing only an easy surface may miss contamination.",
+        "A smooth outer surface may not represent difficult internal areas.",
+        "Packaging is not the part of the instrument being assessed.",
+        "Surface color is not a validated basis for choosing test locations."
+      ],
+      "src": "https://www.aorn.org/article/key-takeaways-3-new-instrument-cleaning-guideline-updates-to-improve-sterilization-safety"
+    },
+    {
+      "id": "PERI-M04-20261227-091",
+      "d": "D",
+      "topic": "BYFAVO ASA III supplemental dose volume calculation",
+      "stem": "An adult with ASA physical status III has been prescribed a supplemental 1.25 mg dose of BYFAVO. The correctly reconstituted vial has a concentration of 2.5 mg/mL. Which volume should the nurse independently verify before administration?",
+      "opts": [
+        "0.5 mL",
+        "1 mL",
+        "2.5 mL",
+        "5 mL"
+      ],
+      "rationales": [
+        "Volume is dose divided by concentration: 1.25 mg ÷ 2.5 mg/mL = 0.5 mL. Check the prescription and product label before giving a dose.",
+        "One millilitre contains 2.5 mg, twice the prescribed dose.",
+        "Two and a half millilitres contains 6.25 mg, considerably more than ordered.",
+        "Five millilitres contains 12.5 mg, ten times the order."
+      ],
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f"
+    },
+    {
+      "id": "PERI-M04-20261227-095",
+      "d": "E",
+      "topic": "CPOC elective OSA preparation CPAP duration",
+      "stem": "An adult with obstructive sleep apnoea has a planned operation and a newly prescribed CPAP machine. According to the 2025 CPOC guide, what duration of CPAP therapy should the team aim for before the planned surgery when feasible?",
+      "opts": [
+        "Four to six weeks",
+        "Four to six hours",
+        "Only the morning of surgery",
+        "After surgery only"
+      ],
+      "rationales": [
+        "The guide suggests aiming for four to six weeks of CPAP treatment before a planned operation to help optimize breathing and reduce perioperative risk. The team individualizes the schedule.",
+        "Several hours is much shorter than the elective preparation target.",
+        "Starting on the morning of the procedure does not provide the stated period of optimization.",
+        "Postoperative CPAP may still be appropriate, but it does not replace the recommended preoperative preparation where feasible."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2025-03/Sleep-Apnea-Guidance.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-096",
+      "d": "M",
+      "topic": "NatSSIPs intentionally retained item outpatient removal booking",
+      "stem": "A clinically stable patient is going home after a procedure with a deliberately retained surgical item scheduled for outpatient removal. What should the nurse confirm before discharge?",
+      "opts": [
+        "The outpatient appointment for removal is booked and the removal plan is communicated",
+        "The patient will arrange a visit if discomfort develops",
+        "The item is removed from the documentation to prevent confusion",
+        "The next team will be told only if an adverse event is reported"
+      ],
+      "rationales": [
+        "An intentional retained item needs an explicit removal plan. Booking the outpatient appointment before the patient leaves supports reliable follow-up and prevents accidental prolonged retention.",
+        "Symptoms may not develop before the planned removal date.",
+        "Removing documentation conceals a safety-critical fact.",
+        "Waiting for harm defeats planned follow-up."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-098",
+      "d": "M",
+      "topic": "MHAUS contraindicated dantrolene prophylaxis routine nontriggering anesthesia",
+      "stem": "A patient known to be susceptible to malignant hyperthermia has a planned non-triggering anaesthetic, suitable monitoring and immediate access to emergency dantrolene. According to MHAUS, what should the nurse understand about routine dantrolene pretreatment?",
+      "opts": [
+        "It is generally unnecessary when appropriate non-triggering anaesthesia and precautions are used",
+        "It is always mandatory regardless of the anaesthetic technique",
+        "It can replace all temperature and carbon dioxide monitoring",
+        "It makes triggering inhalational anaesthetics safe to administer"
+      ],
+      "rationales": [
+        "MHAUS advises that routine prophylaxis can usually be omitted with non-triggering agents, proper monitoring and available treatment. Dantrolene can cause muscle weakness.",
+        "It is not routinely mandatory under these safeguards.",
+        "The patient still requires appropriate anaesthetic monitoring.",
+        "Pretreatment does not justify exposing a susceptible patient to triggering drugs."
+      ],
+      "src": "https://www.mhaus.org/faqs/should-mhs-patients-be-pretreated/"
+    },
+    {
+      "id": "PERI-M04-20261227-111",
+      "d": "M",
+      "topic": "NatSSIPs preoperative planned implant backup verification",
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf",
+      "stem": "A patient needs a planned implant and the team foresees another implant size may be required if the anatomy differs from imaging. What should the team do during its briefing?",
+      "opts": [
+        "Discuss and check that the foreseeable backup implant sizes are available before starting",
+        "Wait until the original implant has been opened before asking whether backups exist",
+        "Assume all sizes are compatible without checking",
+        "Use any available size so the procedure is not delayed"
+      ],
+      "rationales": [
+        "Checking predictable alternatives before surgery avoids unsafe delays and rushed selections. The team should establish that the needed range is available.",
+        "The team should prepare before the need becomes urgent.",
+        "Compatibility must be verified, not assumed.",
+        "An unsuitable size may cause harm despite saving time."
+      ]
+    }
+  ]
+}
