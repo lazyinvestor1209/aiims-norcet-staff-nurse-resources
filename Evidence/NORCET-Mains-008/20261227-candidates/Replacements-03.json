@@ -1,0 +1,205 @@
+{
+  "status": "provisional replacements for ten conservatively excluded equivalent objectives",
+  "questions": [
+    {
+      "id": "NM08-041",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "ButterflyBVM recall inventory without packaging",
+      "stem": "A nurse checks emergency equipment after a ButterflyBVM product recall. A device no longer has its original packaging and labeling, so the affected lot cannot be identified. Under the FDA notice, how should it be treated?",
+      "opts": [
+        "Assume it is in the affected lots and arrange the specified removal after confirming a replacement is available",
+        "Assume the device is unaffected merely because its label is missing",
+        "Use it until it fails during a patient emergency",
+        "Remove all bag-valve-masks without ensuring another resuscitator is available"
+      ],
+      "rationales": [
+        "The FDA notice directs users to assume devices without packaging or labeling are in affected lots. Secure a replacement before removing affected emergency equipment so patient care areas remain equipped.",
+        "Missing labeling prevents safe lot verification and does not prove that the item is unaffected.",
+        "Waiting until failure puts ventilation at risk.",
+        "Replacement availability is specifically needed before affected emergency devices are removed."
+      ],
+      "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm"
+    },
+    {
+      "id": "NM08-042",
+      "d": "D",
+      "chapter": "Cardiovascular-System",
+      "topic": "Complicated myocarditis prolonged follow-up",
+      "stem": "A patient recovering from complicated acute myocarditis has residual abnormalities despite initial improvement. The patient asks whether specialist review can stop after one normal clinic visit. Under the ESC 2025 guideline, what follow-up principle is appropriate?",
+      "opts": [
+        "Arrange individualized long-term follow-up, for example beyond two years, to detect progression or new complications",
+        "End all follow-up once the acute symptoms improve",
+        "Perform a single baseline electrocardiogram and never investigate residual abnormalities",
+        "Clear unrestricted physical activity solely because the patient is no longer hospitalized"
+      ],
+      "rationales": [
+        "The ESC guideline recommends longer follow-up, for example more than two years, for people with complicated acute myocarditis or residual abnormalities. Subsequent disease progression or complications may develop even after the initial recovery.",
+        "Resolution of acute symptoms is not sufficient to end recommended long-term care in this group.",
+        "A single ECG cannot assess all possible progression or later complications.",
+        "Return to activity requires individualized specialist assessment rather than simply discharge from hospital."
+      ],
+      "src": "https://dam-assets.escardio.org/download/fa1d368e213c11f1aee1ae952a9bd4fa"
+    },
+    {
+      "id": "NM08-045",
+      "d": "M",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "MDR/RR TB suspension decision multidisciplinary patient involvement",
+      "stem": "A patient with drug-resistant tuberculosis has no apparent effective therapy available despite extensive specialist evaluation. The team is considering suspending ineffective drug treatment. What process does WHO advise before such a decision?",
+      "opts": [
+        "Discuss the decision with the patient and all relevant clinical team members and treatment supporters",
+        "One nurse should cancel all therapy independently at the bedside",
+        "Exclude the patient from discussions because the decision concerns public health",
+        "Stop care and infection control as soon as drug therapy is suspended"
+      ],
+      "rationales": [
+        "WHO advises that suspension of drug-resistant TB therapy should be considered only after confirming adherence, appropriate susceptibility-directed treatment and lack of another effective option. The patient and entire relevant care team should be included in the discussion, and care continues.",
+        "Independent cancellation is not within an appropriate coordinated decision pathway.",
+        "The affected person should participate in treatment decisions and goals of care.",
+        "Palliative, supportive and infection-control responsibilities continue despite suspension of ineffective disease-directed therapy."
+      ],
+      "src": "https://tbksp.who.int/en/node/3048"
+    },
+    {
+      "id": "NM08-046",
+      "d": "E",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "CHART chatbot health advice reporting response reproducibility",
+      "stem": "A nurse researcher tests a generative AI chatbot with repeated identical clinical questions and observes variable answers. Under the CHART reporting guidance, what should be described if reproducibility analysis was performed?",
+      "opts": [
+        "Whether the chatbot produced consistent responses or whether variation introduces uncertainty about expected performance",
+        "Report only the most accurate response from each repeated test",
+        "Assume identical prompts guarantee identical responses without reporting the observations",
+        "Hide unpredictable responses because they may reduce the apparent performance score"
+      ],
+      "rationales": [
+        "CHART advises reporting findings from reproducibility analysis when applicable, including consistency or variability in answers. Transparent reporting helps readers understand whether performance may change across repeated queries.",
+        "Selecting only the best response can misrepresent expected performance.",
+        "Repeated identical prompts do not necessarily produce identical generated answers.",
+        "Omitting variable output undermines transparency and the usefulness of the study."
+      ],
+      "src": "https://www.bmj.com/content/390/bmj-2024-083305"
+    },
+    {
+      "id": "NM08-047",
+      "d": "D",
+      "chapter": "Respiratory-System",
+      "topic": "VOCSN ventilator system fault and interruption of ventilation",
+      "stem": "A ventilator-dependent person using an affected VOCSN ventilator experiences a sudden device reboot with a system fault alarm. What specific hazard must the responding nurse anticipate under the FDA December 2026 correction?",
+      "opts": [
+        "Ventilatory support from the affected unit may be interrupted during the reboot; immediately implement the prescribed alternative ventilation and emergency plan",
+        "A reboot automatically guarantees uninterrupted prescribed breaths",
+        "A system fault alarm can be ignored if the device display restarts",
+        "The patient should remain without ventilation until biomedical staff arrive"
+      ],
+      "rationales": [
+        "FDA warns that reboot of an affected VOCSN unit can interrupt ventilation. A patient unable to breathe adequately without support is particularly vulnerable; promptly apply the planned alternative support and emergency response rather than relying on the rebooting unit.",
+        "The correction identifies potential interruption, not guaranteed continuous support.",
+        "A fault alarm with therapy interruption requires immediate patient assessment and action.",
+        "Waiting without ensuring ventilatory support can cause severe harm in a ventilator-dependent patient."
+      ],
+      "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/ventilator-correction-react-health-updates-use-instructions-inspection-procedures-vocsn-ventilators"
+    },
+    {
+      "id": "NM08-048",
+      "d": "M",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Kindosys genetic test before dosing for primary PDCD",
+      "stem": "A child with primary pyruvate dehydrogenase complex deficiency is being evaluated for approved sodium dichloroacetate treatment (Kindosys). According to the FDA December 2026 approval information, which assessment is specifically recommended before therapy because it affects dose selection?",
+      "opts": [
+        "Genetic testing to determine how the patient's body processes the medicine",
+        "A routine chest X-ray to estimate the patient's drug metabolism",
+        "A visual acuity test as the only indicator of appropriate dose",
+        "No pretreatment assessment because the dose is identical for every child"
+      ],
+      "rationales": [
+        "FDA states that patients should undergo genetic testing before starting Kindosys because individual drug processing affects the dose. The treating specialist uses the test and approved prescribing instructions to select and monitor treatment.",
+        "Chest imaging may be clinically useful for other reasons but does not determine the relevant drug metabolism.",
+        "Vision testing alone cannot guide the genetically influenced dosing decision.",
+        "The approval information explicitly identifies variability in drug processing and the need for testing."
+      ],
+      "src": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
+    },
+    {
+      "id": "NM08-052",
+      "d": "M",
+      "chapter": "Respiratory-System",
+      "topic": "Arformoterol unopened room-temperature storage six-week limit",
+      "stem": "A person using prescribed arformoterol inhalation solution has unopened foil pouches stored at 20–25°C. The printed expiration date is still several months away. According to the label, when should the room-temperature stock be discarded if unused?",
+      "opts": [
+        "After six weeks at room temperature or the labeled expiration date, whichever comes first",
+        "Only after the printed expiration date regardless of room-temperature duration",
+        "After six months because the pouch is unopened",
+        "Never, provided the medicine is placed back in a refrigerator before use"
+      ],
+      "rationales": [
+        "The arformoterol label permits unopened foil pouches at the stated room temperature for a maximum of six weeks, with disposal earlier if the printed expiration date occurs first. Record the storage period accurately.",
+        "A printed expiration date does not override the shorter approved storage period.",
+        "Six months exceeds the labeled room-temperature interval.",
+        "Returning stock to refrigeration does not justify disregarding the elapsed room-temperature storage limit."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc1e77b8-de28-498f-8aa4-6ee0fbd4a2e1"
+    },
+    {
+      "id": "NM08-054",
+      "d": "D",
+      "chapter": "Gastrointestinal-System",
+      "topic": "AGA IBD acute C difficile concurrent immunosuppressive therapy",
+      "stem": "A patient with inflammatory bowel disease develops acute C. difficile infection and begins appropriate treatment. A general ward plan proposes stopping every ongoing IBD immunosuppressive treatment automatically, despite no separate contraindication. What principle does the 2026 AGA guidance describe?",
+      "opts": [
+        "Concurrent treatment of inflammatory bowel disease is important; necessary immunosuppressive therapy should be reviewed and continued as appropriate under specialist care",
+        "All biologics and other immunosuppressive medicines must be stopped in every such case",
+        "Treat only the bowel inflammation and ignore the confirmed infection",
+        "Discontinue prescribed C. difficile treatment once immunosuppressive treatment resumes"
+      ],
+      "rationales": [
+        "The AGA expert review emphasizes treating IBD concurrently with acute C. difficile infection and continuing required IBD therapies under appropriate clinical assessment. The nurse should coordinate with specialists because individual severity and risks can affect decisions.",
+        "Automatic discontinuation of every IBD therapy is not the cited recommendation and may allow disease deterioration.",
+        "The infection also requires appropriate treatment and monitoring.",
+        "Treating both conditions concurrently means maintaining indicated CDI therapy, not replacing one treatment with the other."
+      ],
+      "src": "https://pubmed.ncbi.nlm.nih.gov/42138670/"
+    },
+    {
+      "id": "NM08-055",
+      "d": "M",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "ButterflyBVM bellows leak during resuscitation immediate substitution",
+      "stem": "During bag-mask support with an affected ButterflyBVM unit authorized for correction, chest rise becomes poor. The team finds a hole in the rear bellows. Under the FDA product correction, what action is indicated?",
+      "opts": [
+        "Switch immediately to the available backup bag-valve-mask and quarantine the defective unit after patient safety is secured",
+        "Continue squeezing the leaking bag harder as the definitive response",
+        "Cover the opening with tape and use the device for the rest of the resuscitation",
+        "Stop ventilation while waiting for a replacement delivery"
+      ],
+      "rationales": [
+        "The FDA notice directs users to change immediately to a backup BVM if a bellows hole is identified during use. The defective device should be marked and quarantined following the recall procedure once safe ventilation is maintained.",
+        "Increasing squeezing does not correct a leak or guarantee intended tidal volume.",
+        "Improvised repair of a patient ventilation device is not an approved response.",
+        "A patient requiring ventilation needs a functioning alternative promptly rather than an unsafe delay."
+      ],
+      "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm"
+    },
+    {
+      "id": "NM08-059",
+      "d": "D",
+      "chapter": "Pharmacology",
+      "topic": "INQOVI interaction with cytidine deaminase substrates",
+      "stem": "An adult prescribed decitabine/cedazuridine (INQOVI) is starting another medicine that is metabolized by cytidine deaminase. What interaction principle does the US INQOVI label specify?",
+      "opts": [
+        "Avoid coadministration because the metabolic interaction can alter exposure to the other medicine",
+        "Coadminister without review because cytidine deaminase is unrelated to drug metabolism",
+        "Increase every cytidine deaminase substrate dose automatically",
+        "Treat the medicines as compatible whenever both are oral tablets"
+      ],
+      "rationales": [
+        "The label specifies avoiding coadministration with drugs metabolized by cytidine deaminase. Cedazuridine inhibits that enzyme; the prescribing team must review relevant concurrent medicines to prevent unexpected exposure changes.",
+        "Cytidine deaminase participates in metabolism of certain drugs, and its inhibition is important in this product.",
+        "A dose increase without a validated regimen could increase toxicity rather than address the interaction.",
+        "An oral dosage form does not establish compatibility of drug metabolism."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=91a0f80b-f865-4d06-a40d-4d148d99ee71&type=display"
+    }
+  ]
+}
