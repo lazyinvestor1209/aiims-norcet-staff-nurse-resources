@@ -982,7 +982,11 @@ try:
             theme_picker.select_option(preset)
             expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
             expect(page.locator("html")).to_have_attribute("data-theme",scheme)
-            assert page.evaluate("getComputedStyle(document.documentElement).backgroundColor")==bg
+            # Wait for the computed style to settle after the native change event.
+            try:
+                page.wait_for_function("(bg)=>getComputedStyle(document.documentElement).backgroundColor===bg",arg=bg,timeout=3000)
+            finally:
+                assert page.evaluate("getComputedStyle(document.documentElement).backgroundColor")==bg, (preset,bg,page.evaluate("getComputedStyle(document.documentElement).backgroundColor"),page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()"))
         theme_picker.select_option("sky")
         expect(page.locator("html")).to_have_attribute("data-theme","light")
         hrefs = cards.evaluate_all("(items) => items.map(a => a.href)")
