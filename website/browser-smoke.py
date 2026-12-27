@@ -664,13 +664,15 @@ def verify_mission_goal(page, inventory):
     assert 0<=distinct<=scoreable<=active
     assert goal["remainingQuestions"]==max(0,48000-distinct)
     assert abs(goal["completionPercent"]-distinct*100/48000)<=0.0050001
-    section=page.locator("#mission-goal")
-    expect(section).to_have_count(1)
-    expect(section).to_be_visible()
-    expected_text=page.evaluate("(g)=>[g.distinctStems,g.targetQuestions,g.completionPercent,g.remainingQuestions].map(n=>n.toLocaleString('en-IN'))",goal)
-    expect(section.locator("p")).to_have_text(f"{expected_text[0]} / {expected_text[1]} distinct scoreable stems · {expected_text[2]}% · {expected_text[3]} remaining")
-    meter=section.locator("progress")
-    assert meter.evaluate("e=>[e.max,e.value]")==[48000,min(distinct,48000)]
+    # Publication mission is internal inventory, not personal study progress.
+    expect(page.locator("#mission-goal")).to_have_count(0)
+    expect(page.locator("#metrics-status")).to_be_hidden()
+    streak=page.locator("#metrics .metrics-streak")
+    expect(streak).to_be_visible()
+    expect(streak.locator(".streak-day")).to_have_count(7)
+    expect(streak.locator(".streak-check-in")).to_have_count(0)
+    expect(streak.locator(".streak-stat")).to_have_count(2)
+    expect(page.locator("#metrics-totals [data-category=videos] [data-pending-videos]")).to_have_text("Unwatched videos →")
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
     # Metrics reports the same full-vs-mini split as the chapter Library, both
     # inside the selected chapter and across the whole catalog.
