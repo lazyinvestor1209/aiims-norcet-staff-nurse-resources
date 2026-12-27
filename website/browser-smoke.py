@@ -632,6 +632,31 @@ def verify_master_series(page, inventory):
     assert profile["sectionQuestions"]==40 and profile["sectionMinutes"]==45 and abs(profile["penalty"]-1/3)<1e-9
     ctx=page.context.browser.new_context(viewport=page.viewport_size, is_mobile=page.viewport_size["width"]<600, has_touch=page.viewport_size["width"]<600)
     try:
+        if len(records)>=8:
+            # Use an isolated mock catalog only; no attempt is started. IST Monday
+            # rollover and midweek publication may not silently change the featured paper.
+            from datetime import datetime, timezone
+            week_page=ctx.new_page()
+            try:
+                initial=list(records[:8])
+                added=dict(initial[-1], path="Mock-Tests/NORCET-Mains-Test-Series-009-160.md", title="Synthetic test only")
+                payload=dict(inventory)
+                payload["masterSeries"]=dict(masters, records=initial)
+                week_page.route("**/study-metrics.json", lambda route: route.fulfill(json=payload))
+                week_page.clock.set_fixed_time(datetime(2026,12,27,18,29,59,tzinfo=timezone.utc))
+                week_page.goto(base+"master-series.html")
+                featured=week_page.locator(".weekly-card-grid [data-paper]")
+                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-005-160.md")
+                week_page.clock.set_fixed_time(datetime(2026,12,27,18,30,0,tzinfo=timezone.utc))
+                week_page.reload(wait_until="domcontentloaded")
+                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-006-160.md")
+                payload["masterSeries"]=dict(masters,records=initial+[added])
+                week_page.clock.set_fixed_time(datetime(2026,12,30,12,0,0,tzinfo=timezone.utc))
+                week_page.reload(wait_until="domcontentloaded")
+                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-006-160.md")
+                expect(week_page.locator("#catalog [data-paper]")).to_have_count(9)
+            finally:
+                week_page.close()
         exam=ctx.new_page()
         exam.goto(base+"?library=1", wait_until="domcontentloaded")
         entry=exam.locator("#master-series-entry")

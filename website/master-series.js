@@ -72,7 +72,10 @@
  function featuredWeek(records){
   if(!records.length)return null;
   const now=new Date(Date.now()+330*60000),day=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()),monday=day-((new Date(day).getUTCDay()+6)%7)*86400000;
-  const sorted=[...records].sort((a,b)=>a.path.localeCompare(b.path)),week=Math.floor(monday/604800000);
+  // Fixed initial Mains rotation (001–008). Expand this pool only by an explicit
+  // new weekly schedule; adding another approved paper must not change this week's selection.
+  const pool=records.filter(r=>/^Mock-Tests\/NORCET-Mains-Test-Series-00[1-8]-160\.md$/.test(r.path));
+  const sorted=[...(pool.length?pool:records)].sort((a,b)=>a.path.localeCompare(b.path)),week=Math.floor(monday/604800000);
   const date=ms=>new Date(ms).toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'UTC'});
   return {paper:sorted[((week%sorted.length)+sorted.length)%sorted.length],range:date(monday)+' – '+date(monday+6*86400000)};
  }
