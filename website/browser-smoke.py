@@ -682,7 +682,7 @@ def verify_master_series(page, inventory):
             expect(more.locator(".nav-more-links")).to_be_hidden()
         start=card.get_by_role("button",name="Start new test")
         assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
-        assert start.evaluate("e=>getComputedStyle(e,'::before').top")=="3px"
+        assert start.evaluate("e=>{const s=getComputedStyle(e,'::before');return [s.top,s.bottom]}")==["6px","6px"]
         assert exam.locator(".series-overview").evaluate("e=>getComputedStyle(e).backgroundColor")==card.evaluate("e=>getComputedStyle(e).backgroundColor")
         theme_picker=exam.locator("#theme-slot .theme-preset-trigger")
         theme_menu=exam.locator("#theme-slot .theme-preset-menu")
