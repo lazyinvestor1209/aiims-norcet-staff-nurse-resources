@@ -4,28 +4,28 @@
 
 ### Q1. A peripheral IV site becomes swollen, cool and pale during infusion of a nonvesicant fluid. Which complication is most likely?
 
-**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · **[🟣 AIIMS Bhatinda Nursing Officer 29 September 2019 — related tested concept only](https://testbook.com/question-answer/which-assessment-finding-would-lead-the-nurse-to-s--61766870613e4705166811dc)**
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · **🟣 AIIMS Bhatinda Nursing Officer 29 September 2019 — related tested concept only**
 
 - **A.** Infiltration
 - **B.** Phlebitis with classic warmth and erythema
 - **C.** Air embolism proven by local swelling
 - **D.** Normal venous filling
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Infiltration**
 
 <!-- job5-rationale -->
-Nonvesicant IV fluid vein se surrounding tissue mein leak ho toh infiltration kehte hain. Infusion stop karo, solution identify karo, site aur distal circulation assess karo aur catheter management protocol follow karo.
+Infiltration occurs when a nonvesicant IV fluid leaks from the vein into surrounding tissue. Cool, pale swelling suggests this complication. Stop the infusion, identify the solution, assess the site and distal circulation and manage the cannula according to the infiltration protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Cool pale swelling aur flow change nonvesicant infiltration ke typical cues hain.
-- **B:** Phlebitis vein inflammation hai, usually warm, red aur tender site hoti hai.
-- **C:** Air embolism systemic respiratory/circulatory emergency ho sakti hai, local swelling alone proof nahi.
-- **D:** New swelling normal venous filling nahi hai.
+- **A:** Cool pale swelling at a nonvesicant infusion site supports infiltration.
+- **B:** Phlebitis more commonly causes warmth, redness and tenderness along the vein.
+- **C:** Air embolism may cause acute systemic symptoms; local swelling alone does not establish it.
+- **D:** New swelling and coolness are not normal venous filling.
 
-**Exam clue:** Cool pale swelling = suspect infiltration.
+**Exam clue:** Cool swelling during nonvesicant infusion suggests infiltration.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-1-principles-of-intravenous-therapy)
 
@@ -45,21 +45,21 @@ Nonvesicant IV fluid vein se surrounding tissue mein leak ho toh infiltration ke
 - **C.** Massage the area vigorously
 - **D.** Stop the infusion and follow the drug-specific extravasation protocol, leaving access in place initially if directed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Stop the infusion and follow the drug-specific extravasation protocol, leaving access in place initially if directed**
 
 <!-- job5-rationale -->
-Vesicant tissue necrosis ya blistering cause kar sakta hai. Infusion immediately stop karo, assistance lo, flush mat karo aur agent-specific protocol ke according access initially retain karo for aspiration or indicated treatment. Compress aur antidote drug-specific hain.
+Extravasation of a vesicant can damage surrounding tissue. Stop administration immediately, do not flush the line, and follow the drug-specific extravasation procedure. The access may need to remain temporarily for aspiration or specific treatment as directed, with prompt escalation.
 
 **Option-by-option reasoning**
 
-- **A:** Flushing residual vesicant ko tissue mein push kar sakti hai.
-- **B:** Lower rate par bhi ongoing exposure injury badha sakta hai.
-- **C:** Vigorous massage drug spread aur injury worsen kar sakti hai.
-- **D:** Stop delivery and activate drug-specific protocol correct priority hai.
+- **A:** Forceful flushing may spread the vesicant further into tissue.
+- **B:** Slowing the infusion continues exposure of tissue to the harmful drug.
+- **C:** Vigorous massage may spread the substance or worsen injury.
+- **D:** Stopping and following the agent-specific protocol helps limit tissue damage.
 
-**Exam clue:** Stop, seek help, no flush, retain access initially as directed.
+**Exam clue:** Suspected vesicant extravasation: stop, do not flush, obtain specific instructions.
 
 [Clinical reference](https://www.eviq.org.au/clinical-resources/extravasation/4156-extravasation-management-clinical-procedure)
 
@@ -72,28 +72,28 @@ Vesicant tissue necrosis ya blistering cause kar sakta hai. Infusion immediately
 
 ### Q3. Which finding is characteristic of peripheral IV phlebitis?
 
-**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · **[🟣 ESIC Staff Nurse 26 February 2019 Shift III — related tested concept only](https://testbook.com/question-answer/patient-complains-of-pain-and-has-redness-with-swe--619ce31a248341eb1e6ab242)**
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · **🟣 ESIC Staff Nurse 26 February 2019 Shift III — related tested concept only**
 
 - **A.** An intact site without symptoms
 - **B.** A normal oral temperature alone
 - **C.** Pain, warmth and erythema along the vein
 - **D.** Painless cool swelling as the classic inflammatory finding
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Pain, warmth and erythema along the vein**
 
 <!-- job5-rationale -->
-Mechanical, chemical ya infectious irritation vein wall inflammation cause kar sakti hai. Tenderness, warmth, erythema aur palpable cord assess karo. Affected peripheral line ka use stop karke removal aur review policy follow karo.
+Phlebitis is inflammation of a vein and can occur from mechanical irritation, chemical irritation or infection. Typical findings include pain, warmth and redness along the vein. Stop use of the affected site when indicated, assess and follow the approved management procedure.
 
 **Option-by-option reasoning**
 
-- **A:** Asymptomatic intact site phlebitis ka evidence nahi.
-- **B:** Normal temperature local inflammation exclude nahi karti.
-- **C:** Pain, warmth aur redness along vein characteristic hain.
-- **D:** Cool painless swelling infiltration suggest karti hai.
+- **A:** An intact asymptomatic site does not demonstrate vein inflammation.
+- **B:** Normal temperature does not exclude localized phlebitis.
+- **C:** Pain, warmth and erythema are characteristic inflammatory findings.
+- **D:** Cool painless swelling is more consistent with infiltration than classic phlebitis.
 
-**Exam clue:** Phlebitis may occur without fever.
+**Exam clue:** Phlebitis is generally warm, red and tender.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -113,21 +113,21 @@ Mechanical, chemical ya infectious irritation vein wall inflammation cause kar s
 - **C.** Apply maximum syringe pressure until resistance disappears
 - **D.** Increase the pump pressure limit without assessment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Stop and assess for obstruction, position and infiltration according to protocol**
 
 <!-- job5-rationale -->
-Resistance kink, closed clamp, catheter displacement ya occlusion ka clue ho sakti hai. Flush stop karo, tubing aur site assess karo, patency establish na ho toh line use mat karo.
+Unexpected resistance may reflect a kink, closed clamp, displacement, infiltration or catheter obstruction. Stop the flush and evaluate the system and patient according to device protocol. Forceful flushing or blindly manipulating the line can cause serious complications.
 
 **Option-by-option reasoning**
 
-- **A:** Sharp object catheter puncture ya break kar sakta hai.
-- **B:** Assessment of obstruction and site before further use correct hai.
-- **C:** Forceful flush tissue injury ya catheter damage kar sakta hai.
-- **D:** Pump pressure limit badalne se underlying obstruction solve nahi hoti.
+- **A:** A sharp instrument may damage the catheter and create contamination.
+- **B:** Stopping and assessing possible obstruction or infiltration prevents further harm.
+- **C:** Excessive pressure can damage the line or dislodge material.
+- **D:** Increasing pressure without assessment could worsen leakage or other complications.
 
-**Exam clue:** Never force a resistant flush.
+**Exam clue:** Never force a resistant IV flush.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion)
 
@@ -147,21 +147,21 @@ Resistance kink, closed clamp, catheter displacement ya occlusion ka clue ho sak
 - **C.** Tap water
 - **D.** Oral glucose syrup
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Sterile 0.9% sodium chloride**
 
 <!-- job5-rationale -->
-Sterile normal saline suitable compatible peripheral access ke routine flushing mein common hai. Volume, technique aur frequency device, drug compatibility, fluid restriction aur policy ke according choose karo.
+Sterile 0.9% sodium chloride is commonly used to flush compatible peripheral IV access when permitted under the medication, device and local protocol. Verify the suitable solution, volume and technique because compatibility and patient needs can differ.
 
 **Option-by-option reasoning**
 
-- **A:** Undiluted antiseptic IV injection ke liye appropriate nahi.
-- **B:** Sterile 0.9% NaCl compatible routine flush ka correct choice hai.
-- **C:** Tap water sterile parenteral preparation nahi hai.
-- **D:** Oral syrup parenteral administration ke liye nahi hai.
+- **A:** Undiluted antiseptic is not an approved routine intravascular flush.
+- **B:** Sterile 0.9% sodium chloride is a common compatible flush solution.
+- **C:** Tap water is not suitable for intravascular administration.
+- **D:** Oral glucose syrup is not an injectable sterile preparation.
 
-**Exam clue:** Use approved sterile compatible flush.
+**Exam clue:** Routine compatible IV flush commonly uses sterile normal saline.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion)
 
@@ -181,21 +181,21 @@ Sterile normal saline suitable compatible peripheral access ke routine flushing 
 - **C.** Ignore the dressing if fluid is still infusing
 - **D.** Cover it with a used towel
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Assess the site and replace the dressing aseptically according to protocol**
 
 <!-- job5-rationale -->
-Loose damp dressing barrier aur securement compromise karti hai. Hand hygiene ke baad site inspect karo aur aseptic technique se indicated sterile dressing replace karo. Infection/dislodgement signs par escalate karo.
+A damp or loose dressing may no longer protect the catheter site effectively and can allow contamination or movement. Inspect the site for leakage, inflammation or displacement, replace the compromised dressing aseptically and review line function.
 
 **Option-by-option reasoning**
 
-- **A:** Assessment and aseptic replacement barrier restore karte hain.
-- **B:** Indefinite reinforcement moisture aur infection signs hide kar sakti hai.
-- **C:** Normal fluid flow site safety prove nahi karta.
-- **D:** Used towel contamination introduce kar sakta hai.
+- **A:** Assessing and replacing the dressing maintains protection and identifies possible complications.
+- **B:** Adding reinforcement indefinitely can hide contamination or leakage.
+- **C:** Ongoing infusion does not establish that the compromised dressing is safe.
+- **D:** A used towel can contaminate the catheter site.
 
-**Exam clue:** Damp, loose or soiled dressing replace karo.
+**Exam clue:** Replace compromised dressings promptly using aseptic technique.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -215,21 +215,21 @@ Loose damp dressing barrier aur securement compromise karti hai. Hand hygiene ke
 - **C.** Skip cleaning if the previous nurse used it recently
 - **D.** Disinfect the connector using the approved method and allow appropriate drying
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Disinfect the connector using the approved method and allow appropriate drying**
 
 <!-- job5-rationale -->
-Connector surface organisms carry kar sakta hai. Hand hygiene, approved antiseptic friction/contact time aur adequate drying before aseptic access follow karo. Product-specific instructions important hain.
+A needleless connector leads into the vascular catheter and can introduce microorganisms directly into the line if contaminated. Use the approved antiseptic and specified contact and drying technique before access, after hand hygiene and with suitable sterile equipment.
 
 **Option-by-option reasoning**
 
-- **A:** Bare fingers critical surface contaminate kar sakti hain.
-- **B:** Tap water validated antisepsis nahi hai.
-- **C:** Previous use current cleanliness prove nahi karta.
-- **D:** Approved disinfection aur drying bloodstream infection risk reduce karte hain.
+- **A:** Touching the opening can transfer organisms to a key part.
+- **B:** Tap water does not provide the required connector antisepsis.
+- **C:** Each new access requires the indicated disinfection procedure.
+- **D:** Approved disinfection and drying reduce contamination during access.
 
-**Exam clue:** Scrub and dry hub before access.
+**Exam clue:** Disinfect the connector and allow appropriate drying before access.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
@@ -249,21 +249,21 @@ Connector surface organisms carry kar sakta hai. Hand hygiene, approved antisept
 - **C.** Verify compatibility and obtain a safe administration plan before combining them
 - **D.** Mix them because both are clear
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Verify compatibility and obtain a safe administration plan before combining them**
 
 <!-- job5-rationale -->
-Physical precipitate ke alawa invisible degradation ya potency loss possible hai. Drug, concentration, diluent, Y-site/lumen aur timing pharmacy-approved reference se verify karo. If incompatible, authorized separate administration plan obtain karo.
+IV medicines may interact physically or chemically when combined, even if both liquids appear clear. Verify compatibility for the exact medicines, concentrations, diluents and arrangement with a reliable approved source or pharmacist. Use an authorized separate administration plan if compatibility cannot be established.
 
 **Option-by-option reasoning**
 
-- **A:** Small doses bhi incompatible ho sakti hain.
-- **B:** Precipitate particulate exposure aur blockage risk hai.
-- **C:** Compatibility verify karna before mixing correct hai.
-- **D:** Clear appearance chemical compatibility prove nahi karti.
+- **A:** Small doses do not guarantee compatibility.
+- **B:** A precipitate is a warning of possible incompatibility and must not be administered.
+- **C:** Verification before combining medicines prevents potentially harmful drug or device interactions.
+- **D:** Clear appearance alone does not establish chemical compatibility.
 
-**Exam clue:** Clear does not mean compatible.
+**Exam clue:** Check compatibility before administering drugs through the same lumen.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion)
 
@@ -283,21 +283,21 @@ Physical precipitate ke alawa invisible degradation ya potency loss possible hai
 - **C.** Assess urgently for fluid overload and follow escalation and infusion management instructions
 - **D.** Increase the infusion to clear the lungs
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Assess urgently for fluid overload and follow escalation and infusion management instructions**
 
 <!-- job5-rationale -->
-Rapid fluids ke baad crackles, dyspnea aur low saturation pulmonary congestion suggest kar sakte hain. ABC, vital signs, oxygenation aur fluid status urgently assess karo. Suspected causative fluid pause/manage as appropriate under emergency protocol, help activate karo aur other causes assess karo.
+New crackles, breathlessness and worsening oxygenation during rapid IV fluids suggest possible fluid overload and pulmonary edema, particularly in an older patient. Assess airway, breathing and circulation urgently, activate appropriate escalation and review or pause the infusion under the relevant protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Extra oral fluid suspected overload worsen kar sakta hai.
-- **B:** Bag empty hone ka wait urgent care delay karta hai.
-- **C:** Immediate assessment and escalation correct action hai.
-- **D:** More fluid pulmonary congestion increase kar sakta hai.
+- **A:** Additional oral fluid may worsen overload.
+- **B:** Waiting for the bag to finish risks respiratory deterioration.
+- **C:** Urgent assessment and prescribed infusion management respond to possible overload.
+- **D:** Increasing fluid delivery may worsen pulmonary edema.
 
-**Exam clue:** New breathlessness during IV fluid requires urgent review.
+**Exam clue:** New breathing difficulty during fluids requires urgent overload assessment.
 
 [Clinical reference](https://www.nice.org.uk/guidance/cg174/chapter/Recommendations)
 
@@ -317,21 +317,21 @@ Rapid fluids ke baad crackles, dyspnea aur low saturation pulmonary congestion s
 - **C.** Peak flow meter
 - **D.** Sphygmomanometer
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Infusion pump**
 
 <!-- job5-rationale -->
-Infusion pump programmed volume/time control karta hai. Example: 500 mL/4 h = 125 mL/h. Reverse: 125 × 4 = 500 mL. Correct order, settings, tubing aur site monitor karo, pump infiltration exclude nahi karta.
+An infusion pump delivers fluid or medication at the programmed volume and rate using the appropriate tubing and validated device setup. The nurse must still verify the order, pump settings and patient response because a pump cannot detect every error.
 
 **Option-by-option reasoning**
 
-- **A:** Incentive spirometer lung expansion exercise ke liye hai.
-- **B:** Infusion pump prescribed programmed flow deliver karne ke liye hai.
-- **C:** Peak flow meter expiratory airflow measure karta hai.
-- **D:** Sphygmomanometer BP measure karta hai.
+- **A:** An incentive spirometer supports lung expansion rather than IV therapy.
+- **B:** An infusion pump controls the programmed delivery rate and volume.
+- **C:** A peak flow meter measures expiratory airflow.
+- **D:** A sphygmomanometer measures blood pressure.
 
-**Exam clue:** Rate mL/h = volume mL ÷ time hours.
+**Exam clue:** An infusion pump controls prescribed IV delivery but requires verification.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion)
 
@@ -351,21 +351,21 @@ Infusion pump programmed volume/time control karta hai. Example: 500 mL/4 h = 12
 - **C.** Apply nonsterile powder into the insertion site
 - **D.** Touch the catheter entry site repeatedly without hand hygiene
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Maintain aseptic technique and use the indicated sterile dressing and skin preparation**
 
 <!-- job5-rationale -->
-Central catheter bloodstream infection ka route ban sakta hai. Hand hygiene, aseptic technique, appropriate sterile dressing, indicated skin antisepsis aur drying follow karo. Age, allergy aur device-specific requirements consider karo.
+Central venous catheters provide a direct route into major blood vessels. During dressing changes, use approved aseptic technique, appropriate skin antisepsis and suitable sterile dressings, assessing for inflammation, drainage and displacement. This reduces catheter-related contamination and infection risk.
 
 **Option-by-option reasoning**
 
-- **A:** Aseptic dressing and skin prep contamination risk reduce karte hain.
-- **B:** Site exposed chhodne se barrier remove hota hai.
-- **C:** Nonsterile powder contamination cause kar sakta hai.
-- **D:** Repeated unclean contact insertion site contaminate karta hai.
+- **A:** Aseptic technique, indicated skin preparation and sterile dressing protect the insertion site.
+- **B:** Leaving the site exposed unnecessarily increases contamination risk.
+- **C:** Nonsterile powder is unsuitable for the catheter insertion site.
+- **D:** Touching repeatedly without appropriate technique can introduce microorganisms.
 
-**Exam clue:** Use indicated sterile dressing and aseptic technique.
+**Exam clue:** Central-line dressing care requires asepsis and site assessment.
 
 [Clinical reference](https://www.who.int/publications/i/item/9789240121805)
 
@@ -385,21 +385,21 @@ Central catheter bloodstream infection ka route ban sakta hai. Hand hygiene, ase
 - **C.** Wait for routine chest imaging without assessing circulation
 - **D.** Stop the suspected source of air entry if safe and activate emergency assessment immediately
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Stop the suspected source of air entry if safe and activate emergency assessment immediately**
 
 <!-- job5-rationale -->
-Sudden dyspnea aur hypotension central-line manipulation ke waqt venous air embolism ya other emergency indicate kar sakte hain. Further air entry safely stop karo, emergency help activate karo, ABC support aur oxygen as indicated arrange karo. Positioning patient status aur specialist protocol par depend karti hai.
+Sudden dyspnea and hypotension during central catheter manipulation may indicate air embolism or another acute complication. Stop the potential source of air entry when safe, summon emergency help, assess airway, breathing and circulation, and follow the applicable emergency protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Open catheter further air entry allow kar sakta hai.
-- **B:** Walking unstable patient mein collapse risk badhata hai.
-- **C:** Imaging se pehle immediate stabilization zaroori hai.
-- **D:** Source control and emergency assessment appropriate hai.
+- **A:** Leaving the catheter open may permit further air entry.
+- **B:** Walking an unstable patient could worsen deterioration.
+- **C:** Imaging must not delay initial emergency assessment and stabilization.
+- **D:** Prevent further air entry when possible and activate immediate clinical help.
 
-**Exam clue:** Suspected air embolism: prevent further entry, activate emergency care.
+**Exam clue:** Suspected air entry with acute symptoms is an emergency.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-1-principles-of-intravenous-therapy)
 
@@ -419,21 +419,21 @@ Sudden dyspnea aur hypotension central-line manipulation ke waqt venous air embo
 - **C.** A site chosen only for staff convenience
 - **D.** A suitable intact vein and surrounding skin appropriate for the prescribed therapy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A suitable intact vein and surrounding skin appropriate for the prescribed therapy**
 
 <!-- job5-rationale -->
-Vein condition, skin integrity, therapy properties, duration, patient preference aur access restrictions evaluate karo. Suitable device and vein selection infiltration, infection aur phlebitis risk reduce karta hai.
+Peripheral access should be matched to therapy characteristics, vessel condition, expected duration and patient safety. Select a suitable intact vein and skin site while considering any restrictions and avoiding infected, damaged or unsuitable areas.
 
 **Option-by-option reasoning**
 
-- **A:** Infected skin se insertion infection risk badhata hai.
-- **B:** Bruising vessel injury aur assessment difficulty indicate kar sakti hai.
-- **C:** Staff convenience clinical suitability replace nahi karti.
-- **D:** Suitable intact vein and skin appropriate selection hai.
+- **A:** Passing through infected skin can introduce organisms into the catheter or bloodstream.
+- **B:** Bruised sites may be unsuitable depending on tissue and vessel condition.
+- **C:** Convenience alone does not establish an appropriate access site.
+- **D:** An appropriate vein and intact surrounding skin support safe delivery of the prescribed therapy.
 
-**Exam clue:** Match device and site to therapy and patient.
+**Exam clue:** Choose vascular access according to condition and therapy, not convenience.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-2-intravenous-device-insertion)
 
@@ -453,21 +453,21 @@ Vein condition, skin integrity, therapy properties, duration, patient preference
 - **C.** Apply appropriate direct pressure and reassess bleeding and circulation
 - **D.** Massage the site to promote bleeding
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Apply appropriate direct pressure and reassess bleeding and circulation**
 
 <!-- job5-rationale -->
-Anticoagulation clot formation affect karti hai. Appropriate direct pressure puncture bleeding control mein help karti hai. Bleeding aur distal circulation reassess karo, persistent bleeding or instability urgently escalate karo.
+Anticoagulation increases the chance of continued bleeding after catheter removal. Apply appropriate direct pressure using suitable material, observe for ongoing bleeding or hematoma and reassess distal circulation. Escalate persistent or significant bleeding according to facility procedure.
 
 **Option-by-option reasoning**
 
-- **A:** No pressure bleeding continue hone de sakta hai.
-- **B:** Excessively tight band distal perfusion compromise kar sakta hai.
-- **C:** Direct pressure and reassessment correct hai.
-- **D:** Massage puncture site disturb karke bleeding worsen kar sakti hai.
+- **A:** Leaving the site uncovered without pressure can allow continued blood loss.
+- **B:** Excessively tight circumferential pressure can compromise circulation.
+- **C:** Direct pressure and reassessment address bleeding while protecting tissue perfusion.
+- **D:** Massage can disturb clot formation and worsen bleeding.
 
-**Exam clue:** Pressure with reassessment, not an indefinite tight band.
+**Exam clue:** Apply appropriate pressure, reassess and escalate unresolved bleeding.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-2-intravenous-device-insertion)
 
@@ -487,21 +487,21 @@ Anticoagulation clot formation affect karti hai. Appropriate direct pressure pun
 - **C.** A secure dry dressing with stable position
 - **D.** The correct documented infusion rate alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. New leakage around the insertion site and changed external catheter position**
 
 <!-- job5-rationale -->
-New leakage aur external catheter position change displacement ya access failure indicate kar sakte hain. Infusion stop karo if integrity uncertain, site/device assess karo, appropriate replacement protocol follow karo. Exposed segment blindly advance mat karo.
+Leakage and a change in external catheter position can indicate that the cannula has shifted or partially come out. Stop or hold use as indicated, assess the insertion site and line security, and follow the appropriate catheter replacement or management procedure rather than advancing a contaminated catheter.
 
 **Option-by-option reasoning**
 
-- **A:** Meal request access integrity cue nahi hai.
-- **B:** Leakage plus position change dislodgement assessment require karta hai.
-- **C:** Stable dry secure site reassuring hai, ongoing monitoring still required.
-- **D:** Correct rate catheter tip location prove nahi karta.
+- **A:** Requesting a meal does not indicate catheter movement.
+- **B:** New leakage and altered position are relevant signs of possible displacement.
+- **C:** A dry secure site with stable position does not provide the stated warning sign.
+- **D:** A documented rate alone cannot confirm catheter position or patency.
 
-**Exam clue:** Check access before continuing if displacement suspected.
+**Exam clue:** Leakage plus a position change warrants line assessment.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion)
 
@@ -521,21 +521,21 @@ New leakage aur external catheter position change displacement ya access failure
 - **C.** Use the same infusion rate for every drug
 - **D.** Ignore dilution requirements if the patient has a large vein
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Verify the manufacturer's or pharmacy-approved concentration, rate and administration instructions**
 
 <!-- job5-rationale -->
-IV drug concentration, dilution, duration aur monitoring drug-specific hote hain. Rapid administration severe hypotension, arrhythmia ya infusion reaction cause kar sakti hai. Approved instructions, order aur compatibility verify karo. Correct arithmetic unsafe concentration ko safe nahi banati.
+Many IV medications require a defined dilution, concentration and delivery duration to prevent toxicity, vascular irritation or other adverse effects. Verify the authorized administration instructions and current order, and use equipment appropriate to the required rate.
 
 **Option-by-option reasoning**
 
-- **A:** Drug-specific approved concentration aur rate check correct hai.
-- **B:** Universal rapid bolus unsafe hai.
-- **C:** Same rate for all medicines inappropriate hai.
-- **D:** Large vein dilution requirements remove nahi karti.
+- **A:** Approved concentration and infusion rate support the intended safe drug exposure.
+- **B:** Rapid bolus delivery can be dangerous for medications requiring slow infusion.
+- **C:** Different drugs have different recommended administration durations.
+- **D:** Vein size does not remove drug-specific dilution requirements.
 
-**Exam clue:** Drug-specific rate and concentration always verify.
+**Exam clue:** Verify product-specific dilution, concentration and infusion time.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion)
 
@@ -555,21 +555,21 @@ IV drug concentration, dilution, duration aur monitoring drug-specific hote hain
 - **C.** The time of the next nurse's meal break
 - **D.** No information if insertion was successful
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Site, catheter details, time, relevant assessment and patient response according to policy**
 
 <!-- job5-rationale -->
-Documentation future assessment aur traceability support karti hai. Site/laterality, device type and size, insertion time, attempts and response as required accurately record karo.
+Accurate IV insertion records help staff assess site condition, device age, therapy suitability and potential complications. Document insertion location, catheter type and size, time, pertinent assessment, attempts and patient response according to the applicable workflow.
 
 **Option-by-option reasoning**
 
-- **A:** Relevant device aur patient details continuity support karte hain.
-- **B:** Dressing color alone insufficient hai.
-- **C:** Meal break unrelated hai.
-- **D:** Successful insertion bhi document karna chahiye.
+- **A:** Site, catheter details, time and response support continuity of care.
+- **B:** Dressing color alone does not identify essential device information.
+- **C:** Meal breaks are unrelated to the clinical record.
+- **D:** Successful insertion still requires documentation.
 
-**Exam clue:** Document actual insertion details and response.
+**Exam clue:** Record device details, time, site and clinical assessment.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-2-intravenous-device-insertion)
 
@@ -589,21 +589,21 @@ Documentation future assessment aur traceability support karti hai. Site/lateral
 - **C.** Ignore signs of infection while access remains convenient
 - **D.** Review indication regularly and remove it when no longer required under policy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Review indication regularly and remove it when no longer required under policy**
 
 <!-- job5-rationale -->
-Unnecessary invasive access infection, thrombosis aur device complications ka exposure badhata hai. Indication regularly reassess karo aur no longer needed device policy ke according remove karo. Replacement schedule device aur clinical policy specific hai.
+Every unnecessary invasive vascular catheter exposes the patient to continued infection, thrombosis and mechanical complication risks. Review the indication regularly and remove the device promptly when no longer needed according to policy, ensuring other necessary access needs are addressed.
 
 **Option-by-option reasoning**
 
-- **A:** Discharge tak automatic retention unnecessary exposure hai.
-- **B:** Color preference alone replacement indication nahi.
-- **C:** Infection signs assessment aur action require karte hain.
-- **D:** Regular indication review and timely removal correct hai.
+- **A:** Keeping all catheters until discharge prolongs avoidable exposure.
+- **B:** Patient preference about dressing color alone is not a clinical indication for replacement.
+- **C:** Possible infection requires timely assessment despite convenience.
+- **D:** Daily need review and prompt removal when unnecessary reduce preventable harm.
 
-**Exam clue:** Remove unnecessary vascular access promptly.
+**Exam clue:** Review catheter necessity and remove promptly when no longer indicated.
 
 [Clinical reference](https://www.who.int/publications/i/item/9789240093829)
 
@@ -616,28 +616,28 @@ Unnecessary invasive access infection, thrombosis aur device complications ka ex
 
 ### Q19. A patient receiving a blood product through an IV develops chills, dyspnea and back pain. Which immediate nursing response is appropriate?
 
-**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · **[🟣 AIIMS NORCET 9 Mains 27 September 2025 — related tested concept only](https://testbook.com/question-answer/during-a-blood-transfusion-a-patient-suddenly-dev--692ee9e35f2b488969718e97)**
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · **🟣 AIIMS NORCET 9 Mains 27 September 2025 — related tested concept only**
 
 - **A.** Discard the bag and tubing before notifying anyone
 - **B.** Give the next blood unit without investigation
 - **C.** Stop the transfusion, assess the patient and initiate the transfusion reaction protocol
 - **D.** Increase the transfusion speed to finish the unit
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Stop the transfusion, assess the patient and initiate the transfusion reaction protocol**
 
 <!-- job5-rationale -->
-Chills, dyspnea aur back pain serious transfusion reaction suggest karte hain. Transfusion immediately stop karo, ABC/vitals assess karo, urgent clinical help aur blood bank inform karo. IV access approved separate/new setup se maintain karo if required, implicated blood tubing flush mat karo. Bag/tubing investigation ke liye preserve karo as directed. Serious reaction mein restart mat karo.
+Chills, dyspnea and back pain during a blood transfusion may indicate a serious transfusion reaction, including acute hemolysis. Stop the transfusion immediately, assess airway, breathing, circulation and vital signs, call for help and follow the blood bank reaction procedure including retention of the component and tubing as directed.
 
 **Option-by-option reasoning**
 
-- **A:** Discard karne se investigation evidence lose ho sakta hai.
-- **B:** Next unit without review further harm cause kar sakti hai.
-- **C:** Stop, assess and activate reaction protocol correct priority hai.
-- **D:** Faster transfusion suspected trigger exposure badhati hai.
+- **A:** Discarding materials before notification can prevent investigation of the reaction.
+- **B:** Giving another blood unit exposes the patient to further potential harm.
+- **C:** Stopping the transfusion and initiating urgent assessment takes priority.
+- **D:** Increasing speed can worsen a serious adverse reaction.
 
-**Exam clue:** Stop first, assess, notify, preserve evidence.
+**Exam clue:** Suspected serious transfusion reaction: stop, assess and notify.
 
 [Clinical reference](https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions)
 
@@ -657,21 +657,21 @@ Chills, dyspnea aur back pain serious transfusion reaction suggest karte hain. T
 - **C.** Accept the previous setting without verification
 - **D.** Average the two rates
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Reconcile the order and pump settings before continuing and assess the patient's condition**
 
 <!-- job5-rationale -->
-Transfer par previous setting current order se mismatch ho sakti hai. Patient condition, bag label, concentration, remaining volume, authorized prescription, units aur pump program reconcile karo. Time-critical infusion mein promptly escalate karke safe continuity arrange karo.
+A discrepancy between the pump rate and current prescription after transfer can cause underdelivery or overdose. Pause or safely manage the infusion as appropriate, reconcile the current authorized order, check the patient's condition and verify the correct settings before continuing. Escalate unresolved discrepancies promptly.
 
 **Option-by-option reasoning**
 
-- **A:** Catch-up rate overdose ya overload cause kar sakta hai.
-- **B:** Reconcile and assess before continuation correct hai.
-- **C:** Previous setting current order override nahi karti.
-- **D:** Average rate authorized plan nahi hai.
+- **A:** Accelerating to make up time can cause harm and requires an authorized plan.
+- **B:** Reconciliation before continuing protects against a rate error.
+- **C:** An old setting may be outdated or inappropriate after transfer.
+- **D:** Averaging conflicting rates creates an unauthorized dose.
 
-**Exam clue:** Reconcile pump settings at handover.
+**Exam clue:** Verify the current order against pump settings before continuing.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion)
 
