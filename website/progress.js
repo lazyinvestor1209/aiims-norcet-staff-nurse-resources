@@ -24,7 +24,7 @@ function completionRecords(data){
   const banks=new Map(c.records.map(r=>[r.path,r]));
   const prefix='Chapters/'+c.id+'/';
   for(const [p,m] of Object.entries(data.resources||{})){
-   if(!p.startsWith(prefix)||m.draft||m.historical||m.type==='Draft question set')continue;
+   if(!p.startsWith(prefix)||m.draft||m.historical||m.type==='Draft question set'||typeof isLearnerHiddenDoc==='function'&&isLearnerHiddenDoc(p,m))continue;
    const b=banks.get(p);let kind=b?.category;
    if(m.type==='Theory')kind='theory';else if(m.type==='Revision')kind='revision';
    if(!kind||!progressTypes[kind])continue;
@@ -139,7 +139,7 @@ function scopedInventoryRecords(p,data=studyInventory){
 
 function theoryRecords(data,scope=''){
  const chapter=scope.split('/')[1],overview=scope==='Chapters/'+chapter+'/README.md';
- return Object.entries(data?.resources||{}).filter(([path,m])=>m.type==='Theory'&&!m.draft&&path.startsWith('Chapters/')&&(!scope||(overview?path.startsWith('Chapters/'+chapter+'/'):scope.endsWith('/')?path.startsWith(scope):path===scope))).map(([path,m])=>({path,title:m.title,category:'theory',slots:0,chapter:path.split('/')[1]}));
+ return Object.entries(data?.resources||{}).filter(([path,m])=>m.type==='Theory'&&!m.draft&&!(typeof isLearnerHiddenDoc==='function'&&isLearnerHiddenDoc(path,m))&&path.startsWith('Chapters/')&&(!scope||(overview?path.startsWith('Chapters/'+chapter+'/'):scope.endsWith('/')?path.startsWith(scope):path===scope))).map(([path,m])=>({path,title:m.title,category:'theory',slots:0,chapter:path.split('/')[1]}));
 }
 function theoryCountText(n){return countPhrase(n,'theory topic')}
 function videoCountText(n,kind){return countPhrase(n,({theory:'YouTube theory lecture',mcq:'YouTube MCQ practice video',pyq:'YouTube PYQ discussion video'})[kind]||'YouTube video')}
