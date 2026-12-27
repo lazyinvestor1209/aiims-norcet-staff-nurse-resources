@@ -329,13 +329,40 @@ function studyVideoItem(v,chapterId){
 }
 // Prioritize catalog videos; written topic links remain available in a closed native disclosure.
 function collapseWrittenTheoryNotes(){const content=document.getElementById('content');if(!content?.classList.contains('resource-directory')||!content.querySelector('.file-card')||document.getElementById('reader-theory-notes'))return;const notes=node('details',undefined,'reader-theory-notes');notes.id='reader-theory-notes';notes.append(node('summary','Written theory notes'));content.before(notes);notes.append(content)}
+// Match only real YouTube URL hosts and valid video IDs.
+function noteVideoId(href){try{
+ const url=new URL(href),host=url.hostname.toLowerCase();
+ const id=host==='youtu.be'?url.pathname.split('/')[1]:['youtube.com','www.youtube.com','m.youtube.com','www.youtube-nocookie.com'].includes(host)?(url.pathname==='/watch'?url.searchParams.get('v'):url.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)/)?.[1]):null;
+ return validVideoId(id)?id:null;
+}catch{return null}}
+function noteVideoTarget(v,chapter){
+ if(!v||!validVideoId(v.id)||!chapter)return null;
+ const anchor='#reader-video-'+v.id,folder={mcq:'MCQs',pyq:'Previous-Year-Questions'}[v.kind];
+ return v.kind==='theory'?anchor:folder?'./?doc='+encodeURIComponent('Chapters/'+chapter+'/'+folder+'/')+anchor:null;
+}
+function relocateCataloguedNoteLinks(p,chapter,catalog){
+ const content=document.getElementById('content');if(!content)return;
+ const byId=new Map();
+ for(const v of catalog){if(v.source!==p||!validVideoId(v.id)||!noteVideoTarget(v,chapter))continue;
+  const prior=byId.get(v.id);if(!prior||prior.kind==='theory'&&v.kind!=='theory'||prior.kind==='mcq'&&v.kind==='pyq')byId.set(v.id,v);
+ }
+ for(const link of content.querySelectorAll('a[href]')){
+  const id=noteVideoId(link.href),target=noteVideoTarget(byId.get(id),chapter);
+  if(!target)continue;
+  // Retain the original source link in the DOM and the unmodified source Markdown.
+  link.dataset.originalVideoUrl=link.href;link.href=target;link.removeAttribute('target');link.removeAttribute('rel');
+  if(target.startsWith('#'))link.addEventListener('click',()=>{const panel=document.getElementById('reader-concept-videos');if(panel)panel.open=true});
+ }
+}
 function readerConceptVideoPanel(p){
  const parts=p.split('/').filter(Boolean),folder=parts[2],kind={Concepts:'theory',MCQs:'mcq','Previous-Year-Questions':'pyq','Mock-Tests':'mcq'}[folder];
  if(!kind||getResourceMeta(p).type==='Mixed theory and MCQ practice')return null;
- const directory=parts.length===3&&p.endsWith('/'),theory=kind==='theory',unique=new Map();
+ const directory=parts.length===3&&p.endsWith('/'),theory=kind==='theory',unique=new Map(),catalog=studyInventory?.videoCatalog?.[parts[1]]||[];
  // Do not insert unrelated videos into an individual practice bank or a running test.
  if(!theory&&!directory)return null;
- for(const v of studyInventory?.videoCatalog?.[parts[1]]||[]){
+ // Run before the empty-theory return: practice-only notes still use the dedicated panel.
+ if(theory&&!directory)queueMicrotask(()=>relocateCataloguedNoteLinks(p,parts[1],catalog));
+ for(const v of catalog){
   if(v.kind!==kind||!validVideoId(v.id)||unique.has(v.id))continue;
   if(folder==='Mock-Tests'&&!v.source.startsWith(p))continue;
   if(directory||v.source===p)unique.set(v.id,v);
@@ -345,18 +372,10 @@ function readerConceptVideoPanel(p){
  const summary=node('summary');summary.append(youtubeIcon(),node('strong',theory?(directory?'Watch concept videos':'Watch this topic'):kind==='pyq'?'Watch reported exam discussions':'Watch practice videos'),bindVideoProgress(node('small'),videos),videoChevron());panel.append(summary);
  const body=node('div',undefined,'progress-video-links');panel.append(body);
  function populate(){if(!body.children.length)body.append(...videos.map(v=>{const row=studyVideoItem(v,parts[1]);row.id='reader-video-'+v.id;return row}))}
- panel.open=theory;if(theory)populate();else panel.ontoggle=()=>{if(panel.open)populate()};
+ const targetId=window.location.hash.match(/^#reader-video-([A-Za-z0-9_-]{11})$/)?.[1],targeted=unique.has(targetId);
+ panel.open=theory||targeted;if(panel.open)populate();if(!theory)panel.ontoggle=()=>{if(panel.open)populate()};
+ if(targeted)queueMicrotask(()=>{if(panel.isConnected)document.getElementById('reader-video-'+targetId)?.scrollIntoView({block:'center',behavior:'instant'})});
  if(theory&&directory)queueMicrotask(collapseWrittenTheoryNotes);
- // Keep written notes and their source files intact. A catalogued inline video becomes
- // an internal jump to its labelled watch row, eliminating duplicate external actions.
- if(theory&&!directory)queueMicrotask(()=>{
-  const content=document.getElementById('content');if(!content||!panel.isConnected)return;
-  for(const link of content.querySelectorAll('a[href]')){
-   let url;try{url=new URL(link.href)}catch{continue}
-   const host=url.hostname.toLowerCase(),id=host==='youtu.be'?url.pathname.slice(1):['youtube.com','www.youtube.com','m.youtube.com'].includes(host)&&url.pathname==='/watch'?url.searchParams.get('v'):null;
-   if(id&&unique.has(id)){link.href='#reader-video-'+id;link.removeAttribute('target');link.removeAttribute('rel');link.addEventListener('click',()=>{panel.open=true})}
-  }
- });
  return panel;
 }
 function youtubeVideoFolder(chapter,type,videos,records,search='',expanded=new Set()){
@@ -486,4 +505,4 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
  const resetAll=$('reset-progress'),resetScope=$('reset-progress-scope');function syncResetScope(){resetAll.textContent=chapter.value?'Reset chapter progress':'Reset all progress';resetScope.textContent=chapter.value?'Selected: '+chapter.options[chapter.selectedIndex].textContent:'All chapters selected.'}syncResetScope();chapter.addEventListener('change',syncResetScope);resetAll.onclick=()=>resetCompletionScope(scope(),chapter.value?'this chapter':'all tracked chapters');
  message.tabIndex=-1;document.addEventListener('video-progress-change',()=>{if(kind.value==='videos'&&filter.value)draw()});document.addEventListener('study-progress-change',()=>{if(kind.value!=='videos'&&filter.value)draw()});draw(true);
 }
-if(typeof module!=='undefined')module.exports={normalizeVideoStatus,pendingVideoHref,filterStudyVideos,videoCompletionMetrics,resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,verifiedVideoProvider,videoProviderBadge,videoCreatorLabel,videoDuration,videoRank,compareStudyVideos,recommendedStudyVideos,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
+if(typeof module!=='undefined')module.exports={normalizeVideoStatus,pendingVideoHref,filterStudyVideos,videoCompletionMetrics,resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,verifiedVideoProvider,videoProviderBadge,videoCreatorLabel,videoDuration,noteVideoId,noteVideoTarget,videoRank,compareStudyVideos,recommendedStudyVideos,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
