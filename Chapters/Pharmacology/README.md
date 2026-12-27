@@ -1,6 +1,6 @@
 # Pharmacology
 
-**Verified published inventory (29 November 2026 IST): 264 topic MCQs · 0 mock slots · 4 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46275997155).
+**Chapter practice inventory after Mock 06: 264 scoreable topic MCQs · 720 mock questions (six full mocks) · 53 scoreable reported past-paper practice questions.**
 
 Study expansion in progress; availability does not imply learner completion or full curriculum certification. [Browse all MCQ banks](MCQs/).
 
@@ -8,7 +8,7 @@ Study expansion in progress; availability does not imply learner completion or f
 
 - **Concepts and topic coverage** — [Topic map](Concepts/Pharmacology-Topic-Coverage-Map.md)
 - **Topic-wise original questions** — [4 starter MCQs](MCQs/Pharmacology-Topic-Wise-Starter-MCQs.md)
-- **Chapter-only mocks** — [Mock plan](Mock-Tests/Pharmacology-Mock-Test-Plan.md) · [Mock 01 (120)](Mock-Tests/Pharmacology-Mock-01-120-Questions.md) · [Mock 02 (120)](Mock-Tests/Pharmacology-Mock-02-120-Questions.md) · [Mock 03 (120)](Mock-Tests/Pharmacology-Mock-03-120-Questions.md) · [Mock 04 (120)](Mock-Tests/Pharmacology-Mock-04-120-Questions.md)
+- **Chapter-only mocks** — [Mock plan](Mock-Tests/Pharmacology-Mock-Test-Plan.md) · [Mock 01 (120)](Mock-Tests/Pharmacology-Mock-01-120-Questions.md) · [Mock 02 (120)](Mock-Tests/Pharmacology-Mock-02-120-Questions.md) · [Mock 03 (120)](Mock-Tests/Pharmacology-Mock-03-120-Questions.md) · [Mock 04 (120)](Mock-Tests/Pharmacology-Mock-04-120-Questions.md) · [Mock 05 (120)](Mock-Tests/Pharmacology-Mock-05-120-Questions.md) · [Mock 06 (120)](Mock-Tests/Pharmacology-Mock-06-120-Questions.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Pharmacology-Past-Paper-Research-Register.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
@@ -17,7 +17,7 @@ Study expansion in progress; availability does not imply learner completion or f
 ## Topic expansion
 
 - [Pharmacokinetics foundations — 20 original MCQs](MCQs/01-Pharmacokinetics-Foundations-20-MCQs.md)
-- [Detailed Roman Hinglish concepts and original diagram](Concepts/01-Pharmacokinetics-Foundations.md)
+- [Concepts and original diagram](Concepts/01-Pharmacokinetics-Foundations.md)
 - [Reported RRB pharmacokinetics practice](Previous-Year-Questions/01-Pharmacokinetics-Reported-Evidence.md)
 - [Candidate progress and evidence gaps](MCQs/Pharmacology-Priority-Ten-Candidate-Checkpoint.md)
 
