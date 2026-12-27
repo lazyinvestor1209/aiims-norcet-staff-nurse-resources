@@ -13,17 +13,17 @@
 - **C.** Increase sedation to suppress coughing
 - **D.** Elevate head of bed 30–45 degrees
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Elevate head of bed 30–45 degrees**
 
-**Kyun sahi hai:** Semirecumbent positioning aspiration risk reduce kar sakti hai. Contraindications check karo.
+**Why this is correct:** Raising the upper body by 30–45 degrees when safe helps reduce the chance that stomach contents or secretions enter the lungs. This is especially relevant in patients receiving tube feeds with an artificial airway.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Aspiration risk may increase.
-- **B.** Nutritional harm possible hai.
-- **C.** Ventilation may be prolonged.
+- **A.** A head-down position may increase the risk of material reaching the airway.
+- **B.** Stopping all nutrition indefinitely can harm recovery without addressing the underlying aspiration risk.
+- **C.** Increasing sedation may suppress protective responses and prolong ventilation.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Regular toothbrushing without routine oral chlorhexidine solely for VAP prevention
 - **D.** Routine oral CHG for every ventilated adult
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Regular toothbrushing without routine oral chlorhexidine solely for VAP prevention**
 
-**Kyun sahi hai:** Regular oral hygiene important hai. Routine CHG solely for VAP prevention current guidance recommend nahi karti.
+**Why this is correct:** Daily toothbrushing and appropriate oral care help remove dental plaque and reduce the burden of microorganisms around the airway. SHEA's 2022 guidance does not recommend routine oral chlorhexidine solely to prevent adult VAP.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Microbial burden increase ho sakta hai.
-- **B.** Oral hygiene replace nahi hoti.
-- **D.** Current recommendation differs from older bundles.
+- **A.** Intubated patients still need regular oral hygiene.
+- **B.** Antibiotics do not replace mechanical cleaning of the mouth.
+- **D.** Routine chlorhexidine for every ventilated adult is not supported by the cited guidance.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Increase sedation routinely
 - **D.** Stop sedation abruptly in all patients
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Review sedation minimization and awakening eligibility**
 
-**Kyun sahi hai:** Protocol-directed awakening and lighter sedation when suitable reduce avoidable ventilation.
+**Why this is correct:** Excessive sedation can delay recovery and increase time spent on a ventilator. Review whether the patient can safely receive lighter sedation or an awakening trial, using the care team's established protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Daily review beneficial hai.
-- **C.** Unnecessary sedation ventilation prolong kar sakti hai.
-- **D.** Contraindications matter.
+- **A.** Waiting until discharge misses opportunities to reduce unnecessary ventilation.
+- **C.** Additional sedation without an indication can delay liberation.
+- **D.** Stopping sedation abruptly in every patient ignores contraindications and individual needs.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** Wait until every culture is negative
 - **D.** Maintain ventilation for convenience
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Spontaneous breathing trial under protocol**
 
-**Kyun sahi hai:** Appropriate trial breathing capability assess karta hai. Extubation decision team leti hai.
+**Why this is correct:** A spontaneous breathing trial assesses whether the patient can breathe with reduced ventilator assistance. It is performed under an approved protocol, and successful performance is considered along with airway protection and other extubation criteria.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Unsafe hai.
-- **C.** Liberation clinical readiness par depend karti hai.
-- **D.** Avoidable exposure badhta hai.
+- **B.** Airway protection and other readiness factors need evaluation before extubation.
+- **C.** Negative cultures are not universal requirements for a trial of liberation.
+- **D.** Convenience is not a reason to prolong invasive ventilation.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** It may avoid exposure to invasive ventilation
 - **D.** It is always suitable
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. It may avoid exposure to invasive ventilation**
 
-**Kyun sahi hai:** Suitable cases mein intubation avoid karna helpful hai, but indicated intubation delay mat karo.
+**Why this is correct:** Noninvasive respiratory support can help selected patients manage breathing difficulty without an endotracheal tube, reducing exposure to invasive ventilation risks. Close assessment is required to detect failure and avoid delaying necessary intubation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Failure detection important hai.
-- **B.** Infection still possible hai.
-- **D.** Contraindications exist.
+- **A.** Monitoring is still essential to detect deterioration.
+- **B.** Noninvasive support cannot guarantee prevention of pneumonia.
+- **D.** Some patients have contraindications or need immediate invasive support.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** Every shift routinely
 - **D.** During every oral care episode
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. When soiled, malfunctioning or otherwise indicated by instructions**
 
-**Kyun sahi hai:** Routine frequent replacement preventive benefit establish nahi karti. Device protocol follow karo.
+**Why this is correct:** Changing a clean, functioning circuit unnecessarily creates opportunities for contamination and interrupting ventilation. Replace it when visibly soiled, malfunctioning or otherwise required by the equipment instructions and local protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mechanical failure unsafe hai.
-- **C.** Unnecessary circuit breaks risk create karte hain.
-- **D.** Disconnection unnecessary hai.
+- **A.** A damaged circuit must be assessed and replaced when necessary.
+- **C.** Routine shift-based changes are not recommended solely to prevent pneumonia.
+- **D.** Oral care does not require circuit replacement.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** Return it to humidifier reservoir
 - **D.** Ignore all pooling
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Drain it appropriately away from the patient**
 
-**Kyun sahi hai:** Appropriate PPE and hand hygiene use karo. Condensate patient airway mein enter nahi karna chahiye.
+**Why this is correct:** Condensate in ventilator tubing can carry microorganisms and may enter the airway if allowed to drain toward the patient. Remove it safely according to protocol, using appropriate precautions and avoiding contamination of the airway or equipment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Aspiration and contamination risk hai.
-- **C.** Contamination possible hai.
-- **D.** Circuit safety affected ho sakti hai.
+- **B.** Water flowing toward the patient may carry contamination into the lungs.
+- **C.** Returning used condensate to the reservoir can contaminate the system.
+- **D.** Pooling can obstruct or contaminate the circuit and requires safe management.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** Nasal cannula placed inside ETT
 - **D.** Subglottic secretion drainage
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Subglottic secretion drainage**
 
-**Kyun sahi hai:** Selected prolonged ventilation cases mein above-cuff secretions drainage helpful ho sakti hai.
+**Why this is correct:** A tube designed for subglottic secretion drainage can remove material that collects just above the endotracheal cuff. For anticipated prolonged intubation, this can be considered as an additional measure to reduce aspiration of secretions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Airway manipulation unnecessary hai.
-- **B.** Airway seal compromise ho sakti hai.
-- **C.** Validated intervention nahi hai.
+- **A.** Daily tube exchange exposes patients to airway risks without routine benefit.
+- **B.** An uncuffed tube is not selected solely to prevent aspiration in this setting.
+- **C.** A nasal cannula inside the endotracheal tube is not a substitute for a drainage channel.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Exchange all tubes immediately
 - **D.** Exchange without airway specialist
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Avoid routine exchange**
 
-**Kyun sahi hai:** Benefit planned insertion par consider karo. Existing tube exchange clinical indication require karti hai.
+**Why this is correct:** Exchanging an established airway solely to add a drainage feature exposes the patient to possible loss of ventilation or airway injury. Consider this feature at initial intubation when prolonged ventilation is anticipated, but avoid unnecessary elective exchange.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Respiratory failure risk hai.
-- **C.** Reintubation risks exist.
-- **D.** Unsafe hai.
+- **A.** Ventilation should end only when the patient is clinically ready.
+- **C.** Routine immediate exchange introduces avoidable procedural risk.
+- **D.** Airway device changes require trained personnel and a proper clinical indication.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** Keep cuff deflated in everyone
 - **D.** Never reassess after repositioning
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Monitor pressure within prescribed safe range**
 
-**Kyun sahi hai:** Adult protocols often 20–30 cm H2O use karte hain. Individual airway requirements follow karo.
+**Why this is correct:** Use the prescribed safe cuff-pressure range to maintain an adequate seal without excessive pressure against the tracheal wall. Monitor as clinically indicated because displacement or changes in airway conditions may affect the seal.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Tracheal ischemia risk hai.
-- **C.** Air leak and aspiration risk hai.
-- **D.** Pressure change possible hai.
+- **B.** Excessive pressure can injure the tracheal tissues.
+- **C.** Deflation can impair the seal and increase leakage or aspiration risk in some patients.
+- **D.** Repositioning can affect pressure and tube position, requiring assessment as indicated.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Increase enteral feeding
 - **D.** Assess airway patency and suction when indicated
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Assess airway patency and suction when indicated**
 
-**Kyun sahi hai:** Oxygenation and airway assessment priority hai. Persistent deterioration promptly escalate karo.
+**Why this is correct:** Falling oxygen saturation with thick secretions may indicate impaired airflow or obstruction. Assess the airway and oxygenation immediately, and perform suction when indicated as part of the clinical response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Obstruction worsen ho sakta hai.
-- **B.** Routine saline generally discouraged hai.
-- **C.** Airway obstruction address nahi hoti.
+- **A.** A fixed suction schedule must not delay assessment of acute deterioration.
+- **B.** Routine saline instillation is generally not recommended for every suction episode.
+- **C.** Increasing feeds cannot resolve suspected airway obstruction.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Sterile suction catheter and aseptic handling
 - **D.** Reuse another patient's catheter
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Sterile suction catheter and aseptic handling**
 
-**Kyun sahi hai:** Open suction sterile technique require karti hai. Closed system device instructions different hain.
+**Why this is correct:** A sterile catheter and aseptic technique protect the lower airway from contamination during open suctioning. Use suitable equipment and follow required infection-prevention precautions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Contamination hai.
-- **B.** Oral flora transfer ho sakti hai.
-- **D.** Cross transmission risk hai.
+- **A.** Touching the sterile catheter tip with nonsterile gloves contaminates it.
+- **B.** Equipment used in the mouth can carry oral microorganisms into the lower airway.
+- **D.** Using another patient's equipment risks cross-infection.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Remove ventilator before walking without assessment
 - **D.** Unsupervised walking with unassessed lines
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Team-coordinated progressive mobility**
 
-**Kyun sahi hai:** Safe mobility functional recovery and shorter ventilation support kar sakti hai.
+**Why this is correct:** Progressive mobility coordinated by the care team can limit weakness and support recovery while accounting for the airway, lines, hemodynamic stability and patient tolerance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Deconditioning risk hai.
-- **C.** Unsafe hai.
-- **D.** Fall and dislodgement risk hai.
+- **B.** Ventilation alone is not a reason for complete immobilization.
+- **C.** Removing ventilatory support without readiness assessment is unsafe.
+- **D.** Walking without assessing airway and lines increases the risk of accidental disconnection or injury.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Prescribe antibiotics for every aspiration
 - **D.** Review feeding tolerance and selected postpyloric feeding options
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Review feeding tolerance and selected postpyloric feeding options**
 
-**Kyun sahi hai:** Multidisciplinary feeding assessment appropriate route decide karti hai.
+**Why this is correct:** Recurrent aspiration warrants reassessment of tube placement, feeding tolerance and other possible causes. In selected high-risk patients, feeding beyond the stomach may be considered to reduce aspiration associated with gastric feeding.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Aspiration remains a concern.
-- **B.** Fluid deficit risk hai.
-- **C.** Underlying mechanism address nahi hota.
+- **A.** Continuing without assessment may expose the patient to repeated aspiration.
+- **B.** Indefinite withdrawal of fluids risks dehydration.
+- **C.** Aspiration alone does not automatically justify antibiotics.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** Prompt evaluation for pneumonia and other causes
 - **D.** Diagnose VAP from aspirate culture alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prompt evaluation for pneumonia and other causes**
 
-**Kyun sahi hai:** Respiratory assessment, imaging, microbiology and sepsis review timely arrange karo.
+**Why this is correct:** Fever, purulent respiratory secretions and worsening oxygenation may reflect pneumonia or other serious problems. Promptly assess respiratory status, investigate likely causes and facilitate clinically indicated imaging, cultures and treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unsafe delay hai.
-- **B.** Cause untreated hai.
-- **D.** Colonization possible hai.
+- **A.** Waiting until extubation could allow respiratory failure or infection to worsen.
+- **B.** Sedation alone does not treat these findings.
+- **D.** A positive aspirate by itself cannot distinguish pneumonia from colonization.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** Every culture is contamination
 - **D.** Ventilated patients cannot develop infection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Airway colonization can occur without pneumonia**
 
-**Kyun sahi hai:** Clinical findings and microbiology jointly interpret karo. Antibiotics automatic nahi hain.
+**Why this is correct:** An endotracheal tube and airways may become colonized with microorganisms even when the lung tissue is not infected. Diagnosis requires clinical assessment and appropriate supporting evidence, not culture positivity alone.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Culture may guide targeted therapy.
-- **C.** True infection possible hai.
-- **D.** Recognized risk hai.
+- **A.** Culture results can help guide diagnosis and treatment when interpreted with other findings.
+- **C.** A positive culture may represent true infection or colonization, not necessarily contamination.
+- **D.** Ventilated patients are at risk of pneumonia.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** Every VAP must meet VAE criteria
 - **D.** VAE captures defined deterioration patterns including possible noninfectious causes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. VAE captures defined deterioration patterns including possible noninfectious causes**
 
-**Kyun sahi hai:** Surveillance and clinical diagnosis separate purposes serve karte hain.
+**Why this is correct:** Ventilator-associated event surveillance tracks defined changes in respiratory support after a period of stability, using specified criteria. Such changes may result from infection or noninfectious causes, so VAE and clinical VAP are not interchangeable diagnoses.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Noninfectious events qualify kar sakte hain.
-- **B.** Surveillance framework hai.
-- **C.** Definitions differ.
+- **A.** Fluid overload and other noninfectious conditions can meet some surveillance criteria.
+- **B.** VAE is a reporting framework, not a prescription.
+- **C.** Clinical pneumonia does not always meet the VAE definition.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** It has separate indication-specific benefits and risks
 - **D.** It is mandatory indefinitely for everyone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. It has separate indication-specific benefits and risks**
 
-**Kyun sahi hai:** Bleeding risk and medication harm assess karo. Universal VAP prevention ke liye automatic use nahi.
+**Why this is correct:** Stress ulcer prophylaxis may reduce gastrointestinal bleeding risk in eligible critically ill patients, but medication exposure has potential adverse effects. Reassess the indication regularly rather than continuing it automatically for pneumonia prevention.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Different purpose hai.
-- **B.** Selected patients benefit.
-- **D.** Indication and duration matter.
+- **A.** Oral care remains necessary regardless of acid-suppression use.
+- **B.** Prophylaxis can be appropriate in patients with relevant bleeding risks.
+- **D.** Not every ventilated patient requires indefinite prophylaxis.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** Rapid thin-liquid intake before assessment
 - **D.** Flat feeding position
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Swallow assessment and individualized aspiration precautions**
 
-**Kyun sahi hai:** Safe feeding plan aspiration prevention support karta hai.
+**Why this is correct:** Difficulty swallowing can allow food, fluid or saliva to enter the airway. A swallow assessment guides safe texture, posture, assistance and feeding precautions tailored to the patient.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mechanism address nahi hota.
-- **C.** Aspiration risk hai.
-- **D.** Aspiration risk increase ho sakta hai.
+- **A.** Routine antibiotics do not correct the swallowing problem.
+- **C.** Thin liquids may be unsafe before assessment.
+- **D.** Feeding flat can increase aspiration risk when upright positioning is possible.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** Falsely record adherence
 - **D.** Abandon all bundle elements permanently
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Document contraindication and reassess when safe**
 
-**Kyun sahi hai:** Clinical exceptions honestly document karo and reassess eligibility.
+**Why this is correct:** Some prevention measures must be deferred when clinically unsafe. Record the reason honestly, continue other appropriate measures and reassess positioning when the patient becomes stable enough.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Patient safety compromised hai.
-- **C.** Data integrity violation hai.
-- **D.** Other elements remain useful.
+- **B.** Forcing the position during severe instability may harm the patient.
+- **C.** False documentation prevents meaningful safety review.
+- **D.** A temporary contraindication does not justify permanently abandoning other measures.
 
 </details>
 
@@ -473,17 +473,17 @@
 - **C.** Leave hair intact
 - **D.** Shave routinely the previous night
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Leave hair intact**
 
-**Kyun sahi hai:** Routine hair removal recommended nahi hai unless required for procedure.
+**Why this is correct:** Hair does not need routine removal if it does not interfere with the procedure. Avoiding removal protects the skin from small cuts or irritation that may allow bacteria to enter.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Skin injury possible hai.
-- **B.** Unnecessary intervention hai.
-- **D.** Microtrauma risk hai.
+- **A.** Razor shaving can create tiny skin injuries and increase infection risk.
+- **B.** Removing unrelated body hair has no clinical benefit.
+- **D.** Routine shaving the previous night exposes damaged skin for longer.
 
 </details>
 
@@ -496,17 +496,17 @@
 - **C.** Shared razor
 - **D.** Pluck with nonsterile forceps
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Appropriate electric clipping near surgery**
 
-**Kyun sahi hai:** Clipping reduces skin trauma. Facility equipment policy follow karo.
+**Why this is correct:** If hair interferes with surgery, appropriate electric clipping near the procedure can remove it with less skin trauma than shaving. Follow the facility's preparation procedure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Skin barrier damage hai.
-- **C.** Trauma and contamination risk hai.
-- **D.** Unnecessary injury hai.
+- **A.** Scrubbing until bleeding damages the protective skin barrier.
+- **C.** A shared razor creates contamination and skin injury risks.
+- **D.** Plucking with nonsterile forceps may injure and contaminate the skin.
 
 </details>
 
@@ -519,17 +519,17 @@
 - **C.** Several days before surgery without review
 - **D.** Only after postoperative fever
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Within 60 minutes before incision**
 
-**Kyun sahi hai:** Adequate tissue concentration incision time par important hai. Longer-infusion agents have distinct windows.
+**Why this is correct:** Most standard IV surgical prophylaxis should begin within 60 minutes before incision so protective drug levels are present in tissues when contamination may occur. Agents requiring long infusions may need an earlier start under agent-specific guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Incision-time tissue protection missed hai.
-- **C.** Unnecessary exposure hai.
-- **D.** Treatment differs from prophylaxis.
+- **B.** After closure is too late to provide initial intraoperative protection.
+- **C.** Giving the drug days earlier does not reliably ensure appropriate levels at incision.
+- **D.** Postoperative fever calls for clinical assessment rather than delayed routine prophylaxis.
 
 </details>
 
@@ -542,17 +542,17 @@
 - **C.** Wait until discharge
 - **D.** Coordinate indicated redosing based on agent and blood loss
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Coordinate indicated redosing based on agent and blood loss**
 
-**Kyun sahi hai:** Half-life, operation duration and blood loss redosing guide karte hain.
+**Why this is correct:** During long operations, drug concentrations may fall below effective levels and major blood loss may reduce them further. Coordinate a repeat dose according to the prescribed antibiotic interval, procedure and blood loss protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Concentration may fall.
-- **B.** Unsafe prescribing hai.
-- **C.** Intraoperative goal missed hai.
+- **A.** Never redosing may leave inadequate drug levels during the operation.
+- **B.** An arbitrary double dose can be unsafe and is not a substitute for protocol-based redosing.
+- **C.** Discharge dosing cannot restore intraoperative protection.
 
 </details>
 
@@ -565,17 +565,17 @@
 - **C.** Continue until all drains removed
 - **D.** Use Reserve agents for every drain
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Stop routine prophylaxis at closure under applicable guidance, not solely because a drain remains**
 
-**Kyun sahi hai:** SHEA closure discontinuation emphasize karti hai. Treatment of established infection separate hai.
+**Why this is correct:** For uncomplicated surgery under the cited guidance, prophylaxis is stopped at incision closure rather than prolonged because a drain remains. Continuing unnecessary antibiotics increases adverse effects and resistance risk, although treatment of an established infection is a separate decision.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Timing inappropriate hai.
-- **C.** Drain alone indication nahi hai.
-- **D.** Unnecessary resistance pressure hai.
+- **A.** Starting at drain removal misses the purpose of perioperative prophylaxis.
+- **C.** The presence of a drain alone does not justify prolonged antibiotics.
+- **D.** Reserve antibiotics should not be used routinely for every drain.
 
 </details>
 
@@ -588,17 +588,17 @@
 - **C.** It substitutes for sterile instruments
 - **D.** It removes need for allergy review
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Effective microbial reduction**
 
-**Kyun sahi hai:** Approved prep skin microbial burden reduce karti hai. Site and patient safety consider karo.
+**Why this is correct:** Alcohol-containing antiseptic preparations can reduce the number of microorganisms on intact skin before surgery. Select an approved product suitable for the site, allergies and fire-risk precautions, then allow it to dry.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Routine skin sterilization achievable nahi hai.
-- **C.** Instrument sterility remains essential.
-- **D.** Contraindications matter.
+- **B.** Skin antisepsis reduces microorganisms but does not completely sterilize living skin.
+- **C.** Sterile instruments remain essential.
+- **D.** Allergy and site-specific restrictions must still be checked.
 
 </details>
 
@@ -611,17 +611,17 @@
 - **C.** Add more flammable solution
 - **D.** Remove pooling and ensure complete drying before ignition sources
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Remove pooling and ensure complete drying before ignition sources**
 
-**Kyun sahi hai:** Safe application and full drying required hain. Surgical fire prevention policy follow karo.
+**Why this is correct:** Alcohol-based preparations can ignite when liquid or vapor is present near electrosurgical equipment. Remove pooled solution and contaminated materials according to protocol and confirm adequate drying before using ignition sources.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fire and chemical injury risk hai.
-- **B.** Flammable vapors remain kar sakte hain.
-- **C.** Risk increases.
+- **A.** Wet antiseptic creates a surgical fire hazard.
+- **B.** Extra drapes can trap flammable liquid or vapors.
+- **C.** Adding more solution increases the hazard.
 
 </details>
 
@@ -634,17 +634,17 @@
 - **C.** Temperature monitoring and appropriate warming
 - **D.** Deliberate cooling in every operation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Temperature monitoring and appropriate warming**
 
-**Kyun sahi hai:** Normothermia perfusion and wound healing support karti hai. Procedure-specific exceptions check karo.
+**Why this is correct:** Unintended low body temperature during surgery can impair normal tissue perfusion and immune defenses. Monitoring temperature and using suitable warming measures help maintain safe body temperature where indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Early prevention missed hai.
-- **B.** Burn risk hai.
-- **D.** Hypothermia may impair host defence.
+- **A.** Waiting until discharge misses perioperative prevention opportunities.
+- **B.** Uncontrolled direct heat can burn the patient's skin.
+- **D.** Routine deliberate cooling is not an appropriate SSI prevention measure.
 
 </details>
 
@@ -657,17 +657,17 @@
 - **C.** Give arbitrary insulin without measurement
 - **D.** Maintain severe hyperglycemia
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Monitor glucose and coordinate safe protocol-based control**
 
-**Kyun sahi hai:** Glucose control SSI prevention support karta hai. Individual targets team decide karti hai.
+**Why this is correct:** Surgical stress may raise blood glucose even in people without known diabetes. Measure and manage glucose according to safe protocols because sustained high levels can impair healing, while overly aggressive treatment may cause low blood glucose.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Stress hyperglycemia possible hai.
-- **C.** Hypoglycemia risk hai.
-- **D.** Immune function may be impaired.
+- **B.** The absence of diabetes does not make marked hyperglycemia harmless.
+- **C.** Insulin without glucose measurement or a prescribed plan is unsafe.
+- **D.** Sustained severe hyperglycemia is not a preventive measure.
 
 </details>
 
@@ -680,17 +680,17 @@
 - **C.** Apply unapproved disinfectant inside wound
 - **D.** Protocol-based nasal and skin decolonization
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Protocol-based nasal and skin decolonization**
 
-**Kyun sahi hai:** Selected decolonization SSI risk reduce kar sakti hai. Eligibility and local protocol check karo.
+**Why this is correct:** Selected high-risk patients may benefit from a protocol that reduces staphylococcal carriage on the skin and in the nose before surgery. Examples may include certain orthopedic or cardiothoracic procedures, depending on institutional guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Not targeted prevention hai.
-- **B.** Core practice essential hai.
-- **C.** Unsafe hai.
+- **A.** Indefinite antibiotics expose patients to harm and resistance.
+- **B.** Decolonization does not replace normal surgical site preparation.
+- **C.** Unapproved disinfectants inside wounds can injure tissues.
 
 </details>
 
@@ -703,17 +703,17 @@
 - **C.** Remove and replace it with a sterile instrument
 - **D.** Wipe with ordinary towel and use
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Remove and replace it with a sterile instrument**
 
-**Kyun sahi hai:** Sterile field breach promptly correct karo.
+**Why this is correct:** An instrument that touches a nonsterile surface must be considered contaminated, even if it looks clean. Remove it from the sterile field and obtain a sterile replacement.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Microbial contamination invisible ho sakti hai.
-- **B.** It remains nonsterile.
-- **D.** Sterility restore nahi hoti.
+- **A.** Microorganisms are not necessarily visible.
+- **B.** Saving it for later does not restore sterility.
+- **D.** Wiping with a towel is not validated reprocessing or sterilization.
 
 </details>
 
@@ -726,17 +726,17 @@
 - **C.** Clean
 - **D.** Dirty-infected
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Clean-contaminated**
 
-**Kyun sahi hai:** Clean-contaminated wound class specified tract controlled entry describe karti hai.
+**Why this is correct:** Clean-contaminated surgery includes controlled entry into systems such as the alimentary tract without unusual contamination or major breaks in technique. This classification helps describe the degree of contamination at the time of surgery.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Controlled entry distinguishes category.
-- **C.** Specified tract entry changes class.
-- **D.** Existing infection not stated.
+- **A.** Controlled entry alone does not make the operation contaminated.
+- **C.** A clean operation does not normally enter the alimentary tract.
+- **D.** Dirty-infected surgery involves existing infection or specific major contamination findings.
 
 </details>
 
@@ -749,17 +749,17 @@
 - **C.** Unclassified automatically
 - **D.** Dirty-infected
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Dirty-infected**
 
-**Kyun sahi hai:** Dirty-infected category existing infection or perforated viscera include karti hai.
+**Why this is correct:** An infected perforated viscus represents infection or contaminated material already present in the operative field. Such procedures fall in the dirty-infected wound category.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Existing infection present hai.
-- **B.** Established infection exceeds controlled entry.
-- **C.** Operative findings guide classification.
+- **A.** Existing infection rules out a clean wound classification.
+- **B.** Controlled entry without unusual contamination is different from infected perforation.
+- **C.** The finding provides a basis for wound classification rather than automatic exclusion.
 
 </details>
 
@@ -772,17 +772,17 @@
 - **C.** Skin and subcutaneous tissue
 - **D.** Fascia and muscle only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Skin and subcutaneous tissue**
 
-**Kyun sahi hai:** Superficial incisional criteria skin/subcutaneous involvement evaluate karte hain.
+**Why this is correct:** A superficial incisional SSI concerns infection in the skin or fatty tissue beneath it at the surgical incision, with applicable clinical and surveillance criteria. It is distinct from infections involving deeper tissues.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Organ-space category hai.
-- **B.** Superficial definition nahi hai.
-- **D.** Deep incisional category hai.
+- **A.** An internal organ or space infection is a different category.
+- **B.** Bone marrow involvement is not the defining feature of superficial incisional SSI.
+- **D.** Fascia and muscle involvement indicates a deeper incisional category.
 
 </details>
 
@@ -795,17 +795,17 @@
 - **C.** Superficial incisional SSI
 - **D.** VAE
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Deep incisional SSI**
 
-**Kyun sahi hai:** Deep incisional definition evaluate karo. Depth alone full criteria prove nahi karti.
+**Why this is correct:** Fascia and muscle are the deeper layers of the surgical incision. Infection involving these layers should be evaluated against deep incisional SSI criteria, along with the clinical findings.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Urinary surveillance hai.
-- **C.** Depth differs.
-- **D.** Ventilator surveillance hai.
+- **A.** CAUTI refers to catheter-associated urinary tract infection.
+- **C.** Superficial incisional infection is limited to skin and subcutaneous tissue.
+- **D.** VAE concerns changes during mechanical ventilation.
 
 </details>
 
@@ -818,17 +818,17 @@
 - **C.** CLABSI automatically
 - **D.** Pressure injury
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Organ-space SSI**
 
-**Kyun sahi hai:** Organ-space SSI appropriate surgery, timing and site-specific criteria require karti hai.
+**Why this is correct:** An abscess in a space manipulated during surgery and located deeper than the incision's fascia and muscle may be an organ-space SSI if the applicable criteria are met. This differs from an infection limited to the incision.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Skin/subcutaneous category differs.
-- **C.** Line association not established.
-- **D.** Different condition hai.
+- **B.** A superficial incisional SSI does not involve an internal abdominal space.
+- **C.** An abdominal abscess does not automatically establish a central-line infection.
+- **D.** A pressure injury results from pressure and related tissue damage rather than this surgical infection pattern.
 
 </details>
 
@@ -841,17 +841,17 @@
 - **C.** Prompt clinical review and urgent warning-sign assessment
 - **D.** Wait for routine six-week appointment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prompt clinical review and urgent warning-sign assessment**
 
-**Kyun sahi hai:** Discharge education and follow-up important hain. Systemic instability urgent care requires.
+**Why this is correct:** Increasing pain, pus and fever after discharge may indicate surgical site infection or a serious complication. Arrange prompt clinical assessment and screen for warning signs of systemic illness requiring emergency care.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Wrong treatment possible hai.
-- **B.** Postdischarge cases possible hain.
-- **D.** Infection may progress.
+- **A.** Leftover antibiotics may be inappropriate and delay proper diagnosis.
+- **B.** Surgical site infections can become apparent after discharge.
+- **D.** Waiting weeks can allow infection to progress.
 
 </details>
 
@@ -864,17 +864,17 @@
 - **C.** All surgeries have the same window
 - **D.** SSI occurs only before discharge
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Surveillance duration varies with procedure and tissue level**
 
-**Kyun sahi hai:** NHSN superficial incisional 30-day period and deep/organ-space 30 or 90 days use karta hai. Current table verify karo.
+**Why this is correct:** NHSN uses defined 30- or 90-day surveillance periods depending on the operation category and depth of infection. Superficial incisional SSI is monitored for 30 days across procedures, while certain deeper events have longer windows.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Current procedure categories and depth matter.
-- **C.** Protocol varies.
-- **D.** Postdischarge cases qualify kar sakte hain.
+- **A.** An implant alone does not determine every surveillance period.
+- **C.** Procedure categories and tissue levels have different specified windows.
+- **D.** Infection may develop after the patient leaves hospital.
 
 </details>
 
@@ -887,17 +887,17 @@
 - **C.** Treat all operation types as identical
 - **D.** Exclude every postdischarge event
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Procedure-specific denominators and risk adjustment where available**
 
-**Kyun sahi hai:** Comparable definitions, procedure counts and risk factors fairer comparison support karte hain.
+**Why this is correct:** Procedure-specific denominators relate infections to the number of operations of each type. Risk adjustment, when supported by valid data, improves comparisons between populations whose baseline risks differ.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Exposure and case mix ignored hain.
-- **C.** Procedure risks vary.
-- **D.** Cases miss ho sakte hain.
+- **B.** Raw infection totals ignore how many procedures were performed.
+- **C.** Different operation types have different baseline infection risks.
+- **D.** Eligible infections diagnosed after discharge matter to surveillance.
 
 </details>
 
@@ -910,17 +910,17 @@
 - **C.** Complete surveillance category before circulation assessment
 - **D.** Urgent sepsis and surgical evaluation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Urgent sepsis and surgical evaluation**
 
-**Kyun sahi hai:** ABC and surgical source-control assessment time-critical hain. Reporting criteria care delay nahi karte.
+**Why this is correct:** Rapidly worsening pain, spreading redness, low blood pressure and systemic illness suggest a potentially life-threatening infection. Activate urgent assessment and management of circulation and infection, and obtain surgical evaluation for possible source control.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dangerous delay hai.
-- **B.** Deep infection and shock untreated hain.
-- **C.** Clinical safety priority hai.
+- **A.** Routine rounds are too late for signs of possible shock.
+- **B.** A topical dressing alone will not treat deep infection or circulatory failure.
+- **C.** Reporting classification must not delay emergency clinical assessment.
 
 </details>
 
