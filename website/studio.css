@@ -634,3 +634,13 @@ html:not(.studio-react) #home .hero-category-active{display:flex;gap:7px;flex-wr
  .studio-react body #home .hero-mock-series>span{gap:2px}
  .studio-react body #home .hero-library,.studio-react body #home .studio-resume{min-height:44px;padding:4px 5px;gap:4px}
 }
+
+/* One native theme control, with accessible label and compact responsive geometry. */
+.topbar .theme-picker-slot{display:inline-flex;align-items:center;justify-content:flex-end;flex:none;min-height:44px;min-width:0;-webkit-tap-highlight-color:transparent}
+.topbar .theme-picker-slot .theme-preset-control{min-width:0;max-width:100%}
+.topbar .theme-picker-slot select{min-height:44px;width:120px;max-width:100%;font-size:12px;-webkit-tap-highlight-color:transparent}
+@media(max-width:700px){
+ .topbar .theme-picker-slot label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .topbar .theme-picker-slot select{width:111px;padding-inline:5px;font-size:12px}
+}
+@media(max-width:360px){.topbar .theme-picker-slot select{width:98px;font-size:11px}}

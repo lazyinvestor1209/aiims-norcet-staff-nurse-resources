@@ -1,0 +1,92 @@
+/* Coordinated presets. Keep data-theme light/dark for legacy semantic rules.
+   Load after the page's existing styles. No layout, scoring or history changes. */
+html[data-theme-preset="sky"] {
+ color-scheme:light;--bg:#eef4fb; --paper:#ffffff; --ink:#162b42; --muted:#465c73; --line:#c6d5e5; --accent:#215a9a; --accent-bg:#e1edfa; --link:#214f91; --theme-action:#215a9a; --theme-on-action:#ffffff; --theme-action-hover:#184779; --hero:#143450; --theme-hero-glow:#245781; --hero-text:#e2effd; --theme-hero-em:#c7e1ff; --focus:#215a9a;
+ --card:var(--paper);--hit:var(--accent-bg);
+ --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
+ --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
+ --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
+ --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
+ --workspace-canvas:#f2f7f6;--workspace-canvas-wash:#e8f3ed;
+}
+html[data-theme-preset="mint"] {
+ color-scheme:light;--bg:#eff7f3; --paper:#ffffff; --ink:#163831; --muted:#48635b; --line:#c8ded3; --accent:#196550; --accent-bg:#e0f2e9; --link:#165947; --theme-action:#196550; --theme-on-action:#ffffff; --theme-action-hover:#134c3d; --hero:#163d33; --theme-hero-glow:#266b53; --hero-text:#e0f5e9; --theme-hero-em:#bcf1d5; --focus:#196550;
+ --card:var(--paper);--hit:var(--accent-bg);
+ --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
+ --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
+ --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
+ --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
+ --workspace-canvas:#f2f7f6;--workspace-canvas-wash:#e8f3ed;
+}
+html[data-theme-preset="sand"] {
+ color-scheme:light;--bg:#f8f3e9; --paper:#fffcf6; --ink:#3b2b1d; --muted:#695744; --line:#ddcfba; --accent:#825021; --accent-bg:#f3e7d4; --link:#754317; --theme-action:#825021; --theme-on-action:#ffffff; --theme-action-hover:#693d17; --hero:#49301d; --theme-hero-glow:#784c26; --hero-text:#fff1d9; --theme-hero-em:#ffdfaa; --focus:#825021;
+ --card:var(--paper);--hit:var(--accent-bg);
+ --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
+ --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
+ --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
+ --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
+ --workspace-canvas:var(--bg);--workspace-canvas-wash:var(--accent-bg);
+}
+html[data-theme-preset="midnight"] {
+ color-scheme:dark;--bg:#111b2d; --paper:#1b293d; --ink:#eff5ff; --muted:#b2c4df; --line:#425673; --accent:#a7ceff; --accent-bg:#2b4160; --link:#b6d7ff; --theme-action:#a7ceff; --theme-on-action:#15273d; --theme-action-hover:#c1dfff; --hero:#172a48; --theme-hero-glow:#31517f; --hero-text:#e3efff; --theme-hero-em:#c6e0ff; --focus:#a7ceff;
+ --card:var(--paper);--hit:var(--accent-bg);
+ --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
+ --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
+ --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
+ --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
+ --workspace-canvas:var(--bg);--workspace-canvas-wash:var(--accent-bg);
+}
+html[data-theme-preset="forest"] {
+ color-scheme:dark;--bg:#14241e; --paper:#1d3329; --ink:#eff8f1; --muted:#b8d1c2; --line:#476455; --accent:#a0e1bc; --accent-bg:#304e3d; --link:#b7eccb; --theme-action:#a0e1bc; --theme-on-action:#162e22; --theme-action-hover:#c1efd3; --hero:#1c3829; --theme-hero-glow:#315b42; --hero-text:#e2f6e8; --theme-hero-em:#c2f3d1; --focus:#a0e1bc;
+ --card:var(--paper);--hit:var(--accent-bg);
+ --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
+ --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
+ --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
+ --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
+ --workspace-canvas:var(--bg);--workspace-canvas-wash:var(--accent-bg);
+}
+html[data-theme-preset] { background-color:var(--bg); }
+html[data-theme-preset] body { background-color:var(--bg);color:var(--ink); }
+html[data-theme-preset] .result-hero {
+ background:radial-gradient(ellipse at 95% 0,var(--theme-hero-glow) 0,transparent 64%),var(--hero);color:#fff;
+}
+html[data-theme-preset] #home .hero h1 em {color:var(--accent)}
+html[data-theme-preset] #home .hero-copy>p:not(.eyebrow) {color:var(--muted)}
+/* Studio's existing hero has a dark surface in every scheme. Its copy uses
+   the measured light-on-dark hero roles, never the page's dark muted ink. */
+html[data-theme-preset].studio-react #home .hero {
+ background:radial-gradient(ellipse at 100% 0,var(--theme-hero-glow),transparent 61%),var(--studio-hero);
+ color:var(--studio-onhero);
+}
+html[data-theme-preset].studio-react #home .hero h1 em {color:var(--theme-hero-em)}
+html[data-theme-preset].studio-react #home .hero-copy>p:not(.eyebrow) {color:var(--studio-subhero)}
+html[data-theme-preset] :is(button.primary,.primary-action,.quiz-panel .primary-action,#home .hero-actions .cta) {
+ background:var(--theme-action);color:var(--theme-on-action);border-color:var(--theme-action);
+}
+@media(hover:hover) {
+ html[data-theme-preset] :is(button.primary,.primary-action,.quiz-panel .primary-action,#home .hero-actions .cta):hover:not(:disabled) {
+  background:var(--theme-action-hover);color:var(--theme-on-action);border-color:var(--theme-action-hover);
+ }
+}
+html[data-theme-preset].studio-react #home .hero-actions .cta {border-color:var(--theme-hero-em)}
+html[data-theme-preset].studio-react #home .hero :is(a,button):focus-visible {outline-color:var(--theme-hero-em)}
+html[data-theme-preset] :is(a,button,input,select,summary):focus-visible {
+ outline-color:var(--focus);
+}
+/* Keep difficulty, right/wrong answers, alert/timer colors semantic and unchanged.
+   Native select supports keyboard, screen readers and platform pickers. */
+.theme-preset-control {display:inline-flex;align-items:center;gap:.35rem;min-width:0}
+.theme-preset-control label {font-size:.78rem;font-weight:650;color:var(--muted)}
+.theme-preset-control select {font:inherit;font-size:.78rem;line-height:1.2;min-height:44px;max-width:100%;padding:.3rem .5rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px}
+@media(prefers-reduced-motion:reduce) {
+ .theme-preset-control,.theme-preset-control select {transition:none;animation:none}
+}
+@media(forced-colors:active) {
+ html[data-theme-preset],html[data-theme-preset] body {background:Canvas;color:CanvasText}
+ html[data-theme-preset] .result-hero,html[data-theme-preset] #home .hero {background:Canvas;color:CanvasText}
+}
