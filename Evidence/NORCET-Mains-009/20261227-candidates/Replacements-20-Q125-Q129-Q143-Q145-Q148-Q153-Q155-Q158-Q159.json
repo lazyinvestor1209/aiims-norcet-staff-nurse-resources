@@ -1,0 +1,182 @@
+[
+  {
+    "id": "NM09-125",
+    "d": "E",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "Transfusion discharge record for continuing care",
+    "stem": "A patient received blood products during admission and is now being discharged. Which transfusion-specific information should the discharge communication contain for the next clinician?",
+    "opts": [
+      "Details and reasons for transfusions, any adverse events and relevant blood donation restriction",
+      "Only the unit count, since the reason is available in hospital records",
+      "Only the pretransfusion haemoglobin and blood group",
+      "Only the names of the staff who administered the blood"
+    ],
+    "rationales": [
+      "NICE calls for a written summary of what was transfused, why, any adverse events and advice that the recipient is no longer eligible to donate in the UK. Transfusion history helps future clinicians assess risks and plan care.",
+      "Unit count is useful but does not convey the clinical reason or any reaction.",
+      "The initial blood count does not record what actually occurred.",
+      "Staff names alone do not provide the clinical transfusion history."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733#page=20"
+  },
+  {
+    "id": "NM09-129",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Vaccine records exceptions to written documentation",
+    "stem": "At an immunization encounter in a setting following CDC guidance, a patient recalls receiving an influenza vaccine but cannot locate a written record. Which documentation principle applies?",
+    "opts": [
+      "Influenza vaccination is among the specific exceptions where self-report may be accepted",
+      "All previous vaccine doses must always be accepted by verbal report",
+      "The reported influenza vaccine must be counted as a written dated record",
+      "Accept only verbal reports of live vaccines"
+    ],
+    "rationales": [
+      "CDC generally requires written, dated vaccine records but lists certain exceptions including influenza. The nurse should record the reported history appropriately and follow the applicable vaccination guidance.",
+      "Most vaccine histories require written evidence; exceptions are limited.",
+      "A verbal report is not itself a written record.",
+      "The exceptions are vaccine-specific rather than based solely on whether the vaccine is live."
+    ],
+    "src": "https://www.cdc.gov/vaccines/hcp/administration/before.html"
+  },
+  {
+    "id": "NM09-143",
+    "d": "D",
+    "chapter": "Neurological-System",
+    "topic": "Head injury during transfer falling motor score",
+    "stem": "An adult with serious head injury awaits an interhospital transfer. Motor GCS drops from 6 to 5, but the patient is not yet in coma. Under NICE head injury guidance, what should the transport team urgently clarify?",
+    "opts": [
+      "Need for airway protection with intubation and ventilation before transfer because consciousness is deteriorating",
+      "Wait for the total GCS to reach 3 before reviewing airway management",
+      "Transfer without an airway reassessment because the person still opens the eyes",
+      "Assess only the verbal score before deciding whether the motor change matters"
+    ],
+    "rationales": [
+      "NICE includes a significant decline in consciousness, such as a fall of at least one motor-score point, as a reason for pre-transfer airway protection and ventilation. The treating team should assess promptly.",
+      "Waiting for profound coma may expose the patient to avoidable airway compromise.",
+      "Eye opening does not negate a deteriorating motor response.",
+      "The motor component is specifically important in recognizing deterioration."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng232/resources/head-injury-assessment-and-early-management-pdf-66143892774085#page=29"
+  },
+  {
+    "id": "NM09-145",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Rotavirus immunization after prior confirmed disease",
+    "stem": "An infant had laboratory-confirmed rotavirus gastroenteritis before completing vaccination. The infant has recovered and is still within the recommended age limits. What is appropriate under CDC guidance?",
+    "opts": [
+      "Complete the age-appropriate rotavirus vaccine course because natural infection may not provide full protection",
+      "Cancel remaining doses because one infection gives reliable lifelong immunity",
+      "Restart vaccination from the first dose even if previous doses were valid",
+      "Replace rotavirus vaccine with an additional dose of an unrelated vaccine"
+    ],
+    "rationales": [
+      "Prior disease may provide incomplete protection, so age-eligible infants should begin or complete the recommended series after recovery.",
+      "Natural disease does not reliably replace the remaining vaccine doses.",
+      "Previously valid documented doses are not routinely repeated unnecessarily.",
+      "An unrelated vaccine does not provide rotavirus-specific protection."
+    ],
+    "src": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-19-rotavirus.html"
+  },
+  {
+    "id": "NM09-148",
+    "d": "D",
+    "chapter": "Pharmacology",
+    "topic": "Pregnancy planning antiseizure medicine level baseline",
+    "stem": "A woman taking antiseizure medicine is planning pregnancy and has a history of breakthrough seizures with changes in drug exposure. Which monitoring discussion is supported by NICE NG217?",
+    "opts": [
+      "Consider establishing medication-level monitoring before pregnancy because she is at risk of worsening seizure control",
+      "Stop medication before conception and wait until seizures return to measure levels",
+      "Measure levels only after delivery because pregnancy does not affect drug exposure",
+      "Replace risk assessment with a single routine serum glucose measurement"
+    ],
+    "rationales": [
+      "NICE recommends considering antiseizure medication-level monitoring in women planning pregnancy who may have worsening seizures. Individualized baseline and follow-up help the specialist manage changes in exposure without unsupervised dose adjustments.",
+      "Abrupt discontinuation can increase seizure risk.",
+      "Some antiseizure drug concentrations can change during pregnancy, so waiting until delivery may miss important changes.",
+      "Glucose measurement does not substitute for appropriate medication monitoring."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng217/chapter/principles-of-treatment-safety-monitoring-and-withdrawal"
+  },
+  {
+    "id": "NM09-153",
+    "d": "D",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Paediatric AKI recovered with early morning proteinuria referral",
+    "stem": "A ten-year-old recovered from acute kidney injury and has normal current creatinine. Two early-morning urine dipsticks show 1+ protein without a clear transient cause. Under NICE guidance, which follow-up should be considered?",
+    "opts": [
+      "Referral to paediatric nephrology even though creatinine has recovered",
+      "Discharge from renal follow-up because recovery of creatinine excludes persistent risk",
+      "Start dialysis based on dipstick protein alone",
+      "Repeat acute renal replacement therapy without further assessment"
+    ],
+    "rationales": [
+      "NICE recommends considering pediatric nephrology referral after AKI when there is hypertension, impaired renal function, or at least 1+ proteinuria on an early-morning dipstick. Persistent protein can indicate kidney disease despite recovered creatinine.",
+      "Recovered creatinine does not eliminate the significance of proteinuria.",
+      "Dipstick protein alone is not an indication for dialysis.",
+      "Renal replacement therapy requires specific clinical indications, not this isolated finding."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621?wpmobileexternal=true#page=18"
+  },
+  {
+    "id": "NM09-155",
+    "d": "E",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "Medicine adherence support patient decision recording",
+    "stem": "A competent adult chooses not to take a prescribed medicine after a discussion of its benefits and risks. The clinician believes the decision may adversely affect health. What documentation is appropriate?",
+    "opts": [
+      "Record the risks and benefits discussed and the patient's decision",
+      "Record only that the patient was uncooperative",
+      "Omit the decision because the medicine has not been administered",
+      "Document that the patient accepted treatment to avoid conflict"
+    ],
+    "rationales": [
+      "NICE emphasizes documenting the information provided and the person's informed decision where non-adherence could have an adverse effect. This supports autonomy and continuity of care.",
+      "Judgmental labels do not accurately describe the informed decision.",
+      "A refusal may have important clinical consequences, so the discussion matters.",
+      "False documentation compromises safety and professional accountability."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg76/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-158",
+    "d": "D",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Diagnostic test reference standard imperfections",
+    "stem": "A study evaluating a new bedside monitor reports 91% agreement with an older clinical test. The older test has known measurement errors. Why should a reviewer be cautious about interpreting disagreement as a failure of the new monitor?",
+    "opts": [
+      "Disagreement may arise from error in either the index test or the imperfect reference test",
+      "The new monitor must be inaccurate whenever it differs from the reference test",
+      "Agreement establishes sensitivity even without a disease-status reference",
+      "The older test's measurement errors can be canceled by increasing sample size alone"
+    ],
+    "rationales": [
+      "An imperfect reference standard can misclassify patients itself. NICE notes that differences between index and reference tests may reflect error in the reference test, so agreement alone is not necessarily accuracy.",
+      "This assumes the reference test is always correct, contrary to the stated problem.",
+      "Sensitivity requires a valid approach to determining disease status, not agreement alone.",
+      "A larger sample can improve precision but cannot automatically remove systematic misclassification."
+    ],
+    "src": "https://www.nice.org.uk/media/default/about/what-we-do/nice-guidance/nice-diagnostics-guidance/diagnostics-assessment-programme-manual.pdf#page=79"
+  },
+  {
+    "id": "NM09-159",
+    "d": "E",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "Occupational TB screening interval after exposure same test",
+    "stem": "A health worker with a previous negative TB blood test has a recognized infectious TB exposure. Under CDC occupational guidance, which laboratory approach is preferred when repeating the infection test?",
+    "opts": [
+      "Use the same type of TB test as at baseline, with the follow-up schedule based on last exposure",
+      "Change from blood test to skin test for every follow-up irrespective of circumstances",
+      "Repeat only chest radiography as the infection test in all asymptomatic workers",
+      "Choose a different test method for each repeat to improve comparability"
+    ],
+    "rationales": [
+      "CDC advises using the same type of TB infection test as at baseline for consistency, with reassessment and appropriate retesting after exposure. A similar method aids interpretation of changes.",
+      "Changing test type routinely may make serial results harder to interpret.",
+      "Chest radiography aids evaluation for disease but is not a substitute for infection testing in the stated setting.",
+      "Alternating methods does not improve comparability."
+    ],
+    "src": "https://www.cdc.gov/tb-healthcare-settings/hcp/screening-testing/frequency.html"
+  }
+]
