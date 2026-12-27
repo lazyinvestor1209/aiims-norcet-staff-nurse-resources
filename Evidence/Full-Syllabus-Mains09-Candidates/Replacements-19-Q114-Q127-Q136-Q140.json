@@ -1,0 +1,82 @@
+[
+  {
+    "id": "NM09-114",
+    "d": "M",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Sepsis fluid delivery device capacity",
+    "stem": "A patient with suspected sepsis needs IV resuscitation. The ordered bolus must be delivered promptly, but the ward pump has a maximum flow of 600 mL/hour. According to NICE NG253, what equipment check is most appropriate before starting?",
+    "opts": [
+      "Select a device capable of the required bolus rate, for example at least 2,000 mL/hour in an adult",
+      "Use the current pump because a fixed 600 mL/hour rate is recommended for all adults",
+      "Replace the prescribed bolus with a slow maintenance infusion",
+      "Use the current pump and assess only when the next shift begins"
+    ],
+    "rationales": [
+      "The prescribed bolus needs to reach the circulation promptly. NICE gives a device capacity of at least 2,000 mL/hour as an example for adults; actual administration follows the prescribed bolus and reassessment.",
+      "A pump unable to deliver the prescribed rate could delay resuscitation.",
+      "Maintenance fluid replaces routine needs and is not the same as a resuscitation bolus.",
+      "The response and possible fluid overload need timely monitoring, not delayed review."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis"
+  },
+  {
+    "id": "NM09-127",
+    "d": "M",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Postural symptoms despite negative seated test",
+    "stem": "An older adult describes dizziness after standing. A seated-to-standing blood pressure check shows no significant fall. Under NICE guidance, what should the nurse do next before concluding that postural hypotension is absent?",
+    "opts": [
+      "Repeat the measurements beginning with the person lying on their back",
+      "Use only the higher of two seated readings",
+      "Measure the next blood pressure directly after vigorous walking",
+      "Discard the symptoms and continue usual treatment"
+    ],
+    "rationales": [
+      "A seated baseline can miss a pressure fall. NICE advises repeating the assessment from a lying position when symptoms suggest postural hypotension but a seated baseline did not show the expected drop.",
+      "Two seated readings do not measure the response to standing.",
+      "Exercise changes pulse and pressure and is not the recommended standardized reassessment.",
+      "Symptoms can remain clinically important even when the initial measurement is inconclusive."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng136/resources/hypertension-in-adults-diagnosis-and-management-pdf-66141722710213#page=7"
+  },
+  {
+    "id": "NM09-136",
+    "d": "E",
+    "chapter": "Hematology-and-Blood-Disorders",
+    "topic": "Platelet reassessment after transfusion",
+    "stem": "A patient has just received one prescribed dose of platelets. Which assessment helps the team decide whether another dose is necessary?",
+    "opts": [
+      "Reassess bleeding and check the post-transfusion platelet count",
+      "Order another dose using the pre-transfusion count alone",
+      "Check serum sodium instead of reassessing bleeding",
+      "Use the red-cell count alone to confirm the platelet response"
+    ],
+    "rationales": [
+      "NICE recommends reassessing the patient clinically and checking platelet count after each dose. Together they help determine whether additional treatment is needed.",
+      "The pre-transfusion count cannot show the response to the completed dose.",
+      "Serum sodium does not measure the platelet response.",
+      "Red-cell count measures a different blood-cell component and does not replace a platelet count."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733#page=16"
+  },
+  {
+    "id": "NM09-140",
+    "d": "M",
+    "chapter": "Perioperative-Nursing",
+    "topic": "Specialist postoperative recovery in high-risk patient",
+    "stem": "A patient with a high predicted risk of postoperative complications is scheduled for major abdominal surgery. The bed manager suggests routine ward recovery because the ICU is busy. What planning principle is appropriate?",
+    "opts": [
+      "Arrange care in a specialist non-ward recovery area with monitoring appropriate to the risk",
+      "Select the ward solely on the basis of the shortest transfer distance",
+      "Wait until deterioration occurs before planning enhanced monitoring",
+      "Use standard ward observations as the default irrespective of the preoperative risk"
+    ],
+    "rationales": [
+      "NICE recommends non-ward specialist postoperative recovery for patients at high risk of complications or death. The precise care level is individualized within local pathways.",
+      "Transfer convenience must not override the need for appropriate postoperative surveillance.",
+      "Advance planning reduces the risk of delayed recognition of deterioration.",
+      "A routine observation schedule alone may not provide an appropriate level of monitoring for a high-risk patient."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=26"
+  }
+]
