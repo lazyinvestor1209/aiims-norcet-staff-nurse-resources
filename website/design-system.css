@@ -921,6 +921,13 @@ html.studio-react{
   --tag-ink:var(--ds-priority-high-ink);
   --tag-border:var(--ds-priority-high-border);
 }
+/* Retain editorial color on routes whose Studio layer neutralizes ordinary
+   inventory badges; specificity matches that route rule without !important. */
+.studio-react :is(#library,#progress-page,#metrics,#reader) .study-tag[data-role="priority"][data-kind^="priority-"]{
+  background:var(--tag-bg);
+  color:var(--tag-ink);
+  border-color:var(--tag-border);
+}
 .studio-react .study-tag[data-role="priority"]::before{
   content:"";
   display:inline-block;
