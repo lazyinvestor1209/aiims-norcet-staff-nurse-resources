@@ -181,10 +181,23 @@ def verify_video_row_geometry(row):
     assert 18<=ib["width"]<=22 and 12<=ib["height"]<=16, (ib,tb,wb)
     assert tb["width"]>20 and tb["x"]>=ib["x"]+ib["width"], (ib,tb,wb)
     assert tb["x"]+tb["width"]<=wb["x"]+wb["width"]+2, (ib,tb,wb)
-    assert row.locator(".video-done-toggle").bounding_box()["height"]>=44
+    done=row.locator(".video-done-toggle")
+    assert done.bounding_box()["height"]>=44
+    assert 20<=done.locator(".video-done-face").bounding_box()["height"]<35
+    labels=row.locator(".video-item-labels")
+    lb=labels.bounding_box()
+    assert 0<=lb["y"]-(tb["y"]+tb["height"])<=5,(lb,tb)
+    provider=row.evaluate("e=>verifiedVideoProvider({id:e.querySelector('.video-done-toggle').dataset.videoDone})")
+    badge=labels.locator("[data-kind=video-coaching]")
+    if provider: expect(badge).to_have_text(provider)
+    else: expect(badge).to_have_count(0)
+    assert "title match" not in labels.inner_text().lower()
     assert row.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
 
 def verify_compact_theory_card(page):
+    notes=page.locator("#reader-theory-notes")
+    expect(notes).not_to_have_attribute("open","")
+    notes.locator(":scope > summary").click()
     card=page.locator("#content .tracked-resource-card[data-resource-kind=theory]").filter(has=page.locator('a[href*="Day-01-Complete-Respiratory-Anatomy-Physiology.md"]'))
     expect(card).to_have_count(1)
     expect(card.locator(".resource-question-count [data-role=theory-count]")).to_have_text("1 theory topic")
@@ -199,6 +212,8 @@ def verify_compact_theory_card(page):
     assert card.locator(".completion-check").bounding_box()["height"]>=44
     assert card.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
     print(f"Compact theory card at {page.viewport_size['width']}px: {card.bounding_box()['height']:.1f}px, one inventory count and one progress status",flush=True)
+    notes.locator(":scope > summary").click()
+    expect(card).to_be_hidden()
 
 def verify_compact_challenges(page):
     # Shared brand and desktop greeting/goal/streak must occupy the same
@@ -374,7 +389,7 @@ def verify_video_folders(page):
         if kind=="theory":
             assert page.evaluate("""async()=>{const d=await getMetrics(),all=Object.values(d.videoCatalog).flat(),practice=new Set(all.filter(v=>v.kind!=='theory').map(v=>v.id));return all.every(v=>v.kind!=='theory'||!practice.has(v.id))}""")
             watch=row.locator(".video-watch-link")
-            title=watch.locator("span").last.text_content()
+            title=watch.locator(".video-watch-title").text_content()
             # Exercise the real click handler, but avoid opening an external tab in CI.
             watch.evaluate("e=>{e.addEventListener('click',x=>x.preventDefault(),{once:true});e.click()}")
             home=page.context.new_page()
@@ -1805,14 +1820,21 @@ try:
         page.route("https://api.github.com/repos/**/contents/**", lambda route: route.abort())
         page.goto(base + "?" + urlencode({"doc":"Chapters/Nursing-Foundations/Concepts/"}))
         ready(page)
-        expect(page.locator(".file-card").first).to_be_visible()
+        notes=page.locator("#reader-theory-notes")
+        expect(notes).not_to_have_attribute("open","")
+        expect(page.locator(".file-card").first).to_be_hidden()
         assert page.locator(".reader-head").bounding_box()["height"]<370
-        assert page.locator(".file-card:has(>.resource-question-count)").first.evaluate("e=>e.querySelector(':scope > div').getBoundingClientRect().width>e.getBoundingClientRect().width*.55")
         videos=page.locator("#reader-concept-videos")
-        expect(videos).not_to_have_attribute("open","")
-        videos.locator(":scope > summary").click()
+        expect(videos).to_have_attribute("open","")
         expect(videos.locator(".video-watch-link").first).to_be_visible()
         verify_video_row_geometry(videos.locator(".progress-video-item").first)
+        notes.locator(":scope > summary").click()
+        expect(page.locator(".file-card").first).to_be_visible()
+        assert page.locator(".file-card:has(>.resource-question-count)").first.evaluate("e=>e.querySelector(':scope > div').getBoundingClientRect().width>e.getBoundingClientRect().width*.55")
+        notes.locator(":scope > summary").click()
+        expect(page.locator(".file-card").first).to_be_hidden()
+        videos.locator(":scope > summary").click()
+        expect(videos.locator(".video-watch-link").first).to_be_hidden()
         videos.locator(":scope > summary").click()
         expect(page.locator("#sections [aria-current=page]")).to_contain_text("Theory")
         expect(page.locator("#sections [aria-current=page] [data-role=theory-count]")).to_be_visible()
@@ -1887,7 +1909,7 @@ try:
                 mobile.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/Concepts/"}))
                 ready(mobile)
                 verify_compact_theory_card(mobile)
-                mobile.locator("#reader-concept-videos > summary").tap()
+                expect(mobile.locator("#reader-concept-videos")).to_have_attribute("open","")
                 verify_video_row_geometry(mobile.locator("#reader-concept-videos .progress-video-item").first)
                 no_overflow(mobile)
                 mobile.locator("#reader-concept-videos > summary").tap()

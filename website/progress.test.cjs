@@ -136,7 +136,7 @@ const marathon={id:'12345678901',kind:'mcq',title:'NORCET MCQ 5 hour marathon'};
 const named={id:'abcdefghijk',kind:'mcq',title:'NPrep — NORCET MCQ'};
 assert.equal(verifiedVideoProvider(pw),'Nursing Wallah');
 assert.equal(videoProviderBadge(pw),'Nursing Wallah');
-assert.equal(videoProviderBadge(named),'NPrep · title match');
+assert.equal(videoProviderBadge(named),'');
 assert.equal(verifiedVideoProvider(named),'');
 assert.equal(videoProviderBadge({id:'abcdefghijk',title:'Random practice'}),'');
 assert(videoRank(pw)>videoRank(marathon));
@@ -145,4 +145,4 @@ assert.deepEqual(recommendedStudyVideos([pw,pw,named,marathon]).map(v=>v.id),[pw
 assert.equal(recommendedStudyVideos([pw]).length,0);
 assert.equal(recommendedStudyVideos([{...pw,kind:'theory'},marathon]).length,0);
 assert.equal(filterStudyVideos([pw,named],new Set(),'','nursing wallah').length,1);
-console.log('Verified creator badges, honest title-only labels, exam priority, marathon deprioritization, recommendation dedup and creator search passed.');
+console.log('Verified creator badges, unverified title-only attribution omitted, exam priority, marathon deprioritization, recommendation dedup and creator search passed.');
