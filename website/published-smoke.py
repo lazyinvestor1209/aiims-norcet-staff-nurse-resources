@@ -178,7 +178,7 @@ def verify_picker_palette(page, picker, preset, scheme, bg, accent):
     expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
     expect(page.locator("html")).to_have_attribute("data-theme",scheme)
     actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [...['--bg','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-    action,on_action,border=("#70b8e9","#12324a","#216a9f") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+    action,on_action,border=("#635bff","#ffffff","#5148e5") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
     assert actual==[bg,accent,action,action,on_action,border,scheme], (preset,actual)
     assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')")==preset
     assert page.evaluate("localStorage.getItem('nursing-theme')")==scheme
@@ -731,8 +731,8 @@ def verify_master_series(page, inventory):
         assert exam.locator(".series-overview").evaluate("e=>getComputedStyle(e).backgroundColor")==card.evaluate("e=>getComputedStyle(e).backgroundColor")
         if THEME_PRESETS_EXPECTED:
             picker=verify_native_theme_picker(exam,"#theme-slot select","button#theme")
-            verify_picker_palette(exam,picker,"sky","light","#f3f8fc","#215a9a")
-            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(112, 184, 233)"
+            verify_picker_palette(exam,picker,"sky","light","#f4f6f9","#5148e5")
+            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(99, 91, 255)"
             verify_picker_palette(exam,picker,"midnight","dark","#111b2d","#a7ceff")
             assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(167, 206, 255)"
             select_theme(exam,picker,"sky")
@@ -978,7 +978,7 @@ with sync_playwright() as p:
             expect(personal.locator("html")).to_have_attribute("data-theme-preset","sky")
             expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
             expect(personal.locator("#home")).to_be_hidden()
-            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(243, 248, 252)'")
+            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(244, 246, 249)'")
             expect_theme_preference(personal,"#theme","sky")
             assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
             personal.unroute("**/app.js?*")
@@ -1053,7 +1053,7 @@ with sync_playwright() as p:
             picker=verify_native_theme_picker(page,"#theme select","button#theme")
             assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
             for preset,scheme,bg,canvas,accent,root_color in (
-                ("sky","light","#f3f8fc","#f3f8fc","#215a9a","rgb(243, 248, 252)"),
+                ("sky","light","#f4f6f9","#f4f6f9","#5148e5","rgb(244, 246, 249)"),
                 ("mint","light","#eff7f3","#eaf6ef" if THEME_MENU_EXPECTED else "#f2f7f6","#196550","rgb(234, 246, 239)" if THEME_MENU_EXPECTED else "rgb(242, 247, 246)"),
                 ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)"),
                 ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)"),
@@ -1062,7 +1062,7 @@ with sync_playwright() as p:
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
                 assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--workspace-canvas').trim().toLowerCase()")==canvas
                 if THEME_MENU_EXPECTED:
-                    tokens={"sky":("#ffffff","#f3f8fc","#e1edfa"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d")}
+                    tokens={"sky":("#ffffff","#f4f6f9","#eeedff"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d")}
                     paper,nav,tint=tokens[preset]
                     assert page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return ['--paper','--theme-nav-surface','--accent-bg'].map(v=>s.getPropertyValue(v).trim().toLowerCase())}""")==[paper,nav,tint]
                     assert page.evaluate("""()=>{const resolve=value=>{const p=document.createElement('span');p.style.color=value;document.body.append(p);const r=getComputedStyle(p).color;p.remove();return r};const n=document.querySelector('.studio-nav'),a=n.querySelector('a[aria-current=page]'),card=document.querySelector('#home .performance-period'),button=document.querySelector('#home .hero-actions .cta');return getComputedStyle(n).backgroundColor===resolve('var(--theme-nav-surface)')&&getComputedStyle(a).backgroundColor===resolve('var(--accent-bg)')&&getComputedStyle(a).color===resolve('var(--accent)')&&getComputedStyle(a).borderTopColor===resolve('var(--ds-action-border)')&&getComputedStyle(card).backgroundColor===resolve('var(--paper)')&&getComputedStyle(button).backgroundColor===resolve('var(--theme-action)')}""")
