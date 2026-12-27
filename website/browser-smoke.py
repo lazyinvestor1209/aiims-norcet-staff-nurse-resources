@@ -75,8 +75,11 @@ def verify_chapter_folders(page):
         expect(link).to_be_visible()
         assert link.evaluate("(a,f)=>new URL(a.href).searchParams.get('doc').endsWith('/'+f+'/')",folder)
     topics=page.locator(".chapter-topic-disclosure")
-    expect(topics).not_to_have_attribute("open","")
-    topics.locator(":scope > summary").click()
+    expect(topics).to_have_attribute("open","")
+    filter_button=topics.locator(".compact-index .inline-search-toggle")
+    expect(filter_button).to_be_visible()
+    assert filter_button.bounding_box()["height"]>=44
+    assert filter_button.evaluate("e=>Math.abs(e.getBoundingClientRect().top-e.closest('.chapter-topic-disclosure').querySelector('summary').getBoundingClientRect().top)<8")
     for folder in ("External-Practice-MCQs","Revision"):
         extra=topics.locator(f".chapter-topic-shortcuts [data-study-section='{folder}']")
         if extra.count():
@@ -979,10 +982,11 @@ try:
         slots=int(clean_pyq.get_attribute("data-source-slots"))
         assert slots==int(clean_pyq.get_attribute("data-interactive"))+int(clean_pyq.get_attribute("data-source-cards"))
         summary=clean_pyq.locator(".unified-pyq-summary")
-        expect(summary).to_contain_text(str(slots)+" published question slots")
-        assert "matching study items" not in summary.inner_text()
+        interactive_count=clean_pyq.get_attribute("data-interactive")
+        expect(summary).to_contain_text(interactive_count+" practice questions")
+        assert "matching questions" not in summary.inner_text()
         clean_pyq.get_by_role("searchbox",name="Search previous year questions").fill("no matching pyq phrase xyz")
-        expect(summary).to_contain_text("0 matching study items · "+str(slots)+" published question slots")
+        expect(summary).to_contain_text("0 matching questions · "+interactive_count+" practice questions")
         pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
         pyq_records=[r for r in chapter["records"] if r["category"]=="pyq"]
         page.goto(base+"?"+urlencode({"doc":pyq_folder}))
@@ -995,14 +999,15 @@ try:
         expect(page.locator("#content h1:visible")).to_have_count(0)
         expect(unified.locator(".unified-pyq-resources")).not_to_have_attribute("open","")
         expect(page.locator(".tracked-resource-card")).to_have_count(0)
-        # The user's exact respiration source remains readable here, not a fake scoreable bank.
+        # Original unscored evidence belongs in the source archive, never normal practice.
         search=unified.get_by_role("searchbox",name="Search previous year questions")
         search.fill("Cheyne")
-        legacy=unified.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]').first
-        expect(legacy).to_have_attribute("data-mode","source")
-        expect(legacy.locator(".pyq-explanation")).not_to_have_attribute("open","")
-        legacy.locator(".pyq-explanation summary").click()
-        expect(legacy.locator(".pyq-source-links a").first).to_be_visible()
+        expect(unified.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]')).to_have_count(0)
+        expect(unified.locator('.unified-pyq-card:not([data-mode="interactive"])')).to_have_count(0)
+        archive=unified.locator(".unified-pyq-resources")
+        archive.locator(":scope > summary").click()
+        expect(archive.locator('a[href*="03C-Respiration-Reported-Evidence.md"]')).to_be_visible()
+        archive.locator(":scope > summary").click()
         search.fill("")
         exams=unified.get_by_role("combobox",name="Exam")
         exams.select_option("NORCET")
@@ -1143,6 +1148,37 @@ try:
         expect(page.locator("#original-index")).to_have_count(0)
         expect(page.locator("#source")).to_have_attribute("href",__import__("re").compile("Topic-Coverage-Map.md$"))
         assert page.evaluate("isEditorialCoverageMap(new URL(location.href).searchParams.get(\'doc\')) && !isEditorialCoverageMap(new URL(location.href).searchParams.get(\'doc\'),{type:\'Mixed theory and MCQ practice\',slots:1})")
+        allocation_path="Chapters/Nursing-Foundations/Concepts/05-IPC-Cross-Chapter-Allocation.md"
+        page.goto(base+"?"+urlencode({"doc":allocation_path}))
+        ready(page)
+        assert page.evaluate("new URL(location.href).searchParams.get('doc')")=="Chapters/Nursing-Foundations/Concepts/"
+        expect(page.locator(".file-card[href*=Cross-Chapter-Allocation]")).to_have_count(0)
+        assert page.evaluate("p=>!isEditorialCoverageMap(p,{type:'Study guide',slots:1})",allocation_path)
+        page.goto(base+"?"+urlencode({"doc":allocation_path,"source":"1"}))
+        ready(page)
+        expect(page.locator("#content")).to_contain_text("15 cross-chapter references")
+        candidate_path="Chapters/Endocrine-System/Batch-01-Candidate-Checkpoint.md"
+        page.goto(base+"?"+urlencode({"doc":candidate_path}))
+        ready(page)
+        assert page.evaluate("new URL(location.href).searchParams.get('doc')")=="Chapters/Endocrine-System/README.md"
+        assert page.evaluate("p=>isEditorialCoverageMap(p)&&!isLearnerHiddenDoc(p,{slots:1,type:'Topic MCQs'})",candidate_path)
+        page.goto(base+"?"+urlencode({"doc":candidate_path,"source":"1"}))
+        ready(page)
+        expect(page.locator("#content")).to_contain_text("Authoring inventory")
+        archive_path="Chapters/Biochemistry-and-Pathology/Previous-Year-Questions/Biochemistry-and-Pathology-Past-Paper-Research-Register.md"
+        page.goto(base+"?"+urlencode({"doc":archive_path}))
+        ready(page)
+        assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p&&isArchivalEvidenceDoc(p)&&!isEditorialCoverageMap(p)",archive_path)
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Biochemistry-and-Pathology/Previous-Year-Questions/"}))
+        ready(page)
+        expect(page.locator("#unified-pyq .unified-pyq-card[data-source-path='"+archive_path+"']")).to_have_count(0)
+        page.locator("#unified-pyq .unified-pyq-resources > summary").click()
+        expect(page.locator('#unified-pyq .unified-pyq-resources a[href*="Biochemistry-and-Pathology-Past-Paper-Research-Register.md"]')).to_be_visible()
+        guide_path="Chapters/Nursing-Management-and-Education/Concepts/04-Quality-Improvement-and-Audit.md"
+        page.goto(base+"?"+urlencode({"doc":guide_path}))
+        ready(page)
+        assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p&&!isLearnerHiddenDoc(p)",guide_path)
+        expect(page.locator("#content")).to_contain_text("Quality improvement")
         page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/Revision/"}))
         ready(page)
         expect(page.locator(".file-card").first).to_be_visible()
@@ -1862,7 +1898,9 @@ try:
                 ready(mobile)
                 expect(mobile.locator("#unified-pyq")).to_be_visible()
                 mobile.locator("#unified-pyq").get_by_role("searchbox",name="Search previous year questions").fill("Cheyne")
-                expect(mobile.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]').first).to_be_visible()
+                expect(mobile.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]')).to_have_count(0)
+                mobile.locator("#unified-pyq .unified-pyq-resources > summary").click()
+                expect(mobile.locator('#unified-pyq .unified-pyq-resources a[href*="03C-Respiration-Reported-Evidence.md"]')).to_be_visible()
                 no_overflow(mobile)
             if width == 320:
                 mobile.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Previous-Year-Questions/01-Nursing-Process-Reported-Evidence.md"}))
@@ -1904,10 +1942,9 @@ try:
                 expect(audit_page.locator(".outline-card")).not_to_have_attribute("open","")
                 topic_panel=audit_page.locator(".chapter-topic-disclosure")
                 if topic_panel.count():
-                    expect(topic_panel).not_to_have_attribute("open","")
+                    expect(topic_panel).to_have_attribute("open","")
                     for link in audit_page.locator(".chapter-destination-list a").all():
                         assert link.bounding_box()["height"]>=44, chapter_path
-                    topic_panel.locator(":scope > summary").click()
                 for summary in audit_page.locator(".index-resource-group > summary").all():
                     assert summary.bounding_box()["height"]>=44, chapter_path
                 if topic_panel.count():
