@@ -13,17 +13,17 @@
 - **C.** Remove soil using the approved cleaning process
 - **D.** Apply disinfectant over thick soil without cleaning
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Remove soil using the approved cleaning process**
 
-**Kyun sahi hai:** Cleaning removes organic matter and facilitates effective disinfection. Approved combined cleaner-disinfectant products follow their validated instructions.
+**Why this is correct:** Visible soil can protect microorganisms from a disinfectant and reduce its activity. Remove the soil by the approved cleaning process first, or follow the validated instructions for a combined cleaning and disinfecting product.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Contamination can spread.
-- **B.** Contamination remains.
-- **D.** Organic material may interfere with disinfection.
+- **A.** Dry dusting can spread contaminated particles into the air and surrounding surfaces.
+- **B.** Covering soil hides rather than removes contamination.
+- **D.** Disinfectant over thick organic material may not reach microorganisms effectively.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Assume disinfection is complete once sprayed
 - **D.** Mix it with another disinfectant
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Follow product instructions to maintain the required wet contact time**
 
-**Kyun sahi hai:** Contact time product efficacy ka important parameter hai. Concentration and material compatibility also check karo.
+**Why this is correct:** Disinfectants need the stated period of wet contact with a surface to work as tested. Follow the product instructions for application and sufficient wet contact, without using unsafe mixtures or concentrations.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Required contact time incomplete hai.
-- **C.** Adequate exposure may not occur.
-- **D.** Chemical incompatibility risk hai.
+- **A.** Drying early can reduce effectiveness.
+- **C.** Spraying alone does not show that the required exposure occurred.
+- **D.** Mixing products can cause harmful chemical reactions and does not reliably improve disinfection.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Unused wall above head height
 - **D.** Exterior roof
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Frequently touched bed rails and call buttons**
 
-**Kyun sahi hai:** High-touch surfaces hand-mediated transmission mein contribute kar sakti hain. Cleaning frequency risk-based honi chahiye.
+**Why this is correct:** Bed rails and call buttons are repeatedly touched by patients and staff, so they can transfer microorganisms between hands and surfaces. Risk-based cleaning gives such high-touch areas more attention than surfaces rarely contacted.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Low-touch surface hai.
-- **C.** Usually lower contact frequency hai.
-- **D.** Not a routine patient-contact surface.
+- **B.** Ceilings are generally low-touch surfaces.
+- **C.** A wall above head height is rarely contacted during routine care.
+- **D.** The exterior roof is not a routine patient-care contact surface.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** Automatic sterilization of both surfaces
 - **D.** Cross-contamination from dirtier to cleaner surfaces
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Cross-contamination from dirtier to cleaner surfaces**
 
-**Kyun sahi hai:** Clean-to-dirty sequence and appropriately separated cloths reduce transfer. Toilet equipment dedicated rakho.
+**Why this is correct:** Using the same cloth after cleaning a heavily contaminated toilet may carry microorganisms to a surface used for food, medication or patient care. Clean systematically from cleaner to dirtier areas using designated equipment or fresh cloths as required.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Contaminated cloth does not improve efficacy.
-- **B.** Transfer risk increases.
-- **C.** Cleaning does not sterilize surfaces.
+- **A.** Moving contamination does not improve disinfectant activity.
+- **B.** Using contaminated equipment increases the chance of transfer.
+- **C.** Cleaning does not automatically sterilize either surface.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** Dry sweeping that disperses dust
 - **D.** Compressed air blowing
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Damp cleaning using approved equipment**
 
-**Kyun sahi hai:** Damp methods limit dust dispersal. Facility risk assessment and cleaning protocol follow karo.
+**Why this is correct:** Damp cleaning with suitable equipment helps collect dust rather than sending it into the air. This matters in clinical spaces where suspended contaminated particles can settle onto surfaces or affect vulnerable patients.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Contamination disperses.
-- **C.** Particles become airborne.
-- **D.** Dust spreads.
+- **A.** Shaking a dirty mop disperses material.
+- **C.** Dry sweeping can spread dust into the air.
+- **D.** Compressed air can redistribute contamination across the clinical area.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** Open room immediately without assessment
 - **D.** Fog all rooms as a universal substitute for cleaning
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Terminal cleaning and appropriate disinfection before reuse**
 
-**Kyun sahi hai:** Terminal cleaning includes patient-zone surfaces and reusable equipment. Airborne room clearance requirements may also apply.
+**Why this is correct:** Terminal cleaning after discharge includes cleaning and appropriate disinfection of patient-contact surfaces, equipment and other relevant areas before the next patient enters. Infection-specific and ventilation requirements should be followed where applicable.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** High-touch and other relevant surfaces remain contaminated.
-- **C.** Required precautions and cleaning incomplete ho sakte hain.
-- **D.** Fogging is not a routine replacement for manual cleaning.
+- **B.** Linen replacement alone leaves other contaminated surfaces untreated.
+- **C.** The room requires appropriate preparation before reuse.
+- **D.** Fogging is not a universal replacement for physical cleaning and surface disinfection.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** Use stronger concentration than instructed in every situation
 - **D.** Consult product label, safety data and facility dilution procedure
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Consult product label, safety data and facility dilution procedure**
 
-**Kyun sahi hai:** Validated dilution and PPE follow karo. Never mix incompatible chemicals.
+**Why this is correct:** The product label, safety information and facility protocol provide the correct dilution, protective equipment, contact time and compatible surfaces. Correct preparation protects both the worker and the patient.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Smell reliable measure nahi hai.
-- **B.** Hazardous gas can be released.
-- **C.** Material and worker harm possible hai.
+- **A.** Odor cannot accurately measure chemical concentration.
+- **B.** Acidic cleaners may react dangerously with some disinfectants.
+- **C.** A stronger concentration can damage surfaces, injure people and may not be approved.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** Isolate area and arrange safe sharps handling with appropriate equipment and PPE
 - **D.** Pick up the fragment with bare hands
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Isolate area and arrange safe sharps handling with appropriate equipment and PPE**
 
-**Kyun sahi hai:** Spill response starts with protecting people. Remove sharps using appropriate tools and sharps container, then clean and disinfect per policy.
+**Why this is correct:** A sharp fragment can puncture skin and expose the worker to bloodborne organisms. Secure the area, use suitable protective equipment and approved tools to collect the sharp into the proper container, then manage the spill.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Waste handlers at risk hain.
-- **B.** Exposure spreads.
-- **D.** Percutaneous exposure risk hai.
+- **A.** Ordinary waste is not safe for a contaminated sharp.
+- **B.** Walking through the spill can spread contamination and create injury risk.
+- **D.** Bare-hand pickup risks cuts and exposure to blood.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Rely solely on water wiping
 - **D.** Assume every quaternary ammonium formulation is effective
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Use a facility-approved product with demonstrated efficacy against C. auris**
 
-**Kyun sahi hai:** Organism-specific efficacy claim and contact time verify karo. Daily and terminal environmental cleaning important hain.
+**Why this is correct:** Candida auris can persist on healthcare surfaces and is not reliably killed by every ordinary disinfectant. Choose an approved product with demonstrated activity against it and follow the specified application instructions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Fragrance does not establish efficacy.
-- **C.** Disinfection inadequate ho sakti hai.
-- **D.** Activity varies by formulation.
+- **B.** Fragrance does not show antimicrobial effectiveness.
+- **C.** Water wiping alone is not sufficient disinfection for this organism.
+- **D.** Not all formulations of quaternary ammonium compounds are effective against C. auris.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** The disinfectant concentration was definitely incorrect
 - **D.** The marked area was not adequately wiped or contacted by cleaning
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The marked area was not adequately wiped or contacted by cleaning**
 
-**Kyun sahi hai:** Fluorescent markers cleaning performance audit karte hain, microbiological sterility prove nahi karte.
+**Why this is correct:** A fluorescent marker shows whether cleaning physically contacted a marked surface. A remaining mark suggests that wiping or coverage was inadequate, but additional assessment is needed to determine whether microbes are present or the disinfection process worked.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Marker does not identify organisms.
-- **B.** No clinical diagnosis established.
-- **C.** Marker primarily assesses cleaning coverage.
+- **A.** A fluorescent mark does not identify microorganisms.
+- **B.** The marker cannot establish that a patient has an infection.
+- **C.** A remaining marker does not measure chemical concentration.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Residual organic material may remain and cleaning performance needs review
 - **D.** It proves a specific bacterial species is present
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Residual organic material may remain and cleaning performance needs review**
 
-**Kyun sahi hai:** ATP provides indirect cleanliness information. Thresholds and interpretation device and setting-specific hain.
+**Why this is correct:** ATP testing detects biological material, including residues from cells and other organic matter. A high result suggests that cleaning may need improvement, but it cannot identify organisms or establish whether they are alive.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Nonmicrobial material also contributes.
-- **B.** Not a clinical diagnostic test.
-- **D.** ATP is not organism-specific.
+- **A.** ATP may come from nonmicrobial material or nonviable organisms.
+- **B.** The result does not directly predict infection in an individual.
+- **D.** ATP testing does not identify bacterial species.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Yes, culture every surface every shift
 - **D.** Yes, one negative culture proves all surfaces safe
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. No, use targeted sampling when epidemiologically or otherwise specifically indicated**
 
-**Kyun sahi hai:** Targeted environmental sampling may help outbreak or hazard investigation. Routine monitoring uses validated process measures.
+**Why this is correct:** Routine cleaning audits assess process quality through appropriate monitoring methods. Environmental cultures may be useful for specific outbreak investigations or other defined indications, not indiscriminate routine sampling.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Different purposes hain.
-- **C.** Routine undirected sampling generally not recommended.
-- **D.** Sampling limitations remain.
+- **A.** Cultures do not replace clinical surveillance for patient infections.
+- **C.** Sampling every surface each shift is not generally indicated.
+- **D.** One negative sample cannot establish the safety of an entire area.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Cover visible contamination without cleaning
 - **D.** Separate clean preparation and storage from splash-prone sink areas
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Separate clean preparation and storage from splash-prone sink areas**
 
-**Kyun sahi hai:** Sink drains can harbor organisms. Splash-risk separation, water management and cleaning reduce exposure.
+**Why this is correct:** Sink drains can contain microorganisms that spread through splashes onto nearby supplies. Keep clean medication preparation and storage areas away from splash risk and promptly manage contamination under local policy.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Exposure increases.
-- **B.** Infection risk hai.
-- **C.** Microbial contamination remains.
+- **A.** Moving supplies closer to the drain increases exposure.
+- **B.** Potentially contaminated water is not suitable for equipment rinsing unless specifically approved and treated.
+- **C.** Covering contamination does not remove it.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Activate IPC and facility water-management investigation
 - **D.** Immediately declare every tap the proven source
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Activate IPC and facility water-management investigation**
 
-**Kyun sahi hai:** Multidisciplinary investigation evaluates patient exposures, plumbing and microbiological evidence. Control measures begin when warranted.
+**Why this is correct:** A cluster of water-associated organisms warrants a coordinated investigation of patient exposures, plumbing, water systems and infection-prevention practices. This helps identify plausible sources and implement targeted controls without assuming causation too early.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Environmental link may be relevant.
-- **B.** Unnecessary exposure and harm possible hai.
-- **D.** Source requires evidence.
+- **A.** Ignoring water systems may miss a common environmental source.
+- **B.** Antibiotics for all exposed patients are not a routine preventive response.
+- **D.** Finding a cluster does not prove every tap caused infection.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** Open construction barriers to improve circulation
 - **D.** Place immunocompromised patients beside demolition
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Risk assessment and appropriate containment, airflow and dust controls**
 
-**Kyun sahi hai:** Construction dust may carry fungal spores. Engineering controls and IPC coordination protect vulnerable patients.
+**Why this is correct:** Construction and demolition can release airborne dust containing fungal spores and other organisms. A risk assessment guides barriers, airflow management, dust containment and safe placement of vulnerable patients.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Environmental controls remain essential.
-- **C.** Dust exposure can increase.
-- **D.** Fungal exposure risk hai.
+- **A.** Routine antibiotics do not replace environmental containment.
+- **C.** Opening barriers can spread construction dust toward patients.
+- **D.** Severely immunocompromised patients need protection from dust exposure.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** Carry uncovered against uniform
 - **D.** Sort contaminated linen on patient bed
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Contain at point of use and avoid shaking or unnecessary handling**
 
-**Kyun sahi hai:** Appropriate bagging and approved laundry pathway reduce occupational and environmental exposure.
+**Why this is correct:** Contain used linen where it is removed and handle it as little as possible. Avoiding shaking limits dispersal of microorganisms and using an appropriate bag prevents contamination during transport.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Particles can disperse.
-- **C.** Contamination risk hai.
-- **D.** Exposure increases.
+- **B.** Shaking can spread particles into the air.
+- **C.** Uncovered linen can contaminate the worker's clothing or surrounding area.
+- **D.** Sorting on a patient bed exposes the environment unnecessarily.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** Clean and disinfect patient-contact surfaces between patients as indicated
 - **D.** Clean only once per month
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Clean and disinfect patient-contact surfaces between patients as indicated**
 
-**Kyun sahi hai:** Shared noncritical equipment requires appropriate between-patient processing. Manufacturer instructions follow karo.
+**Why this is correct:** Shared healthcare devices can carry microorganisms from one patient's skin or hands to another. Clean and disinfect relevant contact surfaces between patients using products and methods compatible with the equipment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Contamination transfer possible hai.
-- **B.** Equipment damage and safety risk hai.
-- **D.** Cross transmission risk hai.
+- **A.** A visibly contaminated cuff should not be used without appropriate processing.
+- **B.** Immersion may damage electronics and create safety risks.
+- **D.** Monthly cleaning alone does not address between-patient contamination.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** Wait for a fourth case before reporting
 - **D.** Declare a proven common source immediately
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Notify IPC, verify cases and initiate appropriate precautions**
 
-**Kyun sahi hai:** Unusual cluster warrants prompt review. Controls and investigation may proceed simultaneously.
+**Why this is correct:** An unusual cluster of resistant organisms may indicate transmission or a common exposure. Report promptly to infection prevention, verify laboratory and clinical details, and introduce appropriate precautions while investigating.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unsafe and transmission risk hai.
-- **C.** Early investigation delayed hogi.
-- **D.** Epidemiological evidence still needed.
+- **A.** Discharging patients without considering clinical stability is unsafe.
+- **C.** Waiting for another case may delay control measures.
+- **D.** Similar isolates alone do not prove a shared source.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** Only the investigator's preferred diagnosis
 - **D.** Treatment cost alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Clinical or laboratory criteria plus relevant person, place and time parameters**
 
-**Kyun sahi hai:** Consistent definition suspected, probable and confirmed cases classify karne mein help karti hai.
+**Why this is correct:** A case definition sets consistent criteria for deciding who belongs in an investigation. It typically includes clinical or laboratory findings and relevant characteristics of the affected person, location and time interval.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Not a case criterion and privacy issue hai.
-- **C.** Objective criteria required hain.
-- **D.** Not a disease definition.
+- **B.** An unrelated list of staff does not define a case.
+- **C.** A preferred diagnosis alone can miss cases and introduce bias.
+- **D.** Treatment cost does not identify who has the outbreak-related illness.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** Refinement permits hiding inconvenient cases
 - **D.** Early sensitivity can improve case finding, later specificity improves classification
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Early sensitivity can improve case finding, later specificity improves classification**
 
-**Kyun sahi hai:** Record version changes and reassess earlier cases consistently. Sensitivity and specificity balance karo.
+**Why this is correct:** A sensitive early case definition helps investigators find as many plausible cases as possible. As laboratory and exposure findings become clearer, criteria may be refined to better distinguish true outbreak cases from unrelated illnesses.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Refinement can be appropriate.
-- **B.** False inclusions possible hain.
-- **C.** Data integrity violation hai.
+- **A.** Definitions may appropriately change as evidence improves, with changes documented.
+- **B.** A broad definition aids case finding but cannot establish causation.
+- **C.** Refinement is for accuracy, not selective exclusion of inconvenient findings.
 
 </details>
 
@@ -473,17 +473,17 @@
 - **C.** Publish personal details publicly
 - **D.** Replace every patient chart
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Organize case-level dates, locations, exposures and outcomes**
 
-**Kyun sahi hai:** Line list helps descriptive epidemiology and hypothesis generation. Authorized access and data quality maintain karo.
+**Why this is correct:** A line list records individual cases in a structured format, allowing investigators to compare onset dates, locations, symptoms, exposures and outcomes. It supports pattern recognition and targeted investigation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Exposure patterns cannot be explored.
-- **C.** Confidentiality violation hai.
-- **D.** Surveillance tool separate hai.
+- **A.** An aggregate total cannot reveal differences between individual cases.
+- **C.** Personal information should be protected, not published unnecessarily.
+- **D.** The line list summarizes relevant investigation data and does not replace clinical records.
 
 </details>
 
@@ -496,17 +496,17 @@
 - **C.** Continuous source proven
 - **D.** Endemic pattern proven
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Point-source outbreak**
 
-**Kyun sahi hai:** Epidemic curve suggests common short exposure but does not prove source. Exposure histories and analytic study support inference.
+**Why this is correct:** A short common exposure such as a shared contaminated meal may cause many cases within a similar incubation period, producing a concentrated peak. This pattern suggests a point source but still needs exposure and laboratory evidence.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Successive waves more typical hain.
-- **C.** Prolonged exposure may create a plateau.
-- **D.** Sudden clustered onsets suggest outbreak.
+- **B.** Successive person-to-person waves are not necessarily indicated by one sharp peak.
+- **C.** A continuous source typically involves exposure over a longer period.
+- **D.** An abrupt cluster is not proof of usual endemic occurrence.
 
 </details>
 
@@ -519,17 +519,17 @@
 - **C.** Laboratory contamination conclusively
 - **D.** Propagated person-to-person spread
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Propagated person-to-person spread**
 
-**Kyun sahi hai:** Successive waves may reflect secondary transmission. Confirm using contact and onset data.
+**Why this is correct:** Repeated waves separated by roughly an incubation interval may indicate successive generations of infection from person-to-person transmission. Investigators compare the curve with actual exposure histories and clinical findings before confirming the route.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Single peak more typical hai.
-- **B.** Waves suggest ongoing cases.
-- **C.** Curve alone cannot establish this.
+- **A.** A single brief common exposure more often produces a concentrated cluster.
+- **B.** Several waves may represent ongoing transmission.
+- **C.** A curve alone cannot establish laboratory contamination.
 
 </details>
 
@@ -542,17 +542,17 @@
 - **C.** Date or time of symptom onset
 - **D.** Date of hospital billing
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Date or time of symptom onset**
 
-**Kyun sahi hai:** Onset dates temporal transmission pattern assess karne mein useful hain. If unavailable use documented proxy consistently.
+**Why this is correct:** An epidemic curve usually plots illness onset for symptomatic cases because it reflects when the disease developed, helping investigators estimate exposure periods and transmission patterns.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Testing delay can distort pattern.
-- **B.** Not event onset.
-- **D.** Administrative timing irrelevant hai.
+- **A.** Printing dates reflect reporting workflow rather than disease onset.
+- **B.** Meeting dates do not represent individual onset.
+- **D.** Billing dates may occur long after symptoms begin.
 
 </details>
 
@@ -565,17 +565,17 @@
 - **C.** Discard evidence before documentation
 - **D.** Delay precautions until molecular confirmation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Restrict suspect exposure as appropriate and arrange safe alternatives while investigating**
 
-**Kyun sahi hai:** Immediate risk control and evidence preservation parallel chal sakte hain. Avoid unnecessary interruption of essential care.
+**Why this is correct:** When a credible device-related risk is identified, reducing exposure while investigating can prevent additional harm. Coordinate safe alternatives, preserve records and relevant samples, and use proportionate controls without waiting for definitive laboratory proof.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Additional exposure possible hai.
-- **C.** Traceability lost ho sakti hai.
-- **D.** Prevention unnecessarily delayed hai.
+- **B.** Continuing use regardless of risk may expose more patients.
+- **C.** Discarding evidence can obstruct the investigation.
+- **D.** Waiting for molecular proof can delay necessary preventive measures.
 
 </details>
 
@@ -588,17 +588,17 @@
 - **C.** All other sources are excluded
 - **D.** They support a possible epidemiological link but do not alone establish transmission direction
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. They support a possible epidemiological link but do not alone establish transmission direction**
 
-**Kyun sahi hai:** Microbiology and exposure timing jointly interpret karo. Matching isolates strengthen but do not conclusively prove causal pathway.
+**Why this is correct:** Matching molecular profiles suggest that organisms from patients and the environment may be related. Epidemiological details, sampling sequence and exposure history are needed to assess where transmission originated and whether other sources exist.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Direction not proven.
-- **B.** Direction not proven.
-- **C.** Alternative sources remain possible.
+- **A.** A match alone cannot establish that transmission began in the environment.
+- **B.** A match alone cannot establish that patients contaminated the environment first.
+- **C.** Other plausible sources still need evaluation.
 
 </details>
 
@@ -611,17 +611,17 @@
 - **C.** Retrospective cohort study
 - **D.** Case report only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Retrospective cohort study**
 
-**Kyun sahi hai:** Known exposed and unexposed groups permit attack rates and relative risk calculation.
+**Why this is correct:** A retrospective cohort study can compare illness proportions among exposed and unexposed people in a defined group, such as attendees at a meal. Because the complete group is identifiable, investigators can calculate attack proportions and relative risks.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Exposure and outcome relation less direct hai.
-- **B.** Unethical and unnecessary hai.
-- **D.** Comparison group absent hai.
+- **A.** An unrelated survey cannot establish the relevant exposure comparison.
+- **B.** Deliberately exposing participants to a suspected harmful food is unethical.
+- **D.** An individual case report cannot compare group-specific illness risks.
 
 </details>
 
@@ -634,17 +634,17 @@
 - **C.** Random allocation to harmful exposure
 - **D.** Case series as sole comparative design
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Case-control study**
 
-**Kyun sahi hai:** Cases and appropriate controls ki past exposures compare ki ja sakti hain. Odds ratio commonly used hai.
+**Why this is correct:** A case-control study compares prior exposures among people with illness and an appropriate group without illness. It is useful when the whole population at risk cannot readily be enumerated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Does not address hypothesis.
-- **C.** Unethical hai.
-- **D.** No controls hain.
+- **A.** Unrelated people without exposure information are not an appropriate comparison.
+- **C.** Random exposure to suspected hazards is unethical.
+- **D.** A descriptive series alone cannot directly compare exposure odds with controls.
 
 </details>
 
@@ -657,17 +657,17 @@
 - **C.** 60%
 - **D.** 30%
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 30%**
 
-**Kyun sahi hai:** 18/60 × 100 = 30%. Defined at-risk group use karo.
+**Why this is correct:** Divide the number of people becoming ill by the total population at risk: 18 divided by 60 times 100 equals 30%. This estimates the proportion of meal attendees who developed illness.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Tenfold low hai.
-- **B.** Numerator alone percentage nahi hai.
-- **C.** Denominator mistaken for percentage.
+- **A.** 3% is incorrect because the calculation must use the full attendee denominator.
+- **B.** 18 is the number ill, not the percentage.
+- **C.** 60 is the total number of attendees, not the proportion ill.
 
 </details>
 
@@ -680,17 +680,17 @@
 - **C.** 8
 - **D.** 4
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 8**
 
-**Kyun sahi hai:** Exposed risk 20/50 = 0.4. Unexposed risk 5/100 = 0.05. RR 0.4/0.05 = 8.
+**Why this is correct:** The risk among exposed patients is 20 divided by 50, or 40%. The risk among unexposed patients is 5 divided by 100, or 5%. Dividing 0.40 by 0.05 gives a relative risk of 8.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Reciprocal hai.
-- **B.** Difference in case counts is not RR.
-- **D.** Does not compare the two risks correctly.
+- **A.** 0.125 reverses the comparison.
+- **B.** 15 is the difference in case counts, not the risk ratio.
+- **D.** 4 compares the raw illness counts without considering group size.
 
 </details>
 
@@ -703,17 +703,17 @@
 - **C.** 8 percentage points
 - **D.** 45 percentage points
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 35 percentage points**
 
-**Kyun sahi hai:** Risk difference = 40% minus 5% = 35 percentage points. Relative and absolute measures distinguish karo.
+**Why this is correct:** Subtract the unexposed risk from the exposed risk: 40% minus 5% equals 35 percentage points. This indicates the absolute difference in illness proportions between the two groups.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** 0.35 as proportion equals 35 percentage points.
-- **C.** Eight is relative risk here.
-- **D.** Risks should be subtracted, not added.
+- **A.** 0.35 is the difference expressed as a decimal, not 0.35 percentage points.
+- **C.** 8 is the relative risk, not the absolute difference.
+- **D.** 45 percentage points incorrectly adds the two risks.
 
 </details>
 
@@ -726,17 +726,17 @@
 - **C.** 0.167
 - **D.** 1.5
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 6**
 
-**Kyun sahi hai:** Cross-product OR = 30 × 40 divided by 10 × 20 = 6.
+**Why this is correct:** The odds of exposure among cases are 30 divided by 10, or 3. The odds among controls are 20 divided by 40, or 0.5. Dividing 3 by 0.5 yields an odds ratio of 6.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Only case exposure odds hai.
-- **C.** Reciprocal hai.
-- **D.** Ratio of exposed counts is not OR.
+- **B.** 3 represents exposure odds among cases only.
+- **C.** 0.167 is approximately the inverse of the required odds ratio.
+- **D.** 1.5 compares exposed case and control counts without accounting for unexposed counts.
 
 </details>
 
@@ -749,17 +749,17 @@
 - **C.** 5%
 - **D.** 0.5%
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 5%**
 
-**Kyun sahi hai:** 12/240 × 100 = 5%. Snapshot includes qualifying existing events.
+**Why this is correct:** Point prevalence measures the proportion of the population with an existing condition at one time. Divide 12 patients with infection by 240 inpatients and multiply by 100 to obtain 5%.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Raw case count is not percentage.
-- **B.** Calculation incorrect hai.
-- **D.** Tenfold low hai.
+- **A.** 12 is the number of affected patients, not the percentage.
+- **B.** 20 is the inverse of the prevalence fraction, not the prevalence percentage.
+- **D.** 0.5% moves the decimal point incorrectly.
 
 </details>
 
@@ -772,17 +772,17 @@
 - **C.** 0.6
 - **D.** 9
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 6**
 
-**Kyun sahi hai:** 9/1500 × 1000 = 6. Time-at-risk denominator use karo.
+**Why this is correct:** Incidence density uses new cases divided by the combined time at risk. Nine divided by 1500 multiplied by 1000 gives 6 new infections per 1000 patient-days at risk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Tenfold high hai.
-- **C.** Incorrect scale hai.
-- **D.** Raw count hai.
+- **A.** 60 applies a multiplier ten times too large.
+- **C.** 0.6 applies a multiplier ten times too small.
+- **D.** 9 is the raw number of infections, not the rate.
 
 </details>
 
@@ -795,17 +795,17 @@
 - **C.** 7
 - **D.** 20
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 2**
 
-**Kyun sahi hai:** 7/3500 × 1000 = 2. Device-associated denominator catheter-days hai.
+**Why this is correct:** Divide seven catheter-associated urinary tract infections by 3500 catheter-days and multiply by 1000. The result is 2 CAUTIs per 1000 catheter-days, which relates events to duration of catheter exposure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Incorrect scale hai.
-- **C.** Raw count hai.
-- **D.** Tenfold high hai.
+- **B.** 0.2 uses the wrong multiplier.
+- **C.** 7 is the raw infection count.
+- **D.** 20 is ten times the calculated catheter-day rate.
 
 </details>
 
@@ -818,17 +818,17 @@
 - **C.** 20
 - **D.** 2
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 2**
 
-**Kyun sahi hai:** 8/400 × 100 = 2 per 100 procedures. Risk adjustment may be needed for comparisons.
+**Why this is correct:** Crude SSI proportion is the number of qualifying infections divided by eligible procedures, multiplied by 100. Eight divided by 400 times 100 equals 2 infections per 100 procedures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Tenfold low hai.
-- **B.** Raw event count hai.
-- **C.** Tenfold high hai.
+- **A.** 0.2 uses the wrong multiplier.
+- **B.** 8 is the raw count, not the proportion.
+- **C.** 20 is ten times the correct result.
 
 </details>
 
@@ -841,17 +841,17 @@
 - **C.** 0.75%
 - **D.** 12%
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 7.5%**
 
-**Kyun sahi hai:** 12/160 × 100 = 7.5%. Initially at-risk cohort and complete follow-up stated hain.
+**Why this is correct:** With complete follow-up of patients initially free of infection, cumulative incidence is 12 divided by 160 multiplied by 100, or 7.5%. It describes the proportion acquiring infection during the defined follow-up interval.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Incorrect division hai.
-- **C.** Tenfold low hai.
-- **D.** Raw count is not percentage.
+- **A.** 13.3 is the approximate inverse count ratio, not the incidence percentage.
+- **C.** 0.75% moves the decimal incorrectly.
+- **D.** 12 is the number who develop infection, not the percentage.
 
 </details>
 
@@ -864,17 +864,17 @@
 - **C.** 40%
 - **D.** 0.15%
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 15%**
 
-**Kyun sahi hai:** 6/40 × 100 = 15%. Susceptible contacts and appropriate secondary cases count karo.
+**Why this is correct:** Secondary attack proportion relates new secondary illnesses to eligible susceptible contacts. Six divided by 40 multiplied by 100 equals 15%, using the denominator that excludes primary cases as specified.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Numerator alone percentage nahi hai.
-- **C.** Denominator is not risk.
-- **D.** 0.15 proportion equals 15%.
+- **B.** 6 is the number of secondary cases, not the percentage.
+- **C.** 40 is the number of susceptible contacts, not the percentage ill.
+- **D.** 0.15 expressed as a fraction equals 15%, not 0.15%.
 
 </details>
 
@@ -887,17 +887,17 @@
 - **C.** 120%
 - **D.** 70%
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 70%**
 
-**Kyun sahi hai:** 84/120 × 100 = 70%. Standard opportunity definition and observation methods use karo.
+**Why this is correct:** Hand hygiene adherence is the number of correct actions divided by the number of observed eligible opportunities, multiplied by 100. Here, 84 divided by 120 times 100 gives 70%.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Action count alone percentage nahi hai.
-- **B.** This is nonadherence.
-- **C.** Denominator mistaken for percentage.
+- **A.** 84 is the number of correct actions, not the percentage.
+- **B.** 30% is the proportion of observed opportunities without a correct action.
+- **C.** 120 is the number of opportunities, not the adherence percentage.
 
 </details>
 
@@ -910,17 +910,17 @@
 - **C.** Pathogen-specific observation period, evidence that transmission risks are controlled and a follow-up surveillance plan
 - **D.** A single negative environmental culture alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Pathogen-specific observation period, evidence that transmission risks are controlled and a follow-up surveillance plan**
 
-**Kyun sahi hai:** IPC and public health team outbreak closure criteria decide karte hain. Ongoing surveillance and communication maintain karo.
+**Why this is correct:** Outbreak closure requires evidence that transmission risk is controlled and no new related cases have appeared during a suitable pathogen-specific observation period. Plan follow-up surveillance and document findings to help detect recurrence.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** New cases may appear later.
-- **B.** Incubation and transmission differ.
-- **D.** Sampling cannot exclude all transmission.
+- **A.** Closing immediately after intervention is premature.
+- **B.** Different organisms and settings require different monitoring periods.
+- **D.** One negative environmental culture cannot establish that transmission has stopped.
 
 </details>
 
