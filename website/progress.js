@@ -208,6 +208,9 @@ if(typeof document!=='undefined')document.addEventListener('study-progress-chang
 function resourceCardWithProgress(anchor,p,options={}){
  if(!anchor.querySelector('.study-tag[data-role=type]')){const tag=resourceTypeTag(p);tag.dataset.role='type';anchor.append(tag)}
  const [,surfaceKind]=typeTagInfo(p);anchor.dataset.resourceKind=surfaceKind;
+ // A concrete Concepts card already has its own theory inventory and completion row.
+ // The folder/section identifies the category; do not repeat the same label on every card.
+ if(surfaceKind==='theory'&&/^Chapters\/[^/]+\/Concepts\/[^/]+\.md$/i.test(p))anchor.querySelector('.study-tag[data-role=type]')?.remove();
  const priority=resourcePriorityTag(p);if(priority&&!anchor.querySelector('[data-role=priority]'))anchor.append(priority);
  const r=progressCatalog?.find(x=>x.path===p);
  if(!r){if(options.count!==false)addInventoryCount(anchor,p);return anchor}
@@ -316,7 +319,7 @@ if(typeof window!=='undefined'){
 // Shared watch row: one verified catalog video, independent completion and resume state.
 function studyVideoItem(v,chapterId){
  const item=node('div',undefined,'progress-video-item'),watch=node('a',undefined,'video-watch-link');
- watch.href='https://www.youtube.com/watch?v='+v.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.append(youtubeIcon(),node('span',v.title));watch.onclick=()=>rememberVideo(v,chapterId);
+ watch.href='https://www.youtube.com/watch?v='+v.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.append(youtubeIcon(),node('span',v.title,'video-watch-title'));watch.onclick=()=>rememberVideo(v,chapterId);
  const labels=node('div',undefined,'video-item-labels');labels.append(studyTag(videoLabels[v.kind],'video-'+v.kind));const provider=videoProviderBadge(v);if(provider)labels.append(studyTag(provider,'video-coaching'));
  item.append(watch,labels,videoDoneButton(v));return item;
 }
@@ -336,7 +339,7 @@ function readerConceptVideoPanel(p){
 function youtubeVideoFolder(chapter,type,videos,records,search='',expanded=new Set()){
  const section=node('details',undefined,'progress-video-folder');section.dataset.videoKind=type;section.dataset.videoDisclosure=JSON.stringify([chapter.id,type]);
  const selected=videos.filter(v=>v.kind===type&&(!search||videoSearchText(v,chapter.name).includes(search))).sort(compareStudyVideos);
- const head=node('summary');head.append(youtubeIcon(),node('strong',videoSectionNames[type]),studyTag(videoLabels[type],'video-'+type),bindVideoProgress(node('small'),selected),videoChevron());section.append(head);
+ const head=node('summary');head.append(youtubeIcon(),node('strong',videoSectionNames[type]),bindVideoProgress(node('small'),selected),videoChevron());section.append(head);
  const body=node('div',undefined,'progress-video-body');section.append(body);
  function populate(){
   if(body.children.length)return;
@@ -434,7 +437,7 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
      const body=node('div',undefined,'completion-resources');group.append(body);
      function populateRows(){if(body.children.length)return;if(hasVideo)body.append(youtubeVideoFolder(c,type,shownVideos,[...allType,...all.filter(r=>r.kind==='theory')].filter(r=>!search||(r.title+' '+r.path+' '+c.name).toLowerCase().includes(search)),search,openedVideos));if(videoOnly)return;if(rows.length&&hasVideo)body.append(node('div',type==='mcq'?'Practice questions':type==='pyq'?'Previous-year question banks':'Study topics','video-resource-divider'));if(!rows.length){if(!hasVideo)body.append(node('p','No published resources in this section yet.','muted completion-empty'));return}for(const r of rows){
     const x=completionState(r,loadCompletion(),loadRoutine()),tile=node('article',undefined,'completion-resource'),a=node('a',undefined,'completion-resource-link');a.href=route(r.path);tile.dataset.resourceKind=studyFolderKind(r.kind);
-    const meta=node('div',undefined,'completion-resource-meta');meta.append(resourceTypeTag(r.path));const priority=resourcePriorityTag(r.path);if(priority)meta.append(priority);const [state,kind]=progressTagInfo(x);const tag=studyTag(state,kind);tag.dataset.role='status';meta.append(tag);a.append(meta);const titleRow=node('div',undefined,'completion-resource-title');titleRow.append(node('strong',r.title));if(r.slots)titleRow.append(node('small',countPhrase(r.slots,'available question'),'progress-inventory-label'));a.append(titleRow);tile.append(a);
+    const meta=node('div',undefined,'completion-resource-meta');if(r.kind!==type||type!=='theory')meta.append(resourceTypeTag(r.path));const priority=resourcePriorityTag(r.path);if(priority)meta.append(priority);const [state,kind]=progressTagInfo(x);const tag=studyTag(state,kind);tag.dataset.role='status';meta.append(tag);a.append(meta);const titleRow=node('div',undefined,'completion-resource-title');titleRow.append(node('strong',r.title));if(r.slots)titleRow.append(node('small',countPhrase(r.slots,'available question'),'progress-inventory-label'));a.append(titleRow);tile.append(a);
     let checkedLabel,coveredLabel,changedLabel,theoryLabel,meter;if(r.slots){const line=node('div',undefined,'completion-question-label');checkedLabel=node('span');coveredLabel=node('strong');line.append(checkedLabel,coveredLabel);meter=completionMeter(0,r.title+' question coverage');changedLabel=node('small','Updated questions — review again','muted');tile.append(line,meter,changedLabel);if(r.scoreable<r.slots)tile.append(node('small',r.scoreable+' questions can be answered here; read the others in the original notes','muted'))}
     if(r.kind==='theory'&&!r.slots){theoryLabel=node('p',undefined,'theory-topic-status');meter=completionMeter(0,r.title+' progress');tile.append(theoryLabel,meter)}const control=completionControl(r);tile.append(control);liveProgressRefresh(()=>{const x=completionState(r,loadCompletion(),loadRoutine()),[state,kind]=progressTagInfo(x),percent=resourceProgressPercent(x);tag.textContent=state;tag.dataset.kind=kind;if(checkedLabel){checkedLabel.textContent=x.checked+' / '+r.slots+' checked'+(x.automatic?' · Auto-completed':'');coveredLabel.textContent=percent+'% covered';changedLabel.hidden=!x.changed}if(theoryLabel)theoryLabel.textContent=x.done?'1 / 1 topic done':'0 / 1 topic done';if(meter)meter.value=percent;tile.classList.toggle('is-completed',x.done);control.refreshCompletion()},tile);body.append(tile)
      }}
