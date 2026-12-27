@@ -187,6 +187,20 @@ def verify_compact_theory_card(page):
     print(f"Compact theory card at {page.viewport_size['width']}px: {card.bounding_box()['height']:.1f}px, one inventory count and one progress status",flush=True)
 
 def verify_compact_challenges(page):
+    # Shared brand and desktop greeting/goal/streak must occupy the same
+    # genuine row at wide widths; preserve mobile's existing stacked order.
+    expect(page.locator("#home .hero-exam-category")).to_contain_text("NORCET · STAFF NURSE")
+    expect(page.locator("#home .hero-exam-category")).not_to_contain_text("HPRCA")
+    brand=page.locator(".topbar .brand")
+    assert brand.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)") >= (18 if page.viewport_size["width"]>700 else 15)
+    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===(document.documentElement.dataset.theme==='dark'?'rgb(143, 209, 255)':'rgb(29, 113, 184)')")
+    daily=page.locator("#daily-study")
+    expect(daily.locator(".study-streak")).to_be_visible(timeout=30000)
+    if page.viewport_size["width"]>=1100:
+        assert daily.evaluate("""e=>{const r=[...e.querySelectorAll(':scope > .daily-header,:scope > .daily-progress,:scope > .study-streak')].map(x=>x.getBoundingClientRect());return r.length===3&&r.every(x=>x.width>0&&x.height>0)&&Math.max(...r.map(x=>x.top))-Math.min(...r.map(x=>x.top))<=3&&r[0].right<=r[1].left+2&&r[1].right<=r[2].left+2}"""), "Daily Study desktop header/goal/streak must share one aligned row"
+        expect(page.locator("#master-series-nav > svg")).to_be_hidden()
+        assert page.locator("#master-series-nav").evaluate("e=>getComputedStyle(e,'::before').maskImage!=='none'")
+        expect(page.locator("#progress-link > svg")).to_be_visible()
     telegram=page.locator("#home .home-community-links a")
     expect(telegram).to_have_attribute("href","https://t.me/sarkaripenursing")
     expect(telegram).to_be_visible()
@@ -207,6 +221,23 @@ def verify_compact_challenges(page):
     expect(weekly.locator(".panel-text-link")).to_be_visible(timeout=30000)
     assert insights.locator(".learning-actions > *").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().height>=44 && e.scrollWidth<=e.clientWidth+2)")
     assert weekly.locator(".panel-text-link").bounding_box()["height"]>=44
+    # All three plain primary links use the actual Daily Challenge face, not a
+    # hard-coded independent color, and keep the accessible 44px hit box.
+    action_ref=insights.locator(".learning-actions > a")
+    face=lambda loc: loc.evaluate("e=>{const s=getComputedStyle(e,'::before'),a=getComputedStyle(e);return [s.backgroundColor,s.borderRadius,s.top,s.bottom,a.fontSize,a.fontWeight,a.lineHeight]}")
+    reference_face=face(action_ref)
+    for action in (weekly.locator(".panel-text-link"),page.locator("#recent-panel .personal-preview-link")):
+        expect(action).to_be_visible()
+        assert action.bounding_box()["height"]>=44 and face(action)==reference_face
+    saved=page.locator("#saved-panel")
+    saved_was_open=saved.get_attribute("open") is not None
+    if not saved_was_open:
+        saved.locator(":scope > summary").click()
+    saved_action=saved.locator(".personal-preview-link")
+    expect(saved_action).to_be_visible()
+    assert saved_action.bounding_box()["height"]>=44 and face(saved_action)==reference_face
+    if not saved_was_open:
+        saved.locator(":scope > summary").click()
     expect(weekly).to_contain_text("Shared national leaderboard and percentile are not available yet.")
     expect(weekly).to_contain_text("Personal results stay on this browser.")
     method=insights.locator(".learning-method")
@@ -234,6 +265,7 @@ def verify_compact_challenges(page):
     expect(history.locator(".learning-card").first).to_be_visible()
     expect(history).to_contain_text("No completed full-syllabus mocks yet.")
     assert history.locator(".panel-text-link").bounding_box()["height"]>=44
+    assert face(history.locator(".panel-text-link"))==reference_face
     history.locator(":scope > summary").click()
     page.evaluate("window.scrollTo(0,0)")
 

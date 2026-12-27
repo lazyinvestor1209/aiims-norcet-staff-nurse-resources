@@ -1079,3 +1079,57 @@ html.studio-react{
 .studio-react :is(#library,#progress-page,#metrics) .filter-summary .quiet-action:active,
 .studio-react :is(#library,#progress-page,#metrics) :is(#library-search-toggle,#library-panel-toggle,#progress-filter-toggle,#metrics-filter-toggle):active,
 .studio-react .panel-text-link[data-pending-videos]:active{transform:none}
+
+/* Apply the Daily Challenge primary face to comparable ordinary text actions,
+   not exam nav, answer choices, icon-only controls, reset/delete or form inputs.
+   Same 44px hit target and 38px visible face, in all saved theme presets. */
+:is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
+.studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react #reader button.inline-search-toggle){
+ position:relative;isolation:isolate;box-sizing:border-box;
+ display:inline-flex;align-items:center;justify-content:center;
+ min-height:var(--ds-control);min-width:var(--ds-control);max-width:100%;width:max-content;
+ padding:3px 10px;gap:5px;margin-block:0;
+ border:1px solid transparent;border-radius:var(--ds-radius);
+ background:transparent;box-shadow:none;color:var(--ds-on-action);
+ font-size:12px;font-weight:650;line-height:1.25;text-decoration:none;
+ transform:none;white-space:normal;
+}
+:is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
+.studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react #reader button.inline-search-toggle)::before{
+ content:"";position:absolute;inset:3px 0;z-index:-1;pointer-events:none;
+ border:1px solid var(--ds-action);border-radius:8px;background:var(--ds-action);
+}
+:is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
+.studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react #reader button.inline-search-toggle):is(:active,:hover){background:transparent;color:var(--ds-on-action);border-color:transparent;box-shadow:none;text-decoration:none;transform:none}
+@media(hover:hover) and (pointer:fine){
+ :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
+.studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react #reader button.inline-search-toggle):hover::before{background:var(--ds-action-hover);border-color:var(--ds-action-hover)}
+}
+:is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
+.studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react #reader button.inline-search-toggle):focus-visible{outline:2px solid var(--ds-focus);outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){
+ :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
+.studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react #reader button.inline-search-toggle)::before{transition:background-color var(--ds-transition),border-color var(--ds-transition)}
+}
+@media(forced-colors:active){
+ :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
+.studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react #reader button.inline-search-toggle){color:ButtonText;border-color:ButtonBorder;background:ButtonFace}
+ :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
+.studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react #reader button.inline-search-toggle)::before{display:none}
+}
