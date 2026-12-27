@@ -29,7 +29,7 @@
 
 **Exam clue:** Joint ICS/NCCP(I)/IAB diagnostic flexible bronchoscopy recommendations.
 
-**Source locator:** [NextNurse reported NORCET4 Q67 bronchoscopy](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q67 bronchoscopy. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Joint ICS/NCCP(I)/IAB bronchoscopy guideline, antiplatelet therapy recommendations.
 
-**Source locator:** [NextNurse reported NORCET4 Q67 bronchoscopy](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q67 bronchoscopy. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

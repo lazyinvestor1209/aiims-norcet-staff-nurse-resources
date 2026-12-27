@@ -29,7 +29,7 @@
 
 **Exam clue:** SUPPRELIN LA prescribing information 2.2, removal procedure and implant localization.
 
-**Source locator:** [NextNurse reported NORCET4 Q162 precocious puberty](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q162 precocious puberty. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

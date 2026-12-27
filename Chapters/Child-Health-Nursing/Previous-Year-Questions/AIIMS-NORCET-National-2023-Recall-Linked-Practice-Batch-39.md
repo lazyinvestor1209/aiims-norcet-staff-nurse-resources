@@ -29,7 +29,7 @@
 
 **Exam clue:** FDA guidance on magnetic field interference from hearing devices and programmable shunt settings.
 
-**Source locator:** [NextNurse reported NORCET4 Q138 ventricular shunt failure](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q138 ventricular shunt failure. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** IDSA/AAN/ACR Lyme disease guideline section XXIV, post-antibiotic Lyme arthritis.
 
-**Source locator:** [NextNurse reported NORCET4 Q133 Lyme arthritis](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q133 Lyme arthritis. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

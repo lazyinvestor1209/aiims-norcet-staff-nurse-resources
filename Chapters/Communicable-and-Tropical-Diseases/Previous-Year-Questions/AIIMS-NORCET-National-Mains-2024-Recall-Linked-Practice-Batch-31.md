@@ -29,7 +29,7 @@
 
 **Exam clue:** Dukoral product information section 4.2, preparation for two to under six years.
 
-**Source locator:** [NextNurse reported NORCET7 Q10 oral cholera vaccine](https://nextnurse.in/pyq/norcet/norcet-norcet-7-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET7 Q10 oral cholera vaccine. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET7 Mains reported topic; not actual exam wording or official answer key.
 

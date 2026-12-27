@@ -29,7 +29,7 @@
 
 **Exam clue:** DailyMed Intralipid 20% section 5.9, potential interference with laboratory tests.
 
-**Source locator:** [NextNurse reported NORCET6 Q41 intravenous lipid nutrition](https://nextnurse.in/pyq/norcet/norcet-norcet-6-mains-2024). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET6 Q41 intravenous lipid nutrition. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET6 Mains reported topic; not actual exam wording or official answer key.
 

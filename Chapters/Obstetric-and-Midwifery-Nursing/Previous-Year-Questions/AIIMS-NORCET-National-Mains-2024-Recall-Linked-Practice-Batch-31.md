@@ -29,7 +29,7 @@
 
 **Exam clue:** RhoGAM prescribing information section 2.1, early pregnancy prophylaxis.
 
-**Source locator:** [NextNurse reported NORCET7 Q144 anti-D immunoglobulin](https://nextnurse.in/pyq/norcet/norcet-norcet-7-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET7 Q144 anti-D immunoglobulin. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET7 Mains reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** DailyMed RhoGAM interactions, exception to vaccine delay for postpartum rubella.
 
-**Source locator:** [NextNurse reported NORCET7 Q144 anti-D immunoglobulin](https://nextnurse.in/pyq/norcet/norcet-norcet-7-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET7 Q144 anti-D immunoglobulin. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET7 Mains reported topic; not actual exam wording or official answer key.
 
@@ -95,7 +95,7 @@
 
 **Exam clue:** CDC clinical considerations for pregnant patients with possible or confirmed Zika infection.
 
-**Source locator:** [NextNurse reported NORCET7 Q145 Zika during pregnancy](https://nextnurse.in/pyq/norcet/norcet-norcet-7-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET7 Q145 Zika during pregnancy. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET7 Mains reported topic; not actual exam wording or official answer key.
 
