@@ -3,7 +3,7 @@
 
 Cloudflare Pages build command: python3 deployment/cloudflare/build_sarkaripe.py
 Output: deployment/cloudflare/public
-Default noindex is intentional until the actual public deployment is verified.
+Indexing is limited to explicitly listed canonical public routes in _headers.
 No source questions, storage keys, or GitHub Pages assets are modified.
 """
 import os
@@ -58,13 +58,13 @@ def brand(site):
     rewrite(site / "study-backup.js", lambda value: value.replace(
         "Choose a valid GovPrep JSON backup.", "Choose a valid SarkariPe JSON backup."
     ))
-    # No release-wide change to preview headers or GitHub Pages. Indexing
-    # is a deliberate opt-in exclusively for the verified main release.
+    # Preserve the legacy flag's main-build guard, but never globally strip
+    # noindex: the packaged header file now limits indexing to the exact
+    # canonical host and explicitly listed public paths. Preview aliases,
+    # backup pages and raw source remain protected.
     if os.environ.get("SARKARIPE_ENABLE_INDEX") == "1":
         if os.environ.get("CF_PAGES") != "1" or os.environ.get("CF_PAGES_BRANCH") != "main":
             raise RuntimeError("Indexing is only allowed for the main Cloudflare build")
-        headers = site / "_headers"
-        rewrite(headers, lambda value: value.replace("  X-Robots-Tag: noindex\n", ""))
 
 
 def main():
