@@ -146,3 +146,12 @@ assert.equal(recommendedStudyVideos([pw]).length,0);
 assert.equal(recommendedStudyVideos([{...pw,kind:'theory'},marathon]).length,0);
 assert.equal(filterStudyVideos([pw,named],new Set(),'','nursing wallah').length,1);
 console.log('Verified creator badges, unverified title-only attribution omitted, exam priority, marathon deprioritization, recommendation dedup and creator search passed.');
+
+// Exact channel-shelf IDs and runtime labels; title mentions never prove the creator.
+const {videoCreatorLabel,videoDuration}=require('./progress.js');
+const shortRecall={id:'kSAEfbEuA_8',kind:'pyq',title:'Fundamentals of nursing — NORCET Mains reported recall discussion',durationSeconds:538};
+assert.equal(videoCreatorLabel(shortRecall),'NPrep');assert.equal(videoDuration(shortRecall),'8:58');
+assert.equal(videoCreatorLabel(named),'YouTube');assert.equal(videoDuration(named),'');
+assert.equal(videoCreatorLabel({id:'5y2t3NkcV88'}),'Nursing Wallah');
+assert(compareStudyVideos(shortRecall,named)<0);
+assert(compareStudyVideos({id:'q4pI8nzTclw',title:'Lecture',kind:'theory'},named)<0);
