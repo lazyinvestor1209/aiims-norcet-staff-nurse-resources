@@ -1,0 +1,35 @@
+# Only the canonical public site is eligible for indexing. Never disable the
+# default noindex on branch/hash preview hosts. Do not unblock raw caches.
+https://sarkaripe.pages.dev/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/about
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/editorial
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/privacy
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/terms
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/contact
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/study-directory
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/master-series
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/robots.txt
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/sitemap.xml
+  ! X-Robots-Tag
+
+# The reader needs these assets for rendering, but raw copies are not landing pages.
+https://sarkaripe.pages.dev/source-cache/*
+  X-Robots-Tag: noindex
