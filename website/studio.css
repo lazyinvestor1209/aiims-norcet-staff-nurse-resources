@@ -669,3 +669,9 @@ html:not(.studio-react) #home .hero-category-active{display:flex;gap:7px;flex-wr
 /* Match compact Recent Study links without stretching the whole disclosure width. */
 .studio-react #home .personal-preview-link{align-self:flex-start;width:max-content;max-width:100%;min-height:36px;padding:5px 9px;margin-top:4px;gap:5px;font-size:12px;font-weight:650;line-height:1.25;border:1px solid var(--line);border-radius:7px;background:var(--paper);color:var(--ink);box-shadow:none;text-decoration:none}
 @media(max-width:700px){.studio-react #home .personal-preview-link{min-height:44px;padding:5px 8px;font-size:12px}}
+
+/* Unified collections already provide a keyboard-accessible Focus control. */
+#reader:has(.collection-reader-toolbar) #focus-study{display:none!important}
+.home-community-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;padding:0 4px;margin:-3px 0 8px;font-size:.82rem;color:var(--muted)}
+.home-community-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.home-community-links a:hover{color:var(--theme-action,var(--accent))}
