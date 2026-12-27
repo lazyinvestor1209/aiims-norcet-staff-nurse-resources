@@ -715,7 +715,7 @@ html[data-theme=dark]{
    Direct chapter destinations retain their existing shortcuts; source content remains intact. */
 @media(min-width:601px){
  .studio-react body.reader-page:not(.focus-study) main{padding-top:14px}
- .studio-react #reader .reader-layout:not(:has(#practice:is([data-view=practice],[data-view=results]))){grid-template-columns:minmax(140px,170px) minmax(0,1fr);gap:10px}
+ .studio-react body:not(.focus-study) #reader .reader-layout:not(:has(#practice:is([data-view=practice],[data-view=results]))){grid-template-columns:minmax(140px,170px) minmax(0,1fr);gap:10px}
 }
 .studio-react #reader #reader-sections-panel .tabs{align-items:stretch}
 .studio-react #reader #reader-sections-panel .tabs>a{height:100%;box-sizing:border-box}
