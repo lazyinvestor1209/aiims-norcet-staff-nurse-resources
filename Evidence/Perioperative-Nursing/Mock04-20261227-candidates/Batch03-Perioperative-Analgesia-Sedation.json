@@ -1,0 +1,386 @@
+{
+  "status": "provisional original candidates, not scoring or released; source-specific review and global semantic screening outstanding",
+  "source": "DailyMed EXPAREL, ZYNRELEF April 2026 and BYFAVO labeling, and MHAUS post-event clinical guidance. Actual product-specific label context, no assumption of Indian availability or past-paper status.",
+  "questions": [
+    {
+      "id": "PERI-M04-20261227-041",
+      "d": "E",
+      "topic": "EXPAREL noninterchangeable plain bupivacaine",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66",
+      "stem": "A nurse prepares a prescribed EXPAREL dose for surgical wound analgesia. The supply drawer contains plain bupivacaine of apparently similar strength. Which action is appropriate?",
+      "opts": [
+        "Obtain the specifically prescribed liposomal product and clarify any substitution with the anesthesia team",
+        "Substitute the plain preparation milligram for milligram",
+        "Calculate a replacement using the similar vial colour",
+        "Mix an arbitrary amount of plain bupivacaine to create a liposomal product"
+      ],
+      "rationales": [
+        "EXPAREL uses lipid particles to release bupivacaine over time and is not interchangeable with other bupivacaine products. A different preparation requires review of formulation and dose.",
+        "The same number of milligrams does not produce the same release or clinical exposure when the formulation differs.",
+        "Vial colour is not reliable evidence of drug formulation or therapeutic equivalence.",
+        "Mixing ordinary bupivacaine does not recreate the validated liposomal suspension."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-042",
+      "d": "M",
+      "topic": "EXPAREL lidocaine local interval",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66",
+      "stem": "Lidocaine has been locally administered at a surgical site. The team plans subsequent EXPAREL administration at the same site. Under the named product label, what interval should the nurse verify before the later dose?",
+      "opts": [
+        "At least 20 minutes after lidocaine",
+        "Immediately in the same syringe",
+        "Exactly one minute",
+        "No time separation is relevant for these products"
+      ],
+      "rationales": [
+        "Lidocaine can cause a rapid release of bupivacaine from the liposomes on direct contact. EXPAREL may follow local lidocaine after a delay of at least 20 minutes under this label.",
+        "The two preparations should not be mixed in one syringe because the lipid particles may release drug rapidly.",
+        "One minute does not meet the label's minimum interval.",
+        "The formulation-specific interaction makes administration timing important."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-043",
+      "d": "D",
+      "topic": "EXPAREL bupivacaine HCl ratio calculation",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66",
+      "stem": "The anesthesiologist prescribes 133 mg EXPAREL together with bupivacaine hydrochloride when the label allows mixing. The allowed bupivacaine HCl-to-EXPAREL dose ratio is no greater than 1:2. Which proposed bupivacaine HCl dose stays within that ratio?",
+      "opts": [
+        "50 mg",
+        "80 mg",
+        "133 mg",
+        "200 mg"
+      ],
+      "rationales": [
+        "Half of 133 mg is 66.5 mg, so 50 mg is within the maximum allowed ratio. This check addresses compatibility only; the responsible clinician must also consider the total dose and additive toxicity.",
+        "Eighty mg exceeds 66.5 mg, so it does not meet the stated ratio limit.",
+        "Equal doses create a 1:1 ratio, exceeding the 1:2 maximum.",
+        "Two hundred mg far exceeds the compatibility limit for 133 mg of EXPAREL."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-044",
+      "d": "E",
+      "topic": "EXPAREL no hypotonic diluent",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66",
+      "stem": "A trainee suggests using sterile water to increase the volume of EXPAREL before infiltration. What should the circulating nurse clarify?",
+      "opts": [
+        "Do not dilute this liposome product with water or another hypotonic solution",
+        "Sterile water is the universal diluent for every injectable medication",
+        "Use tap water because it has fewer electrolytes",
+        "Water can be used if the suspension is heated first"
+      ],
+      "rationales": [
+        "Water and other hypotonic fluids can disrupt the liposomes containing bupivacaine. If dilution is needed, the specified compatible solution and product instructions must be followed.",
+        "A sterile fluid is not automatically chemically compatible with every medicine.",
+        "Tap water is not an appropriate sterile injectable vehicle and does not preserve this formulation.",
+        "Heating is not a method to restore compatibility and the label prohibits heating before administration."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-045",
+      "d": "M",
+      "topic": "EXPAREL additional local anesthetic 96-hour precaution",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66",
+      "stem": "A patient received EXPAREL during surgery yesterday and is now scheduled for another local-anesthetic procedure. What label-specific concern should the postoperative nurse raise?",
+      "opts": [
+        "Avoid additional local anesthetic use within 96 hours of EXPAREL unless the responsible team reviews the situation",
+        "The prior dose is irrelevant after four hours",
+        "Any other local anesthetic is safe once pain returns",
+        "Only the same brand matters; other local anesthetics cannot add toxicity"
+      ],
+      "rationales": [
+        "The sustained-release product continues to release bupivacaine, so toxicity from additional local anesthetics can be additive. The label advises avoiding additional local anesthetics for 96 hours.",
+        "Four hours is much shorter than the indicated precaution period.",
+        "Recurrence of pain does not prove that drug exposure has ended.",
+        "Different local anesthetics can still add neurological and cardiovascular toxic effects."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-046",
+      "d": "E",
+      "topic": "EXPAREL suspected freezing discard",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66",
+      "stem": "A vial of EXPAREL is found in a freezer after an incorrect storage event. Which action is consistent with the product label?",
+      "opts": [
+        "Do not administer the vial if freezing is suspected",
+        "Thaw it and use it as a routine vial",
+        "Microwave it to restore the lipid particles",
+        "Autoclave the vial before giving it"
+      ],
+      "rationales": [
+        "Freezing can alter the liposome formulation. The manufacturer says not to administer a suspected frozen vial; obtain an appropriate replacement.",
+        "Thawing does not establish that the product's physical properties and drug release remain acceptable.",
+        "Microwaving creates uncontrolled heating and cannot validate the suspension's integrity.",
+        "Autoclaving can damage the formulation and is specifically not an approved preparation method."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-047",
+      "d": "M",
+      "topic": "EXPAREL no filtration through administration filter",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66",
+      "stem": "Before administration of prescribed EXPAREL, a practitioner plans to attach an inline filter through which the suspension will pass. What is the label instruction?",
+      "opts": [
+        "Do not filter EXPAREL during administration",
+        "Use the smallest filter pore available to remove all liposomes",
+        "Filter repeatedly until the suspension becomes completely clear",
+        "Autoclave the filter and suspension together"
+      ],
+      "rationales": [
+        "EXPAREL is a suspension containing drug-bearing liposome particles. Filtering may interfere with the intended formulation, and the label says not to filter it during administration.",
+        "Removing the lipid particles changes the medicine intended to provide sustained analgesia.",
+        "A liposomal suspension is not meant to be made clear by filtration.",
+        "Autoclaving is also prohibited and would not make this preparation safe."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-048",
+      "d": "D",
+      "topic": "EXPAREL adult nerve block established indication versus unestablished",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66",
+      "stem": "An adult will receive postsurgical regional analgesia. The team proposes EXPAREL in a nerve block not listed among its established US indications. Which explanation should the nurse recognize?",
+      "opts": [
+        "Evidence for other blocks is not established by this label; clarify use with the responsible anesthesia team",
+        "Any nerve block is established because bupivacaine is a local anesthetic",
+        "The only approved indication is intravenous systemic analgesia",
+        "All regional indications automatically apply to every pediatric age"
+      ],
+      "rationales": [
+        "The label identifies particular adult nerve blocks, including interscalene, popliteal sciatic and adductor canal. Other block techniques do not automatically have established safety and effectiveness for this formulation.",
+        "A drug's general class does not establish which procedure-specific indications were supported in its labeling.",
+        "EXPAREL is intended for local infiltration or specified perineural use, not intravenous analgesia.",
+        "Pediatric infiltration indications do not establish all adult nerve-block indications for children."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-049",
+      "d": "E",
+      "topic": "ZYNRELEF application without needle timing",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dab484a7-9353-43ba-9e74-7fab910c712b",
+      "stem": "A surgical team has ordered ZYNRELEF for postsurgical analgesia at an approved operative site. When and how should the nurse expect it to be applied under the named label?",
+      "opts": [
+        "Without a needle into the surgical site after final irrigation and suction and before suturing",
+        "As an intravenous bolus before anesthesia induction",
+        "Through a needle into a vein after wound closure",
+        "Orally in the recovery unit"
+      ],
+      "rationales": [
+        "ZYNRELEF is an extended-release surgical-site solution applied directly without a needle after final washout and suction, before closure. The local delivery technique is formulation-specific.",
+        "The preparation is not intended for intravenous bolus injection.",
+        "Intravascular delivery is unsafe and closure is not the intended stage for surgical-site instillation.",
+        "This is not an oral analgesic product."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-050",
+      "d": "D",
+      "topic": "ZYNRELEF direct cartilage exposure limitation",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dab484a7-9353-43ba-9e74-7fab910c712b",
+      "stem": "During planning for an orthopedic operation, the surgeon proposes ZYNRELEF where the solution would directly contact preserved articular cartilage. Which concern follows the named US label?",
+      "opts": [
+        "The orthopedic indication is limited to procedures avoiding direct exposure to articular cartilage",
+        "Direct cartilage contact is necessary to activate the medication",
+        "The product is specifically intended for continuous intra-articular infusion",
+        "There is no relevance of the operative tissue involved"
+      ],
+      "rationales": [
+        "The product label restricts the orthopedic use to settings avoiding direct exposure to articular cartilage. The team should clarify the planned placement because cartilage is the smooth tissue protecting joint surfaces.",
+        "Cartilage exposure is not a requirement for activation and conflicts with the stated limitation.",
+        "Continuous intra-articular infusion is not the labeled method of administration.",
+        "The tissue exposed matters because the product's established clinical use is site-specific."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-051",
+      "d": "E",
+      "topic": "ZYNRELEF combination components",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dab484a7-9353-43ba-9e74-7fab910c712b",
+      "stem": "A nurse reviews a prescription for the extended-release surgical-site solution ZYNRELEF. Which two active ingredients should be identified in its medication reconciliation?",
+      "opts": [
+        "Bupivacaine and meloxicam",
+        "Lidocaine and adrenaline",
+        "Morphine and naloxone",
+        "Propofol and fentanyl"
+      ],
+      "rationales": [
+        "Bupivacaine is a local anesthetic that blocks nerve signaling, while meloxicam is a nonsteroidal anti-inflammatory drug. Both ingredients are relevant when reviewing allergy and other analgesic exposure.",
+        "Neither lidocaine nor adrenaline is an active ingredient of this named product.",
+        "Morphine is an opioid and naloxone reverses opioid effects; they are not the combination used here.",
+        "Propofol and fentanyl are different anesthetic or analgesic medicines, not the surgical-site formulation."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-052",
+      "d": "M",
+      "topic": "ZYNRELEF highly vascular surgery limitation",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dab484a7-9353-43ba-9e74-7fab910c712b",
+      "stem": "ZYNRELEF is proposed for a highly vascular intrathoracic operation. Which limitation should the perioperative nurse flag when comparing the proposed use with the product label?",
+      "opts": [
+        "Safety and efficacy have not been established for highly vascular operations such as intrathoracic surgery",
+        "Every intrathoracic procedure has proven superior outcomes with this product",
+        "High vascularity prevents systemic absorption",
+        "The product is routinely administered directly into major blood vessels for these operations"
+      ],
+      "rationales": [
+        "The label identifies highly vascular operations as settings where safety and effectiveness are not established. The responsible team must evaluate the proposed use and local-anesthetic toxicity risk.",
+        "The label does not claim superiority or established benefit for this type of operation.",
+        "High blood flow may increase systemic exposure rather than reliably prevent absorption.",
+        "The intended administration is local surgical-site application, not injection into major vessels."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-053",
+      "d": "M",
+      "topic": "ZYNRELEF NSAID allergic history contraindication",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dab484a7-9353-43ba-9e74-7fab910c712b",
+      "stem": "A patient with a history of wheezing and urticaria after aspirin is scheduled for surgery. A ZYNRELEF order appears in the anesthetic plan. Which action is appropriate?",
+      "opts": [
+        "Flag the contraindication because the preparation contains the NSAID meloxicam",
+        "Give the preparation because bupivacaine prevents NSAID allergy",
+        "Omit the allergy from the handover because the drug will be used locally",
+        "Administer the preparation first and assess the reaction after surgery"
+      ],
+      "rationales": [
+        "The label contraindicates use after aspirin or other NSAID-associated allergic-type reactions. Meloxicam remains clinically relevant even when applied at the surgical site, so the responsible clinician should reassess the order.",
+        "Bupivacaine does not prevent an allergic reaction to meloxicam.",
+        "The allergy is important for the perioperative team and must be communicated.",
+        "Waiting for an avoidable serious reaction is not a safe way to test tolerance."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-054",
+      "d": "E",
+      "topic": "BYFAVO dedicated procedural sedation practitioner",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f",
+      "stem": "A hospital plans remimazolam (BYFAVO) for adult procedural sedation. According to the product label, who should administer it?",
+      "opts": [
+        "A trained procedural sedation practitioner who is not conducting the diagnostic or therapeutic procedure",
+        "The procedural operator alone while simultaneously performing the entire intervention",
+        "An untrained family member",
+        "A staff member whose only responsibility is cleaning the procedure room"
+      ],
+      "rationales": [
+        "The label specifies trained personnel separate from those performing the procedure. This allows attention to respiratory status, sedation depth and prompt rescue if complications arise.",
+        "Simultaneous responsibility for the procedure can distract from continuous sedation monitoring.",
+        "Sedation can impair breathing and requires specific clinical training, not family administration.",
+        "A nonclinical cleaning role does not provide the required sedation competence."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-055",
+      "d": "M",
+      "topic": "BYFAVO additive CNS depressants perioperative review",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f",
+      "stem": "A patient is receiving remimazolam for procedural sedation and another central nervous system depressant is prescribed concurrently. Which product-specific risk should guide the nurse's monitoring?",
+      "opts": [
+        "The sedative effect may be increased, requiring careful dose review and respiratory monitoring",
+        "Concurrent sedatives reliably cancel each other's effects",
+        "Respiratory monitoring becomes unnecessary once two medicines are given",
+        "Remimazolam cannot interact with other sedatives"
+      ],
+      "rationales": [
+        "Other central nervous system depressants can accentuate remimazolam's sedative effects. The clinical team must consider additive sedation and respiratory compromise.",
+        "Combining depressant medicines may increase rather than neutralize their effects.",
+        "The risk of impaired ventilation may increase, so monitoring remains important.",
+        "The product label explicitly describes the potential for greater sedation when such medicines are combined."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-056",
+      "d": "E",
+      "topic": "BYFAVO age-size appropriate ventilation rescue equipment",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f",
+      "stem": "What emergency equipment should the nurse confirm is immediately available before BYFAVO procedural sedation starts?",
+      "opts": [
+        "Age- and size-appropriate equipment for bag-mask assisted ventilation",
+        "Only a room thermometer",
+        "A dressing trolley without airway equipment",
+        "A wheelchair reserved for patient discharge"
+      ],
+      "rationales": [
+        "Sedation may cause hypoventilation, airway obstruction or apnea. Suitable mask and ventilation equipment must be immediately available along with oxygen and resuscitation medicines.",
+        "Temperature measurement does not provide ventilation or correct airway obstruction.",
+        "Dressing supplies cannot deliver assisted breathing in a respiratory emergency.",
+        "A wheelchair supports transfer but cannot support ventilation during sedation."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-057",
+      "d": "M",
+      "topic": "BYFAVO smaller initial dose for ASA III IV",
+      "src": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f",
+      "stem": "An adult classified ASA IV is planned for BYFAVO sedation according to its US label. What preparation principle should the nurse recognize when comparing the initial prescribed dose with that for healthier adults?",
+      "opts": [
+        "The label provides a lower initial-dose range selected according to the patient's condition",
+        "ASA IV status requires an automatically larger initial dose",
+        "ASA status has no relevance to this product's dosing instructions",
+        "The initial dose may be repeated by the patient on demand"
+      ],
+      "rationales": [
+        "ASA IV describes severe systemic disease that poses a constant threat to life. The BYFAVO label includes a lower initial dose range for ASA III or IV patients based on their condition, with titration by qualified personnel.",
+        "A sicker patient may be more vulnerable to sedation-related effects, so an automatic increase is not appropriate.",
+        "The label distinguishes higher-risk ASA categories in its dosing guidance.",
+        "BYFAVO procedural sedation is administered by trained clinicians, not controlled by the patient."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-058",
+      "d": "E",
+      "topic": "MHAUS outpatient nontriggering anesthesia discharge criteria",
+      "src": "https://www.mhaus.org/healthcare-professionals/be-prepared/post-operative-procedure/",
+      "stem": "A patient known to be susceptible to malignant hyperthermia has an uneventful, non-triggering outpatient anesthetic. What does MHAUS recommend regarding discharge from recovery?",
+      "opts": [
+        "Standard discharge criteria may be used without an automatic prolonged recovery stay",
+        "Every such patient must remain in intensive care for 72 hours",
+        "Send the patient home immediately without recovery assessment",
+        "Discharge is only allowed after receiving prophylactic IV dantrolene"
+      ],
+      "rationales": [
+        "MHAUS states an uneventful nontriggering anesthetic does not by itself require an extended recovery stay. Standard discharge criteria and safety counseling still apply.",
+        "Routine intensive care for every susceptible patient after an uneventful safe anesthetic is not recommended.",
+        "Normal assessment and discharge criteria remain required even when no triggering agents were used.",
+        "Prophylactic dantrolene is not a universal requirement for an uneventful nontriggering procedure."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-059",
+      "d": "D",
+      "topic": "MHAUS follow-up elevated CK post crisis",
+      "src": "https://www.mhaus.org/healthcare-professionals/after-a-crisis/post-mh-event-plan-and-counseling/",
+      "stem": "An adult treated for a malignant hyperthermia crisis is clinically ready for discharge, but creatine kinase remains elevated. Which follow-up does MHAUS specifically recommend arranging?",
+      "opts": [
+        "Repeat creatine kinase testing with the primary care clinician",
+        "No follow-up because muscle injury cannot continue after discharge",
+        "Check only the patient's visual acuity",
+        "Repeat the anesthesia exposure intentionally to test recovery"
+      ],
+      "rationales": [
+        "Creatine kinase is a marker of muscle injury and may remain elevated after the acute crisis. The follow-up plan should include a repeat test when it is still abnormal at discharge.",
+        "Clinical improvement does not guarantee that muscle-related laboratory abnormalities have resolved.",
+        "Visual acuity does not measure ongoing skeletal muscle injury.",
+        "Deliberately repeating a triggering anesthesia exposure would be dangerous and is not a follow-up test."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-060",
+      "d": "M",
+      "topic": "MHAUS hyperthermia antipyretic mechanism",
+      "src": "https://www.mhaus.org/healthcare-professionals/mhaus-recommendations/what-evidence-based-interventions-are-recommended-to-alleviate-hyperthermia-associated-with-malignant-hyperthermia/",
+      "stem": "During a malignant hyperthermia emergency, a trainee suggests that paracetamol alone should control the dangerous temperature rise. Which explanation is correct?",
+      "opts": [
+        "The heat arises primarily from excessive skeletal-muscle metabolism, so routine antipyretics do not address the underlying crisis",
+        "The temperature rise is always caused by bacterial infection",
+        "Paracetamol replaces dantrolene and emergency anesthesia management",
+        "The temperature can be ignored because it is unrelated to muscle metabolism"
+      ],
+      "rationales": [
+        "Malignant hyperthermia causes excessive muscle energy use and heat production. Antipyretics act mainly on fever regulation and do not correct this abnormal muscle process, so the emergency treatment protocol is essential.",
+        "This is a drug-triggered hypermetabolic crisis rather than necessarily an infectious fever.",
+        "Paracetamol does not stop abnormal muscle calcium-related metabolism or replace urgent specialist treatment.",
+        "Prolonged excessive temperature can cause organ injury and needs management with the crisis protocol."
+      ]
+    }
+  ]
+}
