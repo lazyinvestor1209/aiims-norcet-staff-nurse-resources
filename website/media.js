@@ -38,22 +38,31 @@ function studyDocumentPath(resource){
  if(/\.md$/i.test(p)||p.endsWith('/'))return p;
  return parts.at(-1).includes('.')?null:p+'/';
 }
-function sourceLink(target){return 'https://github.com/'+MEDIA_REPO+'/'+(target.endsWith('/')?'tree':'blob')+'/main/'+encodeRepoPath(target)}
+function sourceLink(target){return typeof target==='string'&&target.startsWith('Chapters/')?'./?doc='+encodeURIComponent(target):'./?library=1'}
 function getCatalog(){if(!getCatalog.promise)getCatalog.promise=fetch('./site-catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()}).catch(()=>null);return getCatalog.promise}
+function ownRepositoryUrl(url){
+ try{const u=new URL(url);return ['github.com','raw.githubusercontent.com'].includes(u.hostname)&&MEDIA_REPO_ALIASES.some(repo=>u.pathname.toLowerCase().startsWith('/'+repo.toLowerCase()+'/'))}catch{return false}
+}
 function decorateImages(target,p){
  for(const img of target.querySelectorAll('img[src]')){
   const source=img.getAttribute('src'),r=resolveResource(source,p);
-  img.removeAttribute('srcset');img.removeAttribute('sizes');img.loading='lazy';img.decoding='async';
-  if(!r||r.external&&!r.url.startsWith('https:')){img.removeAttribute('src');img.alt=img.alt||'Unsupported image';continue}
-  const primary=r.external?r.url:r.raw;const link=r.external?primary:sourceLink(r.path);
+  img.removeAttribute('srcset');img.removeAttribute('sizes');img.removeAttribute('src');img.loading='lazy';img.decoding='async';
+  if(!r||r.external&&(!r.url.startsWith('https:')||ownRepositoryUrl(r.url))){img.alt=img.alt||'Unsupported image';continue}
   const box=document.createElement('span');box.className='study-media';img.before(box);box.append(img);
-  const controls=document.createElement('span');controls.className='media-actions';const open=document.createElement('a');open.href=primary;open.target='_blank';open.rel='noopener noreferrer';open.textContent='Open full-size image ↗';controls.append(open);box.append(controls);
-  let retried=false;img.addEventListener('error',()=>{
-   if(!retried&&!r.external){retried=true;img.src='./media-cache/'+encodeRepoPath(r.path);return}
-   img.hidden=true;box.classList.add('media-unavailable');const notice=document.createElement('span');notice.className='media-notice';notice.textContent='Image unavailable: '+(img.alt||r.path||'external image');const original=document.createElement('a');original.href=link;original.target='_blank';original.rel='noopener noreferrer';original.textContent='Open original source ↗';controls.replaceChildren(notice,original);
-  });
-  img.addEventListener('load',()=>{if(retried)open.href=img.currentSrc||img.src});
-  img.src=primary;
+  const controls=document.createElement('span');controls.className='media-actions';box.append(controls);
+  function unavailable(){
+   img.hidden=true;box.classList.add('media-unavailable');const notice=document.createElement('span');notice.className='media-notice';
+   notice.textContent='Image unavailable: '+(img.alt||'study image');controls.replaceChildren(notice);
+  }
+  function display(primary){
+   const open=document.createElement('a');open.href=primary;open.target='_blank';open.rel='noopener noreferrer';open.textContent='Open full-size image ↗';
+   controls.replaceChildren(open);
+   img.addEventListener('error',unavailable,{once:true});img.src=primary;
+  }
+  if(r.external){display(r.url);continue}
+  // Only expose a same-origin, catalogued image. Raw source aliases are resolution
+  // inputs, never learner-facing destinations or network fallbacks.
+  getCatalog().then(c=>{if(Array.isArray(c?.assets)&&c.assets.includes(r.path))display('./media-cache/'+encodeRepoPath(r.path));else unavailable()});
  }
 }
 let diagramEngine,diagramSequence=0,diagramQueue=Promise.resolve();

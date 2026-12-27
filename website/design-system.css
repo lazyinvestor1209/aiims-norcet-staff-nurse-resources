@@ -6,21 +6,55 @@
  * The content, routes, exam keys, and learner storage are not changed by this layer.
  */
 :root {
-  --ds-action:var(--accent);
+  --ds-action:#2563a8;
   --ds-on-action:#fff;
-  --ds-action-hover:#34466e;
-  --ds-action-border:#a1b1d8;
-  --ds-action-subtle:var(--accent-bg);
-  --ds-focus:var(--accent);
+  --ds-action-hover:#1d4f91;
+  --ds-action-border:#8abaff;
+  --ds-action-subtle:#eaf3ff;
+  --ds-action-ink:#1d4f91;
+  --ds-focus:#2563a8;
   --ds-control:44px;
+  --ds-control-compact:36px;
+  --ds-transition:150ms ease;
+  --ds-priority-basic-bg:#f1f5f9;
+  --ds-priority-basic-ink:#475569;
+  --ds-priority-basic-border:#b8c3d2;
+  --ds-priority-important-bg:#eaf3ff;
+  --ds-priority-important-ink:#1d4f91;
+  --ds-priority-important-border:#a7c8ef;
+  --ds-priority-high-bg:#fff1d6;
+  --ds-priority-high-ink:#8c4a0e;
+  --ds-priority-high-border:#e5bc79;
   --ds-radius:9px;
   --ds-gap:8px;
   --ds-card-pad:10px;
 }
 html[data-theme=dark]{
-  --ds-on-action:#111827;
-  --ds-action-hover:#ccd6fb;
-  --ds-action-border:#b9c7f3;
+  --ds-action:#8abaff;
+  --ds-on-action:#111c2e;
+  --ds-action-hover:#a5ccff;
+  --ds-action-border:#8abaff;
+  --ds-action-subtle:#253953;
+  --ds-action-ink:#b7d6ff;
+  --ds-focus:#8abaff;
+  --ds-priority-basic-bg:#293548;
+  --ds-priority-basic-ink:#cbd5e1;
+  --ds-priority-basic-border:#526479;
+  --ds-priority-important-bg:#253953;
+  --ds-priority-important-ink:#b7d6ff;
+  --ds-priority-important-border:#5477aa;
+  --ds-priority-high-bg:#48331b;
+  --ds-priority-high-ink:#ffdda1;
+  --ds-priority-high-border:#9e7138;
+}
+/* Share the same blue with existing CSS and progressively mounted React shell.
+   Do not redefine success, error, difficulty or exam timing colors. */
+html.studio-react{
+  --accent:var(--ds-action);
+  --accent-bg:var(--ds-action-subtle);
+  --link:var(--ds-action-ink);
+  --ambient-primary:var(--ds-action);
+  --ambient-primary-ink:var(--ds-on-action);
 }
 .studio-react :is(button,a,input,select,summary):focus-visible {
   outline:2px solid var(--ds-focus);
@@ -860,3 +894,95 @@ html[data-theme=dark]{
 .studio-react #reader .reader-concept-videos .video-item-labels{grid-column:1;grid-row:2;display:flex;flex-wrap:wrap;align-items:center;min-width:0;gap:4px;position:static}
 .studio-react #reader .reader-concept-videos .video-item-labels .study-tag{font-size:11px;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.25}
 .studio-react #reader .reader-concept-videos .video-done-toggle{grid-column:2;grid-row:1/span 2;align-self:center;max-width:76px;width:76px;min-height:44px;box-sizing:border-box}
+
+/* Priority is editorial, not difficulty or outcome. Keep all existing text labels,
+   including the distinct Most important tier, and use a restrained three-color
+   family with a decorative shape marker in addition to the visible words. */
+.studio-react .study-tag[data-role="priority"]{
+  gap:5px;
+  padding:2px 6px;
+  border-radius:6px;
+  font-size:11px!important;
+  font-weight:650;
+  line-height:1.3!important;
+}
+.studio-react .study-tag[data-kind="priority-foundation"]{
+  --tag-bg:var(--ds-priority-basic-bg);
+  --tag-ink:var(--ds-priority-basic-ink);
+  --tag-border:var(--ds-priority-basic-border);
+}
+.studio-react .study-tag[data-kind="priority-important"]{
+  --tag-bg:var(--ds-priority-important-bg);
+  --tag-ink:var(--ds-priority-important-ink);
+  --tag-border:var(--ds-priority-important-border);
+}
+.studio-react .study-tag:is([data-kind="priority-high"],[data-kind="priority-most"]){
+  --tag-bg:var(--ds-priority-high-bg);
+  --tag-ink:var(--ds-priority-high-ink);
+  --tag-border:var(--ds-priority-high-border);
+}
+/* Retain editorial color on routes whose Studio layer neutralizes ordinary
+   inventory badges; specificity matches that route rule without !important. */
+.studio-react :is(#library,#progress-page,#metrics,#reader) .study-tag[data-role="priority"][data-kind^="priority-"]{
+  background:var(--tag-bg);
+  color:var(--tag-ink);
+  border-color:var(--tag-border);
+}
+.studio-react .study-tag[data-role="priority"]::before{
+  content:"";
+  display:inline-block;
+  flex:none;
+  width:6px;
+  height:6px;
+  border:1.5px solid currentColor;
+  border-radius:50%;
+}
+.studio-react .study-tag[data-kind="priority-important"]::before{border-radius:2px;background:currentColor}
+.studio-react .study-tag[data-kind="priority-high"]::before{border-radius:1px;transform:rotate(45deg);background:currentColor}
+.studio-react .study-tag[data-kind="priority-most"]::before{border-radius:1px;transform:rotate(45deg);background:currentColor;outline:1px solid currentColor;outline-offset:1px}
+
+/* Compact pointer-only study actions. Mobile retains the existing 44px targets;
+   timed quiz answer rows, navigation, mode selection and timer are unchanged. */
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  .studio-react :is(#reader,#progress-page,#library,#metrics,#resume-page,#saved-page) :is(
+    .studio-action,.reader-progress-link,.progress-chapter-shortcuts>a,
+    .chapter-card-progress>a,.panel-text-link,.personal-heading>a,
+    .metric-tile>a,.metrics-progress-link>a
+  ){
+    min-height:var(--ds-control-compact);
+    padding:4px 9px;
+  }
+  .studio-react #progress-page .completion-chapter-actions :is(a,button){
+    min-height:var(--ds-control-compact);
+    padding:4px 9px;
+  }
+  .studio-react #progress-page .completion-chapter-actions>button.completion-reset{
+    min-height:var(--ds-control-compact);
+    height:auto;
+    min-width:var(--ds-control-compact);
+  }
+}
+
+/* No physical shrink on routine study controls. Only fine-pointer hover gets
+   color/border changes; selection, keyboard focus and answer outcomes keep
+   their independent states. Existing reduced-motion overrides remain active. */
+.studio-react :is(#reader,#progress-page,#library,#metrics,#resume-page,#saved-page) :is(
+  .studio-action,.reader-progress-link,.progress-chapter-shortcuts>a,.chapter-card-progress>a,
+  .panel-text-link,.personal-heading>a,.metric-tile>a,.metrics-progress-link>a,
+  .completion-chapter-actions>a,.completion-chapter-actions>button,.inline-search-toggle,
+  .completion-check,.video-done-toggle,.collection-tool
+):is(:active,:hover){transform:none}
+.studio-react :is(#reader,#progress-page,#library,#metrics,#resume-page,#saved-page) :is(
+  .studio-action,.reader-progress-link,.progress-chapter-shortcuts>a,.chapter-card-progress>a,
+  .panel-text-link,.personal-heading>a,.metric-tile>a,.metrics-progress-link>a,
+  .completion-chapter-actions>a,.completion-chapter-actions>button,.inline-search-toggle,
+  .completion-check,.video-done-toggle,.collection-tool
+):focus-visible{outline-color:var(--ds-focus)}
+@media(prefers-reduced-motion:no-preference){
+  .studio-react :is(#reader,#progress-page,#library,#metrics,#resume-page,#saved-page) :is(
+    .studio-action,.reader-progress-link,.progress-chapter-shortcuts>a,.chapter-card-progress>a,
+    .panel-text-link,.personal-heading>a,.metric-tile>a,.metrics-progress-link>a,
+    .completion-chapter-actions>a,.completion-chapter-actions>button,.inline-search-toggle,
+    .completion-check,.video-done-toggle,.collection-tool
+  ){transition:background-color var(--ds-transition),border-color var(--ds-transition),color var(--ds-transition)}
+}

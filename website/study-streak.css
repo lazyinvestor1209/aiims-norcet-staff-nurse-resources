@@ -1,0 +1,21 @@
+/* Daily study streak: self-contained compact component, visual and text state both visible. */
+.study-streak{margin-block:12px;padding:12px;border:1px solid var(--line,#cbd5e1);border-radius:12px;background:var(--paper,var(--surface,#fff));color:var(--ink,var(--text,#172033));min-width:0}
+.study-streak .streak-title{margin:0 0 9px;font-size:14px;font-weight:700;line-height:1.3;color:inherit}
+.study-streak .streak-counts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.study-streak .streak-stat{display:flex;flex-direction:column;gap:2px;min-width:0}
+.study-streak .streak-stat>span{font-size:11px;line-height:1.4;color:var(--muted,#64748b)}
+.study-streak .streak-stat>strong{font-size:20px;line-height:1.2;font-weight:750;color:inherit;font-variant-numeric:tabular-nums}
+.study-streak .streak-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;padding:0;margin:12px 0 8px;list-style:none}
+.study-streak .streak-day{display:grid;justify-items:center;align-content:center;gap:3px;min-width:0;text-align:center;padding:4px 0;color:inherit;border:1px solid transparent;border-radius:8px}
+.study-streak .streak-day[aria-current="date"]{border-color:var(--accent,#4f46e5)}
+.study-streak .streak-weekday,.study-streak .streak-date{font-size:10px;line-height:1.15;color:var(--muted,#64748b);white-space:nowrap}
+.study-streak .streak-symbol{display:grid;place-items:center;min-width:22px;min-height:22px;font-size:16px;line-height:1;border-radius:50%;font-weight:700}
+.study-streak .streak-day[data-status="done"] .streak-symbol{color:var(--good,#166534);background:var(--good-bg,#e5f5e9)}
+.study-streak .streak-day[data-status="today"] .streak-symbol{color:var(--accent,#4f46e5)}
+.study-streak .streak-detail,.study-streak .streak-status{margin:6px 0 0;font-size:12px;line-height:1.45;color:var(--muted,#64748b)}
+.study-streak .streak-check-in{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:7px 12px;margin-top:8px;border-radius:8px;border:1px solid transparent;background:var(--ambient-primary,var(--accent,#4f46e5));color:var(--ambient-primary-ink,#fff);font:inherit;font-size:13px;font-weight:650;cursor:pointer;transition:filter .15s ease}
+.study-streak .streak-check-in:hover:not([aria-disabled="true"]){filter:brightness(.9)}
+.study-streak .streak-check-in[aria-disabled="true"]{background:transparent;border-color:var(--line,#cbd5e1);color:inherit;cursor:default}
+.study-streak .streak-check-in:focus-visible{outline:2px solid var(--accent,#4f46e5);outline-offset:3px}
+@media (pointer:coarse){.study-streak .streak-check-in{min-height:44px}}
+@media (prefers-reduced-motion:reduce){.study-streak .streak-check-in{transition:none}}
