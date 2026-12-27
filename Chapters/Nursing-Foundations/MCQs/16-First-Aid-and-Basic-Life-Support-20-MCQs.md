@@ -11,19 +11,19 @@
 - **C.** Give oral water while waiting
 - **D.** Start rescue breathing alone indefinitely
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Activate emergency response, start CPR and obtain an AED**
 
-Cardiac arrest ka matlab hai heart body ko effective blood circulation nahi de pa raha hai. Agar adult unresponsive hai, normal breathing nahi hai aur trained healthcare worker ko 10 seconds ke andar definite pulse nahi milti, toh cardiac arrest assume karo. Emergency system activate karo, chest compressions shuru karo aur AED mangwao. AED ek device hai jo rhythm analyse karke zaroorat hone par shock advise karta hai. Trained team ventilation bhi provide karti hai.
+An unresponsive adult without normal breathing and no definite pulse within a 10-second trained assessment is presumed to be in cardiac arrest. Activate the emergency response, start high-quality CPR with compressions promptly and obtain an automated external defibrillator (AED) as soon as possible.
 
 **Option-wise explanation:**
-- **A (Sahi):** CPR aur emergency response se brain aur heart ko blood supply milne ka chance improve hota hai. AED jaldi available hona bhi important hai.
-- **B (Galat):** Paanch minute observe karne se circulation restore karne ka precious time waste hota hai.
-- **C (Galat):** Unresponsive patient safely swallow nahi kar sakta. Water airway mein ja sakta hai.
-- **D (Galat):** Rescue breathing alone definite pulse hone par respiratory arrest ke liye useful ho sakti hai. Pulseless arrest mein compressions zaroori hain.
+- **A (Correct):** Emergency activation, prompt compressions and early defibrillator access match the adult BLS pathway.
+- **B (Incorrect):** Waiting five minutes delays blood flow to vital organs.
+- **C (Incorrect):** Giving water to an unresponsive person risks aspiration and delays CPR.
+- **D (Incorrect):** Rescue breathing alone is insufficient for a patient without definite circulation.
 
-**Exam clue:** No definite pulse within 10 seconds with absent normal breathing = start CPR.
+**Exam clue:** Unresponsive, not breathing normally and no definite pulse: activate help, start CPR and obtain AED.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
@@ -44,19 +44,19 @@ Cardiac arrest ka matlab hai heart body ko effective blood circulation nahi de p
 - **C.** 40–60/min
 - **D.** 100–120/min
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 100–120/min**
 
-Chest compression mein sternum ko rhythmically press karke heart se blood flow support kiya jaata hai. AHA 2025 adult CPR ke liye 100–120 compressions per minute ka target rakhti hai. Rate ke saath proper depth, full chest recoil aur chhoti interruptions bhi zaroori hain. Sirf fast compressions karne se quality automatically achhi nahi hoti.
+High-quality adult CPR uses chest compressions at 100–120 per minute under AHA 2025 guidance. Maintain appropriate depth, complete recoil and minimal interruptions because rate alone does not ensure effective blood flow.
 
 **Option-wise explanation:**
-- **A (Galat):** 60–80/min recommended adult CPR rate se kam hai. Isse per minute compressions kam ho sakti hain.
-- **B (Galat):** 140–160/min recommended upper range se zyada hai. Itni speed par adequate depth aur recoil maintain karna mushkil ho sakta hai.
-- **C (Galat):** 40–60/min adult CPR ke liye bahut slow hai aur adequate circulation support nahi kar sakta.
-- **D (Sahi):** 100–120/min adult CPR ka recommended range hai. Depth aur recoil bhi maintain karo.
+- **A (Incorrect):** 60–80 per minute is below the recommended rate for adult CPR.
+- **B (Incorrect):** 140–160 is above the recommended range and may reduce adequate depth or recoil.
+- **C (Incorrect):** 40–60 is too slow to provide the intended compression rate.
+- **D (Correct):** 100–120 compressions per minute is the recommended adult range.
 
-**Exam clue:** Adult CPR: 100–120/min, full recoil.
+**Exam clue:** Adult CPR: 100–120 compressions per minute.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
@@ -77,25 +77,25 @@ Chest compression mein sternum ko rhythmically press karke heart se blood flow s
 - **C.** About 5–6 cm
 - **D.** About 2–3 cm
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. About 5–6 cm**
 
-Compression depth batati hai chest ko kitna neeche press karna hai. Average adult mein at least 5 cm depth target hoti hai aur 6 cm se zyada excessive compression avoid karni chahiye. Adequate depth blood flow support karti hai. Rescuer ko firm support aur correct hand position ke saath quality monitor karni chahiye.
+AHA recommends compressing an average adult chest at least 5 cm while avoiding excessive depth beyond approximately 6 cm, with full release between compressions. This helps generate circulation while limiting unnecessary injury.
 
 **Option-wise explanation:**
-- **A (Galat):** 7–9 cm recommended adult depth se zyada hai aur unnecessary trauma ka risk badha sakti hai.
-- **B (Galat):** 1 cm compression average adult mein effective circulation ke liye insufficient hai.
-- **C (Sahi):** Approximately 5–6 cm adult depth recommended range ko represent karti hai.
-- **D (Galat):** 2–3 cm usual adult target se kam hai. Is depth par blood flow inadequate ho sakta hai.
+- **A (Incorrect):** 7–9 cm is excessively deep for routine adult manual compressions.
+- **B (Incorrect):** 1 cm is too shallow for effective adult compressions.
+- **C (Correct):** About 5–6 cm matches the recommended depth range for an average adult.
+- **D (Incorrect):** 2–3 cm is too shallow for routine adult compression depth.
 
-**Exam clue:** Adult depth 5–6 cm. Pediatric depth rules alag hain.
+**Exam clue:** Adult CPR depth: at least 5 cm, avoid exceeding about 6 cm.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
 **Supplementary MCQ practice lead:** [Mission High — CPR, BLS and ACLS expected MCQs](https://www.youtube.com/watch?v=qu0xKnLbdmw). Indexed title and description, direct retrieval failed. Exact topic/question coverage and playback pending.
 
-**Related historical evidence:** [Third-party reported question](https://testbook.com/question-answer/ques--614b00db6eb16cadcca4a96c). Third-party reported compression-depth item. Official key not authenticated. Historical explanation is not the current CPR sequence. Follow AHA 2025.
+**Related historical evidence:** Third-party reported question. Third-party reported compression-depth item. Official key not authenticated. Historical explanation is not the current CPR sequence. Follow AHA 2025.
 
 **▶️ [YouTube MCQ practice — adult BLS and CPR, The Nurse](https://www.youtube.com/watch?v=ztNcRcHC05U).** Publisher description dated 6 August 2026 covers arrest recognition, CPR sequence, compression quality, rescuer switching and AED use. Topic-level coverage only. Exact item and playback unverified.
 
@@ -112,27 +112,27 @@ Compression depth batati hai chest ko kitna neeche press karna hai. Average adul
 - **C.** 15:2
 - **D.** 5:1
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 30:2**
 
-Adult cardiac arrest mein trained rescuer advanced airway placement se pehle 30 chest compressions ke baad 2 breaths deta hai. Breaths se visible chest rise hona chahiye, excessive ventilation nahi. Is ratio se circulation aur oxygenation dono support hote hain. Advanced airway lagne ke baad trained team continuous compressions aur asynchronous ventilation ka protocol follow kar sakti hai.
+Before an advanced airway is placed, trained adult CPR providers typically give 30 chest compressions followed by two rescue breaths, minimizing interruptions and allowing visible chest rise without excessive ventilation. Follow the local resuscitation protocol and AED prompts.
 
 **Option-wise explanation:**
-- **A (Galat):** 3:1 birth ke samay selected neonatal resuscitation ka ratio hai. Yeh routine adult CPR ka ratio nahi hai.
-- **B (Sahi):** 30:2 conventional adult CPR before advanced airway ka standard ratio hai.
-- **C (Galat):** 15:2 two-rescuer pediatric CPR ke selected situations mein use hota hai, routine adult CPR mein nahi.
-- **D (Galat):** 5:1 current conventional adult CPR ka standard ratio nahi hai.
+- **A (Incorrect):** 3:1 is not the routine adult CPR compression-to-ventilation ratio.
+- **B (Correct):** 30 compressions to two breaths is the usual adult pre-advanced-airway ratio.
+- **C (Incorrect):** 15:2 applies in selected pediatric resuscitation settings rather than usual adult CPR.
+- **D (Incorrect):** 5:1 is not the standard adult ratio.
 
-**Exam clue:** Adult pre-advanced airway: 30:2. Two-rescuer pediatric: 15:2.
+**Exam clue:** Adult CPR without advanced airway: 30:2.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
-**Related tested concept:** [AIIMS NORCET 6 Prelims 2024 — third-party memory-based report](https://testbook.com/question-answer/normal-compression-to-ventilation-ratio--662a417c532eac8383c8778d). Retrieved source reports adult 30:2 ratio. Original official paper and key not authenticated. This bank item is original.
+**Related tested concept:** AIIMS NORCET 6 Prelims 2024 — third-party memory-based report. Retrieved source reports adult 30:2 ratio. Original official paper and key not authenticated. This bank item is original.
 
 **Supplementary MCQ practice lead:** [Mission High — CPR, BLS and ACLS expected MCQs](https://www.youtube.com/watch?v=qu0xKnLbdmw). Indexed title and description, direct retrieval failed. Exact topic/question coverage and playback pending.
 
-**Related historical evidence:** [Third-party reported question](https://testbook.com/question-answer/for-adults-the-ratio-of-chest-compression-to-venti--668e616f740a221bd11c9b7f). Retrieved third-party item concerns adult single-rescuer compression-to-ventilation ratio. Official paper and key not independently authenticated.
+**Related historical evidence:** Third-party reported question. Retrieved third-party item concerns adult single-rescuer compression-to-ventilation ratio. Official paper and key not independently authenticated.
 
 **▶️ [YouTube MCQ practice — adult BLS and CPR, The Nurse](https://www.youtube.com/watch?v=ztNcRcHC05U).** Publisher description dated 6 August 2026 covers arrest recognition, CPR sequence, compression quality, rescuer switching and AED use. Topic-level coverage only. Exact item and playback unverified.
 
@@ -149,19 +149,19 @@ Adult cardiac arrest mein trained rescuer advanced airway placement se pehle 30 
 - **C.** Continuous leaning increases ventricular filling
 - **D.** Recoil prevents the heart from receiving blood
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Recoil supports venous return and cardiac filling**
 
-Recoil ka matlab har compression ke baad chest ko apni normal position mein poora wapas aane dena hai. Jab chest release hoti hai toh venous blood ko heart ki taraf return karne ka mauka milta hai. Agar rescuer chest par leaned rehta hai toh filling aur circulation compromise ho sakti hai. Hands ko position par rakho lekin residual pressure release karo.
+Allowing the chest to return fully after each compression reduces intrathoracic pressure and helps blood return to the heart. This supports cardiac filling so the next compression can generate better forward blood flow.
 
 **Option-wise explanation:**
-- **A (Galat):** Recoil har compression cycle ka part hai. Defibrillation ke baad hi zaroori nahi hota.
-- **B (Sahi):** Complete recoil heart filling aur agle compression ke liye blood flow support karta hai.
-- **C (Galat):** Leaning intrathoracic pressure ko elevated rakh sakti hai aur venous return impair kar sakti hai.
-- **D (Galat):** Recoil heart ko blood receive karne se nahi rokta. Yeh filling support karta hai.
+- **A (Incorrect):** Full recoil is important during CPR, not only after a shock.
+- **B (Correct):** Complete recoil supports venous return and cardiac filling.
+- **C (Incorrect):** Leaning continuously prevents complete recoil and may reduce filling.
+- **D (Incorrect):** Recoil facilitates rather than prevents return of blood to the heart.
 
-**Exam clue:** Press, release fully, avoid leaning.
+**Exam clue:** Release chest pressure completely between compressions.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
@@ -182,25 +182,25 @@ Recoil ka matlab har compression ke baad chest ko apni normal position mein poor
 - **C.** After every single compression
 - **D.** Only when the patient regains consciousness
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Approximately every two minutes or sooner if fatigued**
 
-Repeated chest compressions physically tiring hoti hain. Rescuer fatigue hone par compressions shallow ya irregular ho sakti hain, kabhi fatigue notice hone se pehle bhi. Do trained rescuers available hon toh approximately har 2 minutes mein compressor change karo, ya fatigue hone par pehle. Switch ko rhythm analysis ya planned brief pause ke saath coordinate karo taaki interruption minimum ho.
+Chest compressions can become shallower or less consistent as the rescuer tires. With two trained rescuers, change compressors about every two minutes, or sooner if fatigued, while minimizing interruptions and coordinating with rhythm checks when practical.
 
 **Option-wise explanation:**
-- **A (Sahi):** Around two-minute rotation compression quality maintain karne mein help karti hai. Fatigue pehle ho toh sooner switch appropriate hai.
-- **B (Galat):** Ten minutes tak same compressor rakhne se fatigue ke karan quality decline ho sakti hai.
-- **C (Galat):** Har single compression ke baad switch karne se unnecessary interruptions aur coordination problem hongi.
-- **D (Galat):** Consciousness return ka wait karna rotation ka criterion nahi hai. CPR quality abhi maintain karni hai.
+- **A (Correct):** Changing every two minutes or sooner helps maintain compression quality.
+- **B (Incorrect):** Ten minutes may allow prolonged fatigue and poor compressions.
+- **C (Incorrect):** Switching after every compression would create unnecessary delays and interruptions.
+- **D (Incorrect):** Do not wait for return of consciousness before changing a fatigued compressor.
 
-**Exam clue:** Switch compressor about every 2 minutes, with minimal interruption.
+**Exam clue:** Switch compressors about every two minutes, with minimal interruption.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
 **Supplementary MCQ practice lead:** [Mission High — CPR, BLS and ACLS expected MCQs](https://www.youtube.com/watch?v=qu0xKnLbdmw). Indexed title and description, direct retrieval failed. Exact topic/question coverage and playback pending.
 
-**Related historical evidence:** [Third-party reported question](https://testbook.com/question-answer/while-performing-cpr-in-a-patient-who-had-cardiac--681c89fac2c0bed03160e486). Retrieved third-party item concerns rescuer switching interval. Official paper and key not independently authenticated.
+**Related historical evidence:** Third-party reported question. Retrieved third-party item concerns rescuer switching interval. Official paper and key not independently authenticated.
 
 **▶️ [YouTube MCQ practice — adult BLS and CPR, The Nurse](https://www.youtube.com/watch?v=ztNcRcHC05U).** Publisher description dated 6 August 2026 covers arrest recognition, CPR sequence, compression quality, rescuer switching and AED use. Topic-level coverage only. Exact item and playback unverified.
 
@@ -217,19 +217,19 @@ Repeated chest compressions physically tiring hoti hain. Rescuer fatigue hone pa
 - **C.** Wait several minutes after shock before resuming compressions
 - **D.** Ensure no one is touching the patient, deliver the shock as directed and resume CPR promptly
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Ensure no one is touching the patient, deliver the shock as directed and resume CPR promptly**
 
-AED rhythm analyse karke shockable rhythm mein shock advise karta hai. Shock se pehle sabko patient se contact hatana chahiye, aur device prompts follow karne chahiye. Shock ke turant baad usual algorithm mein chest compressions resume hoti hain, jab tak clear signs ya team assessment se circulation return ka indication na ho. Long unnecessary pause se perfusion gir sakti hai.
+When an AED advises a shock, ensure nobody is touching the patient and follow the device's directions. Deliver the shock promptly and resume compressions immediately as instructed rather than delaying for an unnecessary pulse or history check.
 
 **Option-wise explanation:**
-- **A (Galat):** Shock ke waqt patient ko touch karna rescuer safety risk create karta hai.
-- **B (Galat):** Complete history ka wait indicated shock ko unnecessarily delay karta hai.
-- **C (Galat):** Shock ke baad minutes tak wait karna CPR interruption ko badha deta hai.
-- **D (Sahi):** Clear contact, deliver advised shock, then promptly resume CPR according to device and team protocol.
+- **A (Incorrect):** Contact during a shock can expose the rescuer to electrical current.
+- **B (Incorrect):** A detailed history must not delay indicated defibrillation.
+- **C (Incorrect):** Prolonged delay after shock interrupts crucial blood flow.
+- **D (Correct):** Clear the patient, deliver the indicated shock and promptly resume CPR.
 
-**Exam clue:** AED: clear, shock if advised, resume CPR promptly.
+**Exam clue:** Clear before shock; resume CPR immediately afterward.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
@@ -250,19 +250,19 @@ AED rhythm analyse karke shockable rhythm mein shock advise karta hai. Shock se 
 - **C.** It is abnormal breathing that can occur during cardiac arrest
 - **D.** It establishes effective normal breathing
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. It is abnormal breathing that can occur during cardiac arrest**
 
-Agonal gasping mein patient occasional irregular gasps le sakta hai, lekin yeh effective normal ventilation nahi hoti. Cardiac arrest ke early phase mein gasps present ho sakte hain. Healthcare worker responsiveness, breathing aur pulse ko rapidly assess karta hai. Definite pulse 10 seconds ke andar feel na ho toh CPR start karna chahiye. Lay rescuer normal breathing absent hone par emergency dispatcher guidance follow kare.
+Occasional gasps, also called agonal breathing, may occur during cardiac arrest and are not normal effective breathing. In an unresponsive person, activate emergency help and follow trained BLS assessment and CPR indications rather than assuming adequate breathing.
 
 **Option-wise explanation:**
-- **A (Galat):** Gasping serious emergency ka sign ho sakti hai. Assessment skip nahi karna chahiye.
-- **B (Galat):** Gasping se return of spontaneous circulation prove nahi hota. Iske liye clinical assessment chahiye.
-- **C (Sahi):** Gasping abnormal breathing hai aur cardiac arrest mein ho sakti hai.
-- **D (Galat):** Occasional gasps effective normal breathing establish nahi karte.
+- **A (Incorrect):** Gasping does not remove the need for urgent assessment.
+- **B (Incorrect):** Gasps alone do not establish return of spontaneous circulation.
+- **C (Correct):** Gasping is abnormal breathing and may be present in cardiac arrest.
+- **D (Incorrect):** Occasional gasps cannot establish effective ventilation.
 
-**Exam clue:** Agonal gasps are not normal breathing.
+**Exam clue:** Gasping is not normal breathing in an unresponsive adult.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
@@ -283,19 +283,19 @@ Agonal gasping mein patient occasional irregular gasps le sakta hai, lekin yeh e
 - **C.** Cycles of five back blows followed by five abdominal thrusts
 - **D.** Blind finger sweeps repeated until relief
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Cycles of five back blows followed by five abdominal thrusts**
 
-Severe foreign-body airway obstruction ka matlab hai object airflow ko itna block kar raha hai ki patient effective cough, bolna ya saans lena nahi kar pa raha. Emergency help activate karo. AHA 2025 conscious adult mein 5 back blows aur phir 5 abdominal thrusts ke repeated cycles recommend karti hai. Late pregnancy ya abdomen encircle na kar paane par abdominal thrusts ki jagah chest thrusts use hoti hain. Effective cough wale mild obstruction mein cough encourage karo aur monitor karo.
+AHA 2025 recommends alternating five back blows with five abdominal thrusts for severe adult foreign-body airway obstruction while the person remains responsive, until the obstruction clears or they become unresponsive. Activate emergency help; use chest thrusts instead of abdominal thrusts in applicable situations such as late pregnancy or inability to encircle the abdomen.
 
 **Option-wise explanation:**
-- **A (Galat):** Water dena airway mein ja sakta hai aur obstruction treat nahi karta.
-- **B (Galat):** Responsive choking adult mein routine CPR compressions pehla step nahi hain. Unresponsive ho jaaye toh CPR transition hoti hai.
-- **C (Sahi):** Five back blows followed by five abdominal thrusts 2025 AHA conscious severe adult choking sequence hai.
-- **D (Galat):** Blind finger sweep object ko aur andar dhakel sakta hai aur trauma kar sakta hai.
+- **A (Incorrect):** Water can worsen choking or delay effective obstruction relief.
+- **B (Incorrect):** Routine chest compressions are indicated if the person becomes unresponsive, not the default in a responsive adult who can receive obstruction-relief maneuvers.
+- **C (Correct):** Alternating five back blows and five abdominal thrusts is the cited 2025 approach.
+- **D (Incorrect):** A blind finger sweep may push the object deeper and cause injury.
 
-**Exam clue:** 2025 update: 5 back blows + 5 abdominal thrusts, not older thrust-only teaching.
+**Exam clue:** Responsive severe adult choking: 5 back blows then 5 abdominal thrusts under AHA 2025.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
@@ -316,19 +316,19 @@ Severe foreign-body airway obstruction ka matlab hai object airflow ko itna bloc
 - **C.** Continue standing abdominal thrusts indefinitely
 - **D.** Perform blind finger sweeps after every compression
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Activate emergency help and begin CPR, checking for a visible object before breaths**
 
-Jab severe choking wala adult unresponsive ho jaata hai toh emergency response activate karo agar pehle nahi kiya. Safe surface par chest compressions se CPR begin karo. Jab airway breaths dene ke liye open karo toh visible foreign body ko remove karo. Agar object visible nahi hai toh finger blindly andar mat daalo. Team ya dispatcher algorithm follow karo.
+If a choking adult becomes unresponsive, activate emergency help and begin CPR starting with compressions. When opening the airway to attempt ventilation, look for and remove a visible object only if it can be safely removed. Do not perform blind finger sweeps.
 
 **Option-wise explanation:**
-- **A (Galat):** Spontaneous cough ka wait airway obstruction aur oxygen deprivation ko prolong karta hai.
-- **B (Sahi):** Unresponsive choking mein CPR start karna aur visible object check karna recommended transition hai.
-- **C (Galat):** Unresponsive patient ko standing position mein abdominal thrusts dete rehna appropriate nahi hai.
-- **D (Galat):** Blind sweep se object deeper push ho sakta hai. Sirf clearly visible object remove karo.
+- **A (Incorrect):** Waiting for spontaneous coughing delays lifesaving care.
+- **B (Correct):** CPR and checking for a visible obstruction before breaths follow the unresponsive choking pathway.
+- **C (Incorrect):** Standing abdominal thrusts are not the appropriate technique after unresponsiveness.
+- **D (Incorrect):** Blind sweeps can worsen the obstruction or injure the mouth.
 
-**Exam clue:** Unresponsive choking: CPR starting with compressions. Visible object only.
+**Exam clue:** Unresponsive choking: start CPR, remove only a visible accessible object.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
@@ -349,19 +349,19 @@ Jab severe choking wala adult unresponsive ho jaata hai toh emergency response a
 - **C.** Wash the wound continuously instead of controlling bleeding
 - **D.** Raise the limb only and ignore ongoing bleeding
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Apply firm direct pressure using suitable dressing and activate help**
 
-External bleeding mein blood body se bahar nikal raha hota hai. Significant limb bleeding mein suitable dressing ke saath firm direct pressure lagane se injured vessel se blood loss kam ho sakta hai. Emergency help activate karo aur available PPE use karo. Life-threatening limb bleeding mein direct pressure ineffective ya impractical ho toh trained provider appropriate tourniquet use kar sakta hai. Shock signs aur ongoing bleeding monitor karo.
+Significant external bleeding can cause dangerous blood loss. Apply firm continuous direct pressure with an appropriate dressing and activate emergency assistance. If life-threatening limb bleeding cannot be controlled, trained responders should use additional indicated measures under local first aid guidance.
 
 **Option-wise explanation:**
-- **A (Sahi):** Direct pressure bleeding control ka basic intervention hai. Significant blood loss mein urgent help bhi zaroori hai.
-- **B (Galat):** Forming clot baar-baar remove karne se bleeding restart ho sakti hai.
-- **C (Galat):** Washing alone significant bleeding stop nahi karti. Pehle hemorrhage control priority hai.
-- **D (Galat):** Elevation alone persistent major bleeding ke liye adequate treatment nahi hai.
+- **A (Correct):** Direct pressure helps limit blood loss while urgent assistance is arranged.
+- **B (Incorrect):** Disrupting a clot can restart or worsen bleeding.
+- **C (Incorrect):** Cleaning alone does not control major blood loss.
+- **D (Incorrect):** Elevation alone does not replace effective pressure and assessment.
 
-**Exam clue:** Bleeding control: direct pressure and urgent escalation. Tourniquet for indicated severe limb bleeding.
+**Exam clue:** Control serious bleeding first and obtain urgent help.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines) · [Clinical reference 2](https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external)
 
@@ -380,19 +380,19 @@ External bleeding mein blood body se bahar nikal raha hota hai. Significant limb
 - **C.** Apply direct pressure on its protruding end
 - **D.** Stabilize the object, control bleeding around it and obtain urgent help
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Stabilize the object, control bleeding around it and obtain urgent help**
 
-Deeply embedded object wound ke andar injured tissue ya blood vessel ke against pressure bana raha ho sakta hai. Field mein object nikalne se bleeding ya injury suddenly worsen ho sakti hai. Object ko movement se protect karo, bleeding ke liye suitable pressure uske aas-paas do, protruding object par nahi. Urgent clinical care arrange karo.
+A deeply embedded object may be limiting bleeding from damaged tissue. Removing, pushing or pressing directly on it can worsen injury. Stabilize it, apply pressure to surrounding areas as appropriate and obtain urgent medical assessment.
 
 **Option-wise explanation:**
-- **A (Galat):** Object pull karne se clot ya injured vessel disturb ho sakti hai.
-- **B (Galat):** Object deeper push karne se blood vessels, nerves aur tissues ko further injury ho sakti hai.
-- **C (Galat):** Protruding end par pressure object ko andar move kar sakta hai aur injury worsen kar sakta hai.
-- **D (Sahi):** Object stabilize karke around-wound bleeding control aur urgent help safest listed action hai.
+- **A (Incorrect):** Immediate removal may cause severe bleeding or additional tissue damage.
+- **B (Incorrect):** Pushing it deeper can worsen internal injury.
+- **C (Incorrect):** Direct pressure on the protruding object can move it further into tissues.
+- **D (Correct):** Stabilizing the object and controlling bleeding around it helps avoid additional injury.
 
-**Exam clue:** Embedded object: do not remove or press on it. Stabilize and escalate.
+**Exam clue:** Do not remove an embedded object in first aid; stabilize and seek help.
 
 **Clinical references:** [Clinical reference 1](https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external)
 
@@ -411,19 +411,19 @@ Deeply embedded object wound ke andar injured tissue ya blood vessel ke against 
 - **C.** Break all blisters immediately
 - **D.** Cool the burn with cool running water and avoid ice
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Cool the burn with cool running water and avoid ice**
 
-Thermal burn heat ke karan skin injury hai. Small recent burn mein cool clean running water heat ko remove karne aur ongoing tissue damage limit karne mein help karti hai. Cooling ke dauran baaki body ko warm rakho. Loose jewelry ko swelling se pehle hatao agar safely possible ho. Large, deep, electrical, special-site ya inhalation-risk burn mein urgent clinical assessment chahiye.
+Promptly cool a recent thermal burn with cool running water when safe and available, avoiding direct ice contact and protecting the patient from excessive cooling. Follow local first aid guidance on duration, then cover appropriately and arrange assessment if the site, size or depth warrants it.
 
 **Option-wise explanation:**
-- **A (Galat):** Ice directly skin par lagane se cold injury ho sakti hai aur tissue damage badh sakta hai.
-- **B (Galat):** Toothpaste burn treatment nahi hai. Isse contamination aur assessment difficulty ho sakti hai.
-- **C (Galat):** Blister skin ko protective covering provide kar sakta hai. Routine breaking se infection risk badh sakta hai.
-- **D (Sahi):** Cool running water immediate suitable cooling method hai. Direct ice avoid karo.
+- **A (Incorrect):** Direct ice or prolonged extreme cold can injure already damaged skin.
+- **B (Incorrect):** Toothpaste is not an appropriate burn treatment and can contaminate the wound.
+- **C (Incorrect):** Breaking blisters may expose damaged tissue and increase infection risk.
+- **D (Correct):** Cool running water helps limit thermal injury without the risks of direct ice.
 
-**Exam clue:** Cool the burn, not the whole patient. Do not use ice or toothpaste.
+**Exam clue:** Cool with suitable running water, not ice.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines) · [Clinical reference 2](https://www.redcross.org/take-a-class/resources/learn-first-aid/burns)
 
@@ -444,19 +444,19 @@ Thermal burn heat ke karan skin injury hai. Small recent burn mein cool clean ru
 - **C.** The electrical source has been safely isolated
 - **D.** The person is dragged away with bare wet hands
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The electrical source has been safely isolated**
 
-Electrical injury mein patient live source ke contact mein ho toh rescuer bhi current ke path ka part ban sakta hai. Pehle scene safety ensure karo aur source ko safely isolate karwao. High-voltage scene mein trained emergency personnel ke clearance ke bina approach mat karo. Scene safe hone ke baad responsiveness, breathing, circulation aur injuries assess karo. Collapse mein BLS aur emergency response as indicated shuru karo.
+Electrical contact can injure both the patient and any rescuer who touches them while the source remains live. Ensure electrical isolation by a safe method and qualified help where needed before contact, then assess breathing and circulation and provide emergency care.
 
 **Option-wise explanation:**
-- **A (Galat):** Live electrical equipment par water pour karna conduction aur shock hazard badha sakta hai.
-- **B (Galat):** Live contact ke dauran person ko touch ya lift karna rescuer ko bhi shock de sakta hai.
-- **C (Sahi):** Safe power isolation rescuer aur patient dono ko continued electrical exposure se protect karti hai.
-- **D (Galat):** Wet bare hands se direct contact electrical shock ka serious risk hai.
+- **A (Incorrect):** Water can conduct electricity and worsen the hazard.
+- **B (Incorrect):** Lifting a person still contacting a live source exposes the rescuer to shock.
+- **C (Correct):** Safely isolating the electrical source is the first priority before touching the victim.
+- **D (Incorrect):** Bare wet hands create an additional electrical conduction risk.
 
-**Exam clue:** Electrical injury: scene safe before patient contact.
+**Exam clue:** Make the scene electrically safe before patient contact.
 
 **Clinical references:** [Clinical reference 1](https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps) · [Clinical reference 2](https://www.redcross.org/take-a-class/resources/learn-first-aid/burns)
 
@@ -475,19 +475,19 @@ Electrical injury mein patient live source ke contact mein ho toh rescuer bhi cu
 - **C.** Force a spoon between the teeth
 - **D.** Restrain the limbs tightly
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Protect from injury, time the seizure and assess airway and breathing**
 
-Convulsive seizure mein brain ki abnormal electrical activity ke karan involuntary movements ho sakti hain. Patient ke aas-paas hazards remove karo, head protect karo aur seizure ka time note karo. Breathing assess karo aur safe ho toh seizure ke baad side positioning consider karo. Patient ko restrain mat karo aur mouth mein object mat daalo. First seizure, 5 minutes se lamba seizure, repeated seizures without recovery ya breathing problem urgent emergency help maangte hain. In-hospital escalation protocol follow karo.
+During a convulsive seizure, protect the patient from nearby hazards and head injury, note the start time and assess airway and breathing without putting anything in the mouth or forcibly restraining limbs. Follow seizure emergency guidance and obtain urgent help for prolonged seizures or other warning findings.
 
 **Option-wise explanation:**
-- **A (Galat):** Active convulsions mein oral tablets aspiration ya choking ka risk create karti hain.
-- **B (Sahi):** Injury prevention, timing aur airway-breathing assessment seizure first aid ke central actions hain.
-- **C (Galat):** Spoon teeth ke beech force karne se dental injury, airway obstruction aur rescuer injury ho sakti hai.
-- **D (Galat):** Limbs tightly restrain karne se muscle, joint aur soft-tissue injury ho sakti hai.
+- **A (Incorrect):** Oral medicines during active convulsions may cause choking or aspiration.
+- **B (Correct):** Protecting from injury and timing the event supports safe care and escalation decisions.
+- **C (Incorrect):** Forcing objects between the teeth can cause oral or airway injury.
+- **D (Incorrect):** Tight restraint can cause musculoskeletal injury.
 
-**Exam clue:** Protect, time, assess breathing. Nothing forced into mouth.
+**Exam clue:** Protect, time, assess breathing; nothing in the mouth and no forced restraint.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
 
@@ -506,19 +506,19 @@ Convulsive seizure mein brain ki abnormal electrical activity ke karan involunta
 - **C.** Massage the fracture site vigorously
 - **D.** Ask the patient to bear weight to test the injury
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Support the injured limb in its found position and avoid unnecessary movement**
 
-Fracture bone ke break ya crack ko kehte hain. Suspected fracture mein movement se pain, bleeding aur surrounding nerve-vessel injury worsen ho sakti hai. Limb ko found position mein support karo aur unnecessary movement avoid karo. Distal color, warmth, sensation aur circulation assess karo. Severe bleeding, absent distal circulation ya open fracture urgent professional care maangte hain. Forceful realignment routine first aid nahi hai.
+Support the suspected fracture in the position found and avoid unnecessary movement while arranging urgent clinical evaluation. Assess circulation, sensation and pain as appropriate, and use suitable immobilization by trained personnel without forcibly manipulating the limb.
 
 **Option-wise explanation:**
-- **A (Sahi):** Found position mein support movement-related harm ko reduce karta hai jab trained help ka wait ho.
-- **B (Galat):** Force se limb straight karne se displaced bone nearby tissue injure kar sakti hai.
-- **C (Galat):** Vigorous massage fracture site ko stabilize nahi karti aur bleeding/pain worsen kar sakti hai.
-- **D (Galat):** Weight-bearing test suspected fracture mein displacement ya further injury kar sakta hai.
+- **A (Correct):** Supporting the limb as found reduces further injury and discomfort.
+- **B (Incorrect):** Forceful straightening may damage blood vessels, nerves or surrounding tissue.
+- **C (Incorrect):** Vigorous massage may worsen pain and tissue damage.
+- **D (Incorrect):** Weight bearing can aggravate an unstable fracture.
 
-**Exam clue:** Support as found, check distal circulation, arrange assessment.
+**Exam clue:** Support a suspected fracture and avoid testing or forceful movement.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines) · [Clinical reference 2](https://www.redcross.org/take-a-class/resources/learn-first-aid/fractures)
 
@@ -537,19 +537,19 @@ Fracture bone ke break ya crack ko kehte hain. Suspected fracture mein movement 
 - **C.** Give a large high-fat meal as the only rapid intervention
 - **D.** Withhold carbohydrate until loss of consciousness
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Give a measured fast-acting carbohydrate and recheck glucose at the specified interval**
 
-Hypoglycemia ka matlab blood glucose low hona hai. Alert adult jo safely swallow kar sakta hai aur oral intake allowed hai, usko protocol ke according fast-acting glucose do. Common adult plan mein 15 g fast carbohydrate aur 15 minutes baad repeat glucose check hota hai. Agar low rahe toh protocol ke hisaab se repeat treatment aur escalation karo. Individual dose aur monitoring situation ke according vary kar sakte hain.
+An alert person with hypoglycemia who can safely swallow can usually receive measured fast-acting glucose or carbohydrate, commonly 15 g for an adult under an appropriate protocol, followed by a glucose recheck at the specified interval, often 15 minutes. Repeat and follow with additional food as indicated by the protocol.
 
 **Option-wise explanation:**
-- **A (Sahi):** Measured fast carbohydrate glucose ko quickly raise karne mein help karti hai. Repeat monitoring treatment effect confirm karti hai.
-- **B (Galat):** Additional insulin blood glucose aur kam kar sakti hai.
-- **C (Galat):** High-fat meal ka absorption slow ho sakta hai. Yeh initial rapid glucose correction ka suitable substitute nahi hai.
-- **D (Galat):** Consciousness lose hone ka wait serious neurological harm ka risk badhata hai.
+- **A (Correct):** Measured fast-acting carbohydrate and reassessment address hypoglycemia promptly.
+- **B (Incorrect):** Additional insulin can worsen low glucose.
+- **C (Incorrect):** Fat-rich food may slow absorption and is not the sole preferred rapid treatment.
+- **D (Incorrect):** Waiting for unconsciousness delays correction and increases risk.
 
-**Exam clue:** Alert and safe swallow: fast glucose, recheck per protocol.
+**Exam clue:** Alert and able to swallow: fast-acting carbohydrate, recheck promptly.
 
 **Clinical references:** [Clinical reference 1](https://diabetesjournals.org/care/article/49/Supplement_1/S132/163927/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic) · [Clinical reference 2](https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of-Care)
 
@@ -568,19 +568,19 @@ Hypoglycemia ka matlab blood glucose low hona hai. Alert adult jo safely swallow
 - **C.** Wait until the patient becomes alert without monitoring
 - **D.** Activate urgent help and administer prescribed emergency treatment by a safe nonoral route
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Activate urgent help and administer prescribed emergency treatment by a safe nonoral route**
 
-Severe hypoglycemia brain function disturb kar sakti hai aur patient unconscious ho sakta hai. Unconscious patient ke protective swallowing reflexes reliable nahi hote. Isliye oral glucose mat do. Urgent help activate karo, airway aur breathing assess karo aur authorized protocol ke mutabik IV glucose ya glucagon jaise safe nonoral treatment arrange karo. Repeat glucose aur clinical response monitor karo.
+An unconscious patient with hypoglycemia cannot swallow safely. Activate urgent help, assess airway, breathing and circulation, and administer prescribed emergency glucose or glucagon by the appropriate nonoral route under protocol. Monitor glucose and response.
 
 **Option-wise explanation:**
-- **A (Galat):** Sweet liquid mouth mein pour karne se aspiration ho sakti hai.
-- **B (Galat):** Tablet force karne se airway obstruction aur aspiration ka risk hai.
-- **C (Galat):** Bina treatment aur monitoring wait karna severe hypoglycemia ko prolong karta hai.
-- **D (Sahi):** Urgent help aur appropriate nonoral glucose-raising treatment safe priority hai.
+- **A (Incorrect):** Pouring liquid into the mouth can cause aspiration.
+- **B (Incorrect):** Forcing tablets into an unconscious person's mouth is unsafe.
+- **C (Incorrect):** Waiting without monitoring delays treatment of a dangerous condition.
+- **D (Correct):** Urgent assessment and safe nonoral treatment are appropriate when swallowing is impaired.
 
-**Exam clue:** Unsafe swallow = no oral glucose. Escalate and follow emergency protocol.
+**Exam clue:** Unconscious hypoglycemia: no oral intake; urgent nonoral treatment.
 
 **Clinical references:** [Clinical reference 1](https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of-Care) · [Clinical reference 2](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
 
@@ -599,19 +599,19 @@ Severe hypoglycemia brain function disturb kar sakti hai aur patient unconscious
 - **C.** Keep the person calm, minimize limb movement and arrange urgent hospital transport
 - **D.** Cut the wound and suck out venom
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Keep the person calm, minimize limb movement and arrange urgent hospital transport**
 
-Suspected venomous snakebite mein venom body mein spread ho sakta hai. Patient ko reassure karo, unnecessary movement avoid karo aur bitten limb ko gently immobilize karke urgent hospital transport arrange karo. Rings ya tight items safely remove karo agar swelling ka risk ho. Airway aur breathing monitor karo. Tight arterial tourniquet, cutting, suction aur ice se harm ho sakta hai. Pressure-immobilization technique ko har snakebite par apply nahi karna chahiye. Local Indian guideline aur trained advice follow karo.
+Keep the person calm and as still as possible, support the affected limb and arrange urgent transport to an appropriate hospital. Avoid cutting, sucking, applying ice or tight arterial tourniquets, which may cause local injury or delay effective treatment. Follow local snakebite guidance for safe immobilization.
 
 **Option-wise explanation:**
-- **A (Galat):** Tight tourniquet circulation block karke tissue injury kar sakta hai. Ice bhi local injury worsen kar sakti hai.
-- **B (Galat):** Running se muscle movement badhegi aur safe transport delay ho sakta hai.
-- **C (Sahi):** Calm reassurance, immobilization aur rapid transport WHO first-aid principle ke consistent hain.
-- **D (Galat):** Wound cutting aur suction venom ka reliable removal nahi karte aur tissue injury/infection risk badha sakte hain.
+- **A (Incorrect):** Ice and tight occlusive tourniquets can worsen tissue damage and circulation.
+- **B (Incorrect):** Running increases movement and delays organized transport.
+- **C (Correct):** Minimizing movement and prompt transport help limit further harm and enable assessment.
+- **D (Incorrect):** Cutting and suction are ineffective and can cause additional injury.
 
-**Exam clue:** Snakebite: immobilize and transport, no cutting or tight tourniquet.
+**Exam clue:** Snakebite: immobilize, reassure and arrange urgent transport; avoid harmful traditional measures.
 
 **Clinical references:** [Clinical reference 1](https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment)
 
@@ -632,19 +632,19 @@ Suspected venomous snakebite mein venom body mein spread ho sakta hai. Patient k
 - **C.** Wait for oral antihistamine to work before escalation
 - **D.** Give water as the sole treatment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Activate emergency help and give indicated intramuscular epinephrine promptly under protocol**
 
-Anaphylaxis severe allergic reaction hai jisme airway swelling, bronchospasm aur blood pressure girna rapidly develop ho sakta hai. IM epinephrine, jise adrenaline bhi kehte hain, first-line treatment hai. Emergency team activate karo aur indicated protocol ke mutabik IM dose anterolateral thigh mein do. Breathing aur circulation support aur reassessment zaroori hai. Patient ko suddenly stand ya walk mat karwao. Position breathing aur circulation ki condition ke hisaab se decide karo.
+Severe wheezing and hypotension after allergen exposure suggest anaphylaxis. Call emergency help and give indicated intramuscular epinephrine (adrenaline) promptly according to the protocol, while assessing airway, breathing and circulation and arranging further support. Do not allow the unstable person to stand suddenly.
 
 **Option-wise explanation:**
-- **A (Galat):** Hypotension mein standing ya walking circulation collapse ka risk badha sakti hai.
-- **B (Sahi):** Prompt indicated IM epinephrine aur emergency escalation airway aur circulatory compromise address karne ki priority hai.
-- **C (Galat):** Antihistamines skin symptoms mein help kar sakti hain, lekin shock ya airway obstruction ke liye epinephrine replace nahi karti.
-- **D (Galat):** Water anaphylactic shock ya airway swelling ka effective treatment nahi hai.
+- **A (Incorrect):** Standing or walking during anaphylactic hypotension can worsen circulatory collapse.
+- **B (Correct):** Prompt IM epinephrine and emergency activation address a life-threatening reaction.
+- **C (Incorrect):** Oral antihistamines do not treat life-threatening airway or circulation problems and should not delay epinephrine.
+- **D (Incorrect):** Water is not a treatment for anaphylactic shock.
 
-**Exam clue:** Anaphylaxis: IM epinephrine first, not antihistamine first.
+**Exam clue:** IM epinephrine is the first-line emergency treatment for anaphylaxis.
 
 **Clinical references:** [Clinical reference 1](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
 

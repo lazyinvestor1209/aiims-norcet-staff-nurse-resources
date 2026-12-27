@@ -11,19 +11,19 @@
 - **C.** Bag-mask ventilation as a routine eating device
 - **D.** Nasal cannula
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Nasal cannula**
 
-Nasal cannula ek flexible tube hai jiske do small prongs nostrils mein oxygen pahunchate hain. Isse mouth largely free rehta hai, isliye stable patient assessed safe hone par baat aur meal le sakta hai. Conventional adult cannula mein flow aam taur par 1–6 L/min hota hai. Actual inspired oxygen concentration breathing pattern aur flow se vary karti hai. Nurse prescribed saturation target aur patient response check karti hai.
+A nasal cannula delivers supplemental oxygen through two small prongs in the nostrils and leaves the mouth largely free. A clinically stable patient can usually speak and, if assessed safe to eat, may continue oral intake. Standard adult cannula flow is commonly 1–6 L/min; actual oxygen concentration varies with the patient's breathing and device.
 
 **Option-wise explanation:**
-- **A (Galat):** Reservoir mask higher oxygen requirement mein useful hai, lekin face cover karta hai aur meal ke dauran ise bina alternative plan remove karna unsafe ho sakta hai.
-- **B (Galat):** Endotracheal tube airway mein insert ki jaati hai aur advanced airway support ke liye hoti hai. Yeh routine low-flow oxygen device nahi hai.
-- **C (Galat):** Bag-mask device assisted ventilation ke liye hoti hai, stable patient ko meal ke saath routine oxygen dene ke liye nahi.
-- **D (Sahi):** Nasal cannula mouth access preserve karti hai aur conventional low-flow oxygen delivery ka common option hai.
+- **A (Incorrect):** A reservoir mask covers the mouth and nose and is not a suitable routine eating device.
+- **B (Incorrect):** An endotracheal tube is an invasive artificial airway, not routine low-flow oxygen delivery.
+- **C (Incorrect):** Bag-mask ventilation is emergency ventilatory support, not a routine device during meals.
+- **D (Correct):** A nasal cannula is a common low-flow option that leaves the mouth free.
 
-**Exam clue:** Conventional nasal cannula = variable FiO2, relatively free mouth.
+**Exam clue:** Nasal cannula provides low-flow oxygen while permitting speech and suitable oral intake.
 
 **Clinical references:** [Reference 1](https://www.ncbi.nlm.nih.gov/books/NBK596733/) · [Reference 2](https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning)
 
@@ -42,23 +42,23 @@ Nasal cannula ek flexible tube hai jiske do small prongs nostrils mein oxygen pa
 - **C.** Venturi mask with the correct adapter and flow
 - **D.** Simple mask at an arbitrarily low flow
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Venturi mask with the correct adapter and flow**
 
-FiO2 ka matlab inhaled gas mein oxygen ka fraction hai. Venturi mask oxygen jet ke saath measured amount mein room air mix karti hai. Sahi adapter aur manufacturer-specified flow use karne se relatively controlled concentration milti hai, jab total gas flow patient ki demand ke liye adequate ho. Air entrainment ports open rakho aur prescribed saturation reassess karo.
+A Venturi mask uses a manufacturer-specified adapter and oxygen flow to entrain room air in a controlled proportion. This can deliver a relatively precise oxygen concentration when the device is fitted and operated correctly and meets the patient's inspiratory demand.
 
 **Option-wise explanation:**
-- **A (Galat):** Nasal cannula mein oxygen room air ke saath variable proportion mein mix hoti hai. Delivered FiO2 breathing pattern se change ho sakti hai.
-- **B (Galat):** Disconnected reservoir mask source se oxygen receive nahi karti. Yeh safe oxygen delivery nahi hai.
-- **C (Sahi):** Venturi device ka calibrated adapter aur suitable flow controlled FiO2 provide karte hain. Isliye listed devices mein yeh best hai.
-- **D (Galat):** Simple mask mein arbitrarily low flow carbon dioxide rebreathing ka risk la sakta hai aur precise FiO2 establish nahi karta.
+- **A (Incorrect):** A nasal cannula delivers a variable inspired concentration affected by the breathing pattern.
+- **B (Incorrect):** A disconnected reservoir mask cannot provide the intended oxygen delivery.
+- **C (Correct):** A properly selected Venturi adapter and prescribed flow provide controlled oxygen concentration.
+- **D (Incorrect):** Arbitrarily low simple-mask flow may cause rebreathing and does not provide precise concentration.
 
-**Exam clue:** Venturi = controlled concentration, not one universal flow setting.
+**Exam clue:** Venturi mask = controlled, relatively precise inspired oxygen concentration.
 
 **Clinical references:** [Reference 1](https://www.ncbi.nlm.nih.gov/books/NBK596733/) · [Reference 2](https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning)
 
-**Related historical evidence:** [🟣 AIIMS NORCET 20 November 2021 Shift II — reported related concept](https://testbook.com/question-answer/venturi-mask-has-high-rate-of-o2-supply-to-the-pat--65f83910807d07269f49ed17). Retrieved third-party report asks about Venturi concentration range, not this exact stem. Official key unverified. Percentage range is FiO2, not flow. [HPSSC Hamirpur Staff Nurse 5 August 2021 — publisher-reported question](https://testbook.com/question-answer/the-nurse-must-know-that-the-most-accurate-oxygen--697b2d68bfca0b8e8a516498). The retrieved third-party item concerns controlled oxygen delivery. Official paper and key not authenticated. Use the current clinical references for oxygen targets.
+**Related historical evidence:** 🟣 AIIMS NORCET 20 November 2021 Shift II — reported related concept. Retrieved third-party report asks about Venturi concentration range, not this exact stem. Official key unverified. Percentage range is FiO2, not flow. HPSSC Hamirpur Staff Nurse 5 August 2021 — publisher-reported question. The retrieved third-party item concerns controlled oxygen delivery. Official paper and key not authenticated. Use the current clinical references for oxygen targets.
 
 **▶️ [YouTube MCQ practice — Venturi mask, Nursing Wallah by PW (32:48)](https://www.youtube.com/watch?v=GRozFrA3VCg&t=1968s).** Publisher description of the 20 April 2026 MCQ Countdown session lists this topic chapter. Exact item and playback unverified.
 
@@ -75,19 +75,19 @@ FiO2 ka matlab inhaled gas mein oxygen ka fraction hai. Venturi mask oxygen jet 
 - **C.** Low flow always increases oxygen concentration safely
 - **D.** Flow rate has no effect on mask gas clearance
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Adequate flow helps clear exhaled carbon dioxide from the mask**
 
-Jab patient exhale karta hai, carbon dioxide wali gas mask ke andar temporarily aa sakti hai. Sufficient fresh oxygen flow aur unobstructed exhalation ports is gas ko clear karne mein help karte hain. Conventional simple masks mein minimum flow commonly 5–6 L/min ke aas-paas hota hai, lekin specific device instructions follow karna zaroori hai. Low flow ko automatically safe mat samjho.
+A simple face mask must receive sufficient gas flow to flush exhaled carbon dioxide from inside the mask. A conventional adult simple mask commonly requires at least 5 L/min, but follow the specific device instructions and prescription rather than selecting an arbitrary low flow.
 
 **Option-wise explanation:**
-- **A (Galat):** Mask ke dead space mein exhaled gas reh sakti hai. Isliye rebreathing ka possibility hota hai.
-- **B (Sahi):** Adequate flow fresh gas supply karta hai aur exhaled carbon dioxide washout mein help karta hai.
-- **C (Galat):** Flow kam karne se oxygen concentration hamesha safely increase nahi hoti. Rebreathing ka risk ho sakta hai.
-- **D (Galat):** Flow aur open mask ports gas clearance mein role play karte hain.
+- **A (Incorrect):** Carbon dioxide can accumulate when a mask is used at inadequate flow.
+- **B (Correct):** Adequate flow reduces retention and rebreathing of exhaled carbon dioxide.
+- **C (Incorrect):** Very low flow can be unsafe and does not reliably increase oxygen concentration.
+- **D (Incorrect):** Flow affects the ability of the mask to clear exhaled gas.
 
-**Exam clue:** Simple mask: respect device minimum flow and keep ports open.
+**Exam clue:** Use the required minimum flow to prevent excessive rebreathing.
 
 **Clinical references:** [Reference 1](https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning) · [Reference 2](https://www.ncbi.nlm.nih.gov/books/NBK596733/)
 
@@ -106,19 +106,19 @@ Jab patient exhale karta hai, carbon dioxide wali gas mask ke andar temporarily 
 - **C.** Ignore the bag because collapse proves adequate delivery
 - **D.** Cover the reservoir bag with a heavy object
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Check oxygen supply, flow, fit and valves and reassess the patient urgently if needed**
 
-Reservoir bag patient ke inspiration ke liye oxygen-rich gas store karti hai. Agar bag inspiration ke dauran bahut zyada collapse ho rahi hai toh oxygen supply patient demand se kam ho sakti hai, tubing kink ho sakti hai ya device problem ho sakta hai. Nurse patient ki breathing aur saturation check karte hue source, appropriate flow, fit aur valves verify karti hai. Deterioration par urgent help leti hai.
+A reservoir bag should remain sufficiently inflated during breathing when the device is working as intended. Significant collapse suggests possible inadequate supply or flow, leak, poor setup or high patient demand. Assess the patient immediately, check the system and escalate if oxygenation or breathing remains abnormal.
 
 **Option-wise explanation:**
-- **A (Sahi):** Source, flow aur equipment ki prompt assessment potentially reversible delivery failure ko identify karti hai. Patient assessment saath mein zaroori hai.
-- **B (Galat):** Oxygen source band karne se patient ko needed oxygen milna ruk sakta hai.
-- **C (Galat):** Bag collapse adequate delivery prove nahi karti. Yeh inadequate available gas ka warning ho sakti hai.
-- **D (Galat):** Heavy object reservoir ko compress karke usable gas supply aur mask function impair kar sakta hai.
+- **A (Correct):** Checking the source, flow, fit and valves helps identify a correctable delivery problem while assessing the patient.
+- **B (Incorrect):** Turning off oxygen may worsen hypoxemia.
+- **C (Incorrect):** Substantial collapse does not prove adequate oxygen delivery.
+- **D (Incorrect):** Compressing or obstructing the reservoir can interfere with gas delivery.
 
-**Exam clue:** Reservoir bag should remain sufficiently inflated during use.
+**Exam clue:** Reservoir collapse is a signal to assess patient and equipment.
 
 **Clinical references:** [Reference 1](https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning) · [Reference 2](https://www.ncbi.nlm.nih.gov/books/NBK596733/)
 
@@ -137,19 +137,19 @@ Reservoir bag patient ke inspiration ke liye oxygen-rich gas store karti hai. Ag
 - **C.** Measure hemoglobin concentration accurately
 - **D.** Replace assessment of breathing effort
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Estimate peripheral arterial oxygen saturation and track trends with clinical assessment**
 
-Pulse oximeter light ke through hemoglobin ke oxygen saturation ka estimate deta hai, jise SpO2 kehte hain. Yeh trend monitor karne mein useful hai, lekin poor perfusion, movement, nail products aur skin pigmentation reading ko affect kar sakte hain. Nurse saturation ko respiratory rate, work of breathing aur patient symptoms ke saath interpret karti hai. Concern ho toh indicated blood gas ya other assessment arrange karo.
+Pulse oximetry estimates arterial oxygen saturation from light absorption in pulsatile blood. It helps monitor trends and oxygen response but readings may be affected by poor perfusion, motion, sensor problems and other factors. Assess respiratory effort and clinical condition alongside the number.
 
 **Option-wise explanation:**
-- **A (Sahi):** SpO2 arterial oxygen saturation ka noninvasive estimate hai. Clinical findings ke saath trend useful hai.
-- **B (Galat):** Standard pulse oximeter carbon dioxide pressure directly measure nahi karta. PaCO2 ke liye arterial blood gas assessment useful ho sakti hai.
-- **C (Galat):** Saturation hemoglobin ke oxygen-bound fraction ka estimate hai, total hemoglobin concentration nahi.
-- **D (Galat):** Normal SpO2 inadequate ventilation ya increased breathing effort ko exclude nahi karta. Clinical respiratory assessment zaroori hai.
+- **A (Correct):** SpO2 is an estimate of oxygen saturation and supports trend monitoring.
+- **B (Incorrect):** Pulse oximetry does not directly measure arterial carbon dioxide or ventilation.
+- **C (Incorrect):** It does not reliably measure hemoglobin concentration.
+- **D (Incorrect):** Clinical breathing assessment remains necessary even when SpO2 appears normal.
 
-**Exam clue:** SpO2 estimates saturation, not PaCO2, Hb or ventilation.
+**Exam clue:** SpO2 measures estimated oxygen saturation, not carbon dioxide or breathing effort.
 
 **Clinical references:** [Reference 1](https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics) · [Reference 2](https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning)
 
@@ -168,19 +168,19 @@ Pulse oximeter light ke through hemoglobin ke oxygen saturation ka estimate deta
 - **C.** Set oxygen once and never reassess
 - **D.** Titrate oxygen to the prescribed target and arrange indicated blood gas assessment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Titrate oxygen to the prescribed target and arrange indicated blood gas assessment**
 
-Hypercapnia ka matlab blood mein carbon dioxide ka level zyada hona hai. Kuch patients mein excessive oxygen ventilation-perfusion matching aur hemoglobin ke CO2 carriage mein changes ke through PaCO2 badha sakti hai. Isliye oxygen ko prescribed target ke hisaab se titrate karte hain. Hypercapnic respiratory failure ke risk mein adult target often 88–92% hota hai jab tak blood gas se individualized plan clear ho. Severe hypoxemia ko untreated nahi chhodna chahiye. Clinical deterioration mein urgent emergency support lo.
+Patients at risk of hypercapnic respiratory failure may need controlled oxygen to a specified target range, commonly 88–92% while awaiting blood gases when applicable. Titrate to the prescribed target, assess response and arrange indicated blood gas measurement. Severe hypoxemia requires prompt treatment and review rather than withholding oxygen categorically.
 
 **Option-wise explanation:**
-- **A (Galat):** Universal 100% target unnecessary hyperoxia aur susceptible patient mein CO2 retention ka risk badha sakta hai.
-- **B (Galat):** COPD ka label oxygen rokne ka reason nahi hai. Severe hypoxemia urgently address karni hai.
-- **C (Galat):** Patient ki oxygen requirement aur CO2 status change ho sakte hain. Ek setting par bina monitoring rehna unsafe hai.
-- **D (Sahi):** Target-based titration aur indicated blood gas assessment oxygenation aur ventilation dono ko appropriately assess karne mein help karte hain.
+- **A (Incorrect):** A universal target of 100% ignores the individual's risk and prescribed range.
+- **B (Incorrect):** COPD alone does not justify withholding necessary oxygen in severe hypoxemia.
+- **C (Incorrect):** Oxygen therapy needs reassessment as the patient's condition changes.
+- **D (Correct):** Target-based titration and blood gas assessment help balance adequate oxygenation with hypercapnic risk.
 
-**Exam clue:** Treat hypoxemia, titrate to target and assess CO2 risk.
+**Exam clue:** Follow prescribed saturation targets and monitor ventilation when indicated.
 
 **Clinical references:** [Reference 1](https://pubmed.ncbi.nlm.nih.gov/34728574/) · [Reference 2](https://www.ncbi.nlm.nih.gov/books/NBK596733/)
 
@@ -201,19 +201,19 @@ Hypercapnia ka matlab blood mein carbon dioxide ka level zyada hona hai. Kuch pa
 - **C.** Assess pressure points around the ears and nose and use suitable protective measures
 - **D.** Tighten tubing maximally against the skin
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Assess pressure points around the ears and nose and use suitable protective measures**
 
-Nasal cannula tubing ear aur nostril ke aas-paas pressure aur friction bana sakti hai. Jab tissue par pressure sustained rehta hai toh blood supply aur tissue tolerance affect ho sakti hai. Nurse skin color, discomfort, fit aur pressure points regularly assess karti hai. Suitable padding ya approved protective measure use karo bina oxygen delivery impair kiye.
+Cannula prongs and tubing can produce pressure, friction and moisture-related injury, especially around ears and nostrils in vulnerable patients. Inspect these sites, adjust fit, use suitable approved protection and reassess the skin and oxygen delivery.
 
 **Option-wise explanation:**
-- **A (Galat):** Redness early pressure damage ka sign ho sakti hai. Oxygen flow normal hona skin safety prove nahi karta.
-- **B (Galat):** Hard clips fragile skin par concentrated pressure daal sakte hain.
-- **C (Sahi):** Skin inspection aur appropriate device fit pressure-related damage ko identify aur reduce karte hain.
-- **D (Galat):** Maximum tightening se friction aur pressure badh sakte hain. Device ko secure rakhna hai, constrict nahi.
+- **A (Incorrect):** Redness may be an early warning of injury and needs assessment.
+- **B (Incorrect):** Hard clips against fragile skin can worsen pressure damage.
+- **C (Correct):** Skin checks and suitable protective measures reduce injury while preserving oxygen delivery.
+- **D (Incorrect):** Overtight tubing increases pressure and discomfort.
 
-**Exam clue:** Oxygen device checks include skin and pressure points.
+**Exam clue:** Assess device-related pressure points and avoid excessive tension.
 
 **Clinical references:** [Reference 1](https://www.internationalguideline.com/drpi) · [Reference 2](https://www.ncbi.nlm.nih.gov/books/NBK596733/)
 
@@ -232,19 +232,19 @@ Nasal cannula tubing ear aur nostril ke aas-paas pressure aur friction bana sakt
 - **C.** Assume the oxygen device prevents all deterioration
 - **D.** Remove monitoring because readings may be abnormal
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assess airway and breathing, verify delivery and activate urgent clinical help**
 
-New confusion, tachypnea aur cyanosis oxygen delivery ya breathing mein serious problem ke clues ho sakte hain. Cyanosis mein lips ya mucosa bluish lag sakti hain, lekin is sign ka absent hona safety prove nahi karta. Nurse airway aur breathing urgently assess karti hai, oxygen source aur device verify karti hai, monitoring continue karti hai aur emergency help activate karti hai. Zarurat par trained team ventilation support arrange karti hai.
+New confusion, rapid breathing and cyanosis suggest potentially severe oxygenation or ventilation failure despite existing oxygen therapy. Assess airway, breathing and circulation, verify the oxygen source and delivery system, and activate urgent clinical help while providing indicated support.
 
 **Option-wise explanation:**
-- **A (Galat):** Supply khatam hone tak wait karna patient ko further hypoxemia ke risk mein rakhta hai.
-- **B (Sahi):** Airway and breathing assessment, delivery check aur urgent escalation immediate safety priorities hain.
-- **C (Galat):** Oxygen device laga hona adequate gas exchange ki guarantee nahi hai.
-- **D (Galat):** Monitoring remove karne se deterioration ka trend miss ho sakta hai. Reading ko clinical assessment ke saath check karo.
+- **A (Incorrect):** Waiting for a supply to empty delays treatment and may worsen deterioration.
+- **B (Correct):** Rapid patient assessment and verification of oxygen delivery are essential in this emergency.
+- **C (Incorrect):** An oxygen device cannot prevent every cause of respiratory deterioration.
+- **D (Incorrect):** Monitoring may help detect worsening and should not be removed solely because values are abnormal.
 
-**Exam clue:** New confusion or cyanosis on oxygen = urgent reassessment.
+**Exam clue:** New respiratory distress despite oxygen requires urgent reassessment and escalation.
 
 **Clinical references:** [Reference 1](https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning) · [Reference 2](https://pubmed.ncbi.nlm.nih.gov/34728574/)
 
@@ -263,19 +263,19 @@ New confusion, tachypnea aur cyanosis oxygen delivery ya breathing mein serious 
 - **C.** Deliver a fixed oxygen concentration
 - **D.** Measure arterial blood gases
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Encourage slow sustained inspiration as part of a broader lung expansion plan**
 
-Incentive spirometer ek feedback device hai jo patient ko slow deep inspiration lene mein guide karti hai. Selected postoperative patients mein coached lung expansion plan ka part ho sakti hai. Iska independent routine use har surgery ke baad complications prevent karne ki guarantee nahi hai. Appropriate pain control, directed coughing, positioning aur early mobilization bhi important hain.
+An incentive spirometer provides visual feedback to encourage slow, sustained inspiration in selected patients. It is used as part of an individualized postoperative lung expansion approach that may also include mobilization, deep breathing, coughing and adequate pain management.
 
 **Option-wise explanation:**
-- **A (Galat):** Device mobilization aur adequate analgesia replace nahi karti. Yeh measures alag benefits provide karte hain.
-- **B (Sahi):** Slow sustained inspiration lung expansion support karne ka intended role hai jab use suitable broader plan ke part ke roop mein kiya jaaye.
-- **C (Galat):** Incentive spirometer oxygen source nahi hai aur controlled FiO2 deliver nahi karti.
-- **D (Galat):** Arterial blood gas sample oxygenation, ventilation aur acid-base status assess karta hai. Incentive spirometer yeh measurements nahi karti.
+- **A (Incorrect):** It does not replace mobility or analgesia.
+- **B (Correct):** Slow sustained inspiration can support lung expansion when used with the broader care plan.
+- **C (Incorrect):** A spirometer does not deliver a fixed oxygen concentration.
+- **D (Incorrect):** It does not measure arterial blood gases.
 
-**Exam clue:** Incentive spirometry is a selected adjunct, not universal stand-alone prevention.
+**Exam clue:** Incentive spirometry is one part of lung expansion care.
 
 **Clinical references:** [Reference 1](https://pubmed.ncbi.nlm.nih.gov/22008401/) · [Reference 2](https://pubmed.ncbi.nlm.nih.gov/24222709/)
 
@@ -294,19 +294,19 @@ Incentive spirometer ek feedback device hai jo patient ko slow deep inspiration 
 - **C.** Apply intense pressure directly into the wound
 - **D.** Withhold all pain treatment to improve alertness
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Assess pain and use prescribed analgesia and incision support with coached coughing**
 
-Incisional pain ki wajah se patient shallow breathing kar sakta hai aur cough suppress kar sakta hai. Isse secretions retain ho sakti hain. Nurse pain score, sedation aur breathing assess karti hai, prescribed analgesia ke effect ko monitor karti hai aur suitable incision splinting ke saath coached cough support karti hai. Splinting ka matlab incision ko gentle external support dena hai, wound ke andar pressure lagana nahi.
+Incisional pain can limit deep breathing and an effective cough, allowing secretions to accumulate. Assess pain, administer prescribed analgesia when appropriate, support the incision as instructed and coach safe breathing and coughing. Reassess respiratory status and treatment response.
 
 **Option-wise explanation:**
-- **A (Sahi):** Pain assessment, safe analgesia aur appropriate incision support effective cough ko easier bana sakte hain.
-- **B (Galat):** Har cough suppress karne se secretions clear karna mushkil ho sakta hai.
-- **C (Galat):** Intense wound pressure pain aur tissue injury ka risk badha sakta hai.
-- **D (Galat):** Sab pain treatment rokne se patient shallow breathe kar sakta hai. Analgesia individual risk aur response ke hisaab se assess honi chahiye.
+- **A (Correct):** Pain management and appropriate splinting can help the patient cough more effectively.
+- **B (Incorrect):** Suppressing every cough can allow secretions to remain in the airway.
+- **C (Incorrect):** Excessive direct wound pressure may cause pain or injury.
+- **D (Incorrect):** Withholding needed analgesia may further limit breathing and coughing.
 
-**Exam clue:** Post-op cough: pain control, gentle support and coaching.
+**Exam clue:** Address pain and coach supported coughing to aid secretion clearance.
 
 **Clinical references:** [Reference 1](https://pubmed.ncbi.nlm.nih.gov/22008401/) · [Reference 2](https://pubmed.ncbi.nlm.nih.gov/24222709/)
 
@@ -325,19 +325,19 @@ Incisional pain ki wajah se patient shallow breathing kar sakta hai aur cough su
 - **C.** Patient request for a routine meal
 - **D.** Retained secretions with ineffective cough and signs of airway obstruction
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Retained secretions with ineffective cough and signs of airway obstruction**
 
-Airway suction negative pressure se secretions remove karne ka procedure hai. Jab secretions retained hon aur patient cough se clear na kar pa raha ho, nurse airway patency aur suction ki actual need assess karti hai. Artificial airway mein visible secretions aur abnormal breath sounds useful indicators ho sakte hain. Procedure trained staff aur patient-specific protocol ke mutabik hona chahiye.
+Airway suction may be needed when secretions cannot be cleared effectively and interfere with airflow or oxygenation. Assess the patient's breathing, cough, audible or visible secretions and relevant artificial-airway findings before suction; use the indicated method and monitor tolerance.
 
 **Option-wise explanation:**
-- **A (Galat):** Fixed schedule without assessment patient ko unnecessary suction-related hypoxemia aur mucosal injury ke risk mein daal sakta hai.
-- **B (Galat):** Quiet breathing aur secretion concern absent hone par routine suction indication establish nahi hoti.
-- **C (Galat):** Meal request airway secretion obstruction ka indicator nahi hai.
-- **D (Sahi):** Retained secretions aur ineffective cough airway clearance assessment ko justify karte hain, including suction if indicated.
+- **A (Incorrect):** A fixed schedule alone is not a clinical indication and unnecessary suction can cause harm.
+- **B (Incorrect):** Normal quiet breathing without secretion problems does not indicate routine suction.
+- **C (Incorrect):** A meal request does not establish airway obstruction.
+- **D (Correct):** Retained secretions with ineffective cough and obstruction signs suggest that suction assessment is needed.
 
-**Exam clue:** Suction for assessed need, not a clock alone.
+**Exam clue:** Suction when clinically indicated, not automatically by the clock.
 
 **Clinical references:** [Reference 1](https://doi.org/10.4187/respcare.09548) · [Reference 2](https://www.ncbi.nlm.nih.gov/sites/books/NBK593189/)
 
@@ -358,19 +358,19 @@ Airway suction negative pressure se secretions remove karne ka procedure hai. Ja
 - **C.** Stop suction, support oxygenation and ventilation, and reassess urgently
 - **D.** Continue suction until all secretions are removed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Stop suction, support oxygenation and ventilation, and reassess urgently**
 
-Suction se airway gas temporarily remove ho sakti hai, aur airway stimulation vagal reflex trigger kar sakti hai. Desaturation ka matlab oxygen saturation girna hai aur bradycardia mein heart rate slow ho jaata hai. Marked deterioration par suction immediately stop karo, oxygenation aur ventilation support karo, vital signs assess karo aur urgent help lo. Further suction sirf reassessment aur authorized protocol ke according ho.
+Suction can temporarily reduce oxygenation, trigger a vagal response and worsen bradycardia. Marked desaturation with bradycardia requires immediate stopping, support of airway oxygenation and ventilation as indicated, urgent reassessment and escalation if instability persists.
 
 **Option-wise explanation:**
-- **A (Galat):** Suction duration badhana oxygen loss aur airway stimulation ko prolong kar sakta hai.
-- **B (Galat):** Needed oxygen disconnect karna desaturation worsen kar sakta hai.
-- **C (Sahi):** Suction rokna further stimulation ko limit karta hai. Oxygenation, ventilation aur urgent circulation assessment priority hain.
-- **D (Galat):** All secretions remove karne ka goal acute patient instability se upar nahi hai.
+- **A (Incorrect):** Continuing longer can worsen hypoxemia and bradycardia.
+- **B (Incorrect):** Disconnecting needed oxygen may worsen the deterioration.
+- **C (Correct):** Stopping suction and restoring ventilation and oxygenation addresses the immediate complication.
+- **D (Incorrect):** Complete secretion removal is secondary to the patient's acute stability.
 
-**Exam clue:** Desaturation plus bradycardia during suction = stop and support.
+**Exam clue:** Stop suction when serious desaturation or bradycardia develops.
 
 **Clinical references:** [Reference 1](https://doi.org/10.4187/respcare.09548) · [Reference 2](https://www.ncbi.nlm.nih.gov/sites/books/NBK593189/)
 
@@ -391,19 +391,19 @@ Suction se airway gas temporarily remove ho sakti hai, aur airway stimulation va
 - **C.** Choose an appropriate catheter size relative to the airway lumen and follow protocol
 - **D.** Use the largest available catheter regardless of tube size
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Choose an appropriate catheter size relative to the airway lumen and follow protocol**
 
-Suction catheter artificial airway ke andar space occupy karti hai. Agar catheter bahut large ho toh gas passage restrict ho sakta hai aur suction ke dauran negative pressure ka effect badh sakta hai. AARC guidance adult aur pediatric endotracheal tubes mein catheter se lumen ka less than 50% occlusion recommend karti hai, neonatal limit alag hai. Age, tube internal size aur local validated sizing chart follow karo.
+A suction catheter that occupies too much of an artificial airway can impede airflow and cause excessive negative pressure. Select a suitably sized catheter under the device and age-specific suction protocol and use prescribed settings and safe technique.
 
 **Option-wise explanation:**
-- **A (Galat):** Airway ko completely block karne wala catheter airflow compromise kar sakta hai.
-- **B (Galat):** Bed number patient ya tube ke anatomical size ka indicator nahi hai.
-- **C (Sahi):** Tube lumen ke relative correct catheter sizing gas passage aur suction safety support karti hai.
-- **D (Galat):** Largest available catheter har tube mein suitable nahi hai. Excessive occlusion harm kar sakti hai.
+- **A (Incorrect):** A catheter completely blocking the lumen can seriously impair ventilation.
+- **B (Incorrect):** Bed number has no bearing on catheter diameter.
+- **C (Correct):** Select according to airway lumen size and applicable suction guidance.
+- **D (Incorrect):** The largest catheter is not necessarily safe or appropriate.
 
-**Exam clue:** Catheter size depends on airway lumen, age and protocol.
+**Exam clue:** Catheter size must suit the airway lumen to avoid excessive obstruction.
 
 **Clinical references:** [Reference 1](https://doi.org/10.4187/respcare.09548) · [Reference 2](https://www.ncbi.nlm.nih.gov/sites/books/NBK593189/)
 
@@ -424,19 +424,19 @@ Suction catheter artificial airway ke andar space occupy karti hai. Agar cathete
 - **C.** Supplemental oxygen by suitable device
 - **D.** Positioning to maintain airway patency
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Oropharyngeal airway**
 
-Oropharyngeal airway ya OPA mouth se pharynx tak airway patency support karne wala adjunct hai. Intact gag reflex wale conscious patient mein OPA posterior throat ko stimulate karke gagging, vomiting aur aspiration ka risk la sakti hai. Device selection trained airway assessment, consciousness aur protective reflexes par depend karti hai.
+An oropharyngeal airway is normally used in an unresponsive patient without an effective gag reflex to help keep the tongue from obstructing the airway. In an alert patient with an intact gag reflex it can trigger gagging, vomiting, aspiration or injury, so it is generally inappropriate.
 
 **Option-wise explanation:**
-- **A (Galat):** Visible secretions ki clinically indicated suction patient assessment aur appropriate technique ke saath possible hai.
-- **B (Sahi):** Intact gag reflex ke saath OPA generally inappropriate hai kyunki patient ise tolerate nahi kar sakta.
-- **C (Galat):** Suitable supplemental oxygen device nasal ya mouth passage mein rigid OPA insert kiye bina oxygenation support kar sakti hai.
-- **D (Galat):** Safe positioning airway patency maintain karne mein help kar sakti hai. Trauma restrictions consider karni chahiye.
+- **A (Incorrect):** Suction of clinically significant visible secretions may be suitable with appropriate assessment.
+- **B (Correct):** An oropharyngeal airway can trigger gagging and vomiting in a conscious patient with intact reflexes.
+- **C (Incorrect):** Appropriate supplemental oxygen may be indicated and does not itself obstruct the airway.
+- **D (Incorrect):** Positioning may help maintain patency in a conscious patient when clinically safe.
 
-**Exam clue:** OPA usually for unresponsive patients without gag reflex.
+**Exam clue:** Avoid routine OPA use when the gag reflex remains intact.
 
 **Clinical references:** [Reference 1](https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-arrest/airway-establishment-and-control?qt=Airway) · [Reference 2](https://www.merckmanuals.com/professional/critical-care-medicine/how-to-do-basic-airway-procedures/how-to-insert-a-nasopharyngeal-airway?media=full)
 
@@ -455,19 +455,19 @@ Oropharyngeal airway ya OPA mouth se pharynx tak airway patency support karne wa
 - **C.** A pulse oximeter
 - **D.** A stethoscope
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Nasopharyngeal airway**
 
-Basal skull fracture mein skull ke base ki bone injured ho sakti hai. Nasopharyngeal airway ya NPA nose ke through pharynx tak jaati hai. Suspected skull-base injury, especially cribriform plate involvement, mein blind nasal instrumentation rare lekin serious harm ka risk rakhti hai. Trained emergency airway team safe alternative choose karti hai.
+Suspected basal skull fracture or major midface injury creates concern about blind insertion through the nasal passage. Avoid blindly placing a nasopharyngeal airway and seek an appropriate alternative and specialist airway assessment under the emergency protocol.
 
 **Option-wise explanation:**
-- **A (Sahi):** NPA nose mein insert hoti hai. Suspected skull-base fracture mein blind insertion avoid karna chahiye.
-- **B (Galat):** External oxygen mask face ke bahar apply hoti hai aur skull base ke through instrument pass nahi karti.
-- **C (Galat):** Pulse oximeter peripheral saturation estimate karne ke liye external sensor hai.
-- **D (Galat):** Stethoscope breath sounds assess karne ke liye external device hai. Yeh nasal instrument nahi hai.
+- **A (Correct):** An NPA is inserted through the nose and may cause serious harm in this suspected injury.
+- **B (Incorrect):** A properly applied external oxygen mask does not enter the nasal passage.
+- **C (Incorrect):** A pulse oximeter measures oxygen saturation without nasal insertion.
+- **D (Incorrect):** A stethoscope is an external assessment tool.
 
-**Exam clue:** Suspected basilar skull fracture: avoid blind NPA insertion.
+**Exam clue:** Avoid blind nasal airway insertion when basal skull fracture is suspected.
 
 **Clinical references:** [Reference 1](https://www.merckmanuals.com/professional/critical-care-medicine/how-to-do-basic-airway-procedures/how-to-insert-a-nasopharyngeal-airway?media=full) · [Reference 2](https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-arrest/airway-establishment-and-control?qt=Airway)
 
@@ -486,19 +486,19 @@ Basal skull fracture mein skull ke base ki bone injured ho sakti hai. Nasopharyn
 - **C.** Apply oil to the valve connections
 - **D.** Secure the cylinder in an approved holder and protect it from impact
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Secure the cylinder in an approved holder and protect it from impact**
 
-Medical oxygen cylinder high-pressure gas contain karti hai. Agar cylinder gir jaaye ya valve damage ho toh serious mechanical hazard ho sakta hai. Oxygen khud fuel nahi hai lekin combustion ko support karti hai. Isliye approved secure carrier, impact protection aur oil-free compatible equipment use karo. Patient transfer se pehle adequate oxygen supply aur equipment function check karo.
+A compressed oxygen cylinder stores gas under high pressure. If it falls or its valve is damaged, it can become dangerous, and oxygen enrichment also increases fire risk. Secure it in an approved transport holder, protect the valve and follow safe handling procedures.
 
 **Option-wise explanation:**
-- **A (Galat):** Unsecured cylinder lap se gir sakti hai aur patient ya staff ko injure kar sakti hai.
-- **B (Galat):** Cylinder ko trolley par freely roll karne se impact aur valve damage ka risk badhta hai.
-- **C (Galat):** Oil ya grease oxygen-rich environment mein ignition risk badha sakte hain. Oxygen fittings par unauthorized lubricant mat lagao.
-- **D (Sahi):** Approved holder cylinder movement aur impact risk reduce karta hai.
+- **A (Incorrect):** An unsecured cylinder on a lap may fall or be damaged.
+- **B (Incorrect):** Allowing a cylinder to roll creates impact hazards.
+- **C (Incorrect):** Oil and grease must not be applied to oxygen fittings because of fire risk.
+- **D (Correct):** A secured approved holder prevents movement and protects the cylinder during transport.
 
-**Exam clue:** Secure cylinder, protect valve and keep oil or grease away.
+**Exam clue:** Secure oxygen cylinders and keep fittings free from oil and grease.
 
 **Clinical references:** [Reference 1](https://www.who.int/publications/m/item/oxygen-cylinder-safety) · [Reference 2](https://www.england.nhs.uk/publication/national-patient-safety-alert-use-of-oxygen-cylinders-where-patients-do-not-have-access-to-medical-gas-pipeline-systems/)
 
@@ -517,19 +517,19 @@ Medical oxygen cylinder high-pressure gas contain karti hai. Agar cylinder gir j
 - **C.** Oxygen can continue indefinitely without a source
 - **D.** Kinks, disconnections or empty supply can interrupt oxygen delivery
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Kinks, disconnections or empty supply can interrupt oxygen delivery**
 
-Transfer ke dauran oxygen tubing pull, kink ya disconnect ho sakti hai. Portable source ka supply limited ho sakta hai. Nurse adequate remaining supply, correct flow setting, tubing connection aur patient response check karti hai. Unstable patient ke liye appropriate escort aur emergency plan chahiye.
+Transfers can disturb connections, kink tubing or exhaust a portable supply. Check the prescribed equipment, tubing and available oxygen before and during transport, monitor the patient and arrange an appropriate alternative supply if required.
 
 **Option-wise explanation:**
-- **A (Galat):** Kinked ya disconnected tubing oxygen flow interrupt kar sakti hai. Isliye tubing ka function important hai.
-- **B (Galat):** Transfer apne aap oxygen flow increase nahi karta. Device setting prescribed requirement se match honi chahiye.
-- **C (Galat):** Oxygen source finite ho sakta hai aur interruption ke baad therapy continue nahi hoti.
-- **D (Sahi):** Kinks, disconnections aur depleted cylinder preventable delivery failures hain. Transfer mein inko check karna appropriate hai.
+- **A (Incorrect):** Obstructed or disconnected tubing can interrupt oxygen delivery.
+- **B (Incorrect):** Moving a patient does not automatically increase oxygen flow.
+- **C (Incorrect):** Supplemental oxygen requires an adequate oxygen source.
+- **D (Correct):** Kinks, disconnections and an empty cylinder can interrupt therapy.
 
-**Exam clue:** Before and during transfer: supply, flow, connection and response.
+**Exam clue:** Check oxygen source, connections and tubing during every transfer.
 
 **Clinical references:** [Reference 1](https://www.england.nhs.uk/publication/national-patient-safety-alert-use-of-oxygen-cylinders-where-patients-do-not-have-access-to-medical-gas-pipeline-systems/) · [Reference 2](https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning)
 
@@ -548,19 +548,19 @@ Transfer ke dauran oxygen tubing pull, kink ya disconnect ho sakti hai. Portable
 - **C.** Explain its purpose, assess baseline respiratory status and verify the correct device
 - **D.** Skip assessment because oxygen is always harmless
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Explain its purpose, assess baseline respiratory status and verify the correct device**
 
-Oxygen ek treatment hai jiska device, flow aur target patient ki clinical requirement ke according choose hota hai. Baseline respiratory rate, effort, saturation aur mental status record karne se baad ka response compare ho sakta hai. Patient ko mask ka purpose explain karo, correct fit aur adapter verify karo aur required openings open rakho. Emergency mein assessment aur oxygen support ko unnecessary delay mat karo.
+Before administering oxygen, explain the purpose where possible, assess baseline breathing and oxygenation, and verify the correct device, prescription, target and setup. Treat urgent hypoxemia promptly according to protocol while ongoing assessment and verification occur.
 
 **Option-wise explanation:**
-- **A (Galat):** Color coding manufacturer-specific ho sakti hai. Sirf color dekh kar correct oxygen device ya concentration confirm nahi hoti.
-- **B (Galat):** Air-entrainment openings block karne se Venturi mixture aur delivered concentration change ho sakti hai.
-- **C (Sahi):** Explanation, baseline assessment aur correct device verification safe administration ke important steps hain.
-- **D (Galat):** Oxygen useful hai lekin inappropriate dose ya device se harm ho sakta hai. Assessment zaroori hai.
+- **A (Incorrect):** Device color alone does not establish suitability.
+- **B (Incorrect):** Blocking air-entrainment openings can alter oxygen delivery and create hazards.
+- **C (Correct):** Patient assessment and correct device verification support safe individualized oxygen therapy.
+- **D (Incorrect):** Oxygen is a treatment with indications, targets and risks that require monitoring.
 
-**Exam clue:** Explain, assess, verify device and reassess.
+**Exam clue:** Assess before and during oxygen therapy; use the prescribed correct device.
 
 **Clinical references:** [Reference 1](https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning) · [Reference 2](https://www.ncbi.nlm.nih.gov/books/NBK596733/)
 
@@ -581,19 +581,19 @@ Oxygen ek treatment hai jiska device, flow aur target patient ki clinical requir
 - **C.** Blindly push equipment deep into the tube with force
 - **D.** Assume distress is anxiety and wait
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Activate emergency help and follow the tracheostomy airway emergency algorithm**
 
-Tracheostomy neck ke stoma se trachea mein airway access deti hai. Severe distress tube blockage, displacement ya doosre airway problem se ho sakti hai. Emergency team ko call karo aur patient-specific tracheostomy emergency algorithm follow karo. Oxygenation priority hai aur upper airway patent hai ya patient total laryngectomy ke baad hai, is distinction se support ka route decide hota hai. Blind force ya untrained tube replacement avoid karo.
+Acute respiratory distress in a person with a tracheostomy may be due to obstruction, displacement, secretions or another serious problem. Call urgent help and follow the appropriate tracheostomy-specific emergency algorithm, using the patient's airway information and trained responders rather than blindly manipulating the tube.
 
 **Option-wise explanation:**
-- **A (Galat):** Sab airway openings seal karne se available airflow band ho sakta hai. Airway anatomy assess karni chahiye.
-- **B (Sahi):** Urgent help aur established tracheostomy algorithm systematic airway evaluation aur oxygenation support karte hain.
-- **C (Galat):** Blind force se tissue injury, false passage ya tube displacement worsen ho sakta hai.
-- **D (Galat):** Sudden severe respiratory distress ko anxiety assume karna life-threatening obstruction miss kar sakta hai.
+- **A (Incorrect):** Sealing airway openings without assessment may obstruct ventilation.
+- **B (Correct):** Emergency activation and the approved algorithm structure safe airway assessment and management.
+- **C (Incorrect):** Forceful blind insertion can cause trauma or worsen displacement.
+- **D (Incorrect):** Severe distress should be investigated urgently, not assumed to be anxiety.
 
-**Exam clue:** Tracheostomy emergency: call for help and follow patient-specific airway algorithm.
+**Exam clue:** Use the appropriate tracheostomy emergency pathway and summon help.
 
 **Clinical references:** [Reference 1](https://tracheostomy.org.uk/healthcare-staff/emergency-care/emergency-algorithm-tracheostomy) · [Reference 2](https://www.ncbi.nlm.nih.gov/sites/books/NBK593189/)
 
@@ -614,19 +614,19 @@ Tracheostomy neck ke stoma se trachea mein airway access deti hai. Severe distre
 - **C.** Only the nurse's name without clinical findings
 - **D.** No documentation if saturation improved
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Device, flow or concentration, saturation, respiratory status and response**
 
-Oxygen therapy adjustment ke baad documentation se team ko pata chalta hai ki treatment kis device aur setting par diya gaya aur patient ka response kya tha. SpO2, respiratory rate, work of breathing, clinical symptoms, prescribed target aur time of change relevant hain. Zarurat par escalation aur clinician communication bhi record karo. Record ke saath ongoing reassessment continue hoti hai.
+After changing an oxygen device, flow or concentration, record what was changed, the prescribed target, oxygen saturation, breathing effort and clinical response. Document adverse or worsening findings and escalation so the care team can evaluate effectiveness and continue safe treatment.
 
 **Option-wise explanation:**
-- **A (Sahi):** Device, flow ya concentration, saturation aur respiratory status record karne se treatment effectiveness aur handover support hota hai.
-- **B (Galat):** Wall outlet ka color delivered dose ya patient response establish nahi karta.
-- **C (Galat):** Nurse ka naam accountability ka part ho sakta hai, lekin clinical observations replace nahi karta.
-- **D (Galat):** Saturation improve ho tab bhi setting aur response document karna continuity of care ke liye important hai.
+- **A (Correct):** Recording the device and setting alongside the patient's response supports continuity and reassessment.
+- **B (Incorrect):** Outlet color alone gives no information on actual delivered treatment or patient response.
+- **C (Incorrect):** The nurse's name alone is insufficient clinical information.
+- **D (Incorrect):** Improvement still needs documentation so future care is based on the actual treatment.
 
-**Exam clue:** Document the dose/device, target, patient response and time.
+**Exam clue:** Record oxygen device, dose or concentration, saturation and clinical response.
 
 **Clinical references:** [Reference 1](https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning) · [Reference 2](https://pubmed.ncbi.nlm.nih.gov/34728574/)
 
