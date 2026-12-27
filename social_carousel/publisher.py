@@ -1,0 +1,274 @@
+"""Safe scheduled publishing of five-card SarkariPe Nursing quizzes.
+
+Credentials never enter git, captions, logs, or command-line arguments.
+Live operation is deliberately opt-in and restricted to the verified account.
+"""
+import argparse, datetime as dt, json, os, re, subprocess, tempfile, time
+from pathlib import Path
+from zoneinfo import ZoneInfo
+from urllib import request, parse, error
+from question_bank import load_bank, fingerprint
+import approved_template as theme
+
+ROOT=Path(__file__).resolve().parents[1]
+TZ=ZoneInfo("Asia/Kolkata")
+CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 13 * * *":19,"30 15 * * *":21}
+SLOTS=list(CRONS.values())
+BRANCH="sarkaripe-social-publisher-state"
+ACCOUNT="sarkaripe.nursing"
+# Previously reviewed and published externally. Never automatically re-use these stems.
+LEGACY=[
+ "Which type of lung cell makes surfactant, the substance that helps keep a newborn’s air sacs open?",
+ "A child’s chest X-ray shows a classic boot-like heart shape. Which condition is it associated with?"
+]
+
+def run_git(root,*args, capture=True):
+    p=subprocess.run(["git","-C",str(root),*args],text=True,stdout=subprocess.PIPE if capture else None,stderr=subprocess.PIPE)
+    if p.returncode: raise RuntimeError(f"Git operation failed ({args[0]}) [exit {p.returncode}].")
+    return p.stdout.strip() if capture else ""
+
+def slot_for(now,cron):
+    if cron not in CRONS: raise ValueError("Unexpected schedule; no publishing.")
+    h=CRONS[cron]
+    target=now.replace(hour=h,minute=0,second=0,microsecond=0)
+    if not 0<=(now-target).total_seconds()<=90*60: raise ValueError("Outside the 90-minute scheduled delivery window.")
+    return f"{target.date().isoformat()}-{h:02d}", h
+
+def fresh_state():
+    return {"version":1,"slots":{},"used_stems":[fingerprint(q) for q in LEGACY],"used_ids":[]}
+
+class State:
+    def __init__(self, repo):
+        self.repo=repo; self.tmp=tempfile.TemporaryDirectory(); self.path=Path(self.tmp.name)/"state"
+        remote=run_git(repo,"ls-remote","--heads","origin",f"refs/heads/{BRANCH}")
+        if remote:
+            run_git(repo,"fetch","--no-tags","--depth=1","origin",f"refs/heads/{BRANCH}")
+            run_git(repo,"worktree","add","--detach",str(self.path),"FETCH_HEAD")
+        else:
+            run_git(repo,"worktree","add","--detach","--no-checkout",str(self.path),"HEAD")
+            run_git(self.path,"switch","--orphan",BRANCH)
+        p=self.path/"ledger.json"
+        self.data=json.loads(p.read_text()) if p.exists() else fresh_state()
+        if self.data.get("version")!=1: raise RuntimeError("Unknown ledger version.")
+    def save(self, msg):
+        (self.path/"ledger.json").write_text(json.dumps(self.data,indent=2,sort_keys=True)+"\n")
+        run_git(self.path,"add","--","ledger.json")
+        run_git(self.path,"-c","user.name=SarkariPe Publisher","-c","user.email=actions@users.noreply.github.com","commit","-m",msg)
+        # Never force-push; a competing writer causes a safe failure before publishing.
+        run_git(self.path,"push","origin",f"HEAD:refs/heads/{BRANCH}")
+        return run_git(self.path,"rev-parse","HEAD")
+    def close(self):
+        try: run_git(self.repo,"worktree","remove","--force",str(self.path))
+        finally: self.tmp.cleanup()
+
+class TemporaryMedia:
+    """Publish only the current five JPEGs on a dedicated short-lived ref.
+
+    No media bytes in the permanent ledger history. Keep the ref when Meta's
+    result is uncertain, and delete only our exact ref after confirmed success.
+    """
+    def __init__(self,repo,slot,images):
+        self.repo=repo
+        self.ref=f"refs/heads/sarkaripe-social-media/{slot}"
+        self.tmp=tempfile.TemporaryDirectory()
+        self.path=Path(self.tmp.name)/"media"
+        existing=run_git(repo,"ls-remote","--heads","origin",self.ref)
+        if existing: raise RuntimeError("Temporary media ref already exists; do not overwrite it.")
+        run_git(repo,"worktree","add","--detach","--no-checkout",str(self.path),"HEAD")
+        self.commit=None
+        try:
+            run_git(self.path,"switch","--orphan",self.ref.removeprefix("refs/heads/"))
+            self.paths=write_media(images,self.path)
+            run_git(self.path,"add","--","1.jpg","2.jpg","3.jpg","4.jpg","5.jpg")
+            run_git(self.path,"-c","user.name=SarkariPe Publisher","-c","user.email=actions@users.noreply.github.com","commit","-m","Temporary carousel "+slot)
+            self.commit=run_git(self.path,"rev-parse","HEAD")
+            run_git(self.path,"push","origin",f"HEAD:{self.ref}")
+        finally:
+            run_git(repo,"worktree","remove","--force",str(self.path))
+            self.tmp.cleanup()
+    def remove_confirmed(self):
+        # Never delete a ref that someone else has changed.
+        current=run_git(self.repo,"ls-remote","--heads","origin",self.ref).split()
+        if current and current[0]==self.commit:
+            run_git(self.repo,"push","origin",":"+self.ref)
+        elif current:
+            print("Temporary ref changed independently; retained for manual cleanup.")
+
+def validate_public_images(urls):
+    for url in urls:
+        for attempt in range(6):
+            try:
+                with request.urlopen(request.Request(url,method="HEAD"),timeout=12) as resp:
+                    if resp.status==200 and resp.headers.get("Content-Type","").startswith("image/"):
+                        break
+            except (error.HTTPError,error.URLError,TimeoutError):
+                pass
+            time.sleep(5)
+        else:
+            raise RuntimeError("Public preview image unavailable; no media publication attempted.")
+
+class Meta:
+    def __init__(self, token, version):
+        if not token or not re.fullmatch(r"v\d+\.\d+",version): raise RuntimeError("Meta token or API version missing/invalid.")
+        self.token=token; self.base=f"https://graph.instagram.com/{version}/"
+    def call(self, endpoint, fields=None, post=False):
+        params=parse.urlencode(fields or {})
+        url=self.base+endpoint+("?" + params if params and not post else "")
+        headers={"Authorization":"Bearer "+self.token,"Accept":"application/json"}
+        req=request.Request(url,data=params.encode() if post else None,headers=headers,method="POST" if post else "GET")
+        try:
+            with request.urlopen(req,timeout=30) as resp: result=json.load(resp)
+        except error.HTTPError as exc:
+            # Do not print API response bodies (they may contain user data).
+            raise RuntimeError(f"Instagram API HTTP {exc.code}; check authorization and platform limits.") from None
+        except (error.URLError,TimeoutError):
+            raise RuntimeError("Instagram API request outcome uncertain; inspect ledger before retrying.") from None
+        if "error" in result: raise RuntimeError("Instagram API refused the request.")
+        return result
+    def verify(self):
+        result=self.call("me",{"fields":"user_id,username"})
+        if result.get("username","").lower()!=ACCOUNT: raise RuntimeError("Token is not for @"+ACCOUNT)
+        user=str(result.get("user_id") or result.get("id") or "")
+        if not user.isdigit(): raise RuntimeError("Instagram user ID unavailable.")
+        return user
+    def wait_ready(self, container):
+        if not str(container).isdigit(): raise RuntimeError("Invalid Meta container ID.")
+        for _ in range(24):
+            status=self.call(str(container),{"fields":"status_code"}).get("status_code")
+            if status=="FINISHED": return
+            if status in ("ERROR","EXPIRED","PUBLISHED"): raise RuntimeError(f"Unexpected container status: {status}.")
+            time.sleep(5)
+        raise RuntimeError("Container processing exceeded two minutes.")
+    def build(self,user,urls,caption):
+        children=[]
+        for url in urls:
+            result=self.call(user+"/media",{"image_url":url,"is_carousel_item":"true"},True)
+            child=str(result.get("id",""))
+            self.wait_ready(child); children.append(child)
+        result=self.call(user+"/media",{"media_type":"CAROUSEL","children":",".join(children),"caption":caption},True)
+        carousel=str(result.get("id",""))
+        self.wait_ready(carousel); return carousel
+    def publish(self,user,container):
+        result=self.call(user+"/media_publish",{"creation_id":container},True)
+        media=str(result.get("id",""))
+        if not media.isdigit(): raise RuntimeError("Publish response lacks media ID; reconcile before retry.")
+        return media
+
+def stats_for(date):
+    data=json.loads((Path(__file__).parent/"brand_stats.json").read_text())
+    age=(date-dt.date.fromisoformat(data["verified_on"])).days
+    return data if 0<=age<=7 else None
+
+def render(q,order):
+    return [theme.question(order*2-1,order,q.label,q.stem,q.options,q.subject),
+            theme.answer(order*2,order,q.label,q.letter,q.options["ABCD".index(q.letter)],q.explanation,q.tip,q.subject)]
+
+def choose(bank,ledger,h,day):
+    used=set(ledger["used_stems"]); ids=set(ledger["used_ids"])
+    candidates=[q for q in bank if q.stem_hash not in used and q.id not in ids
+                and q.subject.lower()!="cardiovascular system"]
+    # Rotate chapters. Avoid a duplicate within one post and check all text fits the approved design.
+    subjects=sorted({q.subject for q in candidates})
+    if not subjects: raise RuntimeError("No unused eligible source-linked questions.")
+    offset=(day.toordinal()+SLOTS.index(h))%len(subjects)
+    order=subjects[offset:]+subjects[:offset]
+    candidates.sort(key=lambda q:(q.label=='NORCET-style practice',order.index(q.subject),q.id))
+    chosen=[]; slides=[]
+    for q in candidates:
+        # Avoid same question, exact answer/teaching takeaway repetition in one carousel.
+        if chosen and (q.stem_hash==chosen[0].stem_hash or fingerprint(q.tip)==fingerprint(chosen[0].tip)): continue
+        try: pair=render(q,len(chosen)+1)
+        except (AssertionError,ValueError): continue
+        chosen.append(q); slides.extend(pair)
+        if len(chosen)==2: break
+    if len(chosen)!=2: raise RuntimeError("Insufficient eligible, unused questions that fit the design. No publication.")
+    slides.append(theme.promo(stats=stats_for(day)))
+    return chosen,slides
+
+def caption(questions,slot):
+    subjects=" / ".join(dict.fromkeys(q.subject for q in questions))
+    provenance="\n".join(f"Q{i}: {q.exam}" + (" (independent source-based adaptation)" if q.label.endswith('Source-based') else " (recall-based adaptation)" if q.label.endswith('Recall-based') else " (original exam-pattern practice; not a PYQ)") for i,q in enumerate(questions,1))
+    return (f"🩺 NORCET & Staff Nurse MCQ Practice | {subjects}\n\n"
+            "Can you score 2/2? Comment A, B, C or D before swiping.\n\n"+provenance+
+            "\nThese are source-linked or original exam-pattern practice questions, not verbatim official exam papers.\n\n"
+            "💬 Comment your score: 0/2, 1/2 or 2/2. Save for revision.\n"
+            "Practise more for FREE: https://sarkaripe.pages.dev/ (link in bio)\n"
+            "Telegram: https://t.me/sarkaripenursing\n\n"
+            f"Quiz: {slot[:-3]} · {slot[-2:]}:00 IST\n"
+            "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
+
+def write_media(slides,folder):
+    folder.mkdir(parents=True,exist_ok=True)
+    paths=[]
+    for i,im in enumerate(slides,1):
+        path=folder/f"{i}.jpg"
+        im.save(path,quality=88,subsampling=0,optimize=True)
+        if im.size!=(1080,1350) or path.stat().st_size>8_000_000: raise RuntimeError("Invalid carousel image.")
+        paths.append(path)
+    return paths
+
+def main():
+    ap=argparse.ArgumentParser()
+    ap.add_argument("--root",type=Path,default=ROOT)
+    ap.add_argument("--output",type=Path,default=Path("social-preview"))
+    ap.add_argument("--dry-run",action="store_true")
+    ap.add_argument("--verify-account",action="store_true")
+    ap.add_argument("--slot",type=int,choices=SLOTS,default=6)
+    ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
+    opts=ap.parse_args(); now=dt.datetime.now(TZ)
+    if opts.verify_account:
+        if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch": raise RuntimeError("Account verification requires manual dispatch.")
+        Meta(os.environ.get("IG_ACCESS_TOKEN",""),os.environ.get("IG_API_VERSION","")).verify()
+        print("Read-only Meta authorization verified for @"+ACCOUNT+"; no post created."); return
+    bank=load_bank(opts.root)
+    print(f"Eligible bank entries: {len(bank)}",flush=True)
+    if opts.dry_run:
+        day=opts.date or now.date()
+        chosen,images=choose(bank,fresh_state(),opts.slot,day)
+        write_media(images,opts.output)
+        (opts.output/"caption.txt").write_text(caption(chosen,f"{day.isoformat()}-{opts.slot:02d}"))
+        (opts.output/"evidence.json").write_text(json.dumps([q.__dict__ for q in chosen],indent=2))
+        print("Rendered 5 preview images; no account mutation."); return
+    if os.environ.get("IG_PUBLISH_ENABLED")!="true": print("Live publishing disabled; no account mutation."); return
+    if os.environ.get("GITHUB_EVENT_NAME")!="schedule": raise RuntimeError("Live publication accepts scheduled runs only.")
+    if os.environ.get("GITHUB_RUN_ATTEMPT")!="1": raise RuntimeError("Scheduled reruns are blocked to avoid publishing in the wrong date window.")
+    slot,h=slot_for(now,os.environ.get("IG_CRON",""))
+    meta=Meta(os.environ.get("IG_ACCESS_TOKEN",""),os.environ.get("IG_API_VERSION",""))
+    user=meta.verify()
+    repo_name=os.environ.get("GITHUB_REPOSITORY","")
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",repo_name): raise RuntimeError("Invalid repository name.")
+    state=State(opts.root)
+    try:
+        if slot in state.data["slots"]:
+            prior=state.data["slots"][slot]
+            print(f"Slot {slot} already {prior['status']}; will not publish again.")
+            if prior["status"]!="published": raise RuntimeError("Prior incomplete/ambiguous slot must be reconciled manually.")
+            return
+        chosen,images=choose(bank,state.data,h,now.date()); cap=caption(chosen,slot)
+        entry={"status":"reserved","questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
+               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence} for q in chosen],"caption":cap}
+        state.data["slots"][slot]=entry
+        state.data["used_stems"].extend(q.stem_hash for q in chosen); state.data["used_ids"].extend(q.id for q in chosen)
+        state.save("Reserve "+slot+" before sending media")
+        hosted=TemporaryMedia(opts.root,slot,images)
+        urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,6)]
+        validate_public_images(urls)
+        container=meta.build(user,urls,cap)
+        # Durable write-ahead intent is mandatory before the only media_publish call.
+        entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)
+        state.save("Record " + slot + " publish intent")
+        media_id=meta.publish(user,container)
+        entry.update(status="published",media_id=media_id)
+        state.save("Record confirmed Instagram media " + slot)
+        print(f"Published {slot}; Instagram media ID {media_id}.")
+        try: hosted.remove_confirmed()
+        except RuntimeError: print("Publish confirmed; temporary media ref cleanup failed.")
+        try:
+            permalink=meta.call(media_id,{"fields":"permalink"}).get("permalink")
+            if permalink: print("Post:",permalink)
+        except RuntimeError:
+            print("Media ID confirmed; permalink lookup unavailable.")
+    finally: state.close()
+
+if __name__=="__main__":
+    main()
