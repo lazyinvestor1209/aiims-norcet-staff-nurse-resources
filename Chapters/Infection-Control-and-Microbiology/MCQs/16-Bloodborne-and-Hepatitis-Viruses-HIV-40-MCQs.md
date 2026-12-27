@@ -13,17 +13,17 @@
 - **C.** Resolved natural infection
 - **D.** Chronic infection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Immunity from hepatitis B vaccination**
 
-**Kyun sahi hai:** Vaccine surface antigen ke against antibody induce karti hai, core antibody nahi. Pattern vaccination immunity suggest karta hai.
+**Why this is correct:** Anti-HBs is an antibody against the hepatitis B surface antigen. Vaccination produces this antibody without exposing the patient to the core antigen, so anti-HBc is usually negative and HBsAg is not present.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** HBsAg aur anti-HBc usually detect ho sakte hain.
-- **C.** Total anti-HBc usually persist karta hai.
-- **D.** HBsAg persistence expected ho sakti hai.
+- **B.** Acute infection usually produces markers of current infection, including HBsAg and IgM anti-HBc.
+- **C.** Resolved natural infection generally leaves total anti-HBc as evidence of past exposure.
+- **D.** Chronic HBV usually has persistent HBsAg rather than this vaccine-associated pattern.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Active infection proven
 - **D.** Resolved natural HBV infection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Resolved natural HBV infection**
 
-**Kyun sahi hai:** Natural infection ke baad core antibody persist kar sakti hai. Clinical context aur reactivation risk consider karo.
+**Why this is correct:** Total anti-HBc shows previous exposure to hepatitis B virus, not merely vaccination. Anti-HBs with absent HBsAg supports past natural infection followed by recovery, although individual risk and context should still be considered.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vaccination anti-HBc induce nahi karti.
-- **B.** Antibodies prior exposure indicate karti hain.
-- **C.** HBsAg negative pattern active infection independently prove nahi karta.
+- **A.** Vaccination alone does not normally produce anti-HBc.
+- **B.** Anti-HBs and anti-HBc indicate immunity and prior exposure rather than susceptibility alone.
+- **C.** The given markers do not by themselves prove active infection.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Chronic hepatitis B infection
 - **D.** Acute infection lasting only one week
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Chronic hepatitis B infection**
 
-**Kyun sahi hai:** HBsAg at least six months persist karna chronic HBV ka classical criterion hai.
+**Why this is correct:** Hepatitis B surface antigen remaining present for at least six months supports chronic HBV infection. This requires appropriate evaluation of liver health and viral activity.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vaccine persistent HBsAg produce nahi karti.
-- **B.** HBsAg HBV marker hai.
-- **D.** Persistence chronicity support karti hai.
+- **A.** Vaccination alone does not normally cause persistent positive surface antigen for eight months.
+- **B.** HBsAg is a marker for hepatitis B, not a direct test for hepatitis C.
+- **D.** Eight months exceeds the stated brief acute illness period.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** Anti-HBs alone
 - **D.** Anti-HAV IgG
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. IgM anti-HBc**
 
-**Kyun sahi hai:** HBsAg decline aur anti-HBs appearance ke beech IgM core antibody useful clue ho sakti hai.
+**Why this is correct:** During the window period, HBsAg may have disappeared before protective anti-HBs becomes detectable. IgM antibody against the HBV core antigen can support recent acute infection in this situation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Different virus antibody hai.
-- **C.** Window period mein ye abhi absent ho sakta hai.
-- **D.** HAV immunity marker hai.
+- **A.** Anti-HCV is used in hepatitis C testing.
+- **C.** Anti-HBs alone does not show acute HBV in the window where it may be absent.
+- **D.** Anti-HAV IgG relates to hepatitis A exposure or immunity.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** Hemoglobin
 - **D.** HBV DNA
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. HBV DNA**
 
-**Kyun sahi hai:** HBV DNA viral load assess karta hai. ALT, fibrosis aur other factors bhi treatment decision guide karte hain.
+**Why this is correct:** HBV DNA testing measures the amount of viral genetic material in blood. This helps clinicians assess viral replication and response to treatment alongside liver tests and other findings.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Liver dysfunction assess karta hai, viral replication nahi.
-- **B.** Acute HAV marker hai.
-- **C.** Viral replication measure nahi karta.
+- **A.** Bilirubin reflects aspects of liver function rather than directly measuring HBV replication.
+- **B.** Anti-HAV IgM supports recent hepatitis A infection.
+- **C.** Hemoglobin measures oxygen-carrying capacity, not viral activity.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** Several explanations are possible, requiring context and further assessment
 - **D.** Always vaccine immunity
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Several explanations are possible, requiring context and further assessment**
 
-**Kyun sahi hai:** Isolated core antibody remote infection, false positivity, window or occult HBV represent kar sakti hai.
+**Why this is correct:** An isolated total anti-HBc result can have several explanations, including past infection with waning anti-HBs, a false-positive result or other HBV states. Review exposure history and arrange appropriate additional testing rather than making a single automatic diagnosis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Past resolved or occult infection possible hai.
-- **B.** True antibody positivity possible hai.
-- **D.** Vaccine core antibody induce nahi karti.
+- **A.** The result does not always mean symptomatic acute hepatitis.
+- **B.** Some isolated core antibody results reflect genuine previous exposure.
+- **D.** A hepatitis B vaccine does not routinely produce antibodies against the core antigen.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** All negative HBeAg means viral clearance
 - **D.** HBV DNA is an antibody test
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. HBeAg negativity alone does not exclude active replication**
 
-**Kyun sahi hai:** HBeAg usually replication se associated hai but precore variants possible hain. HBV DNA more direct marker hai.
+**Why this is correct:** HBeAg is one marker related to viral replication, but some forms of HBV can replicate without detectable HBeAg. The high HBV DNA result supports ongoing replication and needs clinical interpretation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HBV-specific markers hain.
-- **C.** Variant virus replicate kar sakta hai.
-- **D.** Ye genetic material quantify karta hai.
+- **A.** These markers do not prove infection with hepatitis A.
+- **C.** HBeAg negativity is not equivalent to complete clearance of HBV.
+- **D.** HBV DNA measures viral genetic material rather than antibodies.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** Infant HBV is always harmless
 - **D.** Infants always clear infection immediately
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Higher likelihood of chronic infection**
 
-**Kyun sahi hai:** Age at infection chronicity affect karti hai. Timely birth dose and prevention of perinatal transmission important hain.
+**Why this is correct:** The immune response in infants is less likely to clear HBV infection than the response in older children or adults. Consequently, infection acquired around birth or in infancy has a greater risk of becoming chronic and causing long-term liver disease.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Perinatal transmission possible hai.
-- **C.** Long-term complications possible hain.
-- **D.** Chronicity risk high hai.
+- **B.** Infants can acquire HBV, including around delivery.
+- **C.** Chronic liver complications may develop even if an infant initially appears well.
+- **D.** Infants do not always clear the infection immediately.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Timely HBV vaccine and indicated HBIG per local protocol
 - **D.** Delay all prophylaxis until symptoms
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Timely HBV vaccine and indicated HBIG per local protocol**
 
-**Kyun sahi hai:** Birth prophylaxis promptly coordinate karo. Product availability and national guidance ke according HBIG assessment karo.
+**Why this is correct:** An infant exposed to HBV at birth needs prompt vaccination and hepatitis B immune globulin when indicated under the applicable local protocol. These provide active and immediate passive protection and reduce the chance of chronic infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Viral transmission prevention nahi hoti.
-- **B.** Infant prophylaxis still needed ho sakti hai.
-- **D.** Prevention window miss ho sakti hai.
+- **A.** Oral antibiotics do not prevent this viral infection.
+- **B.** The mother's antibody result does not establish adequate protection of the newborn.
+- **D.** Waiting for symptoms misses the opportunity for effective post-exposure prevention.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** At six months only
 - **D.** After first birthday
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. As soon as possible, preferably within 24 hours**
 
-**Kyun sahi hai:** Birth dose early transmission risk reduce karne mein help karti hai. Subsequent doses schedule ke according complete hote hain.
+**Why this is correct:** The WHO recommends hepatitis B vaccination as soon as possible after birth, preferably within the first 24 hours. The early dose helps protect against transmission around childbirth, and the remaining series provides longer-term protection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vaccine preventive hai.
-- **C.** Early perinatal prevention miss hoti hai.
-- **D.** Birth dose nahi hai.
+- **A.** Waiting for jaundice delays prevention.
+- **C.** Starting at six months misses the immediate perinatal risk period.
+- **D.** Waiting a year leaves the infant unprotected through an important period of vulnerability.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Prior HBV guarantees no risk
 - **D.** Only HCV can reactivate under any circumstances
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. HBV reactivation may occur even after apparent resolution**
 
-**Kyun sahi hai:** Anti-HBc positivity prior exposure indicate kar sakti hai. Specialist prophylaxis or monitoring assessment important hai.
+**Why this is correct:** HBV genetic material can persist in liver cells even after blood tests suggest previous resolved infection. Immunosuppression can weaken control of the virus, allowing reactivation, so screening and preventive measures may be needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Viral control weaken ho sakta hai.
-- **C.** Reactivation possible hai.
-- **D.** HBV reactivation recognized risk hai.
+- **B.** Immunosuppression does not reliably clear hepatitis B.
+- **C.** Prior infection can remain relevant to reactivation risk.
+- **D.** HBV is an important virus that can reactivate under immunosuppression.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Cystitis only
 - **D.** Hepatocellular carcinoma
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Hepatocellular carcinoma**
 
-**Kyun sahi hai:** Chronic HBV cirrhosis aur liver cancer risk badha sakta hai. Surveillance eligibility clinician determine karta hai.
+**Why this is correct:** Long-term HBV infection can damage liver tissue and increase the risk of hepatocellular carcinoma, a primary liver cancer. Surveillance may be recommended according to the patient's risk and clinical guidelines.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Typical HBV complication nahi hai.
-- **B.** Different bacterial illness hai.
-- **C.** Liver disease consequence nahi hai.
+- **A.** Appendicitis is not an inevitable long-term consequence of HBV.
+- **B.** Tetanus is a distinct bacterial toxin-mediated infection.
+- **C.** Cystitis is a bladder condition rather than the characteristic chronic HBV complication.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Double-stranded segmented RNA
 - **D.** Single-stranded negative RNA only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Partially double-stranded DNA with reverse transcription in replication**
 
-**Kyun sahi hai:** HBV DNA virus hai but replication mein reverse transcriptase use karta hai.
+**Why this is correct:** HBV has a partially double-stranded DNA genome but uses an RNA intermediate during its replication cycle. A viral reverse transcriptase converts this intermediate to DNA, making its replication strategy unusual among DNA viruses.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Virus genome contain karta hai.
-- **C.** Rotavirus genome se related hai.
-- **D.** HBV DNA virus hai.
+- **A.** HBV contains genetic material.
+- **C.** Segmented double-stranded RNA describes a different viral genome type.
+- **D.** HBV is not a negative-sense single-stranded RNA virus.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Anti-HAV IgG
 - **D.** CD4 count
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. HCV RNA**
 
-**Kyun sahi hai:** HCV antibody past or current exposure indicate kar sakti hai. RNA detection current infection assess karti hai.
+**Why this is correct:** A reactive hepatitis C antibody result indicates possible previous exposure but cannot by itself distinguish ongoing infection from recovery. HCV RNA testing identifies viral genetic material and helps establish current infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** HBV marker hai.
-- **C.** HAV immunity marker hai.
-- **D.** Immune status assess karta hai.
+- **B.** HBsAg helps assess hepatitis B.
+- **C.** Anti-HAV IgG relates to hepatitis A exposure or immunity.
+- **D.** CD4 count assesses immune status rather than HCV replication.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** Acute HBV confirmed
 - **D.** No current HCV infection detected
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. No current HCV infection detected**
 
-**Kyun sahi hai:** Resolved infection or false reactive antibody possible hai. Recent exposure mein repeat testing may be required.
+**Why this is correct:** An undetectable HCV RNA result indicates no current HCV infection detected in this stated situation, though further assessment may be needed if exposure is recent or other clinical concerns arise. Antibody may remain after previous recovery or cure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** RNA undetectable hai.
-- **B.** Antibody reliable protection guarantee nahi karti.
-- **C.** Different virus hai.
+- **A.** Active viremia requires evidence of circulating viral material.
+- **B.** Previous infection or treatment does not guarantee protection from reinfection.
+- **C.** The HCV markers do not establish acute hepatitis B.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** RNA can become detectable before antibodies
 - **D.** Antibody always precedes virus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. RNA can become detectable before antibodies**
 
-**Kyun sahi hai:** Window period mein antibody negative ho sakti hai. RNA testing timing guideline se decide karo.
+**Why this is correct:** HCV RNA may become detectable in blood before the body has produced measurable antibodies. This makes RNA testing useful for assessment after a recent potential exposure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Viral genetic material detect karta hai.
-- **B.** Bloodborne infection hai.
-- **D.** Seroconversion time leti hai.
+- **A.** RNA detects viral material rather than vaccination immunity.
+- **B.** HCV can circulate in the blood.
+- **D.** Antibodies can appear later than detectable RNA.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** It cures all HBV infections simultaneously
 - **D.** It substitutes for sterile injection practices
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Virologic cure is achievable in most treated patients**
 
-**Kyun sahi hai:** DAAs HCV replication proteins target karti hain. Sustained virologic response cure assessment mein useful hai.
+**Why this is correct:** Direct-acting antivirals target hepatitis C replication and can achieve sustained virologic response, or cure, in most treated patients. Appropriate follow-up confirms the treatment response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Reinfection possible hai.
-- **C.** HBV different virus hai.
-- **D.** Prevention still important hai.
+- **B.** Cure does not guarantee lifelong protection from reinfection.
+- **C.** HCV-specific therapy does not automatically cure hepatitis B.
+- **D.** Safe injection and infection prevention practices remain necessary.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** HCV vaccine is universally required after cure
 - **D.** Reinfection remains possible
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Reinfection remains possible**
 
-**Kyun sahi hai:** Cure previous infection eliminate kar sakti hai, future exposure risk remain karta hai.
+**Why this is correct:** HCV treatment can clear an existing infection, but it does not reliably protect against acquiring HCV again. Continue blood exposure prevention and appropriate follow-up if future risks occur.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Protective immunity assured nahi hai.
-- **B.** Other infections and HCV possible hain.
-- **C.** No widely available approved HCV vaccine hai.
+- **A.** Hepatitis C antibodies do not guarantee sterilizing immunity.
+- **B.** Blood exposure can still transmit HCV and other infections.
+- **C.** There is no routinely available hepatitis C vaccine that prevents reinfection after cure.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** Hepatitis D
 - **D.** Hepatitis A
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Hepatitis D**
 
-**Kyun sahi hai:** HDV replication cycle infectious particle formation ke liye HBsAg depend karti hai. HBV vaccination susceptible persons ko HDV acquisition se protect kar sakti hai.
+**Why this is correct:** Hepatitis D virus needs hepatitis B surface antigen, or HBsAg, to form infectious particles. It therefore occurs in the setting of HBV infection rather than as an independent conventional hepatitis virus infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Independent RNA virus hai.
-- **B.** Independent enteric virus hai.
-- **D.** Independent enteric virus hai.
+- **A.** HCV has its own replication and infectious particle formation mechanisms.
+- **B.** HEV does not require HBsAg.
+- **D.** HAV also does not depend on hepatitis B surface antigen.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** Vaccination breakthrough by HAV
 - **D.** Primary HBV immunization
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Superinfection**
 
-**Kyun sahi hai:** Existing chronic HBV par HDV acquire hona superinfection hai. Severe liver disease risk badh sakta hai.
+**Why this is correct:** If a person already has chronic hepatitis B and then acquires hepatitis D, this is called superinfection. HDV can worsen liver disease, so recognition and specialist assessment are important.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Different virus hai.
-- **C.** HDV acquisition hai.
-- **D.** Infection not vaccine hai.
+- **A.** HCV relapse concerns a different virus.
+- **C.** HAV vaccination breakthrough does not describe new HDV infection on chronic HBV.
+- **D.** The condition is a new infection with HDV, not primary vaccination against HBV.
 
 </details>
 
@@ -473,17 +473,17 @@
 - **C.** Rabies virus
 - **D.** Hepatitis E
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Hepatitis E**
 
-**Kyun sahi hai:** HEV especially pregnancy mein severe outcomes de sakta hai. Urgent assessment needed hai.
+**Why this is correct:** Hepatitis E often spreads through unsafe drinking water, and infection during pregnancy can be particularly severe in some settings. Acute jaundice after such exposure needs prompt clinical evaluation because liver failure is a possible complication.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HDV requires HBV.
-- **B.** Classic waterborne acute hepatitis pattern nahi hai.
-- **C.** Neurological disease cause karta hai.
+- **A.** HDV depends on the presence of HBV.
+- **B.** HIV alone does not explain this classic waterborne acute hepatitis risk pattern.
+- **C.** Rabies is usually acquired through infected animal exposure and causes neurological disease.
 
 </details>
 
@@ -496,17 +496,17 @@
 - **C.** IgM anti-HAV
 - **D.** Anti-HAV IgG alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. IgM anti-HAV**
 
-**Kyun sahi hai:** IgM anti-HAV compatible symptoms mein acute HAV support karta hai. HAV typically chronic infection cause nahi karta.
+**Why this is correct:** IgM antibody against hepatitis A virus supports recent acute infection when interpreted with compatible symptoms and clinical history. IgG antibodies may persist after past infection or immunization.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HBV marker hai.
-- **B.** HCV marker hai.
-- **D.** Past immunity indicate kar sakta hai.
+- **A.** HBsAg is a hepatitis B marker.
+- **B.** HCV RNA assesses current hepatitis C infection.
+- **D.** Anti-HAV IgG alone does not necessarily indicate a recent acute infection.
 
 </details>
 
@@ -519,17 +519,17 @@
 - **C.** Airborne respirators as sole community intervention
 - **D.** Avoid all vaccination discussions
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Safe drinking water and sanitation**
 
-**Kyun sahi hai:** Contaminated food and water route interrupt karo. Public health team appropriate measures coordinate karti hai.
+**Why this is correct:** HAV and HEV can spread when material contaminated with infected feces enters food or drinking water. Safe water supplies, sanitation and hand hygiene address this transmission pathway and help prevent outbreaks.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Viral outbreak prevention ka routine approach nahi hai.
-- **C.** Fecal-oral route primary hai.
-- **D.** HAV vaccination relevant ho sakti hai.
+- **A.** Antibiotics do not prevent these viral infections in every healthy contact.
+- **C.** Airborne respirators alone do not address fecal-oral transmission.
+- **D.** Vaccination discussions can be appropriate for specific viruses and eligible individuals alongside hygiene measures.
 
 </details>
 
@@ -542,17 +542,17 @@
 - **C.** Stable normal consciousness
 - **D.** Normal clotting tests
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. New confusion with prolonged clotting time**
 
-**Kyun sahi hai:** Encephalopathy and coagulopathy severe hepatic dysfunction indicate kar sakte hain. Immediate review priority hai.
+**Why this is correct:** New confusion may indicate hepatic encephalopathy, a neurological complication of severe liver dysfunction. Prolonged clotting time suggests impaired production of clotting factors, so the combination warrants urgent evaluation for acute liver failure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Alone liver failure establish nahi karta.
-- **C.** Neurologic deterioration absent hai.
-- **D.** Synthetic dysfunction ka evidence nahi hai.
+- **B.** A mild appetite change alone is nonspecific and does not establish liver failure.
+- **C.** Normal consciousness is not evidence of encephalopathy.
+- **D.** Normal clotting tests do not suggest the same degree of liver synthetic dysfunction.
 
 </details>
 
@@ -565,17 +565,17 @@
 - **C.** gp120
 - **D.** p24 capsid alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. gp120**
 
-**Kyun sahi hai:** gp120 CD4 aur coreceptor interaction entry support karta hai. gp41 fusion mein role rakhta hai.
+**Why this is correct:** HIV uses its envelope protein gp120 to recognize and bind the CD4 receptor and interact with appropriate coreceptors on susceptible host cells. This facilitates the early stages of viral entry.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Viral DNA integration karta hai.
-- **B.** RNA se DNA synthesize karta hai.
-- **D.** Capsid structural protein hai.
+- **A.** Integrase acts later by inserting viral DNA into host genetic material.
+- **B.** Reverse transcriptase converts viral RNA into DNA rather than binding CD4.
+- **D.** p24 is a capsid protein within the virus rather than the principal CD4-binding envelope protein.
 
 </details>
 
@@ -588,17 +588,17 @@
 - **C.** Neuraminidase
 - **D.** Bacterial urease
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Reverse transcriptase**
 
-**Kyun sahi hai:** HIV retrovirus reverse transcriptase se DNA intermediate banata hai.
+**Why this is correct:** Reverse transcriptase makes DNA using the viral RNA genome as a template. The resulting viral DNA can participate in later steps of HIV replication.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Carbohydrate digestion karta hai.
-- **C.** Influenza release protein hai.
-- **D.** Urea breakdown karta hai.
+- **A.** Amylase digests carbohydrates and is not involved in this viral genetic process.
+- **C.** Neuraminidase is associated with influenza viral particle release.
+- **D.** Bacterial urease breaks down urea rather than making DNA from RNA.
 
 </details>
 
@@ -611,17 +611,17 @@
 - **C.** Reverse transcriptase
 - **D.** Catalase
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Integrase**
 
-**Kyun sahi hai:** Integrase host DNA mein proviral integration facilitate karta hai.
+**Why this is correct:** Integrase inserts the newly formed viral DNA into the host cell's genetic material. This is an essential step in establishing the proviral DNA that can serve as a source of viral gene expression.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Viral polyprotein processing karta hai.
-- **C.** DNA synthesis karta hai.
-- **D.** Peroxide breakdown karta hai.
+- **B.** Protease processes proteins during viral maturation.
+- **C.** Reverse transcriptase makes DNA from RNA but does not carry out integration.
+- **D.** Catalase breaks down hydrogen peroxide rather than integrating DNA.
 
 </details>
 
@@ -634,17 +634,17 @@
 - **C.** Integrating DNA
 - **D.** Processing viral polyproteins for maturation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Processing viral polyproteins for maturation**
 
-**Kyun sahi hai:** Protease cleavage infectious virion maturation support karta hai. Protease inhibitors is step target karte hain.
+**Why this is correct:** HIV first makes long precursor proteins called polyproteins. Its protease cuts them into functional proteins during maturation, helping newly formed virions become infectious.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** gp120 entry mein role rakhta hai.
-- **B.** Reverse transcriptase function hai.
-- **C.** Integrase function hai.
+- **A.** CD4 binding primarily involves the envelope protein gp120.
+- **B.** Reverse transcriptase synthesizes viral DNA.
+- **C.** Integrase inserts viral DNA into the host genome.
 
 </details>
 
@@ -657,17 +657,17 @@
 - **C.** CD4 cells only
 - **D.** HBsAg and anti-HBs
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. HIV p24 antigen and antibodies**
 
-**Kyun sahi hai:** Combined antigen-antibody testing earlier detection support karti hai. Reactive screen ko diagnostic algorithm se confirm karo.
+**Why this is correct:** Fourth-generation HIV laboratory tests detect both HIV antibodies and p24 antigen, a protein from the virus. Detecting antigen as well as antibodies can shorten the detection window compared with antibody-only tests.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HCV molecular test hai.
-- **C.** CD4 immune monitoring test hai.
-- **D.** HBV markers hain.
+- **A.** HCV RNA tests concern hepatitis C.
+- **C.** CD4 cell tests assess immune status and are not this combined screening assay.
+- **D.** HBsAg and anti-HBs are hepatitis B markers.
 
 </details>
 
@@ -680,17 +680,17 @@
 - **C.** Repeat testing never needed
 - **D.** Wait for severe symptoms before evaluation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. A window period exists and follow-up testing may be necessary**
 
-**Kyun sahi hai:** Recent exposure mein timely prevention assessment and repeat testing guideline ke according needed hain.
+**Why this is correct:** HIV tests cannot reliably detect every infection immediately after exposure because markers take time to become measurable. Arrange follow-up testing based on test type and exposure timing, and promptly assess eligibility for post-exposure prevention if relevant.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** No test detects HIV instantly.
-- **C.** Timing and test type matter karte hain.
-- **D.** Time-sensitive prevention miss ho sakti hai.
+- **B.** An early negative result does not automatically exclude the recent exposure.
+- **C.** Repeat testing may be needed after the appropriate window period.
+- **D.** Waiting for severe symptoms delays essential assessment and prevention.
 
 </details>
 
@@ -703,17 +703,17 @@
 - **C.** Begin arbitrary leftover ART
 - **D.** Link to confirmatory testing under the national algorithm
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Link to confirmatory testing under the national algorithm**
 
-**Kyun sahi hai:** Self-test screening hai. Confirmatory pathway aur confidential counselling arrange karo.
+**Why this is correct:** A reactive self-test is a preliminary finding, not the final diagnosis. Link the person confidentially to confirmatory testing and support using the national HIV testing algorithm.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Reactive screen AIDS stage prove nahi karta.
-- **B.** Early diagnosis important hai.
-- **C.** Appropriate confirmation and clinician-directed care needed hai.
+- **A.** A reactive result alone does not diagnose the stage of HIV or AIDS.
+- **B.** Waiting until symptoms develop delays appropriate confirmation and care.
+- **C.** Unprescribed leftover medicines can lead to unsafe treatment and inappropriate regimens.
 
 </details>
 
@@ -726,17 +726,17 @@
 - **C.** Plasma HIV RNA viral load
 - **D.** CD4 count alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Plasma HIV RNA viral load**
 
-**Kyun sahi hai:** Viral load treatment response and suppression assess karne mein central hai.
+**Why this is correct:** Plasma HIV RNA viral load measures circulating viral genetic material and is used to assess suppression during antiretroviral treatment. Results guide assessment of treatment response alongside clinical information.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Viremia measure nahi karta.
-- **B.** Different virus marker hai.
-- **D.** Immune status assess karta hai, direct replication nahi.
+- **A.** Hemoglobin does not directly measure HIV replication.
+- **B.** HBV surface antibody concerns hepatitis B immunity.
+- **D.** CD4 count helps monitor immune status but alone does not directly assess ongoing viral replication.
 
 </details>
 
@@ -749,17 +749,17 @@
 - **C.** Only body height
 - **D.** Assume cure
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Adherence, interactions and possible resistance**
 
-**Kyun sahi hai:** Missed doses, drug interactions and resistance failure contribute kar sakte hain. Clinician algorithm follow kare.
+**Why this is correct:** A rising viral load may arise from missed doses, medication interactions affecting drug levels or HIV resistance. Assess these possibilities and relevant test results with the clinical team before selecting changes.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Drug efficacy establish nahi hoti.
-- **C.** Virologic failure explain nahi karta.
-- **D.** Rising viral load needs evaluation.
+- **B.** Tablet colour does not establish adherence, effective drug levels or resistance.
+- **C.** Body height alone cannot explain loss of viral suppression.
+- **D.** A rising viral load requires assessment rather than assuming cure.
 
 </details>
 
@@ -772,17 +772,17 @@
 - **C.** Confirm recent exposure instantly
 - **D.** Assess immune status and opportunistic infection risk
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Assess immune status and opportunistic infection risk**
 
-**Kyun sahi hai:** CD4 helper T cell depletion immunity impair karti hai. Risk-based prophylaxis and assessment guide ho sakti hai.
+**Why this is correct:** CD4 cells are important immune cells targeted by HIV. The CD4 count helps evaluate the strength of immune defenses and the likelihood of certain opportunistic infections, guiding additional care when indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HBV DNA relevant hai.
-- **B.** Both distinct information dete hain.
-- **C.** CD4 diagnostic exposure test nahi hai.
+- **A.** Hepatitis B replication is assessed using HBV-specific tests.
+- **B.** CD4 count complements but does not replace viral load monitoring.
+- **C.** It does not confirm HIV exposure immediately after an event.
 
 </details>
 
@@ -795,17 +795,17 @@
 - **C.** Pneumocystis pneumonia
 - **D.** Uncomplicated dental caries
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Pneumocystis pneumonia**
 
-**Kyun sahi hai:** Pneumocystis severe immunosuppression mein pneumonia cause kar sakta hai. Urgent respiratory evaluation needed hai.
+**Why this is correct:** Pneumocystis pneumonia is a serious potential opportunistic infection when immune defenses are severely weakened by HIV. Breathlessness, dry cough and hypoxemia require prompt respiratory assessment and appropriate diagnostic evaluation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unrelated injury hai.
-- **B.** Persistent hypoxemia requires assessment.
-- **D.** Respiratory impairment explain nahi hota.
+- **A.** An ankle sprain does not explain respiratory symptoms.
+- **B.** The presentation should not be assumed to be a routine vaccine reaction.
+- **D.** Dental caries does not account for this serious pulmonary presentation.
 
 </details>
 
@@ -818,17 +818,17 @@
 - **C.** Routine analgesic and delayed review
 - **D.** Assume all headaches are medication effects
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Urgent evaluation for CNS opportunistic infection**
 
-**Kyun sahi hai:** Cryptococcal meningitis and other CNS conditions possible hain. Prompt specialist review chahiye.
+**Why this is correct:** A severe headache with visual changes in an immunosuppressed patient may indicate a central nervous system opportunistic infection or other serious complication. Immediate assessment is important to prevent neurological deterioration.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Clinician assessment necessary hai.
-- **C.** CNS infection miss ho sakti hai.
-- **D.** Other serious causes possible hain.
+- **A.** Stopping prescribed ART independently can cause harm and does not address the urgent symptoms.
+- **C.** Delaying assessment may allow a serious infection to progress.
+- **D.** Medication side effects are not the only possible explanation for neurological symptoms.
 
 </details>
 
@@ -841,17 +841,17 @@
 - **C.** The patient has no HIV infection
 - **D.** HIV is not sexually transmitted while durable suppression is maintained
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. HIV is not sexually transmitted while durable suppression is maintained**
 
-**Kyun sahi hai:** Effective ART durable suppression maintain karti hai. U=U sexual transmission context mein applies, not all routes.
+**Why this is correct:** Sustained viral suppression with effective antiretroviral therapy prevents sexual transmission of HIV, a principle called undetectable equals untransmittable. Ongoing treatment and monitoring are needed to maintain suppression.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** U=U evidence sexual transmission ke liye hai.
-- **B.** Suppression maintain karne ke liye therapy needed hai.
-- **C.** Suppression cure nahi hai.
+- **A.** This principle specifically concerns sexual transmission, not automatically every transmission route.
+- **B.** Stopping ART may allow viral load to rise again.
+- **C.** Undetectable viral load does not mean HIV has been eliminated from the body.
 
 </details>
 
@@ -864,17 +864,17 @@
 - **C.** Confidential nonjudgmental linkage to ART and support
 - **D.** Publicly disclose status to unrelated persons
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Confidential nonjudgmental linkage to ART and support**
 
-**Kyun sahi hai:** Respectful counselling stigma reduce karti hai aur engagement in care support karti hai.
+**Why this is correct:** HIV care should protect confidentiality, provide accurate nonjudgmental information and link the person to appropriate treatment and practical support. Timely linkage improves health and helps reduce transmission.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Casual contact HIV spread nahi karta.
-- **B.** Early treatment beneficial hai.
-- **D.** Privacy violate hoti hai.
+- **A.** HIV is not transmitted through ordinary casual contact, so isolation is unnecessary.
+- **B.** Early HIV treatment is important before AIDS or severe immune damage develops.
+- **D.** Disclosing status to unrelated people violates confidentiality and may cause harm.
 
 </details>
 
@@ -887,17 +887,17 @@
 - **C.** Stop ART throughout pregnancy
 - **D.** Assume cesarean alone eliminates all risk
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Maternal ART, infant prophylaxis and feeding plan according to national guidance**
 
-**Kyun sahi hai:** Viral suppression and appropriate maternal-infant care vertical transmission risk reduce karte hain.
+**Why this is correct:** Effective maternal ART reduces viral load and helps prevent transmission during pregnancy and birth. Infant prophylaxis, appropriate testing and a feeding plan based on national guidance provide additional protection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** National guidance and circumstances matter karte hain.
-- **C.** Transmission risk increase ho sakta hai.
-- **D.** Multiple interventions needed hain.
+- **A.** Infant feeding advice must consider applicable local recommendations and individual circumstances.
+- **C.** Stopping ART during pregnancy can increase maternal and infant risk.
+- **D.** Cesarean delivery alone cannot guarantee prevention of HIV transmission.
 
 </details>
 
@@ -910,17 +910,17 @@
 - **C.** HBV makes all ART ineffective
 - **D.** Coinfection eliminates liver monitoring
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Some ART drugs also suppress HBV and withdrawal may trigger hepatitis flare**
 
-**Kyun sahi hai:** HBV-active regimen changes specialist plan se karo. Abrupt loss of HBV suppression flare cause kar sakti hai.
+**Why this is correct:** Some antiretroviral medicines act against both HIV and hepatitis B. Removing medicines that suppress HBV without a safe alternative can allow HBV to reactivate and cause a liver flare, so therapy changes need clinical planning.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Tenofovir and others HBV activity rakhte hain.
-- **C.** Coinfection manageable hai.
-- **D.** Liver assessment important hai.
+- **B.** Several medicines used in HIV treatment also suppress hepatitis B.
+- **C.** Effective ART regimens are available for patients with HBV coinfection.
+- **D.** Coinfection requires appropriate liver assessment and monitoring rather than eliminating it.
 
 </details>
 

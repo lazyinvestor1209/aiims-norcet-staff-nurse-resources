@@ -13,17 +13,17 @@
 - **C.** Merozoite
 - **D.** Gametocyte
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Sporozoite**
 
-**Kyun sahi hai:** Sporozoites liver cells tak travel karke pre-erythrocytic development start karte hain.
+**Why this is correct:** An infected female mosquito introduces Plasmodium sporozoites during feeding. These travel to the liver, where an early stage of development occurs before parasites enter the blood and cause clinical disease.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye mosquito gut stage hai.
-- **C.** Ye liver ya blood schizont se release hota hai.
-- **D.** Mosquito blood meal mein ingest karta hai.
+- **A.** Ookinetes develop during the parasite's life cycle in the mosquito.
+- **C.** Merozoites are released from developing stages and can infect red blood cells.
+- **D.** Gametocytes are sexual stages taken up by mosquitoes rather than the stage injected into humans.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Oocyst
 - **D.** Ookinete
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Merozoite**
 
-**Kyun sahi hai:** Merozoites RBC infect karte hain aur blood-stage disease develop hoti hai.
+**Why this is correct:** After liver-stage development, merozoites are released into the bloodstream and infect red blood cells. Their subsequent multiplication and release contribute to the symptoms of malaria.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Dormant liver form hai.
-- **C.** Mosquito stage hai.
-- **D.** Mosquito gut stage hai.
+- **B.** Hypnozoites are dormant liver forms of particular species, not the red-cell invasive stage.
+- **C.** Oocysts develop in the mosquito.
+- **D.** Ookinetes participate in the mosquito phase of the life cycle.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Sporozoites
 - **D.** Gametocytes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Gametocytes**
 
-**Kyun sahi hai:** Gametocytes mosquito mein sexual cycle initiate karte hain.
+**Why this is correct:** Gametocytes are sexual parasite stages found in the blood of infected people. A feeding mosquito can ingest these stages, allowing further development within the mosquito and continuing malaria transmission.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Hepatocytes mein rehte hain.
-- **B.** Typical blood meal infective stage nahi hain.
-- **C.** Ye mosquito-to-human stage hain.
+- **A.** Hypnozoites remain in liver cells and are not the usual stage taken up in a blood meal.
+- **B.** Hepatic schizonts develop inside liver tissue rather than being the ingested sexual blood stage.
+- **C.** Sporozoites are introduced from an infectious mosquito, rather than being the usual stage acquired during feeding.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** Sexual reproduction occurs in it
 - **D.** Only asexual reproduction occurs there
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Sexual reproduction occurs in it**
 
-**Kyun sahi hai:** Definitive host sexual reproduction ka site hai.
+**Why this is correct:** A definitive host is the host in which sexual reproduction of a parasite occurs. Sexual reproduction of Plasmodium occurs in the mosquito, while asexual stages multiply within the human host.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Humans mein liver and RBC stages hote hain.
-- **B.** Plasmodium protozoan hai.
-- **D.** Sexual cycle mosquito mein hoti hai.
+- **A.** Humans can carry multiple parasite stages.
+- **B.** Malaria is caused by a protozoan parasite rather than bacteria carried by the mosquito.
+- **D.** The defining event here is sexual rather than only asexual reproduction in the mosquito.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** Culex
 - **D.** Male Anopheles
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Female Anopheles**
 
-**Kyun sahi hai:** Female Anopheles blood feeding ke through malaria transmit kar sakti hai.
+**Why this is correct:** Human malaria is usually transmitted through bites of infected female Anopheles mosquitoes. The females take blood meals and can transmit sporozoites from their salivary glands to a person.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Dengue vector hai.
-- **C.** Typical malaria vector nahi hai.
-- **D.** Male blood meal nahi leta.
+- **B.** Aedes mosquitoes are important vectors of illnesses such as dengue, rather than typical human malaria.
+- **C.** Culex mosquitoes spread other infections and are not the usual vector of human malaria.
+- **D.** Male mosquitoes do not ordinarily take the blood meals required for this transmission route.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** All species
 - **D.** P. vivax and P. ovale
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. P. vivax and P. ovale**
 
-**Kyun sahi hai:** Vivax aur ovale dormant liver forms se relapse de sakte hain.
+**Why this is correct:** Certain Plasmodium species, especially P. vivax and P. ovale, can leave dormant forms in the liver called hypnozoites. These can reactivate and cause later relapse even after blood-stage treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Classical hypnozoites nahi hain.
-- **B.** Classical dormant liver forms nahi hain.
-- **C.** Species-specific mechanism hai.
+- **A.** P. falciparum and P. malariae do not have the classic hypnozoite relapse pattern.
+- **B.** P. knowlesi and P. falciparum are not the classic hypnozoite-forming species.
+- **C.** Hypnozoite formation is restricted to particular species rather than all malaria parasites.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** Hypnozoite reactivation
 - **D.** New mosquito bite necessarily
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Hypnozoite reactivation**
 
-**Kyun sahi hai:** Dormant hepatic forms reactivate ho sakte hain. Blood-stage treatment alone radical cure nahi hai.
+**Why this is correct:** P. vivax can leave dormant liver stages that survive treatment directed only at blood-stage parasites. Later reactivation can initiate another episode of malaria without a new mosquito bite, explaining the classic relapse mechanism.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Malaria protozoal hai.
-- **B.** History se established nahi hai.
-- **D.** Relapse without exposure possible hai.
+- **A.** Malaria is a protozoan infection, not bacterial spore germination.
+- **B.** This history does not establish vaccination as a cause.
+- **D.** A new mosquito bite is not necessary for relapse from persistent dormant liver stages.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** Blood group alone
 - **D.** Visual acuity
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. G6PD activity**
 
-**Kyun sahi hai:** Primaquine and tafenoquine G6PD deficiency mein hemolysis cause kar sakti hain. Current regimen-specific testing follow karo.
+**Why this is correct:** G6PD is a red blood cell enzyme that helps protect cells from oxidative damage. Medicines used for radical cure can cause hemolysis in people with deficient activity, so appropriate testing guides safe treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Enteric fever test hai.
-- **C.** Enzyme deficiency detect nahi hoti.
-- **D.** Hemolysis risk assess nahi hota.
+- **A.** Widal serology is associated with enteric fever rather than radical cure eligibility.
+- **C.** Blood group alone does not identify G6PD activity.
+- **D.** Visual acuity does not assess susceptibility to this drug-related hemolysis.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** All antimalarials are contraindicated
 - **D.** It is generally contraindicated in pregnancy because fetal G6PD status is unknown
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. It is generally contraindicated in pregnancy because fetal G6PD status is unknown**
 
-**Kyun sahi hai:** Pregnancy and breastfeeding restrictions medicine-specific hain. Clinician guidance follow karo.
+**Why this is correct:** Primaquine can cause oxidative damage to red blood cells in a person with G6PD deficiency. During pregnancy the fetal G6PD status cannot be safely assumed, so radical cure with primaquine is generally avoided and management follows specialist guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye antimalarial hai.
-- **B.** Infection possible hai.
-- **C.** Appropriate pregnancy regimens available hain.
+- **A.** Primaquine is an antimalarial rather than a prenatal vitamin.
+- **B.** Pregnancy does not prevent malaria and may increase serious illness risk.
+- **C.** Suitable antimalarial treatments are available in pregnancy, though medication selection requires appropriate guidance.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** P. falciparum
 - **D.** Giardia duodenalis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. P. falciparum**
 
-**Kyun sahi hai:** Falciparum infected RBC sequestration severe microvascular disease contribute kar sakti hai. Other species can also cause severe malaria.
+**Why this is correct:** P. falciparum is especially associated with severe malaria, including cerebral malaria, where altered consciousness and seizures may occur. Suspected cerebral malaria is a medical emergency.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Amebiasis cause karti hai.
-- **B.** Urogenital protozoan hai.
-- **D.** Intestinal parasite hai.
+- **A.** Entamoeba histolytica causes amebiasis, not malaria.
+- **B.** Trichomonas vaginalis causes a genital protozoal infection.
+- **D.** Giardia causes intestinal infection rather than cerebral malaria.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Fungal hyphae in every capillary
 - **D.** Bacterial endospore production
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Sequestration of infected erythrocytes**
 
-**Kyun sahi hai:** Infected RBC endothelial surfaces adhere kar sakte hain aur organ perfusion compromise kar sakte hain.
+**Why this is correct:** In falciparum malaria, infected red blood cells can adhere within small blood vessels. This sequestration can impair circulation and oxygen delivery to tissues, contributing to severe organ dysfunction.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Disease mechanism nahi hai.
-- **C.** Malaria mechanism nahi hai.
-- **D.** Protozoa endospores nahi banate.
+- **A.** Vaccination does not explain this disease mechanism.
+- **C.** Fungal invasion is a different process and is not required for severe falciparum malaria.
+- **D.** Plasmodium does not cause illness by forming bacterial endospores.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Gram-stained sputum
 - **D.** KOH skin scraping
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Thick blood film**
 
-**Kyun sahi hai:** Thick film larger effective blood volume examine karne mein help karta hai.
+**Why this is correct:** A thick blood film concentrates a larger amount of blood for examination, improving the chance of detecting parasites when present at low density. Thick and thin films have complementary roles in malaria diagnosis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Thin film species morphology ke liye useful hai.
-- **C.** Blood parasite detect nahi karta.
-- **D.** Fungal test hai.
+- **B.** Thin films are useful but thick films are especially sensitive for detection.
+- **C.** A Gram-stained sputum specimen is not used to detect bloodstream malaria parasites.
+- **D.** KOH skin scrapings are used to assess superficial fungal infection.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Species identification and parasitemia estimation
 - **D.** Identify fungal skin hyphae
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Species identification and parasitemia estimation**
 
-**Kyun sahi hai:** Thin film RBC morphology preserve karta hai aur species/density assessment mein help karta hai.
+**Why this is correct:** A thin blood film preserves red blood cell and parasite features, helping skilled staff identify the Plasmodium species and estimate the proportion of infected red cells. These findings help guide clinical management.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Biochemistry required hai.
-- **B.** Smear parasite detection hai.
-- **D.** KOH useful hai.
+- **A.** Liver enzymes require biochemical tests rather than microscopy of a blood film.
+- **B.** The film detects parasites rather than measuring vaccine immunity.
+- **D.** Fungal skin hyphae are investigated using appropriate skin specimens, not a malaria film.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Every positive proves failure
 - **D.** RDT counts each parasite
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Some antigens persist after parasite clearance**
 
-**Kyun sahi hai:** RDT result clinical context and timing ke saath interpret karo.
+**Why this is correct:** Rapid malaria tests detect parasite antigens, and certain antigens may remain in the blood for some time after treatment clears viable parasites. A persistent positive result must be interpreted with appropriate clinical and parasitological follow-up.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Assay targets differ karte hain.
-- **C.** Antigen persistence possible hai.
-- **D.** Direct density measurement nahi hai.
+- **A.** Different rapid tests vary in their ability to detect specific malaria species.
+- **C.** Persistent antigen does not automatically prove treatment failure.
+- **D.** These tests do not directly count every parasite or measure parasitemia.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** Exclude malaria permanently
 - **D.** Give unrelated antibiotics without assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Repeat or alternative parasitological evaluation as indicated**
 
-**Kyun sahi hai:** Negative first test definitive rule-out nahi hai. Severity and local protocol guide next steps.
+**Why this is correct:** Parasite levels may be initially too low for a blood smear to detect. When suspicion remains high, promptly arrange repeat or alternative diagnostic assessment according to clinical guidance while considering other possible causes of fever.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Dangerous delay ho sakta hai.
-- **C.** Initial test sensitivity limited hai.
-- **D.** Differential assessment needed hai.
+- **B.** Waiting for a later fever cycle can delay appropriate diagnosis and treatment.
+- **C.** A single negative smear cannot permanently exclude malaria when significant clinical suspicion remains.
+- **D.** Unrelated antibiotic treatment without assessment does not resolve the diagnostic concern.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** Discharge until fever returns
 - **D.** Emergency ABC stabilization and urgent antimalarial evaluation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Emergency ABC stabilization and urgent antimalarial evaluation**
 
-**Kyun sahi hai:** Severe malaria emergency hai. Diagnostic confirmation ke liye urgent treatment delay nahi hona chahiye.
+**Why this is correct:** Seizures and impaired consciousness may indicate severe cerebral involvement. First assess airway, breathing and circulation, protect the patient from injury and obtain urgent treatment evaluation for possible severe malaria.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Emergency delay hogi.
-- **B.** Aspiration risk hai.
-- **C.** Severe warning signs hain.
+- **A.** Routine outpatient investigation is not adequate for a child with these emergency signs.
+- **B.** Giving oral medicine during a seizure risks aspiration.
+- **C.** Discharge before emergency assessment can endanger the child.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** Oral chloroquine for all cases
 - **D.** Antibiotic monotherapy
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Parenteral artesunate followed by appropriate full oral therapy**
 
-**Kyun sahi hai:** IV or IM artesunate severe malaria ka preferred initial treatment hai. Completion regimen clinician decides.
+**Why this is correct:** WHO guidance recommends parenteral artesunate as first-line initial treatment for severe malaria. After clinical improvement and ability to tolerate oral medicine, the treating team completes an appropriate full oral antimalarial course.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Parasites clear nahi hote.
-- **C.** Species/resistance matter karte hain.
-- **D.** Parasite target nahi hota.
+- **A.** Fever relief alone does not treat the underlying parasites.
+- **C.** Chloroquine is not appropriate for every malaria species or resistance pattern and oral therapy alone is not the preferred initial approach to severe malaria.
+- **D.** Antibiotic monotherapy does not provide the recommended treatment for severe malaria.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** Nail pigmentation
 - **D.** Widal test
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Blood glucose**
 
-**Kyun sahi hai:** Quinine aur severe malaria hypoglycemia risk badha sakte hain. Bedside glucose urgently assess karo.
+**Why this is correct:** Quinine can contribute to low blood glucose by stimulating insulin release, and severe malaria can also cause hypoglycemia. Sweating and confusion are warning signs, so rapidly check blood glucose and escalate as needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Acute problem assess nahi hota.
-- **C.** Hypoglycemia detect nahi hoti.
-- **D.** Unrelated serology hai.
+- **B.** Hair length does not identify an acute glucose disturbance.
+- **C.** Nail pigmentation does not explain these sudden symptoms.
+- **D.** Widal testing is related to enteric fever and does not assess hypoglycemia.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** Mild appetite loss alone
 - **D.** Impaired consciousness with respiratory distress
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Impaired consciousness with respiratory distress**
 
-**Kyun sahi hai:** Neurological and respiratory dysfunction urgent escalation maangti hai.
+**Why this is correct:** Impaired consciousness and respiratory distress are important signs of severe illness and possible organ dysfunction in malaria. These require immediate assessment and appropriate emergency treatment rather than routine monitoring alone.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Severe criteria establish nahi karta.
-- **B.** Organ dysfunction evidence nahi hai.
-- **C.** Nonspecific symptom hai.
+- **A.** A mild headache alone is nonspecific and does not establish severe malaria.
+- **B.** Normal alertness and perfusion do not demonstrate the listed severe features.
+- **C.** Mild appetite changes alone do not establish life-threatening malaria.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** Maternal anemia and adverse pregnancy outcomes are possible
 - **D.** Pregnancy prevents parasitemia
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Maternal anemia and adverse pregnancy outcomes are possible**
 
-**Kyun sahi hai:** Pregnancy malaria severity aur treatment choices affect karti hai.
+**Why this is correct:** Malaria during pregnancy can cause significant maternal anemia and is associated with adverse fetal outcomes such as poor growth or pregnancy loss. Appropriate treatment and maternal-fetal follow-up are important even when fever improves.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Pregnant people vulnerable hain.
-- **B.** Follow-up still needed ho sakta hai.
-- **D.** Infection possible hai.
+- **A.** Pregnant people can acquire malaria and may be particularly vulnerable to complications.
+- **B.** Improvement of fever does not guarantee that maternal anemia or fetal risks have resolved.
+- **D.** Pregnancy does not prevent malaria parasitemia.
 
 </details>
 
@@ -473,17 +473,17 @@
 - **C.** Boiled water alone
 - **D.** Earplugs
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Insecticide-treated bed nets**
 
-**Kyun sahi hai:** Bed nets physical and insecticidal protection provide kar sakte hain.
+**Why this is correct:** Insecticide-treated bed nets reduce contact between people and malaria mosquitoes while they sleep. Consistent use is a key measure to reduce bites and community transmission in appropriate settings.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Vector exposure reduce nahi hota.
-- **C.** Malaria mosquito-borne hai.
-- **D.** Bites prevent nahi hote.
+- **B.** Sharing towels does not prevent mosquito bites.
+- **C.** Boiled water helps prevent certain waterborne diseases but not mosquito-borne malaria by itself.
+- **D.** Earplugs do not protect against mosquito bites.
 
 </details>
 
@@ -496,17 +496,17 @@
 - **C.** Deaths per vaccine dose
 - **D.** Confirmed malaria cases per 1000 population at risk per year
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Confirmed malaria cases per 1000 population at risk per year**
 
-**Kyun sahi hai:** API confirmed cases and population denominator use karta hai. Programme definition verify karo.
+**Why this is correct:** Annual parasite incidence expresses the number of confirmed malaria cases during a year relative to each 1,000 people at risk. This standardized rate helps programmes compare malaria burden across different populations.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Specific indicator nahi hai.
-- **B.** Entomological indicator hai.
-- **C.** Wrong denominator hai.
+- **A.** All fevers per hospital bed do not measure confirmed malaria incidence.
+- **B.** Mosquito density measures vector presence, not confirmed human malaria cases.
+- **C.** Deaths per vaccine dose is not the definition of parasite incidence.
 
 </details>
 
@@ -519,17 +519,17 @@
 - **C.** 2 per 1000
 - **D.** 0.2 per 1000
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 2 per 1000**
 
-**Kyun sahi hai:** 120 divided by 60000 multiplied by 1000 equals 2.
+**Why this is correct:** Annual parasite incidence equals confirmed annual cases divided by the population at risk, multiplied by 1,000. Here 120 divided by 60,000 multiplied by 1,000 equals 2 confirmed cases per 1,000 people.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Tenfold high hai.
-- **B.** Wrong conversion hai.
-- **D.** Tenfold low hai.
+- **A.** 20 per 1,000 is ten times the calculated rate.
+- **B.** 200 per 1,000 is one hundred times the calculated rate.
+- **D.** 0.2 per 1,000 is one tenth of the calculated rate.
 
 </details>
 
@@ -542,17 +542,17 @@
 - **C.** Merozoite
 - **D.** Microfilaria
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Cyst**
 
-**Kyun sahi hai:** Giardia cyst environment mein survive kar sakti hai aur ingestion ke baad trophozoites develop hote hain.
+**Why this is correct:** Giardia has a resistant cyst form that can survive outside the body and be swallowed in contaminated food or water. After ingestion the cyst releases forms that develop in the intestinal tract and cause infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Helminth hai.
-- **C.** Malaria stage hai.
-- **D.** Filarial larva hai.
+- **A.** An adult tapeworm is a different parasite, not a Giardia stage.
+- **C.** Merozoites are stages found in the life cycle of other protozoa such as Plasmodium.
+- **D.** Microfilariae are larval stages of filarial worms rather than Giardia.
 
 </details>
 
@@ -565,17 +565,17 @@
 - **C.** Primary syphilis
 - **D.** Giardiasis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Giardiasis**
 
-**Kyun sahi hai:** Giardia small bowel absorption disturb karke steatorrhea and weight loss de sakti hai.
+**Why this is correct:** Giardia can spread through untreated contaminated water and affect the small intestine. Bloating and greasy or foul-smelling stools can reflect impaired absorption of fats during giardiasis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Muscle spasms cause karta hai.
-- **B.** Parotitis cause karta hai.
-- **C.** Chancre clue hai.
+- **A.** Tetanus is a bacterial toxin-mediated illness rather than this waterborne intestinal syndrome.
+- **B.** Mumps commonly causes swelling of salivary glands.
+- **C.** Primary syphilis is characterized by a chancre rather than greasy stools after untreated water exposure.
 
 </details>
 
@@ -588,17 +588,17 @@
 - **C.** Intermittent parasite shedding
 - **D.** All specimens identical hote hain
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Intermittent parasite shedding**
 
-**Kyun sahi hai:** Multiple samples diagnostic yield improve kar sakte hain. Antigen testing also useful hai.
+**Why this is correct:** Giardia may not be shed in every stool sample, even in an infected individual. Collecting specimens on separate occasions improves diagnostic yield when intermittent shedding could cause a single test to miss infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Intestinal parasite hai.
-- **B.** Diagnostic process immunity nahi deta.
-- **D.** Shedding vary karti hai.
+- **A.** Giardia affects the intestinal tract and is detected in appropriate stool samples.
+- **B.** Repeated sampling does not induce protective immunity.
+- **D.** Different specimens can contain different amounts of parasite material.
 
 </details>
 
@@ -611,17 +611,17 @@
 - **C.** Budding yeast
 - **D.** Acid-fast rods
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Trophozoites containing erythrocytes**
 
-**Kyun sahi hai:** Ingested RBC classical clue hai. Species-specific testing preferable ho sakti hai.
+**Why this is correct:** Entamoeba histolytica trophozoites are active forms that can invade intestinal tissues and may ingest red blood cells. Seeing trophozoites containing erythrocytes is a classic diagnostic clue, though accurate species confirmation may require additional tests.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Parasite evidence nahi hai.
-- **C.** Fungal morphology hai.
-- **D.** Mycobacterial clue hai.
+- **A.** Pollen is environmental material rather than a diagnostic trophozoite.
+- **C.** Budding yeast indicates a fungal form rather than amoebic trophozoites.
+- **D.** Acid-fast rods suggest a different category of microorganisms.
 
 </details>
 
@@ -634,17 +634,17 @@
 - **C.** Giardia duodenalis
 - **D.** Plasmodium malariae
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Entamoeba histolytica**
 
-**Kyun sahi hai:** Amebae portal circulation se liver tak pahunch sakti hain. Clinical and imaging assessment needed hai.
+**Why this is correct:** Entamoeba histolytica can invade the intestinal wall and spread through the portal circulation to the liver, producing an amoebic liver abscess. Fever, liver involvement and previous dysentery make this an important differential.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Genital infection hai.
-- **C.** Mainly luminal intestinal infection hai.
-- **D.** Malaria cause karta hai.
+- **B.** Trichomonas vaginalis primarily causes genital infection.
+- **C.** Giardia usually affects the small intestine rather than causing an invasive liver abscess.
+- **D.** Plasmodium malariae causes malaria rather than amoebic liver abscess disease.
 
 </details>
 
@@ -657,17 +657,17 @@
 - **C.** To clear residual intestinal organisms
 - **D.** Tissue therapy always clears lumen
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. To clear residual intestinal organisms**
 
-**Kyun sahi hai:** Tissue and intestinal compartments dono manage karne hote hain. Prescriber-directed regimen follow karo.
+**Why this is correct:** Tissue-active medicines treat organisms invading tissues, but may not eliminate all Entamoeba remaining in the bowel lumen. An indicated luminal agent helps clear residual intestinal organisms, reducing persistence and further transmission.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Different indication hai.
-- **B.** Drug vaccination nahi hai.
-- **D.** Residual carriage possible hai.
+- **A.** Amebiasis treatment does not target cerebral malaria.
+- **B.** A luminal agent is treatment rather than a vaccine.
+- **D.** Tissue-active therapy does not reliably clear every intestinal organism.
 
 </details>
 
@@ -680,17 +680,17 @@
 - **C.** All similar organisms invade tissues
 - **D.** Blood group determines species
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. E. histolytica and E. dispar can look alike**
 
-**Kyun sahi hai:** Species-specific antigen or molecular testing distinction support karti hai.
+**Why this is correct:** Entamoeba histolytica and Entamoeba dispar can look alike under routine microscopy despite having different pathogenic potential. Validated antigen or molecular testing, where appropriate, can help establish a more precise diagnosis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Separate test hai.
-- **C.** E. dispar usually noninvasive hai.
-- **D.** Diagnostic basis nahi hai.
+- **A.** Routine microscopy cannot determine drug susceptibility simply from appearance.
+- **C.** Similar-looking organisms do not all have the same capacity to invade tissue.
+- **D.** Blood group is not used to identify these Entamoeba species.
 
 </details>
 
@@ -703,17 +703,17 @@
 - **C.** Gram-positive cocci only
 - **D.** Positive Widal
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Modified acid-fast oocysts**
 
-**Kyun sahi hai:** Oocysts specialized staining, antigen or molecular tests se identify ho sakte hain.
+**Why this is correct:** Cryptosporidium can cause prolonged watery diarrhea, especially in people with severe immune suppression. Its oocysts may be visible with an appropriate modified acid-fast stool staining method, supporting specific diagnostic assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Staphylococcal clue hai.
-- **C.** Protozoan morphology different hai.
-- **D.** Enteric fever serology hai.
+- **B.** Coagulase-positive cocci are bacteria and not Cryptosporidium oocysts.
+- **C.** Gram-positive cocci do not represent this protozoal parasite.
+- **D.** Widal serology is associated with enteric fever rather than cryptosporidiosis.
 
 </details>
 
@@ -726,17 +726,17 @@
 - **C.** Chlorine kills all organisms instantly
 - **D.** Oocysts are relatively chlorine tolerant
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Oocysts are relatively chlorine tolerant**
 
-**Kyun sahi hai:** Appropriate water treatment and outbreak guidance follow karo. Pool water swallow avoid karo.
+**Why this is correct:** Cryptosporidium oocysts have protective structures that make them relatively resistant to typical pool chlorination. Appropriate water treatment, sanitation and outbreak prevention measures are therefore important rather than relying on ordinary chlorine levels alone.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Oocysts survive kar sakte hain.
-- **B.** Fecal-oral transmission hai.
-- **C.** Organism tolerance varies.
+- **A.** Oocysts are environmentally persistent forms of this parasite.
+- **B.** Transmission can occur through contaminated water and does not require mosquitoes.
+- **C.** Ordinary chlorine does not immediately kill every microorganism.
 
 </details>
 
@@ -749,17 +749,17 @@
 - **C.** Giardiasis
 - **D.** Malaria
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Trichomoniasis**
 
-**Kyun sahi hai:** T. vaginalis sexually transmitted infection hai. Partner management reinfection reduce karta hai.
+**Why this is correct:** Trichomoniasis is a sexually transmitted protozoal infection. Treating sexual partners as indicated and providing prevention counseling help avoid reinfection and continuing transmission.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Extraintestinal infection hai.
-- **C.** Intestinal infection hai.
-- **D.** Mosquito-associated infection hai.
+- **A.** Amoebic liver abscess develops from invasive intestinal amebiasis rather than requiring routine sexual partner treatment.
+- **C.** Giardiasis is usually transmitted by ingestion of contaminated cysts.
+- **D.** Malaria is typically mosquito-borne.
 
 </details>
 
@@ -772,17 +772,17 @@
 - **C.** Replicating trophozoite
 - **D.** Infective trophozoite
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Cyst**
 
-**Kyun sahi hai:** Trichomonas established cyst stage nahi banata.
+**Why this is correct:** Trichomonas vaginalis commonly exists as a motile trophozoite and does not form a true cyst stage in its usual life cycle. This distinguishes it from several intestinal protozoa that produce resistant cysts.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Motile form present hai.
-- **C.** Replication hoti hai.
-- **D.** Transmission possible hai.
+- **B.** The trophozoite is the typical organism form.
+- **C.** Trophozoites can reproduce as part of the life cycle.
+- **D.** Trophozoites can be transmitted in the genital infection cycle.
 
 </details>
 
@@ -795,17 +795,17 @@
 - **C.** Only use mosquito nets
 - **D.** Cook meat thoroughly and use precautions with soil and cat litter
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Cook meat thoroughly and use precautions with soil and cat litter**
 
-**Kyun sahi hai:** Toxoplasma undercooked meat or environmental oocysts se acquired ho sakta hai.
+**Why this is correct:** Toxoplasma can be acquired from infected undercooked meat or through contact with contaminated soil or cat feces. Safe cooking, handwashing and appropriate precautions around soil and litter reduce exposure during pregnancy.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Casual contact primary route nahi hai.
-- **B.** Exposure increase ho sakta hai.
-- **C.** Main route address nahi hota.
+- **A.** Avoiding all healthy people does not target the usual transmission pathways.
+- **B.** Raw or undercooked infected meat can increase exposure.
+- **C.** Mosquito nets do not prevent the principal routes of toxoplasmosis.
 
 </details>
 
@@ -818,17 +818,17 @@
 - **C.** Cerebral toxoplasmosis
 - **D.** Giardiasis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Cerebral toxoplasmosis**
 
-**Kyun sahi hai:** Latent Toxoplasma reactivation severe immunosuppression mein CNS disease cause kar sakti hai. Urgent assessment needed hai.
+**Why this is correct:** Advanced HIV can allow latent Toxoplasma infection to reactivate in the brain. Seizures and multiple enhancing brain lesions raise concern for cerebral toxoplasmosis among other diagnoses and require urgent neurological evaluation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Urogenital infection hai.
-- **B.** Multiple differentials hain.
-- **D.** Intestinal disease hai.
+- **A.** Trichomoniasis primarily causes a genital infection rather than typical brain lesions.
+- **B.** Malaria cannot be assumed to explain these imaging findings.
+- **D.** Giardia causes intestinal infection rather than cerebral lesions.
 
 </details>
 
@@ -841,17 +841,17 @@
 - **C.** Primary syphilis
 - **D.** Giardiasis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Visceral leishmaniasis**
 
-**Kyun sahi hai:** Leishmania macrophages infect karke spleen, liver and marrow affect kar sakti hai.
+**Why this is correct:** Visceral leishmaniasis, also known as kala-azar, affects internal organs including the spleen and bone marrow. Prolonged fever, splenomegaly and reduced blood cell counts in an endemic area are important diagnostic clues.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Skin disease hai.
-- **C.** Chancre typical hai.
-- **D.** Malabsorption typical hai.
+- **B.** Tinea corporis is a superficial fungal skin infection.
+- **C.** Primary syphilis typically presents with a chancre.
+- **D.** Giardia produces intestinal symptoms rather than the characteristic splenomegaly and pancytopenia.
 
 </details>
 
@@ -864,17 +864,17 @@
 - **C.** Freshwater snail alone
 - **D.** Female phlebotomine sandfly
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Female phlebotomine sandfly**
 
-**Kyun sahi hai:** Sandfly infective parasite forms transmit kar sakti hai.
+**Why this is correct:** Leishmaniasis is transmitted through the bites of infected female phlebotomine sandflies. Vector control and individual protection against bites help reduce exposure in endemic areas.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Malaria vector hai.
-- **B.** Epidemic typhus vector hai.
-- **C.** Schistosoma host hai.
+- **A.** Anopheles mosquitoes are the typical malaria vectors.
+- **B.** Body lice are associated with diseases such as epidemic typhus.
+- **C.** Freshwater snails serve as intermediate hosts for some parasites, rather than the vector of leishmaniasis.
 
 </details>
 
@@ -887,17 +887,17 @@
 - **C.** Amastigote
 - **D.** Malaria gametocyte
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Amastigote**
 
-**Kyun sahi hai:** Intracellular amastigotes classical tissue diagnostic clue hain.
+**Why this is correct:** Leishmania parasites occur as amastigotes within host macrophages during human visceral infection. The amastigote is the intracellular form sought in appropriate tissue specimens by trained laboratory staff.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Intestinal infective form hai.
-- **B.** Helminth stage hai.
-- **D.** Blood-stage parasite hai.
+- **A.** Giardia cysts are environmental forms of an intestinal protozoan rather than Leishmania inside macrophages.
+- **B.** Taenia eggs belong to tapeworms.
+- **D.** Malaria gametocytes are blood stages of Plasmodium, not the macrophage-associated Leishmania form.
 
 </details>
 
@@ -910,17 +910,17 @@
 - **C.** Giardiasis
 - **D.** Trichomoniasis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Naegleria fowleri infection**
 
-**Kyun sahi hai:** Naegleria nasal route se CNS invade kar sakti hai. Rapid deterioration emergency hai.
+**Why this is correct:** Naegleria fowleri can cause a rare but severe brain infection called primary amoebic meningoencephalitis when contaminated freshwater enters the nose. Rapid neurological deterioration after this exposure requires emergency assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sandfly-associated disease hai.
-- **C.** Ingestion-associated intestinal infection hai.
-- **D.** Genital disease hai.
+- **A.** Visceral leishmaniasis typically causes prolonged systemic illness rather than acute meningoencephalitis after water enters the nose.
+- **C.** Giardiasis causes intestinal infection after ingestion rather than this brain infection.
+- **D.** Trichomoniasis causes genital infection rather than freshwater-associated meningoencephalitis.
 
 </details>
 

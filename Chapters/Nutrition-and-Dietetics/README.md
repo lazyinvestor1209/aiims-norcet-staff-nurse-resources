@@ -11,6 +11,7 @@ Study expansion in progress; four original starter questions remain included in 
 - **Chapter-only mocks** — [Mock plan](Mock-Tests/Nutrition-and-Dietetics-Mock-Test-Plan.md)
   - [Mock 01 — 120 original questions, 48 Easy / 48 Medium / 24 Difficult](Mock-Tests/Nutrition-and-Dietetics-Mock-01-120-Questions.md)
   - [Mock 02 — 120 original questions, 48 Easy / 48 Medium / 24 Difficult](Mock-Tests/Nutrition-and-Dietetics-Mock-Test-02-120-Original-MCQs.md)
+  - [Mock 03 — 120 original questions, 48 Easy / 48 Medium / 24 Difficult](Mock-Tests/Nutrition-and-Dietetics-Mock-Test-03-120-Original-MCQs.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Nutrition-and-Dietetics-Past-Paper-Research-Register.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)

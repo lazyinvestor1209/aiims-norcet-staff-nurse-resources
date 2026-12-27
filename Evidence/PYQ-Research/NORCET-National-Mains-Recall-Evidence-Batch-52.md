@@ -1,0 +1,14 @@
+# National NORCET Mains recall-linked practice — Batch 52 evidence register
+
+Four original nursing applications, reported topic only, no official key authenticated. Third-party 2024 reported question-list topic positions (not official, no link published).
+
+- 1. Mirvetuximab ocular monitoring: reported Q141 (Epithelial ovarian cancer); [official reference](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761310s014lbl.pdf); [bank](../../Chapters/Oncology-and-Palliative-Care/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2024-Recall-Linked-Practice-Batch-52.md). Original new clinical objective, not recalled question.
+- 2. TACO prophylactic diuretic evidence: reported Q52 (Transfusion-associated circulatory overload); [official reference](https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab15-02.pdf); [bank](../../Chapters/Hematology-and-Blood-Disorders/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2024-Recall-Linked-Practice-Batch-52.md). Original new clinical objective, not recalled question.
+- 3. Adult defibrillation electrode diameter: reported Q54 (Ventricular fibrillation defibrillation); [official reference](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/); [bank](../../Chapters/Emergency-and-Critical-Care-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2024-Recall-Linked-Practice-Batch-52.md). Original new clinical objective, not recalled question.
+- 4. Rabies occupational risk category 1 antibody monitoring: reported Q47 (Rabies vaccination); [official reference](https://www.cdc.gov/mmwr/volumes/71/wr/pdfs/mm7118a2-h.pdf); [bank](../../Chapters/Community-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2024-Recall-Linked-Practice-Batch-52.md). Original new clinical objective, not recalled question.
+
+## Coaching research
+Searched Nursing Wallah PW, Utkarsh Nursing Classes, NPrep, Adda247 and Vijay Education for NORCET 7 Mains analyses. Public indexed PW analysis, Utkarsh results discussion, NPrep analysis, and Adda247 previous paper analysis established title/provider but not actual coverage of this batch's objectives. Vijay exact relevant watch link not verified. No playback or timestamps asserted. Clinical evidence is independently sourced from official authority.
+
+## Deduplication
+Current main 41,907 raw rows screened, including evidence. ELAHERE eye schedule distinct from existing ovarian screening/genetic questions; TACO prophylactic diuretic evidence distinct from treatment and rate-reduction prevention; AHA electrode diameter distinct from pad placement and skin contact; ACIP occupational titer interval distinct from PEP and general indications for pre-exposure vaccine. Mains006 confirms no scope overlap. B50 and B51 unrelated.

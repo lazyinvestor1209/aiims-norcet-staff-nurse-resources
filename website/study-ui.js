@@ -279,7 +279,7 @@ function pyqSourceItems(record,md){
  // scoreable by the existing parser. Keep readable cards and never assign a new key.
  // Also fall back safely to read-only if the deployed inventory and source disagree.
  if(!verified||bank.items.length<record.slots){
-  const original=node('div');renderQuiz(original,md,record.path);decoratePyq(original,record.path);
+  const original=node('div');renderQuiz(original,compactRawQuestionMetadata(md),record.path);decoratePyq(original,record.path);
   const legacy=[...original.querySelectorAll('.pyq-card')];
   for(const card of legacy){
    const heading=card.querySelector('h2,h3,h4,h5,h6'),answer=card.querySelector('.pyq-explanation');
@@ -298,7 +298,7 @@ function pyqSourceItems(record,md){
   // behind an inline disclosure and retain all source links.
   const expected=Math.max(0,record.slots-(verified?bank.items.length:0)),readable=result.filter(x=>x.mode==='source').length;
   if(readable<expected||!verified&&record.scoreable>0){
-   const holder=node('div');renderQuiz(holder,md,record.path);
+   const holder=node('div');renderQuiz(holder,compactRawQuestionMetadata(md),record.path);
    for(const answer of holder.querySelectorAll('details'))answer.open=false;
    result.push({key:sourceKey+'::original',record,display:pyqPresentationMeta(record,meta,''),mode:'original',card:holder,search:meta.title,remaining:Math.max(0,expected-readable)});
   }

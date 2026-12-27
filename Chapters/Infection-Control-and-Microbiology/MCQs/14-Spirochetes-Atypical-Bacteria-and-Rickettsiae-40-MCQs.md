@@ -13,17 +13,17 @@
 - **C.** Periplasmic flagella
 - **D.** External cilia identical to human cilia
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Periplasmic flagella**
 
-**Kyun sahi hai:** Periplasmic flagella cell body rotate aur bend karne mein help karte hain.
+**Why this is correct:** Spirochetes have flagella located between their inner and outer layers. Rotation of these internal flagella moves the spiral-shaped cell in a corkscrew pattern, helping it travel through viscous environments.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Survival structures hain, motility mechanism nahi.
-- **B.** Adherence roles ho sakte hain but characteristic motility axial flagella se hai.
-- **D.** Spirochetes bacterial flagellar structures use karte hain.
+- **A.** Endospores support survival rather than movement.
+- **B.** Pili mainly help attachment or other processes and do not account for this distinctive motion.
+- **D.** Human cilia are different structures from bacterial periplasmic flagella.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Tetanus
 - **D.** Cholera
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Primary syphilis**
 
-**Kyun sahi hai:** Primary syphilis painless chancre de sakti hai. Clinical and laboratory evaluation required hai.
+**Why this is correct:** A painless chancre at the site of infection, together with enlarged nearby lymph nodes, is a classic feature of primary syphilis. Examination and appropriate testing are needed to distinguish it from other ulcer causes.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Genital chancre classical pulmonary finding nahi hai.
-- **C.** Muscle rigidity cause karta hai.
-- **D.** Watery diarrhea cause karta hai.
+- **A.** Pulmonary TB mainly affects the lungs and is not the classic cause of this genital lesion.
+- **C.** Tetanus causes muscular rigidity and spasms rather than a chancre.
+- **D.** Cholera primarily produces watery diarrhea.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Primary syphilis only
 - **D.** Congenital syphilis necessarily
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Secondary syphilis**
 
-**Kyun sahi hai:** Secondary syphilis systemic dissemination se rash and other findings de sakti hai. Confirm testing needed hai.
+**Why this is correct:** When syphilis bacteria spread through the body after the initial infection, a widespread rash may develop, including the palms and soles. This pattern suggests secondary syphilis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Latent stage mein clinical manifestations absent hoti hain.
-- **C.** Primary lesion earlier phase mein typical hai.
-- **D.** Acquired history possible hai.
+- **B.** Latent syphilis is defined by positive serology without clinical manifestations.
+- **C.** Primary disease usually features the earlier chancre rather than this generalized rash.
+- **D.** Congenital syphilis specifically refers to infection acquired before birth and cannot be inferred here.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** A negative test after vaccination
 - **D.** Serologic evidence of infection without clinical manifestations
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Serologic evidence of infection without clinical manifestations**
 
-**Kyun sahi hai:** Latent stage symptoms absent hote hain. Duration and clinical history staging guide karte hain.
+**Why this is correct:** Latent syphilis is a stage in which infection is demonstrated through serologic evidence but there are no current clinical signs or symptoms. Stage assessment remains important for treatment selection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Visible symptoms latent definition se inconsistent hain.
-- **B.** Latent status alone neurosyphilis prove nahi karta.
-- **C.** Syphilis routine vaccine available nahi hai.
+- **A.** An active chancre is a clinical sign rather than a feature required in latency.
+- **B.** Neurological disease is not present in every latent infection.
+- **C.** Syphilis vaccination is not the basis of this definition.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** TP-PA
 - **D.** FTA-ABS
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. RPR**
 
-**Kyun sahi hai:** RPR reagin antibodies detect karta hai. Quantitative titer treatment follow-up mein useful ho sakta hai.
+**Why this is correct:** Rapid plasma reagin, or RPR, is a nontreponemal antibody test that can be used with clinical information and treponemal tests to assess syphilis. Quantitative titers also help monitor treatment response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Specific treponemal antibody assay hai.
-- **C.** Treponemal test hai.
-- **D.** Treponemal antibody test hai.
+- **A.** Treponemal EIA detects antibodies directed against treponemal antigens.
+- **C.** TP-PA is a treponemal particle agglutination test.
+- **D.** FTA-ABS is a treponemal antibody test.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** Treponemal tests directly measure antibiotic susceptibility
 - **D.** All reactive tests are laboratory errors
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Treponemal antibodies may persist after previous treated infection**
 
-**Kyun sahi hai:** Treponemal result ko nontreponemal titer, treatment history aur symptoms ke saath interpret karo.
+**Why this is correct:** Treponemal antibodies often remain detectable even after previous successful treatment. Clinical history, previous results and a complementary test therefore help distinguish current untreated infection, previous treated infection and other situations.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Past infection possible hai.
-- **C.** Serology susceptibility test nahi hai.
-- **D.** True antibody detection possible hai.
+- **B.** A reactive result does not always mean the infection was newly acquired.
+- **C.** Antibody tests do not directly identify which antibiotics the organism is susceptible to.
+- **D.** Reactive results can be genuine and require appropriate interpretation.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** Viral capsid disruption
 - **D.** Prozone effect
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Prozone effect**
 
-**Kyun sahi hai:** Excess antibodies visible lattice formation interfere kar sakti hain. Suspicion ho toh laboratory dilution evaluate kar sakti hai.
+**Why this is correct:** In the prozone effect, an unusually high concentration of antibodies can interfere with formation of the visible reaction used in a nontreponemal test. Laboratory dilution of the sample may reveal a reaction when this effect is suspected.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Prozone antibody excess se related hai.
-- **B.** Serologic interference ka mechanism nahi hai.
-- **C.** Ye antibody reaction explain nahi karta.
+- **A.** This problem occurs from excess antibodies rather than absence of all antibodies.
+- **B.** Treponema does not need spore formation to cause this effect.
+- **C.** A bacterial serologic test is not explained by disruption of a viral capsid.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** A fourfold change using comparable testing
 - **D.** Any color change in urine
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. A fourfold change using comparable testing**
 
-**Kyun sahi hai:** Fourfold titer change two dilution steps hota hai. Clinical context aur stage ke according interpretation karo.
+**Why this is correct:** A fourfold titer change means a difference of two dilution steps, such as 1:32 to 1:8. Comparing the same type of test over time can help assess significant changes alongside clinical history.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Comparison unreliable ho sakta hai.
-- **B.** Antibodies persist kar sakti hain.
-- **D.** Serologic response measure nahi hota.
+- **A.** Unrelated tests without a baseline cannot provide a valid titer comparison.
+- **B.** Treponemal positivity commonly persists and alone does not show treatment response.
+- **D.** Urine colour does not measure syphilis antibody titers.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Use maternal vaccination as sole treatment
 - **D.** Ignore because mother has no symptoms
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Prompt stage-appropriate treatment referral to prevent fetal infection**
 
-**Kyun sahi hai:** Transplacental transmission possible hai. Penicillin-based treatment clinician and guideline ke according essential hai.
+**Why this is correct:** Syphilis can pass from a pregnant patient to the fetus, even if the mother feels well. Prompt referral for stage-appropriate treatment and obstetric follow-up helps reduce the risk of congenital infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Congenital infection prevention delay hogi.
-- **C.** Syphilis vaccine routine available nahi hai.
-- **D.** Asymptomatic infection bhi fetal risk de sakti hai.
+- **B.** Waiting until birth misses an opportunity to prevent fetal infection.
+- **C.** There is no maternal syphilis vaccine that replaces appropriate treatment.
+- **D.** Absence of symptoms does not mean there is no risk to the fetus.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** Tetanus toxin release
 - **D.** Jarisch–Herxheimer reaction
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Jarisch–Herxheimer reaction**
 
-**Kyun sahi hai:** Treatment-associated inflammatory response occur kar sakta hai. Allergy signs aur severe symptoms separately evaluate karo.
+**Why this is correct:** The Jarisch–Herxheimer reaction is an acute inflammatory response that can cause fever and muscle aches after treatment starts for syphilis. Assess the patient for severity and distinguish it from an allergic reaction rather than assuming every symptom has the same cause.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fever alone allergy prove nahi karta.
-- **B.** Symptoms cure establish nahi karte.
-- **C.** Different disease mechanism hai.
+- **A.** These symptoms alone do not prove a serious penicillin allergy.
+- **B.** An inflammatory reaction does not establish microbiological cure.
+- **C.** Tetanus toxin is unrelated to this syphilis treatment response.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Urgent ophthalmic and specialist assessment
 - **D.** Wait for routine serology in six months
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Urgent ophthalmic and specialist assessment**
 
-**Kyun sahi hai:** Ocular involvement any stage mein possible hai. Prompt assessment vision protect karne ke liye important hai.
+**Why this is correct:** Syphilis can involve the eye and may damage vision at different stages of infection. New visual symptoms warrant urgent specialist examination so sight-threatening disease is assessed promptly.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ocular syphilis possible hai.
-- **B.** Clinician-directed evaluation needed hai.
-- **D.** Vision-threatening disease delay ho sakti hai.
+- **A.** Visual symptoms may be directly related to syphilis.
+- **B.** Stopping all therapy without specialist review can allow serious disease to progress.
+- **D.** Waiting six months could delay treatment of a sight-threatening complication.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Primary syphilis
 - **D.** Uncomplicated pertussis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Leptospirosis**
 
-**Kyun sahi hai:** Leptospira infected animal urine-contaminated water se exposure de sakti hai. Fever and calf myalgia common clues hain.
+**Why this is correct:** Leptospirosis can follow exposure to water contaminated with infected animal urine. Fever, severe muscle pain including the calves, and redness of the conjunctiva without typical pus formation are clues that warrant medical assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Rigidity classical pattern hai.
-- **C.** Exposure and systemic pattern less consistent hai.
-- **D.** Paroxysmal cough typical clue hai.
+- **A.** Tetanus causes rigidity and spasms rather than this febrile exposure pattern.
+- **C.** Primary syphilis classically presents with a chancre.
+- **D.** Pertussis is associated with prolonged coughing rather than calf pain after floodwater exposure.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Through intact hair shafts exclusively
 - **D.** Through broken skin or mucous membranes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Through broken skin or mucous membranes**
 
-**Kyun sahi hai:** Contaminated water contact with skin breaks or mucosa infection risk badha sakta hai.
+**Why this is correct:** Leptospira bacteria can enter when contaminated water contacts broken skin or mucous membranes, including the eyes, nose and mouth. Protective footwear and avoidance of contaminated water reduce exposure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vector necessary nahi hai.
-- **B.** Water contact important route hai.
-- **C.** Recognized route nahi hai.
+- **A.** Mosquito bites are not the exclusive or usual route of this infection.
+- **B.** Cooked food is not the defining route after floodwater exposure.
+- **C.** Intact hair shafts are not the exclusive entry route.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Jaundice and renal dysfunction with possible hemorrhage
 - **D.** Isolated genital chancre
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Jaundice and renal dysfunction with possible hemorrhage**
 
-**Kyun sahi hai:** Severe leptospirosis liver and kidney involvement plus bleeding complications de sakti hai. Urgent assessment needed hai.
+**Why this is correct:** Weil syndrome is a severe form of leptospirosis involving jaundice and kidney dysfunction, sometimes with significant bleeding. It requires urgent assessment and close organ function monitoring.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Botulism pattern hai.
-- **B.** Severe multisystem syndrome nahi hai.
-- **D.** Primary syphilis clue hai.
+- **A.** Descending flaccid paralysis is characteristically associated with botulism.
+- **B.** A simple dry cough does not define this severe multiorgan syndrome.
+- **D.** A genital chancre is a clue to primary syphilis, not Weil syndrome.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** Wait for repeat serology
 - **D.** Encourage unmonitored exertion
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Urgent respiratory support assessment for pulmonary hemorrhage**
 
-**Kyun sahi hai:** Severe pulmonary hemorrhage life-threatening ho sakti hai. ABC and escalation priority hain.
+**Why this is correct:** Coughing up blood and falling oxygen levels in leptospirosis may indicate bleeding into the lungs. Urgent respiratory assessment and escalation for appropriate support are needed because the condition can deteriorate rapidly.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Serious pulmonary complication miss ho sakti hai.
-- **C.** Emergency care delay ho sakti hai.
-- **D.** Respiratory distress worsen ho sakta hai.
+- **A.** A simple sore throat does not account for this severe respiratory presentation.
+- **C.** Waiting for repeat antibody testing delays management of a potentially life-threatening complication.
+- **D.** Unmonitored exercise can increase risk during respiratory compromise.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** PCR detects only vaccine response
 - **D.** Urine is the only useful specimen at any stage
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Organism detection and antibody yield vary during illness**
 
-**Kyun sahi hai:** Early molecular testing and later serology context-dependent useful ho sakti hain. Lab protocol follow karo.
+**Why this is correct:** During early leptospirosis, organism DNA may be detectable before antibodies rise sufficiently. As illness progresses, the type of useful specimen and the relative value of molecular and antibody tests can change, so timing guides test selection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Timing affect kar sakti hai.
-- **C.** PCR genetic material detect karta hai.
-- **D.** Blood and other samples may be indicated.
+- **B.** Sensitivity varies with the stage of infection.
+- **C.** PCR detects genetic material rather than only a vaccine response.
+- **D.** Blood, serum or other specimens may be useful depending on illness timing and presentation.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** Protective footwear and avoiding contact with potentially contaminated water
 - **D.** Barefoot walking through floodwater
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Protective footwear and avoiding contact with potentially contaminated water**
 
-**Kyun sahi hai:** Protective clothing, wound covering and sanitation exposure reduce karte hain. High-risk illness early refer karo.
+**Why this is correct:** Animal urine can contaminate floodwater and wet soil, exposing people who work outdoors. Boots, appropriate protective equipment and avoiding contaminated water where possible help prevent entry of bacteria through exposed skin or mucosa.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Contamination risk badh sakti hai.
-- **B.** Primary animal urine exposure address nahi hota.
-- **D.** Exposure increase ho sakta hai.
+- **A.** Shared unwashed equipment may increase the risk of contamination.
+- **B.** Mosquito nets alone do not prevent direct exposure to contaminated water.
+- **D.** Walking barefoot increases contact between skin and potentially contaminated water.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** Chlamydia species
 - **D.** Clostridioides species
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Borrelia species**
 
-**Kyun sahi hai:** Borrelia antigenic variation immune escape aur recurrent fever episodes contribute kar sakti hai.
+**Why this is correct:** Relapsing fever is caused by certain Borrelia species transmitted by relevant vectors, such as ticks or lice depending on species. Repeated changes in bacterial surface antigens can contribute to recurring fever episodes.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Atypical respiratory disease se associated hain.
-- **C.** Different intracellular pathogens hain.
-- **D.** Colitis se associated hain.
+- **A.** Mycoplasma is better known for atypical respiratory infection.
+- **C.** Chlamydia organisms cause other infections, not this classical relapsing fever.
+- **D.** Clostridioides difficile is associated with antibiotic-related diarrhea.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** Diphtheria
 - **D.** Botulism
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Lyme disease**
 
-**Kyun sahi hai:** Lyme disease Borrelia infection se associated hai. Exposure geography and clinical assessment important hain.
+**Why this is correct:** An expanding red skin lesion after an Ixodes tick bite in an endemic area can be erythema migrans, a characteristic early sign of Lyme disease. The exposure and clinical features require appropriate evaluation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Food-water transmission se associated hai.
-- **C.** Respiratory membrane classical clue hai.
-- **D.** Neurotoxin-mediated weakness hai.
+- **B.** Enteric fever is typically associated with contaminated food or water.
+- **C.** Diphtheria is known for respiratory or skin infection unrelated to this tick-associated lesion.
+- **D.** Botulism causes neuromuscular weakness rather than the classic expanding rash.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** It never contains ribosomes
 - **D.** It lacks a peptidoglycan cell wall
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. It lacks a peptidoglycan cell wall**
 
-**Kyun sahi hai:** Beta-lactams wall synthesis target karte hain. Mycoplasma mein ye target absent hai.
+**Why this is correct:** Beta-lactam antibiotics target bacterial peptidoglycan cell-wall synthesis. Mycoplasma lacks this cell wall, so these drugs do not have their usual target in the organism.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mycoplasma bacterium hai.
-- **B.** Ye biological structure nahi hai.
-- **C.** Protein synthesis machinery present hai.
+- **A.** Mycoplasma is a bacterium despite lacking a cell wall.
+- **B.** It does not have a capsule made of penicillin.
+- **C.** It has ribosomes needed for protein synthesis.
 
 </details>
 
@@ -473,17 +473,17 @@
 - **C.** Thick peptidoglycan layer
 - **D.** Mycolic acid outer wall
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Sterols**
 
-**Kyun sahi hai:** Membrane sterols wall-less organism ki membrane stability support karte hain.
+**Why this is correct:** Sterols help strengthen and stabilize the cell membrane of Mycoplasma, which lacks a rigid peptidoglycan wall. This membrane stability is important for survival despite the absent cell wall.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mycoplasma spore-former nahi hai.
-- **C.** Cell wall absent hai.
-- **D.** Mycobacterial feature hai.
+- **A.** Mycoplasma does not rely on bacterial endospore coats.
+- **C.** A thick peptidoglycan layer is absent.
+- **D.** A mycolic acid-rich outer wall is a characteristic feature of mycobacteria.
 
 </details>
 
@@ -496,17 +496,17 @@
 - **C.** S. Typhi
 - **D.** Leptospira exclusively
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Mycoplasma pneumoniae**
 
-**Kyun sahi hai:** Mycoplasma respiratory infection mein persistent cough ho sakta hai. Clinical severity and diagnostic assessment matter karte hain.
+**Why this is correct:** Mycoplasma pneumoniae commonly spreads in close-contact settings and may cause prolonged cough or atypical pneumonia, particularly in school-age children and young adults. Other respiratory causes should still be considered.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Tetanus cause karta hai.
-- **C.** Enteric fever cause karta hai.
-- **D.** Pneumonia possible hai but common school-age atypical differential Mycoplasma hai.
+- **B.** Clostridium tetani causes tetanus.
+- **C.** Salmonella Typhi is associated with enteric fever.
+- **D.** Leptospirosis is not the exclusive cause of atypical pneumonia.
 
 </details>
 
@@ -519,17 +519,17 @@
 - **C.** Tetanus spasms
 - **D.** Cold agglutinin-associated hemolytic anemia
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Cold agglutinin-associated hemolytic anemia**
 
-**Kyun sahi hai:** Immune-mediated cold-reactive antibodies red-cell hemolysis contribute kar sakti hain. Pallor and fatigue evaluate karo.
+**Why this is correct:** Some patients with Mycoplasma pneumoniae develop cold-reacting antibodies that affect red blood cells. This may lead to hemolysis and anemia, an important possible complication outside the lungs.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Proteus association classical hai.
-- **B.** Syphilis clue hai.
-- **C.** Different toxin disease hai.
+- **A.** Urease-producing urinary organisms are associated with struvite stones rather than this complication.
+- **B.** A painless chancre is a feature of syphilis.
+- **C.** Tetanus spasms result from a distinct infection and toxin mechanism.
 
 </details>
 
@@ -542,17 +542,17 @@
 - **C.** Culture is specialized and slow
 - **D.** It cannot be detected by nucleic acid testing
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Culture is specialized and slow**
 
-**Kyun sahi hai:** NAAT timely detection support kar sakti hai. Results clinical context mein interpret karo.
+**Why this is correct:** Mycoplasma requires specialized culture media and conditions, and growth may take time. Molecular tests can detect organism genetic material more rapidly when appropriate for the clinical setting.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Growth takes time.
-- **B.** Culture viable organism assess karta hai.
-- **D.** NAAT useful hai.
+- **A.** Bacterial culture generally requires incubation rather than providing instant results.
+- **B.** Culture detects viable organisms when successful, not simply earlier immunity.
+- **D.** Mycoplasma can be detected using appropriate nucleic acid tests.
 
 </details>
 
@@ -565,17 +565,17 @@
 - **C.** Endospore
 - **D.** Bacteriophage
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Elementary body**
 
-**Kyun sahi hai:** Elementary body host cell entry karta hai. Intracellular reticulate body replication support karta hai.
+**Why this is correct:** The elementary body is the infectious form adapted to survive briefly outside host cells and enter new cells. Inside a cell, it changes into the replicating reticulate body.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Main intracellular replicative form hai.
-- **C.** Chlamydia endospore cycle nahi rakhti.
-- **D.** Bacterial virus hai.
+- **B.** The reticulate body mainly multiplies inside host cells.
+- **C.** Chlamydia does not use bacterial endospores for this developmental cycle.
+- **D.** A bacteriophage is a virus that infects bacteria.
 
 </details>
 
@@ -588,17 +588,17 @@
 - **C.** Conidium
 - **D.** Reticulate body
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Reticulate body**
 
-**Kyun sahi hai:** Reticulate body intracellular inclusion mein divide karta hai. Ye infectious elementary bodies mein convert ho sakta hai.
+**Why this is correct:** Inside the host cell, the elementary body changes into a reticulate body. Reticulate bodies multiply within the cell and later form infectious elementary bodies that can spread to new cells.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Primarily infectious form hai.
-- **B.** Parasitic life-cycle stage hai.
-- **C.** Fungal structure hai.
+- **A.** The elementary body mainly transmits infection rather than multiplying intracellularly in this form.
+- **B.** A merozoite is a developmental stage of certain parasites.
+- **C.** A conidium is a fungal spore.
 
 </details>
 
@@ -611,17 +611,17 @@
 - **C.** Appropriate treatment, partner management and reinfection prevention
 - **D.** No treatment because symptoms absent
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Appropriate treatment, partner management and reinfection prevention**
 
-**Kyun sahi hai:** Silent infection bhi reproductive tract complications de sakti hai. Nonjudgmental partner care important hai.
+**Why this is correct:** Chlamydia can cause complications and spread even when a patient has no symptoms. Appropriate treatment, confidential partner management and reinfection prevention reduce these risks.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Routine chlamydia vaccine available nahi hai.
-- **B.** Reinfection and onward spread risk badhta hai.
-- **D.** Asymptomatic infection complications cause kar sakti hai.
+- **A.** Vaccination is not a substitute for treatment of existing Chlamydia infection.
+- **B.** Partner counselling helps prevent reinfection and further spread.
+- **D.** An asymptomatic infection can still require treatment.
 
 </details>
 
@@ -634,17 +634,17 @@
 - **C.** Borrelia burgdorferi
 - **D.** Coxiella burnetii
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Chlamydia trachomatis**
 
-**Kyun sahi hai:** Perinatal chlamydial transmission neonatal conjunctivitis ya pneumonia cause kar sakti hai. Urgent assessment and organism-specific therapy chahiye.
+**Why this is correct:** Chlamydia trachomatis can pass to a newborn during birth if maternal genital infection is present. Conjunctivitis in this context warrants prompt assessment and organism-specific treatment as indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Scrub typhus cause karta hai.
-- **C.** Tick-associated infection hai.
-- **D.** Q fever cause karta hai.
+- **A.** Orientia is associated with scrub typhus.
+- **C.** Borrelia burgdorferi causes Lyme disease.
+- **D.** Coxiella burnetii causes Q fever.
 
 </details>
 
@@ -657,17 +657,17 @@
 - **C.** Struvite stone formation
 - **D.** Trachomatous scarring and blindness
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Trachomatous scarring and blindness**
 
-**Kyun sahi hai:** Repeated conjunctival inflammation eyelid scarring aur corneal injury cause kar sakti hai. Community prevention important hai.
+**Why this is correct:** Repeated trachoma infections cause chronic conjunctival inflammation and scarring. Scarring can turn eyelashes inward and damage the cornea over time, leading to preventable visual impairment or blindness.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Different disease hai.
-- **B.** Classical outcome nahi hai.
-- **C.** Urinary urease mechanism hai.
+- **A.** Tetanus affects neuromuscular function rather than producing this eye complication.
+- **B.** Pulmonary embolism is not an inevitable consequence of trachoma.
+- **C.** Struvite stones result from certain urinary infections, not trachoma.
 
 </details>
 
@@ -680,17 +680,17 @@
 - **C.** Facial cleanliness
 - **D.** Fungal culture
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Facial cleanliness**
 
-**Kyun sahi hai:** SAFE includes surgery, antibiotics, facial cleanliness and environmental improvement. Clean faces transmission reduce karne mein help karte hain.
+**Why this is correct:** The WHO SAFE strategy combines surgery, antibiotics, facial cleanliness and environmental improvement to reduce trachoma. Facial cleaning helps limit infectious eye and nasal discharge that can spread between people.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Trachoma prevention strategy nahi hai.
-- **B.** F facial cleanliness represent karta hai.
-- **D.** SAFE prevention element nahi hai.
+- **A.** Fluid restriction is not part of the SAFE acronym.
+- **B.** Fever monitoring alone does not control trachoma transmission.
+- **D.** Fungal culture is unrelated to this bacterial disease control strategy.
 
 </details>
 
@@ -703,17 +703,17 @@
 - **C.** C. tetani
 - **D.** S. saprophyticus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Chlamydia psittaci**
 
-**Kyun sahi hai:** Infected bird secretions or dried material exposure psittacosis risk de sakta hai. Clinician ko exposure history communicate karo.
+**Why this is correct:** Chlamydia psittaci can spread to humans when dust containing material from infected birds is inhaled. Fever or atypical pneumonia after cleaning bird cages is a recognizable exposure pattern for psittacosis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Enteric pathogen hai.
-- **C.** Wound-associated tetanus hai.
-- **D.** UTI pathogen hai.
+- **A.** Shigella sonnei mainly causes gastrointestinal infection.
+- **C.** Clostridium tetani causes tetanus.
+- **D.** Staphylococcus saprophyticus commonly causes urinary infection.
 
 </details>
 
@@ -726,17 +726,17 @@
 - **C.** Housefly alone
 - **D.** Sandfly
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Larval trombiculid mite or chigger**
 
-**Kyun sahi hai:** Infected chigger bites Orientia transmit kar sakti hain. Eschar absent bhi ho sakta hai.
+**Why this is correct:** Scrub typhus is transmitted by the larval stage of certain trombiculid mites, also called chiggers, in areas with vegetation. The bite may leave an eschar, which is a dark crust at the skin lesion.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Malaria vector hai.
-- **C.** Scrub typhus vector nahi hai.
-- **D.** Leishmaniasis se associated hai.
+- **B.** Anopheles mosquitoes are important vectors of malaria.
+- **C.** Houseflies are not the classic vector of scrub typhus.
+- **D.** Sandflies transmit other infections such as leishmaniasis.
 
 </details>
 
@@ -749,17 +749,17 @@
 - **C.** Scrub typhus remains possible
 - **D.** Disease is excluded
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Scrub typhus remains possible**
 
-**Kyun sahi hai:** Exposure history, systemic findings and appropriate tests integrate karo. Eschar absence diagnosis exclude nahi karti.
+**Why this is correct:** An eschar is a useful clue but may be absent or hidden at a less visible bite site. Scrub typhus remains possible when clinical illness and exposure history fit even if no eschar is found.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Typical requirement nahi hai.
-- **B.** Multiple febrile illness causes hain.
-- **D.** Eschar every patient mein present nahi hota.
+- **A.** Genital ulcers are not a required feature of scrub typhus.
+- **B.** Other bacterial and nonbacterial diagnoses still need consideration.
+- **D.** Absence of eschar does not rule out scrub typhus.
 
 </details>
 
@@ -772,17 +772,17 @@
 - **C.** Wait for rash to appear
 - **D.** Only topical eschar treatment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Urgent sepsis and multiorgan dysfunction assessment**
 
-**Kyun sahi hai:** Untreated severe scrub typhus multisystem complications cause kar sakti hai. Prompt treatment and supportive care necessary hain.
+**Why this is correct:** Breathing difficulty, confusion and reduced urine output suggest serious dysfunction affecting several organs. Severe scrub typhus can cause such complications, so urgent sepsis assessment and supportive care are necessary.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Organ dysfunction warning signs hain.
-- **C.** Severe illness delay ho sakti hai.
-- **D.** Systemic infection treat nahi hoti.
+- **A.** Routine discharge is unsafe in the presence of organ dysfunction.
+- **C.** Waiting for a rash could delay essential treatment.
+- **D.** Local skin treatment does not address systemic infection and organ dysfunction.
 
 </details>
 
@@ -795,17 +795,17 @@
 - **C.** Antibody tests detect only liver enzymes
 - **D.** All PCR tests are antibody assays
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Antibody responses may not yet be detectable**
 
-**Kyun sahi hai:** Timing, assay performance and epidemiology matter karte hain. Molecular testing or paired serology as indicated useful ho sakti hai.
+**Why this is correct:** Antibodies may not reach detectable levels in the first days of scrub typhus. Interpret early serology alongside clinical findings and arrange appropriate further testing or treatment assessment rather than using one negative result to rule it out.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Immune response develop hone mein time lagta hai.
-- **C.** Serology immune response assess karti hai.
-- **D.** PCR genetic material detect karta hai.
+- **B.** Antibodies do not always become positive before illness.
+- **C.** Antibody tests assess immune response, not simply liver enzymes.
+- **D.** PCR detects genetic material and is not an antibody assay.
 
 </details>
 
@@ -818,17 +818,17 @@
 - **C.** Sandfly
 - **D.** Body louse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Body louse**
 
-**Kyun sahi hai:** Body lice transmission crowding and poor access to hygiene ke context mein important ho sakti hai.
+**Why this is correct:** Epidemic typhus is classically spread through infected body lice, particularly where conditions favour infestation. Rickettsia prowazekii is the associated organism.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Scrub typhus vector hai.
-- **B.** Malaria vector hai.
-- **C.** Leishmaniasis vector hai.
+- **A.** Chiggers transmit scrub typhus.
+- **B.** Anopheles mosquitoes are malaria vectors.
+- **C.** Sandflies are associated with diseases such as leishmaniasis.
 
 </details>
 
@@ -841,17 +841,17 @@
 - **C.** Body louse only
 - **D.** Trombiculid mite only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Flea**
 
-**Kyun sahi hai:** Rickettsia typhi flea-associated transmission se related hai. Rodent and flea control prevention support karte hain.
+**Why this is correct:** Murine typhus, also called flea-borne typhus, is spread by infected fleas and their contaminated material. Avoiding exposure to fleas helps reduce transmission.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dengue se associated hai.
-- **C.** Epidemic typhus classical vector hai.
-- **D.** Scrub typhus vector hai.
+- **A.** Aedes mosquitoes spread diseases such as dengue rather than typical murine typhus.
+- **C.** Body lice are classically associated with epidemic typhus.
+- **D.** Trombiculid mites transmit scrub typhus.
 
 </details>
 
@@ -864,17 +864,17 @@
 - **C.** Use only antifungal ointment
 - **D.** Stop vital monitoring
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Do not wait for rash if clinical suspicion is significant**
 
-**Kyun sahi hai:** Rickettsial disease treatment delay harmful ho sakti hai. Clinical and epidemiologic suspicion guide prompt review.
+**Why this is correct:** A rash can be delayed or absent in some spotted fever rickettsioses. Clinical assessment and timely treatment decisions are important when exposure and symptoms suggest infection, rather than waiting for a fixed skin sign.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Early rash absent ho sakta hai.
-- **C.** Systemic bacterial infection treat nahi hoti.
-- **D.** Severe illness miss ho sakti hai.
+- **B.** A rash is not required before assessment in every case.
+- **C.** Antifungal ointment does not treat a systemic bacterial rickettsial infection.
+- **D.** Vital signs remain important for identifying complications.
 
 </details>
 
@@ -887,17 +887,17 @@
 - **C.** C. difficile
 - **D.** Coxiella burnetii
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Coxiella burnetii**
 
-**Kyun sahi hai:** Coxiella contaminated aerosols from infected animals se acquired ho sakti hai. Exposure history diagnosis support karti hai.
+**Why this is correct:** Coxiella burnetii is the organism causing Q fever. Exposure to infected animal birth products is a recognizable risk because contaminated particles can become airborne and inhaled.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Chigger-associated infection hai.
-- **B.** STI pathogen hai.
-- **C.** Antibiotic-associated colitis cause karta hai.
+- **A.** Orientia tsutsugamushi causes scrub typhus.
+- **B.** Neisseria gonorrhoeae causes gonorrhea.
+- **C.** Clostridioides difficile causes intestinal infection.
 
 </details>
 
@@ -910,17 +910,17 @@
 - **C.** Persistent focal infection such as endocarditis
 - **D.** Tetanus immunity failure
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Persistent focal infection such as endocarditis**
 
-**Kyun sahi hai:** Valve disease persistent Coxiella infection risk increase kar sakti hai. Specialist serology and clinical evaluation important hai.
+**Why this is correct:** Persistent Q fever can involve cardiac valves, especially in people with prosthetic valves or other valve disease. Unexplained ongoing fever after prior Q fever warrants specialist evaluation for endocarditis or another persistent focus.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Persistent systemic fever explain nahi hota.
-- **B.** Cholera ka mechanism bhi paralysis nahi hai.
-- **D.** Q fever complication nahi hai.
+- **A.** Dental plaque alone does not explain the relevant infection risk.
+- **B.** Cholera toxin affects the intestine and does not explain this valve complication.
+- **D.** Tetanus immunity is unrelated to persistent Q fever.
 
 </details>
 
