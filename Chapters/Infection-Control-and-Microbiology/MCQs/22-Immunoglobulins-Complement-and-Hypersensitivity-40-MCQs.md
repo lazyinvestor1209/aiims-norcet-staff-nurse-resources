@@ -13,17 +13,17 @@
 - **C.** Variable regions in the Fab arms
 - **D.** Fc region alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Variable regions in the Fab arms**
 
-**Kyun sahi hai:** Fab regions variable domains contain karte hain jo antigen recognize karte hain.
+**Why this is correct:** The Fab arms of an antibody contain variable regions that form the antigen-binding sites. Their shapes and chemical features allow recognition of specific portions of an antigen, known as epitopes.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Polymeric antibody assembly support karta hai.
-- **B.** Mucosal transport/protection mein role hai.
-- **D.** Effector interactions mein role hai.
+- **A.** The J chain helps link certain antibody molecules rather than forming their antigen-binding sites.
+- **B.** The secretory component helps protect secretory antibodies at mucosal surfaces.
+- **D.** The Fc region primarily interacts with other immune components rather than directly binding the antigen epitope.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Antigen-binding site alone
 - **D.** J chain exclusively
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Fc region**
 
-**Kyun sahi hai:** Fc effector cell interaction support karta hai. Antibody class ke according receptor binding differ karti hai.
+**Why this is correct:** The Fc region is the relatively constant part of an antibody that can communicate with immune cells through Fc receptors. This interaction helps trigger responses such as phagocytosis or antibody-dependent cellular cytotoxicity.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Structure stabilize karta hai.
-- **C.** Fab antigen recognize karta hai.
-- **D.** Polymeric assembly mein role hai.
+- **A.** Disulfide bonds help hold antibody chains together but are not themselves the main Fc receptor-binding region.
+- **C.** The antigen-binding site recognizes the antigen rather than carrying out the principal Fc receptor interaction.
+- **D.** The J chain helps connect certain antibodies and does not exclusively mediate Fc receptor binding.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** IgD
 - **D.** Secretory IgA
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. IgG**
 
-**Kyun sahi hai:** IgG serum and extracellular fluids mein major immunoglobulin hai.
+**Why this is correct:** IgG is generally the most abundant antibody class in adult blood serum. It participates in several protective responses including neutralization, opsonization and, for suitable subclasses, complement activation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Serum level generally low hai.
-- **C.** Mostly B-cell receptor role hai.
-- **D.** Mucosal secretions mein prominent hai.
+- **B.** IgE occurs at much lower concentrations in serum and contributes to allergic and anti-parasite responses.
+- **C.** IgD is mainly found on the surface of mature naive B cells.
+- **D.** Secretory IgA is especially important at mucosal surfaces rather than being the predominant serum immunoglobulin.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** C5a receptor
 - **D.** Neonatal Fc receptor (FcRn)
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Neonatal Fc receptor (FcRn)**
 
-**Kyun sahi hai:** FcRn IgG transport and recycling support karta hai. Maternal IgG fetal passive protection provide kar sakti hai.
+**Why this is correct:** The neonatal Fc receptor binds certain Fc regions of IgG and helps transport maternal IgG through the placenta. This gives the developing fetus and newborn naturally acquired passive antibody protection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Innate pattern recognition receptor hai.
-- **B.** T-cell costimulatory receptor hai.
-- **C.** Complement mediator receptor hai.
+- **A.** Toll-like receptor 4 recognizes certain microbial patterns rather than transporting maternal IgG.
+- **B.** CD28 provides an activating signal to T cells.
+- **C.** The C5a receptor responds to a complement fragment involved in inflammation.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** Pentamer without secretory component
 - **D.** Free heavy chain only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Dimer with J chain and secretory component**
 
-**Kyun sahi hai:** Dimeric IgA epithelial transport ke baad secretory component retain karti hai. Mucosal protection support hoti hai.
+**Why this is correct:** Secretory IgA is commonly a dimer, consisting of two IgA molecules joined by a J chain and associated with a secretory component. This form helps antibodies function and survive in mucosal secretions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Naive B-cell surface marker hai.
-- **C.** Secreted IgM classical pentamer hai.
-- **D.** Intact functional IgA structure nahi hai.
+- **A.** Membrane IgD is found on B cells and is not the usual mucosal secretory antibody.
+- **C.** A pentamer is more characteristic of secreted IgM.
+- **D.** A free heavy chain alone does not constitute functional dimeric secretory IgA.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** IgD only
 - **D.** Secretory IgA exclusively
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. IgM**
 
-**Kyun sahi hai:** Early activated B cells commonly IgM secrete karti hain before class-switched responses.
+**Why this is correct:** IgM is often produced early when naive B cells respond to a new antigen. With suitable immune signals, later responses may produce additional antibody classes through class switching.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Allergy and parasite responses se related hai.
-- **C.** B-cell receptor function prominent hai.
-- **D.** Mucosal protection mein prominent hai.
+- **B.** IgE is associated particularly with allergic and anti-parasite responses rather than being the usual first antibody.
+- **C.** IgD functions mainly as a receptor on mature naive B cells.
+- **D.** Secretory IgA is important at mucosal surfaces but is not the usual earliest circulating primary response.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** It is a membrane lipid
 - **D.** Multiple antigen-binding sites permit extensive cross-linking
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Multiple antigen-binding sites permit extensive cross-linking**
 
-**Kyun sahi hai:** Multivalent binding high avidity aur particle clumping facilitate karti hai.
+**Why this is correct:** Secreted IgM often consists of five antibody units and has many antigen-binding sites. This arrangement lets it bridge multiple particles, efficiently producing visible clumps called agglutination.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Functional antibody sites present hain.
-- **B.** Complex protein hai.
-- **C.** Immunoglobulin protein hai.
+- **A.** IgM has several antigen-binding sites rather than none.
+- **B.** IgM is a complex protein, not a single amino acid.
+- **C.** Although some immunoglobulins can be membrane-bound, secreted IgM is an antibody rather than a membrane lipid.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** IgD
 - **D.** IgE exclusively
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. IgD**
 
-**Kyun sahi hai:** Naive mature B cells membrane IgM and IgD express kar sakti hain.
+**Why this is correct:** Mature naive B cells commonly express IgM and IgD as surface antigen receptors. These antibodies participate in initial recognition of antigen before the B cell becomes activated and develops a more specialized response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mucosal effector form hai.
-- **B.** Class-switched response mein common hai.
-- **D.** Usually mast cell-associated antibody hai.
+- **A.** Secretory IgA is mainly found in mucosal secretions rather than being this typical naive B-cell partner of IgM.
+- **B.** IgG generally appears during an activated response and is not the usual exclusive coexpressed receptor on naive cells.
+- **D.** IgE is not the usual antibody class coexpressed with IgM on mature naive B cells.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Clonal deletion
 - **D.** Chemotaxis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Neutralization**
 
-**Kyun sahi hai:** Antibody toxin bind karke biological target interaction interfere kar sakti hai.
+**Why this is correct:** Neutralizing antibodies bind a toxin or pathogen and stop it from attaching to or interacting with its normal target. This protects host cells from the toxin's harmful effect without necessarily destroying the toxin directly.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Leukocyte migration hai.
-- **C.** Lymphocyte elimination hai.
-- **D.** Directed cell movement hai.
+- **B.** Diapedesis describes leukocyte movement across blood vessel walls.
+- **C.** Clonal deletion eliminates certain immune cells during development or regulation.
+- **D.** Chemotaxis describes directed movement in response to chemical signals.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** Transcytosis
 - **D.** Opsonization
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Opsonization**
 
-**Kyun sahi hai:** Fc receptors coated microbe recognize karke phagocytosis enhance kar sakte hain.
+**Why this is correct:** Opsonization means coating a microorganism with substances such as antibodies or complement fragments. Phagocytes recognize the coating more readily and can engulf the organism more effectively, which is useful against encapsulated bacteria.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** B-cell selection process hai.
-- **B.** Stored mediators release hote hain.
-- **C.** Cell across transport hai.
+- **A.** Affinity maturation improves the antigen-binding strength of the antibody response.
+- **B.** Degranulation releases substances stored in granules of certain immune cells.
+- **C.** Transcytosis is transport of material across a cell rather than marking a microbe for uptake.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Antibody-dependent cellular cytotoxicity
 - **D.** Immune complex deposition
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Antibody-dependent cellular cytotoxicity**
 
-**Kyun sahi hai:** CD16 antibody Fc region recognize karke NK cytotoxic response trigger kar sakta hai.
+**Why this is correct:** Antibody-dependent cellular cytotoxicity occurs when an immune cell recognizes an antibody-coated target through an Fc receptor. CD16 on natural killer cells helps recognize bound IgG and promotes target cell killing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** B-cell antibody constant region change hai.
-- **B.** Engulfed material degradation mechanism hai.
-- **D.** Type III injury mechanism hai.
+- **A.** Class switching changes the antibody heavy-chain constant region.
+- **B.** Phagolysosomal killing occurs after a phagocyte takes up a microbe.
+- **D.** Immune complex deposition involves accumulation of antibody-antigen complexes in tissues rather than this NK cell response.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Lectin pathway
 - **D.** Alternative pathway
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Classical pathway**
 
-**Kyun sahi hai:** Classical complement antibody-antigen complexes se activate ho sakta hai.
+**Why this is correct:** The classical complement pathway can begin when C1 recognizes antibody attached to antigen, especially suitable IgM or IgG. This starts a cascade that promotes microbial clearance and inflammation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Clotting system hai.
-- **C.** Microbial carbohydrate recognition se initiate hota hai.
-- **D.** Complement tick-over and microbial surface amplification se related hai.
+- **A.** The intrinsic coagulation pathway contributes to blood clotting rather than initiating complement through antibodies.
+- **C.** The lectin pathway is activated by recognition of certain carbohydrate patterns.
+- **D.** The alternative pathway can be activated independently of antigen-bound antibody recognition by C1.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Perforin
 - **D.** Mannose-binding lectin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Mannose-binding lectin**
 
-**Kyun sahi hai:** MBL microbial carbohydrate bind karke associated proteases activate kar sakta hai.
+**Why this is correct:** Mannose-binding lectin recognizes certain carbohydrate patterns on microbial surfaces and activates associated enzymes. This initiates the lectin complement pathway without requiring antibodies to have already bound the microbe.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Allergic antibody hai.
-- **B.** Oxygen carrier hai.
-- **C.** Cytotoxic granule protein hai.
+- **A.** IgE participates primarily in allergic and anti-parasite responses.
+- **B.** Hemoglobin transports oxygen in red cells.
+- **C.** Perforin is involved in cytotoxic killing of target cells.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Properdin
 - **D.** Albumin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Properdin**
 
-**Kyun sahi hai:** Properdin alternative convertase stability increase kar sakta hai.
+**Why this is correct:** Properdin helps stabilize the alternative pathway C3 convertase, allowing this enzyme complex to continue activating complement. This can increase the amount of C3 fragments deposited on appropriate microbial surfaces.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibody class hai.
-- **B.** Inflammatory mediator hai.
-- **D.** Plasma oncotic pressure protein hai.
+- **A.** IgD is an antibody important on naive B cells.
+- **B.** Histamine is an inflammatory mediator rather than a stabilizer of this complement enzyme complex.
+- **D.** Albumin is a major blood protein involved in fluid balance and transport rather than the classical stabilizing factor.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** C1q only
 - **D.** IgA
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. C3**
 
-**Kyun sahi hai:** All major pathways C3 cleavage generate karte hain. C3b and C3a distinct roles rakhte hain.
+**Why this is correct:** The three major complement pathways converge on activation and splitting of C3. C3 fragments then support functions such as microbial coating and inflammation, and later steps may lead to membrane attack complex formation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Coagulation factor hai.
-- **C.** Classical pathway recognition component hai.
-- **D.** Antibody hai.
+- **A.** Factor VIII is a clotting factor rather than the shared complement component.
+- **C.** C1q participates in the classical pathway, but the pathways converge further downstream.
+- **D.** IgA is an antibody class rather than the shared C3 activation step.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** C5a
 - **D.** C9 alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. C3b**
 
-**Kyun sahi hai:** C3b microbe surface coat karke complement receptor-mediated uptake enhance karta hai.
+**Why this is correct:** C3b attaches to microbial surfaces and helps immune cells recognize them through complement receptors. This coating or opsonization makes phagocytosis more efficient.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Inflammatory mediator hai.
-- **C.** Potent chemotactic mediator hai.
-- **D.** Terminal complex constituent hai.
+- **B.** C3a contributes mainly to inflammation rather than being the major C3-derived coating fragment.
+- **C.** C5a is particularly important in recruiting and activating inflammatory cells.
+- **D.** C9 participates in formation of the membrane attack complex rather than being the principal opsonin.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** C5a
 - **D.** C9
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. C5a**
 
-**Kyun sahi hai:** C5a potent chemoattractant and inflammatory mediator hai.
+**Why this is correct:** C5a is a potent inflammatory signal that attracts neutrophils and can activate them. This helps bring phagocytes to the site where complement has been activated during infection or inflammation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Regulatory protein hai.
-- **B.** Complement regulation protease hai.
-- **D.** Terminal complex part hai.
+- **A.** C1 inhibitor regulates parts of the complement system rather than strongly attracting neutrophils.
+- **B.** Factor I helps regulate complement fragments.
+- **D.** C9 is a terminal component of the membrane attack complex.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** C1q through C2 only
 - **D.** IgG and IgA only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. C5b through C9**
 
-**Kyun sahi hai:** Terminal complement components membrane pores assemble kar sakte hain.
+**Why this is correct:** The membrane attack complex develops from C5b and successive binding of C6, C7, C8 and C9. It can form pores in susceptible target membranes, contributing to microbial destruction.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cytokines hain.
-- **C.** Early pathway components hain.
-- **D.** Antibodies hain.
+- **A.** IL-2 and IL-5 are cytokines rather than components of the terminal complement complex.
+- **C.** C1q through C2 participate in earlier complement steps rather than the final membrane pore.
+- **D.** IgG and IgA are antibody classes rather than constituents of the terminal pore.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** Excess salivary IgA
 - **D.** High histamine alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Terminal membrane attack complex dysfunction**
 
-**Kyun sahi hai:** C5 to C9 deficiency Neisseria susceptibility increase kar sakti hai. Specialist immune assessment needed hai.
+**Why this is correct:** The terminal complement components, especially those needed for the membrane attack complex, are important for defense against Neisseria. Recurrent invasive infection with these bacteria can be a clue to terminal pathway dysfunction and requires appropriate evaluation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Neisseria-specific terminal defect explain nahi karta.
-- **C.** Mucosal antibody excess typical cause nahi hai.
-- **D.** Complement-mediated bacterial killing defect nahi hai.
+- **B.** Low IgE does not specifically indicate failure of the terminal complement pathway.
+- **C.** High salivary IgA is not the classic cause of recurrent invasive Neisseria.
+- **D.** Histamine is an inflammatory mediator rather than a terminal complement component.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** T-cell receptor gene rearrangement directly
 - **D.** Complement-mediated opsonization
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Complement-mediated opsonization**
 
-**Kyun sahi hai:** C3 deficiency central complement functions including microbial tagging impair kar sakti hai.
+**Why this is correct:** C3 is essential for generating C3b, a substance that coats microbes and helps phagocytes recognize them. Markedly reduced C3 can compromise this defense and contribute to increased infection risk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Pancreatic function hai.
-- **B.** Erythrocyte function hai.
-- **C.** Complement protein role nahi hai.
+- **A.** Insulin production is an endocrine function not directly dependent on complement C3.
+- **B.** Oxygen binding to heme is a red cell function unrelated to C3.
+- **C.** T-cell receptor gene rearrangement does not directly require complement-mediated opsonization.
 
 </details>
 
@@ -473,17 +473,17 @@
 - **C.** IgE alone
 - **D.** Insulin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Bradykinin**
 
-**Kyun sahi hai:** C1 inhibitor dysfunction bradykinin excess contribute kar sakta hai. Airway swelling emergency hai.
+**Why this is correct:** Classical hereditary angioedema commonly involves excess bradykinin because of dysregulation of pathways normally controlled by C1 inhibitor. Bradykinin increases blood vessel permeability and can cause significant swelling without typical allergic hives.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Neurotransmitter hai.
-- **C.** Typical histamine-mediated allergy se different mechanism hai.
-- **D.** Metabolic hormone hai.
+- **A.** Dopamine is not the principal swelling mediator in classical hereditary angioedema.
+- **C.** This pattern is typically bradykinin-mediated rather than simply IgE-mediated allergy.
+- **D.** Insulin regulates blood glucose and does not explain this mechanism.
 
 </details>
 
@@ -496,17 +496,17 @@
 - **C.** Absence of hemoglobin in all RBCs
 - **D.** IgE cross-linking on mast cells
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Loss of protective GPI-anchored proteins such as CD55 and CD59**
 
-**Kyun sahi hai:** Protective complement regulators absent hone se RBC complement-mediated lysis ke liye susceptible ho sakte hain.
+**Why this is correct:** GPI-anchored proteins such as CD55 and CD59 help protect blood cells from excessive complement activation. Their loss in PNH leaves red cells vulnerable to complement-mediated destruction within the bloodstream.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** PNH mechanism nahi hai.
-- **C.** PNH involves complement sensitivity.
-- **D.** Type I allergy mechanism hai.
+- **B.** Maternal IgG transfer does not cause this acquired complement protection defect.
+- **C.** Red cells retain hemoglobin but are susceptible to abnormal destruction.
+- **D.** IgE cross-linking is involved in immediate allergic reactions rather than the PNH mechanism.
 
 </details>
 
@@ -519,17 +519,17 @@
 - **C.** Inhaled bronchodilator alone
 - **D.** Intramuscular epinephrine
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Intramuscular epinephrine**
 
-**Kyun sahi hai:** IM epinephrine anaphylaxis first-line hai. Emergency response, ABC and supportive measures coordinate karo.
+**Why this is correct:** The combination of breathing difficulty, low blood pressure and widespread hives shortly after drug administration suggests anaphylaxis. Intramuscular epinephrine is the first-line medication with immediate emergency response and airway and circulation assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Airway and shock treatment replace nahi karta.
-- **B.** Immediate first-line effect inadequate hai.
-- **C.** Systemic circulatory compromise address nahi hota.
+- **A.** Oral antihistamines may help some skin symptoms but do not adequately treat life-threatening airway or circulatory compromise.
+- **B.** Corticosteroids alone do not act rapidly enough to reverse the emergency.
+- **C.** A bronchodilator can help wheezing but does not address the full systemic reaction and cannot replace epinephrine.
 
 </details>
 
@@ -542,17 +542,17 @@
 - **C.** Mid-anterolateral thigh
 - **D.** Subcutaneous abdominal fat as preferred route
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Mid-anterolateral thigh**
 
-**Kyun sahi hai:** Thigh IM route rapid absorption support karti hai. Emergency protocol and age/weight dosing follow karo.
+**Why this is correct:** For anaphylaxis, intramuscular epinephrine is usually administered in the middle outer-front part of the thigh where absorption is rapid and dependable. Follow the appropriate emergency protocol and patient-specific dose guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Appropriate therapeutic route nahi hai.
-- **B.** Serious adverse effects risk hai. Specialist indications differ.
-- **D.** IM thigh recommended hai.
+- **A.** An intradermal forearm injection is not the recommended route and site.
+- **B.** Routine IV bolus epinephrine is not appropriate for every patient and has substantial risk outside appropriate monitored specialist circumstances.
+- **D.** Subcutaneous abdominal administration is not the preferred route for this emergency.
 
 </details>
 
@@ -565,17 +565,17 @@
 - **C.** Shock proves only bacterial infection
 - **D.** Wait for hives before escalating
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Anaphylaxis remains possible**
 
-**Kyun sahi hai:** Acute airway, breathing or circulation compromise after likely trigger urgent assessment maangta hai.
+**Why this is correct:** Anaphylaxis can occur without visible skin changes. Significant low blood pressure after a relevant exposure can therefore be a serious warning sign requiring immediate assessment and treatment when anaphylaxis is suspected.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Anaphylaxis without rash possible hai.
-- **C.** Multiple causes hain.
-- **D.** Delay dangerous hai.
+- **B.** Hives or rash are common but are not mandatory in anaphylaxis.
+- **C.** Shock has many causes and is not exclusively bacterial.
+- **D.** Waiting for hives could delay emergency treatment of a life-threatening reaction.
 
 </details>
 
@@ -588,17 +588,17 @@
 - **C.** Observation replaces emergency treatment
 - **D.** Symptoms may recur in a biphasic reaction
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Symptoms may recur in a biphasic reaction**
 
-**Kyun sahi hai:** Risk-based observation recurrence detect karne mein help karti hai. Duration clinician and protocol decide karte hain.
+**Why this is correct:** Anaphylaxis symptoms can return after a period of apparent improvement, known as a biphasic reaction. Monitoring and observation according to clinical severity and protocol help detect and treat recurrent breathing or circulatory problems.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Observation reason nahi hai.
-- **B.** Recurrence disease-related ho sakti hai.
-- **C.** Acute treatment first priority hai.
+- **A.** Observation is not required because every patient develops an infection.
+- **B.** Epinephrine is a first-line emergency treatment and does not invariably cause delayed allergy.
+- **C.** Observation is performed after appropriate emergency treatment, not instead of it.
 
 </details>
 
@@ -611,17 +611,17 @@
 - **C.** Allergen cross-linking of receptor-bound IgE
 - **D.** IgG crossing placenta
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Allergen cross-linking of receptor-bound IgE**
 
-**Kyun sahi hai:** Allergen bound IgE cross-link karne par mediator release trigger ho sakta hai.
+**Why this is correct:** During sensitization, IgE antibodies bind receptors on mast cells. On later exposure to the relevant allergen, cross-linking of these bound IgE molecules triggers release of inflammatory mediators, which can cause immediate allergic symptoms.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Complement production process hai.
-- **B.** Developmental process hai.
-- **D.** Passive immunity hai.
+- **A.** Liver complement production alone does not trigger this specific IgE-dependent event.
+- **B.** Thymic selection concerns T-cell development rather than mast cell activation.
+- **D.** IgG placental transfer provides passive immunity and is not this allergen-triggered mechanism.
 
 </details>
 
@@ -634,17 +634,17 @@
 - **C.** Type I immediate IgE allergy
 - **D.** Type III soluble immune complex deposition only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Type II antibody-mediated cell injury**
 
-**Kyun sahi hai:** Antibodies RBC surface targets bind karke clearance or complement injury cause kar sakti hain.
+**Why this is correct:** In antibody-mediated autoimmune hemolytic anemia, antibodies bind antigens on the patient's red blood cells and can lead to removal or destruction of those cells. This fits the classical type II hypersensitivity mechanism.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibody-mediated RBC injury type II hai.
-- **C.** Mast cell-mediated mechanism hai.
-- **D.** Different injury pattern hai.
+- **A.** Type IV hypersensitivity is mediated primarily by T cells rather than antibodies binding red cells.
+- **C.** Type I is the classic immediate IgE-mediated allergic mechanism.
+- **D.** Type III involves immune complexes depositing in tissues rather than direct antibody-mediated red cell injury alone.
 
 </details>
 
@@ -657,17 +657,17 @@
 - **C.** Wait for laboratory confirmation while transfusing
 - **D.** Stop transfusion and initiate reaction protocol
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Stop transfusion and initiate reaction protocol**
 
-**Kyun sahi hai:** Suspected acute transfusion reaction mein transfusion stop karo, IV access appropriate protocol se maintain and team notify karo.
+**Why this is correct:** Chills, back pain and hypotension during transfusion raise concern for a severe acute transfusion reaction, including possible hemolysis. Stop the transfusion immediately, assess the patient and initiate the facility reaction protocol, including urgent communication with the team and blood bank.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Hemolytic injury worsen ho sakti hai.
-- **B.** Further exposure unsafe hai.
-- **C.** Delay serious harm cause kar sakti hai.
+- **A.** Increasing the rate may worsen the reaction.
+- **B.** Flushing remaining blood into the patient delivers more potentially incompatible cells.
+- **C.** Continuing transfusion while waiting for confirmation can cause serious additional harm.
 
 </details>
 
@@ -680,17 +680,17 @@
 - **C.** Antibody stimulation of TSH receptors
 - **D.** IgE degranulation alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Antibody stimulation of TSH receptors**
 
-**Kyun sahi hai:** Autoantibodies receptor function stimulate kar sakti hain. Type II injury functional change bhi cause kar sakti hai.
+**Why this is correct:** In Graves disease, certain autoantibodies bind and stimulate the thyroid-stimulating hormone receptor. This can promote excessive thyroid hormone production and represents an antibody-mediated alteration of receptor function in the classical type II grouping.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Type III pattern hai.
-- **B.** Type IV mechanism hai.
-- **D.** Immediate allergy mechanism hai.
+- **A.** Immune complex deposition is a different hypersensitivity mechanism.
+- **B.** Delayed contact sensitization involves T-cell responses at exposed sites.
+- **D.** IgE degranulation does not explain ongoing stimulation of thyroid hormone production.
 
 </details>
 
@@ -703,17 +703,17 @@
 - **C.** Direct IgE-only mast cell reaction
 - **D.** T-cell contact dermatitis only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Circulating immune complex deposition and inflammation**
 
-**Kyun sahi hai:** Antigen-antibody complexes tissues mein deposit hoke complement and inflammation activate kar sakte hain.
+**Why this is correct:** Serum sickness can occur when antibodies react with circulating foreign antigens, producing immune complexes that deposit in tissues. Complement activation and inflammation may lead to fever, rash and joint symptoms.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Immune complex disease mechanism nahi hai.
-- **C.** Type I pattern hai.
-- **D.** Type IV pattern hai.
+- **A.** The classical mechanism is an immune reaction rather than direct bacterial toxin action.
+- **C.** It generally involves immune complexes rather than only immediate IgE-mediated mast cell activation.
+- **D.** Type IV contact dermatitis is a different delayed cell-mediated process.
 
 </details>
 
@@ -726,17 +726,17 @@
 - **C.** Type II exclusively targeting RBCs
 - **D.** Type IV contact dermatitis exclusively
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Type III hypersensitivity**
 
-**Kyun sahi hai:** Serum sickness-like presentation clinical assessment maangti hai. True serum sickness immune complex-mediated hai.
+**Why this is correct:** Symptoms appearing days after foreign protein exposure can fit serum sickness, where circulating antibody-antigen complexes accumulate and cause inflammation. This is the classical type III hypersensitivity mechanism.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Timing and pattern different ho sakta hai.
-- **C.** Clinical pattern different hai.
-- **D.** Systemic immune complex pattern possible hai.
+- **B.** Type I reactions are typically more immediate and mediated by IgE.
+- **C.** Type II can involve antibodies targeting cell-associated antigens rather than primarily circulating immune complex deposition.
+- **D.** Type IV contact dermatitis involves delayed T-cell-mediated inflammation rather than the classic systemic serum sickness mechanism.
 
 </details>
 
@@ -749,17 +749,17 @@
 - **C.** Localized immune complex-mediated inflammation
 - **D.** IgE-mediated systemic anaphylaxis exclusively
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Localized immune complex-mediated inflammation**
 
-**Kyun sahi hai:** Arthus reaction local antigen-antibody complex inflammation se associated hai.
+**Why this is correct:** The Arthus reaction describes localized inflammation when antigen-antibody complexes form at a site of exposure. Complement and inflammatory cells contribute to tissue reaction, making it a classic localized type III hypersensitivity example.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Type IV mechanism hai.
-- **B.** Immune reaction hai.
-- **D.** Type I reaction hai.
+- **A.** Cytotoxic T-cell killing is associated with other cellular immune mechanisms.
+- **B.** Local trauma alone does not account for the antigen-specific immune complex reaction.
+- **D.** Systemic IgE-mediated anaphylaxis is a different immediate reaction pattern.
 
 </details>
 
@@ -772,17 +772,17 @@
 - **C.** Immediate IgM-mediated hemolysis
 - **D.** IgE exclusively
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Delayed T-cell-mediated hypersensitivity**
 
-**Kyun sahi hai:** Sensitized T cells contact antigen ke response mein inflammation induce kar sakte hain.
+**Why this is correct:** Nickel allergy commonly causes delayed allergic contact dermatitis after skin exposure. Sensitized T cells trigger inflammation, generally developing over hours to days, which is classified as type IV hypersensitivity.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Immune deficiency hai.
-- **C.** Type II pattern hai.
-- **D.** Contact allergy classically type IV hai.
+- **A.** Terminal complement deficiency is not the characteristic cause of nickel dermatitis.
+- **C.** IgM-mediated red cell destruction is not the relevant skin response.
+- **D.** This classical reaction is T-cell-mediated rather than exclusively IgE-mediated.
 
 </details>
 
@@ -795,17 +795,17 @@
 - **C.** It measures bacterial culture growth
 - **D.** Antibodies require exactly three days to cross placenta
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Delayed cellular immune response requires time to develop**
 
-**Kyun sahi hai:** Type IV delayed response palpable induration produce kar sakta hai. Active TB independently prove nahi hoti.
+**Why this is correct:** The tuberculin skin test measures a delayed immune response involving sensitized T cells. The firm indurated area develops over time, so reading at 48–72 hours helps assess the intended cellular response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** TST delayed induration assess karta hai.
-- **C.** Skin immune response hai.
-- **D.** Unrelated mechanism hai.
+- **B.** An immediate IgE-mediated wheal is not the response the tuberculin test is designed to measure.
+- **C.** The test does not grow bacteria in a culture.
+- **D.** Placental antibody transfer is unrelated to the timing of this delayed skin reaction.
 
 </details>
 
@@ -818,17 +818,17 @@
 - **C.** Sputum AFB stain
 - **D.** Patch testing under specialist guidance
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Patch testing under specialist guidance**
 
-**Kyun sahi hai:** Patch testing delayed contact allergen response assess karta hai. Results trained interpretation require karte hain.
+**Why this is correct:** Patch testing exposes small skin areas to selected suspected contact allergens using controlled specialist procedures. Responses read after an appropriate interval help identify delayed contact sensitivity.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Contact allergen identify nahi hote.
-- **B.** Enteric fever serology hai.
-- **C.** TB investigation hai.
+- **A.** Electrolyte testing evaluates blood chemistry rather than contact allergy.
+- **B.** Widal is used in enteric fever serology, not contact sensitivity.
+- **C.** Sputum AFB testing investigates acid-fast organisms rather than allergic dermatitis.
 
 </details>
 
@@ -841,17 +841,17 @@
 - **C.** Terminal complement deficiency necessarily
 - **D.** Acute type I hypersensitivity alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Selective IgA deficiency**
 
-**Kyun sahi hai:** Mucosal IgA deficiency some patients mein recurrent infections contribute kar sakti hai. Many remain asymptomatic.
+**Why this is correct:** Selective IgA deficiency describes markedly reduced IgA with other major immunoglobulin levels generally preserved. Some affected individuals have recurrent respiratory or gastrointestinal infections, so the pattern warrants clinical immunology assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Complement sensitivity disorder hai.
-- **C.** Different immune defect hai.
-- **D.** Persistent antibody deficiency explain nahi hoti.
+- **A.** PNH involves complement-sensitive blood cells and does not explain isolated IgA deficiency.
+- **C.** Terminal complement defects are a different immune condition and are not established by this antibody pattern.
+- **D.** An isolated immediate allergic episode would not by itself explain recurrent infections with low IgA.
 
 </details>
 
@@ -864,17 +864,17 @@
 - **C.** IgA deficiency guarantees no reaction
 - **D.** Blood bank cannot modify component selection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Selected patients may need specialized component assessment**
 
-**Kyun sahi hai:** Previous severe reaction and anti-IgA concern specialist transfusion planning guide kar sakte hain.
+**Why this is correct:** A person with IgA deficiency and a previous severe transfusion reaction may require individualized evaluation by the blood bank for appropriate product selection or other measures. Communicating the reaction history supports safer transfusion planning.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Transfusion decisions individualized hain.
-- **C.** Risk selected cases mein relevant hai.
-- **D.** Specialist options available ho sakte hain.
+- **B.** Not every person with IgA deficiency is unable to receive any blood component.
+- **C.** IgA deficiency does not guarantee freedom from a transfusion reaction.
+- **D.** The blood bank can assess special product requirements and transfusion precautions.
 
 </details>
 
@@ -887,17 +887,17 @@
 - **C.** Positive Widal alone
 - **D.** Reduced C3 and C4 in appropriate clinical context
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Reduced C3 and C4 in appropriate clinical context**
 
-**Kyun sahi hai:** Complement activation consumption cause kar sakti hai. Levels nonspecific hain aur clinical correlation needed hai.
+**Why this is correct:** In some active immune complex diseases, complement proteins are used up during inflammatory activation. Reduced C3 and C4 can support this process when interpreted alongside symptoms, other laboratory findings and the individual's history.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Complement activation assess nahi hoti.
-- **B.** Immune complex activity marker nahi hai.
-- **C.** Enteric fever serology hai.
+- **A.** High hemoglobin alone does not show complement consumption.
+- **B.** Normal glucose does not evaluate the complement system.
+- **C.** Widal testing is unrelated to complement levels and immune complex disease.
 
 </details>
 
@@ -910,17 +910,19 @@
 - **C.** Document exact symptoms and timing because intolerance and allergy differ
 - **D.** All adverse effects are IgE reactions
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Document exact symptoms and timing because intolerance and allergy differ**
 
-**Kyun sahi hai:** Detailed history allergy assessment guide karti hai. Specialist evaluation as indicated arrange karo.
+**Why this is correct:** Nausea may occur from a medicine's nonallergic side effects and does not by itself establish an IgE-mediated allergy. Recording exact symptoms, timing and severity allows the clinical team to evaluate genuine allergic risk and select safe future treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Safety compromise hogi.
-- **B.** Serious reaction risk ho sakta hai.
-- **D.** Mechanisms differ karte hain.
+- **A.** Deleting every allergy record without assessment may remove important safety information.
+- **B.** An independent drug challenge can be dangerous if a genuine allergy exists.
+- **D.** Adverse drug effects have several mechanisms and are not all caused by IgE.
 
 </details>
 
+## Additional official references
+[NCBI Immunobiology](https://www.ncbi.nlm.nih.gov/books/NBK10757/) · [CDC anaphylaxis prevention and management](https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html) · [NIH MedlinePlus ABO incompatibility](https://medlineplus.gov/ency/article/001306.htm)
