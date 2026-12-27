@@ -11,17 +11,17 @@
 - **C.** Endospore germination
 - **D.** Mitochondrial ATP production
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Attachment or membrane fusion**
 
-**Kyun sahi hai:** Envelope ke proteins attachment aur entry mein help karte hain. Lipid layer damage hone se infectivity kam ho sakti hai.
+**Why this is correct:** The lipid envelope helps many viruses attach to or fuse with a host cell. A damaged envelope can interfere with the virus entering the cell, reducing its ability to cause infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Virus mein bacterial cell wall nahi hoti.
-- **C.** Virus endospore nahi banata.
-- **D.** Virion mein mitochondria nahi hote.
+- **B.** Viruses do not build bacterial peptidoglycan walls.
+- **C.** Endospore germination is a bacterial survival process.
+- **D.** Virus particles do not make ATP using their own mitochondria.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** It can synthesize a new genome without a template
 - **D.** It cannot produce genetically complete progeny
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. It cannot produce genetically complete progeny**
 
-**Kyun sahi hai:** Genome mein replication instructions hoti hain. Ye destroy ho jaaye toh particle productive infection establish nahi kar sakta.
+**Why this is correct:** A virus needs its genetic instructions to make new virus components and complete offspring. A protein coat without a usable viral genome cannot direct the production of genetically complete progeny.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Binary fission bacterial multiplication hai.
-- **B.** Viral damage organism ko bacterium nahi banata.
-- **C.** Genome synthesis ke liye suitable template chahiye.
+- **A.** Binary fission is a way bacteria multiply, not a viral replication process.
+- **B.** Damage to a genome does not transform a virus into a bacterium.
+- **C.** New genetic instructions cannot be generated from a destroyed genome without an appropriate template.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Viruses lack the bacterial targets of antibacterial agents
 - **D.** Viruses have unusually thick peptidoglycan
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Viruses lack the bacterial targets of antibacterial agents**
 
-**Kyun sahi hai:** Antibacterial agents bacterial wall ya ribosomes jaise targets par act karte hain. Virus ke replication targets different hote hain.
+**Why this is correct:** Antibiotics act against structures or processes such as bacterial cell walls and bacterial ribosomes. Viruses use host cells and lack these specific targets, so antibacterial drugs do not directly cure ordinary viral infections.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Endospore viral structure nahi hai.
-- **B.** Antibiotics tissue mein enter kar sakte hain.
-- **D.** Viral peptidoglycan wall nahi hoti.
+- **A.** Viruses are not encased in bacterial endospores.
+- **B.** Many antibiotics can reach human tissues, but that does not make them antiviral.
+- **D.** Viruses lack bacterial peptidoglycan walls.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Identical surface receptors on all cells
 - **D.** Presence of bacterial capsules
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Distribution of compatible host receptors**
 
-**Kyun sahi hai:** Viral attachment protein specific host receptor recognize karta hai. Receptor distribution tissue preference ko influence karti hai.
+**Why this is correct:** Viruses often recognize specific molecules, called receptors, on the host cell surface. Differences in receptor availability help explain which cells a virus can initially attach to and enter.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Plasmid host receptor selectivity explain nahi karta.
-- **C.** Sab cells par same receptors nahi hote.
-- **D.** Capsule bacterial feature ho sakta hai.
+- **A.** Host cell selectivity is not explained by bacterial plasmids.
+- **C.** Receptor distribution varies between cell types.
+- **D.** Bacterial capsules are not the receptors on respiratory epithelial cells.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Attachment always guarantees productive infection
 - **D.** Viral replication requires bacterial spores
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Intracellular permissiveness also matters**
 
-**Kyun sahi hai:** Receptor entry mein help karta hai. Cell ke enzymes, factors aur antiviral defenses determine karte hain ki replication possible hai ya nahi.
+**Why this is correct:** A suitable receptor is only part of the process of infection. The cell also needs internal conditions and machinery that can support viral gene expression and replication, a property called permissiveness.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cell types ke intracellular factors different hote hain.
-- **C.** Entry aur productive infection alag steps hain.
-- **D.** Spores replication ke liye required nahi hain.
+- **A.** Different cell types have different internal environments even if they share a receptor.
+- **C.** Attachment alone does not guarantee production of new virus particles.
+- **D.** Viral replication does not require bacterial spores.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Budding
 - **D.** Adsorption
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Uncoating**
 
-**Kyun sahi hai:** Uncoating mein genome capsid se accessible hota hai taaki replication ya gene expression start ho sake.
+**Why this is correct:** Uncoating is the release of viral genetic material from the capsid after entry. This allows the genome to become available for the next stages of the viral life cycle.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Assembly mein new components combine hote hain.
-- **C.** Budding release ka mechanism hai.
-- **D.** Adsorption attachment stage hai.
+- **B.** Assembly involves putting new viral components together later.
+- **C.** Budding is one way new enveloped viruses leave a cell.
+- **D.** Adsorption refers to the initial attachment stage.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Bacterial conjugation
 - **D.** Virion assembly
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Virion assembly**
 
-**Kyun sahi hai:** Assembly mein genome aur structural proteins milkar new particles banate hain. Inhibition se infectious progeny formation affect hoti hai.
+**Why this is correct:** Assembly means combining new viral structural proteins with genetic material to form progeny particles. Blocking the capsid from forming around the genome prevents this stage from being completed normally.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Receptor binding entry se pehle hoti hai.
-- **B.** Endocytosis entry pathway ho sakta hai.
-- **C.** Conjugation bacterial gene transfer hai.
+- **A.** Initial receptor binding occurs before the virus enters the cell.
+- **B.** Endocytosis is a route of entry and occurs before assembly.
+- **C.** Conjugation transfers bacterial DNA rather than assembling viruses.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Host cellular membranes
 - **D.** Bacterial peptidoglycan
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Host cellular membranes**
 
-**Kyun sahi hai:** Budding ke waqt virus host membrane ka lipid layer acquire kar sakta hai jisme viral proteins inserted hote hain.
+**Why this is correct:** Many enveloped viruses acquire lipids from host cellular membranes as new particles bud from the cell. Viral proteins can be inserted into these membranes and become part of the envelope.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ribosomes membrane source nahi hain.
-- **B.** Virus mein mitochondria nahi hote.
-- **D.** Peptidoglycan bacterial wall component hai.
+- **A.** Ribosomes are structures that make proteins, not a lipid source for envelopes.
+- **B.** Virus particles do not possess their own mitochondria.
+- **D.** Peptidoglycan forms bacterial cell walls, not a host-derived viral membrane.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Positive-sense single-stranded RNA
 - **D.** Negative-sense single-stranded RNA
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Positive-sense single-stranded RNA**
 
-**Kyun sahi hai:** Positive-sense RNA ko host ribosomes generally translate kar sakte hain.
+**Why this is correct:** Positive-sense RNA has the same orientation as messenger RNA, the genetic message used by ribosomes to make protein. It can generally be translated directly after it becomes available inside an appropriate host cell.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** DNA ko mRNA mein transcribe karna padta hai.
-- **B.** Polymerase ke bina negative strand directly translate nahi hoti.
-- **D.** Negative-sense RNA ko complementary mRNA banana padta hai.
+- **A.** Double-stranded DNA normally requires transcription into RNA before translation.
+- **B.** Negative-sense RNA is not directly translated by ordinary host ribosomes.
+- **D.** Negative-sense RNA first needs a complementary positive-sense message for protein production.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Host cells contain no ribosomes
 - **D.** Its genome is a bacterial plasmid
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Host ribosomes cannot translate the negative-sense genome directly**
 
-**Kyun sahi hai:** Negative strand se usable positive-sense mRNA banane ke liye viral polymerase chahiye.
+**Why this is correct:** A negative-sense RNA genome is complementary to the RNA that host ribosomes can read. Viral RNA-dependent RNA polymerase is required to produce readable viral messenger RNA, which is why the enzyme is generally carried by these virus particles.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Polymerase RNA banata hai, cell wall nahi.
-- **C.** Host cells mein ribosomes hote hain.
-- **D.** Genome viral RNA hai.
+- **A.** This polymerase synthesizes RNA, not bacterial cell walls.
+- **C.** Host cells contain ribosomes but they cannot read negative-sense genomes directly.
+- **D.** The virus has an RNA genome, not a bacterial plasmid.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Lysozyme
 - **D.** Transpeptidase
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Reverse transcriptase**
 
-**Kyun sahi hai:** Reverse transcriptase RNA template se DNA copy banata hai.
+**Why this is correct:** Retroviruses use reverse transcriptase to make DNA from an RNA template. This DNA intermediate is a characteristic step in the replication strategy of this viral group.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Ligase DNA ends join karta hai.
-- **C.** Lysozyme bacterial wall degrade karta hai.
-- **D.** Transpeptidase peptidoglycan cross-linking karta hai.
+- **B.** DNA ligase joins DNA fragments but does not explain conversion of RNA into DNA.
+- **C.** Lysozyme acts on bacterial cell-wall material.
+- **D.** Transpeptidase participates in bacterial peptidoglycan cross-linking.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Herpesviruses
 - **D.** Poxviruses
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Poxviruses**
 
-**Kyun sahi hai:** Poxvirus cytoplasm mein replication kar sakta hai kyunki apne required enzymes encode karta hai.
+**Why this is correct:** Many DNA viruses use the host cell nucleus for important replication steps. Poxviruses are the classic exception because they carry or encode much of the machinery needed to replicate in the cytoplasm.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Adenovirus primarily nucleus use karta hai.
-- **B.** Papillomavirus nuclear replication karta hai.
-- **C.** Herpesvirus genome replication nucleus mein hoti hai.
+- **A.** Adenoviruses primarily replicate in the nucleus.
+- **B.** Papillomaviruses depend on nuclear processes in host cells.
+- **C.** Herpesviruses use the nucleus for viral DNA replication.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Endospore formation
 - **D.** Reassortment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Reassortment**
 
-**Kyun sahi hai:** Reassortment mein parental viruses ke genome segments new combinations mein aa sakte hain.
+**Why this is correct:** When a virus has separate genome segments, compatible strains infecting the same cell may exchange these segments in progeny particles. This genetic process is called reassortment and is distinct from small individual mutations.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Transformation free DNA uptake hai.
-- **B.** Binary fission viral replication nahi hai.
-- **C.** Spores viruses nahi banate.
+- **A.** Transformation is uptake of genetic material by bacteria.
+- **B.** Binary fission is bacterial cell division.
+- **C.** Endospore formation is a bacterial survival process.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Antigenic drift
 - **D.** Antigenic shift
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Antigenic drift**
 
-**Kyun sahi hai:** Drift gradual mutations se antigen properties change karta hai.
+**Why this is correct:** Antigenic drift is gradual change in viral surface antigens caused by accumulated genetic mutations. This helps explain why earlier immunity may recognize some later influenza strains less effectively.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Lysogenic conversion bacterial properties change kar sakta hai.
-- **B.** Phage transduction bacterial gene transfer hai.
-- **D.** Shift major antigenic change hai aur influenza A mein reassortment se ho sakta hai.
+- **A.** Lysogenic conversion changes bacteria through phage-carried genes.
+- **B.** Transduction transfers bacterial DNA through bacteriophages.
+- **D.** Antigenic shift refers to a larger, abrupt antigenic change in influenza A.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Routine antigenic drift alone
 - **D.** Viral uncoating
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Antigenic shift**
 
-**Kyun sahi hai:** Shift major antigenic change describe karta hai. Population immunity kam ho sakti hai par pandemic automatic nahi hota.
+**Why this is correct:** Antigenic shift is a major change in influenza A antigens. Reassortment can produce a strain with a novel antigen combination that differs substantially from previously circulating strains.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sporulation unrelated process hai.
-- **C.** Drift usually small gradual changes hai.
-- **D.** Uncoating genome release hai.
+- **A.** Sporulation produces a bacterial survival structure.
+- **C.** Drift describes smaller gradual antigen changes rather than a major abrupt shift.
+- **D.** Uncoating is release of a viral genome upon cell entry.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Continuous high-level productive replication in every tissue
 - **D.** Antigenic reassortment in a bacteriophage
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Reactivation from latency**
 
-**Kyun sahi hai:** Varicella-zoster virus sensory ganglia mein latent reh sakta hai aur later reactivate ho sakta hai.
+**Why this is correct:** Varicella-zoster virus can remain in a latent state in sensory nerve tissue after chickenpox resolves. Later reactivation may produce shingles, often as a painful rash in a restricted skin area.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Virus endospores nahi banata.
-- **C.** Latency mein continuous high-level replication required nahi hai.
-- **D.** Bacteriophage bacteria infect karta hai.
+- **B.** The process does not involve bacterial endospores.
+- **C.** Latency does not mean continuous productive replication in every tissue.
+- **D.** Bacteriophages infect bacteria and do not explain shingles.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Sterile immunity
 - **D.** Bacterial colonization by definition
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Persistent infection**
 
-**Kyun sahi hai:** Persistent infection mein virus ya viral genome long period tak body mein present reh sakta hai.
+**Why this is correct:** Persistent infection means a virus or its genetic material remains detectable over a prolonged period. Clinical interpretation requires the specific virus and test because prolonged detection alone does not always establish infectiousness.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Har persistent infection immediate cell lysis nahi karti.
-- **C.** Sterile immunity pathogen elimination imply karti hai.
-- **D.** Viral persistence bacterial colonization nahi hai.
+- **B.** Immediate lysis describes rapid disruption of an infected cell, not the broad prolonged course.
+- **C.** Sterile immunity implies prevention or complete elimination of infection, rather than persistent viral detection.
+- **D.** Viral persistence does not by definition mean bacterial colonization.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** Plasma membrane
 - **D.** Prophage
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Prophage**
 
-**Kyun sahi hai:** Integrated phage genome prophage kehlata hai aur bacterial division ke saath copy ho sakta hai.
+**Why this is correct:** When a temperate bacteriophage remains integrated into a bacterial chromosome, its genetic material is called a prophage. It can be maintained within the host without immediate cell destruction.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Capsomere capsid subunit hai.
-- **B.** Prion abnormal protein agent hai.
-- **C.** Membrane cell boundary hai.
+- **A.** A capsomere is a structural protein unit of the capsid rather than integrated DNA.
+- **B.** A prion is a protein-based infectious agent.
+- **C.** The plasma membrane is the boundary of the cell, not phage DNA.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Lytic cycle
 - **D.** Lysogenic maintenance without induction
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Lytic cycle**
 
-**Kyun sahi hai:** Lytic cycle mein new phages banne ke baad host cell lyse ho sakta hai.
+**Why this is correct:** In the lytic cycle a bacteriophage makes progeny inside a bacterium and then disrupts the bacterial cell to release new phages. This differs from quiet maintenance of an integrated prophage.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sensory ganglion animal tissue hai.
-- **B.** Conjugation direct bacterial DNA transfer hai.
-- **D.** Lysogenic maintenance mein immediate lysis nahi hoti.
+- **A.** Latency in sensory ganglia describes a different type of human viral infection.
+- **B.** Conjugation transfers genetic material through bacterial contact rather than phage-mediated lysis.
+- **D.** Lysogenic maintenance does not immediately rupture the bacterial host.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Antigenic drift of a human RNA virus
 - **D.** Endospore germination
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Lysogenic conversion**
 
-**Kyun sahi hai:** Phage gene bacterial phenotype change kar sakta hai. Isko lysogenic conversion kehte hain.
+**Why this is correct:** Lysogenic conversion occurs when a phage introduces genes that alter the properties of its bacterial host. A new toxin-producing ability is one classic example of a changed bacterial phenotype.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Passive antibody transfer immunity deta hai.
-- **C.** Drift viral antigen changes describe karta hai.
-- **D.** Germination survival structure se vegetative growth hai.
+- **A.** Passive antibody transfer provides temporary immunity rather than introducing bacterial genes.
+- **C.** Influenza antigenic drift involves small changes in viral antigens.
+- **D.** The germination of an endospore does not explain acquisition of a phage-carried toxin gene.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** Specialized transduction of adjacent genes only
 - **D.** Conjugation via direct contact
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Generalized transduction**
 
-**Kyun sahi hai:** Generalized transduction mein phage accidentally bacterial DNA package kar sakta hai.
+**Why this is correct:** Generalized transduction occurs when bacterial genetic material is unintentionally packaged in a phage particle and transferred to another bacterium. The transferred fragments can originate from various regions of bacterial DNA.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Transformation free DNA uptake hai.
-- **C.** Specialized transduction selected nearby genes transfer karti hai.
-- **D.** Conjugation cell contact se hoti hai.
+- **A.** Transformation involves direct uptake of free genetic material.
+- **C.** Specialized transduction transfers particular bacterial genes associated with the prophage integration region.
+- **D.** Conjugation involves contact-dependent bacterial genetic transfer.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Measures only host antibodies
 - **D.** Destroys all viral nucleic acid
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Converts RNA into complementary DNA**
 
-**Kyun sahi hai:** Reverse transcription RNA ki complementary DNA copy banata hai jise PCR amplify kar sakti hai.
+**Why this is correct:** Reverse transcription produces complementary DNA from an RNA template. PCR can then amplify the resulting DNA so a suitable assay can detect the viral genetic material.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Protein RNA template nahi ban sakta.
-- **C.** Antibody testing serology hai.
-- **D.** Nucleic acid destruction test purpose nahi hai.
+- **B.** A protein molecule is not converted into RNA by reverse transcription.
+- **C.** This step detects genetic material rather than measuring host antibodies.
+- **D.** Destroying all nucleic acid would prevent the intended detection.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** The patient necessarily has a bacterial coinfection
 - **D.** Nucleic acid detection alone does not establish infectiousness
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Nucleic acid detection alone does not establish infectiousness**
 
-**Kyun sahi hai:** NAAT residual nucleic acid bhi detect kar sakti hai. Infectiousness clinical timing aur pathogen-specific guidance se assess hoti hai.
+**Why this is correct:** Nucleic acid tests detect viral genetic material that may remain after the illness improves. Whether the person still has transmissible virus depends on the pathogen, clinical course and applicable infection control guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Live virus ka direct proof nahi milta.
-- **B.** Symptoms resolve hone ke baad fragments persist kar sakte hain.
-- **C.** Positive viral test bacterial coinfection prove nahi karta.
+- **A.** A positive genetic test does not always prove that viable virus is present.
+- **B.** A person may recover clinically before all detectable genetic fragments disappear.
+- **C.** Detection of viral RNA does not establish an additional bacterial infection.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** Infection may still be possible depending on timing and test sensitivity
 - **D.** All viral infection is excluded
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Infection may still be possible depending on timing and test sensitivity**
 
-**Kyun sahi hai:** Early stage mein antigen amount detection threshold se kam ho sakta hai. Repeat ya confirmatory testing indication ke hisaab se hoti hai.
+**Why this is correct:** Rapid antigen tests depend on sufficient viral material being present in the specimen. Very early infection or sampling limitations can result in a negative test even when infection is possible, so follow appropriate testing guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antigen test immunity measure nahi karta.
-- **B.** Antibiotic need independent clinical assessment se decide hoti hai.
-- **D.** Single negative test every infection exclude nahi karta.
+- **A.** A negative antigen test does not demonstrate immunity.
+- **B.** A negative viral test does not automatically establish a need for antibiotics.
+- **D.** A single early negative test cannot always exclude viral infection.
 
 </details>
 
@@ -563,17 +563,17 @@
 - **C.** Serology for virus-specific antibodies
 - **D.** Gram stain
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Serology for virus-specific antibodies**
 
-**Kyun sahi hai:** Serology specific antibodies detect kar sakti hai. Interpretation vaccine history, timing aur assay par depend karti hai.
+**Why this is correct:** Serology measures a person's immune response, including virus-specific antibodies. When appropriately timed and interpreted, antibody testing can provide evidence of earlier exposure, although vaccination and other factors may affect results.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Colony count bacterial growth assess karta hai.
-- **B.** Electrolytes viral exposure confirm nahi karte.
-- **D.** Gram stain viral antibody detect nahi karta.
+- **A.** A bacterial colony count is used to assess growth of bacteria rather than viral antibodies.
+- **B.** Electrolyte measurements do not establish prior virus exposure.
+- **D.** Gram staining is mainly used to categorize bacteria rather than detect antibodies.
 
 </details>
 
@@ -586,17 +586,17 @@
 - **C.** Immediate lifelong antibody production in all patients
 - **D.** A negative test always proves absence of exposure
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Window period before detectable antibodies**
 
-**Kyun sahi hai:** Exposure ke baad detectable antibody response develop hone mein time lagta hai. Test timing relevant hai.
+**Why this is correct:** The antibody response takes time to reach detectable levels after infection. This interval is called a window period, during which a recent exposure or infection may not yet be reflected by a positive antibody test.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibodies host immune proteins hain.
-- **C.** Antibody response instant nahi hota.
-- **D.** Early negative result infection exclude nahi karta.
+- **A.** Antibodies are produced by immune cells and are not confined inside viral capsids.
+- **C.** Antibody responses are not immediate and do not necessarily remain detectable for life.
+- **D.** A negative early test cannot prove that exposure did not occur.
 
 </details>
 
@@ -609,17 +609,17 @@
 - **C.** Viral particles reproduce through bacterial division
 - **D.** All viruses require fungal hyphae
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Viruses depend on living cells for replication**
 
-**Kyun sahi hai:** Virus host cellular machinery use karke multiply karta hai. Suitable living cells chahiye.
+**Why this is correct:** Viruses depend on living cells for essential functions such as protein production and replication. Appropriate living cell cultures can provide conditions needed to observe growth of certain viruses in a laboratory.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Nutrient agar alone viral growth support nahi karta.
-- **C.** Virus binary fission nahi karta.
-- **D.** Fungal hyphae universal requirement nahi hain.
+- **B.** Ordinary nutrient agar alone does not provide living host cells.
+- **C.** Viruses assemble progeny rather than divide like bacteria.
+- **D.** They do not all require fungal cells, and viruses vary in which hosts they infect.
 
 </details>
 
@@ -632,17 +632,17 @@
 - **C.** Endospore staining
 - **D.** Cytopathic effect
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Cytopathic effect**
 
-**Kyun sahi hai:** Cytopathic effect infected cells ke observable structural changes ko describe karta hai.
+**Why this is correct:** A cytopathic effect is a visible change or injury in cells caused by viral infection. Cells may round up, detach or show other changes that can support laboratory assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Acid-fast reaction specific staining property hai.
-- **B.** Blood agar hemolysis bacterial identification clue hai.
-- **C.** Endospore staining different technique hai.
+- **A.** Acid-fastness refers to a staining property of certain bacteria.
+- **B.** Hemolysis describes damage to red blood cells, often assessed on blood agar.
+- **C.** Endospore staining detects resistant bacterial structures rather than these changes in host cells.
 
 </details>
 
@@ -655,17 +655,17 @@
 - **C.** Extracellular antibody cleavage
 - **D.** Translation by cellular ribosomes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Translation by cellular ribosomes**
 
-**Kyun sahi hai:** Viral mRNA ko protein mein translate karne ke liye host ribosomes required hain.
+**Why this is correct:** Viruses lack a complete independent protein-making system, so their genetic instructions must be translated using host ribosomes. The host cell supplies this crucial function during replication.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cell wall synthesis viral protein translation nahi karti.
-- **B.** Human cells endospores nahi banati.
-- **C.** Antibody cleavage proteins synthesize nahi karti.
+- **A.** Bacterial cell wall production does not make viral proteins.
+- **B.** Human host cells do not produce bacterial endospores.
+- **C.** Antibody cleavage is not the mechanism for producing viral protein.
 
 </details>
 
@@ -678,17 +678,17 @@
 - **C.** Prion
 - **D.** Adenovirus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prion**
 
-**Kyun sahi hai:** Prion misfolded infectious protein hai aur conventional nucleic acid genome nahi rakhta.
+**Why this is correct:** Prions are infectious agents made of abnormally folded protein rather than a DNA or RNA genome surrounded by a viral capsid. This makes them fundamentally different from viruses.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Norovirus RNA virus hai.
-- **B.** Phage mein nucleic acid genome hota hai.
-- **D.** Adenovirus DNA virus hai.
+- **A.** Norovirus contains an RNA genome.
+- **B.** A bacteriophage contains genetic material and infects bacteria.
+- **D.** Adenovirus contains a DNA genome.
 
 </details>
 
@@ -701,17 +701,17 @@
 - **C.** Assume every alcohol product is fully effective
 - **D.** Choose disinfectant solely by fragrance
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use a product validated for the specific virus and required contact time**
 
-**Kyun sahi hai:** Nonenveloped viruses kuch disinfectants ke against more resistant ho sakte hain. Product claim aur wet contact time follow karo.
+**Why this is correct:** Nonenveloped viruses can resist some products that work well against enveloped viruses. Use a disinfectant verified for the relevant pathogen, follow the manufacturer's contact time and comply with the facility outbreak cleaning protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Surface contamination transmission contribute kar sakti hai.
-- **C.** Har alcohol formulation same efficacy nahi deti.
-- **D.** Fragrance antimicrobial activity prove nahi karti.
+- **A.** Viruses need living cells to replicate, but contaminated surfaces can still transmit them.
+- **C.** Alcohol products are not equally effective against every virus.
+- **D.** Fragrance does not demonstrate antimicrobial effectiveness.
 
 </details>
 
@@ -724,17 +724,17 @@
 - **C.** Dry wiping only
 - **D.** Routine hand rub over visible contamination alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Soap-and-water handwashing and facility outbreak protocol**
 
-**Kyun sahi hai:** Visible soil soap aur water se remove karna chahiye. Pathogen-specific outbreak policy additional measures guide karti hai.
+**Why this is correct:** Visible contamination requires effective physical removal of material from the hands. Soap-and-water washing and the facility's outbreak procedures are especially important after removing gloves in an enteric virus outbreak.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Gloves hand hygiene replace nahi karte.
-- **C.** Dry wipe adequate cleaning nahi hai.
-- **D.** Visible contamination ke liye rub alone appropriate nahi hai.
+- **B.** Putting on new gloves without washing can transfer contamination.
+- **C.** Dry wiping alone does not provide adequate hand hygiene.
+- **D.** Alcohol rub alone is inappropriate when hands are visibly contaminated.
 
 </details>
 
@@ -747,17 +747,17 @@
 - **C.** No viral disease requires additional precautions
 - **D.** The viral genome type determines isolation by itself
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Precautions depend on the pathogen and route of transmission**
 
-**Kyun sahi hai:** Transmission route, clinical syndrome aur local guidance se precautions choose hoti hain.
+**Why this is correct:** Viruses spread through different routes depending on the pathogen. Standard and additional precautions are selected based on transmission risk, such as contact, droplet or airborne spread.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Viruses contact, droplets, blood aur other routes se bhi spread karte hain.
-- **C.** Kuch viral infections additional isolation require karti hain.
-- **D.** DNA ya RNA alone transmission route determine nahi karta.
+- **B.** Not every virus is spread through airborne particles.
+- **C.** Some viral infections require additional transmission-based precautions.
+- **D.** Genome type is not sufficient to determine how an infection spreads in practice.
 
 </details>
 
@@ -770,17 +770,17 @@
 - **C.** Treat fever alone and ignore breathing
 - **D.** Urgent clinical escalation with airway and oxygenation assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Urgent clinical escalation with airway and oxygenation assessment**
 
-**Kyun sahi hai:** Confusion aur breathing difficulty organ dysfunction ke warning signs hain. Immediate assessment aur escalation chahiye.
+**Why this is correct:** Increasing confusion and difficulty breathing can indicate severe illness and impaired oxygen delivery. Assess airway, breathing and oxygenation urgently and escalate to the appropriate clinical team without delaying for viral typing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Typing emergency care delay nahi karni chahiye.
-- **B.** Impaired consciousness mein aspiration risk hota hai.
-- **C.** Fever treatment alone respiratory compromise manage nahi karta.
+- **A.** Definitive viral identification is not required before responding to urgent breathing problems.
+- **B.** Drinking may be unsafe if the patient cannot protect their airway.
+- **C.** Fever treatment alone does not address compromised breathing and altered consciousness.
 
 </details>
 
@@ -793,17 +793,17 @@
 - **C.** Reduce synthesis of new viral nucleic acid
 - **D.** Destroy host ribosomes indiscriminately
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Reduce synthesis of new viral nucleic acid**
 
-**Kyun sahi hai:** Polymerase inhibition viral genome synthesis reduce kar sakti hai.
+**Why this is correct:** A viral polymerase is an enzyme needed by some viruses to copy genetic material. Inhibiting it reduces production of new viral nucleic acid and can interfere with replication.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Peptidoglycan bacterial structure hai.
-- **B.** Antibodies ko neutralize karna polymerase target nahi hai.
-- **D.** Host ribosome destruction harmful aur nonspecific hai.
+- **A.** An antiviral polymerase inhibitor does not increase bacterial wall production.
+- **B.** It does not work by neutralizing every extracellular antibody.
+- **D.** Its intended action is on viral genetic replication rather than indiscriminately destroying host ribosomes.
 
 </details>
 
@@ -816,17 +816,17 @@
 - **C.** The antiviral directly converts viruses into bacteria
 - **D.** All mutations are beneficial to the virus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Variants with resistance can gain a relative replication advantage**
 
-**Kyun sahi hai:** Drug pressure mein resistant variants susceptible variants se better survive ya replicate kar sakte hain.
+**Why this is correct:** Viral populations can contain genetic variants with different drug sensitivities. Under selective drug pressure a resistant variant may replicate more successfully than susceptible variants and become more common.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Resistance population mein gradually select ho sakti hai.
-- **C.** Virus bacterium mein convert nahi hota.
-- **D.** Bahut mutations neutral ya harmful hoti hain.
+- **A.** Resistance does not necessarily develop simultaneously in every viral particle.
+- **C.** An antiviral does not transform viruses into bacteria.
+- **D.** Many mutations are neutral or harmful, rather than universally beneficial.
 
 </details>
 
@@ -839,17 +839,17 @@
 - **C.** Every vaccine guarantees complete lifelong sterilizing immunity
 - **D.** Breakthrough illness proves every dose was ineffective
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Protection varies and vaccines may still reduce severe disease**
 
-**Kyun sahi hai:** Vaccine protection pathogen aur patient factors se vary karti hai. Severe disease protection infection prevention se different ho sakti hai.
+**Why this is correct:** Vaccines can reduce the likelihood of infection or severe outcomes, but protection varies by vaccine, pathogen, time and patient factors. Breakthrough illness does not automatically mean immunization gave no benefit.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vaccines wild-type disease necessarily cause nahi karti.
-- **C.** Complete lifelong protection guarantee nahi hai.
-- **D.** Breakthrough alone vaccine benefit negate nahi karta.
+- **A.** Vaccination does not inevitably cause the wild-type infection it aims to prevent.
+- **C.** No vaccine should be assumed to guarantee complete lifelong protection in all recipients.
+- **D.** An infection after vaccination does not establish that every dose was ineffective.
 
 </details>
 
@@ -862,17 +862,17 @@
 - **C.** Assume all inactivated vaccines contain replicating pathogens
 - **D.** Replace vaccination assessment with antibiotic prophylaxis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Check vaccine-specific contraindications and clinician guidance**
 
-**Kyun sahi hai:** Live attenuated vaccine weakened replicating organism contain kar sakti hai. Severe immune compromise mein vaccine-specific assessment zaroori hai.
+**Why this is correct:** Some live attenuated vaccines contain weakened organisms that can replicate and may pose risks in people with severe immune suppression. Check the specific vaccine's contraindications and specialist guidance before administration.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Unreviewed live vaccination unsafe ho sakti hai.
-- **C.** Inactivated vaccines replicating pathogen nahi contain karti.
-- **D.** Antibiotics vaccine risk assessment replace nahi karte.
+- **B.** Giving every live vaccine without review could expose an immunocompromised person to avoidable risk.
+- **C.** Inactivated vaccines do not contain organisms capable of replication.
+- **D.** Antibiotic prophylaxis does not replace vaccination assessment.
 
 </details>
 
@@ -885,17 +885,17 @@
 - **C.** Guaranteed elimination of all future infections
 - **D.** Rapid but generally temporary antibody-mediated protection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Rapid but generally temporary antibody-mediated protection**
 
-**Kyun sahi hai:** Passive immunoglobulin ready-made antibodies deta hai. Ye time ke saath decrease hote hain.
+**Why this is correct:** Passive immunization supplies ready-made protective antibodies rather than waiting for the patient's immune system to produce them. Protection can begin quickly but generally decreases as the transferred antibodies are cleared.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Long-term immune memory active response se banti hai.
-- **B.** Spores unrelated hain.
-- **C.** Future infection prevention guaranteed nahi hai.
+- **A.** Transferred antibodies alone do not produce permanent immune memory.
+- **B.** They do not stimulate bacterial spore formation.
+- **C.** Passive immunization cannot guarantee lifelong protection against all future infections.
 
 </details>
 
@@ -908,19 +908,21 @@
 - **C.** Genome type informs replication biology, while clinical care requires pathogen-specific assessment
 - **D.** Genome type alone establishes all treatment and isolation decisions
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Genome type informs replication biology, while clinical care requires pathogen-specific assessment**
 
-**Kyun sahi hai:** Genome biology replication aur drug targets samajhne mein help karti hai. Patient condition aur specific pathogen management guide karte hain.
+**Why this is correct:** Genome classification helps explain how a virus stores and copies its genetic material. Clinical management still depends on the particular pathogen, illness severity, transmission routes, available treatments and individual patient assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** RNA viruses diverse diseases cause karte hain.
-- **B.** DNA viruses ke treatment options different hote hain.
-- **D.** Genome type alone sufficient nahi hai.
+- **A.** Different RNA viruses cause different clinical diseases.
+- **B.** DNA viruses vary in their drug sensitivities and treatment options.
+- **D.** Genome type cannot determine every bedside treatment and isolation decision by itself.
 
 </details>
 
 ## References
 [OpenStax viral structure](https://openstax.org/books/microbiology/pages/6-1-viruses) · [Viral life cycle](https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle)
+
+[CDC influenza drift and shift](https://www.cdc.gov/flu/php/viruses/change.html) · [CDC norovirus prevention](https://www.cdc.gov/norovirus/prevention/index.html) · [CDC vaccination and altered immunocompetence](https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html) · [NCBI Bookshelf viral structure](https://www.ncbi.nlm.nih.gov/books/NBK8174/)
