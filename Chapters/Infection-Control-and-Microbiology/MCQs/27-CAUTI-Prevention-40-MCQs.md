@@ -11,17 +11,17 @@
 - **C.** Select a larger catheter to prevent leakage
 - **D.** Insert a catheter and administer prophylactic antibiotics
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Discuss noninvasive continence care instead of catheter insertion**
 
-**Kyun sahi hai:** Incontinence alone routine indwelling catheter indication nahi hai. Noninvasive care unnecessary infection risk reduce karti hai.
+**Why this is correct:** An indwelling catheter is an invasive device that increases urinary infection risk. A mobile patient who can empty the bladder should generally receive suitable noninvasive continence care rather than catheterization solely to reduce laundry or staff workload.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Convenience ke liye prolonged catheter use appropriate nahi hai.
-- **C.** Larger size urethral trauma badha sakti hai.
-- **D.** Unnecessary catheter aur antibiotics dono avoid karne chahiye.
+- **B.** Keeping a catheter until discharge without an indication adds avoidable exposure to infection risk.
+- **C.** A larger catheter does not solve the underlying continence concern and may cause additional irritation.
+- **D.** Catheterization and unnecessary antibiotics can increase harm rather than safely address convenience.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Replace hourly output measurements with a daily estimate
 - **D.** Use an indwelling catheter if clinically indicated and review the need daily
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Use an indwelling catheter if clinically indicated and review the need daily**
 
-**Kyun sahi hai:** Critical illness mein accurate urine output clinically important indication ho sakti hai. Recovery par ongoing need review karo.
+**Why this is correct:** Accurate hourly urine output can be clinically important when monitoring shock and response to resuscitation. An indwelling catheter may be justified for this purpose, but ongoing review helps ensure removal when the measurement is no longer necessary.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Absolute avoidance necessary monitoring compromise kar sakti hai.
-- **B.** Fixed prolonged use unnecessary exposure hai.
-- **C.** Daily estimate hourly resuscitation assessment replace nahi karta.
+- **A.** Avoiding all catheters could compromise accurate assessment in selected critically ill patients.
+- **B.** Keeping a catheter after the indication resolves increases infection exposure without clear benefit.
+- **C.** A daily estimate cannot provide the precise hourly information needed in this situation.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Prompt removal under the approved protocol
 - **D.** Routine exchange for a new catheter
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prompt removal under the approved protocol**
 
-**Kyun sahi hai:** Unnecessary catheter exposure kam karne ke liye timely removal important hai.
+**Why this is correct:** When an indwelling urinary catheter no longer has a valid clinical purpose, approved removal procedures help reduce unnecessary device exposure and infection risk. Facilitate prompt removal rather than maintaining or exchanging the device routinely.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unrelated laboratory results catheter necessity determine nahi karte.
-- **B.** Routine pre-removal clamping necessary nahi hai.
-- **D.** Exchange exposure continue karti hai.
+- **A.** Normalizing unrelated laboratory results is not required when the catheter indication has resolved.
+- **B.** Routine prolonged clamping is not needed before catheter removal.
+- **D.** A replacement catheter would continue invasive device exposure without a new indication.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Routine urine culture alone
 - **D.** Measurement of drainage bag volume
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Bladder ultrasound scanning with clinical assessment**
 
-**Kyun sahi hai:** Bladder scan retained volume estimate karne mein help karta hai. Clinical protocol further action guide karta hai.
+**Why this is correct:** Bladder ultrasound can estimate the volume of urine in the bladder without initial catheter insertion. Combined with symptoms and clinical assessment, it helps identify patients who require bladder-emptying intervention and those who may safely avoid a catheter.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unassessed long-term insertion unnecessary harm cause kar sakti hai.
-- **C.** Culture retention quantify nahi karti.
-- **D.** Catheter bag present nahi hai.
+- **A.** Automatic long-term insertion exposes patients to unnecessary device risks.
+- **C.** A urine culture cannot establish how much urine remains in the bladder.
+- **D.** Drainage bag output cannot be measured when no catheter is present.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Indwelling catheter solely for convenience
 - **D.** Continuous bladder irrigation
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. External urine collection device with skin assessment**
 
-**Kyun sahi hai:** External device suitable patient mein urethral indwelling exposure avoid kar sakti hai. Skin aur fit monitor karo.
+**Why this is correct:** An external urine collection device may help manage urinary incontinence in suitable cooperative male patients who do not have retention or obstruction. Check fit and skin condition to reduce injury while avoiding a urethral indwelling device.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Suprapubic catheter invasive hai aur assessment require karta hai.
-- **C.** Convenience alone indication nahi hai.
-- **D.** Irrigation incontinence treatment nahi hai.
+- **A.** A suprapubic catheter is invasive and requires appropriate clinical indication and review.
+- **C.** Indwelling catheter placement solely for convenience increases infection risk.
+- **D.** Continuous bladder irrigation is not indicated for uncomplicated incontinence.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Guaranteed absence of future urinary infection
 - **D.** No requirement for a regular emptying schedule
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Avoidance of a continuously retained urethral device**
 
-**Kyun sahi hai:** Suitable patients mein intermittent approach continuous device exposure reduce kar sakti hai.
+**Why this is correct:** Intermittent catheterization empties the bladder at planned intervals without leaving a urethral catheter continuously in place. For eligible patients it can limit continuous device exposure while supporting safe bladder management.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Hand hygiene still essential hai.
-- **C.** Infection risk zero guarantee nahi hoti.
-- **D.** Regular emptying schedule overdistension prevent karne mein help karta hai.
+- **B.** Hand hygiene remains important during every catheterization.
+- **C.** Intermittent catheterization does not eliminate the possibility of infection.
+- **D.** Regular emptying intervals and individual assessment remain important to prevent retention.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Rinse it in tap water and continue
 - **D.** Replace the contaminated catheter with a sterile one
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Replace the contaminated catheter with a sterile one**
 
-**Kyun sahi hai:** Sterile tip nonsterile surface touch karne se contamination ho sakti hai. New sterile equipment use karo.
+**Why this is correct:** Touching the bed linen compromises sterility of the catheter tip, even if there is no visible contamination. Replace it with an appropriate sterile catheter and maintain aseptic technique before proceeding.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dry wiping sterility restore nahi karti.
-- **B.** Microbes visible hona necessary nahi hai.
-- **C.** Tap water sterile nahi maana ja sakta.
+- **A.** Wiping a contaminated catheter with a swab does not reliably restore sterility.
+- **B.** Microorganisms may be present even when the catheter appears clean.
+- **C.** Tap water introduces additional contamination risk rather than restoring sterility.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Sterile gloves, sterile catheter, appropriate cleansing supplies and single-use sterile lubricant
 - **D.** Clean gloves and a previously opened nonsterile catheter
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Sterile gloves, sterile catheter, appropriate cleansing supplies and single-use sterile lubricant**
 
-**Kyun sahi hai:** Acute care insertion aseptic technique aur sterile equipment require karti hai.
+**Why this is correct:** Routine catheter insertion in acute care requires suitable sterile equipment and aseptic technique. A sterile catheter, sterile gloves, suitable cleansing supplies and single-use sterile lubricant help prevent organisms entering the urinary tract during placement.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Shared lubricant contamination risk create karta hai.
-- **B.** Unvalidated reuse unsafe hai.
-- **D.** Clean gloves alone sterile insertion standard meet nahi karte.
+- **A.** Shared opened lubricant can introduce contamination.
+- **B.** A reused device without validated reprocessing cannot be assumed safe or sterile.
+- **D.** Clean gloves and a nonsterile catheter do not meet the routine acute-care sterile insertion standard.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Use the smallest bore consistent with adequate drainage and clinical requirements
 - **D.** Use the largest available size regardless of indication
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Use the smallest bore consistent with adequate drainage and clinical requirements**
 
-**Kyun sahi hai:** Appropriate smallest bore urethral trauma reduce kar sakta hai while drainage adequate rahe.
+**Why this is correct:** Choose the smallest catheter bore that provides adequate urine drainage for the individual clinical indication. This helps reduce irritation and trauma while maintaining the necessary urinary flow.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Patient aur indication vary karte hain.
-- **B.** Urine color alone size determine nahi karta.
-- **D.** Large bore unnecessary trauma de sakta hai.
+- **A.** One catheter size is not suitable for every patient or indication.
+- **B.** Urine colour alone does not determine a safe and effective catheter size.
+- **D.** Using the largest available device unnecessarily can increase urethral discomfort or injury.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Attach tubing under tension to the bed rail
 - **D.** Increase balloon volume independently
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Secure the catheter appropriately and allow sufficient tubing slack**
 
-**Kyun sahi hai:** Securement movement aur traction injury reduce karti hai. Tubing slack maintain karo.
+**Why this is correct:** Appropriate fixation of the catheter and enough slack in the drainage tubing can reduce pulling at the urethra during movement. Good positioning supports patient comfort and reduces tissue injury while allowing unobstructed drainage.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Outlet block karne se drainage compromise hogi.
-- **C.** Tension urethral injury badha sakti hai.
-- **D.** Balloon volume manufacturer aur order ke according hota hai.
+- **A.** Closing the drainage outlet does not correct traction from tubing.
+- **C.** Attaching tubing under tension worsens the pulling force during movement.
+- **D.** Increasing balloon inflation without instruction can cause discomfort and injury rather than fixing the catheter position.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Flush the disconnected ends with tap water
 - **D.** Apply tape externally and continue routine use
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Replace the catheter and collecting system aseptically according to protocol**
 
-**Kyun sahi hai:** Disconnection closed system compromise karti hai. CDC aseptic replacement recommend karta hai.
+**Why this is correct:** Disconnection breaches the closed drainage system and may allow microorganisms to enter the equipment. CDC guidance recommends replacing the catheter and collecting system using suitable sterile equipment and aseptic technique according to protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Simple reconnection contamination remove nahi karti.
-- **C.** Tap water sterile nahi hai.
-- **D.** Tape internal contamination address nahi karti.
+- **B.** Simply reconnecting exposed ends can leave the drainage system contaminated.
+- **C.** Tap water does not restore sterility.
+- **D.** Applying tape externally does not remove contamination already introduced through disconnection.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Lay it on the floor of the transport trolley
 - **D.** Keep the bag below bladder level using an appropriate holder
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Keep the bag below bladder level using an appropriate holder**
 
-**Kyun sahi hai:** Bag bladder se neeche rakhne se gravity drainage support hoti hai aur reflux risk reduce hota hai.
+**Why this is correct:** The drainage bag should remain below bladder level so gravity helps urine flow away from the bladder. Secure it in an appropriate holder during transport to reduce reflux, tubing displacement and contamination from surfaces.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Above bladder positioning reflux risk badha sakti hai.
-- **B.** Disconnection closed system break karti hai.
-- **C.** Floor contact contamination risk hai.
+- **A.** Raising the bag above the bladder can permit backward flow of urine.
+- **B.** Disconnection breaks the closed drainage system.
+- **C.** Placing the bag on the floor or another contaminated area increases environmental contamination risk.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Assume acute kidney failure without further checks
 - **D.** Relieve the compression and reassess drainage and patient status
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Relieve the compression and reassess drainage and patient status**
 
-**Kyun sahi hai:** Mechanical obstruction correct karo aur output reassess karo. Persistent oliguria or deterioration escalate karo.
+**Why this is correct:** A compressed or kinked drainage tube can interrupt urine flow without necessarily indicating low kidney production. Relieve the visible obstruction, check drainage again, and assess the patient's symptoms and ongoing urine output before determining further action.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fluid bolus indication aur volume assessment require karta hai.
-- **B.** Inflated balloon ke saath traction injury cause kar sakti hai.
-- **C.** Low output ke multiple causes hain.
+- **A.** An automatic fluid bolus without assessing the drainage system and patient may be unnecessary or harmful.
+- **B.** Pulling the catheter without proper balloon deflation risks urethral injury.
+- **C.** One low drainage measurement with a visible tubing problem does not establish kidney failure.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Reposition the tubing to maintain unobstructed gravity flow
 - **D.** Place the loop higher than the bladder
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Reposition the tubing to maintain unobstructed gravity flow**
 
-**Kyun sahi hai:** Tubing arrangement unobstructed drainage maintain karne mein help karta hai.
+**Why this is correct:** Tubing should be arranged to allow continuous unobstructed flow into the drainage bag below bladder level. Removing a dependent urine-filled loop by appropriate repositioning can improve gravity drainage without opening the system.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Clamping unnecessary obstruction create karti hai.
-- **B.** Disconnection contamination risk hai.
-- **D.** Higher loop drainage compromise kar sakta hai.
+- **A.** Clamping the catheter prevents normal drainage rather than correcting the loop.
+- **B.** Disconnecting the tubing breaks the closed system and increases contamination risk.
+- **D.** Raising urine-filled tubing above the bladder can disrupt gravity drainage and promote backflow.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Use one uncleaned container for both patients
 - **D.** Touch each drainage spigot to the inside of the shared container
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use a separate clean measuring container for each patient and avoid spigot contact**
 
-**Kyun sahi hai:** Separate clean containers aur noncontact technique organism transfer reduce karte hain.
+**Why this is correct:** Using a dedicated clean measuring container for each patient helps prevent transfer of organisms between drainage systems. Avoid contact of the drainage spigot with the container and perform hand hygiene and appropriate protective measures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Gloves hand hygiene replace nahi karte.
-- **C.** Shared uncleaned container transmission risk hai.
-- **D.** Spigot contact contamination introduce kar sakta hai.
+- **A.** Gloves do not replace hand hygiene.
+- **C.** A shared uncleaned measuring container can spread organisms between patients.
+- **D.** Touching spigots to a shared container can contaminate drainage outlets.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** No gloves whenever urine appears clear
 - **D.** Airborne isolation for every catheterized patient
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Standard precautions and anticipated exposure to urine or body fluids**
 
-**Kyun sahi hai:** Gloves aur gown ya eye protection exposure risk ke according choose karo.
+**Why this is correct:** Standard precautions require selecting protective equipment according to the anticipated exposure during a task. Gloves and additional splash protection as indicated help protect staff when handling potentially contaminated urine.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Routine emptying sterile procedure nahi hai.
-- **C.** Clear urine infection risk exclude nahi karti.
-- **D.** Catheter presence airborne isolation indication nahi hai.
+- **B.** Sterile gloves are not universally required for routine bag emptying, which is not the same procedure as catheter insertion.
+- **C.** Clear urine may still contain infectious organisms, so appearance does not remove the need for precautions.
+- **D.** A urinary catheter by itself does not require airborne isolation.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Routine antibiotic ointment inside the urethra
 - **D.** No perineal hygiene until catheter removal
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Routine gentle hygiene during bathing**
 
-**Kyun sahi hai:** Routine hygiene appropriate hai. In-place catheter ke liye repeated antiseptic cleaning routinely recommended nahi hai.
+**Why this is correct:** Routine gentle cleaning around the catheter and urinary meatus during normal hygiene is generally sufficient for prevention. Avoid unnecessary harsh antiseptic application or other unprescribed local measures that may irritate tissues.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Aggressive antisepsis benefit established nahi hai aur irritation ho sakti hai.
-- **C.** Routine antibiotic ointment indicated nahi hai.
-- **D.** Hygiene neglect inappropriate hai.
+- **B.** Repeated strong antiseptic scrubbing can irritate skin and is not routine CAUTI prevention.
+- **C.** Antibiotic ointment inside the urethra is not a routine preventive practice.
+- **D.** Perineal hygiene remains important while a catheter is present.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** Use instillation as a substitute for closed drainage
 - **D.** Avoid routine antimicrobial or antiseptic instillation into drainage bags
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Avoid routine antimicrobial or antiseptic instillation into drainage bags**
 
-**Kyun sahi hai:** Routine bag instillation recommended nahi hai. Standard maintenance measures follow karo.
+**Why this is correct:** Routine introduction of antiseptics or antimicrobials into a urinary drainage bag is not recommended for CAUTI prevention. Maintaining a closed system, proper drainage and hygienic handling are the important routine measures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Repeated instillation routine evidence-based intervention nahi hai.
-- **B.** Open system contamination risk badhata hai.
-- **C.** Closed drainage essential hai.
+- **A.** Adding disinfectant after each emptying is an unnecessary and unapproved routine intervention.
+- **B.** An open container disrupts safe closed urinary collection.
+- **C.** Chemical instillation does not replace the closed system needed for infection prevention.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Do not irrigate routinely
 - **D.** Irrigate with antimicrobial solution every shift
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Do not irrigate routinely**
 
-**Kyun sahi hai:** Routine irrigation without obstruction indication recommended nahi hai.
+**Why this is correct:** When there is no anticipated catheter obstruction, routine bladder irrigation provides no established preventive benefit and can introduce contamination if the system is opened. Use irrigation only for suitable indications according to the prescribed management plan.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Disconnection closed system compromise karti hai.
-- **B.** Bacteriuria prevention alone routine irrigation indication nahi hai.
-- **D.** Routine antimicrobial irrigation avoid karo.
+- **A.** Routine disconnection breaches the closed drainage system.
+- **B.** Continuous irrigation solely to prevent bacteriuria is not routinely indicated.
+- **D.** Routine antimicrobial irrigation is not a standard infection prevention practice.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Open intermittent drainage disconnections throughout the shift
 - **D.** Routine clamping despite ongoing bleeding
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Closed continuous bladder irrigation with monitoring**
 
-**Kyun sahi hai:** Anticipated obstruction mein closed continuous irrigation appropriate ho sakti hai. Output aur patency monitor karo.
+**Why this is correct:** Significant postoperative urinary bleeding can cause clots that obstruct drainage. When indicated, the clinician may prescribe closed continuous bladder irrigation, with nursing monitoring of inflow, outflow, patency, discomfort and clinical status.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibiotic irrigation routine intervention nahi hai.
-- **C.** Open disconnection contamination risk hai.
-- **D.** Clamping retention aur obstruction worsen kar sakti hai.
+- **A.** Antibiotic-containing irrigation should not be initiated automatically without appropriate prescription.
+- **C.** Repeated disconnection increases contamination and undermines the closed system.
+- **D.** Routine clamping during active bleeding can promote obstruction and bladder distension.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** Change all catheters daily instead
 - **D.** Never change a catheter even if obstructed
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Base replacement on clinical indications and device-specific requirements**
 
-**Kyun sahi hai:** Routine fixed interval change for infection prevention recommended nahi hai. Obstruction, leakage ya compromised system evaluate karo.
+**Why this is correct:** Catheter and drainage system replacement should be based on clinically appropriate reasons, device requirements and applicable protocol, not an arbitrary interval solely for infection prevention. Indications may include obstruction, infection-related management or system compromise.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Discharge timing sole replacement criterion nahi hai.
-- **C.** Daily exchange unnecessary manipulation hai.
-- **D.** Obstruction management clinically indicated hai.
+- **A.** Waiting until discharge ignores possible clinical indications for earlier replacement.
+- **C.** Daily routine replacement adds insertion-related trauma and infection exposure.
+- **D.** A catheter that is obstructed or compromised may require replacement rather than indefinite retention.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Institute routine antimicrobial bag instillation
 - **D.** Ignore obstruction if fever is absent
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Request review of catheter material and the obstruction management plan**
 
-**Kyun sahi hai:** Selected frequent encrustation cases mein silicone material helpful ho sakta hai. Clinician review appropriate hai.
+**Why this is correct:** Repeated encrustation and obstruction can be influenced by catheter material and the patient's urinary condition. Request clinical review of the material, patency and obstruction management plan so an appropriate approach can be selected.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Balloon inflation encrustation treat nahi karti.
-- **C.** Routine antimicrobial instillation recommended nahi hai.
-- **D.** Obstruction fever ke bina bhi harm kar sakti hai.
+- **B.** Increasing the balloon volume does not correct obstruction within the catheter and may cause harm.
+- **C.** Antimicrobial instillation into the drainage bag is not routine obstruction treatment.
+- **D.** Obstruction can harm urinary drainage even in the absence of fever.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** Stopping surveillance after introducing coated devices
 - **D.** Selected antimicrobial or antiseptic-impregnated catheters
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Selected antimicrobial or antiseptic-impregnated catheters**
 
-**Kyun sahi hai:** Persistent high rates mein selected coated devices consider kiye ja sakte hain. Core bundle continue rakho.
+**Why this is correct:** If proven basic prevention practices have been implemented and rates remain high, the infection-control team may consider additional interventions such as selected impregnated catheters. These should be assessed in context and should not replace attention to appropriate use and maintenance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Coating core prevention replace nahi karti.
-- **B.** Routine systemic prophylaxis inappropriate hai.
-- **C.** Surveillance effectiveness assess karne ke liye needed hai.
+- **A.** Coated devices cannot replace checking whether the catheter remains clinically necessary.
+- **B.** Routine antibiotics for all catheterized patients can cause unnecessary adverse effects and resistance.
+- **C.** Continued surveillance helps evaluate whether an added intervention improves outcomes.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** Assess clinical context and avoid automatic culture or antibiotic treatment solely for cloudiness
 - **D.** Diagnose symptomatic CAUTI from appearance alone
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Assess clinical context and avoid automatic culture or antibiotic treatment solely for cloudiness**
 
-**Kyun sahi hai:** Cloudiness alone symptomatic infection establish nahi karti. Clinical assessment aur appropriate indications important hain.
+**Why this is correct:** Cloudy urine can occur for reasons other than symptomatic infection, including colonization and urinary sediment. Assess symptoms, catheter function and the patient's clinical context rather than automatically testing or treating mild appearance changes alone.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unnecessary antibiotics resistance aur adverse effects badhate hain.
-- **B.** Routine replacement solely on color justified nahi hai.
-- **D.** Appearance alone diagnosis insufficient hai.
+- **A.** Broad-spectrum antibiotics without evidence of symptomatic infection may be unnecessary and harmful.
+- **B.** Colour or cloudiness alone does not establish a need to replace every catheter.
+- **D.** Symptomatic CAUTI cannot be diagnosed solely by urine appearance.
 
 </details>
 
@@ -563,17 +563,17 @@
 - **C.** Assess vital signs and possible causes of delirium, escalating any systemic instability
 - **D.** Diagnose CAUTI solely from confusion and bacteriuria
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Assess vital signs and possible causes of delirium, escalating any systemic instability**
 
-**Kyun sahi hai:** Delirium ke multiple causes hain. Systemic instability urgent evaluation maangti hai.
+**Why this is correct:** Acute confusion in an older patient can have several causes, including dehydration, medication effects, metabolic disturbances or infection. Assess vital signs and other findings promptly, and escalate instability while evaluating possible infection and other causes rather than assuming a urinary source.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** New confusion normal aging nahi maana chahiye.
-- **B.** Afebrile serious illness possible hai.
-- **D.** Bacteriuria common colonization ho sakti hai.
+- **A.** Sudden confusion is not a normal feature of aging that should be ignored.
+- **B.** The patient may need assessment and escalation even without fever.
+- **D.** Bacteriuria commonly occurs with catheters and does not prove that isolated confusion is caused by CAUTI.
 
 </details>
 
@@ -586,17 +586,17 @@
 - **C.** Wait until the formal CAUTI reporting definition is satisfied
 - **D.** Perform routine meatal cleansing only
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Urgent sepsis assessment and clinician-directed diagnostic and treatment management**
 
-**Kyun sahi hai:** Systemic deterioration possible sepsis hai. Clinical emergency response surveillance classification ka wait nahi karti.
+**Why this is correct:** Fever with hypotension and rigors may indicate systemic infection and potentially sepsis. This is an urgent clinical concern requiring assessment, escalation and timely clinician-directed treatment, irrespective of whether a formal CAUTI surveillance definition has been met.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Odor change se severity decide nahi hoti.
-- **C.** Reporting criteria bedside treatment gate nahi hain.
-- **D.** Hygiene emergency management replace nahi karti.
+- **A.** Changes in urine odour are not required before responding to serious instability.
+- **C.** Clinical treatment must not wait until surveillance reporting criteria are satisfied.
+- **D.** Routine meatal cleansing is not sufficient management of possible systemic infection.
 
 </details>
 
@@ -609,17 +609,17 @@
 - **C.** Separate the catheter from tubing to collect urine
 - **D.** Puncture the drainage tubing at an arbitrary location
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Disinfect the designated sampling port and obtain the sample aseptically using the approved device**
 
-**Kyun sahi hai:** Sampling port se fresh sample closed system preserve karte hue collect hota hai.
+**Why this is correct:** The designated needleless sampling port is intended for collecting a fresh small urine specimen without disconnecting the catheter from the closed drainage system. Disinfect the port and use the approved sterile sampling device according to facility procedure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Bag sample routine culture ke liye appropriate nahi hai.
-- **C.** Disconnection contamination risk hai.
-- **D.** Arbitrary puncture device integrity damage kar sakti hai.
+- **B.** Stagnant drainage bag urine can contain organisms that multiply or colonize the system.
+- **C.** Separating the collection tubing breaks the closed system and increases contamination risk.
+- **D.** An arbitrary tubing puncture can damage the system and introduce organisms.
 
 </details>
 
@@ -632,17 +632,17 @@
 - **C.** A sample from the catheter balloon inflation port
 - **D.** Aseptically collected urine from the drainage bag for that nonculture analysis
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Aseptically collected urine from the drainage bag for that nonculture analysis**
 
-**Kyun sahi hai:** CDC selected large-volume nonculture analysis ke liye aseptic bag collection allow karta hai. Lab instructions check karo.
+**Why this is correct:** For a special investigation requiring a larger urine volume that is not intended for microbiological culture, CDC guidance allows appropriate aseptic collection from the drainage bag according to facility procedure. The laboratory's specific requirements still determine the proper container and handling.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Floor container contaminated ho sakta hai.
-- **B.** Patient samples mix nahi karne chahiye.
-- **C.** Balloon port urine sampling ke liye nahi hai.
+- **A.** A floor-level unclean container can contaminate the specimen.
+- **B.** Combining urine from different people destroys patient-specific identification.
+- **C.** The inflation port controls the catheter balloon and is not a urine sampling source.
 
 </details>
 
@@ -655,17 +655,17 @@
 - **C.** Only Reserve antibiotics prevent catheter infection
 - **D.** Routine systemic prophylaxis is generally not indicated without a specific clinical reason
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Routine systemic prophylaxis is generally not indicated without a specific clinical reason**
 
-**Kyun sahi hai:** Routine prophylaxis unnecessary adverse effects aur resistance select kar sakti hai. Specific indication clinician review karta hai.
+**Why this is correct:** Routine systemic antibiotics are generally not required solely because a urinary catheter is present. Infection prevention instead emphasizes clinically appropriate catheter use, hygienic maintenance and timely removal, with antibiotics reserved for specific clinical indications.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Device presence alone routine antibiotic indication nahi hai.
-- **B.** Maintenance measures still essential hain.
-- **C.** Reserve agents routine prevention ke liye nahi hain.
+- **A.** Continuous antibiotics are not automatically needed for every catheter.
+- **B.** Antibiotics cannot replace correct drainage and infection prevention practices.
+- **C.** Reserve drugs should not be used as routine catheter infection prophylaxis.
 
 </details>
 
@@ -678,17 +678,17 @@
 - **C.** Remove according to protocol without routine pre-removal clamping
 - **D.** Clamp the catheter for 24 hours in every patient
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Remove according to protocol without routine pre-removal clamping**
 
-**Kyun sahi hai:** Routine clamping prior to removal necessary nahi hai. Follow safe removal and post-removal monitoring protocol.
+**Why this is correct:** Routine clamping before removing a urinary catheter is generally not required. When removal is clinically indicated and ordered, follow the approved removal technique and monitor ability to void afterward.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Balloon inflation before removal trauma risk badhata hai.
-- **B.** Unnecessary retention infection risk badhati hai.
-- **D.** Universal clamping indicated nahi hai.
+- **A.** Increasing balloon volume before removal is inappropriate and could cause trauma.
+- **B.** Waiting for a positive culture unnecessarily prolongs use when the indication has resolved.
+- **D.** Clamping for a fixed interval in every patient is not recommended and may delay removal.
 
 </details>
 
@@ -701,17 +701,17 @@
 - **C.** Reinsert a long-term catheter independently for all such patients
 - **D.** Ignore discomfort until the following day
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Assess for retention with the approved bladder scan and escalation pathway**
 
-**Kyun sahi hai:** Retention painful aur potentially harmful ho sakti hai. Bladder scan aur protocol-directed intervention appropriate hai.
+**Why this is correct:** Painful bladder distension and inability to void after catheter removal suggest urinary retention. Assess the patient with the approved bladder scan and escalation pathway so timely individualized bladder-emptying management can be arranged.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unassessed fluid restriction cause address nahi karti.
-- **C.** Long-term reinsertion automatic nahi hai.
-- **D.** Delay overdistension worsen kar sakta hai.
+- **A.** Fluid restriction alone does not assess or treat the underlying retention.
+- **C.** Automatically reinserting a long-term catheter independently may create unnecessary exposure and bypass individualized treatment.
+- **D.** Waiting until the next day can prolong discomfort and worsen bladder complications.
 
 </details>
 
@@ -724,17 +724,17 @@
 - **C.** Only the color of the tubing
 - **D.** The planned discharge date without indication
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Current indication and insertion date with ongoing review and removal details**
 
-**Kyun sahi hai:** Accurate device documentation exposure track aur timely removal support karti hai.
+**Why this is correct:** Recording why the catheter is needed and when it was inserted supports daily necessity review and duration assessment. Document changes in indication, maintenance issues and removal to support continuity of care and accurate device surveillance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Logo necessity establish nahi karta.
-- **C.** Tubing color clinical indication nahi hai.
-- **D.** Discharge date alone ongoing need explain nahi karti.
+- **B.** Manufacturer identification alone does not show whether the catheter is still clinically necessary.
+- **C.** Tubing colour does not establish indication or device duration.
+- **D.** Discharge date alone does not determine whether the catheter needs to remain in place.
 
 </details>
 
@@ -747,17 +747,17 @@
 - **C.** Exactly two counted days because insertion day is excluded
 - **D.** The device is automatically associated with infection even without UTI criteria
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. More than two consecutive calendar days have elapsed in the counting scheme**
 
-**Kyun sahi hai:** Insertion day day one count hota hai. Wednesday day three hai, so duration condition can be satisfied.
+**Why this is correct:** Under the NHSN calendar-day method the insertion date is day 1, Tuesday is day 2 and Wednesday is day 3. The duration condition of more than two consecutive calendar days is therefore met on Wednesday, but other infection criteria must also be evaluated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Three counted days hain.
-- **C.** Insertion day count hota hai.
-- **D.** Full UTI criteria bhi meet honi chahiye.
+- **B.** Three counted calendar days rather than one have occurred by Wednesday.
+- **C.** Insertion day is included in the counting scheme.
+- **D.** Device duration alone cannot establish a catheter-associated infection without the required UTI evidence.
 
 </details>
 
@@ -770,17 +770,17 @@
 - **C.** Only the final laboratory reporting date matters
 - **D.** The day-after-removal association condition may be met if all other criteria are satisfied
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The day-after-removal association condition may be met if all other criteria are satisfied**
 
-**Kyun sahi hai:** Applicable device-duration ke baad removal day ya next day DOE device association meet kar sakta hai.
+**Why this is correct:** The NHSN symptomatic CAUTI framework allows association when a catheter was in place for the required duration and was removed the calendar day before the infection date of event. Wednesday may therefore be associated with the catheter removed on Tuesday if all other conditions are satisfied.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Removal alone immediate exclusion nahi hai.
-- **B.** Full UTI criterion necessary hai.
-- **C.** Final report date always DOE nahi hoti.
+- **A.** A catheter does not have to remain in place on the event date if the qualifying day-after-removal rule applies.
+- **B.** A positive culture alone does not establish every other required CAUTI criterion.
+- **C.** The formal date of event and device timing are relevant rather than only the final report date.
 
 </details>
 
@@ -793,17 +793,17 @@
 - **C.** Urgency while the catheter is in place cannot be used as that symptom element
 - **D.** Urgency alone confirms CAUTI
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Urgency while the catheter is in place cannot be used as that symptom element**
 
-**Kyun sahi hai:** Indwelling catheter itself urgency cause kar sakta hai. NHSN specified symptoms while catheter present exclude karta hai.
+**Why this is correct:** Urgency, frequency and dysuria can result from the presence of an indwelling urinary catheter itself. Under the NHSN symptomatic UTI definition these symptoms cannot be used as qualifying symptom elements while the catheter is in place, so evaluate other eligible findings.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Culture and other applicable criteria matter.
-- **B.** Urgency duration measure nahi hai.
-- **D.** Single symptom sufficient nahi hai.
+- **A.** Urgency does not remove the need for an eligible urine culture and additional criteria.
+- **B.** Urgency is a reported symptom, not a measure of catheter exposure duration.
+- **D.** Urgency alone while the catheter is inserted does not establish an NHSN CAUTI.
 
 </details>
 
@@ -816,17 +816,17 @@
 - **C.** Count three separate CAUTI events automatically
 - **D.** Choose the most resistant species and ignore eligibility
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Check the protocol because a culture with more than two organisms is not an eligible urine culture element**
 
-**Kyun sahi hai:** NHSN eligible culture no more than two organisms require karti hai. Clinical interpretation separate hai.
+**Why this is correct:** Under the stated NHSN symptomatic UTI surveillance framework, an eligible culture identifies no more than two organism species and meets the applicable bacterial threshold. A culture identifying three species cannot be used as that qualifying culture element, although clinical assessment still remains separate.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Clinical impression documented lab result replace nahi karta.
-- **C.** Multiple organisms multiple surveillance events automatically nahi banate.
-- **D.** Selecting one isolate cannot repair ineligible culture.
+- **A.** Clinical observations must be considered but cannot replace defined laboratory results for surveillance classification.
+- **C.** Three organisms in one culture do not automatically represent three separate infections.
+- **D.** Resistance pattern does not remove the need to meet the formal culture eligibility criteria.
 
 </details>
 
@@ -839,17 +839,17 @@
 - **C.** Count two indwelling catheter-days each day
 - **D.** Count it only when bacteriuria is found
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Do not count the external device as an indwelling urinary catheter-day**
 
-**Kyun sahi hai:** External collection device NHSN indwelling urethral catheter definition meet nahi karti.
+**Why this is correct:** An external urine collection device does not meet the definition of an indwelling urethral catheter used for the NHSN indwelling urinary catheter-day denominator. Record relevant device use according to the appropriate surveillance scheme, but do not include this external device in that denominator.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Central line unrelated device hai.
-- **C.** Double counting wrong denominator create karta hai.
-- **D.** Culture result device type change nahi karta.
+- **A.** An external urine device is not a central venous line.
+- **C.** It does not contribute two indwelling catheter-days per day.
+- **D.** Device exposure counting uses the device definition rather than whether bacteriuria is found.
 
 </details>
 
@@ -862,17 +862,17 @@
 - **C.** Require all patients to remain catheterized
 - **D.** Stop measuring infection outcomes
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Review infection outcomes together with retention, reinsertion and appropriate use**
 
-**Kyun sahi hai:** Quality improvement balancing measures patient harm detect karte hain. Appropriate use improve karo.
+**Why this is correct:** Early removal can reduce catheter exposure and associated infections, while postoperative retention might indicate a need to improve patient selection and monitoring. Reviewing both benefits and balancing measures such as retention and reinsertion helps optimize appropriate catheter use without unintended harm.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Infection reduction alone all safety outcomes cover nahi karti.
-- **C.** Universal retention unnecessary risk badhata hai.
-- **D.** Outcome surveillance still important hai.
+- **B.** Ignoring retention may conceal a clinically important consequence of the intervention.
+- **C.** Keeping every patient catheterized would add unnecessary exposure and may increase infections.
+- **D.** Infection outcomes remain necessary alongside measures of retention and reinsertion.
 
 </details>
 
@@ -885,17 +885,17 @@
 - **C.** Record only the number of baths
 - **D.** Teach and enable bathing without breaking the closed drainage system
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Teach and enable bathing without breaking the closed drainage system**
 
-**Kyun sahi hai:** Closed system breaks modifiable maintenance problem hain. Workflow aur supplies address karo.
+**Why this is correct:** Disconnection during bathing interrupts the closed drainage system and creates avoidable contamination risk. Teach staff safe bathing and repositioning practices that preserve the system, and provide practical supports for keeping the bag and tubing properly located.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibiotics asepsis replace nahi karte.
-- **B.** Size change disconnection problem solve nahi karta.
-- **C.** Bath count adherence measure nahi hai.
+- **A.** Routine preventive antibiotics do not correct a maintenance breach and may cause unnecessary antimicrobial exposure.
+- **B.** Changing device size for all patients does not address the observed practice.
+- **C.** Counting baths without examining drainage system integrity will not identify or correct the cause.
 
 </details>
 
@@ -908,17 +908,17 @@
 - **C.** Use the clinician-approved clean or aseptic technique appropriate to the setting and device
 - **D.** Require hospital-style sterile fields in every home situation regardless of guidance
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Use the clinician-approved clean or aseptic technique appropriate to the setting and device**
 
-**Kyun sahi hai:** Nonacute chronic intermittent catheterization mein clean technique acceptable ho sakti hai under protocol. Device instructions aur hygiene important hain.
+**Why this is correct:** Long-term intermittent catheterization in home settings may use an appropriate clean technique or a prescribed aseptic approach depending on device instructions, individual needs and professional guidance. Provide practical training, hand hygiene advice and follow-up for safe technique and regular emptying.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unvalidated reuse unsafe ho sakti hai.
-- **B.** Self-catheterization mein bhi hand hygiene required hai.
-- **D.** Acute insertion standards every home situation par identical nahi hote.
+- **A.** Device reuse must follow applicable product and clinical instructions rather than occurring indiscriminately.
+- **B.** Hand hygiene is important for patients performing self-catheterization.
+- **D.** Hospital-style sterile fields are not universally required for every home intermittent catheterization situation.
 
 </details>
 
