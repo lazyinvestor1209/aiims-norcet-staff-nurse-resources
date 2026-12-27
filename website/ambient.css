@@ -268,3 +268,35 @@ footer { color:var(--muted);border-top:1px solid var(--line); }
 @media(prefers-reduced-motion:reduce) {
   .hero-library,.hero-secondary { transition:none!important; }
 }
+
+/* Quiet mint workspace canvas: match the live full-mock catalog's base
+   (#f2f7f6 day, #102426 night). Only the four overview destinations use
+   this canvas; reader/exam/focus surfaces and white card faces stay intact.
+   The bounded, static wash adds no background animation or fixed layer. */
+:root{
+  --workspace-canvas:#f2f7f6;
+  --workspace-canvas-wash:#e8f3ed;
+  --workspace-canvas-depth:20rem;
+}
+html[data-theme=dark]{
+  --workspace-canvas:#102426;
+  --workspace-canvas-wash:#183029;
+}
+@media(max-width:600px){
+  :root{--workspace-canvas-depth:14rem}
+}
+html.studio-react:has(#main > :is(#home,#library,#progress-page,#metrics):not([hidden])):not(:has(#main > #reader:not([hidden]))),
+html.studio-react:has(#main > :is(#home,#library,#progress-page,#metrics):not([hidden])):not(:has(#main > #reader:not([hidden]))) body{
+  background-color:var(--workspace-canvas);
+}
+html.studio-react:has(#main > :is(#home,#library,#progress-page,#metrics):not([hidden])):not(:has(#main > #reader:not([hidden]))) body{
+  background-image:linear-gradient(180deg,var(--workspace-canvas-wash) 0,var(--workspace-canvas) var(--workspace-canvas-depth));
+  background-repeat:no-repeat;
+}
+@media(forced-colors:active){
+  html.studio-react:has(#main > :is(#home,#library,#progress-page,#metrics):not([hidden])):not(:has(#main > #reader:not([hidden]))),
+  html.studio-react:has(#main > :is(#home,#library,#progress-page,#metrics):not([hidden])):not(:has(#main > #reader:not([hidden]))) body{
+    background-color:Canvas;
+    background-image:none;
+  }
+}
