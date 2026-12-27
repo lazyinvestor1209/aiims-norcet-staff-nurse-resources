@@ -570,12 +570,30 @@ def verify_master_series(page, inventory):
         expect(exam.locator("#exam .palette button")).to_have_count(40)
         expect(exam.locator("#exam .result-card")).to_have_count(0)
         keys=exam.evaluate("""async p=>parseBank(await (await fetch('./source-cache/'+p)).text()).items.slice(0,2).map(q=>q.key)""",rec["path"])
+        # Isolated local streak: merely starting, navigating, reviewing or failing to
+        # persist an answer must not count a day. Count only an actual saved selection.
+        day_key=exam.evaluate("()=>NursingStreak.DAY_PREFIX+NursingStreak.localStudyDay(new Date())")
+        assert exam.evaluate("k=>localStorage.getItem(k)",day_key) is None
+        exam.get_by_role("button",name="Mark for review").click()
+        exam.get_by_role("button",name="Remove review mark").click()
+        exam.get_by_role("button",name="Next",exact=True).click()
+        exam.get_by_role("button",name="Previous",exact=True).click()
+        assert exam.evaluate("k=>localStorage.getItem(k)",day_key) is None
+        first_wrong=next(k for k in "ABCD" if k!=keys[0])
+        exam.evaluate("""()=>{const original=Storage.prototype.setItem;window.__testMasterSetItem=original;Storage.prototype.setItem=function(k,v){if(k.startsWith('nursing-master-series-v1:active:'))throw new Error('Simulated attempt persistence failure');return original.call(this,k,v)}}""")
+        try:
+            exam.locator("input[name=answer][value="+first_wrong+"]").check()
+            assert exam.evaluate("k=>localStorage.getItem(k)",day_key) is None
+        finally:
+            exam.evaluate("""()=>{Storage.prototype.setItem=window.__testMasterSetItem;delete window.__testMasterSetItem}""")
         exam.locator("input[name=answer][value="+keys[0]+"]").check()
+        assert exam.evaluate("k=>localStorage.getItem(k)",day_key)=="1"
         exam.wait_for_timeout(200)
         exam.get_by_role("button",name="Next",exact=True).click()
         wrong=next(k for k in "ABCD" if k!=keys[1])
         exam.locator("input[name=answer][value="+wrong+"]").check()
         exam.get_by_role("button",name="Mark for review").click()
+        assert exam.evaluate("()=>NursingStreak.readRecordedDays().length")==1
         key="nursing-master-series-v1:active:"+rec["path"]
         exam.get_by_role("button",name="Save and leave").click()
         expect(card.get_by_role("button",name="Resume timed attempt")).to_be_visible()
@@ -645,6 +663,8 @@ def verify_master_series(page, inventory):
         card.locator(".history button").first.click()
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
         expect(exam.locator(".answer-review-card")).to_have_count(20)
+        assert exam.evaluate("()=>NursingStreak.readRecordedDays().length")==1
+        print("Local streak: only successfully persisted selected answers count, no duplicate across navigation/history",flush=True)
         print("Post-submit review: correct/incorrect/unanswered options, explanations, official link, subject rows, pagination and history replay fit at "+str(page.viewport_size),flush=True)
         print("Mains simulator: exact paper, negative score, section locks, timed history, subject accuracy and viewport passed",flush=True)
     finally:

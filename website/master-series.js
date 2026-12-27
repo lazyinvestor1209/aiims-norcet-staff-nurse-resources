@@ -39,7 +39,7 @@
   if(stop||end>=visit.deadline)visit=null;else visit.since=end
  }
  function startVisit(s){visit=null;if(document.visibilityState==='hidden'||!attempt?.timing)return;visit={id:bank[current].id,section:s.index,since:elapsed(attempt),deadline:s.deadline};attempt.timing.questionMs[visit.id]??=0}
- function updateAttempt(){attempt.lastSeen=elapsed(attempt);attempt.current=current;put(liveKey(record),attempt);lastTimingSave=Date.now()}
+ function updateAttempt(){attempt.lastSeen=elapsed(attempt);attempt.current=current;const saved=put(liveKey(record),attempt);lastTimingSave=Date.now();return saved}
  function timeInExam(a,p){return Math.max(0,Math.min(p.minutes*60000,elapsed(a)-a.start))}
  function sectionElapsed(duration,p,index){return Math.max(0,Math.min(p.sectionMinutes*60000,duration-index*p.sectionMinutes*60000))}
  function subjectResults(items,a){
@@ -116,11 +116,11 @@
   if(s.index!==shownSection){endVisit(elapsed(attempt),true);current=s.first;updateAttempt();drawQuestion();say('Section '+(s.index+1)+' is open. Earlier sections are locked.')}
   const time=byId('section-clock'),ring=byId('section-ring'),total=byId('total-clock');if(time&&ring)updateRing(ring,time,s.deadline-elapsed(attempt),profile);if(total)total.textContent=clock(remaining(attempt,profile));if(visit&&Date.now()-lastTimingSave>=2000){endVisit();updateAttempt()}
  }
- function edit(cb){
+ function edit(cb,kind){
   if(!sync())return;
   const s=sectionAt(attempt,profile);if(!s){finish();return}
   if(current<s.first||current>s.last){tick();return}
-  const q=bank[current];endVisit(elapsed(attempt),true);cb(q);updateAttempt();startVisit(s);
+  const q=bank[current],now=kind==='answer'?new Date():null;endVisit(elapsed(attempt),true);cb(q);const saved=updateAttempt();if(saved&&kind==='answer'){try{window.NursingStreak?.recordStudyDay?.('master-answer',{now})}catch{/* Streak tracking must never interrupt a timed attempt. */}}startVisit(s);
   for(const input of exam.querySelectorAll('input[name=answer]'))input.checked=attempt.answers[q.id]===input.value;
   const mark=byId('mark-review');if(mark){mark.textContent=attempt.marked[q.id]?'Remove review mark':'Mark for review';mark.setAttribute('aria-pressed',String(!!attempt.marked[q.id]))}
   const clear=byId('clear-answer');if(clear)clear.disabled=!attempt.answers[q.id];
@@ -134,7 +134,7 @@
   const clocks=node('div',undefined,'clock-group'),ring=node('div',undefined,'countdown-ring'),face=node('div',undefined,'countdown-face'),st=node('span',undefined,'timer'),tt=node('span',clock(remaining(attempt,profile)),'timer');ring.id='section-ring';ring.setAttribute('role','timer');ring.setAttribute('aria-label','Section time remaining');st.id='section-clock';tt.id='total-clock';face.append(st,node('span','Section time','clock-caption'));ring.append(face);updateRing(ring,st,s.deadline-elapsed(attempt),profile);const total=node('div',undefined,'total-countdown');total.setAttribute('role','timer');total.setAttribute('aria-label','Total exam time remaining');total.append(node('span','Total exam time','clock-caption'),tt);clocks.append(ring,total);
   const leave=node('div',undefined,'save-leave');const save=btn('Save and leave',()=>{if(!sync())return;endVisit(elapsed(attempt),true);updateAttempt();drawCatalog()});save.setAttribute('aria-describedby','leave-note');const note=node('small','Timer keeps running. Sections still lock.','muted');note.id='leave-note';leave.append(save,note);header.append(section,clocks,leave);exam.append(header);
   const q=bank[current],box=node('article',undefined,'question');box.append(node('p','Question '+(current+1)+' of '+profile.questions,'muted'),node('h3',q.stem));const choices=node('fieldset',undefined,'choices');choices.append(node('legend','Select one answer'));
-  for(let i=0;i<4;i++){const lab=node('label',undefined,'choice'),input=node('input');input.type='radio';input.name='answer';input.value=labels[i];input.checked=attempt.answers[q.id]===labels[i];input.onchange=()=>edit(q=>attempt.answers[q.id]=input.value);lab.append(input,node('span',labels[i]+'. '+q.options[i]));choices.append(lab)}box.append(choices);
+  for(let i=0;i<4;i++){const lab=node('label',undefined,'choice'),input=node('input');input.type='radio';input.name='answer';input.value=labels[i];input.checked=attempt.answers[q.id]===labels[i];input.onchange=()=>{if(input.checked)edit(q=>attempt.answers[q.id]=input.value,'answer')};lab.append(input,node('span',labels[i]+'. '+q.options[i]));choices.append(lab)}box.append(choices);
   const controls=node('div',undefined,'buttons');const prev=btn('Previous',()=>navigate(current-1));prev.disabled=current===s.first;const next=btn('Next',()=>navigate(current+1),'primary');next.disabled=current===s.last;const clear=btn('Clear answer',()=>edit(q=>delete attempt.answers[q.id]));clear.id='clear-answer';clear.disabled=!attempt.answers[q.id];const review=btn(attempt.marked[q.id]?'Remove review mark':'Mark for review',()=>edit(q=>{if(attempt.marked[q.id])delete attempt.marked[q.id];else attempt.marked[q.id]=true}));review.id='mark-review';review.setAttribute('aria-pressed',String(!!attempt.marked[q.id]));controls.append(prev,next,clear,review);box.append(controls);exam.append(box);
   const nav=node('details',undefined,'review-panel');nav.open=true;nav.append(node('summary','Question navigation · current section only'),node('p','Green: answered · Dashed: marked for review.','muted'));const palette=node('div',undefined,'palette');for(let i=s.first;i<=s.last;i++){const qi=bank[i],b=btn(String(i+1),()=>navigate(i));b.dataset.state=attempt.marked[qi.id]?'review':attempt.answers[qi.id]?'answered':'unanswered';b.setAttribute('aria-label','Question '+(i+1)+' '+b.dataset.state);if(i===current)b.setAttribute('aria-current','true');palette.append(b)}nav.append(palette);exam.append(nav);
   const foot=node('div',undefined,'buttons');foot.append(btn('Finish exam',()=>{if(confirm('Submit the entire exam now? You cannot return to it. Unanswered questions receive zero.')&&sync())finish()},'primary'));exam.append(foot)
