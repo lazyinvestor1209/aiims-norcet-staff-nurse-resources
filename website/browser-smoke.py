@@ -2096,7 +2096,9 @@ try:
                     mobile.locator(".studio-find").tap()
                     expect(mobile.locator(".studio-search-dialog")).to_be_visible()
                     assert mobile.locator(".studio-search-dialog").bounding_box()["width"]<=width-19
-                    assert mobile.locator(".studio-search-results a").first.bounding_box()["height"]>=44
+                    search_row=mobile.locator(".studio-search-results a").first
+                    search_box=search_row.bounding_box()
+                    assert search_box["height"]>=44, (width,search_box,search_row.evaluate("e=>({height:getComputedStyle(e).height,minHeight:getComputedStyle(e).minHeight,transform:getComputedStyle(e.closest(\'.studio-search-body\')).transform})"))
                     assert mobile.locator(".studio-search-box button").bounding_box()["height"]>=44
                     mobile.keyboard.press("Escape")
                     expect(mobile.locator(".studio-search-dialog")).to_be_hidden()

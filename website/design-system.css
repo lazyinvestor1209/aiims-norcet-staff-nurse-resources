@@ -686,6 +686,12 @@ html.studio-react{
 .studio-react .studio-search-dialog .studio-search-box{padding:3px 5px;gap:5px}
 .studio-react .studio-search-dialog .studio-search-box input{min-height:var(--ds-control);padding:4px 0}
 .studio-react .studio-search-dialog .studio-search-results a{padding:6px 8px;min-height:var(--ds-control)}
+/* On touch layouts, leave a small geometry allowance while the search panel enters.
+   The scrollable grid retains each full touch target; rows never compress. */
+@media(max-width:700px){
+ .studio-react .studio-search-dialog .studio-search-results{grid-auto-rows:minmax(46px,auto);align-content:start}
+ .studio-react .studio-search-dialog .studio-search-results a{min-height:46px}
+}
 @media(max-width:600px){
  .studio-react #reader .reader-head{padding:6px 8px}
  .studio-react #reader .reader-head #reader-title{font-size:20px}
