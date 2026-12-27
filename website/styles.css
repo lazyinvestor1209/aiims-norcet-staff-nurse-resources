@@ -1872,3 +1872,7 @@ html.studio-react #reader #content .unified-pyq-choice[data-outcome=incorrect] i
 }
 html.studio-react #reader .quiz-panel[data-view=practice] .quiz-option.wrong-choice:has(input:checked){box-shadow:0 0 0 1px var(--bad)}
 html.studio-react #reader .quiz-panel[data-view=practice] .quiz-option.correct-choice:has(input:checked){box-shadow:0 0 0 1px var(--good)}
+
+/* Raw question banks: semantic A–D rows, no double bullets. */
+#reader #content.study-ui :is(ul,ol).raw-choice-options:not(.pyq-options){list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding-inline-start:0;margin-block:6px 10px}
+#reader #content.study-ui :is(ul,ol).raw-choice-options:not(.pyq-options)>li{list-style:none;margin:0;padding:2px 0;min-width:0;overflow-wrap:anywhere}
