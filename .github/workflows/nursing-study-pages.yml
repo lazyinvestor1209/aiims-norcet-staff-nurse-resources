@@ -125,7 +125,7 @@ jobs:
           test -n "$SITE_URL"
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 --max-time 30 "$SITE_URL" -o /tmp/nursing-home.html
           grep -Fq '<title>SarkariPe Nursing | NORCET &amp; Staff Nurse Practice</title>' /tmp/nursing-home.html
-          grep -Fq '<strong>SarkariPe Nursing</strong>' /tmp/nursing-home.html
+          grep -Fq '<span>Sarkari<span class="brand-accent">Pe</span><small>NURSING</small></span>' /tmp/nursing-home.html
           echo "Verified published homepage: $SITE_URL"
 
       - name: Verify published metrics and study UI
