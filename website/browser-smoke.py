@@ -821,25 +821,44 @@ def verify_mission_goal(page, inventory):
     # Metrics presents the actual civil-year activity, not the duplicate seven-day Home row.
     expect(streak.locator(".streak-day")).to_have_count(0)
     expect(streak.locator(".streak-check-in")).to_have_count(0)
-    expect(streak.locator(".streak-stat")).to_have_count(2)
+    expect(streak.locator(".streak-stat")).to_have_count(3)
     year=streak.locator(".streak-year-scroll")
     expect(year).to_be_visible()
     expect(year).to_have_attribute("tabindex","0")
     expected=page.evaluate("() => NursingStreak.getStudyActivityYear({routine:loadRoutine()})")
     assert len(expected["days"]) in (365,366)
+    assert expected["start"]==str(expected["year"])+"-01-01"
+    assert expected["end"]==str(expected["year"])+"-12-31"
+    expect(streak.locator(".streak-year-count")).to_have_text(str(expected["studiedDays"])+" / "+str(len(expected["days"])))
     expect(year.locator(".streak-year-day")).to_have_count(len(expected["days"]))
     expect(year.locator(".streak-year-day[data-status=done]")).to_have_count(expected["studiedDays"])
+    expect(year.locator(".streak-year-day[data-status=future]")).to_have_count(sum(d["future"] for d in expected["days"]))
     expect(year.locator(".streak-year-day[aria-current=date]")).to_have_attribute("data-day",expected["today"])
     assert year.locator(".streak-year-day").evaluate_all("(els)=>els.map(el=>el.dataset.day)") == [d["day"] for d in expected["days"]]
-    assert year.locator(".streak-year-day[data-status=done]").evaluate_all("(els)=>els.every(el=>el.querySelector('.streak-year-mark').textContent==='✓')") 
+    assert year.locator(".streak-year-months span").all_text_contents()==["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
+    assert year.locator(".streak-year-day[data-status=done]").evaluate_all("(els)=>els.every(el=>el.querySelector('.streak-year-mark').textContent==='✓')")
     assert year.evaluate("(el)=>el.clientWidth<=el.closest('.metrics-streak').clientWidth+1 && getComputedStyle(el).overflowX==='auto'")
+    assert year.evaluate("(el)=>el.querySelector('.streak-year-chart').getBoundingClientRect().width>=el.clientWidth-8")
+    if year.evaluate("(el)=>el.clientWidth>=770"):
+        assert year.evaluate("(el)=>el.scrollWidth<=el.clientWidth+1")
     assert year.locator(".streak-year-day").first.get_attribute("title")
+    picker=streak.locator(".streak-year-select")
+    expect(picker).to_have_value(str(expected["year"]))
     if page.viewport_size and page.viewport_size["width"]<600:
         assert year.evaluate("(el)=>el.scrollWidth>el.clientWidth")
         year.evaluate("(el)=>el.scrollLeft=0")
         assert year.evaluate("(el)=>el.scrollLeft===0")
         year.evaluate("(el)=>el.scrollLeft=el.scrollWidth")
         assert year.evaluate("(el)=>el.scrollLeft>0")
+    # Previous-year navigation is read-only and restores the current-year view.
+    prior=page.evaluate("(y)=>NursingStreak.getStudyActivityYear({routine:loadRoutine(),year:y})",expected["year"]-1)
+    picker.select_option(str(prior["year"]))
+    expect(year.locator(".streak-year-day").first).to_have_attribute("data-day",prior["start"])
+    expect(year.locator(".streak-year-day[aria-current=date]")).to_have_count(0)
+    expect(year.locator(".streak-year-day[data-status=future]")).to_have_count(0)
+    expect(streak.locator(".streak-year-count")).to_have_text(str(prior["studiedDays"])+" / "+str(len(prior["days"])))
+    picker.select_option(str(expected["year"]))
+    expect(year.locator(".streak-year-day[aria-current=date]")).to_have_attribute("data-day",expected["today"])
     expect(page.locator("#metrics-totals [data-category=videos] [data-pending-videos]")).to_have_text("Unwatched videos →")
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
     # Metrics reports the same full-vs-mini split as the chapter Library, both
