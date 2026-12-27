@@ -13,17 +13,17 @@
 - **C.** Thymic selection
 - **D.** Physical epithelial barrier
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Physical epithelial barrier**
 
-**Kyun sahi hai:** Intact skin microbes ki entry limit karti hai. Abrasion barrier damage karti hai.
+**Why this is correct:** Intact skin acts as a physical barrier that prevents microorganisms from entering underlying tissue. A large abrasion breaks this first line of innate defense and increases the need for careful wound assessment and infection prevention.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Memory antigen-specific response hai.
-- **B.** B-cell differentiation process hai.
-- **C.** T-cell development process hai.
+- **A.** T-cell memory is a later adaptive immune function and is not physically removed by an abrasion.
+- **B.** Class switching changes the type of antibody a B cell produces rather than forming the skin barrier.
+- **C.** Thymic selection is part of T-cell development and is not directly disrupted by the injury.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Lysozyme
 - **D.** Histamine
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Lysozyme**
 
-**Kyun sahi hai:** Lysozyme peptidoglycan bonds break karke bacterial defence support karta hai.
+**Why this is correct:** Lysozyme is an antimicrobial enzyme found in tears and other secretions. It can break specific bonds in bacterial peptidoglycan, helping protect exposed body surfaces against susceptible bacteria.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Glucose regulation hormone hai.
-- **B.** Cytotoxic cells use karte hain.
-- **D.** Inflammatory mediator hai.
+- **A.** Insulin regulates blood glucose rather than breaking bacterial walls.
+- **B.** Perforin is a protein used by certain immune cells to damage target cell membranes.
+- **D.** Histamine participates in inflammation but does not directly hydrolyze bacterial peptidoglycan.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Wait until purulent drainage develops
 - **D.** Routine discharge without assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Urgent evaluation for neutropenic sepsis**
 
-**Kyun sahi hai:** Fever with severe neutropenia time-critical emergency hai. Rapid clinical escalation karo.
+**Why this is correct:** Neutrophils are important for protecting against bacterial and fungal infection. A count of 300 cells per microlitre represents severe neutropenia, and fever during chemotherapy warrants urgent assessment for potentially life-threatening infection even without local signs.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Immunosuppression mein eligibility assess karni hoti hai.
-- **C.** Neutropenia mein pus formation reduced ho sakti hai.
-- **D.** Severe infection risk hai.
+- **A.** Live vaccination may be unsafe in severe immunosuppression and does not address the fever.
+- **C.** Neutropenic patients may not form obvious pus, so waiting for drainage is dangerous.
+- **D.** Routine discharge without assessment can delay recognition of serious infection.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** Erythrocyte
 - **D.** Naive B cell
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Neutrophil**
 
-**Kyun sahi hai:** Neutrophils chemotactic signals follow karke infected tissue mein pahunchte hain.
+**Why this is correct:** Neutrophils are abundant rapidly responding white blood cells that engulf and destroy bacteria during acute inflammation. Their early arrival makes them important in the innate immune defense against infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Allergic mediator release mein role hai.
-- **C.** Oxygen transport karta hai.
-- **D.** Antigen-specific adaptive response mein role hai.
+- **B.** Basophils release inflammatory mediators but are not the major acute bacterial phagocytes.
+- **C.** Erythrocytes are red cells that transport oxygen rather than engulf bacteria.
+- **D.** Naive B cells mainly contribute to adaptive antigen-specific responses.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** Chemotaxis
 - **D.** Diapedesis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Chemotaxis**
 
-**Kyun sahi hai:** Chemokines and microbial products leukocytes ko infection site ki taraf attract kar sakte hain.
+**Why this is correct:** Chemotaxis is movement toward or away from a chemical signal. During inflammation, chemical gradients help guide white blood cells toward the site of tissue injury or microbial invasion.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Microbe ko recognition ke liye tag karna hai.
-- **B.** Selected lymphocytes eliminate karna hai.
-- **D.** Vessel wall cross karna hai.
+- **A.** Opsonization coats microbes to make them easier for phagocytes to recognize.
+- **B.** Clonal deletion removes certain lymphocytes during immune development or regulation.
+- **D.** Diapedesis is passage through a vessel wall rather than directed movement along a chemical gradient.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** Neutralization
 - **D.** Agglutination
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Diapedesis**
 
-**Kyun sahi hai:** Diapedesis leukocyte ka vascular compartment se tissue mein movement hai.
+**Why this is correct:** Diapedesis is the process by which a leukocyte moves between endothelial cells lining a blood vessel to enter surrounding tissue. It allows circulating immune cells to reach inflamed areas.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antigen receptor diversity generate hoti hai.
-- **C.** Toxin ya pathogen binding se activity reduce hoti hai.
-- **D.** Particles clump hote hain.
+- **A.** Somatic recombination helps generate diverse lymphocyte antigen receptors.
+- **C.** Neutralization is blocking the harmful action of a pathogen or toxin, often by antibodies.
+- **D.** Agglutination means particles or cells clump together, not passage through a vessel wall.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** Hemoglobin
 - **D.** Clathrin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Selectins**
 
-**Kyun sahi hai:** Selectin-mediated transient binding rolling facilitate karti hai. Integrins firm adhesion mein important hain.
+**Why this is correct:** Selectins are adhesion molecules that help leukocytes make brief contacts with activated vessel lining and roll along it. This initial step allows immune cells to slow down before firmer attachment and movement into the tissue.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Allergic sensitization mein role hai.
-- **C.** Oxygen carrier hai.
-- **D.** Vesicle trafficking protein hai.
+- **B.** IgE is an antibody class involved in allergic and anti-parasite responses.
+- **C.** Hemoglobin transports oxygen in red blood cells.
+- **D.** Clathrin participates in membrane vesicle formation rather than mediating initial leukocyte rolling.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** Hereditary angioedema
 - **D.** Chronic granulomatous disease
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Chronic granulomatous disease**
 
-**Kyun sahi hai:** NADPH oxidase dysfunction reactive oxygen-dependent microbial killing impair karta hai.
+**Why this is correct:** Chronic granulomatous disease involves a defect in phagocyte oxidative killing. These cells can engulf microbes but are less able to destroy certain bacteria and fungi, leading to recurrent or serious infections.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mucosal antibody deficiency hai.
-- **B.** Thymic T-cell defect association hai.
-- **C.** Complement regulation defect hai.
+- **A.** Selective IgA deficiency mainly affects an antibody important at mucosal surfaces.
+- **B.** DiGeorge syndrome involves abnormal thymic development and T-cell deficiency.
+- **C.** Hereditary angioedema involves complement regulation and can cause swelling without this phagocyte killing defect.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Release of intact bacterium by routine exocytosis
 - **D.** Antibody crossing placenta
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Phagosome fusion with lysosome**
 
-**Kyun sahi hai:** Phagolysosome enzymes aur antimicrobial conditions microbe destruction support karte hain.
+**Why this is correct:** A phagosome surrounds an engulfed microorganism within an immune cell. Fusion with a lysosome brings digestive enzymes into the compartment, helping the cell destroy the ingested bacterium.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Retroviral replication step hai.
-- **C.** Killing mechanism nahi hai.
-- **D.** Passive immunity mechanism hai.
+- **A.** Viral integration inserts viral DNA into a host genome and is not a bacterial killing event.
+- **C.** Routine release of an intact bacterium would not accomplish intracellular destruction.
+- **D.** Placental transfer of antibodies provides passive immunity but does not explain this intracellular process.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** Hemoglobin receptor as the sole sensor
 - **D.** Insulin receptor
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Toll-like receptor**
 
-**Kyun sahi hai:** Toll-like receptors innate pattern recognition receptors hain. Microbial structures inflammatory signaling trigger kar sakte hain.
+**Why this is correct:** Toll-like receptors are pattern recognition receptors that recognize structures shared by groups of microorganisms. This helps innate immune cells respond rapidly when they encounter typical microbial components.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Antigen-specific receptor hai.
-- **C.** General pattern recognition role nahi hai.
-- **D.** Metabolic signaling receptor hai.
+- **B.** Rearranged B-cell receptors recognize particular antigen structures as part of adaptive immunity.
+- **C.** Hemoglobin is an oxygen transport protein and is not the sole sensor of microbial patterns.
+- **D.** Insulin receptors respond mainly to the hormone insulin rather than detecting recurring microbial structures.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Gastrin
 - **D.** Type I interferons
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Type I interferons**
 
-**Kyun sahi hai:** Interferon alpha and beta antiviral gene expression induce kar sakte hain.
+**Why this is correct:** Type I interferons, such as interferon-alpha and interferon-beta, signal nearby cells during viral infection. They stimulate protective responses that make those cells less suitable for viral replication and help coordinate immune defense.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** RBC production stimulate karta hai.
-- **B.** Sodium balance regulate karta hai.
-- **C.** Gastric acid regulation mein role hai.
+- **A.** Erythropoietin stimulates red blood cell production.
+- **B.** Aldosterone regulates salt, potassium and fluid balance.
+- **C.** Gastrin is a hormone that stimulates gastric acid secretion rather than an early antiviral response.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Natural killer cell
 - **D.** Plasma cell
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Natural killer cell**
 
-**Kyun sahi hai:** NK inhibitory signaling reduced hone par susceptible target kill kar sakta hai.
+**Why this is correct:** Natural killer cells can detect cells with reduced normal MHC class I signals, a pattern called missing self. They can target abnormal or infected cells that have lowered expression of these protective recognition molecules.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Immune cytotoxic cell nahi hai.
-- **B.** Specific antigen recognition and activation require karta hai.
-- **D.** Antibody secrete karti hai.
+- **A.** Mature red blood cells do not perform this innate immune surveillance function.
+- **B.** Naive helper T cells require antigen recognition and appropriate activation rather than detecting this missing-self pattern.
+- **D.** Plasma cells produce antibodies and do not provide the main missing-self response.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Phagocytosis as their main killing mechanism
 - **D.** Production of complement solely by these cells
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Perforin and granzyme-mediated target cell death**
 
-**Kyun sahi hai:** Perforin and granzymes target-cell apoptosis induce karne mein help karte hain.
+**Why this is correct:** Activated cytotoxic T cells and NK cells can release perforin and granzymes into target cells. Perforin assists entry of granzymes, which trigger controlled cellular death to remove infected or abnormal cells.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Plasma cells antibody banati hain.
-- **C.** Cytotoxic killing primary role hai.
-- **D.** Complement multiple sources se aata hai.
+- **B.** Maternal milk IgA is produced by antibody-secreting cells rather than serving as their shared killing mechanism.
+- **C.** Phagocytosis is performed mainly by cells such as neutrophils and macrophages.
+- **D.** Complement proteins are not produced solely by cytotoxic T cells and NK cells.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Skeletal myocyte
 - **D.** Dendritic cell
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Dendritic cell**
 
-**Kyun sahi hai:** Dendritic cells antigen process karke lymph nodes mein naive T cells activate kar sakti hain.
+**Why this is correct:** Dendritic cells capture antigens in tissues and can travel to draining lymph nodes. There they present antigen with activating signals to naive T cells, helping initiate a specific adaptive immune response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Hemostasis primary role hai.
-- **B.** Antigen presentation function nahi hai.
-- **C.** Professional antigen-presenting cell nahi hai.
+- **A.** Platelets are primarily involved in clotting and tissue repair.
+- **B.** Erythrocytes carry oxygen and are not prominent antigen-presenting cells.
+- **C.** Skeletal muscle cells carry out movement rather than initiating naive T-cell responses.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** Thymus
 - **D.** Spleen red pulp
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Thymus**
 
-**Kyun sahi hai:** Bone marrow precursors thymus mein selection and maturation undergo karte hain.
+**Why this is correct:** The thymus provides an environment where developing T cells mature and undergo selection. These processes help generate cells capable of useful immune recognition while reducing inappropriate reactions to the body's own tissues.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Secondary lymphoid tissue hai.
-- **B.** T-cell maturation site nahi hai.
-- **D.** Blood filtration and immune surveillance mein role hai.
+- **A.** Tonsils are secondary lymphoid structures rather than the main site of T-cell development.
+- **B.** Bile ducts transport bile, not developing lymphocytes.
+- **D.** Splenic red pulp mainly filters blood and removes aged red cells.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** Thymic cortex
 - **D.** Adrenal medulla
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Bone marrow**
 
-**Kyun sahi hai:** Bone marrow B lymphocyte development ka primary site hai.
+**Why this is correct:** Human B cells develop and mature through key early stages in bone marrow before moving into peripheral lymphoid tissues. These cells can later become activated and produce antibodies in response to antigen.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Filtration structure hai.
-- **C.** T-cell development site hai.
-- **D.** Hormone secretion site hai.
+- **A.** The kidney glomerulus filters blood rather than developing B cells.
+- **C.** The thymic cortex is associated mainly with developing T cells.
+- **D.** The adrenal medulla produces catecholamine hormones rather than B lymphocytes.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** Pancreas
 - **D.** Spleen
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Spleen**
 
-**Kyun sahi hai:** Spleen white pulp immune response aur red pulp blood filtration support karta hai.
+**Why this is correct:** The spleen filters blood and provides immune surveillance for blood-borne microorganisms and antigens. It also helps remove aging or damaged red blood cells, linking blood filtration with immune defense.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** T-cell maturation mein role hai.
-- **B.** Lymph-borne antigen filter karta hai.
-- **C.** Digestive and endocrine functions hain.
+- **A.** The thymus primarily supports T-cell maturation.
+- **B.** Lymph nodes mainly filter lymph draining from tissues rather than filtering circulating blood in the same way.
+- **C.** The pancreas has digestive and endocrine functions rather than this blood filtration role.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** Regional lymph node
 - **D.** Thymus alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Regional lymph node**
 
-**Kyun sahi hai:** Lymph nodes tissue drainage se antigen encounter and lymphocyte activation facilitate karte hain.
+**Why this is correct:** Regional lymph nodes collect lymph draining from surrounding tissues, including antigens and antigen-carrying immune cells. These nodes allow lymphocytes to encounter antigen and initiate adaptive responses near the source of infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Endocrine organ hai.
-- **B.** Lymph filtration site nahi hai.
-- **D.** Primary lymphoid organ hai.
+- **A.** The adrenal gland is primarily endocrine tissue.
+- **B.** Bone cortex is the hard outer part of bone and is not a draining lymphoid structure.
+- **D.** The thymus is a primary site of T-cell development rather than the usual regional filter for tissue lymph.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** MHC class II
 - **D.** Secretory IgA
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. MHC class I**
 
-**Kyun sahi hai:** Most nucleated cells MHC I express karti hain. Cytotoxic T cells peptide-MHC I recognize kar sakte hain.
+**Why this is correct:** MHC class I molecules display peptides generated within cells, including proteins from intracellular infection. CD8 cytotoxic T cells recognize suitable peptide-MHC I combinations and can respond to abnormal or infected cells.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Complement protein hai.
-- **C.** Usually CD4 T-cell recognition se linked hai.
-- **D.** Antibody class hai.
+- **A.** Complement C3 participates in microbial recognition and clearance rather than this peptide presentation pathway.
+- **C.** MHC class II primarily presents peptides to CD4 helper T cells.
+- **D.** Secretory IgA is an antibody at mucosal surfaces rather than a cell-surface peptide presentation molecule.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** IgM
 - **D.** C-reactive protein
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. MHC class II**
 
-**Kyun sahi hai:** MHC II processed peptides CD4 T cells ko present karta hai.
+**Why this is correct:** MHC class II molecules on professional antigen-presenting cells display peptides obtained from material taken into those cells. These molecules allow CD4 helper T cells to recognize antigens and coordinate immune responses.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Usually endogenous peptide presentation se related hai.
-- **C.** Antibody class hai.
-- **D.** Acute phase protein hai.
+- **B.** MHC class I generally presents intracellular peptides to CD8 T cells.
+- **C.** IgM is an antibody class rather than an MHC molecule presenting peptides to helper T cells.
+- **D.** C-reactive protein is an inflammatory marker and not the principal antigen-presentation molecule.
 
 </details>
 
@@ -473,17 +473,17 @@
 - **C.** Costimulatory signals are also required
 - **D.** T cells have no antigen receptors
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Costimulatory signals are also required**
 
-**Kyun sahi hai:** Costimulation appropriate immune activation support karti hai. Inadequate signals tolerance or anergy contribute kar sakte hain.
+**Why this is correct:** Naive T cells generally require specific antigen recognition together with supporting activation signals from antigen-presenting cells. Without suitable costimulation, an antigen encounter may produce insufficient activation or contribute to tolerance rather than a full immune response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Naive cells require priming.
-- **B.** APCs antigen present karti hain.
-- **D.** TCR present hota hai.
+- **A.** Naive T cells are not already fully activated.
+- **B.** Antigen presentation occurs and is required for this process.
+- **D.** T cells possess receptors that recognize antigen presented in the appropriate context.
 
 </details>
 
@@ -496,17 +496,17 @@
 - **C.** IgE binding pollen alone
 - **D.** Hemoglobin binding oxygen
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. CD28 binding B7 molecules**
 
-**Kyun sahi hai:** CD28 on T cells and CD80/86 on APCs activation signal support karte hain.
+**Why this is correct:** CD28 on a naive T cell can bind B7 molecules on an antigen-presenting cell. This provides a classic second activation signal alongside antigen recognition and helps the T cell proliferate and develop an effective response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Opsonization hai.
-- **C.** Allergy mechanism hai.
-- **D.** Gas transport hai.
+- **A.** C3b coating microbial surfaces helps opsonization rather than the classic CD28 costimulatory signal.
+- **C.** IgE recognition of an allergen is part of certain allergic responses, not this T-cell signal.
+- **D.** Hemoglobin binding oxygen is unrelated to lymphocyte activation.
 
 </details>
 
@@ -519,17 +519,17 @@
 - **C.** Thyroxine
 - **D.** Melatonin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. IL-2**
 
-**Kyun sahi hai:** IL-2 activated T-cell expansion and regulatory T-cell maintenance support karta hai.
+**Why this is correct:** Interleukin-2 is a signaling protein that supports the growth and proliferation of activated T cells. It helps antigen-responsive cells expand into sufficient numbers to participate in an immune response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** RBC production mein role hai.
-- **C.** Metabolism hormone hai.
-- **D.** Circadian regulation mein role hai.
+- **B.** Erythropoietin stimulates red blood cell production.
+- **C.** Thyroxine helps regulate metabolism rather than directly driving this activated T-cell expansion.
+- **D.** Melatonin is associated with sleep-wake regulation rather than the classical T-cell growth signal.
 
 </details>
 
@@ -542,17 +542,17 @@
 - **C.** Treg
 - **D.** Th1
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Th1**
 
-**Kyun sahi hai:** Th1 response intracellular pathogens ke against macrophage activation support karta hai.
+**Why this is correct:** Th1 helper cells produce interferon-gamma and have important roles in activating macrophages. This strengthens macrophage responses against certain intracellular pathogens that need effective cellular immune defense.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Type 2 immunity and allergy mein role hai.
-- **B.** B-cell follicular help deta hai.
-- **C.** Immune response regulate karta hai.
+- **A.** Th2 cells more strongly support responses involving eosinophils and certain antibody-related pathways.
+- **B.** T follicular helper cells help B cells in germinal centres.
+- **C.** Regulatory T cells primarily limit excessive or inappropriate immune responses.
 
 </details>
 
@@ -565,17 +565,17 @@
 - **C.** Th1
 - **D.** Treg
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Th2**
 
-**Kyun sahi hai:** Th2 cytokines including IL-5 eosinophil responses support karte hain.
+**Why this is correct:** Th2 helper responses promote signaling that supports eosinophils and other immune mechanisms involved in defense against helminths. This is particularly useful because many helminths are too large for ordinary phagocytosis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Infected cell killing se associated hai.
-- **C.** Macrophage activation mein prominent hai.
-- **D.** Excess immune response suppress karta hai.
+- **A.** CD8 cytotoxic cells mainly kill infected or abnormal host cells.
+- **C.** Th1 responses are classically associated with macrophage activation.
+- **D.** Regulatory T cells mainly help control immune activity and maintain tolerance.
 
 </details>
 
@@ -588,17 +588,17 @@
 - **C.** Treg
 - **D.** Th2 exclusively
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Th17**
 
-**Kyun sahi hai:** Th17 extracellular bacterial and fungal defence mein important inflammatory signaling support karta hai.
+**Why this is correct:** Th17 helper cells produce signaling molecules including IL-17 that promote recruitment of neutrophils and support defense at mucosal barriers. These responses are particularly relevant in protection against certain extracellular bacteria and fungi.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Germinal centre B-cell help deta hai.
-- **C.** Tolerance support karta hai.
-- **D.** Type 2 response se related hai.
+- **B.** T follicular helper cells primarily assist B cell responses in follicles.
+- **C.** Regulatory T cells reduce excessive immune activation rather than serving as the main IL-17-related recruitment subset.
+- **D.** Th2 cells are classically associated with eosinophil and anti-helminth responses.
 
 </details>
 
@@ -611,17 +611,17 @@
 - **C.** Erythrocytes
 - **D.** T follicular helper cells
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. T follicular helper cells**
 
-**Kyun sahi hai:** Tfh signals B-cell selection and antibody response maturation support karte hain.
+**Why this is correct:** T follicular helper cells interact with B cells in germinal centres and support selection of B cells producing antibodies that bind antigen more effectively. This assistance helps improve the quality and durability of antibody responses.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Innate cytotoxic cells hain.
-- **B.** Early phagocytes hain.
-- **C.** Oxygen transport karte hain.
+- **A.** NK cells are innate cytotoxic cells, not the principal helper subset for germinal centre B cells.
+- **B.** Neutrophils mainly participate in innate phagocytic defense.
+- **C.** Red blood cells transport oxygen rather than supplying antigen-specific B cell help.
 
 </details>
 
@@ -634,17 +634,17 @@
 - **C.** Limit excessive immune responses and maintain tolerance
 - **D.** Produce all serum antibodies
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Limit excessive immune responses and maintain tolerance**
 
-**Kyun sahi hai:** Treg suppressive mechanisms self-tolerance and immune regulation maintain karne mein help karte hain.
+**Why this is correct:** Regulatory T cells help restrain excessive or harmful activation of other immune cells. They play an important role in immune tolerance, reducing inappropriate reactions against the body's own tissues.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Phagocytes ka primary function hai.
-- **B.** Erythrocytes ka role hai.
-- **D.** Plasma cells antibodies banati hain.
+- **A.** Engulfing bacteria is mainly a function of phagocytic cells.
+- **B.** Oxygen transport is a function of red blood cells.
+- **D.** Antibodies are secreted by differentiated B cells, not all produced by regulatory T cells.
 
 </details>
 
@@ -657,17 +657,17 @@
 - **C.** Neutrophil
 - **D.** NK cell
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Plasma cell**
 
-**Kyun sahi hai:** Activated B cells plasma cells differentiate karke soluble antibodies secrete kar sakti hain.
+**Why this is correct:** When B cells are activated, some differentiate into plasma cells that specialize in producing and secreting antibodies. This supports humoral immunity, which uses antibodies to recognize and neutralize specific targets.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Cell-mediated response mein role hai.
-- **C.** Phagocyte hai.
-- **D.** Innate cytotoxicity karta hai.
+- **B.** Naive CD8 T cells do not produce antibodies and can later become cytotoxic effector cells.
+- **C.** Neutrophils primarily engulf and destroy microorganisms.
+- **D.** NK cells kill selected abnormal or infected cells rather than secreting large quantities of antibody.
 
 </details>
 
@@ -680,17 +680,17 @@
 - **C.** Antibodies become living cells
 - **D.** Antigen-responsive lymphocyte clones preferentially activate and expand
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Antigen-responsive lymphocyte clones preferentially activate and expand**
 
-**Kyun sahi hai:** Antigen recognition selected B or T cell populations expand karne mein help karta hai.
+**Why this is correct:** Different lymphocyte clones carry receptors with different antigen specificities. When a suitable antigen activates particular cells, those responsive clones multiply, producing more cells able to recognize that antigen and helping form memory.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Receptor diversity hoti hai.
-- **B.** Bacterial growth process hai.
-- **C.** Antibody protein hai.
+- **A.** Leukocytes do not all carry identical antigen receptors.
+- **B.** Microbial binary fission is a bacterial multiplication process rather than immune clonal selection.
+- **C.** Antibodies are proteins and do not become living cells.
 
 </details>
 
@@ -703,17 +703,17 @@
 - **C.** Antigen-specific memory cells remain after prior exposure
 - **D.** Skin becomes permanently impermeable
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Antigen-specific memory cells remain after prior exposure**
 
-**Kyun sahi hai:** Memory cells rapid expansion and effector responses support kar sakti hain.
+**Why this is correct:** Antigen-specific memory B and T cells can remain after an initial adaptive immune response. If the same antigen is encountered again, these cells can respond more rapidly and effectively than the original naive cell population.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Innate system active rehta hai.
-- **B.** Memory cells recognize antigen.
-- **D.** Barrier change explanation nahi hai.
+- **A.** Innate immune cells do not all disappear after first exposure.
+- **B.** Memory lymphocytes retain useful antigen recognition receptors.
+- **D.** Skin permeability is unrelated to the faster antigen-specific secondary response.
 
 </details>
 
@@ -726,17 +726,17 @@
 - **C.** All antigen-binding sequences are necessarily replaced
 - **D.** B cells become erythrocytes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Heavy-chain constant region while antigen specificity is generally retained**
 
-**Kyun sahi hai:** Class switching effector function alter karta hai without necessarily changing antigen specificity.
+**Why this is correct:** Class switching changes an antibody's heavy-chain constant region, allowing different antibody classes to perform different immune functions. The original antigen-binding specificity is generally retained while the antibody's effector role changes.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Different molecules hain.
-- **C.** Class switching primarily constant region change karta hai.
-- **D.** Lineage change nahi hai.
+- **A.** Antibodies remain antibodies rather than becoming complement proteins.
+- **C.** The binding region does not necessarily need to be replaced to change antibody class.
+- **D.** B cells remain lymphocytes and do not transform into red blood cells.
 
 </details>
 
@@ -749,17 +749,17 @@
 - **C.** Passive transfer alone
 - **D.** Affinity maturation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Affinity maturation**
 
-**Kyun sahi hai:** Somatic hypermutation and selection higher-affinity B-cell clones favour karte hain.
+**Why this is correct:** Affinity maturation is the process in which B cells making antibodies with stronger binding to a particular antigen are preferentially selected. In germinal centres this improves the average binding strength of the antibody response over time.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Leukocyte tissue migration hai.
-- **B.** Bacterial survival process hai.
-- **C.** Recipient B-cell selection nahi hoti.
+- **A.** Diapedesis refers to leukocyte movement through vessel walls.
+- **B.** Endospore formation is a bacterial survival mechanism.
+- **C.** Passive transfer gives existing antibodies rather than selecting improved antibody-producing B cells.
 
 </details>
 
@@ -772,17 +772,17 @@
 - **C.** Naturally acquired active immunity
 - **D.** Naturally acquired passive immunity
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Naturally acquired active immunity**
 
-**Kyun sahi hai:** Host khud antigen-specific response generate karta hai. Protection duration infection-specific hoti hai.
+**Why this is correct:** Natural infection exposes the person's immune system to an antigen and triggers their own adaptive response. This is naturally acquired active immunity, different from receiving antibodies made by another individual.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Administered antibodies example hain.
-- **B.** Antigen-specific response develop ho sakta hai.
-- **D.** Maternal antibody transfer example hai.
+- **A.** Artificial passive immunity involves administration of preformed antibodies, not recovery from infection.
+- **B.** Adaptive memory and specific antibody responses extend beyond innate immune defense alone.
+- **D.** Naturally acquired passive immunity involves receiving antibodies naturally from another individual.
 
 </details>
 
@@ -795,17 +795,17 @@
 - **C.** Artificial active immunity
 - **D.** Natural active immunity
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Naturally acquired passive immunity**
 
-**Kyun sahi hai:** Maternal ready-made antibody temporary protection provide kar sakti hai.
+**Why this is correct:** Maternal antibodies cross the placenta and give the newborn some immediate protection. This is natural passive immunity because the newborn receives ready-made antibodies rather than creating that specific protection through its own active response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Transferred antibody adaptive origin ki hai.
-- **C.** Vaccination example hai.
-- **D.** Infant khud response generate karta hai.
+- **A.** Transferred antigen-specific antibodies are an example of passive adaptive protection rather than innate immunity alone.
+- **C.** Artificial active immunity usually follows vaccination.
+- **D.** Natural active immunity involves the recipient's own response after natural infection.
 
 </details>
 
@@ -818,17 +818,17 @@
 - **C.** It always replaces indicated vaccine
 - **D.** Protection is necessarily lifelong
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Immediate passive protection without recipient-generated immune memory from the antibodies themselves**
 
-**Kyun sahi hai:** Passive immunization ready-made antibodies provide karti hai. Active vaccine response different hai.
+**Why this is correct:** Prescribed immunoglobulin provides preformed, specific antibodies that can begin protecting a patient immediately. Unlike vaccination, the received antibodies themselves do not establish the recipient's own antigen-specific immune memory, and levels gradually fall.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Preformed antibodies immediate action de sakti hain.
-- **C.** Both may be needed.
-- **D.** Passive antibodies degrade hoti hain.
+- **B.** The immediate effect is passive protection rather than only a delayed active response.
+- **C.** Immunoglobulin does not automatically replace vaccination when both are indicated.
+- **D.** Protection from transferred antibodies is generally temporary rather than necessarily lifelong.
 
 </details>
 
@@ -841,17 +841,17 @@
 - **C.** Possible combined immunodeficiency requiring urgent assessment
 - **D.** Normal immune development without concern
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Possible combined immunodeficiency requiring urgent assessment**
 
-**Kyun sahi hai:** Combined defects cellular and humoral immunity affect kar sakte hain. Specialist referral important hai.
+**Why this is correct:** Persistent thrush, chronic diarrhea and severe repeated infections in early infancy can be signs of impaired immune defenses, including combined immune deficiency. Urgent clinical assessment is needed because early recognition helps prevent life-threatening infections.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Serious infection risk assess karna hai.
-- **B.** Immunodeficiency mein live vaccines unsafe ho sakti hain.
-- **D.** Persistent severe symptoms concerning hain.
+- **A.** Food allergy alone cannot safely explain the full pattern of severe repeated infection.
+- **B.** Live vaccines may be unsafe in certain severe immune deficiencies and require assessment before administration.
+- **D.** The combination of persistent symptoms and severe infections should not be dismissed as normal development.
 
 </details>
 
@@ -864,17 +864,17 @@
 - **C.** Splenectomy eliminates all infection risk
 - **D.** Spleen only controls insulin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Risk of rapidly progressive infection with encapsulated bacteria**
 
-**Kyun sahi hai:** Splenic clearance of opsonized bacteria impaired ho sakti hai. Fever emergency plan follow karo.
+**Why this is correct:** The spleen helps clear bacteria from the blood, especially organisms with protective capsules. Following splenectomy, there is increased risk of severe rapidly progressing bloodstream infection, so fever and rigors require prompt medical evaluation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Severe infection possible hai.
-- **C.** Risk increase ho sakta hai.
-- **D.** Immune and filtration roles hain.
+- **A.** Fever after splenectomy can signal a serious infection and is not always harmless.
+- **C.** Splenectomy reduces some immune defenses rather than eliminating infection risk.
+- **D.** The pancreas is important for insulin regulation, while the spleen also has essential immune functions.
 
 </details>
 
@@ -887,17 +887,17 @@
 - **C.** CRP alone excludes viral infection
 - **D.** CRP measures antibody class switching
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. CRP indicates inflammation and is not organism-specific**
 
-**Kyun sahi hai:** CRP inflammation trend support karta hai. Clinical and microbiological evidence integrate karo.
+**Why this is correct:** C-reactive protein, or CRP, is a blood marker that rises with inflammation from infection or other causes. It can help assess inflammatory activity but cannot by itself identify a specific organism or establish the precise diagnosis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Specific organism identification nahi hoti.
-- **C.** Viral inflammation bhi possible hai.
-- **D.** Acute phase marker hai.
+- **B.** High CRP does not prove a particular bacterial species.
+- **C.** CRP can rise in some viral infections and does not automatically exclude them.
+- **D.** CRP does not measure changes in antibody class.
 
 </details>
 
@@ -910,17 +910,19 @@
 - **C.** Age guarantees lifelong adaptive immunity
 - **D.** Immune and thermoregulatory responses may be blunted
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Immune and thermoregulatory responses may be blunted**
 
-**Kyun sahi hai:** New confusion, tachypnea, poor perfusion or functional decline important warning signs hain.
+**Why this is correct:** Older adults may have reduced fever responses because of changes in immunity, baseline temperature or the body's temperature regulation. Serious infection may therefore present with less obvious fever, requiring attention to other signs of deterioration.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Older adults atypical present kar sakte hain.
-- **B.** Infection possible hai.
-- **C.** Immunosenescence risk badha sakti hai.
+- **A.** Absence of fever does not rule out infection, especially in vulnerable older people.
+- **B.** Age does not guarantee sterile blood or freedom from bloodstream infection.
+- **C.** Older age does not guarantee permanent adaptive immunity against all organisms.
 
 </details>
 
+## Additional official references
+[NCBI innate and adaptive immunity](https://www.ncbi.nlm.nih.gov/books/NBK27090/) · [NCBI T-cell activation](https://www.ncbi.nlm.nih.gov/books/NBK27146/) · [CDC immunity types](https://www.cdc.gov/vaccines/basics/immunity-types.html) · [CDC altered immunocompetence](https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html)
