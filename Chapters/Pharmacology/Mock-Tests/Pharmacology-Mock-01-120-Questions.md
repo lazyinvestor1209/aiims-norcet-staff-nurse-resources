@@ -13,19 +13,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Complementary pharmacodynamic effects can address a compensatory response
 - **C.** Both drugs must act on identical receptors
 - **D.** A drug interaction is always accidental and harmful
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Complementary pharmacodynamic effects can address a compensatory response**
-- **A.** Galat: Monitoring still important hai.
-- **B.** Sahi: Vasodilator pressure response mein reflex tachycardia ho sakti hai. Clinician-selected rate control compensatory effect address kar sakta hai.
-- **C.** Galat: Different targets can produce complementary responses.
-- **D.** Galat: Intended combinations may be therapeutic.
+- **A.** Incorrect: Combining medicines can add adverse effects; monitoring remains necessary.
+- **B.** Correct: A vasodilator can trigger a compensatory rise in heart rate. A clinician may select a rate-slowing medicine to counter that response through a complementary pharmacodynamic effect. Monitor BP, pulse and tolerance.
+- **C.** Incorrect: Drugs can work at different receptors or targets while producing complementary effects.
+- **D.** Incorrect: An intended interaction can be therapeutic when appropriately prescribed and monitored.
 
-**Exam clue:** Complementary mechanisms can be deliberately used.
+**Exam clue:** Complementary drug effects can address compensatory responses.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594995/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q002. An elimination experiment compares total drug clearance at low and high concentrations. At low concentration half of the amount is removed every hour, while at high concentration half requires progressively longer. Which model interpretation is plausible?
@@ -37,19 +37,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** A constant half-life is directly established
 - **C.** Identical linear elimination over the entire tested range
 - **D.** No elimination occurs at low concentration
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Clearance may become concentration-dependent as elimination saturates**
-- **A.** Sahi: Capacity-limited enzyme or transport process saturated ho sakta hai. Fractional removal constant nahi rehta.
-- **B.** Galat: Half-life high concentrations par change ho rahi hai.
-- **C.** Galat: Changing fractional clearance linear assumption ko challenge karta hai.
-- **D.** Galat: Half amount removed per hour stated hai.
+- **A.** Correct: At high concentrations an elimination pathway may become saturated, so the fraction cleared over time changes and effective half-life increases. The observed pattern is consistent with concentration-dependent elimination.
+- **B.** Incorrect: A stable half-life at all concentrations is not demonstrated.
+- **C.** Incorrect: The increasing half-life suggests elimination is not uniformly linear over the tested range.
+- **D.** Incorrect: The low-concentration experiment demonstrates elimination.
 
-**Exam clue:** Saturation can produce nonlinear elimination.
+**Exam clue:** Saturation can make elimination concentration dependent.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q003. A medicine initially causes mild drowsiness, but after repeated stable doses this effect diminishes without loss of the intended therapeutic response. Which phenomenon may account for this selective change?
@@ -61,19 +61,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Tolerance to the sedating effect
 - **C.** New permanent drug allergy
 - **D.** Guaranteed loss of all receptor activity
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Tolerance to the sedating effect**
-- **A.** Galat: Doses ongoing hain aur therapeutic effect persists.
-- **B.** Sahi: Repeated exposure se specific effect ke response mein adaptation ho sakti hai. All effects equally change hona required nahi.
-- **C.** Galat: Allergy immune reaction hai, described diminishing effect nahi.
-- **D.** Galat: Desired effect preserved hai.
+- **A.** Incorrect: Continued administration does not imply immediate complete elimination.
+- **B.** Correct: Tolerance to a particular adverse effect can develop after repeated exposure, while desired activity persists. Assess whether the change is expected and monitor clinical response.
+- **C.** Incorrect: An immune drug allergy does not explain diminishing drowsiness.
+- **D.** Incorrect: Selective tolerance does not establish loss of all receptor activity.
 
-**Exam clue:** Tolerance can develop to some effects.
+**Exam clue:** Tolerance can be specific to one drug effect.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q004. A population concentration-response study estimates that drug A produces half of its own maximal effect at 2 mg/L and drug B at 10 mg/L. Both achieve the same maximum. Which distinction is justified?
@@ -85,19 +85,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** B has higher potency because a greater concentration is needed
 - **C.** A has higher potency, equal maximal efficacy
 - **D.** A has fivefold greater maximum response despite equal maxima
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. A has higher potency, equal maximal efficacy**
-- **A.** Galat: Potency data safety establish nahi karta.
-- **B.** Galat: Higher required concentration indicates lower potency.
-- **C.** Sahi: A lower concentration par half maximum achieve karta hai. Dono maxima same hain hence efficacy same observed hai.
-- **D.** Galat: Maximal response supplied equal hai.
+- **A.** Incorrect: EC50 alone cannot determine clinical safety.
+- **B.** Incorrect: Higher EC50 means more drug is needed for half-maximal effect, suggesting lower potency under these conditions.
+- **C.** Correct: A reaches half its maximal effect at lower concentration, so it has higher potency in this assay. The equal maximum responses indicate equal measured maximal efficacy.
+- **D.** Incorrect: The stated maximal effects are equal; the EC50 ratio does not imply a fivefold maximum.
 
-**Exam clue:** Potency is concentration required, efficacy is maximal response.
+**Exam clue:** Lower EC50 = higher measured potency when response conditions match.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q005. A patient receiving a new medicine develops an expected adverse effect after a prescribed dose. Which action best supports assessment of a possible dose-related reaction?
@@ -109,19 +109,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Classify all unwanted effects as immune allergy
 - **C.** Document the timing, dose and clinical findings
 - **D.** Record only the brand color
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Document the timing, dose and clinical findings**
-- **A.** Galat: Specific reaction assessment pehle zaroori hai.
-- **B.** Galat: Adverse effects ke multiple mechanisms hain.
-- **C.** Sahi: Dose and timing relation adverse effect assessment mein useful hoti hai. Clinical response and medical review guide next steps.
-- **D.** Galat: Appearance cause determine nahi karti.
+- **A.** Incorrect: A known side effect does not automatically contraindicate every related drug; assess severity and discuss appropriate action.
+- **B.** Incorrect: Not every adverse effect is an immune-mediated allergy; accurate classification matters.
+- **C.** Correct: Record onset relative to administration, dose, symptoms, severity and other relevant medicines. This supports assessment of possible dose relationship and reporting.
+- **D.** Incorrect: Tablet colour does not describe clinical reaction or timing.
 
-**Exam clue:** Document the reaction rather than assuming mechanism.
+**Exam clue:** Document dose, timing and actual reaction before classifying it.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q006. Which medicine name identifies its active substance rather than a manufacturer's marketing brand?
@@ -133,19 +133,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Expiry date
 - **C.** Lot number
 - **D.** Trade name
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Generic name**
-- **A.** Sahi: Generic name active substance identify karta hai independent of manufacturer brand.
-- **B.** Galat: Ye product shelf-life limit hai.
-- **C.** Galat: Ye manufactured batch identify karta hai.
-- **D.** Galat: Ye manufacturer ka marketing name hai.
+- **A.** Correct: The generic name identifies the active drug substance, independent of a particular manufacturer's brand.
+- **B.** Incorrect: Expiry date specifies product shelf life.
+- **C.** Incorrect: The lot number identifies a manufacturing batch.
+- **D.** Incorrect: Trade name is the manufacturer's brand name.
 
-**Exam clue:** Several brands can contain the same generic drug.
+**Exam clue:** Generic name identifies the active substance.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q007. Which term describes an unwanted secondary effect of a medicine that occurs at usual therapeutic doses?
@@ -157,19 +157,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Dosage form
 - **C.** Indication
 - **D.** Side effect
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Side effect**
-- **A.** Galat: Ye active substance ka standard name hai.
-- **B.** Galat: Ye tablet, solution ya other physical form hai.
-- **C.** Galat: Ye treatment dene ka clinical reason hai.
-- **D.** Sahi: Side effect intended therapeutic action ke alawa drug-related effect hai.
+- **A.** Incorrect: A generic name identifies the drug, not an effect.
+- **B.** Incorrect: Dosage form describes how the medicine is prepared, such as capsule or solution.
+- **C.** Incorrect: Indication is the reason a medicine is used.
+- **D.** Correct: A side effect is an unintended secondary effect at commonly used doses; it can be mild or clinically important. Assess and report concerning reactions.
 
-**Exam clue:** Side effects can occur at ordinary doses.
+**Exam clue:** Side effect = unintended secondary effect at therapeutic use.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q008. Which capsule or tablet description means the active medicine is intended to be released promptly rather than over an extended period?
@@ -181,19 +181,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Sustained release
 - **C.** Depot injection
 - **D.** Delayed release
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Immediate release**
-- **A.** Sahi: Immediate-release formulation relatively prompt drug release ke liye designed hoti hai.
-- **B.** Galat: Ye release time extend karti hai.
-- **C.** Galat: Ye prolonged release parenteral formulation ho sakti hai.
-- **D.** Galat: Ye release ko specified location or time tak delay karti hai.
+- **A.** Correct: Immediate-release formulations are intended to release their active ingredient promptly for absorption rather than gradually over an extended time.
+- **B.** Incorrect: Sustained release spreads drug release over a longer period.
+- **C.** Incorrect: A depot injection is formulated for extended release from the injection site.
+- **D.** Incorrect: Delayed release postpones drug release, often until a particular site or condition.
 
-**Exam clue:** Formulation controls release characteristics.
+**Exam clue:** Immediate release is designed for prompt drug release.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q009. On a drug concentration versus time graph, which term represents the highest observed concentration after a dose?
@@ -205,19 +205,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Clearance
 - **C.** AUC
 - **D.** Tmax
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Cmax**
-- **A.** Sahi: Cmax measured curve ka highest concentration hai.
-- **B.** Galat: Clearance drug removal ki volume rate hai.
-- **C.** Galat: AUC total concentration-time exposure represent karta hai.
-- **D.** Galat: Tmax peak tak pahunchne ka samay hai.
+- **A.** Correct: Cmax is the highest measured concentration following a dose in the observed concentration-time profile.
+- **B.** Incorrect: Clearance is the volume of plasma cleared of drug per unit time.
+- **C.** Incorrect: AUC represents total exposure over time, not the peak alone.
+- **D.** Incorrect: Tmax is the time at which the maximum concentration is measured.
 
-**Exam clue:** Cmax is concentration, Tmax is time.
+**Exam clue:** Cmax = highest observed concentration.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q010. A patient is switched from phenytoin sodium capsules to a phenytoin free-acid liquid. Which reason supports monitoring and pharmacist review?
@@ -229,19 +229,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** A formulation change guarantees unchanged exposure without monitoring
 - **C.** All formulations contain exactly equal active moiety per labeled weight
 - **D.** The salt form changes active-drug equivalence
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. The salt form changes active-drug equivalence**
-- **A.** Galat: Liquid formulation exposure toxicity risk eliminate nahi karti.
-- **B.** Galat: Clinical follow-up important hai because exposure can change.
-- **C.** Galat: Label explicitly salt content difference describe karta hai.
-- **D.** Sahi: Free acid aur sodium salt same labeled mass par exact active moiety difference rakh sakte hain. Product-specific monitoring needed hai.
+- **A.** Incorrect: Liquid delivery does not remove phenytoin toxicity risk; metabolism can be nonlinear.
+- **B.** Incorrect: Formulation changes do not guarantee equivalent active-drug exposure.
+- **C.** Incorrect: Different salt and free-acid forms are not necessarily equivalent for the same labeled weight.
+- **D.** Correct: Phenytoin sodium and free-acid formulations contain different equivalent amounts of active phenytoin per labeled weight. Verify the formulation, prescribed dose and monitoring plan with the pharmacist or clinician.
 
-**Exam clue:** Distinguish active moiety and salt mass.
+**Exam clue:** Verify phenytoin formulation changes rather than treating salt and free acid as identical.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37943ec1-a8d2-42df-967e-6f96f84c017b)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q011. What term describes the time between administration and the appearance of a detectable pharmacological effect?
@@ -253,19 +253,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Washout period
 - **C.** Duration of action
 - **D.** Onset of action
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Onset of action**
-- **A.** Galat: Ye measured concentration ka maximum hai.
-- **B.** Galat: Ye prior treatment remove hone ke liye interval hai.
-- **C.** Galat: Ye effect kitne samay tak rehta hai.
-- **D.** Sahi: Onset effect shuru hone ka samay describe karta hai.
+- **A.** Incorrect: Peak concentration is the highest level measured, not when a detectable effect begins.
+- **B.** Incorrect: Washout describes the interval for a drug to decline sufficiently after stopping.
+- **C.** Incorrect: Duration of action is how long an effect lasts.
+- **D.** Correct: Onset of action is the interval from administration until a detectable pharmacological effect begins.
 
-**Exam clue:** Onset means beginning of effect.
+**Exam clue:** Onset = time until effect begins.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q012. An approved generic immediate-release tablet and its corresponding reference product meet FDA bioequivalence requirements. Which interpretation is most appropriate?
@@ -277,19 +277,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Comparable relevant absorption characteristics under evaluated conditions
 - **C.** Every patient will experience identical adverse effects
 - **D.** All strengths of unrelated medications are interchangeable
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Comparable relevant absorption characteristics under evaluated conditions**
-- **A.** Galat: Excipients differ kar sakte hain.
-- **B.** Sahi: Bioequivalence studies rate and extent of absorption ko compare karti hain. Approved equivalent products appropriate criteria meet karte hain.
-- **C.** Galat: Individual responses and excipients may differ.
-- **D.** Galat: Bioequivalence specific product comparison hai.
+- **A.** Incorrect: Allowable inactive ingredients can differ between approved generic and reference products.
+- **B.** Correct: Bioequivalence demonstrates comparable relevant absorption/exposure conditions, generally rate and extent, within accepted limits. It does not require every patient's experience to be identical.
+- **C.** Incorrect: Adverse effects may vary among individuals, including tolerability of inactive ingredients.
+- **D.** Incorrect: Approval of a corresponding generic does not authorize switching unrelated drugs or strengths.
 
-**Exam clue:** Bioequivalence is product-specific comparative evidence.
+**Exam clue:** Bioequivalence supports comparable exposure under evaluated conditions.
 
 **Academic reference:** [Direct source](https://www.fda.gov/drugs/generic-drugs/generic-drug-facts)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q013. A patient has a persistent drug effect when plasma concentration is already declining. A trainee proposes measuring effect solely from the current concentration. Which explanation best accounts for possible delayed response?
@@ -301,19 +301,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** A measurable delayed response necessarily indicates inaccurate measurement
 - **C.** Effect-site concentration or response may lag plasma
 - **D.** Any decline from peak concentration establishes termination of every effect
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Effect-site concentration or response may lag plasma**
-- **A.** Galat: Distribution delays and response mechanisms exist karte hain.
-- **B.** Galat: Delayed effect pharmacologically plausible hai.
-- **C.** Sahi: Drug concentration plasma se target tak different time course follow kar sakti hai. Downstream response bhi persist kar sakta hai.
-- **D.** Galat: Clinical response concentration decline ke baad persist kar sakta hai.
+- **A.** Incorrect: The drug effect site may not equilibrate instantly with plasma.
+- **B.** Incorrect: Delay can be a genuine pharmacological phenomenon, not necessarily measurement error.
+- **C.** Correct: Effect-site exposure or downstream biological responses may lag changing plasma concentrations. Current plasma concentration alone may therefore not describe the actual clinical effect.
+- **D.** Incorrect: Drug effect can persist after the measured concentration declines from peak.
 
-**Exam clue:** Concentration and response may not change simultaneously.
+**Exam clue:** Clinical effect may lag plasma concentration.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q014. A patient receives a medicine intended to treat symptoms, and the symptom score improves while the underlying cause persists. Which therapeutic distinction applies?
@@ -325,19 +325,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Symptom control is not necessarily etiologic treatment
 - **C.** Symptom improvement by itself establishes permanent cure of the underlying disease
 - **D.** A symptomatic treatment has no pharmacological activity whatsoever
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Symptom control is not necessarily etiologic treatment**
-- **A.** Galat: Both may differ.
-- **B.** Sahi: Medicine symptom reduce kar sakti hai without causal disease eradication. Ongoing assessment important hai.
-- **C.** Galat: Improvement cause eliminate hone ka proof nahi.
-- **D.** Galat: Symptoms improve pharmacological action se ho sakte hain.
+- **A.** Incorrect: Symptoms can improve independently of the underlying disease mechanism.
+- **B.** Correct: Symptomatic therapy reduces symptoms, for example pain or nausea, without necessarily removing the underlying cause. Continue appropriate etiological evaluation or treatment.
+- **C.** Incorrect: Symptom relief alone does not prove permanent cure.
+- **D.** Incorrect: Symptomatic treatment can have substantial pharmacological activity.
 
-**Exam clue:** Distinguish symptom relief from disease modification.
+**Exam clue:** Symptom relief is not necessarily disease cure.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q015. A hypothetical drug's effective dose for 50% of a test population is 5 mg and its toxic dose for 50% is 50 mg. What therapeutic index follows using the stated TD50/ED50 definition?
@@ -349,19 +349,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** 45
 - **C.** 0.1
 - **D.** 10
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 10**
-- **A.** Galat: Ye multiplication hai.
-- **B.** Galat: Ye difference hai, index ratio nahi.
-- **C.** Galat: Ye ratio invert karta hai.
-- **D.** Sahi: 50 divided by 5 equals 10. Ye simplified population metric hai, individual dose safety guarantee nahi.
+- **A.** Incorrect: Multiplying ED50 and TD50 does not calculate therapeutic index.
+- **B.** Incorrect: Subtracting the two doses is not the specified formula.
+- **C.** Incorrect: 5/50 reverses the stated ratio.
+- **D.** Correct: Using the stated population-based definition, therapeutic index = TD50/ED50 = 50/5 = 10. This is a dimensionless ratio; it does not by itself establish an individual safe dose.
 
-**Exam clue:** Therapeutic index is a ratio under the defined model.
+**Exam clue:** Therapeutic index under this definition = TD50 ÷ ED50.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q016. A therapeutic agent is given as a depot injection instead of an ordinary short-acting injection. Which formulation-related effect generally follows?
@@ -373,19 +373,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Complete loss of adverse-effect risk with repeated dosing
 - **C.** Identical onset and duration to every short-acting injection
 - **D.** Immediate absorption with instantaneous systemic elimination
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Prolonged release from a depot**
-- **A.** Sahi: Depot formulation active drug ko site se gradually release kar sakti hai.
-- **B.** Galat: Adverse effects still possible hain.
-- **C.** Galat: Short-acting and depot formulations time course differ kar sakti hain.
-- **D.** Galat: Depot sustained input ke liye designed hai, instantaneous elimination ke liye nahi.
+- **A.** Correct: A depot formulation releases medicine gradually from a reservoir at the administration site and can prolong the effect or dosing interval. Specific onset and duration depend on the product.
+- **B.** Incorrect: Extended release does not eliminate repeated-dose adverse effects.
+- **C.** Incorrect: Different formulations may have different release, onset and duration profiles.
+- **D.** Incorrect: A depot is intended for prolonged release, not instant elimination.
 
-**Exam clue:** Depot changes input rate, not necessarily clearance.
+**Exam clue:** Depot formulations prolong drug availability.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q017. Which term describes the elapsed time to the highest measured plasma drug concentration after an oral dose?
@@ -397,19 +397,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Cmax
 - **C.** Volume of distribution
 - **D.** Tmax
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Tmax**
-- **A.** Galat: Half-life mein measured amount ya concentration half hoti hai.
-- **B.** Galat: Cmax peak concentration ka value hai.
-- **C.** Galat: Ye apparent distribution volume hai.
-- **D.** Sahi: Tmax dose se observed peak tak ka interval hai.
+- **A.** Incorrect: Half-life is time for concentration or amount to fall by half under specified conditions.
+- **B.** Incorrect: Cmax is the peak concentration itself, not its timing.
+- **C.** Incorrect: Volume of distribution relates amount in the body to measured concentration.
+- **D.** Correct: Tmax is the elapsed time to the highest measured concentration after administration.
 
-**Exam clue:** Read whether the question asks time or concentration.
+**Exam clue:** Tmax = time of Cmax.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q018. A new prescription for ranolazine is being reviewed in a patient with a history of prolonged QT. Which aspect should be communicated?
@@ -421,19 +421,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Expected shortening of QT in every patient
 - **C.** Potential further QT prolongation
 - **D.** No cardiac electrical effects at all
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Potential further QT prolongation**
-- **A.** Galat: QT repolarization safety relevant hai.
-- **B.** Galat: QT prolongation recognized concern hai.
-- **C.** Sahi: Ranolazine QT interval prolong kar sakta hai. Existing QT history and other medicines clinician review kare.
-- **D.** Galat: Ranolazine ECG effects have been documented.
+- **A.** Incorrect: Ranolazine's important ECG concern is QT prolongation, not selectively only PR prolongation.
+- **B.** Incorrect: It may lengthen QT, not shorten it in every patient.
+- **C.** Correct: Ranolazine can prolong QTc in a concentration-dependent manner. A history of prolonged QT warrants communication and review of other risk factors and medicines before use.
+- **D.** Incorrect: Ranolazine can have measurable cardiac electrical effects.
 
-**Exam clue:** Check QT-related risks before changing therapy.
+**Exam clue:** Review QT risk when ranolazine is prescribed.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e038f963-d78f-460e-a11f-46f224061505)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q019. Which term refers to a clinical condition in which a specific medicine should not be used because its risk is unacceptable?
@@ -445,19 +445,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Contraindication
 - **C.** Indication
 - **D.** Bioavailability
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Contraindication**
-- **A.** Galat: Ye prescribed plan follow karna describe karta hai.
-- **B.** Sahi: Contraindication drug use avoid karne ka specific risk condition hai.
-- **C.** Galat: Ye medicine use karne ka reason hai.
-- **D.** Galat: Ye systemic circulation tak dose fraction hai.
+- **A.** Incorrect: Adherence describes how a patient follows an agreed treatment plan.
+- **B.** Correct: A contraindication is a specific situation where a drug should not be used because the risk is unacceptable under the product or clinical guidance.
+- **C.** Incorrect: An indication is a condition for which the drug is used.
+- **D.** Incorrect: Bioavailability describes the extent or rate of drug availability after administration.
 
-**Exam clue:** Contraindication means a reason not to use.
+**Exam clue:** Contraindication = a reason not to administer the specific medicine.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q020. Which abbreviation denotes the integral of drug concentration over time?
@@ -469,19 +469,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** MIC
 - **C.** AUC
 - **D.** ECG
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. AUC**
-- **A.** Galat: GFR filtration rate hai.
-- **B.** Galat: MIC antimicrobial inhibition test ki concentration hai.
-- **C.** Sahi: Area under the concentration-time curve systemic exposure ko summarize karti hai.
-- **D.** Galat: ECG cardiac electrical recording hai.
+- **A.** Incorrect: GFR measures glomerular filtration rate.
+- **B.** Incorrect: MIC is the minimum inhibitory concentration for a microorganism under test conditions.
+- **C.** Correct: AUC is the area under the concentration-time curve, reflecting drug exposure across a time interval.
+- **D.** Incorrect: ECG records cardiac electrical activity.
 
-**Exam clue:** AUC is cumulative drug exposure.
+**Exam clue:** AUC summarizes drug concentration across time.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ## Practice block 2
@@ -495,19 +495,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Only respiratory rate with no cardiac assessment
 - **C.** Only hair pigmentation
 - **D.** Heart rate and atrioventricular conduction
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Heart rate and atrioventricular conduction**
-- **A.** Galat: Urinary glucose AV block risk nahi assess karta.
-- **B.** Galat: Cardiac conduction specifically relevant hai.
-- **C.** Galat: Pigment change primary combined risk nahi hai.
-- **D.** Sahi: Dono classes cardiac rate aur AV conduction reduce kar sakti hain. Combination monitoring important hai.
+- **A.** Incorrect: Urinary glucose does not address the combined rate-slowing action.
+- **B.** Incorrect: Respiratory rate alone misses the risk of impaired cardiac conduction.
+- **C.** Incorrect: Hair pigmentation is unrelated.
+- **D.** Correct: Beta blockers and non-dihydropyridine calcium channel blockers can both slow heart rate and AV nodal conduction. Monitor pulse, BP and ECG when indicated; review symptoms of dizziness or fainting.
 
-**Exam clue:** Additive rate slowing is a pharmacodynamic concern.
+**Exam clue:** Combining AV-node slowing drugs can cause bradycardia or conduction block.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594995/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q022. Which antiarrhythmic medicine is classically grouped in class Ib under the Vaughan Williams system?
@@ -519,19 +519,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Lidocaine
 - **C.** Amiodarone
 - **D.** Flecainide
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Lidocaine**
-- **A.** Galat: Ye class Ia drug hai.
-- **B.** Sahi: Lidocaine class Ib sodium channel blocker hai in antiarrhythmic classification.
-- **C.** Galat: Ye predominantly class III drug hai.
-- **D.** Galat: Ye class Ic hai.
+- **A.** Incorrect: Quinidine is class Ia.
+- **B.** Correct: Lidocaine is a class Ib sodium-channel-blocking antiarrhythmic.
+- **C.** Incorrect: Amiodarone is traditionally grouped in class III, with effects across other classes.
+- **D.** Incorrect: Flecainide is class Ic.
 
-**Exam clue:** Antiarrhythmic lidocaine belongs to class Ib.
+**Exam clue:** Class Ib: lidocaine.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594995/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q023. A hypothetical direct arteriolar vasodilator lowers arterial pressure, but the patient develops reflex tachycardia. Which mechanism connects these effects?
@@ -543,19 +543,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Reflex pulse changes prove a drug allergy
 - **C.** Reduced arterial stretch activates compensatory sympathetic responses
 - **D.** Arterial dilation directly destroys the sinoatrial node
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Reduced arterial stretch activates compensatory sympathetic responses**
-- **A.** Galat: Baroreflex response low pressure par sympathetic direction mein hoti hai.
-- **B.** Galat: Hemodynamic compensation allergy establish nahi karta.
-- **C.** Sahi: Pressure fall baroreceptor firing reduce kar sakta hai. Sympathetic outflow heart rate increase kar sakta hai.
-- **D.** Galat: Tachycardia reflex hai, node destruction nahi.
+- **A.** Incorrect: A fall in arterial pressure usually reduces baroreceptor feedback and can increase sympathetic activity rather than automatically slow the heart.
+- **B.** Incorrect: A reflex rate change does not prove immune allergy.
+- **C.** Correct: Arteriolar dilation lowers blood pressure and stretch at arterial baroreceptors. Compensatory sympathetic activation can increase heart rate.
+- **D.** Incorrect: Vasodilation does not destroy the cardiac pacemaker.
 
-**Exam clue:** Baroreceptors respond to pressure changes.
+**Exam clue:** Reflex tachycardia can compensate for a pressure fall.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4d1f55aa-e924-4540-ae9f-bd7362a82f33)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q024. A patient receives clinician-authorized digoxin immune Fab. A subsequent routine total digoxin assay is unexpectedly high despite clinical improvement. Which interpretation is most relevant?
@@ -567,19 +567,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Higher total level automatically proves treatment failure
 - **C.** Total assays may include Fab-bound digoxin
 - **D.** Digoxin immune Fab produces new digoxin molecules
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Total assays may include Fab-bound digoxin**
-- **A.** Galat: Routine total assay free-specific necessarily nahi.
-- **B.** Galat: Bound inactive drug contributes assay signal.
-- **C.** Sahi: Fab digoxin bind karta hai; many assays bound plus free drug measure kar sakte hain, so routine total values misleading post-treatment.
-- **D.** Galat: Fab binding modifies distribution and assay interpretation.
+- **A.** Incorrect: Routine total digoxin assays may measure both unbound and Fab-bound drug after treatment.
+- **B.** Incorrect: A high total value may be misleading and does not by itself show treatment failure.
+- **C.** Correct: Digoxin immune Fab binds digoxin; many routine assays detect bound drug as part of the total. Interpret symptoms, ECG and specialist-directed testing rather than total level alone.
+- **D.** Incorrect: Fab binds existing digoxin rather than creating new molecules.
 
-**Exam clue:** Use clinical status and suitable assay interpretation after Fab.
+**Exam clue:** Routine total digoxin assays may be misleading after Fab.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c05ee6a5-c98b-45f4-83fd-40781639d653)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q025. Which medicine is considered a thiazide-like diuretic rather than a classic loop diuretic?
@@ -591,19 +591,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Torsemide
 - **C.** Chlorthalidone
 - **D.** Mannitol
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Chlorthalidone**
-- **A.** Galat: Ye loop diuretic hai.
-- **B.** Galat: Ye loop diuretic hai.
-- **C.** Sahi: Chlorthalidone thiazide-like action distal sodium-chloride transport par karta hai.
-- **D.** Galat: Ye osmotic diuretic hai.
+- **A.** Incorrect: Bumetanide is a loop diuretic.
+- **B.** Incorrect: Torsemide is a loop diuretic.
+- **C.** Correct: Chlorthalidone is a thiazide-like diuretic acting primarily at the distal convoluted tubule.
+- **D.** Incorrect: Mannitol is an osmotic diuretic, not thiazide-like.
 
 **Exam clue:** Chlorthalidone is thiazide-like.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594995/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q026. A patient's prescribed sublingual nitroglycerin tablets have been transferred from the original container into an unlabelled pill organizer. Which storage issue is important?
@@ -615,19 +615,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** The product label specifies its original tightly closed container
 - **C.** The tablets should routinely be stored loose in sunlight
 - **D.** A plastic bag always improves stability
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. The product label specifies its original tightly closed container**
-- **A.** Galat: Identity and storage both compromised ho sakte hain.
-- **B.** Sahi: Nitroglycerin tablet potency storage conditions se affect ho sakti hai. Original container and pharmacy guidance verify karein.
-- **C.** Galat: Light and environment potency risk badha sakte hain.
-- **D.** Galat: Specific container instructions matter.
+- **A.** Incorrect: An unlabelled organizer creates a drug identification risk rather than assuring identity.
+- **B.** Correct: Sublingual nitroglycerin product labeling generally requires the original tightly capped glass container to preserve potency. Review storage with the pharmacist and avoid unidentified tablets.
+- **C.** Incorrect: Sunlight and loose storage can compromise stability.
+- **D.** Incorrect: A plastic bag does not guarantee nitroglycerin potency or safe identification.
 
-**Exam clue:** Follow product-specific storage.
+**Exam clue:** Protect nitroglycerin tablets in the specified original container.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5dbd638f-35b6-366c-e063-6294a90a5c5e)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q027. Two calcium-channel blockers have similar blood-pressure effects. One markedly slows AV nodal conduction, while the other acts predominantly on vascular smooth muscle. Which comparison best explains this difference?
@@ -639,19 +639,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** The difference must reflect only renal excretion
 - **C.** The vascular agent necessarily acts as a beta blocker
 - **D.** Both drugs have identical effects on every tissue
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Non-dihydropyridine versus dihydropyridine tissue selectivity**
-- **A.** Sahi: Verapamil or diltiazem cardiac conduction more directly affect karte hain. Dihydropyridines mainly vascular dilation produce karti hain.
-- **B.** Galat: Tissue pharmacodynamics important hai.
-- **C.** Galat: Dihydropyridine calcium channel blocker hi hai.
-- **D.** Galat: Subclass selectivity differs.
+- **A.** Correct: Non-dihydropyridine drugs such as verapamil and diltiazem have greater direct AV-nodal effects; dihydropyridines such as amlodipine preferentially dilate vascular smooth muscle at usual doses.
+- **B.** Incorrect: Renal excretion alone cannot explain tissue-selective channel effects.
+- **C.** Incorrect: A vascular calcium channel blocker is not necessarily a beta blocker.
+- **D.** Incorrect: Different subclasses have different relative tissue actions.
 
-**Exam clue:** Different tissue selectivity within one class.
+**Exam clue:** Non-dihydropyridines slow AV conduction more than typical dihydropyridines.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594995/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q028. Which antianginal drug inhibits the late inward sodium current in cardiac cells?
@@ -663,19 +663,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Propranolol
 - **C.** Isosorbide dinitrate
 - **D.** Ranolazine
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Ranolazine**
-- **A.** Galat: Ye vascular calcium channel blocker hai.
-- **B.** Galat: Ye beta receptor blocker hai.
-- **C.** Galat: Ye nitrate vasodilator hai.
-- **D.** Sahi: Ranolazine late sodium current inhibit karke cellular ion handling affect karta hai.
+- **A.** Incorrect: Amlodipine is a dihydropyridine calcium channel blocker.
+- **B.** Incorrect: Propranolol is a beta blocker.
+- **C.** Incorrect: Isosorbide dinitrate is a nitrate vasodilator.
+- **D.** Correct: Ranolazine inhibits late inward sodium current in cardiac cells; its antianginal effect is associated with improved cellular ionic balance, and QT risk still requires review.
 
-**Exam clue:** Ranolazine differs from nitrates and beta blockers.
+**Exam clue:** Ranolazine inhibits late sodium current.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e038f963-d78f-460e-a11f-46f224061505)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q029. A patient receives an ACE inhibitor and amiloride. Which laboratory trend is particularly relevant to their combined effects?
@@ -687,19 +687,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Universal severe phosphate depletion
 - **C.** Isolated serum bilirubin decrease
 - **D.** Serum potassium increase
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Serum potassium increase**
-- **A.** Galat: Platelet count electrolyte safety assess nahi karta.
-- **B.** Galat: Ye specific predictable combined risk nahi hai.
-- **C.** Galat: Combined potassium issue isse assess nahi hota.
-- **D.** Sahi: ACE inhibition aldosterone reduce kar sakta hai aur amiloride potassium retention promote karta hai. Monitoring required hai.
+- **A.** Incorrect: Platelet count is not the major shared concern.
+- **B.** Incorrect: Severe phosphate depletion is not an expected universal combined effect.
+- **C.** Incorrect: Bilirubin does not directly track the potassium-retaining interaction.
+- **D.** Correct: ACE inhibition can reduce aldosterone-mediated potassium excretion, and amiloride also reduces potassium loss. Monitor serum potassium and renal function because hyperkalemia risk can increase.
 
-**Exam clue:** Potassium-sparing combinations need review.
+**Exam clue:** ACE inhibitor plus potassium-sparing drug raises hyperkalemia risk.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594995/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q030. A patient with worsening renal function receives two medicines that independently reduce renal potassium excretion. Even if the latest potassium is still within range, why is interaction review needed?
@@ -711,19 +711,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Risk may rise as renal reserve declines
 - **C.** Every potassium-retaining drug necessarily lowers serum potassium
 - **D.** A normal potassium permanently excludes future hyperkalemia
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Risk may rise as renal reserve declines**
-- **A.** Galat: Hemoglobin potassium handling measure nahi karta.
-- **B.** Sahi: Dono retention-promoting drugs aur impaired renal function ke combined effect se potassium future mein increase ho sakta hai. Clinical monitoring needed hai.
-- **C.** Galat: Mechanism opposite ho sakta hai.
-- **D.** Galat: Electrolytes dynamic hain.
+- **A.** Incorrect: Hemoglobin does not assess potassium excretion or hyperkalemia safety.
+- **B.** Correct: Reduced renal function can impair potassium clearance, and two potassium-retaining medicines may compound that risk even before a high result appears. Review the regimen and monitoring.
+- **C.** Incorrect: Potassium-retaining drugs can increase rather than necessarily lower serum potassium.
+- **D.** Incorrect: A single normal value cannot exclude a later rise.
 
-**Exam clue:** A normal snapshot does not eliminate evolving interaction risk.
+**Exam clue:** Review potassium-retaining combinations when renal reserve declines.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594995/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q031. A patient taking amlodipine develops bilateral ankle swelling without other evidence of fluid overload. Which pharmacological mechanism can contribute?
@@ -735,19 +735,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Inhibition of albumin synthesis in every patient
 - **C.** Immune destruction of all lymphatic vessels
 - **D.** Direct sodium channel blockade in collecting ducts
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Preferential arteriolar dilation increases capillary hydrostatic pressure**
-- **A.** Sahi: Amlodipine precapillary vessels dilate kar sakti hai. Isse capillary pressure aur filtration badh sakte hain.
-- **B.** Galat: Amlodipine ka expected mechanism albumin synthesis block nahi hai.
-- **C.** Galat: Ye common drug edema mechanism nahi hai.
-- **D.** Galat: Ye amiloride ka mechanism hai.
+- **A.** Correct: Amlodipine dilates arterioles more than venous vessels, raising local capillary hydrostatic pressure and promoting fluid movement into tissue. Evaluate edema and other causes; it need not imply generalized fluid overload.
+- **B.** Incorrect: Amlodipine does not universally inhibit albumin synthesis.
+- **C.** Incorrect: Immune destruction of all lymphatics is not the typical mechanism.
+- **D.** Incorrect: Amlodipine blocks L-type calcium channels, not epithelial sodium channels.
 
-**Exam clue:** Calcium-blocker edema is not always systemic volume overload.
+**Exam clue:** Dihydropyridine ankle edema can reflect capillary pressure redistribution.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f74ed2b-4712-4026-ac2c-9239a211dde3)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q032. Which endogenous nucleoside is used as a short-acting AV nodal blocking agent in selected supraventricular tachycardias?
@@ -759,19 +759,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Atropine
 - **C.** Dobutamine
 - **D.** Adenosine
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Adenosine**
-- **A.** Galat: Ye vasopressor hai.
-- **B.** Galat: Ye antimuscarinic agent hai.
-- **C.** Galat: Ye beta-adrenergic inotrope hai.
-- **D.** Sahi: Adenosine AV nodal conduction temporarily suppress kar sakta hai. Monitored clinician-directed use hai.
+- **A.** Incorrect: Noradrenaline is an adrenergic vasopressor, not an endogenous AV-node blocker used in this context.
+- **B.** Incorrect: Atropine blocks muscarinic receptors and can increase heart rate.
+- **C.** Incorrect: Dobutamine is an adrenergic inotrope.
+- **D.** Correct: Adenosine is an endogenous nucleoside with a very short action that temporarily slows AV nodal conduction in selected tachyarrhythmias under clinician-directed monitoring.
 
-**Exam clue:** Adenosine is a nucleoside, not a beta blocker.
+**Exam clue:** Adenosine transiently slows AV-node conduction.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23e5c868-944f-4cc8-887f-9a2dc811af92)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q033. Which medicine acts as a direct renin inhibitor?
@@ -783,19 +783,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Eplerenone
 - **C.** Valsartan
 - **D.** Captopril
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Aliskiren**
-- **A.** Sahi: Aliskiren renin activity directly inhibit karta hai.
-- **B.** Galat: Ye aldosterone receptor antagonist hai.
-- **C.** Galat: Ye angiotensin II receptor blocker hai.
-- **D.** Galat: Ye ACE inhibitor hai.
+- **A.** Correct: Aliskiren directly inhibits renin, reducing formation of downstream angiotensin products.
+- **B.** Incorrect: Eplerenone blocks mineralocorticoid receptors.
+- **C.** Incorrect: Valsartan blocks angiotensin II AT1 receptors.
+- **D.** Incorrect: Captopril inhibits angiotensin-converting enzyme.
 
-**Exam clue:** Direct renin inhibition is upstream in RAAS.
+**Exam clue:** Direct renin inhibitor: aliskiren.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c222831-90af-4336-8bf6-5628ddf24326)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q034. Which dosage form of nitroglycerin is designed to dissolve under the tongue for rapid systemic absorption?
@@ -807,19 +807,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Sublingual tablet
 - **C.** Rectal suppository
 - **D.** Transdermal patch
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Sublingual tablet**
-- **A.** Galat: Ye intestinal release ke liye designed hai.
-- **B.** Sahi: Sublingual tablet oral mucosa se absorb hoti hai aur stomach first-pass route avoid kar sakti hai.
-- **C.** Galat: Ye rectal administration formulation hai.
-- **D.** Galat: Ye prolonged skin absorption ke liye hai.
+- **A.** Incorrect: Enteric coating delays dissolution until beyond the stomach.
+- **B.** Correct: The sublingual tablet dissolves under the tongue and is designed for rapid absorption through oral mucosa.
+- **C.** Incorrect: Rectal suppositories are not placed under the tongue.
+- **D.** Incorrect: Transdermal patches release medicine through the skin over time.
 
-**Exam clue:** Sublingual means under the tongue.
+**Exam clue:** Sublingual nitroglycerin is the rapid-dissolving under-tongue dosage form.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5dbd638f-35b6-366c-e063-6294a90a5c5e)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q035. Which potassium-sparing diuretic directly blocks epithelial sodium channels in the distal nephron?
@@ -831,19 +831,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Furosemide
 - **C.** Amiloride
 - **D.** Hydrochlorothiazide
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Amiloride**
-- **A.** Galat: Ye mineralocorticoid receptor antagonist hai.
-- **B.** Galat: Ye loop sodium-potassium-chloride transporter inhibit karta hai.
-- **C.** Sahi: Amiloride ENaC block karke sodium entry reduce karta hai.
-- **D.** Galat: Ye sodium-chloride transporter inhibit karta hai.
+- **A.** Incorrect: Spironolactone antagonizes mineralocorticoid receptors; it does not directly block ENaC.
+- **B.** Incorrect: Furosemide inhibits the sodium-potassium-chloride transporter in the loop of Henle.
+- **C.** Correct: Amiloride directly blocks epithelial sodium channels in the distal nephron, reducing sodium reabsorption and potassium secretion.
+- **D.** Incorrect: Hydrochlorothiazide acts on the distal convoluted tubule sodium-chloride transporter.
 
-**Exam clue:** ENaC blockers differ from aldosterone antagonists.
+**Exam clue:** Amiloride blocks ENaC directly.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594995/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q036. A patient taking hydrochlorothiazide reports a new rash after intense sun exposure. Which medication-related possibility should be assessed?
@@ -855,19 +855,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Expected permanent increase in protective melanin
 - **C.** Guaranteed adverse reaction to every sunscreen
 - **D.** Photosensitivity reaction
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Photosensitivity reaction**
-- **A.** Galat: Rash alone bacteremia prove nahi karta.
-- **B.** Galat: Photosensitivity harmless tanning nahi hoti.
-- **C.** Galat: Sunscreen allergy separately assess hoti hai.
-- **D.** Sahi: Hydrochlorothiazide photosensitivity cause kar sakti hai. Exposure history and clinician review relevant hain.
+- **A.** Incorrect: Rash after sun exposure does not establish bloodstream infection.
+- **B.** Incorrect: Photosensitivity does not guarantee protective melanin production.
+- **C.** Incorrect: A medicine-related reaction does not mean allergy to every sunscreen.
+- **D.** Correct: Hydrochlorothiazide can cause photosensitivity. Assess timing and symptoms, advise appropriate sun protection and report significant reactions for review.
 
-**Exam clue:** Thiazides can increase photosensitivity.
+**Exam clue:** Thiazide treatment can be associated with photosensitivity.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bacc909-6b02-4815-85ef-55fd25b1b1f7)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q037. A patient using an inhaled antimuscarinic agent reports dry mouth. Which mechanism supports this recognized effect?
@@ -879,19 +879,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Reduced muscarinic stimulation of salivary glands
 - **C.** Stimulation of gastric acid secretion
 - **D.** Direct beta-2 stimulation of sweat glands
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Reduced muscarinic stimulation of salivary glands**
-- **A.** Galat: Red cell production dry mouth mechanism nahi hai.
-- **B.** Sahi: Muscarinic blockade salivary secretion reduce kar sakti hai.
-- **C.** Galat: Salivary effect muscarinic block se explained hai.
-- **D.** Galat: Antimuscarinic drug beta-2 agonist nahi hai.
+- **A.** Incorrect: Dry mouth does not arise from impaired red-cell production.
+- **B.** Correct: Antimuscarinic drugs reduce parasympathetic muscarinic stimulation of saliva secretion, which can cause dry mouth even with inhaled treatment.
+- **C.** Incorrect: Stimulating gastric acid does not explain reduced saliva.
+- **D.** Incorrect: Beta-2 sweat gland effects do not explain this recognized antimuscarinic effect.
 
-**Exam clue:** Local and systemic antimuscarinic effects may occur.
+**Exam clue:** Muscarinic blockade can reduce saliva secretion.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594996/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q038. Which calcium channel blocker belongs to the dihydropyridine subclass?
@@ -903,19 +903,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Metoprolol
 - **C.** Amlodipine
 - **D.** Verapamil
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Amlodipine**
-- **A.** Galat: Ye bhi non-dihydropyridine group hai.
-- **B.** Galat: Ye beta blocker hai.
-- **C.** Sahi: Amlodipine dihydropyridine blocker hai jo mainly vascular smooth muscle par act karta hai.
-- **D.** Galat: Ye non-dihydropyridine calcium channel blocker hai.
+- **A.** Incorrect: Diltiazem is non-dihydropyridine.
+- **B.** Incorrect: Metoprolol is a beta blocker.
+- **C.** Correct: Amlodipine is a dihydropyridine calcium channel blocker.
+- **D.** Incorrect: Verapamil is non-dihydropyridine.
 
-**Exam clue:** Distinguish the two calcium-channel blocker subclasses.
+**Exam clue:** Amlodipine belongs to the dihydropyridine subclass.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594995/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q039. A patient being assessed for clinician-directed adenosine treatment reports regular use of theophylline. Which receptor-level interaction is relevant?
@@ -927,19 +927,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Both agents exclusively inhibit thyroid peroxidase
 - **C.** Theophylline replaces the need for rhythm assessment
 - **D.** Theophylline irreversibly activates adenosine receptors
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Theophylline antagonizes adenosine receptors**
-- **A.** Sahi: Methylxanthines adenosine receptors block kar sakte hain, response affect ho sakta hai. Team needs history.
-- **B.** Galat: Mechanisms different systems se hain.
-- **C.** Galat: ECG and clinical assessment required hain.
-- **D.** Galat: Ye antagonist effect rakhta hai.
+- **A.** Correct: Theophylline, a methylxanthine, antagonizes adenosine receptors and may reduce adenosine's clinical effect. Tell the treating team about regular use before administration.
+- **B.** Incorrect: Thyroid peroxidase inhibition does not describe this interaction.
+- **C.** Incorrect: Rhythm assessment remains essential; theophylline does not replace it.
+- **D.** Incorrect: Theophylline antagonizes rather than irreversibly activates adenosine receptors.
 
-**Exam clue:** Methylxanthines may oppose adenosine action.
+**Exam clue:** Methylxanthines can blunt adenosine effects.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23e5c868-944f-4cc8-887f-9a2dc811af92)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q040. An adult taking verapamil reports persistent constipation after starting therapy. Which action is appropriate?
@@ -951,19 +951,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Increase the dose to restore normal bowel activity
 - **C.** Stop all cardiovascular medicines without review
 - **D.** Assume no medication relationship is possible
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Review gastrointestinal motility and discuss symptom management**
-- **A.** Sahi: Verapamil smooth muscle motility slow kar sakta hai. Persistent constipation assessment and clinician-directed management chahiye.
-- **B.** Galat: Higher dose may worsen adverse effects.
-- **C.** Galat: Medication changes coordinated hone chahiye.
-- **D.** Galat: Constipation recognized verapamil effect hai.
+- **A.** Correct: Verapamil can reduce gastrointestinal motility and cause constipation. Review timing, bowel habits, hydration or restrictions and other medicines; discuss appropriate management with the clinician.
+- **B.** Incorrect: Increasing the dose may worsen the adverse effect.
+- **C.** Incorrect: Do not abruptly stop all cardiovascular therapy without clinical direction.
+- **D.** Incorrect: A temporal relationship is plausible and deserves assessment.
 
-**Exam clue:** Recognize drug-specific bowel effects.
+**Exam clue:** Verapamil-related constipation is a recognized adverse effect.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33b2827d-aa4c-4042-bda1-70c579b70c6e)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ## Practice block 3
@@ -977,19 +977,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Pyrazinamide
 - **C.** Ethambutol
 - **D.** Isoniazid
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Rifabutin**
-- **A.** Sahi: Rifabutin rifamycin class hai with different enzyme interaction profile. Specialist selection required hai.
-- **B.** Galat: Ye separate anti-TB class hai.
-- **C.** Galat: Ye arabinosyl transferase pathway affect karta hai.
-- **D.** Galat: Ye mycolic acid synthesis interfere karta hai.
+- **A.** Correct: Rifabutin is a rifamycin that may be chosen instead of rifampicin in selected interaction settings. It still has interactions and requires a clinician-directed tuberculosis regimen.
+- **B.** Incorrect: Pyrazinamide is an antitubercular drug but not a rifamycin.
+- **C.** Incorrect: Ethambutol is an antimycobacterial agent from a different class.
+- **D.** Incorrect: Isoniazid inhibits mycolic acid synthesis and is not a rifamycin.
 
-**Exam clue:** Rifabutin is a rifamycin.
+**Exam clue:** Rifabutin is a rifamycin alternative in selected interaction circumstances.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594998/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q042. A patient prescribed rifabutin wears soft contact lenses and notices orange discoloration of tears. Which counseling is appropriate?
@@ -1001,19 +1001,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Rifabutin should be applied to the lenses
 - **C.** The discoloration proves intraocular bleeding
 - **D.** The drug must be stopped independently after any color change
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Rifabutin may stain soft contact lenses**
-- **A.** Sahi: Rifamycin body fluid discoloration cause kar sakti hai. Soft lenses permanently stain ho sakte hain, product guidance review karein.
-- **B.** Galat: Drug oral/systemic use prescribed hai, lens application nahi.
-- **C.** Galat: Orange body fluid recognized drug effect ho sakta hai, bleeding automatically establish nahi.
-- **D.** Galat: Expected discoloration and red-flag symptoms distinguish karein.
+- **A.** Correct: Rifabutin can discolour tears and other body fluids orange-brown and may permanently stain soft contact lenses. Explain this possibility and advise review for pain, visual changes or other concerning symptoms.
+- **B.** Incorrect: Rifabutin is not applied to contact lenses.
+- **C.** Incorrect: Orange tears can reflect drug-related staining, not proof of intraocular bleeding.
+- **D.** Incorrect: Do not independently stop prescribed therapy for expected discolouration; discuss concerning symptoms with the treating team.
 
-**Exam clue:** Counsel on staining and report eye pain separately.
+**Exam clue:** Rifabutin may stain tears and soft lenses.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=baf8ec98-bd0c-4b87-a7ee-813335431b89)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q043. A prescribed oral fosfomycin tromethamine product is being considered for a patient with suspected pyelonephritis. Which formulation-specific limitation should be reviewed?
@@ -1025,19 +1025,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** It replaces need for infection assessment whenever urine symptoms occur
 - **C.** It is always the preferred drug for renal abscess
 - **D.** It is indicated for every bloodstream infection
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Oral fosfomycin is not indicated for pyelonephritis**
-- **A.** Sahi: Cited oral label uncomplicated cystitis population ke liye hai. Upper tract infection requires appropriate regimen review.
-- **B.** Galat: Symptoms and site differentiate karna zaroori hai.
-- **C.** Galat: Oral product renal tissue infection ka indicated treatment nahi hai.
-- **D.** Galat: Oral label systemic bacteremia ko cover nahi karta.
+- **A.** Correct: The cited oral fosfomycin tromethamine formulation is intended for selected uncomplicated lower urinary infections, not pyelonephritis. Suspected upper urinary infection needs clinical review and suitable treatment.
+- **B.** Incorrect: Urinary symptoms still require evaluation of infection site and severity.
+- **C.** Incorrect: An oral formulation intended for cystitis is not automatically appropriate for renal abscess.
+- **D.** Incorrect: This formulation is not indicated for all bloodstream infections.
 
-**Exam clue:** Lower versus upper urinary tract indication matters.
+**Exam clue:** Distinguish oral fosfomycin for lower urinary infection from pyelonephritis treatment.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d101b5d8-bffc-4ee6-b93b-4589fcb8750d)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q044. Which drug class binds bacterial D-alanyl-D-alanine termini of cell wall precursors?
@@ -1049,19 +1049,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Glycopeptides
 - **C.** Sulfonamides
 - **D.** Macrolides
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Glycopeptides**
-- **A.** Galat: Ye bacterial DNA enzymes target karte hain.
-- **B.** Sahi: Vancomycin-type glycopeptides D-Ala-D-Ala bind karte hain aur wall synthesis interfere karte hain.
-- **C.** Galat: Ye folate synthesis inhibit karte hain.
-- **D.** Galat: Ye ribosome par act karte hain.
+- **A.** Incorrect: Fluoroquinolones target bacterial DNA topoisomerases.
+- **B.** Correct: Glycopeptides such as vancomycin bind D-alanyl-D-alanine ends of cell-wall precursors, interfering with peptidoglycan construction.
+- **C.** Incorrect: Sulfonamides inhibit bacterial folate synthesis.
+- **D.** Incorrect: Macrolides act on the 50S bacterial ribosomal subunit.
 
-**Exam clue:** Glycopeptides bind the substrate rather than the PBP enzyme.
+**Exam clue:** Glycopeptides bind D-Ala-D-Ala.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594998/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q045. Which bacterial enzyme is inhibited by sulfonamide antimicrobials through competition with para-aminobenzoic acid?
@@ -1073,19 +1073,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** DNA gyrase
 - **C.** Transpeptidase
 - **D.** Dihydropteroate synthase
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Dihydropteroate synthase**
-- **A.** Galat: Ye rifamycin target hai.
-- **B.** Galat: Ye fluoroquinolone target hai.
-- **C.** Galat: Ye beta-lactam target hai.
-- **D.** Sahi: Sulfonamides PABA pathway inhibit karke bacterial folate synthesis reduce karti hain.
+- **A.** Incorrect: RNA polymerase is a target of rifamycins.
+- **B.** Incorrect: DNA gyrase is a target of fluoroquinolones.
+- **C.** Incorrect: Transpeptidases are targets of beta-lactams.
+- **D.** Correct: Sulfonamides resemble para-aminobenzoic acid and competitively inhibit bacterial dihydropteroate synthase, reducing folate synthesis.
 
-**Exam clue:** Sulfonamides inhibit an early folate pathway step.
+**Exam clue:** Sulfonamides inhibit dihydropteroate synthase.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594998/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q046. A patient on oral rilpivirine-containing HIV therapy receives a new proton pump inhibitor order. Which mechanism makes this combination particularly concerning?
@@ -1097,19 +1097,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Both drugs compete only for renal filtration
 - **C.** The interaction is prevented by using any extra antacid
 - **D.** Increased gastric pH can reduce rilpivirine absorption
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Increased gastric pH can reduce rilpivirine absorption**
-- **A.** Galat: Higher gastric pH absorption reduce kar sakta hai.
-- **B.** Galat: Key interaction gastric pH hai, not filtration.
-- **C.** Galat: Additional acid suppression risk solve nahi karegi.
-- **D.** Sahi: Rilpivirine oral absorption stomach acidity par depend karti hai. Proton pump inhibitors exposure reduce kar sakte hain and coadministration contraindicated hai.
+- **A.** Incorrect: Higher gastric pH reduces, rather than consistently increases, oral rilpivirine absorption.
+- **B.** Incorrect: The important interaction is gastric pH-dependent absorption, not renal filtration alone.
+- **C.** Incorrect: Adding an antacid does not eliminate the proton pump inhibitor interaction.
+- **D.** Correct: Proton pump inhibitors raise gastric pH, reducing oral rilpivirine exposure and risking virologic failure or resistance. The combination is contraindicated in relevant product labeling and requires prescriber review.
 
-**Exam clue:** Specific antiretroviral acid-suppression interactions matter.
+**Exam clue:** Oral rilpivirine needs acidic conditions; PPIs can impair absorption.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dadbf50d-6b7d-4fb5-bd9f-7769b048e764)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q047. A combination contains sulfamethoxazole and trimethoprim. Why does combining them affect two points in the same bacterial pathway?
@@ -1121,19 +1121,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** The combination targets fungal ergosterol only
 - **C.** Sequential inhibition of folate synthesis
 - **D.** Both independently bind identical beta-lactamase sites
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Sequential inhibition of folate synthesis**
-- **A.** Galat: Dono pathway suppress karte hain.
-- **B.** Galat: Ye antibacterial folate pathway agents hain.
-- **C.** Sahi: Sulfamethoxazole early PABA-related step block karta hai. Trimethoprim DHFR inhibit karta hai.
-- **D.** Galat: Dono beta-lactamase inhibitors nahi hain.
+- **A.** Incorrect: Neither component stimulates bacterial folate synthesis.
+- **B.** Incorrect: The medicines inhibit bacterial folate metabolism, not fungal membrane ergosterol.
+- **C.** Correct: Sulfamethoxazole inhibits dihydropteroate synthase; trimethoprim inhibits dihydrofolate reductase. Blocking sequential steps limits folate-dependent bacterial metabolism.
+- **D.** Incorrect: They do not primarily target beta-lactamases.
 
-**Exam clue:** Sequential blockade differs from identical targets.
+**Exam clue:** Sequential folate pathway inhibition: sulfonamide plus trimethoprim.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594998/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q048. Which antibacterial medicine inhibits an early enzyme in peptidoglycan precursor synthesis known as MurA?
@@ -1145,19 +1145,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Fosfomycin
 - **C.** Doxycycline
 - **D.** Linezolid
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Fosfomycin**
-- **A.** Galat: Ye bacterial RNA polymerase inhibitor hai.
-- **B.** Sahi: Fosfomycin MurA enzyme inhibit karke early cell wall formation interfere karta hai.
-- **C.** Galat: Ye 30S ribosomal inhibitor hai.
-- **D.** Galat: Ye 50S protein synthesis inhibitor hai.
+- **A.** Incorrect: Rifampicin inhibits bacterial RNA polymerase.
+- **B.** Correct: Fosfomycin inhibits MurA, an enzyme involved in an early peptidoglycan precursor step, interfering with bacterial cell-wall synthesis.
+- **C.** Incorrect: Doxycycline inhibits protein synthesis via the 30S ribosomal subunit.
+- **D.** Incorrect: Linezolid acts on the 50S ribosomal subunit.
 
-**Exam clue:** Fosfomycin acts before cell wall cross-linking.
+**Exam clue:** Fosfomycin inhibits MurA.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=855574f2-39f8-43bc-a3d2-79dbb578cb94)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q049. Which agent inhibits bacterial dihydrofolate reductase?
@@ -1169,19 +1169,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Fosfomycin
 - **C.** Azithromycin
 - **D.** Trimethoprim
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Trimethoprim**
-- **A.** Galat: Ye cell wall crosslinking inhibit karta hai.
-- **B.** Galat: Ye bacterial cell wall precursor synthesis inhibit karta hai.
-- **C.** Galat: Ye ribosomal protein synthesis inhibit karta hai.
-- **D.** Sahi: Trimethoprim bacterial DHFR inhibit karke tetrahydrofolate production reduce karta hai.
+- **A.** Incorrect: Ceftriaxone is a beta-lactam that interferes with peptidoglycan cross-linking.
+- **B.** Incorrect: Fosfomycin acts earlier in cell-wall precursor synthesis.
+- **C.** Incorrect: Azithromycin inhibits bacterial protein synthesis through the 50S ribosome.
+- **D.** Correct: Trimethoprim selectively inhibits bacterial dihydrofolate reductase, disrupting production of reduced folate.
 
-**Exam clue:** Trimethoprim blocks a later folate step.
+**Exam clue:** Trimethoprim targets bacterial dihydrofolate reductase.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594998/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q050. Which antifungal class alters fungal microtubules and is represented by griseofulvin?
@@ -1193,19 +1193,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Azoles
 - **C.** Mitotic inhibitor antifungals
 - **D.** Echinocandins
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Mitotic inhibitor antifungals**
-- **A.** Galat: Ye sterol binding class hai.
-- **B.** Galat: Ye ergosterol biosynthesis target karti hain.
-- **C.** Sahi: Griseofulvin fungal mitosis disturb karta hai through microtubule-related action.
-- **D.** Galat: Ye beta-glucan synthesis inhibit karti hain.
+- **A.** Incorrect: Polyenes bind fungal membrane ergosterol.
+- **B.** Incorrect: Azoles reduce ergosterol synthesis.
+- **C.** Correct: Griseofulvin disrupts fungal microtubule function, preventing normal mitosis. It is a mitotic inhibitor antifungal.
+- **D.** Incorrect: Echinocandins inhibit fungal beta-glucan synthesis.
 
-**Exam clue:** Griseofulvin acts on fungal mitosis.
+**Exam clue:** Griseofulvin inhibits fungal mitosis.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98829d90-b289-4bec-a625-7af412a5cb2d)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q051. An insulin-treated patient receiving levofloxacin develops recurrent low glucose despite a previously stable regimen. Which medication-related possibility should be included in assessment?
@@ -1217,19 +1217,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Levofloxacin predictably raises glucose in every patient
 - **C.** Glucose monitoring is unneeded during antibiotic treatment
 - **D.** Fluoroquinolone-associated dysglycemia
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Fluoroquinolone-associated dysglycemia**
-- **A.** Galat: New illness and medicines glucose control change kar sakte hain.
-- **B.** Galat: Fluoroquinolones both low and high glucose disturbance se associated hain.
-- **C.** Galat: Symptoms and treatment changes monitoring warrant karte hain.
-- **D.** Sahi: Levofloxacin glucose disturbances including hypoglycemia cause kar sakti hai, particularly diabetes treatments ke saath. Urgent assessment and medication review needed hai.
+- **A.** Incorrect: A previously stable insulin regimen does not rule out a new medicine-related effect or illness-related glucose change.
+- **B.** Incorrect: Fluoroquinolones can cause either low or high glucose, not predictable elevation in every patient.
+- **C.** Incorrect: Monitor glucose and evaluate symptoms in a patient with diabetes receiving this medicine.
+- **D.** Correct: Levofloxacin and other fluoroquinolones can cause dysglycemia, including serious hypoglycemia. Treat low glucose promptly according to protocol and communicate recurrent events for medication review.
 
-**Exam clue:** Fluoroquinolones can affect glucose regulation.
+**Exam clue:** Fluoroquinolones can disturb glucose, especially with glucose-lowering drugs.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=264a3f71-f23e-45e3-926a-421bcccf4e3d)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q052. A patient is taking prescribed atovaquone oral suspension on an empty stomach to simplify the medication schedule. Which administration issue is relevant?
@@ -1241,19 +1241,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Food can substantially improve atovaquone absorption
 - **C.** The route must always be changed to intravenous
 - **D.** Food invariably inactivates the medicine
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Food can substantially improve atovaquone absorption**
-- **A.** Galat: Food effect exposure alter kar sakta hai.
-- **B.** Sahi: Atovaquone oral suspension ki absorption food ke saath better ho sakti hai. Product instructions and prescribed regimen verify karna important hai.
-- **C.** Galat: Product-specific oral therapy appropriate ho sakti hai.
-- **D.** Galat: Label states food improves absorption.
+- **A.** Incorrect: Atovaquone absorption can be poor when taken fasting.
+- **B.** Correct: Food improves oral atovaquone suspension absorption substantially; follow the prescribed product directions and discuss food intolerance or poor intake with the clinician.
+- **C.** Incorrect: The oral formulation does not automatically require changing to intravenous treatment.
+- **D.** Incorrect: Food improves rather than universally inactivates oral atovaquone.
 
-**Exam clue:** Read the food instruction for the exact product.
+**Exam clue:** Take atovaquone suspension with food as directed.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9045ba6f-938e-4717-bfa2-a3efe52f04cd)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q053. A patient has an immediate hypersensitivity history to a penicillin. The prescriber considers a different beta-lactam with a distinct side-chain structure. Why is the specific prior agent and reaction important?
@@ -1265,19 +1265,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Differences in side chains eliminate all need for safety review
 - **C.** Cross-reactivity varies with structural features and reaction type
 - **D.** All beta-lactams are equally cross-reactive in every case
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Cross-reactivity varies with structural features and reaction type**
-- **A.** Galat: Reaction type distinguish karna zaroori hai.
-- **B.** Galat: Residual risk and clinical context matter.
-- **C.** Sahi: Beta-lactam allergy risk exact molecule, side chain and phenotype par depend karta hai. Allergy review supports safe decision.
-- **D.** Galat: Risk not uniform across molecules.
+- **A.** Incorrect: Gastrointestinal intolerance is not necessarily IgE-mediated anaphylaxis.
+- **B.** Incorrect: Different side chains may reduce risk in some cases but do not remove the need for clinical allergy assessment.
+- **C.** Correct: Beta-lactam cross-reactivity depends in part on structural similarity, including side chains, and the prior reaction type. Verify the specific drug, timing and symptoms and follow clinician/allergy guidance.
+- **D.** Incorrect: Not every beta-lactam has identical cross-reactivity with every other agent.
 
-**Exam clue:** Avoid class-wide assumptions without detailed history.
+**Exam clue:** Document the exact previous drug and reaction, not just a class label.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594998/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q054. Which antibacterial agent belongs to the rifamycin class and is used primarily within the gastrointestinal tract for certain indications?
@@ -1289,19 +1289,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Linezolid
 - **C.** Vancomycin IV
 - **D.** Rifampicin
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Rifaximin**
-- **A.** Sahi: Rifaximin rifamycin class hai with limited systemic absorption.
-- **B.** Galat: Ye oxazolidinone hai.
-- **C.** Galat: Ye glycopeptide systemic formulation hai.
-- **D.** Galat: Rifampicin generally systemic absorption rakhta hai.
+- **A.** Correct: Rifaximin is a rifamycin with limited systemic absorption used mainly in the gastrointestinal tract for specific indications.
+- **B.** Incorrect: Linezolid is an oxazolidinone.
+- **C.** Incorrect: Intravenous vancomycin is a glycopeptide with systemic delivery.
+- **D.** Incorrect: Rifampicin is a rifamycin but is commonly used for systemic indications and interactions.
 
-**Exam clue:** Rifaximin is a largely gut-directed rifamycin.
+**Exam clue:** Rifaximin acts mainly within the gut.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q055. A fungal infection is treated with an azole antifungal. Which biochemical change represents the class's main action?
@@ -1313,19 +1313,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Reduced ergosterol synthesis
 - **C.** Increased fungal glucan production
 - **D.** Increased peptidoglycan cross-linking
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Reduced ergosterol synthesis**
-- **A.** Galat: Ye fungal sterol pathway nahi hai.
-- **B.** Sahi: Azoles fungal sterol synthesis inhibit karte hain, membrane function disturb hota hai.
-- **C.** Galat: Azoles glucan synthesis stimulate nahi karti.
-- **D.** Galat: Peptidoglycan bacteria ka wall component hai.
+- **A.** Incorrect: Bacterial DNA gyrase is not the azole target.
+- **B.** Correct: Azole antifungals inhibit fungal lanosterol 14-alpha-demethylase, reducing ergosterol production and disrupting membrane function.
+- **C.** Incorrect: Azoles do not mainly stimulate fungal glucan production.
+- **D.** Incorrect: Peptidoglycan is a bacterial cell-wall component, not the main azole target.
 
-**Exam clue:** Azoles target fungal membrane sterol synthesis.
+**Exam clue:** Azoles reduce fungal ergosterol synthesis.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594998/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q056. Which agent is classified as a nitroimidazole antimicrobial?
@@ -1337,19 +1337,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Gentamicin
 - **C.** Metronidazole
 - **D.** Clarithromycin
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Metronidazole**
-- **A.** Galat: Ye cephalosporin hai.
-- **B.** Galat: Ye aminoglycoside hai.
-- **C.** Sahi: Metronidazole nitroimidazole class hai with anaerobic and protozoal activity.
-- **D.** Galat: Ye macrolide hai.
+- **A.** Incorrect: Cefazolin is a cephalosporin beta-lactam.
+- **B.** Incorrect: Gentamicin is an aminoglycoside.
+- **C.** Correct: Metronidazole is a nitroimidazole used for susceptible anaerobic bacteria and certain protozoa.
+- **D.** Incorrect: Clarithromycin is a macrolide.
 
-**Exam clue:** Nitroimidazoles include metronidazole.
+**Exam clue:** Metronidazole is a nitroimidazole.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594998/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q057. A patient on rifabutin develops new eye pain, redness and photophobia. Which adverse effect deserves prompt assessment?
@@ -1361,19 +1361,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Transient bowel sounds alone
 - **C.** Uncomplicated dry hair
 - **D.** Uveitis
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Uveitis**
-- **A.** Galat: Pain aur light sensitivity serious review warrant karte hain.
-- **B.** Galat: Uveitis concern miss hota hai.
-- **C.** Galat: Eye symptoms explain nahi karta.
-- **D.** Sahi: Rifabutin-associated uveitis possible hai especially exposure and interaction context mein.
+- **A.** Incorrect: Eye pain, redness and light sensitivity should not be dismissed as harmless staining.
+- **B.** Incorrect: Bowel sounds do not explain painful red eyes.
+- **C.** Incorrect: Dry hair is unrelated to photophobia.
+- **D.** Correct: Rifabutin can cause uveitis, an inflammation within the eye. New pain, redness and photophobia require prompt clinical and ophthalmic assessment.
 
-**Exam clue:** Eye symptoms during rifabutin treatment are not trivial.
+**Exam clue:** Rifabutin-related eye pain and photophobia warrant urgent review.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=baf8ec98-bd0c-4b87-a7ee-813335431b89)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q058. A patient taking rifabutin develops a new medication interaction that markedly increases rifabutin exposure. Later, eye discomfort occurs. Why should both findings be communicated together?
@@ -1385,19 +1385,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Every interaction decreases rifabutin concentrations
 - **C.** The interaction proves the eyes are unaffected
 - **D.** Eye pain indicates bacterial cure regardless of medication
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Exposure-related toxicity can become more likely**
-- **A.** Sahi: Rifabutin levels increase hone se uveitis risk may increase. Interaction and symptoms together clinician evaluate karega.
-- **B.** Galat: Inhibition can increase exposure.
-- **C.** Galat: Exposure change toxicity relevant ho sakti hai.
-- **D.** Galat: Eye pain therapeutic marker nahi hai.
+- **A.** Correct: Increased rifabutin exposure from interactions may raise toxicity risk, including uveitis. Communicate the new interacting drug and eye symptoms together for prompt assessment.
+- **B.** Incorrect: Interactions can increase or decrease drug exposure depending on the medicines.
+- **C.** Incorrect: An exposure-increasing interaction does not exclude eye toxicity.
+- **D.** Incorrect: Eye pain is not proof of antimicrobial cure.
 
-**Exam clue:** Connect drug exposure and symptom timing.
+**Exam clue:** Exposure-increasing rifabutin interactions can raise uveitis risk.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=baf8ec98-bd0c-4b87-a7ee-813335431b89)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q059. A pharmacist supplies prescribed fosfomycin tromethamine as granules for oral solution. Why should the patient not swallow the dry contents directly?
@@ -1409,19 +1409,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Dry powder always has the same validated administration method
 - **C.** The granules are intended to be dissolved in water
 - **D.** Water always inactivates fosfomycin
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The granules are intended to be dissolved in water**
-- **A.** Galat: Ye oral product hai, injection unsafe hai.
-- **B.** Galat: Dosage form-specific instructions vary.
-- **C.** Sahi: Cited label granules water mein dissolve karne ko instruct karta hai. Exact preparation follow karna chahiye.
-- **D.** Galat: Water is specified preparation vehicle.
+- **A.** Incorrect: The sachet is an oral formulation, not an injection preparation.
+- **B.** Incorrect: Different dosage forms have different administration directions.
+- **C.** Correct: Fosfomycin tromethamine granules are intended to be dissolved in water and taken as directed, not swallowed dry. Follow the product-specific instructions for water temperature and prompt consumption.
+- **D.** Incorrect: Water is the intended preparation medium, not a universal inactivator.
 
-**Exam clue:** Check the product preparation instruction.
+**Exam clue:** Dissolve the specified granules in water according to the label.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d101b5d8-bffc-4ee6-b93b-4589fcb8750d)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q060. A patient prescribed tinidazole asks whether a celebratory alcoholic drink is suitable during treatment. Which counseling follows the cited label?
@@ -1433,19 +1433,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Avoid alcohol during therapy and for three days afterward
 - **C.** A double dose prevents an interaction with alcohol
 - **D.** Alcohol restriction applies only when the person feels dizzy
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Avoid alcohol during therapy and for three days afterward**
-- **A.** Galat: Ye medication activation requirement nahi hai.
-- **B.** Sahi: Label alcohol-containing drinks or preparations treatment aur 3 din baad tak avoid karne ko kehta hai.
-- **C.** Galat: Dose change interaction prevent nahi karta aur unsafe hai.
-- **D.** Galat: Label timing symptoms se independent hai.
+- **A.** Incorrect: Alcohol is not required to activate tinidazole.
+- **B.** Correct: The cited label directs avoiding alcohol and alcohol-containing preparations during treatment and for three days afterward, due to possible nausea, cramps, vomiting, headache or flushing.
+- **C.** Incorrect: Doubling the medicine dose does not prevent an interaction and may cause harm.
+- **D.** Incorrect: The restriction applies regardless of current dizziness.
 
-**Exam clue:** Use the product-specific alcohol warning.
+**Exam clue:** Tinidazole: avoid alcohol during therapy and for 3 days after.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bc5aaeb2-a7c3-4ff5-a2be-4eaf162453fb)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ## Practice block 4
@@ -1459,19 +1459,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Ketamine
 - **C.** Midazolam
 - **D.** Propofol
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Propofol**
-- **A.** Galat: Common injectable local anesthetic solution hai.
-- **B.** Galat: Common injection solution hai.
-- **C.** Galat: Common injection aqueous solution hai.
-- **D.** Sahi: Propofol lipid emulsion mein formulated hota hai because active drug lipophilic hai.
+- **A.** Incorrect: Lidocaine is typically supplied as an aqueous local anesthetic or IV antiarrhythmic preparation.
+- **B.** Incorrect: Ketamine is commonly an aqueous injectable anesthetic.
+- **C.** Incorrect: Midazolam is commonly an aqueous injectable benzodiazepine.
+- **D.** Correct: Propofol is poorly water soluble and is commonly formulated as an injectable lipid emulsion. Use product-specific aseptic preparation and administration requirements.
 
-**Exam clue:** Propofol emulsion has special handling considerations.
+**Exam clue:** Propofol injection is usually a lipid emulsion.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76ae0147-53ad-4192-a400-c5d1760123d0)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q062. A patient taking mirtazapine reports increased appetite during follow-up. Which counseling approach is appropriate?
@@ -1483,19 +1483,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Assume the medicine always causes severe weight loss
 - **C.** Ignore rapid weight changes because diet never matters
 - **D.** Recognize appetite change and review weight trends
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Recognize appetite change and review weight trends**
-- **A.** Galat: Dose adjustment clinician-led hai.
-- **B.** Galat: Effect can be increased appetite.
-- **C.** Galat: Weight change clinically meaningful ho sakta hai.
-- **D.** Sahi: Mirtazapine increased appetite and weight change cause kar sakti hai. Monitoring and discussion appropriate hain.
+- **A.** Incorrect: Do not change the prescribed dose without clinical review.
+- **B.** Incorrect: Mirtazapine can increase rather than always reduce appetite and weight.
+- **C.** Incorrect: Rapid weight change deserves assessment; diet and other factors still matter.
+- **D.** Correct: Increased appetite and weight gain are recognized effects of mirtazapine. Review weight trends, intake and patient concerns and coordinate management if needed.
 
-**Exam clue:** Medication and nutrition effects interact.
+**Exam clue:** Mirtazapine can increase appetite and weight.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6b31703-e77d-4d1a-b1ac-da972117e356)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q063. Which antidepressant acts mainly through inhibition of norepinephrine and dopamine reuptake?
@@ -1507,19 +1507,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Mirtazapine
 - **C.** Bupropion
 - **D.** Sertraline
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Bupropion**
-- **A.** Galat: Ye tricyclic antidepressant hai.
-- **B.** Galat: Ye receptor-modulating antidepressant hai.
-- **C.** Sahi: Bupropion norepinephrine aur dopamine reuptake inhibit karta hai.
-- **D.** Galat: Ye SSRI hai.
+- **A.** Incorrect: Amitriptyline is a tricyclic antidepressant that affects norepinephrine and serotonin reuptake.
+- **B.** Incorrect: Mirtazapine mainly modulates alpha-2 and other receptors.
+- **C.** Correct: Bupropion inhibits norepinephrine and dopamine reuptake and has relatively little direct serotonin reuptake inhibition.
+- **D.** Incorrect: Sertraline is a selective serotonin reuptake inhibitor.
 
 **Exam clue:** Bupropion is an NDRI.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594993/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q064. Which sedative acts as a highly selective alpha-2 adrenergic receptor agonist?
@@ -1531,19 +1531,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Ketamine
 - **C.** Dexmedetomidine
 - **D.** Midazolam
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Dexmedetomidine**
-- **A.** Galat: Ye IV general anesthetic agent hai.
-- **B.** Galat: Ye NMDA antagonist anesthetic hai.
-- **C.** Sahi: Dexmedetomidine alpha-2 agonism se sedation and sympatholysis produce karta hai.
-- **D.** Galat: Ye benzodiazepine hai.
+- **A.** Incorrect: Propofol acts mainly through GABA-A receptor modulation.
+- **B.** Incorrect: Ketamine primarily antagonizes NMDA receptors.
+- **C.** Correct: Dexmedetomidine is a selective alpha-2 adrenergic agonist producing sedation and reduced sympathetic activity; monitor hemodynamics.
+- **D.** Incorrect: Midazolam is a benzodiazepine.
 
-**Exam clue:** Dexmedetomidine alpha-2 selective sedation.
+**Exam clue:** Dexmedetomidine is an alpha-2 agonist.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8fa36783-b94d-4084-8c41-40ee64192074)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q065. A patient with significant renal impairment is taking memantine. Which aspect should be reviewed by the prescriber and pharmacist?
@@ -1555,19 +1555,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Only skin color
 - **C.** Whether memantine is a loop diuretic
 - **D.** Whether all medicines can be given at the same strength
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Renal function and product-specific dose suitability**
-- **A.** Sahi: Memantine renal elimination important hai. Severe renal impairment mein product label dose review require karta hai.
-- **B.** Galat: Skin color renal clearance assess nahi karta.
-- **C.** Galat: Memantine NMDA antagonist hai.
-- **D.** Galat: Doses individual drug and renal status par depend karte hain.
+- **A.** Correct: Memantine is substantially eliminated through the kidney. Significant impairment may increase exposure, and severe impairment requires product-specific dose review. Check renal function and clarify dosing with the prescriber or pharmacist.
+- **B.** Incorrect: Skin colour does not determine renal drug dosing.
+- **C.** Incorrect: Memantine is an NMDA antagonist, not a loop diuretic.
+- **D.** Incorrect: Drug doses must be individualized to the medicine and patient factors.
 
-**Exam clue:** Review renal clearance for cognitive medicines too.
+**Exam clue:** Review memantine dosing in renal impairment.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26571cc5-79b9-7703-e063-6394a90a0b7e)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q066. Which medicine inhibits both acetylcholinesterase and butyrylcholinesterase?
@@ -1579,19 +1579,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Pramipexole
 - **C.** Memantine
 - **D.** Amantadine
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Rivastigmine**
-- **A.** Sahi: Rivastigmine cholinesterase enzymes inhibit karke cholinergic signaling support karta hai.
-- **B.** Galat: Ye dopamine agonist hai.
-- **C.** Galat: Ye NMDA receptor antagonist hai.
-- **D.** Galat: Ye dopaminergic and NMDA-related actions rakhta hai.
+- **A.** Correct: Rivastigmine inhibits acetylcholinesterase and butyrylcholinesterase, increasing available acetylcholine in the CNS.
+- **B.** Incorrect: Pramipexole is a dopamine agonist.
+- **C.** Incorrect: Memantine is an NMDA receptor antagonist.
+- **D.** Incorrect: Amantadine has other dopaminergic and NMDA-related actions.
 
-**Exam clue:** Rivastigmine has dual cholinesterase action.
+**Exam clue:** Rivastigmine inhibits both cholinesterase enzymes.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594993/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q067. A patient beginning lamotrigine develops a new widespread rash with fever. Which action is safest?
@@ -1603,19 +1603,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Escalate urgently for possible severe drug rash
 - **C.** Continue routine treatment and delay assessment until the next scheduled review
 - **D.** Manage every new rash as an uncomplicated local irritant reaction
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Escalate urgently for possible severe drug rash**
-- **A.** Galat: Extra lamotrigine rash treatment nahi hai.
-- **B.** Sahi: Lamotrigine serious skin reactions se associated hai. Fever with rash urgent clinical review warrant karta hai.
-- **C.** Galat: Routine review tak delay unsafe ho sakta hai.
-- **D.** Galat: New systemic symptoms ko uncomplicated local irritation assume nahi karna chahiye.
+- **A.** Incorrect: Increasing lamotrigine in the presence of possible serious rash is unsafe.
+- **B.** Correct: New widespread rash with fever can indicate a severe drug reaction, including serious skin reactions. Escalate urgently and follow clinical emergency and product-specific discontinuation guidance; assess mucosal involvement and systemic symptoms.
+- **C.** Incorrect: Delaying assessment may allow a dangerous reaction to progress.
+- **D.** Incorrect: Systemic fever with widespread rash cannot safely be treated as merely local irritation.
 
-**Exam clue:** New rash during lamotrigine treatment needs timely review.
+**Exam clue:** Lamotrigine rash with fever is an urgent warning sign.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=57f04b9b-06cd-8044-e063-6394a90ae733)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q068. Which antidepressant classically acts as an antagonist at central presynaptic alpha-2 receptors to enhance noradrenergic and serotonergic transmission?
@@ -1627,19 +1627,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Duloxetine
 - **C.** Bupropion
 - **D.** Mirtazapine
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Mirtazapine**
-- **A.** Galat: Ye serotonin reuptake inhibit karta hai.
-- **B.** Galat: Ye serotonin-norepinephrine reuptake inhibitor hai.
-- **C.** Galat: Ye norepinephrine-dopamine reuptake inhibitor hai.
-- **D.** Sahi: Mirtazapine alpha-2 blockade ke through neurotransmitter release modulate karta hai.
+- **A.** Incorrect: Fluoxetine is a selective serotonin reuptake inhibitor.
+- **B.** Incorrect: Duloxetine inhibits serotonin and norepinephrine reuptake.
+- **C.** Incorrect: Bupropion inhibits norepinephrine and dopamine reuptake.
+- **D.** Correct: Mirtazapine blocks central presynaptic alpha-2 receptors, enhancing noradrenergic and serotonergic transmission, with additional receptor effects.
 
-**Exam clue:** Mirtazapine uses receptor antagonism.
+**Exam clue:** Mirtazapine blocks alpha-2 receptors.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594993/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q069. Which medication is classically used in absence seizures and reduces low-threshold T-type calcium currents?
@@ -1651,19 +1651,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Phenytoin
 - **C.** Ethosuximide
 - **D.** Levetiracetam
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Ethosuximide**
-- **A.** Galat: Ye alpha-2-delta calcium channel subunit bind karta hai.
-- **B.** Galat: Ye mainly sodium channel action rakhta hai.
-- **C.** Sahi: Ethosuximide thalamic T-type calcium current reduce karta hai.
-- **D.** Galat: Ye SV2A bind karta hai.
+- **A.** Incorrect: Gabapentin binds the alpha-2-delta subunit of voltage-gated calcium channels.
+- **B.** Incorrect: Phenytoin primarily modulates voltage-gated sodium channels and is not the classic absence seizure treatment.
+- **C.** Correct: Ethosuximide reduces low-threshold T-type calcium currents in thalamic neurons and is classically used for absence seizures.
+- **D.** Incorrect: Levetiracetam binds SV2A.
 
-**Exam clue:** Ethosuximide is associated with absence seizures.
+**Exam clue:** Ethosuximide is associated with T-type calcium current inhibition.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594993/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q070. A patient receiving prolonged propofol infusion has serial nutrition assessment planned. Why should the nutrition team know about the formulation?
@@ -1675,19 +1675,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Its lipid emulsion supplies calories
 - **C.** It contains no energy substrate
 - **D.** Propofol supplies all required amino acids
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Its lipid emulsion supplies calories**
-- **A.** Galat: Critical illness nutrition remains important.
-- **B.** Sahi: Propofol lipid vehicle caloric intake contribute karta hai. Other nutrition sources ke saath account karte hain.
-- **C.** Galat: Lipid emulsion energy provide karti hai.
-- **D.** Galat: Lipid does not provide complete protein.
+- **A.** Incorrect: Sedation does not remove energy and nutrient requirements.
+- **B.** Correct: Propofol's lipid emulsion contributes non-protein calories. Include the administered formulation and volume in the nutrition team's energy assessment; monitor relevant lipid parameters as indicated.
+- **C.** Incorrect: The lipid vehicle supplies energy.
+- **D.** Incorrect: Propofol does not provide complete protein or amino acid needs.
 
-**Exam clue:** Medication calories can affect nutrition planning.
+**Exam clue:** Propofol lipid calories count toward nutrition intake.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76ae0147-53ad-4192-a400-c5d1760123d0)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q071. A sedated patient receives a neuromuscular blocking drug during mechanical ventilation. Why must analgesia and sedation still be assessed separately?
@@ -1699,19 +1699,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Paralysis always produces general anesthesia
 - **C.** Muscle blockade eliminates all need for comfort care
 - **D.** Neuromuscular blockade does not provide unconsciousness or analgesia
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Neuromuscular blockade does not provide unconsciousness or analgesia**
-- **A.** Galat: Motor output blocked hai, assessment limitations important hain.
-- **B.** Galat: Movement absence unconsciousness prove nahi karta.
-- **C.** Galat: Pain and awareness require separate care.
-- **D.** Sahi: Paralytic skeletal muscle movement block karta hai, pain perception aur awareness automatically suppress nahi karta.
+- **A.** Incorrect: Paralysis prevents movement even when awareness or pain persists, so movement cannot establish sedation.
+- **B.** Incorrect: Neuromuscular blocking medicines paralyze skeletal muscles but do not necessarily induce anesthesia.
+- **C.** Incorrect: Patient comfort remains important during paralysis.
+- **D.** Correct: Neuromuscular blockade does not provide unconsciousness or analgesia. Ensure separately prescribed sedation and pain management, and assess with appropriate methods and monitoring.
 
-**Exam clue:** Paralysis is not sedation.
+**Exam clue:** Paralysis is not analgesia or unconsciousness.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594993/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q072. Which medicine is a noncompetitive NMDA receptor antagonist used in selected patients with Alzheimer's disease?
@@ -1723,19 +1723,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Donepezil
 - **C.** Levodopa
 - **D.** Rivastigmine
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Memantine**
-- **A.** Sahi: Memantine NMDA receptor-mediated signaling modulate karta hai.
-- **B.** Galat: Ye acetylcholinesterase inhibitor hai.
-- **C.** Galat: Ye dopamine precursor hai.
-- **D.** Galat: Ye cholinesterase inhibitor hai.
+- **A.** Correct: Memantine is an uncompetitive/noncompetitive NMDA receptor antagonist used to manage selected patients with Alzheimer disease.
+- **B.** Incorrect: Donepezil inhibits acetylcholinesterase.
+- **C.** Incorrect: Levodopa is converted to dopamine and is used mainly in Parkinson disease.
+- **D.** Incorrect: Rivastigmine is a cholinesterase inhibitor.
 
-**Exam clue:** Memantine uses a glutamate-related mechanism.
+**Exam clue:** Memantine is an NMDA receptor antagonist.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594993/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q073. A patient receiving levetiracetam develops marked irritability and new mood changes. Which nursing assessment is most useful?
@@ -1747,19 +1747,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Document seizure count only and disregard the behavioral change
 - **C.** Assess mood changes and relation to dosing
 - **D.** Attribute new symptoms to personality without reviewing medication exposure
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Assess mood changes and relation to dosing**
-- **A.** Galat: Abrupt antiseizure withdrawal seizure risk badha sakta hai.
-- **B.** Galat: Seizure count important hai lekin mood and safety changes bhi document karte hain.
-- **C.** Sahi: Levetiracetam behavioral adverse effects associate ho sakte hain. Timing, severity, and safety communicate karein.
-- **D.** Galat: Drug contributor review kiye bina behavior blame karna inappropriate hai.
+- **A.** Incorrect: Sudden discontinuation of all antiseizure therapy can cause loss of seizure control; follow authorized clinical direction.
+- **B.** Incorrect: Seizure frequency is important but does not replace behavioral assessment.
+- **C.** Correct: Levetiracetam can cause irritability, behavioral changes or mood symptoms. Document timing, severity, safety concerns and relation to dosing, and promptly communicate significant changes.
+- **D.** Incorrect: New symptoms after treatment deserve review rather than blame.
 
-**Exam clue:** Behavioral changes merit medication review.
+**Exam clue:** Monitor new mood and behavioral changes with levetiracetam.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7a5121eb-c790-462e-ac16-be49eb789892)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q074. Which antiepileptic agent binds the synaptic vesicle protein SV2A?
@@ -1771,19 +1771,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Ethosuximide
 - **C.** Levetiracetam
 - **D.** Carbamazepine
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Levetiracetam**
-- **A.** Galat: Ye voltage-gated sodium channel action rakhta hai.
-- **B.** Galat: Ye thalamic calcium current reduce karta hai.
-- **C.** Sahi: Levetiracetam SV2A interaction se neurotransmitter release modulate karta hai.
-- **D.** Galat: Ye mainly sodium channel effects rakhta hai.
+- **A.** Incorrect: Phenytoin acts mainly on voltage-gated sodium channels.
+- **B.** Incorrect: Ethosuximide acts on T-type calcium currents.
+- **C.** Correct: Levetiracetam binds synaptic vesicle protein SV2A, modifying neurotransmitter release.
+- **D.** Incorrect: Carbamazepine mainly modulates voltage-gated sodium channels.
 
-**Exam clue:** SV2A identifies levetiracetam's characteristic target.
+**Exam clue:** Levetiracetam binds SV2A.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK594993/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q075. A prolonged propofol infusion is accompanied by unexplained metabolic acidosis, muscle breakdown and cardiac instability. Which rare complication requires urgent consideration?
@@ -1795,19 +1795,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Expected harmless sedation recovery
 - **C.** A localized injection-site bruise only
 - **D.** Uncomplicated motion sickness
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Propofol infusion syndrome**
-- **A.** Sahi: Prolonged infusion context mein metabolic acidosis, rhabdomyolysis aur cardiac instability concerning syndrome pattern hai. Immediate clinician review required hai.
-- **B.** Galat: Instability dangerous finding hai.
-- **C.** Galat: Local bruise systemic findings explain nahi karta.
-- **D.** Galat: Presentation much more severe hai.
+- **A.** Correct: Propofol infusion syndrome is a rare but serious complication associated with prolonged or high exposure and can feature metabolic acidosis, muscle breakdown and cardiac instability. Escalate immediately for clinician-directed management.
+- **B.** Incorrect: The constellation is not normal recovery from sedation.
+- **C.** Incorrect: A local bruise does not explain systemic metabolic and cardiac abnormalities.
+- **D.** Incorrect: Motion sickness does not explain this pattern.
 
-**Exam clue:** Recognize the systemic toxicity pattern.
+**Exam clue:** Acidosis, rhabdomyolysis and cardiac instability during propofol infusion are emergency warning signs.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76ae0147-53ad-4192-a400-c5d1760123d0)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q076. A patient with a known seizure disorder has a new bupropion prescription. Which medication-specific concern requires review before administration?
@@ -1819,19 +1819,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Bupropion directly replaces all antiseizure therapy
 - **C.** Bupropion always prevents seizures
 - **D.** Bupropion exclusively affects skin sensation
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Bupropion can increase seizure risk**
-- **A.** Sahi: Bupropion seizure threshold lower kar sakta hai. Seizure disorder label contraindication hai.
-- **B.** Galat: Existing therapy review necessary hai.
-- **C.** Galat: Ye anticonvulsant medicine nahi hai.
-- **D.** Galat: CNS effects clinically relevant hain.
+- **A.** Correct: Bupropion lowers the seizure threshold and is contraindicated in patients with a seizure disorder in relevant product labeling. Clarify the order with the prescriber before administration.
+- **B.** Incorrect: It does not replace antiseizure treatment.
+- **C.** Incorrect: Bupropion may increase, not prevent, seizure risk.
+- **D.** Incorrect: Its CNS effects extend beyond skin sensation.
 
-**Exam clue:** Check the seizure history before use.
+**Exam clue:** Review bupropion in anyone with a seizure disorder.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f820ad7d-3c88-4a4f-e053-6294a90aef7b)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q077. A patient receiving memantine undergoes treatment that substantially alkalinizes urine. Why should the clinician review possible changes in memantine exposure?
@@ -1843,19 +1843,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Alkaline urine may reduce memantine renal elimination
 - **C.** Memantine is removed exclusively through bile
 - **D.** Urine pH can never affect renal drug handling
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Alkaline urine may reduce memantine renal elimination**
-- **A.** Galat: Product label opposite possibility describe karta hai.
-- **B.** Sahi: Memantine clearance alkaline urine mein reduce ho sakti hai. Exposure increase possible hai, so clinical and dose review needed hai.
-- **C.** Galat: Renal excretion important hai.
-- **D.** Galat: Ionization and handling may be pH dependent hain.
+- **A.** Incorrect: Urine alkalinization can decrease rather than necessarily increase memantine renal clearance.
+- **B.** Correct: Higher urine pH may reduce renal elimination of memantine, increasing exposure and adverse effect risk. Review the new treatment and renal status with the clinician.
+- **C.** Incorrect: Renal elimination is important for memantine.
+- **D.** Incorrect: Urine pH can alter renal handling of some drugs.
 
-**Exam clue:** Urinary pH may alter drug elimination.
+**Exam clue:** Alkaline urine can increase memantine exposure.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26571cc5-79b9-7703-e063-6394a90a0b7e)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q078. A patient's lamotrigine regimen is being reviewed during initiation of valproate. Which pharmacokinetic consequence is particularly important?
@@ -1867,19 +1867,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Valproate inhibits lamotrigine metabolism and can raise exposure
 - **C.** Lamotrigine becomes completely inactive on contact with valproate
 - **D.** Valproate invariably accelerates lamotrigine elimination
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Valproate inhibits lamotrigine metabolism and can raise exposure**
-- **A.** Galat: Product-specific titration and review remain necessary.
-- **B.** Sahi: Valproate glucuronidation reduce kar sakta hai, lamotrigine exposure rise and rash risk relevant hain.
-- **C.** Galat: Drug chemical neutralization nahi hoti.
-- **D.** Galat: Interaction generally opposite direction mein hai.
+- **A.** Incorrect: The combination requires careful product-specific titration, not omission of titration.
+- **B.** Correct: Valproate inhibits lamotrigine glucuronidation and can raise drug exposure. Verify adjusted dosing and titration with the prescriber because serious rash risk must be considered.
+- **C.** Incorrect: The drugs are not inactivated simply by contact.
+- **D.** Incorrect: Valproate reduces rather than invariably accelerates lamotrigine clearance.
 
-**Exam clue:** Check interaction before regimen changes.
+**Exam clue:** Valproate raises lamotrigine exposure; review dosing and rash risk.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=57f04b9b-06cd-8044-e063-6394a90ae733)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q079. A patient receiving clinician-directed dexmedetomidine sedation develops a new marked fall in heart rate. Which drug effect should be considered?
@@ -1891,19 +1891,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** A drug effect limited to skin pigmentation
 - **C.** Expected permanent cardiac conduction loss
 - **D.** Bradycardia from sympatholytic action
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Bradycardia from sympatholytic action**
-- **A.** Galat: Bradycardia specific infection proof nahi hai.
-- **B.** Galat: Hemodynamic effect relevant hai.
-- **C.** Galat: Response reversible and patient-specific ho sakti hai.
-- **D.** Sahi: Alpha-2 agonism sympathetic activity reduce kar sakta hai, heart rate fall possible hai. Escalation per protocol zaroori hai.
+- **A.** Incorrect: Infection is a possible separate clinical problem but not the recognized immediate drug effect described.
+- **B.** Incorrect: Dexmedetomidine affects autonomic and cardiovascular function.
+- **C.** Incorrect: Bradycardia does not necessarily mean permanent cardiac conduction damage.
+- **D.** Correct: Alpha-2 agonism reduces sympathetic tone and can cause bradycardia or hypotension. Assess pulse, BP and perfusion and promptly inform the sedation team.
 
-**Exam clue:** Dexmedetomidine requires cardiovascular monitoring.
+**Exam clue:** Dexmedetomidine can slow heart rate through reduced sympathetic activity.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8fa36783-b94d-4084-8c41-40ee64192074)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q080. A patient taking a CYP2D6-metabolized beta blocker begins bupropion. The pulse later becomes unusually slow. Which interaction should the nurse communicate?
@@ -1915,19 +1915,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Bupropion inhibition of CYP2D6 may increase beta-blocker exposure
 - **C.** Beta blockers irreversibly destroy bupropion in the intestine
 - **D.** Bupropion induces CYP2D6 and must decrease substrate exposure
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Bupropion inhibition of CYP2D6 may increase beta-blocker exposure**
-- **A.** Galat: CNS and cardiovascular actions relevant hain.
-- **B.** Sahi: Bupropion CYP2D6 inhibit kar sakta hai. Some beta blocker substrate exposure rise could contribute to rate slowing, clinical review required hai.
-- **C.** Galat: Mechanism enzyme inhibition se related hai.
-- **D.** Galat: Bupropion inhibitor hai, inducer nahi.
+- **A.** Incorrect: Neither is primarily a gastric acid suppressant.
+- **B.** Correct: Bupropion inhibits CYP2D6 and can increase exposure to substrates such as metoprolol. A new slow pulse requires review of the combination, BP and other clinical findings.
+- **C.** Incorrect: Beta blockers do not necessarily destroy bupropion in the intestine.
+- **D.** Incorrect: Bupropion inhibits rather than induces CYP2D6 in this interaction.
 
-**Exam clue:** Connect CYP2D6 inhibition and a substrate's adverse effects.
+**Exam clue:** CYP2D6 inhibition can increase susceptible beta-blocker exposure.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f820ad7d-3c88-4a4f-e053-6294a90aef7b)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ## Practice block 5
@@ -1941,19 +1941,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** A necessary sign of improved insulin sensitivity
 - **C.** A benign finding unrelated to cardiovascular status
 - **D.** Evidence of complete drug elimination
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Possible drug-related fluid retention and heart failure**
-- **A.** Sahi: Thiazolidinediones fluid retention cause kar sakti hain. New dyspnea and edema prompt medical review need karte hain.
-- **B.** Galat: Fluid overload therapeutic benefit ka required marker nahi hai.
-- **C.** Galat: Heart failure possibility evaluate karni hai.
-- **D.** Galat: Edema elimination prove nahi karta.
+- **A.** Correct: Thiazolidinediones can cause fluid retention and may worsen or precipitate heart failure. New edema and breathlessness warrant prompt assessment, weight and vital signs review, and clinician escalation.
+- **B.** Incorrect: Edema and breathlessness do not establish improved insulin sensitivity.
+- **C.** Incorrect: These symptoms may reflect cardiovascular compromise rather than a benign effect.
+- **D.** Incorrect: They do not show the medicine has been eliminated.
 
-**Exam clue:** Fluid retention can limit this class.
+**Exam clue:** TZD-associated edema and breathlessness require heart failure review.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=266c81ff-e877-6b00-e063-6394a90a50ac)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q082. Which medicine is a dopamine D2 receptor agonist used in the treatment of selected prolactin-secreting pituitary disorders?
@@ -1965,19 +1965,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Levothyroxine
 - **C.** Desmopressin
 - **D.** Cabergoline
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Cabergoline**
-- **A.** Galat: Ye somatostatin analogue hai.
-- **B.** Galat: Ye thyroid replacement hai.
-- **C.** Galat: Ye vasopressin analogue hai.
-- **D.** Sahi: Cabergoline D2 receptor stimulation se prolactin release reduce kar sakti hai.
+- **A.** Incorrect: Octreotide is a somatostatin analogue.
+- **B.** Incorrect: Levothyroxine replaces thyroid hormone.
+- **C.** Incorrect: Desmopressin is a vasopressin analogue with antidiuretic action.
+- **D.** Correct: Cabergoline is a dopamine D2 agonist which suppresses prolactin secretion and can be used for selected prolactin-secreting disorders.
 
-**Exam clue:** Dopamine agonists suppress prolactin secretion.
+**Exam clue:** Cabergoline lowers prolactin via dopamine D2 receptors.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595005/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q083. A patient receiving darbepoetin alfa has blood pressure persistently above the prescribed treatment parameters. Which nursing response is appropriate?
@@ -1989,19 +1989,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Communicate uncontrolled blood pressure before dosing
 - **C.** Administer additional darbepoetin to lower pressure
 - **D.** Independently stop every antihypertensive
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Communicate uncontrolled blood pressure before dosing**
-- **A.** Galat: BP monitoring required hai.
-- **B.** Sahi: Erythropoiesis-stimulating agent hypertension risk rakhta hai. Uncontrolled hypertension label contraindication hai.
-- **C.** Galat: Ye antihypertensive nahi hai.
-- **D.** Galat: Medication decisions clinician-guided honi chahiye.
+- **A.** Incorrect: Hemoglobin monitoring is important, but BP is also a major treatment safety parameter.
+- **B.** Correct: Darbepoetin can worsen hypertension and is contraindicated in uncontrolled hypertension under relevant labeling. Report persistent above-parameter blood pressure before dosing and clarify the order.
+- **C.** Incorrect: Additional darbepoetin does not treat high BP and could worsen risk.
+- **D.** Incorrect: Do not independently discontinue prescribed antihypertensives.
 
-**Exam clue:** Check blood pressure alongside hematologic response.
+**Exam clue:** Uncontrolled BP requires review before ESA administration.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fd36cb9-c4f6-4167-93c9-8530865db3f9)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q084. Which medicine is a longer-acting erythropoiesis-stimulating agent?
@@ -2013,19 +2013,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Filgrastim
 - **C.** Darbepoetin alfa
 - **D.** Romiplostim
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Darbepoetin alfa**
-- **A.** Galat: Ye thrombopoietin receptor agonist hai.
-- **B.** Galat: Ye granulocyte colony-stimulating factor hai.
-- **C.** Sahi: Darbepoetin erythropoietin receptor stimulate karke red cell production support karta hai.
-- **D.** Galat: Ye thrombopoietin receptor agonist hai.
+- **A.** Incorrect: Eltrombopag stimulates the thrombopoietin receptor and platelet production.
+- **B.** Incorrect: Filgrastim stimulates neutrophil production.
+- **C.** Correct: Darbepoetin alfa stimulates erythropoiesis and has a longer duration than conventional epoetin alfa.
+- **D.** Incorrect: Romiplostim stimulates platelet production.
 
-**Exam clue:** Darbepoetin supports erythropoiesis.
+**Exam clue:** Darbepoetin is a longer-acting erythropoiesis-stimulating agent.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595000/toc/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q085. A patient on prescribed teriparatide reports recurrent dizziness shortly after injection. Which safety concern should be reviewed?
@@ -2037,19 +2037,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Proof that bone density has decreased
 - **C.** Possible transient orthostatic hypotension
 - **D.** A guaranteed allergic airway reaction
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Possible transient orthostatic hypotension**
-- **A.** Galat: Injection timing alone infection establish nahi karti.
-- **B.** Galat: Bone density changes cannot be inferred from dizziness.
-- **C.** Sahi: Teriparatide label describes early transient orthostatic symptoms. Fall risk and timing require review.
-- **D.** Galat: Dizziness alone allergy prove nahi karta.
+- **A.** Incorrect: Dizziness shortly after an injection does not establish a bone infection.
+- **B.** Incorrect: It does not prove that bone density has fallen.
+- **C.** Correct: Teriparatide can cause transient orthostatic hypotension, especially with initial doses. Assess timing, BP and fall risk, and report recurrent or severe symptoms for review.
+- **D.** Incorrect: Dizziness alone does not prove an allergic airway reaction.
 
-**Exam clue:** Monitor posture-related symptoms.
+**Exam clue:** Teriparatide can cause brief post-dose orthostatic symptoms.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aae667c5-381f-4f92-93df-2ed6158d07b0)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q086. Which medicine is a selective estrogen receptor modulator used in selected postmenopausal patients for osteoporosis-related indications?
@@ -2061,19 +2061,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Calcitonin
 - **C.** Teriparatide
 - **D.** Alendronate
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Raloxifene**
-- **A.** Sahi: Raloxifene SERM hai, bone par estrogen agonist-like effect de sakta hai.
-- **B.** Galat: Ye peptide hormone hai.
-- **C.** Galat: Ye PTH fragment hai.
-- **D.** Galat: Ye bisphosphonate hai.
+- **A.** Correct: Raloxifene is a selective estrogen receptor modulator with bone-related effects used in selected postmenopausal patients. Its risks, including thromboembolism, require suitability review.
+- **B.** Incorrect: Calcitonin has a different antiresorptive mechanism.
+- **C.** Incorrect: Teriparatide is a parathyroid hormone fragment.
+- **D.** Incorrect: Alendronate is a bisphosphonate.
 
-**Exam clue:** SERM action varies by tissue.
+**Exam clue:** Raloxifene is a SERM.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595005/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q087. Which drug belongs to the meglitinide insulin secretagogue class?
@@ -2085,19 +2085,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Pioglitazone
 - **C.** Acarbose
 - **D.** Metformin
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Repaglinide**
-- **A.** Sahi: Repaglinide short-acting insulin secretagogue, meglitinide class hai.
-- **B.** Galat: Ye thiazolidinedione hai.
-- **C.** Galat: Ye intestinal alpha-glucosidase inhibitor hai.
-- **D.** Galat: Ye biguanide hai.
+- **A.** Correct: Repaglinide is a meglitinide that stimulates pancreatic insulin secretion around meals; verify meal-timing instructions because hypoglycemia can occur.
+- **B.** Incorrect: Pioglitazone is a thiazolidinedione that improves insulin sensitivity.
+- **C.** Incorrect: Acarbose is an alpha-glucosidase inhibitor.
+- **D.** Incorrect: Metformin is a biguanide.
 
-**Exam clue:** Meglitinides stimulate insulin release around meals.
+**Exam clue:** Repaglinide is a meglitinide insulin secretagogue.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595005/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q088. A patient receiving a fluorouracil-based cancer regimen also receives protocol-directed leucovorin. Why is this different from leucovorin rescue after high-dose methotrexate?
@@ -2109,19 +2109,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Leucovorin can enhance fluorouracil's thymidylate synthase inhibition
 - **C.** Leucovorin always reduces every antimetabolite's effect
 - **D.** It completely neutralizes all cytotoxic drugs on contact
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Leucovorin can enhance fluorouracil's thymidylate synthase inhibition**
-- **A.** Galat: Combination specific protocol hai.
-- **B.** Sahi: 5-FU ke active metabolite enzyme complex ko folate availability stabilize kar sakti hai. Methotrexate mein rescue role different hai.
-- **C.** Galat: Role drug and protocol dependent hai.
-- **D.** Galat: No universal chemical neutralization.
+- **A.** Incorrect: Leucovorin does not replace fluorouracil.
+- **B.** Correct: In selected fluorouracil regimens, leucovorin increases reduced folate availability and stabilizes the inhibitory complex involving thymidylate synthase, enhancing fluorouracil activity; after methotrexate it serves a different rescue role.
+- **C.** Incorrect: Leucovorin can potentiate fluorouracil rather than always reduce antimetabolite effects.
+- **D.** Incorrect: It does not neutralize all cytotoxic agents.
 
-**Exam clue:** Same supportive drug may have different pharmacologic roles.
+**Exam clue:** Leucovorin can potentiate 5-FU but rescue from methotrexate toxicity.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0cbcbf6-6fd2-4cf3-877a-bb0fe3df4e59)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q089. A patient prescribed a GLP-1 receptor agonist reports early fullness and nausea. Which pharmacological effect may contribute?
@@ -2133,19 +2133,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Complete blockade of all insulin secretion
 - **C.** Delayed gastric emptying
 - **D.** Direct inhibition of every intestinal nutrient transporter
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Delayed gastric emptying**
-- **A.** Galat: Class gastric emptying slow kar sakti hai.
-- **B.** Galat: GLP-1 glucose-dependent insulin release support karta hai.
-- **C.** Sahi: GLP-1 receptor agonism gastric emptying slow kar sakti hai. Persistent or severe symptoms review needed hain.
-- **D.** Galat: Ye primary mechanism nahi hai.
+- **A.** Incorrect: GLP-1 receptor agonists can slow gastric emptying rather than universally accelerate it.
+- **B.** Incorrect: They can increase glucose-dependent insulin secretion, not block all insulin production.
+- **C.** Correct: Delayed gastric emptying can contribute to early fullness and nausea. Assess severity, hydration and persistent symptoms and follow the specific product guidance.
+- **D.** Incorrect: They do not primarily inhibit all intestinal nutrient transporters.
 
-**Exam clue:** GI symptom effects differ from glucose lowering.
+**Exam clue:** Delayed gastric emptying can contribute to GLP-1-related fullness and nausea.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595005/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q090. A patient with delayed high-dose methotrexate clearance receives clinician-directed glucarpidase. Why must scheduled leucovorin timing be coordinated carefully with glucarpidase administration?
@@ -2157,19 +2157,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Leucovorin always blocks all glucarpidase protein production
 - **C.** The rescue medicine should always be stopped permanently
 - **D.** Glucarpidase can also degrade leucovorin
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Glucarpidase can also degrade leucovorin**
-- **A.** Galat: Dono distinct supportive agents hain.
-- **B.** Galat: Interaction enzyme degradation of leucovorin hai.
-- **C.** Galat: Ongoing rescue protocol required ho sakta hai.
-- **D.** Sahi: Enzyme methotrexate and related folate compounds degrade kar sakta hai. Specified interval protects rescue therapy.
+- **A.** Incorrect: Glucarpidase is an enzyme and leucovorin is a reduced folate rescue agent, not formulations of methotrexate.
+- **B.** Incorrect: Leucovorin does not necessarily prevent enzyme protein production.
+- **C.** Incorrect: Leucovorin rescue generally continues as directed; do not stop it permanently without specialist instruction.
+- **D.** Correct: Glucarpidase can degrade leucovorin as well as methotrexate, reducing rescue exposure. Coordinate leucovorin timing according to its protocol; cited labeling separates administration by at least two hours before or after glucarpidase.
 
-**Exam clue:** Follow separation and rescue protocol exactly.
+**Exam clue:** Glucarpidase and leucovorin require appropriately separated timing.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acaef5a6-b740-40e3-8ffe-74a75c74745c)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q091. Which antidiuretic drug is a synthetic analogue of vasopressin with predominant V2-mediated action?
@@ -2181,19 +2181,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Metyrapone
 - **C.** Octreotide
 - **D.** Cabergoline
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Desmopressin**
-- **A.** Sahi: Desmopressin V2 receptor-mediated water retention support karta hai.
-- **B.** Galat: Ye cortisol synthesis inhibitor hai.
-- **C.** Galat: Ye somatostatin analogue hai.
-- **D.** Galat: Ye dopamine agonist hai.
+- **A.** Correct: Desmopressin is a synthetic vasopressin analogue with predominant V2-mediated antidiuretic action in relevant formulations; monitor fluid and sodium safety according to indication.
+- **B.** Incorrect: Metyrapone inhibits cortisol synthesis.
+- **C.** Incorrect: Octreotide mimics somatostatin.
+- **D.** Incorrect: Cabergoline is a dopamine agonist.
 
-**Exam clue:** Desmopressin acts on water regulation.
+**Exam clue:** Desmopressin acts mainly at V2 receptors.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595005/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q092. Which hematopoietic growth factor mainly supports neutrophil production?
@@ -2205,19 +2205,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Vitamin K
 - **C.** Romiplostim
 - **D.** Epoetin alfa
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Filgrastim**
-- **A.** Sahi: Filgrastim G-CSF hai, neutrophil precursors ki proliferation and differentiation support karta hai.
-- **B.** Galat: Ye certain clotting factors activation ke liye required hai.
-- **C.** Galat: Ye platelet production promote karta hai.
-- **D.** Galat: Ye red cell production support karta hai.
+- **A.** Correct: Filgrastim is a granulocyte colony-stimulating factor which promotes neutrophil production and recovery in selected indications.
+- **B.** Incorrect: Vitamin K supports activation of certain clotting proteins.
+- **C.** Incorrect: Romiplostim promotes platelet production.
+- **D.** Incorrect: Epoetin alfa stimulates red cell production.
 
-**Exam clue:** Filgrastim is a granulocyte growth factor.
+**Exam clue:** Filgrastim promotes neutrophil production.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595000/toc/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q093. A clinician is assessing a potassium-binding sodium polystyrene sulfonate order. A proposed preparation combines it with sorbitol. Which specific concern should be reviewed?
@@ -2229,19 +2229,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Risk of serious gastrointestinal injury
 - **C.** The combination only affects skin pigmentation
 - **D.** Sorbitol prevents every gastrointestinal reaction
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Risk of serious gastrointestinal injury**
-- **A.** Galat: Binder immediate life-threatening hyperkalemia rescue substitute nahi.
-- **B.** Sahi: Sorbitol coadministration with sodium polystyrene sulfonate intestinal necrosis and severe GI complications se related warning rakhta hai. Product and plan review karein.
-- **C.** Galat: Concern intestinal tissue injury hai.
-- **D.** Galat: Sorbitol combination GI risk increase kar sakti hai.
+- **A.** Incorrect: This binder has a delayed effect and cannot guarantee rapid emergency correction of all hyperkalemia.
+- **B.** Correct: Sodium polystyrene sulfonate with sorbitol has been associated with serious gastrointestinal injury including intestinal necrosis. Review the formulation and patient bowel risks before administration.
+- **C.** Incorrect: The concern involves the gastrointestinal tract, not skin pigmentation.
+- **D.** Incorrect: Sorbitol does not prevent gastrointestinal adverse reactions and may contribute to serious harm.
 
-**Exam clue:** Flag product-specific gastrointestinal warnings.
+**Exam clue:** Review concomitant sorbitol because of serious intestinal injury risk.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bbeae67-a7ff-4fa6-b21e-fb8617cd9197)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q094. A patient receiving filgrastim reports new diffuse bone pain while neutrophil counts are recovering. Which interpretation is appropriate?
@@ -2253,19 +2253,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Attribute every episode of bone pain to malignant relapse without review
 - **C.** Assume pain necessarily indicates failure of neutrophil recovery
 - **D.** Recognize bone pain as possible drug toxicity
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Recognize bone pain as possible drug toxicity**
-- **A.** Galat: Medication effect possible hai, primary bone disease alone assume nahi.
-- **B.** Galat: Relapse ek specific diagnosis hai jo pain alone prove nahi karta.
-- **C.** Galat: Bone pain neutrophil recovery directly quantify nahi karta.
-- **D.** Sahi: Filgrastim marrow stimulation bone pain se associated ho sakta hai. Severity and other signs review karein.
+- **A.** Incorrect: Bone pain can be a treatment-related effect and needs assessment in context.
+- **B.** Incorrect: Pain does not automatically indicate malignant relapse.
+- **C.** Incorrect: Pain does not establish failure of neutrophil recovery.
+- **D.** Correct: Filgrastim can cause bone pain while stimulating marrow activity. Assess pain severity and features and report severe or atypical symptoms rather than assuming every episode is benign.
 
-**Exam clue:** Recognize common adverse effects without ignoring red flags.
+**Exam clue:** Bone pain is a recognized filgrastim adverse effect.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97cc73cc-b5b7-458a-a933-77b00523e193)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q095. Which medicine is a recombinant parathyroid hormone fragment used to stimulate bone formation in selected osteoporosis patients?
@@ -2277,19 +2277,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Teriparatide
 - **C.** Calcitonin
 - **D.** Raloxifene
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Teriparatide**
-- **A.** Galat: Ye antiresorptive bisphosphonate hai.
-- **B.** Sahi: Teriparatide PTH fragment hai, intermittent prescribed exposure bone formation stimulate kar sakta hai.
-- **C.** Galat: Ye osteoclast activity inhibit kar sakta hai.
-- **D.** Galat: Ye selective estrogen receptor modulator hai.
+- **A.** Incorrect: Alendronate inhibits bone resorption as a bisphosphonate.
+- **B.** Correct: Teriparatide is recombinant human PTH(1–34), which can stimulate bone formation when given intermittently to selected osteoporosis patients.
+- **C.** Incorrect: Calcitonin has antiresorptive activity.
+- **D.** Incorrect: Raloxifene is a selective estrogen receptor modulator.
 
-**Exam clue:** Teriparatide is an anabolic bone agent.
+**Exam clue:** Teriparatide is a PTH fragment with anabolic bone effects.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595005/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q096. A patient has stopped teriflunomide but a specialist advises an accelerated elimination procedure due to prolonged drug persistence. What pharmacokinetic principle explains using cholestyramine for this purpose?
@@ -2301,19 +2301,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Convert the active drug into a new renal metabolite
 - **C.** Enhance intestinal reabsorption of the active compound
 - **D.** Interrupt enterohepatic recycling
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Interrupt enterohepatic recycling**
-- **A.** Galat: Primary effect intestinal binding hai, not reduced renal filtration.
-- **B.** Galat: Resin directly new renal metabolite produce nahi karta.
-- **C.** Galat: Resin reabsorption reduce karta hai rather than enhance.
-- **D.** Sahi: Cholestyramine intestinal drug binding se reabsorption reduce kar sakti hai. Protocol-specific elimination accelerate hota hai.
+- **A.** Incorrect: Reducing filtration to retain drug would not accelerate elimination.
+- **B.** Incorrect: The intended effect is not conversion into a new renal metabolite.
+- **C.** Incorrect: Increasing intestinal reabsorption would prolong exposure.
+- **D.** Correct: Teriflunomide undergoes prolonged enterohepatic recirculation. Specialist-directed cholestyramine binds material in the intestine and interferes with recycling, accelerating elimination.
 
-**Exam clue:** Interrupt enterohepatic recycling when indicated.
+**Exam clue:** Interrupt enterohepatic recycling to accelerate teriflunomide removal.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4650d12c-b9c8-4525-b07f-a2d773eca155)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q097. Which drug class includes medicines that decrease endogenous cortisol synthesis by inhibiting steroidogenic enzymes?
@@ -2325,19 +2325,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Steroidogenesis inhibitors
 - **C.** Thiazolidinediones
 - **D.** Calcimimetics
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Steroidogenesis inhibitors**
-- **A.** Galat: Ye beta adrenergic receptors block karte hain.
-- **B.** Sahi: Metyrapone and other selected agents steroid synthesis pathway inhibit kar sakte hain.
-- **C.** Galat: Ye insulin sensitivity affect karte hain.
-- **D.** Galat: Ye calcium-sensing receptor signaling modulate karte hain.
+- **A.** Incorrect: Beta blockers inhibit beta adrenergic signaling.
+- **B.** Correct: Steroidogenesis inhibitors such as metyrapone act on enzymes involved in adrenal steroid production and can reduce cortisol synthesis in appropriate conditions.
+- **C.** Incorrect: Thiazolidinediones mainly improve insulin sensitivity.
+- **D.** Incorrect: Calcimimetics act on calcium-sensing receptors, influencing parathyroid hormone.
 
-**Exam clue:** Steroidogenesis refers to steroid hormone formation.
+**Exam clue:** Steroidogenesis inhibitors reduce cortisol production.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595005/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q098. A patient taking darbepoetin requests the dose be increased until hemoglobin reaches the upper healthy adult range. Which principle should guide the nurse's response?
@@ -2349,19 +2349,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Higher hemoglobin guarantees no adverse events
 - **C.** Dose adjustment should be based solely on patient preference
 - **D.** Use the indication-specific clinician-directed hemoglobin and dosing target
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Use the indication-specific clinician-directed hemoglobin and dosing target**
-- **A.** Galat: ESA targets general lab reference se different ho sakte hain.
-- **B.** Galat: High targets risk raise kar sakte hain.
-- **C.** Galat: Clinician review and safety monitoring essential hai.
-- **D.** Sahi: ESA therapy mein excessive target thrombosis and cardiovascular risk increase kar sakta hai. Individual indication and label follow karte hain.
+- **A.** Incorrect: A normal adult upper reference limit is not automatically a safe ESA treatment goal.
+- **B.** Incorrect: Higher hemoglobin targets and doses can increase cardiovascular and thrombotic risk.
+- **C.** Incorrect: Dosing must be based on indication and clinical parameters, not preference alone.
+- **D.** Correct: Use the prescribed indication-specific hemoglobin and dose strategy; clinicians commonly use the lowest appropriate dose to meet the treatment goal, balancing risks and benefit. Monitor BP and hemoglobin.
 
-**Exam clue:** Treatment target differs from reference range.
+**Exam clue:** ESA treatment uses an indication-specific clinical target, not automatic normalization.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fd36cb9-c4f6-4167-93c9-8530865db3f9)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q099. A nurse teaches a prescribed calcitonin salmon nasal spray user to alternate nostrils on successive days according to its label. Which practice is appropriate?
@@ -2373,19 +2373,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Use both nostrils with extra doses at each administration
 - **C.** Use the specified alternating-nostril schedule
 - **D.** Skip all doses when the other nostril is needed
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Use the specified alternating-nostril schedule**
-- **A.** Galat: Nasal route specified hai.
-- **B.** Galat: Dose and instructions exceed karna unsafe hai.
-- **C.** Sahi: Product instruction daily nostril alternate karne ko kehta hai. Local irritation and adherence monitor karein.
-- **D.** Galat: Alternate schedule prescribed plan ka part hai.
+- **A.** Incorrect: Nasal calcitonin is administered intranasally, not into the ear.
+- **B.** Incorrect: Extra doses in both nostrils exceed the specified regimen.
+- **C.** Correct: For the cited nasal spray, use the prescribed dose and alternate nostrils on successive days as directed. Follow device preparation instructions and assess nasal symptoms.
+- **D.** Incorrect: Alternation does not mean skipping the scheduled dose.
 
-**Exam clue:** Follow exact formulation instructions.
+**Exam clue:** Alternate nostrils as directed by the specific product label.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6eaedb3-5c96-4859-be43-a48c9c818bc7)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q100. A patient taking a weekly prescribed injectable diabetes medicine is asked to verify its administration day before a new dose. Why is checking the exact product essential?
@@ -2397,19 +2397,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Determine frequency solely by the color of the pen
 - **C.** Verify the product-specific dosing interval
 - **D.** Use the patient's former injection frequency regardless of formulation changes
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Verify the product-specific dosing interval**
-- **A.** Galat: Insulin and other agents dosing frequency variable hai.
-- **B.** Galat: Color reliable medicine identity nahi hai.
-- **C.** Sahi: GLP-1 related injectable products daily ya weekly ho sakte hain. Product labeling aur order check karna zaroori hai.
-- **D.** Galat: Formulation and molecule affect interval.
+- **A.** Incorrect: Injectable diabetes medicines can have different daily, weekly or other schedules.
+- **B.** Incorrect: Pen colour cannot reliably identify the prescribed medicine or interval.
+- **C.** Correct: Verify the exact product, formulation, prescribed dosing interval, last dose and scheduled day before administration. This prevents missed or extra doses after a change.
+- **D.** Incorrect: Earlier frequency may no longer apply to the new formulation.
 
-**Exam clue:** Verify agent, concentration, and interval.
+**Exam clue:** Verify the exact product and interval before each scheduled injectable dose.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595005/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ## Practice block 6
@@ -2423,19 +2423,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** The patient's next birthday
 - **C.** The labeled post-reconstitution discard date
 - **D.** The unopened expiry always applies unchanged
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The labeled post-reconstitution discard date**
-- **A.** Galat: Different formulation expiry cannot substitute.
-- **B.** Galat: Unrelated timing hai.
-- **C.** Sahi: Water add hone ke baad stability change ho sakti hai. Reconstituted product-specific beyond-use guidance follow karein.
-- **D.** Galat: Mixing changes formulation stability.
+- **A.** Incorrect: An unrelated bottle's date cannot establish stability of this suspension.
+- **B.** Incorrect: A birthday has no relevance to drug stability.
+- **C.** Correct: After reconstitution, follow the product-specific discard date and storage instructions; if that date precedes unopened expiry, it limits use. Verify the preparation date with the pharmacist if uncertain.
+- **D.** Incorrect: Unopened shelf life does not automatically apply to a mixed suspension.
 
-**Exam clue:** Distinguish unopened shelf life from in-use stability.
+**Exam clue:** Use the specified post-reconstitution discard date.
 
 **Academic reference:** [Direct source](https://www.fda.gov/drugs/pharmaceutical-quality-resources/expiration-dates-questions-and-answers)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q102. A prescribed oral medication is ordered as 0.05 g. The electronic label shows 50 mg, but a delivery screen shows 0.5 g. Which comparison identifies the safety concern?
@@ -2447,19 +2447,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** 0.05 g represents 5 mg, not 50 mg
 - **C.** 0.5 g equals 500 mg, tenfold higher
 - **D.** Both 0.05 g and 0.5 g represent 50 mg
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 0.5 g equals 500 mg, tenfold higher**
-- **A.** Galat: 0.5 g equals 500 mg, greater hai.
-- **B.** Galat: 0.05 × 1000 equals 50 mg.
-- **C.** Sahi: Correct conversion 0.05 × 1000 equals 50 mg; 0.5 g 500 mg hai. Discrepancy administration se pehle clarify karein.
-- **D.** Galat: Decimal difference tenfold hai.
+- **A.** Incorrect: 0.5 g equals 500 mg, not 5 mg.
+- **B.** Incorrect: 0.05 g equals 50 mg because 1 g = 1000 mg.
+- **C.** Correct: 0.5 g ×1000=500 mg, ten times the prescribed 50 mg. Do not administer until the discrepancy is resolved.
+- **D.** Incorrect: The decimal position creates a tenfold difference, not equal doses.
 
-**Exam clue:** Check unit conversion and decimal placement.
+**Exam clue:** Convert grams to milligrams and resolve dose discrepancies before administration.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK2656/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q103. A patient with a documented previous abacavir hypersensitivity reaction has a later negative HLA-B*5701 result and asks to restart the medication. Which safety principle applies?
@@ -2471,19 +2471,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Do not restart abacavir after established hypersensitivity
 - **C.** Negative HLA result proves rechallenge is safe
 - **D.** Use a reduced dose without medical evaluation
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Do not restart abacavir after established hypersensitivity**
-- **A.** Galat: Clinical reaction history still matters.
-- **B.** Sahi: HLA screening risk assessment hai, lekin past hypersensitivity ke baad re-exposure severe or fatal reaction cause kar sakta hai. Clinician alternative plan decide karega.
-- **C.** Galat: Prior reaction contraindication remains.
-- **D.** Galat: Lower dose serious immune reaction risk eliminate nahi karta.
+- **A.** Incorrect: A prior hypersensitivity history remains important regardless of later genetic screening.
+- **B.** Correct: Established abacavir hypersensitivity is a contraindication to restarting abacavir-containing products regardless of HLA-B*5701 result. Re-exposure can cause a rapid severe or fatal reaction; inform the HIV prescriber.
+- **C.** Incorrect: A negative genetic result does not establish safe rechallenge after documented hypersensitivity.
+- **D.** Incorrect: Reducing dose does not eliminate the risk of recurrence.
 
-**Exam clue:** Genetic screening does not override established hypersensitivity.
+**Exam clue:** Never restart abacavir after established hypersensitivity.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5409c8ed-17c3-454f-bb88-d597ba8f84ec)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q104. A patient reports a previous adverse reaction to a colored tablet but has tolerated another formulation with the same active ingredient. Which product detail deserves review?
@@ -2495,19 +2495,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** A tolerated product proves every future formulation safe
 - **C.** All brands have identical excipients
 - **D.** Color alone identifies the causative chemical
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Inactive ingredients and the exact reaction history**
-- **A.** Sahi: Excipients different ho sakte hain. Actual reaction and active drug verification avoid unsafe assumptions.
-- **B.** Galat: Individual reaction risk still review needed hai.
-- **C.** Galat: Inactive components vary kar sakte hain.
-- **D.** Galat: Appearance precise allergen establish nahi karti.
+- **A.** Correct: Different products containing the same active ingredient can contain different inactive ingredients, such as colourants. Document the specific reaction and formulations and obtain pharmacist or clinician review.
+- **B.** Incorrect: Tolerance of one formulation does not guarantee tolerance of every product.
+- **C.** Incorrect: Excipients can vary among brands and formulations.
+- **D.** Incorrect: Colour alone cannot identify the chemical responsible for the reaction.
 
-**Exam clue:** Consider both active agent and formulation.
+**Exam clue:** Review exact reaction and excipients when formulations differ.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK2656/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q105. A patient receives mesna along with ifosfamide. Which observation is particularly important despite prescribed uroprotection?
@@ -2519,19 +2519,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Assume pink urine always reflects harmless dye
 - **C.** Stop all urine monitoring because protection is guaranteed
 - **D.** Monitor only hair pigmentation
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Monitor for blood in urine and urinary symptoms**
-- **A.** Sahi: Mesna hemorrhagic cystitis risk reduce karta hai but eliminate necessarily nahi karta. Urine review remains important.
-- **B.** Galat: Hematuria evaluate karna zaroori hai.
-- **C.** Galat: Protection incomplete ho sakti hai.
-- **D.** Galat: Urinary toxicity mechanism se unrelated hai.
+- **A.** Correct: Mesna reduces bladder exposure to urotoxic ifosfamide metabolites but does not guarantee complete protection. Monitor urine for blood, adequate output and urinary symptoms according to the regimen and escalate abnormalities.
+- **B.** Incorrect: Pink or red urine could indicate hematuria and requires assessment.
+- **C.** Incorrect: Uroprotection does not remove the need for urine monitoring.
+- **D.** Incorrect: Hair pigmentation does not assess bladder safety.
 
-**Exam clue:** Uroprotection does not replace monitoring.
+**Exam clue:** Monitor for hematuria even with mesna.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49e9c804-9e88-4774-8faf-35bd61b3a8e9)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q106. Which term describes an excipient added to a multidosing liquid medicine to limit microbial growth?
@@ -2543,19 +2543,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Preservative
 - **C.** Solubilizing agent
 - **D.** Flavoring agent
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Preservative**
-- **A.** Galat: Ye intended pharmacologic effect deta hai.
-- **B.** Sahi: Preservative specified formulations mein microbial contamination limit karne mein help karta hai.
-- **C.** Galat: Ye drug dissolve karne mein help karta hai.
-- **D.** Galat: Ye palatability improve karta hai.
+- **A.** Incorrect: The active ingredient is the drug producing the intended pharmacological effect.
+- **B.** Correct: A preservative can reduce microbial growth in a multidose liquid product. It does not remove the need for correct storage, handling and discard dates.
+- **C.** Incorrect: A solubilizing agent helps dissolve a substance, not necessarily preserve it.
+- **D.** Incorrect: Flavoring agents improve taste, not necessarily microbial safety.
 
-**Exam clue:** Inactive ingredients can have specific functions.
+**Exam clue:** Preservatives help limit microorganism growth.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q107. Which term identifies a manufacturer's particular production batch of a medicine?
@@ -2567,19 +2567,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Prescription route
 - **C.** Generic name
 - **D.** Dose interval
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Lot number**
-- **A.** Sahi: Lot number traceability aur recall mein manufacturing batch identify karta hai.
-- **B.** Galat: Ye administration pathway hai.
-- **C.** Galat: Ye active substance identify karta hai.
-- **D.** Galat: Ye doses ke beech samay hai.
+- **A.** Correct: A lot number identifies a particular manufacturing batch and is important for quality reporting and product recalls.
+- **B.** Incorrect: Prescription route describes how the drug is administered.
+- **C.** Incorrect: Generic name identifies the active substance.
+- **D.** Incorrect: Dose interval states time between scheduled administrations.
 
-**Exam clue:** Lot or batch number supports traceability.
+**Exam clue:** Lot number identifies the production batch.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK2656/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q108. Which abbreviation denotes an adverse drug reaction in a pharmacovigilance report?
@@ -2591,19 +2591,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** BMI
 - **C.** ADR
 - **D.** GFR
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. ADR**
-- **A.** Galat: Ye concentration-time exposure hai.
-- **B.** Galat: Ye body mass index hai.
-- **C.** Sahi: ADR means adverse drug reaction, medicine-related harmful response report karte hain.
-- **D.** Galat: Ye renal filtration rate hai.
+- **A.** Incorrect: AUC summarizes drug exposure over time.
+- **B.** Incorrect: BMI means body mass index.
+- **C.** Correct: ADR stands for adverse drug reaction and is commonly used in pharmacovigilance reporting.
+- **D.** Incorrect: GFR estimates glomerular filtration rate.
 
-**Exam clue:** ADR is a medicine safety reporting term.
+**Exam clue:** ADR = adverse drug reaction.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK2656/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q109. What term describes a medicine designed as a dispersed solid in a liquid vehicle that may settle on standing?
@@ -2615,19 +2615,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Ointment
 - **C.** Aerosol
 - **D.** Solution
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Suspension**
-- **A.** Sahi: Suspension liquid mein insoluble particles dispersed rakhti hai. Shaking instruction product-specific hota hai.
-- **B.** Galat: Ye semisolid vehicle hai.
-- **C.** Galat: Ye spray or inhaled formulation ho sakti hai.
-- **D.** Galat: Solution mein solute molecularly dissolved hota hai.
+- **A.** Correct: A suspension contains solid particles dispersed in a liquid vehicle and may settle. Follow label instructions for resuspension, measuring and storage.
+- **B.** Incorrect: An ointment is a semisolid topical dosage form.
+- **C.** Incorrect: An aerosol contains material dispensed as fine droplets or particles.
+- **D.** Incorrect: In a solution the solute is dissolved rather than dispersed as solid particles.
 
-**Exam clue:** Suspensions differ from solutions.
+**Exam clue:** Suspensions can settle and may require shaking as directed.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK595006/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q110. A patient is prescribed concentrated oral potassium chloride solution. Which administration requirement should be verified in its current product label?
@@ -2639,19 +2639,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Give concentrated solution regardless of label directions
 - **C.** Rapid injection into a peripheral IV line
 - **D.** Mix with any unverified electrolyte concentrate
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Dilution with the instructed amount of liquid**
-- **A.** Sahi: Oral concentrate dilution GI irritation risk reduce karne ke liye important hai. Exact product instructions follow karein.
-- **B.** Galat: Concentration-related irritation risk verify karna zaroori hai.
-- **C.** Galat: Label oral use hai, IV administration unsafe hai.
-- **D.** Galat: Compatibility and dose concerns hain.
+- **A.** Correct: Concentrated oral potassium chloride products may need dilution with a specified volume of liquid to reduce irritation and ensure safe administration. Confirm the exact formulation and label instructions.
+- **B.** Incorrect: Ignoring dilution directions can cause harm.
+- **C.** Incorrect: An oral solution is not for intravenous injection; concentrated IV potassium also has strict separate safety requirements.
+- **D.** Incorrect: Unverified mixing with another concentrate risks dosing and compatibility errors.
 
-**Exam clue:** Oral concentrate is not an injectable product.
+**Exam clue:** Verify dilution instructions for the exact oral potassium product.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8c4bc063-4d04-48f0-8e62-0252a69673d0)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q111. A patient on prescribed amantadine develops a new mottled net-like purple discoloration of the legs. Which drug-associated finding should be considered?
@@ -2663,19 +2663,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Livedo reticularis
 - **C.** Complete permanent loss of melanin
 - **D.** Expected yellow sclera from bile obstruction
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Livedo reticularis**
-- **A.** Galat: Net-like discoloration abscess morphology nahi hai.
-- **B.** Sahi: Amantadine livedo reticularis se associated ho sakta hai. New skin finding clinical review warrant karti hai.
-- **C.** Galat: Mottled violaceous pattern depigmentation nahi hai.
-- **D.** Galat: Livedo skin vascular pattern hai.
+- **A.** Incorrect: A bacterial abscess usually causes localized swelling, tenderness or purulence, not a reticular mottled pattern throughout the legs.
+- **B.** Correct: Amantadine can cause livedo reticularis, a net-like violaceous skin pattern. Review the timing and other possible causes, and report new or concerning circulation findings.
+- **C.** Incorrect: This is not complete permanent pigment loss.
+- **D.** Incorrect: Yellow sclera suggests jaundice, not livedo reticularis.
 
-**Exam clue:** Amantadine can be associated with livedo.
+**Exam clue:** Amantadine can cause livedo reticularis.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f70c79a-92a4-4a38-bbdd-900adc4c2e93)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q112. A hospital uses a barcode system and a prescribed high-alert medication is correctly identified, but the measured concentration in the prepared syringe differs from the order. Which limitation remains?
@@ -2687,19 +2687,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** The mismatch should be ignored if the patient identity is correct
 - **C.** A standardized order makes calculation unnecessary
 - **D.** Barcode identity does not verify every compounded concentration
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Barcode identity does not verify every compounded concentration**
-- **A.** Galat: Barcode cannot directly measure prepared solution content.
-- **B.** Galat: Both patient and dose preparation safety required hain.
-- **C.** Galat: Preparation still verify karni hoti hai.
-- **D.** Sahi: Scanned product identity match ho sakti hai but preparation concentration mismatch still possible hai. Stop and independently reconcile per policy.
+- **A.** Incorrect: A barcode may identify the product and patient but cannot independently measure final concentration in a prepared syringe.
+- **B.** Incorrect: Correct identification does not make an incorrect concentration safe.
+- **C.** Incorrect: Standardized orders do not remove the need for concentration and dose verification.
+- **D.** Correct: Barcode confirmation is one check. Verify actual concentration, calculation, volume and order with independent safety checks for high-alert therapy before administration.
 
-**Exam clue:** Verification layers address different failure modes.
+**Exam clue:** Barcode identity cannot replace final preparation verification.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK2656/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q113. A patient on a dopamine agonist for Parkinson disease develops new compulsive spending and gambling urges after dose escalation. Which pharmacological safety principle should guide the response?
@@ -2711,19 +2711,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Dopamine agonists can cause impulse-control disorders
 - **C.** These behaviors necessarily demonstrate improved motor control
 - **D.** Impulse changes are unrelated to medication exposure by definition
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Dopamine agonists can cause impulse-control disorders**
-- **A.** Galat: Abrupt drug changes clinician-guided honi chahiye.
-- **B.** Sahi: Dopaminergic stimulation behavioral urges change kar sakti hai. Patient and caregiver concerns prompt prescriber review support karte hain.
-- **C.** Galat: Behavior adverse effect independent of motor benefit ho sakta hai.
-- **D.** Galat: Dopamine agonist association recognized hai.
+- **A.** Incorrect: Abruptly stopping dopamine agonists can cause withdrawal or worsening symptoms; treatment changes require clinician review.
+- **B.** Correct: Dopamine agonists may trigger impulse-control disorders such as compulsive gambling or spending. Ask sensitively about behavior and safety, then promptly inform the prescriber for medication review.
+- **C.** Incorrect: Compulsive urges are not evidence of better motor function.
+- **D.** Incorrect: New behavior after a dose escalation may be medication related.
 
-**Exam clue:** Behavioral changes are important medication safety signals.
+**Exam clue:** Dopamine agonists can cause new compulsive behaviors.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46f88017-7b0e-437e-90b1-37bdf9013e72)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q114. Which formulation describes a sterile product designed to be reconstituted before injection?
@@ -2735,19 +2735,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Ophthalmic ointment
 - **C.** Transdermal system
 - **D.** Powder for solution
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Powder for solution**
-- **A.** Galat: Ye oral delayed release solid form hai.
-- **B.** Galat: Ye eye surface application form hai.
-- **C.** Galat: Ye skin route drug delivery hai.
-- **D.** Sahi: Powder appropriate specified diluent se reconstitute kiya jaata hai.
+- **A.** Incorrect: An enteric-coated tablet is a solid oral formulation.
+- **B.** Incorrect: Ophthalmic ointment is designed for eye application, not reconstitution for injection.
+- **C.** Incorrect: A transdermal system delivers medicine through skin.
+- **D.** Correct: A sterile powder for solution is reconstituted with the specified diluent before administration. Verify route, concentration, compatibility and aseptic technique according to labeling.
 
-**Exam clue:** Reconstitution is product-specific.
+**Exam clue:** Powder for solution may require sterile reconstitution before injection.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK2656/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q115. A medication is labeled with the same generic name and strength as ordered, but the supplied route is for ophthalmic use while the order is for an ear preparation. Which action is appropriate?
@@ -2759,19 +2759,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Mix both products without labeling
 - **C.** Administer because generic name is sufficient
 - **D.** Clarify formulation and intended route before administration
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Clarify formulation and intended route before administration**
-- **A.** Galat: Documentation actual order and administration reflect karni chahiye.
-- **B.** Galat: Unverified preparation unsafe hai.
-- **C.** Galat: Route and formulation equally important hain.
-- **D.** Sahi: Different routes formulation safety and sterility requirements rakh sakti hain. Prescribed product verify karein.
+- **A.** Incorrect: Changing documentation later cannot correct an unverified administration route.
+- **B.** Incorrect: Mixing and unlabelled products creates serious error risk.
+- **C.** Incorrect: Same generic name and strength do not by themselves confirm the formulation or route is appropriate.
+- **D.** Correct: Verify the prescribed route and product suitability with the pharmacist or prescriber before administration. Do not substitute ophthalmic and otic formulations without authorized confirmation.
 
-**Exam clue:** Correct drug name alone does not ensure correct preparation.
+**Exam clue:** Confirm exact formulation and route, not only drug name.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK2656/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q116. Which protective drug binds urotoxic metabolites of ifosfamide in the urinary tract?
@@ -2783,19 +2783,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Leucovorin
 - **C.** Filgrastim
 - **D.** Mesna
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Mesna**
-- **A.** Galat: Ye certain anthracycline-related risks address karta hai.
-- **B.** Galat: Ye folate-related rescue or modulation medicine hai.
-- **C.** Galat: Ye granulocyte growth factor hai.
-- **D.** Sahi: Mesna reactive metabolite acrolein ko bind karke hemorrhagic cystitis risk reduce karta hai.
+- **A.** Incorrect: Dexrazoxane is used for selected anthracycline cardioprotection and certain extravasation indications.
+- **B.** Incorrect: Leucovorin is a reduced folate used in specific rescue or potentiation regimens.
+- **C.** Incorrect: Filgrastim promotes neutrophil recovery.
+- **D.** Correct: Mesna reacts with urotoxic metabolites of ifosfamide in the urinary tract, reducing risk of hemorrhagic cystitis; continued urine monitoring is still needed.
 
-**Exam clue:** Mesna protects urinary tract from urotoxic metabolites.
+**Exam clue:** Mesna protects the urinary tract during selected ifosfamide regimens.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49e9c804-9e88-4774-8faf-35bd61b3a8e9)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q117. Which system term describes medicines with similar names or packaging that can be confused during selection?
@@ -2807,19 +2807,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Extended-release medicines
 - **C.** Look-alike sound-alike medicines
 - **D.** Placebo controls
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Look-alike sound-alike medicines**
-- **A.** Galat: Ye regulatory similarity concept hai.
-- **B.** Galat: Ye drug release formulation hai.
-- **C.** Sahi: LASA medicines identity confusion ka risk create karti hain.
-- **D.** Galat: Ye clinical study comparator hain.
+- **A.** Incorrect: Biologic equivalents does not describe the medication selection hazard.
+- **B.** Incorrect: Extended release is a dosage-form characteristic.
+- **C.** Correct: Look-alike sound-alike (LASA) medicines have similar written names, sounds or packaging, creating selection error risk. Verify the full name, strength, formulation and indication.
+- **D.** Incorrect: Placebo controls are used in research, not the name-confusion category.
 
-**Exam clue:** LASA is an identification risk.
+**Exam clue:** LASA medicines require careful identification.
 
 **Academic reference:** [Direct source](https://www.ncbi.nlm.nih.gov/books/NBK2656/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q118. A patient has been receiving long-term cholestyramine. Why may clinical review include fat-soluble vitamin status?
@@ -2831,19 +2831,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** The resin increases pancreatic vitamin synthesis
 - **C.** Bile acid binding can impair absorption of fat-soluble vitamins
 - **D.** Cholestyramine directly destroys every circulating vitamin
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Bile acid binding can impair absorption of fat-soluble vitamins**
-- **A.** Galat: Bile acid binding fat absorption relevance rakhta hai.
-- **B.** Galat: Vitamins body mein aise synthesize nahi hote.
-- **C.** Sahi: Bile acids dietary fat aur vitamins A, D, E, K absorption support karte hain. Resin binding absorption reduce kar sakti hai.
-- **D.** Galat: Effect primarily intestinal absorption par hai.
+- **A.** Incorrect: Cholestyramine binds bile acids rather than only sodium.
+- **B.** Incorrect: It does not increase pancreatic vitamin synthesis.
+- **C.** Correct: Bile acid binding can reduce absorption of fat and fat-soluble vitamins A, D, E and K over time. Review clinical status and supplement timing if clinically directed.
+- **D.** Incorrect: It reduces intestinal absorption rather than directly destroying every circulating vitamin.
 
-**Exam clue:** Long-term bile acid sequestration can affect vitamin absorption.
+**Exam clue:** Long-term bile acid sequestration may reduce fat-soluble vitamin absorption.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=362ddd91-a63f-4ec6-841a-75785dd208c8)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q119. A patient taking pramipexole reports falling asleep unexpectedly during ordinary daytime activities. Which medication-related concern warrants counseling and prompt review?
@@ -2855,19 +2855,19 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** A reaction limited to gastrointestinal taste change
 - **C.** A sign that the medicine has no CNS effect
 - **D.** Sudden sleep episodes and somnolence
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Sudden sleep episodes and somnolence**
-- **A.** Galat: Medicine sleep attacks cause kar sakti hai.
-- **B.** Galat: Sleep safety direct concern hai.
-- **C.** Galat: Somnolence CNS effect hai.
-- **D.** Sahi: Dopamine agonist pramipexole sudden onset sleep se associated ho sakta hai. Safety-sensitive activities and clinician advice important hain.
+- **A.** Incorrect: Unexpected sleep episodes do not establish treatment of narcolepsy.
+- **B.** Incorrect: The problem is CNS-related sleepiness, not only taste.
+- **C.** Incorrect: Sudden sleepiness is a relevant CNS adverse effect.
+- **D.** Correct: Pramipexole can cause somnolence or sudden sleep during daily activities, sometimes without warning. Promptly inform the clinician and advise avoiding driving or hazardous activities pending review.
 
-**Exam clue:** Review drowsiness before driving or other risky activity.
+**Exam clue:** Pramipexole can cause sudden sleep episodes.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46f88017-7b0e-437e-90b1-37bdf9013e72)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
 
 ### Q120. Which drug is used for anthracycline-related cardioprotection in selected oncology patients?
@@ -2879,17 +2879,17 @@ Original-exclusive whole-chapter staff nurse practice, study-ready and unattempt
 - **B.** Dexrazoxane
 - **C.** Mesna
 - **D.** Glucarpidase
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Dexrazoxane**
-- **A.** Galat: Ye neutrophil growth factor hai.
-- **B.** Sahi: Dexrazoxane certain cumulative anthracycline cardiotoxicity scenarios mein protocol-based use hota hai.
-- **C.** Galat: Ye urotoxicity prevention se related hai.
-- **D.** Galat: Ye methotrexate clearance rescue enzyme hai.
+- **A.** Incorrect: Filgrastim supports neutrophil production.
+- **B.** Correct: Dexrazoxane can reduce anthracycline-related cardiac toxicity in selected oncology indications; use only according to the appropriate cancer treatment and cardioprotection protocol.
+- **C.** Incorrect: Mesna protects against ifosfamide-related urinary toxicity.
+- **D.** Incorrect: Glucarpidase lowers methotrexate concentrations in specific toxicity situations.
 
-**Exam clue:** Dexrazoxane is indication-specific, not universal.
+**Exam clue:** Dexrazoxane is used for selected anthracycline cardioprotection.
 
 **Academic reference:** [Direct source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cb72203a-0b09-42d5-bf51-7f479feb3adb)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 </details>
