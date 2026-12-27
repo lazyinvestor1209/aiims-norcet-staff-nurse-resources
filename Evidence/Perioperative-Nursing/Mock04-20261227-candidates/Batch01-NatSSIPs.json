@@ -1,0 +1,386 @@
+{
+  "status": "provisional original candidates, not scoring or released; source-specific review and global semantic screening outstanding",
+  "source": "CPOC NatSSIPs 2 2023, site marking pp31–34, Sign In pp38–39, Time Out pp40–42, implant verification pp43–44; public UK clinical safety guidance context",
+  "questions": [
+    {
+      "id": "PERI-M04-20261227-001",
+      "d": "E",
+      "topic": "NatSSIPs site marking timing before premedication",
+      "stem": "An awake adult is scheduled for a planned right-sided procedure. Under NatSSIPs 2, when should the agreed procedural site normally be marked?",
+      "opts": [
+        "Shortly before the procedure, while awake and before premedication",
+        "After induction of general anesthesia",
+        "Only after sterile drapes are applied",
+        "At discharge from recovery"
+      ],
+      "rationales": [
+        "The awake patient can confirm the intended side before sedating medication affects communication. The mark is made shortly before the procedure outside the procedure or anesthetic room.",
+        "Induction removes the patient's ability to confirm the site or raise a concern. It is too late for normal preoperative marking.",
+        "Draping may cover the skin and provides no opportunity for the usual patient confirmation before anesthesia.",
+        "Discharge occurs after the operation, so marking cannot prevent wrong-site surgery."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-002",
+      "d": "M",
+      "topic": "NatSSIPs reassessment after significant movement",
+      "stem": "A patient is moved significantly after a completed surgical Time Out because a positioning adjustment is necessary. According to NatSSIPs 2, what additional safety check is needed before proceeding?",
+      "opts": [
+        "An abbreviated confirmation of the intended site and procedure",
+        "A new postoperative discharge score",
+        "Only a check that the intravenous infusion is flowing",
+        "Proceed because a Time Out can never be repeated"
+      ],
+      "rationales": [
+        "Movement can change how the operative site is recognized. A focused repeat check confirms that the team still agrees on the correct site and planned procedure.",
+        "A recovery score is used later to assess postoperative progress, not correct-site verification.",
+        "An infusion check is important for anesthesia but does not confirm the operative site.",
+        "An earlier safety check does not remove a new risk arising from patient movement."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-003",
+      "d": "E",
+      "topic": "NatSSIPs custom implant patient identity verification",
+      "stem": "A patient-specific implant is delivered to the operating room. Which extra identity check is required under NatSSIPs 2 in addition to device checks?",
+      "opts": [
+        "Match patient name, date of birth and unique identifier with the identity band",
+        "Match only the operating room number",
+        "Check the surgeon's initials on the box",
+        "Check whether the package is the same colour as usual"
+      ],
+      "rationales": [
+        "A custom implant is manufactured for a particular person. Cross-checking multiple patient identifiers against the identity band reduces the risk of placing another patient's implant.",
+        "Room numbers can change and are not unique patient identifiers.",
+        "The surgeon's initials identify a clinician, not the intended patient.",
+        "Packaging colour cannot establish whose anatomy or implant specification the device fits."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-004",
+      "d": "D",
+      "topic": "NatSSIPs implant compatibility additional factor",
+      "stem": "Two components of a planned joint implant pass their individual size, expiry and sterility checks. A second component is about to be inserted. Which additional issue should the circulating nurse verify with the surgical team?",
+      "opts": [
+        "The compatibility of this component with the other implanted parts",
+        "Only the manufacturer's logo on the outer carton",
+        "Whether the components are from the same delivery date",
+        "That every component has exactly the same dimensions"
+      ],
+      "rationales": [
+        "Individually suitable components may not work safely together. Compatibility includes material, design and intended fit, with any deliberate exception decided by the responsible operator.",
+        "A logo alone does not show that components are designed to work together.",
+        "Delivery on the same date is an inventory detail, not evidence of functional compatibility.",
+        "Different components often have different sizes because they perform different roles, so identical dimensions are not required."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-005",
+      "d": "E",
+      "topic": "NatSSIPs site marker for immunocompromised patient",
+      "stem": "A patient with severe immune suppression requires operative site marking. Under NatSSIPs 2, which marker choice is recommended?",
+      "opts": [
+        "A single-use marking pen",
+        "A pen reused from every previous patient regardless of infection risk",
+        "An ordinary ballpoint pen",
+        "A pencil that readily rubs away"
+      ],
+      "rationales": [
+        "A single-use marker limits transfer of contamination to a patient whose immune system is less able to fight infection. It must also leave a clearly visible mark.",
+        "Reusing a pen irrespective of infection risk can transfer organisms between patients.",
+        "Ballpoint pens are not intended for skin marking and pressure may be painful.",
+        "A mark that rubs away may become unreadable during preparation."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-006",
+      "d": "M",
+      "topic": "NatSSIPs operating list insufficient sole site verification",
+      "stem": "The electronic theatre list says left knee, but other surgical records point to the right knee. The nurse is checking the site before marking. Which evidence approach is appropriate under NatSSIPs 2?",
+      "opts": [
+        "Reconcile the consent, records and relevant images with the patient rather than relying on the list alone",
+        "Treat the most recently printed theatre list as conclusive",
+        "Use the side on the booking screen because it is computer generated",
+        "Ask an unrelated staff member to choose whichever side is commonest"
+      ],
+      "rationales": [
+        "The scheduled list can contain a transcription error. Cross-checking patient understanding, consent and clinical records and resolving disagreements is required before the mark is applied.",
+        "A print date does not prove that a list accurately reflects consent.",
+        "Electronic entry can still be wrong, so it is not a substitute for independent verification.",
+        "Population frequency cannot establish which side this patient agreed to have treated."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-007",
+      "d": "E",
+      "topic": "NatSSIPs non-operative side must remain unmarked",
+      "stem": "A nurse sees a proposed marking plan for unilateral surgery: an arrow on the intended side and an X on the other side. What should be corrected under NatSSIPs 2?",
+      "opts": [
+        "Leave the non-operative side unmarked",
+        "Make the X larger than the arrow",
+        "Put an arrow on each side irrespective of the consent",
+        "Use only the patient's initials on the opposite side"
+      ],
+      "rationales": [
+        "Only the intended operative side should carry the agreed marking. Additional markings on the wrong side can be misread or confused during preparation.",
+        "A larger mark on the wrong side increases rather than removes ambiguity.",
+        "Marking both sides would imply both are intended when the consent is unilateral.",
+        "Initials on the other side add another misleading visual signal."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-008",
+      "d": "D",
+      "topic": "NatSSIPs adult own-consent discrepancy after induction",
+      "stem": "After an adult who provided their own consent has been anesthetized for elective surgery, the surgeon discovers that the consent form and proposed procedure differ. A relative offers to authorize the proposed change. What is consistent with NatSSIPs 2?",
+      "opts": [
+        "Stop, review the evidence with senior input, and wake the patient if doubt remains",
+        "Obtain the relative's consent and operate immediately",
+        "Proceed using the surgeon's recollection alone",
+        "Change the consent form to match the list without contacting the patient"
+      ],
+      "rationales": [
+        "A competent adult's own consent cannot simply be replaced by a relative after induction. The team must stop, resolve the discrepancy using independent senior advice and records where possible, and wake the patient if uncertainty persists.",
+        "A relative is not automatically entitled to provide substitute consent for this adult's changed elective procedure.",
+        "Recollection alone does not resolve a disagreement between important consent and medical records.",
+        "Changing a document after anesthesia bypasses the patient's informed decision and conceals the discrepancy."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-009",
+      "d": "M",
+      "topic": "NatSSIPs repeated introductions at staff change Time Out",
+      "stem": "The first patient on an operating list has already undergone team introductions. A different scrub practitioner joins for the second case. At Time Out, what does NatSSIPs 2 recommend?",
+      "opts": [
+        "Repeat team introductions when staff members have changed",
+        "Skip introductions because the day began with a team brief",
+        "Introduce only the surgeon again",
+        "Wait until the end-of-list debrief to identify the newcomer"
+      ],
+      "rationales": [
+        "The new team must know who is present and their roles. Repeating introductions helps staff communicate clearly and call for help without uncertainty.",
+        "The original introductions described a different team and do not establish who has joined.",
+        "All relevant current team members need to know one another, not just the surgeon.",
+        "Debrief takes place after the work and cannot prevent communication problems during the case."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-010",
+      "d": "M",
+      "topic": "NatSSIPs combining checks for appropriate minor procedure",
+      "stem": "An outpatient invasive procedure will use local anesthesia with the patient awake, and the service has approved a proportionate minor-procedure checklist. Which arrangement may be used under NatSSIPs 2?",
+      "opts": [
+        "Combine Sign In and Time Out in the approved checklist",
+        "Omit every safety check because there is no general anesthesia",
+        "Use only an instrument count to identify the patient",
+        "Replace confirmation of the procedure with a billing check"
+      ],
+      "rationales": [
+        "For an appropriately risk-assessed minor procedure, Sign In and Time Out may be combined. The essential checks remain, while unnecessary repetition is reduced.",
+        "Local anesthesia does not prevent wrong-patient, wrong-site or other procedural errors.",
+        "Counting items helps prevent retention but cannot confirm the patient's identity or consent.",
+        "Administrative charges do not verify that the correct procedure has been agreed."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-011",
+      "d": "E",
+      "topic": "NatSSIPs time-out existing intentional packs",
+      "stem": "A patient returns to the operating room for a planned second procedure after packs were intentionally left in place. Which information should be included in the advanced Time Out check under NatSSIPs 2?",
+      "opts": [
+        "Confirm the existing intentional foreign objects in the patient",
+        "Treat the packs as if they could not be present",
+        "Discuss only new packs supplied for this procedure",
+        "Record packs exclusively in the discharge prescription"
+      ],
+      "rationales": [
+        "Knowing what has intentionally been left inside allows the second team to plan the correct removal and reconciliation strategy. It avoids mistaking known objects for an unexpected count discrepancy.",
+        "Ignoring previous packing creates a risk of leaving it behind or misinterpreting the findings.",
+        "The previous packs matter as well as any items introduced during the new procedure.",
+        "A discharge prescription is not the appropriate place to establish intraoperative item safety."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-012",
+      "d": "M",
+      "topic": "NatSSIPs implant request written with appreciable delay",
+      "stem": "The operator selects an implant during planning, but the implant is stored remotely and there will be an appreciable delay before insertion. What step does NatSSIPs 2 recommend?",
+      "opts": [
+        "Write down the requested implant details before retrieval",
+        "Rely on a verbal message sent through several staff",
+        "Retrieve a device of approximately the same appearance",
+        "Delay all documentation until after implantation"
+      ],
+      "rationales": [
+        "Recording the requested details gives the retrieving team a reliable reference when time or location separates the request and insertion. It reduces memory and communication errors.",
+        "An oral message passed repeatedly can lose or change important specifications.",
+        "Appearance is not sufficient to identify the correct device, size or laterality.",
+        "Retrospective documentation cannot prevent selection of the wrong implant."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-013",
+      "d": "E",
+      "topic": "NatSSIPs implantation stock expired removal",
+      "stem": "Expired implant stock is found during a scheduled inventory check. What practice is specified by NatSSIPs 2 for the named stock manager?",
+      "opts": [
+        "Remove expired implants so they cannot be used",
+        "Relabel expired implants with the current date",
+        "Put expired stock back beside unexpired devices",
+        "Use expired stock first to avoid waste"
+      ],
+      "rationales": [
+        "An expired device must be removed from the supply that could be used on patients. This prevents inadvertent use of a product outside its approved storage life.",
+        "Changing a label does not restore the manufacturer's shelf-life assurance.",
+        "Leaving expired and in-date stock together permits an accidental selection.",
+        "Avoiding waste does not justify using a device that has passed its expiry date."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-014",
+      "d": "D",
+      "topic": "NatSSIPs unresolved concern proceeding at risk documented",
+      "stem": "During Time Out in urgent surgery, an equipment concern cannot be fully resolved and delaying the procedure also poses a serious immediate risk. The lead operator and team decide on a justified temporary workaround. What records should the team make under NatSSIPs 2?",
+      "opts": [
+        "Document the rationale in the clinical notes and report a safety incident",
+        "Document only that Time Out was passed normally",
+        "Erase the equipment concern because the team agreed",
+        "Submit no report if the operation ultimately goes well"
+      ],
+      "rationales": [
+        "When serious urgency requires proceeding despite unresolved risk, the lead team weighs alternatives and records why the workaround was chosen. Reporting the safety incident also supports review and prevention.",
+        "A normal pass entry misrepresents the unresolved concern and the decision to proceed at risk.",
+        "Agreement does not remove the safety issue, so erasing it undermines accountability.",
+        "An incident can reveal a dangerous system weakness even when no patient harm occurs."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-015",
+      "d": "M",
+      "topic": "NatSSIPs separate Time Out for multiple sequential teams",
+      "stem": "One anesthetized patient will undergo two sequential procedures involving different specialty teams. The first procedure starts after its Time Out. What is needed for the second procedure under NatSSIPs 2?",
+      "opts": [
+        "A separate Time Out for the subsequent procedure and team",
+        "A single initial Time Out is sufficient for both teams",
+        "Only a handwritten note that the second team has arrived",
+        "Wait for the final Sign Out to reconfirm the second procedure"
+      ],
+      "rationales": [
+        "Each new procedural stage has its own team and risks. A separate Time Out confirms the second procedure and the team's readiness before it begins.",
+        "The initial check concerns the first stage and may not cover later risks or personnel.",
+        "Recording arrival does not verify the patient-specific procedure, consent, essential equipment and site.",
+        "Sign Out is too late to prevent starting an incorrect second procedure."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-016",
+      "d": "E",
+      "topic": "NatSSIPs site mark clarity after draping",
+      "stem": "The operative-site arrow will be completely hidden by the planned sterile drapes. What should the nurse raise before the procedure under NatSSIPs 2?",
+      "opts": [
+        "The mark must remain visible in the prepared and draped procedural field",
+        "A mark is useful only before the patient enters the theatre",
+        "A mark should be hidden from the whole team to maintain privacy",
+        "Erase all markings as soon as anesthesia starts"
+      ],
+      "rationales": [
+        "The mark serves as a visual cue to the procedural team. Its location should allow it to be checked after skin preparation and draping, with locally managed exceptions when casts or dressings limit access.",
+        "A mark may be needed for later team verification, including after positioning.",
+        "The mark should identify the agreed intervention without unnecessary exposure, not be concealed from the team.",
+        "Induction is not the end of site-safety verification."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-017",
+      "d": "M",
+      "topic": "NatSSIPs preexisting site arrows before later admission procedure",
+      "stem": "A patient in hospital had one operation and now needs a planned procedure at a different site. The original operative arrow remains on the skin. What does NatSSIPs 2 advise in preparation for the new mark?",
+      "opts": [
+        "Remove previous arrows before applying the new agreed mark",
+        "Add the new arrow while leaving all previous arrows in place",
+        "Use the old mark because the patient identity is unchanged",
+        "Cover the entire body with new arrows to avoid choosing one site"
+      ],
+      "rationales": [
+        "A previous arrow may be mistaken for the site of the new procedure. Removing old arrows and marking the new agreed site helps prevent confusion.",
+        "Several marks can cause the team to misidentify the intended site.",
+        "The same patient can consent to different procedures at different sites during one admission.",
+        "Multiple irrelevant marks defeat the purpose of a clear site cue."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-018",
+      "d": "D",
+      "topic": "NatSSIPs marking limited by cast",
+      "stem": "A patient has a cast that prevents access to the exact intended operative skin site before theatre. The team follows NatSSIPs 2. Which approach is most appropriate?",
+      "opts": [
+        "Use the locally agreed risk-assessed process and place the site mark as close as possible to the intended site",
+        "Mark the opposite limb instead because the skin is accessible",
+        "Ignore site verification completely because a cast is present",
+        "Cut off the cast immediately without following clinical instructions"
+      ],
+      "rationales": [
+        "A cast may prevent the usual site mark. The agreed risk-assessed process allows the mark as close as possible to the intended site while maintaining verification with consent, patient and relevant records.",
+        "Marking the wrong limb creates a misleading cue and increases risk of wrong-side surgery.",
+        "A physical obstacle does not remove the need to establish the intended procedure and site.",
+        "Cast removal may require clinical direction and is not justified solely by a wish to mark the skin."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-019",
+      "d": "E",
+      "topic": "NatSSIPs site mark operative digit extra marker",
+      "stem": "An operation is planned on a particular finger, not merely the hand. Which additional marking method may be used under NatSSIPs 2 to make the exact digit clear?",
+      "opts": [
+        "Place an additional arrow on the nail or at the base of the intended digit",
+        "Mark all fingers with identical arrows",
+        "Put an X on every non-operative digit",
+        "Write only the theater list number on the wrist"
+      ],
+      "rationales": [
+        "An extra arrow at the intended digit helps distinguish adjacent fingers when the exact finger matters. The planned procedure and consent must still be verified.",
+        "Identical markings on each finger remove the ability to distinguish the intended one.",
+        "Marking non-operative digits may be misinterpreted and is specifically discouraged.",
+        "A list number identifies an administrative entry, not the exact digit agreed for surgery."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-020",
+      "d": "M",
+      "topic": "NatSSIPs two-person sign-in without anesthetist",
+      "stem": "A minor invasive procedure under local anesthesia does not involve an anesthetist. Who should perform Sign In with the patient according to NatSSIPs 2?",
+      "opts": [
+        "The operator and a registered member of staff",
+        "The patient alone without clinical checking",
+        "An unregistered visitor and receptionist",
+        "The operator alone after the procedure"
+      ],
+      "rationales": [
+        "Where no anesthetist is involved, the operator and a registered staff member perform the check with the patient. Independent participation supports reliable identification and procedural verification.",
+        "The patient can help verify information, but the clinical team remains responsible for the safety check.",
+        "Those individuals do not provide the required clinical participation or accountability.",
+        "A check after a procedure cannot prevent starting the wrong intervention."
+      ],
+      "src": "https://cpoc.org.uk/sites/cpoc/files/documents/2023-02/1.%20CPOC_NatSSIPs_FullVersion_2023.pdf"
+    }
+  ]
+}
