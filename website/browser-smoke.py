@@ -1157,6 +1157,28 @@ try:
         page.goto(base+"?"+urlencode({"doc":allocation_path,"source":"1"}))
         ready(page)
         expect(page.locator("#content")).to_contain_text("15 cross-chapter references")
+        candidate_path="Chapters/Endocrine-System/Batch-01-Candidate-Checkpoint.md"
+        page.goto(base+"?"+urlencode({"doc":candidate_path}))
+        ready(page)
+        assert page.evaluate("new URL(location.href).searchParams.get('doc')")=="Chapters/Endocrine-System/README.md"
+        assert page.evaluate("p=>isEditorialCoverageMap(p)&&!isLearnerHiddenDoc(p,{slots:1,type:'Topic MCQs'})",candidate_path)
+        page.goto(base+"?"+urlencode({"doc":candidate_path,"source":"1"}))
+        ready(page)
+        expect(page.locator("#content")).to_contain_text("Authoring inventory")
+        archive_path="Chapters/Biochemistry-and-Pathology/Previous-Year-Questions/Biochemistry-and-Pathology-Past-Paper-Research-Register.md"
+        page.goto(base+"?"+urlencode({"doc":archive_path}))
+        ready(page)
+        assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p&&isArchivalEvidenceDoc(p)&&!isEditorialCoverageMap(p)",archive_path)
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Biochemistry-and-Pathology/Previous-Year-Questions/"}))
+        ready(page)
+        expect(page.locator("#unified-pyq .unified-pyq-card[data-source-path='"+archive_path+"']")).to_have_count(0)
+        page.locator("#unified-pyq .unified-pyq-resources > summary").click()
+        expect(page.locator('#unified-pyq .unified-pyq-resources a[href*="Biochemistry-and-Pathology-Past-Paper-Research-Register.md"]')).to_be_visible()
+        guide_path="Chapters/Nursing-Management-and-Education/Concepts/04-Quality-Improvement-and-Audit.md"
+        page.goto(base+"?"+urlencode({"doc":guide_path}))
+        ready(page)
+        assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p&&!isLearnerHiddenDoc(p)",guide_path)
+        expect(page.locator("#content")).to_contain_text("Quality improvement")
         page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/Revision/"}))
         ready(page)
         expect(page.locator(".file-card").first).to_be_visible()
