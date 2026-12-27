@@ -20,20 +20,20 @@ Suggested time: 135 minutes
 - **C.** Annual leave balance
 - **D.** Documented MMR vaccine history
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Documented MMR vaccine history**
 
-- **A.** Galat: BP readings cardiovascular observations hain, measles immunity nahi batati.
-- **B.** Galat: Antibiotics bacterial illnesses ke liye use hote hain. Measles vaccine protection establish nahi karte.
-- **C.** Galat: Leave balance immunity ka evidence nahi hai. Yeh staffing calculation ka record hai.
-- **D.** Sahi: MMR vaccination ka documented record immunity assessment mein help karta hai. Employee health team CDC criteria aur previous verified evidence check karti hai.
+- **A.** Incorrect: Blood pressure records describe cardiovascular health, not the immune response to measles.
+- **B.** Incorrect: Antibacterial prescribing history does not establish protection against a viral infection.
+- **C.** Incorrect: Leave balances help with staffing, not occupational immunity assessment.
+- **D.** Correct: Documented measles-containing vaccine doses help establish presumptive immunity under CDC criteria. Employee health checks the required documented doses or other recognized evidence rather than relying on recollection.
 
 **Exam clue:** Verify vaccination or other recognized evidence of immunity.
 
 **Academic references:** [CDC measles in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/measles.html) · [CDC selected infections in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -49,20 +49,20 @@ Suggested time: 135 minutes
 - **C.** Recovery after effective therapy
 - **D.** Later convalescent phase
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Early catarrhal phase**
 
-- **A.** Galat: Postinfectious recovery acute contagious phase nahi hai.
-- **B.** Sahi: Catarrhal phase mein cold jaise symptoms hote hain aur bacteria easily spread ho sakta hai. Classic whooping cough ka wait karna exposure miss kar sakta hai.
-- **C.** Galat: Effective treatment ke baad infectiousness reduce hoti hai, early spread explain nahi hota.
-- **D.** Galat: Convalescent period later recovery hai. Early transmission catarrhal stage mein relevant hai.
+- **A.** Incorrect: The postinfectious phase occurs after the acute period when the infection is most transmissible.
+- **B.** Correct: Early catarrhal pertussis resembles a cold with mild cough and runny nose, but transmission can already occur. Waiting for the characteristic coughing fits may miss exposed staff.
+- **C.** Incorrect: Effective treatment reduces transmissibility and does not explain early spread before diagnosis.
+- **D.** Incorrect: Convalescence is the later recovery phase, not the early infectious catarrhal stage.
 
 **Exam clue:** Pertussis can be highly transmissible before classic paroxysms.
 
 **Academic references:** [CDC pertussis in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/pertussis.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -78,20 +78,20 @@ Suggested time: 135 minutes
 - **C.** Clean unused dressing material
 - **D.** Sterile unopened infusion fluid
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Oral and respiratory secretions**
 
-- **A.** Sahi: Mumps virus infected oral aur respiratory secretions se susceptible person's mucosa tak spread kar sakta hai. Close contact aur PPE history assess karte hain.
-- **B.** Galat: Intact dry skin touch alone described transmission route nahi hai.
-- **C.** Galat: Unused clean dressing infectious secretion exposure establish nahi karta.
-- **D.** Galat: Sterile unopened fluid normally infectious source nahi hai.
+- **A.** Correct: Mumps spreads through respiratory droplets and contact with infectious saliva or respiratory secretions. Unprotected close contact with these secretions warrants assessment of the exposure and immunity.
+- **B.** Incorrect: Intact dry forearm skin alone does not represent the relevant exposure route.
+- **C.** Incorrect: Clean unused dressings are not a source of mumps secretions.
+- **D.** Incorrect: Unopened sterile infusion fluid is not the patient’s respiratory secretion.
 
 **Exam clue:** Mumps exposure assessment includes respiratory and oral secretion contact.
 
 **Academic references:** [CDC mumps in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/mumps.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -107,20 +107,20 @@ Suggested time: 135 minutes
 - **C.** Nasal and pharyngeal swabs
 - **D.** Stool and urine specimens
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Nasal and pharyngeal swabs**
 
-- **A.** Galat: Hair aur nail clippings relevant respiratory colonization assessment nahi hain.
-- **B.** Galat: Sputum ya antibody alone named paired nasal-throat cultures ko replace nahi karte.
-- **C.** Sahi: Nasal aur pharyngeal swabs organism carriage detect karne ke liye collect hote hain. Employee health return-to-work decision culture results aur prophylaxis ke context mein karti hai.
-- **D.** Galat: Stool aur urine diphtheria respiratory carriage ke named specimens nahi hain.
+- **A.** Incorrect: Hair and nails do not provide the recommended respiratory-site specimens.
+- **B.** Incorrect: Sputum and antibody testing alone do not replace the required cultures.
+- **C.** Correct: CDC specifies nasal and pharyngeal specimens for diphtheria culture assessment in exposed staff. Sampling both sites helps detect toxigenic bacteria and informs work clearance.
+- **D.** Incorrect: Stool and urine are not the paired respiratory cultures specified for this guidance.
 
 **Exam clue:** CDC calls for both nasal and pharyngeal cultures.
 
 **Academic references:** [CDC diphtheria in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/diphtheria.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -136,20 +136,20 @@ Suggested time: 135 minutes
 - **C.** Skin itching becomes less severe
 - **D.** Only the earliest lesion disappears
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. All lesions become dry and crusted**
 
-- **A.** Sahi: Typical varicella lesions dry aur crusted ho jaane par transmission risk reduce hota hai. Occupational clearance full lesion recovery criteria follow karti hai.
-- **B.** Galat: Normal temperature alone sufficient nahi hai jab fresh blisters present hain.
-- **C.** Galat: Itching kam hona lesion infectivity ka reliable indicator nahi hai.
-- **D.** Galat: Ek lesion disappear hone se other fresh lesions infectious hona exclude nahi hota.
+- **A.** Correct: Typical varicella lesions contain infectious material until they dry and crust. CDC requires all lesions to reach this stage before routine return to healthcare work is considered.
+- **B.** Incorrect: Normal temperature does not mean remaining fresh lesions are noninfectious.
+- **C.** Incorrect: Reduced itching is a symptom improvement, not the infectiousness endpoint.
+- **D.** Incorrect: One healed lesion does not establish that every lesion has crusted.
 
 **Exam clue:** All typical vesicular lesions must crust before return.
 
 **Academic references:** [CDC varicella zoster in healthcare personnel, current 2026 update](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/varicella.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -165,20 +165,20 @@ Suggested time: 135 minutes
 - **C.** Nonpregnant adults with documented immunity
 - **D.** Susceptible pregnant patients
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Susceptible pregnant patients**
 
-- **A.** Galat: Documented immunity generally risk reduce karti hai. Pregnancy mein susceptible status particularly concerning hai.
-- **B.** Galat: Susceptible nonpregnant adults infection acquire kar sakte hain, but congenital risk specifically pregnancy with susceptibility se associated hai.
-- **C.** Galat: Documented immune nonpregnant adults congenital complication risk group nahi hain.
-- **D.** Sahi: Pregnancy mein especially early gestation rubella fetal infection aur serious congenital effects cause kar sakta hai. Susceptibility assess karke urgent obstetric-public health advice arrange karte hain.
+- **A.** Incorrect: Documented rubella immunity generally lowers the risk of maternal infection.
+- **B.** Incorrect: Susceptible nonpregnant adults can become infected but cannot experience congenital infection in their own fetus.
+- **C.** Incorrect: Documented immunity reduces susceptibility; these adults are not the population at special congenital risk.
+- **D.** Correct: Rubella infection in susceptible pregnancy can seriously affect fetal development, including congenital rubella syndrome. Protect susceptible pregnant patients from exposure and arrange expert assessment if exposure occurs.
 
 **Exam clue:** Protect susceptible pregnant people from exposure.
 
 **Academic references:** [CDC rubella in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/rubella.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -194,20 +194,20 @@ Suggested time: 135 minutes
 - **C.** An environmental services employee
 - **D.** An employee on leave who was outside the facility
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. An environmental services employee**
 
-- **A.** Galat: Remote worker affected area mein enter nahi hua, stated occupational exposure nahi hai.
-- **B.** Galat: No recent facility contact se described exposure pathway absent hai.
-- **C.** Sahi: CDC HCP broadly define karta hai. Environmental services staff bhi infectious airspace mein present hone par exposure assessment mein include ho sakte hain. Sirf doctors aur nurses tak scope limit nahi hai.
-- **D.** Galat: Leave par facility ke bahar person relevant airspace exposure nahi rakhta in stated facts.
+- **A.** Incorrect: The scheduler did not enter the affected airspace and does not meet the stated exposure circumstance.
+- **B.** Incorrect: A former employee without facility contact was not exposed in this incident.
+- **C.** Correct: Measles can remain airborne in a shared space, so exposure investigation includes environmental staff who entered relevant airspace without recommended protection, regardless of clinical role.
+- **D.** Incorrect: An employee who was outside the facility did not share the affected airspace.
 
 **Exam clue:** Exposure assessment includes potentially exposed nonclinical personnel.
 
 **Academic references:** [CDC interim healthcare measles IPC](https://www.cdc.gov/infection-control/hcp/measles/index.html) · [CDC selected infections in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -223,20 +223,20 @@ Suggested time: 135 minutes
 - **C.** Whether the worker has completed an annual appraisal
 - **D.** Whether the uniform is a dark colour
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Whether every lesion can be securely covered**
 
-- **A.** Galat: Normal BP lesions ki coverage ya transmission risk nahi batata.
-- **B.** Sahi: Localized zoster lesions cover karne se infectious lesion contact ka risk reduce hota hai. Work allocation aur vulnerable patient contact employee health decide karti hai.
-- **C.** Galat: Annual appraisal clinical transmission risk measure nahi hai.
-- **D.** Galat: Uniform colour infection containment establish nahi karta.
+- **A.** Incorrect: Blood pressure does not identify whether the lesions can transmit virus.
+- **B.** Correct: In immunocompetent staff with localized zoster, securely covering all lesions reduces direct contact with infectious vesicle fluid. If lesions cannot be covered, work restrictions and additional guidance may apply.
+- **C.** Incorrect: Annual appraisal completion does not establish infection-control suitability.
+- **D.** Incorrect: Uniform color does not determine whether lesions are contained.
 
 **Exam clue:** Assess lesion coverage and patient vulnerability.
 
 **Academic references:** [CDC varicella zoster in healthcare personnel, current 2026 update](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/varicella.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -252,20 +252,20 @@ Suggested time: 135 minutes
 - **C.** Administer repeated MMR doses after every exposure
 - **D.** End observation because vaccination guarantees no infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Continue permitted duties with daily symptom monitoring**
 
-- **A.** Galat: Verified immunity ke context mein routine unconditional exclusion recommended nahi hai.
-- **B.** Sahi: CDC immune asymptomatic HCP mein work restriction aur PEP generally necessary nahi kehta, lekin specified daily symptom monitoring important hai.
-- **C.** Galat: Har exposure repeated vaccine doses ka indication nahi hai.
-- **D.** Galat: Immunity risk reduce karti hai, complete guarantee nahi. Symptoms monitor karte hain.
+- **A.** Incorrect: Presumptive immunity changes the work-restriction decision; exclusion is not automatic for a documented immune asymptomatic worker.
+- **B.** Correct: CDC allows asymptomatic staff with verified presumptive measles immunity to continue permitted duties while monitoring symptoms during the recommended period. Any symptoms require immediate reporting and appropriate assessment.
+- **C.** Incorrect: Repeated vaccine doses after every exposure are not required for staff already meeting immunity criteria.
+- **D.** Incorrect: Vaccination does not guarantee zero infection risk, so monitoring remains necessary.
 
 **Exam clue:** Immunity changes restrictions, not the need for monitoring.
 
 **Academic references:** [CDC measles in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/measles.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -281,20 +281,20 @@ Suggested time: 135 minutes
 - **C.** Provide prophylaxis only after symptoms appear
 - **D.** Allow routine duties solely because vaccination is documented
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Arrange indicated prophylaxis, cultures and temporary work exclusion**
 
-- **A.** Sahi: Diphtheria exposure mein vaccination status regardless PEP, cultures aur work exclusion recommended hain. Lab results and employee health further clearance guide karte hain.
-- **B.** Galat: Symptoms ka wait carriage detection aur prevention delay kar sakta hai.
-- **C.** Galat: PEP ka purpose exposure ke baad illness/transmission risk manage karna hai, symptoms ka wait nahi.
-- **D.** Galat: Vaccination alone this exposure protocol ko cancel nahi karti.
+- **A.** Correct: CDC recommends postexposure prophylaxis, nasal and pharyngeal cultures, and temporary exclusion for exposed healthcare personnel regardless of diphtheria vaccination status. Subsequent work clearance depends on culture findings and completion of applicable treatment.
+- **B.** Incorrect: Waiting for severe symptoms could miss asymptomatic carriage.
+- **C.** Incorrect: Prophylaxis is an exposure-management measure and is not limited to symptomatic infection.
+- **D.** Incorrect: Vaccination does not remove the need for the exposure-management pathway.
 
 **Exam clue:** Diphtheria exposure needs action even in vaccinated staff.
 
 **Academic references:** [CDC diphtheria in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/diphtheria.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -310,20 +310,20 @@ Suggested time: 135 minutes
 - **C.** Daily observation alone because her vaccine is current
 - **D.** Postexposure prophylaxis because of contact with high-risk infants
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Postexposure prophylaxis because of contact with high-risk infants**
 
-- **A.** Galat: Cough tak wait presymptomatic ya early symptomatic transmission prevention opportunity miss karta hai.
-- **B.** Galat: Exposure ko ignore karne se susceptible newborns ko risk ho sakta hai.
-- **C.** Galat: Vaccination risk reduce karti hai, high-risk exposure PEP requirement replace nahi karti.
-- **D.** Sahi: Infants severe pertussis ke high-risk group mein aate hain. CDC exposed staff who interact with high-risk patients mein vaccination status regardless PEP recommend karta hai.
+- **A.** Incorrect: Waiting for prolonged cough delays action in a setting with vulnerable newborns.
+- **B.** Incorrect: Routine infant care without assessment could expose high-risk patients.
+- **C.** Incorrect: Current Tdap vaccination does not remove the indicated prophylaxis requirement for staff interacting with high-risk infants.
+- **D.** Correct: CDC recommends PEP for asymptomatic exposed staff who will interact with people at increased risk of severe pertussis, regardless of vaccination status. Infants are particularly vulnerable.
 
 **Exam clue:** High-risk patient contact changes exposure management.
 
 **Academic references:** [CDC pertussis in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/pertussis.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -339,20 +339,20 @@ Suggested time: 135 minutes
 - **C.** Routine PEP and work restriction are not required
 - **D.** Require negative throat cultures before any further work
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Routine PEP and work restriction are not required**
 
-- **A.** Galat: Automatic blanket exclusion named guidance se supported nahi hai.
-- **B.** Galat: Meningococcal exposure guidance alag organism ke liye hai. Isse GAS policy directly transfer nahi karte.
-- **C.** Sahi: CDC routine GAS exposure alone mein PEP aur work restriction necessary nahi kehta. New symptoms ya outbreak link infection prevention assessment change kar sakte hain.
-- **D.** Galat: Asymptomatic exposure alone ke liye routine negative throat culture clearance requirement nahi hai.
+- **A.** Incorrect: Exposure alone does not require automatic exclusion under the specified routine CDC approach.
+- **B.** Incorrect: Group A streptococcus and meningococcal exposure have distinct prevention recommendations.
+- **C.** Correct: CDC does not routinely recommend PEP or work restriction for healthcare personnel solely exposed to group A streptococcus, absent infection or outbreak-specific indications. Monitor for symptoms and follow applicable facility guidance.
+- **D.** Incorrect: Routine negative throat cultures are not required solely because an asymptomatic worker was exposed.
 
 **Exam clue:** Distinguish exposure from confirmed infection or outbreak-linked carriage.
 
 **Academic references:** [CDC group A streptococcus in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/group-a-streptococcus.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -368,20 +368,20 @@ Suggested time: 135 minutes
 - **C.** No routine work restriction, with symptom monitoring
 - **D.** Exclude until five days after exposure regardless of immunity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. No routine work restriction, with symptom monitoring**
 
-- **A.** Galat: Mumps viral infection hai, routine antibacterial PEP recommended nahi hai.
-- **B.** Galat: Symptoms par passive wait se early case detection miss ho sakti hai.
-- **C.** Sahi: Immune asymptomatic HCP mein CDC work restrictions necessary nahi kehta. Specified incubation window mein daily symptoms monitor karte hain.
-- **D.** Galat: Five-day fixed exclusion immunity status aur actual monitoring recommendation se match nahi karta.
+- **A.** Incorrect: Antibacterial drugs do not prevent infection with mumps virus.
+- **B.** Incorrect: Waiting without a planned symptom-monitoring process misses an opportunity to recognize illness promptly.
+- **C.** Correct: Asymptomatic exposed personnel with verified mumps immunity generally do not require work restriction. Daily symptom monitoring through the recommended period helps identify breakthrough infection.
+- **D.** Incorrect: Immunity status is relevant, and five days after exposure is not the universal work exclusion rule.
 
 **Exam clue:** Immune exposed staff continue with active monitoring under the named protocol.
 
 **Academic references:** [CDC mumps in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/mumps.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -397,20 +397,20 @@ Suggested time: 135 minutes
 - **C.** Exclude regardless of prior dose and timely second dose
 - **D.** Continue duties under the vaccine exception, with monitoring
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Continue duties under the vaccine exception, with monitoring**
 
-- **A.** Galat: Varicella viral infection hai. Antibacterial PEP named vaccine approach replace nahi karti.
-- **B.** Galat: Exception monitoring requirement remove nahi karti.
-- **C.** Galat: Is scenario mein specific exception meet hoti hai, routine exclusion apply karna unnecessary ho sakta hai.
-- **D.** Sahi: CDC one prior varicella dose aur timely second within five days ke case mein work restriction exception deta hai. Daily monitoring phir bhi chahiye.
+- **A.** Incorrect: Antibiotics do not prevent varicella virus infection.
+- **B.** Incorrect: The vaccine exception does not remove the need for symptom monitoring.
+- **C.** Incorrect: CDC provides a specific work-restriction exception for qualifying personnel who receive the second dose within the recommended period.
+- **D.** Correct: Under the specified CDC guidance, staff with one prior varicella vaccine dose who receive an eligible second dose within five days of exposure may continue work with daily monitoring during the designated risk period. Confirm eligibility and monitor for symptoms.
 
 **Exam clue:** A timely second varicella dose can change the restriction decision.
 
 **Academic references:** [CDC varicella zoster in healthcare personnel, current 2026 update](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/varicella.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -426,20 +426,20 @@ Suggested time: 135 minutes
 - **C.** One prescribed dose regardless of response
 - **D.** Seven days before starting therapy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Five days of effective therapy**
 
-- **A.** Sahi: CDC symptomatic pertussis HCP ko effective treatment start hone ke five days tak exclude karta hai, alternative untreated interval onset se 21 days hai. Clearance clinical service verify karti hai.
-- **B.** Galat: 24 hours pertussis ke named treatment-based endpoint se kam hai.
-- **C.** Galat: One dose effective therapy period complete nahi karti.
-- **D.** Galat: Treatment start se pehle fixed seven days appropriate clearance basis nahi hai.
+- **A.** Correct: A worker with pertussis may be considered for return after completing five days of effective antimicrobial treatment, assuming clinical fitness and occupational health criteria. Effective therapy reduces infectiousness.
+- **B.** Incorrect: One day of antibiotic use is shorter than the specified interval.
+- **C.** Incorrect: One dose does not establish five days of effective treatment.
+- **D.** Incorrect: Waiting seven days before treatment would unnecessarily prolong infectiousness.
 
 **Exam clue:** Pertussis work exclusion can end after five days of effective treatment.
 
 **Academic references:** [CDC pertussis in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/pertussis.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -455,20 +455,20 @@ Suggested time: 135 minutes
 - **C.** 21 days
 - **D.** 6 hours
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 24 hours**
 
-- **A.** Galat: Five days pertussis ke treatment-based rule se familiar hai, meningococcal rule alag hai.
-- **B.** Sahi: CDC invasive meningococcal infection mein effective antibiotic start ke 24 hours tak work exclusion recommend karta hai. Clinical recovery aur local clearance bhi required ho sakti hai.
-- **C.** Galat: 21 days selected exposure/untreated infection windows ho sakte hain, is infection ka treatment endpoint nahi.
-- **D.** Galat: Six hours named minimum se kam hai.
+- **A.** Incorrect: Five days is not the specified minimum after effective therapy for meningococcal disease.
+- **B.** Correct: CDC uses at least 24 hours after starting effective antimicrobial therapy before return is considered for personnel with invasive meningococcal disease, provided the worker is clinically fit.
+- **C.** Incorrect: A 21-day period is not the specified treatment-based exclusion interval for this disease.
+- **D.** Incorrect: Six hours is shorter than the stated CDC interval.
 
 **Exam clue:** For invasive meningococcal illness, the named minimum is 24 hours of effective therapy.
 
 **Academic references:** [CDC meningococcal disease in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/meningococcal-disease.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -484,20 +484,20 @@ Suggested time: 135 minutes
 - **C.** 5–21 December
 - **D.** 6–25 December
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 6–25 December**
 
-- **A.** Galat: 22 December first exposure ke 21 days baad hai. End last exposure se calculate hota hai.
-- **B.** Galat: 9 December last exposure se day five hai. Monitoring first exposure se start hoti hai.
-- **C.** Galat: 5–21 December mein first exposure day ko day one maan kar aur last exposure ignore karke wrong window ban raha hai.
-- **D.** Sahi: First exposure 1 December ke five days baad 6 December hai. Last 4 December ke 21 days baad 25 December hai. Monitoring first aur last exposure se calculate hoti hai.
+- **A.** Incorrect: This ends too early because monitoring extends 21 days after the last exposure.
+- **B.** Incorrect: This starts too late because the first exposure determines the starting date.
+- **C.** Incorrect: This begins and ends one day earlier than the calculated intervals.
+- **D.** Correct: CDC monitoring begins on the fifth day after the first exposure and ends on the 21st day after the last. For 1 and 4 December, that means 6 through 25 December inclusive.
 
 **Exam clue:** Start day 5 after first exposure, end day 21 after last exposure.
 
 **Academic references:** [CDC measles in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/measles.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -513,20 +513,20 @@ Suggested time: 135 minutes
 - **C.** 9–29 December
 - **D.** 2–8 December
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 9–29 December**
 
-- **A.** Galat: 9–22 December usual day 8 to 21 window hai without immune globulin extension.
-- **B.** Galat: 6–22 December measles-style first day or other timeframe hai, varicella immune globulin rule nahi.
-- **C.** Sahi: Immune globulin prophylaxis ke baad CDC exclusion day 8 se day 28 after exposure tak extend karta hai. Exposure 1 December se dates 9 aur 29 December hain.
-- **D.** Galat: 2–8 early days cover karta hai, named exclusion later infectious incubation risk ke liye hai.
+- **A.** Incorrect: This uses the day-eight start but ends at day 21, omitting extended monitoring after immune globulin.
+- **B.** Incorrect: This starts earlier and ends before the extended exclusion interval.
+- **C.** Correct: Varicella immune globulin can prolong the incubation period. CDC therefore extends exclusion for susceptible exposed staff from day 8 through day 28 after exposure; 1 December gives 9 through 29 December.
+- **D.** Incorrect: This ends before the usual exclusion period begins.
 
 **Exam clue:** VZIG extends the end of exclusion to day 28.
 
 **Academic references:** [CDC varicella zoster in healthcare personnel, current 2026 update](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/varicella.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -542,20 +542,20 @@ Suggested time: 135 minutes
 - **C.** A blood culture drawn immediately at the end of prophylaxis
 - **D.** One negative nasal swab taken before the antibiotic course has ended
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Two sequential negative nasal and pharyngeal culture pairs after therapy**
 
-- **A.** Galat: Serology carriage clearance prove nahi karti.
-- **B.** Sahi: Positive contact culture ke baad therapy complete karke at least 24 hours later two consecutive nasal plus pharyngeal culture pairs at least 24 hours apart negative hone chahiye. Occupational health clearance coordinate karti hai.
-- **C.** Galat: Blood culture named respiratory carriage clearance specimen nahi hai.
-- **D.** Galat: Single nasal swab named paired clearance criteria meet nahi karta aur course end se pehle hai.
+- **A.** Incorrect: Serum antibodies alone do not establish clearance of toxigenic bacteria from the respiratory tract.
+- **B.** Correct: CDC requires two consecutive negative paired nasal and pharyngeal cultures obtained at least 24 hours apart, starting at least 24 hours after antibiotic completion. This documents clearance before return following a positive toxigenic culture.
+- **C.** Incorrect: A blood culture does not replace the specified respiratory clearance cultures.
+- **D.** Incorrect: A single sample taken before completion is not the required evidence.
 
 **Exam clue:** Post-therapy clearance requires sequential negative paired cultures.
 
 **Academic references:** [CDC diphtheria in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/diphtheria.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -571,20 +571,20 @@ Suggested time: 135 minutes
 - **C.** Cover the lesion briefly only during the shift handover
 - **D.** Return immediately because 24 hours of therapy has elapsed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Continue exclusion until the lesion is no longer draining**
 
-- **A.** Sahi: CDC draining lesion adequately contain/cover na ho toh work exclusion until no longer draining recommend karta hai. Antibiotic interval alone sufficient nahi hai.
-- **B.** Galat: Mask respiratory droplets reduce karta hai, uncovered hand lesion contact transmission ko control nahi karta.
-- **C.** Galat: Brief cover sustained containment provide nahi karta.
-- **D.** Galat: 24 hours endpoint covered/contained lesion context mein apply hota hai. Uncontainable drainage remains restriction.
+- **A.** Correct: Effective treatment for 24 hours is not enough when a draining lesion cannot be contained. CDC requires continued exclusion until drainage has stopped or the applicable conditions for safe return are met.
+- **B.** Incorrect: A mask does not contain drainage from a hand lesion.
+- **C.** Incorrect: Brief covering during handover does not prevent exposure during care.
+- **D.** Incorrect: The elapsed antibiotic time does not override the wound containment requirement.
 
 **Exam clue:** Treatment duration does not override an uncontainable draining lesion.
 
 **Academic references:** [CDC group A streptococcus in healthcare personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/group-a-streptococcus.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -602,20 +602,20 @@ Suggested time: 135 minutes
 - **C.** Treating only infants with confirmed bacteraemia
 - **D.** Replacing all bedside infection prevention procedures
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Attempting to reduce carriage in selected colonized infants**
 
-- **A.** Galat: Sab newborns ko systemic antibiotic dena targeted carriage intervention nahi hai aur unnecessary exposure ho sakta hai.
-- **B.** Sahi: Targeted decolonization selected colonized patients mein carriage kam karne ki intervention hai. Neonatal risk-benefit review needed hai aur core IPC continue rehti hai.
-- **C.** Galat: Confirmed bacteraemia active infection hai jiska treatment separate purpose rakhta hai.
-- **D.** Galat: Decolonization core hand hygiene aur contact prevention ko replace nahi karti.
+- **A.** Incorrect: Routine antibiotics for every infant are not targeted decolonization and may cause harm.
+- **B.** Correct: Targeted decolonization aims to reduce carriage of S. aureus in selected colonized infants, particularly when transmission remains a concern. It supplements standard infection-prevention measures and differs from treatment of active infection.
+- **C.** Incorrect: Bacteremia is an infection requiring clinical treatment, whereas decolonization addresses carriage without necessarily active disease.
+- **D.** Incorrect: Hand hygiene, device care and other infection-control measures remain essential.
 
 **Exam clue:** Targeted decolonization is different from treating established infection.
 
 **Academic references:** [CDC NICU S aureus 2020 recommendations, current summary](https://www.cdc.gov/infection-control/hcp/nicu-saureus/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -631,20 +631,20 @@ Suggested time: 135 minutes
 - **C.** Anterior nares
 - **D.** Posterior oropharyngeal swab alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Anterior nares**
 
-- **A.** Galat: Rectal swab elsewhere carriage identify kar sakta hai, lekin named S aureus surveillance minimum anterior nares hai.
-- **B.** Galat: Plantar skin alone surveillance sensitivity provide karne wala named minimum site nahi hai.
-- **C.** Sahi: Anterior nares nose ka front area hai jahan S aureus carriage commonly detected hoti hai. CDC at least nares sampling recommend karta hai, additional sites unit protocol guide karta hai.
-- **D.** Galat: Posterior throat sampling alone minimum anterior nares requirement replace nahi karta.
+- **A.** Incorrect: A rectal swab alone omits the minimum recommended site.
+- **B.** Incorrect: Plantar skin is not the minimum surveillance site specified by CDC.
+- **C.** Correct: The anterior nares are a common site of S. aureus carriage. CDC recommends including nasal sampling at minimum when active NICU surveillance is implemented; additional sites may be selected by policy.
+- **D.** Incorrect: An oropharyngeal swab alone does not meet the minimum nasal sampling recommendation.
 
 **Exam clue:** The named minimum surveillance site is the anterior nares.
 
 **Academic references:** [CDC NICU S aureus 2020 recommendations, current summary](https://www.cdc.gov/infection-control/hcp/nicu-saureus/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -660,20 +660,20 @@ Suggested time: 135 minutes
 - **C.** Blood cultures alone on every asymptomatic infant
 - **D.** Culture-based testing or PCR
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Culture-based testing or PCR**
 
-- **A.** Galat: Colonized infant asymptomatic ho sakta hai. Clinical examination alone microbiological surveillance replace nahi karta.
-- **B.** Galat: Antibody titre and CBC carriage location directly identify nahi karte.
-- **C.** Galat: Blood culture bloodstream infection assessment ke liye hai. Har asymptomatic baby mein routine carriage detection ka named alternative nahi.
-- **D.** Sahi: Culture aur PCR dono validated S aureus screening approaches ho sakte hain. Method choice laboratory capability aur outbreak needs ke according hoti hai.
+- **A.** Incorrect: Clinical observation cannot reliably identify asymptomatic colonization.
+- **B.** Incorrect: Inflammatory markers and antibody testing do not directly establish nasal carriage.
+- **C.** Incorrect: Blood cultures assess bloodstream infection, not routine nasal colonization.
+- **D.** Correct: CDC accepts culture-based testing or PCR for active S. aureus colonization surveillance in NICUs. Each has practical differences in time, cost and ability to recover isolates.
 
 **Exam clue:** Both culture-based and PCR methods may be used.
 
 **Academic references:** [CDC NICU S aureus 2020 recommendations, current summary](https://www.cdc.gov/infection-control/hcp/nicu-saureus/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -689,20 +689,20 @@ Suggested time: 135 minutes
 - **C.** Frequency of clinically indicated line assessments
 - **D.** Required infusion access for prescribed treatment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Number of lumens needed for therapy**
 
-- **A.** Sahi: Fewest lumens appropriate clinical needs ke liye consider karte hain. Extra lumens unnecessary access points create kar sakte hain.
-- **B.** Galat: Patient identifiers safety ke liye required hain. Inko reduce karna catheter infection prevention measure nahi.
-- **C.** Galat: Clinically indicated monitoring baby ki safety support karta hai. Device choice mein needed lumens minimize karte hain, observations nahi.
-- **D.** Galat: Needed infusion access preserve karna essential hai. Goal unnecessary lumens kam karna hai, prescribed therapy restrict karna nahi.
+- **A.** Correct: Each additional lumen adds connections and maintenance opportunities. CDC suggests minimizing lumen number to what is clinically necessary for neonatal therapy.
+- **B.** Incorrect: Reliable patient identifiers are necessary and should not be minimized.
+- **C.** Incorrect: Clinically indicated line assessments support safety and should not be reduced arbitrarily.
+- **D.** Incorrect: Required infusion access must still be provided; assess the number of lumens in relation to those needs.
 
 **Exam clue:** Choose the fewest clinically necessary lumens.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -718,20 +718,20 @@ Suggested time: 135 minutes
 - **C.** Umbilical arterial catheter
 - **D.** Umbilical venous catheter
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Umbilical venous catheter**
 
-- **A.** Galat: Peripheral arterial access limb ya other peripheral artery se related hota hai.
-- **B.** Galat: PICC peripheral vein se central venous circulation tak insert hota hai, umbilical vein se nahi.
-- **C.** Galat: UAC umbilical artery access hai, vein nahi.
-- **D.** Sahi: UVC umbilical vein use karke selected neonatal central vascular access provide karta hai. Position verification aur clinical monitoring required hain.
+- **A.** Incorrect: A peripheral arterial cannula enters an arterial vessel outside the umbilical vein.
+- **B.** Incorrect: A PICC enters a peripheral vein and advances centrally, rather than entering through the umbilical vein.
+- **C.** Incorrect: A UAC enters an umbilical artery and is used for arterial monitoring or sampling as indicated.
+- **D.** Correct: An umbilical venous catheter enters the umbilical vein and can provide central venous access for indicated neonatal therapy. It is distinct from an arterial catheter.
 
 **Exam clue:** UVC and UAC are distinct access routes.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -747,20 +747,20 @@ Suggested time: 135 minutes
 - **C.** Postnatal age alone without assessing gestation
 - **D.** Birth weight alone without further skin assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Skin maturity and gestational age**
 
-- **A.** Sahi: Premature skin fragile hoti hai. CDC gestational age, chronological age aur skin maturity consider karke chlorhexidine risk-benefit assess karta hai.
-- **B.** Galat: Adult antiseptic experience premature infant ki fragile skin ke risks establish nahi karta.
-- **C.** Galat: Chronological age bhi relevant hai, lekin gestation aur skin maturity ignore nahi karte.
-- **D.** Galat: Birth weight useful clinical information hai, but skin maturity aur gestational age ko independently consider karna zaroori hai.
+- **A.** Correct: Premature infants have immature skin and may experience irritation or injury from antiseptic agents. CDC advises considering gestational age, skin maturity and potential risks before selecting alcohol-containing chlorhexidine for neonatal central line care.
+- **B.** Incorrect: An adult antiseptic protocol cannot automatically be applied to a premature infant.
+- **C.** Incorrect: Postnatal age alone does not capture skin maturity or individual susceptibility.
+- **D.** Incorrect: Birth weight alone is insufficient; assess other infant and skin factors.
 
 **Exam clue:** Assess neonatal skin maturity before antiseptic selection.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -776,20 +776,20 @@ Suggested time: 135 minutes
 - **C.** A team providing only infection surveillance reports
 - **D.** A team managing only discharge referrals
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A dedicated catheter care team**
 
-- **A.** Galat: Rotating providers without validated competency standardized care benefit ensure nahi karte.
-- **B.** Sahi: Dedicated catheter care team standardized insertion aur maintenance competency support kar sakti hai. CDC facilities ko consider karne ko kehta hai.
-- **C.** Galat: Surveillance important hai but dedicated catheter care team maintenance and insertion support bhi provide karti hai.
-- **D.** Galat: Discharge referral teams ongoing central catheter care ka designated role fulfill nahi karte.
+- **A.** Incorrect: A rotating team without competencies may not provide consistent catheter practice.
+- **B.** Correct: A dedicated catheter care team can promote consistent insertion and maintenance practices. CDC conditionally suggests considering this model as part of NICU CLABSI prevention.
+- **C.** Incorrect: Surveillance reporting alone does not provide direct line care.
+- **D.** Incorrect: Discharge referrals address transitions rather than central catheter insertion and maintenance.
 
 **Exam clue:** A dedicated catheter team may support CLABSI prevention.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -805,20 +805,20 @@ Suggested time: 135 minutes
 - **C.** The infant's clinical access needs
 - **D.** A fixed preference for one device in every admission
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The infant's clinical access needs**
 
-- **A.** Galat: Ward infection data improvement guide kar sakta hai, but actual infant indication essential hai.
-- **B.** Galat: Price resources ke liye relevant hai, par required access safety aur function ke bina decision appropriate nahi.
-- **C.** Sahi: CDC line type clinical needs ke according select karne ko kehta hai. Infection prevention important hai but device selection ka sole determinant nahi hai.
-- **D.** Galat: Har infant ki access duration and therapy needs same nahi hoti. Fixed preference individualized care address nahi karta.
+- **A.** Incorrect: Past infection counts may inform improvement but cannot replace individual access assessment.
+- **B.** Incorrect: Purchase price alone ignores the required therapy and safety.
+- **C.** Correct: Choose the vascular access device according to the infant’s clinical needs, including expected duration and treatment requirements. CDC does not recommend one catheter type for every neonate solely to prevent CLABSI.
+- **D.** Incorrect: A single fixed device preference may be unsuitable for some infants.
 
 **Exam clue:** Choose central access based on individual clinical need.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -834,20 +834,20 @@ Suggested time: 135 minutes
 - **C.** Repeat screening at regular unit-defined intervals
 - **D.** Declare that new colonization cannot occur during admission
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Repeat screening at regular unit-defined intervals**
 
-- **A.** Galat: Weight trends growth monitor karte hain. Bacterial carriage directly identify nahi karte.
-- **B.** Galat: Single sample serial surveillance ka goal meet nahi karta.
-- **C.** Sahi: Admission swab us moment par detected carriage batata hai. Later acquisition identify karne ke liye regular surveillance intervals useful hote hain.
-- **D.** Galat: Negative initial tests future acquisition ko exclude nahi karte.
+- **A.** Incorrect: Weight charts do not detect S. aureus colonization.
+- **B.** Incorrect: One negative sample does not exclude later acquisition during admission.
+- **C.** Correct: When active surveillance is implemented in a NICU, CDC recommends regular interval testing under the unit’s protocol. Repeated screening can identify newly colonized infants so appropriate control measures can be applied.
+- **D.** Incorrect: Infants can acquire colonization during hospitalization.
 
 **Exam clue:** Regular screening detects newly colonized infants.
 
 **Academic references:** [CDC NICU S aureus 2020 recommendations, current summary](https://www.cdc.gov/infection-control/hcp/nicu-saureus/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -863,20 +863,20 @@ Suggested time: 135 minutes
 - **C.** Use the previous facility's room number as evidence of colonization
 - **D.** Admission colonization screening for transferred or outborn infants
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Admission colonization screening for transferred or outborn infants**
 
-- **A.** Galat: Transferred infants higher carriage prevalence rakh sakte hain. Excluding them from surveillance can miss introduction.
-- **B.** Galat: Routine unassessed decolonization indication assess kiye bina unsafe ho sakti hai.
-- **C.** Galat: Room number microbiological colonization result nahi hai. Appropriate records or testing needed hai.
-- **D.** Sahi: CDC active surveillance settings mein outborn ya transferred infants ki admission screening consider karta hai. Local epidemiology aur resources decision guide karte hain.
+- **A.** Incorrect: Transferred infants may have additional healthcare exposures and should not automatically be excluded from screening.
+- **B.** Incorrect: Decolonization requires assessment and is not an automatic treatment for all transfers.
+- **C.** Incorrect: A previous room number does not establish colonization.
+- **D.** Correct: CDC suggests considering admission screening of outborn or transferred infants when active NICU surveillance is used. It can detect imported colonization and guide infection-control measures.
 
 **Exam clue:** Consider admission testing for transferred or outborn infants.
 
 **Academic references:** [CDC NICU S aureus 2020 recommendations, current summary](https://www.cdc.gov/infection-control/hcp/nicu-saureus/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -892,20 +892,20 @@ Suggested time: 135 minutes
 - **C.** Serum inflammatory marker measurement
 - **D.** PCR-only detection without recovery of an isolate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Culture-based detection**
 
-- **A.** Sahi: Culture isolate se laboratory further susceptibility aur typing studies kar sakti hai. PCR-only test genetic target detect karta hai par viable isolate automatically provide nahi karta.
-- **B.** Galat: Feeding observations clinical assessment mein useful hain, isolate supply nahi karte.
-- **C.** Galat: Inflammatory markers inflammation indicate kar sakte hain, organism isolate provide nahi karte.
-- **D.** Galat: PCR useful rapid detection ho sakta hai, lekin named isolate requirement ko alone meet nahi karta.
+- **A.** Correct: Culture grows the organism and can provide a viable isolate for susceptibility testing or additional characterization. This is useful during investigation when the team needs more than a rapid detection result.
+- **B.** Incorrect: Feeding observations cannot identify bacterial isolates.
+- **C.** Incorrect: Inflammatory markers are not an organism-identification method.
+- **D.** Incorrect: PCR-only detection may identify microbial material but does not itself recover a viable isolate.
 
 **Exam clue:** Culture can supply an isolate for laboratory characterization.
 
 **Academic references:** [CDC NICU S aureus 2020 recommendations, current summary](https://www.cdc.gov/infection-control/hcp/nicu-saureus/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -921,20 +921,20 @@ Suggested time: 135 minutes
 - **C.** Treat all neonates with a routine prolonged systemic antibiotic course
 - **D.** Discontinue contact precautions when nasal treatment starts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Targeted decolonization for selected colonized infants alongside IPC**
 
-- **A.** Galat: Screening carriage identify karti hai, hand hygiene transmission reduce karti hai. Dono different functions hain.
-- **B.** Sahi: Ongoing transmission mein selected colonized infants ke targeted decolonization ko core IPC ke saath consider kar sakte hain. Neonatal safety aur resistance monitor karna important hai.
-- **C.** Galat: Har baby ko prolonged systemic antibiotics exposure unnecessary harms aur resistance cause kar sakta hai.
-- **D.** Galat: Treatment start hona contact precaution discontinuation ka independent criterion nahi.
+- **A.** Incorrect: Screening does not replace hand hygiene and core precautions.
+- **B.** Correct: CDC conditionally supports targeted decolonization for selected colonized NICU infants during ongoing transmission, outbreaks or increased infection incidence, in addition to established IPC. Specialist review is important because products can have neonatal-specific harms.
+- **C.** Incorrect: Unnecessary prolonged antibiotics expose infants to adverse effects and resistance.
+- **D.** Incorrect: Starting nasal treatment does not automatically establish clearance or remove the need for precautions.
 
 **Exam clue:** Targeted decolonization is an adjunct, not a replacement for IPC.
 
 **Academic references:** [CDC NICU S aureus 2020 recommendations, current summary](https://www.cdc.gov/infection-control/hcp/nicu-saureus/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -950,20 +950,20 @@ Suggested time: 135 minutes
 - **C.** Replace every UAC daily regardless of indication
 - **D.** Wait for bacteraemia before considering removal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Consider UAC removal by day seven after clinical review**
 
-- **A.** Sahi: CDC UAC ko no longer required hone par earliest remove karne aur seven days at or before removal consider karne ko kehta hai. Clinical indication aur access alternatives assess hote hain.
-- **B.** Galat: Minimum 14-day dwell unnecessary exposure increase kar sakta hai.
-- **C.** Galat: Daily replacement extra insertion risk create karta hai. Named strategy nahi hai.
-- **D.** Galat: Infection hone tak catheter keep karna preventive care goal ke against hai.
+- **A.** Correct: CDC suggests considering removal of umbilical arterial catheters at or before seven days in NICU patients while reviewing clinical need. Prompt removal of unnecessary access reduces ongoing exposure risk.
+- **B.** Incorrect: A mandatory 14-day minimum would prolong exposure without assessing necessity.
+- **C.** Incorrect: Daily routine exchange adds insertion risks and is not recommended solely for prevention.
+- **D.** Incorrect: Review access need before infection develops, not only after bacteremia.
 
 **Exam clue:** Consider the named 7-day UAC review threshold, not a mandatory minimum.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -979,20 +979,20 @@ Suggested time: 135 minutes
 - **C.** Use the central line for every convenient blood draw
 - **D.** Disconnect and reconnect the line between every routine observation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Coordinate needed access and avoid unnecessary blood sampling through the line**
 
-- **A.** Galat: Repeated line sampling sterility guarantee nahi karta aur access exposure increase karta hai.
-- **B.** Sahi: Hub manipulation ke har episode se contamination opportunity badh sakti hai. Medically needed care ko preserve karke avoidable access minimize karte hain.
-- **C.** Galat: Convenience alone central blood sampling ka justification nahi hai. Clinical necessity assess karni chahiye.
-- **D.** Galat: Extra disconnection manipulation increase karta hai. Risk reduce nahi hota.
+- **A.** Incorrect: More sampling adds hub manipulation rather than preventing contamination.
+- **B.** Correct: Frequent line accesses create opportunities for microorganisms to enter the catheter. Coordinate clinically needed access and minimize unnecessary sampling through the line, while preserving required treatment and monitoring.
+- **C.** Incorrect: Convenience alone does not justify repeated central-line blood draws.
+- **D.** Incorrect: Unnecessary disconnection and reconnection increases manipulation.
 
 **Exam clue:** Minimize unnecessary hub accesses and central-line blood sampling.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1008,20 +1008,20 @@ Suggested time: 135 minutes
 - **C.** Do not use prophylactic anticoagulant infusions for CLABSI prevention alone
 - **D.** Routine anticoagulation is a required infection prevention element
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Do not use prophylactic anticoagulant infusions for CLABSI prevention alone**
 
-- **A.** Galat: Catheter type, infant condition aur indications vary karte hain. Identical prophylaxis justified nahi.
-- **B.** Galat: Anticoagulant clotting affect karta hai, contamination block nahi. Aseptic hub care continue chahiye.
-- **C.** Sahi: CDC prophylactic anticoagulant infusion solely CLABSI prevention ke purpose se recommend nahi karta. Other valid indications specialist decision ke alag subject hain.
-- **D.** Galat: Anticoagulation infection prevention bundle ka mandatory component nahi hai.
+- **A.** Incorrect: Uniform anticoagulation is not indicated for all neonatal central lines solely to prevent infection.
+- **B.** Incorrect: Anticoagulants do not replace disinfection or aseptic access.
+- **C.** Correct: CDC advises against prophylactic anticoagulant infusions specifically for CLABSI prevention in NICU patients. Anticoagulation for other indications is a separate clinical decision.
+- **D.** Incorrect: Routine anticoagulation is not a required infection-control bundle element.
 
 **Exam clue:** Do not equate clot prevention with bacterial infection prevention.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1037,20 +1037,20 @@ Suggested time: 135 minutes
 - **C.** CDC rules out chlorhexidine bathing in all neonatal settings
 - **D.** CDC considers selected use but identifies the optimal frequency as unresolved
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. CDC considers selected use but identifies the optimal frequency as unresolved**
 
-- **A.** Galat: Har premature baby ke liye fixed daily mandate evidence se supported nahi hai. Skin risks differ.
-- **B.** Galat: Bathing line maintenance bundle ko replace nahi karti.
-- **C.** Galat: Complete prohibition named recommendation nahi hai. Selected conditional approach possible hai.
-- **D.** Sahi: CDC selected patients mein benefits risks se zyada ho toh CHG bathing consider karta hai. Optimal frequency aur ideal patient selection unresolved hai, specialist local protocol chahiye.
+- **A.** Incorrect: Premature infants vary in skin maturity and exposure risk; CDC does not mandate one schedule for all.
+- **B.** Incorrect: Antiseptic bathing supplements rather than replaces central line maintenance.
+- **C.** Incorrect: CDC does not rule out all selected use.
+- **D.** Correct: CDC conditionally supports considering chlorhexidine bathing for selected NICU patients but has not established the optimal frequency. Review age, skin safety and local infection risks before deciding.
 
 **Exam clue:** Evidence does not establish a universal NICU bathing interval.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1066,20 +1066,20 @@ Suggested time: 135 minutes
 - **C.** A single negative culture mandates removal of Contact Precautions
 - **D.** Follow an approved local protocol because criteria remain unresolved
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Follow an approved local protocol because criteria remain unresolved**
 
-- **A.** Galat: Decolonization ke baad carriage recur ho sakti hai. Permanent guarantee nahi.
-- **B.** Galat: Missing resistance data clearance evidence nahi hai. Appropriate review chahiye.
-- **C.** Galat: One negative sample alone universal clearance rule nahi hai.
-- **D.** Sahi: CDC NICU guidance history of MRSA colonization/infection mein precautions discontinue karne ka standardized procedure unresolved batata hai. Recolonization possible hai. Local approved IPC assessment important hai.
+- **A.** Incorrect: Decolonization may reduce carriage, but recolonization and false-negative results remain possible.
+- **B.** Incorrect: An absent resistance result does not establish carriage clearance.
+- **C.** Incorrect: One negative culture does not mandate ending precautions.
+- **D.** Correct: CDC identifies criteria for discontinuing Contact Precautions in previously colonized NICU infants as unresolved. Follow an approved local IPC protocol rather than automatically ending precautions after one negative result.
 
 **Exam clue:** Do not turn an unresolved de-isolation question into a mandatory rule.
 
 **Academic references:** [CDC NICU S aureus 2020 recommendations, current summary](https://www.cdc.gov/infection-control/hcp/nicu-saureus/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1095,20 +1095,20 @@ Suggested time: 135 minutes
 - **C.** Consider changing to a PICC or appropriate long-term line at or before seven days
 - **D.** Keep the UVC until all nutrition is completed regardless of duration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Consider changing to a PICC or appropriate long-term line at or before seven days**
 
-- **A.** Galat: Extra lumens infection prevention guarantee nahi karte. Fewest needed access points prefer hote hain.
-- **B.** Galat: Necessary nutrition interrupt karna safe access transition nahi hai.
-- **C.** Sahi: CDC long-term central venous access required hone par UVC at or before day seven remove karke PICC ya suitable long-term line consider karta hai. Specialist clinical plan and safe transition important hain.
-- **D.** Galat: Indefinite UVC use increasing dwell time ka infection risk ignore karta hai.
+- **A.** Incorrect: Extra lumens create additional access points and do not solve the duration concern.
+- **B.** Incorrect: Required nutrition and therapy should be maintained through appropriate access.
+- **C.** Correct: CDC suggests considering transition from UVC to a PICC or other appropriate longer-term catheter at or before seven days when ongoing access is necessary. Review clinical status and insert replacement access safely.
+- **D.** Incorrect: Keeping the UVC indefinitely solely for convenience ignores duration-related infection risk.
 
 **Exam clue:** Plan a clinically appropriate transition for prolonged access.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1124,20 +1124,20 @@ Suggested time: 135 minutes
 - **C.** Use systemic prophylactic antibiotic infusions routinely instead of core bundles
 - **D.** Give every infant an identical lock without reviewing catheter or local microbes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Consider locks as an adjunct only after compatibility and individualized risk review**
 
-- **A.** Galat: Necessary continuous infusion stop karna unsafe ho sakta hai. No universal lock mandate hai.
-- **B.** Sahi: CDC ongoing CLABSI settings mein antimicrobial locks conditional adjunct kehta hai. Clinical need, line compatibility, resistance, glucose risk aur noninterruptible infusion constraints assess karne chahiye.
-- **C.** Galat: Routine prophylactic antimicrobial infusion CLABSI prevention ke liye recommended nahi hai. Bundle continue chahiye.
-- **D.** Galat: Same lock every infant ke liye appropriate nahi. Team product, pathogen context aur clinical feasibility review karti hai.
+- **A.** Incorrect: Stopping essential infusions may endanger the infant and is not a blanket requirement.
+- **B.** Correct: Antimicrobial locks may be considered for selected NICU patients with persistent CLABSI despite core measures. Assess whether a lock can dwell safely, compatibility, microbial risks and infusion needs with specialists.
+- **C.** Incorrect: Routine systemic prophylaxis is not a substitute for infection prevention.
+- **D.** Incorrect: Use of a lock should be individualized rather than applied identically to every neonate.
 
 **Exam clue:** A conditional lock strategy requires specialist assessment and core IPC.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1153,20 +1153,20 @@ Suggested time: 135 minutes
 - **C.** Leave the catheter in place even after the clinical indication ends
 - **D.** Replace every PICC after a fixed identical seven-day interval
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Individualize exchange because routine replacement remains unresolved**
 
-- **A.** Sahi: Prolonged PICC ko routinely replace karne ka benefit while ongoing indication remains CDC mein unresolved hai. Individual risk and need assess karo. No longer needed ho toh promptly remove karte hain.
-- **B.** Galat: Essential therapy continue karne ka safe access plan needed hai. Arbitrary removal appropriate nahi.
-- **C.** Galat: No longer needed line retain karna dwell exposure unnecessarily increase karta hai.
-- **D.** Galat: Seven-day threshold UVC/UAC context se different hai. PICC routine fixed exchange recommended nahi hai.
+- **A.** Correct: CDC considers routine PICC replacement solely based on prolonged dwell time in NICU patients unresolved. Review ongoing clinical need, catheter condition and infection risk; avoid arbitrary exchange without an indication.
+- **B.** Incorrect: Removing essential access without an alternative can harm the infant.
+- **C.** Incorrect: Remove access promptly when no longer needed.
+- **D.** Incorrect: A fixed seven-day exchange interval is not a universal recommendation for neonatal PICCs.
 
 **Exam clue:** Do not convert an unresolved PICC-exchange question into a fixed interval.
 
 **Academic references:** [CDC NICU CLABSI 2022 prevention recommendations](https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1184,20 +1184,20 @@ Suggested time: 135 minutes
 - **C.** A single-patient room with dedicated bathroom
 - **D.** A protective environment with positive pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A single-patient room with dedicated bathroom**
 
-- **A.** Galat: Standard ke saath additional IPC measures chahiye. Ordinary unrestricted shared room suitable nahi.
-- **B.** Galat: Mixed respiratory cohort nonspecific patients ko unnecessary exposure de sakta hai.
-- **C.** Sahi: CDC suspected mpox case mein single room aur dedicated bathroom recommend karta hai. Routine placement ke liye special air handling required nahi, procedural situation alag hai.
-- **D.** Galat: Positive-pressure protective room selected immunocompromised patients ko external contaminants se protect karta hai. Mpox routine isolation ka requirement nahi.
+- **A.** Incorrect: An ordinary shared room without precautions allows avoidable exposure.
+- **B.** Incorrect: Cohorting all respiratory patients together ignores differences in infection status.
+- **C.** Correct: CDC recommends a single-patient room with a dedicated bathroom for suspected or confirmed mpox; special air handling is not routinely required unless relevant procedures are planned.
+- **D.** Incorrect: A positive-pressure protective environment is intended to protect selected vulnerable patients, not contain infection.
 
 **Exam clue:** Routine mpox placement uses a dedicated single room.
 
 **Academic references:** [CDC 2026 mpox infection prevention in healthcare](https://www.cdc.gov/monkeypox/hcp/infection-control/healthcare-settings.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1213,20 +1213,20 @@ Suggested time: 135 minutes
 - **C.** A cloth face covering alone
 - **D.** No respiratory protection when gloves are worn
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. NIOSH-approved N95 or higher respirator**
 
-- **A.** Sahi: CDC gown, gloves, eye protection aur N95-level particulate respirator ya higher recommend karta hai. Fit aur correct use important hai.
-- **B.** Galat: Surgical mask alone named respirator element ko meet nahi karta.
-- **C.** Galat: Cloth face covering certified respirator ka substitute nahi hai.
-- **D.** Galat: Gloves hands protect karte hain, respiratory protection replace nahi karte.
+- **A.** Correct: CDC specifies a NIOSH-approved particulate respirator with N95 filters or higher as part of PPE when caring for suspected or confirmed mpox. Gown, gloves and eye protection are also indicated.
+- **B.** Incorrect: A surgical mask alone does not meet the stated respirator requirement.
+- **C.** Incorrect: Cloth coverings do not provide the specified respiratory protection.
+- **D.** Incorrect: Gloves protect hands but cannot replace respiratory protection.
 
 **Exam clue:** Mpox healthcare PPE includes particulate respiratory protection.
 
 **Academic references:** [CDC 2026 mpox infection prevention in healthcare](https://www.cdc.gov/monkeypox/hcp/infection-control/healthcare-settings.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1242,20 +1242,20 @@ Suggested time: 135 minutes
 - **C.** Wearing recommended PPE during sampling
 - **D.** Using an approved swab on lesion material
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Unroofing lesions with a sharp instrument**
 
-- **A.** Galat: Correct labeling patient-specimen identity protect karta hai.
-- **B.** Sahi: Routine mpox sampling ke liye lesion open ya aspirate karne ke sharp procedures avoid karne ko kaha gaya hai. Validated swab collection aur biosafety policy follow karo.
-- **C.** Galat: Recommended PPE exposure prevention ka necessary component hai.
-- **D.** Galat: Appropriate swab collection usually diagnostic sample ke liye used hoti hai. Yeh sharp exposure requirement nahi hai.
+- **A.** Incorrect: Labeling permits accurate specimen identification and is part of safe collection.
+- **B.** Correct: CDC advises against using sharp instruments to open or unroof mpox lesions because they create avoidable sharps exposure. Use the approved sampling method and recommended PPE.
+- **C.** Incorrect: Recommended PPE helps protect workers during collection.
+- **D.** Incorrect: An approved swab is the usual appropriate collection device.
 
 **Exam clue:** Avoid unnecessary sharp manipulation of mpox lesions.
 
 **Academic references:** [CDC 2026 mpox infection prevention in healthcare](https://www.cdc.gov/monkeypox/hcp/infection-control/healthcare-settings.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1271,20 +1271,20 @@ Suggested time: 135 minutes
 - **C.** Uncovered lesions for easier inspection in corridors
 - **D.** Well-fitting source control and covered skin lesions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Well-fitting source control and covered skin lesions**
 
-- **A.** Galat: Open gown exposed lesions protect nahi karta. Cover location ke hisaab se ensure karo.
-- **B.** Galat: Elevator transport mein barriers remove karna exposure risk increase karta hai.
-- **C.** Galat: Uncovered lesions contact contamination badha sakte hain. Examination appropriate room mein arrange karte hain.
-- **D.** Sahi: Patient well-fitting mask source control aur exposed skin lesions sheet ya gown se cover kar sakta hai. Transport medically essential hona chahiye.
+- **A.** Incorrect: An open gown may leave infectious skin lesions exposed.
+- **B.** Incorrect: Removing barriers during transport increases exposure risk.
+- **C.** Incorrect: Lesions should be covered rather than inspected openly in shared spaces.
+- **D.** Correct: Limit transport to medically essential purposes, and use well-fitting source control and covered skin lesions when the patient leaves the room. Coordinate with receiving staff.
 
 **Exam clue:** Cover lesions and provide source control during necessary movement.
 
 **Academic references:** [CDC 2026 mpox infection prevention in healthcare](https://www.cdc.gov/monkeypox/hcp/infection-control/healthcare-settings.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1300,20 +1300,20 @@ Suggested time: 135 minutes
 - **C.** Discharging all staff with no responsibilities assigned
 - **D.** Replacing symptomatic workers with unscreened visitors
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assigning staff to one defined patient cohort**
 
-- **A.** Galat: Symptomatic se unexposed group mein rotation infection carry kar sakti hai.
-- **B.** Sahi: Staff cohorting mein personnel ek defined patient group care karte hain. Cohorts ke beech unnecessary movement se transmission risk kam karte hain.
-- **C.** Galat: Staff assignments clear rehni chahiye. Cohorting ka matlab removing all duties nahi hai.
-- **D.** Galat: Visitors untrained ho sakte hain aur outbreak staffing protocol replace nahi kar sakte.
+- **A.** Incorrect: Rotating staff between affected and unaffected cohorts can spread infection.
+- **B.** Correct: Staff cohorting assigns personnel to a defined patient group to limit cross-transmission, especially during outbreaks. Staff need appropriate precautions and should not move freely between cohorts.
+- **C.** Incorrect: Discharging staff indiscriminately does not provide a staffing plan.
+- **D.** Incorrect: Unscreened visitors are not substitutes for trained staff.
 
 **Exam clue:** Keep staff assigned to a defined cohort when feasible.
 
 **Academic references:** [CDC norovirus healthcare outbreak recommendations](https://www.cdc.gov/infection-control/hcp/norovirus-guidelines/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1329,20 +1329,20 @@ Suggested time: 135 minutes
 - **C.** Continue open buffets with additional hand sanitizer
 - **D.** Remove communal food for the duration of the outbreak
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Remove communal food for the duration of the outbreak**
 
-- **A.** Galat: Affected room se other cohorts mein food share karna transmission risk increase karta hai.
-- **B.** Galat: Intermittent cover frequent contact-related risk address nahi karta.
-- **C.** Galat: Sanitizer alone shared buffet contamination control guarantee nahi karta.
-- **D.** Sahi: Communal food multiple hands aur contaminated surfaces ke contact se spread facilitate kar sakta hai. CDC outbreak duration mein clinical area se shared food remove karne ko kehta hai.
+- **A.** Incorrect: Food from affected areas can contribute to contamination in other groups.
+- **B.** Incorrect: Covering shared food only between meals does not prevent repeated handling and contamination.
+- **C.** Incorrect: Hand sanitizer alone does not eliminate communal food transmission risk.
+- **D.** Correct: CDC recommends removing communal or shared food items during a healthcare norovirus outbreak. This helps prevent multiple patients and staff from contacting contaminated food or serving surfaces.
 
 **Exam clue:** Remove communal food from affected clinical areas.
 
 **Academic references:** [CDC norovirus healthcare outbreak recommendations](https://www.cdc.gov/infection-control/hcp/norovirus-guidelines/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1358,20 +1358,20 @@ Suggested time: 135 minutes
 - **C.** Deep venous blood culture
 - **D.** Clean-catch urine
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Skin scraping**
 
-- **A.** Sahi: Trained person skin scraping obtain aur microscopy se mites ya related findings identify kar sakta hai. Negative result alone clinical suspicion ko always exclude nahi karta.
-- **B.** Galat: Exhaled breath skin burrow mites identify nahi karti.
-- **C.** Galat: Blood culture bloodstream infection assess karta hai, superficial mite infestation ka direct sample nahi.
-- **D.** Galat: Urine culture urinary pathogens assess karta hai. Scabies mites ke usual skin diagnosis sample nahi.
+- **A.** Correct: A trained clinician can obtain skin scrapings from appropriate lesions for microscopy to identify mites, eggs or fecal material. A negative scraping does not necessarily exclude scabies, so clinical context matters.
+- **B.** Incorrect: Breath samples do not identify mites living in skin.
+- **C.** Incorrect: Blood cultures are not used to identify scabies mites.
+- **D.** Incorrect: Urine is not a diagnostic specimen for skin burrows.
 
 **Exam clue:** Skin scrapings support direct mite identification.
 
 **Academic references:** [CDC institutional scabies outbreak strategy](https://www.cdc.gov/scabies/php/public-health-strategy/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1387,20 +1387,20 @@ Suggested time: 135 minutes
 - **C.** The employee's household members
 - **D.** Visitors to unrelated facilities with no contact history
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The employee's household members**
 
-- **A.** Galat: No affected area contact hone par employee link se household exposure establish nahi hota.
-- **B.** Galat: Casual unexposed contacts ko blanket treatment indication nahi maana jaata.
-- **C.** Sahi: CDC affected staff ke household members ko treatment offer karne ko kehta hai kyunki close household contacts reinfestation source ho sakte hain. Clinician suitability review karta hai.
-- **D.** Galat: Unrelated visitors mein defined exposure absent hai. Household contact priority different hai.
+- **A.** Incorrect: People with no contact are not automatically exposed.
+- **B.** Incorrect: Casual nonrelevant contacts are not the primary treatment group for ordinary scabies.
+- **C.** Correct: Household members may have close skin contact or shared bedding with an affected employee. Assess them for coordinated treatment to reduce reinfestation and ongoing transmission.
+- **D.** Incorrect: Unrelated facility visitors without exposure do not need treatment merely because another institution has scabies.
 
 **Exam clue:** Assess household contacts of affected staff.
 
 **Academic references:** [CDC institutional scabies outbreak strategy](https://www.cdc.gov/scabies/php/public-health-strategy/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1416,20 +1416,20 @@ Suggested time: 135 minutes
 - **C.** Use ordinary shared patient space because contact measures suffice
 - **D.** Perform in an airborne infection isolation room when feasible
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Perform in an airborne infection isolation room when feasible**
 
-- **A.** Galat: Protective environment positive pressure se air outward flow kar sakti hai, containment intent different hai.
-- **B.** Galat: Urgent airway intervention rash healing ka wait nahi kar sakta. Prompt safe emergency care chahiye.
-- **C.** Galat: Shared room others ko aerosol exposure de sakta hai. Procedure-specific controls important hain.
-- **D.** Sahi: CDC intubation, extubation aur oral secretion spreading procedures AIIR mein karne ko kehta hai. Life-saving care ko unnecessarily delay nahi karte, emergency protocol apply hota hai.
+- **A.** Incorrect: Positive pressure can move air toward surrounding areas and does not provide the required containment.
+- **B.** Incorrect: Urgent airway care must not be delayed solely until the rash resolves.
+- **C.** Incorrect: Contact measures alone do not address aerosol-generating procedures in shared space.
+- **D.** Correct: CDC recommends performing intubation, extubation and procedures likely to spread oral secretions in an airborne infection isolation room when feasible, with recommended PPE and urgent clinical care maintained.
 
 **Exam clue:** Certain mpox procedures require additional airborne-isolation engineering.
 
 **Academic references:** [CDC 2026 mpox infection prevention in healthcare](https://www.cdc.gov/monkeypox/hcp/infection-control/healthcare-settings.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1445,20 +1445,20 @@ Suggested time: 135 minutes
 - **C.** End precautions as soon as the lesions form crusts
 - **D.** Stop precautions because the patient is afebrile
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Continue precautions until crusts separate and fresh skin forms**
 
-- **A.** Galat: First dose treatment instant noninfectious status establish nahi karti.
-- **B.** Sahi: CDC confirmed mpox mein crusting alone endpoint nahi hai. Crusts separate aur fresh healthy skin form hone tak precautions continue karte hain.
-- **C.** Galat: Crusted lesions still infection risk rakh sakte hain. Complete healing criterion meet nahi hua.
-- **D.** Galat: Fever absent hona lesion-related infectivity end prove nahi karta.
+- **A.** Incorrect: A first treatment dose does not establish that the patient is no longer infectious.
+- **B.** Correct: Confirmed mpox precautions continue until every lesion has crusted, crusts have fallen off and fresh healthy skin has formed below. This is a more complete healing endpoint than fever resolution alone.
+- **C.** Incorrect: Crusted lesions can still contain infectious material until the crusts separate and skin heals.
+- **D.** Incorrect: Absence of fever does not establish lesion healing or the end of infectiousness.
 
 **Exam clue:** Mpox precautions continue through complete lesion healing.
 
 **Academic references:** [CDC 2026 mpox infection prevention in healthcare](https://www.cdc.gov/monkeypox/hcp/infection-control/healthcare-settings.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1474,20 +1474,20 @@ Suggested time: 135 minutes
 - **C.** Daily monitoring through the 21-day period after last exposure
 - **D.** Start antibacterial treatment as routine exposure prophylaxis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Daily monitoring through the 21-day period after last exposure**
 
-- **A.** Galat: Every asymptomatic exposed person mein fixed month isolation named general approach nahi.
-- **B.** Galat: Symptoms later develop ho sakte hain. Monitoring immediately stop nahi karna chahiye.
-- **C.** Sahi: CDC generally asymptomatic exposed inpatient ko isolate karna mandatory nahi kehta, but daily symptom aur skin monitoring 21 days after last exposure recommend karta hai. Risk-specific additional measures possible hain.
-- **D.** Galat: Antibacterial drug viral mpox exposure prophylaxis nahi hai. PEP decision public health guidance follow karta hai.
+- **A.** Incorrect: Routine isolation for every asymptomatic exposed patient is not the general CDC approach.
+- **B.** Incorrect: Symptoms may develop later during the incubation period.
+- **C.** Correct: CDC advises monitoring exposed asymptomatic healthcare patients daily, including a skin assessment, for 21 days after the last exposure. Any compatible symptoms require prompt reassessment and indicated isolation.
+- **D.** Incorrect: Antibiotics do not serve as routine mpox exposure prophylaxis.
 
 **Exam clue:** Monitor asymptomatic exposed patients. assess if symptoms develop.
 
 **Academic references:** [CDC 2026 mpox infection prevention in healthcare](https://www.cdc.gov/monkeypox/hcp/infection-control/healthcare-settings.html) · [CDC 2026 mpox exposure assessment and monitoring](https://www.cdc.gov/monkeypox/hcp/infection-control/risk-assessment-monitoring.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1503,20 +1503,20 @@ Suggested time: 135 minutes
 - **C.** Carry loose sheets through the public corridor
 - **D.** Shake each sheet open to inspect for lesions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Contain linen gently in an appropriate laundry bag**
 
-- **A.** Sahi: Gently bag karne se contaminated skin particles disperse hone ka chance reduce hota hai. Recommended PPE aur laundry policy follow karte hain.
-- **B.** Galat: Dry sweeping particles aerosolize kar sakta hai. Wet cleaning preferred hoti hai.
-- **C.** Galat: Loose contaminated linen se environment aur staff contact risk badhta hai.
-- **D.** Galat: Shaking infectious material ko disperse kar sakti hai, avoid karo.
+- **A.** Correct: Used linen may contain shed infectious material. Gently contain it at the point of use in an approved laundry bag, without shaking, and follow the facility's designated handling process.
+- **B.** Incorrect: Dry sweeping may disperse infectious debris into the air.
+- **C.** Incorrect: Loose transport can contaminate corridors and other people.
+- **D.** Incorrect: Shaking linen can release infectious skin scales or crusts.
 
 **Exam clue:** Do not shake contaminated linen.
 
 **Academic references:** [CDC 2026 mpox infection prevention in healthcare](https://www.cdc.gov/monkeypox/hcp/infection-control/healthcare-settings.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1532,20 +1532,20 @@ Suggested time: 135 minutes
 - **C.** Tuesday 20:00
 - **D.** Wednesday 08:00
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Thursday 08:00**
 
-- **A.** Sahi: CDC food handlers mein symptoms resolve hone ke minimum 48 hours baad return allow karne ko kehta hai. Tuesday 08:00 plus two days Thursday 08:00 hota hai. Local rules longer ho sakte hain.
-- **B.** Galat: Wednesday evening 36 hours hain, abhi required interval incomplete hai.
-- **C.** Galat: Tuesday evening 12 hours hain.
-- **D.** Galat: Wednesday morning 24 hours hain, minimum 48 nahi.
+- **A.** Correct: The 48-hour minimum begins when symptoms resolve: Tuesday 08:00 plus two days equals Thursday 08:00. Confirm that any stricter local or food-service requirements are also met.
+- **B.** Incorrect: Wednesday 20:00 is only 36 hours later.
+- **C.** Incorrect: Tuesday 20:00 is only 12 hours later.
+- **D.** Incorrect: Wednesday 08:00 is only 24 hours later.
 
 **Exam clue:** Food-related duties require at least 48 hours after symptom resolution.
 
 **Academic references:** [CDC norovirus healthcare outbreak recommendations](https://www.cdc.gov/infection-control/hcp/norovirus-guidelines/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1561,20 +1561,20 @@ Suggested time: 135 minutes
 - **C.** Consider extended precautions for prolonged shedding
 - **D.** Extend precautions only for adults older than 75 years
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Consider extended precautions for prolonged shedding**
 
-- **A.** Galat: Immediate cessation named outbreak approach nahi hai.
-- **B.** Galat: Ek normal stool ongoing shedding exclude nahi karta.
-- **C.** Sahi: CDC under-two-year infants and children mein prolonged shedding aur environment contamination concern ke karan symptom resolution ke baad extended precautions consider karta hai. Individual and outbreak assessment needed hai.
-- **D.** Galat: Age-specific concern young children mein bhi apply hota hai, not just older adults.
+- **A.** Incorrect: Symptoms resolving do not automatically mean transmission risk has ended.
+- **B.** Incorrect: A single normal stool is not a sufficient universal discontinuation criterion.
+- **C.** Correct: Young children may shed norovirus for longer periods after symptoms improve. CDC says extended contact or cohort precautions can be considered for infants and young children during outbreaks, depending on the circumstances.
+- **D.** Incorrect: Extended precautions are not limited to older adults.
 
 **Exam clue:** Consider prolonged shedding in young children during outbreaks.
 
 **Academic references:** [CDC norovirus healthcare outbreak recommendations](https://www.cdc.gov/infection-control/hcp/norovirus-guidelines/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1590,20 +1590,20 @@ Suggested time: 135 minutes
 - **C.** Discard every mattress throughout the facility
 - **D.** Use hot washing and drying according to the facility protocol
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Use hot washing and drying according to the facility protocol**
 
-- **A.** Galat: Unapproved environmental insecticide fogging unnecessary exposure cause kar sakta hai. Named routine measure nahi.
-- **B.** Galat: Untreated bedding share karna infestation spread risk badhata hai.
-- **C.** Galat: Ordinary scabies mein mattresses routine discard zaroori nahi hai.
-- **D.** Sahi: CDC clothing aur bedding hot wash/dry se mites aur eggs inactivate karne ka approach batata hai. Laundry handling aur textile protocol follow karo.
+- **A.** Incorrect: Routine unapproved insecticide fogging is not needed for ordinary scabies and creates avoidable exposure.
+- **B.** Incorrect: Unwashed bedding may transmit infestation to close contacts.
+- **C.** Incorrect: Routine disposal of all mattresses is not required.
+- **D.** Correct: Wash and dry affected clothing and bedding using the recommended hot-water and hot-dryer procedures when materials permit. Follow approved alternatives for items that cannot be laundered.
 
 **Exam clue:** Use appropriate laundering rather than indiscriminate environmental treatment.
 
 **Academic references:** [CDC institutional scabies outbreak strategy](https://www.cdc.gov/scabies/php/public-health-strategy/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1619,20 +1619,20 @@ Suggested time: 135 minutes
 - **C.** Use of an unrelated outpatient service in another city
 - **D.** Passing the building entrance without entering patient areas
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Prolonged direct skin-to-skin contact before effective treatment**
 
-- **A.** Galat: Roster membership alone exposure nahi batata. Actual contact history chahiye.
-- **B.** Sahi: Ordinary scabies prolonged direct skin contact se commonly spread hota hai. Before treatment hands-on staff, roommates aur relevant contacts identify karke assess karte hain.
-- **C.** Galat: Unrelated outpatient service confirmed case contact evidence nahi hai.
-- **D.** Galat: Entrance pass karna direct skin exposure establish nahi karta.
+- **A.** Incorrect: A roster without contact does not establish relevant exposure.
+- **B.** Correct: Ordinary scabies spreads mainly through sustained skin-to-skin contact. Identify residents, staff and others who had such contact before effective treatment so evaluation and coordinated treatment can interrupt transmission.
+- **C.** Incorrect: An unrelated outpatient visit does not establish contact with the affected resident.
+- **D.** Incorrect: Passing a building entrance does not constitute the relevant contact.
 
 **Exam clue:** Trace actual prolonged close skin contact.
 
 **Academic references:** [CDC institutional scabies outbreak strategy](https://www.cdc.gov/scabies/php/public-health-strategy/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1648,20 +1648,20 @@ Suggested time: 135 minutes
 - **C.** Use gloves only and defer evaluation until day 21
 - **D.** Return after one normal temperature reading irrespective of lesions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Exclude from work pending rash evaluation and indicated negative testing**
 
-- **A.** Galat: Exposure time asymptomatic status ab change ho gaya hai. New symptom assessment essential hai.
-- **B.** Sahi: 21-day monitoring mein new rash develops ho toh CDC work exclusion until examination aur indicated testing negative hone ko kehta hai. Agar other infectious diagnosis ho toh uske precautions follow karte hain.
-- **C.** Galat: Gloves alone rash diagnosis aur work clearance replace nahi karte.
-- **D.** Galat: Normal temperature mpox ya other transmissible rash exclude nahi karti.
+- **A.** Incorrect: New rash requires evaluation rather than continuing care solely because earlier monitoring was asymptomatic.
+- **B.** Correct: CDC advises excluding exposed staff who develop a rash while it is evaluated and indicated testing is completed. Return depends on the assessment and appropriate negative results or infection clearance criteria.
+- **C.** Incorrect: Gloves alone do not address possible symptomatic mpox transmission.
+- **D.** Incorrect: Normal temperature does not exclude mpox or establish lesion safety.
 
 **Exam clue:** New rash during monitoring changes occupational clearance.
 
 **Academic references:** [CDC 2026 mpox exposure assessment and monitoring](https://www.cdc.gov/monkeypox/hcp/infection-control/risk-assessment-monitoring.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1677,20 +1677,20 @@ Suggested time: 135 minutes
 - **C.** Move asymptomatic residents to an unrelated ward without informing receiving teams
 - **D.** Combine both cohorts because exposure guarantees infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Preserve cohort staffing and escalate the shortage**
 
-- **A.** Sahi: Cohort staffing cross-transmission reduce karne ke liye recommended hai. Shortage ko leadership aur IPC team se address karte hain, safe contingency protocol apply karte hain.
-- **B.** Galat: Staff movement infection transmission opportunity badha sakti hai. Risk review zaroori hai.
-- **C.** Galat: Transfers mein infection and exposure status communicate karna essential hai. Uncoordinated move outbreak spread kar sakta hai.
-- **D.** Galat: Exposure ka matlab illness guaranteed nahi. Mixed cohorts susceptible individuals ko risk de sakte hain.
+- **A.** Correct: Maintaining separate staff assignments reduces spread between symptomatic and exposed-asymptomatic groups. Escalate staffing shortages and arrange coverage that preserves infection-control measures where feasible.
+- **B.** Incorrect: Free movement between cohorts creates opportunities for cross-transmission.
+- **C.** Incorrect: Unannounced transfers can expose other units and prevent appropriate precautions.
+- **D.** Incorrect: Exposure does not mean every exposed resident is infected, so combining cohorts can spread illness.
 
 **Exam clue:** Escalate staffing constraints to preserve cohort separation.
 
 **Academic references:** [CDC norovirus healthcare outbreak recommendations](https://www.cdc.gov/infection-control/hcp/norovirus-guidelines/summary-recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1706,20 +1706,20 @@ Suggested time: 135 minutes
 - **C.** Exclude everyone without direct skin contact from all contact assessment
 - **D.** Include fomite contacts in assessment and coordinated treatment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Include fomite contacts in assessment and coordinated treatment**
 
-- **A.** Galat: Shared furnishings cleaning aur contact management outbreak control mein relevant hain.
-- **B.** Galat: Symptoms delay ho sakte hain and itching absent bhi ho sakti hai. Exposed people assess karte hain.
-- **C.** Galat: Direct skin contact absent hone par fomite exposure still significant ho sakta hai.
-- **D.** Sahi: Crusted scabies mein mite burden high hota hai aur shed scales fomites contaminate kar sakte hain. CDC possible exposed contacts including contaminated items ko identify aur treatment consider karne ko kehta hai.
+- **A.** Incorrect: Treating only the affected resident can miss other infestations caused by contaminated items.
+- **B.** Incorrect: Symptoms may take weeks to appear, so itching alone is not a sufficient screening criterion.
+- **C.** Incorrect: Crusted scabies can spread via contaminated furnishings even without prolonged skin contact.
+- **D.** Correct: Crusted scabies has a high mite burden and shed skin scales may contaminate furnishings, bedding and clothing. Include plausible fomite contacts in the assessment and coordinate treatment and environmental control.
 
 **Exam clue:** Crusted scabies expands exposure assessment to contaminated items.
 
 **Academic references:** [CDC institutional crusted scabies outbreak strategy](https://www.cdc.gov/scabies/php/public-health-strategy-crusted/index.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1735,20 +1735,20 @@ Suggested time: 135 minutes
 - **C.** Determine airborne clearance time and protect earlier entry
 - **D.** Use a fixed ten-minute closure period regardless of ventilation rate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Determine airborne clearance time and protect earlier entry**
 
-- **A.** Galat: Patient departure alone air instantly clear nahi karta.
-- **B.** Galat: Surface disinfection airborne contaminant removal replace nahi karti.
-- **C.** Sahi: Measles infectious airborne particles patient leave karne ke baad remain kar sakte hain. Clearance actual air changes per hour aur recommended efficiency ke basis par guide hoti hai. Earlier entry mein appropriate respirator chahiye.
-- **D.** Galat: Fixed ten minutes different ventilation performance account nahi karta. Engineering-based interval needed hai.
+- **A.** Incorrect: Contaminated airborne particles can remain after the patient leaves.
+- **B.** Incorrect: Surface cleaning does not establish that infectious airborne particles have cleared.
+- **C.** Correct: Use the room's documented air changes and applicable clearance target to determine when unprotected personnel can enter safely. Earlier essential entry requires appropriate respiratory protection.
+- **D.** Incorrect: A fixed ten-minute interval ignores the room's ventilation and clearance characteristics.
 
 **Exam clue:** Use the ventilation-dependent clearance interval, not an arbitrary delay.
 
 **Academic references:** [CDC interim healthcare measles IPC](https://www.cdc.gov/infection-control/hcp/measles/index.html) · [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1766,20 +1766,20 @@ Suggested time: 135 minutes
 - **C.** The biological hazard name alone, without task assessment
 - **D.** Severity of illness alone, without considering exposure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Likelihood and severity of potential consequences**
 
-- **A.** Sahi: Hazard harm cause karne ki capacity rakhta hai. Risk assessment exposure hone ki likelihood aur consequences ki severity evaluate karta hai, existing controls bhi consider hote hain.
-- **B.** Galat: Likelihood alone se possible harm ki seriousness account nahi hoti.
-- **C.** Galat: Hazard name se activity-specific exposure risk aur controls establish nahi hote.
-- **D.** Galat: Severity important hai, but exposure ki likelihood aur existing controls bhi evaluate karna zaroori hai.
+- **A.** Correct: Risk assessment considers the probability that a hazardous event will occur and the seriousness of its consequences. It also considers the specific activity, exposure pathways and effectiveness of controls, rather than just naming an organism.
+- **B.** Incorrect: Likelihood alone does not describe the potential impact of an exposure.
+- **C.** Incorrect: The same hazard may create different risks during different tasks.
+- **D.** Incorrect: Severity alone does not establish how likely exposure is during the planned work.
 
 **Exam clue:** Risk considers likelihood and consequence.
 
 **Academic references:** [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311) · [CDC biological risk assessment](https://www.cdc.gov/safe-labs/php/biological-risk-assessment/process.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1795,20 +1795,20 @@ Suggested time: 135 minutes
 - **C.** A general chemical extraction fume hood
 - **D.** A certified biological safety cabinet
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A certified biological safety cabinet**
 
-- **A.** Galat: Specimen refrigeration temperature control hai, aerosol containment ka approved substitute nahi.
-- **B.** Galat: Product-protection clean bench operator ko infectious aerosols se protect nahi karta.
-- **C.** Galat: Chemical fume hood chemical vapours ke control ke liye designed ho sakta hai. Infectious aerosol containment ke liye suitable BSC selected according to risk chahiye.
-- **D.** Sahi: BSC controlled airflow aur filtration ke saath appropriate risk-assessed laboratory tasks mein operator aur environment protection provide kar sakta hai. Certification aur training important hain.
+- **A.** Incorrect: A specimen refrigerator stores material but is not designed for primary aerosol containment during work.
+- **B.** Incorrect: A clean bench protects the product and may direct air toward the operator.
+- **C.** Incorrect: A chemical fume hood is intended for chemical vapors and is not a general substitute for a biological safety cabinet.
+- **D.** Correct: A certified biological safety cabinet appropriate to the assessed work provides a primary containment barrier for potentially infectious materials when used correctly.
 
 **Exam clue:** A biological safety cabinet is primary containment.
 
 **Academic references:** [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335) · [CDC fundamentals of working safely in a BSC](https://reach.cdc.gov/course/fundamentals-working-safely-biological-safety-cabinet-bsc).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1824,20 +1824,20 @@ Suggested time: 135 minutes
 - **C.** Personnel, work materials and environment
 - **D.** Personnel only without environmental containment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Personnel, work materials and environment**
 
-- **A.** Galat: Class II BSC work material protection bhi include karta hai. Yeh sirf personnel/environment control nahi.
-- **B.** Galat: Product protection alone clean bench ka function ho sakta hai. Class II personnel and environment bhi protect karta hai.
-- **C.** Sahi: Class II BSC operator, work materials aur surrounding environment ki protection ke liye designed hai. Correct use aur airflow validation essential hain.
-- **D.** Galat: Class II outside environment ki protection ke liye bhi filtration use karta hai.
+- **A.** Incorrect: A properly functioning Class II cabinet also provides protection for work materials.
+- **B.** Incorrect: Product protection alone describes the limitation of a clean bench rather than a Class II cabinet.
+- **C.** Correct: A certified Class II biological safety cabinet is designed to protect the worker, work materials and surrounding environment through appropriate airflow and filtration when operated correctly.
+- **D.** Incorrect: Environmental protection is also part of the intended containment performance.
 
 **Exam clue:** Class II protection includes personnel, product and environment.
 
 **Academic references:** [CDC fundamentals of working safely in a BSC](https://reach.cdc.gov/course/fundamentals-working-safely-biological-safety-cabinet-bsc) · [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1853,20 +1853,20 @@ Suggested time: 135 minutes
 - **C.** Ultraviolet radiation from light fixtures
 - **D.** Dissolved solutes in clinical samples
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Airborne particulate matter**
 
-- **A.** Galat: HEPA particulate filtration karta hai, every chemical vapour removal guarantee nahi.
-- **B.** Sahi: HEPA filter air particles capture karta hai. Biological particles ke containment mein help hoti hai, lekin gases aur vapours ke liye alag suitable controls chahiye.
-- **C.** Galat: UV radiation particle nahi hai. Air filtration function se distinct hai.
-- **D.** Galat: Liquid specimen ke dissolved salts air filter ka target nahi hain.
+- **A.** Incorrect: HEPA filters are not general gas or vapor adsorption filters.
+- **B.** Correct: High-efficiency particulate air filtration removes airborne particles, including particles carrying microorganisms, from airflow within an appropriately designed system. Integrity and airflow performance remain important.
+- **C.** Incorrect: A HEPA filter does not function by blocking ultraviolet radiation from room lighting.
+- **D.** Incorrect: Dissolved chemicals inside liquid specimens do not pass through the cabinet air filter.
 
 **Exam clue:** HEPA filters particles, not all vapours.
 
 **Academic references:** [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1882,20 +1882,20 @@ Suggested time: 135 minutes
 - **C.** Controlled facility access and suitable ventilation
 - **D.** A sealed primary specimen transport receptacle
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Controlled facility access and suitable ventilation**
 
-- **A.** Galat: BSC primary containment example hai, building-level secondary containment se distinct hai.
-- **B.** Galat: Gown aur gloves personnel PPE hain, facility design containment nahi.
-- **C.** Sahi: Secondary containment wider laboratory environment aur external environment ki protection ke architectural and facility controls ko include karta hai. Controlled access aur ventilation examples hain.
-- **D.** Galat: Sealed primary receptacle direct specimen containment hai, facility-level secondary protection nahi.
+- **A.** Incorrect: A biological safety cabinet provides primary containment close to the source.
+- **B.** Incorrect: Personal protective equipment is an individual barrier, not facility-level secondary containment.
+- **C.** Correct: Secondary containment includes facility design and operational features such as controlled access and suitable ventilation. These reduce the chance that a failure or exposure within the laboratory affects surrounding areas.
+- **D.** Incorrect: A specimen receptacle is a primary containment barrier for the material it holds.
 
 **Exam clue:** Secondary containment includes facility-level protective controls.
 
 **Academic references:** [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311) · [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1911,20 +1911,20 @@ Suggested time: 135 minutes
 - **C.** Improve the analytical sensitivity of every test
 - **D.** Reduce the laboratory reporting interval
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Prevent unauthorized access to biological materials**
 
-- **A.** Galat: Adequate lighting laboratory work support karti hai, biological material access authorization ka goal nahi.
-- **B.** Sahi: Biosecurity authorized access, accountability aur biological materials ke loss ya misuse prevent karne par focus karta hai. Biosafety accidental exposure aur release prevent karne ke controls se related hai.
-- **C.** Galat: Analytical sensitivity diagnostic test performance hai. Biosecurity objective different hai.
-- **D.** Galat: Reporting speed operational metric hai, unauthorized access prevention ka direct goal nahi.
+- **A.** Incorrect: Lighting relates to working conditions, not the defining security objective.
+- **B.** Correct: Biosecurity aims to prevent unauthorized access, loss, theft or misuse of biological materials and related information. It complements biosafety, which focuses on accidental exposure or release.
+- **C.** Incorrect: Analytical sensitivity relates to diagnostic performance.
+- **D.** Incorrect: Reporting speed is a service-quality metric, not the principal biosecurity objective.
 
 **Exam clue:** Biosecurity protects against unauthorized access, loss and misuse.
 
 **Academic references:** [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311) · [WHO biosafety programme management](https://www.who.int/publications/i/item/9789240011434).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1940,20 +1940,20 @@ Suggested time: 135 minutes
 - **C.** Remove the need to document deviations
 - **D.** Permit each worker to create a different unapproved method
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Define a consistent, safe and reliable process**
 
-- **A.** Sahi: SOP task ko safe aur reproducible tarike se perform karne ka documented approved process deta hai. Staff training aur updates support reliable practice.
-- **B.** Galat: Written SOP training aur competency demonstration replace nahi karta.
-- **C.** Galat: Deviations document karna quality improvement aur safety ke liye important hai.
-- **D.** Galat: Unapproved variations process inconsistency aur error risk badha sakte hain.
+- **A.** Correct: A validated standard operating procedure describes consistent steps and controls for specimen receiving so staff can perform the task safely and reliably. Training, competency checks and documentation support its implementation.
+- **B.** Incorrect: Staff competency still needs assessment.
+- **C.** Incorrect: Deviations require appropriate reporting and review.
+- **D.** Incorrect: Unapproved individual variations undermine consistent and safe practice.
 
 **Exam clue:** An SOP standardizes approved work.
 
 **Academic references:** [WHO biosafety programme management](https://www.who.int/publications/i/item/9789240011434).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1969,20 +1969,20 @@ Suggested time: 135 minutes
 - **C.** Any clinical worker without shipment-specific training
 - **D.** Personnel trained in applicable transport requirements
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Personnel trained in applicable transport requirements**
 
-- **A.** Galat: Specimen collection competency and external shipment competency alag hain.
-- **B.** Galat: Courier important transport partner hai but trained shipper classification and packaging verify karta hai.
-- **C.** Galat: Clinical skill alone dangerous goods transport training ka substitute nahi.
-- **D.** Sahi: Regulated transport mein trained personnel classification, packaging aur requirements follow karte hain. Authorized carrier aur receiving laboratory se coordination needed ho sakti hai.
+- **A.** Incorrect: Clinical expertise alone does not establish competence in regulated shipping requirements.
+- **B.** Incorrect: A courier must not replace the shipper's required classification and compliance responsibilities.
+- **C.** Incorrect: Untrained staff may miss required packaging, documentation or transport restrictions.
+- **D.** Correct: Regulated specimen shipment must be arranged by appropriately trained personnel who can apply the relevant classification, approved packaging, documentation and transport rules.
 
 **Exam clue:** Regulated transport requires trained personnel.
 
 **Academic references:** [WHO transport of infectious substances 2025–2026](https://www.who.int/publications/i/item/9789240120822).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1998,20 +1998,20 @@ Suggested time: 135 minutes
 - **C.** Assume small specimen volumes remove all exposure risks
 - **D.** Begin testing first and review incidents only if injuries occur
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Activity-specific biosafety risk assessment and competency preparation**
 
-- **A.** Galat: Old assessment new process differences address nahi kar sakti. Reassessment chahiye.
-- **B.** Sahi: New workflow mein hazards aur exposure opportunities different ho sakti hain. Task-specific risk assessment, SOP aur competency before use ensure karna safe practice hai.
-- **C.** Galat: Small volumes bhi infectious exposure cause kar sakte hain. Risk volume alone determine nahi hota.
-- **D.** Galat: Injury ka wait preventable harm allow kar sakta hai. Proactive safety review important hai.
+- **A.** Incorrect: An assessment for another device may not cover the new task or its hazards.
+- **B.** Correct: Before introducing a different testing workflow, assess its specific biological exposure risks and ensure suitable controls, training and competency. Verify these before routine deployment.
+- **C.** Incorrect: Small sample volumes can still contain infectious material.
+- **D.** Incorrect: Starting before assessment leaves staff vulnerable to avoidable harm.
 
 **Exam clue:** Assess a changed workflow before implementing it.
 
 **Academic references:** [CDC biological risk assessment](https://www.cdc.gov/safe-labs/php/biological-risk-assessment/process.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2027,20 +2027,20 @@ Suggested time: 135 minutes
 - **C.** Arrange required re-certification or validation for the new installation
 - **D.** Rely on the fan sound as proof of correct containment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Arrange required re-certification or validation for the new installation**
 
-- **A.** Galat: Previous certification old installation conditions ke liye thi. New setting verify karni chahiye.
-- **B.** Galat: Appearance se filter integrity aur airflow confirm nahi hota.
-- **C.** Sahi: Relocation se airflow aur installation conditions change ho sakti hain. Validated certification new setup ki protection performance assess karti hai. Qualified service se clearance chahiye.
-- **D.** Galat: Fan noise airflow pattern ya containment prove nahi karta.
+- **A.** Incorrect: A relocation can change installation conditions and containment performance, so previous certification does not necessarily remain valid.
+- **B.** Incorrect: Appearance cannot establish airflow or containment integrity.
+- **C.** Correct: After relocation, arrange required recertification or performance verification by qualified personnel before putting the cabinet back into use. A normally running fan alone cannot establish adequate protection.
+- **D.** Incorrect: Fan noise does not verify airflow patterns or filter performance.
 
 **Exam clue:** BSC relocation requires safety validation before use.
 
 **Academic references:** [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2056,20 +2056,20 @@ Suggested time: 135 minutes
 - **C.** A clean bench protects the operator from infectious aerosols as effectively as a BSC
 - **D.** A clean bench is not a substitute for a suitable biological safety cabinet
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A clean bench is not a substitute for a suitable biological safety cabinet**
 
-- **A.** Galat: Gloves hand exposure reduce karte hain, aerosol containment replace nahi karte.
-- **B.** Galat: Fan hona suitable verified containment prove nahi karta.
-- **C.** Galat: Clean bench se airflow operator ki taraf aa sakta hai. Infectious aerosol containment guarantee nahi.
-- **D.** Sahi: Product-only clean bench work materials ko airborne contamination se protect kar sakta hai, but operator/environment containment provide nahi karta. Appropriate certified BSC risk assessment guide karega.
+- **A.** Incorrect: Ordinary gloves cannot compensate for the absence of required operator containment.
+- **B.** Incorrect: A fan-equipped surface is not necessarily validated for biological containment.
+- **C.** Incorrect: A product-protection clean bench does not provide equivalent personnel and environmental protection.
+- **D.** Correct: A clean bench is designed principally to protect the work product. Use a suitable certified biological safety cabinet when risk assessment requires operator and environmental protection.
 
 **Exam clue:** Product cleanliness is not the same as operator biosafety.
 
 **Academic references:** [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2085,20 +2085,20 @@ Suggested time: 135 minutes
 - **C.** Ignore the obstruction if lights are on
 - **D.** Increase work speed to finish the task without correction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Pause affected work and restore the approved unobstructed setup**
 
-- **A.** Sahi: Air grilles obstruct hone se designed airflow compromise ho sakta hai. Approved safe setup restore karke trained procedure follow karna important hai.
-- **B.** Galat: Additional items obstruction worsen kar sakte hain.
-- **C.** Galat: Lights on hona airflow balance ka proof nahi hai.
-- **D.** Galat: Fast work unsafe cabinet configuration ko safe nahi banata. Correct condition restore karo.
+- **A.** Correct: Cabinet grilles are part of the airflow system; obstruction can reduce the protective barrier. Stop the affected task safely and restore the approved unobstructed setup before continuing.
+- **B.** Incorrect: Additional supplies can worsen obstruction.
+- **C.** Incorrect: Lighting does not indicate correct airflow.
+- **D.** Incorrect: Working faster does not correct impaired containment.
 
 **Exam clue:** Keep essential airflow paths unobstructed.
 
 **Academic references:** [WHO biological safety cabinets and containment devices](https://www.who.int/publications/i/item/9789240011335).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2114,20 +2114,20 @@ Suggested time: 135 minutes
 - **C.** Assume every sealed tube is safe in all pneumatic systems
 - **D.** Use a site-specific risk assessment and approved transport policy first
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Use a site-specific risk assessment and approved transport policy first**
 
-- **A.** Galat: Receiving lab ko transport workflow aur handling arrangements pata hone chahiye.
-- **B.** Galat: Verified SOP aur training reliable safety support karte hain. Verbal-only instruction insufficient ho sakti hai.
-- **C.** Galat: Sealed specimen alone all system transport risks exclude nahi karta.
-- **D.** Sahi: Pneumatic system design, specimen type aur breakage risk vary karte hain. CDC site and activity-specific risk assessment aur trained staff ke through policy set karne ko kehta hai.
+- **A.** Incorrect: Unannounced dispatch can expose transport and receiving workers to unexpected hazards.
+- **B.** Incorrect: Verbal instructions alone do not establish an approved transport policy.
+- **C.** Incorrect: The safety of a sealed tube depends on containment, equipment conditions and task-specific risk assessment.
+- **D.** Correct: Evaluate the specific facility system, specimen types and appropriate packaging with qualified laboratory and transport personnel before introducing pneumatic transport. Follow the authorized policy and training requirements.
 
 **Exam clue:** Assess pneumatic transport risk before authorizing it.
 
 **Academic references:** [CDC clinical specimen collection and handling](https://www.cdc.gov/covid/hcp/clinical-care/clinical-specimen-guidelines.html) · [CDC biological risk assessment](https://www.cdc.gov/safe-labs/php/biological-risk-assessment/process.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2143,20 +2143,20 @@ Suggested time: 135 minutes
 - **C.** UN1845
 - **D.** UN1203
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. UN3373**
 
-- **A.** Sahi: UN3373 Biological Substance Category B ka identifier hai. Actual classification aur packing trained shipper current regulations ke according verify karta hai.
-- **B.** Galat: UN3480 lithium ion batteries ka identifier hai, Category B specimen ka nahi.
-- **C.** Galat: UN1845 dry ice se associated hai. Cooling material label shipment ki biological classification replace nahi karta.
-- **D.** Galat: UN1203 gasoline transport identifier hai, biological substance Category B nahi.
+- **A.** Correct: UN3373 is the transport identifier for Biological Substance, Category B, once a trained shipper determines that classification applies. Use the relevant approved transport requirements.
+- **B.** Incorrect: UN3480 identifies lithium-ion batteries, not this biological category.
+- **C.** Incorrect: UN1845 identifies dry ice, which may be a separate transport consideration rather than the specimen classification.
+- **D.** Incorrect: UN1203 identifies gasoline, not Category B biological substances.
 
 **Exam clue:** UN3373 is the named Category B biological substance identifier.
 
 **Academic references:** [WHO transport of infectious substances 2025–2026](https://www.who.int/publications/i/item/9789240120822).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2172,20 +2172,20 @@ Suggested time: 135 minutes
 - **C.** Replace the leakproof primary container closure
 - **D.** Remove the biological classification requirement
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Protect the inner containers against transport damage**
 
-- **A.** Galat: Outer shipping package direct primary specimen vessel nahi. Primary receptacle separate containment layer hai.
-- **B.** Sahi: Outer packaging mechanical protection provide karti hai. Primary aur secondary containment together accidental loss aur exposure risk reduce karte hain. Trained shipper applicable rules follows karta hai.
-- **C.** Galat: Primary closure still secure hona chahiye. Outer packaging us requirement ko replace nahi karti.
-- **D.** Galat: Classification shipping requirements determine karti hai. Packaging alone classification eliminate nahi karti.
+- **A.** Incorrect: The primary receptacle directly contains the specimen, not the outer package.
+- **B.** Correct: The outer package protects the inner containment layers from damage during handling and transport. It must meet the applicable approved shipping requirements.
+- **C.** Incorrect: Outer packaging does not replace the required primary closure.
+- **D.** Incorrect: The biological classification remains necessary to determine transport requirements.
 
 **Exam clue:** Outer packaging adds transport protection to the contained specimen system.
 
 **Academic references:** [WHO transport of infectious substances 2025–2026](https://www.who.int/publications/i/item/9789240120822).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2201,20 +2201,20 @@ Suggested time: 135 minutes
 - **C.** Arrange a qualified risk review and mitigation plan
 - **D.** Allow every operator to decide independently whether risk is acceptable
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Arrange a qualified risk review and mitigation plan**
 
-- **A.** Galat: Documentation useful hai but hazard reduction action ke bina exposure prevent nahi hoga.
-- **B.** Galat: Confidence validated control performance ya training ka substitute nahi hai.
-- **C.** Sahi: Unacceptable risk identify ho toh mitigation plan aur qualified review zaroori hai. Effective control available nahi ho toh activity authorized safe setting tak defer ya redirect karte hain.
-- **D.** Galat: Individual confidence consistent institutional safety controls replace nahi karti.
+- **A.** Incorrect: Documenting a hazard without addressing it leaves workers exposed.
+- **B.** Incorrect: Operator confidence is not evidence of adequate risk control.
+- **C.** Correct: When current measures are insufficient, suspend or redirect the affected activity as necessary and arrange a qualified risk assessment and mitigation plan before resuming. Verify controls and competency through authorized procedures.
+- **D.** Incorrect: Individual workers should not independently approve an uncontrolled institutional risk.
 
 **Exam clue:** Unacceptable risks require mitigation before routine work.
 
 **Academic references:** [CDC biological risk assessment](https://www.cdc.gov/safe-labs/php/biological-risk-assessment/process.html) · [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2230,20 +2230,20 @@ Suggested time: 135 minutes
 - **C.** Restrict access and activate the approved incident response
 - **D.** Immediately open the device and inspect the suspected breakage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Restrict access and activate the approved incident response**
 
-- **A.** Galat: Untrained staff ko exposure risk mein put karna appropriate nahi hai.
-- **B.** Galat: Continued operation equipment damage aur uncertain specimen validity worsen kar sakta hai. Unverified result unsafe hai.
-- **C.** Sahi: Suspected breakage aerosol aur splash hazard ho sakta hai. Area control, approved spill response aur qualified laboratory review accidental exposure reduce karte hain. Ward ko safe alternative testing communicate kar sakte hain.
-- **D.** Galat: Immediate opening unknown contamination expose kar sakti hai. Approved procedure aur trained personnel chahiye.
+- **A.** Incorrect: Untrained workers should not handle a potentially hazardous centrifuge incident.
+- **B.** Incorrect: Urgent demand does not justify issuing an unverified result or continuing unsafe work.
+- **C.** Correct: A suspected breakage may create an aerosol or contamination hazard. Restrict access and activate the facility's approved incident-response procedure with trained personnel, rather than improvising recovery.
+- **D.** Incorrect: Immediate opening can release contamination and expose workers.
 
 **Exam clue:** A suspected containment failure warrants the approved incident procedure.
 
 **Academic references:** [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311) · [WHO biosafety programme management](https://www.who.int/publications/i/item/9789240011434).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2259,20 +2259,20 @@ Suggested time: 135 minutes
 - **C.** Assume identical rules for all clinical samples regardless of risk
 - **D.** Ask trained personnel to confirm transport requirements
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Ask trained personnel to confirm transport requirements**
 
-- **A.** Galat: Packaging appearance se regulatory status confirm nahi hota. Misclassification exposure and compliance risk create karta hai.
-- **B.** Galat: Carrier arrangements important hain, par correct classification dispatch se pehle trained shipper ko determine karni hoti hai.
-- **C.** Galat: Clinical specimens varied risk categories mein ho sakte hain. Same rules assume karna safe nahi.
-- **D.** Sahi: External specimen shipment requirements substance classification, transport mode aur receiving coordination par depend karti hain. Trained shipper verify karega before dispatch, taaki safety aur compliance maintained rahe.
+- **A.** Incorrect: Familiar packaging does not establish that the shipment is correctly classified or authorized.
+- **B.** Incorrect: Classification must be confirmed before dispatch, not delegated afterward.
+- **C.** Incorrect: Transport requirements depend on specimen classification, route and destination.
+- **D.** Correct: Ask authorized, trained personnel to verify shipping classification and requirements before arranging dispatch. Use only approved procedures and packaging.
 
 **Exam clue:** Do not dispatch until qualified personnel confirm requirements.
 
 **Academic references:** [WHO transport of infectious substances 2025–2026](https://www.who.int/publications/i/item/9789240120822).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2288,20 +2288,20 @@ Suggested time: 135 minutes
 - **C.** Proceed once the manager signs an agreement despite unavailable controls
 - **D.** Start the local testing service using the previous staff skill assumptions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Use the authorized laboratory until controls and competence are verified**
 
-- **A.** Sahi: WHO risk-based approach mein trained staff aur effective controls before activity important hain. Existing safe pathway use karna patient access preserve karta hai without exposing workers.
-- **B.** Galat: Speed ke liye essential protection remove karna preventable risk create karta hai.
-- **C.** Galat: Manager signature alone absent supplies ya training compensate nahi karta.
-- **D.** Galat: Prior general skill new workflow competency establish nahi karta.
+- **A.** Correct: Use the available authorized laboratory so patients can obtain necessary testing while the temporary clinic verifies controls, supplies and staff competency. Urgency does not justify operating an unapproved unsafe workflow.
+- **B.** Incorrect: Removing required containment increases avoidable exposure risks.
+- **C.** Incorrect: A signature alone does not establish operational safety.
+- **D.** Incorrect: Prior skills do not guarantee competence in the new test and workflow.
 
 **Exam clue:** Maintain diagnostic access through an authorized safe pathway while controls are established.
 
 **Academic references:** [CDC biological risk assessment](https://www.cdc.gov/safe-labs/php/biological-risk-assessment/process.html) · [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2317,20 +2317,20 @@ Suggested time: 135 minutes
 - **C.** Give temporary unreviewed access to all specimen areas
 - **D.** Allow unrestricted entry because repair urgency overrides access rules
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Verify authorization and supervise access under approved procedures**
 
-- **A.** Galat: After-the-fact reporting initial access control failure prevent nahi karta.
-- **B.** Sahi: Urgent repair genuine service need ho sakta hai, lekin biosafety aur biosecurity access requirements remain. Authorized supervisor verification, permitted scope aur safe accompaniment arrange kare. Clinical testing continuity ke liye approved alternative plan bhi use kar sakte hain.
-- **C.** Galat: All specimen areas access repair ke liye necessary nahi ho sakta. Approved limited access assessment required hai.
-- **D.** Galat: Urgency unauthorized access ko acceptable nahi banati. Safety priorities coordinated honi chahiye.
+- **A.** Incorrect: Review access authorization before entry, rather than delaying the security assessment.
+- **B.** Correct: Verify the maintenance worker's identity and authorized access; arrange appropriate supervision and protection of restricted materials under the facility procedure. Coordinate the repair without abandoning biosafety or biosecurity controls.
+- **C.** Incorrect: Unreviewed access can expose workers and compromise restricted specimens.
+- **D.** Incorrect: Repair urgency does not override access controls.
 
 **Exam clue:** Arrange necessary maintenance through verified authorization and supervised access.
 
 **Academic references:** [WHO Laboratory Biosafety Manual 4th edition](https://www.who.int/publications/i/item/9789240011311) · [WHO biosafety programme management](https://www.who.int/publications/i/item/9789240011434).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2348,20 +2348,20 @@ Suggested time: 135 minutes
 - **C.** A test without interpretable results
 - **D.** Susceptible with standard dosing regimen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Susceptible with standard dosing regimen**
 
-- **A.** Galat: Sterilants surface ya instrument use se related hain. AST treatment classification different hai.
-- **B.** Galat: Every dose double karna S ka meaning nahi. Standard exposure category hai.
-- **C.** Galat: Uninterpretable test result ko S category assign nahi karte.
-- **D.** Sahi: EUCAST S category standard dosing regimen ke saath therapeutic success ki high likelihood indicate karti hai, provided clinical context appropriate hai.
+- **A.** Incorrect: EUCAST categories describe response to an antimicrobial, not routine surface disinfectants.
+- **B.** Incorrect: An increased-exposure regimen is associated with the I category, not standard-dosing S.
+- **C.** Incorrect: S is an interpretable susceptibility category, not a failed test.
+- **D.** Correct: S indicates a high likelihood of treatment success using a standard dosing regimen for the organism-drug combination under EUCAST breakpoints. Clinical prescribing also accounts for the infection site and patient factors.
 
 **Exam clue:** Use the named reporting system's definition.
 
 **Academic references:** [EUCAST definitions of S, I and R](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/definition-of-s-i-and-r/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2377,20 +2377,20 @@ Suggested time: 135 minutes
 - **C.** EQA
 - **D.** ELISA
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. ECOFF**
 
-- **A.** Sahi: ECOFF epidemiological cut-off ka term hai. Yeh phenotypically detectable resistance mechanisms ke distribution distinction se related hai, clinical breakpoint alone nahi.
-- **B.** Galat: ESR erythrocyte sedimentation rate nonspecific inflammatory marker hai.
-- **C.** Galat: EQA external quality assessment programme ka abbreviation hai, microbial distribution cutoff nahi.
-- **D.** Galat: ELISA antigen ya antibody assay ka name hai.
+- **A.** Correct: ECOFF means epidemiological cutoff value. It separates a species' wild-type susceptibility distribution from organisms with phenotypically detectable resistance mechanisms and is not itself a clinical prescribing breakpoint.
+- **B.** Incorrect: ESR means erythrocyte sedimentation rate, an inflammation-related blood test.
+- **C.** Incorrect: EQA refers to external quality assessment, not the cutoff category.
+- **D.** Incorrect: ELISA is an immunoassay technique, not the epidemiological cutoff.
 
 **Exam clue:** ECOFF concerns microbiological distributions.
 
 **Academic references:** [EUCAST definitions of S, I and R](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/definition-of-s-i-and-r/) · [EUCAST clinical breakpoints and ECOFF](https://www.eucast.org/bacteria/development-of-clinical-breakpoints-and-ecoffs/about-clinical-breakpoints/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2406,20 +2406,20 @@ Suggested time: 135 minutes
 - **C.** MALDI-TOF mass spectrometry
 - **D.** Routine colorimetric glucose assay
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. MALDI-TOF mass spectrometry**
 
-- **A.** Galat: Immunoassay defined target antigen/antibody detect karta hai, mass spectral fingerprinting different technique hai.
-- **B.** Galat: Gram stain morphology aur staining characteristics describe karta hai, database mass fingerprint organism identification nahi.
-- **C.** Sahi: MALDI-TOF mass spectrum organism proteins se related fingerprint generate karta hai. Validated database comparison organism identification support karta hai.
-- **D.** Galat: Glucose assay colour intensity se glucose quantify kar sakta hai, mass spectral identity nahi.
+- **A.** Incorrect: An immunoassay detects specific antigens or antibodies, not a mass spectral fingerprint.
+- **B.** Incorrect: Gram staining provides microscopic shape and staining characteristics, not mass-spectrometry identification.
+- **C.** Correct: MALDI-TOF mass spectrometry compares the organism's mass spectrum with a validated reference database and can rapidly support organism identification. Susceptibility testing and clinical interpretation may still be needed.
+- **D.** Incorrect: A glucose assay measures glucose concentration and does not identify organisms through mass spectra.
 
 **Exam clue:** MALDI-TOF is a microbial identification technology.
 
 **Academic references:** [Clinical microbiology and MALDI-TOF reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC7303905/) · [IDSA/ASM 2024 clinical microbiology laboratory utilization guideline](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2435,20 +2435,20 @@ Suggested time: 135 minutes
 - **C.** Establish the appropriate antimicrobial therapy
 - **D.** Confirm the patient's identity independently of labels
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Help detect test failure or inhibition**
 
-- **A.** Galat: Internal process control all resistance markers detect nahi karta. Resistance test ka scope assay targets decide karte hain.
-- **B.** Sahi: Internal control expected signal se test process functioning assess hoti hai. Failure par assay-specific invalid result review required ho sakta hai.
-- **C.** Galat: Therapy clinical interpretation, susceptibility and patient factors depend karti hai, control medicine select nahi karta.
-- **D.** Galat: Internal control valid lab process support karta hai but patient identity independent labeling checks require karti hai.
+- **A.** Incorrect: An internal control does not identify every possible resistance mechanism.
+- **B.** Correct: The internal control helps show whether required assay conditions worked and whether inhibition or failure may have occurred. A missing required control can make a negative target result uninterpretable.
+- **C.** Incorrect: Treatment selection requires clinical and relevant microbiological information rather than control results alone.
+- **D.** Incorrect: Patient identity depends on reliable specimen labeling and verification procedures.
 
 **Exam clue:** Controls support analytical validity, not patient identification.
 
 **Academic references:** [CDC laboratory RT-PCR interpretation guidance](https://stacks.cdc.gov/view/cdc/100305/cdc_100305_DS1.pdf#page=34) · [CDC field epidemiology laboratory collaboration](https://www.cdc.gov/field-epi-manual/php/chapters/epi-lab-collaboration.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2464,20 +2464,20 @@ Suggested time: 135 minutes
 - **C.** A pharmacy stock-control laboratory service without organism testing
 - **D.** A routine specimen transport service without diagnostic expertise
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A qualified reference microbiology laboratory**
 
-- **A.** Galat: Imaging report clinical care guide karta hai, microbial species confirmation nahi.
-- **B.** Sahi: Reference laboratory specialized validated methods aur expertise provide kar sakti hai. Routine lab referral process follow karta hai aur treating team ko uncertainty batata hai.
-- **C.** Galat: Stock-control laboratory without organism testing specialist identification resolve nahi karti.
-- **D.** Galat: Transport staff referral coordinate kar sakte hain but unresolved organism identification ka specialist diagnostic service nahi.
+- **A.** Incorrect: A routine imaging reporting service does not specialize in unusual microbial identification.
+- **B.** Correct: A qualified reference microbiology laboratory can access specialized methods and expertise to resolve unusual or uncertain identification results. Refer the specimen or isolate through the approved laboratory process.
+- **C.** Incorrect: Pharmacy stock control is not a specialist organism-identification service.
+- **D.** Incorrect: Transport services can move specimens but cannot substitute for diagnostic expertise.
 
 **Exam clue:** Use specialist laboratory support for unresolved results.
 
 **Academic references:** [IDSA/ASM 2024 clinical microbiology laboratory utilization guideline](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2493,20 +2493,20 @@ Suggested time: 135 minutes
 - **C.** Testing for multiple specified targets in one assay
 - **D.** Measuring one target repeatedly with no controls
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Testing for multiple specified targets in one assay**
 
-- **A.** Galat: Drug monitoring aur pathogen target detection different laboratory tasks hain.
-- **B.** Galat: Multiplex exhaustive test for every organism nahi hota, specified targets hi detect karte hain.
-- **C.** Sahi: Multiplex panel multiple pre-defined microbial ya genetic targets ko ek test platform mein detect kar sakta hai. Panel scope and limitations still apply.
-- **D.** Galat: One target repeat measurement multiplex definition nahi hai.
+- **A.** Incorrect: Multiplex testing does not imply monitoring every antimicrobial concentration.
+- **B.** Incorrect: An assay detects its defined targets, not all possible pathogens without limitation.
+- **C.** Correct: Multiplex means that several specified molecular targets are tested in the same assay. A result must be interpreted against the panel's included targets and validated performance.
+- **D.** Incorrect: Repeated measurement of one target does not define multiplex testing.
 
 **Exam clue:** A multiplex panel detects multiple defined targets.
 
 **Academic references:** [IDSA/ASM 2024 clinical microbiology laboratory utilization guideline](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2522,20 +2522,20 @@ Suggested time: 135 minutes
 - **C.** The reported organism species in isolation
 - **D.** A molecular resistance gene finding alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Phenotypic susceptibility test result**
 
-- **A.** Sahi: Phenotypic AST organism ka measured response antibiotic ke presence mein assess karta hai. Clinical breakpoints aur patient context se result interpret hota hai.
-- **B.** Galat: Vaccination history host protection assess karne mein useful hai, organism antibiotic response measure nahi karti.
-- **C.** Galat: Species identity possible therapy guide kar sakti hai, direct measured response establish nahi karti.
-- **D.** Galat: Resistance gene result genotype information deta hai. Phenotypic response separately measured hota hai.
+- **A.** Correct: Phenotypic susceptibility testing measures how an organism responds to antimicrobial exposure using a standardized laboratory method. Genetic detection can support interpretation but is not the same measurement of growth inhibition.
+- **B.** Incorrect: Vaccination records do not measure antimicrobial response in the organism.
+- **C.** Incorrect: Species identification alone cannot determine every susceptibility result.
+- **D.** Incorrect: A resistance gene may predict resistance but does not directly measure growth under standardized testing conditions.
 
 **Exam clue:** Phenotypic and genotypic evidence answer different questions.
 
 **Academic references:** [EUCAST definitions of S, I and R](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/definition-of-s-i-and-r/) · [EUCAST current clinical breakpoint tables](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2551,20 +2551,20 @@ Suggested time: 135 minutes
 - **C.** Pulse oximetry
 - **D.** Whole genome sequencing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Whole genome sequencing**
 
-- **A.** Galat: Urine pH biochemical measurement hai, genomic fingerprint nahi.
-- **B.** Galat: Blood cell count host response show kar sakta hai, isolated pathogen genetic sequence nahi.
-- **C.** Galat: Oxygen saturation infection severity assess kar sakti hai, bacterial genomic relationship nahi.
-- **D.** Sahi: WGS DNA sequence patterns compare karke isolates ki relatedness assess karne mein help karta hai. Epidemiology ke saath interpretation zaroori hai.
+- **A.** Incorrect: Urine pH does not compare bacterial genomes.
+- **B.** Incorrect: Blood counts assess cell populations, not DNA relatedness between isolates.
+- **C.** Incorrect: Pulse oximetry assesses oxygen saturation rather than microbial DNA.
+- **D.** Correct: Whole-genome sequencing compares genetic information across isolates and can help identify closely related outbreak clusters. Epidemiologic and exposure evidence is still needed to establish transmission routes.
 
 **Exam clue:** WGS helps characterize microbial relatedness.
 
 **Academic references:** [CDC PulseNet whole genome sequencing](https://www.cdc.gov/pulsenet/php/wgs/index.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2580,20 +2580,20 @@ Suggested time: 135 minutes
 - **C.** Susceptible with increased exposure
 - **D.** Resistant irrespective of exposure or regimen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Susceptible with increased exposure**
 
-- **A.** Galat: Organism detection already occurred in this report. I treatment susceptibility describe karta hai.
-- **B.** Galat: I valid susceptibility category hai, invalid test label nahi.
-- **C.** Sahi: EUCAST I current meaning susceptible increased exposure hai. Clinician approved dosing, infection site aur patient factors assess karke appropriate exposure plan decide karta hai.
-- **D.** Galat: I automatically resistant R ke equivalent nahi hai. Different named category hai.
+- **A.** Incorrect: I does not mean that an organism was undetected.
+- **B.** Incorrect: It is an interpretable EUCAST category, not an intrinsically invalid test.
+- **C.** Correct: EUCAST I means susceptible with increased exposure. Treatment may be effective when adequate drug exposure is achieved through the recommended regimen or infection-site concentration; it is distinct from resistance.
+- **D.** Incorrect: R is the category associated with a high likelihood of failure even with increased exposure, not I.
 
 **Exam clue:** EUCAST I does not mean automatic resistance.
 
 **Academic references:** [EUCAST definitions of S, I and R](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/definition-of-s-i-and-r/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2609,20 +2609,20 @@ Suggested time: 135 minutes
 - **C.** Convert all R results into S instead
 - **D.** Delete susceptibility categories and keep species names only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Correct the mapping to preserve distinct I and R categories**
 
-- **A.** Sahi: EUCAST S aur I dono susceptible categories hain, with different exposure conditions. I ko R mein automatically group karna resistance estimates distort kar sakta hai. Reporting methodology clear honi chahiye.
-- **B.** Galat: I contamination ka indicator nahi hai. Valid susceptibility category hai.
-- **C.** Galat: R ko S convert karna unsafe and inaccurate reporting hai.
-- **D.** Galat: Species names alone antimicrobial resistance monitoring needs meet nahi karte.
+- **A.** Correct: Correct the database to keep S, I and R distinct. Combining I with R falsely labels a susceptible category as resistant and can distort antimicrobial surveillance and stewardship decisions.
+- **B.** Incorrect: I is a defined susceptibility interpretation, not a marker of contamination.
+- **C.** Incorrect: Converting resistant results to susceptible would also distort clinical and surveillance information.
+- **D.** Incorrect: Removing categories prevents useful susceptibility analysis.
 
 **Exam clue:** Do not misclassify increased-exposure susceptibility as resistance.
 
 **Academic references:** [EUCAST definitions of S, I and R](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/definition-of-s-i-and-r/) · [EUCAST current clinical breakpoint tables](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2638,20 +2638,20 @@ Suggested time: 135 minutes
 - **C.** The comment indicates the sample belongs to another patient
 - **D.** The comment is a new universal category equivalent to susceptible
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A technical interpretive limitation needing laboratory advice**
 
-- **A.** Galat: Testing uncertainty clinical infection recovery establish nahi karti.
-- **B.** Sahi: ATU technical uncertainty warning hai, clinical susceptibility category nahi. Qualified lab result interpretation aur required confirmation communicate karti hai.
-- **C.** Galat: ATU analytical interpretation se related hai, identity error ka automatic sign nahi.
-- **D.** Galat: ATU automatically S decide nahi karta. Interpretive assessment needed hai.
+- **A.** Incorrect: A technical uncertainty comment does not show whether a patient's infection has resolved.
+- **B.** Correct: An area of technical uncertainty identifies a result range where laboratory interpretation may be limited. Seek the laboratory's guidance regarding any appropriate confirmatory assessment or reporting decision.
+- **C.** Incorrect: The comment is about test interpretation, not necessarily a specimen identity error.
+- **D.** Incorrect: It is not an additional universal susceptible category.
 
 **Exam clue:** An ATU is a warning, not another susceptibility class.
 
 **Academic references:** [EUCAST clinical breakpoints and ECOFF](https://www.eucast.org/bacteria/development-of-clinical-breakpoints-and-ecoffs/about-clinical-breakpoints/) · [EUCAST current clinical breakpoint tables](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2667,20 +2667,20 @@ Suggested time: 135 minutes
 - **C.** Identification establishes susceptibility to every class
 - **D.** Document identity separately from pending AST
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Document identity separately from pending AST**
 
-- **A.** Galat: Positive identification absence of bacteria ka result nahi hai.
-- **B.** Galat: Protein fingerprint routine identification all genetic resistance markers establish nahi karta.
-- **C.** Galat: Species name all drug response prove nahi karta.
-- **D.** Sahi: MALDI organism name provide kar sakta hai. Standard identification result alone susceptibility data nahi deta. Further AST as indicated ka status separate document karo.
+- **A.** Incorrect: A species identification implies an organism was detected, not that none is present.
+- **B.** Incorrect: A mass spectrum does not reveal all resistance determinants.
+- **C.** Incorrect: Identification cannot establish susceptibility to every antimicrobial class.
+- **D.** Correct: Record the organism identification separately and make clear that AST is pending. The care team can review initial treatment using clinical and available microbiological evidence, then update it when susceptibility results are available.
 
 **Exam clue:** Report microbial identity separately from susceptibility.
 
 **Academic references:** [Clinical microbiology and MALDI-TOF reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC7303905/) · [IDSA/ASM 2024 clinical microbiology laboratory utilization guideline](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2696,20 +2696,20 @@ Suggested time: 135 minutes
 - **C.** The result confirms the illness is bacterial
 - **D.** The result confirms that the specimen was never collected
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. It cannot exclude an organism not included in the panel**
 
-- **A.** Sahi: Negative multiplex panel sirf included targets ke validated detection limits aur sample quality ke context mein interpret hota hai. Nonpanel agent exclude nahi hota.
-- **B.** Galat: Every pathogen ek fixed panel mein included nahi hota.
-- **C.** Galat: Viral panel negative hone se bacterial diagnosis automatically establish nahi hota.
-- **D.** Galat: Result specimen identity and collection process proof or disproof alone nahi hai.
+- **A.** Correct: A panel tests only its included targets using its validated method. A negative result cannot rule out pathogens outside that scope, so review the syndrome and possible further testing.
+- **B.** Incorrect: A defined viral panel cannot exclude every infectious cause.
+- **C.** Incorrect: A negative viral panel does not independently prove a bacterial infection.
+- **D.** Incorrect: A negative target signal does not establish that the specimen was never collected.
 
 **Exam clue:** A negative panel does not exclude untested pathogens.
 
 **Academic references:** [IDSA/ASM 2024 clinical microbiology laboratory utilization guideline](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2725,20 +2725,20 @@ Suggested time: 135 minutes
 - **C.** Report definitive negative despite required control failure
 - **D.** Treat as invalid and arrange appropriate repeat testing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Treat as invalid and arrange appropriate repeat testing**
 
-- **A.** Galat: Control failure target presence prove nahi karta.
-- **B.** Galat: Isolation decision invalid test par alone base karna unsafe ho sakta hai.
-- **C.** Galat: Absent target signal invalid run mein reliable negative nahi hai.
-- **D.** Sahi: Required internal control fail hone se inhibition ya process error ka concern hota hai. Valid negative assume nahi karte. Assay procedure ke hisaab se repeat ya recollect and precautions clinical context ke according follow karo.
+- **A.** Incorrect: Failure of the control does not prove that the target is present.
+- **B.** Incorrect: Isolation decisions should account for clinical risk and valid test information, not an invalid negative.
+- **C.** Incorrect: A required control failure prevents definitive interpretation of the absent target signal.
+- **D.** Correct: Treat the result as invalid or uninterpretable under the assay's validated instructions and arrange appropriate repeat testing. Inform the clinical team so precautions are reviewed using the full clinical context.
 
 **Exam clue:** A failed required control can invalidate a negative-looking run.
 
 **Academic references:** [CDC field epidemiology laboratory collaboration](https://www.cdc.gov/field-epi-manual/php/chapters/epi-lab-collaboration.html) · [CDC laboratory RT-PCR interpretation guidance](https://stacks.cdc.gov/view/cdc/100305/cdc_100305_DS1.pdf#page=34).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2754,20 +2754,20 @@ Suggested time: 135 minutes
 - **C.** They may not be directly comparable because assays and targets differ
 - **D.** The higher number always means exactly half the viral load
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. They may not be directly comparable because assays and targets differ**
 
-- **A.** Galat: Average Ct isolation duration ka validated general rule nahi hai.
-- **B.** Galat: Ct number alone infectiousness prove nahi karta.
-- **C.** Sahi: Ct assay method, target, specimen handling aur sample amount se influenced hota hai. Different platforms ke numeric values directly comparable nahi hote.
-- **D.** Galat: One higher Ct value specific half viral load establish nahi karta. Assay variability important hai.
+- **A.** Incorrect: Averaging values from different assays does not determine infectiousness or isolation duration.
+- **B.** Incorrect: A lower Ct may reflect more target material within a given assay, but does not by itself establish greater clinical infectiousness.
+- **C.** Correct: Ct values vary across platforms, specimen types and assay targets. They should not be directly compared or converted into precise viral-load differences without a validated method.
+- **D.** Incorrect: A higher Ct does not universally mean exactly half the viral load.
 
 **Exam clue:** Do not equate Ct values from different assays.
 
 **Academic references:** [CDC laboratory RT-PCR interpretation guidance](https://stacks.cdc.gov/view/cdc/100305/cdc_100305_DS1.pdf#page=34).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2783,20 +2783,20 @@ Suggested time: 135 minutes
 - **C.** Reclassify the organism as methicillin-sensitive from this result
 - **D.** Interpret the result as no bacterial growth in the original sample
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Use the laboratory's final inducible-resistance interpretation**
 
-- **A.** Galat: One drug resistance mechanism all antimicrobial classes ke liye resistance prove nahi karta.
-- **B.** Sahi: Inducible resistance mein clindamycin exposure ke context mein resistance express ho sakti hai. Final lab report aur prescriber interpretation follow karna important hai.
-- **C.** Galat: Clindamycin resistance methicillin phenotype change nahi karti.
-- **D.** Galat: Specific lab screening finding detected organism ke resistance interpretation se related hai, no growth ka proof nahi.
+- **A.** Incorrect: Inducible clindamycin resistance does not establish resistance to all antimicrobial classes.
+- **B.** Correct: Communicate the final laboratory interpretation of inducible resistance. This informs whether clindamycin is an appropriate option under the applicable susceptibility guidance, rather than relying on an earlier apparently susceptible result.
+- **C.** Incorrect: Inducible clindamycin resistance does not establish methicillin susceptibility.
+- **D.** Incorrect: The susceptibility finding concerns the detected organism, not an absence of growth.
 
 **Exam clue:** Respect the final inducible-resistance interpretation.
 
 **Academic references:** [EUCAST current clinical breakpoint tables](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2812,20 +2812,20 @@ Suggested time: 135 minutes
 - **C.** Wild-type classification requires routine use of reserve antimicrobials
 - **D.** Wild-type status guarantees cure independently of clinical site
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Wild-type cutoffs differ from clinical susceptibility breakpoints**
 
-- **A.** Galat: ECOFF directly dose select nahi karta. Clinical guidelines aur susceptibility result needed hain.
-- **B.** Sahi: ECOFF wild-type phenotypic distribution define karta hai. Clinical breakpoint dosing exposure and outcome evidence use karta hai, so wild-type status alone standard-dose cure guarantee nahi hai.
-- **C.** Galat: Wild-type organism being present Reserve therapy mandate nahi karta.
-- **D.** Galat: Infection site, drug exposure aur patient condition therapeutic outcome affect karte hain.
+- **A.** Incorrect: An epidemiological cutoff does not specify a patient dosing regimen.
+- **B.** Correct: Wild-type cutoffs distinguish the microbiological susceptibility distribution from organisms with detectable resistance mechanisms. Clinical breakpoints additionally incorporate treatment exposure and outcome evidence; wild-type classification alone does not guarantee successful therapy.
+- **C.** Incorrect: Wild-type status does not automatically require reserve drugs.
+- **D.** Incorrect: Clinical success also depends on the drug regimen, infection site and patient condition.
 
 **Exam clue:** Distinguish microbiological cutoff from clinical breakpoint.
 
 **Academic references:** [EUCAST definitions of S, I and R](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/definition-of-s-i-and-r/) · [EUCAST clinical breakpoints and ECOFF](https://www.eucast.org/bacteria/development-of-clinical-breakpoints-and-ecoffs/about-clinical-breakpoints/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2841,20 +2841,20 @@ Suggested time: 135 minutes
 - **C.** Coordinate culture and isolate submission through the laboratory
 - **D.** Forward only a screenshot and discard all remaining diagnostic material
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Coordinate culture and isolate submission through the laboratory**
 
-- **A.** Galat: Rapid result outbreak investigation ke additional laboratory requirements remove nahi karta.
-- **B.** Galat: Same panel target different strains detect kar sakta hai. Identical strain proof nahi hai.
-- **C.** Sahi: IDSA guidance culture-independent bacterial positives mein public health isolate request ya reporting rule ho toh clinical/public-health lab culture coordinate karne ko kehta hai. Material handling trained laboratory directs karti hai.
-- **D.** Galat: Screenshot test result communicate kar sakta hai, isolate request fulfill nahi karta.
+- **A.** Incorrect: Rapid molecular detection does not remove the need for public health investigation.
+- **B.** Incorrect: Detection of the same pathogen target does not establish that every patient carries an identical strain.
+- **C.** Correct: A culture-independent panel may detect a pathogen without producing an isolate. Coordinate with the microbiology laboratory and public health team for authorized culture and isolate referral when requested for typing.
+- **D.** Incorrect: A screenshot cannot supply the isolate, and unnecessary disposal can impede the investigation.
 
 **Exam clue:** Coordinate requested isolates when culture-independent tests detect outbreak pathogens.
 
 **Academic references:** [IDSA infectious diarrhea guideline](https://www.idsociety.org/practice-guideline/infectious-diarrhea/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2870,20 +2870,20 @@ Suggested time: 135 minutes
 - **C.** Classify the result as proof of bloodstream infection
 - **D.** Interpret detections with syndrome and specialist assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Interpret detections with syndrome and specialist assessment**
 
-- **A.** Galat: Each detected target ko automatically cause maan kar antibiotic dena unnecessary treatment create kar sakta hai.
-- **B.** Galat: Multiple detections report ko useless nahi banati. Careful interpretation needed hai.
-- **C.** Galat: Stool targets bloodstream infection prove nahi karte. Separate clinical and lab assessment chahiye.
-- **D.** Sahi: NAAT nucleic acid detect karta hai, necessarily viable disease-causing organism nahi. Multiple detections mein symptoms, host risks aur clinical context evaluate karke appropriate care choose karte hain.
+- **A.** Incorrect: Detected nucleic acid does not necessarily identify a viable pathogen causing symptoms, so automatic treatment can be unnecessary or inappropriate.
+- **B.** Incorrect: Multiple detections can be clinically meaningful and should be assessed rather than ignored.
+- **C.** Incorrect: A gastrointestinal specimen result does not prove bloodstream infection.
+- **D.** Correct: Interpret the panel in relation to symptoms, clinical history, specimen type and relevant expert guidance. Determine which detections are clinically important before selecting treatment.
 
 **Exam clue:** Multiple detected targets require clinical interpretation, not automatic treatment.
 
 **Academic references:** [IDSA infectious diarrhea guideline](https://www.idsociety.org/practice-guideline/infectious-diarrhea/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2899,20 +2899,20 @@ Suggested time: 135 minutes
 - **C.** Discard the resistance report because genetic testing always supersedes phenotypic testing
 - **D.** The organism must be MSSA whenever mecA alone is negative
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The negative limited genetic assay does not override the resistant phenotype**
 
-- **A.** Sahi: CDC recommended phenotypic resistance result methicillin/oxacillin resistance reporting support karta hai. mecA-only assay uncommon mechanisms ya phenotypes miss kar sakta hai. Lab final interpretation confirm karke appropriate therapy and IPC plan guide karta hai.
-- **B.** Galat: All beta-lactams susceptible assume karna potentially inappropriate treatment cause kar sakta hai.
-- **C.** Galat: Genotypic aur phenotypic methods complementary evidence provide karte hain. Discordant result expert review maangta hai.
-- **D.** Galat: mecA negative alone all methicillin resistance possibilities exclude nahi karta.
+- **A.** Correct: A limited mecA assay may miss other mechanisms or targets of methicillin resistance. A resistant phenotype established by an applicable validated method should not be overridden solely by a negative limited genetic assay; verify the discordance with microbiology.
+- **B.** Incorrect: Presumed susceptibility to every beta-lactam is not a safe interpretation of this resistant result.
+- **C.** Incorrect: Genetic and phenotypic methods provide different information, and discordance needs expert review.
+- **D.** Incorrect: A negative mecA-only result does not establish MSSA in every situation.
 
 **Exam clue:** Do not let a limited negative gene result override validated resistance evidence.
 
 **Academic references:** [CDC clinical MRSA lab testing](https://www.cdc.gov/mrsa/php/laboratories/index.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2930,20 +2930,20 @@ Suggested time: 135 minutes
 - **C.** Central Pollution Control Board alone
 - **D.** National Medical Commission alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. National Centre for Disease Control**
 
-- **A.** Galat: INC nursing education and standards mein role rakhta hai, named national IPC guideline issuing partnership alag hai.
-- **B.** Sahi: NCDC MoHFW ne WHO India ke collaboration mein national HCF IPC guidelines develop kiye. Other bodies bhi apne regulatory ya training roles rakhte hain.
-- **C.** Galat: CPCB pollution aur biomedical waste-related regulation support karta hai, overall named national IPC guideline author alone nahi hai.
-- **D.** Galat: NMC medical education regulation ka role rakhti hai, named IPC guideline developer alone nahi.
+- **A.** Incorrect: The Indian Nursing Council is not the sole developer of the named national IPC guideline.
+- **B.** Correct: India's National Centre for Disease Control developed the National Guidelines for IPC in Healthcare Facilities with the Ministry of Health and Family Welfare and WHO Country Office India. It provides the national institutional framework used in this question.
+- **C.** Incorrect: CPCB has environmental regulatory roles, not sole authorship of this healthcare IPC document.
+- **D.** Incorrect: The National Medical Commission is not the sole developer of the guideline.
 
 **Exam clue:** India's national IPC guidance is a NCDC/MoHFW collaboration.
 
 **Academic references:** [India NCDC national IPC guidelines](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2959,20 +2959,20 @@ Suggested time: 135 minutes
 - **C.** Building security supervisor
 - **D.** IPC link nurse
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. IPC link nurse**
 
-- **A.** Galat: Billing clerk financial records handle karta hai, clinical infection prevention liaison ka designated role nahi.
-- **B.** Galat: Purchasing supply availability support kar sakti hai, unit-specific practice liaison nahi.
-- **C.** Galat: Security supervisor visitor or facility safety support karta hai, technical clinical IPC link role nahi.
-- **D.** Sahi: IPC link nurse ward aur central infection control team ke beech communication, practice reinforcement aur issues report karne mein help karti hai. Dedicated ICN service still required hai.
+- **A.** Incorrect: A billing clerk does not provide the designated clinical IPC coordination role.
+- **B.** Incorrect: Purchasing agents manage procurement, not the unit's designated IPC liaison.
+- **C.** Incorrect: Security supervision is a different facility role.
+- **D.** Correct: An IPC link nurse connects the unit with the infection control nursing team, helping communicate practice requirements, identify local problems and support improvement. NCDC specifies one link nurse per unit.
 
 **Exam clue:** A link nurse connects the clinical unit with the IPC team.
 
 **Academic references:** [India NCDC national IPC guidelines](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2988,20 +2988,20 @@ Suggested time: 135 minutes
 - **C.** WHO antimicrobial stewardship toolkit
 - **D.** WHO AWaRe antibiotic classification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. WHO/UNICEF WASH FIT**
 
-- **A.** Sahi: WASH FIT facility water, sanitation, hand hygiene, environmental cleaning, waste aur selected building services ka risk-based improvement tool hai.
-- **B.** Galat: Hand hygiene self-assessment hand hygiene programme specifically evaluate karta hai. WASH FIT broader water, sanitation and environment infrastructure include karta hai.
-- **C.** Galat: Stewardship toolkit antimicrobial use improvement par focus karta hai, water and sanitation facility assessment nahi.
-- **D.** Galat: AWaRe antibiotics Access, Watch aur Reserve groups mein classify karta hai, facility WASH improvement tool nahi.
+- **A.** Correct: WHO/UNICEF WASH FIT is a risk-based quality-improvement tool for water, sanitation, hygiene, environmental cleaning and related healthcare facility services. It guides assessment, planning and monitoring of improvements.
+- **B.** Incorrect: The hand hygiene framework focuses specifically on hand hygiene implementation rather than the full WASH service scope.
+- **C.** Incorrect: Antimicrobial stewardship focuses on safe, appropriate antimicrobial use.
+- **D.** Incorrect: AWaRe classifies antibiotics to support stewardship and is not a WASH facility improvement tool.
 
 **Exam clue:** WASH FIT is a facility quality improvement framework.
 
 **Academic references:** [WHO/UNICEF WASH FIT 2022](https://www.who.int/publications/i/item/9789240043237).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3017,20 +3017,20 @@ Suggested time: 135 minutes
 - **C.** At least 1 metre
 - **D.** At least 10 centimetres
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. At least 1 metre**
 
-- **A.** Galat: 50 cm minimum named spacing se kam hai.
-- **B.** Galat: 25 cm bhi one metre requirement meet nahi karta.
-- **C.** Sahi: WHO secondary aur tertiary care minimum requirements mein bed edges ke beech at least one metre spacing specify karta hai. Actual specialized areas may require more space according to local standard.
-- **D.** Galat: 10 cm named minimum se kaafi kam hai.
+- **A.** Incorrect: Fifty centimeters is below the specified minimum distance under the named guidance.
+- **B.** Incorrect: Twenty-five centimeters does not meet the minimum spacing requirement.
+- **C.** Correct: WHO minimum IPC requirements for secondary and tertiary facilities specify at least one metre between patient bed edges. Adequate spacing supports infection prevention and safe care, together with other occupancy and workflow measures.
+- **D.** Incorrect: Ten centimeters is far below the specified minimum.
 
 **Exam clue:** Use the named minimum of one metre, with setting-specific requirements when stricter.
 
 **Academic references:** [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf) · [WHO IPC core components](https://iris.who.int/bitstream/handle/10665/251730/9789241549929-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3046,20 +3046,20 @@ Suggested time: 135 minutes
 - **C.** Core component 8
 - **D.** Core component 6 only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Core component 8**
 
-- **A.** Galat: CC2 IPC guidelines se related hai, full built environment requirement nahi.
-- **B.** Galat: CC4 HAI surveillance ka component hai.
-- **C.** Sahi: Core component 8 suitable built environment, equipment and materials ensure karne se related hai. Infrastructure availability safe practice support karti hai.
-- **D.** Galat: CC6 monitoring, audit and feedback se related hai.
+- **A.** Incorrect: Core component 2 addresses IPC guidelines rather than the built environment and supplies.
+- **B.** Incorrect: Core component 4 concerns healthcare-associated infection surveillance.
+- **C.** Correct: WHO core component 8 covers the built environment, materials and equipment for IPC. It includes the physical conditions and resources necessary for healthcare workers to implement safe practices.
+- **D.** Incorrect: Core component 6 focuses on monitoring, audit and feedback.
 
 **Exam clue:** Core component 8 addresses the physical environment and supplies.
 
 **Academic references:** [WHO IPC core components](https://iris.who.int/bitstream/handle/10665/251730/9789241549929-eng.pdf) · [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3075,20 +3075,20 @@ Suggested time: 135 minutes
 - **C.** A clean bedside whiteboard
 - **D.** A clean electronic call bell
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. A soil-containing potted plant**
 
-- **A.** Sahi: Potted plants soil aur spores carry kar sakte hain. Protective environment vulnerable recipient ke exposure reduce karne ke liye flowers aur plants allow nahi karta.
-- **B.** Galat: Appropriate drinking cup patient care hygiene policy ke according useful hai.
-- **C.** Galat: Clean whiteboard patient communication support kar sakta hai. Soil or flower reservoir nahi hai.
-- **D.** Galat: Clean functional call bell patient assistance aur safety support karta hai.
+- **A.** Correct: Soil can contain fungal spores that pose a special risk to severely immunocompromised transplant recipients. CDC protective-environment recommendations exclude soil-containing plants from the patient environment.
+- **B.** Incorrect: An approved covered drinking cup is not prohibited solely by protective-environment placement.
+- **C.** Incorrect: A clean bedside whiteboard is not the soil-associated fungal hazard described.
+- **D.** Incorrect: A clean call bell supports patient communication and is not the specified concern.
 
 **Exam clue:** Exclude flowers and potted plants from protective environments.
 
 **Academic references:** [CDC protective environment components](https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-table-5.html) · [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3104,20 +3104,20 @@ Suggested time: 135 minutes
 - **C.** Pulse-oximetry light therapy
 - **D.** Ultraviolet germicidal irradiation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Ultraviolet germicidal irradiation**
 
-- **A.** Galat: Visible phototherapy neonatal bilirubin treatment ke liye use hoti hai, environmental air control nahi.
-- **B.** Galat: Infrared scanning temperature detection ke liye hai, germicidal irradiation nahi.
-- **C.** Galat: Pulse oximetry oxygen saturation measure karta hai, room air disinfection nahi.
-- **D.** Sahi: UVGI selected engineering design mein airborne microbes inactivate karne ke liye use ho sakti hai. Qualified risk assessment aur safe installation essential hai, ventilation ka replacement nahi.
+- **A.** Incorrect: Neonatal phototherapy uses visible light to treat jaundice, not upper-room air disinfection.
+- **B.** Incorrect: Infrared scanning estimates temperature and does not provide germicidal air treatment.
+- **C.** Incorrect: Pulse oximetry measures oxygen saturation and is not air-disinfection technology.
+- **D.** Correct: Ultraviolet germicidal irradiation uses appropriate ultraviolet energy to inactivate microorganisms in air within a designed and maintained system. Upper-room systems may supplement ventilation and filtration, not replace them.
 
 **Exam clue:** UVGI can supplement engineering controls.
 
 **Academic references:** [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3133,20 +3133,20 @@ Suggested time: 135 minutes
 - **C.** Only visiting consultants, not permanent cleaners
 - **D.** Only the IPC team responsible for audits
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Environmental cleaning staff**
 
-- **A.** Galat: IPC frontline clinical aur environmental staff dono ke liye hai, licensed nurses only nahi.
-- **B.** Sahi: Cleaning staff environmental transmission control mein direct role rakhte hain. IPC training at hire safe practice ensure karne mein help karti hai.
-- **C.** Galat: Permanent cleaning staff bhi environment safety directly influence karte hain. Unko training chahiye.
-- **D.** Galat: IPC team specific training receive karti hai, but all relevant staff ko role-appropriate induction chahiye.
+- **A.** Incorrect: Nurses require training, but excluding support staff leaves important IPC tasks unaddressed.
+- **B.** Correct: Environmental cleaning staff need role-appropriate IPC training at induction and ongoing education because their work directly affects contamination prevention. Include practical competency and safe product use.
+- **C.** Incorrect: Consultants need appropriate training too, but cleaning staff should not be omitted.
+- **D.** Incorrect: Training must reach workers who implement IPC, not only the audit team.
 
 **Exam clue:** Cleaners need setting-appropriate IPC training as well as clinical staff.
 
 **Academic references:** [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3162,20 +3162,20 @@ Suggested time: 135 minutes
 - **C.** Five
 - **D.** One
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Two**
 
-- **A.** Sahi: 500 beds ko 250 per ICN se divide karo, toh two full-time ICNs minimum aate hain. Acuity, workload aur local needs higher staffing justify kar sakte hain.
-- **B.** Galat: Three higher staffing ho sakti hai, lekin named minimum calculation two hai.
-- **C.** Galat: Five 1 per 100 beds ratio ko represent karta hai, jo stronger resourcing ho sakta hai but asked minimum nahi.
-- **D.** Galat: One ICN 250 beds ke named minimum ratio ke hisaab se 500 beds cover nahi karti.
+- **A.** Correct: Apply the NCDC minimum ratio: 500 beds divided by 250 beds per full-time infection control nurse equals two dedicated ICNs. Additional staffing may be justified by complexity and workload.
+- **B.** Incorrect: Three exceeds the calculated minimum for the specified ratio.
+- **C.** Incorrect: Five does not follow the stated one-per-250-bed calculation.
+- **D.** Incorrect: One nurse would cover only 250 beds under the specified minimum ratio.
 
 **Exam clue:** 500 ÷ 250 = 2 minimum full-time ICNs.
 
 **Academic references:** [India NCDC national IPC guidelines](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf) · [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3191,20 +3191,20 @@ Suggested time: 135 minutes
 - **C.** Escalate occupancy and workload using the patient-flow plan
 - **D.** Treat capacity as unlimited whenever extra beds can fit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Escalate occupancy and workload using the patient-flow plan**
 
-- **A.** Galat: Hand hygiene important hai but structural overcrowding risk ko fully offset nahi karti.
-- **B.** Galat: Shared space workload aur cross transmission opportunities badha sakti hai, staffing reduce karna concern worsen karega.
-- **C.** Sahi: WHO workload, staffing aur bed occupancy ko structural infection risk ke roop mein address karta hai. Designed capacity exceed hone par leadership patient-flow and staffing response arrange kare.
-- **D.** Galat: Physical bed fit hona safe spacing, infrastructure ya staffing capacity prove nahi karta.
+- **A.** Incorrect: Good hand hygiene does not eliminate risks from overcrowding and workload pressure.
+- **B.** Incorrect: Reducing staff in an overcrowded ward can worsen unsafe workload.
+- **C.** Correct: WHO core component 7 addresses workload, staffing and bed occupancy. Escalate the capacity issue and coordinate the patient-flow plan rather than treating excess occupancy as an acceptable permanent arrangement.
+- **D.** Incorrect: Physical space for an extra bed does not establish safe occupancy or staffing.
 
 **Exam clue:** IPC includes safe occupancy and workload, not only individual practices.
 
 **Academic references:** [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf) · [WHO IPC core components](https://iris.who.int/bitstream/handle/10665/251730/9789241549929-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3220,20 +3220,20 @@ Suggested time: 135 minutes
 - **C.** Add unapproved household disinfectant to the water system
 - **D.** Assume every device can use untreated substitute water
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Consult manufacturer, engineering and IPC before operating**
 
-- **A.** Galat: Electrical power water quality establish nahi karti.
-- **B.** Sahi: Water advisory reprocessing safety affect kar sakti hai. CDC AER manufacturer-specific instructions seek karne ko kehta hai. IPC aur engineering approved alternative or suspension decide karte hain.
-- **C.** Galat: Unapproved chemical changes equipment and patient safety compromise kar sakte hain.
-- **D.** Galat: Device water requirements vary karte hain. Untreated substitute automatically safe nahi.
+- **A.** Incorrect: A functioning machine can still depend on water of suitable quality; power does not establish safe reprocessing.
+- **B.** Correct: Coordinate with the manufacturer, facility engineering and IPC to determine whether reprocessing may continue safely during the advisory, based on water requirements and approved alternatives. Do not use unverified water or release potentially compromised devices.
+- **C.** Incorrect: Adding household disinfectant to the system is not an approved correction.
+- **D.** Incorrect: Substitute water also needs to meet applicable equipment and reprocessing requirements.
 
 **Exam clue:** Device-specific instructions matter during water advisories.
 
 **Academic references:** [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html) · [CDC water emergency repair and recovery](https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3249,20 +3249,20 @@ Suggested time: 135 minutes
 - **C.** Return supplies once their external packaging looks dry
 - **D.** Restrict affected supplies for review and safe disposition
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Restrict affected supplies for review and safe disposition**
 
-- **A.** Galat: Cleanup ke dauran uncontrolled distribution patients ko expose kar sakti hai.
-- **B.** Galat: Cost saving patient safety se higher priority nahi. Unsafe materials use nahi karte.
-- **C.** Galat: Dry appearance sterility guarantee nahi karti. Hidden contamination possible hai.
-- **D.** Sahi: Flood exposure packaging aur equipment contamination create kar sakta hai. Affected supplies quarantine aur authorized review ke baad appropriate reprocess ya replace karte hain.
+- **A.** Incorrect: Distribution before assessment may introduce contaminated equipment into care.
+- **B.** Incorrect: Using potentially compromised stock first exposes patients to avoidable harm.
+- **C.** Incorrect: A dry-looking exterior does not establish barrier integrity or safe processing.
+- **D.** Correct: Restrict and identify affected supplies and devices pending qualified review. Follow approved disposition, reprocessing or disposal procedures according to actual water exposure, packaging integrity and manufacturer instructions.
 
 **Exam clue:** Assess affected items before returning them to care.
 
 **Academic references:** [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html) · [CDC water emergency repair and recovery](https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3278,20 +3278,20 @@ Suggested time: 135 minutes
 - **C.** Open all windows regardless of outdoor particle conditions
 - **D.** Activate backup ventilation and urgently review safe placement
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Activate backup ventilation and urgently review safe placement**
 
-- **A.** Galat: Maintenance delay vulnerable patients ko exposure risk mein rakh sakta hai.
-- **B.** Galat: Plants spores and contamination reservoir ho sakte hain, air control measure nahi.
-- **C.** Galat: Windows open karna uncontrolled outdoor particles allow kar sakta hai. Pressure balance also change ho sakta hai.
-- **D.** Sahi: Protective environment airborne fungal exposure reduce karta hai. Failure par approved backup, engineering restoration aur safe patient placement urgently coordinate karte hain.
+- **A.** Incorrect: Delaying response leaves severely immunocompromised patients exposed to possible airborne hazards.
+- **B.** Incorrect: Potted plants introduce soil-associated microorganisms and do not restore engineering controls.
+- **C.** Incorrect: Opening windows may introduce outdoor particles and disrupt protective airflow.
+- **D.** Correct: Activate appropriate backup systems and urgently coordinate with engineering and IPC to assess whether patients can remain safely or need alternative placement. Protective-environment ventilation is an essential risk control.
 
 **Exam clue:** Ventilation failure requires an immediate backup and escalation.
 
 **Academic references:** [CDC protective environment components](https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-table-5.html) · [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3307,20 +3307,20 @@ Suggested time: 135 minutes
 - **C.** Exempt cleaners from training because they do not prescribe treatment
 - **D.** Give printed instructions without assessing practical implementation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Provide role-appropriate IPC induction at hire and ongoing training**
 
-- **A.** Galat: Annual calendar ka wait new staff exposure period leave karta hai.
-- **B.** Sahi: WHO clinical frontline staff aur cleaners ko hire par appropriate training aur tertiary setting mein regular updates recommend karta hai. Skills and application evaluate karna bhi useful hai.
-- **C.** Galat: Cleaner environmental IPC ka essential role play karta hai. Prescribing role required nahi.
-- **D.** Galat: Written materials useful hain but appropriate teaching and practice support also needed hai.
+- **A.** Incorrect: Waiting months for training leaves staff without necessary preparation when they start work.
+- **B.** Correct: Provide induction IPC training suitable for the cleaning role before independent work, with ongoing training and practical assessment. WHO minimum requirements apply to support staff whose activities influence infection prevention.
+- **C.** Incorrect: Cleaning staff directly affect patient safety even though they do not prescribe medication.
+- **D.** Incorrect: Written material alone cannot establish that practical procedures are performed correctly.
 
 **Exam clue:** IPC training begins at induction, not months later.
 
 **Academic references:** [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3336,20 +3336,20 @@ Suggested time: 135 minutes
 - **C.** Allocate protected IPC staffing time and necessary supplies
 - **D.** Increase reminders without making supplies available
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Allocate protected IPC staffing time and necessary supplies**
 
-- **A.** Galat: Individual purchase reliable equitable facility system ka substitute nahi hai.
-- **B.** Galat: IPC planning remove karna programme capacity worsen karega.
-- **C.** Sahi: Dedicated resources, infrastructure aur trained IPC staff ke protected time se practices deliverable hoti hain. Leadership supply and time barriers ko address karti hai.
-- **D.** Galat: Reminder alone unavailable supplies provide nahi karta.
+- **A.** Incorrect: Workers should not be individually responsible for financing essential institutional infection-control supplies.
+- **B.** Incorrect: IPC requires management accountability and integration into facility planning.
+- **C.** Correct: Protect dedicated IPC staff time and provide adequate hand hygiene products and other resources. System-level gaps cannot be corrected through staff reminders alone; adequate infrastructure and staffing support sustained adherence.
+- **D.** Incorrect: Reminders do not solve unavailable supplies.
 
 **Exam clue:** Effective IPC requires allocated resources, not reminders alone.
 
 **Academic references:** [India NCDC national IPC guidelines](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf) · [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3365,20 +3365,20 @@ Suggested time: 135 minutes
 - **C.** Compare only the clinic's annual income with neighbouring facilities
 - **D.** Treat the initial checklist as a completed certification without changes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Prioritize risks, assign corrective actions and monitor progress**
 
-- **A.** Sahi: WASH FIT risk-based QI tool hai. Team findings prioritize karke improvement plan, responsibilities aur follow-up monitoring establish karti hai.
-- **B.** Galat: One issue resolve hona remaining hazards eliminate nahi karta. Continuous review chahiye.
-- **C.** Galat: Income alone water and sanitation risk identify ya address nahi karta.
-- **D.** Galat: Checklist alone infrastructure or practice improve nahi karti. Action aur verification important hai.
+- **A.** Correct: WASH FIT uses assessment findings to identify and prioritize risks, assign improvement actions, establish responsibilities and monitor progress. It is a recurring quality-improvement process, not a one-time checklist.
+- **B.** Incorrect: Addressing one issue does not remove the remaining risks.
+- **C.** Incorrect: Income comparisons do not implement the identified WASH improvements.
+- **D.** Incorrect: Completing the initial checklist does not demonstrate safe services or certify the facility.
 
 **Exam clue:** WASH FIT links assessment to an improvement plan and follow-up.
 
 **Academic references:** [WHO/UNICEF WASH FIT 2022](https://www.who.int/publications/i/item/9789240043237).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3394,20 +3394,20 @@ Suggested time: 135 minutes
 - **C.** Restore capacity and spacing, review workload and patient flow
 - **D.** Keep the additional beds and record only the number of handrub dispensers
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Restore capacity and spacing, review workload and patient flow**
 
-- **A.** Galat: Handrub cross contamination reduce kar sakta hai, crowding and staffing risk eliminate nahi karta.
-- **B.** Galat: Training individual action support kar sakti hai, but capacity deficit structural problem hai.
-- **C.** Sahi: WHO spacing, designed capacity aur workload-based staffing ko independent core IPC requirements maanta hai. Leadership ko patient flow, staffing and beds jointly review karna chahiye. Available handrub important hai but all structural risks compensate nahi karta.
-- **D.** Galat: Dispenser count supplies ka indicator hai, safe occupancy and staffing review replace nahi karta.
+- **A.** Incorrect: Handrub availability supports IPC but does not offset unsafe bed spacing.
+- **B.** Incorrect: One worker's training cannot correct structural overcrowding or inadequate staffing.
+- **C.** Correct: Restore safe bed capacity and at least the specified spacing while assessing staffing, workload and patient-flow arrangements. Address these structural conditions alongside hand hygiene and other core IPC measures.
+- **D.** Incorrect: Dispenser counts do not measure or resolve occupancy-related infection risks.
 
 **Exam clue:** Multiple foundational IPC controls need to work together.
 
 **Academic references:** [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf) · [WHO IPC core components](https://iris.who.int/bitstream/handle/10665/251730/9789241549929-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3423,20 +3423,20 @@ Suggested time: 135 minutes
 - **C.** Use room spray instead of structural drying or removal
 - **D.** Paint over the wet surface and reopen without environmental review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Remove undryable porous material and verify the structure is dry**
 
-- **A.** Galat: Visible staining absent hone se inside moisture ya fungal risk exclude nahi hota.
-- **B.** Sahi: Wet absorbent material persistent dampness mein microbial growth support kar sakta hai. CDC clean/dry within 72 hours possible na ho toh removal aur underlying structure dry verify karne ke baad replacement recommend karta hai.
-- **C.** Galat: Scented spray odour cover kar sakta hai, water damage repair nahi karta.
-- **D.** Galat: Paint moisture ko trap kar sakta hai aur damage hide kar sakta hai. Risk resolve nahi hota.
+- **A.** Incorrect: Absorbent material can retain moisture and support microbial growth even without visible staining.
+- **B.** Correct: Porous wallboard that remains damp and cannot be thoroughly dried or cleaned should be removed through approved remediation. Assess and verify that surrounding structural materials are dry before reopening the space for safe care.
+- **C.** Incorrect: Air fresheners or room sprays do not remove trapped moisture or damaged material.
+- **D.** Incorrect: Painting over wet material conceals rather than corrects the underlying problem.
 
 **Exam clue:** Persistent damp porous material requires proper remediation.
 
 **Academic references:** [CDC environmental infection control recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3452,20 +3452,20 @@ Suggested time: 135 minutes
 - **C.** Discard only the newest ice while continuing production from the affected line
 - **D.** Continue using existing ice because freezing reliably destroys all pathogens
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Discard suspect ice, stop affected production and arrange safe ice**
 
-- **A.** Sahi: CDC healthcare boil-water advisory mein pre-advisory ice discard aur affected connected ice making discontinue karne ko kehta hai. Safe approved ice supply arrange karte hain, system recovery facility plan follow karta hai.
-- **B.** Galat: Melting contamination remove nahi karta. Suspect ice ka water drinking ke liye safe nahi hai.
-- **C.** Galat: Affected water line se continuing production new contaminated ice generate kar sakti hai.
-- **D.** Galat: Freezing all pathogens kill nahi karti. Existing potentially contaminated ice safe assume nahi karte.
+- **A.** Correct: Ice from potentially contaminated water may contain surviving microorganisms. Discard suspect ice, stop new production using the affected water and arrange an approved safe source until the water supply and equipment meet the required conditions.
+- **B.** Incorrect: Melting contaminated ice does not make it safe to drink.
+- **C.** Incorrect: Discarding one batch while continuing production from unsafe water does not correct the exposure.
+- **D.** Incorrect: Freezing does not reliably eliminate all waterborne pathogens.
 
 **Exam clue:** Stop affected ice production and discard suspect stock during the advisory.
 
 **Academic references:** [CDC drinking water advisory communication toolbox, healthcare facilities](https://www.cdc.gov/water-emergency/media/pdfs/2024/08/DWACT-2016.pdf#page=141) · [CDC water emergency repair and recovery](https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3481,20 +3481,20 @@ Suggested time: 135 minutes
 - **C.** Remove the required device-care steps to make completion easier
 - **D.** Adjust workload and compare adherence during matched shifts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Adjust workload and compare adherence during matched shifts**
 
-- **A.** Galat: Reminder alone time constraint solve nahi karta. Structural cause persists ho sakta hai.
-- **B.** Galat: Unrelated clinic comparison case mix aur workload conditions differ hone se misleading ho sakti hai.
-- **C.** Galat: Essential device-care steps remove karna adherence number improve kar sakta hai but infection risk badha sakta hai.
-- **D.** Sahi: Workload aur competing tasks named IPC structural factors hain. Staffing allocation and workflow improve karke comparable shifts mein process and safety outcomes measure karna mechanism test karta hai.
+- **A.** Incorrect: Reminders alone do not address the observed competing workload demands.
+- **B.** Incorrect: An unrelated outpatient clinic may have different tasks and staffing, making it a poor comparison.
+- **C.** Incorrect: Removing required safety steps would reduce protection and not test the structural cause.
+- **D.** Correct: Adjust staffing or workload to make safe care feasible, then compare adherence during similar high-occupancy shifts before and after the change. This helps test whether workload was contributing to missed device-care steps.
 
 **Exam clue:** Use workload-sensitive system change with comparable monitoring.
 
 **Academic references:** [WHO IPC minimum requirements](https://iris.who.int/bitstream/handle/10665/330080/9789241516945-eng.pdf) · [WHO IPC core components](https://iris.who.int/bitstream/handle/10665/251730/9789241549929-eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question are pending. See the evidence register for search coverage.
 
 </details>
 
