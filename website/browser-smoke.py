@@ -314,10 +314,16 @@ def verify_video_folders(page):
             home.goto(page.url.split("?")[0])
             expect(home.locator("#video-resume-panel")).to_be_visible()
             expect(home.locator("#video-resume-panel > summary .youtube-play-icon")).to_be_visible()
+            expect(home.locator("#video-resume-panel")).not_to_have_attribute("open","")
+            expect(home.locator("#home-video-resume")).to_be_hidden()
+            home.locator("#video-resume-panel > summary").click()
+            expect(home.locator("#home-video-resume .video-watch-link")).to_be_visible()
             expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
             expect(home.locator("#home-video-resume .video-watch-link")).to_have_attribute("href","https://www.youtube.com/watch?v="+vid)
             assert home.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
             home.reload()
+            expect(home.locator("#video-resume-panel")).not_to_have_attribute("open","")
+            home.locator("#video-resume-panel > summary").click()
             expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
             home.locator("#home-video-resume .video-done-toggle").click()
             expect(home.locator("#home-video-resume .video-watch-link")).to_have_count(0)
@@ -838,9 +844,9 @@ try:
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
-        for panel_id in ("#performance-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         count = int(page.locator("#chapter-total").text_content())
@@ -856,6 +862,8 @@ try:
         assert page.locator(".study-day-date").first.evaluate("e=>e.textContent===new Date(localDay()+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'})")
         expect(page.locator(".topbar .github-link")).to_have_count(0)
         assert page.evaluate("()=>DOMPurify.version==='3.4.17'")
+        # Presentation-only source link policy: retain evidence labels, official PDFs and videos.
+        assert page.evaluate("""()=>{const holder=document.createElement('div'),raw='[**Provider report**](https://www.nprep.in/example) · [Provider file](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/example.pdf) · [Official PDF](https://www.aiims.edu/example.pdf) · [Video](https://www.youtube.com/watch?v=example) · [Lookalike host](https://nprep.in.example.org/sample)',before=raw;renderQuiz(holder,raw,'Chapters/Respiratory-System/MCQs/Example.md');const links=[...holder.querySelectorAll('a[href]')].map(a=>[a.textContent,a.href]);return raw===before&&holder.querySelector('span strong')?.textContent==='Provider report'&&holder.textContent.includes('Provider file')&&!links.some(([label])=>label.startsWith('Provider'))&&links.some(([label,href])=>label==='Official PDF'&&href==='https://www.aiims.edu/example.pdf')&&links.some(([label,href])=>label==='Video'&&href.startsWith('https://www.youtube.com/'))&&links.some(([label,href])=>label==='Lookalike host'&&href==='https://nprep.in.example.org/sample')}""")
         assert page.evaluate("""()=>{const holder=document.createElement('div');holder.innerHTML=DOMPurify.sanitize('<details><summary>Answer</summary><p>Safe text</p></details><script>unsafe</script><img src=x onerror=unsafe>',{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});return !!holder.querySelector('details summary')&&!holder.querySelector('script,[onerror]')}""")
         assert page.locator(".topbar").evaluate("e=>getComputedStyle(e).position")== "sticky"
         # React shell deliberately changes desktop navigation to a collapsible rail.
@@ -871,6 +879,11 @@ try:
         expect(page.locator("body")).not_to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
         page.locator(".studio-find").click()
         expect(page.locator(".studio-search-dialog")).to_be_visible()
+        assert page.locator(".studio-search-dialog").bounding_box()["width"]<=391
+        expect(page.locator(".studio-search-box > svg")).to_have_count(0)
+        expect(page.locator(".studio-search-box input")).to_be_focused()
+        assert page.locator(".studio-search-box button").bounding_box()["height"]>=44
+        assert page.locator(".topbar .brand .brand-accent").evaluate("e=>parseFloat(getComputedStyle(e).marginInlineStart)>0 && e.textContent==='Pe'")
         page.locator(".studio-search-box input").fill("respiratory")
         expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FREADME.md']")).to_be_visible()
         expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FMCQs%2F']")).to_be_visible()
@@ -891,6 +904,8 @@ try:
         total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
         expect(page.locator("#home-question-inventory")).to_have_count(0)
         expect(page.locator("#library-overview")).to_be_hidden()
+        expect(page.locator("#performance-panel")).not_to_have_attribute("open","")
+        page.locator("#performance-panel > summary").click()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
         verify_ambient_cards(page,".performance-period",3)
@@ -967,9 +982,9 @@ try:
         page.locator("#home-link").click()
         expect(page.locator("#home")).to_be_visible()
         expect(page.locator("#library")).to_be_hidden()
-        for panel_id in ("#performance-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         page.locator("#library-link").click()
@@ -1122,9 +1137,13 @@ try:
         ready(page)
         expect(page.locator(".pyq-card").first).to_be_visible()
         expect(page.locator(".pyq-card").first.locator(".pyq-options li")).to_have_count(4)
-        expect(page.locator(".pyq-card").first.locator(".pyq-exam-source a")).to_be_visible()
+        official_exam_source=page.locator(".pyq-card").first.locator(".pyq-exam-source a")
+        expect(official_exam_source).to_be_visible()
+        expect(official_exam_source).to_have_attribute("href","https://gmch.chdadmnrectt.in/pdf/qns-ans-booklet-2025.pdf")
+        expect(page.locator(".pyq-card a[href*='testbook.com']")).to_have_count(0)
         expect(page.locator(".pyq-card").first.locator(".pyq-explanation")).not_to_have_attribute("open","")
         page.locator(".pyq-card").first.locator(".pyq-explanation summary").click()
+        expect(page.locator(".pyq-card").first.locator(".pyq-explanation")).to_contain_text("Retrieved source")
         expect(page.locator(".pyq-card").first.locator(".pyq-source-links a.video-link").first).to_be_visible()
         no_overflow(page)
         print("Metrics totals, topic filter, PYQ cards, original explanation and source video links passed.",flush=True)
@@ -1558,7 +1577,8 @@ try:
         assert "questionKey=" in history.locator(".timing-history-row a").first.get_attribute("href")
         history.locator(".timing-history > summary").click()
         history.locator(":scope > summary").click()
-        page.locator("#recent-panel > summary").click()
+        if page.locator("#recent-panel").get_attribute("open") is None:
+            page.locator("#recent-panel > summary").click()
         expect(page.locator("#recent .recent-card").first).to_be_visible()
         expect(page.locator("#recent .recent-continue").first).to_have_text("Resume study →")
         expect(page.locator("#home .recent-labels, #home .recent-entry .study-tag, #home .recent-entry .tracked-resource-status")).to_have_count(0)
@@ -1713,14 +1733,16 @@ try:
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
             expect(mobile.locator("#chapters .chapter")).to_have_count(0)
-            for panel_id in ("#performance-panel","#daily-panel"):
+            for panel_id in ("#recent-panel","#daily-panel"):
                 expect(mobile.locator(panel_id)).to_have_attribute("open","")
-            for panel_id in ("#recent-panel","#saved-panel"):
+            for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
                 expect(mobile.locator(panel_id)).not_to_have_attribute("open","")
                 expect(mobile.locator(panel_id+" > .study-panel-body")).to_be_hidden()
             no_overflow(mobile)
             if width<=600:
                 expect(mobile.locator("#library-overview")).to_be_hidden()
+                expect(mobile.locator("#performance-panel")).not_to_have_attribute("open","")
+                mobile.locator("#performance-panel > summary").tap()
                 expect(mobile.locator("#performance-panel")).to_have_attribute("open","")
                 expect(mobile.locator(".performance-period")).to_have_count(3)
                 verify_ambient_cards(mobile,".performance-period",3)
@@ -1769,6 +1791,15 @@ try:
                     box=mobile.locator(selector).bounding_box()
                     assert bar["y"] <= box["y"] and box["y"]+box["height"] <= bar["y"]+bar["height"]+1
 
+                if width in (320,390):
+                    mobile.locator(".studio-find").tap()
+                    expect(mobile.locator(".studio-search-dialog")).to_be_visible()
+                    assert mobile.locator(".studio-search-dialog").bounding_box()["width"]<=width-19
+                    assert mobile.locator(".studio-search-results a").first.bounding_box()["height"]>=44
+                    assert mobile.locator(".studio-search-box button").bounding_box()["height"]>=44
+                    mobile.keyboard.press("Escape")
+                    expect(mobile.locator(".studio-search-dialog")).to_be_hidden()
+                    expect(mobile.locator(".studio-find")).to_be_focused()
                 mobile.locator("#nav-more>summary").tap()
                 mobile.keyboard.press("Escape")
                 expect(mobile.locator("#saved-link")).not_to_be_visible()
