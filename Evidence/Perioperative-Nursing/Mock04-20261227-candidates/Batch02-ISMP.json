@@ -1,0 +1,386 @@
+{
+  "status": "provisional original candidates, not scoring or released; source-specific review and global semantic screening outstanding",
+  "source": "ISMP Guidelines for Safe Medication Use in Perioperative and Procedural Settings, 2022, key elements IV–X. Official public professional source; context explicit, no verbatim past-paper claim",
+  "questions": [
+    {
+      "id": "PERI-M04-20261227-021",
+      "d": "E",
+      "topic": "ISMP machine-readable label sterile-field exception",
+      "stem": "The operating room implements ISMP's 2022 recommendation for machine-readable syringe and infusion labels. Which area is specifically excepted from that labeling requirement?",
+      "opts": [
+        "Medications used on the sterile field",
+        "All postoperative infusion pumps",
+        "Every preoperative syringe",
+        "All medications prepared by a practitioner"
+      ],
+      "rationales": [
+        "ISMP excludes sterile-field labels from this machine-readable-code requirement and prefers sterile preprinted labels whenever possible. The medication itself must still be identified.",
+        "Postoperative infusions remain within the recommendation for readable, machine-coded labels.",
+        "A preoperative syringe still requires identification and is not a blanket exception.",
+        "Practitioner-prepared syringe labels are specifically included except where another stated exception applies."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-022",
+      "d": "M",
+      "topic": "ISMP immediate hand-only syringe labeling exception",
+      "stem": "A practitioner draws up a dose for immediate administration under an approved local policy. The entire dose is administered without the syringe ever leaving the preparer's hand. What is the narrow ISMP labeling exception?",
+      "opts": [
+        "The label may be omitted only under the stated policy and uninterrupted immediate administration conditions",
+        "The syringe may be placed on a trolley unlabeled for other staff to use",
+        "An unlabeled remainder can be left for the next case",
+        "Any syringe prepared in the operating room is automatically exempt"
+      ],
+      "rationales": [
+        "The exception is restricted to immediate administration while the syringe stays with its preparer, with any remainder immediately discarded before it leaves that person's hand. Local policy must permit it.",
+        "Once a syringe is placed on a trolley, another person could select it. It no longer meets the exception.",
+        "Saving an unidentified remainder creates an identification and infection risk.",
+        "Operating room use alone never removes the normal requirement to label a syringe."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-023",
+      "d": "E",
+      "topic": "ISMP empty medication container not prelabel",
+      "stem": "Before a surgical case, a team member proposes labeling an empty sterile bowl as a particular medicine so it will be ready to fill later. According to ISMP, what is the safer approach?",
+      "opts": [
+        "Fill the container with the verified medicine and label it immediately afterward",
+        "Apply labels to several empty bowls hours before the operation",
+        "Use a label from the previous procedure",
+        "Leave all medicine containers unlabeled if covered with a drape"
+      ],
+      "rationales": [
+        "Labeling immediately after filling links the label to the actual contents. Prelabeling an empty container creates a risk that a different drug will later be placed in it.",
+        "Prelabeling several empty containers increases the opportunity for wrong-drug substitution.",
+        "A previous procedure's label may not match the current medication, concentration or patient needs.",
+        "A drape does not identify a medication and cannot prevent mix-ups when it is used."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-024",
+      "d": "M",
+      "topic": "ISMP one patient surgical case medication selection preparation",
+      "stem": "Two patients are scheduled consecutively for different procedures. Which medication preparation arrangement matches ISMP's perioperative guidance?",
+      "opts": [
+        "Select, separate and secure medicines for one case immediately before that procedure",
+        "Draw up both patients' medicines together in one shared tray",
+        "Store the following patient's prepared syringes beside the current patient's",
+        "Prepare all medicines for the operating list at the start of the shift"
+      ],
+      "rationales": [
+        "Working with one case at a time reduces cross-patient mix-ups. The correct medicines and solutions are selected and kept separate for the patient about to receive care.",
+        "A shared tray makes it easier to administer a medicine intended for the other patient.",
+        "Even labeled syringes can be swapped when they are stored close together for separate patients.",
+        "Preparing a whole list at once increases the opportunity for errors and may exceed safe preparation or storage conditions."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-025",
+      "d": "E",
+      "topic": "ISMP metered benzocaine spray risk reduction",
+      "stem": "A topical benzocaine oral spray is ordered before an appropriate procedure. Which formulation does ISMP recommend to limit drug exposure and reduce methemoglobinemia risk?",
+      "opts": [
+        "A metered-dose spray",
+        "A continuous unmetered stream",
+        "A larger opening to deliver more medicine",
+        "A bulk unmeasured container applied by eye"
+      ],
+      "rationales": [
+        "A metered spray limits the amount delivered with each use. Excess benzocaine can oxidize hemoglobin and reduce its oxygen-carrying function, causing methemoglobinemia.",
+        "A continuous unmetered spray makes the administered amount harder to control.",
+        "A larger opening could deliver more drug, which works against dose control.",
+        "Estimating a dose by sight may lead to a serious dosing error."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-026",
+      "d": "D",
+      "topic": "ISMP topical thrombin timing versus parenteral products",
+      "stem": "A topical thrombin preparation is needed in the same operation as injectable medicines. Which workflow best reduces the risk of accidental intravascular thrombin administration?",
+      "opts": [
+        "Delay placing labeled topical thrombin on the sterile field until injectable products have been given, or physically separate it if delay is not possible",
+        "Place topical thrombin beside open injectable syringes to simplify access",
+        "Draw all preparations into identical unlabeled syringes",
+        "Give topical thrombin intravenously instead of applying it at the surgical site"
+      ],
+      "rationales": [
+        "Thrombin intended for topical hemostasis must not be inadvertently injected into the circulation. Timing separation, or physical segregation when timing cannot be separated, reduces the risk of using the wrong preparation.",
+        "Storing topical and parenteral products together increases the chance of substitution.",
+        "Unlabeled identical syringes remove the information needed to distinguish drug identity and route.",
+        "Topical thrombin is not intended for intravascular injection and may cause serious harm by the wrong route."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-027",
+      "d": "M",
+      "topic": "ISMP profiled dispensing cabinet override urgency",
+      "stem": "A medication needed routinely before elective surgery is available from a profiled automated dispensing cabinet but has not yet been verified by a pharmacist. There is no immediate clinical risk from waiting. What does ISMP advise?",
+      "opts": [
+        "Use the normal pharmacist-verification pathway rather than override access",
+        "Override every preoperative medicine to save time",
+        "Remove drugs for patients whose orders may be written later",
+        "Disable the cabinet verification system for the operating list"
+      ],
+      "rationales": [
+        "A profiled cabinet allows selection after the order has been reviewed. Override is reserved for urgent or lifesaving situations where the delay would harm the patient.",
+        "Routine overrides remove a safety check even when there is time for verification.",
+        "Removing medicines without a patient order increases the chance of unauthorized or incorrect administration.",
+        "Disabling verification eliminates an important medication safety barrier."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-028",
+      "d": "E",
+      "topic": "ISMP prepacked small phenol applicator safety",
+      "stem": "A small amount of phenol is needed for a planned procedure. Which supply arrangement is preferred in ISMP's perioperative medication guidance?",
+      "opts": [
+        "A prepackaged applicator containing a small amount of phenol",
+        "A large open bottle of bulk phenol on the sterile field",
+        "An unlabeled container shared between rooms",
+        "A generic drinking cup filled from a bulk bottle"
+      ],
+      "rationales": [
+        "A small prepackaged applicator limits available quantity and reduces handling, confusion with other clear liquids and flammability risk.",
+        "Bulk phenol exposes staff to greater quantities and increases handling and fire risks.",
+        "An unlabeled shared container makes the contents difficult to verify and creates unsafe handling risks.",
+        "A drinking cup is not an appropriate labeled medical container for a hazardous chemical."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-029",
+      "d": "D",
+      "topic": "ISMP gravity hydration carrier exception in anesthesia",
+      "stem": "An anesthetist uses a crystalloid solution only as a carrier to deliver and flush a small-volume intravenous drug during anesthesia. The hospital normally uses smart pumps with dose-error reduction for hydration. Which ISMP exception applies?",
+      "opts": [
+        "Gravity delivery may be acceptable for this carrier-only fluid used by the anesthesia provider",
+        "All routine perioperative maintenance fluids must use gravity delivery",
+        "Gravity delivery is required for every high-alert drug infusion",
+        "A carrier fluid is an exception that permits an unlabeled infusion bag"
+      ],
+      "rationales": [
+        "ISMP normally recommends smart-pump safeguards for hydration but allows gravity when the fluid is solely an anesthesia carrier or for emergency resuscitation. The exception is specific to purpose and context.",
+        "Routine hydration is not covered by the carrier-only exception and benefits from controlled delivery.",
+        "High-alert medication infusions require safeguards rather than automatic gravity administration.",
+        "An exception concerning the delivery method does not remove labeling or drug-identification requirements."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-030",
+      "d": "M",
+      "topic": "ISMP separate anesthesia smart pump care library",
+      "stem": "A hospital is updating smart infusion pump software for its operating rooms. Which library design does ISMP recommend for anesthesia delivery?",
+      "opts": [
+        "A separate anesthesia care-area library with dose-error limits tailored to that setting",
+        "Use the adult ward library for every anesthetic infusion without review",
+        "Turn off all pump limits during anesthesia",
+        "Use a single unrestricted rate limit for all medicines"
+      ],
+      "rationales": [
+        "Anesthesia may require different drug concentrations and rates from ward care. A dedicated library makes the dose-error reduction limits appropriate to that clinical setting.",
+        "Ward limits may be inappropriate for anesthetic use and lead to either inappropriate alerts or missed errors.",
+        "Turning off limits removes the intended protection against programming mistakes.",
+        "Different medications have different safe dose and rate ranges, so one unrestricted limit is unsafe."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-031",
+      "d": "E",
+      "topic": "ISMP pump hard limits population tailoring",
+      "stem": "Which principle should guide smart infusion pump hard limits for perioperative adult, child and newborn populations?",
+      "opts": [
+        "Tailor upper and lower limits to the patient population and medication parameters",
+        "Apply the same adult upper limit to all newborn infusions",
+        "Set limits only for drugs used by surgeons",
+        "Remove lower limits because under-delivery never causes harm"
+      ],
+      "rationales": [
+        "Patient size, physiology and appropriate dose ranges differ across age groups. Limits should address doses, concentrations, infusion rates and applicable loading or bolus doses.",
+        "Adult limits may permit a dangerously excessive newborn dose.",
+        "Safety limits apply according to the infusion and its clinical risk, not who is using the pump.",
+        "An infusion that is too slow can also fail to provide essential medication or fluid."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-032",
+      "d": "M",
+      "topic": "ISMP offsite pharmacist safety rounds smaller surgical facility",
+      "stem": "An ambulatory surgical facility has no pharmacist physically present every day. According to ISMP, which medication oversight arrangement should it organize?",
+      "opts": [
+        "Regular pharmacist-led perioperative medication safety rounds",
+        "End pharmacist involvement entirely",
+        "Ask only the equipment sales representative to review medication safety",
+        "Replace clinical oversight with annual inventory counting alone"
+      ],
+      "rationales": [
+        "Regular safety rounds provide professional oversight of medicine selection, preparation, storage, controlled-drug accountability and staff education even without a daily onsite pharmacist.",
+        "The absence of a pharmacist every day does not remove the need for medication safety expertise.",
+        "Equipment sales representatives are not a substitute for clinical pharmacist oversight.",
+        "Inventory counting checks stock quantity but does not assess the full medication-use process."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-033",
+      "d": "D",
+      "topic": "ISMP fatigue reduction between on-call perioperative shifts",
+      "stem": "A perioperative practitioner has worked prolonged overnight call and reports being too fatigued to deliver safe care in the immediately following shift. Which organizational response matches ISMP?",
+      "opts": [
+        "Use an established fatigue-reduction plan providing adequate recovery and a safe response to unsafe staffing",
+        "Require attendance regardless of reported fatigue because the list is full",
+        "Ask the staff member to compensate by working faster",
+        "Treat fatigue as irrelevant unless a patient has already been harmed"
+      ],
+      "rationales": [
+        "Fatigue can reduce concentration and increase the risk of medication mistakes. A planned response should protect the patient and give the practitioner adequate recovery rather than relying on individual endurance.",
+        "A full list does not justify ignoring a recognized risk to patient safety.",
+        "Greater speed can worsen medication-selection and checking errors when concentration is already reduced.",
+        "Safety systems must respond proactively to risk, not only after a harmful outcome."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-034",
+      "d": "E",
+      "topic": "ISMP frequency for perioperative medication risk communication",
+      "stem": "How often does ISMP recommend sharing information about perioperative medication risks and reported errors with staff, including prevention strategies?",
+      "opts": [
+        "At least quarterly",
+        "Only once during the initial job interview",
+        "Only every ten years",
+        "Only after a fatal event in the same facility"
+      ],
+      "rationales": [
+        "ISMP specifies at least quarterly updates. Sharing lessons from internal and external events helps staff recognize new or recurring medication hazards before harm occurs.",
+        "An interview cannot keep staff informed about changing products and newly recognized risks.",
+        "A ten-year interval would allow preventable hazards to persist for years.",
+        "Learning is useful after near misses and external events too, not only after the most severe local outcomes."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-035",
+      "d": "M",
+      "topic": "ISMP medicine process risk assessment frequency biennial",
+      "stem": "The perioperative quality team plans a proactive assessment of its entire medication-use process to identify possible risks before errors occur. What minimum interval does ISMP recommend?",
+      "opts": [
+        "At least every two years",
+        "Every twenty years",
+        "Only after a regulator issues a penalty",
+        "Never if staff report no recent errors"
+      ],
+      "rationales": [
+        "ISMP recommends analyzing the perioperative medication-use process at least every two years. Proactive assessment helps reveal hazards that incident reports might miss.",
+        "A twenty-year interval would be too long to identify changing practice and technology risks.",
+        "A proactive system acts before external enforcement is needed.",
+        "A lack of voluntary incident reports does not prove that the local system is free from risk."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-036",
+      "d": "E",
+      "topic": "ISMP smart pump data interdisciplinary quarterly analysis",
+      "stem": "A perioperative committee collects data on dose-error reduction system compliance and overridden pump alerts. How often should an interdisciplinary team review these data under ISMP?",
+      "opts": [
+        "At least quarterly",
+        "Only at the end of a pump's service life",
+        "Once when the pump is purchased",
+        "Only when a clinical engineer leaves the organization"
+      ],
+      "rationales": [
+        "Quarterly review helps identify unsafe workarounds and trends in pump programming or alerts. The findings can guide changes to practice and drug libraries.",
+        "Waiting until an equipment replacement would miss ongoing opportunities to correct errors.",
+        "A purchase-time review cannot show how a pump is subsequently used in practice.",
+        "Staff departure is unrelated to the recommended recurring safety-data review."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-037",
+      "d": "M",
+      "topic": "ISMP tracking perioperative rescue medicine utilization",
+      "stem": "A recovery unit has used an increasing number of reversal and rescue medicines over several weeks. Besides treating patients individually, what quality-improvement step does ISMP recommend?",
+      "opts": [
+        "Track and review rescue-agent use to identify medication-related risk patterns",
+        "Discard all utilization records once each patient recovers",
+        "Assume increased use proves staff performance is better",
+        "Judge safety exclusively from the number of surgical operations performed"
+      ],
+      "rationales": [
+        "Rescue-agent use can signal oversedation, adverse reactions or another medicine-related issue. Reviewing patterns can guide targeted risk reduction while recognizing that appropriate rescue care is sometimes necessary.",
+        "Removing records would prevent the team from detecting recurring hazards.",
+        "More rescue use is not automatically evidence of better or worse care; context must be assessed.",
+        "Procedure volume alone does not reveal the causes or frequency of medication-related problems."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-038",
+      "d": "E",
+      "topic": "ISMP real-time machine-readable medication EHR documentation",
+      "stem": "Which purpose for integrated machine-readable codes is recommended by ISMP beyond checking a drug before administration?",
+      "opts": [
+        "Support real-time electronic recording of medication doses and fluids given",
+        "Automatically decide which surgical procedure the patient needs",
+        "Replace all assessment of medicine effects",
+        "Delete the medication record after a case closes"
+      ],
+      "rationales": [
+        "Integrated coding can connect verified medication or fluid administration to the electronic health record at the point of care. Accurate timing and doses support later clinical decisions.",
+        "Procedure selection requires clinical assessment and patient consent, not a medication barcode.",
+        "Clinical observation remains necessary because a code does not reveal a patient's response.",
+        "Deleting the administration record prevents safe review and continuity of care."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-039",
+      "d": "D",
+      "topic": "ISMP perioperative hazardous drug staff medical surveillance",
+      "stem": "A perioperative unit regularly handles hazardous drugs. Under ISMP guidance, which staff-health measure is appropriate in addition to safe preparation and spill protocols?",
+      "opts": [
+        "Confidential medical surveillance based on the worker's exposure-related job duties",
+        "Publish every employee's medical results in the theatre office",
+        "Perform no surveillance because personal protective equipment is available",
+        "Limit all monitoring to the colour of the hazardous-drug waste containers"
+      ],
+      "rationales": [
+        "Confidential monitoring can assess relevant symptoms, examination findings and laboratory values in exposed workers according to their duties. It complements, rather than replaces, protective handling procedures.",
+        "Public disclosure of personal health results violates privacy and does not improve the safety system.",
+        "Protective equipment reduces exposure risk but does not eliminate the need for appropriate surveillance.",
+        "Waste-container identification is part of safe disposal, not a method for assessing staff health."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-040",
+      "d": "M",
+      "topic": "ISMP IV infusion solution common source reconstitution prohibition",
+      "stem": "An operating room team proposes drawing flush syringes for several patients from one intravenous minibag intended for infusion. What does ISMP advise?",
+      "opts": [
+        "Do not use infusion solutions as a shared source for flushes or drug reconstitution",
+        "Allow the practice if each patient has a separate label",
+        "Keep the minibag for the next shift if it looks clear",
+        "Use the same arrangement whenever a new needle is used"
+      ],
+      "rationales": [
+        "An infusion bag is intended for administration under its approved use, not as a common source container for preparing flushes or reconstituting drugs. Repeated access can cause contamination and cross-patient exposure.",
+        "Labels identify syringes but do not make repeated access to a shared solution sterile.",
+        "A clear-looking solution can still contain microorganisms that cannot be seen.",
+        "A new needle does not remove contamination risks in the repeatedly accessed common solution."
+      ],
+      "src": "https://www.ismp.org/system/files/resources/2022-08/ISMP198-Periop-Guidelines-FINAL.pdf"
+    }
+  ]
+}
