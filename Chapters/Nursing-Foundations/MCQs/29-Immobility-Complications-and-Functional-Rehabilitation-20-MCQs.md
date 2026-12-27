@@ -11,22 +11,22 @@
 - **C.** Increased venous return from constant walking
 - **D.** Reduced blood viscosity in every case
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Reduced skeletal muscle pumping and venous stasis**
 
-**A kyun galat hai:** Bed rest se clotting factors khatam nahi hote. Clot banne ki tendency aur venous flow dono patient ke risk factors par depend karte hain.
+**A.** Incorrect: Clotting proteins do not disappear during bed rest; clotting risk depends on the patient's overall risk factors.
 
-**B kyun sahi hai:** Jab hum chalte hain, toh leg muscles contract hokar veins ka blood heart ki taraf bhejti hain. Bed rest mein ye muscle pump kam active hota hai. Blood dheere flow karta hai, jise venous stasis kehte hain. Isse deep vein thrombosis ka risk badhta hai.
+**B.** Correct: Leg muscle contractions normally squeeze veins and help return blood to the heart. Reduced movement slows this pump, causing venous stasis and increasing clot risk.
 
-**C kyun galat hai:** Walking muscle pump ko active karti hai aur venous return support karti hai. Yeh prolonged immobility ka mechanism nahi hai.
+**C.** Incorrect: Walking activates the muscle pump and supports venous return, rather than causing the stasis of immobility.
 
-**D kyun galat hai:** Blood viscosity blood ke flow ki resistance se related hai. Immobility har patient mein viscosity kam nahi karti aur clot ka risk khatam nahi hota.
+**D.** Incorrect: Immobility does not reliably lower blood viscosity or eliminate thrombosis risk.
 
-**Exam clue:** Virchow triad mein immobility ko venous stasis se jodo.
+**Exam clue:** Connect immobility with venous stasis, a component of Virchow's triad.
 
 
-**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -42,26 +42,26 @@
 - **C.** Apply a warm compress before checking vital signs
 - **D.** Complete the scheduled mobility assessment first
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Emergency respiratory and circulatory assessment for possible pulmonary embolism**
 
-**A kyun sahi hai:** Leg swelling ke saath achanak breathlessness aur saans lene par chest pain possible pulmonary embolism ke warning signs hain. Deep vein ke clot ka hissa lungs ki artery tak pahunch sakta hai. Nurse turant airway, breathing, circulation aur oxygenation assess karti hai aur emergency help activate karti hai.
+**A.** Correct: Sudden breathlessness and pleuritic chest pain with unilateral leg swelling suggest possible pulmonary embolism. Immediately assess airway, breathing, oxygenation and circulation, activate urgent help and follow emergency protocol.
 
-**B kyun galat hai:** Suspected DVT wale leg ki massage appropriate nahi hai. Isse emergency assessment delay hoti hai aur local tissue unnecessarily manipulate hota hai.
+**B.** Incorrect: Massage does not treat a suspected clot and delays emergency assessment.
 
-**C kyun galat hai:** Warm compress acute breathing problem ko treat nahi karta. Nurse ko pehle respiratory aur circulatory stability check karni chahiye.
+**C.** Incorrect: A warm compress cannot correct potentially life-threatening respiratory or circulatory compromise.
 
-**D kyun galat hai:** Routine mobility assessment baad mein ho sakti hai. Naye chest pain aur dyspnea mein emergency care priority hai.
+**D.** Incorrect: Routine mobility assessment must wait until immediate threats to breathing and circulation have been addressed.
 
-**Exam clue:** Possible PE mein pehle breathing aur circulation assess karo.
+**Exam clue:** Possible pulmonary embolism: prioritize breathing and circulation.
 
 
-**Topic reference:** [NICE — venous thromboembolic disease](https://www.nice.org.uk/guidance/ng158/chapter/recommendations). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [NICE — venous thromboembolic disease](https://www.nice.org.uk/guidance/ng158/chapter/recommendations).
 
-**Related historical evidence:** [SGPGI Staff Nurse, 28 Feb 2024 Shift 1 — third-party report](https://testbook.com/question-answer/chief-and-common-cause-of-pulmonary-embolism-is--685ba5390b32633df89def47). Is report mein pulmonary embolism ka common cause poochha gaya hai. Hamare original question mein emergency nursing priority poochhi gayi hai, isliye yeh related concept hai, exact historical match nahi. Official paper aur key independently verify nahi hue hain.
+**Related historical evidence:** SGPGI Staff Nurse, 28 Feb 2024 Shift 1 — third-party report. The reported item asked about a common cause of pulmonary embolism. This original question tests emergency nursing priority, a related concept rather than an exact historical match. The official paper and answer key were not independently verified.
 
-**▶️ [YouTube MCQ practice — pulmonary embolism, Aarogyam Infinity Part 25](https://www.youtube.com/watch?v=tOxTKjgTcTo&t=1691s).** Indexed chapter marker 28:11 par DVT ko pulmonary embolism ke cause se relate kiya gaya hai. Yeh cause ka related MCQ hai, hamare question ki exact emergency priority aur playback verify nahi hue hain.
+**▶️ [YouTube MCQ practice — pulmonary embolism, Aarogyam Infinity Part 25](https://www.youtube.com/watch?v=tOxTKjgTcTo&t=1691s).** Indexed chapter marker 28:11 relates deep vein thrombosis to pulmonary embolism. The topic concerns the cause, not this item's exact emergency priority; playback was not verified.
 </details>
 
 [Legacy revision reuse: Mock 01, Q27](../Mock-Tests/Nursing-Foundations-Mock-01-120.md#q27-a-patient-with-unilateral-leg-swelling-develops-sudden-shortness-of-breath-and-pleuritic-chest-pain-which-action-has-highest-priority)
@@ -75,22 +75,22 @@
 - **C.** Increased bone density in every case
 - **D.** Muscle atrophy and reduced strength
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Muscle atrophy and reduced strength**
 
-**A kyun galat hai:** Muscle ko strength maintain karne ke liye suitable activity aur nutrition chahiye. Disuse se muscle mass apne aap nahi badhta.
+**A.** Incorrect: Without adequate activity, muscle does not gain size automatically.
 
-**B kyun galat hai:** Joint movement kam hone se stiffness aur contracture ho sakte hain. Har joint ki movement permanently improve nahi hoti.
+**B.** Incorrect: Prolonged disuse instead increases stiffness and may limit joint movement.
 
-**C kyun galat hai:** Bones ko suitable loading se strength maintain karne mein madad milti hai. Prolonged inactivity mein bone mineral loss bhi ho sakta hai.
+**C.** Incorrect: Bones can lose mineral density when loading is reduced; density does not always rise.
 
-**D kyun sahi hai:** Jab muscle ka workload kam hota hai, toh protein breakdown aur synthesis ka balance badal sakta hai. Muscle size kam hone ko atrophy kehte hain. Isse strength aur daily activities karne ki ability kam ho sakti hai.
+**D.** Correct: Disuse alters the balance of muscle protein production and breakdown. Muscle wasting (atrophy) reduces strength and functional independence.
 
-**Exam clue:** Disuse ka common result muscle atrophy aur weakness hai.
+**Exam clue:** Disuse commonly produces muscle atrophy and weakness.
 
 
-**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -106,22 +106,22 @@
 - **C.** Muscles and connective tissues can shorten when joints remain in one position
 - **D.** Cartilage becomes an actively contracting muscle
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Muscles and connective tissues can shorten when joints remain in one position**
 
-**A kyun galat hai:** Ligaments joints ko support karte hain. Immobilization mein flexibility badal sakti hai, lekin ligaments turant disappear nahi hote.
+**A.** Incorrect: Ligaments do not immediately disappear. Immobilization can reduce flexibility.
 
-**B kyun galat hai:** Regular movement na milne se stiffness badh sakti hai. Unlimited joint mobility expected nahi hai.
+**B.** Incorrect: Less movement increases stiffness rather than giving unlimited mobility.
 
-**C kyun sahi hai:** Jab joint bahut samay tak ek position mein rehta hai, toh muscle aur connective tissue shorten aur stiff ho sakte hain. Persistent movement limitation ko contracture kehte hain. Suitable positioning aur prescribed range-of-motion exercises risk kam karne mein madad karti hain.
+**C.** Correct: Keeping a joint in one position can shorten surrounding muscles and connective tissues. Long-term restriction is called a contracture. Appropriate positioning and prescribed movement can reduce risk.
 
-**D kyun galat hai:** Cartilage joint surfaces ko cushion karta hai. Yeh actively contracting muscle mein convert nahi hota.
+**D.** Incorrect: Cartilage cushions joint surfaces and cannot become contracting muscle.
 
-**Exam clue:** Fixed posture aur soft tissue shortening ko contracture se jodo.
+**Exam clue:** Fixed posture and shortening of soft tissue suggest contracture.
 
 
-**Topic reference:** [OpenStax — assessing mobility](https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — assessing mobility](https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -137,22 +137,22 @@
 - **C.** Prescribed active or assisted exercises according to restrictions
 - **D.** Complete avoidance of all muscle contraction
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Prescribed active or assisted exercises according to restrictions**
 
-**A kyun galat hai:** Prescribed limit se zyada force lagane par pain, injury ya healing mein problem ho sakti hai. Exercise restrictions ke according honi chahiye.
+**A.** Incorrect: Forcing exercise beyond prescribed restrictions risks injury or impaired healing.
 
-**B kyun galat hai:** Joint ko bina reassessment fixed rakhne se stiffness aur pressure-related problems badh sakti hain. Kuch injuries mein immobilization zaroori hai, lekin plan clinician decide karta hai.
+**B.** Incorrect: Keeping joints fixed without review may increase stiffness and pressure injury risk.
 
-**C kyun sahi hai:** Active exercise mein patient khud muscle contract karta hai. Active-assisted exercise mein zaroorat ke hisaab se help milti hai. Stable patient ki remaining ability use karne se strength aur function maintain karne mein madad milti hai.
+**C.** Correct: Active exercise uses the patient's own muscle contraction; assisted exercise adds help when needed. These preserve function within prescribed limits.
 
-**D kyun galat hai:** Har contraction avoid karne se disuse aur weakness badh sakti hai. Patient ko allowed activity ke liye encourage karna chahiye.
+**D.** Incorrect: Unnecessary avoidance of all contraction promotes weakness and disuse.
 
-**Exam clue:** Available strength use karo aur prescribed restrictions respect karo.
+**Exam clue:** Use remaining muscle strength within prescribed restrictions.
 
 
-**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -168,22 +168,22 @@
 - **C.** Bed rest guarantees improved orthostatic responses
 - **D.** Standing always causes permanent paralysis
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Cardiovascular deconditioning can impair tolerance of sudden standing**
 
-**A kyun galat hai:** Gradual activity risk kam kar sakti hai, lekin balance, medicines aur environment ki wajah se falls ka risk reh sakta hai.
+**A.** Incorrect: Gradual progression lowers risk but can never eliminate every cause of falls.
 
-**B kyun sahi hai:** Bed rest ke baad cardiovascular system standing ki demand ke liye kam prepared ho sakta hai. Patient uthta hai toh blood legs mein pool ho sakta hai aur BP gir sakta hai. Nurse gradually sitting aur standing progress karti hai, symptoms aur BP check karti hai aur zaroorat par assistance deti hai.
+**B.** Correct: Bed rest reduces cardiovascular conditioning. On standing, blood can pool in the legs, blood pressure can fall and dizziness may occur. Progress upright activity gradually with monitoring and assistance.
 
-**C kyun galat hai:** Bed rest se orthostatic tolerance guaranteed improve nahi hoti. Prolonged inactivity standing tolerate karne mein difficulty badha sakti hai.
+**C.** Incorrect: Bed rest can decrease, not guarantee improvement in, orthostatic tolerance.
 
-**D kyun galat hai:** Standing apne aap permanent paralysis ka cause nahi hai. Actual neurological condition aur restrictions assess karni chahiye.
+**D.** Incorrect: Standing does not necessarily cause paralysis; respect neurological and other clinical restrictions.
 
-**Exam clue:** Bed rest ke baad standing par dizziness ko orthostatic intolerance ka possible sign samjho.
+**Exam clue:** Dizziness on standing after bed rest may reflect orthostatic intolerance.
 
 
-**Topic reference:** [OpenStax — assessing mobility](https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — assessing mobility](https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -199,22 +199,22 @@
 - **C.** Permanent elimination of pneumonia risk
 - **D.** Increased swallowing efficiency by definition
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Atelectasis and retained respiratory secretions**
 
-**A kyun sahi hai:** Immobile patient shallow breaths le aur effectively cough na kar paaye toh kuch alveoli collapse ho sakte hain. Isko atelectasis kehte hain. Retained secretions infection risk bhi badha sakti hain. Nurse suitable positioning, mobility aur prescribed breathing interventions support karti hai.
+**A.** Correct: Shallow breathing and ineffective cough can leave secretions in the lungs and allow air sacs to collapse (atelectasis). Positioning, safe mobilization and prescribed respiratory care support lung expansion.
 
-**B kyun galat hai:** Immobility mein lung expansion hamesha improve nahi hota. Shallow breathing se ventilation kam ho sakti hai.
+**B.** Incorrect: Immobility often reduces deep breathing, rather than improving ventilation.
 
-**C kyun galat hai:** Secretions retain hone aur ineffective cough se pneumonia ka risk reh sakta hai. Bed rest pneumonia se protection nahi deta.
+**C.** Incorrect: Retained secretions can increase infection risk, including pneumonia.
 
-**D kyun galat hai:** Swallowing airway protection aur neurological function se related hai. Reduced deep breathing se swallowing automatically improve nahi hoti.
+**D.** Incorrect: Swallowing depends on airway protection and neurological function, not simply depth of breathing.
 
-**Exam clue:** Shallow breathing aur weak secretion clearance ko atelectasis risk se jodo.
+**Exam clue:** Shallow breathing and poor secretion clearance raise atelectasis risk.
 
 
-**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -230,22 +230,22 @@
 - **C.** Apply another tight layer over the band
 - **D.** Assess distal perfusion and correct the fit according to policy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Assess distal perfusion and correct the fit according to policy**
 
-**A kyun galat hai:** Rolled stocking ka band local pressure badha raha hai. Aur tight karne se nerve aur circulation par pressure badh sakta hai.
+**A.** Incorrect: A rolled tight stocking can compress skin, nerves and blood vessels; tightening it is unsafe.
 
-**B kyun galat hai:** Toe numbness nerve compression ya impaired perfusion ka warning sign ho sakta hai. Stocking laga rehna safety ka proof nahi hai.
+**B.** Incorrect: Numb toes can indicate nerve compression or impaired circulation, even when the stocking is still on.
 
-**C kyun galat hai:** Doosri tight layer se pressure aur badh sakta hai. Pehle harmful compression remove karna aur assessment zaroori hai.
+**C.** Incorrect: Another layer adds pressure before the cause is evaluated.
 
-**D kyun sahi hai:** Nurse problematic stocking ka use rok kar harmful pressure relieve karti hai aur skin colour, temperature, sensation, capillary refill aur pulses assess karti hai. Abnormal findings par prompt clinical review leti hai. Fit aur suitability confirm hone ke baad hi policy ke according use resume karti hai.
+**D.** Correct: Stop use of the problematic stocking, relieve pressure according to policy and check sensation, colour, temperature, capillary refill and pulses. Escalate abnormal findings; resume only once fit and suitability are confirmed.
 
-**Exam clue:** Compression ke saath numbness ya pain ho toh device rok kar neurovascular assessment karo.
+**Exam clue:** Numbness or pain under compression requires immediate pressure relief and assessment.
 
 
-**Topic reference:** [NICE — prevention of venous thromboembolism](https://www.nice.org.uk/guidance/ng89/chapter/recommendations). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [NICE — prevention of venous thromboembolism](https://www.nice.org.uk/guidance/ng89/chapter/recommendations).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -261,22 +261,22 @@
 - **C.** Assume device use replaces all clinical monitoring
 - **D.** Ensure correct fit and function and inspect skin according to the plan
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Ensure correct fit and function and inspect skin according to the plan**
 
-**A kyun galat hai:** Disconnected IPC device prescribed pressure cycles deliver nahi karta. Nurse device ki functioning check karti hai.
+**A.** Incorrect: A disconnected device cannot deliver its ordered compression cycles.
 
-**B kyun galat hai:** Painful suspected DVT mein naya compression bina assessment start nahi karna chahiye. Nurse symptoms escalate karti hai aur authorized plan follow karti hai.
+**B.** Incorrect: Suspected painful DVT requires clinical assessment before starting new compression.
 
-**C kyun galat hai:** IPC clot risk kam kar sakta hai, lekin skin injury, symptoms aur patient risk monitor karna abhi bhi zaroori hai.
+**C.** Incorrect: Compression reduces risk but cannot replace monitoring for skin damage or thrombosis symptoms.
 
-**D kyun sahi hai:** Intermittent pneumatic compression mein sleeves inflate aur deflate hokar leg veins ka blood flow support karti hain. Nurse indication, contraindications, fit, tubing aur functioning check karti hai aur plan ke according skin inspect karti hai.
+**D.** Correct: Intermittent pneumatic compression sleeves inflate and deflate to support venous return. Check indication, contraindications, sleeve fit, tubing, device function and skin according to the plan.
 
-**Exam clue:** IPC prophylaxis mein correct application aur monitoring dono important hain.
+**Exam clue:** Correct application and regular monitoring are both necessary.
 
 
-**Topic reference:** [NICE — prevention of venous thromboembolism](https://www.nice.org.uk/guidance/ng89/chapter/recommendations). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [NICE — prevention of venous thromboembolism](https://www.nice.org.uk/guidance/ng89/chapter/recommendations).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -292,22 +292,22 @@
 - **C.** Reduced activity and insufficient fluid or fiber can impair bowel function
 - **D.** Immobility always increases bowel propulsion
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Reduced activity and insufficient fluid or fiber can impair bowel function**
 
-**A kyun galat hai:** Kam fluid intake se stool hard ho sakta hai. Soft stool ki guarantee nahi hoti.
+**A.** Incorrect: Low fluid intake may harden stools rather than guarantee easy passage.
 
-**B kyun galat hai:** Activity, diet aur opioids jaise medicines bowel function affect kar sakte hain. Nurse sab factors assess karti hai.
+**B.** Incorrect: Activity, diet and drugs such as opioids can all affect bowel function.
 
-**C kyun sahi hai:** Activity kam hone par bowel movement slow ho sakti hai. Insufficient fluid aur fiber se stool pass karna mushkil ho sakta hai. Nurse bowel history, medicines aur diet-fluid restrictions assess karke suitable activity aur bowel plan arrange karti hai.
+**C.** Correct: Reduced movement can slow bowel activity, and inadequate fluids or fiber can make stools harder to pass. Review bowel history, medicines and dietary restrictions before planning interventions.
 
-**D kyun galat hai:** Immobility har patient mein bowel propulsion nahi badhati. Reduced movement constipation ka contributor ho sakta hai.
+**D.** Incorrect: Immobility can contribute to constipation instead of increasing propulsion.
 
-**Exam clue:** Constipation mein mobility, fluid, fiber aur medicine history saath assess karo.
+**Exam clue:** Assess mobility, intake, fiber and medicines together.
 
 
-**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -323,22 +323,22 @@
 - **C.** Perform every activity for the patient indefinitely
 - **D.** Demand full independence immediately
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Set achievable goals and assist only as much as necessary for safety**
 
-**A kyun galat hai:** Patient ko progress batane aur goals discuss karne se woh rehabilitation mein participate kar sakta hai. Discussion avoid karna person-centred care ko kamzor karta hai.
+**A.** Incorrect: Discussing progress helps the patient understand and participate in recovery.
 
-**B kyun sahi hai:** Nurse patient ke saath realistic goal set karti hai, jaise safe assistance se chair tak transfer karna. Patient jitna safely khud kar sake utna karne diya jaata hai. Assistance balance, fatigue aur recovery ke according adjust hoti hai.
+**B.** Correct: Set achievable goals together, then allow as much safe participation as possible. Adjust help to balance, fatigue, confidence and progress.
 
-**C kyun galat hai:** Har activity indefinitely nurse kar de toh patient ko remaining skills practice karne ka mauka nahi milta. Zaroorat se zyada help dependence badha sakti hai.
+**C.** Incorrect: Doing every activity indefinitely takes away opportunities to practise remaining skills.
 
-**D kyun galat hai:** Turant full independence force karna falls ya injury ka risk badha sakta hai. Gradual progression aur supervision chahiye.
+**D.** Incorrect: Demanding immediate independence can cause falls or injury; gradual progression is safer.
 
-**Exam clue:** Rehabilitation mein maximum safe participation encourage karo.
+**Exam clue:** Promote maximum safe participation, not unnecessary dependence.
 
 
-**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -354,22 +354,22 @@
 - **C.** Force rapid movements without cues
 - **D.** Assume neglect proves complete blindness
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Use individualized scanning and safety cues with rehabilitation team guidance**
 
-**A kyun sahi hai:** Stroke ke baad spatial neglect mein patient affected side ki stimuli ya body part par attention nahi de paata. Yeh sirf eyesight ki problem nahi hai. Nurse rehabilitation team ke plan ke according scanning cues aur safe grooming practice use karti hai aur injury risk monitor karti hai.
+**A.** Correct: Spatial neglect after stroke is difficulty attending to one side of the body or space. Use patient-specific scanning cues and functional tasks with the rehabilitation team to improve safety.
 
-**B kyun galat hai:** Neglected side ignore karne se patient us taraf ke objects ya body parts miss kar sakta hai. Isse injury aur self-care difficulty badh sakti hai.
+**B.** Incorrect: Ignoring the affected side can increase injuries and self-care problems.
 
-**C kyun galat hai:** Rapid movements force karne se confusion aur fall risk badh sakta hai. Individualized cues aur suitable pace zyada useful hain.
+**C.** Incorrect: Forced rapid movement may increase confusion and falls; use individualized pacing and cues.
 
-**D kyun galat hai:** Neglect attention aur spatial awareness ki problem ho sakti hai. Isse complete blindness automatically establish nahi hoti aur vision separately assess hoti hai.
+**D.** Incorrect: Neglect is a problem of attention and awareness; vision should be assessed separately.
 
-**Exam clue:** Neglect aur visual loss ko ek hi condition mat samjho.
+**Exam clue:** Neglect is not the same as complete visual loss.
 
 
-**Topic reference:** [NICE — stroke rehabilitation](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [NICE — stroke rehabilitation](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -385,22 +385,22 @@
 - **C.** Bishop score
 - **D.** Glasgow Coma Scale as a complete ADL scale
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Barthel Index**
 
-**A kyun sahi hai:** Barthel Index daily living activities jaise feeding, bathing, toilet use aur transfers mein patient ki independence ya assistance ki need assess karta hai. Same scoring version se serial assessment rehabilitation progress compare karne mein help karta hai.
+**A.** Correct: The Barthel Index measures functional independence and need for assistance in daily tasks such as feeding, bathing, toileting and transfers. Use the same scoring version to compare change.
 
-**B kyun galat hai:** Apgar newborn ki birth ke baad initial condition assess karta hai. Adult daily living independence ke liye yeh scale nahi hai.
+**B.** Incorrect: Apgar assesses a newborn's condition shortly after birth.
 
-**C kyun galat hai:** Bishop score cervix ki readiness for labour induction assess karta hai. Iska rehabilitation independence se sambandh nahi hai.
+**C.** Incorrect: Bishop score assesses cervical readiness for induction of labour.
 
-**D kyun galat hai:** Glasgow Coma Scale eye, verbal aur motor responses se consciousness assess karta hai. Yeh feeding, bathing aur toileting ka complete functional scale nahi hai.
+**D.** Incorrect: Glasgow Coma Scale assesses consciousness; it is not a comprehensive daily-living scale.
 
-**Exam clue:** Barthel Index ko ADL aur mobility independence se yaad rakho.
+**Exam clue:** Barthel Index measures daily living and mobility independence.
 
 
-**Topic reference:** [NICE — stroke rehabilitation](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [NICE — stroke rehabilitation](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -416,22 +416,22 @@
 - **C.** Only the patient's preferred shoe color
 - **D.** Weight-bearing ability, balance, cognition and required assistance
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Weight-bearing ability, balance, cognition and required assistance**
 
-**A kyun galat hai:** Height equipment size choose karne mein kabhi relevant hai, lekin isse transfer ability akeli establish nahi hoti.
+**A.** Incorrect: Height may help select equipment size but does not establish transfer ability.
 
-**B kyun galat hai:** Diagnosis background batata hai, lekin same diagnosis wale patients ki functional ability alag ho sakti hai. Actual assessment chahiye.
+**B.** Incorrect: A diagnosis alone does not show how independently this patient can move.
 
-**C kyun galat hai:** Shoe colour transfer safety ka indicator nahi hai. Footwear ka fit aur slip resistance relevant ho sakte hain.
+**C.** Incorrect: Footwear fit and grip matter, but shoe colour does not indicate safety.
 
-**D kyun sahi hai:** Nurse check karti hai ki patient leg par kitna weight safely bear kar sakta hai, balance maintain kar sakta hai aur instructions samajh sakta hai ya nahi. Assessment aur restrictions se suitable transfer device aur staff assistance decide hoti hai.
+**D.** Correct: Assess permitted weight bearing, strength, balance, ability to follow instructions and type of assistance needed. Use these findings to choose safe transfer equipment and staff support.
 
-**Exam clue:** Safe transfer ka decision actual function aur prescribed weight-bearing status par lo.
+**Exam clue:** Base transfer decisions on actual function and prescribed weight-bearing limits.
 
 
-**Topic reference:** [OpenStax — assessing mobility](https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — assessing mobility](https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -447,22 +447,22 @@
 - **C.** The device can create pressure, friction and moisture-related skin injury
 - **D.** A splint prevents every pressure injury
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The device can create pressure, friction and moisture-related skin injury**
 
-**A kyun galat hai:** Skin device ke neeche pressure aur moisture ke contact mein reh sakti hai. Device covered hone se damage impossible nahi hota.
+**A.** Incorrect: The device may hide pressure or moisture damage; covered skin is not protected automatically.
 
-**B kyun galat hai:** Device intact ho tab bhi pressure aur rubbing ho sakti hai. Inspection ko device tootne tak delay nahi karna chahiye.
+**B.** Incorrect: An intact device can still rub or compress skin.
 
-**C kyun sahi hai:** Orthosis ya splint body part ko support karta hai, lekin contact areas mein pressure, friction ya moisture se injury ho sakti hai. Nurse prescribed wearing aur skin-check schedule follow karti hai aur persistent redness, pain ya damage report karti hai.
+**C.** Correct: A splint or orthosis supports alignment but can cause pressure, friction or moisture damage at contact points. Inspect skin on the prescribed schedule and report persistent redness, pain or breakdown.
 
-**D kyun galat hai:** Splint alignment maintain karne mein help kar sakta hai, lekin har pressure injury prevent nahi karta. Fit aur skin assessment important hain.
+**D.** Incorrect: A splint does not prevent all pressure injuries; correct fit and monitoring remain essential.
 
-**Exam clue:** Support device ke contact areas bhi pressure injury risk mein aate hain.
+**Exam clue:** Support-device contact points are also at risk of pressure injury.
 
 
-**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -478,22 +478,22 @@
 - **C.** Insist that the full session must be completed without rest
 - **D.** Increase exercise intensity immediately
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Assess symptoms and vital status, provide rest and adapt the session**
 
-**A kyun galat hai:** Agar patient session complete nahi kar paaya toh completed record karna inaccurate hai. Actual activity aur symptoms document karne chahiye.
+**A.** Incorrect: Recording an incomplete session as completed misrepresents care; document actual activity and symptoms.
 
-**B kyun sahi hai:** Exhaustion expected exertion ya new deterioration ka sign ho sakti hai. Nurse session pause karke symptoms, breathing, pulse aur BP jaise findings assess karti hai. Rest deti hai aur red flags par urgent help leti hai. Further activity tolerance aur team plan ke according adjust hoti hai.
+**B.** Correct: Pause activity, assess symptoms and vital signs, allow rest and adapt the session. Escalate concerning signs such as chest pain, severe breathlessness or abnormal circulation.
 
-**C kyun galat hai:** Without rest session force karne se fatigue aur deterioration badh sakti hai. Safety target duration se zyada important hai.
+**C.** Incorrect: Forcing completion despite exhaustion may cause injury or delay recognition of deterioration.
 
-**D kyun galat hai:** Exhausted patient mein intensity immediately badhana bina assessment unsafe hai. Pehle cause aur tolerance samajhna zaroori hai.
+**D.** Incorrect: Increasing intensity before assessing exhaustion is unsafe.
 
-**Exam clue:** New exhaustion par pause, assessment aur individualized progression karo.
+**Exam clue:** New exhaustion calls for pause, assessment and individualized progression.
 
 
-**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -509,22 +509,22 @@
 - **C.** Place limbs in extreme flexion continuously
 - **D.** Use hard objects directly beneath all bony prominences
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Use appropriate supports and regular individualized repositioning**
 
-**A kyun galat hai:** Pillow lagane ke baad bhi alignment aur skin response badal sakta hai. Nurse reassess karti hai ki support harmful pressure toh nahi bana raha.
+**A.** Incorrect: Supports can shift and create new pressure points, so reassessment remains necessary.
 
-**B kyun sahi hai:** Suitable pillows ya supports limbs ko proper alignment mein rakhne mein help karte hain. Individualized repositioning sustained pressure aur stiffness ka risk kam kar sakti hai. Nurse condition, skin aur restrictions dekhkar plan adjust karti hai.
+**B.** Correct: Appropriate supports and individualized repositioning help maintain alignment, relieve prolonged pressure and protect joints. Reassess comfort, skin and mobility.
 
-**C kyun galat hai:** Continuous extreme flexion se soft tissue shortening aur pressure injury ka risk badh sakta hai. Positioning clinically appropriate honi chahiye.
+**C.** Incorrect: Continuous extreme flexion can promote contracture and pressure injury.
 
-**D kyun galat hai:** Bony prominences ke neeche hard objects concentrated pressure create kar sakte hain. Suitable pressure redistribution aur support use karo.
+**D.** Incorrect: Hard objects beneath bony areas concentrate pressure rather than relieve it.
 
-**Exam clue:** Alignment ke saath pressure relief aur regular reassessment zaroori hain.
+**Exam clue:** Combine alignment, pressure relief and repeated assessment.
 
 
-**Topic reference:** [OpenStax — assessing mobility](https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — assessing mobility](https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -540,22 +540,22 @@
 - **C.** Wait for the next scheduled device check
 - **D.** Assume discomfort is necessary for rehabilitation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Assess neurovascular function and relieve suspected harmful pressure according to protocol**
 
-**A kyun sahi hai:** New weakness, numbness aur pain nerve ya vessel compression ke warning signs ho sakte hain. Nurse distal circulation, sensation, movement aur pain promptly assess karti hai aur harmful pressure protocol ke according relieve karti hai. Severe ya persistent symptoms, especially increasing pain, urgent clinical escalation maangte hain.
+**A.** Correct: New pain, numbness or weakness may indicate nerve compression or impaired blood flow. Promptly assess distal circulation, sensation and movement, relieve harmful pressure according to protocol and urgently escalate concerning findings.
 
-**B kyun galat hai:** Straps aur tight karne se local pressure aur neurovascular injury badh sakti hai.
+**B.** Incorrect: Tightening straps could worsen compression.
 
-**C kyun galat hai:** Next scheduled check ka wait karne se time-sensitive nerve ya vascular compromise miss ho sakta hai. Naye symptoms par turant assessment chahiye.
+**C.** Incorrect: Waiting risks delayed detection of serious neurovascular compromise.
 
-**D kyun galat hai:** Pain aur numbness ko necessary rehabilitation discomfort maan lena unsafe hai. New neurological signs ko normal soreness se alag assess karo.
+**D.** Incorrect: Rehabilitation should not require ignoring new neurovascular symptoms.
 
-**Exam clue:** Device-related new pain, numbness ya weakness urgent neurovascular concern hai.
+**Exam clue:** New pain, weakness or numbness beneath a support device is urgent.
 
 
-**Topic reference:** [OpenStax — assessing mobility](https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — assessing mobility](https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -571,22 +571,22 @@
 - **C.** The patient's diagnosis will disappear immediately
 - **D.** The patient transfers from bed to chair with one-person assistance by the planned date
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. The patient transfers from bed to chair with one-person assistance by the planned date**
 
-**A kyun galat hai:** Eventually better hone mein specific task, assistance ya time limit clear nahi hai. Progress objectively measure karna mushkil hai.
+**A.** Incorrect: Becoming better eventually lacks a specific task or timeframe.
 
-**B kyun galat hai:** Nurse ka indefinitely saari care dena patient ke functional improvement ko measure nahi karta. Goal patient ki ability par focus hona chahiye.
+**B.** Incorrect: Providing full care forever does not measure patient recovery.
 
-**C kyun galat hai:** Diagnosis turant disappear hone ki guarantee nahi hoti. Rehabilitation disease cure ke bina bhi daily function improve kar sakti hai.
+**C.** Incorrect: A diagnosis disappearing immediately is not a realistic functional measure.
 
-**D kyun sahi hai:** Bed se chair transfer, one-person assistance aur planned date specify karne se goal observable aur measurable banta hai. Nurse actual performance compare karke rehabilitation plan review kar sakti hai.
+**D.** Correct: A bed-to-chair transfer with a specified assistance level and completion date is observable and measurable. Progress can be recorded and reassessed.
 
-**Exam clue:** Measurable goal mein task, assistance level aur timeframe clear rakho.
+**Exam clue:** State the task, assistance level and timeframe.
 
 
-**Topic reference:** [NICE — rehabilitation needs and goal setting](https://www.nice.org.uk/guidance/ng252/chapter/Assessing-rehabilitation-needs-and-goal-setting). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [NICE — rehabilitation needs and goal setting](https://www.nice.org.uk/guidance/ng252/chapter/Assessing-rehabilitation-needs-and-goal-setting).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -602,22 +602,22 @@
 - **C.** Assess home access, caregiver ability, equipment, skin care and mobility follow-up
 - **D.** Send the patient home without assessing transfer needs
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Assess home access, caregiver ability, equipment, skin care and mobility follow-up**
 
-**A kyun galat hai:** Indefinite bed rest se deconditioning, pressure injury aur dependence badh sakte hain. Activity individual restrictions aur follow-up ke according plan honi chahiye.
+**A.** Incorrect: Indefinite bed rest can worsen deconditioning and pressure injury risk.
 
-**B kyun galat hai:** Exercise list useful ho sakti hai, lekin transfers, equipment aur caregiver support ki needs address nahi karti. Practical teaching aur assessment chahiye.
+**B.** Incorrect: Exercise instructions alone do not address transfer safety, access or support.
 
-**C kyun sahi hai:** Discharge se pehle nurse home access, transfer ability, caregiver capacity aur required equipment assess karti hai. Skin protection, safe mobility aur follow-up ka plan patient aur team ke saath banati hai. Isse avoidable injury aur dependence ka risk kam karne mein madad milti hai.
+**C.** Correct: Assess home access, caregiver capability, mobility aids, skin protection and follow-up. Coordinate the discharge plan so required equipment and assistance are available.
 
-**D kyun galat hai:** Transfer needs assess kiye bina discharge se patient aur caregiver dono ko injury ka risk ho sakta hai. Safe support arrangement pehle verify karo.
+**D.** Incorrect: Discharging without assessing transfers can expose the patient and caregiver to injury.
 
-**Exam clue:** Discharge mein function, environment, caregiver aur follow-up saath dekho.
+**Exam clue:** Discharge planning combines function, environment, caregivers and follow-up.
 
 
-**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — care of neuromuscular impairment](https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment).
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>

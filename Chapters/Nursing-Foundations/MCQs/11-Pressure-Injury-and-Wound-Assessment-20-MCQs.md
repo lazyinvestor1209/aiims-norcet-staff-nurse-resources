@@ -11,17 +11,17 @@
 - **C.** Unstageable
 - **D.** Stage 1
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Stage 1**
 
-Sacrum spine ke neeche ki bony area hai. Jab patient der tak ek hi position mein rehta hai, pressure aur shear se tissue ka blood supply aur cell function affect ho sakte hain. Agar skin abhi intact hai lekin localized redness pressure release karne par bhi fade nahi hoti, toh stage 1 consider karte hain. Dark skin mein visible redness kam clear ho sakti hai, isliye surrounding skin se color, warmth, firmness aur pain compare karo. Pressure offload karo aur reassess karo.
+The sacrum is a bony area at the base of the spine. Sustained pressure and shear can damage tissue; intact skin with localized redness that does not fade on pressure release indicates stage 1. In darker skin, compare colour, warmth, firmness and pain with surrounding tissue. Offload and reassess.
 
 **Option-wise explanation:**
-- **A (Galat):** Stage 2 mein skin ka partial-thickness loss ya serum-filled blister hota hai, jo is stem mein nahi hai.
-- **B (Galat):** Stage 3 mein skin ki poori thickness lost hoti hai aur fat visible ho sakta hai. Yahan skin intact hai.
-- **C (Galat):** Unstageable mein open full-thickness injury ki depth slough ya eschar se hidden hoti hai.
-- **D (Sahi):** Intact skin par persistent nonblanchable redness aur pressure history stage 1 ko support karti hai.
+- **A.** Incorrect: Stage 2 requires partial-thickness skin loss or an appropriate serum-filled blister, not intact redness.
+- **B.** Incorrect: Stage 3 involves full-thickness skin loss and can expose fat; this skin is intact.
+- **C.** Incorrect: An unstageable pressure injury has obscured depth from slough or eschar.
+- **D.** Correct: Intact skin with persistent nonblanchable redness after pressure is consistent with stage 1.
 
 **Exam clue:** Intact skin + nonblanchable localized redness = stage 1.
 
@@ -44,17 +44,17 @@ Sacrum spine ke neeche ki bony area hai. Jab patient der tak ek hi position mein
 - **C.** Partial-thickness skin loss with exposed dermis and no visible adipose tissue
 - **D.** Intact skin with nonblanchable redness only
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Partial-thickness skin loss with exposed dermis and no visible adipose tissue**
 
-Dermis skin ki epidermis ke neeche wali layer hai. Stage 2 mein partial-thickness loss se viable pink ya red moist dermis dikh sakti hai. Serum-filled blister bhi ho sakta hai. Fat, granulation tissue, slough aur eschar stage 2 mein nahi hone chahiye. Pressure-related cause confirm karo. Moisture dermatitis aur skin tear ko stage 2 label mat karo.
+Stage 2 describes partial-thickness skin loss exposing viable dermis, which looks pink or red and moist. A serum-filled blister can occur. Do not use this stage for moisture damage or skin tears; verify the pressure-related cause.
 
 **Option-wise explanation:**
-- **A (Galat):** Exposed muscle ya bone stage 4 ke saath consistent hai.
-- **B (Galat):** Eschar agar full-thickness damage ki depth hide kare toh unstageable injury consider hoti hai.
-- **C (Sahi):** Exposed dermis aur visible fat na hona stage 2 ki depth ko describe karta hai, agar wound pressure-related hai.
-- **D (Galat):** Intact nonblanchable redness stage 1 ki finding hai.
+- **A.** Incorrect: Exposed muscle or bone is characteristic of stage 4 pressure injury.
+- **B.** Incorrect: Full-thickness damage hidden by eschar is unstageable.
+- **C.** Correct: Visible dermis without fat, slough or eschar fits stage 2 in a pressure-related wound.
+- **D.** Incorrect: Intact nonblanchable redness is a stage 1 finding.
 
 **Exam clue:** Stage 2 = partial thickness, dermis visible, no fat/slough/eschar.
 
@@ -77,17 +77,17 @@ Dermis skin ki epidermis ke neeche wali layer hai. Stage 2 mein partial-thicknes
 - **C.** Stage 1
 - **D.** Stage 2
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Stage 3**
 
-Full-thickness skin loss mein epidermis aur dermis dono ki poori thickness damage ho chuki hoti hai. Stage 3 mein subcutaneous adipose tissue yani skin ke neeche ka fat dikh sakta hai. Wound ki depth body site ke hisaab se vary karti hai. Agar fascia, muscle, tendon, ligament, cartilage ya bone exposed ya directly palpable ho, toh stage 4 consider karo. Slough poori depth hide kare toh stage confirm nahi kar sakte.
+Full-thickness skin loss affects the entire epidermis and dermis. Stage 3 can expose fat beneath the skin; depth varies by body site. Deeper supporting structures must not be exposed or directly palpable.
 
 **Option-wise explanation:**
-- **A (Galat):** Stage 4 ke liye deeper supporting structure exposed ya directly palpable hona chahiye.
-- **B (Sahi):** Visible adipose tissue aur deeper structure exposure na hona stage 3 ke saath consistent hai.
-- **C (Galat):** Stage 1 mein skin intact hoti hai, isliye fat visible nahi hota.
-- **D (Galat):** Stage 2 dermis tak limited hota hai aur fat visible nahi hota.
+- **A.** Incorrect: Stage 4 requires exposed or directly palpable deeper supporting tissue such as tendon or bone.
+- **B.** Correct: Visible fat without deeper structure exposure fits stage 3 if wound depth can be assessed.
+- **C.** Incorrect: Stage 1 has intact skin, not exposed fat.
+- **D.** Incorrect: Stage 2 is partial-thickness skin loss without visible fat.
 
 **Exam clue:** Visible fat without exposed deeper structures = stage 3, when depth is assessable.
 
@@ -110,17 +110,17 @@ Full-thickness skin loss mein epidermis aur dermis dono ki poori thickness damag
 - **C.** Stage 3 without deeper structure exposure
 - **D.** Stage 1
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Stage 4**
 
-Tendon muscle ko bone se jodta hai. Pressure injury mein tendon ya bone expose hone ka matlab damage skin se kaafi neeche pahunch chuka hai. Yeh stage 4 ki finding hai. Patient ki perfusion, infection ke signs, pain aur wound extent assess karo aur specialist ko involve karo. Exposed bone se osteomyelitis ka suspicion ho sakta hai, lekin bone exposure akela infection confirm nahi karta.
+A tendon connects muscle to bone. Exposure of tendon or bone means the pressure-related damage extends beyond skin into deeper tissue. Assess perfusion, pain, infection and extent and obtain specialist review; exposed bone alone does not prove infection.
 
 **Option-wise explanation:**
-- **A (Sahi):** Stage 4 mein full-thickness tissue loss ke saath tendon ya bone exposed ya palpable ho sakta hai.
-- **B (Galat):** Stage 2 mein sirf partial-thickness skin loss hota hai.
-- **C (Galat):** Stage 3 mein tendon ya bone expose nahi hoti, jo yahan present hai.
-- **D (Galat):** Stage 1 mein skin intact hoti hai.
+- **A.** Correct: Stage 4 pressure injury has full-thickness skin and tissue loss with exposed or palpable deep structures.
+- **B.** Incorrect: Stage 2 does not extend beyond partial-thickness skin loss.
+- **C.** Incorrect: Stage 3 does not expose tendon or bone, which are present here.
+- **D.** Incorrect: Stage 1 has intact skin.
 
 **Exam clue:** Exposed/palpable tendon or bone in pressure injury = stage 4.
 
@@ -143,17 +143,17 @@ Tendon muscle ko bone se jodta hai. Pressure injury mein tendon ya bone expose h
 - **C.** Stage 1 by default
 - **D.** Healed stage 4
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Unstageable pressure injury**
 
-Slough dead ya nonviable tissue ka soft moist material ho sakta hai. Eschar usually dry dark necrotic tissue ki layer hoti hai. Jab yeh wound base ko cover karke tissue loss ki actual extent nahi dekhne dete, toh unstageable pressure injury classify karte hain. Sirf staging karne ke liye stable dry heel eschar ya ischemic limb eschar ko remove nahi karna chahiye. Perfusion aur specialist assessment important hain.
+Slough is nonviable material and eschar is a layer of dead tissue. When they hide the true depth of a full-thickness pressure injury, it cannot be reliably staged as 3 or 4. Never remove stable dry heel or ischemic eschar solely for staging; assess perfusion and obtain specialist guidance.
 
 **Option-wise explanation:**
-- **A (Sahi):** Depth obscured hone se stage 3 aur stage 4 ke beech reliable distinction nahi ho sakta, isliye unstageable correct hai.
-- **B (Galat):** Stage 2 mein visible dermis hoti hai aur slough ya eschar nahi hota.
-- **C (Galat):** Stage 1 mein skin intact hoti hai, wound base par necrotic covering nahi hoti.
-- **D (Galat):** Healed stage 4 kehne ke liye healing history chahiye. Current obscured wound ko healed assume nahi kar sakte.
+- **A.** Correct: Obscured depth means a reliable stage cannot be assigned, so unstageable is correct.
+- **B.** Incorrect: Stage 2 requires visible dermis and does not contain slough or eschar.
+- **C.** Incorrect: Stage 1 has intact skin without a necrotic wound covering.
+- **D.** Incorrect: A healed stage 4 requires established history of healing; this obscured wound cannot be assumed healed.
 
 **Exam clue:** Unstageable = full-thickness injury whose depth is obscured.
 
@@ -176,17 +176,17 @@ Slough dead ya nonviable tissue ka soft moist material ho sakta hai. Eschar usua
 - **C.** Skin tear by definition
 - **D.** Deep tissue pressure injury
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Deep tissue pressure injury**
 
-Deep tissue pressure injury mein damage deep tissue mein shuru ho sakta hai, jab pressure aur shear bone ke paas tissues ko affect karte hain. Surface skin intact reh sakti hai, lekin deep red, maroon ya purple nonblanchable discoloration dikh sakti hai. Pressure history, skin temperature, pain aur perfusion assess karo. Vascular ischemia, trauma ya doosre causes ko exclude karo, kyunki color akela diagnosis confirm nahi karta.
+Pressure and shear can damage deep tissue near a bony prominence even when surface skin remains intact. Persistent deep red, maroon or purple discoloration is a warning sign. Assess pressure history, local temperature, pain and circulation, and consider alternative causes such as ischemia or trauma.
 
 **Option-wise explanation:**
-- **A (Galat):** Stage 2 mein exposed dermis ya serum-filled blister hota hai, har maroon area stage 2 nahi hota.
-- **B (Galat):** Persistent maroon discoloration normal temporary blanchable redness se different hai.
-- **C (Galat):** Skin tear mechanical trauma se skin layers separate hone ki injury hai. Is stem se skin tear establish nahi hoti.
-- **D (Sahi):** Prolonged pressure ke baad persistent maroon change deep tissue pressure injury ka warning pattern hai.
+- **A.** Incorrect: Stage 2 involves exposed dermis or a serum-filled blister, not every maroon discoloration.
+- **B.** Incorrect: Temporary blanchable redness differs from persistent deep discoloration.
+- **C.** Incorrect: A skin tear involves mechanical separation of skin layers; this history does not establish a tear.
+- **D.** Correct: Persistent maroon discoloration after prolonged pressure warrants consideration of deep tissue pressure injury.
 
 **Exam clue:** Maroon/purple nonblanchable pressure-related change → consider DTPI.
 
@@ -209,17 +209,17 @@ Deep tissue pressure injury mein damage deep tissue mein shuru ho sakta hai, jab
 - **C.** Offload the heels with appropriate support and reassess positioning
 - **D.** Place a hard ring beneath each heel
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Offload the heels with appropriate support and reassess positioning**
 
-Heel ke neeche calcaneus yani heel bone hoti hai aur soft tissue comparatively kam hota hai. Sustained pressure se local tissue damage ho sakta hai. Heel ko bed surface se completely offload karne ke liye appropriate calf support ya assessed heel suspension device use karo. Device fit, skin, circulation aur alignment regularly reassess karo.
+The heel bone has little overlying soft tissue, so sustained pressure can damage blood supply and cells. Use an assessed heel suspension device or suitable calf support that keeps the heel free of the bed surface. Reassess fit, skin, circulation and alignment.
 
 **Option-wise explanation:**
-- **A (Galat):** Nonblanchable redness massage karne se vulnerable tissue par aur mechanical force pad sakti hai.
-- **B (Galat):** Heel mattress se pressed rahe toh sustained pressure kam nahi hoga.
-- **C (Sahi):** Appropriate offloading heel aur mattress ka contact pressure kam karti hai. Reassessment se naya pressure point identify hota hai.
-- **D (Galat):** Hard ring edge par concentrated pressure bana sakti hai aur safe offloading ka substitute nahi hai.
+- **A.** Incorrect: Massaging persistent redness adds mechanical stress to vulnerable tissue.
+- **B.** Incorrect: Keeping heels against the mattress maintains pressure rather than relieving it.
+- **C.** Correct: Appropriate heel offloading removes contact pressure; repeated inspection checks for other pressure points.
+- **D.** Incorrect: A hard ring can concentrate pressure along its edges and is not safe offloading.
 
 **Exam clue:** Float the heel safely and check skin/device fit.
 
@@ -240,17 +240,17 @@ Heel ke neeche calcaneus yani heel bone hoti hai aur soft tissue comparatively k
 - **C.** Classify every area as stage 3 pressure injury
 - **D.** Assume the skin is normal because moisture is present
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Consider moisture-associated skin damage rather than automatically assigning a pressure stage**
 
-Urine aur stool skin barrier ko irritate karte hain aur excessive moisture skin ko fragile bana sakti hai. Incontinence-associated dermatitis aksar diffuse, irregular aur superficial hoti hai. Pressure injury commonly localized pressure ya device contact se related hoti hai. Dono conditions ek saath bhi ho sakti hain. Nurse cause, distribution, depth, moisture aur pressure history assess karke prevention aur skin protection plan banati hai.
+Urine and stool can irritate the skin barrier and prolonged moisture can make skin fragile. Incontinence-associated dermatitis often looks diffuse, irregular and superficial. Pressure injuries are associated with pressure or device contact; both can coexist. Evaluate cause, depth, distribution and history.
 
 **Option-wise explanation:**
-- **A (Galat):** Har dermatitis pressure-related nahi hoti, isliye pressure stages automatically apply nahi karte.
-- **B (Sahi):** Moisture-associated damage ko differential mein consider karna correct hai. Final classification full assessment par depend karti hai.
-- **C (Galat):** Stage 3 full-thickness pressure injury hoti hai. Diffuse superficial redness se stage 3 prove nahi hota.
-- **D (Galat):** Moisture presence skin ko normal nahi banati. Barrier damage aur discomfort assess karna chahiye.
+- **A.** Incorrect: Not all dermatitis is caused by pressure, so automatic pressure staging is inappropriate.
+- **B.** Correct: Consider moisture-associated skin damage and base the final diagnosis on complete assessment.
+- **C.** Incorrect: Diffuse superficial redness does not demonstrate the full-thickness loss of stage 3.
+- **D.** Incorrect: Moisture can injure skin and must not be treated as evidence that it is normal.
 
 **Exam clue:** Pressure injury staging is not used for IAD alone.
 
@@ -271,17 +271,17 @@ Urine aur stool skin barrier ko irritate karte hain aur excessive moisture skin 
 - **C.** Glasgow Coma Scale
 - **D.** Apgar score
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Braden Scale**
 
-Braden Scale patient ke pressure injury risk ko structured way mein assess karti hai. Ismein sensation, moisture, activity, mobility, nutrition aur friction/shear ko score karte hain. Total score generally 6 se 23 hota hai, jisme lower score higher risk suggest karta hai. Scale ko clinical assessment aur individualized prevention ke saath use karo, universal cutoff ko blindly apply mat karo.
+The Braden Scale estimates pressure injury risk using six domains: sensation, moisture, activity, mobility, nutrition and friction/shear. The score usually ranges from 6 to 23; lower scores generally suggest higher risk. Combine it with clinical assessment rather than applying a universal cutoff blindly.
 
 **Option-wise explanation:**
-- **A (Galat):** Bishop score cervix ki readiness for labor induction assess karta hai.
-- **B (Sahi):** Braden ke six domains stem mein listed hain aur pressure injury risk assessment se match karte hain.
-- **C (Galat):** Glasgow Coma Scale eye, verbal aur motor response se consciousness assess karta hai.
-- **D (Galat):** Apgar newborn ki immediate postbirth adaptation assess karta hai.
+- **A.** Incorrect: The Bishop score assesses cervical readiness for induction.
+- **B.** Correct: These six domains correspond directly to the Braden Scale.
+- **C.** Incorrect: Glasgow Coma Scale measures consciousness through eye, verbal and motor response.
+- **D.** Incorrect: Apgar assesses the newborn's immediate adaptation after birth.
 
 **Exam clue:** Braden = six pressure injury risk domains, lower score generally higher risk.
 
@@ -302,23 +302,23 @@ Braden Scale patient ke pressure injury risk ko structured way mein assess karti
 - **C.** Inspect the skin only at discharge
 - **D.** Place additional firm objects under bony prominences
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Continue individualized repositioning, skin inspection and other prevention measures**
 
-Pressure-redistributing mattress body weight ko larger surface par distribute karke peak pressure kam kar sakti hai. Lekin prolonged loading, shear, moisture aur poor perfusion ka risk poori tarah eliminate nahi hota. Repositioning frequency individual risk, skin response, support surface aur tolerance par depend karti hai. Patient ko reposition karo, pressure points inspect karo aur nutrition/moisture care continue rakho.
+Pressure-redistributing mattresses spread body weight over a larger surface and reduce peak pressure but cannot fully remove pressure, shear or moisture risk. Set repositioning intervals based on risk, support surface, skin response and patient tolerance. Continue other prevention measures.
 
 **Option-wise explanation:**
-- **A (Sahi):** Mattress ke saath repositioning aur skin assessment continue karna best listed plan hai.
-- **B (Galat):** Special mattress risk zero nahi karti. Repositioning automatically stop karna unsafe hai.
-- **C (Galat):** Discharge tak skin inspect na karne se early damage miss ho sakta hai.
-- **D (Galat):** Firm objects bony prominence ke neeche focal pressure increase kar sakte hain.
+- **A.** Correct: Continue individualized repositioning, skin checks, nutrition and moisture management even with a special mattress.
+- **B.** Incorrect: A mattress does not eliminate risk or automatically replace repositioning.
+- **C.** Incorrect: Waiting until discharge can miss early tissue injury.
+- **D.** Incorrect: Firm objects under bony prominences can concentrate pressure.
 
 **Exam clue:** Support surface helps but does not replace individualized repositioning.
 
 **Clinical references:** [Reference 1](https://www.internationalguideline.com/repositioning) · [Reference 2](https://www.internationalguideline.com/assessment)
 
-**Related historical evidence:** [HPSSC Staff Nurse 2021 Series A post code 892 Q9](https://hpgeneralstudies.com/solved-paper-hp-staff-nurse-exam-2021-part-1-hpssc-hamirpur/) directly retrieved third-party report includes a traditional two-hour repositioning option. This is related concept evidence only, not this stem. Current practice individualizes intervals. Official key not authenticated.
+**Related historical evidence:** HPSSC Staff Nurse 2021 Series A post code 892 Q9 directly retrieved third-party report includes a traditional two-hour repositioning option. This is related concept evidence only, not this stem. Current practice individualizes intervals. Official key not authenticated.
 
 **▶️ [YouTube MCQ practice — pressure injury prevention and repositioning, Sachin Nursing Classes](https://www.youtube.com/watch?v=zekFeo4KM0c)** · Published description confirms dedicated bedsore prevention practice and lists repositioning. Topic-level only, mattress-specific question and playback unverified. Direct video open failed.
 
@@ -335,17 +335,17 @@ Pressure-redistributing mattress body weight ko larger surface par distribute ka
 - **C.** Complete remodeling only
 - **D.** Proliferative phase
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Proliferative phase**
 
-Wound healing ke overlapping phases mein proliferative phase woh time hai jab fibroblasts collagen-rich matrix banate hain aur angiogenesis yani nayi small blood vessels develop hoti hain. Granulation tissue wound gap fill karta hai aur epithelial cells surface restore karte hain. Healing speed blood supply, nutrition, infection aur other factors se affect hoti hai.
+Healing phases overlap. During proliferation, fibroblasts form a collagen-rich matrix, tiny new vessels develop (angiogenesis), granulation tissue fills the gap and epithelial cells restore the surface. Blood supply, nutrition and infection affect healing.
 
 **Option-wise explanation:**
-- **A (Galat):** Hemostasis mainly initial bleeding stop karne ke liye clot formation karta hai.
-- **B (Galat):** Inflammation mein immune cells debris aur microbes clear karte hain. Granulation formation ka main phase proliferation hai.
-- **C (Galat):** Remodeling mein collagen reorganize hota hai aur scar strength gradually improve hoti hai.
-- **D (Sahi):** New vessels aur granulation tissue proliferative phase ki characteristic findings hain.
+- **A.** Incorrect: Hemostasis is mainly the early clotting response to stop bleeding.
+- **B.** Incorrect: Inflammatory cells clear damaged tissue and microbes; granulation is characteristic of proliferation.
+- **C.** Incorrect: Remodeling reorganizes collagen and gradually strengthens the scar.
+- **D.** Correct: Granulation and new vessel growth are features of the proliferative phase.
 
 **Exam clue:** Granulation + angiogenesis = proliferation.
 
@@ -366,17 +366,17 @@ Wound healing ke overlapping phases mein proliferative phase woh time hai jab fi
 - **C.** Dehiscence
 - **D.** Evisceration
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Dehiscence**
 
-Dehiscence ka matlab surgically closed wound ke edges ka partial ya complete separation hai. Abdominal incision mein coughing, strain, infection ya poor healing se risk badh sakta hai. Patient ko unnecessary movement se bachao, wound protect karo aur prompt surgical assessment arrange karo. Internal organ protrusion ho toh evisceration emergency consider hoti hai.
+Dehiscence is partial or complete separation of an incision that had been closed. Infection, strain or poor healing may contribute. Protect the wound, limit unnecessary movement and arrange surgical assessment. Visible protruding organs would raise concern for evisceration.
 
 **Option-wise explanation:**
-- **A (Galat):** Normal primary intention mein edges approximate rehti hain. Separation complication hai.
-- **B (Galat):** Maceration excessive moisture se surrounding skin soft aur weak hone ko kehte hain.
-- **C (Sahi):** Wound edges separate hain aur organs protrude nahi kar rahe, isliye dehiscence appropriate term hai.
-- **D (Galat):** Evisceration mein internal organs wound ke through protrude karte hain. Stem mein woh finding absent hai.
+- **A.** Incorrect: Normal primary intention requires edges to remain approximated; separation is a complication.
+- **B.** Incorrect: Maceration is weakening of surrounding skin from excessive moisture.
+- **C.** Correct: Separated incision edges without protruding organs are consistent with dehiscence.
+- **D.** Incorrect: Evisceration involves protrusion of internal organs; that finding is absent.
 
 **Exam clue:** Dehiscence = incision opens, evisceration = organs protrude.
 
@@ -397,17 +397,17 @@ Dehiscence ka matlab surgically closed wound ke edges ka partial ya complete sep
 - **C.** Activate urgent surgical help and protect exposed tissue with sterile saline-moistened dressing according to protocol
 - **D.** Push the bowel back into the abdomen
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Activate urgent surgical help and protect exposed tissue with sterile saline-moistened dressing according to protocol**
 
-Evisceration mein abdominal incision open ho jaata hai aur internal organ wound se bahar protrude kar sakta hai. Yeh urgent surgical emergency hai. Patient ke paas raho, urgent help activate karo, ABC aur vitals assess karo. Exposed tissue ko sterile normal saline-moistened dressing se protocol ke mutabik protect karo. Organs ko wapas push mat karo. Patient ko safe position mein rakho aur surgical team ki instructions follow karo.
+Evisceration means internal tissue or organs protrude through an opened incision. It is a surgical emergency. Stay with the patient, call urgent surgical help, assess vital status, protect exposed tissue from drying and follow the emergency surgical protocol.
 
 **Option-wise explanation:**
-- **A (Galat):** Dry adhesive tape exposed bowel se chipak kar tissue damage kar sakti hai.
-- **B (Galat):** Walking se abdominal strain aur tissue injury ka risk badh sakta hai. Help patient tak bulani chahiye.
-- **C (Sahi):** Urgent surgical escalation aur sterile saline-moistened protection exposed tissue ko drying aur additional injury se bachane mein madad karte hain.
-- **D (Galat):** Bowel ko manually push back karna unsafe hai aur further trauma ya contamination cause kar sakta hai.
+- **A.** Incorrect: Dry adhesive tape can stick to and injure exposed tissue.
+- **B.** Incorrect: Walking increases abdominal strain and may worsen tissue injury; bring help to the patient.
+- **C.** Correct: Urgent surgical escalation and sterile saline-moistened protection reduce drying and additional injury. Do not attempt to replace the organs.
+- **D.** Incorrect: Manually pushing bowel back risks trauma and contamination.
 
 **Exam clue:** Evisceration = call surgical help, protect with sterile saline-moistened dressing, do not replace organs.
 
@@ -428,17 +428,17 @@ Evisceration mein abdominal incision open ho jaata hai aur internal organ wound 
 - **C.** Purulent
 - **D.** Sanguineous
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Serous**
 
-Serous drainage thin watery fluid hoti hai jo clear ya light straw-yellow dikh sakti hai. Small amount healing ke kuch phases mein normal ho sakta hai. Drainage ka amount, color, odor aur trend wound ke overall assessment ke saath interpret karo.
+Serous drainage is thin watery fluid, usually clear or light straw-coloured. A small amount can be seen in normal healing, but interpret amount, colour, odour and changes together with the wound assessment.
 
 **Option-wise explanation:**
-- **A (Galat):** Feculent drainage stool-like material ki tarah hoti hai aur possible abnormal bowel communication ki evaluation chahiye.
-- **B (Sahi):** Serous drainage thin clear ya pale yellow fluid hoti hai, jo stem se match karti hai.
-- **C (Galat):** Purulent drainage pus-like, cloudy ya thick ho sakti hai. Infection ke signs assess karne chahiye.
-- **D (Galat):** Sanguineous drainage blood-dominant red fluid hoti hai, clear straw-colored nahi.
+- **A.** Incorrect: Feculent drainage resembles stool and may indicate abnormal bowel communication that needs assessment.
+- **B.** Correct: Serous fluid is the thin clear or pale yellow drainage described.
+- **C.** Incorrect: Purulent drainage is pus-like and may be cloudy or thick; assess infection signs.
+- **D.** Incorrect: Sanguineous drainage is primarily blood and is red rather than clear.
 
 **Exam clue:** Serous = watery clear/straw, sanguineous = blood.
 
@@ -459,17 +459,17 @@ Serous drainage thin watery fluid hoti hai jo clear ya light straw-yellow dikh s
 - **C.** Seal the wound without inspection
 - **D.** Massage the surrounding inflamed skin forcefully
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Assess and escalate for possible wound infection**
 
-Wound pain ka increase, spreading warmth aur purulent drainage ek possible infection pattern hai. Nurse wound aur surrounding skin inspect karti hai, temperature, pulse, BP aur overall symptoms assess karti hai aur treatment team ko timely inform karti hai. Systemic deterioration ho toh urgent escalation karo. Culture aur antimicrobial treatment clinical indication aur order ke hisaab se hote hain.
+Increasing pain, spreading warmth and purulent drainage suggest possible wound infection. Inspect the wound and surrounding skin, assess vital signs and overall condition, inform the clinical team promptly and escalate systemic deterioration urgently. Cultures and treatment depend on indication and orders.
 
 **Option-wise explanation:**
-- **A (Sahi):** Assessment aur escalation infection ya other complication ko timely identify karne mein help karte hain.
-- **B (Galat):** Har drainage normal nahi hoti. Purulence aur increasing pain ko ignore karne se treatment delay ho sakta hai.
-- **C (Galat):** Inspection ke bina wound seal karne se progression aur drainage miss ho sakte hain.
-- **D (Galat):** Inflamed skin massage karne se pain aur tissue trauma badh sakta hai, aur infection ka cause treat nahi hota.
+- **A.** Correct: Clinical assessment and timely escalation help identify infection or another complication.
+- **B.** Incorrect: Not all drainage is normal; ignoring pain and pus delays recognition.
+- **C.** Incorrect: Sealing the wound without inspection can hide deterioration.
+- **D.** Incorrect: Forceful massage adds tissue trauma and pain without treating infection.
 
 **Exam clue:** New pain + spreading warmth + pus = assess for infection and escalate.
 
@@ -490,17 +490,17 @@ Wound pain ka increase, spreading warmth aur purulent drainage ek possible infec
 - **C.** Healing by pressure necrosis
 - **D.** Primary intention
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Primary intention**
 
-Primary intention healing mein wound edges surgically approximate ki jaati hain, jaise clean incision mein sutures ya staples se. Tissue gap small rehne ke kaaran closure comparatively direct hota hai. Nurse edge approximation, drainage aur infection signs check karti hai.
+Primary intention is healing with the wound edges approximated at the outset, for example by sutures or staples in a clean surgical incision. The small gap heals comparatively directly. Check edge approximation, drainage and infection signs.
 
 **Option-wise explanation:**
-- **A (Galat):** Secondary intention mein wound open rehti hai aur gap granulation aur contraction se fill hota hai.
-- **B (Galat):** Tertiary intention delayed primary closure hai, jab wound pehle open manage hoti hai aur baad mein close ki jaati hai.
-- **C (Galat):** Pressure necrosis tissue injury ka mechanism hai, closure method nahi.
-- **D (Sahi):** Clean incision ke sutured edges primary intention healing describe karte hain.
+- **A.** Incorrect: Secondary intention leaves the wound open to fill with granulation tissue and contract.
+- **B.** Incorrect: Tertiary intention involves initial open management followed by delayed closure.
+- **C.** Incorrect: Pressure necrosis is tissue damage, not a method of wound closure.
+- **D.** Correct: A clean incision with sutured edges is a classic example of primary intention.
 
 **Exam clue:** Primary = edges approximated from the start.
 
@@ -521,17 +521,17 @@ Primary intention healing mein wound edges surgically approximate ki jaati hain,
 - **C.** No healing response
 - **D.** Secondary intention
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Secondary intention**
 
-Secondary intention mein wound edges immediately close nahi ki jaati. Wound depth aur gap ko granulation tissue fill karta hai, contraction se area reduce hota hai aur epithelial cells surface cover karte hain. Healing ka duration wound size, perfusion aur infection par depend karta hai. Wound care ka goal healing environment support karna hai.
+Secondary intention means the wound edges are not immediately closed. Granulation tissue fills the gap, contraction reduces the area and epithelial cells cover the surface. Healing time depends on size, perfusion and infection.
 
 **Option-wise explanation:**
-- **A (Galat):** Primary intention mein edges initially close ki jaati hain, jo stem mein nahi ho raha.
-- **B (Galat):** Immediate surgical closure secondary intention ke described open healing process se different hai.
-- **C (Galat):** Open wound bhi repair kar sakti hai. Open hona no healing response ka proof nahi hai.
-- **D (Sahi):** Granulation, contraction aur epithelialization se open tissue gap ka heal hona secondary intention hai.
+- **A.** Incorrect: Primary intention begins with wound edges brought together, unlike this open wound.
+- **B.** Incorrect: Immediate closure is not the process described.
+- **C.** Incorrect: An open wound can still heal; absence of immediate closure does not mean absence of healing.
+- **D.** Correct: Granulation and contraction of an open wound describe secondary intention.
 
 **Exam clue:** Secondary = open wound fills and contracts.
 
@@ -552,17 +552,17 @@ Secondary intention mein wound edges immediately close nahi ki jaati. Wound dept
 - **C.** Prolonged moisture softens and weakens surrounding skin
 - **D.** Exudate permanently strengthens the epidermal barrier
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Prolonged moisture softens and weakens surrounding skin**
 
-Periwound skin wound ke aas-paas ki skin hai. Excess exudate yani wound se nikla fluid agar lambe time tak skin ke contact mein rahe, toh skin waterlogged, soft aur fragile ho sakti hai. Isse maceration kehte hain. Suitable absorbent dressing, appropriate change interval aur skin barrier se excess moisture control karo. Wound bed ke liye moist environment aur surrounding skin ki protection alag cheezein hain.
+Periwound skin is the skin around a wound. Prolonged exposure to excess drainage can make it waterlogged, soft and fragile (maceration). Appropriate absorbent dressing, change intervals and skin protection help control excess moisture while supporting wound healing.
 
 **Option-wise explanation:**
-- **A (Galat):** Exudate microbial growth ko hamesha eliminate nahi karta. Wound cause aur infection assess karni chahiye.
-- **B (Galat):** Controlled moisture healing support kar sakti hai, lekin excess moisture skin damage cause kar sakti hai.
-- **C (Sahi):** Prolonged moisture skin barrier ko soften aur weaken karti hai, jo maceration ka mechanism hai.
-- **D (Galat):** Excess fluid epidermal barrier ko permanently strong nahi banata. Skin breakdown risk badhta hai.
+- **A.** Incorrect: Drainage does not reliably eliminate microorganisms.
+- **B.** Incorrect: Controlled moisture may help a wound bed, but excess moisture harms surrounding skin.
+- **C.** Correct: Prolonged fluid exposure weakens the skin barrier and causes maceration.
+- **D.** Incorrect: Excess fluid does not permanently strengthen the epidermal barrier.
 
 **Exam clue:** Moist wound bed does not mean soggy periwound skin.
 
@@ -583,17 +583,17 @@ Periwound skin wound ke aas-paas ki skin hai. Excess exudate yani wound se nikla
 - **C.** Only the phrase wound looks better
 - **D.** Dressing brand without wound findings
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Consistent measurements, tissue appearance, drainage, surrounding skin and pain findings**
 
-Wound progression ko compare karne ke liye same standardized measurement technique use karo. Length, width aur appropriate depth ke saath tissue appearance, exudate, odor where relevant, surrounding skin, pain aur tunneling/undermining agar present ho toh protocol ke hisaab se record karo. Previous assessment se compare karo, taaki healing ya deterioration objectively identify ho sake.
+Use a standardized measurement technique each time. Record dimensions including appropriate depth, tissue appearance, drainage, surrounding skin, pain, and other relevant findings such as undermining. Compare with previous assessments to identify healing or deterioration.
 
 **Option-wise explanation:**
-- **A (Galat):** Har baar unrecorded different technique se dimensions compare karna unreliable ho jaata hai.
-- **B (Sahi):** Consistent measurements aur clinical findings together healing trend aur complications evaluate karne mein help karte hain.
-- **C (Galat):** Sirf better likhne se objective size, drainage ya tissue condition ka pata nahi chalta.
-- **D (Galat):** Dressing brand useful detail ho sakti hai, lekin wound findings ko replace nahi kar sakti.
+- **A.** Incorrect: Changing methods without documenting them prevents reliable comparisons.
+- **B.** Correct: Consistent measurements and clinical findings allow meaningful tracking of healing.
+- **C.** Incorrect: A vague statement such as 'better' does not objectively describe wound status.
+- **D.** Incorrect: Dressing brand can be recorded but cannot replace wound findings.
 
 **Exam clue:** Use consistent dimensions plus wound bed, drainage, periwound and pain.
 
@@ -614,21 +614,23 @@ Wound progression ko compare karne ke liye same standardized measurement techniq
 - **C.** Soak it continuously to soften it without an assessment
 - **D.** Classify it as stage 2 and massage it
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Protect and assess perfusion and obtain wound specialist guidance rather than automatically debriding**
 
-Eschar dead tissue ki dry dark covering hai. Stable heel eschar dry, adherent aur intact hoti hai aur surrounding redness, drainage ya fluctuance nahi hoti. Poor limb perfusion yani blood supply kam hone par automatic debridement se wound enlarge ho sakti hai aur healing difficult ho sakti hai. Heel offload aur protect karo, vascular perfusion aur infection signs assess karo, wound/vascular specialist ko involve karo. Agar eschar unstable ho ya infection ke signs develop hon toh urgent reassessment chahiye.
+Eschar is a covering of dead tissue. Stable heel eschar is dry, intact and adherent without redness, drainage or fluctuance. With poor blood supply, automatic debridement can create a larger wound that cannot heal. Protect and offload the heel, assess vascular status and seek wound or vascular specialist guidance. New infection or instability requires prompt reassessment.
 
 **Option-wise explanation:**
-- **A (Sahi):** Protection, perfusion assessment aur specialist guidance is specific stable ischemic heel finding mein appropriate hain.
-- **B (Galat):** Forceful removal se viable tissue damage, larger wound aur infection risk ho sakta hai. Staging ke liye bhi automatic removal nahi karte.
-- **C (Galat):** Bina assessment soaking se stable dry covering soften ho sakti hai aur underlying ischemic tissue expose ho sakta hai.
-- **D (Galat):** Eschar stage 2 ka feature nahi hai. Massage vulnerable heel tissue ko injure kar sakti hai.
+- **A.** Correct: Protection, circulation assessment and specialist review are appropriate for stable dry ischemic heel eschar.
+- **B.** Incorrect: Forceful removal can expose tissue that cannot heal and cause trauma.
+- **C.** Incorrect: Unassessed soaking may weaken the dry protective covering and expose ischemic tissue.
+- **D.** Incorrect: Eschar is not a stage 2 finding; massage may further damage the heel.
 
 **Exam clue:** Stable dry heel/ischemic eschar: protect, assess, do not automatically soften or remove.
 
 **Clinical references:** [Reference 1](https://openstax.org/books/medical-surgical-nursing/pages/28-3-pressure-injury) · [Reference 2](https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries)
+
+**Guideline reference:** [International Guideline — glossary, stable eschar](https://www.internationalguideline.com/glossary).
 
 **Dedicated YouTube MCQ practice:** specific verified mapping pending.
 
