@@ -1,0 +1,125 @@
+{
+  "status": "provisional; original clinical candidates; full duplicate and clinical QA pending",
+  "questions": [
+    {
+      "id": "NM08-001",
+      "d": "M",
+      "chapter": "Nursing-Foundations",
+      "topic": "Large-volume infusion set selection",
+      "stem": "A nurse prepares a prescribed low-rate infusion using a large-volume pump. Two manufacturer-compatible giving sets meet the treatment requirements: one is short with only the necessary components, and the other has extra extension tubing and several unnecessary ports. Which selection aligns with the FDA December 2026 safety advice?",
+      "opts": [
+        "Use the shorter compatible set with the necessary components only",
+        "Use the longer set because any extra tubing improves accuracy",
+        "Connect an additional filter even when no filter is clinically required",
+        "Select the set solely by its number of injection ports"
+      ],
+      "rationales": [
+        "The FDA advises selecting a clinically suitable short set with minimal additional components. Extra tubing and flow-restricting components can alter how accurately a pump delivers fluid; follow the drug and device instructions.",
+        "Longer tubing can increase dead space and delay delivery; it is not inherently more accurate.",
+        "Some filters are essential for particular medications, but unnecessary components can affect flow and should not be added simply for reassurance.",
+        "Port count alone does not establish safe delivery; compatibility and clinical requirements determine the choice."
+      ],
+      "src": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion"
+    },
+    {
+      "id": "NM08-002",
+      "d": "D",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Delayed drug arrival from infusion set internal volume",
+      "stem": "A critical-care nurse starts a prescribed infusion using a newly primed compatible large-volume pump set. A long extension contains a non-drug carrier fluid and the pump records delivery, but the expected effect is delayed. Apart from investigating the patient's condition, which device-related explanation is specifically supported by the FDA December 2026 advisory?",
+      "opts": [
+        "Greater internal tubing volume can delay the prescribed fluid's arrival at the patient",
+        "The presence of a longer extension ensures the drug enters the bloodstream faster",
+        "A programmed rate means the prescribed fluid has already reached the catheter tip",
+        "A lack of occlusion alarms proves the timing of delivery is correct"
+      ],
+      "rationales": [
+        "The FDA identifies larger-volume tubing as a potential cause of delivery delay. The fluid can take time to travel through the extension, depending on its volume and the actual flow. Assess the patient and verify the prescribed setup rather than adjusting the dose independently.",
+        "Longer sets may contain greater internal volume, which can increase the time needed for fluid to travel through the tubing.",
+        "The displayed pump rate alone does not establish what fluid has arrived at the patient's access point.",
+        "An alarm may not occur during a clinically important delivery delay; assess the actual infusion and patient response."
+      ],
+      "src": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion"
+    },
+    {
+      "id": "NM08-003",
+      "d": "E",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "FDA device adverse-event identifiers",
+      "stem": "A nurse records a suspected delivery error involving an infusion pump and its administration set. The facility uses the applicable device-event reporting pathway. What identifying information does the FDA recommend including whenever feasible?",
+      "opts": [
+        "Identifiers for both the pump and the administration set",
+        "Only the patient's medication list, without device details",
+        "The pump identifier alone because the set cannot contribute to a fault",
+        "The administration set identifier alone because the pump is not relevant"
+      ],
+      "rationales": [
+        "The FDA advises identifying both devices when a suspected infusion-related adverse event is reported. Relevant model, lot or unique device identifiers help investigators trace the combination that was used.",
+        "The medication details are relevant but cannot identify a potentially affected device or set.",
+        "A set's design and compatibility may contribute to the problem, so omitting it loses useful evidence.",
+        "The pump's configuration or performance can also matter, so the set alone is insufficient."
+      ],
+      "src": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion"
+    },
+    {
+      "id": "NM08-004",
+      "d": "M",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Timing newborn vitamin K to allow initial feeding under CDC guidance",
+      "stem": "A stable term newborn is having uninterrupted skin-to-skin contact and a first feed; the parents consent to routine vitamin K prophylaxis. According to CDC guidance, which plan allows bonding without omitting the injection?",
+      "opts": [
+        "Administer the intramuscular dose after the initial feed, within six hours of birth",
+        "Delay until one week of age provided that feeding is established",
+        "Replace the injection with a maternal vitamin K tablet",
+        "Give the injection only if signs of bleeding appear"
+      ],
+      "rationales": [
+        "CDC allows the routine injection to be deferred until after the first feed, up to six hours, to support early bonding. This does not remove the need for intramuscular prophylaxis.",
+        "Waiting one week unnecessarily leaves a vulnerable newborn without protection.",
+        "Maternal supplementation does not reliably provide adequate vitamin K in breast milk for neonatal prophylaxis.",
+        "The purpose is to prevent vitamin K deficiency bleeding before it occurs."
+      ],
+      "src": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/vitamin-k.html"
+    },
+    {
+      "id": "NM08-005",
+      "d": "M",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric lead exposure radiopaque ingested paint chips",
+      "stem": "A preschool child with a confirmed blood lead concentration of 32 micrograms/dL frequently eats flakes of old wall paint. Under CDC clinical guidance, which investigation may the clinician consider specifically because of the ingestion history?",
+      "opts": [
+        "An abdominal radiograph to look for swallowed radiopaque material",
+        "Routine chest radiography to measure the blood lead concentration",
+        "A head CT solely to identify the paint in the intestine",
+        "An abdominal ultrasound as the laboratory confirmation of lead exposure"
+      ],
+      "rationales": [
+        "CDC identifies abdominal radiography as a possible investigation for ingested lead-containing paint chips or other radiopaque material in children with this degree of exposure. Clinical evaluation and specialist-directed management determine whether additional measures are needed.",
+        "A chest radiograph does not measure blood lead; validated blood testing is used for that purpose.",
+        "Head CT is not the appropriate examination for locating swallowed material in the abdomen.",
+        "Ultrasound does not confirm blood lead concentration, and it is not the specified test for radiopaque paint fragments in this guidance."
+      ],
+      "src": "https://www.cdc.gov/lead-prevention/hcp/clinical-guidance/index.html"
+    },
+    {
+      "id": "NM08-006",
+      "d": "M",
+      "chapter": "Respiratory-System",
+      "topic": "Influenza deterioration during neuraminidase inhibitor treatment",
+      "stem": "A hospitalized adult receiving prescribed oseltamivir develops increasing oxygen needs and worsening lower respiratory findings. The team is assessing possible explanations. According to CDC guidance, what should the nurse emphasize?",
+      "opts": [
+        "Assess promptly for progression of lung injury and complications as well as possible resistance",
+        "Assume antiviral resistance is the only likely explanation",
+        "Stop monitoring because worsening is expected during treatment",
+        "Double the prescribed antiviral dose without clinical review"
+      ],
+      "rationales": [
+        "CDC notes that progression of lung injury, inflammation and complications such as bacterial pneumonia or septic shock may be more likely explanations than antiviral resistance. Deterioration requires prompt assessment and escalation; resistance may also need investigation.",
+        "Resistance is possible but should not displace evaluation of other urgent causes.",
+        "Worsening oxygen needs are a clinical warning and should not be ignored.",
+        "Changing medication dose requires a clinical order and evidence; routine escalation is not justified by deterioration alone."
+      ],
+      "src": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html"
+    }
+  ]
+}
