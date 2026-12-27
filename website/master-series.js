@@ -39,9 +39,9 @@
  function sectionElapsed(duration,p,index){return Math.max(0,Math.min(p.sectionMinutes*60000,duration-index*p.sectionMinutes*60000))}
  function subjectResults(items,a){
   const totals=new Map(),times=a.timing?.questionMs;
-  for(const q of items){const chapter=q.extra?.match(/^\s*(?:\*\*)?Chapter(?:\*\*)?\s*:\s*(?:\*\*)?\s*([A-Za-z0-9-]+)\s*$/m)?.[1];if(!chapter)return null;
+  for(const q of items){const chapter=q.extra?.match(/^\s*(?:\*\*)?Chapter(?:\*\*)?\s*:\s*(?:\*\*)?\s*([A-Za-z0-9-]+)\s*$/m)?.[1]||'Unmapped-subject';
    if(!totals.has(chapter))totals.set(chapter,{chapter,attempted:0,correct:0,wrong:0,skipped:0,activeMs:times&&!a.timing.partial?0:null,activeMsPartial:!!a.timing?.partial});
-   const r=totals.get(chapter),answer=a.answers[q.id];if(!answer)r.skipped++;else{r.attempted++;if(answer===q.key)r.correct++;else r.wrong++}
+   const r=totals.get(chapter),answer=a.answers?.[q.id];if(!answer)r.skipped++;else{r.attempted++;if(answer===q.key)r.correct++;else r.wrong++}
    if(Number.isFinite(times?.[q.id]))r.activeMs=(r.activeMs||0)+times[q.id]
   }
   return [...totals.values()].sort((a,b)=>a.chapter.localeCompare(b.chapter))
@@ -128,26 +128,73 @@
   for(let i=0;i<4;i++){const lab=node('label',undefined,'choice'),input=node('input');input.type='radio';input.name='answer';input.value=labels[i];input.checked=attempt.answers[q.id]===labels[i];input.onchange=()=>edit(q=>attempt.answers[q.id]=input.value);lab.append(input,node('span',labels[i]+'. '+q.options[i]));choices.append(lab)}box.append(choices);
   const controls=node('div',undefined,'buttons');const prev=btn('Previous',()=>navigate(current-1));prev.disabled=current===s.first;const next=btn('Next',()=>navigate(current+1),'primary');next.disabled=current===s.last;const clear=btn('Clear answer',()=>edit(q=>delete attempt.answers[q.id]));clear.id='clear-answer';clear.disabled=!attempt.answers[q.id];const review=btn(attempt.marked[q.id]?'Remove review mark':'Mark for review',()=>edit(q=>{if(attempt.marked[q.id])delete attempt.marked[q.id];else attempt.marked[q.id]=true}));review.id='mark-review';review.setAttribute('aria-pressed',String(!!attempt.marked[q.id]));controls.append(prev,next,clear,review);box.append(controls);exam.append(box);
   const nav=node('details',undefined,'review-panel');nav.open=true;nav.append(node('summary','Question navigation · current section only'),node('p','Green: answered · Dashed: marked for review.','muted'));const palette=node('div',undefined,'palette');for(let i=s.first;i<=s.last;i++){const qi=bank[i],b=btn(String(i+1),()=>navigate(i));b.dataset.state=attempt.marked[qi.id]?'review':attempt.answers[qi.id]?'answered':'unanswered';b.setAttribute('aria-label','Question '+(i+1)+' '+b.dataset.state);if(i===current)b.setAttribute('aria-current','true');palette.append(b)}nav.append(palette);exam.append(nav);
-  const foot=node('div',undefined,'buttons');foot.append(btn('Finish entire exam',()=>{if(confirm('Submit the whole exam now? You cannot return to it. Unanswered questions receive zero.')&&sync())finish()},'primary'));exam.append(foot)
+  const foot=node('div',undefined,'buttons');foot.append(btn('Finish exam',()=>{if(confirm('Submit the entire exam now? You cannot return to it. Unanswered questions receive zero.')&&sync())finish()},'primary'));exam.append(foot)
  }
  function finish(){
   if(!attempt.finishedAt){endVisit(elapsed(attempt),true);if(attempt.timing){attempt.timing.durationMs=timeInExam(attempt,profile);attempt.timing.sectionElapsedMs=Object.fromEntries(Array.from({length:profile.sections},(_,i)=>[i,sectionElapsed(attempt.timing.durationMs,profile,i)]))}attempt.finishedAt=Math.min(elapsed(attempt),attempt.start+profile.minutes*60000);attempt.lastSeen=Math.max(attempt.lastSeen,attempt.finishedAt);attempt.outcome=scoreBank(bank,attempt.answers,profile.penalty);const subjects=subjectResults(bank,attempt);if(subjects)attempt.subjects=subjects;const rows=getHistory(record).filter(a=>a.id!==attempt.id);put(historyKey(record),[{...attempt},...rows]);put(liveKey(record),attempt)}
   showSummary(attempt)
  }
+ function resultKind(answer,key){return answer===key?'correct':answer?'incorrect':'unanswered'}
+ function resultLabel(kind){return kind==='correct'?'✓ Correct':kind==='incorrect'?'✕ Incorrect':'Unanswered'}
+ function plainText(value){return String(value||'').replace(/\[([^\]\r\n]+)\]\(https?:\/\/[^\s)]+\)/g,'$1').replace(/\*\*|__|`/g,'').trim()}
+ function officialReference(raw){
+  try{const url=new URL(raw),host=url.hostname.toLowerCase();if(url.protocol!=='https:'||url.username||url.password)return null;
+   const authorities=new Set(["www.nice.org.uk","www.cdc.gov","stacks.cdc.gov","dailymed.nlm.nih.gov","www.dailymed.nlm.nih.gov","www.fda.gov","www.accessdata.fda.gov","nhm.gov.in","www.nhm.gov.in","sickle.nhm.gov.in","www.mohfw.gov.in","tbcindia.mohfw.gov.in","dghs.mohfw.gov.in","www.dghs.mohfw.gov.in","www.icmr.gov.in","www.who.int","iris.who.int","cdn.who.int","tbksp.who.int","www.cancer.gov","newbornscreening.hrsa.gov","medlineplus.gov","www.ahrq.gov","psnet.ahrq.gov","ies.ed.gov","ods.od.nih.gov","www.nhlbi.nih.gov","www.nimh.nih.gov","cpr.heart.org","professional.heart.org","www.heart.org","publications.aap.org","kdigo.org","www.aaos.org","myadlm.org","gi.org","guidelines.ukkidney.org","www.ukkidney.org","www.hematology.org","goldcopd.org","ginasthma.org","www.ginasthma.org","www.asge.org","www.aabb.org","www.acc.org","www.nmc.org.uk","www.endocrine.org","sccm.org","www.resus.org.uk","www.internationalguideline.com","aao.org","www.aao.org","www.esicm.org","www.mhaus.org","www.thyroid.org","www.aasld.org","www.brit-thoracic.org.uk","www1.wfh.org","www.rcog.org.uk","ashpublications.org","diabetesjournals.org"]);
+   if(!url.port&&authorities.has(host))return url.href
+  }catch{}return null
+ }
+ function drawRationale(q){
+  const box=node('section',undefined,'rationale');box.append(node('h4','Explanation'));const lines=String(q.explanation||'').split(/\r?\n/),refs=new Map();
+  for(const raw of lines){const line=raw.trim();if(!line)continue;
+   // The accepted key is already displayed above. Preserve every other rationale line.
+   if(/^(?:\*\*)?(?:Correct answer|Answer)(?:\*\*)?\s*:\s*(?:\*\*)?[A-D](?:\*\*)?\.?$/i.test(line))continue;
+   if(/^(?:[-*]\s*)?(?:\*\*)?(?:Clinical reference|Reference|Source|Guidance)(?:\*\*)?\s*:/i.test(line)){
+    for(const match of line.matchAll(/\[([^\]\r\n]+)\]\((https:\/\/[^\s)]+)\)/g)){const href=officialReference(match[2]);if(href)refs.set(href,match[1])}
+    // Keep any explanatory prose in a reference line, but never expose raw or competitor URLs.
+    const prose=plainText(line).replace(/^[-*]?\s*(?:Clinical reference|Reference|Source|Guidance)\s*:\s*/i,'').replace(/https?:\/\/\S+/g,'').trim();
+    if(prose&&!/^(?:Source|Reference|Guidance|Clinical reference)\.?$/i.test(prose)&&!line.includes(']('))box.append(node('p',prose));
+    continue
+   }
+   const text=plainText(line).replace(/https?:\/\/\S+/g,'').trim();if(!text)continue;
+   const option=text.match(/^[-*]?\s*([A-D])[.)]\s*(.+)$/);if(option){const row=node('div',undefined,'rationale-option');row.append(node('strong',option[1]+'.'),node('span',option[2]));box.append(row)}else box.append(node('p',text))
+  }
+  if(refs.size){const references=node('div',undefined,'result-references');references.append(node('span','Clinical reference','muted'));for(const [href,label] of refs){const link=node('a',label==='Source'?'View source':plainText(label)||'View source');link.href=href;link.target='_blank';link.rel='noopener noreferrer';references.append(link)}box.append(references)}
+  return box
+ }
+ function renderAnswerReview(row){
+  const rows=bank.map((q,index)=>({q,index,answer:row.answers?.[q.id],kind:resultKind(row.answers?.[q.id],q.key)}));
+  const counts={all:rows.length,incorrect:0,unanswered:0,correct:0};for(const item of rows)counts[item.kind]++;
+  const section=node('section',undefined,'answer-review');section.append(node('h2','Answer review'));
+  const tools=node('div',undefined,'review-tools'),filters=node('div',undefined,'review-filters');filters.setAttribute('role','group');filters.setAttribute('aria-label','Filter answer review');
+  const list=node('div',undefined,'result-list'),pager=node('div',undefined,'review-pager'),pageStatus=node('span',undefined,'muted');pageStatus.setAttribute('role','status');
+  const controls=new Map(),pageSize=20;let filter='all',page=0;
+  for(const [key,label] of [['all','All'],['incorrect','Incorrect'],['unanswered','Unanswered'],['correct','Correct']]){const button=btn(label+' '+counts[key],()=>{filter=key;page=0;draw()});button.setAttribute('aria-pressed',String(key==='all'));controls.set(key,button);filters.append(button)}
+  const prev=btn('Previous',()=>{page--;draw()}),next=btn('Next',()=>{page++;draw()});prev.setAttribute('aria-label','Previous review page');next.setAttribute('aria-label','Next review page');pager.append(prev,pageStatus,next);tools.append(filters,pager);section.append(tools,list);results.append(section);
+  function card(item){
+   const {q,index,answer,kind}=item,d=node('details',undefined,'result-card answer-review-card');d.dataset.result=kind;d.dataset.question=String(index+1);
+   const summary=node('summary'),head=node('span',undefined,'review-heading');head.append(node('strong','Question '+(index+1),'review-number'),node('span',resultLabel(kind),'review-badge '+kind));summary.append(head,node('span',q.stem,'review-stem'));d.append(summary);
+   const body=node('div',undefined,'review-body');body.append(node('p','Your answer: '+(answer||'Unanswered')+' · Correct answer: '+q.key,'review-answer-note'));
+   body.append(node('p','Time on this question: '+(Number.isFinite(row.timing?.questionMs?.[q.id])?durationLabel(row.timing.questionMs[q.id]):row.timing&&!row.timing.partial?'Not visited':'Not recorded'),'muted review-time'));
+   const options=node('ul',undefined,'review-options');for(let j=0;j<4;j++){const label=labels[j],correct=label===q.key,chosen=label===answer,option=node('li',undefined,'review-option');option.dataset.correct=String(correct);option.dataset.selected=String(chosen);const choice=node('span',label+'. '+q.options[j]);option.append(choice);if(correct||chosen){const badge=node('span',correct?(chosen?'✓ Correct · Your answer':'✓ Correct answer'):'✕ Your answer','review-option-badge');option.append(badge)}options.append(option)}body.append(options,drawRationale(q));d.append(body);return d
+  }
+  function draw(){const matches=filter==='all'?rows:rows.filter(r=>r.kind===filter),last=Math.max(0,Math.ceil(matches.length/pageSize)-1);page=Math.max(0,Math.min(last,page));const start=page*pageSize,visible=matches.slice(start,start+pageSize);
+   for(const [key,button] of controls)button.setAttribute('aria-pressed',String(key===filter));prev.disabled=page===0;next.disabled=page===last;pageStatus.textContent=matches.length?(start+1)+'–'+(start+visible.length)+' of '+matches.length:'No matching questions';list.replaceChildren(...visible.map(card));if(!visible.length)list.append(node('p','No questions in this category.','muted'))
+  }draw()
+ }
  function showSummary(row,old=false){
   if(timer)clearInterval(timer);timer=null;visit=null;results.replaceChildren();view(results);say('');
-  const score=row.outcome;results.append(node('h2',record.title),node('p',new Date(row.finishedAt).toLocaleString(),'muted'));
-  const top=node('div',undefined,'result-card');top.append(node('h3','Score: '+score.score.toFixed(2)+' / '+score.total),node('p',score.correct+' correct · '+score.wrong+' wrong · '+score.skipped+' unanswered'),btn('Back to mock series',drawCatalog,'primary'));results.append(top);
+  const score=row.outcome,attempted=score.correct+score.wrong,accuracy=attempted?Math.round(score.correct*100/attempted)+'%':'No answers';results.append(node('h2',record.title,'result-title'),node('p',new Date(row.finishedAt).toLocaleString(),'muted result-date'));
+  const top=node('section',undefined,'result-card result-summary'),scoreHead=node('div',undefined,'result-score-heading');scoreHead.append(node('h3','Score: '+score.score.toFixed(2)+' / '+score.total),btn('Back to mock series',drawCatalog,'primary'));top.append(scoreHead);
+  const stats=node('div',undefined,'result-stats');for(const [count,label,kind] of [[score.correct,'Correct','correct'],[score.wrong,'Incorrect','incorrect'],[score.skipped,'Unanswered','unanswered']]){const stat=node('div',undefined,'result-stat '+kind);stat.append(node('strong',String(count)),node('span',label));stats.append(stat)}top.append(stats);
+  const timeLine=node('div',undefined,'result-totals');timeLine.append(node('span','Accuracy: '+accuracy));if(row.timing&&Number.isFinite(row.timing.durationMs))timeLine.append(node('span','Exam duration: '+durationLabel(row.timing.durationMs)));else timeLine.append(node('span','Exam duration: Not recorded'));top.append(timeLine);results.append(top);
   if(row.timing&&Number.isFinite(row.timing.durationMs)){
    const t=row.timing,active=Object.values(t.questionMs||{}).reduce((a,b)=>a+b,0),solved=Object.keys(row.answers||{}).map(k=>t.questionMs?.[k]).filter(Number.isFinite);
-   const timePanel=node('section',undefined,'result-card');timePanel.append(node('h3','Time and accuracy'),node('p','Exam duration: '+durationLabel(t.durationMs)+' · Recorded question time: '+durationLabel(active)),node('p','Accuracy: '+(score.correct+score.wrong?Math.round(score.correct*100/(score.correct+score.wrong))+'%':'No answers')+' · Average time on answered questions: '+(solved.length?durationLabel(solved.reduce((a,b)=>a+b,0)/solved.length):'Not recorded')),node('p','Question time counts visible visits, including review. Exam duration includes time away because the official clock continues. '+(t.partial?'Timing began after an older attempt was resumed; individual times may be incomplete.':''),'muted'));
-   for(let i=0;i<profile.sections;i++)timePanel.append(node('p','Section '+(i+1)+': '+durationLabel(t.sectionElapsedMs?.[i])+' elapsed · '+(t.sectionMs?.[i]===undefined?(t.partial?'Question time not recorded':'No recorded question visits'):durationLabel(t.sectionMs[i])+' on questions')));
-   results.append(timePanel)
+   const timePanel=node('details',undefined,'result-card time-details');timePanel.append(node('summary','Time details'),node('p','Recorded question time: '+durationLabel(active)),node('p','Average time on answered questions: '+(solved.length?durationLabel(solved.reduce((a,b)=>a+b,0)/solved.length):'Not recorded')),node('p','Question time counts visible visits, including review. Exam duration includes time away because the exam clock continues. '+(t.partial?'Timing began after an older attempt was resumed; individual times may be incomplete.':''),'muted'));
+   const sectionRows=node('div',undefined,'section-time-list');for(let i=0;i<profile.sections;i++){const sectionRow=node('div',undefined,'section-time-row');sectionRow.append(node('strong','Section '+(i+1)),node('span',durationLabel(t.sectionElapsedMs?.[i])+' elapsed'),node('span',t.sectionMs?.[i]===undefined?(t.partial?'Question time not recorded':'No recorded question visits'):durationLabel(t.sectionMs[i])+' on questions'));sectionRows.append(sectionRow)}timePanel.append(sectionRows);results.append(timePanel)
   }else results.append(node('p','Timing is not recorded for this older attempt.','muted'));
-  if(Array.isArray(row.subjects)&&row.subjects.length){const details=node('details',undefined,'result-card');details.append(node('summary','Subject performance'));for(const r of row.subjects){details.append(node('p',r.chapter.replaceAll('-',' ')+' · '+r.correct+' correct / '+r.wrong+' wrong / '+r.skipped+' unanswered · '+(r.activeMs===null?'Time not recorded':durationLabel(r.activeMs)+(r.activeMsPartial?' (partial)':''))))}results.append(details)}
+  const subjectRows=Array.isArray(row.subjects)&&row.subjects.length?row.subjects:!old?subjectResults(bank,row):null;if(subjectRows?.length){const details=node('details',undefined,'result-card subject-results');details.append(node('summary','Subject performance'));const subjects=node('ul',undefined,'subject-list');for(const r of subjectRows){const item=node('li',undefined,'subject-row'),parts=[],attempted=Number.isFinite(r.attempted)?r.attempted:(r.correct||0)+(r.wrong||0);if(attempted){parts.push(r.correct+' / '+attempted+' correct');if(r.wrong)parts.push(r.wrong+' incorrect')}else parts.push('Not attempted');if(r.skipped)parts.push(r.skipped+' unanswered');if(Number.isFinite(r.activeMs)&&r.activeMs>0)parts.push(durationLabel(r.activeMs)+(r.activeMsPartial?' (partial)':''));item.append(node('strong',r.chapter.replaceAll('-',' ')),node('span',parts.join(' · '),'muted'));subjects.append(item)}details.append(subjects);results.append(details)}
   if(old){results.append(node('p','This result is saved from an older version. Individual answer review is unavailable because the question source changed.'));return}
-  const list=node('div',undefined,'result-list');results.append(node('h2','Answer review'),list);
-  for(let i=0;i<bank.length;i++){const q=bank[i],a=row.answers[q.id],d=node('details',undefined,'result-card');d.append(node('summary','Q'+(i+1)+'. '+q.stem+' · '+(a===q.key?'Correct':a?'Incorrect':'Unanswered'),a===q.key?'good':a?'bad':'muted'));d.append(node('p','Your answer: '+(a||'Unanswered')+' · Correct answer: '+q.key));d.append(node('p','Time on this question: '+(Number.isFinite(row.timing?.questionMs?.[q.id])?durationLabel(row.timing.questionMs[q.id]):row.timing&&!row.timing.partial?'Not visited':'Not recorded'),'muted'));for(let j=0;j<4;j++)d.append(node('p',labels[j]+'. '+q.options[j]));d.append(node('p',q.explanation,'rationale'));list.append(d)}
+  renderAnswerReview(row)
  }
  addEventListener('storage',e=>{if(record&&e.key===liveKey(record)&&!exam.hidden)tick()});
  document.addEventListener('visibilitychange',()=>{if(!attempt||attempt.finishedAt||exam.hidden)return;if(document.visibilityState==='hidden'){if(sync()){endVisit(elapsed(attempt),true);updateAttempt()}}else{tick();const s=sectionAt(attempt,profile);if(!exam.hidden&&!visit&&s)startVisit(s)}});
