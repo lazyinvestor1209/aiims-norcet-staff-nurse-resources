@@ -817,3 +817,6 @@ html[data-theme=dark]{
 /* The reader title is already announced above the coverage source. Keep the
    original heading and its anchor, but don't show the same title twice. */
 .studio-react #reader #content.coverage-source>h1:first-of-type:not(:target){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0;padding:0}
+/* Stable trailing video control: completing a video must not change the
+   available title width or reflow the row on a narrow phone. */
+.studio-react #progress-page .progress-video-item .video-done-toggle{width:76px;min-width:76px;max-width:76px;min-height:44px;box-sizing:border-box;white-space:nowrap}
