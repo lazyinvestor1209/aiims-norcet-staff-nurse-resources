@@ -1,0 +1,22 @@
+[
+  {
+    "id": "NM09-084",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Bell palsy late aberrant reinnervation referral",
+    "stem": "Six months after Bell's palsy, an adult reports involuntary eyelid movement while chewing and sweating near the affected face when eating. Facial weakness is otherwise improved. What follow-up does NICE suggest considering?",
+    "opts": [
+      "Neurological assessment for aberrant facial nerve reinnervation",
+      "Routine testing only for conductive hearing loss",
+      "Reassurance that the symptoms necessarily indicate complete normal nerve regeneration",
+      "Long-term immobilization of the jaw to prevent further facial nerve injury"
+    ],
+    "rationales": [
+      "Aberrant reinnervation occurs when recovering nerve fibres connect inappropriately, causing unintended linked movements or sweating with eating. NICE suggests considering neurological assessment and possible treatment when these features arise five months or more after Bell's palsy.",
+      "A conductive hearing assessment does not explain linked facial movements and gustatory sweating.",
+      "The symptoms suggest altered nerve connections rather than normal recovery alone.",
+      "Jaw immobilization is not an indicated treatment for facial nerve reinnervation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16"
+  }
+]
