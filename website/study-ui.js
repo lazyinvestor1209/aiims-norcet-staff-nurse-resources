@@ -77,34 +77,40 @@ function chapterVideoDashboard(){
  const panel=node('details',undefined,'study-panel');panel.id='metrics-video-chapters';
  const head=node('summary');head.append(node('span','Chapter video progress'));
  const body=node('div',undefined,'study-panel-body'),rows=node('div',undefined,'chapter-video-rows');
- body.append(node('p','Videos may belong to more than one chapter. The overall video total counts each video once.','chapter-video-note'),rows);panel.append(head,body);
+ body.append(node('p','Overall totals count each video once.','chapter-video-note'),rows);panel.append(head,body);
  return {panel,draw(chapters,catalog){
   rows.replaceChildren();
   for(const chapter of chapters){
    const videos=catalog?.[chapter.id]||[],total=videoCompletionMetrics(videos,new Set()).total,row=node('div',undefined,'chapter-video-row');row.dataset.chapter=chapter.id;
    const title=node('strong',chapter.name),stats=node('div',undefined,'chapter-video-stats');row.append(title,stats);
-   if(total){const meter=completionMeter(0,chapter.name+' video completion');stats.append(bindVideoProgress(node('small',undefined,'chapter-video-status'),videos,undefined,meter),meter);const link=pendingVideoLink(chapter.id);link.setAttribute('aria-label','Pending videos: '+chapter.name);row.append(link)}
+   if(total){const meter=completionMeter(0,chapter.name+' video completion');stats.append(bindVideoProgress(node('small',undefined,'chapter-video-status'),videos,undefined,meter),meter);const link=pendingVideoLink(chapter.id);link.setAttribute('aria-label','Unwatched videos: '+chapter.name);row.append(link)}
    else stats.append(node('small','No videos added yet.'));
    rows.append(row)
   }
  }};
 }
+function mountMetricsStreak(){
+ const anchor=$('history-panel-toggle');if(!anchor||typeof NursingStreak==='undefined')return;
+ const streak=NursingStreak.renderStudyStreak({getRoutine:loadRoutine,readOnly:true});if(!streak)return;
+ streak.classList.add('metrics-streak');anchor.before(streak);
+ const refresh=()=>streak.refreshStudyStreak?.();
+ liveProgressRefresh(refresh,streak);
+ window.addEventListener('focus',refresh);
+ window.addEventListener('storage',event=>{if(event.key===null||event.key===routineKey||event.key.startsWith(NursingStreak.DAY_PREFIX))refresh()});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+}
 async function showMetrics(){
- $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=false;document.title='Study metrics | Nursing Study Hub';mountStudyHistory();
+ $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=false;document.title='Study metrics | SarkariPe Nursing';mountMetricsStreak();mountStudyHistory();
  const data=await getMetrics();if(!data){$('metrics-status').textContent='Question counts could not load. Your study progress is safe.';const retry=node('button','Try again');retry.type='button';retry.onclick=()=>location.reload();$('metrics-status').after(retry);return}
  progressCatalog=completionRecords(data);const requested=params.get('chapter'),select=$('metrics-chapter'),grid=$('metrics-totals');
  for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;select.append(o)}if(data.chapters.some(c=>c.id===requested))select.value=requested;
  const videoDashboard=chapterVideoDashboard();$('metrics-summary-panel').after(videoDashboard.panel);
- $('metrics-status').textContent='Counts updated '+new Date(data.generatedAt).toLocaleDateString('en-IN',{dateStyle:'medium'});$('metrics-status').title='Source commit '+data.sourceCommit;
- const goal=data.missionGoal;
- if(goal&&Number.isSafeInteger(goal.targetQuestions)&&goal.targetQuestions>0&&Number.isSafeInteger(goal.distinctStems)&&goal.distinctStems>=0&&Number.isSafeInteger(goal.remainingQuestions)&&goal.remainingQuestions>=0&&Number.isSafeInteger(goal.activeSlots)&&Number.isFinite(goal.completionPercent)){
-  const fmt=n=>n.toLocaleString('en-IN'),summary=node('section',undefined,'mission-goal'),heading=node('h2','National question mission'),meter=node('progress');summary.id='mission-goal';summary.setAttribute('aria-label','National publication progress');meter.max=goal.targetQuestions;meter.value=Math.min(goal.distinctStems,goal.targetQuestions);meter.setAttribute('aria-label','Distinct published question stems toward mission');
-  summary.append(heading,node('p',fmt(goal.distinctStems)+' / '+fmt(goal.targetQuestions)+' distinct scoreable stems · '+fmt(goal.completionPercent)+'% · '+fmt(goal.remainingQuestions)+' remaining'),meter,node('small',fmt(goal.activeSlots)+' active question slots. This normalized-stem count excludes drafts and superseded banks but is not proof of semantic uniqueness or clinical validation. Not your personal study progress.','muted'));$('metrics-status').after(summary);
- }
+ // Publication mission data remains in the inventory; it is not learner progress.
+ $('metrics-status').textContent='';$('metrics-status').hidden=true;$('metrics-status').title='Source commit '+data.sourceCommit;
  function draw(){
   const chapters=select.value?data.chapters.filter(c=>c.id===select.value):data.chapters;grid.replaceChildren();videoDashboard.draw(chapters,data.videoCatalog);
   const theory=chapters.flatMap(c=>theoryRecords(data,'Chapters/'+c.id+'/README.md')),theoryTile=metricCard('Theory topics',theory.length);theoryTile.dataset.category='theory';const theoryDone=node('small',undefined,'theory-metric-completed');theoryTile.append(theoryDone);grid.append(theoryTile);liveProgressRefresh(()=>{const ids=new Set(theory.map(r=>r.path)),s=completionSummary(progressCatalog.filter(r=>r.kind==='theory'&&ids.has(r.path)),loadCompletion(),loadRoutine());const x=aggregateProgress(progressCatalog.filter(r=>r.kind==='theory'&&ids.has(r.path)),loadCompletion(),loadRoutine());theoryDone.textContent=s.done+' completed'+(x.percent>0?' · '+x.label+' · '+x.percent+'%':'')},theoryTile);
-  const videos=chapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoTile=metricCard('YouTube videos',videoCompletionMetrics(videos,loadVideoDone()).total),videoMeter=completionMeter(0,'Video completion');videoTile.dataset.category='videos';videoTile.append(bindVideoProgress(node('small',undefined,'video-overall-status'),videos,undefined,videoMeter),videoMeter);const videoLink=node('a','My videos →');videoLink.href='./?progress=1&kind=videos'+(select.value?'&chapter='+encodeURIComponent(select.value):'');videoTile.append(videoLink,pendingVideoLink(select.value));grid.append(videoTile);
+  const videos=chapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoTile=metricCard('YouTube videos',videoCompletionMetrics(videos,loadVideoDone()).total),videoMeter=completionMeter(0,'Video completion');videoTile.dataset.category='videos';videoTile.append(bindVideoProgress(node('small',undefined,'video-overall-status'),videos,undefined,videoMeter),videoMeter);const videoActions=node('div',undefined,'metric-video-actions'),videoLink=node('a','My videos','panel-text-link');videoLink.href='./?progress=1&kind=videos'+(select.value?'&chapter='+encodeURIComponent(select.value):'');videoActions.append(videoLink,pendingVideoLink(select.value));videoTile.append(videoActions);grid.append(videoTile);
   const totals={};for(const key of Object.keys(metricLabels)){totals[key]=chapters.reduce((sum,c)=>sum+(c.totals[key]||0),0);const records=key==='mock'?chapters.flatMap(c=>c.records):null,mock=records?mockSummary(data,records.filter(r=>r.path.includes('/Mock-Tests/'))):null,mini=records?mockSummary(data,records.filter(r=>!r.path.includes('/Mock-Tests/'))):null;const tile=metricCard(mock?'Chapter mocks':metricLabels[key],mock?mock.tests:totals[key]);tile.dataset.category=key;if(mock){tile.append(node('small',countPhrase(mock.questions,'question'),'mock-question-total'));if(mini.tests)tile.append(node('small',countPhrase(mini.tests,'mini mock')+' · '+countPhrase(mini.questions,'question'),'mock-mini-total'));const other=mock.otherQuestions+mini.otherQuestions;if(other)tile.append(node('small',countPhrase(other,'other mock question')))}if(['mcq','mock','pyq'].includes(key)){const ids=new Set(chapters.map(c=>c.id)),status=node('small',undefined,'metric-study-status');const scope=progressCatalog.filter(r=>ids.has(r.chapter)&&studyFolderKind(r.kind)===key);tile.append(status);liveProgressRefresh(()=>{const x=aggregateProgress(scope,loadCompletion(),loadRoutine());status.hidden=x.percent===0;status.textContent=x.percent?x.label+' · '+x.percent+'%':'';status.dataset.studyStatus=x.kind},status)}grid.append(tile)}
 
  }

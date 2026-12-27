@@ -277,7 +277,7 @@ function updatePendingVideoLink(link,done=loadVideoDone()){
  link.hidden=videoCompletionMetrics(videos,done).pending===0;
 }
 function refreshPendingVideoLinks(done=loadVideoDone()){for(const link of document.querySelectorAll('[data-pending-videos]'))updatePendingVideoLink(link,done)}
-function pendingVideoLink(chapter=''){const link=node('a','Pending videos →','panel-text-link');link.href=pendingVideoHref(chapter);link.dataset.pendingVideos='';link.dataset.pendingVideoChapter=chapter;updatePendingVideoLink(link);return link}
+function pendingVideoLink(chapter=''){const link=node('a','Unwatched videos →','panel-text-link');link.href=pendingVideoHref(chapter);link.dataset.pendingVideos='';link.dataset.pendingVideoChapter=chapter;updatePendingVideoLink(link);return link}
 // A video's manual status is independent of written-resource completion.
 function filterStudyVideos(videos,done,state='',search='',chapterName=''){
  return (videos||[]).filter(v=>v&&validVideoId(v.id)&&
@@ -286,7 +286,7 @@ function filterStudyVideos(videos,done,state='',search='',chapterName=''){
 }
 const videoProgressBindings=new WeakMap();
 function bindVideoProgress(el,videos,kind,meter){
- const update=done=>{const m=videoCompletionMetrics(videos,done,kind);el.textContent=m.completed+' / '+m.total+' videos done · '+m.pending+' pending · '+m.percent+'%';el.dataset.videoCompleted=String(m.completed);el.dataset.videoTotal=String(m.total);if(meter)meter.value=m.percent};
+ const update=done=>{const m=videoCompletionMetrics(videos,done,kind);el.textContent=m.completed+' / '+m.total+' videos done · '+m.pending+' unwatched · '+m.percent+'%';el.dataset.videoCompleted=String(m.completed);el.dataset.videoTotal=String(m.total);if(meter)meter.value=m.percent};
  el.dataset.videoProgress='';videoProgressBindings.set(el,update);update(loadVideoDone());return el;
 }
 function setVideoDone(id,done){if(!validVideoId(id))return false;const ids=loadVideoDone();if(done)ids.add(id);else ids.delete(id);const saved=storage(videoDoneKey,JSON.stringify([...ids]));refreshVideoDone();drawVideoResume();document.dispatchEvent(new Event('video-progress-change'));return parseVideoDone(saved).has(id)===done}
@@ -364,7 +364,7 @@ async function showProgress(){
  function syncVideoFilter(){
   const video=kind.value==='videos',mode=video?'video':'written';if(filter.dataset.mode===mode)return;
   if(filter.dataset.mode==='video')videoFilter=normalizeVideoStatus(filter.value);else if(filter.dataset.mode==='written')writtenFilter=filter.value;
-  filter.replaceChildren();for(const [value,label] of video?[['','All videos'],['pending','Pending videos'],['done','Completed videos']]:writtenOptions){const option=node('option',label);option.value=value;filter.append(option)}
+  filter.replaceChildren();for(const [value,label] of video?[['','All videos'],['pending','Unwatched videos'],['done','Completed videos']]:writtenOptions){const option=node('option',label);option.value=value;filter.append(option)}
   filter.value=video?videoFilter:writtenFilter;filter.dataset.mode=mode;
  }
  syncVideoFilter();
