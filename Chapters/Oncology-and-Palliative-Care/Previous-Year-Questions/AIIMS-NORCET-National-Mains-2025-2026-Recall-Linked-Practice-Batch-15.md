@@ -29,7 +29,7 @@
 
 **Exam clue:** Inherited hamartomatous polyposis can have substantial extra-colonic cancer implications.
 
-**Source locator:** [NextNurse Q51 Peutz–Jeghers syndrome](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q51 Peutz–Jeghers syndrome. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported genetic/pathologic features; independent surveillance counseling about pancreatic malignancy.
 

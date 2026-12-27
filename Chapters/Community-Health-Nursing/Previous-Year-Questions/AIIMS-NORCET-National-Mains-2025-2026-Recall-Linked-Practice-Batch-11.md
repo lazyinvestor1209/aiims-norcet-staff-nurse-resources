@@ -29,7 +29,7 @@
 
 **Exam clue:** The target addresses mental health as well as premature noncommunicable disease mortality.
 
-**Source locator:** [NextNurse Q91 SDG 3.4](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q91 SDG 3.4. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported NCD target; independent health monitoring indicator.
 

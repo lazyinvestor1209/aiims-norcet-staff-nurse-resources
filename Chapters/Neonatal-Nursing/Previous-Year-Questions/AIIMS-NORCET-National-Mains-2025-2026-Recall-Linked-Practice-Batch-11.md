@@ -29,7 +29,7 @@
 
 **Exam clue:** Extremely preterm examination timing affects the validity of postnatal maturity estimation.
 
-**Source locator:** [NextNurse Q103 New Ballard Score](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q103 New Ballard Score. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported purpose of New Ballard assessment; independent study-specific timing.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Preventing oral thrush and treating existing thrush are different tasks.
 
-**Source locator:** [NextNurse Q49 corticosteroid inhaler thrush](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q49 corticosteroid inhaler thrush. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported prevention of inhaled steroid oral thrush; independently authored management decision.
 

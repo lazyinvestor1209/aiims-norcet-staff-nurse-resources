@@ -29,7 +29,7 @@
 
 **Exam clue:** An occlusion is a safety signal rather than a reason to bypass filtration.
 
-**Source locator:** [NextNurse Q70 parenteral nutrition filters](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q70 parenteral nutrition filters. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported lipid PN filter size; independent occlusion response.
 

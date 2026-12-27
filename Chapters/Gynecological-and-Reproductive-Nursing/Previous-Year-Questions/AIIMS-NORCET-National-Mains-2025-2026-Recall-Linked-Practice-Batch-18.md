@@ -29,7 +29,7 @@
 
 **Exam clue:** Progestin-only methods have different eligibility categories; use the specific method and condition.
 
-**Source locator:** [NextNurse Q137 hormonal contraception with hypertension](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q137 hormonal contraception with hypertension. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported combined-pill contraindications; independent DMPA eligibility under named guidance.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Treat symptomatic intrauterine adhesions with specialist-directed visualization rather than blind instrumentation.
 
-**Source locator:** [NextNurse Q105 Asherman syndrome](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q105 Asherman syndrome. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported menstrual symptom; independently tests operative approach.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Follow-up is useful because improvement after adhesiolysis may not be permanent.
 
-**Source locator:** [NextNurse Q105 intrauterine adhesions](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q105 intrauterine adhesions. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported intrauterine adhesion symptom; separate follow-up objective beyond initial treatment.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Assess nicotine dependence patterns before selecting a replacement strength.
 
-**Source locator:** [NextNurse Q43 nicotine gum](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q43 nicotine gum. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported nicotine gum chewing technique; independent dose selection.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Anti-TB drug reconciliation includes interactions as well as common adverse effects.
 
-**Source locator:** [NextNurse Q44 isoniazid adverse effects](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q44 isoniazid adverse effects. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported isoniazid peripheral neuropathy; independent phenytoin safety monitoring.
 

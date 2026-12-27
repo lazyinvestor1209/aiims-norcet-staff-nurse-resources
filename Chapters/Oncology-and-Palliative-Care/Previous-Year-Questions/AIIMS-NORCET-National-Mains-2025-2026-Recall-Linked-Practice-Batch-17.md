@@ -29,7 +29,7 @@
 
 **Exam clue:** Do not equate elevated absolute light chains with a clonal cancer diagnosis without context.
 
-**Source locator:** [Careers360 topic 12 multiple myeloma](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** Careers360 topic 12 multiple myeloma. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported multiple myeloma; independent interpretation of a renal-function confounder.
 

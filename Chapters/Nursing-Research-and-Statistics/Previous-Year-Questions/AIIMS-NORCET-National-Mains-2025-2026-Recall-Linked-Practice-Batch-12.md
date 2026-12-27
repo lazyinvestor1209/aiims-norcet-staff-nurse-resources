@@ -29,7 +29,7 @@
 
 **Exam clue:** Compute interval and randomly select the initial position within it.
 
-**Source locator:** [NextNurse Q72 systematic sampling](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q72 systematic sampling. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported systematic sampling; independent case tests random start rather than terminology.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Stratification supports planned subgroup comparisons through selection in each stratum.
 
-**Source locator:** [NextNurse Q73 stratified sampling](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q73 stratified sampling. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported sampling technique identification; adaptation focuses on subgroup estimation capability.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Validity after a route error is product-specific; use the applicable guidance.
 
-**Source locator:** [NextNurse Q47 vaccine administration routes](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q47 vaccine administration routes. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported vaccine route identification; independent error-management exception.
 

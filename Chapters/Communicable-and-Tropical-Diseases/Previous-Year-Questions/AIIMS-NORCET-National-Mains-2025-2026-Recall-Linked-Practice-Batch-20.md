@@ -29,7 +29,7 @@
 
 **Exam clue:** A past infection can cause persistent antibody test positivity.
 
-**Source locator:** [NextNurse Q81 kala-azar vector](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q81 kala-azar vector. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported kala-azar vector; independent relapse-testing interpretation under updated WHO guidance.
 

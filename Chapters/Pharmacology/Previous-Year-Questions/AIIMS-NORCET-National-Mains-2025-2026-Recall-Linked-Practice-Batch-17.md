@@ -29,7 +29,7 @@
 
 **Exam clue:** Flank pain and hematuria during this medicine warrant assessment for stones.
 
-**Source locator:** [NextNurse Q41 atazanavir](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q41 atazanavir. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported atazanavir mechanism; independent adverse-effect recognition.
 

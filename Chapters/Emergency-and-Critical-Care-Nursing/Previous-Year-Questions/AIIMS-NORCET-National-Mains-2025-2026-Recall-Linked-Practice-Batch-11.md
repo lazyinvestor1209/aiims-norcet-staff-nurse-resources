@@ -29,7 +29,7 @@
 
 **Exam clue:** Repeat rhythm assessment rather than assuming initial cardiac protection is sufficient.
 
-**Source locator:** [NextNurse Q43 calcium in hyperkalemia](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q43 calcium in hyperkalemia. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported calcium mechanism; distinct repeat-ECG escalation.
 

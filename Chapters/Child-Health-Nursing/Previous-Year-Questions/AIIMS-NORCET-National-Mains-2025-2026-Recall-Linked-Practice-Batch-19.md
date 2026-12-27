@@ -29,7 +29,7 @@
 
 **Exam clue:** Correction and maintenance are distinct phases of treatment.
 
-**Source locator:** [NextNurse Q97 clubfoot corrective treatment](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q97 clubfoot corrective treatment. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported clubfoot correction options; independent phase-specific parent counseling.
 

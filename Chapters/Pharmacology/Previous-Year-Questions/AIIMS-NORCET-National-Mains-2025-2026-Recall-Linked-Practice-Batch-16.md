@@ -29,7 +29,7 @@
 
 **Exam clue:** The next-dose plan after severe hypersensitivity needs review, not routine infusion.
 
-**Source locator:** [NextNurse Q48 paclitaxel infusion safety](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q48 paclitaxel infusion safety. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported paclitaxel administration precautions; independent subsequent-cycle safety decision.
 

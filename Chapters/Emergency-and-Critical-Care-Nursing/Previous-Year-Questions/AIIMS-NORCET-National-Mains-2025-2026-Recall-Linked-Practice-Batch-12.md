@@ -29,7 +29,7 @@
 
 **Exam clue:** Apply acuity screening before estimating resources; one resource corresponds to v4 level 4.
 
-**Source locator:** [NextNurse Q95 ESI pediatric triage](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q95 ESI pediatric triage. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported high-risk pediatric ESI case; independently tests a lower-acuity resource category.
 

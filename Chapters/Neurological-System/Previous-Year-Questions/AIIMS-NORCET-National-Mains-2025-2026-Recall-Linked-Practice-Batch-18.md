@@ -29,7 +29,7 @@
 
 **Exam clue:** More pressure is not automatically better; avoid harmful over-augmentation.
 
-**Source locator:** [NextNurse Q120 cerebral perfusion pressure calculation](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q120 cerebral perfusion pressure calculation. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported CPP arithmetic; independent target and harm interpretation.
 

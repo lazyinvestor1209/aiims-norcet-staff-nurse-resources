@@ -29,7 +29,7 @@
 
 **Exam clue:** Check the actual dose over time against the exact product's labelled rate.
 
-**Source locator:** [NextNurse Q75 furosemide dietary advice](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q75 furosemide dietary advice. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported furosemide care; independent medication rate calculation.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Storage and discard dates depend on the exact insulin formulation and device.
 
-**Source locator:** [NextNurse Q50 NPH insulin characteristics](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q50 NPH insulin characteristics. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported NPH route and pharmacology; independent product-specific home medication safety.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Therapeutic I-131 has a specific breastfeeding restriction distinct from general household precautions.
 
-**Source locator:** [NextNurse Q59 radioactive iodine discharge](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q59 radioactive iodine discharge. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported post-radioiodine discharge advice; independent infant feeding counseling.
 
