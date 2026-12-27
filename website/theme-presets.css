@@ -132,3 +132,9 @@ html[data-theme-preset] .series-overview {background:var(--workspace-canvas-wash
  .theme-preset-control .theme-preset-trigger,.theme-preset-control .theme-preset-option[aria-checked=true] {border-color:ButtonText}
  .theme-preset-control :is(.theme-preset-trigger,.theme-preset-option):focus-visible {outline-color:Highlight}
 }
+
+/* Only during the synchronous root palette commit: do not animate old-to-new
+   surface colors. Normal hover/selection transitions resume immediately. */
+html[data-theme-switching],html[data-theme-switching] *,html[data-theme-switching] *::before,html[data-theme-switching] *::after {
+ transition:none!important;
+}

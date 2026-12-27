@@ -33,7 +33,16 @@
  function apply(){
   const preset=resolve(selected,!!media?.matches),mode=scheme(preset),next={preference:selected,preset,scheme:mode};
   const html=env.document?.documentElement;
-  if(html){html.dataset.themePreset=preset;html.dataset.theme=mode;html.style.colorScheme=mode}
+  if(html){
+   const switching=!!html.dataset.themePreset&&(html.dataset.themePreset!==preset||html.dataset.theme!==mode);
+   // Theme changes are atomic. Existing hover/card transitions must not briefly
+   // interpolate two different palettes during a preference or media change.
+   if(switching)html.dataset.themeSwitching='';
+   try{
+    html.dataset.themePreset=preset;html.dataset.theme=mode;html.style.colorScheme=mode;
+    if(switching)void html.offsetWidth;
+   }finally{if(switching)delete html.dataset.themeSwitching}
+  }
   if(state&&Object.keys(next).every(k=>state[k]===next[k]))return state;
   state=Object.freeze(next);
   for(const cb of listeners)cb(state);
