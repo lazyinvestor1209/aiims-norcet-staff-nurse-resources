@@ -2477,7 +2477,7 @@ try:
         # A fresh context contains only synthetic history, never the user's browser data.
         paged=browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
         history_test=paged.new_page()
-        history_test.add_init_script("""() => {
+        history_test.add_init_script("""(() => {
           const p='Chapters/Nursing-Foundations/Mock-Tests/Synthetic-History.md';
           if(localStorage.getItem('history-test-seeded'))return;
           localStorage.setItem('history-test-seeded','1');
@@ -2488,8 +2488,9 @@ try:
           }
           localStorage.setItem('nursing-recent-v1',JSON.stringify(Array.from({length:23},(_,i)=>({path:'Chapters/Nursing-Foundations/MCQs/Synthetic-'+i+'.md'}))));
           localStorage.setItem('nursing-video-recent-v1',JSON.stringify(Array.from({length:20},(_,i)=>({id:'testvid'+String(i).padStart(4,'0'),title:'Synthetic video '+i,kind:'theory',chapter:'Nursing-Foundations'}))));
-        }""")
+        })()""")
         history_test.goto(base,wait_until="domcontentloaded")
+        assert history_test.evaluate("()=>[readHistoryRows().length,readQuestionTimings().length]")==[200,200]
         panel=history_test.locator("#test-history-panel")
         expect(panel).to_be_visible(timeout=30000)
         panel.locator(":scope > summary").click()
