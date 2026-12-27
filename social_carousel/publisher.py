@@ -53,7 +53,7 @@ class State:
     def save(self, msg):
         (self.path/"ledger.json").write_text(json.dumps(self.data,indent=2,sort_keys=True)+"\n")
         run_git(self.path,"add","--","ledger.json")
-        run_git(self.path,"-c","user.name=SarkariPe Publisher","-c","user.email=actions@users.noreply.github.com","commit","-m",msg)
+        run_git(self.path,"-c","user.name=SarkariPe Publisher","-c","user.email=actions@users.noreply.github.com","commit","-m","[CF-Pages-Skip] "+msg)
         # Never force-push; a competing writer causes a safe failure before publishing.
         run_git(self.path,"push","origin",f"HEAD:refs/heads/{BRANCH}")
         return run_git(self.path,"rev-parse","HEAD")
@@ -80,7 +80,7 @@ class TemporaryMedia:
             run_git(self.path,"switch","--orphan",self.ref.removeprefix("refs/heads/"))
             self.paths=write_media(images,self.path)
             run_git(self.path,"add","--","1.jpg","2.jpg","3.jpg","4.jpg","5.jpg")
-            run_git(self.path,"-c","user.name=SarkariPe Publisher","-c","user.email=actions@users.noreply.github.com","commit","-m","Temporary carousel "+slot)
+            run_git(self.path,"-c","user.name=SarkariPe Publisher","-c","user.email=actions@users.noreply.github.com","commit","-m","[CF-Pages-Skip] Temporary carousel "+slot)
             self.commit=run_git(self.path,"rev-parse","HEAD")
             run_git(self.path,"push","origin",f"HEAD:{self.ref}")
         finally:
