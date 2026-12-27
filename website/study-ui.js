@@ -429,6 +429,27 @@ function renderCollectionQuestion(row,card,meta,collectionTiming,updateSummary){
    reflectSaved();controls.append(check,mark);card.dataset.questionKey=practiceKey(q);collectionTiming.enable(card,row);card.append(fieldset,controls,feedback,explanation);
 }
 
+// Shared controls for scoreable question collections. Session elapsed time is
+// separate from the existing recorded per-question active-answer history.
+function mountCollectionToolbar(root,filters,search,{collapseFilters=false}={}){
+ const toolbar=node('div',undefined,'collection-reader-toolbar'),focus=node('button','Focus mode','collection-tool'),timer=node('button','Start timer','collection-tool'),elapsed=node('span','00:00','collection-timer');
+ focus.type=timer.type='button';focus.setAttribute('aria-pressed','false');
+ let timerStart=null,elapsedMs=0,interval=null;
+ function updateElapsed(){const seconds=Math.floor((elapsedMs+(timerStart===null?0:performance.now()-timerStart))/1000);elapsed.textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')}
+ function pauseTimer(){if(timerStart===null)return;elapsedMs+=performance.now()-timerStart;timerStart=null;clearInterval(interval);interval=null;updateElapsed();timer.textContent='Resume timer'}
+ elapsed.setAttribute('role','timer');elapsed.setAttribute('aria-label','Session elapsed time');timer.onclick=()=>{if(timerStart===null){timerStart=performance.now();interval=setInterval(updateElapsed,1000);timer.textContent='Pause timer'}else pauseTimer()};
+ function syncFocus(){const active=document.body.classList.contains('focus-study');focus.textContent=active?'Exit focus':'Focus mode';focus.setAttribute('aria-pressed',String(active))}
+ focus.onclick=()=>{document.getElementById('focus-study')?.click();syncFocus()};const focusObserver=new MutationObserver(syncFocus);focusObserver.observe(document.body,{attributes:true,attributeFilter:['class']});syncFocus();
+ toolbar.append(focus,timer,elapsed);
+ if(collapseFilters){const searchToggle=node('button','⌕','collection-tool collection-search-toggle');searchToggle.type='button';searchToggle.setAttribute('aria-label','Show question filters');searchToggle.setAttribute('aria-expanded','false');filters.id='chapter-question-filters';searchToggle.setAttribute('aria-controls',filters.id);filters.hidden=true;
+  function showFilters(open){filters.hidden=!open;searchToggle.setAttribute('aria-expanded',String(open));searchToggle.setAttribute('aria-label',open?'Hide question filters':'Show question filters');if(open)search.focus()}searchToggle.onclick=()=>showFilters(filters.hidden);filters.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();showFilters(false);searchToggle.focus()}});toolbar.append(searchToggle);
+ }
+ function visibility(){if(document.hidden)pauseTimer()}
+ document.addEventListener('visibilitychange',visibility);window.addEventListener('pagehide',pauseTimer);
+ const lifecycle=new MutationObserver(()=>{if(root.isConnected)return;pauseTimer();focusObserver.disconnect();lifecycle.disconnect();document.removeEventListener('visibilitychange',visibility);window.removeEventListener('pagehide',pauseTimer)});lifecycle.observe(document.body,{childList:true,subtree:true});
+ return toolbar;
+}
+
 async function unifiedPyqDirectory(p,content,files){
  if(!/^Chapters\/[^/]+\/Previous-Year-Questions\/$/.test(p))return false;
  const data=await getMetrics(),chapter=data?.chapters.find(c=>c.id===p.split('/')[1]);
@@ -462,6 +483,7 @@ async function unifiedPyqDirectory(p,content,files){
  const allRows=chunks.flat().filter(Boolean),rows=allRows.filter(row=>row.mode==='interactive');
  rows.sort((a,b)=>Number(b.display.exam==='NORCET')-Number(a.display.exam==='NORCET')||(Number(b.display.year)||0)-(Number(a.display.year)||0)||a.record.path.localeCompare(b.record.path,undefined,{numeric:true}));
  for(let i=0;i<rows.length;i++)rows[i].ordinal=i+1;
+ if(rows.length)root.insertBefore(mountCollectionToolbar(root,filters,search),filters);
  const interactive=rows,sourceOnly=allRows.filter(x=>x.mode==='source').length,slots=records.reduce((sum,r)=>sum+r.slots,0),scoreable=records.reduce((sum,r)=>sum+r.scoreable,0);
  const declared=interactive.length===scoreable?'':' · '+(scoreable-interactive.length)+' practice questions unavailable';
  root.dataset.sourceSlots=String(slots);root.dataset.scoreable=String(scoreable);root.dataset.interactive=String(interactive.length);root.dataset.sourceCards=String(sourceOnly);
@@ -523,13 +545,7 @@ async function unifiedMcqDirectory(p,content,files){
  const archive=node('details',undefined,'unified-pyq-resources unified-mcq-resources'),archiveBody=node('div',undefined,'unified-pyq-resources-list');archive.append(node('summary','Original question banks and progress'),archiveBody);
  function originalCard(path,isDir=false){const a=node('a',undefined,'file-card');a.href=route(path);const label=node('div'),tag=resourceTypeTag(path);tag.dataset.role='type';label.append(node('strong',knownTitle(path)),tag);a.append(node('span',isDir?'▱':'▤','file-icon'),label);archiveBody.append(resourceCardWithProgress(a,path,{count:false}))}
  const original=new Set();for(const f of files){const path=f.path+(f.type==='dir'?'/':'');if(!safe(path)||getResourceMeta(path).draft||original.has(path))continue;original.add(path);originalCard(path,f.type==='dir')}for(const r of records){if(original.has(r.path))continue;originalCard(r.path)}
- const toolbar=node('div',undefined,'collection-reader-toolbar'),focus=node('button','Focus mode','collection-tool'),timer=node('button','Start timer','collection-tool'),elapsed=node('span','00:00','collection-timer'),searchToggle=node('button','⌕','collection-tool collection-search-toggle');
- focus.type=timer.type=searchToggle.type='button';focus.setAttribute('aria-pressed','false');searchToggle.setAttribute('aria-label','Show question filters');searchToggle.setAttribute('aria-expanded','false');filters.id='chapter-question-filters';searchToggle.setAttribute('aria-controls',filters.id);filters.hidden=true;let timerStart=null,elapsedMs=0,interval=null;
- function updateElapsed(){const seconds=Math.floor((elapsedMs+(timerStart===null?0:performance.now()-timerStart))/1000);elapsed.textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')}
- elapsed.setAttribute('aria-label','Session elapsed time');timer.onclick=()=>{if(timerStart===null){timerStart=performance.now();interval=setInterval(updateElapsed,1000);timer.textContent='Pause timer'}else{elapsedMs+=performance.now()-timerStart;timerStart=null;clearInterval(interval);interval=null;updateElapsed();timer.textContent='Resume timer'}};
- focus.onclick=()=>{document.getElementById('focus-study')?.click();syncFocus()};function syncFocus(){const active=document.body.classList.contains('focus-study');focus.textContent=active?'Exit focus':'Focus mode';focus.setAttribute('aria-pressed',String(active))}const focusObserver=new MutationObserver(syncFocus);focusObserver.observe(document.body,{attributes:true,attributeFilter:['class']});
- function showFilters(open){filters.hidden=!open;searchToggle.setAttribute('aria-expanded',String(open));searchToggle.setAttribute('aria-label',open?'Hide question filters':'Show question filters');if(open)search.focus()}searchToggle.onclick=()=>showFilters(filters.hidden);filters.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();showFilters(false);searchToggle.focus()}});toolbar.append(focus,timer,elapsed,searchToggle);
- window.addEventListener('pagehide',()=>{if(timerStart!==null){elapsedMs+=performance.now()-timerStart;timerStart=null;clearInterval(interval);interval=null;timer.textContent='Resume timer';updateElapsed()}});
+ const toolbar=mountCollectionToolbar(root,filters,search,{collapseFilters:true});
  content.append(root);root.append(toolbar,filters,summary,list,nav,archive);await enrichDirectory(p,archiveBody);
  const timing=createCollectionTiming(root,'learning'),banks=new Map(),cards=new Map();let generation=0,page=0,matching=[];
  function stats(){const from=page*12,to=Math.min(from+12,matching.length);summary.textContent=matching.length?(from+1)+'–'+to+' of '+matching.length+' questions · '+rows.length+' scoreable in chapter':'No matching questions';prev.disabled=page===0;next.disabled=to>=matching.length}

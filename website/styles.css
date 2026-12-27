@@ -1831,3 +1831,26 @@ html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle{
  }
  html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link>.video-watch-title{font-size:12px}
 }
+
+/* Compact chapter reader: remove empty header column and keep section
+   disclosure immediately beside its actual navigation without smaller text. */
+html.studio-react #reader .reader-head{grid-template-columns:minmax(0,1fr);row-gap:2px}
+html.studio-react #reader #reader-sections-panel{margin:0;padding:0}
+html.studio-react #reader #reader-sections-panel>summary{min-height:38px;padding:4px 8px}
+html.studio-react #reader #reader-sections-panel .study-panel-body{padding:3px 5px 5px}
+html.studio-react #reader #reader-sections-panel .tabs{gap:4px;margin:0}
+html.studio-react #reader #reader-sections-panel .tabs a{min-height:44px;padding:4px 7px}
+html.studio-react #reader .reader-head #resource-subtitle:empty{display:none}
+html.studio-react body.focus-study #reader:has(.collection-reader-toolbar) :is(.reader-head,.reading-location){display:none!important}
+/* Checked state should be neutral blue only until feedback is available.
+   Explicit graded state wins over the selected-radio style in every theme. */
+html.studio-react #reader #content .unified-pyq-choice[data-outcome=correct]{border-color:var(--good);background:var(--good-bg);color:var(--ink)}
+html.studio-react #reader #content .unified-pyq-choice[data-outcome=incorrect]{border-color:var(--bad);background:var(--bad-bg);color:var(--ink)}
+html.studio-react #reader #content .unified-pyq-choice[data-outcome=correct] input{accent-color:var(--good)}
+html.studio-react #reader #content .unified-pyq-choice[data-outcome=incorrect] input{accent-color:var(--bad)}
+@media(max-width:600px){
+ html.studio-react #reader .reader-head{padding-block:5px}
+ html.studio-react #reader #reader-sections-panel .study-panel-body{padding:3px}
+}
+html.studio-react #reader .quiz-panel[data-view=practice] .quiz-option.wrong-choice:has(input:checked){box-shadow:0 0 0 1px var(--bad)}
+html.studio-react #reader .quiz-panel[data-view=practice] .quiz-option.correct-choice:has(input:checked){box-shadow:0 0 0 1px var(--good)}

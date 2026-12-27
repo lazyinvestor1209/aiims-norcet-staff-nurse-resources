@@ -1313,6 +1313,16 @@ try:
         assert int(unified.get_attribute("data-source-cards"))>0
         expect(page.locator("#content h1:visible")).to_have_count(0)
         expect(unified.locator(".unified-pyq-resources")).not_to_have_attribute("open","")
+        expect(page.locator(".reader-progress-link")).to_have_count(0)
+        toolbar=unified.locator(".collection-reader-toolbar")
+        expect(toolbar.get_by_role("button",name="Focus mode")).to_be_visible()
+        toolbar.get_by_role("button",name="Focus mode").click()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","true")
+        toolbar.get_by_role("button",name="Exit focus").click()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","false")
+        toolbar.get_by_role("button",name="Start timer").click()
+        toolbar.get_by_role("button",name="Pause timer").click()
+        expect(toolbar.get_by_role("button",name="Resume timer")).to_be_visible()
         expect(page.locator(".tracked-resource-card")).to_have_count(0)
         # Original unscored evidence belongs in the source archive, never normal practice.
         search=unified.get_by_role("searchbox",name="Search previous year questions")
