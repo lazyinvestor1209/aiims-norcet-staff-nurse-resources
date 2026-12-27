@@ -554,3 +554,43 @@ body{background-image:none}
  .studio-react #progress-page #progress-list .progress-chapter-shortcuts>a,
  .studio-react #progress-page #progress-list .completion-chapter-actions>button.completion-reset{padding-inline:5px}
 }
+
+/* Home entry and direct navigation: one prominent full-exam destination, no floating duplicate. */
+.studio-react #home .hero{grid-template-columns:minmax(0,1fr) minmax(260px,300px)}
+.studio-react #home .hero-exam-category{display:flex;align-items:center;flex-wrap:wrap;gap:5px;white-space:normal}
+.studio-react #home .hero-category-active,.studio-react #home .hero-category-link{display:inline-flex;align-items:center;flex-wrap:wrap;gap:7px;min-width:0;color:var(--studio-subhero);text-decoration:none}
+.studio-react #home .hero-category-active>span:first-child{font-size:11px;color:#fff;background:rgba(255,255,255,.12);padding:2px 6px;border-radius:5px;letter-spacing:.015em}
+.studio-react #home .hero-category-link{padding:4px 7px;border-radius:6px;border:1px solid rgba(255,255,255,.25);min-height:24px}
+.studio-react #home .studio-hero-side{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:7px;align-content:center}
+#home .hero-mock-series{grid-column:1/-1;display:grid;grid-template-columns:24px minmax(0,1fr) 18px;align-items:center;gap:10px;min-height:62px;min-width:0;padding:10px 12px;border-radius:12px;background:var(--ambient-primary,var(--accent));color:var(--ambient-primary-ink,#fff);border:1px solid rgba(255,255,255,.25);text-decoration:none;box-shadow:0 2px 12px rgba(10,18,37,.12)}
+#home .hero-mock-series>span{display:flex;flex-direction:column;gap:3px;min-width:0}
+#home .hero-mock-series strong{font-size:14px;line-height:1.25;color:inherit}
+#home .hero-mock-series small{font-size:11px;line-height:1.35;color:inherit;opacity:.92;overflow-wrap:anywhere}
+.studio-react #home .hero-library,.studio-react #home .studio-resume{align-self:stretch;gap:7px;padding:8px;min-width:0;min-height:48px;font-size:12px}
+.studio-react #home .hero-library-icon{width:28px;height:28px;border-radius:7px}
+.studio-react #home .hero-library strong{font-size:12px}.studio-react #home .hero-library small{font-size:10px}
+.studio-react #home .hero-library strong,.studio-react #home .studio-resume span{overflow-wrap:anywhere}
+.studio-react #home .hero-mock-series:focus-visible,.studio-react #home .hero-category-link:focus-visible,.studio-react #home .hero-library:focus-visible,.studio-react #home .studio-resume:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(hover:hover){#home .hero-mock-series:hover{filter:brightness(1.08);box-shadow:0 5px 20px rgba(10,18,37,.22)}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#home .hero-mock-series{transition:filter .16s ease,box-shadow .16s ease,transform .16s ease}#home .hero-mock-series:hover{transform:translateY(-1px)}}
+@media(min-width:701px){.studio-react .studio-nav{overflow-y:auto;overflow-x:hidden;padding-block:20px}}
+@media(max-width:700px){
+ .studio-react #home .hero{grid-template-columns:minmax(0,1fr);gap:8px;padding:14px 16px}
+ .studio-react #home .hero-exam-category{margin-bottom:3px;font-size:9px;letter-spacing:.055em}
+ .studio-react #home .hero-category-active{gap:5px}.studio-react #home .hero-category-active>span:first-child{font-size:10px;padding:1px 5px}
+ .studio-react #home .studio-hero-side{gap:6px}
+ #home .hero-mock-series{min-height:52px;padding:7px 10px;gap:8px;grid-template-columns:20px minmax(0,1fr) 16px}
+ #home .hero-mock-series>svg:first-child{width:20px;height:20px}#home .hero-mock-series>svg:last-child{width:16px;height:16px}
+ #home .hero-mock-series strong{font-size:13px}#home .hero-mock-series small{font-size:10px}
+ .studio-react #home .hero-library,.studio-react #home .studio-resume{min-height:44px;padding:6px;gap:5px;font-size:11px}
+ .studio-react #home .hero-library strong{font-size:11px}.studio-react #home .hero-library small{font-size:9px}
+ .studio-react #home .studio-resume>svg:first-child{display:block;width:17px;height:17px;flex:none}
+}
+@media(max-width:350px){.studio-react #home .hero h1{font-size:26px}.studio-react #home .hero-exam-category{letter-spacing:.025em}.studio-react #home .hero-actions{gap:4px}.studio-react #home .hero-actions .cta,.studio-react #home .hero-actions .hero-secondary{padding-inline:6px;font-size:11px}.studio-react #home .hero-library small{display:none}}
+
+/* Static fallback keeps the full-series destination usable without React. */
+html:not(.studio-react) #home .studio-hero-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:center;gap:7px;min-width:0}
+html:not(.studio-react) #home .studio-resume{display:flex;align-items:center;justify-content:center;min-height:44px;padding:6px;color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:9px;text-decoration:none;font-size:12px}
+html:not(.studio-react) #home .hero-library{min-width:0;padding:6px;gap:5px}
+html:not(.studio-react) #home .hero-category-active{display:flex;gap:7px;flex-wrap:wrap}
+#home .hero-mock-series:focus-visible{outline:2px solid #fff;outline-offset:3px}

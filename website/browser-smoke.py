@@ -722,7 +722,12 @@ try:
         expect(page.locator(".hero-library")).to_have_attribute("href","./?library=1")
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
-        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "My Progress", "Metrics", "More"]
+        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"]
+        expect(page.locator("#nav-more")).to_have_count(0)
+        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./master-series.html")
+        expect(page.locator(".hero-mock-series")).to_be_visible()
+        assert page.locator(".hero-mock-series").bounding_box()["height"] >= 44
+        expect(page.locator("#home > a[href*=master-series]")).to_have_count(0)
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
@@ -1552,7 +1557,9 @@ try:
             verify_daily_palette(mobile)
             assert mobile.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName==='none'")
             assert mobile.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
-            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "My Progress", "Metrics", "More"]
+            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
+            expect(mobile.locator(".hero-mock-series")).to_be_visible()
+            assert mobile.locator(".hero-mock-series").bounding_box()["height"] >= 44
             expect(mobile.locator("#home-question-inventory")).to_have_count(0)
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)

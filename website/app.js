@@ -85,14 +85,12 @@ function mountInlineSearch(input,container){
 }
 mountInlineSearch($('saved-search'),$('saved-search').closest('label'));
 function mountResponsiveDisclosures(){
- const narrow=matchMedia('(max-width:600px)'),more=$('nav-more');
- const adapt=()=>{if(more)more.open=false};
+ const narrow=matchMedia('(max-width:700px)');
+ const adapt=()=>{const more=$('nav-more');if(more)more.open=false};
  adapt();narrow.addEventListener('change',adapt);
- if(more){
-  more.addEventListener('click',e=>{if(e.target.closest('a'))more.open=false});
-  document.addEventListener('pointerdown',e=>{if(more.open&&!more.contains(e.target))more.open=false});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&more.open){more.open=false;more.querySelector('summary').focus()}});
- }
+ document.addEventListener('click',e=>{const more=$('nav-more');if(more&&e.target.closest('#nav-more a'))more.open=false});
+ document.addEventListener('pointerdown',e=>{const more=$('nav-more');if(more?.open&&!more.contains(e.target))more.open=false});
+ document.addEventListener('keydown',e=>{const more=$('nav-more');if(e.key==='Escape'&&more?.open){more.open=false;more.querySelector('summary').focus()}});
 }
 // Presentation-only disclosures preserve keyboard access and nested state.
 function mountCompactPanels(){
