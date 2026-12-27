@@ -1,0 +1,22 @@
+[
+  {
+    "id": "NM09-035",
+    "d": "M",
+    "chapter": "Psychology-and-Sociology",
+    "topic": "Social anxiety video feedback",
+    "stem": "During supervised CBT, a patient with social anxiety believes that everyone can see their hands shaking and that they appear incompetent. The therapist proposes reviewing a recording of a practice conversation. What is the intended psychological purpose?",
+    "opts": [
+      "Compare the patient's negative self-image with observable behaviour",
+      "Create a permanent public record of embarrassing behaviour",
+      "Encourage increased monitoring of every bodily sensation",
+      "Avoid future social situations permanently"
+    ],
+    "rationales": [
+      "A recording viewed in a supportive, consent-based therapeutic context can help test distorted beliefs about how the person appears to others.",
+      "Clinical video feedback is a therapeutic tool, not a public record; privacy and consent remain essential.",
+      "Excessive self-focused attention may maintain social anxiety; treatment helps reduce it rather than strengthen it.",
+      "CBT aims to support successful participation in feared situations, not permanent avoidance."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg159/resources/social-anxietydisorder-recognition-assessment-and-treatmentpdf-35109639699397#page=15"
+  }
+]

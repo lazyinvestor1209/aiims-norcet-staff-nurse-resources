@@ -1,0 +1,122 @@
+[
+  {
+    "id": "NM09-025",
+    "d": "M",
+    "chapter": "Endocrine-System",
+    "topic": "Osilodrostat and urinary cortisol interpretation in CKD",
+    "stem": "A patient with Cushing syndrome receives osilodrostat and also has moderate renal impairment. A urine free cortisol result appears unexpectedly low while symptoms persist. What is the most appropriate interpretation for nursing handover?",
+    "opts": [
+      "Reduced renal cortisol excretion can make the urine result misleading; review alongside other clinical and laboratory findings",
+      "Urine cortisol is always unaffected by kidney function; follow this result alone",
+      "The low urine result confirms Cushing syndrome has permanently resolved",
+      "Renal impairment itself establishes a need to double the osilodrostat dose"
+    ],
+    "rationales": [
+      "Kidney impairment can reduce the amount of cortisol excreted in urine, so this measurement may underrepresent cortisol production. The team should interpret it in context.",
+      "Urinary excretion is specifically affected in moderate to severe impairment, so relying only on that value may lead to inappropriate treatment decisions.",
+      "One unexpected laboratory result cannot establish sustained recovery, particularly when symptoms remain.",
+      "The product information does not require a routine dose adjustment solely for renal impairment; an independent dose increase could cause harm."
+    ],
+    "src": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=f3a5ec24-63c3-4d83-b1c0-6c550fbe7ae2&type=pdf#page=4"
+  },
+  {
+    "id": "NM09-028",
+    "d": "M",
+    "chapter": "Fluids-Electrolytes-and-Acid-Base",
+    "topic": "Non-dietary cause of potassium elevation in CKD",
+    "stem": "A patient with stable CKD reports persistent constipation. Serum potassium is now elevated even though dietary intake has not changed. Which factor should the nurse include in the clinical review along with medications and other causes?",
+    "opts": [
+      "Constipation may contribute to potassium elevation",
+      "Constipation reliably produces potassium deficiency",
+      "Constipation rules out a potassium-related emergency",
+      "Constipation proves that dietary restriction alone is sufficient"
+    ],
+    "rationales": [
+      "Bowel potassium elimination contributes to balance, particularly when renal clearance is impaired. Constipation is a potentially correctable contributor that should be reviewed without delaying appropriate hyperkalemia assessment.",
+      "Constipation does not consistently lead to low potassium; it can be associated with increased plasma potassium in CKD.",
+      "Elevated potassium can cause dangerous arrhythmias regardless of bowel symptoms; clinical severity and ECG findings still matter.",
+      "Diet may be relevant, but medication changes, metabolic abnormalities, bowel function and clinical treatment may all be needed."
+    ],
+    "src": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2024-CKD-Guideline.pdf#page=112"
+  },
+  {
+    "id": "NM09-031",
+    "d": "M",
+    "chapter": "Gynecological-and-Reproductive-Nursing",
+    "topic": "WHO ormeloxifene insufficient safety evidence",
+    "stem": "A family planning programme is evaluating ormeloxifene for expansion into additional national programmes. What limitation does the WHO September 2026 expanding contraceptive options guideline identify?",
+    "opts": [
+      "Further safety research is needed before programme incorporation",
+      "Evidence establishes that it prevents sexually transmitted infections",
+      "Evidence is sufficient to require universal introduction immediately",
+      "Only research on product packaging remains necessary"
+    ],
+    "rationales": [
+      "WHO identifies limited safety evidence and calls for further research before incorporation. That is a population-level recommendation, not an instruction to stop an individual's prescribed treatment without review.",
+      "The contraceptive is designed to prevent pregnancy, not sexually transmitted infections; barrier protection is relevant when infection risk exists.",
+      "An immediate universal addition would go beyond the evidence and must not replace medical eligibility assessment or local policy.",
+      "The key uncertainty is safety evidence, not merely packaging."
+    ],
+    "src": "https://www.who.int/news/item/23-09-2026-who-expands-safe-options-for-contraception"
+  },
+  {
+    "id": "NM09-035",
+    "d": "M",
+    "chapter": "Psychology-and-Sociology",
+    "topic": "Trauma-focused CBT booster planning",
+    "stem": "An adult completing trauma-focused cognitive behavioural therapy worries that a forthcoming anniversary of the traumatic event may bring back distress. Which plan is consistent with NICE PTSD guidance?",
+    "opts": [
+      "Discuss planned booster sessions if needed around significant dates",
+      "Discharge immediately without a plan for future symptom recurrence",
+      "Advise the patient that anniversary reactions are impossible after CBT",
+      "Replace the entire treatment with mandatory single-session debriefing"
+    ],
+    "rationales": [
+      "Treatment planning may include additional sessions if required, especially when anniversaries or other personally important dates could bring back distress.",
+      "A follow-up strategy is particularly useful when the patient identifies an anticipated trigger; abrupt discharge may leave support needs unmet.",
+      "Improvement does not guarantee that a trigger will never produce distress again.",
+      "Compulsory psychological debriefing is not a recommended substitute for evidence-based trauma-focused treatment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng116/resources/posttraumatic-stress-disorder-pdf-66141601777861#page=21"
+  },
+  {
+    "id": "NM09-036",
+    "d": "D",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Persistent symptoms despite optimized clozapine",
+    "stem": "A patient with schizophrenia remains markedly symptomatic despite an apparently optimized clozapine dose. Before the specialist team adds another antipsychotic to augment clozapine, which review is especially appropriate?",
+    "opts": [
+      "Assess factors affecting response, including therapeutic clozapine levels",
+      "Start a second antipsychotic without checking current treatment exposure",
+      "Conclude immediately that all psychological treatment has failed",
+      "Stop all treatment solely because symptoms have persisted"
+    ],
+    "rationales": [
+      "Persistent symptoms can reflect inadequate actual exposure, adherence issues or other factors. NICE advises a structured review including therapeutic drug levels before augmentation.",
+      "Adding a drug without reviewing current exposure may create unnecessary adverse effects and obscure preventable reasons for nonresponse.",
+      "Continued symptoms do not establish that psychological interventions are futile; previous engagement and ongoing needs require review.",
+      "Abruptly stopping all treatment risks relapse and does not address why response was inadequate; medication decisions need specialist oversight."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg178/evidence/full-guideline-490503565#page=384"
+  },
+  {
+    "id": "NM09-038",
+    "d": "E",
+    "chapter": "Anatomy-and-Physiology",
+    "topic": "Epitrochlear lymph node location",
+    "stem": "A nurse is examining a patient with inflammation affecting the medial hand. Where should the nurse look for the epitrochlear lymph nodes?",
+    "opts": [
+      "On the inner side of the elbow above the medial epicondyle",
+      "On the outer surface of the knee below the patella",
+      "Deep behind the lower border of the mandible",
+      "At the front of the ankle near the medial malleolus"
+    ],
+    "rationales": [
+      "These superficial lymph nodes lie on the medial side of the elbow and may drain parts of the hand and forearm.",
+      "Lymph nodes associated with the lower leg are not epitrochlear nodes; the named group is located in the upper limb.",
+      "Nodes near the mandible belong to cervical or submandibular drainage groups rather than the elbow group.",
+      "The ankle is not the location of the epitrochlear nodal station, which lies near the humeral medial epicondyle."
+    ],
+    "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3553226/"
+  }
+]
