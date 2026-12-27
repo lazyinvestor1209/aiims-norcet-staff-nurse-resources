@@ -1,0 +1,807 @@
+{
+  "status": "provisional superseding forty candidate objectives; final screen pending",
+  "excluded": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    24,
+    26,
+    31,
+    36,
+    38,
+    41,
+    46,
+    51,
+    53,
+    56,
+    58,
+    65,
+    73,
+    75,
+    82,
+    97,
+    98,
+    99,
+    105,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "questions": [
+    {
+      "id": "IPC-M04-20261227-001",
+      "d": "E",
+      "topic": "JMP health facility basic water indicator excludes dialysis needs",
+      "stem": "A hospital has basic water service under the WHO/UNICEF JMP monitoring framework. Can the IPC nurse conclude that the water also meets the special quality requirements for hemodialysis?",
+      "opts": [
+        "No; the global basic-water indicator does not cover specialized medical uses such as dialysis",
+        "Yes; basic water status certifies dialysis water purity",
+        "Yes; any improved water source meets all medical water standards",
+        "No; basic water service refers only to handwashing"
+      ],
+      "rationales": [
+        "The indicator covers general water availability for uses including drinking, cleaning and laundry. Specialized clinical water has additional specific standards.",
+        "The service ladder is not a dialysis-water quality test.",
+        "An improved source does not automatically satisfy specialized clinical requirements.",
+        "General basic-water monitoring includes several nonmedical uses, not handwashing alone."
+      ],
+      "src": "https://washdata.org/report/jmp-2025-methodology-wash-hcf"
+    },
+    {
+      "id": "IPC-M04-20261227-002",
+      "d": "M",
+      "topic": "JMP facility water improved source off premises limited",
+      "stem": "An outpatient clinic uses an improved water source located 350 metres outside its compound. Water is otherwise available, but there is no source on the premises. Which JMP service classification applies?",
+      "opts": [
+        "Limited water service",
+        "Basic water service because the water source is improved",
+        "No water service because every offsite source is classified as unimproved",
+        "Specialized dialysis water service"
+      ],
+      "rationales": [
+        "An improved water source within 500 metres that does not meet the on-premises basic requirement is classified as limited.",
+        "Basic service requires improved water available on the premises.",
+        "An offsite source within 500 metres is not automatically in the no-service category.",
+        "The service ladder does not determine dialysis-water quality."
+      ],
+      "src": "https://washdata.org/report/jmp-2025-methodology-wash-hcf"
+    },
+    {
+      "id": "IPC-M04-20261227-003",
+      "d": "E",
+      "topic": "JMP sanitation flush to open drain classification",
+      "stem": "A health facility has flush toilets that discharge directly into an open environmental drain rather than into a sewer, septic tank or appropriate pit. How does JMP classify this sanitation technology?",
+      "opts": [
+        "Unimproved sanitation",
+        "Improved because the toilet has a flushing mechanism",
+        "Basic sanitation regardless of wastewater disposal",
+        "An advanced service because it is water-based"
+      ],
+      "rationales": [
+        "An open-drain discharge does not hygienically separate excreta from human contact and is classified as unimproved.",
+        "Flushing alone does not establish safe separation and disposal.",
+        "The technology does not meet the improved prerequisite for basic sanitation.",
+        "Water-based operation does not automatically ensure hygienic wastewater disposal."
+      ],
+      "src": "https://washdata.org/report/jmp-2025-methodology-wash-hcf"
+    },
+    {
+      "id": "IPC-M04-20261227-004",
+      "d": "D",
+      "topic": "JMP sanitation private gender-neutral toilet equivalence",
+      "stem": "A small clinic has a separate usable staff toilet and one private lockable gender-neutral patient toilet equipped with menstrual hygiene facilities and accessible to people with limited mobility. Both are improved toilets. How should the JMP sex-separation requirement be interpreted?",
+      "opts": [
+        "The private single-user gender-neutral toilet can satisfy the sex-separation element",
+        "The facility cannot meet the sex-separation element unless it has two additional patient toilets",
+        "A shared open multi-user toilet without privacy would satisfy the same element",
+        "The staff toilet alone automatically satisfies patient toilet accessibility"
+      ],
+      "rationales": [
+        "JMP recognizes individual private toilets in small facilities as sex-separated because people can use them privately and separately. The other stated conditions must also be met.",
+        "Separate male and female multi-user rooms are not the only accepted configuration.",
+        "An open shared toilet does not provide the same privacy.",
+        "Staff and patient toilet requirements are distinct."
+      ],
+      "src": "https://washdata.org/report/jmp-2025-methodology-wash-hcf"
+    },
+    {
+      "id": "IPC-M04-20261227-005",
+      "d": "E",
+      "topic": "JMP hospital sanitation menstrual hygiene facility elements",
+      "stem": "A health facility is improving its patient toilets to meet the JMP menstrual hygiene facilities component. Which provision is specifically included?",
+      "opts": [
+        "A covered disposal bin and private access to water and soap for washing",
+        "An uncovered bin without handwashing supplies",
+        "A notice advising users to bring their own disposal container and wash offsite",
+        "A disinfectant dispenser outside the compound only"
+      ],
+      "rationales": [
+        "The indicator includes a bin with a lid for used menstrual products and water and soap in a private washing area.",
+        "The bin alone is insufficient and should have a lid.",
+        "The facility should provide the required disposal and washing provisions.",
+        "An offsite dispenser does not meet the stated facilities."
+      ],
+      "src": "https://washdata.org/report/jmp-2025-methodology-wash-hcf"
+    },
+    {
+      "id": "IPC-M04-20261227-007",
+      "d": "M",
+      "topic": "JMP facility toilet usability locked inaccessible",
+      "stem": "A health facility has a technically improved staff toilet, but it is usually locked and staff cannot obtain the key when needed. Which JMP usability dimension is not fulfilled?",
+      "opts": [
+        "Availability to the intended users when required",
+        "The toilet's flushing technology only",
+        "The ability to measure wastewater pH",
+        "The presence of a health-centre signboard"
+      ],
+      "rationales": [
+        "The usability definition includes availability, functionality and privacy. A locked toilet with inaccessible key fails availability even if the hardware is good.",
+        "The issue described is access rather than flushing technology.",
+        "Wastewater pH is not the stated usability element.",
+        "A signboard does not make a locked toilet accessible."
+      ],
+      "src": "https://washdata.org/report/jmp-2025-methodology-wash-hcf"
+    },
+    {
+      "id": "IPC-M04-20261227-008",
+      "d": "D",
+      "topic": "JMP point-of-care vs toilet hand hygiene ABHR distinction",
+      "stem": "A clinic has accessible alcohol hand-rub dispensers at all points of care and next to its toilets, but there is no soap-and-water handwashing provision within five metres of the toilets. How should its JMP hand hygiene service be classified?",
+      "opts": [
+        "Limited, because point-of-care hand rub qualifies but toilet handwashing requires soap and water",
+        "Basic, because alcohol hand rub alone is adequate at both locations",
+        "No service, because alcohol hand rub is not recognized anywhere",
+        "Basic only because a dispenser stands next to every toilet"
+      ],
+      "rationales": [
+        "The global indicator accepts ABHR at points of care but not as a substitute for soap and water near sanitation facilities. Only one functional setting requirement is met.",
+        "ABHR does not adequately remove fecal material from hands after toilet use.",
+        "ABHR is valid for point-of-care access.",
+        "Proximity alone does not make the wrong hygiene method adequate for toilets."
+      ],
+      "src": "https://washdata.org/report/jmp-2025-methodology-wash-hcf"
+    },
+    {
+      "id": "IPC-M04-20261227-009",
+      "d": "E",
+      "topic": "JMP facility handwashing soap type global monitoring",
+      "stem": "Which alternative hand cleansing material counts as soap for the JMP basic hygiene service assessment, when the other water and location requirements are fulfilled?",
+      "opts": [
+        "Soapy water prepared with soap or detergent",
+        "Dry ash without soap",
+        "Dry sand",
+        "Unprocessed soil"
+      ],
+      "rationales": [
+        "JMP includes bar soap, liquid soap, powder detergent and soapy water in its monitoring definition.",
+        "Ash is not counted as soap for the basic indicator.",
+        "Sand does not meet the soap criterion.",
+        "Soil does not qualify as an approved soap source."
+      ],
+      "src": "https://washdata.org/report/jmp-2025-methodology-wash-hcf"
+    },
+    {
+      "id": "IPC-M04-20261227-010",
+      "d": "M",
+      "topic": "JMP cleaning basic service includes clinical staff with cleaning responsibilities",
+      "stem": "A hospital has written cleaning protocols. All dedicated cleaners are trained, but bedside nurses who clean shared equipment as part of their duties have not completed training. What JMP environmental-cleaning classification is supported?",
+      "opts": [
+        "Limited, not basic, because not all staff with cleaning responsibilities were trained",
+        "Basic because dedicated cleaners alone were trained",
+        "No service because bedside nurses are never considered cleaning personnel",
+        "Basic because written protocols alone satisfy every requirement"
+      ],
+      "rationales": [
+        "The basic indicator includes clinical staff when cleaning is part of their role, and requires available protocols plus all relevant staff trained.",
+        "Training only the dedicated cleaning team is insufficient in this case.",
+        "Clinical staff with cleaning responsibilities are included in the definition.",
+        "Written protocols alone do not satisfy the training requirement."
+      ],
+      "src": "https://washdata.org/report/jmp-2025-methodology-wash-hcf"
+    },
+    {
+      "id": "IPC-M04-20261227-011",
+      "d": "E",
+      "topic": "JMP cleaning no service requires absence protocols and training",
+      "stem": "A rural clinic has no written cleaning protocol, but at least some personnel have completed a structured cleaning course. What JMP environmental cleaning service classification applies?",
+      "opts": [
+        "Limited environmental cleaning service",
+        "No environmental cleaning service because a written protocol is missing",
+        "Basic environmental cleaning service because some staff completed training",
+        "Advanced service because training substitutes for all protocols"
+      ],
+      "rationales": [
+        "Limited service includes settings with cleaning protocols and/or some trained staff, where the complete basic criteria are not met.",
+        "No service requires both absent protocols and no trained staff.",
+        "Basic service needs available protocols and training of all relevant staff.",
+        "Training is important but does not substitute for the protocol requirement."
+      ],
+      "src": "https://washdata.org/report/jmp-2025-methodology-wash-hcf"
+    },
+    {
+      "id": "IPC-M04-20261227-012",
+      "d": "M",
+      "topic": "NAP AMR India uniform IPC checklist for all programmes",
+      "stem": "A district IPC nurse finds that different programmes request incompatible versions of the same facility assessment checklist. Which NAP-AMR 2.0 action specifically addresses this problem?",
+      "opts": [
+        "Develop and implement a standard IPC checklist for each tier of healthcare, common across programmes",
+        "Create a separate unstandardized checklist for every nurse",
+        "Avoid assessing IPC across programmes",
+        "Use a pharmaceutical sales checklist as the national IPC assessment"
+      ],
+      "rationales": [
+        "The plan explicitly calls for tier-specific standardized IPC checklists common across programmes to support self-assessment and improvement.",
+        "More inconsistent checklists would undermine comparability.",
+        "The plan strengthens, rather than avoids, IPC assessment.",
+        "Sales documents cannot substitute for national IPC quality criteria."
+      ],
+      "src": "https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/National-Action-Plan-on-Antimicrobial-Resistance-2.0.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-013",
+      "d": "M",
+      "topic": "NAP AMR district IPC quality assessment mechanisms",
+      "stem": "A district-level hospital is implementing IPC gap assessment under India's NAP-AMR 2.0. Which existing quality frameworks does the plan specifically identify for secondary-level and lower facilities through NHM?",
+      "opts": [
+        "National Quality Assurance Standards (NQAS) and Kayakalp",
+        "Only the annual pharmaceutical stock audit",
+        "Only the civil service recruitment syllabus",
+        "Only the hospital's financial income-tax return"
+      ],
+      "rationales": [
+        "The national plan links IPC assessments at secondary facilities and below to NQAS and Kayakalp through NHM.",
+        "Stock auditing does not replace IPC assessment using the named frameworks.",
+        "Recruitment syllabi are not quality-assurance programmes.",
+        "Income-tax reporting is not an IPC assessment mechanism."
+      ],
+      "src": "https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/National-Action-Plan-on-Antimicrobial-Resistance-2.0.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-014",
+      "d": "D",
+      "topic": "NAP AMR India dedicated IPC resource policy",
+      "stem": "A hospital is asked to align its long-term IPC plan with NAP-AMR 2.0. It currently has no designated IPC budget or assigned staff. Which national action supports a sustainable correction?",
+      "opts": [
+        "Advocate adequate human resources, dedicated IPC budgets and infrastructure for the healthcare tier",
+        "Use unpaid volunteers as the only long-term IPC workforce",
+        "Remove all IPC budget lines and rely on periodic poster campaigns",
+        "Wait until infection rates rise before arranging routine infrastructure"
+      ],
+      "rationales": [
+        "The plan identifies dedicated resources and infrastructure as needed for IPC implementation at all tiers. Training and supplies need continued organizational support.",
+        "Volunteers alone do not ensure sustained trained workforce and accountability.",
+        "Posters alone cannot replace the staff and resources to implement measures.",
+        "Prevention needs infrastructure before avoidable infections occur."
+      ],
+      "src": "https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/National-Action-Plan-on-Antimicrobial-Resistance-2.0.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-016",
+      "d": "M",
+      "topic": "NAP AMR India healthcare IPC standardized surveillance planned capacity target",
+      "stem": "In the NCDC annex of India's NAP-AMR 2.0, the planned output for establishing standardized HAI surveillance specifies at least how many tertiary-care facilities?",
+      "opts": [
+        "200 facilities",
+        "20 facilities",
+        "2,000 facilities",
+        "Only one national referral centre"
+      ],
+      "rationales": [
+        "The annex identifies standardized surveillance in at least 200 tertiary-care facilities as a planned output, not a claim that the target is already achieved.",
+        "Twenty is below the planned output.",
+        "Two thousand is not the stated figure.",
+        "The planned surveillance coverage is far broader than one facility."
+      ],
+      "src": "https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/National-Action-Plan-on-Antimicrobial-Resistance-2.0.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-017",
+      "d": "E",
+      "topic": "NAP AMR India IPC training levels national curriculum",
+      "stem": "Which three training levels does India's NAP-AMR 2.0 identify for developing the national IPC curriculum and competencies?",
+      "opts": [
+        "Basic, intermediate and advanced",
+        "Only a single introductory level",
+        "Only undergraduate and doctoral medical training",
+        "Only management and financial auditing"
+      ],
+      "rationales": [
+        "The plan specifies distinct basic, intermediate and advanced IPC training levels for healthcare professionals and para-professionals.",
+        "A single level would not represent the intended graded curriculum.",
+        "The curriculum is not restricted to medical degree levels.",
+        "Management/finance training does not replace IPC competencies."
+      ],
+      "src": "https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/National-Action-Plan-on-Antimicrobial-Resistance-2.0.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-018",
+      "d": "D",
+      "topic": "NAP AMR India IPC national guidelines adaptation dissemination",
+      "stem": "A state hospital already follows national IPC guidance, but lower-level facilities need materials suitable for their setting. Which NAP-AMR 2.0 action addresses this need?",
+      "opts": [
+        "Adapt and disseminate national IPC guidelines for all healthcare levels",
+        "Discontinue national IPC guidance once tertiary hospitals receive it",
+        "Restrict guidance to medical colleges only",
+        "Use a single unchanged tertiary protocol in every lower-level facility without assessment"
+      ],
+      "rationales": [
+        "The plan supports adapting and distributing national IPC guidance at different levels, while maintaining the core principles of safety.",
+        "Tertiary delivery alone does not achieve the intended universal facility coverage.",
+        "Medical colleges are only one part of the health system.",
+        "Adaptation supports practical implementation in facilities with different capacities."
+      ],
+      "src": "https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/National-Action-Plan-on-Antimicrobial-Resistance-2.0.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-024",
+      "d": "M",
+      "topic": "CDC water advisory surgical hand scrub source",
+      "stem": "A municipal boil-water advisory affects a hospital with an urgent surgical service. Which water supply does CDC list as appropriate for surgical hand hygiene during the alert?",
+      "opts": [
+        "Bottled sterile water",
+        "Untreated municipal tap water",
+        "Water from an unverified ice machine",
+        "Water retained in an open waste container"
+      ],
+      "rationales": [
+        "CDC lists bottled sterile water for surgical hand hygiene during the advisory. The emergency plan and local surgical hygiene procedure should be followed.",
+        "The municipal supply is under advisory and may not meet the required safety.",
+        "Ice-maker water may be contaminated.",
+        "Waste containers are inappropriate water sources for hygiene."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-026",
+      "d": "M",
+      "topic": "CDC post-water disruption clean steam autoclave evaluation",
+      "stem": "After a contamination event in the hospital's water system, a sterile-services department uses clean steam to operate its autoclaves. What specific action should the restoration plan include?",
+      "opts": [
+        "Assess the water used to generate steam and consult equipment instructions before bringing the system back online",
+        "Restart the autoclaves immediately because steam systems can never be affected by water contamination",
+        "Evaluate room temperature alone",
+        "Use the previously passed biological indicator as the sole restoration decision"
+      ],
+      "rationales": [
+        "CDC advises checking steam-system water quality and manufacturer's instructions after a contamination event. Restoration should be validated before routine processing resumes.",
+        "The quality of upstream water used for steam generation matters.",
+        "Room temperature cannot assess contamination of the steam supply.",
+        "A previous indicator does not establish current system water quality after a disruption."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-031",
+      "d": "E",
+      "topic": "CDC boil water alert patient burn hydrotherapy limitation",
+      "stem": "A burn-care service uses whirlpool hydrotherapy for selected wounds. A boil-water alert affects the hospital and the treatment water has not been appropriately filtered or treated. What change is advised by CDC?",
+      "opts": [
+        "Restrict hydrotherapy until suitable treated or filtered water can be arranged",
+        "Continue using untreated tap water in the whirlpool",
+        "Use longer treatments to dilute contaminating organisms",
+        "Allow the same whirlpool when the wound is covered by an ordinary dressing"
+      ],
+      "rationales": [
+        "CDC describes restricting burn and open-wound patients from hydrotherapy during an advisory unless appropriate treated or filtered water is used.",
+        "Untreated water may introduce organisms into exposed tissue.",
+        "Longer exposure to unsafe water does not reduce infection risk.",
+        "A dressing does not establish the safety of contaminated hydrotherapy water."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-036",
+      "d": "E",
+      "topic": "CDC water system remediation lowest building occupancy timing",
+      "stem": "The hospital water-management team plans hot-water system decontamination after a prolonged service disruption. Why does CDC suggest performing this work when building occupancy is lowest?",
+      "opts": [
+        "To reduce potential exposure of patients and staff to waterborne organisms during the remediation process",
+        "Because water-treatment chemicals work only overnight",
+        "Because laboratory cultures cannot be processed in daytime",
+        "Because all hospital plumbing becomes sterile at night"
+      ],
+      "rationales": [
+        "Remediation activities can create exposure risks. Scheduling them when fewer people are present helps protect occupants while specialists complete the approved process.",
+        "The recommendation concerns exposure opportunity, not chemicals that function only at night.",
+        "Laboratory hours are not the stated rationale.",
+        "The time of day does not itself sterilize plumbing."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/reopen-health-facilities/water-system-repair.html"
+    },
+    {
+      "id": "IPC-M04-20261227-038",
+      "d": "D",
+      "topic": "CDC POC waived test off-label use classification",
+      "stem": "A clinic with a US CLIA Certificate of Waiver plans to use a waived rapid infection test with a specimen type not included in the manufacturer's cleared instructions. What regulatory and safety distinction does CDC describe?",
+      "opts": [
+        "Modified use is considered high-complexity testing under CLIA; the waived certificate alone does not cover it",
+        "Any modification is automatically waived if the test kit was originally cleared",
+        "Only the reporting form changes, while test validity remains guaranteed",
+        "The clinic may label the specimen as the original type to preserve waived status"
+      ],
+      "rationales": [
+        "Changing the intended specimen or method moves the testing outside its validated waived use. The site needs the applicable high-complexity requirements, or must use an authorized method.",
+        "Original clearance applies to the validated intended use, not arbitrary modifications.",
+        "The change can affect test performance and regulatory classification.",
+        "Mislabeling the specimen would create a serious diagnostic error."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-041",
+      "d": "E",
+      "topic": "CDC POC test strip wet surface risk",
+      "stem": "A nurse disinfects a worktop and immediately places a packaged test strip after removing it onto the still-wet surface. Why should the strip not be used for clinical testing without checking the validated procedure?",
+      "opts": [
+        "Moisture can damage the test strip and produce an inaccurate result",
+        "All disinfectant moisture improves the test reaction",
+        "A wet strip can always be dried and used without checking instructions",
+        "The wet surface affects only the patient's privacy"
+      ],
+      "rationales": [
+        "CDC advises testing in a clean, dry area because moisture may interfere with the strip reaction or other test characteristics.",
+        "Disinfectant residue and moisture can interfere with testing rather than improve it.",
+        "Drying an affected strip does not restore validated performance.",
+        "Privacy is important but does not explain this analytical risk."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-046",
+      "d": "D",
+      "topic": "CDC POC same lot kit components no mixing",
+      "stem": "A clinic has two shipments of the same rapid test product with different reagent lot numbers. A staff member proposes using the leftover reagent from one shipment with components from the next. What does CDC recommend?",
+      "opts": [
+        "Keep components of a kit from the same lot unless the validated instructions specifically allow otherwise",
+        "Combine any components as long as their brand name matches",
+        "Mix the old and new reagents to equalize their strength",
+        "Use expired components first if the new shipment has arrived"
+      ],
+      "rationales": [
+        "The CDC guide says test kit reagents should come from the same kit lot. Specific components are supplied to work together under the validated method.",
+        "The same product name does not guarantee compatibility across kit lots.",
+        "Mixing different reagents can alter the test performance.",
+        "Expired components should not be used."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-051",
+      "d": "E",
+      "topic": "CDC POC updated quick reference instructions",
+      "stem": "A clinic receives a new test kit shipment with updated validated instructions. The quick-reference poster at the workbench still shows the previous steps. What should the supervisor arrange?",
+      "opts": [
+        "Update the quick-reference aid and affected local procedure, and communicate the changes to all testing personnel",
+        "Keep the old poster because quick-reference instructions override package instructions",
+        "Tell only staff on the next shift and leave the old procedure in place",
+        "Discard the complete instructions and retain the old poster alone"
+      ],
+      "rationales": [
+        "CDC says quick-reference instructions supplement, not replace, the current manufacturer instructions. Updates must be communicated and relevant site procedures revised.",
+        "A poster cannot supersede the validated instructions.",
+        "Partial communication leaves other staff using different methods.",
+        "The complete current instructions are essential for safe testing."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-053",
+      "d": "M",
+      "topic": "CDC POC reagent visual contamination exclusion",
+      "stem": "A nurse inspecting a rapid diagnostic kit finds one reagent vial has unexpected discoloration and visible signs of contamination. What is the appropriate immediate action?",
+      "opts": [
+        "Do not use the affected reagent; discard or quarantine it according to local policy and obtain a suitable replacement",
+        "Use it if the expiration date has not passed",
+        "Combine it with a clear vial to restore the expected color",
+        "Use more of the reagent to compensate for discoloration"
+      ],
+      "rationales": [
+        "CDC advises inspection for damage, discoloration or contamination and discarding unsuitable materials. Expiration dates do not guarantee integrity if the reagent is visibly abnormal.",
+        "An unexpired label does not make a compromised reagent safe.",
+        "Mixing can contaminate an intact reagent and alter results.",
+        "Increasing the amount is an unvalidated modification."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-056",
+      "d": "M",
+      "topic": "CDC POC external control entire workflow",
+      "stem": "A point-of-care infection test has a built-in procedural indicator showing that sample migrated across the strip. What separate activity assesses the testing process from sample application through final result interpretation?",
+      "opts": [
+        "Run an appropriate external quality control as instructed",
+        "Use the built-in indicator as proof every aspect is checked",
+        "Repeat the patient's test only if they have severe symptoms",
+        "Record the package expiration date as the external control result"
+      ],
+      "rationales": [
+        "External controls use known expected results and assess the testing sequence more broadly. Internal controls monitor particular functions such as migration.",
+        "The procedural indicator does not necessarily verify every aspect of test performance.",
+        "Symptoms do not substitute for a control specimen.",
+        "Expiration date is an inventory record, not a QC result."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-058",
+      "d": "M",
+      "topic": "CDC POC new testing personnel run controls",
+      "stem": "A newly trained nurse starts performing a waived rapid infection test at a clinic. Existing staff obtained acceptable quality-control results yesterday. Under CDC's recommended good practices, what should occur for the new tester?",
+      "opts": [
+        "The new tester should perform appropriate control testing as well as the required training",
+        "The previous nurse's control result permanently verifies the competence of every new nurse",
+        "Only the patient sample is needed if there was no previous error",
+        "The new tester should use an expired sample for practice on patients"
+      ],
+      "rationales": [
+        "CDC recommends control testing with each new testing personnel, alongside training and the required manufacturer's frequency. This checks the process the person will actually perform.",
+        "Another person's result does not establish the new operator's practice.",
+        "Controls should not be omitted because the site has no known errors.",
+        "Patient testing requires suitable, unexpired materials and trained personnel."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-065",
+      "d": "M",
+      "topic": "CDC POC quality control after storage power failure assessment",
+      "stem": "A test-kit refrigerator experiences a power outage. Its temperature is now within the normal range, but the duration of the excursion is not documented. How should the testing team respond before relying on the affected test materials?",
+      "opts": [
+        "Assess the storage excursion under manufacturer requirements and repeat appropriate controls before use if the materials remain eligible",
+        "Use the kits because the current temperature has recovered",
+        "Discard the temperature record and continue testing",
+        "Adjust patient results mathematically to compensate for the unknown excursion"
+      ],
+      "rationales": [
+        "Environmental excursions can spoil testing or control materials even if current temperature returns to normal. Review suitability with the responsible team and follow QC requirements.",
+        "A restored temperature does not establish that prior storage was acceptable.",
+        "The event record is necessary for traceability and evaluation.",
+        "No unvalidated numerical adjustment can establish correct patient results."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-073",
+      "d": "M",
+      "topic": "CDC POC unexpected control cap interchange source",
+      "stem": "An external control repeatedly fails after multiple reagent and control bottles were opened on the bench. The components are within date. Which source of contamination does CDC specifically advise checking?",
+      "opts": [
+        "Accidentally switching caps between controls and reagents",
+        "Writing the control result on lined paper",
+        "Using a clock with a second hand",
+        "Wearing protective gloves while testing"
+      ],
+      "rationales": [
+        "Interchanged caps can cross-contaminate reagents or controls and distort testing. Follow validated troubleshooting before resuming patient reporting.",
+        "Paper format does not contaminate properly closed test bottles.",
+        "A second-hand clock supports timing rather than reagent contamination.",
+        "Appropriate gloves protect worker and specimen safety."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-075",
+      "d": "E",
+      "topic": "CDC POC direct cassette identification before sample collection",
+      "stem": "A nurse will apply a patient's sample directly onto a rapid diagnostic cassette with no intermediate collection tube. When should the cassette be labeled with the patient identifier under CDC guidance?",
+      "opts": [
+        "Before collecting the sample",
+        "After every patient's test in the batch has been completed",
+        "Only if the result is positive",
+        "Only when the cassette is sent to a referral laboratory"
+      ],
+      "rationales": [
+        "When the sample is applied directly to a strip or cassette, the guide advises identifying the device before sample collection to prevent mix-ups.",
+        "Batch labeling after testing cannot reliably repair a mix-up.",
+        "Negative results require the same accurate identity linkage.",
+        "The safeguard applies to the point-of-care cassette itself."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-082",
+      "d": "M",
+      "topic": "CDC POC kit swab material substitution concern",
+      "stem": "A specimen collection kit has run out of its validated swabs. A colleague suggests using any identical-looking swab from another test kit. What concern does CDC highlight?",
+      "opts": [
+        "Swabs may contain different materials that interfere with test performance; use the specified collection device",
+        "All sterile swabs produce identical results regardless of material",
+        "An extra drop of reagent always compensates for an unsuitable swab",
+        "The collection device is irrelevant once the patient has symptoms"
+      ],
+      "rationales": [
+        "The guide notes that swab materials may differ. Substitution not allowed by the validated test method can alter results.",
+        "Sterile packaging does not establish compatibility with a particular assay.",
+        "Adding reagent is an unvalidated modification.",
+        "Symptoms do not overcome specimen-device limitations."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-097",
+      "d": "E",
+      "topic": "CDC POC waived test only unprocessed accepted sample",
+      "stem": "A hospital satellite testing area holds only a US waived-testing certificate. A rapid assay has both waived instructions for an unprocessed specimen and separate nonwaived instructions for processed samples. What may that site perform under its waiver?",
+      "opts": [
+        "The approved waived procedure using the unprocessed specimen described by the instructions",
+        "The nonwaived processed-specimen method because the kit is the same product",
+        "Both methods without evaluating the certificate or method requirements",
+        "The processed method if the first test result is not clear"
+      ],
+      "rationales": [
+        "A single test system can include methods with different complexity. The waived site should use the specific unprocessed-sample method approved under its certification.",
+        "Use of the same kit does not change the complexity of the separate method.",
+        "The site's certification and intended-use conditions determine authorization.",
+        "An unclear result does not authorize a nonwaived method."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-098",
+      "d": "M",
+      "topic": "CDC POC late test reading fading false negative",
+      "stem": "A rapid color-based infection test is read well after the manufacturer’s allowed interpretation window. The reaction has visibly faded. Which result concern does CDC specifically describe?",
+      "opts": [
+        "A false-negative or otherwise invalid interpretation may occur",
+        "The faded result is automatically accurate because the sample had extra reaction time",
+        "The late reading can only produce a false positive, never a false negative",
+        "The expiration date of the kit determines the result even after the reading window"
+      ],
+      "rationales": [
+        "A late reading can allow fading, overdevelopment or migration beyond the visible area. The final interpretation should follow the validated timing, with repeat testing as needed.",
+        "Extra time may degrade the meaning of the reaction.",
+        "Fading can cause false negatives as well as other errors.",
+        "A kit being within its expiry does not validate a late reading."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-099",
+      "d": "E",
+      "topic": "CDC POC qualitative record words not symbols",
+      "stem": "A ward is standardizing written or electronic logs for qualitative rapid infection test results. Which entry does CDC recommend rather than relying solely on a symbol that may be misread?",
+      "opts": [
+        "Positive or Pos, or Negative or Neg as appropriate",
+        "A plus or minus symbol alone without a defined result label",
+        "A blank field for every negative result",
+        "A series of informal handwritten marks"
+      ],
+      "rationales": [
+        "Words or standard abbreviations reduce ambiguity in qualitative test documentation. Site policies should define the accepted format.",
+        "A plus or minus alone can be misread or detached from its meaning.",
+        "An absent field is not evidence of a negative test.",
+        "Informal marks are not reliable reportable values."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-105",
+      "d": "E",
+      "topic": "CDC POC invalid original result retain record then report final",
+      "stem": "A patient's first rapid infection test is invalid. After correcting the issue and repeating the test with an appropriate sample, an acceptable result is obtained. What record and reporting sequence does CDC describe?",
+      "opts": [
+        "Retain the invalid first result in the testing record, document the repeat, and report the final acceptable result",
+        "Erase the first result and document only the repeat",
+        "Report the invalid first result as confirmed negative",
+        "Report both results as independently valid diagnoses"
+      ],
+      "rationales": [
+        "The record should preserve the original invalid attempt and corrected result for traceability. Only the final acceptable test result is issued as the patient result.",
+        "Erasing the first attempt prevents quality tracking.",
+        "An invalid result is not evidence of absence of disease.",
+        "The initial invalid attempt is not a second valid diagnostic finding."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-112",
+      "d": "M",
+      "topic": "CDC POC referral report distinction on-site versus laboratory",
+      "stem": "A patient has a rapid screening test performed on site and a related confirmatory test at an external laboratory. Which report-design feature does CDC recommend?",
+      "opts": [
+        "Make on-site results readily distinguishable from referral laboratory results",
+        "Merge the reports without indicating which site performed each test",
+        "Label the referral result as an on-site bedside test",
+        "Delete the referral report after entering the screening result"
+      ],
+      "rationales": [
+        "Distinguishing the reporting sources supports clinical interpretation and traceability, including which method and facility produced each result.",
+        "Combining without source labels can cause confusion about assay type and reliability.",
+        "Misidentifying where a test was performed undermines the record.",
+        "The referral result may provide important diagnostic evidence and should be preserved."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-113",
+      "d": "M",
+      "topic": "CDC POC verbal result followed written report",
+      "stem": "A nurse promptly communicates a critical rapid infection test result verbally to the authorized clinician according to the agreed procedure. Which further documentation does CDC advise?",
+      "opts": [
+        "Document the verbal communication and follow it with a written test report",
+        "Do not record it because verbal notification is enough",
+        "Wait until the patient has left before creating any record",
+        "Provide only a written report without recording the prior critical communication"
+      ],
+      "rationales": [
+        "CDC recommends documenting the verbal result transmission and following it with a written report, supporting the critical-results communication record.",
+        "Verbal notification alone does not create a complete durable record.",
+        "Prompt action and documentation should not be delayed arbitrarily.",
+        "The prior critical communication needs documentation too."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-114",
+      "d": "D",
+      "topic": "CDC POC proficiency test designated site restriction",
+      "stem": "A voluntary proficiency-test sample is sent to one laboratory location with its own US CLIA identification number. A nearby affiliated laboratory with a different CLIA number offers to analyze it. What does CDC advise?",
+      "opts": [
+        "The proficiency sample should be tested only at the designated laboratory location associated with its own CLIA identifier",
+        "The affiliated location may test it and the original location can submit the result as its own",
+        "Both locations should share and average their results before submission",
+        "Send all proficiency specimens off-site because patient testing quality is irrelevant"
+      ],
+      "rationales": [
+        "The proficiency sample assesses the designated site's performance. CDC warns testing at another location with a different CLIA number can violate reporting requirements.",
+        "Submitting another site's work misrepresents the original site's performance.",
+        "A shared average does not demonstrate independent competency.",
+        "External referral defeats the specific proficiency test's purpose."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-115",
+      "d": "M",
+      "topic": "CDC POC referral record trace to original patient sample",
+      "stem": "A rapid test requires a confirmatory specimen sent to a referral laboratory. Which linkage should the site preserve in its referral tracking record?",
+      "opts": [
+        "A link between the referred sample and the original patient sample, with referral details and result dates",
+        "Only the courier's first name",
+        "Only the count of all monthly tests without individual linkage",
+        "A new unrelated patient identity for the referral laboratory"
+      ],
+      "rationales": [
+        "The CDC guide specifies traceability from the referral specimen to its originating patient sample, with test, referral date, receiving laboratory and returned result dates.",
+        "Courier information alone cannot establish specimen identity and result linkage.",
+        "Aggregate counts cannot retrieve a patient's diagnostic sequence.",
+        "An unrelated identity creates a major patient-safety risk."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-116",
+      "d": "E",
+      "topic": "CDC POC external quality assessment sample exchange",
+      "stem": "A small infection-screening clinic wants an external quality-assessment activity in addition to its own daily QC logs. Which option does CDC describe for sites using the same test methods?",
+      "opts": [
+        "An organized exchange of suitable comparison samples with another testing site to compare results, under applicable rules",
+        "Only reread the clinic's internal logs without any external input",
+        "Exchange patient identifiers publicly to see if staff recognize the names",
+        "Change test instructions at random and compare the outcomes"
+      ],
+      "rationales": [
+        "The guide lists sample exchange between sites using equivalent methods as one optional external assessment activity; formal proficiency-testing rules must still be respected.",
+        "Internal review is useful but is not the requested external comparison.",
+        "Public sharing of identifiers violates confidentiality and does not test analytical quality.",
+        "Random method changes prevent valid comparison."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf"
+    }
+  ]
+}
