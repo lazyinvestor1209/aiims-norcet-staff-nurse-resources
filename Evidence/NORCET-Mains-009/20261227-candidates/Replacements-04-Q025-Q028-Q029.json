@@ -1,0 +1,62 @@
+[
+  {
+    "id": "NM09-025",
+    "d": "M",
+    "chapter": "Endocrine-System",
+    "topic": "Diabetic foot home temperature asymmetry protocol",
+    "stem": "An adult with diabetes and a previous plantar ulcer uses a clinician-supervised home foot-temperature monitoring plan. A sustained temperature asymmetry between comparable points on the feet is identified. According to ADA 2027, what should the nursing plan emphasize?",
+    "opts": [
+      "Prompt clinical review and reduction of weight-bearing activity under the response protocol",
+      "Continue unrestricted weight-bearing because there is no visible ulcer",
+      "Use the temperature difference to diagnose osteomyelitis without examination",
+      "Wait until a visible wound appears before contacting the care team"
+    ],
+    "rationales": [
+      "ADA 2027 supports foot-temperature monitoring in selected higher-risk patients when it is linked to a timely clinical response plan. Persistent asymmetry can signal inflammation before visible ulceration, so reducing weight-bearing and arranging clinical assessment are important.",
+      "An absence of visible breakdown does not make persistent inflammation safe to ignore.",
+      "The temperature finding is not sufficient to diagnose bone infection.",
+      "Preventive intervention is intended to occur before visible ulceration when possible."
+    ],
+    "src": "https://diabetesjournals.org/care/article/50/Supplement_1/S296/173024/12-Retinopathy-Neuropathy-and-Foot-Care-Standards"
+  },
+  {
+    "id": "NM09-028",
+    "d": "M",
+    "chapter": "Fluids-Electrolytes-and-Acid-Base",
+    "topic": "Potassium replacement specificity in hypokalemic periodic paralysis",
+    "stem": "A patient with clinician-confirmed hypokalemic periodic paralysis is receiving prescribed potassium for an acute episode. Which reason supports particular caution with replacement and serial potassium monitoring in this disorder?",
+    "opts": [
+      "Potassium redistribution can reverse, creating a risk of rebound hyperkalemia with excessive replacement",
+      "All hypokalemia in this disorder reflects irreversible total-body potassium loss",
+      "Once weakness improves, potassium monitoring is never necessary",
+      "A normal ECG rules out risk from excessive potassium replacement"
+    ],
+    "rationales": [
+      "KDIGO's dyskalemia conference report highlights a high risk of overcorrection in hypokalemic periodic paralysis. Potassium may have shifted into cells rather than being lost from the body, so reversal of the shift plus excessive replacement can cause hyperkalemia.",
+      "Intracellular redistribution, not necessarily total body depletion, can underlie the attack.",
+      "Clinical improvement does not eliminate the need to monitor potassium during treatment.",
+      "A normal ECG does not reliably exclude dangerous potassium abnormalities."
+    ],
+    "src": "https://kdigo.org/wp-content/uploads/2018/04/KDIGO-Potassium-Management-Final-publication.pdf"
+  },
+  {
+    "id": "NM09-029",
+    "d": "E",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Atopic dermatitis treatment-resistant diagnostic reassessment",
+    "stem": "An adult's presumed atopic dermatitis remains uncontrolled despite optimized treatment and verified adherence. What is the AAD diagnostic-testing guidance's broad principle?",
+    "opts": [
+      "Consider diagnostic reassessment for a coexisting or mimicking condition",
+      "Assume the original diagnosis must be correct and escalate treatment indefinitely",
+      "Stop assessing for skin conditions because treatment failure is purely psychological",
+      "Use a single allergy blood test as proof of every possible skin diagnosis"
+    ],
+    "rationales": [
+      "AAD supports diagnostic reassessment in adults with presumed treatment-resistant atopic dermatitis. Selected tests, such as patch testing, biopsy or scraping, may help a dermatologist identify a mimicking or coexisting condition.",
+      "Treatment failure can indicate that the working diagnosis needs review.",
+      "Symptoms require appropriate dermatological assessment rather than unsupported attribution.",
+      "No single allergy blood test identifies every possible condition."
+    ],
+    "src": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis"
+  }
+]

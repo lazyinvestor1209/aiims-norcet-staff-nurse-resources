@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-031",
+    "d": "M",
+    "chapter": "Gynecological-and-Reproductive-Nursing",
+    "topic": "WHO extended combined pill schedule",
+    "stem": "A woman is medically eligible for combined oral contraception but finds scheduled monthly withdrawal bleeding inconvenient. She asks about evidence-based options other than the usual cyclical regimen. Under WHO's September 2026 expanding contraceptive options guideline, which schedule can be discussed with the clinician?",
+    "opts": [
+      "An extended schedule for up to six months or a continuous schedule for up to one year",
+      "Taking a combined pill only on days when sexual intercourse occurs",
+      "Stopping all active pills after each individual episode of spotting",
+      "Doubling the usual dose indefinitely to suppress bleeding"
+    ],
+    "rationales": [
+      "WHO's 2026 guidance supports extended and continuous combined-pill regimens as alternatives to cyclical use for medically eligible users. The particular product and schedule should be discussed with a qualified provider.",
+      "Combined pills are not designed to be taken only on days of intercourse.",
+      "Unplanned interruptions can reduce contraceptive protection and are not equivalent to a prescribed extended schedule.",
+      "Dose doubling is not the recommended approach."
+    ],
+    "src": "https://www.who.int/publications/i/item/9789240124578"
+  },
+  {
+    "id": "NM09-032",
+    "d": "E",
+    "chapter": "Gynecological-and-Reproductive-Nursing",
+    "topic": "WHO quinestrol programme limitation",
+    "stem": "A committee is reviewing a proposal to add quinestrol-containing contraceptive pills to a national programme. What does the 2026 WHO expanding contraceptive options guideline recommend?",
+    "opts": [
+      "Do not add these pills to national programmes because evidence and safety concerns remain",
+      "Add them immediately as the universal first-line contraceptive",
+      "Replace all existing methods with quinestrol regardless of patient preference",
+      "Treat the pills as proven effective emergency contraception in every context"
+    ],
+    "rationales": [
+      "WHO recommends against adding quinestrol-containing contraceptive pills to national programmes because of limited evidence and reports of serious adverse events.",
+      "The guideline does not support universal first-line adoption.",
+      "Contraceptive choice must reflect medically eligible options and individual preferences.",
+      "The recommendation does not establish quinestrol as universal emergency contraception."
+    ],
+    "src": "https://www.who.int/publications/i/item/9789240124578"
+  },
+  {
+    "id": "NM09-033",
+    "d": "D",
+    "chapter": "Gastrointestinal-System",
+    "topic": "Adenomatous polyposis surgical referral despite surveillance",
+    "stem": "A patient with hereditary adenomatous colorectal polyposis has multiple sites of high-grade dysplasia, and the endoscopist documents a polyp burden that cannot be adequately managed endoscopically. Which next care pathway is supported by the 2026 ACG guideline?",
+    "opts": [
+      "Refer for specialist surgical assessment while considering individual risks and preferences",
+      "Continue average-risk colorectal screening only",
+      "Stop surveillance because the disease has a hereditary cause",
+      "Rely on stool screening alone to monitor the known advanced lesions"
+    ],
+    "rationales": [
+      "The ACG guideline highlights multifocal high-grade dysplasia and an endoscopically unmanageable burden as indications for surgical referral. The procedure and timing depend on the individual clinical situation and preferences.",
+      "Average-risk intervals are not appropriate for known high-risk polyposis.",
+      "Hereditary disease requires careful ongoing management and risk reduction.",
+      "Stool screening alone does not manage known high-grade dysplastic polyps."
+    ],
+    "src": "https://webfiles.gi.org/GuidelineHighlights/polyposis-highlights.pdf"
+  },
+  {
+    "id": "NM09-034",
+    "d": "M",
+    "chapter": "Gastrointestinal-System",
+    "topic": "Extracolonic surveillance in adenomatous polyposis",
+    "stem": "A parent with a pathogenic familial adenomatous polyposis variant asks whether relatives who carry the variant only need colorectal surveillance. Which broad principle should the nurse explain based on ACG 2026?",
+    "opts": [
+      "Inherited polyposis syndromes may also require syndrome-specific surveillance of other organs",
+      "A normal colonoscopy rules out all cancer risks associated with the syndrome",
+      "Only relatives with abdominal symptoms need specialist assessment",
+      "Genetic results eliminate the need for clinical screening"
+    ],
+    "rationales": [
+      "ACG emphasizes that these inherited syndromes can affect tissues outside the colon, including other parts of the gastrointestinal tract. Syndrome-specific specialist guidance is needed for appropriate additional screening.",
+      "A normal colonoscopy does not exclude extracolonic risks.",
+      "Carriers may require surveillance before symptoms arise.",
+      "Genetic information helps guide surveillance rather than replacing it."
+    ],
+    "src": "https://webfiles.gi.org/GuidelineHighlights/polyposis-highlights.pdf"
+  },
+  {
+    "id": "NM09-035",
+    "d": "M",
+    "chapter": "Psychology-and-Sociology",
+    "topic": "EMDR bilateral stimulation alternatives for visual impairment",
+    "stem": "An adult receiving specialist eye movement desensitization and reprocessing (EMDR) for PTSD has significant visual impairment. According to NICE, what adaptation can support the established treatment method?",
+    "opts": [
+      "Use alternative bilateral stimulation such as taps or tones if appropriate",
+      "Stop treatment because eye movements are compulsory in every patient",
+      "Use a bright flashing light despite the visual impairment",
+      "Replace the intervention with unsupported confrontation of every traumatic memory"
+    ],
+    "rationales": [
+      "NICE describes repeated bilateral stimulation as a component of EMDR and allows taps or tones instead of eye movements when preferred or appropriate, such as for visual impairment. Trained practitioners tailor the intervention.",
+      "Visual limitations do not automatically exclude EMDR.",
+      "Flashing light is not the required alternative and may be unsuitable.",
+      "Trauma treatment should be structured and professionally supported, not uncontrolled exposure."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng116/chapter/recommendations"
+  },
+  {
+    "id": "NM09-036",
+    "d": "D",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Supported computerized trauma CBT eligibility",
+    "stem": "An adult with clinically important PTSD symptoms after a non-combat trauma four months ago prefers a supported computerized trauma-focused CBT programme. There are no severe dissociative symptoms or identified safety risks. Under NICE, what is the appropriate treatment consideration?",
+    "opts": [
+      "Supported trauma-focused computerized CBT may be considered with trained practitioner guidance",
+      "A wholly unsupported programme is the only acceptable therapy",
+      "Computerized care is contraindicated solely because four months have passed",
+      "All trauma-focused interventions must be deferred for at least one year"
+    ],
+    "rationales": [
+      "NICE permits supported computerized trauma-focused CBT in selected adults presenting more than three months after trauma who prefer it, provided symptoms are not severe and there is no risk of harm to self or others. The programme includes practitioner guidance and review.",
+      "A supported validated programme differs from unsupported self-treatment.",
+      "Presentation after three months is within the eligibility framework, not a contraindication.",
+      "A blanket one-year delay is not recommended."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng116/chapter/recommendations"
+  },
+  {
+    "id": "NM09-037",
+    "d": "M",
+    "chapter": "Immunology-Allergy-and-Rheumatology",
+    "topic": "Supervised allergy challenge observation exception",
+    "stem": "A specialist-supervised allergy challenge triggers anaphylaxis that requires two IM adrenaline doses. The adult then recovers fully, is stable and has no additional risk factor identified by the allergy team. Under NICE NG258, which observation exception may an experienced clinician consider?",
+    "opts": [
+      "Discharge after two hours of observation from anaphylaxis resolution following the supervised challenge",
+      "Discharge immediately after the second injection regardless of symptoms",
+      "Automatically retain every patient for two weeks",
+      "Observe for two hours from the first suspected symptom even if anaphylaxis is unresolved"
+    ],
+    "rationales": [
+      "NICE 2026 identifies supervised allergy challenge as a special context in which an experienced clinician may consider discharge after two hours from resolution even when two IM adrenaline doses were required. This is not automatic, and other clinical safety factors must be reviewed.",
+      "Observation starts after resolution, not simply after drug administration.",
+      "An automatic two-week admission is not the stated recommendation.",
+      "Ongoing anaphylaxis requires treatment; observation is measured from resolution."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng258/resources/anaphylaxis-assessment-and-referral-after-emergency-treatment-pdf-66144023784133"
+  },
+  {
+    "id": "NM09-038",
+    "d": "E",
+    "chapter": "Anatomy-and-Physiology",
+    "topic": "Autonomic neuropathy heat intolerance mechanism",
+    "stem": "A patient with autonomic neuropathy becomes overheated during mild physical activity because sweating is reduced. Which physiological mechanism is most relevant?",
+    "opts": [
+      "Impaired evaporative cooling from the skin",
+      "Excessive heat loss caused by increased sweating",
+      "Increased oxygen-carrying capacity due to sweat retention",
+      "Failure of bone marrow to produce clotting factors"
+    ],
+    "rationales": [
+      "Sweat supports body cooling when it evaporates from the skin. Autonomic nerve dysfunction may reduce sweat production, impair heat loss and contribute to heat intolerance.",
+      "The patient's sweating is reduced rather than increased.",
+      "Sweat retention does not increase blood oxygen transport.",
+      "Bone marrow clotting-related functions do not explain this thermoregulatory problem."
+    ],
+    "src": "https://medlineplus.gov/ency/article/003218.htm"
+  },
+  {
+    "id": "NM09-039",
+    "d": "E",
+    "chapter": "Nervous-System",
+    "topic": "Autonomic neuropathy atypical myocardial infarction presentation",
+    "stem": "A patient with diabetic autonomic neuropathy complains of sudden marked sweating and shortness of breath without typical chest pain. Which concern must the nurse recognize?",
+    "opts": [
+      "A myocardial infarction can present without typical chest pain in autonomic neuropathy",
+      "Absence of chest pain excludes cardiac ischemia",
+      "Sweating establishes that the symptoms are purely anxiety",
+      "Autonomic neuropathy prevents all serious cardiac conditions"
+    ],
+    "rationales": [
+      "Autonomic neuropathy may alter usual pain responses during myocardial infarction. Sudden breathlessness, sweating or other concerning symptoms warrant urgent clinical assessment even in the absence of typical pain.",
+      "A heart attack is not excluded by the absence of chest pain.",
+      "Sweating is nonspecific and can occur in many serious conditions.",
+      "Neuropathy does not protect against coronary disease."
+    ],
+    "src": "https://medlineplus.gov/ency/article/000776.htm"
+  },
+  {
+    "id": "NM09-040",
+    "d": "M",
+    "chapter": "Hepatobiliary-and-Pancreatic-System",
+    "topic": "Cirrhosis and screening quality DEXA cholestatic disease",
+    "stem": "An adult diagnosed with chronic cholestatic liver disease and cirrhosis asks why a clinician has arranged a baseline bone-density assessment although the main illness is hepatic. Which care rationale is supported by AASLD?",
+    "opts": [
+      "Cirrhosis, particularly cholestatic disease, warrants assessment for reduced bone density and fracture risk",
+      "Liver disease always causes bone overgrowth, so density measurement prevents excess growth",
+      "A liver diagnosis permanently excludes osteoporosis",
+      "Bone density is used primarily to measure serum bilirubin"
+    ],
+    "rationales": [
+      "AASLD outpatient cirrhosis guidance identifies bone-density screening, especially in cholestatic liver disease, as part of preventive care at diagnosis and periodically thereafter. This helps identify associated bone disease and reduce fracture risk.",
+      "Cirrhosis does not predict bone overgrowth; reduced bone mass may occur.",
+      "Chronic liver disease can coexist with or contribute to osteoporosis.",
+      "DEXA measures bone mineral density, not bilirubin."
+    ],
+    "src": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/back-basics-outpatient-management-cirrhosis"
+  }
+]

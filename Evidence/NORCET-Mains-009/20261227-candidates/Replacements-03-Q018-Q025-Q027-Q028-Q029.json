@@ -1,0 +1,102 @@
+[
+  {
+    "id": "NM09-018",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Coordinate routine ultrasound with ANC visit",
+    "stem": "A pregnant woman travels several hours to attend a rural antenatal clinic. Her routine ultrasound is to be arranged. According to India's revised CEmONC training curriculum, which scheduling practice helps avoid unnecessary additional visits?",
+    "opts": [
+      "Coordinate the ultrasound with her antenatal examination day as far as possible",
+      "Schedule ultrasound only on an unrelated fixed day even if another trip is needed",
+      "Cancel the scan because the woman lives far away",
+      "Require the woman to attend twice before a scan appointment is offered"
+    ],
+    "rationales": [
+      "India's CEmONC curriculum advises coordinating the ultrasound day with the ANC examination day where feasible and avoiding rigid separate ultrasound days that create additional visits. This improves access without removing indicated assessment.",
+      "A separate fixed day can increase travel burden.",
+      "Distance is a reason to facilitate access, not cancel clinically indicated care.",
+      "Unnecessary repeat visits are contrary to the access-focused scheduling recommendation."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_1.pdf"
+  },
+  {
+    "id": "NM09-025",
+    "d": "M",
+    "chapter": "Endocrine-System",
+    "topic": "Bedside glucose discordance with clinical status repeat confirmation",
+    "stem": "A hospitalized adult with marked peripheral edema has a bedside capillary glucose reading that appears inconsistent with the overall clinical picture. What does ADA 2027 recommend when a point-of-care glucose result does not correlate with clinical status?",
+    "opts": [
+      "Repeat the point-of-care test and obtain clinical laboratory confirmation if needed",
+      "Change the insulin dose based solely on the first unexpected result",
+      "Ignore all glucose measurements for the rest of the admission",
+      "Use the edema measurement as a substitute for blood glucose"
+    ],
+    "rationales": [
+      "ADA notes that perfusion abnormalities, edema and other factors may affect bedside glucose measurement. An unexpected result should be checked by repeating the test and then obtaining clinical laboratory measurement when appropriate, especially when asymptomatic low results are suspected. Urgent treatment must not be delayed when hypoglycemia is clinically suspected.",
+      "An erroneous result can lead to unsafe insulin changes.",
+      "Continued glucose assessment is needed to manage diabetes safely.",
+      "Edema is an influencing clinical factor, not a glucose measurement."
+    ],
+    "src": "https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care"
+  },
+  {
+    "id": "NM09-027",
+    "d": "M",
+    "chapter": "Hematology-and-Blood-Disorders",
+    "topic": "ASH sickle cell pain first medication site-level quality measure",
+    "stem": "An emergency department wants to monitor whether patients presenting with sickle cell vaso-occlusive pain receive prompt analgesia. Which actual measure was evaluated in the 2026 Blood Advances study of the ASH proposed quality indicator?",
+    "opts": [
+      "Median time from emergency presentation to first administered pain medication",
+      "Average number of analgesic doses per nurse per month",
+      "Median time from hospital discharge to the next unrelated appointment",
+      "Proportion of patients without a recorded blood group"
+    ],
+    "rationales": [
+      "The 2026 Blood Advances study evaluated the site's median time to receipt of the first analgesic in the emergency department among sickle cell vaso-occlusive pain episodes. A time-to-treatment measure helps identify care delays.",
+      "Number of doses per nurse does not measure waiting time from presentation.",
+      "An unrelated follow-up interval cannot measure timely emergency pain care.",
+      "Blood group documentation is a different quality issue."
+    ],
+    "src": "https://ashpublications.org/bloodadvances/article/10/4/1336/557133/Evaluating-the-American-Society-of-Hematology"
+  },
+  {
+    "id": "NM09-028",
+    "d": "M",
+    "chapter": "Fluids-Electrolytes-and-Acid-Base",
+    "topic": "High chloride infusate serum chloride monitoring",
+    "stem": "An adult has been receiving 0.9% sodium chloride as part of a hospital IV fluid plan. The fluid contains approximately 154 mmol/L chloride. Under NICE CG174, which additional electrolyte monitoring frequency is specified for fluids containing chloride above 120 mmol/L?",
+    "opts": [
+      "Measure serum chloride daily",
+      "Measure serum chloride only once a year",
+      "Monitor only serum calcium and omit chloride",
+      "Measure urine glucose instead of serum electrolytes"
+    ],
+    "rationales": [
+      "NICE advises daily serum chloride monitoring for adults receiving IV fluids whose chloride concentration exceeds 120 mmol/L, such as 0.9% sodium chloride. If hyperchloremia or acidemia develops, review the fluid prescription and acid-base status with the treating team.",
+      "Annual monitoring is inappropriate during ongoing hospital IV therapy.",
+      "Calcium measurements do not assess chloride-related effects.",
+      "Urine glucose does not measure serum chloride or fluid-related acid-base effects."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg174/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-029",
+    "d": "E",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Cool thermographic pressure-loaded tissue ischemia",
+    "stem": "Infrared thermography is used as an adjunct during assessment of an immobile patient's heel. A localized area under pressure appears cooler than the surrounding tissue. What physiological concern should this observation raise?",
+    "opts": [
+      "Possible impaired perfusion or ischemia in the loaded tissue",
+      "Definite diagnosis of fungal infection regardless of the examination",
+      "Guaranteed normal perfusion because the skin is cool",
+      "Proof that all tissue damage is superficial only"
+    ],
+    "rationales": [
+      "The international guideline explains that a cooler thermographic pattern in pressure-loaded tissue may reflect reduced blood supply, ischemia or tissue death. The finding calls for appropriate offloading, clinical assessment and interpretation; thermography alone is not diagnostic.",
+      "Coolness is not a specific test for fungal infection.",
+      "Reduced temperature in a loaded site may indicate impaired perfusion, not guaranteed normal flow.",
+      "The image alone cannot establish tissue depth or injury stage."
+    ],
+    "src": "https://www.internationalguideline.com/advancedtech"
+  }
+]
