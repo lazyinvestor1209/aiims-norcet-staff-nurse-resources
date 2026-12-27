@@ -13,17 +13,17 @@
 - **C.** No gloves because blood is inside a vein
 - **D.** Clean nonsterile examination gloves
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Clean nonsterile examination gloves**
 
-**Kyun sahi hai:** Routine venipuncture mein blood exposure risk hai. Clean gloves and aseptic technique appropriate hain.
+**Why this is correct:** Clean nonsterile examination gloves are ordinarily appropriate for routine venipuncture because the nurse may contact blood. Use hand hygiene, skin antisepsis and safe sharps handling, and select additional PPE if a splash or other risk is anticipated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sterility is not routinely required for this task.
-- **B.** Dexterity and clinical suitability may be inadequate.
-- **C.** Blood exposure is anticipated.
+- **A.** Sterile surgical gloves are not routinely needed for ordinary venipuncture.
+- **B.** Heavy industrial gloves are not appropriate for a precise clinical procedure.
+- **C.** Blood exposure is possible during puncture and needle withdrawal.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Sterile gloves
 - **D.** Used clean examination gloves
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Sterile gloves**
 
-**Kyun sahi hai:** Indwelling catheter insertion aseptic technique and sterile equipment require karti hai. Sterile gloves maintain karo.
+**Why this is correct:** Urinary catheter insertion requires aseptic technique and sterile equipment to reduce introduction of microorganisms into the urinary tract. Sterile gloves help maintain the sterile insertion field and protect key parts.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sterile field protection absent hai.
-- **B.** Not sterile procedural gloves.
-- **D.** Contamination risk hai.
+- **A.** Handwashing alone does not establish sterile hands.
+- **B.** Utility gloves are not suitable sterile insertion equipment.
+- **D.** Previously used gloves can contaminate the catheter and field.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Wear latex gloves over damaged skin
 - **D.** Use powdered latex gloves as prevention
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use suitable nonlatex gloves and communicate the allergy**
 
-**Kyun sahi hai:** Nonlatex compatible gloves choose karo. Occupational health and patient safety protocols follow karo.
+**Why this is correct:** A known latex allergy can cause skin symptoms or a serious allergic reaction. Use an appropriate nonlatex glove that meets the task's protection requirements and inform occupational health or the relevant supervisor so alternative equipment is available.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Exposure risk remains.
-- **C.** Exposure can trigger allergy.
-- **D.** Powder can disperse allergens.
+- **A.** Removing required protection exposes the worker to blood or other hazards.
+- **C.** Latex exposure can trigger a reaction, particularly when skin is damaged.
+- **D.** Powdered latex gloves may increase allergen exposure rather than prevent reactions.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** Glove size has no clinical relevance
 - **D.** Tightening gloves with nonsterile tape makes them sterile
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Poor fit can impair dexterity and increase handling errors**
 
-**Kyun sahi hai:** Correct size and task-specific material choose karo. Excess loose or tight fit safe technique compromise kar sakta hai.
+**Why this is correct:** Gloves need to fit comfortably and securely to allow accurate instrument handling while maintaining the barrier. Oversized gloves may slip, wrinkle or interfere with finger movement during an invasive task.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Fit and integrity matter.
-- **C.** Handling may be impaired.
-- **D.** Tape cannot establish sterility.
+- **B.** Excessively loose gloves do not guarantee better protection.
+- **C.** Fit is relevant to both safety and dexterity.
+- **D.** Nonsterile tape cannot make gloves sterile and is not a validated fitting method.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** Contaminated PPE has transferred risk to a clean task
 - **D.** Gloves eliminate all cross-contamination
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Contaminated PPE has transferred risk to a clean task**
 
-**Kyun sahi hai:** Gloves task-specific barrier hain. Dirty task ke baad remove, hand hygiene and clean preparation karo.
+**Why this is correct:** A glove used on a contaminated surface can carry microorganisms to medication supplies. Remove the dirty gloves, perform hand hygiene and use the correct clean or sterile technique for medication preparation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Does not address contamination.
-- **B.** Microbial contamination can be invisible.
-- **D.** Glove surfaces may carry organisms.
+- **A.** A larger label does not address contamination.
+- **B.** Microorganisms can be present without visible dirt.
+- **D.** Gloves themselves can transfer microorganisms between tasks.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** Only the interior neck label
 - **D.** Only the unused waist tie ends in every case
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. The exposed front and sleeves**
 
-**Kyun sahi hai:** Gown front and sleeves exposed hote hain. Removal mein contaminated surface touch avoid karo and inward roll according to protocol.
+**Why this is correct:** The front and sleeves of a used gown are exposed to the patient, fluids and surrounding environment. Treat these surfaces as potentially contaminated and remove the gown using the approved method without allowing them to contact skin or clean clothing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dry surfaces can carry microbes.
-- **C.** Outer surfaces receive exposure.
-- **D.** Contamination pattern depends on exposure.
+- **A.** A dry gown may still contain microorganisms.
+- **C.** The interior neck label is not the only surface requiring caution.
+- **D.** Contamination is not necessarily confined to tie ends.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** Pull it off with teeth
 - **D.** Wipe gloves on uniform before removal
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Slide ungloved fingers under the remaining glove at the wrist**
 
-**Kyun sahi hai:** Glove-in-glove method mein bare fingers inner wrist surface touch karte hain. Removal ke baad hand hygiene karo.
+**Why this is correct:** After removing the first glove using the approved technique, slide bare fingers under the remaining glove at the wrist, avoiding its contaminated outer surface. Turn it inside out while removing, discard appropriately and perform hand hygiene.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Skin may contact contamination.
-- **C.** Mucosal exposure risk hai.
-- **D.** Clothing contamination possible hai.
+- **B.** Grasping the contaminated outside with bare fingers can transfer microorganisms.
+- **C.** Using the teeth risks exposure to the mouth.
+- **D.** Wiping gloves on the uniform can contaminate clothing.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** Patient-facing lens against face
 - **D.** Rear strap or earpieces as directed
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Rear strap or earpieces as directed**
 
-**Kyun sahi hai:** Goggles strap/earpieces se remove karo. Designated container mein send for approved cleaning and disinfection.
+**Why this is correct:** The front of goggles may have been exposed to droplets or splashes. Remove them using the rear strap or earpieces as instructed, avoid touching the front, and place reusable goggles in the designated reprocessing area.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Front is potentially contaminated.
-- **B.** Shaking may spread material.
-- **C.** Contaminated surface exposure hai.
+- **A.** Touching the front lens can contaminate bare fingers.
+- **B.** Shaking goggles may disperse contamination and does not clean them.
+- **C.** Contacting the patient-facing surface with the face risks exposure.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Continue until end of shift
 - **D.** Cover the tear with a used dressing
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Stop safely, replace compromised PPE and assess exposure**
 
-**Kyun sahi hai:** Compromised PPE promptly replace karo. Skin/clothing exposure assess and report as indicated.
+**Why this is correct:** A torn gown no longer provides the protection selected for the exposure. Pause the task safely, replace damaged PPE and assess whether skin or clothing was exposed, following the reporting and decontamination protocol when indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Exposure risk remains.
-- **C.** Barrier failure persists.
-- **D.** Not validated protection.
+- **A.** Continuing without an indicated barrier exposes the worker.
+- **C.** Waiting until the end of the shift prolongs inadequate protection.
+- **D.** A used dressing is contaminated and cannot restore an approved barrier.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** Maximum length regardless of certification
 - **D.** Whether the gown is most expensive
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Appropriate fluid-barrier performance for the anticipated exposure**
 
-**Kyun sahi hai:** Gown barrier rating, coverage and task risk assess karo. Isolation and sterile surgical gown roles may differ.
+**Why this is correct:** Select a gown with barrier performance appropriate to the amount and pressure of anticipated fluid exposure. Appropriate fit, coverage and protection level are more important than appearance or price.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Color does not establish barrier performance.
-- **C.** Design alone does not establish fluid resistance.
-- **D.** Price does not prove suitability.
+- **B.** Color does not establish resistance to fluid penetration.
+- **C.** Length alone does not establish suitable barrier performance.
+- **D.** Price is not proof of suitability for the task.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Double bare-hand washing blocks chemical exposure
 - **D.** Chemical permeation protection must meet the hazardous-drug handling requirements
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Chemical permeation protection must meet the hazardous-drug handling requirements**
 
-**Kyun sahi hai:** Chemotherapy-rated gloves and other required barriers hazardous drug protocol ke according select karo. Infection PPE alone sufficient nahi necessarily.
+**Why this is correct:** Antineoplastic drugs can pass through some glove materials even when gloves appear intact. Use gloves tested for appropriate hazardous-drug permeation resistance, with additional PPE and any required double-gloving according to the handling protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Material and testing differ.
-- **B.** Sterility does not establish chemical resistance.
-- **C.** Handwashing cannot replace appropriate PPE.
+- **A.** Glove materials differ in chemical resistance.
+- **B.** Sterility is unrelated to protection against chemical permeation.
+- **C.** Handwashing cannot prevent the original drug exposure.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Wear the mask over nose and mouth with appropriate fit
 - **D.** Cover the chin only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Wear the mask over nose and mouth with appropriate fit**
 
-**Kyun sahi hai:** Mask nose and mouth cover kare. Fit and use instructions follow karo, replace damaged or wet mask.
+**Why this is correct:** A surgical mask must cover the nose and mouth and fit appropriately to provide the intended droplet barrier. Wearing it below the nose leaves part of the airway exposed and weakens source control.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Barrier compromised hoti hai.
-- **B.** Exposure can occur without obvious cough.
-- **D.** Respiratory mucosa remains exposed.
+- **A.** A cut damages the mask's protective function.
+- **B.** Respiratory secretions may be released without a visible cough.
+- **D.** Covering only the chin does not protect the nose or mouth.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Use a face shield alone instead
 - **D.** Hold respirator against face with one hand during care
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Replace it with a suitable intact respirator**
 
-**Kyun sahi hai:** Damaged respirator use nahi karna hai. Appropriate fit-tested model and seal check required hain.
+**Why this is correct:** The straps of a tight-fitting respirator help maintain the required face seal. Damaged straps make fit unreliable, so replace the respirator with a suitable intact model and perform the required seal check before entry.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Fit cannot be assumed.
-- **C.** Does not provide required respiratory filtration.
-- **D.** Seal is unreliable.
+- **B.** Improvised knots do not establish a validated fit.
+- **C.** A face shield alone does not provide the required respiratory filtration and seal.
+- **D.** Holding the respirator with one hand is not equivalent to secure fitting.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Ignore the issue if the respirator appears new
 - **D.** Resolve fit limitations through occupational health and an approved suitable respiratory protection alternative
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Resolve fit limitations through occupational health and an approved suitable respiratory protection alternative**
 
-**Kyun sahi hai:** Hair seal interfere kar sakta hai. Approved suitable loose-fitting PAPR may be an alternative where programme permits.
+**Why this is correct:** Hair between the face and the sealing surface can create gaps that allow contaminated air to bypass the filter. Work with the respiratory protection program to resolve fit limitations or select an approved alternative, such as a suitable loose-fitting powered respirator where indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Hair can still interrupt seal.
-- **B.** Does not establish equivalent respirator protection.
-- **C.** Newness does not ensure fit.
+- **A.** Overtightening does not reliably remove gaps created by hair.
+- **B.** Two surgical masks do not equal fit-tested respiratory protection.
+- **C.** A new respirator can still fail to seal correctly.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** No, seal checks and formal fit tests have different purposes
 - **D.** Yes, one seal check replaces all formal testing
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. No, seal checks and formal fit tests have different purposes**
 
-**Kyun sahi hai:** Fit test model/size compatibility assess karta hai, user seal check har donning par leakage check hai.
+**Why this is correct:** Formal fit testing verifies that a particular tight-fitting respirator model and size fit the worker under test conditions. A user seal check is performed each time the respirator is put on to detect obvious leaks but does not replace formal fit testing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Color does not determine fit.
-- **B.** Each donning needs seal verification.
-- **D.** Fit testing remains required under applicable programme.
+- **A.** Color does not establish equivalent size, model or fit.
+- **B.** A seal check remains necessary whenever the respirator is donned.
+- **D.** One seal check cannot replace formal fit testing requirements.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** Ignore alarm if hood looks intact
 - **D.** Remove battery and use hood alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Do not enter until equipment is functioning and approved checks pass**
 
-**Kyun sahi hai:** PAPR airflow, battery and assembly checks manufacturer instructions se complete karo. Failure resolve or approved alternative use karo.
+**Why this is correct:** A low-flow alarm can indicate insufficient airflow through a powered respirator. Do not enter a hazardous area until approved equipment checks have confirmed correct operation or another suitable respirator has been provided.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unnecessary risk hai.
-- **C.** Airflow protection may be compromised.
-- **D.** Powered protection is lost.
+- **A.** Troubleshooting after entry exposes the worker to possible hazards.
+- **C.** The appearance of the hood does not confirm adequate airflow.
+- **D.** A powered hood requires its approved air supply to function correctly.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** Replace all PPE without cleaning hands
 - **D.** Perform hand hygiene promptly and follow the approved removal sequence
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Perform hand hygiene promptly and follow the approved removal sequence**
 
-**Kyun sahi hai:** Doffing mein contamination detect hote hi hand hygiene and correction karo. Exposure assessment if mucosal contact occurred.
+**Why this is correct:** The mask front is potentially contaminated after patient-care exposure. If it is touched during removal, perform hand hygiene promptly and continue the prescribed doffing sequence, taking care not to touch the eyes or face with contaminated hands.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Self-contamination risk hai.
-- **B.** Transfers contamination.
-- **C.** Contamination persists.
+- **A.** Doffing near completion does not reduce the contamination on the hands.
+- **B.** Rubbing hands on a used gown may spread contamination.
+- **C.** Putting on additional PPE does not clean the hands.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** A trained observer or buddy according to the specific protocol
 - **D.** Use an improvised universal sequence without training
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. A trained observer or buddy according to the specific protocol**
 
-**Kyun sahi hai:** Enhanced PPE ke liye validated sequence, trained observer and designated doffing area important hain. Ordinary sequence universal nahi hai.
+**Why this is correct:** Enhanced PPE protocols for high-consequence infections may involve multiple layers and complex removal steps. A trained observer or designated buddy can monitor the sequence, identify contamination risks and guide corrective actions according to the specific protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Self-contamination risk hai.
-- **B.** May violate protocol.
-- **D.** High-risk ensembles have specific steps.
+- **A.** Rapid removal without checking can increase self-contamination.
+- **B.** Unapproved reuse of disposable equipment introduces avoidable exposure risk.
+- **D.** An improvised sequence may not match the selected equipment or infection protocol.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** Wash every disposable respirator with detergent
 - **D.** Share respirators between workers freely
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Follow authorized conservation guidance, manufacturer limits and exposure-risk assessment**
 
-**Kyun sahi hai:** Routine single-use instructions default hain. Exceptional conservation policy authorized and risk-assessed honi chahiye.
+**Why this is correct:** Conservation and limited reuse of single-use respirators require an authorized approach under exceptional circumstances, considering the manufacturer, contamination, condition, fit and exposure type. Discard respirators that no longer meet safe-use criteria.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Integrity and exposure limitations remain.
-- **C.** Filtration and fit may be damaged.
-- **D.** Contamination and fit concerns hain.
+- **A.** A clean-looking surface does not prove filtration or fit remains adequate.
+- **C.** Washing can damage filtration materials and is not a universal approved method.
+- **D.** Sharing respirators creates hygiene and fit problems.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** Wearing maximum PPE for every task
 - **D.** Finishing removal faster than everyone else
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Correct risk-based selection, donning, removal and hand hygiene without simulated contamination**
 
-**Kyun sahi hai:** Observed performance actual skill evaluate karta hai. Errors par feedback and re-demonstration arrange karo.
+**Why this is correct:** Safe PPE use requires choosing protection that matches the exposure, putting it on correctly, removing it without transferring contamination and performing hand hygiene. Observed competency or appropriate simulation tests practical skills rather than memory or speed alone.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Practical competency not established.
-- **C.** Risk-based selection absent hai.
-- **D.** Speed does not establish safety.
+- **B.** Remembering a sequence does not establish correct performance.
+- **C.** Maximum PPE is not required for every task and may create unnecessary doffing complexity.
+- **D.** Fast removal does not demonstrate safe technique.
 
 </details>
 

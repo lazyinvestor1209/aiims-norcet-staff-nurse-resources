@@ -11,17 +11,17 @@
 - **C.** Only a CD4 count at 4–6 weeks
 - **D.** Antibody test on the day after exposure as final confirmation
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Laboratory HIV antigen-antibody test plus NAT at 4–6 weeks**
 
-**Kyun sahi hai:** PEP 24 hours ke baad start hui hai, isliye 2025 US occupational guideline interim Ag/Ab aur NAT recommend karti hai.
+**Why this is correct:** The 2025 US Public Health Service guidance recommends additional HIV testing at 4–6 weeks if PEP begins more than 24 hours after a single exposure or any doses are missed. Since the first dose was taken after 30 hours, arrange both laboratory antigen-antibody testing and diagnostic nucleic acid testing (NAT), along with the required final test.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** 72-hour initiation window aur 24-hour interim test criterion alag hain.
-- **C.** CD4 count early HIV detection ka substitute nahi hai.
-- **D.** Next day result current infection exclude nahi karta.
+- **A.** The 72-hour general initiation window does not remove the separate interim-testing indication for PEP started after 24 hours.
+- **C.** A CD4 count measures immune status and is not the recommended diagnostic testing combination.
+- **D.** Testing the day after exposure cannot serve as final confirmation because early infection may not yet be detectable.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** HIV viral culture routinely at one year
 - **D.** Laboratory HIV Ag/Ab combination assay and diagnostic NAT at 12 weeks after exposure
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Laboratory HIV Ag/Ab combination assay and diagnostic NAT at 12 weeks after exposure**
 
-**Kyun sahi hai:** US guideline final test 12 weeks after exposure par Ag/Ab aur NAT use karti hai. Indian local protocol separately follow karo.
+**Why this is correct:** Under the specified 2025 US occupational guidance, final HIV testing is performed at 12 weeks after the exposure with both a laboratory antigen-antibody combination assay and diagnostic NAT. These test different markers of infection and improve detection when prophylaxis has been used.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** PEP last day final exclusion ke liye early ho sakta hai.
-- **B.** CD4 diagnostic confirmation nahi hai.
-- **C.** Routine viral culture current recommendation nahi hai.
+- **A.** An antibody test at the end of PEP is not the prescribed final assessment.
+- **B.** CD4 count alone does not diagnose HIV acquisition.
+- **C.** Routine viral culture at one year is not the recommended final testing approach.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Interim test alone replaces the final test
 - **D.** Daily HIV testing is mandatory throughout PEP
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Final testing remains needed even if the routine interim 4–6 week test is not indicated**
 
-**Kyun sahi hai:** Timely adherent PEP mein routine interim test may not be indicated, lekin final test still required hai.
+**Why this is correct:** When PEP begins within 24 hours and no doses are missed after one exposure, the 2025 US guidance does not require the routine 4–6 week interim test solely on those grounds. Final testing at 12 weeks remains necessary, and compatible symptoms warrant earlier assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** PEP infection ko guaranteed prevent nahi karti.
-- **C.** Interim negative result final testing replace nahi karta.
-- **D.** Daily testing routine recommendation nahi hai.
+- **B.** Starting PEP promptly does not establish that acquisition did not occur.
+- **C.** An interim result cannot substitute for the final recommended test.
+- **D.** Daily testing is not a routine requirement.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Abnormal baseline results or clinical indications rather than automatic repeated testing for everyone
 - **D.** Daily creatinine for every exposed worker regardless of regimen
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Abnormal baseline results or clinical indications rather than automatic repeated testing for everyone**
 
-**Kyun sahi hai:** Current US guideline repeat creatinine aur liver enzymes ko clinical indication se guide karti hai.
+**Why this is correct:** The 2025 guidance recommends repeat creatinine and liver enzyme tests when baseline findings are abnormal or relevant clinical signs or symptoms occur. This avoids unnecessary testing while ensuring suspected kidney or liver toxicity receives timely assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Biopsy routine toxicity monitoring nahi hai.
-- **B.** Jaundice prompt assessment maangti hai.
-- **D.** Daily routine testing necessary nahi hai.
+- **A.** Routine liver biopsy is not appropriate for a worker with normal findings and no symptoms.
+- **B.** Jaundice may indicate liver injury and warrants review.
+- **D.** Daily creatinine testing for every worker is not the specified routine.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Use the source patient's leftover drugs automatically
 - **D.** Avoid PEP because all regimens must be ineffective
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Start indicated PEP promptly and consult an HIV expert to optimize the regimen**
 
-**Kyun sahi hai:** Resistance history regimen choice affect kar sakti hai. Expert advice arrange karo without delaying initial indicated PEP.
+**Why this is correct:** Drug resistance may influence which PEP medicines are most effective. Begin a suitable indicated regimen without unnecessary delay and seek HIV expertise to interpret available resistance information and adjust therapy when needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Resistance result delayed ho sakta hai.
-- **C.** Source regimen exposed worker ke liye automatically suitable nahi hai.
-- **D.** Multiple effective options possible ho sakte hain.
+- **B.** Waiting for a new resistance result can delay time-sensitive prophylaxis.
+- **C.** Another person's leftover medication may be inappropriate and unsafe.
+- **D.** Resistance to some agents does not mean every available drug is ineffective.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Ignore the exposure if PrEP was prescribed previously
 - **D.** Obtain expert review of PrEP adherence, source and exposure risk before deciding on PEP
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Obtain expert review of PrEP adherence, source and exposure risk before deciding on PEP**
 
-**Kyun sahi hai:** Occupational exposure ke liye PrEP protection evidence limited hai. Adherence aur regimen review important hai.
+**Why this is correct:** Pre-exposure prophylaxis can reduce HIV risk but is not a reason to dismiss a significant occupational exposure. An expert should review the PrEP regimen, adherence, timing, source information and exposure circumstances to determine whether additional or modified PEP is indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Universal protection established nahi hai.
-- **B.** Independent regimen changes unsafe hain.
-- **C.** Prescription history alone adequate protection prove nahi karti.
+- **A.** PrEP does not establish zero risk in every occupational scenario.
+- **B.** Unsupervised medication changes or leftover treatment can be inappropriate.
+- **C.** Prior prescription alone does not establish adherence or protection at exposure.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Declare all percutaneous exposures impossible to transmit HIV
 - **D.** Prescribe lifelong ART to every exposed worker
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use expert-guided shared decision-making about PEP after considering exposure circumstances**
 
-**Kyun sahi hai:** US guidance sustained suppression mein shared decision-making allow karti hai. Sexual U=U evidence ko every sharp injury par automatic rule mat banao.
+**Why this is correct:** The 2025 US guidance allows expert-supported shared decision-making about starting or continuing PEP when the source has a documented undetectable viral load. Review the exposure type, source suppression and worker preferences without assuming that evidence from sexual transmission automatically proves zero occupational risk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Exposure reporting still important hai.
-- **C.** Absolute zero occupational risk assume nahi karna chahiye.
-- **D.** PEP indicated ho toh time-limited course hai.
+- **A.** Documentation and urgent exposure assessment remain important.
+- **C.** All percutaneous exposures cannot be declared impossible sources of transmission based solely on suppression.
+- **D.** PEP is not lifelong treatment for every exposed worker.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Arrange a drug-interaction review and product-specific administration instructions
 - **D.** Assume antacids cannot affect antiretroviral absorption
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Arrange a drug-interaction review and product-specific administration instructions**
 
-**Kyun sahi hai:** Polyvalent cations some integrase inhibitors ke absorption ko reduce kar sakte hain. Pharmacist se exact timing confirm karo.
+**Why this is correct:** Magnesium and aluminum can bind dolutegravir within the digestive tract and reduce its absorption. Arrange medication review and confirm the timing instructions for the exact product, such as separating these antacids from dolutegravir according to the label.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unsupervised stopping protection compromise kar sakti hai.
-- **B.** Independent dose increase unsafe hai.
-- **D.** Interaction possible hai.
+- **A.** Stopping PEP without assessment may interrupt protection.
+- **B.** Changing the dose independently is not a safe response to a drug interaction.
+- **D.** Antacids containing polyvalent minerals can affect drug absorption.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** The worker must repeat the full series every year
 - **D.** Documented prior vaccine response generally provides lasting protection without routine boosters
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Documented prior vaccine response generally provides lasting protection without routine boosters**
 
-**Kyun sahi hai:** Documented responder mein immune memory persist kar sakti hai. Immunocompetent worker ko routine boosters generally needed nahi hain.
+**Why this is correct:** An immunocompetent worker with documented anti-HBs of at least 10 mIU/mL after a complete vaccine series is considered a responder. Protection generally persists through immune memory even if the measured antibody level declines later, without routine boosters or repeated anti-HBs testing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibody decline alone loss of protection prove nahi karti.
-- **B.** Annual HBIG routine prevention nahi hai.
-- **C.** Yearly full series recommended nahi hai.
+- **A.** Declining measurable antibody does not automatically indicate loss of immune protection.
+- **B.** HBIG is used for specific exposure situations, not universal annual administration.
+- **C.** An annual repeat vaccine series is not indicated for documented immunocompetent responders.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Two HBIG doses without any vaccine review as for a documented two-series nonresponder
 - **D.** Wait six months before deciding about prophylaxis
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. One HBIG dose and revaccination according to the recommended schedule**
 
-**Kyun sahi hai:** One series ke baad response unknown tha aur current level low hai. CDC indicated HBIG aur revaccination recommend karta hai.
+**Why this is correct:** This completed-series recipient has no documented prior protective response, currently has anti-HBs below 10 mIU/mL and was exposed to an HBsAg-positive source. CDC recommends one dose of hepatitis B immune globulin (HBIG) and revaccination promptly, with the indicated follow-up schedule.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Completion alone response prove nahi karta.
-- **C.** Two-series nonresponder ka algorithm alag hai.
-- **D.** Timely prophylaxis delay nahi karni chahiye.
+- **B.** Completing the series does not establish an individual protective antibody response when no test is documented.
+- **C.** Two HBIG doses without vaccination apply to certain documented nonresponders after two complete series, a different scenario.
+- **D.** Prophylaxis is time-sensitive and should not be delayed six months.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Give an additional vaccine dose and reassess anti-HBs after 1–2 months
 - **D.** Give two doses of HBIG one month apart
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Give an additional vaccine dose and reassess anti-HBs after 1–2 months**
 
-**Kyun sahi hai:** Source negative hai isliye HBIG indicated nahi hai, lekin worker ka vaccine response future protection ke liye assess karna hai.
+**Why this is correct:** For an exposed worker who completed one series but has no documented protective response, low anti-HBs with a negative source HBsAg does not call for HBIG. CDC recommends an additional vaccine dose then reassessment in 1–2 months, with further vaccination if the response remains inadequate.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HIV PEP HIV risk par based hai.
-- **B.** Vaccine response documentation useful hai.
-- **D.** HBIG ka two-dose protocol different scenario hai.
+- **A.** HIV PEP is determined by HIV exposure risk, not anti-HBs alone.
+- **B.** The negative source lowers this HBV exposure risk, but vaccine-response follow-up is still indicated.
+- **D.** Two HBIG doses are not indicated for this HBsAg-negative source scenario.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Administer HBIG automatically despite the negative source
 - **D.** Restart every previously documented dose regardless of schedule
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Complete the vaccine series and arrange response testing when indicated**
 
-**Kyun sahi hai:** Negative source ke saath HBIG generally needed nahi hai. Incomplete vaccine series complete karo.
+**Why this is correct:** When the source is HBsAg-negative, an incompletely vaccinated worker should complete the recommended hepatitis B vaccination schedule and receive response testing when indicated. HBIG is not ordinarily needed for this source result.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Future protection important hai.
-- **C.** HBIG automatic indication nahi hai.
-- **D.** Previously valid doses usually restart nahi hoti.
+- **A.** Permanent withholding leaves the worker susceptible to future HBV exposures.
+- **C.** HBIG is not automatically indicated when the source is HBsAg-negative.
+- **D.** A vaccine series interrupted by a delay does not routinely require repeating previous valid documented doses.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** HCV RNA alone at six months
 - **D.** Daily bilirubin alone until symptoms develop
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Baseline total anti-HBc and follow-up HBsAg plus total anti-HBc around six months**
 
-**Kyun sahi hai:** Core antibody aur surface antigen infection evaluate karne mein help karte hain. Vaccine response testing separate hai.
+**Why this is correct:** CDC recommends baseline total anti-HBc testing and follow-up HBsAg plus total anti-HBc around six months in susceptible exposed workers whose source is HBsAg-positive or unknown. These markers help identify infection acquired during the follow-up period.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Anti-HBs immunity marker hai, sole infection assessment nahi.
-- **C.** HCV RNA different virus detect karta hai.
-- **D.** Bilirubin nonspecific hai.
+- **B.** Anti-HBs reflects immunity and does not serve as the sole test for new infection.
+- **C.** HCV RNA tests a different virus.
+- **D.** Bilirubin can reflect liver problems but cannot specifically diagnose HBV acquisition.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Repeat HCV testing daily for six months
 - **D.** Routine HCV follow-up generally not required solely for that source result
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Routine HCV follow-up generally not required solely for that source result**
 
-**Kyun sahi hai:** Anti-HCV past infection reflect kar sakta hai. RNA negative source generally current viremia establish nahi karta.
+**Why this is correct:** Anti-HCV may remain positive after a previous infection has resolved or been treated. If the source has no detectable HCV RNA and there is no concern about specimen integrity or other clinical circumstances, routine exposed-worker HCV follow-up is not generally required on that result alone.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Routine HCV PEP recommended nahi hai.
-- **B.** Antibody alone active infection prove nahi karti.
-- **C.** Daily testing standard protocol nahi hai.
+- **A.** Routine antiviral PEP is not recommended for HCV exposure.
+- **B.** Antibody positivity does not prove active viral replication.
+- **C.** Daily testing for six months is not the recommended approach.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Anti-HCV alone to detect a new seroconversion
 - **D.** HBsAg alone
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. HCV RNA testing instead of repeating the already positive antibody alone**
 
-**Kyun sahi hai:** Existing anti-HCV positive hai, toh new infection detect karne ke liye RNA relevant hai.
+**Why this is correct:** The worker already has positive HCV antibody, so repeating antibody alone cannot reveal a new conversion from negative to positive. After a qualifying exposure, use HCV RNA for the final follow-up assessment to detect possible newly acquired active infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** CD4 HCV diagnosis nahi karta.
-- **C.** Already positive antibody new seroconversion distinguish nahi karegi.
-- **D.** HBsAg HBV marker hai.
+- **A.** CD4 count does not diagnose HCV.
+- **C.** Antibody alone cannot identify a new positive result in someone already positive.
+- **D.** HBsAg tests for hepatitis B rather than hepatitis C.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Treat detection as clinically relevant and refer for appropriate evaluation
 - **D.** Assume it is negative because the exact quantity is unavailable
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Treat detection as clinically relevant and refer for appropriate evaluation**
 
-**Kyun sahi hai:** Detected RNA low level par bhi current infection indicate kar sakta hai. Clinician evaluation aur appropriate testing needed hai.
+**Why this is correct:** The lower limit of quantification indicates the smallest viral amount an assay can measure accurately, not necessarily the lowest amount it can detect. A result reported as HCV RNA detected is clinically meaningful and requires appropriate evaluation, even if the exact quantity is not available.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HCV treatment individualized hoti hai, lifelong prophylaxis routine nahi.
-- **B.** Antibody alone RNA detection invalidate nahi karti.
-- **D.** Quantification limit aur detection limit alag concepts hain.
+- **A.** Lifelong prophylaxis without assessment is not recommended.
+- **B.** Antibody results do not invalidate detectable viral RNA.
+- **D.** An unquantifiable positive detection is not equivalent to a negative result.
 
 </details>
 
@@ -379,19 +379,19 @@
 - **C.** Use anti-HBs to confirm HCV status
 - **D.** Administer hepatitis B vaccine as HCV prophylaxis
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Consider HCV RNA testing because antibody responses may be impaired**
 
-**Kyun sahi hai:** Immunocompromised patient delayed ya weak antibody response develop kar sakta hai. CDC RNA testing consider karne ko kehta hai.
+**Why this is correct:** Immunocompromised individuals may develop delayed or inadequate antibody responses after infection. CDC allows consideration of HCV RNA testing at the final assessment because a negative antibody result may not reliably exclude active infection in this setting.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Negative antibody context-specific interpretation require karti hai.
-- **C.** Anti-HBs HBV marker hai.
-- **D.** HBV vaccine HCV prevention nahi karti.
+- **B.** A negative antibody is less conclusive when immune response is impaired.
+- **C.** Anti-HBs is a hepatitis B immunity marker, not an HCV test.
+- **D.** Hepatitis B vaccine does not prevent hepatitis C.
 
 </details>
 
 ## References
-[2025 US PHS occupational HIV guidance](https://stacks.cdc.gov/view/cdc/258795) · [WHO HIV PEP 2024](https://www.who.int/publications/i/item/9789240095137) · [CDC HBV exposure](https://www.cdc.gov/hepatitis-b/hcp/infection-control/index.html) · [CDC HCV exposure](https://www.cdc.gov/hepatitis-c/hcp/infection-control/index.html)
+[2025 US PHS occupational HIV guidance](https://stacks.cdc.gov/view/cdc/258795) · [WHO HIV PEP 2024](https://www.who.int/publications/i/item/9789240095137) · [CDC HBV exposure](https://www.cdc.gov/hepatitis-b/hcp/infection-control/index.html) · [CDC HCV exposure](https://www.cdc.gov/hepatitis-c/hcp/infection-control/index.html) · [Official Tivicay prescribing information: interactions](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922)

@@ -1,0 +1,10 @@
+# NORCET 6 Mains national recall-linked evidence — Batch 58
+
+Four independently authored national recall-linked nursing questions, not historical question text or official answer key. Third-party paper listing (NextNurse, NORCET 6 Mains 2024) reports topics Q63, Q68, Q67, Q82; provider URLs omitted. Official AIIMS [notice](https://docs.aiimsexams.ac.in/sites/Norcet-6/NORCET%206-NITRD.pdf) supports exam context, not an individual recall. Nursing Wallah by PW and NPrep 5 May 2024 discussion listings surfaced in provider research; searches also covered Utkarsh, Adda247 and Vijay. No item-level official verification from those listings; no invented timestamps or keys.
+
+- Reported Q63 topic (Phenylketonuria): [FDA Palynziq prescribing information, section 2.3](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761079s031lbl.pdf).
+- Reported Q68 topic (Diagnostic sweat chloride testing): [Cystic Fibrosis Foundation sweat test clinical care guidelines](https://www.cff.org/medical-professionals/sweat-test-clinical-care-guidelines).
+- Reported Q67 topic (Tamoxifen therapy): [DailyMed Soltamox official prescribing information, section 5.8](https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02&type=pdf).
+- Reported Q82 topic (Nicotine replacement safety): [CDC How to Use Nicotine Patches](https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/quit-smoking-medications/how-to-use-quit-smoking-medicines/how-to-use-a-nicotine-patch.html).
+
+Board screening: 41,907 parsed raw rows including Evidence. Excluded tamoxifen-CYP2D6 interaction, calcium gluconate extravasation, pregnancy resuscitative delivery, nicotine generic patch disposal/MRI precautions (existing objectives), and routine CF sweat-test diagnosis. Retained product-specific re-administration after anaphylaxis, insufficient sweat collection, tamoxifen ocular warning, nicotine site rotation interval. Peer Mains006/Mains007 and Nutrition03/Endo03/Biochem03 owners report no overlap. No existing question identities or held materials changed. No third-party provider/competitor hyperlinks.

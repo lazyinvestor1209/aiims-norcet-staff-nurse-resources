@@ -11,17 +11,17 @@
 - **C.** Move preparation to a designated clean area away from splash sources
 - **D.** Cover the sink with a towel during preparation
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Move preparation to a designated clean area away from splash sources**
 
-**Kyun sahi hai:** Clean medication area contaminated water aur equipment se separate honi chahiye.
+**Why this is correct:** Medication preparation requires a clean designated area because droplets from sinks and contaminated equipment can carry microorganisms onto sterile supplies or vials. Moving the preparation away from these splash sources addresses the environmental risk at its source.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Gloves contaminated work area ko safe nahi banate.
-- **B.** Earlier preparation bhi unsafe location ka risk remove nahi karti.
-- **D.** Towel splash aur contamination reliably prevent nahi karta.
+- **A.** Sterile gloves do not prevent splashes from contaminating other supplies.
+- **B.** Preparing earlier and leaving the medication near the sink continues the exposure risk.
+- **D.** A towel does not create a validated clean medication preparation area.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Reuse the syringe if no blood is visible
 - **D.** Disinfect the syringe tip and reuse it
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Discard the used syringe and access the vial with a new sterile needle and syringe**
 
-**Kyun sahi hai:** Used syringe mein microscopic blood reflux ho sakta hai. New sterile needle aur syringe dono chahiye.
+**Why this is correct:** A syringe becomes potentially contaminated when it is used for a patient, even through an IV port. Discard it and use a completely new sterile needle and syringe every time a medication container is entered.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Needle change syringe contamination remove nahi karta.
-- **C.** Visible blood absent hone se sterility prove nahi hoti.
-- **D.** Tip wiping internal contamination remove nahi karti.
+- **B.** Changing only the needle leaves the used syringe potentially contaminated.
+- **C.** Blood contamination may be invisible.
+- **D.** Wiping the syringe tip does not make the entire used syringe sterile.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Use it for another patient if a new needle is available
 - **D.** Discard it according to policy rather than use it for another patient
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Discard it according to policy rather than use it for another patient**
 
-**Kyun sahi hai:** Single-dose vial routine bedside multi-patient use ke liye intended nahi hai. Remaining amount approved disposal se handle karo.
+**Why this is correct:** A single-dose vial is intended for one patient during one case, procedure or injection. Ward staff should discard remaining medication according to policy rather than retain or share it, because contamination and unsafe reuse can transmit infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Refrigeration vial ko multi-dose product nahi banati.
-- **B.** Pooling contamination aur dosing risk create karta hai.
-- **C.** New needle shared single-dose use justify nahi karti.
+- **A.** Refrigeration does not make shared single-dose medication safe.
+- **B.** Pooling remnants creates additional contamination and cross-patient exposure risks.
+- **C.** A fresh needle does not eliminate contamination already introduced into a vial.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Return it to common stock for every patient
 - **D.** Share it only with the patient's roommate
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Dedicate the vial to that patient**
 
-**Kyun sahi hai:** Patient treatment area mein vial contamination risk badhta hai. CDC ke according patient-dedicated use karo.
+**Why this is correct:** A multidose vial taken into an immediate patient treatment area should be dedicated to that patient. Vials shared when permitted must stay in a designated clean preparation area and be accessed aseptically with new sterile equipment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unlabelled transfer identification aur contamination risk hai.
-- **C.** Common stock mein return cross-patient exposure create karta hai.
-- **D.** Roommate hona safe sharing criterion nahi hai.
+- **A.** An unlabeled shared syringe creates identification and contamination risks.
+- **C.** Returning the exposed vial to common stock risks transmission.
+- **D.** A roommate is a different patient and should not receive medication from that dedicated vial.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Manufacturer instructions and applicable facility beyond-use policy
 - **D.** The number of doses remaining alone
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Manufacturer instructions and applicable facility beyond-use policy**
 
-**Kyun sahi hai:** Opening ke baad beyond-use limit manufacturer aur policy ke according apply hoti hai. Date accurately record karo.
+**Why this is correct:** Once opened or punctured, multidose medication containers must be dated and discarded according to manufacturer instructions and relevant beyond-use policy. In settings following the CDC-referenced US standard, the usual limit is 28 days unless the manufacturer specifies a different period, never beyond the original expiration date.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unopened expiry opened vial beyond-use limit replace nahi karti.
-- **B.** Admission date unrelated hai.
-- **D.** Remaining quantity stability nahi batati.
+- **A.** A manufacturer's unopened expiration date alone does not always establish the opened-vial limit.
+- **B.** Another patient's admission date is unrelated to first use.
+- **D.** Remaining volume does not determine whether a vial is safe.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Change only the extension tubing between patients
 - **D.** Use separate appropriate sterile flush products for each patient
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Use separate appropriate sterile flush products for each patient**
 
-**Kyun sahi hai:** IV solution bags single-patient use ke liye hain. Separate flush supplies cross-contamination reduce karti hain.
+**Why this is correct:** A bag of saline used as a common source for several patients can become contaminated during repeated handling and transmit microorganisms between patients. Use appropriate separate sterile flush products for each patient under medication and device instructions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Spout wiping internal sterility assure nahi karti.
-- **B.** Clean room sharing restriction remove nahi karta.
-- **C.** Tubing change shared source contamination address nahi karti.
+- **A.** Wiping a port does not make a shared infusion bag appropriate for multiple patients.
+- **B.** Clean-room storage does not authorize indefinite sharing of a single-use product.
+- **C.** Changing tubing does not eliminate possible contamination of the shared bag.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Use it for an intramuscular injection but not an IV injection
 - **D.** Cover the tip with its cap and use it later
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Replace the contaminated syringe before preparing the dose**
 
-**Kyun sahi hai:** Sterile key part nonsterile clothing touch kare toh contamination possible hai. New sterile syringe use karo.
+**Why this is correct:** The syringe tip is a key sterile part that can carry microorganisms into medication or the patient's tissue. Once it touches a uniform, replace the syringe rather than trying to re-establish sterility by wiping.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Wiping validated sterilization nahi hai.
-- **C.** IM route mein bhi sterile injection required hai.
-- **D.** Recapping contamination reverse nahi karta.
+- **B.** Alcohol wiping is not validated sterilization of a used or contaminated syringe.
+- **C.** Intramuscular injections also require sterile equipment.
+- **D.** Replacing a cap does not remove existing contamination.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Assume the cap guarantees a sterile septum
 - **D.** Touch the septum with a clean glove to check it
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Disinfect the septum with the approved antiseptic and allow it to dry**
 
-**Kyun sahi hai:** Vial septum ko approved technique se disinfect aur dry karna microbial introduction reduce karta hai.
+**Why this is correct:** The rubber vial septum can acquire microorganisms after the protective cap is removed. Disinfect it with the approved antiseptic and allow it to dry before puncturing it with new sterile equipment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antiseptic puncture se pehle lagti hai.
-- **C.** Protective cap sterility guarantee nahi karti.
-- **D.** Touch recontamination cause kar sakta hai.
+- **A.** Piercing before disinfection can carry surface microorganisms into the vial.
+- **C.** Removal of a protective cap does not remove the need for antisepsis.
+- **D.** Touching the prepared surface can recontaminate it.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** A gown worn without a mask by the proceduralist
 - **D.** A surgical mask worn by the person placing the catheter or injecting material
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. A surgical mask worn by the person placing the catheter or injecting material**
 
-**Kyun sahi hai:** Spinal aur epidural access mein proceduralist ka mask oral flora contamination risk reduce karta hai.
+**Why this is correct:** A surgical mask worn by the clinician helps reduce transfer of respiratory droplets during spinal or epidural injection and catheter placement. This is important because microorganisms introduced into the spinal canal may cause serious infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Patient shoe cover respiratory contamination address nahi karta.
-- **B.** Distant observer mask operator ki secretions control nahi karta.
-- **C.** Gown alone oral droplets contain nahi karta.
+- **A.** A patient shoe cover does not control droplets from the proceduralist.
+- **B.** A mask worn only at a distance does not control the clinician's respiratory secretions.
+- **C.** A gown alone does not cover the mouth and nose.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Use single-use auto-disabling fingerstick devices for assisted monitoring
 - **D.** Use one lancing pen for all patients and change the lancet
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Use single-use auto-disabling fingerstick devices for assisted monitoring**
 
-**Kyun sahi hai:** Assisted blood glucose monitoring mein single-use auto-disabling devices cross-patient blood exposure reduce karte hain.
+**Why this is correct:** Single-use auto-disabling fingerstick devices prevent the lancing mechanism from being reused between patients. Blood contamination can occur on the device body even when a fresh lancet is inserted, creating cross-patient exposure risk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** End-of-shift cleaning each patient exposure prevent nahi karti.
-- **B.** Negative tests sharing safe nahi banate.
-- **D.** Lancet change pen ke internal contamination risk ko eliminate nahi karta.
+- **A.** End-of-shift disinfection does not make sharing a lancing pen safe.
+- **B.** Negative infection tests do not authorize sharing fingerstick devices.
+- **D.** Changing only the lancet cannot eliminate blood contamination in the reusable mechanism.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Clean it only when visible blood is present
 - **D.** Keep it in a common pocket without processing
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Clean and disinfect it using manufacturer-compatible instructions after each use**
 
-**Kyun sahi hai:** Shared meter blood contamination carry kar sakta hai. Every use ke baad approved cleaning disinfection chahiye.
+**Why this is correct:** A meter used on multiple patients may acquire blood or microorganisms from hands and skin. Clean and disinfect it after each patient using the manufacturer's approved method, and do not share meters that cannot be safely disinfected.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Battery replacement surface disinfection nahi hai.
-- **C.** Microscopic blood visible nahi hota.
-- **D.** Pocket cross-contamination create kar sakti hai.
+- **A.** A battery change does not remove contamination.
+- **C.** Blood may be present even when not visible.
+- **D.** Common-pocket storage does not provide between-patient decontamination.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Use the pen for patient B if glucose is urgent
 - **D.** Wipe the cartridge exterior and share the pen
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Use a separate insulin pen dedicated to patient B**
 
-**Kyun sahi hai:** Insulin pen single-patient device hai. Blood cartridge mein enter kar sakta hai even after needle change.
+**Why this is correct:** An insulin pen is for one patient only, even if a new needle is fitted. Small amounts of blood may enter the pen or cartridge during injection, so use a separate identified pen for the second patient.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** New needle cartridge contamination eliminate nahi karti.
-- **C.** Urgency mein bhi safe dedicated supply arrange karo.
-- **D.** Exterior wiping internal risk address nahi karti.
+- **B.** Changing the needle does not eliminate contamination within a pen.
+- **C.** Urgency does not make cross-patient pen sharing safe.
+- **D.** Wiping the exterior cannot remove possible internal contamination.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Separate clean preparation and contaminated transport workflows
 - **D.** Keep both on different shelves of the same crowded preparation surface
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Separate clean preparation and contaminated transport workflows**
 
-**Kyun sahi hai:** Clean aur contaminated workflow separation accidental transfer reduce karti hai.
+**Why this is correct:** Clean injection preparation must be separated from used specimens and other contaminated items to prevent transfer of microorganisms to sterile supplies. Establish distinct preparation, storage and transport workflows appropriate to the clinic layout.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Monthly cleaning inadequate ho sakti hai.
-- **B.** Shared bin unnecessary exposure create karta hai.
-- **D.** Same surface par handling contamination risk retain karti hai.
+- **A.** Monthly cleaning does not correct the ongoing mixing of clean and contaminated tasks.
+- **B.** Sealed clean syringes still should not be stored in a contaminated workflow.
+- **D.** A crowded shared preparation area can still permit cross-contamination even with separate shelves.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Whether the patient has a known HIV diagnosis
 - **D.** Whether the patient is assigned to a private room
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Anticipated contact with secretions and clothing exposure**
 
-**Kyun sahi hai:** Standard precautions anticipated exposure par based hain, diagnosis par nahi. Gown clothing aur skin protect karti hai.
+**Why this is correct:** Standard precautions require protective equipment based on anticipated exposure, not the patient's diagnosis. When oral secretions may splash onto clothing, use an appropriate gown and other splash protection as indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HBV vaccination other pathogen exposure prevent nahi karti.
-- **C.** HIV status alone PPE decision nahi karta.
-- **D.** Private room splash risk eliminate nahi karti.
+- **A.** Hepatitis B vaccination does not eliminate exposure precautions.
+- **C.** An HIV diagnosis is not required to apply standard precautions.
+- **D.** Room assignment does not determine whether secretions can splash.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Avoid hand hygiene because no gloves are required
 - **D.** Perform hand hygiene and use gloves only if a task-specific indication arises
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Perform hand hygiene and use gloves only if a task-specific indication arises**
 
-**Kyun sahi hai:** Routine intact-skin interaction mein gloves automatically required nahi hain. Hand hygiene indication still apply hoti hai.
+**Why this is correct:** When helping with a routine meal without anticipated blood, body fluid, mucous membrane or contaminated-material contact, gloves are not automatically needed. Perform hand hygiene, and wear task-appropriate gloves if an exposure indication arises.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sterile gloves unnecessary hain.
-- **B.** Same gloves cross-patient transmission cause kar sakte hain.
-- **C.** Gloves ki absence hand hygiene remove nahi karti.
+- **A.** Sterile gloves are not routinely required for feeding.
+- **B.** Gloves must never be shared between patients or tasks when contaminated.
+- **C.** Hand hygiene remains essential regardless of glove use.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Wipe the gloves on a towel before touching the connector
 - **D.** Add new gloves over the contaminated gloves and proceed
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Remove contaminated gloves, perform hand hygiene and prepare the IV access aseptically**
 
-**Kyun sahi hai:** Dirty task se clean aseptic task par transfer prevent karna hai. Gloves remove karke hand hygiene aur appropriate aseptic access karo.
+**Why this is correct:** Moving from fecally contaminated care to an IV connector can carry microorganisms directly into the bloodstream. Remove dirty gloves, clean the hands and prepare the connector and equipment using the required aseptic technique.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Same patient mein different body sites contamination transfer ho sakti hai.
-- **C.** Towel wiping glove disinfection nahi hai.
-- **D.** Double gloving contaminated outer handling ka reliable solution nahi hai.
+- **B.** Being the same patient does not prevent transfer from a dirty body site to vascular access.
+- **C.** Wiping gloves does not reliably remove contamination.
+- **D.** Layering fresh gloves over contaminated gloves is not a substitute for hand hygiene and proper glove change.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Use barriers only if a bloodborne infection is documented
 - **D.** Avoid all physical care until serology is available
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use indicated barriers for contact with blood and nonintact skin regardless of diagnosis**
 
-**Kyun sahi hai:** Standard precautions recognized aur unrecognized exposure sources cover karti hain.
+**Why this is correct:** Standard precautions apply because any blood or damaged skin may carry infectious microorganisms, regardless of whether a diagnosis is known. Use task-appropriate protective barriers while providing care safely.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Verbal assurance infection status establish nahi karti.
-- **C.** Known diagnosis ka wait unnecessary risk hai.
-- **D.** Care safe barriers ke saath continue ho sakti hai.
+- **A.** Verbal assurances cannot establish absence of bloodborne infection.
+- **C.** Barriers are selected by anticipated exposure, not a documented positive diagnosis.
+- **D.** Necessary care should not be withheld while waiting for routine serology.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** Use the cut to test disinfectant strength
 - **D.** Cover the lesion with a suitable dressing and assess duty and PPE requirements
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Cover the lesion with a suitable dressing and assess duty and PPE requirements**
 
-**Kyun sahi hai:** Nonintact skin exposure portal hai. Suitable cover aur occupational health review as needed important hain.
+**Why this is correct:** An uncovered cut can provide a route for microorganisms to enter or transfer during care. Cover it with a suitable protective dressing and follow occupational-health guidance on work restrictions and PPE if needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sanitizer wound seal nahi karta.
-- **B.** Open lesion aur compromised glove risk assess karna chahiye.
-- **C.** Chemical exposure testing unsafe hai.
+- **A.** Hand sanitizer does not seal damaged skin.
+- **B.** An open lesion under a glove may still require additional protection and assessment.
+- **C.** Testing disinfectants on a wound is unsafe.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Protect key parts and replace contaminated material according to aseptic technique
 - **D.** Proceed if the wound is already colonized
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Protect key parts and replace contaminated material according to aseptic technique**
 
-**Kyun sahi hai:** Aseptic non-touch technique key parts aur sites protect karti hai. Contamination par safe replacement needed hai.
+**Why this is correct:** The wound-contacting surface of a sterile or clean aseptic dressing is a key part that should not be touched with contaminated hands. Replace compromised material and maintain the required aseptic technique during application.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Wound edge bhi contamination risk mein hai.
-- **B.** Tap water sterile dressing restore nahi karta.
-- **D.** Colonization additional contamination justify nahi karti.
+- **A.** The wound edge can also be vulnerable to contamination.
+- **B.** Tap water rinsing does not restore the required aseptic state.
+- **D.** Existing colonization does not justify introducing additional microorganisms.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Wait until the end of the clinic session
 - **D.** Use a handrub dispenser to spray the upholstery without checking compatibility
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Clean and disinfect the chair using the applicable product and contact time before reuse**
 
-**Kyun sahi hai:** Patient-contact surface ko next use se pehle approved cleaning aur disinfection chahiye.
+**Why this is correct:** Drainage from a wound can contaminate a chair and expose the next patient. Remove the contamination by approved cleaning and disinfection, with a compatible product and the required contact time, before reuse.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Paper contamination remove nahi karta.
-- **C.** Delay next patient expose kar sakti hai.
-- **D.** Handrub surface-specific product validation replace nahi karta.
+- **B.** A paper sheet covers contamination but does not remove it.
+- **C.** Waiting until the end of the session exposes other patients to a contaminated chair.
+- **D.** Handrub is not automatically a suitable disinfectant for upholstered surfaces.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** Empty it into a handwashing sink without checking policy
 - **D.** Close or contain it securely and follow the approved dirty transport pathway
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Close or contain it securely and follow the approved dirty transport pathway**
 
-**Kyun sahi hai:** Body fluid containment splash aur leakage risk reduce karta hai. Approved dirty pathway use karo.
+**Why this is correct:** Used suction containers may hold contaminated secretions that can spill or splash. Securely close or contain the device and transport it through the approved dirty workflow for disposal or reprocessing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Open container spill risk badhata hai.
-- **B.** Clean linen contaminate ho sakti hai.
-- **C.** Handwashing sink dirty disposal ke liye automatically appropriate nahi hai.
+- **A.** Open transport increases spill and exposure risk.
+- **B.** Clean linen must be kept separate from contaminated containers.
+- **C.** A handwashing sink is not automatically an approved disposal point for infectious secretions.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Wait for a confirmed pathogen before offering tissues or a mask
 - **D.** Direct the child to sit among immunocompromised patients
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Provide source-control supplies and rapid assessment with separation as feasible**
 
-**Kyun sahi hai:** Early respiratory hygiene aur risk assessment possible transmission reduce karte hain. Age aur tolerance ke hisaab se mask use karo.
+**Why this is correct:** Respiratory hygiene starts at first contact rather than after laboratory confirmation. Offer suitable source-control supplies, assess promptly and arrange appropriate separation when feasible, taking account of the child's ability to use a mask safely.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Source control removal routine requirement nahi hai.
-- **C.** Lab confirmation ka wait necessary nahi hai.
-- **D.** Vulnerable patients ko exposure se protect karna chahiye.
+- **A.** Removing masks routinely defeats source control.
+- **C.** Early hygiene measures do not require a confirmed pathogen.
+- **D.** Seating a symptomatic child among vulnerable patients can increase exposure.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** Ask each patient to wipe the device with clothing
 - **D.** Reprocess only after the last patient of the day
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Reprocess the device between patients according to its intended use and instructions**
 
-**Kyun sahi hai:** Standard precautions reusable equipment ko between patients safe banane ki requirement rakhti hain.
+**Why this is correct:** Reusable equipment can transfer microorganisms between patients even when no infection is known. Reprocess according to the patient-contact category, manufacturer instructions and facility protocol before the next patient uses it.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Unrecognized infection possible hai.
-- **C.** Clothing validated cleaning material nahi hai.
-- **D.** End-of-day processing earlier transmission prevent nahi karti.
+- **B.** A known transmissible diagnosis is not required for safe reprocessing.
+- **C.** Clothing does not provide validated cleaning and disinfection.
+- **D.** End-of-day reprocessing may leave contamination between several users.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** Clean and disinfect contaminated controls using approved device-compatible procedures
 - **D.** Change the probe cover but ignore the controls
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Clean and disinfect contaminated controls using approved device-compatible procedures**
 
-**Kyun sahi hai:** Controls high-touch surfaces hain. Probe cover only probe area protect karta hai.
+**Why this is correct:** Ultrasound controls touched with contaminated gloves can carry microorganisms, just like the patient-contact probe and other high-touch equipment surfaces. Clean and disinfect the controls with approved compatible products before the next patient's care.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** New gloves contaminated controls se organisms acquire kar sakte hain.
-- **B.** Whole touched equipment assess karna chahiye.
-- **D.** Control contamination remain karegi.
+- **A.** New gloves alone do not remove contamination already present on controls.
+- **B.** Contamination may spread beyond the probe.
+- **D.** A new probe cover does not decontaminate the machine controls.
 
 </details>
 
@@ -563,17 +563,17 @@
 - **C.** Carry loose used sharps in a side pocket
 - **D.** Wrap sharps in paper beside sterile supplies
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Maintain separate protected clean supplies and approved closed sharps containment**
 
-**Kyun sahi hai:** Home care mein bhi standard precautions apply hoti hain. Used sharps puncture-resistant container mein secure karo.
+**Why this is correct:** Separate protected clean supplies from used equipment and place sharps directly into an approved closed puncture-resistant container. The same bloodborne exposure and contamination precautions apply in home care as in facilities.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Contaminated bag clean supply safety compromise kar sakti hai.
-- **C.** Loose sharps injury risk hain.
-- **D.** Paper puncture-resistant barrier nahi hai.
+- **A.** Reusing a potentially contaminated bag without assessment is unsafe.
+- **C.** Loose sharps can puncture the bag and injure workers.
+- **D.** Paper wrapping does not provide reliable sharps containment.
 
 </details>
 
@@ -586,17 +586,17 @@
 - **C.** It is equivalent to a complete infection-prevention programme
 - **D.** It eliminates occupational exposure risk after screening
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. It delays basic precautions that must apply irrespective of test results**
 
-**Kyun sahi hai:** Screening window period aur untested pathogens miss kar sakti hai. Standard precautions every patient par apply hoti hain.
+**Why this is correct:** Standard precautions must be used for every patient according to expected exposure because infection may be unrecognized or tests may not detect all relevant organisms. Waiting for hepatitis screening leaves preventable contamination and exposure risks uncontrolled.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Negative result basic precautions remove nahi karta.
-- **C.** Screening alone IPC programme nahi hai.
-- **D.** Exposure risk remains.
+- **B.** Negative screening does not eliminate task-based PPE requirements.
+- **C.** Screening is only one element and does not replace infection prevention.
+- **D.** Occupational exposure remains possible after screening.
 
 </details>
 
@@ -609,17 +609,17 @@
 - **C.** Observed competency assessment and corrective teaching before independent practice
 - **D.** Independent practice based solely on course attendance
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Observed competency assessment and corrective teaching before independent practice**
 
-**Kyun sahi hai:** Knowledge aur practical skill dono verify karna useful hai. Observation se unsafe steps correct kar sakte hain.
+**Why this is correct:** The supervisor needs to verify actual performance of clean preparation, sterile supply handling, medication access and disposal before independent practice. Observed competency and corrective teaching can address unsafe technique even after a theory course is complete.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** No-error guarantee unrealistic hai.
-- **B.** Infection ke baad tak wait preventive approach nahi hai.
-- **D.** Attendance alone competency establish nahi karti.
+- **A.** A declaration cannot establish practical competency.
+- **B.** Waiting for patient harm defeats prevention.
+- **D.** Course attendance alone does not show correct technique.
 
 </details>
 
@@ -632,17 +632,17 @@
 - **C.** Introduce additional isolation signs instead of correcting injection practice
 - **D.** Correct procurement and medication workflow while stopping unsafe sharing
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Correct procurement and medication workflow while stopping unsafe sharing**
 
-**Kyun sahi hai:** Supply design unsafe workaround encourage kar sakta hai. Safe stock aur workflow ensure karo.
+**Why this is correct:** A recurring shortage of appropriate package sizes creates pressure to misuse single-dose vials. Stop unsafe sharing immediately and address the underlying supply problem with procurement, pharmacy and workflow changes that support safe injection practice.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Documentation alone unsafe exposure prevent nahi karti.
-- **B.** Similar diagnosis sharing justify nahi karti.
-- **C.** Isolation signage injection contamination solve nahi karti.
+- **A.** Documentation alone does not remove the cause.
+- **B.** Similar diagnoses do not authorize sharing single-dose products.
+- **C.** Isolation signs do not solve unsafe injection technique or supply constraints.
 
 </details>
 
@@ -655,17 +655,17 @@
 - **C.** Destroy all medication and patient records
 - **D.** Notify only the staff member involved and take no further action
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Stop the unsafe practice and initiate IPC and patient exposure investigation**
 
-**Kyun sahi hai:** Immediate harm prevention aur documented risk assessment zaroori hai. Public health aur patient notification applicable protocol se manage karo.
+**Why this is correct:** Syringe reuse creates a credible risk of transmitting bloodborne pathogens between patients. Stop the unsafe practice, preserve relevant information and initiate infection-prevention and exposure review so the clinical and public health response can be determined.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Asymptomatic infection possible hai.
-- **C.** Records traceability ke liye essential hain.
-- **D.** System-level response required hai.
+- **B.** Infections may be asymptomatic, so waiting for symptoms can delay action.
+- **C.** Destroying records prevents identification and follow-up of affected patients.
+- **D.** Private staff feedback alone does not address possible patient exposure.
 
 </details>
 
@@ -678,19 +678,19 @@
 - **C.** Disinfection is required only to satisfy an audit
 - **D.** Negative results mean all precautions are unnecessary
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. These measures protect everyone because infection status and contamination are not always known**
 
-**Kyun sahi hai:** Standard precautions every patient ko protect karti hain aur stigma reduce karti hain. Negative tests all pathogens exclude nahi karte.
+**Why this is correct:** Routine equipment disinfection protects every patient because contamination and infection status cannot always be seen or fully known. Explaining this universal practice avoids stigmatizing individual patients while reinforcing why cleaning between uses is necessary.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cleaning se patient infectious hone ka conclusion nahi nikalta.
-- **C.** Audit secondary hai, main goal safety hai.
-- **D.** Basic precautions continue hoti hain.
+- **A.** Cleaning does not imply that an individual patient is infectious.
+- **C.** Safety, not merely audit compliance, is the purpose.
+- **D.** Negative test results do not remove standard precautions.
 
 </details>
 
 ## Sources
-[CDC core practices](https://www.cdc.gov/infection-control/hcp/core-practices/) · [CDC injection safety](https://www.cdc.gov/injection-safety/hcp/clinical-safety/) · [CDC standard precautions](https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html) · [CDC Table 4](https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-table-4.html)
+[CDC core practices](https://www.cdc.gov/infection-control/hcp/core-practices/) · [CDC injection safety](https://www.cdc.gov/injection-safety/hcp/clinical-safety/) · [CDC standard precautions](https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html) · [CDC Table 4](https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-table-4.html) · [CDC blood glucose monitoring and insulin administration](https://www.cdc.gov/injection-safety/hcp/infection-control/)

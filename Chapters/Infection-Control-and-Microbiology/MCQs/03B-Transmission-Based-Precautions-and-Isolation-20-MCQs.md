@@ -13,17 +13,17 @@
 - **C.** Protective isolation only
 - **D.** No additional precautions
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Contact precautions**
 
-**Kyun sahi hai:** RSV secretions aur contaminated hands se spread ho sakta hai. Contact plus standard precautions apply karo, local policy may add droplet protection.
+**Why this is correct:** RSV can spread through respiratory secretions on hands and surfaces, particularly during close care of infants and young children. CDC Appendix A lists contact precautions in addition to standard precautions for this population for the illness duration, with local policies addressing additional measures when indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** RSV in this setting does not routinely require airborne isolation.
-- **C.** This protects selected vulnerable patients rather than controlling RSV transmission.
-- **D.** CDC lists contact precautions for this group.
+- **B.** Airborne isolation alone does not match the listed RSV precaution.
+- **C.** A protective environment is intended for selected severely immunocompromised patients, not routine RSV isolation.
+- **D.** Standard precautions alone omit the listed additional contact measures.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Maintain airborne isolation for life
 - **D.** Continue droplet precautions until five days of effective therapy are completed
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Continue droplet precautions until five days of effective therapy are completed**
 
-**Kyun sahi hai:** Pertussis mein effective treatment ke five days tak droplet precautions continue karo. Clinical and local guidance verify karo.
+**Why this is correct:** Pertussis spreads through respiratory droplets. Under the CDC guidance, effective antibiotic therapy reduces infectiousness sufficiently after five days, so maintain droplet precautions until that treatment period has been completed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Infectious period can persist.
-- **B.** Droplet spread is the principal concern.
-- **C.** This is not the recommended duration.
+- **A.** One antibiotic dose is not the specified isolation endpoint.
+- **B.** Contact precautions alone do not address the usual respiratory transmission route.
+- **C.** Pertussis does not require lifelong airborne isolation.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Droplet precautions through five days after onset of swelling
 - **D.** Standard precautions alone from onset
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Droplet precautions through five days after onset of swelling**
 
-**Kyun sahi hai:** Mumps mein parotid swelling onset se five days tak droplet precautions recommended hain.
+**Why this is correct:** Mumps spreads primarily through respiratory droplets and close contact with infectious secretions. CDC recommends droplet precautions through five days after parotid swelling begins, so the patient remains within the recommended isolation period.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Duration and route are incorrect.
-- **B.** Antibody persistence does not guide this isolation period.
-- **D.** Additional droplet precautions are indicated.
+- **A.** Six months of contact precautions is not the routine guidance.
+- **B.** Antibody disappearance does not determine the isolation duration.
+- **D.** The onset of swelling does not end infectiousness.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** Contact alone until cough stops
 - **D.** Airborne alone for one month
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Droplet precautions through seven days after rash onset**
 
-**Kyun sahi hai:** Acquired rubella mein rash onset ke seven days tak droplet precautions follow karo. Congenital rubella has separate rules.
+**Why this is correct:** Acquired rubella can spread through respiratory droplets. CDC lists droplet precautions through seven days after rash onset, with particular attention to protecting susceptible pregnant people from exposure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Transmission risk remains.
-- **C.** Rubella needs droplet precautions.
-- **D.** This is not the usual acquired rubella recommendation.
+- **A.** A newly developed rash does not mean infectiousness has ended.
+- **C.** Contact precautions alone do not address the main route specified for acquired rubella.
+- **D.** Routine month-long airborne isolation is not indicated.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** No precautions at all
 - **D.** Standard precautions until lesions dry and crust
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Standard precautions until lesions dry and crust**
 
-**Kyun sahi hai:** Immunocompetent localized zoster mein all lesions covered ho sakte hain toh standard precautions generally appropriate hain. Dissemination assess karo.
+**Why this is correct:** In an immunocompetent patient with localized shingles, covering all lesions limits contact with vesicle fluid. CDC generally lists standard precautions until lesions are dry and crusted under these conditions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Disseminated or immunocompromised cases differ.
-- **B.** Lesion contact and immune status guide precautions.
-- **C.** Standard precautions always apply.
+- **A.** Airborne and contact precautions apply to disseminated disease and certain immunocompromised patients, not all covered localized cases.
+- **B.** Fever resolution does not establish that lesions are no longer infectious.
+- **C.** Standard precautions are still required even when lesions are covered.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** Airborne and contact precautions
 - **D.** Droplet only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Airborne and contact precautions**
 
-**Kyun sahi hai:** Immunocompromised patient mein localized rash bhi disseminate ho sakta hai. Airborne plus contact initially use karo.
+**Why this is correct:** An immunocompromised patient with apparently localized shingles may have broader infection that is not yet apparent. Use airborne and contact precautions in addition to standard precautions until disseminated disease is ruled out, then reassess under guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Immune status changes risk.
-- **B.** May expose adjacent areas if infectious.
-- **D.** Does not address recommended combined precautions.
+- **A.** Localized appearance alone does not exclude dissemination in this patient.
+- **B.** Positive-pressure protective isolation does not contain airborne infection.
+- **D.** Droplet precautions alone do not provide the indicated measures.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** First lesion becomes crusted
 - **D.** Temperature normalizes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. All lesions are dry and crusted**
 
-**Kyun sahi hai:** Typical varicella mein all lesions crust hone tak additional precautions continue. Noncrusting breakthrough cases have specific guidance.
+**Why this is correct:** Varicella can spread through airborne particles and contact with infectious vesicle fluid. In a typical case with vesicles that crust, continue airborne and contact precautions until all lesions have dried and crusted.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Pain medication does not determine infectiousness.
-- **C.** Other infectious lesions remain.
-- **D.** Fever resolution alone is insufficient.
+- **A.** Analgesia does not change infectiousness.
+- **C.** Crusting of one lesion does not mean the remaining vesicles are noninfectious.
+- **D.** Normal temperature does not establish that all lesions have crusted.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** Droplet until sputum negative
 - **D.** Contact indefinitely
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Standard precautions**
 
-**Kyun sahi hai:** Pulmonary location automatically airborne transmission imply nahi karti. Environmental spore contamination is a separate hazard requiring specialist response.
+**Why this is correct:** Inhalational anthrax from environmental exposure is not ordinarily transmitted person to person through respiratory contact. For routine care of affected patients without another isolation indication, CDC lists standard precautions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Pulmonary anthrax is not ordinarily transmitted person to person.
-- **C.** Not routine for anthrax.
-- **D.** Not indicated by inhalational anthrax alone.
+- **B.** A pulmonary disease location does not automatically mean airborne person-to-person transmission.
+- **C.** Routine droplet precautions until sputum becomes negative are not the listed approach.
+- **D.** Indefinite contact isolation is not routinely indicated.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Standard precautions
 - **D.** Airborne isolation because pus contains bacteria
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Standard precautions**
 
-**Kyun sahi hai:** Contained minor abscess mein standard precautions generally sufficient hain. Drainage uncontained ho toh contact risk reassess karo.
+**Why this is correct:** A minor abscess with drainage fully contained by a dressing can generally be managed with standard precautions under CDC Appendix A. Use appropriate barriers during wound care and reassess if drainage becomes uncontained or another pathogen-specific indication arises.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Drainage does not imply droplet spread.
-- **B.** CDC distinguishes minor contained from major uncontained drainage.
-- **D.** Airborne spread not implied.
+- **A.** A contained skin abscess does not indicate droplet isolation.
+- **B.** Contact precautions may be indicated for major or uncontained drainage, not every contained minor lesion.
+- **D.** Pus containing bacteria does not automatically create airborne transmission.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** No time after first application
 - **D.** Seven weeks for all cases
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 24 hours**
 
-**Kyun sahi hai:** Scabies mein effective therapy initiation ke 24 hours tak contact precautions generally apply. Crusted scabies needs specialist guidance.
+**Why this is correct:** Scabies spreads mainly through close skin contact, and CDC lists contact precautions until at least 24 hours after effective therapy begins. More complex situations such as crusted scabies may require additional review.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Post-treatment itch can persist.
-- **C.** CDC specifies a 24-hour period.
-- **D.** Not usual duration.
+- **A.** Itching can persist after successful treatment and is not the routine endpoint.
+- **C.** The first application alone does not immediately satisfy the specified period.
+- **D.** Seven weeks of isolation is not required for every case.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** All hepatitis viruses use identical precautions
 - **D.** Jaundice itself spreads by droplets
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Fecal contamination is difficult to contain**
 
-**Kyun sahi hai:** Diapered patients with hepatitis A need contact precautions according to age-specific duration. Standard precautions continue.
+**Why this is correct:** Hepatitis A spreads mainly through the fecal-oral route. Diaper use or incontinence can make stool contamination difficult to contain, so contact precautions are added under CDC age-specific duration guidance alongside standard precautions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Fecal-oral is principal route.
-- **C.** Transmission routes differ.
-- **D.** Jaundice is a clinical sign.
+- **B.** Hepatitis A is not routinely spread by the airborne route.
+- **C.** Hepatitis viruses have different transmission pathways and precaution requirements.
+- **D.** Jaundice is a clinical sign, not a droplet transmission mechanism.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Protective isolation for all HIV-positive people
 - **D.** Standard precautions without isolation solely for HIV
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Standard precautions without isolation solely for HIV**
 
-**Kyun sahi hai:** HIV status alone additional isolation ka indication nahi hai. Blood exposure prevention and confidentiality maintain karo.
+**Why this is correct:** HIV is transmitted through specific body-fluid exposures rather than ordinary social contact. Standard precautions are appropriate for routine care, with additional precautions determined by any separate transmissible condition.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HIV is not airborne.
-- **B.** Casual contact does not transmit HIV.
-- **C.** Immune status and clinical indication determine protective measures.
+- **A.** HIV alone does not require airborne isolation.
+- **B.** Conversation is not a route of HIV transmission.
+- **C.** Protective isolation is not routinely indicated solely because someone has HIV.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** End precautions immediately after last vomit
 - **D.** Maintain airborne isolation for every recovered patient
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Continue contact precautions for at least 48 hours after symptoms resolve**
 
-**Kyun sahi hai:** Norovirus outbreak mein minimum 48 hours after symptom resolution contact precautions continue. Selected patients may need longer duration.
+**Why this is correct:** Norovirus can continue to spread after vomiting and diarrhea improve. During healthcare outbreaks, CDC recommends maintaining contact precautions for at least 48 hours after symptoms resolve, with longer periods considered in selected patients.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Blood culture is not the endpoint.
-- **C.** Post-symptom transmission remains possible.
-- **D.** Not routine recommendation.
+- **A.** A blood culture is not the recommended endpoint for norovirus contact precautions.
+- **C.** Stopping immediately after symptoms ends may allow continued spread.
+- **D.** Routine airborne isolation for every recovered patient is not the specified measure.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** Airborne for every case
 - **D.** Protective environment only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Droplet precautions**
 
-**Kyun sahi hai:** Respiratory diphtheria mein droplet plus standard precautions. Discontinuation clinical and culture criteria se guide hoti hai.
+**Why this is correct:** Respiratory diphtheria can spread through droplets from respiratory secretions. Begin droplet precautions in addition to standard precautions while evaluating and managing the suspected case, and follow guidance for duration and clearance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Respiratory diphtheria requires droplet precautions.
-- **C.** Not usual CDC category.
-- **D.** Does not control source.
+- **B.** Contact precautions alone do not address the respiratory transmission route in this case.
+- **C.** Airborne isolation is not the usual additional category for respiratory diphtheria.
+- **D.** A protective environment is designed to protect selected vulnerable patients rather than contain respiratory droplets.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** No standard measures if lesion is covered
 - **D.** Contact precautions
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Contact precautions**
 
-**Kyun sahi hai:** Cutaneous diphtheria contact precautions require karti hai. Respiratory involvement separately assess karo.
+**Why this is correct:** A draining cutaneous diphtheria lesion may contain infectious organisms that spread by direct contact or contaminated materials. Use contact precautions in addition to standard precautions and follow organism-specific treatment and clearance guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Skin contact risk is important.
-- **B.** Toxin production does not establish airborne spread.
-- **C.** Standard precautions remain essential.
+- **A.** Droplet precautions alone do not address direct contact with lesion drainage.
+- **B.** Toxin production does not determine airborne transmission.
+- **C.** Covering the lesion does not remove the required standard and contact measures.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** HEPA-filtered incoming air in a protective environment
 - **D.** Unfiltered outside air through an open window
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. HEPA-filtered incoming air in a protective environment**
 
-**Kyun sahi hai:** Protective environment selected allogeneic HSCT patients mein HEPA supply and engineered pressure use karti hai. Not required for every neutropenic patient.
+**Why this is correct:** A protective environment for selected allogeneic stem cell transplant recipients helps reduce exposure to airborne fungal spores. HEPA-filtered incoming air, appropriate airflow and engineering controls limit entry of contaminated particles.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Negative pressure serves containment of airborne infections.
-- **B.** Dust exposure risk hai.
-- **D.** Fungal exposure may increase.
+- **A.** Negative pressure is generally used to contain airborne infection, not as the protective environment for immunosuppression alone.
+- **B.** A fan directed from construction could carry contaminated dust toward the patient.
+- **D.** Unfiltered outside air may increase exposure to airborne fungal spores.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** Open the door to equalize pressure
 - **D.** Switch off alarm without engineering review
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Keep door closed, escalate immediately and coordinate safe alternative placement if needed**
 
-**Kyun sahi hai:** Airflow failure promptly report karo. Maintain respiratory precautions and engineering/IPC guidance follow karo.
+**Why this is correct:** An airborne isolation room relies on a required pressure differential to reduce escape of airborne contaminants into surrounding spaces. Keep the door closed, notify infection prevention and engineering promptly, and arrange another suitable room if containment cannot be restored.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Containment may be compromised.
-- **C.** Can allow contaminated air to escape.
-- **D.** Problem remains unresolved.
+- **B.** A patient mask may help source control but does not repair room airflow.
+- **C.** Opening the door may allow contaminated air into nearby areas.
+- **D.** Silencing the alarm without investigation leaves the failure unresolved.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** After exactly five minutes in every room
 - **D.** After the required airborne contaminant clearance period based on ventilation and policy
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. After the required airborne contaminant clearance period based on ventilation and policy**
 
-**Kyun sahi hai:** Room air changes and clearance protocol determine safe entry. Appropriate respirator needed before clearance.
+**Why this is correct:** Airborne infectious particles may remain after the patient leaves. The time required for clearance depends on room ventilation and target removal level, so follow the facility's calculated clearance interval before unprotected entry.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Airborne particles may remain.
-- **B.** Surface wiping does not clear air.
-- **C.** Air exchange varies.
+- **A.** Patient departure does not instantly remove suspended particles.
+- **B.** Cleaning a door handle does not clear airborne contaminants.
+- **C.** Five minutes is not a universally valid clearance interval.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** Notify operating room and IPC teams in advance to arrange appropriate respiratory protection and engineering controls
 - **D.** Delay lifesaving surgery until all cultures negative
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Notify operating room and IPC teams in advance to arrange appropriate respiratory protection and engineering controls**
 
-**Kyun sahi hai:** Essential procedure ko safe transport, source control, receiving team PPE and ventilation plan ke saath coordinate karo.
+**Why this is correct:** Urgent surgery may still be necessary in an airborne-infectious patient. Advance notification allows the receiving team to plan respiratory protection, transport precautions, airway-management procedures and appropriate engineering measures without unnecessary treatment delay.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unprotected exposures may occur.
-- **B.** Sterility does not control respiratory transmission.
-- **D.** Urgent care must not be withheld.
+- **A.** Unannounced transport exposes receiving staff and patients to avoidable risk.
+- **B.** A sterile operative technique does not eliminate airborne transmission.
+- **D.** Lifesaving surgery should not automatically wait for negative cultures.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** Same precaution category guarantees same pathogen
 - **D.** Cohorting automatically cures both infections
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. They may transmit different organisms to one another**
 
-**Kyun sahi hai:** Cohort ideally same confirmed pathogen and compatible risk profile under IPC review. Separate equipment and hand hygiene maintain karo.
+**Why this is correct:** Patients requiring the same precaution category may still carry different infectious organisms. Cohorting by compatible infection status with infection-prevention review reduces the risk of cross-transmission between patients.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Standard precautions still apply.
-- **C.** Categories include multiple organisms.
-- **D.** Placement is not treatment.
+- **A.** Hand hygiene and appropriate PPE changes remain necessary between patients.
+- **C.** The category indicates a set of precautions, not identical pathogens.
+- **D.** Cohorting aims to control transmission, not treat existing infections.
 
 </details>
 
