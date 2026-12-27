@@ -11,24 +11,26 @@
 - **C.** Ignore neurological changes
 - **D.** Ask the patient to walk unassisted to the procedure room
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Alert the clinician for urgent reassessment of procedure safety before proceeding**
 
-**A kyun sahi hai:** Naye focal neurological deficits ka matlab body ke kisi specific neurological function mein nayi dikkat hai. Consciousness girne ke saath yeh intracranial pathology ya pressure-related danger ka signal ho sakta hai. Nurse LP ki routine preparation rok kar ABC aur neurological status assess karti hai aur urgent clinician review arrange karti hai.
+**A.** Correct: New focal weakness, speech change or an altered level of consciousness may indicate a serious brain disorder or raised pressure inside the skull. Pause routine lumbar puncture preparation, assess airway, breathing, circulation and neurological status, and obtain urgent clinician reassessment before the procedure.
 
-**B kyun galat hai:** Signed consent se nayi contraindication khatam nahi hoti. Procedure ka risk patient ki present condition ke according dobara assess hona chahiye.
+**B.** Incorrect: Consent records agreement to a planned procedure; it does not make a newly unsafe procedure safe. The patient's current condition must be reviewed.
 
-**C kyun galat hai:** Neurological changes ignore karne se serious intracranial emergency miss ho sakti hai. LP se pehle safety reassessment zaroori hai.
+**C.** Incorrect: Ignoring new neurological signs could miss an intracranial emergency. A lumbar puncture may need to be deferred pending assessment.
 
-**D kyun galat hai:** Declining consciousness mein patient ko akela chalane se fall aur injury ka risk hai. Safe supervised assessment aur transport plan chahiye.
+**D.** Incorrect: Reduced consciousness increases the risk of falls and airway problems. Arrange safe supervised care and transport only when appropriate.
 
-**Exam clue:** LP se pehle new focal deficit ya consciousness change ho toh urgent reassessment karo.
+**Exam clue:** A new focal neurological sign or falling consciousness before lumbar puncture is a safety warning, not a reason to continue routine preparation.
+
+**Clinical reference:** [WHO — meningitis guidance, lumbar puncture safety](https://iris.who.int/bitstream/handle/10665/381006/9789240108042-eng.pdf#page=54).
 
 
-**Topic reference:** [Merck Manual — lumbar puncture](https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [Merck Manual — lumbar puncture](https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture). Use this reference to review the topic.
 
-**▶️ [YouTube MCQ practice — lumbar puncture, The Nurse](https://www.youtube.com/watch?v=PSlPkBshO0k).** 25 November 2025 ki indexed video description mein contraindications se related question practice ka mention hai. Exact question aur playback verify nahi hue hain.
+**▶️ [YouTube MCQ practice — lumbar puncture, The Nurse](https://www.youtube.com/watch?v=PSlPkBshO0k).** The indexed video description dated 25 November 2025 mentions question practice on contraindications. The exact question and video playback have not been verified.
 </details>
 
 [Legacy revision reuse: Mock 01, Q118](../Mock-Tests/Nursing-Foundations-Mock-01-120.md#q118-before-a-planned-lumbar-puncture-a-patient-develops-new-focal-neurological-deficits-and-declining-consciousness-which-action-is-appropriate)
@@ -42,26 +44,26 @@
 - **C.** Trendelenburg in every patient
 - **D.** Lateral decubitus with suitable spinal flexion, or supported sitting as instructed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Lateral decubitus with suitable spinal flexion, or supported sitting as instructed**
 
-**A kyun galat hai:** Standing unsupported position mein patient stable nahi rahega aur fall ka risk ho sakta hai. Lumbar puncture ke liye controlled position chahiye.
+**A.** Incorrect: Standing without support is unstable and makes a safe controlled spinal procedure difficult. It can also increase the risk of a fall.
 
-**B kyun galat hai:** Neck ko forcefully extend karne se discomfort aur injury ho sakti hai. Yeh lumbar interspaces ko safely access karne ki standard position nahi hai.
+**B.** Incorrect: Forcefully extending the neck is uncomfortable and may cause injury. The aim is suitable flexion of the lower spine, not forceful neck movement.
 
-**C kyun galat hai:** Trendelenburg mein bed ka head neeche hota hai. Yeh har LP ke liye required position nahi hai aur clinical condition ke hisaab se unsuitable ho sakta hai.
+**C.** Incorrect: Trendelenburg places the head lower than the feet. It is not a standard position for every lumbar puncture and may not suit the patient's condition.
 
-**D kyun sahi hai:** Lateral decubitus mein patient side par leta hai aur suitable lumbar flexion se vertebrae ke beech access aasaan hota hai. Supported sitting bhi CSF collection ke liye use ho sakti hai. Nurse patient ko safely support karti hai aur clinician ke instructions follow karti hai.
+**D.** Correct: Lying on the side with suitable spinal flexion increases the space between the lumbar vertebrae. Supported sitting may also facilitate sample collection if the clinician considers it appropriate; assist and support the patient safely.
 
-**Exam clue:** CSF collection aur opening pressure measurement ki positioning requirements ko alag yaad rakho.
+**Exam clue:** Position for obtaining a CSF sample and position for measuring opening pressure are not necessarily the same.
 
 
-**Topic reference:** [Merck Manual — lumbar puncture](https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [Merck Manual — lumbar puncture](https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture). Use this reference to review the topic.
 
-**Related historical evidence:** [AIIMS NORCET 6 Prelims 2024 — third-party memory-based report](https://testbook.com/question-answer/the-best-position-for-doing-lumbar-puncture-isnb--662a44eaab5384e90ac11f5c). Is report mein lumbar puncture ki position poochhi gayi hai. Report left lateral ko select karti hai, lekin supported sitting bhi kuch procedures mein use ho sakti hai. Yeh original question ka exact match nahi hai aur official key verify nahi hui hai.
+**Related historical evidence:** AIIMS NORCET 6 Prelims 2024 — third-party memory-based report. This report discusses lumbar puncture positioning and selects the left lateral position; supported sitting can also be used for some procedures. This is a related concept, not an exact match to an official question; no official key was independently verified.
 
-**▶️ [YouTube MCQ practice — lumbar puncture, The Nurse](https://www.youtube.com/watch?v=PSlPkBshO0k).** 25 November 2025 ki indexed video description mein CSF collection aur procedure se related question practice ka mention hai. Exact question aur playback verify nahi hue hain.
+**▶️ [YouTube MCQ practice — lumbar puncture, The Nurse](https://www.youtube.com/watch?v=PSlPkBshO0k).** The indexed video description dated 25 November 2025 mentions question practice on CSF collection and the procedure. The exact question and video playback have not been verified.
 </details>
 
 [Legacy revision reuse: Mock 01, Q106](../Mock-Tests/Nursing-Foundations-Mock-01-120.md#q106-which-position-is-commonly-used-to-facilitate-lumbar-puncture-when-appropriate)
@@ -75,22 +77,22 @@
 - **C.** Relaxed lateral decubitus position according to procedure guidance
 - **D.** Standing
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Relaxed lateral decubitus position according to procedure guidance**
 
-**A kyun galat hai:** Sitting se hydrostatic pressure change hota hai. Isliye sitting reading ko standard lateral opening pressure ke reference se directly interpret nahi karna chahiye.
+**A.** Incorrect: Sitting changes the effect of gravity on the fluid column. A sitting reading is not directly comparable with standard lateral opening-pressure reference values.
 
-**B kyun galat hai:** Abdominal compression venous aur CSF pressure affect kar sakti hai. Yeh standard relaxed measurement condition nahi hai.
+**B.** Incorrect: Sustained abdominal compression can raise venous and CSF pressure and distort the result. Avoid unnecessary pressure or straining.
 
-**C kyun sahi hai:** CSF opening pressure ka matlab sample nikalne se pehle fluid ka pressure hai. Standard interpretation ke liye patient generally side par relaxed rehta hai aur unnecessary straining avoid karta hai. Clinician manometer aur positioning protocol follow karta hai.
+**C.** Correct: Opening pressure is the pressure of cerebrospinal fluid before collection. Standard measurement is usually taken with the patient relaxed on their side, following the clinician's manometer and positioning protocol.
 
-**D kyun galat hai:** Standing mein pressure posture se affect hota hai aur patient safety bhi compromise ho sakti hai. Yeh routine opening pressure position nahi hai.
+**D.** Incorrect: Standing is not the usual safe measurement position and changes the pressure due to gravity. It does not give the standard reference reading.
 
-**Exam clue:** Opening pressure ke liye relaxed lateral decubitus yaad rakho.
+**Exam clue:** For a standard CSF opening-pressure reading, remember relaxed lateral decubitus.
 
 
-**Topic reference:** [Merck Manual — lumbar puncture](https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [Merck Manual — lumbar puncture](https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture). Use this reference to review the topic.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -106,22 +108,22 @@
 - **C.** Paracentesis of the abdomen
 - **D.** Lumbar puncture
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Thoracentesis**
 
-**A kyun galat hai:** Cystoscopy mein scope se urethra aur bladder inspect kiye jaate hain. Iska pleural fluid remove karne se sambandh nahi hai.
+**A.** Incorrect: Cystoscopy uses a scope to inspect the urethra and bladder. It does not drain fluid from the space around the lung.
 
-**B kyun sahi hai:** Pleural space lungs aur chest wall ki lining ke beech potential space hai. Jab ismein fluid jama ho, toh trained clinician thoracentesis se sample le sakta hai ya symptoms ke liye fluid drain kar sakta hai. Nurse breathing, vital signs aur complications monitor karti hai.
+**B.** Correct: Thoracentesis involves accessing the pleural space to withdraw fluid for testing, symptom relief, or both. The nurse monitors breathing and the puncture site before and after the procedure.
 
-**C kyun galat hai:** Abdominal paracentesis peritoneal cavity ka fluid remove karti hai. Pleural space chest mein hota hai, abdomen mein nahi.
+**C.** Incorrect: Abdominal paracentesis drains fluid from the peritoneal cavity in the abdomen, not the pleural space.
 
-**D kyun galat hai:** Lumbar puncture se cerebrospinal fluid sample liya jaata hai. Yeh pleural effusion drainage ka procedure nahi hai.
+**D.** Incorrect: Lumbar puncture is used to access cerebrospinal fluid and sometimes measure its pressure. It is not a procedure for removing pleural fluid.
 
-**Exam clue:** Thoracentesis chest ke pleural fluid ke liye aur paracentesis abdominal fluid ke liye hoti hai.
+**Exam clue:** Thoracentesis means pleural fluid drainage; paracentesis means abdominal fluid drainage.
 
 
-**Topic reference:** [Merck Manual — thoracentesis](https://www.merckmanuals.com/professional/pulmonary-disorders/how-to-do-pulmonary-procedures/how-to-do-thoracentesis). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [Merck Manual — thoracentesis](https://www.merckmanuals.com/professional/pulmonary-disorders/how-to-do-pulmonary-procedures/how-to-do-thoracentesis). Use this reference to review the topic.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -137,22 +139,22 @@
 - **C.** Encourage unassisted walking
 - **D.** Wait for the next meal
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Urgent respiratory assessment for possible pneumothorax and escalation**
 
-**A kyun galat hai:** Heating pad se pleural air leak ya acute respiratory compromise treat nahi hota. Sirf heat lagane se urgent assessment delay ho sakta hai.
+**A.** Incorrect: A heating pad does not assess or treat a potentially serious breathing complication. It could waste important time.
 
-**B kyun sahi hai:** Thoracentesis ke baad sudden breathlessness aur ek taraf breath sounds kam hona pneumothorax ka warning sign ho sakta hai. Nurse airway, breathing, oxygen saturation aur circulation assess karti hai, appropriate oxygen aur emergency support protocol follow karti hai aur urgent clinician review arrange karti hai. Sirf signs se diagnosis confirm nahi hota.
+**B.** Correct: Sudden breathlessness with reduced breath sounds on one side after pleural fluid drainage raises concern for pneumothorax, meaning air in the pleural space. Assess breathing and vital signs promptly, provide support according to protocol, and escalate for urgent clinical review.
 
-**C kyun galat hai:** Unassisted walking se unstable patient ki oxygen demand aur fall risk badh sakta hai. Pehle respiratory status assess karna chahiye.
+**C.** Incorrect: Walking without help may worsen distress or cause a fall in a patient who is short of breath. Keep the patient under observation and obtain help.
 
-**D kyun galat hai:** Next meal tak wait karne se potentially serious complication worsen ho sakti hai. New respiratory distress immediate action maangti hai.
+**D.** Incorrect: Waiting until a meal leaves a possible respiratory emergency untreated. New breathing difficulty requires immediate assessment.
 
-**Exam clue:** Post-thoracentesis sudden dyspnea ko urgent complication samajhkar assess karo.
+**Exam clue:** Sudden breathing deterioration after thoracentesis requires urgent respiratory assessment; pneumothorax is a possible complication, not a diagnosis from one sign alone.
 
 
-**Topic reference:** [Merck Manual — thoracentesis](https://www.merckmanuals.com/professional/pulmonary-disorders/how-to-do-pulmonary-procedures/how-to-do-thoracentesis). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [Merck Manual — thoracentesis](https://www.merckmanuals.com/professional/pulmonary-disorders/how-to-do-pulmonary-procedures/how-to-do-thoracentesis). Use this reference to review the topic.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -168,19 +170,19 @@
 - **C.** Bronchoscopy
 - **D.** Lumbar puncture
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Abdominal paracentesis**
 
-**A kyun sahi hai:** Peritoneal cavity abdomen ke andar organs ke around potential space hai. Ismein jama fluid ko ascites kehte hain. Abdominal paracentesis se clinician fluid sample le sakta hai ya symptoms kam karne ke liye drain kar sakta hai.
+**A.** Correct: Abdominal paracentesis withdraws fluid from the peritoneal cavity, often to investigate or relieve ascites. Nursing care includes monitoring vital signs, comfort and the puncture site.
 
-**B kyun galat hai:** Thoracentesis chest ke pleural space ka procedure hai. Yeh abdominal ascitic fluid remove nahi karti.
+**B.** Incorrect: Thoracentesis withdraws fluid from the pleural space around the lung, not from the abdomen.
 
-**C kyun galat hai:** Bronchoscopy se trachea aur bronchi ko inspect kiya jaata hai. Iska target respiratory airway hai, peritoneal cavity nahi.
+**C.** Incorrect: Bronchoscopy allows a clinician to view the airways and obtain samples when indicated. It is not abdominal fluid drainage.
 
-**D kyun galat hai:** Lumbar puncture mein CSF sample liya jaata hai. Isse ascites drain nahi hota.
+**D.** Incorrect: Lumbar puncture is used to access cerebrospinal fluid in the lower spine. It does not drain ascites.
 
-**Exam clue:** Ascites ke liye abdominal paracentesis aur pleural effusion ke liye thoracentesis yaad rakho.
+**Exam clue:** Ascites is abdominal fluid; abdominal paracentesis removes it.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -197,19 +199,19 @@
 - **C.** Document normal vital signs without measuring
 - **D.** Assess perfusion and urgently review the patient according to postprocedure protocol
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Assess perfusion and urgently review the patient according to postprocedure protocol**
 
-**A kyun galat hai:** Large drainage ke baad blood pressure kam ho sakta hai, lekin symptomatic hypotension ko harmless nahi maan sakte. Bleeding ya circulatory dysfunction jaise causes assess karne hote hain.
+**A.** Incorrect: Hypotension after large-volume drainage may signal poor circulation or another significant complication. Do not assume that it is harmless.
 
-**B kyun galat hai:** Dizzy aur hypotensive patient ko jaldi khada karne se fainting aur fall ho sakta hai. Nurse safe position mein assessment karti hai.
+**B.** Incorrect: Standing quickly may worsen dizziness and increase fall risk when blood pressure is low. Keep the patient safe and assess them.
 
-**C kyun galat hai:** Bina measure kiye normal vital signs record karna inaccurate documentation hai. Isse deterioration miss ho sakti hai.
+**C.** Incorrect: Recording normal observations without measuring them is inaccurate and could hide deterioration.
 
-**D kyun sahi hai:** Nurse blood pressure, pulse, consciousness, peripheral perfusion aur puncture site promptly check karti hai aur urgent help leti hai. Large-volume paracentesis ke baad effective circulation affect ho sakti hai. Clinician cause aur prescribed fluids ya albumin ki need review karta hai, especially cirrhosis mein.
+**D.** Correct: Assess blood pressure, pulse, consciousness and perfusion, and obtain urgent clinical review according to local postprocedure guidance. The team may need to evaluate fluid shifts, bleeding or other causes and decide on treatment.
 
-**Exam clue:** Drainage ke baad symptomatic hypotension ko assess aur escalate karo, expected kehkar ignore mat karo.
+**Exam clue:** After large-volume ascitic drainage, new dizziness and low blood pressure require assessment and escalation.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -226,22 +228,22 @@
 - **C.** Cystoscopy
 - **D.** Gastroscopy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Cystoscopy**
 
-**A kyun galat hai:** Bronchoscopy airway ke andar visualization ke liye use hoti hai. Yeh bladder lining inspect nahi karti.
+**A.** Incorrect: Bronchoscopy examines the trachea and bronchi. It does not provide a view of the urinary bladder.
 
-**B kyun galat hai:** Otoscopy mein ear canal aur tympanic membrane dekhe jaate hain. Yeh urinary tract investigation nahi hai.
+**B.** Incorrect: Otoscopy is an examination of the ear canal and eardrum. It is unrelated to the urinary tract.
 
-**C kyun sahi hai:** Cystoscopy mein clinician urethra ke through scope se bladder aur urethral lining inspect karta hai. Nurse procedure preparation aur aftercare instructions follow karti hai aur significant bleeding, fever ya inability to void jaise warning signs assess karti hai.
+**C.** Correct: Cystoscopy uses a scope passed through the urethra to inspect the bladder and lower urinary tract. Depending on the purpose, samples or certain treatments may be performed during the procedure.
 
-**D kyun galat hai:** Gastroscopy upper gastrointestinal tract ko inspect karti hai. Yeh bladder visualization ka test nahi hai.
+**D.** Incorrect: Gastroscopy examines the upper gastrointestinal tract, including the esophagus and stomach. It does not inspect the bladder.
 
-**Exam clue:** Cysto ka sambandh bladder se hai aur broncho ka airway se hai.
+**Exam clue:** Cystoscopy is direct visualization of the bladder through the urethra.
 
 
-**Topic reference:** [NIDDK — cystoscopy](https://www.niddk.nih.gov/health-information/diagnostic-tests/cystoscopy-ureteroscopy). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [NIDDK — cystoscopy](https://www.niddk.nih.gov/health-information/diagnostic-tests/cystoscopy-ureteroscopy). Use this reference to review the topic.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -257,22 +259,22 @@
 - **C.** Verify alertness, swallowing safety and the procedure team's clearance
 - **D.** Give solid food immediately regardless of recovery
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Verify alertness, swallowing safety and the procedure team's clearance**
 
-**A kyun galat hai:** Patient bol paa raha hai toh bhi swallowing aur protective reflexes fully recover ho gaye hain, aisa assume nahi kar sakte. Throat numbness aur sedation abhi aspiration risk badha sakte hain.
+**A.** Incorrect: Speaking shows that the patient can produce sound, but it does not establish that swallowing or protective airway reflexes are safe.
 
-**B kyun galat hai:** Unresponsive patient ko drink dene se fluid airway mein ja sakta hai. Oral intake tab tak avoid karna chahiye jab tak recovery criteria meet na ho.
+**B.** Incorrect: Offering a drink to someone who is unresponsive risks fluid entering the airway. Keep oral intake on hold.
 
-**C kyun sahi hai:** Sedation aur topical throat anesthesia swallowing aur airway protection temporarily affect kar sakte hain. Nurse alertness, breathing aur swallowing safety assess karti hai aur procedure team ki recovery instructions ke according oral intake resume karti hai.
+**C.** Correct: Sedation and throat anesthesia can temporarily reduce alertness and protective swallowing. Follow the procedure team's instructions, assess recovery and swallowing safety, and only resume oral intake when cleared.
 
-**D kyun galat hai:** Recovery assess kiye bina solid food dene se choking ya aspiration ka risk hai. Procedure-specific clearance zaroori hai.
+**D.** Incorrect: Solid food is unsafe before appropriate recovery. Early oral intake can cause choking or aspiration.
 
-**Exam clue:** Endoscopy ke baad oral intake se pehle alertness aur safe swallowing verify karo.
+**Exam clue:** After sedated upper GI endoscopy, check alertness, swallowing safety and clearance before oral intake.
 
 
-**Topic reference:** [NIDDK — upper GI endoscopy](https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [NIDDK — upper GI endoscopy](https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy). Use this reference to review the topic.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -288,22 +290,22 @@
 - **C.** Electroencephalogram
 - **D.** Electromyogram as the routine cardiac recording
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Electrocardiogram**
 
-**A kyun galat hai:** Spirometry breathing maneuver ke through airflow aur kuch lung volumes measure karti hai. Ismein cardiac electrical activity record nahi hoti.
+**A.** Incorrect: Spirometry measures how air moves in and out of the lungs. It does not record the heart's electrical activity.
 
-**B kyun sahi hai:** Electrocardiogram ya ECG skin par lagaye gaye electrodes se heart ke electrical signals record karta hai. Nurse correct electrode placement, skin preparation aur signal quality check karti hai, kyunki loose electrodes se artifact aa sakta hai.
+**B.** Correct: An electrocardiogram, or ECG, records the heart's electrical activity through surface electrodes. It helps assess heart rate, rhythm and other electrical patterns.
 
-**C kyun galat hai:** EEG brain ki electrical activity record karta hai. Iska primary target heart nahi hai.
+**C.** Incorrect: An electroencephalogram records electrical activity from the brain, rather than the heart.
 
-**D kyun galat hai:** EMG muscles aur unse related nerve function assess karta hai. Routine cardiac electrical recording ke liye ECG use hota hai.
+**D.** Incorrect: Electromyography evaluates muscle electrical activity and related nerve function. It is not the routine recording of heart electrical activity.
 
-**Exam clue:** ECG heart, EEG brain aur EMG muscle electrical activity se related hain.
+**Exam clue:** ECG records heart electrical activity; EEG records brain electrical activity.
 
 
-**Topic reference:** [MedlinePlus — electrocardiogram](https://medlineplus.gov/lab-tests/electrocardiogram/). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [MedlinePlus — electrocardiogram](https://medlineplus.gov/lab-tests/electrocardiogram/). Use this reference to review the topic.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -319,19 +321,19 @@
 - **C.** Declare cardiac arrest without assessment
 - **D.** Disconnect monitoring and ignore the discrepancy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Assess the patient and check electrode and cable connections for artifact**
 
-**A kyun sahi hai:** Awake patient ka palpable pulse hai, lekin monitor flat hai. Nurse pehle patient ki actual condition verify karti hai aur disconnected electrode, cable ya monitor malfunction jaise causes check karti hai. Agar patient unresponsive ho aur normal breathing aur definite pulse na ho, toh cardiac arrest protocol follow karna chahiye.
+**A.** Correct: Assess the patient first. An awake person with a regular palpable pulse is not in cardiac arrest just because the monitor shows a flat trace. Check electrodes, skin contact, the cable and monitor connection for a technical problem.
 
-**B kyun galat hai:** Definite pulse aur alertness wale patient par sirf display dekhkar compressions dena injury cause kar sakta hai. CPR ka decision clinical assessment se hota hai.
+**B.** Incorrect: Chest compressions are indicated when a patient is in cardiac arrest, not solely because the monitor shows a flat line. Unnecessary compressions may injure an awake patient.
 
-**C kyun galat hai:** Flat trace alone cardiac arrest prove nahi karti. Patient assess kiye bina arrest declare karna inappropriate hai.
+**C.** Incorrect: Declaring cardiac arrest without assessing responsiveness and circulation is unsafe. A monitor may display artifact or a disconnected lead.
 
-**D kyun galat hai:** Monitoring disconnect karke problem ignore karne se future deterioration detect nahi ho paayegi. Nurse signal restore karti hai aur discrepancy resolve karti hai.
+**D.** Incorrect: Disconnecting monitoring and ignoring the finding leaves the equipment problem unresolved. Restore reliable monitoring while continuing patient assessment.
 
-**Exam clue:** Monitor ke saath patient ko bhi assess karo, artifact ko arrest mat samjho.
+**Exam clue:** Treat the patient, not the monitor alone. Assess the person before interpreting an unexpected tracing.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -348,19 +350,19 @@
 - **C.** Doppler venous ultrasound
 - **D.** Electroencephalography
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Electroencephalography**
 
-**A kyun galat hai:** Electrocardiography heart ki electrical activity record karti hai. Isse brain electrical patterns record nahi hote.
+**A.** Incorrect: Electrocardiography records the heart's electrical activity, not the brain's.
 
-**B kyun galat hai:** Spirometry lungs ke airflow aur volumes assess karti hai. Yeh neurological electrical recording nahi hai.
+**B.** Incorrect: Spirometry measures airflow and lung volumes during breathing maneuvers. It does not use brain electrodes.
 
-**C kyun galat hai:** Doppler venous ultrasound sound waves se blood flow assess karta hai. Yeh brain ke electrical signals measure nahi karta.
+**C.** Incorrect: Doppler ultrasound uses sound waves to assess blood flow. It does not record brain electrical activity.
 
-**D kyun sahi hai:** Electroencephalography ya EEG scalp electrodes ke through brain ki electrical activity record karti hai. Seizure aur kuch altered consciousness conditions evaluate karne mein iska use ho sakta hai. Nurse test preparation aur safety instructions follow karti hai.
+**D.** Correct: Electroencephalography, or EEG, uses scalp electrodes to record electrical activity produced by the brain. It helps evaluate conditions such as seizures when clinically indicated.
 
-**Exam clue:** EEG brain aur ECG heart ke electrical signals record karta hai.
+**Exam clue:** EEG relates to brain electrical activity; ECG relates to cardiac electrical activity.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -377,22 +379,22 @@
 - **C.** Ask the patient to conceal the information
 - **D.** Stop routine preparation and verify MRI safety status with the imaging team
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Stop routine preparation and verify MRI safety status with the imaging team**
 
-**A kyun galat hai:** Har modern implant MRI compatible nahi hota. Device-specific safety status aur scan conditions verify kiye bina proceed karna unsafe hai.
+**A.** Incorrect: Not every implant is compatible with MRI. Some are safe only under specific scanner conditions, and others are unsafe.
 
-**B kyun galat hai:** Implant ko bedside par independently remove karna invasive aur unsafe ho sakta hai. Device management authorized specialist ka kaam hai.
+**B.** Incorrect: Removing an implanted medical device at the bedside can cause serious injury. Device identification and specialist assessment are needed.
 
-**C kyun galat hai:** Implant ki information chhupane se imaging team heating, device movement ya malfunction ka risk properly assess nahi kar paayegi.
+**C.** Incorrect: Concealing implant information prevents the imaging team from managing magnetic-field and device risks.
 
-**D kyun sahi hai:** MRI strong magnetic aur radiofrequency fields use karta hai. Unknown implant ko safe assume nahi karte. Nurse preparation rok kar device record ya implant card obtain karne mein madad karti hai aur imaging safety team se MR Safe ya MR Conditional status aur required conditions confirm karwati hai.
+**D.** Correct: Pause preparation and notify the MRI team. Identify the device and confirm its MR safety or conditional requirements before proceeding; if the status is unknown, do not assume safety.
 
-**Exam clue:** Unknown implant status mein MRI routine preparation rok kar specialist verification lo.
+**Exam clue:** An unknown implanted device is a reason to stop routine MRI preparation and verify its safety.
 
 
-**Topic reference:** [FDA — MRI safety](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [FDA — MRI safety](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks). Use this reference to review the topic.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -408,22 +410,22 @@
 - **C.** Notify the imaging team and verify the risk-management plan before contrast administration
 - **D.** Give contrast without review if the patient is fasting
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Notify the imaging team and verify the risk-management plan before contrast administration**
 
-**A kyun galat hai:** Previous reaction ka record delete karne se important safety information lose ho jaati hai. Accurate reaction history imaging team ko risk plan banane mein help karti hai.
+**A.** Incorrect: Deleting a previous reaction history removes important safety information. The imaging team needs accurate details about the agent and reaction.
 
-**B kyun galat hai:** Hydration kuch situations mein useful ho sakti hai, lekin severe allergic-like contrast reaction prevent karne ki guarantee nahi hai.
+**B.** Incorrect: Drinking water may be advised in certain situations, but it does not prevent a severe allergic-like contrast reaction.
 
-**C kyun sahi hai:** Previous severe iodinated contrast reaction repeat exposure ke liye important warning hai. Nurse exact reaction history document karti hai aur contrast dene se pehle radiology team ko notify karti hai. Authorized team alternative imaging, precautions ya emergency readiness ka plan decide karti hai.
+**C.** Correct: A previous severe reaction to iodinated contrast requires review of the proposed agent, clinical need and risk-management plan with the imaging team. Follow their approved instructions before administering contrast.
 
-**D kyun galat hai:** Fasting se allergic-like contrast reaction ka risk eliminate nahi hota. Patient fasting ho tab bhi severe reaction history review karna chahiye.
+**D.** Incorrect: Fasting does not eliminate the risk of a severe contrast reaction. Do not administer before the history and plan are reviewed.
 
-**Exam clue:** Previous severe contrast reaction mein administration se pehle documented risk-management plan verify karo.
+**Exam clue:** A previous severe contrast reaction calls for a documented risk review before contrast exposure.
 
 
-**Topic reference:** [ACR — contrast media manual and resources](https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [ACR — contrast media manual and resources](https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual). Use this reference to review the topic.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -439,22 +441,22 @@
 - **C.** A used lancet shared between patients
 - **D.** Urine collection as a direct blood glucose measurement
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A suitable fingerstick or approved alternate site using a single-use lancet and meter protocol**
 
-**A kyun galat hai:** Blood pressure cuff arterial pressure estimate karta hai. Ismein glucose measure karne ke liye blood sample ya glucose sensor nahi hota.
+**A.** Incorrect: A blood pressure cuff measures pressure in an artery and does not collect a glucose sample.
 
-**B kyun sahi hai:** Capillary glucose test mein chhota blood sample meter aur compatible strip par test hota hai. Nurse hand hygiene, approved sampling site, single-use auto-disabling fingerstick device aur meter protocol follow karti hai. Shared meter ho toh approved cleaning aur disinfection bhi zaroori hai.
+**B.** Correct: Use a suitable capillary sampling site, an approved meter and a single-use auto-disabling fingerstick device for assisted testing. Follow hand hygiene and testing instructions; if a clinical meter must be shared, clean and disinfect it as its manufacturer directs.
 
-**C kyun galat hai:** Used lancet share karne se bloodborne infection transmit ho sakta hai. Assisted testing mein single-use device ko reuse nahi karna chahiye.
+**C.** Incorrect: Sharing a used lancet can transmit blood-borne infections. Never use a single-use lancet on more than one patient.
 
-**D kyun galat hai:** Urine glucose blood glucose ka direct current measurement nahi hai. Blood glucose aur renal threshold ke hisaab se urine result alag ho sakta hai.
+**D.** Incorrect: Urine glucose is not a direct measurement of current blood glucose. It may reflect earlier changes and depends on kidney handling of glucose.
 
-**Exam clue:** Assisted fingerstick glucose testing mein single-use device aur meter infection control zaroori hain.
+**Exam clue:** Bedside capillary glucose needs a blood sample, an approved meter and safe single-use sampling.
 
 
-**Topic reference:** [CDC — assisted blood glucose monitoring safety](https://www.cdc.gov/injection-safety/hcp/infection-control/index.html). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [CDC — assisted blood glucose monitoring safety](https://www.cdc.gov/injection-safety/hcp/infection-control/index.html). Use this reference to review the topic.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -470,19 +472,19 @@
 - **C.** Use an expired strip to confirm the result
 - **D.** Delay all treatment until the next routine round
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Assess the patient, repeat or confirm testing according to protocol and treat urgent symptoms appropriately**
 
-**A kyun sahi hai:** Bedside meter result poor perfusion, sampling technique ya strip problem se affect ho sakta hai. Nurse patient ke symptoms aur immediate safety assess karti hai, protocol ke according fresh valid sample ya laboratory confirmation arrange karti hai aur urgent suspected hypoglycemia ka treatment unnecessary delay nahi karti.
+**A.** Correct: An unexpected meter reading must be interpreted alongside the patient's condition. Assess symptoms, check testing technique and strip validity, and repeat or confirm the result according to protocol; urgent treatment must not be delayed when indicated.
 
-**B kyun galat hai:** Meter infallible nahi hai. Symptoms ignore karne se severe hypoglycemia ya doosri emergency miss ho sakti hai.
+**B.** Incorrect: Meters can give inaccurate results because of sample, strip, device or clinical factors. Ignoring symptoms may miss dangerous hypo- or hyperglycemia.
 
-**C kyun galat hai:** Expired strip se result unreliable ho sakta hai. Repeat testing ke liye valid compatible strip aur correct technique chahiye.
+**C.** Incorrect: Expired strips are not reliable for confirmation. Use correctly stored, valid strips and the approved testing method.
 
-**D kyun galat hai:** Next round tak wait karna unsafe ho sakta hai, kyunki symptomatic glucose abnormality rapidly deteriorate kar sakti hai. Prompt assessment aur authorized treatment zaroori hai.
+**D.** Incorrect: Delaying all treatment until the next round can be dangerous if the patient is symptomatic and unstable. Escalate promptly and follow the emergency protocol.
 
-**Exam clue:** Symptoms aur meter mismatch mein patient ko assess karo, reading confirm karo aur urgent care delay mat karo.
+**Exam clue:** When the bedside glucose result and the patient disagree, reassess and confirm without delaying necessary urgent care.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -499,19 +501,19 @@
 - **C.** Cancel all medications automatically
 - **D.** Replace communication with the receiving department
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Ensure relevant fasting, medicines, consent and safety requirements are addressed**
 
-**A kyun sahi hai:** Har diagnostic procedure ka preparation plan alag ho sakta hai. Nurse relevant fasting, medicine instructions, consent status, allergy history aur safety checks transport se pehle verify karti hai. Agar kuch unclear ho toh receiving team se clarify karti hai.
+**A.** Correct: Procedure instructions help the nurse confirm preparation, which may include fasting, medication review, consent, identification and other safety checks. Clarify any missing or conflicting requirement with the receiving team.
 
-**B kyun galat hai:** Har procedure ke liye same preparation use karne se unnecessary fasting ya missed safety requirements ho sakte hain. Procedure-specific instructions chahiye.
+**B.** Incorrect: Different procedures have different preparation requirements. Assuming a single preparation fits all can lead to unsafe delays or complications.
 
-**C kyun galat hai:** Saari medicines automatically cancel karna unsafe ho sakta hai. Medicine hold ya continuation authorized order aur procedure requirements ke according decide hoti hai.
+**C.** Incorrect: Some medicines should be continued while others may need a specific hold plan. Do not stop all medicines automatically.
 
-**D kyun galat hai:** Preparation checklist communication ka replacement nahi hai. Receiving team ko current patient status aur unresolved concerns batana zaroori hai.
+**D.** Incorrect: Communication is still necessary to confirm requirements, transport arrangements and patient readiness. A checklist supports communication rather than replacing it.
 
-**Exam clue:** Procedure-specific preparation aur safe handover dono zaroori hain.
+**Exam clue:** Procedure preparation is specific to the patient and test; verify and clarify rather than assume.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -528,19 +530,19 @@
 - **C.** Wait until discharge instructions are due
 - **D.** Assess bleeding and distal neurovascular status and escalate urgently
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Assess bleeding and distal neurovascular status and escalate urgently**
 
-**A kyun galat hai:** Puncture site par vigorous massage se bleeding aur tissue damage worsen ho sakta hai. Nurse site ko prescribed access-management protocol ke according handle karti hai.
+**A.** Incorrect: Vigorous massage may increase bleeding or disrupt the puncture site. The new swelling and weak pulse must be assessed urgently.
 
-**B kyun galat hai:** Repeated limb movement se puncture site disturb ho sakti hai aur bleeding badh sakti hai. Movement instructions access site aur closure method par depend karti hain.
+**B.** Incorrect: Repeated bending or exercise can worsen bleeding or compromise the access site. Keep the limb safe according to the procedure team's instructions.
 
-**C kyun galat hai:** Increasing swelling aur weak distal pulse limb perfusion compromise ka warning sign hai. Discharge tak wait karna unsafe hai.
+**C.** Incorrect: Waiting for discharge could allow bleeding or reduced blood supply to worsen. These new findings are urgent.
 
-**D kyun sahi hai:** Nurse puncture site bleeding aur hematoma, distal pulse, skin colour, temperature, capillary refill, sensation, movement aur vital signs promptly assess karti hai. Urgent clinical help leti hai aur bleeding management protocol follow karti hai, kyunki vascular complication limb ya circulation ko threaten kar sakti hai.
+**D.** Correct: Increasing swelling may indicate a hematoma or bleeding, and a weak distal pulse suggests possible impaired blood flow. Assess vital signs, the puncture site, distal circulation, sensation and movement, and escalate urgently according to local protocol.
 
-**Exam clue:** Arterial access ke baad expanding swelling aur weak pulse urgent neurovascular assessment maangte hain.
+**Exam clue:** An enlarging access-site swelling plus a weak distal pulse is a warning of bleeding or circulation compromise.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -557,19 +559,19 @@
 - **C.** Spirometry
 - **D.** Electroencephalography
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Spirometry**
 
-**A kyun galat hai:** Cystoscopy bladder aur urethra ki visualization karti hai. Yeh pulmonary function test nahi hai.
+**A.** Incorrect: Cystoscopy examines the lower urinary tract, not air movement in the lungs.
 
-**B kyun galat hai:** Audiometry hearing ability measure karti hai. Ismein breathing maneuver se airflow record nahi hota.
+**B.** Incorrect: Audiometry measures hearing ability. It does not measure airflow or lung volumes.
 
-**C kyun sahi hai:** Spirometry mein patient instructed breathing maneuver karta hai aur device air volume aur flow measure karta hai. FEV1 aur FVC jaise measures airflow limitation assess karne mein help karte hain. Nurse contraindications aur correct technique check karti hai. Spirometry residual volume directly measure nahi karti.
+**C.** Correct: Spirometry measures how much air a person can move and how quickly they can breathe it out during instructed maneuvers. It is used in evaluating airflow obstruction and other respiratory conditions.
 
-**D kyun galat hai:** EEG brain electrical activity record karta hai. Yeh lung volume ya airflow measure nahi karta.
+**D.** Incorrect: Electroencephalography records brain electrical activity. It is not a breathing measurement.
 
-**Exam clue:** Spirometry airflow aur measurable expired volumes assess karti hai, residual volume directly nahi.
+**Exam clue:** Spirometry measures airflow and how much air is moved during breathing.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -586,19 +588,19 @@
 - **C.** Complete the test regardless of deterioration
 - **D.** Record the symptoms only after the patient leaves
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Stop or pause the test when safe, assess immediate threats and activate appropriate help**
 
-**A kyun galat hai:** Diagnostic tests mein bhi adverse reaction, bleeding ya acute deterioration ho sakti hai. Risk ko impossible maan lena unsafe hai.
+**A.** Incorrect: Adverse events can occur during diagnostic tests, including unexpected deterioration or reactions. Do not assume that monitoring is unnecessary.
 
-**B kyun sahi hai:** Agar patient test ke dauran acutely unwell ho, toh nurse test ko safe tareeke se pause ya stop karwati hai. Airway, breathing aur circulation jaise immediate threats assess karti hai aur emergency help activate karti hai. Patient stabilize hone ke baad team further testing ka decision leti hai.
+**B.** Correct: Stop or pause the test if safe, assess immediate airway, breathing and circulation needs, and call appropriate clinical help. Follow the emergency response and procedure-specific protocols.
 
-**C kyun galat hai:** Patient deteriorate kar raha ho toh test complete karna safety se zyada important nahi hai. Continued procedure harm worsen kar sakta hai.
+**C.** Incorrect: Continuing the test despite deterioration can worsen the emergency and delay care. Patient safety comes first.
 
-**D kyun galat hai:** Sirf baad mein symptoms document karne se immediate threat treat nahi hota. Assessment, help aur timely intervention pehle aate hain, phir accurate documentation hoti hai.
+**D.** Incorrect: Documentation is important, but it should follow immediate assessment and urgent care rather than replace them.
 
-**Exam clue:** Diagnostic test ke dauran deterioration mein patient safety aur emergency assessment priority hain.
+**Exam clue:** If a patient deteriorates during testing, assess and treat the immediate threat before completing routine testing.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
