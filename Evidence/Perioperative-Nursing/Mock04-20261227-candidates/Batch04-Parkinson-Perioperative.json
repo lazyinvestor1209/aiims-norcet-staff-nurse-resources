@@ -1,0 +1,386 @@
+{
+  "status": "provisional original candidates, not scoring or released; source-specific review and global semantic screening outstanding",
+  "source": "CPOC October 2026 Parkinson perioperative pathway, pp29–40. Surgical positioning, timing, device-specific and PACU transition rather than generic neurological/geriatric treatment. No competitor links.",
+  "questions": [
+    {
+      "id": "PERI-M04-20261227-061",
+      "d": "E",
+      "topic": "CPOC Parkinson elective first-on-list schedule",
+      "stem": "A person with Parkinson's disease is scheduled for planned surgery and takes dopaminergic medicines at exact times. Which scheduling request is recommended where possible by the October 2026 perioperative guideline?",
+      "opts": [
+        "Place the patient early on the operating list, preferably in the morning",
+        "Schedule the patient last so more doses can be omitted",
+        "Delay the operation until every regular medicine has been stopped",
+        "Choose a random time without considering the medication schedule"
+      ],
+      "rationales": [
+        "An early operation can reduce fasting time and make medication administration more predictable. This reduces the risk of worsening motor symptoms when drugs are delayed.",
+        "Being last may prolong fasting and increase the likelihood of missed treatment.",
+        "Routine interruption of all Parkinson's medicines can cause serious deterioration and is not the aim.",
+        "Ignoring the medication timetable removes an important opportunity to plan safe care."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-062",
+      "d": "M",
+      "topic": "CPOC Parkinson own medications transfer to recovery",
+      "stem": "A patient with a complex Parkinson's medication schedule is being transferred from the ward to the operating area. What practical medication arrangement does the 2026 CPOC guideline emphasize?",
+      "opts": [
+        "Agree who is responsible for the patient's medicines and ensure the medicines accompany the patient through theatre and recovery transfers",
+        "Leave all medicines on the ward without a transfer plan",
+        "Ask the family to bring the medicines only after discharge",
+        "Replace the named medications with whichever tablets are in the theatre cart"
+      ],
+      "rationales": [
+        "The prescribed preparation and exact timing matter in Parkinson's disease. Agreed responsibility and availability during transfers prevent delays when the next dose becomes due.",
+        "Medicines left behind may not be available at the correct time in theatre or recovery.",
+        "Waiting until discharge cannot support time-critical medication during admission.",
+        "Substituting arbitrary tablets can cause formulation, dose and timing errors."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-063",
+      "d": "D",
+      "topic": "CPOC Parkinson nil-by-mouth more than scheduled dose or four hours",
+      "stem": "A patient's planned operation and recovery will prevent oral intake for five hours. Their next prescribed Parkinson's dose is due in two hours. They have no contraindication to enteral tube use. Which route-planning recommendation does the CPOC October 2026 guideline emphasize?",
+      "opts": [
+        "Plan nasogastric administration of suitable dispersible levodopa if clinically appropriate and agreed with the specialist team",
+        "Wait until five hours have passed before considering any medication plan",
+        "Stop all dopaminergic treatment until the next day",
+        "Give every modified-release tablet crushed through the tube"
+      ],
+      "rationales": [
+        "The guideline strongly advises considering an NG tube for dispersible levodopa when absence of oral intake will exceed one scheduled dose or four hours, whichever is shorter. The formulation and dose require specialist/pharmacy planning.",
+        "Waiting risks missing the dose due before the end of the five-hour period.",
+        "Abrupt prolonged withdrawal may trigger marked deterioration or a serious hyperpyrexia syndrome.",
+        "Modified-release preparations must not simply be crushed or dispersed, because their release characteristics and absorption would change."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-064",
+      "d": "E",
+      "topic": "CPOC Parkinson preoperative pill swallowing assessment",
+      "stem": "A person with Parkinson's disease can drink small amounts but describes occasional difficulty swallowing tablets. What should the preoperative nurse ensure is assessed according to CPOC?",
+      "opts": [
+        "Swallowing safety including the ability to swallow prescribed tablets",
+        "Only the patient's hand-grip strength",
+        "Only whether the patient can hear the nurse",
+        "Whether the patient can correctly identify their room number"
+      ],
+      "rationales": [
+        "A person may have different difficulty swallowing liquids, food and tablets. Assessing pill swallowing helps plan safe delivery of essential time-critical medicines and reduce aspiration risk.",
+        "Grip strength does not determine whether a tablet can be swallowed safely.",
+        "Hearing is important for communication but does not assess swallowing function.",
+        "Knowing a room number does not establish safe oral medication administration."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-065",
+      "d": "M",
+      "topic": "CPOC Parkinson severe motor symptoms regional anesthesia limitation",
+      "stem": "A person with Parkinson's has severe uncontrolled involuntary movements despite treatment and is being considered for an operation under regional anesthesia. Which point should the nurse raise with the anesthetist?",
+      "opts": [
+        "Severe motor symptoms may limit suitability for regional anesthesia",
+        "Regional anesthesia is mandatory for every patient with Parkinson's",
+        "Severe movements guarantee the patient can remain safely still",
+        "The degree of movement is unrelated to planning anesthesia"
+      ],
+      "rationales": [
+        "Regional anesthesia may have benefits, but severe tremor or dyskinesias can make safe positioning and a still operative field difficult. The anesthetist must individualize the technique.",
+        "The guideline does not require regional anesthesia for every person with Parkinson's.",
+        "Severe involuntary movements may make remaining still difficult rather than easier.",
+        "Movement control affects practical and safety aspects of regional procedures."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-066",
+      "d": "E",
+      "topic": "CPOC Parkinson slow adjustment surgical position",
+      "stem": "A surgical patient with Parkinson's has rigidity and altered posture. Which positioning practice is highlighted by the October 2026 guideline?",
+      "opts": [
+        "Adjust the position more slowly while maintaining safe support",
+        "Force the limbs quickly into the routine position",
+        "Ignore stiffness because general anesthesia corrects every positioning issue",
+        "Use an unsupported joint position to shorten preparation time"
+      ],
+      "rationales": [
+        "Rigidity and abnormal posture can make movement and positioning more difficult. Slower supported adjustments help avoid injury and allow the team to assess safe alignment.",
+        "Rapid forced movement may harm stiff joints or soft tissue.",
+        "Anesthesia does not automatically remove every position-related injury risk.",
+        "Unsupported positioning can cause pressure and strain, and speed should not take priority over safety."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-067",
+      "d": "D",
+      "topic": "CPOC Parkinson modified-release levodopa conversion percentage",
+      "stem": "A clinician plans to convert a regular modified-release levodopa dose totaling 400 mg daily to an immediate-release preparation for perioperative tube administration. The CPOC guideline advises considering a 25–30% reduction for this conversion. Before rounding and subsequent clinical adjustment, which total is in that indicated range?",
+      "opts": [
+        "280–300 mg daily",
+        "100–120 mg daily",
+        "400–500 mg daily",
+        "520–560 mg daily"
+      ],
+      "rationales": [
+        "A 25% reduction is 400 × 0.75 = 300 mg, while a 30% reduction is 400 × 0.70 = 280 mg. The clinician and pharmacist must choose the feasible divided-tablet doses and monitor response.",
+        "This range corresponds to giving only roughly one quarter to one third of the starting total, a much larger reduction.",
+        "The lower end leaves the original total unchanged and the upper end increases it, contrary to the stated reduction calculation.",
+        "These totals increase rather than decrease the total daily dose."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-068",
+      "d": "M",
+      "topic": "CPOC Parkinson deep brain stimulator usual on status",
+      "stem": "An adult with Parkinson's disease has an implanted deep brain stimulation system. Pending specific DBS-team advice, what device-state principle does the 2026 perioperative guideline recommend?",
+      "opts": [
+        "Keep the DBS system on unless the specialist DBS team advises otherwise",
+        "Switch it off automatically the evening before every operation",
+        "Remove the implanted pulse generator as routine preparation",
+        "Let another patient select the device setting"
+      ],
+      "rationales": [
+        "Unnecessary interruption can worsen Parkinson's symptoms. The guideline advises keeping stimulation on unless the DBS specialist team gives other instructions, while coordinating procedure-specific precautions.",
+        "Automatic switch-off may cause severe symptoms and is not a universal requirement.",
+        "Removing an implanted generator is another invasive procedure and is not routine preparation.",
+        "Device settings require an individualized specialist plan, not an unrelated person's choice."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-069",
+      "d": "D",
+      "topic": "CPOC Parkinson deep brain stimulation electrosurgery heat risk",
+      "stem": "A patient with deep brain stimulation is having surgery. Monopolar diathermy is suggested near the implanted lead system. Which concern should the circulating nurse flag under the 2026 CPOC perioperative guidance?",
+      "opts": [
+        "Prefer the specialist-approved bipolar technique and avoid monopolar exposure because of possible heating along implanted leads",
+        "Monopolar diathermy is required to protect the intracranial leads",
+        "The device completely prevents heat conduction",
+        "Switching the stimulator off automatically eliminates every electrosurgical risk"
+      ],
+      "rationales": [
+        "The guidance warns that monopolar electricity can cause intracranial heating and burns along DBS leads. Bipolar technique and the individualized device-team plan are preferred where appropriate.",
+        "Monopolar energy is the source of the stated potential harm, not a guaranteed protective method.",
+        "Implanted conductive components can transmit energy and heat rather than completely blocking it.",
+        "Turning stimulation off does not by itself remove the risk arising from the physical leads and electrosurgical current."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-070",
+      "d": "M",
+      "topic": "CPOC Parkinson glycopyrrolate thick saliva qualification",
+      "stem": "A person with Parkinson's has excessive saliva before surgery. Glycopyrrolate is proposed by the anesthesia team. Which important observation is stated in the 2026 CPOC guideline?",
+      "opts": [
+        "It can dry secretions but may thicken saliva and affect swallowing",
+        "It reliably improves dysphagia by making saliva more watery",
+        "It always causes severe central cognitive effects because it freely crosses the blood-brain barrier",
+        "There is no need to reassess airway secretion handling"
+      ],
+      "rationales": [
+        "Glycopyrrolate may reduce secretion production but make the remaining saliva thicker, which can affect swallowing. The responsible team should consider this trade-off in the individual patient.",
+        "Drying secretions does not guarantee easier swallowing; increased viscosity may make it harder.",
+        "Glycopyrrolate does not readily cross the blood-brain barrier, so central cognitive effects are generally less pronounced than with agents such as atropine.",
+        "Actual secretion and airway handling still need assessment, especially in a patient with swallowing difficulty."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-071",
+      "d": "E",
+      "topic": "CPOC Parkinson tremor ECG artifact",
+      "stem": "A patient with Parkinson's has a prominent tremor during anesthesia monitoring. The electrocardiogram appears unusually noisy. According to CPOC, what should the nurse recognize?",
+      "opts": [
+        "Tremor can produce movement artifact and interfere with ECG interpretation",
+        "A noisy ECG proves a new cardiac arrest without clinical assessment",
+        "Parkinson's tremor cannot affect electrical monitoring",
+        "Remove cardiac monitoring for the remainder of the procedure"
+      ],
+      "rationales": [
+        "Muscle movements can create electrical signals and motion artifacts that distort the ECG tracing. The team should assess the patient and obtain a reliable signal rather than diagnosing from artifact alone.",
+        "A distorted tracing must be interpreted with clinical signs and reliable monitoring; it does not independently prove arrest.",
+        "Tremor is recognized as a source of monitoring artifact.",
+        "Monitoring remains essential and troubleshooting is safer than removing the monitor."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-072",
+      "d": "M",
+      "topic": "CPOC Parkinson preparation for postextubation laryngospasm",
+      "stem": "During emergence from anesthesia, a patient with severe Parkinson's has excessive thick saliva. What specific recovery complication should the nurse help the anesthesia team prepare for?",
+      "opts": [
+        "Laryngospasm after tracheal extubation, with suction and rescue readiness",
+        "A guaranteed absence of airway complications",
+        "Only a mild increase in appetite",
+        "An isolated rise in blood glucose without any airway concern"
+      ],
+      "rationales": [
+        "Severe Parkinson's with thick secretions may be associated with laryngospasm after extubation, when the larynx closes and prevents effective airflow. The team needs trained rescue readiness and accessible suction.",
+        "Secretions and severe disease can increase airway difficulty rather than guarantee safety.",
+        "Appetite is not the immediate airway concern associated with thick saliva on emergence.",
+        "Blood glucose monitoring may be relevant separately, but it does not address the stated airway risk."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-073",
+      "d": "E",
+      "topic": "CPOC Parkinson rotigotine patch recovery transfer check",
+      "stem": "A patient using a prescribed rotigotine patch arrives in recovery after surgery. What specific medication check does the CPOC 2026 guidance recommend?",
+      "opts": [
+        "Check that the patch remains adherent at its documented site",
+        "Assume the patch is present without inspecting the site",
+        "Apply a second patch regardless of the old patch",
+        "Remove all patches because anesthesia has finished"
+      ],
+      "rationales": [
+        "Skin preparation, drapes and transfers can dislodge a patch. Checking the recorded site ensures the intended Parkinson's medicine remains available without an accidental omission.",
+        "A patch may be hidden or displaced during surgical care, so assuming it is present can miss an interruption.",
+        "Adding another patch without verification risks duplicate dosing.",
+        "Finishing anesthesia is not an automatic reason to stop the patient's prescribed Parkinson's treatment."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-074",
+      "d": "M",
+      "topic": "CPOC Parkinson overnight medication plan before night shift",
+      "stem": "A postoperative patient with Parkinson's cannot take oral medication overnight and normally receives a modified-release bedtime dose. What timing is emphasized for arranging the individualized alternative plan?",
+      "opts": [
+        "Agree and document it with pharmacy or the Parkinson's specialist team before the night shift begins",
+        "Wait until the patient misses two nighttime doses",
+        "Ask the patient to sleep through all prescribed medicines",
+        "Arrange the plan after the following day's ward round"
+      ],
+      "rationales": [
+        "Overnight and early-morning doses are frequently missed, which can worsen symptoms. A documented alternative route and preparation should be ready before the night team needs to administer treatment.",
+        "Waiting for missed doses creates an avoidable risk of motor deterioration.",
+        "Sleep does not automatically justify omitting time-critical therapy.",
+        "A following-day review would occur too late for the prescribed overnight dose."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-075",
+      "d": "E",
+      "topic": "CPOC Parkinson facial expression unreliable pain cue",
+      "stem": "A postoperative patient with Parkinson's reports significant pain but has little visible facial expression. What assessment principle does the guideline emphasize?",
+      "opts": [
+        "Use verbal confirmation because facial pain expression may be blunted",
+        "Assume the patient has no pain because they are not grimacing",
+        "Ignore the patient's report unless another patient confirms it",
+        "Use facial expression alone to decide analgesia"
+      ],
+      "rationales": [
+        "Parkinson's can reduce facial movement, particularly during periods of poorer symptom control. The patient's report and functional assessment remain important even when facial signs are subtle.",
+        "A quiet face does not show that pain is absent.",
+        "The patient's own experience is essential and does not require another patient to validate it.",
+        "A single behavioral cue may be misleading in Parkinson's, so broader assessment is needed."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-076",
+      "d": "M",
+      "topic": "CPOC Parkinson dystonia pain distinction from surgical wound pain",
+      "stem": "A patient with Parkinson's has new painful foot inversion when a scheduled dose was delayed after surgery. The wound appears unchanged. Which additional assessment does the perioperative guideline advise?",
+      "opts": [
+        "Assess whether the pain relates to an off period and dystonia as well as surgical causes",
+        "Assume every postoperative pain report arises from the wound",
+        "Increase wound dressing frequency without reassessment",
+        "Ignore the missed medication because motor symptoms never cause pain"
+      ],
+      "rationales": [
+        "An off period is a time when dopaminergic treatment is wearing off, and dystonia is an abnormal sustained muscle contraction that can be painful. Medication timing and surgical causes both need review.",
+        "Postoperative pain may arise from movement disorders as well as surgical injury.",
+        "Dressing changes do not address an abnormal foot posture or delayed Parkinson's medication.",
+        "Motor symptoms can cause substantial pain, so the timing of prescribed treatment is relevant."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-077",
+      "d": "D",
+      "topic": "CPOC Parkinson MAOB inhibitor post-op analgesic interaction",
+      "stem": "A patient has been taking selegiline for Parkinson's disease and needs treatment for acute postsurgical pain. The medication list proposes pethidine. Which response is appropriate according to the CPOC 2026 guideline?",
+      "opts": [
+        "Flag pethidine for avoidance because it can interact with MAO-B inhibition and increase serotonin syndrome risk",
+        "Give pethidine routinely because selegiline prevents opioid adverse effects",
+        "Double the pethidine dose to overcome the interaction",
+        "Assume stopping selegiline the morning of surgery makes the interaction irrelevant"
+      ],
+      "rationales": [
+        "Selegiline inhibits monoamine oxidase B. Pethidine can contribute to serotonin toxicity when combined with this type of drug. The perioperative team should choose an appropriate alternative and monitor the patient.",
+        "Selegiline does not protect against opioid harms and may increase a specific interaction risk.",
+        "Increasing the opioid dose would increase, not resolve, the risk of toxicity.",
+        "The guideline warns that serotonin syndrome risk can persist for up to two weeks after stopping selegiline or rasagiline."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-078",
+      "d": "E",
+      "topic": "CPOC Parkinson perioperative low noise recovery",
+      "stem": "Which environmental adjustment is recommended for the recovery-room care bundle of a person with Parkinson's disease?",
+      "opts": [
+        "Provide a quieter, stress-reduced environment",
+        "Increase environmental noise to stimulate tremor",
+        "Keep bright noisy distractions running continuously",
+        "Prevent all communication with the patient"
+      ],
+      "rationales": [
+        "A quieter recovery environment reduces stress and may support orientation and motor symptom management. Necessary clinical monitoring and communication still continue.",
+        "Increased noise may add distress and is not a therapeutic method for Parkinson's symptoms.",
+        "Continuous unnecessary stimulation may interfere with recovery and orientation.",
+        "Communication with the patient remains essential, even in a quieter setting."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-079",
+      "d": "M",
+      "topic": "CPOC Parkinson unexpected perioperative hyperthermia differential",
+      "stem": "During general anesthesia with a triggering volatile agent, a person with Parkinson's develops hyperthermia and a progressive unexplained increase in end-tidal carbon dioxide. Which principle should guide the team's response?",
+      "opts": [
+        "Do not attribute the findings automatically to Parkinson's; consider malignant hyperthermia urgently",
+        "Parkinson's disease proves the patient has parkinsonism-hyperpyrexia syndrome only",
+        "A rise in carbon dioxide rules out malignant hyperthermia",
+        "Delay notification until the patient is fully awake"
+      ],
+      "rationales": [
+        "Parkinson's disease does not itself increase susceptibility to malignant hyperthermia, but a triggering anesthetic and rising end-tidal CO2 can indicate an emergency that requires its own treatment. Other causes of hyperthermia must also be considered.",
+        "Parkinsonism-hyperpyrexia syndrome can occur with disrupted treatment, but the clinical context does not establish it as the only cause.",
+        "Increasing end-tidal CO2 can be an early sign of malignant hyperthermia rather than an exclusion.",
+        "Prompt escalation is essential because malignant hyperthermia can deteriorate rapidly during anesthesia."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    },
+    {
+      "id": "PERI-M04-20261227-080",
+      "d": "E",
+      "topic": "CPOC Parkinson written swallowing plan at surgical discharge",
+      "stem": "A patient with Parkinson's developed altered swallowing during postoperative recovery. What information is particularly important to provide in writing at discharge?",
+      "opts": [
+        "Current swallowing status and ongoing swallowing-safety management advice",
+        "Only the time of the last dressing change",
+        "Only the name of the operating theater",
+        "No swallowing advice if the surgical wound is healing"
+      ],
+      "rationales": [
+        "Swallowing difficulties can affect medicines, fluids, nutrition and aspiration risk after discharge. A written plan supports consistent care by the patient, carers and community team.",
+        "Dressing information may be useful but does not address the altered swallowing risk.",
+        "The theater name does not tell carers how to provide oral intake safely.",
+        "Wound healing does not establish that swallowing is safe or that the postoperative care plan is no longer needed."
+      ],
+      "src": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2026-10/Clinical_Guideline_for_Perioperative_Care_of_people_with_Parkinson%E2%80%99s_Disease.pdf"
+    }
+  ]
+}
