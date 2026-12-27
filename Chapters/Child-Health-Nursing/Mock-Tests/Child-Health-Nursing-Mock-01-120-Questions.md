@@ -1,6 +1,6 @@
 # Child Health Nursing Mock 01 — 120 questions
 
-**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, Suggested time: 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom NORCET-style practice, not an official paper or official exam distribution. All answer explanations in Roman Hinglish. Clinical guidelines cited by context, local approved pediatric protocols and treating-team direction remain applicable. [Evidence and source register](../Previous-Year-Questions/Child-Health-Mock-01-Evidence-and-Release-Register.md).
+**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, Suggested time: 135 minutes, +1 correct, −1/3 incorrect, 0 skipped. Custom NORCET-style practice, not an official paper or official exam distribution. All answer explanations are in clear, plain English. Clinical guidelines cited by context, local approved pediatric protocols and treating-team direction remain applicable. [Evidence and source register](../Previous-Year-Questions/Child-Health-Mock-01-Evidence-and-Release-Register.md).
 
 ## Practice block 1 — 20 questions
 
@@ -13,16 +13,16 @@
 - **C.** Treat as confirmed asthma without reviewing the history
 - **D.** Exclude aspiration because radiography was normal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Escalate for airway specialist assessment because aspiration remains possible**
 
-- **A.** Sahi: Normal imaging cannot exclude airway FB. Choking plus focal wheeze warrants prompt specialist assessment and possible bronchoscopy.
-- **B.** Galat: Waiting for obstruction unsafe hai.
-- **C.** Galat: Focal wheeze with choking suggests alternative cause to asthma.
-- **D.** Galat: Radiolucency and indirect findings mean normal film not definitive.
+- **A.** Correct: A witnessed choking episode followed by localized persistent wheeze raises concern for an inhaled foreign body. Many objects are not visible on X-ray; prompt specialist airway assessment and possible bronchoscopy remain appropriate.
+- **B.** Incorrect: Waiting for complete obstruction risks a life-threatening event.
+- **C.** Incorrect: The history and focal findings suggest an alternative to asthma that needs assessment.
+- **D.** Incorrect: A normal radiograph does not rule out aspiration.
 
-**Exam clue:** History and focal findings matter despite normal imaging.
+**Exam clue:** Choking history and persistent focal signs matter even with normal imaging.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_inhalation/)
 
@@ -39,16 +39,16 @@
 - **C.** Slipped upper femoral epiphysis
 - **D.** Developmental hip dysplasia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Pulled elbow**
 
-- **A.** Galat: Clavicle malunion healed fracture alignment problem hai.
-- **B.** Sahi: Pulled elbow radial head/annular ligament relationship disturb hone se hota hai. Young child arm use stop kar sakta hai.
-- **C.** Galat: SUFE hip growth plate pathology hai.
-- **D.** Galat: Hip dysplasia hip joint development issue hai.
+- **A.** Incorrect: Clavicle malunion is a healing complication of a collarbone fracture.
+- **B.** Correct: Pulled elbow is radial head subluxation, usually in a young child after traction on the arm. The displaced annular ligament limits comfortable movement.
+- **C.** Incorrect: Slipped upper femoral epiphysis affects the hip growth plate.
+- **D.** Incorrect: Developmental hip dysplasia affects hip joint development.
 
-**Exam clue:** Pulled elbow = radial head subluxation.
+**Exam clue:** Pulled elbow is radial head subluxation.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Pulled_elbow/)
 
@@ -65,16 +65,16 @@
 - **C.** Altered awareness and possible toxin exposure require urgent evaluation for alternative serious causes
 - **D.** Drowsiness proves developmental dysplasia of the hip
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Altered awareness and possible toxin exposure require urgent evaluation for alternative serious causes**
 
-- **A.** Galat: Viral history does not rule out alternative pathology.
-- **B.** Galat: Temperature alone safety assess nahi karti.
-- **C.** Sahi: Post-infectious cerebellar ataxia diagnosis of exclusion hai. Drowsiness and possible ingestion serious toxic, metabolic or neurological causes prompt evaluation karte hain.
-- **D.** Galat: Hip dysplasia drowsiness explain nahi karta.
+- **A.** Incorrect: Post-infectious ataxia may be benign, but other important causes must be excluded.
+- **B.** Incorrect: Normal temperature does not establish neurological safety.
+- **C.** Correct: Drowsiness and potential medication ingestion are red flags. Urgently assess airway, neurological status and possible toxic exposure; do not assume a benign postviral cause.
+- **D.** Incorrect: Drowsiness does not establish hip dysplasia.
 
-**Exam clue:** Ataxia with altered awareness or toxin risk needs urgent review.
+**Exam clue:** Altered consciousness with ataxia requires urgent broader assessment.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Ataxia/)
 
@@ -91,16 +91,16 @@
 - **C.** Loss of visual acuity
 - **D.** An involuntary sustained contraction of one muscle only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Poor coordination of movements**
 
-- **A.** Sahi: Ataxia uncoordinated movement, gait or balance difficulty describe karta hai. Underlying cause assessment required.
-- **B.** Galat: Sensory loss different deficit hai, though sensory dysfunction may contribute to imbalance.
-- **C.** Galat: Reduced vision eye function problem hai.
-- **D.** Galat: Sustained contraction spasm/dystonia ho sakti hai, ataxia definition nahi.
+- **A.** Correct: Ataxia means impaired coordination, affecting gait, balance or controlled limb movement. It can arise from cerebellar or other neurological dysfunction and needs clinical evaluation.
+- **B.** Incorrect: Loss of sensation is a sensory deficit, not the definition of ataxia.
+- **C.** Incorrect: Loss of visual acuity is impaired vision.
+- **D.** Incorrect: A sustained involuntary muscle contraction is not the definition of coordination impairment.
 
-**Exam clue:** Ataxia = impaired coordination.
+**Exam clue:** Ataxia means poor movement coordination.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Ataxia/)
 
@@ -117,16 +117,16 @@
 - **C.** Tibial tubercle only
 - **D.** Proximal femoral growth plate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Proximal femoral growth plate**
 
-- **A.** Galat: Scapular spine shoulder blade part hai.
-- **B.** Galat: Distal humerus elbow near hai, SUFE site nahi.
-- **C.** Galat: Tibial tubercle knee area hai.
-- **D.** Sahi: SUFE proximal femoral epiphysis and metaphysis relationship shift karta hai through growth plate. Urgent orthopedic care important hai.
+- **A.** Incorrect: The scapular spine forms part of the shoulder blade.
+- **B.** Incorrect: The distal humeral growth plate is at the lower upper-arm bone near the elbow.
+- **C.** Incorrect: The tibial tubercle lies near the knee.
+- **D.** Correct: SUFE involves displacement through the proximal femoral growth plate at the hip. Suspected cases require urgent orthopedic review and avoidance of unnecessary weight bearing.
 
-**Exam clue:** SUFE involves hip growth plate.
+**Exam clue:** SUFE affects the proximal femoral growth plate.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Slipped_upper_femoral_epiphysis_SUFE_-_Emergency_Department/)
 
@@ -143,16 +143,16 @@
 - **C.** Recommend stopping all breastfeeding before observing a feed
 - **D.** Diagnose inadequate parenting solely from a low weight percentile
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Review serial growth, feeding effectiveness, medical factors and psychosocial context without assigning blame**
 
-- **A.** Galat: Length initially preserved reh sakti hai.
-- **B.** Sahi: Weight faltering multifactorial ho sakta hai. Serial anthropometry, observed feed, clinical and psychosocial assessment help distinguish causes. Preserved length does not exclude earlier weight concerns.
-- **C.** Galat: Abrupt feeding change without assessment unnecessary risk hai.
-- **D.** Galat: Single growth pattern parenting quality prove nahi karta.
+- **A.** Incorrect: Length may initially remain preserved even with inadequate weight gain.
+- **B.** Correct: Use accurate serial growth measurements, observe feeding, investigate medical and nutritional causes and explore family circumstances sensitively. Partner with the caregiver without blame.
+- **C.** Incorrect: Do not stop breastfeeding automatically before evaluating feeding and clinical needs.
+- **D.** Incorrect: One low weight measurement cannot establish parenting failure.
 
-**Exam clue:** Assess growth, nutrition and context together.
+**Exam clue:** Assess the child, feeding and family context together without blame.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Slow_weight_gain/)
 
@@ -169,16 +169,16 @@
 - **C.** Record it as proof that the disease has resolved
 - **D.** Notify the pediatric team to evaluate persistent fever and possible IVIg resistance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Notify the pediatric team to evaluate persistent fever and possible IVIg resistance**
 
-- **A.** Galat: Room temperature assumption serious cause miss kar sakti hai.
-- **B.** Galat: Repeat treatment specialist prescribed hota hai.
-- **C.** Galat: Persistent fever resolution prove nahi karta.
-- **D.** Sahi: RCH defines persistent fever ≥38°C at least 36 hours after first IVIg completion as possible resistance requiring assessment and differential review. Escalate to team.
+- **A.** Incorrect: A documented fever after treatment requires assessment rather than an assumption about room warmth.
+- **B.** Incorrect: Further IVIg is a clinician-directed decision, not an independent nursing action.
+- **C.** Incorrect: Persistent or recurrent fever does not prove resolution.
+- **D.** Correct: RCH defines IVIg resistance as fever of at least 38°C at 36 hours or more after completion. At 40 hours, 38.5°C warrants prompt pediatric review, assessment for alternative causes and specialist treatment planning.
 
-**Exam clue:** Persistent fever after IVIg needs reassessment.
+**Exam clue:** Fever ≥38°C at ≥36 hours after IVIg warrants resistance assessment.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_Disease_Guideline/)
 
@@ -195,16 +195,16 @@
 - **C.** Chin pointing straight upward without lateral tilt
 - **D.** Head held in permanent neutral alignment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Head tilted right with chin turned left**
 
-- **A.** Galat: Left tilt right SCM tightness ka typical pattern nahi.
-- **B.** Sahi: SCM tightness generally head same side tilt and contralateral rotation cause karti hai. Clinical assessment confirms and guides treatment.
-- **C.** Galat: Pure upward chin without lateral tilt typical pattern nahi.
-- **D.** Galat: Neutral alignment torticollis posture describe nahi karta.
+- **A.** Incorrect: A tight right sternocleidomastoid does not typically tilt the head to the left.
+- **B.** Correct: One-sided sternocleidomastoid shortening pulls the head toward the involved side and rotates the chin away. Right-sided tightness therefore tilts right and turns the chin left.
+- **C.** Incorrect: Isolated upward chin position is not the typical combined posture.
+- **D.** Incorrect: The characteristic asymmetry is not permanent neutral alignment.
 
-**Exam clue:** Tilt toward tight SCM, rotate away.
+**Exam clue:** Torticollis: tilt toward tight muscle and rotate chin away.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Congenital_Torticollis/)
 
@@ -221,16 +221,16 @@
 - **C.** Proceed routinely without discussing the aspiration history
 - **D.** Consult senior airway clinicians first because dislodgement or sedation may precipitate acute obstruction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Consult senior airway clinicians first because dislodgement or sedation may precipitate acute obstruction**
 
-- **A.** Galat: Unsupervised forceful attempts may distress child and dislodge object unpredictably.
-- **B.** Galat: Stable appearance does not remove obstruction risks.
-- **C.** Galat: Omitting history risks unsafe procedure planning.
-- **D.** Sahi: A suspected airway FB can move and cause sudden obstruction. Sedation and investigation planning require senior airway advice and appropriate monitoring.
+- **A.** Incorrect: Deliberately provoking forceful coughing can risk movement of a foreign body and requires clinician-directed assessment.
+- **B.** Incorrect: Stable appearance does not exclude risk of sudden airway deterioration; maintain appropriate monitoring.
+- **C.** Incorrect: Sedation without communicating credible aspiration risk is unsafe.
+- **D.** Correct: A foreign body can dislodge and obstruct the airway during sedation. Discuss the case with senior airway clinicians before nonurgent sedation and follow the specialist plan.
 
-**Exam clue:** Stable suspected FB still needs careful airway planning.
+**Exam clue:** Suspected airway foreign body requires senior airway review before sedation.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_inhalation/)
 
@@ -247,16 +247,16 @@
 - **C.** Bedwetting without other lower urinary tract symptoms or bladder dysfunction history
 - **D.** Continuous urine leakage both day and night
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Bedwetting without other lower urinary tract symptoms or bladder dysfunction history**
 
-- **A.** Galat: Constant daytime leakage MSE definition meet nahi karta.
-- **B.** Galat: Urgency, dysuria and fever infection or non-monosymptomatic symptoms indicate karte hain.
-- **C.** Sahi: MSE nighttime wetting without other LUT symptoms ya bladder dysfunction history hai. Clinical evaluation important to confirm pattern.
-- **D.** Galat: Continuous leakage other abnormality suggest kar sakti hai.
+- **A.** Incorrect: Daytime dribbling suggests additional urinary dysfunction.
+- **B.** Incorrect: Daytime urgency and infection symptoms are not monosymptomatic bedwetting.
+- **C.** Correct: Monosymptomatic nocturnal enuresis means bedwetting without other lower urinary tract symptoms or a history of bladder dysfunction. Evaluate relevant age and history.
+- **D.** Incorrect: Continuous leakage in daytime and nighttime requires other causes to be considered.
 
-**Exam clue:** Monosymptomatic means night-wetting alone.
+**Exam clue:** Monosymptomatic enuresis has no accompanying daytime urinary dysfunction.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Enuresis_-_Bed_wetting_and_Monosymptomatic_Enuresis/)
 
@@ -273,16 +273,16 @@
 - **C.** Use loose rolled blankets around the infant while asleep
 - **D.** Use prone sleeping without supervision to relieve occipital pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Continue a flat clear sleep surface and supine sleep, using supervised awake tummy time and positioning advice**
 
-- **A.** Sahi: Positional flattening ke liye awake supervised tummy time and counterpositioning useful hain. During sleep, supine on flat clear surface and no pillows safer approach hai.
-- **B.** Galat: Pillow sleep environment risk increase kar sakta hai.
-- **C.** Galat: Loose blankets entrapment or suffocation risk create kar sakte hain.
-- **D.** Galat: Unsupervised prone sleeping safer-sleep guidance contradict karta hai.
+- **A.** Correct: Keep infant sleep on the back on a firm, flat, clear surface. Use supervised awake tummy time and individualized positioning advice for head shape without introducing unsafe sleep devices.
+- **B.** Incorrect: A pillow in the sleep area increases suffocation risk.
+- **C.** Incorrect: Loose bedding near the infant is unsafe.
+- **D.** Incorrect: Prone unsupervised sleeping increases sleep-related risk and should not be used for head-shape treatment.
 
-**Exam clue:** Treat head shape with awake strategies, maintain safe sleep.
+**Exam clue:** Safe sleep remains supine on a clear flat surface; tummy time is awake and supervised.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Positional_plagiocephaly/)
 
@@ -299,16 +299,16 @@
 - **C.** Repeat the same screening indefinitely without diagnostic evaluation
 - **D.** Ignore screening if the infant appears well
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Arrange prompt diagnostic sweat chloride testing and specialist follow-up**
 
-- **A.** Galat: Screening false positives possible hain.
-- **B.** Sahi: Positive newborn screen risk identify karta hai, diagnostic confirmation usually sweat testing and specialist assessment require karti hai even in asymptomatic babies.
-- **C.** Galat: Repeated screening diagnostic workup replace nahi karta.
-- **D.** Galat: Clinically well infant can still have CF.
+- **A.** Incorrect: Screening identifies increased likelihood, not a definitive diagnosis.
+- **B.** Correct: Arrange prompt diagnostic sweat chloride testing at an appropriate center and specialist follow-up; explain that further evaluation determines the diagnosis.
+- **C.** Incorrect: Repeating screening indefinitely delays diagnostic confirmation and necessary care.
+- **D.** Incorrect: An outwardly well infant can still have cystic fibrosis; follow-up remains necessary.
 
-**Exam clue:** Positive screen is not itself diagnostic.
+**Exam clue:** Positive CF screening requires diagnostic sweat testing.
 
 **Academic reference:** [Direct source](https://www.cff.org/medical-professionals/newborn-screening-clinical-care-guidelines)
 
@@ -325,16 +325,16 @@
 - **C.** Extend forced toilet sessions after every accident
 - **D.** Pause coercive training until soft painless bowel movements are established
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Pause coercive training until soft painless bowel movements are established**
 
-- **A.** Galat: Punishment withholding and emotional distress increase kar sakta hai.
-- **B.** Galat: Fluid restriction constipation worsen kar sakti hai unless clinically indicated.
-- **C.** Galat: Forced prolonged sitting anxiety increase kar sakta hai.
-- **D.** Sahi: RCH guidance suggests delay toilet-training attempts until soft painless stool passing. Adult support and treatment improve confidence.
+- **A.** Incorrect: Punishment increases distress and does not treat painful constipation.
+- **B.** Incorrect: Restricting normal fluid intake may worsen constipation.
+- **C.** Incorrect: Forced prolonged toilet sessions can reinforce fear and withholding.
+- **D.** Correct: Treat painful constipation under the care plan, establish soft painless bowel movements, and use supportive nonpunitive toilet training when the child is ready.
 
-**Exam clue:** Resolve pain before restarting supportive toilet training.
+**Exam clue:** Avoid coercive training during painful constipation.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Constipation/)
 
@@ -351,16 +351,16 @@
 - **C.** Positional plagiocephaly
 - **D.** Congenital clubfoot
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Positional plagiocephaly**
 
-- **A.** Galat: Brachycephaly usually symmetrical occipital flattening describe karta hai, rather than one-sided flattening.
-- **B.** Galat: Microcephaly small head circumference hai, asymmetric shape different.
-- **C.** Sahi: Positional plagiocephaly asymmetric skull shape hai, often posterior flattening due to positional pressure. Craniosynostosis differential exclude karna important hai.
-- **D.** Galat: Clubfoot foot deformity hai.
+- **A.** Incorrect: Brachycephaly usually describes symmetric posterior flattening and wider head shape.
+- **B.** Incorrect: Microcephaly describes smaller-than-expected head circumference for age and sex.
+- **C.** Correct: Positional plagiocephaly is asymmetric flattening, commonly on one side at the back of the head. Assess head shape and neck mobility and use safe positioning advice.
+- **D.** Incorrect: Clubfoot is a foot deformity.
 
-**Exam clue:** Asymmetric posterior flattening suggests positional plagiocephaly.
+**Exam clue:** Plagiocephaly = asymmetric posterior skull flattening.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Positional_plagiocephaly/)
 
@@ -377,16 +377,16 @@
 - **C.** Begin lifelong antiseizure medication automatically
 - **D.** Obtain routine CT for every brief febrile seizure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Investigate the cause of fever as clinically indicated rather than routinely obtaining neuroimaging for the simple seizure**
 
-- **A.** Sahi: Typical simple febrile seizure ke baad fever cause assess karna central hai. Additional neuroimaging routine indicated nahi when no other concern.
-- **B.** Galat: Invasive tests clinical indication and safety par depend karte hain.
-- **C.** Galat: Long-term antiseizure treatment routine nahi.
-- **D.** Galat: CT unnecessary radiation expose kar sakta hai.
+- **A.** Correct: For a brief generalized febrile seizure with full recovery and no concerning findings, assess the fever's cause and give safety advice; routine neuroimaging is not indicated solely for a simple febrile seizure.
+- **B.** Incorrect: Invasive tests depend on findings such as serious illness or suspected infection, not the seizure alone.
+- **C.** Incorrect: Long-term antiseizure therapy is not automatically indicated after a simple febrile seizure.
+- **D.** Incorrect: Routine CT gives unnecessary radiation and has low yield in this setting.
 
-**Exam clue:** Simple febrile seizure does not automatically require imaging.
+**Exam clue:** Investigate the fever as needed, not routine imaging for a simple febrile seizure.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/)
 
@@ -403,16 +403,16 @@
 - **C.** An individualized written asthma action plan
 - **D.** A generic growth chart without treatment instructions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. An individualized written asthma action plan**
 
-- **A.** Galat: Cleaning roster irrelevant hai.
-- **B.** Galat: Meal schedule respiratory response guide nahi karta.
-- **C.** Sahi: Asthma action plan symptom recognition, prescribed medication and escalation guidance provide karta hai. Demonstrate and check caregiver understanding.
-- **D.** Galat: Growth chart treatment actions specify nahi karta.
+- **A.** Incorrect: A ward roster does not guide symptom management at home.
+- **B.** Incorrect: A meal schedule does not specify asthma treatment actions.
+- **C.** Correct: An individualized written asthma action plan describes regular care, worsening symptoms, prescribed reliever steps and when to obtain urgent help. Review it with caregivers and confirm understanding.
+- **D.** Incorrect: A growth chart cannot provide instructions for asthma exacerbations.
 
-**Exam clue:** Written action plan supports home management.
+**Exam clue:** Provide and review a current written asthma action plan before discharge.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Asthma_inpatient_discharge_education/)
 
@@ -429,16 +429,16 @@
 - **C.** Brachycephaly
 - **D.** Unilateral positional plagiocephaly
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Brachycephaly**
 
-- **A.** Galat: Torticollis head/neck tilt describe karta hai, skull symmetry term nahi.
-- **B.** Galat: Macroglossia enlarged tongue hai.
-- **C.** Sahi: Brachycephaly symmetric occipital flattening aur relatively broad head shape describe karta hai. Clinical examination distinguishes positional from other causes.
-- **D.** Galat: Plagiocephaly one-sided asymmetrical flattening hai.
+- **A.** Incorrect: Torticollis involves abnormal neck posture, not the skull-shape term.
+- **B.** Incorrect: Macroglossia means enlarged tongue.
+- **C.** Correct: Brachycephaly describes symmetric flattening of the posterior head with a relatively broad skull shape.
+- **D.** Incorrect: Unilateral positional plagiocephaly is asymmetric rather than symmetric.
 
-**Exam clue:** Symmetrical posterior flattening = brachycephaly.
+**Exam clue:** Brachycephaly = symmetric posterior flattening.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Positional_plagiocephaly/)
 
@@ -455,16 +455,16 @@
 - **C.** Uncomplicated recovery based on reduced diarrhea
 - **D.** Normal post-infectious skin change requiring no evaluation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Possible hemolytic uremic syndrome requiring urgent blood and kidney assessment**
 
-- **A.** Sahi: Pallor, oliguria and bruising after diarrhea HUS triad represent kar sakte hain. Urgent CBC, platelets and renal evaluation require karta hai.
-- **B.** Galat: Nutrition alone acute renal/platelet signs explain nahi karti.
-- **C.** Galat: GI symptoms improvement systemic complication exclude nahi karta.
-- **D.** Galat: Bruising plus reduced urine not benign routine change.
+- **A.** Correct: Pallor, reduced urine and bruising after diarrhea may suggest hemolytic uremic syndrome, a serious condition involving red-cell injury, low platelets and kidney impairment. Escalate urgently for blood, renal and hydration assessment.
+- **B.** Incorrect: Nutritional deficiency alone does not explain the acute platelet and renal warning pattern.
+- **C.** Incorrect: Reduced diarrhea does not rule out complications that develop afterward.
+- **D.** Incorrect: Spontaneous bruising and oliguria require urgent review.
 
-**Exam clue:** Post-diarrheal pallor, oliguria and bruising warrant HUS review.
+**Exam clue:** Post-diarrheal pallor, bruising and oliguria suggest possible HUS.
 
 **Academic reference:** [Direct source](https://www.niddk.nih.gov/health-information/kidney-disease/children/hemolytic-uremic-syndrome)
 
@@ -481,16 +481,16 @@
 - **C.** Continuous leakage from confirmed renal agenesis
 - **D.** Acute nephrotic syndrome proven by this symptom alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Urethral-vaginal reflux of urine during voiding**
 
-- **A.** Galat: Symptom daytime post-void hai, nocturnal-only enuresis nahi.
-- **B.** Sahi: Post-void dribble in girls urethral-vaginal reflux possibility raise karta hai, urine vagina mein temporarily collect and standing par leak ho sakti hai. Voiding posture and clinical assessment appropriate hain.
-- **C.** Galat: Renal agenesis alone such leakage explain nahi karti.
-- **D.** Galat: Nephrotic syndrome heavy proteinuria and edema context hai, this symptom alone diagnostic nahi.
+- **A.** Incorrect: Nocturnal enuresis is wetting during sleep, not leakage immediately after standing from the toilet.
+- **B.** Correct: Urine may enter the vagina during voiding and then leak when the child stands. Consider urethro-vaginal reflux and assess voiding posture and symptoms with the treating clinician.
+- **C.** Incorrect: This symptom does not establish renal agenesis.
+- **D.** Incorrect: It does not prove a nephrotic syndrome, which has other clinical findings.
 
-**Exam clue:** Girl with leakage immediately on standing after voiding may have vaginal reflux.
+**Exam clue:** Postvoid wetting on standing in girls can suggest urethro-vaginal reflux.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Urinary_Incontinence_-_Daytime_wetting/)
 
@@ -507,16 +507,16 @@
 - **C.** Hypothalamic-pituitary-thyroid axis exclusively
 - **D.** Hypothalamic-pituitary-gonadal axis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Hypothalamic-pituitary-gonadal axis**
 
-- **A.** Galat: RAAS fluid and BP regulation se related hai.
-- **B.** Galat: Insulin/glucagon glucose control hormones hain.
-- **C.** Galat: Thyroid axis metabolic regulation karti hai, although disorders growth affect kar sakte hain.
-- **D.** Sahi: Central precocious puberty mein GnRH-driven HPG activation early start hoti hai, LH/FSH and gonadal hormones increase kar sakte hain.
+- **A.** Incorrect: The renin-angiotensin system controls blood pressure and volume.
+- **B.** Incorrect: Insulin and glucagon regulate glucose, not central puberty onset.
+- **C.** Incorrect: Thyroid axis activation alone does not define central precocious puberty.
+- **D.** Correct: Premature activation of hypothalamic GnRH signaling stimulates pituitary gonadotropins and gonadal sex hormone production. This is the hypothalamic-pituitary-gonadal axis.
 
-**Exam clue:** Central puberty = early HPG activation.
+**Exam clue:** Central precocious puberty involves early HPG-axis activation.
 
 **Academic reference:** [Direct source](https://pedsendo.org/patient-resource/precocious-puberty/)
 
@@ -535,16 +535,16 @@
 - **C.** Migraine aura
 - **D.** An obligatory symptom of every bacterial meningitis case
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Migraine aura**
 
-- **A.** Galat: Aura requires loss of consciousness nahi.
-- **B.** Galat: Full recovery transient feature suggest karti hai, but new stroke-like symptoms require assessment.
-- **C.** Sahi: Migraine aura transient focal visual, sensory or speech symptoms ho sakte hain before/during headache. New or atypical symptoms still assess clinically.
-- **D.** Galat: Meningitis usually infectious context and red flags se evaluate hoti hai, visual zigzag obligatory nahi.
+- **A.** Incorrect: Loss of consciousness is not required for migraine.
+- **B.** Incorrect: A fully resolving visual symptom does not by itself establish a fixed stroke deficit.
+- **C.** Correct: Migraine aura can involve temporary visual symptoms such as zigzags or flashing patterns before headache. Review recurrent patterns and red flags clinically.
+- **D.** Incorrect: Visual zigzags are not obligatory for bacterial meningitis.
 
-**Exam clue:** Transient visual symptoms before headache can be aura.
+**Exam clue:** Transient reversible visual phenomena before headache suggest migraine aura.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Headache/)
 
@@ -561,16 +561,16 @@
 - **C.** Every small spit-up in an otherwise thriving infant
 - **D.** One isolated hiccup after feeding
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Reflux associated with troublesome symptoms affecting feeding, growth or respiratory status**
 
-- **A.** Galat: Burping alone disease marker nahi.
-- **B.** Sahi: GORD troublesome consequences associated with reflux describe karta hai. Uncomplicated infant reflux common and often self-limited hai.
-- **C.** Galat: Thriving infant small possets commonly physiological ho sakte hain.
-- **D.** Galat: Hiccups alone GORD diagnosis establish nahi karte.
+- **A.** Incorrect: Normal burping is not disease by itself.
+- **B.** Correct: Gastroesophageal reflux disease means reflux causes troublesome symptoms or complications, such as feeding problems, poor growth or relevant respiratory symptoms. Assess other causes rather than equating all spit-up with disease.
+- **C.** Incorrect: A well-growing infant with small spit-ups may have physiological reflux.
+- **D.** Incorrect: One isolated hiccup does not diagnose reflux disease.
 
-**Exam clue:** Troublesome impact distinguishes disease from normal reflux.
+**Exam clue:** GORD causes troublesome symptoms or complications, not just ordinary reflux.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Gastrooesophageal_reflux_disease_in_infants/)
 
@@ -587,16 +587,16 @@
 - **C.** Use a diaper extract as definitive culture proof
 - **D.** Withhold antibiotics until the infant passes a clean-catch specimen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Escalate for an appropriate rapid specimen method if feasible without delaying indicated antibiotics**
 
-- **A.** Sahi: Young unwell infant requires immediate sepsis care. Ideally reliable urine before antibiotics, but must not delay urgent treatment. Trained team may obtain catheter or suprapubic specimen if timely and indicated.
-- **B.** Galat: Urine can remain informative and should be collected as soon as appropriate.
-- **C.** Galat: Diaper extract contamination reliability poor hai.
-- **D.** Galat: Delaying antibiotics risks progression of sepsis.
+- **A.** Correct: In a seriously unwell young infant, arrange a reliable rapid urine specimen method such as catheterization or suprapubic aspiration if appropriate and feasible. Do not delay time-critical IV antibiotics if obtaining a specimen is difficult.
+- **B.** Incorrect: Urine testing remains important when feasible as part of the evaluation.
+- **C.** Incorrect: Diaper-derived urine is vulnerable to contamination and cannot provide definitive culture evidence.
+- **D.** Incorrect: Waiting for spontaneous clean catch can dangerously delay sepsis treatment.
 
-**Exam clue:** Collect reliable specimen when feasible, never delay urgent sepsis treatment.
+**Exam clue:** Collect suitable cultures before antibiotics if feasible, but never delay urgent treatment in a seriously unwell infant.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Urinary_Tract_Infection_Guideline/)
 
@@ -613,16 +613,16 @@
 - **C.** Restrict all dietary fat automatically
 - **D.** Review enzyme administration, intake, growth and possible other causes with the CF team
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Review enzyme administration, intake, growth and possible other causes with the CF team**
 
-- **A.** Galat: Reported intake alone adequate absorption or growth prove nahi karta.
-- **B.** Galat: Unsupervised dose increase safety risk create kar sakta hai.
-- **C.** Galat: Routine total fat restriction not recommended in pancreatic-insufficient CF.
-- **D.** Sahi: Persistent growth concern management review needs. Enzyme timing/adherence, malabsorption, diet and other GI conditions assess karein before changes.
+- **A.** Incorrect: Reported intake does not explain the declining weight and follow-up is necessary.
+- **B.** Incorrect: Changing enzyme doses independently may cause harm; dosing requires the CF team's assessment.
+- **C.** Incorrect: Automatic fat restriction may undermine energy intake and does not address enzyme use or other causes.
+- **D.** Correct: Falling weight may reflect malabsorption, suboptimal enzyme use, increased energy needs or another medical issue. Review timing and administration of enzymes, diet and growth with the multidisciplinary CF team.
 
-**Exam clue:** Poor growth requires multifactorial specialist review.
+**Exam clue:** Review enzymes and overall nutrition when growth falters despite reported intake.
 
 **Academic reference:** [Direct source](https://www.cff.org/medical-professionals/pancreatic-enzymes-clinical-care-guidelines)
 
@@ -639,16 +639,16 @@
 - **C.** Contamination is possible and the team should arrange a reliable specimen for culture
 - **D.** The infant must have a lifelong urinary abnormality
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Contamination is possible and the team should arrange a reliable specimen for culture**
 
-- **A.** Galat: Mixed growth alone true renal infection prove nahi karta.
-- **B.** Galat: Same bag repeat contamination risk increase karta hai.
-- **C.** Sahi: Bag samples high contamination risk rakhte hain and culture ke liye unsuitable hote hain. Prompt reliable sample and clinical assessment required, urgent treatment should not be delayed.
-- **D.** Galat: Anatomical abnormality diagnosis sample result se establish nahi hota.
+- **A.** Incorrect: A bag sample has high contamination risk, and mixed growth does not establish pyelonephritis.
+- **B.** Incorrect: A used collection bag cannot provide a reliable repeat culture specimen.
+- **C.** Correct: Mixed growth from bag urine may represent perineal contamination. Discuss appropriate repeat sampling, such as catheter or suprapubic collection when indicated, and clinical status with the team.
+- **D.** Incorrect: This culture does not establish a lifelong anatomical disorder.
 
-**Exam clue:** Culture from a contaminated sample is unreliable.
+**Exam clue:** Bag-collected mixed growth may be contamination; obtain a reliable sample.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Urinary_Tract_Infection_Guideline/)
 
@@ -665,16 +665,16 @@
 - **C.** Acute inability to bear weight
 - **D.** A brief painless gait variation resolved at assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Acute inability to bear weight**
 
-- **A.** Galat: Symmetric painless movement less concerning but full context matters.
-- **B.** Galat: Normal painless activity reassuring observation hai.
-- **C.** Sahi: Sudden inability bear weight significant pathology indicate kar sakti hai, especially pain, fever or trauma context. Prompt assessment needed.
-- **D.** Galat: Resolved painless variation not same red flag.
+- **A.** Incorrect: Normal symmetric movement is generally reassuring.
+- **B.** Incorrect: Painless normal play is not the stated warning sign.
+- **C.** Correct: A child who acutely cannot bear weight needs prompt assessment for serious causes such as infection or fracture, depending on symptoms and examination.
+- **D.** Incorrect: A brief resolved painless variation is less concerning by itself.
 
-**Exam clue:** Acute inability to bear weight requires review.
+**Exam clue:** Acute inability to bear weight is a limping-child red flag.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Child_with_limp/)
 
@@ -691,16 +691,16 @@
 - **C.** Group A Streptococcus (Streptococcus pyogenes)
 - **D.** Candida albicans
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Group A Streptococcus (Streptococcus pyogenes)**
 
-- **A.** Galat: Plasmodium malaria parasite hai.
-- **B.** Galat: Norovirus gastroenteritis virus hai.
-- **C.** Sahi: ARF Group A streptococcal infection ke baad inflammatory immune response se associated hai, including pharyngitis and skin infection.
-- **D.** Galat: Candida fungal pathogen hai, ARF trigger nahi.
+- **A.** Incorrect: Plasmodium vivax causes malaria.
+- **B.** Incorrect: Norovirus causes gastroenteritis.
+- **C.** Correct: Acute rheumatic fever is an immune-mediated complication following Group A streptococcal infection, classically pharyngitis. Assess suspected cases using relevant clinical criteria and tests.
+- **D.** Incorrect: Candida is a fungal organism and not the typical trigger.
 
-**Exam clue:** ARF is a delayed sequela of GAS infection.
+**Exam clue:** Group A Streptococcus can trigger acute rheumatic fever.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html)
 
@@ -717,16 +717,16 @@
 - **C.** Individualized fluid and salt replacement advice from the CF team
 - **D.** Routine restriction of drinking during activity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Individualized fluid and salt replacement advice from the CF team**
 
-- **A.** Galat: Participation often possible with individualized accommodations.
-- **B.** Galat: Stopping care plan without review not safe.
-- **C.** Sahi: CF sweat salt losses greater ho sakte hain, especially heat and activity. Appropriate hydration and prescribed salt strategy individualized honi chahiye.
-- **D.** Galat: Restricting fluids may worsen dehydration.
+- **A.** Incorrect: Children with CF may participate in activities when appropriate; plan around their individual health status.
+- **B.** Incorrect: Do not routinely stop prescribed treatment for a sports day.
+- **C.** Correct: People with CF lose more salt in sweat, so hot weather and activity can increase fluid and salt requirements. Plan individualized replacement with the CF team and maintain access to fluids.
+- **D.** Incorrect: Restricting drinking during heat exposure may increase dehydration risk.
 
-**Exam clue:** Hot weather increases fluid and salt planning needs in CF.
+**Exam clue:** CF in hot weather requires individualized fluid and salt planning.
 
 **Academic reference:** [Direct source](https://www.cff.org/intro-cf/teachers-guide-cystic-fibrosis)
 
@@ -743,16 +743,16 @@
 - **C.** Wait for symptoms to worsen before escalating
 - **D.** Give oral carbohydrate despite unsafe swallowing ability
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Treat hypoglycemia promptly while obtaining diagnostic samples only if this does not delay treatment**
 
-- **A.** Sahi: Severe symptomatic hypoglycemia neuroglycopenia emergency hai. Critical samples useful hain, but treatment delay nahi hona chahiye. Route consciousness and swallowing safety ke according authorized protocol se choose karein.
-- **B.** Galat: Delaying glucose correction neurologic injury risk create karta hai.
-- **C.** Galat: Worsening wait unsafe hai.
-- **D.** Galat: Unsafe swallow mein oral intake aspiration risk create karta hai.
+- **A.** Correct: Severe symptomatic hypoglycemia threatens brain function. Treat promptly with an appropriate route and obtain critical diagnostic samples only if this does not delay correction; check response and escalate as needed.
+- **B.** Incorrect: Completing all sample tubes must not take priority over treating low glucose.
+- **C.** Incorrect: Waiting for deterioration risks neurological injury.
+- **D.** Incorrect: Reduced consciousness or unsafe swallowing makes oral carbohydrate inappropriate; follow the emergency protocol.
 
-**Exam clue:** Correct hypoglycemia without delaying for investigations.
+**Exam clue:** Critical samples are valuable but must not delay hypoglycemia correction.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Hypoglycaemia/)
 
@@ -769,16 +769,16 @@
 - **C.** Stop all hand hygiene precautions as soon as the rash improves
 - **D.** Continue careful hand hygiene because virus can be shed after symptoms resolve
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Continue careful hand hygiene because virus can be shed after symptoms resolve**
 
-- **A.** Galat: Antibiotic prophylaxis viral infection prevention nahi karta.
-- **B.** Galat: Other routes also possible including fecal contamination.
-- **C.** Galat: Symptom improvement transmission risk instantly zero nahi karta.
-- **D.** Sahi: HFMD enterovirus stool and secretions se transmit ho sakte hain, shedding may continue after symptoms. Hand hygiene and local school guidance important hain.
+- **A.** Incorrect: Antibiotics do not prevent routine viral transmission of hand, foot and mouth disease.
+- **B.** Incorrect: Transmission can occur via stool, oral secretions and other routes, not only visible lesions.
+- **C.** Incorrect: Virus can continue to be shed after symptoms improve.
+- **D.** Correct: Maintain hand hygiene, particularly after diaper changes and toileting, because enteroviruses may be shed in stool after clinical recovery.
 
-**Exam clue:** Continue hand hygiene after clinical recovery.
+**Exam clue:** Continue careful hand hygiene after symptoms of HFMD resolve.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/hand-foot-mouth/causes/)
 
@@ -795,16 +795,16 @@
 - **C.** All infants with a nosebleed have confirmed child abuse
 - **D.** Nosebleeds are always a normal developmental milestone before age two
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Epistaxis is unusual under two years and warrants assessment for underlying illness, trauma or safeguarding concerns**
 
-- **A.** Sahi: RCH guidance epistaxis under two unusual consider karta hai. Underlying disease, accidental trauma, or nonaccidental injury evaluate karein without automatic conclusion.
-- **B.** Galat: Age influences likely causes and urgency.
-- **C.** Galat: Concern proof of abuse nahi hai.
-- **D.** Galat: Infant nosebleed normal required milestone nahi.
+- **A.** Correct: Nosebleeds are uncommon in children under two years. Assess severity, trauma history, possible bleeding disorder or systemic illness and safeguarding concerns without making unsupported conclusions.
+- **B.** Incorrect: Age helps interpret how unusual this symptom is.
+- **C.** Incorrect: A nosebleed alone does not confirm abuse; careful assessment is necessary.
+- **D.** Incorrect: This is not a routine developmental milestone.
 
-**Exam clue:** Epistaxis in very young infants deserves further assessment.
+**Exam clue:** Unexplained epistaxis under two years warrants broader assessment.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Epistaxis/)
 
@@ -821,16 +821,16 @@
 - **C.** Chronic surgical wound failure
 - **D.** Isolated growth hormone deficiency
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Viral upper respiratory tract infection**
 
-- **A.** Sahi: Viral upper respiratory infection children mein reactive cervical nodes ka common cause hai. Clinical context and red flags assess karein.
-- **B.** Galat: Aortic narrowing cardiovascular defect hai.
-- **C.** Galat: Surgical wound failure cervical lymph node enlargement ka common cause nahi.
-- **D.** Galat: Growth hormone deficiency isolated growth concern se related hai.
+- **A.** Correct: Viral upper respiratory infections commonly cause reactive cervical lymph nodes in otherwise well children. Consider duration, progression, tenderness and red flags during assessment.
+- **B.** Incorrect: Aortic narrowing does not commonly cause reactive cervical nodes.
+- **C.** Incorrect: Surgical wound failure is not the usual cause in an otherwise well child.
+- **D.** Incorrect: Growth hormone deficiency is not the common cause of reactive lymphadenopathy.
 
-**Exam clue:** Most reactive cervical nodes follow viral URI.
+**Exam clue:** Reactive cervical lymph nodes commonly follow viral URTI.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Cervical_lymphadenopathy/)
 
@@ -847,16 +847,16 @@
 - **C.** 15 years
 - **D.** 13 years
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 8 years**
 
-- **A.** Galat: 11 years common pubertal range mein aa sakta hai.
-- **B.** Sahi: Traditional cutoff girls mein puberty before age 8 hai. Actual evaluation progression, symptoms and individualized specialist guidance par depend karti hai.
-- **C.** Galat: 15 years early puberty define nahi karta.
-- **D.** Galat: 13 years delayed onset assessment threshold ke closer hai.
+- **A.** Incorrect: Puberty onset at 11 can fall within normal development.
+- **B.** Correct: The conventional threshold for considering precocious puberty in girls is true pubertal development before age eight. Further evaluation depends on progression, development and clinical context.
+- **C.** Incorrect: Fifteen is well beyond the conventional early-puberty threshold.
+- **D.** Incorrect: Thirteen is not the accepted lower conventional age cutoff.
 
-**Exam clue:** Girls: puberty before 8 warrants assessment.
+**Exam clue:** Girls: true puberty before age 8 warrants consideration of precocious puberty.
 
 **Academic reference:** [Direct source](https://pedsendo.org/patient-resource/precocious-puberty/)
 
@@ -873,16 +873,16 @@
 - **C.** They can only stay in the mouth and cannot be swallowed
 - **D.** They are always clearly visible on plain radiography
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. They can enlarge after absorbing fluid and obstruct the bowel**
 
-- **A.** Sahi: Expandable beads absorb fluid and enlarge, bowel obstruction risk raise karte hain. Suspected ingestion urgent assessment warrants.
-- **B.** Galat: Immediate harmless dissolution assume nahi karna chahiye.
-- **C.** Galat: Small beads can be swallowed by children.
-- **D.** Galat: Material radiolucent ho sakta hai, so X-ray may not show object.
+- **A.** Correct: Water beads absorb liquid and expand, potentially causing bowel obstruction after swallowing. They are high-risk foreign bodies needing prompt specialist or poison-service guidance.
+- **B.** Incorrect: They may expand rather than immediately dissolve.
+- **C.** Incorrect: Small beads can be swallowed.
+- **D.** Incorrect: These objects may not be directly visible on ordinary radiographs.
 
-**Exam clue:** Expandable beads can obstruct intestines.
+**Exam clue:** Expandable water beads can obstruct the gastrointestinal tract.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/kidsinfo/fact_sheets/Swallowed_ingested_foreign_bodies/)
 
@@ -899,16 +899,16 @@
 - **C.** Urine culture only
 - **D.** Doppler echocardiography
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Doppler echocardiography**
 
-- **A.** Galat: Wrist X-ray heart valve motion assess nahi karta.
-- **B.** Galat: Audiometry cardiac inflammation test nahi.
-- **C.** Galat: Urine culture urinary infection assess karta hai.
-- **D.** Sahi: Doppler echo valve regurgitation and carditis evidence detect kar sakta hai even without clinical murmur. Specialist interprets findings within Jones criteria.
+- **A.** Incorrect: A wrist radiograph cannot assess cardiac valve inflammation.
+- **B.** Incorrect: Hearing testing does not identify rheumatic carditis.
+- **C.** Incorrect: Urine culture does not assess rheumatic valve changes.
+- **D.** Correct: Doppler echocardiography can detect valve abnormalities consistent with subclinical carditis even without an audible murmur. Arrange clinician-directed evaluation for possible rheumatic fever.
 
-**Exam clue:** Carditis can be echocardiographic without a murmur.
+**Exam clue:** A normal auscultation finding does not exclude rheumatic carditis.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html)
 
@@ -925,16 +925,16 @@
 - **C.** Administer activated charcoal at home without advice
 - **D.** Wait for visible cyanosis before seeking assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Arrange urgent emergency evaluation and avoid induced vomiting because aspiration can worsen pulmonary injury**
 
-- **A.** Galat: Vomiting airway exposure worsen kar sakti hai.
-- **B.** Sahi: Hydrocarbon aspiration chemical pneumonitis cause kar sakti hai. Cough and respiratory effort urgent evaluation required. Emesis and charcoal can increase aspiration risk.
-- **C.** Galat: Charcoal contraindicated for hydrocarbons, home administration unsafe.
-- **D.** Galat: Cyanosis wait karna deterioration miss karega.
+- **A.** Incorrect: Inducing vomiting increases the chance of hydrocarbon entering the lungs.
+- **B.** Correct: Kerosene aspiration can cause chemical pneumonitis. Coughing and increasing work of breathing after ingestion require urgent emergency assessment; do not induce vomiting.
+- **C.** Incorrect: Do not give activated charcoal at home; it does not routinely bind hydrocarbons effectively and can increase aspiration risk.
+- **D.** Incorrect: Respiratory distress already warrants urgent assessment, before cyanosis develops.
 
-**Exam clue:** Hydrocarbon exposure with respiratory symptoms needs urgent care.
+**Exam clue:** Kerosene ingestion with cough or distress: urgent care, no induced vomiting.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Hydrocarbon_poisoning/)
 
@@ -951,16 +951,16 @@
 - **C.** Coronary complications are possible only before fever begins
 - **D.** No treatment should be considered until an aneurysm is visible
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. An early normal study does not exclude Kawasaki disease**
 
-- **A.** Galat: Normal early imaging disease exclusion nahi hai.
-- **B.** Sahi: Early echo normal ho sakta hai. Clinical diagnosis, specialist-directed treatment and follow-up imaging should not be abandoned on that basis.
-- **C.** Galat: Coronary changes can evolve during illness or follow-up.
-- **D.** Galat: Treatment ko aneurysm appearance tak delay karna harmful ho sakta hai.
+- **A.** Incorrect: A normal early echocardiogram cannot exclude Kawasaki disease or future coronary changes.
+- **B.** Correct: Kawasaki diagnosis is based on clinical features and relevant findings; coronary abnormalities may develop later. Continue pediatric management and recommended cardiac follow-up even if the initial study is normal.
+- **C.** Incorrect: Coronary involvement can develop during or after the acute illness.
+- **D.** Incorrect: Do not wait for an aneurysm before considering timely indicated treatment.
 
-**Exam clue:** Normal initial echo does not rule out KD.
+**Exam clue:** Early normal echo does not rule out Kawasaki disease.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_Disease_Guideline/)
 
@@ -977,16 +977,16 @@
 - **C.** Dental eruption chart
 - **D.** Bladder diary
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Bladder diary**
 
-- **A.** Galat: Immunization card vaccine history hai.
-- **B.** Galat: Temperature information infection assessment mein useful ho sakti hai but voiding pattern nahi.
-- **C.** Galat: Dental chart urinary behavior measure nahi karta.
-- **D.** Sahi: Bladder diary fluid intake, voids and wetting episodes document karta hai. It supports pattern recognition and progress assessment.
+- **A.** Incorrect: Immunization records do not document voiding patterns.
+- **B.** Incorrect: A temperature chart tracks fever, not bladder habits.
+- **C.** Incorrect: Dental eruption is unrelated to voiding symptoms.
+- **D.** Correct: A bladder diary records intake, voiding times, volumes where appropriate, urgency and episodes of wetting. It helps clinicians recognize patterns and plan management.
 
-**Exam clue:** Bladder diary tracks intake, voiding and accidents.
+**Exam clue:** Bladder diary tracks urine symptoms and intake patterns.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Urinary_Incontinence_-_Daytime_wetting/)
 
@@ -1003,16 +1003,16 @@
 - **C.** Missing fragments are always swallowed without consequence
 - **D.** Possible aspiration or embedding of the missing fragment in soft tissue
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Possible aspiration or embedding of the missing fragment in soft tissue**
 
-- **A.** Galat: Missing fragment aspiration possibility raise karta hai, exclude nahi.
-- **B.** Galat: Remaining tooth appearance missing fragment location establish nahi karti.
-- **C.** Galat: Every fragment harmless swallowed hua assume karna unsafe hai.
-- **D.** Sahi: All lost fragments account karna important hai. Missing fragment aspirated ya tissue mein embedded ho sakta hai, clinical assessment/imaging as indicated.
+- **A.** Incorrect: A missing fragment can indicate a hidden injury rather than exclude airway risk.
+- **B.** Incorrect: An apparently intact remaining tooth does not account for all missing fragments.
+- **C.** Incorrect: Missing pieces may be swallowed, aspirated or embedded in oral tissues; their location should be assessed.
+- **D.** Correct: Communicate unaccounted-for fragments because aspiration or soft-tissue embedding is possible. Assess symptoms and arrange clinician-directed imaging or dental review when indicated.
 
-**Exam clue:** Account for all dental fragments after injury.
+**Exam clue:** Account for all missing teeth or fragments after trauma.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Dental_injuries/)
 
@@ -1029,16 +1029,16 @@
 - **C.** Abdominal plain radiograph only
 - **D.** Pulmonary function test
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Hand and wrist bone-age radiograph**
 
-- **A.** Galat: Chest film lung and cardiac concerns assess kar sakti hai, standard bone age test nahi.
-- **B.** Sahi: Bone age hand/wrist radiograph skeletal maturity estimate karta hai and chronological age se compare kiya jata hai.
-- **C.** Galat: Abdominal film bowel or other findings assess karti hai.
-- **D.** Galat: Spirometry respiratory function measure karta hai.
+- **A.** Incorrect: A chest X-ray is not the standard skeletal maturation tool.
+- **B.** Correct: A hand and wrist bone-age X-ray estimates skeletal maturation compared with reference standards and can support evaluation of abnormal growth or pubertal timing.
+- **C.** Incorrect: An abdominal radiograph is not used routinely to estimate bone age.
+- **D.** Incorrect: Pulmonary function testing measures respiratory function.
 
-**Exam clue:** Bone age estimates skeletal maturity.
+**Exam clue:** Bone age is commonly assessed with a hand and wrist radiograph.
 
 **Academic reference:** [Direct source](https://pedsendo.org/clinical-resource/child-with-suspected-sexual-precocity/)
 
@@ -1057,16 +1057,16 @@
 - **C.** A failure of the ductus arteriosus to close
 - **D.** A narrowing in the aortic arch
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. An opening in the wall separating the right and left ventricles**
 
-- **A.** Sahi: VSD interventricular septum defect hai. Size and hemodynamics clinical effects determine karte hain.
-- **B.** Galat: Pulmonary venous obstruction distinct lesion hai.
-- **C.** Galat: Persistent ductus is PDA.
-- **D.** Galat: Aortic narrowing coarctation hai.
+- **A.** Correct: A ventricular septal defect is an opening between the right and left ventricles. Depending on size and pressure, blood can flow through the defect and affect pulmonary blood flow and cardiac workload.
+- **B.** Incorrect: Pulmonary venous obstruction is a different congenital condition.
+- **C.** Incorrect: A persistent ductus arteriosus is a separate connection between the aorta and pulmonary artery.
+- **D.** Incorrect: Aortic arch narrowing is coarctation.
 
-**Exam clue:** VSD = opening between ventricles.
+**Exam clue:** VSD is an opening in the ventricular septum.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/cardiology/Heart_defects/Ventricular_Septal_Defect_VSD_small/)
 
@@ -1083,16 +1083,16 @@
 - **C.** Only the palms and oral mucosa
 - **D.** Only a single narrow dermatomal strip
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Dependent lower limbs and buttocks**
 
-- **A.** Galat: Scalp-only eruption usual pattern nahi.
-- **B.** Sahi: IgA vasculitis mein dependent areas jaise legs aur buttocks par palpable purpura common hai. Distribution variable ho sakta hai.
-- **C.** Galat: Palms aur mucosa restricted distribution typical pattern nahi.
-- **D.** Galat: Dermatomal distribution herpes zoster jaise condition suggest kar sakta hai.
+- **A.** Incorrect: IgA vasculitis does not typically cause isolated scalp purpura.
+- **B.** Correct: IgA vasculitis commonly produces palpable nonblanching purpura over dependent areas such as the legs and buttocks. Assess joint, abdominal and renal symptoms and monitor according to pediatric guidance.
+- **C.** Incorrect: Palms and oral mucosa are not the usual isolated distribution.
+- **D.** Incorrect: A narrow dermatomal distribution suggests other conditions rather than the typical purpura pattern.
 
-**Exam clue:** Dependent palpable purpura suggests IgA vasculitis.
+**Exam clue:** IgA vasculitis commonly causes palpable purpura on legs and buttocks.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/henochSchonlein_Purpura/)
 
@@ -1109,16 +1109,16 @@
 - **C.** Paracetamol
 - **D.** Oral rehydration salts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Low-dose aspirin**
 
-- **A.** Galat: Amoxicillin antibacterial hai, platelet aggregation inhibit nahi karta.
-- **B.** Sahi: Specialist-directed low-dose aspirin platelet aggregation reduce karta hai. Kawasaki is an exception to routine avoidance of aspirin in children, follow cardiology plan.
-- **C.** Galat: Paracetamol analgesic and antipyretic hai, antiplatelet protection nahi.
-- **D.** Galat: ORS dehydration address karta hai, thrombosis prevention nahi.
+- **A.** Incorrect: Amoxicillin is an antibiotic, not the indicated antiplatelet treatment.
+- **B.** Correct: Low-dose aspirin reduces platelet aggregation and is prescribed in the recovery phase of Kawasaki disease according to the pediatric cardiology plan. Dose and duration depend on disease course and coronary findings.
+- **C.** Incorrect: Paracetamol can reduce fever or pain but is not prescribed for this antiplatelet purpose.
+- **D.** Incorrect: ORS replaces water and salts and does not inhibit platelet-mediated thrombosis.
 
-**Exam clue:** Prescribed aspirin has an antiplatelet role in KD.
+**Exam clue:** Low-dose aspirin is used as antiplatelet therapy in Kawasaki recovery under specialist guidance.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_Disease_Guideline/)
 
@@ -1135,16 +1135,16 @@
 - **C.** Adjust harness strap length without orthotic advice
 - **D.** Avoid pulling the feet together and preserve the prescribed hip position
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Avoid pulling the feet together and preserve the prescribed hip position**
 
-- **A.** Galat: Forced adduction hip position interfere kar sakti hai.
-- **B.** Galat: Unapproved removal treatment effectiveness affect kar sakta hai.
-- **C.** Galat: Strap adjustment orthotist prescribed plan se hona chahiye.
-- **D.** Sahi: Pavlik harness hip alignment maintain karta hai. Nappy change mein feet together pull avoid karein and wearing plan follow karein.
+- **A.** Incorrect: A Pavlik harness keeps hips positioned for treatment; forcing the legs straight and together can interfere with alignment.
+- **B.** Incorrect: Only remove or adjust the harness according to the team's specific instructions.
+- **C.** Incorrect: Unsupervised strap adjustments can change the prescribed hip position or cause complications.
+- **D.** Correct: During diapering, support the infant while keeping the hips in the prescribed position, avoiding lifting by the ankles or pulling feet together. Follow the orthopedic team's technique.
 
-**Exam clue:** Maintain prescribed hip position during diaper changes.
+**Exam clue:** Preserve prescribed hip flexion and abduction during harness care.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/kidsinfo/fact_sheets/Pavlik_Harness_for_DDH/)
 
@@ -1161,16 +1161,16 @@
 - **C.** Inferior alveolar nerve
 - **D.** Posterior pharyngeal wall
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Little's area of the anterior nasal septum**
 
-- **A.** Galat: Middle ear separate anatomy hai.
-- **B.** Sahi: Little's area anterior nasal septum region mein superficial vessels hote hain, commonly childhood nosebleed origin.
-- **C.** Galat: Inferior alveolar nerve mandibular region se related hai.
-- **D.** Galat: Posterior pharynx typical anterior nasal site nahi.
+- **A.** Incorrect: The middle ear is not the usual origin of anterior nasal bleeding.
+- **B.** Correct: Little's area at the anterior nasal septum contains superficial blood vessels that can bleed after minor trauma or irritation.
+- **C.** Incorrect: The inferior alveolar nerve supplies lower jaw-related sensation.
+- **D.** Incorrect: The posterior pharynx is not the usual source of uncomplicated anterior epistaxis.
 
-**Exam clue:** Little's area is a common anterior epistaxis source.
+**Exam clue:** Little's area is the common anterior nosebleed site.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Epistaxis/)
 
@@ -1187,16 +1187,16 @@
 - **C.** Persistent altered mental state requiring urgent further assessment
 - **D.** A reason to stop neurological observations
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Persistent altered mental state requiring urgent further assessment**
 
-- **A.** Galat: Simple febrile seizure usual recovery prompt hona chahiye.
-- **B.** Galat: Persistent change serious infection exclude nahi karta.
-- **C.** Sahi: RCH persistent altered mental status beyond one hour red flag consider karta hai. Possible serious infection, ongoing seizure effect or other causes urgently assess karein.
-- **D.** Galat: Neurological monitoring continue and escalate karna important hai.
+- **A.** Incorrect: A simple febrile seizure should be followed by recovery to the child's neurological baseline; persistent confusion is concerning.
+- **B.** Incorrect: Persistent altered mental status does not rule out infection or another serious cause.
+- **C.** Correct: Confusion lasting 75 minutes after convulsion needs urgent assessment for prolonged postictal state, infection, continued seizure activity or other cause. Continue clinical observations and escalate.
+- **D.** Incorrect: Stopping neurological observations could miss deterioration.
 
-**Exam clue:** Not back to baseline after one hour = red flag.
+**Exam clue:** Persistent altered consciousness beyond expected recovery needs urgent reassessment.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/)
 
@@ -1213,16 +1213,16 @@
 - **C.** Reassure indefinitely because all childhood nodes are reactive
 - **D.** Prompt medical evaluation for systemic disease including possible malignancy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Prompt medical evaluation for systemic disease including possible malignancy**
 
-- **A.** Galat: Vigorous massage inappropriate and doesn't address etiology.
-- **B.** Galat: Malignant nodes can be painless, so waiting for tenderness unsafe hai.
-- **C.** Galat: Common reactive nodes do not justify ignoring red flags.
-- **D.** Sahi: Persistent progressive firm nodes with constitutional and bleeding features systemic disease or malignancy concern raise karte hain. Urgent pediatric assessment and appropriate blood tests needed.
+- **A.** Incorrect: Vigorous massage does not diagnose or treat persistent enlarged nodes.
+- **B.** Incorrect: Concerning nodes may remain painless; absence of tenderness does not make them safe.
+- **C.** Incorrect: Reactive nodes are common, but progressive firm nodes with systemic symptoms need investigation.
+- **D.** Correct: Prolonged progressive firm painless nodes, weight loss and easy bruising raise concern for systemic disease, including malignancy. Arrange prompt clinical evaluation rather than assuming a benign cause.
 
-**Exam clue:** Persistent firm nodes plus weight loss/bruising need prompt review.
+**Exam clue:** Persistent firm lymph nodes plus weight loss or bruising are red flags.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Cervical_lymphadenopathy/)
 
@@ -1239,16 +1239,16 @@
 - **C.** Pediatric physiotherapy assessment for neck mobility and supervised positioning
 - **D.** Immediate home helmet fabrication
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Pediatric physiotherapy assessment for neck mobility and supervised positioning**
 
-- **A.** Galat: Supervised awake floor play motor development support karta hai.
-- **B.** Galat: Typical positional cases often conservative care respond karte hain, specialist referral based on findings.
-- **C.** Sahi: Torticollis and restricted neck motion positional pressure maintain kar sakte hain. Pediatric physiotherapist movement and positioning plan teach kar sakta hai.
-- **D.** Galat: Helmet assessment individualized and professionally supervised hoti hai.
+- **A.** Incorrect: Supervised awake floor play is generally useful; do not stop it simply for flattening.
+- **B.** Incorrect: Mild positional flattening does not automatically need adult neurosurgical referral.
+- **C.** Correct: Limited neck rotation and a head-turn preference may contribute to positional flattening. Pediatric physiotherapy can assess mobility and guide safe exercises and positioning while preserving safe sleep.
+- **D.** Incorrect: A home-made helmet can be unsafe and is not an appropriate substitute for assessment.
 
-**Exam clue:** Assess neck restriction alongside positional flattening.
+**Exam clue:** Head preference and limited neck rotation merit pediatric physiotherapy assessment.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Positional_plagiocephaly/)
 
@@ -1265,16 +1265,16 @@
 - **C.** A stable asymptomatic elbow fracture
 - **D.** Slipped upper femoral epiphysis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Slipped upper femoral epiphysis**
 
-- **A.** Galat: Ingrown toenail hip external rotation explain nahi karta.
-- **B.** Galat: Pulled elbow toddlers upper limb injury hai.
-- **C.** Galat: Elbow fracture lower limb symptoms explain nahi karta.
-- **D.** Sahi: Adolescent hip motion finding with referred knee or thigh pain SUFE concern raise karta hai. Orthopedic emergency pathway required.
+- **A.** Incorrect: A toenail condition cannot explain referred thigh/knee pain and obligatory hip rotation.
+- **B.** Incorrect: Pulled elbow affects the elbow in younger children.
+- **C.** Incorrect: An elbow fracture does not explain the hip examination findings.
+- **D.** Correct: An adolescent with hip or referred thigh/knee pain and obligatory external rotation on flexion may have a slipped upper femoral epiphysis. Keep non-weight-bearing and arrange urgent orthopedic assessment.
 
-**Exam clue:** Adolescent limp plus obligatory hip external rotation suggests SUFE.
+**Exam clue:** SUFE can present as knee pain; obligatory external rotation is a warning finding.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Slipped_upper_femoral_epiphysis_SUFE_-_Emergency_Department/)
 
@@ -1291,16 +1291,16 @@
 - **C.** Antipyretics may improve comfort but do not reliably prevent febrile seizures
 - **D.** Antipyretics guarantee that seizures cannot recur
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Antipyretics may improve comfort but do not reliably prevent febrile seizures**
 
-- **A.** Galat: Fever decrease underlying infection severity rule out nahi karta.
-- **B.** Galat: Extra doses toxicity risk create karte hain.
-- **C.** Sahi: Fever medicines comfort ke liye useful hain but febrile seizure prevention reliably establish nahi. Correct doses and safety instructions follow karein.
-- **D.** Galat: Guarantee unsupported hai.
+- **A.** Incorrect: Reducing fever does not remove the need to assess underlying illness.
+- **B.** Incorrect: Extra doses risk medicine toxicity and cannot guarantee seizure prevention.
+- **C.** Correct: Antipyretics can relieve fever-related discomfort but do not reliably prevent febrile seizures. Follow recommended dosing and teach seizure safety and when to seek help.
+- **D.** Incorrect: They cannot guarantee seizure recurrence prevention.
 
-**Exam clue:** Treat discomfort, not a guarantee against seizures.
+**Exam clue:** Treat discomfort; do not promise prevention of febrile seizures with antipyretics.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/)
 
@@ -1317,16 +1317,16 @@
 - **C.** An isolated dental infection as the certain cause
 - **D.** Post-infectious acute cerebellar ataxia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Post-infectious acute cerebellar ataxia**
 
-- **A.** Galat: Myopia visual issue hai, acute ataxia diagnosis nahi.
-- **B.** Galat: Hip dysplasia recent viral timing and symmetric coordination loss explain nahi karti.
-- **C.** Galat: Dental infection alone definite neurologic cause assume nahi kar sakte.
-- **D.** Sahi: Post-infectious acute cerebellar ataxia common child cause hai, often 2–7 years, after illness. Diagnosis of exclusion hai, serious causes assess before confirmation.
+- **A.** Incorrect: Myopia affects vision and does not explain sudden symmetric ataxia.
+- **B.** Incorrect: Recent viral symptoms do not diagnose hip dysplasia.
+- **C.** Incorrect: An isolated dental infection cannot be assumed to explain a neurological syndrome.
+- **D.** Correct: Post-infectious acute cerebellar ataxia can occur in young children after infection and may be self-limited, but is a diagnosis of exclusion. Evaluate red flags, toxins, infection and other serious causes.
 
-**Exam clue:** Post-infectious ataxia is a diagnosis of exclusion.
+**Exam clue:** Post-infectious cerebellar ataxia is considered only after excluding serious causes.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Common_causes_of_Ataxia/)
 
@@ -1343,16 +1343,16 @@
 - **C.** Replace every prescribed topical treatment
 - **D.** Produce a permanent cure after one application
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Hydrate and cool the skin and reduce access for scratching**
 
-- **A.** Sahi: Wet dressings soothe, hydrate and physical barrier to scratching provide karte hain. Correct prescribed technique and topical treatment plan important hain.
-- **B.** Galat: Skin drying eczema barrier dysfunction worsen kar sakti hai.
-- **C.** Galat: Wet dressings treatment adjunct hain rather than replacement for all medicines.
-- **D.** Galat: Eczema chronic relapsing condition hai, one application cure nahi.
+- **A.** Correct: Wet dressings can cool and hydrate inflamed skin and reduce scratching. Apply as prescribed and monitor for infection, discomfort and treatment effects.
+- **B.** Incorrect: Completely drying skin can worsen eczema barrier dysfunction.
+- **C.** Incorrect: Wet dressings are adjunctive care and do not necessarily replace prescribed topical therapy.
+- **D.** Incorrect: One application does not permanently cure eczema.
 
-**Exam clue:** Wet dressings hydrate, soothe and protect from scratching.
+**Exam clue:** Wet dressings hydrate, cool and protect eczematous skin.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Eczema_management/)
 
@@ -1369,16 +1369,16 @@
 - **C.** Treat every future viral illness automatically
 - **D.** Relieve only current joint pain
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Reduce recurrent rheumatic fever and further valve damage**
 
-- **A.** Galat: Cardiac follow-up still essential hai.
-- **B.** Sahi: Secondary antibiotic prophylaxis recurrent GAS-associated rheumatic fever risk reduce karti hai, helping prevent progression of valve damage. Schedule clinician determined hoti hai.
-- **C.** Galat: Viral infections antibiotic prophylaxis se routinely treat nahi hoti.
-- **D.** Galat: Antibiotics alone immediate inflammatory pain treatment nahi.
+- **A.** Incorrect: Secondary antibiotic prevention does not replace cardiac surveillance.
+- **B.** Correct: Long-term prescribed prophylaxis after rheumatic fever reduces repeat streptococcal-associated episodes and cumulative damage to heart valves. Continue according to the clinician's plan even while well.
+- **C.** Incorrect: It does not automatically treat viral illness.
+- **D.** Incorrect: The primary purpose is recurrence prevention, not current pain relief.
 
-**Exam clue:** Secondary prophylaxis prevents recurrence.
+**Exam clue:** Continue rheumatic fever prophylaxis to reduce recurrence and valve damage.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/9789240100077)
 
@@ -1395,16 +1395,16 @@
 - **C.** Portal veins
 - **D.** Pulmonary veins
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Coronary arteries**
 
-- **A.** Sahi: Kawasaki medium-vessel vasculitis hai jisme coronary arteries especially affected ho sakti hain. Aneurysm aur thrombosis ke risk se cardiac follow-up important hai.
-- **B.** Galat: IVC systemic venous return carry karti hai, coronary pathology ka substitute nahi.
-- **C.** Galat: Portal vein liver tak venous blood le jati hai, primary Kawasaki target nahi.
-- **D.** Galat: Pulmonary veins oxygenated blood return karti hain, typical aneurysm surveillance focus nahi.
+- **A.** Correct: Kawasaki vasculitis can affect coronary arteries, leading to dilation or aneurysms. Echocardiographic surveillance and specialist follow-up assess these complications.
+- **B.** Incorrect: The inferior vena cava is a vein, not the principal artery at risk.
+- **C.** Incorrect: Portal veins are not the typical aneurysm surveillance focus.
+- **D.** Incorrect: Pulmonary veins are not the primary arterial territory at risk.
 
-**Exam clue:** Kawasaki → coronary artery surveillance.
+**Exam clue:** Kawasaki disease requires coronary artery surveillance.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_Disease_Guideline/)
 
@@ -1421,16 +1421,16 @@
 - **C.** Do not count the same cardiac involvement as both major and minor criteria
 - **D.** Classify prolonged PR interval as a major neurological criterion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Do not count the same cardiac involvement as both major and minor criteria**
 
-- **A.** Galat: Multiple findings from same system independent major criteria nahi necessarily.
-- **B.** Galat: Carditis major evidence can remain relevant.
-- **C.** Sahi: CDC revised Jones guidance more than one cardiac manifestation ko both major and minor count karne se mana karti hai. Clinician criteria and risk category apply karein.
-- **D.** Galat: PR interval cardiac electrical finding hai, neurological criterion nahi.
+- **A.** Incorrect: Multiple findings involving one manifestation should not all be counted as separate major criteria.
+- **B.** Incorrect: Carditis identified by echocardiography remains clinically relevant.
+- **C.** Correct: Under Jones criteria, prolonged PR interval is a minor criterion only when carditis has not already been counted as a major criterion. Avoid double-counting cardiac involvement.
+- **D.** Incorrect: Prolonged PR interval is an ECG conduction finding, not a major neurological criterion.
 
-**Exam clue:** Avoid double counting cardiac involvement in Jones criteria.
+**Exam clue:** Do not count carditis and prolonged PR as major-plus-minor cardiac criteria together.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html)
 
@@ -1447,16 +1447,16 @@
 - **C.** Cancel further clinical examination because vomiting has stopped
 - **D.** Offer an unrestricted meal to test whether abdominal pain resolves
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Symptom suppression does not exclude a serious cause and requires urgent reassessment**
 
-- **A.** Galat: Response to antiemetic nonspecific hai.
-- **B.** Sahi: Vomiting cessation after antiemetic cause establish nahi karta. Worsening tenderness and lethargy red flags requiring urgent reassessment and possible surgical or systemic cause evaluation.
-- **C.** Galat: Clinical reassessment is required with deterioration.
-- **D.** Galat: Unrestricted meal possible surgical condition in inappropriate ho sakta hai before review.
+- **A.** Incorrect: Stopping vomiting after an antiemetic does not establish the diagnosis.
+- **B.** Correct: Worsening abdominal tenderness and lethargy despite symptom relief can indicate serious pathology. Urgently reassess the child and escalate rather than relying on the medication response.
+- **C.** Incorrect: Further examination remains necessary because deterioration can occur without vomiting.
+- **D.** Incorrect: A large unrestricted meal is not a safe diagnostic test in this setting.
 
-**Exam clue:** Treatment response does not exclude underlying serious disease.
+**Exam clue:** Antiemetic response does not exclude serious abdominal disease.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Vomiting/)
 
@@ -1473,16 +1473,16 @@
 - **C.** Isolated carpal tunnel syndrome
 - **D.** Sydenham chorea
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Sydenham chorea**
 
-- **A.** Galat: Parkinson resting tremor typical adult movement disorder hai.
-- **B.** Galat: Spinal trauma different neurologic cause hai.
-- **C.** Galat: Carpal tunnel peripheral nerve entrapment hai.
-- **D.** Sahi: Sydenham chorea abrupt purposeless irregular movements and emotional lability se associated hai. It can occur after other ARF features.
+- **A.** Incorrect: Parkinsonian resting tremor is not the classic neurological manifestation of rheumatic fever.
+- **B.** Incorrect: Spinal trauma-related spastic weakness is a different condition.
+- **C.** Incorrect: Carpal tunnel syndrome is peripheral nerve compression.
+- **D.** Correct: Sydenham chorea is an involuntary movement disorder and a major manifestation of acute rheumatic fever, often with motor and behavioral changes.
 
-**Exam clue:** Rheumatic fever neurological manifestation = Sydenham chorea.
+**Exam clue:** Sydenham chorea is a major Jones manifestation.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html)
 
@@ -1499,16 +1499,16 @@
 - **C.** Further specialist assessment and repeat or additional diagnostic testing are needed
 - **D.** A single intermediate result proves an unrelated lung disorder
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Further specialist assessment and repeat or additional diagnostic testing are needed**
 
-- **A.** Galat: Weight trend useful but CF diagnosis independently establish nahi karta.
-- **B.** Galat: Intermediate result exclusion nahi hai.
-- **C.** Sahi: Intermediate sweat chloride CF possible indicate kar sakta hai. Specialist repeat testing, genetics and clinical context evaluate karta hai.
-- **D.** Galat: Result alone alternate lung disorder establish nahi karta.
+- **A.** Incorrect: One day's weight cannot determine a diagnostic result or follow-up need.
+- **B.** Incorrect: Intermediate sweat chloride does not permanently exclude cystic fibrosis.
+- **C.** Correct: An intermediate result requires specialist interpretation, repeat sweat testing or other diagnostic evaluation, potentially including CFTR genetic assessment according to guidelines.
+- **D.** Incorrect: It does not automatically establish a different lung disease.
 
-**Exam clue:** Intermediate sweat result requires further evaluation.
+**Exam clue:** Intermediate sweat chloride requires further specialist diagnostic follow-up.
 
 **Academic reference:** [Direct source](https://www.cff.org/intro-cf/sweat-test)
 
@@ -1525,16 +1525,16 @@
 - **C.** One small smooth nonmetallic bead
 - **D.** One small piece of soft fruit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Multiple magnets**
 
-- **A.** Sahi: Multiple magnets different bowel segments attract kar sakte hain, tissue injury and perforation risk. Urgent medical evaluation needed.
-- **B.** Galat: Paper magnetic force exert nahi karta.
-- **C.** Galat: Nonmagnetic bead such attraction nahi create karta, though object characteristics still assess.
-- **D.** Galat: Soft fruit magnetic nahi.
+- **A.** Correct: Multiple swallowed magnets can attract across bowel walls, trapping tissue and causing pressure necrosis, perforation or fistula. Arrange urgent specialist assessment.
+- **B.** Incorrect: Ordinary paper cannot exert magnetic attraction.
+- **C.** Incorrect: A single nonmetallic bead cannot attract another object magnetically.
+- **D.** Incorrect: Soft fruit does not have the stated magnetic hazard.
 
-**Exam clue:** Multiple magnets are high-risk ingestions.
+**Exam clue:** Multiple magnets can trap bowel walls and require urgent evaluation.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_ingestion/)
 
@@ -1551,16 +1551,16 @@
 - **C.** Polydipsia
 - **D.** Dysuria
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Encopresis**
 
-- **A.** Sahi: Encopresis stool soiling refers karta hai, often retained stool or functional constipation ke context mein. Clinical assessment cause clarify karti hai.
-- **B.** Galat: Enuresis urine wetting hai.
-- **C.** Galat: Polydipsia excessive thirst hai.
-- **D.** Galat: Dysuria painful urination hai.
+- **A.** Correct: Encopresis describes stool soiling in a child who is developmentally expected to control bowel movements; constipation with overflow is one common cause requiring evaluation.
+- **B.** Incorrect: Enuresis is urine wetting, not stool soiling.
+- **C.** Incorrect: Polydipsia means excessive thirst.
+- **D.** Incorrect: Dysuria means painful or difficult urination.
 
-**Exam clue:** Encopresis refers to fecal soiling.
+**Exam clue:** Encopresis is stool soiling in a toilet-trained child.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Constipation/)
 
@@ -1579,16 +1579,16 @@
 - **C.** Thomas splint for femoral shaft fracture
 - **D.** Cervical collar
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Pavlik harness**
 
-- **A.** Sahi: Pavlik harness specialist-directed hip flexion and appropriate position maintain karne mein help karta hai.
-- **B.** Galat: Elbow immobilizer upper limb joint ke liye hai.
-- **C.** Galat: Thomas splint different femoral injury context hai.
-- **D.** Galat: Cervical collar neck immobilization ke liye hai.
+- **A.** Correct: The Pavlik harness positions the hips in flexion and abduction to guide development in selected young infants with hip dysplasia. Correct fitting and monitoring are performed by the orthopedic team.
+- **B.** Incorrect: An elbow immobilizer supports an arm injury rather than hip dysplasia.
+- **C.** Incorrect: A Thomas splint is used for different orthopedic indications, not routine infant DDH treatment.
+- **D.** Incorrect: A cervical collar supports the neck.
 
-**Exam clue:** Pavlik harness supports DDH treatment.
+**Exam clue:** Pavlik harness is used in selected infants with developmental hip dysplasia.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/kidsinfo/fact_sheets/Pavlik_Harness_for_DDH/)
 
@@ -1605,16 +1605,16 @@
 - **C.** Temporary flattening from pressure with patent sutures
 - **D.** A change in hair growth pattern only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Premature fusion of one or more skull sutures**
 
-- **A.** Sahi: Craniosynostosis suture premature fusion se skull growth shape alter ho sakti hai, specialist assessment needed.
-- **B.** Galat: Physiologic fontanelle closure alone craniosynostosis diagnosis nahi.
-- **C.** Galat: Positional flattening usually external pressure effect without premature fusion hai.
-- **D.** Galat: Hair pattern skull suture fusion define nahi karta.
+- **A.** Correct: Craniosynostosis is premature closure of one or more skull sutures, which can restrict skull growth and produce characteristic head shape. It requires specialist assessment.
+- **B.** Incorrect: Normal posterior fontanelle closure is not the defining process.
+- **C.** Incorrect: Positional flattening can occur while skull sutures remain open.
+- **D.** Incorrect: Hair growth does not define suture fusion.
 
-**Exam clue:** Premature suture fusion = craniosynostosis.
+**Exam clue:** Craniosynostosis = premature skull suture fusion.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Positional_plagiocephaly/)
 
@@ -1631,16 +1631,16 @@
 - **C.** Keep him non-weight-bearing in a bed or wheelchair and arrange supervised transport
 - **D.** Encourage unsupported hip stretching while waiting
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Keep him non-weight-bearing in a bed or wheelchair and arrange supervised transport**
 
-- **A.** Galat: Repeated load further slip risk increase kar sakta hai.
-- **B.** Galat: Mild pain safe weight-bearing guarantee nahi karta.
-- **C.** Sahi: Suspected SUFE unstable growth plate injury ho sakti hai. RCH ED guidance strict non-weight bearing bed/wheelchair until orthopedic assessment recommend karta hai, even mild symptoms.
-- **D.** Galat: Unsupported stretching assessment/treatment substitute nahi.
+- **A.** Incorrect: Repeated weight-bearing tests can worsen a suspected slip.
+- **B.** Incorrect: Mild pain does not establish hip stability or safety for walking.
+- **C.** Correct: Suspected SUFE should be kept strictly non-weight-bearing while urgent orthopedic assessment is arranged. Use bed or wheelchair transport according to the emergency team's plan.
+- **D.** Incorrect: Unsupported hip stretching may worsen pain or risk injury.
 
-**Exam clue:** Suspected SUFE: protect hip from loading.
+**Exam clue:** Suspected SUFE: non-weight-bearing until orthopedic assessment.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Slipped_upper_femoral_epiphysis_SUFE_-_Emergency_Department/)
 
@@ -1657,16 +1657,16 @@
 - **C.** Feet dangling unsupported
 - **D.** Feet supported on a stool with knees slightly above hips
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Feet supported on a stool with knees slightly above hips**
 
-- **A.** Galat: Extended lower limbs pelvic relaxation support nahi karte.
-- **B.** Galat: Standing typical effective toilet posture nahi.
-- **C.** Galat: Unsupported feet child ko unstable feel karwa sakte hain.
-- **D.** Sahi: Foot support stable seated posture creates and pelvic floor relaxation support kar sakta hai. Age-appropriate seat setup useful hai.
+- **A.** Incorrect: Fully extended hips and knees make the posture less effective for comfortable defecation.
+- **B.** Incorrect: Standing is not the recommended supported toilet position.
+- **C.** Incorrect: Dangling feet provide poor stability and may increase straining.
+- **D.** Correct: Provide a stable footstool so the feet are supported and knees slightly above hip level. This posture helps relaxation and comfortable stool passage; use a nonpunitive routine.
 
-**Exam clue:** Foot support and knees raised help toileting.
+**Exam clue:** Supported feet and knees slightly above hips help toileting.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Constipation/)
 
@@ -1683,16 +1683,16 @@
 - **C.** At 12 years of age
 - **D.** Before 6 months of age
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Before 6 months of age**
 
-- **A.** Galat: Age 16 neonatal onset nahi hai.
-- **B.** Galat: School age typical type 1 presentation ho sakta hai but differential remains.
-- **C.** Galat: Age 12 alone neonatal diabetes suggest nahi karta.
-- **D.** Sahi: Diabetes presentation before six months monogenic etiology strongly consider karne ka indication hai. Specialist genetic and metabolic assessment needed.
+- **A.** Incorrect: Diabetes onset at 16 years does not meet the characteristic very early infancy threshold.
+- **B.** Incorrect: Eight years is not the neonatal diabetes age group.
+- **C.** Incorrect: Twelve years does not indicate the neonatal onset pattern.
+- **D.** Correct: Diabetes diagnosed before six months is especially suggestive of a monogenic cause rather than typical autoimmune type 1 diabetes. Arrange specialist assessment and genetic evaluation where appropriate.
 
-**Exam clue:** Diabetes before six months warrants monogenic evaluation.
+**Exam clue:** Diabetes before six months warrants consideration of monogenic neonatal diabetes.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Diabetes_Mellitus__new_presentation/)
 
@@ -1709,16 +1709,16 @@
 - **C.** Wait until the child sleeps and give medication without a seal
 - **D.** Remove the spacer and spray medication toward the mouth from a distance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Refit the mask to achieve a comfortable seal**
 
-- **A.** Sahi: Mask leak drug delivery reduce kar sakti hai. Correct mask size and seal ensure karna important hai, without distress. Dose changes require prescribed plan.
-- **B.** Galat: Dose increase technique problem solve nahi karta safely.
-- **C.** Galat: Sleep ke dauran poor seal dose reliability improve nahi karti.
-- **D.** Galat: Spraying from distance reliable delivery nahi deta.
+- **A.** Correct: An appropriately fitted mask seal helps medicine enter the spacer and child's airway instead of escaping around the cheek. Position comfortably, follow device technique and obtain caregiver demonstration.
+- **B.** Incorrect: Do not increase the prescribed dose to compensate for a poor seal without clinical guidance.
+- **C.** Incorrect: An unsealed mask during sleep still allows medication loss.
+- **D.** Incorrect: Spraying from a distance without the appropriate spacer reduces reliable delivery.
 
-**Exam clue:** A proper mask seal supports spacer delivery.
+**Exam clue:** A close, comfortable face-mask seal supports effective spacer delivery.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/kidsinfo/fact_sheets/Asthma_spacers/)
 
@@ -1735,16 +1735,16 @@
 - **C.** Complete conversion to infant sleep cycles
 - **D.** Mandatory loss of all circadian rhythmicity at puberty
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Adolescent shift toward a later circadian sleep phase**
 
-- **A.** Galat: Teenagers still require adequate sleep.
-- **B.** Sahi: Adolescent circadian timing later shift ho sakta hai, which can make earlier sleep difficult. Consistent routine and context assessment important hain.
-- **C.** Galat: Infant sleep pattern is different.
-- **D.** Galat: Circadian rhythm continues, not lost.
+- **A.** Incorrect: Teenagers still require adequate sleep.
+- **B.** Correct: Puberty can shift internal circadian timing toward later sleep onset and later waking. Assess sleep schedule, daytime impairment and environment and support a consistent healthy routine.
+- **C.** Incorrect: Adolescent sleep timing is not a complete return to infancy.
+- **D.** Incorrect: Circadian rhythms continue during puberty.
 
-**Exam clue:** Adolescent sleep phase often shifts later.
+**Exam clue:** Adolescents can develop a later biological sleep phase.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/kidsinfo/fact_sheets/Sleep_problems_children_and_teens/)
 
@@ -1761,16 +1761,16 @@
 - **C.** Incomplete Kawasaki disease remains possible and requires prompt pediatric assessment
 - **D.** The absence of four features excludes Kawasaki disease in infants
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Incomplete Kawasaki disease remains possible and requires prompt pediatric assessment**
 
-- **A.** Galat: Waiting for all features delay risks.
-- **B.** Galat: One inflammatory marker alone cannot exclude serious conditions.
-- **C.** Sahi: Young infants incomplete KD with fewer features present kar sakte hain and coronary risk higher ho sakta hai. Prompt clinical investigation needed.
-- **D.** Galat: Complete feature count absence incomplete presentation exclude nahi karta.
+- **A.** Incorrect: Waiting for every principal feature can delay diagnosis and treatment of incomplete Kawasaki disease.
+- **B.** Incorrect: Normal early inflammatory markers do not exclude all serious causes, and infant presentations may be atypical.
+- **C.** Correct: Infants can have incomplete Kawasaki disease with prolonged unexplained fever and fewer mucocutaneous signs. Prompt pediatric evaluation is important because of coronary artery risk, with tests as clinically indicated.
+- **D.** Incorrect: Absence of four classic signs does not exclude the disease in infants.
 
-**Exam clue:** Prolonged fever in infants can be incomplete KD.
+**Exam clue:** Prolonged unexplained infant fever can reflect incomplete Kawasaki disease.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_Disease_Guideline/)
 
@@ -1787,16 +1787,16 @@
 - **C.** Assume nighttime dry nights are the only important measure
 - **D.** Begin alarm therapy without evaluating daytime symptoms
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Assess and address daytime bladder symptoms and constipation before targeting nighttime wetting separately**
 
-- **A.** Galat: Routine full-day fluid restriction inappropriate and can worsen constipation.
-- **B.** Sahi: Combined wetting mein daytime symptoms and constipation first address karna recommended hai. Bladder-bowel management underlying contributors reduce kar sakta hai.
-- **C.** Galat: Daytime urinary health and bowel symptoms matter too.
-- **D.** Galat: Night-only therapy can ignore daytime dysfunction.
+- **A.** Incorrect: All-day fluid restriction can worsen hydration and constipation.
+- **B.** Correct: Evaluate daytime lower urinary tract symptoms and treat constipation first because both can contribute to nocturnal wetting. Then address residual nighttime enuresis with an individualized plan.
+- **C.** Incorrect: Dry nights alone cannot establish treatment success when daytime symptoms are present.
+- **D.** Incorrect: Starting an alarm before addressing daytime bladder problems may miss important causes.
 
-**Exam clue:** Treat daytime dysfunction and constipation first.
+**Exam clue:** Treat daytime bladder symptoms and constipation before isolated nighttime alarm therapy.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Urinary_Incontinence_-_Daytime_wetting/)
 
@@ -1813,16 +1813,16 @@
 - **C.** Wait until the child reaches the common age of puberty without review
 - **D.** Interpret symptoms as routine premature thelarche
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Arrange urgent pediatric endocrine and neurological assessment for possible central pathology**
 
-- **A.** Galat: Height percentile alone CNS causes exclude nahi karta.
-- **B.** Sahi: Rapid progression plus CNS symptoms urgent referral criteria hain. Specialist may investigate central pathology based on clinical findings.
-- **C.** Galat: Delayed assessment important CNS cause miss kar sakti hai.
-- **D.** Galat: Premature thelarche isolated nonprogressive breast tissue hai, neurologic features atypical hain.
+- **A.** Incorrect: One height percentile cannot rule out an underlying central nervous system cause.
+- **B.** Correct: Rapid pubertal progression with headaches and visual symptoms raises concern for central pathology and warrants urgent pediatric endocrine and neurological evaluation.
+- **C.** Incorrect: Waiting for typical pubertal age could delay diagnosis of a serious cause.
+- **D.** Incorrect: Premature thelarche is isolated breast development without the progressive and neurological findings described.
 
-**Exam clue:** Early puberty plus neurological symptoms needs urgent review.
+**Exam clue:** Rapid puberty with headache or visual changes needs urgent specialist assessment.
 
 **Academic reference:** [Direct source](https://pedsendo.org/clinical-resource/child-with-suspected-sexual-precocity/)
 
@@ -1839,16 +1839,16 @@
 - **C.** Encourage vigorous unsupervised exercise immediately
 - **D.** Ignore temperature because breathing is currently adequate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Remove wet clothing, dry the child and assess and maintain safe body temperature**
 
-- **A.** Sahi: Cold wet clothing heat loss increase karta hai. Remove wet clothes, dry, assess temperature and provide suitable warming as clinically indicated while monitoring airway and breathing.
-- **B.** Galat: Leaving wet clothes heat loss continue karta hai.
-- **C.** Galat: Vigorous activity not appropriate initial assessment response.
-- **D.** Galat: Normal breathing hypothermia exclude nahi karta.
+- **A.** Correct: Remove wet clothing, dry and cover the child, assess body temperature and breathing, and continue monitoring according to the clinical plan. Prevent further heat loss.
+- **B.** Incorrect: Wet clothing continues heat loss while tests are pending.
+- **C.** Incorrect: Vigorous activity before clinical assessment may be unsafe.
+- **D.** Incorrect: Adequate breathing does not exclude hypothermia or later respiratory deterioration.
 
-**Exam clue:** After rescue, assess oxygenation and temperature together.
+**Exam clue:** After water rescue, assess breathing and prevent ongoing heat loss.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Drowning/)
 
@@ -1865,16 +1865,16 @@
 - **C.** Complete absence of the pulmonary valve
 - **D.** A direct opening between right and left atria
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Narrowing of a portion of the aorta**
 
-- **A.** Galat: Ventricular hole VSD hai.
-- **B.** Sahi: Coarctation aortic narrowing hai which obstructs systemic blood flow and increases LV workload.
-- **C.** Galat: Pulmonary valve absence separate defect hai.
-- **D.** Galat: Atrial opening ASD type lesion hai.
+- **A.** Incorrect: An opening between ventricles is a VSD.
+- **B.** Correct: Coarctation is a localized narrowing of the aorta, which obstructs flow and can cause upper/lower body BP differences and reduced distal pulses.
+- **C.** Incorrect: Absence of the pulmonary valve is a different congenital defect.
+- **D.** Incorrect: An opening between atria is an ASD.
 
-**Exam clue:** Coarctation = aortic narrowing.
+**Exam clue:** Coarctation = narrowed aorta.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/heart-defects/about/coarctation-of-the-aorta.html)
 
@@ -1891,16 +1891,16 @@
 - **C.** Normal burping only
 - **D.** Cow's milk protein allergy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Cow's milk protein allergy**
 
-- **A.** Galat: Milestone symptom cluster explain nahi karta.
-- **B.** Galat: Hiccups gastrointestinal bleeding sign nahi.
-- **C.** Galat: Burping blood/mucus explain nahi karta.
-- **D.** Sahi: Blood/mucus stool, chronic diarrhea or atopy CMPA possibility increase karte hain. Clinician-directed evaluation important hai, not self-restrict feeding.
+- **A.** Incorrect: Blood and mucus in stool are not merely a routine milestone.
+- **B.** Incorrect: Hiccups do not explain blood in stools.
+- **C.** Incorrect: Ordinary burping does not explain the gastrointestinal and atopic findings.
+- **D.** Correct: Blood or mucus in stools with vomiting and atopic history can suggest cow's milk protein allergy or another disorder. Arrange clinical assessment and diet or formula changes only under an appropriate plan.
 
-**Exam clue:** Reflux-like symptoms plus bloody/mucous stool may suggest CMPA.
+**Exam clue:** Blood/mucus in stool may suggest a cause other than physiological reflux.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Gastrooesophageal_reflux_disease_in_infants/)
 
@@ -1917,16 +1917,16 @@
 - **C.** Wrist
 - **D.** Temporomandibular joint
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Knee**
 
-- **A.** Galat: Elbow usual referral pattern nahi.
-- **B.** Sahi: Hip pain knee or thigh mein refer ho sakta hai. Isliye knee complaint mein hip examination important ho sakta hai.
-- **C.** Galat: Wrist upper limb joint hai, usual hip referred pain site nahi.
-- **D.** Galat: TMJ jaw joint hai, hip-related referral nahi.
+- **A.** Incorrect: Elbow pain is not the classic referred site of pediatric hip pathology.
+- **B.** Correct: Hip disorders can cause pain felt in the thigh or knee because of shared nerve pathways. Examine the hip when assessing persistent knee pain or limp.
+- **C.** Incorrect: Wrist pain does not typically reflect hip pathology.
+- **D.** Incorrect: Jaw joint pain is not the typical referred site.
 
-**Exam clue:** A painful knee may originate at hip.
+**Exam clue:** Pediatric hip pain may present as knee pain.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Child_with_limp/)
 
@@ -1943,16 +1943,16 @@
 - **C.** An indication to offer solid food repeatedly to push the object down
 - **D.** Proof that the object has passed safely through the bowel
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Possible esophageal impaction requiring prompt evaluation**
 
-- **A.** Sahi: Drooling and swallowing difficulty esophageal impaction or mucosal injury concern raise karte hain. Airway status and urgent specialist assessment important.
-- **B.** Galat: Not all ingestion produces these symptoms, and they are red flags.
-- **C.** Galat: Forcing food obstruction or aspiration worsen kar sakta hai.
-- **D.** Galat: Symptoms passage confirm nahi karte.
+- **A.** Correct: Drooling, dysphagia and chest discomfort after swallowing an object suggest possible esophageal obstruction. Arrange prompt emergency assessment, avoid further oral intake pending clinical advice and monitor airway.
+- **B.** Incorrect: These symptoms are warning signs, not routine after every swallowed object.
+- **C.** Incorrect: Pushing food down may worsen obstruction or aspiration risk.
+- **D.** Incorrect: Trouble swallowing does not demonstrate safe passage.
 
-**Exam clue:** Drooling and dysphagia after ingestion = urgent review.
+**Exam clue:** Drooling and inability to swallow after ingestion suggest esophageal impaction.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_ingestion/)
 
@@ -1969,14 +1969,14 @@
 - **C.** Typical stable asymptomatic reactive nodes only
 - **D.** Acute bacterial cervical lymphadenitis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Acute bacterial cervical lymphadenitis**
 
-- **A.** Galat: Refractive error eye focusing concern hai.
-- **B.** Galat: Congenital heart defect local inflammatory node pattern explain nahi karta.
-- **C.** Galat: Stable asymptomatic reactive nodes usually not associated with marked unilateral tenderness and redness.
-- **D.** Sahi: Unilateral tender inflamed node and fever bacterial lymphadenitis suggest karte hain. Clinician assesses abscess, source and systemic status.
+- **A.** Incorrect: Refractive error affects vision, not a tender inflamed neck node.
+- **B.** Incorrect: A congenital heart defect does not explain a localized red tender cervical node with fever.
+- **C.** Incorrect: Reactive nodes may be benign, but fever, tenderness and overlying redness suggest acute inflammation.
+- **D.** Correct: Acute unilateral tender cervical lymphadenopathy with fever and erythema can reflect bacterial lymphadenitis. Evaluate systemic illness or abscess and seek clinician-directed management.
 
 **Exam clue:** Unilateral tender red cervical node plus fever suggests bacterial lymphadenitis.
 
@@ -1995,16 +1995,16 @@
 - **C.** Assume swimming ability excludes a medical cause
 - **D.** Evaluate possible precipitating medical causes such as arrhythmia, seizure or hypoglycemia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Evaluate possible precipitating medical causes such as arrhythmia, seizure or hypoglycemia**
 
-- **A.** Galat: Circumstances guide prevention and evaluation.
-- **B.** Galat: Immersion alone seizure establish nahi karta.
-- **C.** Galat: Swimming ability medical causes exclude nahi karti.
-- **D.** Sahi: Unexpected drowning in competent swimmer may follow medical event. After stabilization, history, glucose, cardiac or neurological assessment as indicated can clarify underlying cause.
+- **A.** Incorrect: The event's cause may require treatment and prevention of recurrence even after stabilization.
+- **B.** Incorrect: A seizure is one possible cause, but immersion does not establish it.
+- **C.** Incorrect: Swimming competence does not exclude arrhythmia, metabolic illness or seizure.
+- **D.** Correct: In an otherwise competent swimmer unexpectedly losing consciousness, evaluate possible precipitating medical causes such as seizure, arrhythmia or hypoglycemia after immediate stabilization.
 
-**Exam clue:** Unexplained drowning in a competent swimmer warrants medical-cause evaluation.
+**Exam clue:** Consider the medical cause of unexplained drowning events.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Drowning/)
 
@@ -2021,16 +2021,16 @@
 - **C.** Seek immediate emergency evaluation even if the child appears well
 - **D.** Keep the child at home if the battery was small
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Seek immediate emergency evaluation even if the child appears well**
 
-- **A.** Galat: Symptoms appear hone ka wait unsafe hai.
-- **B.** Galat: Vomiting induce karna additional injury or aspiration risk create karta hai.
-- **C.** Sahi: Button battery ingestion serious time-sensitive tissue injury cause kar sakti hai, including before symptoms. Emergency evaluation now needed.
-- **D.** Galat: Small battery also hazardous ho sakti hai depending location and circumstances.
+- **A.** Incorrect: Waiting for symptoms is dangerous because internal injury may develop rapidly.
+- **B.** Incorrect: Do not induce vomiting; this does not safely remove the battery.
+- **C.** Correct: Suspected button battery ingestion requires immediate emergency evaluation and appropriate imaging even when the child appears well. Follow local emergency/poisons guidance without delaying transport.
+- **D.** Incorrect: Small batteries can still cause serious injury and need urgent assessment.
 
-**Exam clue:** Suspected button battery ingestion means emergency assessment.
+**Exam clue:** Suspected button battery ingestion is an emergency even without symptoms.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/kidsinfo/fact_sheets/Safety_Button_batteries/)
 
@@ -2047,16 +2047,16 @@
 - **C.** Chloride concentration
 - **D.** Serum hemoglobin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Chloride concentration**
 
-- **A.** Galat: CSF protein neurological investigation ka component hai.
-- **B.** Galat: Urine glucose metabolic screening mein use ho sakta hai.
-- **C.** Sahi: Sweat chloride concentration CFTR dysfunction ke assessment mein useful hai. Trained center sample collection and interpretation karta hai.
-- **D.** Galat: Hemoglobin anemia assessment karta hai.
+- **A.** Incorrect: CSF protein is not measured by the CF sweat test.
+- **B.** Incorrect: Urinary glucose does not diagnose CF.
+- **C.** Correct: The standard sweat test measures chloride concentration as evidence of CFTR dysfunction. Results require interpretation with clinical and other diagnostic findings.
+- **D.** Incorrect: Serum hemoglobin is a blood-count parameter.
 
-**Exam clue:** Sweat chloride is a diagnostic CF measure.
+**Exam clue:** CF sweat testing measures chloride concentration.
 
 **Academic reference:** [Direct source](https://www.cff.org/intro-cf/sweat-test)
 
@@ -2073,16 +2073,16 @@
 - **C.** Possible direct or indirect exposure to estrogen- or androgen-containing products
 - **D.** The color of her school uniform
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Possible direct or indirect exposure to estrogen- or androgen-containing products**
 
-- **A.** Galat: Hair washing unrelated hai unless specific hormonal products present.
-- **B.** Galat: School subject alone endocrine mechanism clarify nahi karta.
-- **C.** Sahi: Exogenous hormones early sexual characteristics cause kar sakte hain. Medication and household exposure history specialist diagnosis support karti hai.
-- **D.** Galat: Uniform color irrelevant hai.
+- **A.** Incorrect: Hair washing frequency is unrelated to potential hormone exposure.
+- **B.** Incorrect: School subject preferences do not explain early pubertal signs.
+- **C.** Correct: Hormone-containing creams or gels can expose children directly or through skin contact with treated adults, potentially causing early pubertal findings. Ask sensitively about products and arrange endocrine assessment.
+- **D.** Incorrect: Uniform colour is unrelated to hormone exposure.
 
-**Exam clue:** Ask about possible exogenous sex-hormone exposure.
+**Exam clue:** Ask about household hormone-containing products when puberty occurs unusually early.
 
 **Academic reference:** [Direct source](https://pedsendo.org/clinical-resource/child-with-suspected-sexual-precocity/)
 
@@ -2101,16 +2101,16 @@
 - **C.** Unexplained fever
 - **D.** An isolated long-standing refractive error
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Unexplained fever**
 
-- **A.** Galat: Fracture unrelated focal injury hai.
-- **B.** Galat: Dysuria report preverbal child reliable verbal history nahi de sakta.
-- **C.** Sahi: Infants UTI ke localized symptoms describe nahi kar sakte. Fever, poor feeding or nonspecific illness may require infection assessment.
-- **D.** Galat: Refractive error urinary infection indicator nahi.
+- **A.** Incorrect: A fracture is not a typical urinary infection symptom.
+- **B.** Incorrect: Young infants cannot reliably describe painful urination and may have only nonspecific findings.
+- **C.** Correct: Unexplained fever can be the primary presenting feature of UTI in a young infant. Assess clinically and obtain an appropriate urine specimen according to the pediatric plan.
+- **D.** Incorrect: Long-standing nearsightedness does not suggest acute UTI.
 
-**Exam clue:** Infant UTI may present as unexplained fever.
+**Exam clue:** Infant UTI may present only with unexplained fever.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Urinary_Tract_Infection_Guideline/)
 
@@ -2127,16 +2127,16 @@
 - **C.** Normal growth establishes that follow-up is never needed
 - **D.** Murmur loudness proves the largest possible defect
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A loud murmur may occur with a small restrictive defect and does not alone establish heart failure**
 
-- **A.** Galat: Small lesions may close spontaneously and require individualized follow-up.
-- **B.** Sahi: Small restrictive VSD mein high pressure gradient loud murmur cause kar sakta hai despite minimal hemodynamic burden. Cardiology assessment size and function determine karta hai.
-- **C.** Galat: Normal growth reassuring but prescribed follow-up continue karein.
-- **D.** Galat: Murmur loudness alone defect size quantify nahi karta.
+- **A.** Incorrect: Management of a VSD depends on defect size, symptoms, growth and hemodynamic effect, not murmur alone.
+- **B.** Correct: A small restrictive VSD may produce a loud murmur due to high-velocity turbulent flow even with normal feeding and growth. Follow-up and examination determine clinical significance.
+- **C.** Incorrect: Normal growth is reassuring but does not eliminate the need for planned cardiac follow-up.
+- **D.** Incorrect: Murmur loudness does not directly indicate defect size.
 
-**Exam clue:** Louder murmur does not necessarily mean larger VSD.
+**Exam clue:** A loud VSD murmur does not automatically mean severe hemodynamic disease.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/cardiology/Heart_defects/Ventricular_Septal_Defect_VSD_small/)
 
@@ -2153,16 +2153,16 @@
 - **C.** Stool withholding may perpetuate a pain-retention cycle
 - **D.** Forced prolonged toilet sitting is the only treatment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Stool withholding may perpetuate a pain-retention cycle**
 
-- **A.** Galat: No stool can indicate retention, not resolution.
-- **B.** Galat: Withholding often pain response hai, blame inappropriate.
-- **C.** Sahi: Pain ke fear se child stool retain kar sakta hai, stool more hard ho jata hai and cycle continue. Gentle support, prescribed softening regimen and regular toileting help.
-- **D.** Galat: Force distress and avoidance worsen kar sakti hai.
+- **A.** Incorrect: Withholding reduces stool passage but may worsen constipation.
+- **B.** Incorrect: Stiffening and hiding may be responses to anticipated pain, not deliberate misbehavior.
+- **C.** Correct: Painful stools can lead a child to withhold, allowing more water absorption and harder stools, perpetuating the pain-retention cycle. Support soft stools and nonpunitive toileting.
+- **D.** Incorrect: Forced lengthy sitting can increase fear and withholding.
 
-**Exam clue:** Painful stool can drive withholding and further constipation.
+**Exam clue:** Painful defecation and withholding reinforce constipation.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Constipation/)
 
@@ -2179,16 +2179,16 @@
 - **C.** Reward only if a whole month is dry
 - **D.** Remove the reward whenever nocturnal wetting occurs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Reward controllable actions such as responding to the alarm and going to the toilet**
 
-- **A.** Galat: Punitive cleaning inappropriate hai.
-- **B.** Sahi: Alarm training behavior-based praise child ke controllable actions reinforce karta hai. Dry night not always voluntarily controllable.
-- **C.** Galat: Long all-or-nothing target effort recognize nahi karta.
-- **D.** Galat: Punishing wet nights blame and shame increase kar sakta hai.
+- **A.** Incorrect: Punishment increases shame and does not teach useful behavior.
+- **B.** Correct: Reward actions the child can control, such as responding to the alarm, using the toilet or helping with an agreed routine. Avoid blame for involuntary wetting.
+- **C.** Incorrect: A month of dryness is not an entirely controllable action.
+- **D.** Incorrect: Withdrawing rewards for wet nights punishes an involuntary outcome.
 
-**Exam clue:** Reward actions, not involuntary dry-night outcomes.
+**Exam clue:** Reward effort and behavior rather than involuntary dryness.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Enuresis_-_Bed_wetting_and_Monosymptomatic_Enuresis/)
 
@@ -2205,16 +2205,16 @@
 - **C.** Voice change with progressive pubertal development
 - **D.** Recent onset of testicular enlargement at age 12
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. No testicular enlargement**
 
-- **A.** Sahi: Boys mein testicular enlargement by 14 absent hona delayed puberty referral criterion hai. Assessment underlying causes determine karta hai.
-- **B.** Galat: Normal progression alone delay criterion nahi.
-- **C.** Galat: Progressive voice change established puberty suggest kar sakta hai.
-- **D.** Galat: Age 12 onset usual range mein ho sakta hai.
+- **A.** Correct: No testicular enlargement by age 14 is a conventional referral criterion for delayed puberty in boys. Arrange clinical assessment of growth and development.
+- **B.** Incorrect: Established secondary sexual development and normal growth progression do not match this criterion.
+- **C.** Incorrect: Progressive voice change and puberty indicate development has begun.
+- **D.** Incorrect: Testicular enlargement at age 12 usually indicates puberty onset within the conventional range.
 
-**Exam clue:** No testicular enlargement at 14 → assessment.
+**Exam clue:** Boys without testicular enlargement by 14 warrant delayed-puberty assessment.
 
 **Academic reference:** [Direct source](https://pedsendo.org/clinical-resource/child-with-suspected-delayed-puberty/)
 
@@ -2231,16 +2231,16 @@
 - **C.** A reason to discontinue all respiratory observations
 - **D.** Potential life-threatening airflow limitation requiring immediate escalation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Potential life-threatening airflow limitation requiring immediate escalation**
 
-- **A.** Galat: Cough clearance alone altered consciousness explain nahi karti.
-- **B.** Galat: Quiet chest with worsening condition not improvement.
-- **C.** Galat: Monitoring and escalation essential hain.
-- **D.** Sahi: Severely reduced airflow se wheeze disappear ho sakti hai. Drowsiness and poor air entry imminent deterioration suggest karte hain, emergency assistance required.
+- **A.** Incorrect: Quiet breath sounds in a drowsy child with poor air entry are not evidence of effective clearance.
+- **B.** Incorrect: Wheeze can diminish when airflow becomes dangerously low, rather than because bronchospasm resolved.
+- **C.** Incorrect: Continue monitoring and escalate urgently; do not reduce observation.
+- **D.** Correct: Drowsiness with markedly reduced air entry or a silent chest can indicate impending respiratory collapse in severe asthma. Activate emergency help and follow the acute asthma protocol.
 
-**Exam clue:** Unwell child with silent chest = emergency.
+**Exam clue:** A silent chest with poor air entry and drowsiness is an emergency.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Asthma_Acute/)
 
@@ -2257,16 +2257,16 @@
 - **C.** Exclude appendicitis because the child cannot describe migrating pain
 - **D.** Discharge immediately on the basis of a single reassuring earlier examination
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Escalate for repeated assessment and possible surgical causes despite absent classic appendicitis history**
 
-- **A.** Sahi: Young children appendicitis atypically present kar sakte hain, including sepsis or perforation. Worsening signs warrant urgent repeated clinical assessment.
-- **B.** Galat: Waiting for classic pattern risks delay.
-- **C.** Galat: Inability describe adult classic pattern disease exclude nahi karta.
-- **D.** Galat: Clinical state changing hai, earlier reassuring assessment outdated ho sakti hai.
+- **A.** Correct: Young children may present with appendicitis or other surgical illness without the classic history. Worsening pain, fever, lethargy and vomiting require urgent repeat assessment and surgical consideration.
+- **B.** Incorrect: Adult-pattern history is not necessary for serious pathology in a toddler.
+- **C.** Incorrect: Inability to describe migrating pain is not evidence against appendicitis.
+- **D.** Incorrect: An earlier reassuring examination cannot rule out evolving abdominal disease.
 
-**Exam clue:** Young children may have atypical appendicitis.
+**Exam clue:** Reassess worsening pediatric abdominal symptoms even without classic appendicitis history.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Abdominal_pain/)
 
@@ -2283,16 +2283,16 @@
 - **C.** Delay assessment until a visible mouth burn appears
 - **D.** Internal esophageal injury remains possible despite absent visible oral burns
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Internal esophageal injury remains possible despite absent visible oral burns**
 
-- **A.** Galat: Normal mouth examination serious esophageal injury exclude nahi karta.
-- **B.** Galat: Attempted chemical neutralization heat reaction and further harm cause kar sakti hai.
-- **C.** Galat: Waiting for visible burn delays care.
-- **D.** Sahi: External oral findings internal injury severity reliably predict nahi karte. Pain and refusal to swallow urgent medical evaluation require karte hain.
+- **A.** Incorrect: Internal corrosive injury can occur without visible oral burns.
+- **B.** Incorrect: Do not attempt chemical neutralization; reactions can worsen injury and delay specialist care.
+- **C.** Incorrect: Waiting for oral burns may delay recognition of deeper damage.
+- **D.** Correct: Persistent pain and refusal to swallow after corrosive exposure may indicate esophageal injury. Urgently assess and obtain poisons/specialist guidance even if the mouth looks normal.
 
-**Exam clue:** Absence of oral burns does not exclude caustic injury.
+**Exam clue:** Absence of visible oral burns does not exclude corrosive esophageal injury.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Corrosives_-_Caustic_Poisoning/)
 
@@ -2309,16 +2309,16 @@
 - **C.** Head circumference alone
 - **D.** Accurate intake-output record, serial weight and blood pressure trend
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Accurate intake-output record, serial weight and blood pressure trend**
 
-- **A.** Galat: Diarrhea resolution renal injury monitoring replace nahi karta.
-- **B.** Galat: Unlimited fluid may exacerbate overload in oliguria.
-- **C.** Galat: Head circumference fluid status direct measure nahi in this setting.
-- **D.** Sahi: HUS renal injury and fluid overload risk may change quickly. Fluid balance/weight/BP monitoring informs prescribed individualized plan.
+- **A.** Incorrect: Urinary output remains essential during worsening kidney impairment even after diarrhea resolves.
+- **B.** Incorrect: Unrestricted fluid intake may cause overload when urine output falls.
+- **C.** Incorrect: Head circumference does not track short-term fluid balance in this situation.
+- **D.** Correct: Accurate intake and output, serial weights and BP trends help detect overload or under-replacement in HUS with acute kidney impairment. Follow the specialist-directed fluid limit and escalate changes.
 
-**Exam clue:** Monitor volume status and renal output closely in HUS.
+**Exam clue:** HUS fluid management requires close urine, weight and BP trends.
 
 **Academic reference:** [Direct source](https://www.niddk.nih.gov/health-information/kidney-disease/children/hemolytic-uremic-syndrome)
 
@@ -2335,16 +2335,16 @@
 - **C.** All observation can cease before the planned toxicology evaluation
 - **D.** Symptom-free interval means the product contained no iron
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Temporary symptom improvement may precede systemic toxicity**
 
-- **A.** Sahi: Iron poisoning severe cases latent phase include kar sakte hain. Symptom improvement alone safety prove nahi karta, follow toxicologist-directed monitoring.
-- **B.** Galat: Vomiting resolution definitive clearance criterion nahi.
-- **C.** Galat: Prematurely stopping observation may miss deterioration.
-- **D.** Galat: Product identity packaging and clinical assessment verify karte hain.
+- **A.** Correct: Severe iron poisoning may have a symptom-free interval after early gastrointestinal symptoms before systemic toxicity develops. Continue the planned toxicology evaluation and observations despite temporary improvement.
+- **B.** Incorrect: Stopping vomiting does not establish safe discharge after possible significant iron ingestion.
+- **C.** Incorrect: Do not stop monitoring before risk evaluation is complete.
+- **D.** Incorrect: Temporary absence of symptoms does not prove that no iron was swallowed.
 
-**Exam clue:** Transient improvement is not sufficient clearance in iron poisoning.
+**Exam clue:** After significant iron ingestion, a latent interval can precede systemic toxicity.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Iron_Poisoning/)
 
@@ -2361,16 +2361,16 @@
 - **C.** Assume positional flattening and continue unchanged indefinitely
 - **D.** Urgent craniofacial specialist assessment for possible craniosynostosis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Urgent craniofacial specialist assessment for possible craniosynostosis**
 
-- **A.** Galat: Helmet isn't appropriate before excluding craniosynostosis.
-- **B.** Galat: Sleep pillow unsafe and does not treat fused suture.
-- **C.** Galat: Unchanged observation can delay recognition of structural condition.
-- **D.** Sahi: Ridged suture and progressive abnormal shape possible premature fusion suggest karte hain. Craniofacial referral can establish diagnosis and determine imaging/treatment.
+- **A.** Incorrect: Unsupervised helmet use can delay proper diagnosis and may be inappropriate.
+- **B.** Incorrect: Sleep pillows are unsafe and do not correct fused sutures.
+- **C.** Incorrect: Progressive abnormal shape and a palpable suture ridge are concerning and not safely assumed to be positional.
+- **D.** Correct: A progressive shape abnormality with a ridged suture can suggest craniosynostosis. Arrange prompt craniofacial specialist assessment and preserve safe sleep practices.
 
-**Exam clue:** Progressive abnormal skull shape with suture ridge needs specialist assessment.
+**Exam clue:** Ridged suture and progressive shape change suggest possible craniosynostosis.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Positional_plagiocephaly/)
 
@@ -2387,16 +2387,16 @@
 - **C.** Hemolytic anemia, thrombocytopenia and acute kidney injury
 - **D.** Isolated leukopenia, hypercalcemia and dermatitis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Hemolytic anemia, thrombocytopenia and acute kidney injury**
 
-- **A.** Galat: High hemoglobin and normal renal function classical triad nahi.
-- **B.** Galat: Polycythemia and thrombocytosis opposite hematologic findings hain.
-- **C.** Sahi: HUS mein microvascular RBC damage, platelet consumption and renal microvascular injury ho sakti hai. Anemia, low platelets and AKI classical combination hai.
-- **D.** Galat: Leukopenia and hypercalcemia specific pattern nahi.
+- **A.** Incorrect: High hemoglobin and preserved kidney function do not describe the HUS triad.
+- **B.** Incorrect: Polycythemia and high platelets are opposite to characteristic findings.
+- **C.** Correct: HUS is characterized by microangiopathic hemolytic anemia, thrombocytopenia and acute kidney injury. Early recognition is important with post-diarrheal pallor, bruising or oliguria.
+- **D.** Incorrect: Isolated leukopenia and dermatitis do not define HUS.
 
-**Exam clue:** HUS = hemolysis, low platelets, AKI.
+**Exam clue:** HUS triad: hemolytic anemia, low platelets and AKI.
 
 **Academic reference:** [Direct source](https://www.niddk.nih.gov/health-information/kidney-disease/children/hemolytic-uremic-syndrome)
 
@@ -2413,16 +2413,16 @@
 - **C.** Mitral valve
 - **D.** No valve is ever affected
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Mitral valve**
 
-- **A.** Galat: Isolated tricuspid involvement typical dominant presentation nahi.
-- **B.** Galat: Pulmonary valve usual primary target nahi.
-- **C.** Sahi: Rheumatic carditis commonly mitral valve, sometimes aortic valve affect karta hai. Valve damage long-term monitoring require kar sakta hai.
-- **D.** Galat: Valvular involvement key complication hai.
+- **A.** Incorrect: Tricuspid involvement can occur but is not the usual predominant lesion.
+- **B.** Incorrect: Pulmonary valve involvement is uncommon.
+- **C.** Correct: The mitral valve is most frequently affected in acute rheumatic carditis, often causing regurgitation; the aortic valve may also be involved.
+- **D.** Incorrect: Valve inflammation is a major feature of rheumatic carditis.
 
-**Exam clue:** Mitral valve commonly involved in rheumatic carditis.
+**Exam clue:** Mitral valve involvement is most common in rheumatic carditis.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html)
 
@@ -2439,16 +2439,16 @@
 - **C.** A familiar mild rash without neurological symptoms
 - **D.** Gradual symmetrical muscle soreness after sport
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Sudden unilateral weakness with facial asymmetry**
 
-- **A.** Sahi: Sudden focal neurological changes possible stroke indicate karte hain. Urgent neurological assessment and brain imaging pathway needed.
-- **B.** Galat: Stable refractive issue sudden neurological event nahi.
-- **C.** Galat: Rash alone stroke symptom nahi.
-- **D.** Galat: Symmetrical exercise soreness typical focal stroke sign nahi.
+- **A.** Correct: Sudden unilateral weakness and facial asymmetry are focal neurological deficits that may indicate stroke in a child. Activate urgent pediatric emergency assessment.
+- **B.** Incorrect: Stable myopia is not an acute focal neurological presentation.
+- **C.** Incorrect: An isolated familiar rash without neurological symptoms does not indicate the described stroke pattern.
+- **D.** Incorrect: Gradual symmetric muscle soreness after exercise is not a sudden focal deficit.
 
-**Exam clue:** Sudden focal deficit in a child is a stroke alert.
+**Exam clue:** Sudden focal weakness or facial asymmetry requires stroke consideration.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Stroke/)
 
@@ -2465,16 +2465,16 @@
 - **C.** Change in hair color
 - **D.** Measurement of visual acuity alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Trend in body weight compared with pre-illness and daily weights**
 
-- **A.** Galat: School-age head circumference daily volume indicator nahi.
-- **B.** Sahi: In PSGN fluid retention body weight increase kar sakti hai even before clear edema. Consistent serial weights and fluid balance guide assessment.
-- **C.** Galat: Hair color acute fluid status show nahi karta.
-- **D.** Galat: Vision symptoms hypertension concern ho sakte hain but visual acuity alone fluid accumulation measure nahi.
+- **A.** Incorrect: Head circumference is not a suitable primary measure of acute fluid accumulation in a school-age child.
+- **B.** Correct: Pre-illness weight and serial daily weights, together with intake-output and BP, help assess fluid retention in possible poststreptococcal glomerulonephritis. Report significant gains or deterioration.
+- **C.** Incorrect: Hair colour does not measure fluid retention.
+- **D.** Incorrect: Visual acuity alone does not track fluid balance.
 
-**Exam clue:** Serial weight provides objective fluid retention trend.
+**Exam clue:** Serial weights are a practical indicator of changing fluid retention.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Post-streptococcal_glomerulonephritis_%28PSGN%29/)
 
@@ -2491,16 +2491,16 @@
 - **C.** Scrub the socket deeply before examination
 - **D.** Delay dental assessment until the permanent tooth erupts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Do not reinsert the primary tooth into its socket**
 
-- **A.** Galat: Primary tooth replanting generally contraindicated hai, permanent tooth protocol alag hai.
-- **B.** Sahi: Avulsed primary tooth reinsert nahi karte because developing permanent tooth ko damage ka risk hai. Prompt dental review and assess associated injuries.
-- **C.** Galat: Deep scrubbing tissue trauma cause kar sakta hai.
-- **D.** Galat: Dental assessment injury extent aur fragments evaluate karne ke liye timely needed.
+- **A.** Incorrect: Replanting an avulsed primary tooth risks damaging the developing permanent tooth.
+- **B.** Correct: Do not reinsert a confirmed primary tooth. Arrange prompt dental assessment, assess injury and account for any missing tooth or fragments.
+- **C.** Incorrect: Deep socket scrubbing can traumatize tissue.
+- **D.** Incorrect: Dental assessment should not wait for permanent tooth eruption.
 
-**Exam clue:** Avulsed primary tooth is not replanted.
+**Exam clue:** Avulsed primary teeth should not be replanted.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Dental_injuries/)
 
@@ -2517,16 +2517,16 @@
 - **C.** Pain should be observed at home until the rash resolves
 - **D.** Testicular torsion must be excluded
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Testicular torsion must be excluded**
 
-- **A.** Galat: Known vasculitis torsion exclude nahi karta.
-- **B.** Galat: Urinalysis torsion rule out nahi karti.
-- **C.** Galat: Delay possible surgical emergency worsen kar sakta hai.
-- **D.** Sahi: IgAV scrotal inflammation cause kar sakta hai, but sudden unilateral pain urgent torsion assessment requires because testicular viability at risk ho sakti hai.
+- **A.** Incorrect: Scrotal pain during IgA vasculitis may have different causes, including torsion.
+- **B.** Incorrect: Urinalysis alone cannot safely exclude torsion.
+- **C.** Incorrect: Delaying assessment risks irreversible testicular injury if torsion is present.
+- **D.** Correct: Sudden unilateral testicular pain requires immediate surgical or emergency assessment to exclude torsion, regardless of the known vasculitis diagnosis.
 
-**Exam clue:** Acute scrotal pain always requires urgent evaluation.
+**Exam clue:** Acute testicular pain requires urgent exclusion of torsion.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/henochSchonlein_Purpura/)
 
@@ -2543,16 +2543,16 @@
 - **C.** B1, B2, B6 and C only
 - **D.** C and folate only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. A, D, E and K**
 
-- **A.** Sahi: Fat malabsorption se fat-soluble A, D, E, K deficiencies risk hota hai. Prescribed CF-specific supplementation and monitoring important hain.
-- **B.** Galat: B12 and niacin water-soluble hain.
-- **C.** Galat: These are mainly water-soluble, not the special fat-soluble group.
-- **D.** Galat: Vitamin C and folate water-soluble hain.
+- **A.** Correct: Pancreatic insufficiency impairs digestion and absorption of dietary fat, placing fat-soluble vitamins A, D, E and K at risk. Review replacements and monitoring with the CF team.
+- **B.** Incorrect: B12 and niacin alone are not the classical group affected by fat malabsorption.
+- **C.** Incorrect: B vitamins and C are mainly water-soluble, not the identified fat-soluble group.
+- **D.** Incorrect: Vitamin C and folate are water-soluble.
 
-**Exam clue:** Fat-soluble vitamins = A, D, E, K.
+**Exam clue:** Fat-soluble vitamins A, D, E, K are at risk in pancreatic-insufficient CF.
 
 **Academic reference:** [Direct source](https://www.cff.org/managing-cf/nutrition-your-3-7-year-old-cf)
 
@@ -2569,16 +2569,16 @@
 - **C.** Outer enamel
 - **D.** Gingival sulcus
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Dental pulp**
 
-- **A.** Galat: Cementum root surface covering hai.
-- **B.** Sahi: Pulp tooth central soft tissue hai with nerves and vessels. Pink painful exposure urgent dental review warrant karta hai.
-- **C.** Galat: Enamel white outer hard layer hai.
-- **D.** Galat: Gingival sulcus gum and tooth ke beech space hai, center fracture tissue nahi.
+- **A.** Incorrect: Cementum covers the root and does not explain the exposed pink painful tissue in the crown.
+- **B.** Correct: Dental pulp is the central vascular and nerve-containing tissue. Pink painful exposure after a fracture needs urgent dental assessment.
+- **C.** Incorrect: Enamel is the hard outer white layer, not the pink central tissue.
+- **D.** Incorrect: The gingival sulcus is the space alongside the tooth and gum.
 
-**Exam clue:** Pink exposed central tissue suggests pulp exposure.
+**Exam clue:** Pink painful tissue after a crown fracture suggests exposed pulp.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Dental_injuries/)
 
@@ -2595,16 +2595,16 @@
 - **C.** Handle the tooth by its crown and store it in milk or saline, not dry or in plain water
 - **D.** Keep the tooth dry wrapped in tissue for prolonged transport
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Handle the tooth by its crown and store it in milk or saline, not dry or in plain water**
 
-- **A.** Galat: Root scrubbing damages periodontal ligament cells.
-- **B.** Galat: Permanent tooth potentially salvageable hai, discard inappropriate.
-- **C.** Sahi: Permanent tooth avulsion dental emergency hai. Crown-only handling protects root cells, and milk/saline appropriate interim medium hai when replantation not immediately possible. Rapid dental assessment essential.
-- **D.** Galat: Dry storage reduces cell viability and worsens prognosis.
+- **A.** Incorrect: Scrubbing the root can damage living periodontal ligament tissue and reduce replantation success.
+- **B.** Incorrect: Permanent teeth can sometimes be replanted urgently; do not discard an intact tooth.
+- **C.** Correct: Hold an avulsed permanent tooth by the crown, avoid touching or scrubbing the root, and keep it moist in milk or saline while urgently arranging dental care if immediate replantation is not being performed.
+- **D.** Incorrect: Dry storage damages root surface cells and worsens prognosis.
 
-**Exam clue:** Preserve avulsed permanent tooth moist and seek urgent dental care.
+**Exam clue:** Permanent avulsed tooth: handle crown, keep moist, urgent dental care.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Dental_injuries/)
 
@@ -2623,16 +2623,16 @@
 - **C.** Isolated lens opacity
 - **D.** Unilateral purulent conjunctivitis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Bilateral non-exudative conjunctival injection**
 
-- **A.** Sahi: Kawasaki mein bilateral bulbar conjunctival redness typically without purulent discharge hoti hai. Diagnosis overall clinical features par based hota hai.
-- **B.** Galat: Corneal ulcer focal corneal injury ya infection hai.
-- **C.** Galat: Lens opacity cataract ka feature hai, conjunctival inflammation nahi.
-- **D.** Galat: Purulent unilateral discharge infection jaise bacterial conjunctivitis suggest karta hai.
+- **A.** Correct: Kawasaki disease classically causes bilateral conjunctival redness without purulent discharge, often among fever and other mucocutaneous findings. Diagnose in context and arrange pediatric review.
+- **B.** Incorrect: A focal corneal ulcer is a different ocular disorder.
+- **C.** Incorrect: Lens opacity describes cataract, not the typical finding.
+- **D.** Incorrect: Unilateral purulent conjunctivitis is not the classic Kawasaki pattern.
 
-**Exam clue:** Red eyes without exudate can support KD.
+**Exam clue:** Kawasaki: bilateral non-exudative conjunctival injection.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_Disease_Guideline/)
 
@@ -2649,16 +2649,16 @@
 - **C.** Definite septic arthritis without clinical context
 - **D.** Definite transient synovitis with no possibility of infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Fluid in the joint, but not whether the cause is septic arthritis or transient synovitis**
 
-- **A.** Sahi: Ultrasound effusion detect kar sakta hai. Etiology differentiate karne ke liye clinical features, labs and specialist assessment needed.
-- **B.** Galat: Bone infection ultrasound finding se excluded nahi.
-- **C.** Galat: Effusion alone septic arthritis confirm nahi karta.
-- **D.** Galat: Effusion both conditions mein possible hai.
+- **A.** Correct: Ultrasound confirms a hip joint effusion but cannot by itself distinguish septic arthritis from transient synovitis. Evaluate fever, ability to bear weight, examination, inflammatory markers and specialist findings.
+- **B.** Incorrect: Effusion does not exclude associated bone infection.
+- **C.** Incorrect: Joint fluid alone does not establish bacterial infection.
+- **D.** Incorrect: Effusion can occur with both conditions, so infection remains possible.
 
-**Exam clue:** Effusion does not define the cause.
+**Exam clue:** An ultrasound effusion is a finding, not the final cause.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Child_with_limp/)
 
@@ -2675,16 +2675,16 @@
 - **C.** Acute rheumatic fever in every infant
 - **D.** Atherosclerotic limb ischemia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Developmental dysplasia of the hip**
 
-- **A.** Galat: Adult cataract typical musculoskeletal association nahi.
-- **B.** Sahi: DDH congenital muscular torticollis ke saath associated ho sakta hai. Hip assessment recommended hai, and referral clinical findings par depend karta hai.
-- **C.** Galat: Rheumatic fever usual infancy association nahi.
-- **D.** Galat: Atherosclerotic ischemia infant torticollis association nahi.
+- **A.** Incorrect: Adult-type cataract is not the routinely associated screening concern.
+- **B.** Correct: Congenital muscular torticollis is associated with developmental hip dysplasia in some infants. Assess hip development according to age and clinical guidance and arrange indicated follow-up.
+- **C.** Incorrect: Acute rheumatic fever is not expected in every affected infant.
+- **D.** Incorrect: Atherosclerotic limb ischemia is not the typical associated condition.
 
-**Exam clue:** Check hips in congenital muscular torticollis.
+**Exam clue:** Screen for developmental hip dysplasia in infants with congenital torticollis.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Congenital_Torticollis/)
 
@@ -2701,16 +2701,16 @@
 - **C.** Temporary discomfort relieved by rest in a well child
 - **D.** A familiar stable headache pattern without new symptoms
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. New focal neurological deficit**
 
-- **A.** Sahi: New focal deficit secondary serious neurologic cause indicate kar sakta hai and warrants urgent assessment.
-- **B.** Galat: Brief mild headache with reassuring examination less concerning, clinical context still matters.
-- **C.** Galat: Resolution with rest in well child less concerning, not absolute rule-out.
-- **D.** Galat: Stable familiar pattern without change alone emergency indicator nahi.
+- **A.** Correct: A new focal neurological deficit with headache can indicate serious intracranial disease and requires urgent assessment.
+- **B.** Incorrect: A brief mild headache with reassuring examination is less concerning in isolation.
+- **C.** Incorrect: Temporary discomfort that resolves with rest in a well child is not the focal warning sign.
+- **D.** Incorrect: An unchanged familiar headache pattern without new findings is less concerning than new neurological deficit.
 
-**Exam clue:** New focal signs require urgent review.
+**Exam clue:** Headache plus new focal neurological deficit is a red flag.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Headache/)
 
@@ -2727,16 +2727,16 @@
 - **C.** Monitor only the surgical scar appearance
 - **D.** Blood pressure and prescribed cardiology follow-up
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Blood pressure and prescribed cardiology follow-up**
 
-- **A.** Galat: Repair lifetime risk entirely eliminate nahi karta.
-- **B.** Galat: Activity limits individual cardiology advice par based hain, universal prohibition nahi.
-- **C.** Galat: Scar appearance arterial BP and anatomy assess nahi karti.
-- **D.** Sahi: Coarctation repair ke baad hypertension and residual/recurrent narrowing risk remain kar sakta hai. Ongoing cardiology monitoring recommended hai.
+- **A.** Incorrect: Repair does not eliminate all future cardiovascular risks.
+- **B.** Incorrect: Exercise advice should be individualized; blanket restriction is not appropriate.
+- **C.** Incorrect: Scar appearance is not sufficient cardiovascular monitoring.
+- **D.** Correct: Coarctation repair can be followed by persistent or recurrent hypertension, restenosis or other complications. Continue BP monitoring and prescribed cardiology surveillance even without symptoms.
 
-**Exam clue:** Repaired coarctation still requires BP and heart follow-up.
+**Exam clue:** Coarctation repair requires ongoing BP and cardiology follow-up.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/heart-defects/about/coarctation-of-the-aorta.html)
 
@@ -2753,16 +2753,16 @@
 - **C.** Tinea capitis
 - **D.** Hand, foot and mouth disease
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Hand, foot and mouth disease**
 
-- **A.** Galat: Rhinitis nasal symptoms cause karti hai, this pattern nahi.
-- **B.** Galat: Otitis media middle ear infection hai.
-- **C.** Galat: Tinea capitis scalp fungal infection hai.
-- **D.** Sahi: HFMD typically fever, painful oral lesions and palm/sole rash cause karti hai. Clinical context and differential assess karein.
+- **A.** Incorrect: Allergic rhinitis causes nasal symptoms rather than this vesicular rash pattern.
+- **B.** Incorrect: Otitis media is a middle ear infection.
+- **C.** Incorrect: Tinea capitis affects scalp and hair.
+- **D.** Correct: Hand, foot and mouth disease is an enteroviral illness typically causing painful oral lesions and rash or vesicles on palms and soles. Assess hydration and provide infection-control advice.
 
-**Exam clue:** Palms, soles and mouth lesions suggest HFMD.
+**Exam clue:** HFMD causes oral lesions and hand-foot rash.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/hand-foot-mouth/signs-symptoms/index.html)
 
@@ -2779,16 +2779,16 @@
 - **C.** Explain that coronary changes may be clinically silent and retain specialist-directed imaging
 - **D.** Cancel the scan if there is no chest pain
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Explain that coronary changes may be clinically silent and retain specialist-directed imaging**
 
-- **A.** Galat: Urine dipstick renal clues assess karta hai, coronary structure nahi.
-- **B.** Galat: Aspirin discontinuation specialist review ke according hona chahiye.
-- **C.** Sahi: Coronary involvement asymptomatic ho sakta hai and follow-up echo detects evolving changes. Treatment stop or adjust cardiologist plan se hi hona chahiye.
-- **D.** Galat: Absence of chest pain coronary normality establish nahi karta.
+- **A.** Incorrect: A urine dipstick does not evaluate coronary arteries.
+- **B.** Incorrect: Do not independently stop prescribed aspirin or other antiplatelet therapy before specialist advice.
+- **C.** Correct: Coronary artery changes may appear after fever resolves and may cause no symptoms initially. Keep specialist-directed echocardiography and treatment follow-up.
+- **D.** Incorrect: Absence of chest pain does not establish normal coronary arteries.
 
-**Exam clue:** Clinical recovery does not replace cardiac surveillance.
+**Exam clue:** Continue planned Kawasaki coronary surveillance after symptoms resolve.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_Disease_Guideline/)
 
@@ -2805,16 +2805,16 @@
 - **C.** Every child below the average height requires hormone treatment
 - **D.** Familial short stature is a possibility, with growth pattern and clinical context guiding assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Familial short stature is a possibility, with growth pattern and clinical context guiding assessment**
 
-- **A.** Galat: Low height alone endocrine diagnosis establish nahi karta.
-- **B.** Galat: One measurement cannot guarantee future growth.
-- **C.** Galat: Treatment specific indication and specialist assessment require karta hai.
-- **D.** Sahi: Stable growth velocity and short parental heights familial short stature support kar sakte hain. Clinical assessment, genetic potential and follow-up important hain.
+- **A.** Incorrect: Short stature alone does not diagnose growth hormone deficiency.
+- **B.** Incorrect: Growth requires serial measurements and clinical context; one data point does not eliminate follow-up.
+- **C.** Incorrect: Hormone therapy is not required for all short children.
+- **D.** Correct: Familial short stature is plausible with short parents and steady growth along a low percentile at normal velocity. Review serial height, parental heights and other clinical findings.
 
-**Exam clue:** Growth velocity and family pattern matter, not height alone.
+**Exam clue:** Stable low percentile with normal velocity can suggest familial short stature.
 
 **Academic reference:** [Direct source](https://pedsendo.org/clinical-resource/child-with-suspected-short-stature/)
 
@@ -2831,16 +2831,16 @@
 - **C.** Purpura fulminans
 - **D.** Urticaria
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Erythema marginatum**
 
-- **A.** Galat: Erythema infectiosum parvovirus B19-associated illness hai.
-- **B.** Sahi: Erythema marginatum transient, serpiginous or annular rash with central clearing ho sakta hai, typically trunk or proximal limbs.
-- **C.** Galat: Purpura fulminans severe thrombotic skin necrosis context hai.
-- **D.** Galat: Urticaria wheals often itchy hoti hain.
+- **A.** Incorrect: Erythema infectiosum is the fifth disease rash, classically slapped cheeks.
+- **B.** Correct: Erythema marginatum is a transient, non-itchy ring-like rash with central clearing and is a recognized major manifestation of rheumatic fever.
+- **C.** Incorrect: Purpura fulminans involves serious purpuric or necrotic lesions.
+- **D.** Incorrect: Urticaria usually consists of itchy raised wheals.
 
-**Exam clue:** Erythema marginatum is a Jones major feature.
+**Exam clue:** Erythema marginatum is a ring-like rheumatic fever manifestation.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html)
 
@@ -2857,16 +2857,16 @@
 - **C.** Night terror
 - **D.** A fully awake nightmare with clear recall
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Night terror**
 
-- **A.** Galat: Insomnia sleep initiation/maintenance difficulty hai.
-- **B.** Galat: Event sleep state mein occur kar raha hai, voluntary behavior not assumed.
-- **C.** Sahi: Night terror partial arousal from sleep mein screaming and poor responsiveness cause kar sakta hai. Typical events require safety and routine assessment if unusual.
-- **D.** Galat: Nightmare child usually fully wakes and may remember dream.
+- **A.** Incorrect: Insomnia concerns difficulty initiating or maintaining sleep.
+- **B.** Incorrect: The child is asleep and not intentionally acting.
+- **C.** Correct: Night terrors occur during non-REM sleep with apparent fear, screaming, incomplete awakening and poor ability to be comforted. The child may return to sleep and have little subsequent recall.
+- **D.** Incorrect: Nightmares often involve fuller awakening and recollection of frightening dreams.
 
-**Exam clue:** Night terrors involve incomplete arousal.
+**Exam clue:** Night terror: incomplete awakening, fear and limited recall.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/kidsinfo/fact_sheets/Night_Terrors_night_time_wakings/)
 
@@ -2883,16 +2883,16 @@
 - **C.** Slapped-cheek facial erythema
 - **D.** Isolated pustules on the scalp
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Slapped-cheek facial erythema**
 
-- **A.** Galat: Dermatomal vesicles herpes zoster jaise alternative suggest kar sakte hain.
-- **B.** Galat: Annular patch fungal infection compatible hai, not classic fifth disease.
-- **C.** Sahi: Parvovirus B19 fifth disease mein bright cheek rash and later lacy eruption possible hai.
-- **D.** Galat: Scalp pustules other dermatologic infection indicate kar sakte hain.
+- **A.** Incorrect: Dermatomal vesicles suggest a localized viral eruption such as shingles.
+- **B.** Incorrect: A single annular fungal lesion suggests ringworm.
+- **C.** Correct: Erythema infectiosum from parvovirus B19 classically produces bright slapped-cheek redness, sometimes followed by a lacy body rash.
+- **D.** Incorrect: Isolated scalp pustules are not the typical fifth disease pattern.
 
-**Exam clue:** Fifth disease often shows slapped-cheek rash.
+**Exam clue:** Fifth disease produces a slapped-cheek facial rash.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/parvovirus-b19/about/index.html)
 
@@ -2909,16 +2909,16 @@
 - **C.** Conclude abuse is proven without further assessment
 - **D.** Ask only the caregiver to resolve the discrepancy without professional involvement
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Document objective findings and escalate safeguarding concerns through the authorized child protection pathway**
 
-- **A.** Galat: Developmental context essential hai.
-- **B.** Sahi: Ingestion inconsistent with developmental ability or changing history safeguarding concern raise karta hai. Document facts, involve appropriate multidisciplinary child protection assessment, and avoid unsupported conclusions.
-- **C.** Galat: Concern alone proof of abuse nahi hai.
-- **D.** Galat: Professional assessment protects child and supports fair evaluation.
+- **A.** Incorrect: An inconsistent history and an infant's limited access require careful assessment and cannot be ignored.
+- **B.** Correct: After stabilization, document objective observations and exact reported histories, involve the authorized safeguarding team and follow the child protection pathway. Do not jump to conclusions or conduct an independent investigation.
+- **C.** Incorrect: Inconsistency alone does not prove abuse; appropriate professionals need to assess context.
+- **D.** Incorrect: A caregiver explanation alone cannot replace a safeguarding process when concerns remain.
 
-**Exam clue:** Inconsistent developmental history warrants safeguarding assessment.
+**Exam clue:** Document and escalate safeguarding concerns without assuming guilt.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Poisoning_Initial_Management/)
 
@@ -2935,16 +2935,16 @@
 - **C.** Assume swelling is required for pulled elbow
 - **D.** Perform repeated reduction attempts without further evaluation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Consider fracture or another injury and obtain appropriate clinician-directed imaging**
 
-- **A.** Galat: Age diagnosis establish nahi karta.
-- **B.** Sahi: Marked swelling or bruising atypical pulled elbow findings hain. Differential fracture evaluate karna and imaging if indicated important hai.
-- **C.** Galat: Typical pulled elbow usually swelling/deformity absent hoti hai.
-- **D.** Galat: Repeated manipulation without evaluating alternate injury harm cause kar sakti hai.
+- **A.** Incorrect: Typical age does not rule out fracture or other injury.
+- **B.** Correct: Marked swelling and bruising are atypical for simple radial head subluxation. Consider fracture or another injury, assess neurovascular status and arrange clinician-directed imaging when indicated.
+- **C.** Incorrect: Simple pulled elbow is usually not associated with marked swelling.
+- **D.** Incorrect: Repeated reduction before checking alternative diagnoses can cause harm.
 
-**Exam clue:** Swelling or bruising warrants alternate injury assessment.
+**Exam clue:** Swelling or bruising in possible pulled elbow warrants further injury evaluation.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Pulled_elbow/)
 
@@ -2961,16 +2961,16 @@
 - **C.** Urgently assess for septic arthritis or early osteomyelitis despite normal radiography
 - **D.** Arrange routine review in several weeks without further assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Urgently assess for septic arthritis or early osteomyelitis despite normal radiography**
 
-- **A.** Galat: Radiograph early infection insensitive ho sakti hai.
-- **B.** Galat: Walking trial severe pain and potential infection mein unsafe delay ho sakta hai.
-- **C.** Sahi: Normal early X-ray septic arthritis or early osteomyelitis exclude nahi karta. Fever plus severe pain and non-weight bearing urgent pediatric/orthopedic workup require karta hai.
-- **D.** Galat: Delayed review joint damage and sepsis risk create kar sakta hai.
+- **A.** Incorrect: Normal early radiographs do not rule out bone or joint infection.
+- **B.** Incorrect: An unrestricted walking trial is unsafe when severe pain and refusal to bear weight raise concern for serious pathology.
+- **C.** Correct: Fever, severe hip pain and inability to bear weight suggest possible septic arthritis or osteomyelitis. Urgently escalate for pediatric and orthopedic assessment despite a normal initial X-ray.
+- **D.** Incorrect: Delayed routine review may allow serious infection to progress.
 
-**Exam clue:** Normal X-ray cannot rule out serious early joint infection.
+**Exam clue:** Fever with severe limp or inability to bear weight is an orthopedic emergency warning.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Child_with_limp/)
 
@@ -2987,16 +2987,16 @@
 - **C.** Pain relief must always wait until surgery is complete
 - **D.** Appropriate analgesia is compatible with repeated clinical assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Appropriate analgesia is compatible with repeated clinical assessment**
 
-- **A.** Galat: Pain scoring treatment response and clinical status monitoring support karta hai.
-- **B.** Galat: Analgesia does not necessarily mask serious pathology.
-- **C.** Galat: Waiting until surgery unnecessary suffering cause kar sakta hai.
-- **D.** Sahi: Appropriate analgesia ethical and clinically useful hai. Repeated examination and observation can evaluate evolving symptoms even after pain relief.
+- **A.** Incorrect: Pain can and should be assessed throughout evaluation.
+- **B.** Incorrect: Analgesia may alter pain intensity but does not necessarily obscure serious pathology when repeated assessment is used.
+- **C.** Incorrect: Withholding all pain relief until surgery is not appropriate.
+- **D.** Correct: Provide prescribed appropriate analgesia while continuing serial clinical examinations and monitoring response. Do not withhold needed comfort solely to preserve symptoms.
 
-**Exam clue:** Provide appropriate analgesia and reassess.
+**Exam clue:** Appropriate analgesia is compatible with repeated abdominal assessment.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Abdominal_pain/)
 
@@ -3013,16 +3013,16 @@
 - **C.** Return to usual neurological state shortly after a brief generalized event
 - **D.** Brief generalized convulsions with full recovery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Focal seizure activity**
 
-- **A.** Sahi: Focal activity complex febrile seizure feature hai. Prolonged duration or recurrence in same illness can also matter according to guideline.
-- **B.** Galat: Single 2-minute generalized event by itself complex feature nahi.
-- **C.** Galat: Return to baseline reassuring hai, though cause of fever still assess karna hai.
-- **D.** Galat: Brief generalized seizure with full recovery simple pattern ho sakta hai if remaining criteria meet.
+- **A.** Correct: Focal seizure activity is a feature of complex febrile seizure. Other complex features include longer duration or recurrence within the same febrile illness under the applicable definition; urgent assessment depends on findings.
+- **B.** Incorrect: A brief single generalized seizure fits the simple pattern if other criteria are met.
+- **C.** Incorrect: Prompt return to neurological baseline is reassuring and consistent with simple febrile seizure.
+- **D.** Incorrect: A brief generalized event with full recovery does not demonstrate complexity by itself.
 
-**Exam clue:** Focal activity makes a febrile seizure complex.
+**Exam clue:** Focal activity distinguishes a complex febrile seizure.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/)
 
@@ -3039,16 +3039,16 @@
 - **C.** Perform vigorous neck stretching before assessing the cause
 - **D.** Treat every acquired neck tilt as congenital muscular torticollis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Escalate urgently for assessment of infectious or cervical pathology rather than assuming simple muscle spasm**
 
-- **A.** Sahi: New acquired torticollis with fever or severe pain may indicate deep neck infection or other serious pathology. Urgent evaluation and appropriate imaging considered by team.
-- **B.** Galat: Fever plus severe pain urgent concern hai.
-- **C.** Galat: Forceful stretching unknown pathology worsen kar sakti hai.
-- **D.** Galat: Congenital torticollis onset infancy feature hai, these findings acute hain.
+- **A.** Correct: New acquired torticollis accompanied by fever and severe pain can indicate deep neck infection or cervical pathology. Urgently escalate for examination and appropriate imaging or specialty assessment; do not force movement.
+- **B.** Incorrect: Fever and severe pain make delayed routine review inappropriate.
+- **C.** Incorrect: Forceful neck stretching before excluding serious pathology can worsen injury or pain.
+- **D.** Incorrect: Acquired painful neck posture is not automatically congenital muscular torticollis.
 
-**Exam clue:** Acquired torticollis with fever is a red flag.
+**Exam clue:** Acquired neck tilt with fever or severe pain needs urgent assessment.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Acquired_Torticollis/)
 
@@ -3065,16 +3065,16 @@
 - **C.** Give another magnet to test whether it adheres
 - **D.** Discharge based only on this interpretation of the radiograph
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Discuss urgently with the specialist because overlapping magnets can resemble one**
 
-- **A.** Galat: One image silhouette object number definitively establish nahi karta.
-- **B.** Sahi: Magnets overlap on imaging and may appear single. History and specialist-directed evaluation matter due to interloop attraction risks.
-- **C.** Galat: Another magnet ingestion dangerous hai.
-- **D.** Galat: Discharge requires risk assessment and plan, not image assumption.
+- **A.** Incorrect: Several magnets can overlap on a two-dimensional radiograph and look like one object.
+- **B.** Correct: When multiple magnet ingestion is possible, urgent specialist review is necessary because magnets can trap bowel tissue even when the image seems to show one.
+- **C.** Incorrect: Giving another magnet risks additional internal injury.
+- **D.** Incorrect: A single silhouette cannot safely establish the number swallowed in this history.
 
-**Exam clue:** One visible magnet can represent multiple overlapping magnets.
+**Exam clue:** Multiple magnets may appear as one on X-ray; seek urgent specialist review.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_ingestion/)
 
@@ -3091,16 +3091,16 @@
 - **C.** Delayed puberty by adolescence
 - **D.** Premature thelarche
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Premature thelarche**
 
-- **A.** Galat: Isolated breast tissue pregnancy diagnosis nahi hai.
-- **B.** Galat: Rapid progression and growth acceleration absent hain.
-- **C.** Galat: Delayed puberty toddler mein applicable nahi.
-- **D.** Sahi: Premature thelarche isolated small breast development with no progression or growth spurt can occur in young girls. Clinical observation and reassessment needed.
+- **A.** Incorrect: Breast tissue alone in a toddler does not establish pregnancy.
+- **B.** Incorrect: Rapidly progressive central puberty typically includes progression or other pubertal signs and may accelerate growth, absent here.
+- **C.** Incorrect: Delayed puberty is assessed at an older age.
+- **D.** Correct: Premature thelarche is isolated early breast development without other progressive pubertal features. Monitor growth and development and arrange clinical review if progression occurs.
 
-**Exam clue:** Isolated nonprogressive early breast development may be thelarche.
+**Exam clue:** Isolated stable early breast tissue may represent premature thelarche.
 
 **Academic reference:** [Direct source](https://pedsendo.org/patient-resource/premature-thelarche/)
 
@@ -3117,16 +3117,16 @@
 - **C.** The child spontaneously uses the arm without pain during reassessment
 - **D.** A more swollen elbow after the maneuver
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The child spontaneously uses the arm without pain during reassessment**
 
-- **A.** Galat: Click alone functional recovery guarantee nahi karta.
-- **B.** Galat: Persistent non-use evaluate karna chahiye.
-- **C.** Sahi: Typical successful reduction ke baad child arm use resume karta hai, often within minutes. Clinical reassessment important hai.
-- **D.** Galat: Swelling new injury or alternative diagnosis suggest kar sakti hai.
+- **A.** Incorrect: A click without return of comfortable function does not by itself prove successful reduction.
+- **B.** Incorrect: Persistent non-use requires reassessment and consideration of another injury or unsuccessful reduction.
+- **C.** Correct: After successful reduction of a recent pulled elbow, the child often spontaneously resumes comfortable arm use. Confirm movement and reassess if pain or non-use persists.
+- **D.** Incorrect: Increased swelling is concerning rather than proof of successful reduction.
 
-**Exam clue:** Return of comfortable arm use supports reduction.
+**Exam clue:** Return of spontaneous painless arm use supports successful pulled-elbow reduction.
 
 **Academic reference:** [Direct source](https://www.rch.org.au/clinicalguide/guideline_index/Pulled_elbow/)
 

@@ -282,6 +282,20 @@ def verify_compact_theory_card(page):
     print(f"Compact theory card at {page.viewport_size['width']}px: {card.bounding_box()['height']:.1f}px, one inventory count and one progress status",flush=True)
 
 def verify_compact_challenges(page):
+    # Shared brand and desktop greeting/goal/streak must occupy the same
+    # genuine row at wide widths; preserve mobile's existing stacked order.
+    expect(page.locator("#home .hero-exam-category")).to_contain_text("NORCET · STAFF NURSE")
+    expect(page.locator("#home .hero-exam-category")).not_to_contain_text("HPRCA")
+    brand=page.locator(".topbar .brand")
+    assert brand.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)") >= (18 if page.viewport_size["width"]>700 else 15)
+    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===(document.documentElement.dataset.theme==='dark'?'rgb(143, 209, 255)':'rgb(29, 113, 184)')")
+    daily=page.locator("#daily-study")
+    expect(daily.locator(".study-streak")).to_be_visible(timeout=30000)
+    if page.viewport_size["width"]>=1100:
+        assert daily.evaluate("""e=>{const r=[...e.querySelectorAll(':scope > .daily-header,:scope > .daily-progress,:scope > .study-streak')].map(x=>x.getBoundingClientRect());return r.length===3&&r.every(x=>x.width>0&&x.height>0)&&Math.max(...r.map(x=>x.top))-Math.min(...r.map(x=>x.top))<=3&&r[0].right<=r[1].left+2&&r[1].right<=r[2].left+2}"""), "Daily Study desktop header/goal/streak must share one aligned row"
+        expect(page.locator("#master-series-nav > svg")).to_be_hidden()
+        assert page.locator("#master-series-nav").evaluate("e=>getComputedStyle(e,'::before').maskImage!=='none'")
+        expect(page.locator("#progress-link > svg")).to_be_visible()
     telegram=page.locator("#home .home-community-links a")
     expect(telegram).to_have_attribute("href","https://t.me/sarkaripenursing")
     expect(telegram).to_be_visible()
@@ -302,6 +316,23 @@ def verify_compact_challenges(page):
     expect(weekly.locator(".panel-text-link")).to_be_visible(timeout=30000)
     assert insights.locator(".learning-actions > *").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().height>=44 && e.scrollWidth<=e.clientWidth+2)")
     assert weekly.locator(".panel-text-link").bounding_box()["height"]>=44
+    # All three plain primary links use the actual Daily Challenge face, not a
+    # hard-coded independent color, and keep the accessible 44px hit box.
+    action_ref=insights.locator(".learning-actions > a")
+    face=lambda loc: loc.evaluate("e=>{const s=getComputedStyle(e,'::before'),a=getComputedStyle(e);return [s.backgroundColor,s.borderRadius,s.top,s.bottom,a.fontSize,a.fontWeight,a.lineHeight]}")
+    reference_face=face(action_ref)
+    for action in (weekly.locator(".panel-text-link"),page.locator("#recent-panel .personal-preview-link")):
+        expect(action).to_be_visible()
+        assert action.bounding_box()["height"]>=44 and face(action)==reference_face
+    saved=page.locator("#saved-panel")
+    saved_was_open=saved.get_attribute("open") is not None
+    if not saved_was_open:
+        saved.locator(":scope > summary").click()
+    saved_action=saved.locator(".personal-preview-link")
+    expect(saved_action).to_be_visible()
+    assert saved_action.bounding_box()["height"]>=44 and face(saved_action)==reference_face
+    if not saved_was_open:
+        saved.locator(":scope > summary").click()
     expect(weekly).to_contain_text("Shared national leaderboard and percentile are not available yet.")
     expect(weekly).to_contain_text("Personal results stay on this browser.")
     method=insights.locator(".learning-method")
@@ -329,6 +360,7 @@ def verify_compact_challenges(page):
     expect(history.locator(".learning-card").first).to_be_visible()
     expect(history).to_contain_text("No completed full-syllabus mocks yet.")
     assert history.locator(".panel-text-link").bounding_box()["height"]>=44
+    assert face(history.locator(".panel-text-link"))==reference_face
     history.locator(":scope > summary").click()
     page.evaluate("window.scrollTo(0,0)")
 
@@ -627,12 +659,30 @@ def verify_master_series(page, inventory):
         entry.click()
         card=exam.locator("[data-paper]").filter(has_text=rec["title"])
         expect(card).to_be_visible(timeout=30000)
+        nav=exam.locator(".master-topbar .studio-nav")
+        expect(nav).to_be_visible()
+        if exam.viewport_size["width"]>=701:
+            active=nav.locator(":scope > a[aria-current=page]")
+            expect(active).to_be_visible()
+            expect(active).to_have_text("Mock series")
+            assert active.locator("svg").inner_html()!=nav.get_by_role("link",name="My Progress").locator("svg").inner_html()
+        else:
+            more=nav.locator(".master-mobile-nav")
+            more.locator("summary").click()
+            active=more.get_by_role("link",name="Mock series")
+            expect(active).to_be_visible()
+            expect(active).to_have_attribute("aria-current","page")
+            active.press("Escape")
+            expect(more.locator(".nav-more-links")).to_be_hidden()
+        start=card.get_by_role("button",name="Start new test")
+        assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
+        assert start.evaluate("e=>getComputedStyle(e,'::before').top")=="3px"
         if THEME_PRESETS_EXPECTED:
             picker=verify_native_theme_picker(exam,"#theme-slot select","button#theme")
             verify_picker_palette(exam,picker,"sky","light","#eef4fb","#215a9a")
-            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(33, 90, 154)"
+            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(33, 90, 154)"
             verify_picker_palette(exam,picker,"midnight","dark","#111b2d","#a7ceff")
-            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(167, 206, 255)"
+            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(167, 206, 255)"
             select_theme(exam,picker,"sky")
             exam.reload(wait_until="domcontentloaded")
             expect(card).to_be_visible(timeout=30000)
@@ -640,6 +690,7 @@ def verify_master_series(page, inventory):
             expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
         card.get_by_role("button",name="Start new test").click()
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
+        expect(nav).to_be_hidden()
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
         expect(exam.locator("#section-ring")).to_be_visible()
         expect(exam.locator("#exam .palette button")).to_have_count(40)
@@ -660,6 +711,7 @@ def verify_master_series(page, inventory):
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+180*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
         expect(exam.locator("#results")).to_be_visible(timeout=10000)
+        expect(nav).to_be_visible()
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
         expect(exam.locator("#results")).to_contain_text("Exam duration: 3h 0m 0s")
         expect(exam.locator("#results")).to_contain_text("Subject performance")
@@ -689,9 +741,28 @@ def verify_mission_goal(page, inventory):
     expect(page.locator("#metrics-status")).to_be_hidden()
     streak=page.locator("#metrics .metrics-streak")
     expect(streak).to_be_visible()
-    expect(streak.locator(".streak-day")).to_have_count(7)
+    # Metrics presents the actual civil-year activity, not the duplicate seven-day Home row.
+    expect(streak.locator(".streak-day")).to_have_count(0)
     expect(streak.locator(".streak-check-in")).to_have_count(0)
     expect(streak.locator(".streak-stat")).to_have_count(2)
+    year=streak.locator(".streak-year-scroll")
+    expect(year).to_be_visible()
+    expect(year).to_have_attribute("tabindex","0")
+    expected=page.evaluate("() => NursingStreak.getStudyActivityYear({routine:loadRoutine()})")
+    assert len(expected["days"]) in (365,366)
+    expect(year.locator(".streak-year-day")).to_have_count(len(expected["days"]))
+    expect(year.locator(".streak-year-day[data-status=done]")).to_have_count(expected["studiedDays"])
+    expect(year.locator(".streak-year-day[aria-current=date]")).to_have_attribute("data-day",expected["today"])
+    assert year.locator(".streak-year-day").evaluate_all("(els)=>els.map(el=>el.dataset.day)") == [d["day"] for d in expected["days"]]
+    assert year.locator(".streak-year-day[data-status=done]").evaluate_all("(els)=>els.every(el=>el.querySelector('.streak-year-mark').textContent==='✓')") 
+    assert year.evaluate("(el)=>el.clientWidth<=el.closest('.metrics-streak').clientWidth+1 && getComputedStyle(el).overflowX==='auto'")
+    assert year.locator(".streak-year-day").first.get_attribute("title")
+    if page.viewport_size and page.viewport_size["width"]<600:
+        assert year.evaluate("(el)=>el.scrollWidth>el.clientWidth")
+        year.evaluate("(el)=>el.scrollLeft=0")
+        assert year.evaluate("(el)=>el.scrollLeft===0")
+        year.evaluate("(el)=>el.scrollLeft=el.scrollWidth")
+        assert year.evaluate("(el)=>el.scrollLeft>0")
     expect(page.locator("#metrics-totals [data-category=videos] [data-pending-videos]")).to_have_text("Unwatched videos →")
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
     # Metrics reports the same full-vs-mini split as the chapter Library, both
