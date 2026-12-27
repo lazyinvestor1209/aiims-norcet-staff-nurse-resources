@@ -16,7 +16,7 @@ function isEditorialCoverageMap(p,meta=getResourceMeta(p)){
 function isArchivalEvidenceDoc(p,meta=getResourceMeta(p)){
  if(!zeroSlotPublicRecord(p,meta))return false;
  const file=p.split('/').at(-1);
- return /^Batch-\d+-.+(?:Evidence-Ledger|Corrective-Audit(?:-and-Evidence)?|Curriculum-and-Evidence-Ledger|Evidence-and-Curriculum-Ledger)\.md$/i.test(file)||/-Mock-?\d+-Evidence-and-Release-Register\.md$/i.test(file)||/-Past-Paper-Research-Register\.md$/i.test(file)
+ return /^Chapters\/[^/]+\/Concepts\/(?:[^/]+-)?Individual-Topic-Coverage-Audit\.md$/i.test(p)||/^Batch-\d+-.+(?:Evidence-Ledger|Corrective-Audit(?:-and-Evidence)?|Curriculum-and-Evidence-Ledger|Evidence-and-Curriculum-Ledger)\.md$/i.test(file)||/-Mock-?\d+-Evidence-and-Release-Register\.md$/i.test(file)||/-Past-Paper-Research-Register\.md$/i.test(file)
 }
 function isLearnerHiddenDoc(p,meta=getResourceMeta(p)){return isEditorialCoverageMap(p,meta)||isArchivalEvidenceDoc(p,meta)}
 function coverageMapDestination(p){const parts=p.split('/'),chapter='Chapters/'+parts[1]+'/';return parts.length>3&&['Concepts','MCQs','Mock-Tests','Previous-Year-Questions','External-Practice-MCQs','Revision'].includes(parts[2])?chapter+parts[2]+'/':chapter+'README.md'}
