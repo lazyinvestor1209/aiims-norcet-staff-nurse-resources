@@ -1,0 +1,62 @@
+[
+  {
+    "id": "NM09-010",
+    "d": "M",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Very high vitamin B5 dose GI effects",
+    "stem": "A patient has purchased a pantothenic acid supplement and reports starting an unusually large dose of 10,000 mg daily. Which symptom is specifically associated with very high vitamin B5 supplement intake in NIH ODS information?",
+    "opts": [
+      "Diarrhea and stomach upset",
+      "Permanent blindness in every person",
+      "A predictable severe increase in blood glucose",
+      "Complete loss of thyroid hormone production"
+    ],
+    "rationales": [
+      "NIH ODS notes that extremely high pantothenic acid supplement doses, such as 10,000 mg/day, may cause an upset stomach and diarrhea. The nurse should review the supplement use and encourage appropriate clinician assessment, not recommend continuing an excessive dose.",
+      "Blindness is not the described characteristic effect of a high pantothenic acid dose.",
+      "Severe hyperglycemia is not presented as the specific dose-related effect in this source.",
+      "Loss of thyroid hormone production is not the described high-dose effect."
+    ],
+    "src": "https://ods.od.nih.gov/factsheets/PantothenicAcid-Consumer/"
+  },
+  {
+    "id": "NM09-018",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "VTE risk reassessment after significant pregnancy event",
+    "stem": "A woman at 26 weeks of pregnancy has recovered from a hospital admission for a severe respiratory illness. Her original venous thromboembolism risk assessment at booking was low. At her next antenatal appointment, which principle does NICE guidance support?",
+    "opts": [
+      "Reassess VTE risk after the admission or significant health event",
+      "Use the booking risk score unchanged until after birth",
+      "Assess risk only if deep vein thrombosis has already been confirmed",
+      "Start anticoagulation for every pregnant woman after any outpatient visit"
+    ],
+    "rationales": [
+      "NICE recommends reassessing risk factors for venous thromboembolism after hospital admission or significant health events during pregnancy, in addition to booking assessment. Risk can change, and the clinical team determines whether preventive measures are needed.",
+      "A low booking risk is not permanent because circumstances change.",
+      "Prevention requires risk assessment before confirmed thrombosis occurs.",
+      "Anticoagulation is an individualized clinical decision, not universal for outpatient attendance."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng201/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-019",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "MS-related fatigue hyperbaric oxygen not recommended",
+    "stem": "A patient with multiple sclerosis asks to pay for hyperbaric oxygen sessions specifically to improve persistent MS-related fatigue. What counselling is supported by NICE NG220?",
+    "opts": [
+      "Do not offer hyperbaric oxygen as a treatment for MS-related fatigue; assess and manage fatigue appropriately",
+      "Hyperbaric oxygen is routinely recommended first-line for all MS fatigue",
+      "It replaces assessment for infection, anemia and sleep disorders",
+      "It should be prescribed without evaluating the patient's symptoms or treatment goals"
+    ],
+    "rationales": [
+      "NICE advises against hyperbaric oxygen for MS-related fatigue. Appropriate assessment for other causes and personalized fatigue management are important.",
+      "Hyperbaric oxygen is not the routine first-line intervention recommended for MS fatigue.",
+      "Other potentially treatable contributors must be assessed, not ignored.",
+      "Treatment selection should follow individual assessment and patient goals."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations"
+  }
+]

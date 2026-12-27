@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-021",
+    "d": "D",
+    "chapter": "Respiratory-System",
+    "topic": "COPD acute hypoxemic failure support versus hypercarbia",
+    "stem": "Two adults with acute COPD exacerbations have been assessed by the emergency team. One has acute hypoxemic respiratory failure without hypercarbia; the other has acute hypercarbic respiratory failure. According to GOLD 2027, which respiratory support distinction is appropriate?",
+    "opts": [
+      "High-flow nasal oxygen can be the first mode for acute hypoxemia; NIV is indicated for hypercarbic failure unless contraindicated",
+      "All patients with either form must receive identical oxygen-only management",
+      "Acute hypercarbic failure is a reason to avoid NIV in every case",
+      "High-flow oxygen is preferred only when the patient requires immediate intubation"
+    ],
+    "rationales": [
+      "GOLD 2027 differentiates respiratory support by gas exchange. High-flow nasal oxygen is described as first-line support for acute hypoxemic respiratory failure; noninvasive ventilation is used for hypercarbic failure or failure of high flow unless contraindicated. The emergency team determines suitability, monitoring and escalation.",
+      "The gas-exchange problem and patient condition matter; identical support is not appropriate for all.",
+      "Hypercarbia is a common reason to consider NIV, not a universal contraindication.",
+      "Patients requiring immediate intubation need definitive airway management rather than delaying it for high-flow oxygen."
+    ],
+    "src": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf"
+  },
+  {
+    "id": "NM09-022",
+    "d": "M",
+    "chapter": "Respiratory-System",
+    "topic": "COPD exacerbation culture due resistant pathogen risk",
+    "stem": "A patient with severe underlying airflow obstruction has been admitted repeatedly with COPD exacerbations and now needs mechanical ventilation. Under GOLD 2027, why may the team obtain sputum or other lower respiratory cultures?",
+    "opts": [
+      "Resistant or gram-negative organisms may be involved and affect antibiotic selection",
+      "Every COPD exacerbation is necessarily caused by tuberculosis",
+      "Cultures should replace clinical respiratory and blood gas assessment",
+      "A culture is required solely to confirm that COPD is chronic"
+    ],
+    "rationales": [
+      "GOLD recommends cultures in selected high-risk exacerbations, including severe obstruction, frequent episodes or mechanical ventilation, because resistant organisms including gram-negative bacteria may be involved. Culture results can help tailor antimicrobial treatment.",
+      "COPD exacerbations have many causes, not only tuberculosis.",
+      "Cultures do not replace assessment of breathing and gas exchange.",
+      "COPD is diagnosed and managed clinically and with lung-function evidence; culture guides infection assessment."
+    ],
+    "src": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf"
+  },
+  {
+    "id": "NM09-023",
+    "d": "E",
+    "chapter": "Respiratory-System",
+    "topic": "Pictorial asthma action plan format",
+    "stem": "An adult with asthma has difficulty reading long written instructions. Which approach still meets GINA's requirement for an individualized asthma action plan?",
+    "opts": [
+      "A pictorial plan that the patient can understand and use",
+      "Only an oral explanation without any take-home plan",
+      "A detailed academic article with no individualized instructions",
+      "An identical plan for every patient regardless of comprehension"
+    ],
+    "rationales": [
+      "GINA allows handwritten, printed, digital or pictorial formats that suit the person's ability to understand and follow action steps. The nurse should confirm understanding and explain when to seek help.",
+      "Spoken advice alone is not a written or accessible take-home action plan.",
+      "An academic article does not necessarily describe the patient's medicines and escalation steps.",
+      "Plans must be tailored to the person's treatment and literacy needs."
+    ],
+    "src": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+  },
+  {
+    "id": "NM09-024",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Contrast CT without recent eGFR risk screen",
+    "stem": "An adult is clinically stable before a planned iodine-based contrast CT scan. No eGFR result is available from the last six months. A validated history screen identifies no kidney disease or acute illness risk. Under NICE guidance, which next step may the clinical team consider?",
+    "opts": [
+      "Proceed with contrast CT without additional renal blood tests if appropriate under the screening pathway",
+      "Cancel every contrast CT regardless of clinical risk when recent eGFR is absent",
+      "Administer a diuretic solely to raise eGFR before scanning",
+      "Assume the patient has stage 5 CKD until proven otherwise"
+    ],
+    "rationales": [
+      "NICE permits consideration of proceeding without additional blood tests in clinically stable people whose screening questions do not indicate kidney disease or risk. The decision remains within the assessment pathway and clinical team.",
+      "A missing recent result does not automatically require cancellation.",
+      "Diuretics do not solve the absence of a documented eGFR and may worsen volume depletion.",
+      "Missing laboratory data are not proof of kidney failure."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-025",
+    "d": "M",
+    "chapter": "Endocrine-System",
+    "topic": "Inpatient glucose below 100 proactive treatment review",
+    "stem": "An adult receiving inpatient insulin has a fasting blood glucose of 94 mg/dL, without symptoms. The previous day was uncomplicated. The nurse reviews the 2027 ADA hospital standard. What preventive action can be considered?",
+    "opts": [
+      "Review the glucose-lowering treatment plan proactively because a value below 100 mg/dL can precede hypoglycemia",
+      "Activate emergency treatment for severe hypoglycemia solely because the value is below 100 mg/dL",
+      "Increase insulin immediately to lower glucose further",
+      "Ignore the result because preventive review is relevant only after unconsciousness"
+    ],
+    "rationales": [
+      "ADA 2027 advises considering treatment changes when inpatient glucose is below 100 mg/dL to help prevent hypoglycemia, with individualized clinician review. This is distinct from the threshold for treating confirmed hypoglycemia.",
+      "A glucose of 94 mg/dL is not itself severe hypoglycemia.",
+      "Increasing insulin without assessing the situation could increase hypoglycemia risk.",
+      "Prevention can occur before severe symptoms or an actual hypoglycemic event."
+    ],
+    "src": "https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care"
+  },
+  {
+    "id": "NM09-026",
+    "d": "E",
+    "chapter": "Cardiovascular-System",
+    "topic": "AF quality discussion rhythm versus rate control",
+    "stem": "A patient newly diagnosed with atrial fibrillation asks why two treatment approaches, rhythm control and rate control, are being discussed. Which 2026 AHA/ACC quality measure emphasizes the patient's role?",
+    "opts": [
+      "Include a patient-centered discussion of the benefits and risks of both approaches",
+      "Let the patient choose without information about risks and benefits",
+      "Use identical treatment for every person regardless of preferences",
+      "Avoid discussion of alternatives because both approaches are always equivalent"
+    ],
+    "rationales": [
+      "A new 2026 quality measure emphasizes a shared discussion of the benefits and risks of rhythm- and rate-control strategies in AF. The team considers symptoms, comorbidity, clinical indications and patient preferences.",
+      "Shared decisions require understandable information, not unsupported choice.",
+      "Individual differences may change the balance of benefit and risk.",
+      "The approaches are clinically distinct and should be explained rather than treated as universally interchangeable."
+    ],
+    "src": "https://professional.heart.org/en/science-news/2026-clinical-performance-and-quality-measures-for-patients-with-atrial-fibrillation/top-things-to-know"
+  },
+  {
+    "id": "NM09-027",
+    "d": "M",
+    "chapter": "Hematology-and-Blood-Disorders",
+    "topic": "CKD G4 anemia minimum monitoring frequency",
+    "stem": "A stable adult with CKD stage G4 is not receiving an ESA or HIF-PHI and has no symptoms or evidence of rapidly progressing kidney disease. According to KDIGO 2026, what minimum hemoglobin monitoring frequency does the suggested anemia-testing schedule list for this population?",
+    "opts": [
+      "Twice per year",
+      "Once every five years",
+      "Daily regardless of clinical need",
+      "Only after symptomatic severe anemia"
+    ],
+    "rationales": [
+      "KDIGO's suggested minimum testing frequency is annual for G3, twice yearly for G4 and every three months for G5/G5D. Symptoms, treatment or rapid progression can prompt more frequent checks.",
+      "A five-year interval is longer than the suggested minimum.",
+      "Daily testing is not the routine minimum for a stable outpatient.",
+      "Regular surveillance is intended to detect anemia before severe symptoms develop."
+    ],
+    "src": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf"
+  },
+  {
+    "id": "NM09-028",
+    "d": "M",
+    "chapter": "Fluids-Electrolytes-and-Acid-Base",
+    "topic": "Fluid mismanagement reporting",
+    "stem": "A ward audit finds that a patient experienced prolonged dehydration because prescribed IV fluid was inadvertently interrupted for many hours. The therapy has been corrected and the patient has been assessed. What additional quality action is recommended by NICE IV fluid guidance?",
+    "opts": [
+      "Report the incident through the standard critical-incident process to learn and improve practice",
+      "Report only if a nurse intentionally caused the interruption",
+      "Remove fluid-balance records because treatment has already been corrected",
+      "Keep the event outside the safety reporting system because the patient was reassessed"
+    ],
+    "rationales": [
+      "NICE recommends reporting clear incidents of IV fluid mismanagement, including unnecessarily prolonged dehydration or inadvertent overload, through the usual critical-incident system. Assessment, treatment and learning are complementary.",
+      "Unintended errors can cause harm and merit appropriate reporting.",
+      "Accurate records support ongoing care and safety review and should remain intact.",
+      "Correcting an error does not remove the need to identify contributing system problems."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg174/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-029",
+    "d": "E",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Nonmedical objects causing device-related pressure injury",
+    "stem": "A bedbound patient with impaired sensation develops a localized indentation and skin discoloration after lying on a television remote control that slipped beneath the thigh. Which prevention principle does the international pressure injury guideline emphasize?",
+    "opts": [
+      "Nonmedical objects can produce device-related pressure injury and should be removed from pressure-bearing contact",
+      "Only medical equipment may cause device-related pressure injuries",
+      "A remote control is too small to cause any clinically relevant pressure",
+      "The finding should be considered a chemical burn caused by the patient's bedding"
+    ],
+    "rationales": [
+      "The international guideline notes that ordinary objects such as remote controls, phones and jewelry can cause sustained pressure when left against skin, especially in people who cannot reposition or sense discomfort. Remove the object, assess the skin and review preventive measures.",
+      "Pressure from everyday objects may also cause tissue damage.",
+      "Small hard objects can concentrate pressure over a limited area.",
+      "The history indicates mechanical pressure rather than a chemical injury."
+    ],
+    "src": "https://www.internationalguideline.com/drpi"
+  },
+  {
+    "id": "NM09-030",
+    "d": "D",
+    "chapter": "Neonatal-Nursing",
+    "topic": "Preterm discharge milk additive follow-up responsibility",
+    "stem": "A preterm infant in the NICU requires a prescribed milk additive for growth support and is now ready for safe discharge. The parents ask how long to continue the additive at home. What discharge-planning principle does the Canadian Paediatric Society specify?",
+    "opts": [
+      "Coordinate duration with the outpatient dietitian and infant's primary healthcare provider",
+      "Continue the same additive lifelong regardless of growth and intake",
+      "Stop all prescribed additives automatically at discharge",
+      "Increase the additive whenever the infant cries without clinical guidance"
+    ],
+    "rationales": [
+      "CPS recommends outpatient dietitian and primary healthcare provider consultation to guide the duration of milk additives after discharge. Growth, feeding adequacy and individual needs determine the ongoing nutrition plan.",
+      "Lifelong continuation is not appropriate without an ongoing individualized indication.",
+      "Discharge is not an automatic reason to stop a prescribed nutritional intervention.",
+      "Changing concentration or dose without assessment can create nutritional and safety problems."
+    ],
+    "src": "https://cps.ca/en/documents/position/discharge-planning-of-the-preterm-infant"
+  }
+]
