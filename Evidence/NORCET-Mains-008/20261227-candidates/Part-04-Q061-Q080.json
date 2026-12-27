@@ -1,0 +1,402 @@
+[
+  {
+    "id": "NM08-061",
+    "d": "M",
+    "chapter": "Endocrine-System",
+    "topic": "Insulin regimen continuity during humanitarian disruption",
+    "stem": "A flood-displaced adult with type 1 diabetes has insulin for only one part of a usual complex regimen. What planning principle does WHO's 2026 insulin guideline support while access is restored?",
+    "opts": [
+      "Arrange a clinician-directed temporary simpler insulin regimen with appropriate glucose monitoring and supply support",
+      "Stop all insulin until every usual product becomes available",
+      "Replace insulin with dietary advice alone for the duration of displacement",
+      "Use a patient's previous dose schedule with any available insulin without checking its action"
+    ],
+    "rationales": [
+      "A simpler prescribed regimen may be necessary in emergencies. People with type 1 diabetes need continued insulin; the team must account for product differences, food access and glucose monitoring.",
+      "Withholding all insulin risks severe hyperglycaemia and ketoacidosis.",
+      "Food planning can help but cannot replace essential insulin treatment.",
+      "Different insulin preparations have different onset and duration, requiring an individualized transition plan."
+    ],
+    "src": "https://www.ncbi.nlm.nih.gov/sites/books/NBK626094/"
+  },
+  {
+    "id": "NM08-062",
+    "d": "M",
+    "chapter": "Endocrine-System",
+    "topic": "Uncertain diabetes type and timely insulin",
+    "stem": "An adult with symptomatic marked hyperglycaemia needs treatment, but diabetes classification and laboratory biomarkers are unavailable at the first-level facility. What does the 2026 WHO guideline emphasize?",
+    "opts": [
+      "Do not delay clinically needed insulin solely while waiting for classification tests",
+      "Delay all therapy until diabetes autoantibody results arrive",
+      "Assume every adult has type 2 diabetes and exclude insulin treatment",
+      "Use family history alone to determine whether insulin is needed"
+    ],
+    "rationales": [
+      "Testing can refine the diabetes diagnosis but should not delay insulin when the clinical situation calls for it. Timely assessment and referral are important if acute metabolic deterioration is suspected.",
+      "An unnecessary delay can permit serious metabolic complications.",
+      "Type 1 diabetes can begin during adulthood too.",
+      "Family history cannot establish insulin need by itself."
+    ],
+    "src": "https://www.ncbi.nlm.nih.gov/sites/books/NBK626094/"
+  },
+  {
+    "id": "NM08-063",
+    "d": "D",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Limits of urine glucose monitoring during disruption",
+    "stem": "In a humanitarian clinic, a person with type 1 diabetes temporarily has no access to blood glucose monitoring. Urine glucose testing is the only available test. Which limitation is most important in the WHO guidance?",
+    "opts": [
+      "It may provide indirect information about high glucose but cannot reliably detect low blood glucose",
+      "A negative urine glucose result establishes normal current blood glucose",
+      "It measures the immediate glucose change after every insulin injection",
+      "It distinguishes type 1 diabetes from all forms of type 2 diabetes"
+    ],
+    "rationales": [
+      "Urine glucose is an imperfect fallback when blood monitoring is unavailable; glucose appears after a variable renal threshold and reflects an earlier interval. It cannot safely identify hypoglycaemia. Arrange blood glucose monitoring when available and teach recognition of warning symptoms.",
+      "Urine may contain no glucose despite dangerously low blood glucose or fluctuations below its renal threshold.",
+      "Urine testing does not give an immediate blood glucose reading.",
+      "The test does not establish the underlying diabetes type."
+    ],
+    "src": "https://www.ncbi.nlm.nih.gov/sites/books/NBK626094/"
+  },
+  {
+    "id": "NM08-064",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "WHO conditional insulin pen preference",
+    "stem": "A relief clinic has temporarily run out of insulin pens but has compatible insulin vials and syringes. Under WHO's 2026 guidance, which principle is appropriate?",
+    "opts": [
+      "Use a suitable vial and syringe with training and an appropriate prescription rather than interrupting insulin for lack of pens",
+      "Delay insulin until a pen can be obtained",
+      "Assume pen needles can be used to draw insulin from any vial",
+      "Teach that vial insulin is inactive by definition"
+    ],
+    "rationales": [
+      "WHO's preference for pens is conditional; appropriately matched syringes remain a treatment option. Verify concentration, prescription, technique and supplies with the clinical team.",
+      "The route and delivery system should not cause an unnecessary interruption in essential insulin.",
+      "Pen needles are designed for pen devices, not general vial withdrawal.",
+      "Vial-based insulin is active if it is the appropriate product and is stored and used correctly."
+    ],
+    "src": "https://www.ncbi.nlm.nih.gov/sites/books/NBK626094/"
+  },
+  {
+    "id": "NM08-065",
+    "d": "M",
+    "chapter": "Biochemistry-and-Pathology",
+    "topic": "Pyruvate dehydrogenase kinase inhibition",
+    "stem": "A genetics nurse explains why sodium dichloroacetate (Kindosys) is used for primary pyruvate dehydrogenase complex deficiency. Which enzyme is the direct drug target described in the US label?",
+    "opts": [
+      "Pyruvate dehydrogenase kinase",
+      "Lactate dehydrogenase",
+      "Pancreatic lipase",
+      "Acetylcholinesterase"
+    ],
+    "rationales": [
+      "The medicine inhibits pyruvate dehydrogenase kinase, an enzyme that regulates pyruvate dehydrogenase activity. Reducing this inhibition can support the impaired pathway that normally converts pyruvate into acetyl-CoA.",
+      "Lactate dehydrogenase interconverts pyruvate and lactate but is not the labeled target.",
+      "Pancreatic lipase digests dietary fat.",
+      "Acetylcholinesterase breaks down acetylcholine at synapses."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218679Orig1s000lbl.pdf"
+  },
+  {
+    "id": "NM08-066",
+    "d": "E",
+    "chapter": "Psychology-and-Sociology",
+    "topic": "Bounded school mental health support",
+    "stem": "A school teacher notices a pupil becoming withdrawn and persistently distressed. In the WHO 2026 guide, which role should a school nurse encourage the teacher to undertake?",
+    "opts": [
+      "Offer supportive contact, recognise possible distress and link the pupil to appropriate help",
+      "Make a definitive psychiatric diagnosis independently",
+      "Provide specialist psychotherapy without relevant training",
+      "Keep the concern entirely secret from appropriate safeguarding routes"
+    ],
+    "rationales": [
+      "Teachers are well placed to recognize early distress and connect pupils to help. Their supportive role does not replace qualified diagnosis or specialist treatment; local safeguarding procedures apply.",
+      "A teacher should not independently diagnose a psychiatric condition.",
+      "Specialist treatment requires appropriate training and clinical pathways.",
+      "Necessary safeguarding and referral should not be blocked by blanket secrecy."
+    ],
+    "src": "https://www.who.int/publications/i/item/9789240124912"
+  },
+  {
+    "id": "NM08-067",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Pediatric ustekinumab indication",
+    "stem": "The specialist is reviewing ustekinumab for a 3-year-old child with moderately to severely active ulcerative colitis. According to the August 2026 US regulatory approval, what should the nurse understand?",
+    "opts": [
+      "The labeled pediatric indication includes children aged two years and older with this disease severity",
+      "The product is approved for pediatric ulcerative colitis only from age twelve",
+      "The product is approved for all children with any severity of isolated constipation",
+      "The pediatric indication is restricted to a diagnosis of irritable bowel syndrome"
+    ],
+    "rationales": [
+      "The FDA added moderately to severely active pediatric ulcerative colitis at age two years and above. The specialist must still check individual treatment suitability, weight and the approved regimen.",
+      "The label no longer restricts this indication to adolescents.",
+      "Ordinary constipation does not establish inflammatory bowel disease or this indication.",
+      "Irritable bowel syndrome is not the labeled indication."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125261s173lbl.pdf"
+  },
+  {
+    "id": "NM08-068",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Rehabilitation equipment repair versus refurbishment",
+    "stem": "A community rehabilitation nurse receives a damaged manual wheelchair used by a particular client. Under WHO Europe's 2026 assistive-product guidance, which activity specifically describes repair rather than preparing a used chair for a new recipient?",
+    "opts": [
+      "Restore its function for continued use by the current client",
+      "Disassemble it for recovery of raw materials",
+      "Recondition it for reassignment to another user",
+      "Dispose of it without assessing the fault"
+    ],
+    "rationales": [
+      "Repair aims to restore the existing user's device to working order. This supports continuity of mobility; a suitably qualified repair process and safety check are needed.",
+      "Material recovery is recycling.",
+      "Reconditioning for safe use by a new recipient is refurbishment rather than repair for the current user.",
+      "Disposal may be needed if repair is unsafe but is not repair."
+    ],
+    "src": "https://www.who.int/europe/news/item/02-07-2026-who-releases-new-guidance-on-the-repair--refurbishment-and-recycling-of-assistive-technology"
+  },
+  {
+    "id": "NM08-069",
+    "d": "E",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Assistive product reference list",
+    "stem": "A district health planner uses the updated WHO model Priority Assistive Products List while reviewing local rehabilitation services. What is the intended role of such a national priority list?",
+    "opts": [
+      "Guide provision and procurement according to population needs and evidence",
+      "Replace individual assessment of fit for every user",
+      "Restrict services to products donated by one company",
+      "Treat every product not listed as clinically prohibited"
+    ],
+    "rationales": [
+      "Priority lists support equitable health-system planning and purchasing, adapted to local needs and resources. Each person still needs assessment and suitable fitting or referral.",
+      "A national list cannot determine an individual's detailed equipment needs.",
+      "Lists should not be limited to one donor or brand.",
+      "A priority list is a planning tool, not a universal ban on additional devices."
+    ],
+    "src": "https://www.who.int/news/item/22-11-2026-from-priority-lists-to-action--countries-advance-access-to-assistive-products-with-who-support"
+  },
+  {
+    "id": "NM08-070",
+    "d": "M",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Burn surge rehabilitation supply planning",
+    "stem": "A district hospital is reviewing preparedness after a burn surge. Which stock-planning decision best reflects the WHO World Rehabilitation Alliance guidance on burn emergencies?",
+    "opts": [
+      "Include splint materials, compression garments and mobility aids in preparedness supplies",
+      "Plan rehabilitation equipment purchase only after every burn wound closes",
+      "Stock analgesics alone because rehabilitation is outside emergency preparedness",
+      "Avoid splinting resources to eliminate any risk of later contracture"
+    ],
+    "rationales": [
+      "Rehabilitation needs begin early and may continue for months. The response plan should include appropriately fitted splints, compression garments and mobility support, with trained rehabilitation staff and clinical precautions.",
+      "Waiting until wound closure can delay appropriate rehabilitation assessment and prevention.",
+      "Analgesia is essential but is not the only rehabilitation resource.",
+      "Splint selection and fit must be assessed, not excluded categorically."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/noncommunicable-diseases-and-mental-health/world-rehabilitation-alliance-%28wra%29/wra_factsheet_burnsmci.pdf"
+  },
+  {
+    "id": "NM08-071",
+    "d": "D",
+    "chapter": "Gynecological-and-Reproductive-Nursing",
+    "topic": "Endometriosis fertility treatment timing",
+    "stem": "A woman with diagnosed endometriosis has tried to conceive for two years during appropriate expectant management. She is now being reviewed for fertility treatment. What does NICE's 2026 guideline support?",
+    "opts": [
+      "Discuss fertility treatment options based on individual factors including age, symptoms, ovarian reserve and other fertility factors",
+      "Require another fixed decade of expectant management for all patients",
+      "Automatically perform repeat surgery regardless of her clinical circumstances",
+      "Offer hormonal suppression alone as treatment to improve conception during use"
+    ],
+    "rationales": [
+      "After unsuccessful two-year expectant management, surgery when appropriate, or when these are not suitable, individualized fertility discussion is recommended. Ovarian reserve, age, symptoms, duration and other fertility factors inform decisions.",
+      "A prolonged blanket delay may reduce fertility chances and is not the guidance.",
+      "Repeat surgical intervention is not automatically appropriate and may affect ovarian reserve.",
+      "Hormonal suppression can help pain but does not improve spontaneous pregnancy while being used for suppression."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng257/chapter/Management-of-female-factor-fertility-problems"
+  },
+  {
+    "id": "NM08-072",
+    "d": "M",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Rehabilitation of irreversible visual impairment",
+    "stem": "A patient has irreversible visual impairment after specialist care and has been told that further treatment is unlikely to restore lost vision. Under WHO's vision rehabilitation planning guide, what is the appropriate health-service pathway?",
+    "opts": [
+      "Link the person to integrated vision rehabilitation and suitable functional support",
+      "Discharge without further support because sight cannot be restored",
+      "Require rehabilitation to wait for complete blindness",
+      "Provide identical reading aids to every patient without assessment"
+    ],
+    "rationales": [
+      "Vision rehabilitation aims to maximize function and participation despite irreversible vision loss. An integrated pathway can provide assessment, appropriate assistive products and training or referral.",
+      "Persistent impairment does not mean that meaningful functional care has ended.",
+      "People with residual vision can benefit from rehabilitation and need not wait until blindness.",
+      "Aids should be selected according to the individual's visual and functional needs."
+    ],
+    "src": "https://www.who.int/westernpacific/publications/i/item/9789240119925"
+  },
+  {
+    "id": "NM08-073",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "National assistive technology training and referral",
+    "stem": "In a primary-care programme using WHO Learning on TAP for assistive products, what role can appropriately trained frontline workers undertake?",
+    "opts": [
+      "Identify potential needs, refer appropriately and provide selected priority products within competence",
+      "Perform all specialized rehabilitation surgery independently",
+      "Prescribe every complex prosthesis without qualified assessment",
+      "Limit assistive products to patients in tertiary hospitals"
+    ],
+    "rationales": [
+      "Learning on TAP supports trained workers to recognize needs and help provide or refer for selected assistive products. Specialist tasks still require appropriate qualification and referral.",
+      "Surgery is outside the scope of this frontline assistive-product training.",
+      "Complex products may require specialist assessment and fitting.",
+      "Task sharing is intended to improve timely local access, not restrict it to tertiary settings."
+    ],
+    "src": "https://www.who.int/southeastasia/news/detail/14-12-2026-member-states-work-with-who-and-partners-to-widen-access-to-assistive-technology"
+  },
+  {
+    "id": "NM08-074",
+    "d": "M",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Ovarian response versus reproductive outcome",
+    "stem": "A fertility nurse explains why antral follicle count is recorded before assisted conception. Under NICE's 2026 fertility investigation guidance, what clinical decision can it inform?",
+    "opts": [
+      "Predict expected ovarian response and support counselling about treatment prospects",
+      "Confirm pregnancy before implantation occurs",
+      "Diagnose tubal obstruction directly",
+      "Measure semen motility in the male partner"
+    ],
+    "rationales": [
+      "Antral follicle count and anti-Müllerian hormone help predict the ovarian response to stimulation and support counselling in assisted conception. They are not guarantees of pregnancy or direct tubal tests.",
+      "Pregnancy is assessed through appropriate pregnancy testing and later imaging.",
+      "Tubal patency is assessed using suitable investigations such as hysterosalpingography.",
+      "Sperm motility is measured through semen analysis."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng257/chapter/Investigation-of-fertility-problems-and-management-strategies"
+  },
+  {
+    "id": "NM08-075",
+    "d": "D",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Ventilation monitoring interpretation",
+    "stem": "A waiting room records a low indoor carbon dioxide concentration while two patients with coughing illnesses remain in close proximity. What conclusion can the infection-control nurse draw from the October 2026 CDC ventilation guidance?",
+    "opts": [
+      "The reading gives some ventilation context but does not establish the absence of infectious aerosol exposure",
+      "The reading excludes respiratory virus transmission independently of the patients and airflow",
+      "The reading directly measures the number of viable respiratory viruses",
+      "The reading establishes that infected patients cannot infect anyone in the room"
+    ],
+    "rationales": [
+      "Carbon dioxide readings can help assess occupancy-related ventilation, but cannot identify infectious people, quantify their aerosol generation or show how well airflow clears particles near the source. Other risk controls remain necessary.",
+      "No single CO2 level guarantees protection against respiratory infection.",
+      "CO2 sensors do not measure viable microorganisms.",
+      "Infection can spread at close range even when a room-average CO2 reading is low."
+    ],
+    "src": "https://www.cdc.gov/niosh/ventilation/faq/"
+  },
+  {
+    "id": "NM08-076",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Known accessible right ventricular gas embolism",
+    "stem": "Despite immediate supportive emergency care, an adult has a documented life-threatening gas embolus in the right ventricle, and its location is known and accessible. Under AHA 2025 special-circumstances guidance, which additional intervention may a qualified physician consider?",
+    "opts": [
+      "Aspiration of the gas through a suitable needle or catheter",
+      "Routine aspiration from any unknown site without localization",
+      "Deferral of oxygen because removing gas is the only priority",
+      "Aspiration as a required procedure in all children with suspected gas embolism"
+    ],
+    "rationales": [
+      "AHA considers targeted aspiration a possible intervention in adults when the right ventricular gas location is identified and accessible. Evidence is limited, and specialist judgment is essential; standard emergency oxygen and resuscitation remain important.",
+      "Blind attempts are not the stated recommendation.",
+      "High-concentration oxygen and other emergency care should proceed.",
+      "The limited adult recommendation cannot be generalized to all pediatric patients."
+    ],
+    "src": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation"
+  },
+  {
+    "id": "NM08-077",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Surgery within hip fracture palliative pathway",
+    "stem": "A patient with terminal illness sustains a painful hip fracture. The family assumes that surgery is never appropriate once palliative care begins. What does NICE's hip-fracture guidance support?",
+    "opts": [
+      "Consider whether surgery may contribute to symptom comfort and the person's palliative goals",
+      "Exclude an operation solely because the illness is terminal",
+      "Continue invasive treatment automatically regardless of preferences",
+      "Withhold analgesia until an operative decision has been made"
+    ],
+    "rationales": [
+      "Surgery can sometimes reduce pain and support achievable mobility or comfort even in terminal illness. The team must consider the patient's wishes, burdens, realistic benefits and goals.",
+      "A terminal diagnosis alone is not a reason to rule out all symptom-relieving surgery.",
+      "Palliative care should be individualized rather than automatically invasive.",
+      "Prompt symptom relief should not be delayed pending a decision."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg124/chapter/Recommendations"
+  },
+  {
+    "id": "NM08-078",
+    "d": "E",
+    "chapter": "Perioperative-Nursing",
+    "topic": "Surgical safety checklist includes dentistry",
+    "stem": "A dental operating service proposes omitting the WHO surgical safety checklist because its procedures are dental rather than general surgical operations. What is the applicable NICE perioperative principle?",
+    "opts": [
+      "Complete the surgical safety checklist for each surgical procedure, including dental operations",
+      "Use it only for cardiac surgery",
+      "Exclude procedures done under dental anesthesia from the checklist requirement",
+      "Finish the checklist only if a complication occurs"
+    ],
+    "rationales": [
+      "NICE includes dental surgical procedures in its checklist recommendation. A team check helps verify patient identity, planned procedure and important safety information before or during the appropriate phases.",
+      "The checklist is not limited to cardiac surgery.",
+      "Dental surgical procedures are specifically included.",
+      "Waiting for complications loses the preventive purpose of the checklist."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng180/chapter/Recommendations"
+  },
+  {
+    "id": "NM08-079",
+    "d": "E",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Preoperative oral supplements when usual food insufficient",
+    "stem": "Before major surgery, a patient has an apparently normal body mass index but has been unable to meet nutritional needs through regular food. What approach does ESPEN's 2025 guidance support?",
+    "opts": [
+      "Encourage appropriate oral nutritional supplements when ordinary intake is insufficient, regardless of current nutritional status",
+      "Exclude nutritional supplementation because the BMI is normal",
+      "Wait until the patient loses 20% of body weight",
+      "Give a complete nutritional replacement intravenously to every patient with low oral intake"
+    ],
+    "rationales": [
+      "A normal body mass index does not ensure current intake meets needs. ESPEN advises considering appropriate oral supplements where food alone is inadequate, taking account of the individual's clinical and nutritional plan.",
+      "Current nutritional status is not the sole criterion when intake is already insufficient.",
+      "Delay may worsen nutritional risk and recovery.",
+      "Parenteral nutrition is not the routine first approach when the oral or enteral route can be used safely."
+    ],
+    "src": "https://www.espen.org/files/ESPEN-guideline-on-clinical-nutrition-in-surgery-Update-2025.pdf"
+  },
+  {
+    "id": "NM08-080",
+    "d": "M",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "Rabies paralytic presentation and surveillance",
+    "stem": "A patient with possible rabies exposure develops gradually progressive paralysis starting near the wound without the expected classic furious agitation. Why is this presentation important for recognition?",
+    "opts": [
+      "Paralytic rabies may be mistaken for other neurological disorders and can be underrecognized",
+      "Rabies is excluded unless hydrophobia is always present at onset",
+      "Paralytic illness proves the animal exposure was harmless",
+      "The absence of furious agitation establishes that a vaccine is no longer relevant to other exposed people"
+    ],
+    "rationales": [
+      "WHO describes a paralytic form of rabies that may lack the classic furious presentation and is sometimes misdiagnosed. The history and clinical findings require urgent specialist and public-health evaluation.",
+      "Hydrophobia is not required in every rabies presentation.",
+      "Paralysis does not rule out the consequences of a risky exposure.",
+      "Other exposed people still need their own prompt exposure assessment and appropriate post-exposure prophylaxis."
+    ],
+    "src": "https://www.who.int/news-room/fact-sheets/detail/rabies"
+  }
+]
