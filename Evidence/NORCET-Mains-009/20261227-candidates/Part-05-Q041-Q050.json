@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-041",
+    "d": "E",
+    "chapter": "Perioperative-Nursing",
+    "topic": "Postoperative low-risk troponin indication",
+    "stem": "An asymptomatic patient has undergone uncomplicated low-risk noncardiac surgery. The nurse notices a protocol proposal for routine serial postoperative troponins in every patient. Which response is consistent with ACC/AHA perioperative guidance?",
+    "opts": [
+      "Routine troponin screening is not indicated for this low-risk patient absent ischemic signs",
+      "Every postoperative patient needs the same serial troponin schedule",
+      "Troponin screening must precede assessment of any new symptoms",
+      "A low-risk operation prevents any future myocardial injury"
+    ],
+    "rationales": [
+      "Routine screening has little demonstrated benefit after low-risk surgery without signs of myocardial ischemia. The nurse should still assess new symptoms and follow appropriate orders.",
+      "Risk and clinical findings influence the need for testing, so a universal schedule is not appropriate.",
+      "Symptoms require prompt clinical assessment; a screening protocol must not delay evaluation.",
+      "Low operative risk does not eliminate all cardiac complications."
+    ],
+    "src": "https://professional.heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-Perioperative-Cardiovascular-Management-slide-set.pdf#page=98"
+  },
+  {
+    "id": "NM09-042",
+    "d": "M",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Influenza discharge when clinically appropriate",
+    "stem": "A patient recovering from influenza no longer needs inpatient treatment but remains within the recommended droplet-precaution duration. Home care has been arranged. Which action follows CDC healthcare guidance?",
+    "opts": [
+      "Discharge when medically appropriate and communicate infection precautions to receiving providers",
+      "Keep the patient hospitalized solely until the entire precaution period ends",
+      "Discontinue all transmission precautions as soon as discharge is ordered",
+      "Avoid discussing the influenza diagnosis with the transport team"
+    ],
+    "rationales": [
+      "The discharge decision depends on medical need rather than the remaining time of possible shedding. Receiving services and transport personnel need relevant precautions to plan safe care.",
+      "Remaining under precautions does not alone require inpatient admission when appropriate outpatient care is available.",
+      "Discharge does not automatically end the risk of transmission; continuing instructions may be necessary.",
+      "Transport staff need the information relevant to safely protect patients and staff."
+    ],
+    "src": "https://www.cdc.gov/flu/hcp/infection-control/healthcare-settings.html"
+  },
+  {
+    "id": "NM09-043",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "PPH monitoring after cessation of bleeding",
+    "stem": "Following successful first-response treatment of postpartum haemorrhage, visible bleeding has stopped. According to the WHO PPH quick card, what monitoring remains important during the immediate period of continued oxytocin?",
+    "opts": [
+      "Record uterine tone, blood loss, pulse and blood pressure every 15 minutes",
+      "Check only temperature once after four hours",
+      "Stop recording blood loss unless the woman reports dizziness",
+      "Observe the newborn while maternal monitoring is suspended"
+    ],
+    "rationales": [
+      "Frequent documentation can identify recurrent uterine relaxation, bleeding or deteriorating circulation even after the initial response. The quick card specifies checks every 15 minutes during this phase.",
+      "Temperature alone would miss the early cardiovascular effects and recurrent bleeding of haemorrhage.",
+      "Objective blood-loss assessment should continue independent of whether symptoms are reported.",
+      "Newborn care remains important, but maternal monitoring must continue after haemorrhage."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf#page=1"
+  },
+  {
+    "id": "NM09-044",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Post-arrest ETCO2 and arterial carbon dioxide gap",
+    "stem": "A patient has return of spontaneous circulation after cardiac arrest. End-tidal carbon dioxide appears low despite stable ventilator settings. The team plans an arterial blood gas before adjusting ventilation. Why is this useful?",
+    "opts": [
+      "End-tidal carbon dioxide may underestimate arterial carbon dioxide after cardiac arrest",
+      "End-tidal carbon dioxide always equals arterial carbon dioxide after ROSC",
+      "Arterial carbon dioxide cannot be measured after cardiac arrest",
+      "A low end-tidal reading alone proves that minute ventilation should be reduced"
+    ],
+    "rationales": [
+      "Post-arrest perfusion abnormalities can widen the gap between exhaled and arterial carbon dioxide. An arterial sample can therefore guide ventilation more reliably when readings are uncertain.",
+      "The relationship may change with impaired perfusion and abnormal ventilation-perfusion matching.",
+      "Arterial blood gas measurement remains useful for assessment after resuscitation.",
+      "Changing ventilation from a single uncertain number could worsen arterial carbon dioxide abnormalities."
+    ],
+    "src": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/"
+  },
+  {
+    "id": "NM09-045",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Escalation of possible fluid management incident",
+    "stem": "An IV fluid documentation error resulted in inadvertent fluid overload, which has now been clinically treated. Which further nursing action supports system learning?",
+    "opts": [
+      "Use standard incident reporting after ensuring clinical care",
+      "Record the event only in informal shift chat",
+      "Delete the incorrect record before the next shift",
+      "Avoid reporting because the patient received treatment"
+    ],
+    "rationales": [
+      "NICE recommends reporting clear fluid mismanagement through the usual critical-incident pathway. This allows the organization to learn and prevent similar errors.",
+      "Informal messages do not replace the formal safety process or accurate patient documentation.",
+      "Changing records deceptively compromises patient safety and accountability.",
+      "Treatment does not erase the event or its learning value."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg174/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-046",
+    "d": "M",
+    "chapter": "Neonatal-Nursing",
+    "topic": "Neonatal skin swab without local infection",
+    "stem": "An infant in a neonatal unit is being assessed for possible infection. The skin is intact and there are no signs of a localized skin infection. Which investigation is not routinely indicated under NICE neonatal infection guidance?",
+    "opts": [
+      "Routine skin swab microscopy or culture",
+      "Blood culture before initial antibiotic treatment when indicated",
+      "Assessment for clinical signs suggesting meningitis",
+      "Clinical review of vital signs and circulation"
+    ],
+    "rationales": [
+      "Routine skin sampling is not advised when there is no localized skin infection. Targeted microbiological tests should address the suspected infection and clinical context.",
+      "Blood culture before the first antibiotic dose is recommended when starting treatment for suspected neonatal infection, if it can be obtained without unsafe delay.",
+      "Signs of meningitis may change testing and treatment decisions, including lumbar puncture when safe.",
+      "Vital signs and perfusion are fundamental parts of neonatal assessment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng195/resources/neonatal-infection-antibiotics-for-prevention-and-treatment-pdf-66142083827653#page=28"
+  },
+  {
+    "id": "NM09-047",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Linezolid rhabdomyolysis reporting",
+    "stem": "A patient receiving linezolid reports new muscle tenderness and dark urine. The nurse checks the current prescribing information. What adverse reaction requires prompt clinical evaluation?",
+    "opts": [
+      "Rhabdomyolysis",
+      "Expected harmless pigmentation from the tablet",
+      "Uncomplicated physiologic thirst",
+      "Normal recovery of muscle tone"
+    ],
+    "rationales": [
+      "The combination may indicate breakdown of skeletal muscle, which can release substances that damage the kidneys. Prompt assessment and appropriate laboratory testing are important.",
+      "Dark urine accompanied by new muscle tenderness is not something to dismiss as normal tablet pigmentation.",
+      "Thirst does not explain the combination of muscle symptoms and dark urine without further evaluation.",
+      "Muscle tenderness and dark urine are warning symptoms, not expected evidence of recovery."
+    ],
+    "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca930576-62ab-4af5-ac3e-27ca376baca6"
+  },
+  {
+    "id": "NM09-048",
+    "d": "D",
+    "chapter": "Cardiovascular-System",
+    "topic": "Post-ROSC early ECG independent of neurologic response",
+    "stem": "An adult remains unresponsive after return of spontaneous circulation. A nurse asks whether obtaining a 12-lead ECG should wait until the patient can answer questions. According to the 2025 AHA post-arrest algorithm, what approach is correct?",
+    "opts": [
+      "Obtain the ECG during early stabilization to look for ischemia or arrhythmia",
+      "Delay ECG until formal neurologic prognostication at 72 hours",
+      "Use an EEG instead of an ECG to assess myocardial ischemia",
+      "Perform ECG only if the patient complains of chest pain"
+    ],
+    "rationales": [
+      "Early ECG assessment helps identify a possible cardiac cause of arrest and informs urgent cardiac care. The patient's ability to describe symptoms is not a prerequisite.",
+      "Neurologic prognostication is a separate later process; waiting could delay treatment of a reversible cardiac cause.",
+      "EEG evaluates brain electrical activity, whereas ECG is needed for cardiac electrical assessment.",
+      "Unresponsive patients cannot report chest pain, so objective assessment is especially important."
+    ],
+    "src": "https://professional.heart.org/en/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/PCAC-Algorithm-ACLS-PCAC-250527.pdf#page=1"
+  },
+  {
+    "id": "NM09-049",
+    "d": "E",
+    "chapter": "Neonatal-Nursing",
+    "topic": "Recognition of newborn cues beyond feeding",
+    "stem": "A mother asks how to care for her stable newborn during the maternity stay without waiting for a fixed timetable. Which counselling point aligns with WHO breastfeeding support guidance?",
+    "opts": [
+      "Recognize cues for feeding, closeness and comfort and respond appropriately",
+      "Use scheduled separation whenever the baby seeks comfort",
+      "Offer other fluids whenever the infant shows a need for closeness",
+      "Respond to hunger only after prolonged crying"
+    ],
+    "rationales": [
+      "Supporting a mother to recognize early infant cues helps responsive feeding and support for comfort and closeness. Staff should demonstrate suitable responses according to individual needs.",
+      "Routine separation can interfere with responsive care and is not needed solely because a stable infant seeks contact.",
+      "Other fluids should not be introduced without a medical indication; closeness does not indicate a need for supplementary feeds.",
+      "Crying may be a later hunger cue; recognising earlier signs allows a calmer response."
+    ],
+    "src": "https://www.who.int/tools/elena/interventions/breastfeeding-support"
+  },
+  {
+    "id": "NM09-050",
+    "d": "M",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Orthostatic symptoms with initial negative screen",
+    "stem": "An older resident's initial orthostatic blood pressure measurement was normal, but the resident repeatedly reports dizziness after meals. What should the nurse do as part of supervised falls assessment?",
+    "opts": [
+      "Repeat the appropriate blood pressure measurements when symptoms occur or after meals",
+      "Conclude all later dizziness is unrelated to blood pressure",
+      "Replace bedside assessment with a yearly blood pressure check",
+      "Restrict fluids entirely without clinical assessment"
+    ],
+    "rationales": [
+      "Blood pressure changes may be intermittent. Repeating suitable measurements in the symptomatic context can help identify orthostatic or post-meal changes and guide clinical review.",
+      "A single normal measurement does not exclude transient changes at another time.",
+      "An annual measurement would not adequately investigate recurrent symptoms that increase fall risk.",
+      "Fluid restriction without assessing the cause may worsen dehydration or hypotension."
+    ],
+    "src": "https://www.ahrq.gov/sites/default/files/publications/files/fallspxmanual.pdf#page=28"
+  }
+]
