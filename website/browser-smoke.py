@@ -30,6 +30,12 @@ def ready(page):
         expect(page.locator("#reader-sections-panel")).to_be_hidden()
         expect(page.locator("#content h1:visible")).to_have_count(0)
     elif page.locator("#content>.folder-summary").count():
+        theory_notes=page.locator("#reader-theory-notes")
+        if theory_notes.count():
+            expect(page.locator("#reader-concept-videos")).to_have_attribute("open","")
+            expect(theory_notes).not_to_have_attribute("open","")
+            expect(page.locator("#content .file-card").first).to_be_hidden()
+            theory_notes.locator(":scope > summary").click()
         expect(page.locator("#content>.folder-summary")).to_be_visible(timeout=10000)
         expect(page.locator("#content>h1:visible")).to_have_count(0)
         # Status and the first satisfying frame are not proof that asynchronous
@@ -59,6 +65,9 @@ def ready(page):
         assert b["h"]>=44 and abs(r["center"]-b["center"])<=3 and r["right"]<=b["x"]+2, "Folder item count and filter should share one row"
         if page.viewport_size["width"]<=600 or "Anatomy-and-Physiology" in page.url:
             print("Stable folder geometry:",page.url,page.viewport_size,measured,flush=True)
+        if theory_notes.count():
+            theory_notes.locator(":scope > summary").click()
+            expect(page.locator("#content .file-card").first).to_be_hidden()
     elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
@@ -181,10 +190,23 @@ def verify_video_row_geometry(row):
     assert 18<=ib["width"]<=22 and 12<=ib["height"]<=16, (ib,tb,wb)
     assert tb["width"]>20 and tb["x"]>=ib["x"]+ib["width"], (ib,tb,wb)
     assert tb["x"]+tb["width"]<=wb["x"]+wb["width"]+2, (ib,tb,wb)
-    assert row.locator(".video-done-toggle").bounding_box()["height"]>=44
-    assert row.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
+    done=row.locator(".video-done-toggle")
+    assert done.bounding_box()["height"]>=44
+    assert 20<=done.locator(".video-done-face").bounding_box()["height"]<35
+    labels=row.locator(".video-item-labels")
+    lb=labels.bounding_box()
+    assert 0<=lb["y"]-(tb["y"]+tb["height"])<=5,(lb,tb)
+    provider=row.evaluate("e=>verifiedVideoProvider({id:e.querySelector('.video-done-toggle').dataset.videoDone})")
+    badge=labels.locator("[data-kind=video-coaching]")
+    if provider: expect(badge).to_have_text(provider)
+    else: expect(badge).to_have_count(0)
+    assert "title match" not in labels.inner_text().lower()
+    assert row.evaluate("e=>e.scrollWidth<=e.clientWidth+2"),row.evaluate("""e=>({scroll:e.scrollWidth,client:e.clientWidth,box:e.getBoundingClientRect().toJSON(),children:[...e.querySelectorAll('*')].map(x=>({class:x.className,box:x.getBoundingClientRect().toJSON(),scroll:x.scrollWidth,client:x.clientWidth}))})""")
 
 def verify_compact_theory_card(page):
+    notes=page.locator("#reader-theory-notes")
+    expect(notes).not_to_have_attribute("open","")
+    notes.locator(":scope > summary").click()
     card=page.locator("#content .tracked-resource-card[data-resource-kind=theory]").filter(has=page.locator('a[href*="Day-01-Complete-Respiratory-Anatomy-Physiology.md"]'))
     expect(card).to_have_count(1)
     expect(card.locator(".resource-question-count [data-role=theory-count]")).to_have_text("1 theory topic")
@@ -199,6 +221,8 @@ def verify_compact_theory_card(page):
     assert card.locator(".completion-check").bounding_box()["height"]>=44
     assert card.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
     print(f"Compact theory card at {page.viewport_size['width']}px: {card.bounding_box()['height']:.1f}px, one inventory count and one progress status",flush=True)
+    notes.locator(":scope > summary").click()
+    expect(card).to_be_hidden()
 
 def verify_compact_challenges(page):
     # Shared brand and desktop greeting/goal/streak must occupy the same
@@ -374,7 +398,7 @@ def verify_video_folders(page):
         if kind=="theory":
             assert page.evaluate("""async()=>{const d=await getMetrics(),all=Object.values(d.videoCatalog).flat(),practice=new Set(all.filter(v=>v.kind!=='theory').map(v=>v.id));return all.every(v=>v.kind!=='theory'||!practice.has(v.id))}""")
             watch=row.locator(".video-watch-link")
-            title=watch.locator("span").last.text_content()
+            title=watch.locator(".video-watch-title").text_content()
             # Exercise the real click handler, but avoid opening an external tab in CI.
             watch.evaluate("e=>{e.addEventListener('click',x=>x.preventDefault(),{once:true});e.click()}")
             home=page.context.new_page()
@@ -635,17 +659,30 @@ def verify_master_series(page, inventory):
                 toggle.click()
                 expect(toggle).to_have_attribute("aria-pressed",initial)
         else:
-            more=nav.locator(".master-mobile-nav")
-            expect(more.locator("summary")).to_be_visible()
-            more.locator("summary").click()
-            active=more.get_by_role("link",name="Mock series")
+            active=nav.locator(":scope > #master-series-nav")
             expect(active).to_be_visible()
             expect(active).to_have_attribute("aria-current","page")
-            active.press("Escape")
+            expect(active).to_have_text("Mock series")
+            assert active.locator("svg").inner_html()!=nav.get_by_role("link",name="My Progress").locator("svg").inner_html()
+            more=nav.locator(".master-mobile-nav")
+            expect(more.locator("summary")).to_be_visible()
+            links=nav.locator(":scope > a:visible, :scope > details > summary:visible")
+            expect(links).to_have_count(6)
+            assert links.all_text_contents()==["Home","Library","Mock series","My Progress","Metrics","More"]
+            for link in links.all():
+                box=link.bounding_box()
+                assert box and box["width"]>=44 and box["height"]>=44 and box["x"]>=0 and box["x"]+box["width"]<=exam.viewport_size["width"]+2
+            more.locator("summary").click()
+            expect(more.locator(".nav-more-links")).to_be_visible()
+            expect(more.get_by_role("link",name="Saved")).to_be_visible()
+            expect(more.get_by_role("link",name="Resume")).to_be_visible()
+            expect(more.get_by_role("link",name="Mock series")).to_have_count(0)
+            more.get_by_role("link",name="Saved").press("Escape")
             expect(more.locator(".nav-more-links")).to_be_hidden()
         start=card.get_by_role("button",name="Start new test")
         assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
         assert start.evaluate("e=>getComputedStyle(e,'::before').top")=="3px"
+        assert exam.locator(".series-overview").evaluate("e=>getComputedStyle(e).backgroundColor")==card.evaluate("e=>getComputedStyle(e).backgroundColor")
         theme_picker=exam.locator("#theme-slot .theme-preset-trigger")
         theme_menu=exam.locator("#theme-slot .theme-preset-menu")
         expect(theme_picker).to_be_visible()
@@ -668,7 +705,7 @@ def verify_master_series(page, inventory):
         expect(theme_picker).to_have_attribute("aria-expanded","false")
         expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
         expect(exam.locator("html")).to_have_attribute("data-theme","light")
-        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(33, 90, 154)"
+        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(112, 184, 233)"
         theme_picker.click()
         expect(theme_menu.locator('[data-theme-option="sky"]')).to_have_attribute("aria-checked","true")
         theme_menu.locator('[data-theme-option="midnight"]').click()
@@ -857,25 +894,44 @@ def verify_mission_goal(page, inventory):
     # Metrics presents the actual civil-year activity, not the duplicate seven-day Home row.
     expect(streak.locator(".streak-day")).to_have_count(0)
     expect(streak.locator(".streak-check-in")).to_have_count(0)
-    expect(streak.locator(".streak-stat")).to_have_count(2)
+    expect(streak.locator(".streak-stat")).to_have_count(3)
     year=streak.locator(".streak-year-scroll")
     expect(year).to_be_visible()
     expect(year).to_have_attribute("tabindex","0")
     expected=page.evaluate("() => NursingStreak.getStudyActivityYear({routine:loadRoutine()})")
     assert len(expected["days"]) in (365,366)
+    assert expected["start"]==str(expected["year"])+"-01-01"
+    assert expected["end"]==str(expected["year"])+"-12-31"
+    expect(streak.locator(".streak-year-count")).to_have_text(str(expected["studiedDays"])+" / "+str(len(expected["days"])))
     expect(year.locator(".streak-year-day")).to_have_count(len(expected["days"]))
     expect(year.locator(".streak-year-day[data-status=done]")).to_have_count(expected["studiedDays"])
+    expect(year.locator(".streak-year-day[data-status=future]")).to_have_count(sum(d["future"] for d in expected["days"]))
     expect(year.locator(".streak-year-day[aria-current=date]")).to_have_attribute("data-day",expected["today"])
     assert year.locator(".streak-year-day").evaluate_all("(els)=>els.map(el=>el.dataset.day)") == [d["day"] for d in expected["days"]]
-    assert year.locator(".streak-year-day[data-status=done]").evaluate_all("(els)=>els.every(el=>el.querySelector('.streak-year-mark').textContent==='✓')") 
+    assert year.locator(".streak-year-months span").all_text_contents()==["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
+    assert year.locator(".streak-year-day[data-status=done]").evaluate_all("(els)=>els.every(el=>el.querySelector('.streak-year-mark').textContent==='✓')")
     assert year.evaluate("(el)=>el.clientWidth<=el.closest('.metrics-streak').clientWidth+1 && getComputedStyle(el).overflowX==='auto'")
+    assert year.evaluate("(el)=>el.querySelector('.streak-year-chart').getBoundingClientRect().width>=el.clientWidth-8")
+    if year.evaluate("(el)=>el.clientWidth>=770"):
+        assert year.evaluate("(el)=>el.scrollWidth<=el.clientWidth+1")
     assert year.locator(".streak-year-day").first.get_attribute("title")
+    picker=streak.locator(".streak-year-select")
+    expect(picker).to_have_value(str(expected["year"]))
     if page.viewport_size and page.viewport_size["width"]<600:
         assert year.evaluate("(el)=>el.scrollWidth>el.clientWidth")
         year.evaluate("(el)=>el.scrollLeft=0")
         assert year.evaluate("(el)=>el.scrollLeft===0")
         year.evaluate("(el)=>el.scrollLeft=el.scrollWidth")
         assert year.evaluate("(el)=>el.scrollLeft>0")
+    # Previous-year navigation is read-only and restores the current-year view.
+    prior=page.evaluate("(y)=>NursingStreak.getStudyActivityYear({routine:loadRoutine(),year:y})",expected["year"]-1)
+    picker.select_option(str(prior["year"]))
+    expect(year.locator(".streak-year-day").first).to_have_attribute("data-day",prior["start"])
+    expect(year.locator(".streak-year-day[aria-current=date]")).to_have_count(0)
+    expect(year.locator(".streak-year-day[data-status=future]")).to_have_count(0)
+    expect(streak.locator(".streak-year-count")).to_have_text(str(prior["studiedDays"])+" / "+str(len(prior["days"])))
+    picker.select_option(str(expected["year"]))
+    expect(year.locator(".streak-year-day[aria-current=date]")).to_have_attribute("data-day",expected["today"])
     expect(page.locator("#metrics-totals [data-category=videos] [data-pending-videos]")).to_have_text("Unwatched videos →")
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
     # Metrics reports the same full-vs-mini split as the chapter Library, both
@@ -947,7 +1003,7 @@ try:
         expect(personal.locator("html")).to_have_attribute("data-theme-preset","sky")
         expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
         expect(personal.locator("#home")).to_be_hidden()
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(238, 244, 251)'")
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(243, 248, 252)'")
         expect(personal.locator("#theme .theme-preset-trigger")).to_be_visible()
         assert personal.evaluate("SarkariPeThemes.get().preference")=="sky"
         assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
@@ -1022,9 +1078,9 @@ try:
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
-        for panel_id in ("#recent-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel","#performance-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
+        for panel_id in ("#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         count = int(page.locator("#chapter-total").text_content())
@@ -1082,8 +1138,6 @@ try:
         total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
         expect(page.locator("#home-question-inventory")).to_have_count(0)
         expect(page.locator("#library-overview")).to_be_hidden()
-        expect(page.locator("#performance-panel")).not_to_have_attribute("open","")
-        page.locator("#performance-panel > summary").click()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
         verify_ambient_cards(page,".performance-period",3)
@@ -1160,9 +1214,9 @@ try:
         page.locator("#home-link").click()
         expect(page.locator("#home")).to_be_visible()
         expect(page.locator("#library")).to_be_hidden()
-        for panel_id in ("#recent-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel","#performance-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
+        for panel_id in ("#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         page.locator("#library-link").click()
@@ -1206,9 +1260,9 @@ try:
         page.keyboard.press("Escape")
         expect(theme_menu).to_be_hidden()
         expect(theme_picker).to_be_focused()
-        # Library is an overview: default Sky keeps approved mint canvas; explicit Mint is distinct.
+        # Library is an overview: new Sky uses one pale-blue canvas; explicit Mint is distinct.
         for preset,scheme,bg,canvas,accent,root_color,paper,nav_surface,active_tint in (
-            ("sky","light","#eef4fb","#f2f7f6","#215a9a","rgb(242, 247, 246)","#ffffff","#f7fbff","#e1edfa"),
+            ("sky","light","#f3f8fc","#f3f8fc","#215a9a","rgb(243, 248, 252)","#ffffff","#f3f8fc","#e1edfa"),
             ("mint","light","#eff7f3","#eaf6ef","#196550","rgb(234, 246, 239)","#f9fefa","#f0faf4","#e0f2e9"),
             ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)","#fffcf6","#fff8ec","#f3e7d4"),
             ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)","#1b293d","#17243a","#2b4160"),
@@ -1226,11 +1280,12 @@ try:
             try:
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
             finally:
-                actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [s.backgroundColor,...['--bg','--workspace-canvas','--accent','--theme-action','--ds-action'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-                assert actual==[root_color,bg,canvas,accent,accent,accent,scheme], (preset,actual,[root_color,bg,canvas,accent,accent,accent,scheme])
+                actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [s.backgroundColor,...['--bg','--workspace-canvas','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
+                action,on_action,border=("#70b8e9","#12324a","#216a9f") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+                assert actual==[root_color,bg,canvas,accent,action,action,on_action,border,scheme], (preset,actual)
             rgb=lambda value: "rgb("+", ".join(str(int(value[i:i+2],16)) for i in (1,3,5))+")"
             role_colors=page.evaluate("""()=>{const q=s=>getComputedStyle(document.querySelector(s));return [q('.topbar').backgroundColor,q('.studio-nav').backgroundColor,q('#library-link').backgroundColor,q('#library-link').color,q('#library-link').borderTopColor,q('.chapter-card').backgroundColor]}""")
-            assert role_colors==[rgb(nav_surface),rgb(nav_surface),rgb(active_tint),rgb(accent),rgb(accent),rgb(paper)], (preset,role_colors)
+            assert role_colors==[rgb(nav_surface),rgb(nav_surface),rgb(active_tint),rgb(accent),rgb(border),rgb(paper)], (preset,role_colors)
         theme_picker.click()
         theme_menu.locator('[data-theme-option="sky"]').click()
         expect(theme_menu).to_be_hidden()
@@ -1349,6 +1404,16 @@ try:
         assert int(unified.get_attribute("data-source-cards"))>0
         expect(page.locator("#content h1:visible")).to_have_count(0)
         expect(unified.locator(".unified-pyq-resources")).not_to_have_attribute("open","")
+        expect(page.locator(".reader-progress-link")).to_have_count(0)
+        toolbar=unified.locator(".collection-reader-toolbar")
+        expect(toolbar.get_by_role("button",name="Focus mode")).to_be_visible()
+        toolbar.get_by_role("button",name="Focus mode").click()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","true")
+        toolbar.get_by_role("button",name="Exit focus").click()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","false")
+        toolbar.get_by_role("button",name="Start timer").click()
+        toolbar.get_by_role("button",name="Pause timer").click()
+        expect(toolbar.get_by_role("button",name="Resume timer")).to_be_visible()
         expect(page.locator(".tracked-resource-card")).to_have_count(0)
         # Original unscored evidence belongs in the source archive, never normal practice.
         search=unified.get_by_role("searchbox",name="Search previous year questions")
@@ -1407,6 +1472,10 @@ try:
         ready(page)
         for name in mixed_names:
             expect(page.locator(".file-card[href*='"+name+"']")).to_have_count(0)
+        mixed_notes=page.locator("#reader-theory-notes")
+        if mixed_notes.count():
+            expect(mixed_notes).not_to_have_attribute("open","")
+            mixed_notes.locator(":scope > summary").click()
         expect(page.locator(".file-card").first).to_be_visible()
         page.goto(base+"?"+urlencode({"doc":"Chapters/Cardiovascular-System/MCQs/"}))
         ready(page)
@@ -1857,14 +1926,21 @@ try:
         page.route("https://api.github.com/repos/**/contents/**", lambda route: route.abort())
         page.goto(base + "?" + urlencode({"doc":"Chapters/Nursing-Foundations/Concepts/"}))
         ready(page)
-        expect(page.locator(".file-card").first).to_be_visible()
+        notes=page.locator("#reader-theory-notes")
+        expect(notes).not_to_have_attribute("open","")
+        expect(page.locator(".file-card").first).to_be_hidden()
         assert page.locator(".reader-head").bounding_box()["height"]<370
-        assert page.locator(".file-card:has(>.resource-question-count)").first.evaluate("e=>e.querySelector(':scope > div').getBoundingClientRect().width>e.getBoundingClientRect().width*.55")
         videos=page.locator("#reader-concept-videos")
-        expect(videos).not_to_have_attribute("open","")
-        videos.locator(":scope > summary").click()
+        expect(videos).to_have_attribute("open","")
         expect(videos.locator(".video-watch-link").first).to_be_visible()
         verify_video_row_geometry(videos.locator(".progress-video-item").first)
+        notes.locator(":scope > summary").click()
+        expect(page.locator(".file-card").first).to_be_visible()
+        assert page.locator(".file-card:has(>.resource-question-count)").first.evaluate("e=>e.querySelector(':scope > div').getBoundingClientRect().width>e.getBoundingClientRect().width*.55")
+        notes.locator(":scope > summary").click()
+        expect(page.locator(".file-card").first).to_be_hidden()
+        videos.locator(":scope > summary").click()
+        expect(videos.locator(".video-watch-link").first).to_be_hidden()
         videos.locator(":scope > summary").click()
         expect(page.locator("#sections [aria-current=page]")).to_contain_text("Theory")
         expect(page.locator("#sections [aria-current=page] [data-role=theory-count]")).to_be_visible()
@@ -1939,7 +2015,7 @@ try:
                 mobile.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/Concepts/"}))
                 ready(mobile)
                 verify_compact_theory_card(mobile)
-                mobile.locator("#reader-concept-videos > summary").tap()
+                expect(mobile.locator("#reader-concept-videos")).to_have_attribute("open","")
                 verify_video_row_geometry(mobile.locator("#reader-concept-videos .progress-video-item").first)
                 no_overflow(mobile)
                 mobile.locator("#reader-concept-videos > summary").tap()
@@ -1950,23 +2026,21 @@ try:
             verify_daily_palette(mobile)
             assert mobile.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName==='none'")
             assert mobile.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
-            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
+            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "Mock series", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
             expect(mobile.locator(".hero-mock-series")).to_be_visible()
             assert mobile.locator(".hero-mock-series").bounding_box()["height"] >= 44
             expect(mobile.locator("#home-question-inventory")).to_have_count(0)
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
             expect(mobile.locator("#chapters .chapter")).to_have_count(0)
-            for panel_id in ("#recent-panel","#daily-panel"):
+            for panel_id in ("#recent-panel","#daily-panel","#performance-panel"):
                 expect(mobile.locator(panel_id)).to_have_attribute("open","")
-            for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
+            for panel_id in ("#video-resume-panel","#saved-panel"):
                 expect(mobile.locator(panel_id)).not_to_have_attribute("open","")
                 expect(mobile.locator(panel_id+" > .study-panel-body")).to_be_hidden()
             no_overflow(mobile)
             if width<=600:
                 expect(mobile.locator("#library-overview")).to_be_hidden()
-                expect(mobile.locator("#performance-panel")).not_to_have_attribute("open","")
-                mobile.locator("#performance-panel > summary").tap()
                 expect(mobile.locator("#performance-panel")).to_have_attribute("open","")
                 expect(mobile.locator(".performance-period")).to_have_count(3)
                 verify_ambient_cards(mobile,".performance-period",3)
@@ -2002,6 +2076,9 @@ try:
                 mobile.locator("#performance-panel>summary").tap()
                 expect(mobile.locator("#home-performance")).to_be_visible()
                 print(f"V11.7 compact mobile {width}: hero {mobile.locator('.hero').bounding_box()['height']:.0f}px, inventory {mobile.locator('#performance-panel').bounding_box()['height']:.0f}px.",flush=True)
+                expect(mobile.locator(".studio-nav > #master-series-nav")).to_be_visible()
+                assert mobile.locator(".studio-nav > #master-series-nav").bounding_box()["width"]>=44
+                expect(mobile.locator(".nav-more-links #master-series-nav")).to_have_count(0)
                 expect(mobile.locator("#nav-more")).not_to_have_attribute("open","")
                 mobile.locator("#nav-more>summary").tap()
                 expect(mobile.locator("#saved-link")).to_be_visible()
@@ -2526,6 +2603,7 @@ try:
             no_overflow(audit_page)
             print(f"Weak topic direct practice, difficulty counts/filter, archived legacy score and category history passed at {width}x{height}.",flush=True)
             audit.close()
+
         browser.close()
         print("Desktop/mobile integration, real diagram, hidden answers, score, bookmark reload, and timer expiry passed.", flush=True)
 finally:

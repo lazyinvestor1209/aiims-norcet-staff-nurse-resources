@@ -90,7 +90,8 @@ console.log('Daily streak: actual answers, explicit check-in, one day per date, 
  recordStudyDay('check-in',{store:yearStore,now:yearNow});
  recordStudyDay('timed-answer',{store:yearStore,now:at('2026-12-25')});
  recordStudyDay('mark-done',{store:yearStore,now:at('2025-12-28')});
- recordStudyDay('answer',{store:yearStore,now:at('2025-12-27')}); // just outside the year
+ recordStudyDay('answer',{store:yearStore,now:at('2025-12-27')});
+ recordStudyDay('answer',{store:yearStore,now:at('2024-02-29')}); // older history selectable
  recordStudyDay('answer',{store:yearStore,now:at('2026-12-28')}); // preserved travel date, not today's cell
  yearStore.setItem(DAY_PREFIX+'2026-02-30','1');
  yearStore.setItem(DAY_PREFIX+'2099-01-01','1');
@@ -99,19 +100,32 @@ console.log('Daily streak: actual answers, explicit check-in, one day per date, 
  updateRoutine(yearRoutine,bank,items,{'1':'A'},'2026-12-24',true,false); // deferred finish, not an actual study day
  const yearBefore=JSON.stringify(yearRoutine),yearWrites=yearStore.writes;
  let activity=getStudyActivityYear({routine:yearRoutine,store:yearStore,now:yearNow});
- assert.equal(activity.start,'2025-12-28');assert.equal(activity.today,'2026-12-27');
- assert.equal(activity.days.length,365);assert.equal(activity.studiedDays,4);
- assert.deepEqual(activity.days.filter(x=>x.done).map(x=>x.day),['2025-12-28','2026-12-21','2026-12-25','2026-12-27']);
- assert.equal(activity.days.filter(x=>x.today).length,1);assert.equal(activity.days.at(-1).done,true);
+ assert.equal(activity.year,2026);assert.equal(activity.start,'2026-01-01');assert.equal(activity.end,'2026-12-31');assert.equal(activity.today,'2026-12-27');
+ assert.equal(activity.days.length,365);assert.equal(activity.studiedDays,3);
+ assert.deepEqual(activity.years,[2026,2025,2024]);
+ assert.deepEqual(activity.days.filter(x=>x.done).map(x=>x.day),['2026-12-21','2026-12-25','2026-12-27']);
+ assert.equal(activity.days.filter(x=>x.today).length,1);assert.equal(activity.days.find(x=>x.today).done,true);
+ assert.equal(activity.days.filter(x=>x.future).length,4);assert.equal(activity.days.find(x=>x.day==='2026-12-28').done,false);
  assert.equal(new Set(activity.days.map(x=>x.day)).size,365);
  assert.equal(activity.days.every((x,i)=>!i||dayOrdinal(x.day)===dayOrdinal(activity.days[i-1].day)+1),true);
+ const past=getStudyActivityYear({routine:yearRoutine,store:yearStore,now:yearNow,year:2025});
+ assert.equal(past.start,'2025-01-01');assert.equal(past.end,'2025-12-31');assert.equal(past.studiedDays,2);
+ assert.equal(past.days.some(x=>x.today||x.future),false);assert.equal(past.days.length,365);
+ const older=getStudyActivityYear({routine:yearRoutine,store:yearStore,now:yearNow,year:2024});
+ assert.equal(older.days.length,366);assert.equal(older.studiedDays,1);assert.equal(older.days.find(x=>x.day==='2024-02-29').done,true);
+ assert.equal(getStudyActivityYear({store:yearStore,now:yearNow,year:2099}).year,2026);
  assert.equal(JSON.stringify(yearRoutine),yearBefore);assert.equal(yearStore.writes,yearWrites);
  activity=getStudyActivityYear({store:new Store(),now:at('2024-02-29')});
- assert.equal(activity.start,'2023-03-01');assert.equal(activity.days.length,366);
- assert.equal(activity.days.at(-1).day,'2024-02-29');assert.equal(activity.studiedDays,0);
+ assert.equal(activity.start,'2024-01-01');assert.equal(activity.days.length,366);
+ assert.equal(activity.days.at(-1).day,'2024-12-31');assert.equal(activity.studiedDays,0);
+ assert.equal(activity.days.find(x=>x.day==='2024-02-29').today,true);
+ assert.equal(activity.days.find(x=>x.day==='2024-03-01').future,true);
  activity=getStudyActivityYear({store:new Store(),now:at('2024-03-01')});
- assert.equal(activity.start,'2023-03-02');assert.equal(activity.days.length,366);
+ assert.equal(activity.start,'2024-01-01');assert.equal(activity.days.length,366);
  assert.equal(activity.days.filter(x=>x.day==='2024-02-29').length,1);
+ const newYear=getStudyActivityYear({store:yearStore,now:at('2027-01-01')});
+ assert.equal(newYear.start,'2027-01-01');assert.equal(newYear.days[0].today,true);assert.equal(newYear.studiedDays,0);
+ assert.equal(newYear.days.filter(x=>x.future).length,364);assert.equal(newYear.years.includes(2026),true);
  assert.deepEqual(getStudyActivityYear({store:new Store(),now:new Date(NaN)}).days,[]);
  const calendarTZ=process.env.TZ;
  try{
@@ -119,17 +133,18 @@ console.log('Daily streak: actual answers, explicit check-in, one day per date, 
   const beforeMidnight=getStudyActivityYear({store:yearStore,now:new Date('2026-12-27T18:29:00Z')});
   const afterMidnight=getStudyActivityYear({store:yearStore,now:new Date('2026-12-27T18:30:00Z')});
   assert.equal(beforeMidnight.today,'2026-12-27');assert.equal(afterMidnight.today,'2026-12-28');
-  assert.equal(afterMidnight.days.at(-1).done,true); // actual local date previously recorded, not manufactured
+  assert.equal(afterMidnight.days.find(x=>x.today).done,true); // actual local date previously recorded, not manufactured
   process.env.TZ='America/New_York';
   const spring=getStudyActivityYear({store:new Store(),now:new Date('2026-03-08T08:00:00Z')});
   assert.equal(spring.today,'2026-03-08');assert.equal(spring.days.length,365);
   assert.equal(spring.days.every((x,i)=>!i||dayOrdinal(x.day)===dayOrdinal(spring.days[i-1].day)+1),true);
  }finally{if(calendarTZ===undefined)delete process.env.TZ;else process.env.TZ=calendarTZ}
- console.log('Annual study activity: 365/366 contiguous civil dates, real ledger, legacy history, deferred/skip exclusions, travel, local midnight, DST, no writes passed.');
+ console.log('Calendar-year activity: Jan–Dec, 365/366 contiguous civil dates, prior years, upcoming dates, real ledger, legacy history, deferred/skip exclusions, travel, local midnight, DST, no writes passed.');
 
  // Tiny document fixture verifies rendered semantics without touching browser learner storage.
  class ElementFixture{
-  constructor(tag){this.tagName=tag;this.children=[];this.attributes={};this.dataset={};this.style={setProperty:(k,v)=>{this.style[k]=v}};this.className='';this.textContent='';this.scrollWidth=0;this.scrollLeft=0;this.clientWidth=0}
+  constructor(tag){this.tagName=tag;this.children=[];this.attributes={};this.dataset={};this.style={setProperty:(k,v)=>{this.style[k]=v}};this.className='';this.textContent='';this.scrollWidth=0;this.scrollLeft=0;this.clientWidth=0;this.events={};this.classList={add:c=>{this.className+=' '+c},remove:c=>{this.className=this.className.split(' ').filter(x=>x!==c).join(' ')}}}
+  addEventListener(event,fn){this.events[event]=fn}
   append(...nodes){this.children.push(...nodes)}
   replaceChildren(...nodes){this.children=[...nodes]}
   setAttribute(key,value){this.attributes[key]=String(value)}
@@ -140,15 +155,42 @@ console.log('Daily streak: actual answers, explicit check-in, one day per date, 
   const query=(root,cls)=>[...(root.className.split(' ').includes(cls)?[root]:[]),...root.children.flatMap(n=>query(n,cls))];
   const readonly=renderStudyStreak({routine:yearRoutine,store:yearStore,now:yearNow,readOnly:true,annual:true});
   const cells=query(readonly,'streak-year-day');
-  assert.equal(cells.length,365);assert.equal(cells.filter(x=>x.dataset.status==='done').length,4);
-  assert.equal(cells.at(-1).attributes['aria-current'],'date');assert.equal(cells.at(-1).dataset.status,'done');
-  assert.match(cells.at(-1).children[0].textContent,/Studied.*today/);
-  assert.equal(cells.at(-1).children[1].textContent,'✓');
+  assert.equal(cells.length,365);assert.equal(cells.filter(x=>x.dataset.status==='done').length,3);
+  assert.equal(cells[0].dataset.day,'2026-01-01');assert.equal(cells.at(-1).dataset.day,'2026-12-31');
+  assert.equal(cells.filter(x=>x.dataset.status==='future').length,4);
+  const todayCell=cells.find(x=>x.attributes['aria-current']==='date');
+  assert.equal(todayCell.dataset.day,'2026-12-27');assert.equal(todayCell.dataset.status,'done');
+  assert.match(todayCell.children[0].textContent,/Studied.*today/);assert.equal(todayCell.children[1].textContent,'✓');
+  assert.match(cells.at(-1).children[0].textContent,/Upcoming/);
   assert.equal(query(readonly,'streak-year-scroll')[0].tabIndex,0);
+  assert.equal(query(readonly,'streak-stat').length,3);
+  assert.equal(query(readonly,'streak-year-count')[0].textContent,'3 / 365');
+  assert.equal(query(readonly,'streak-year-count')[0].attributes['aria-label'],'3 / 365 days studied');
+  assert.equal(query(readonly,'streak-year-months')[0].children.map(x=>x.textContent).join(','),'Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec');
+  const picker=query(readonly,'streak-year-select')[0];assert.equal(picker.value,'2026');
+  picker.value='2025';picker.onchange();
+  assert.equal(query(readonly,'streak-year-count')[0].textContent,'2 / 365');
+  assert.equal(query(readonly,'streak-year-day')[0].dataset.day,'2025-01-01');
+  assert.equal(query(readonly,'streak-year-day').some(x=>x.attributes['aria-current']==='date'),false);
+  picker.value='2024';picker.onchange();
+  assert.equal(query(readonly,'streak-year-day').length,366);
+  assert.equal(query(readonly,'streak-year-count')[0].textContent,'1 / 366');
+  readonly.refreshStudyStreak();assert.equal(picker.value,'2024');
   assert.equal(query(readonly,'streak-check-in').length,0);assert.equal(query(readonly,'streak-day').length,0);
   const ordinary=renderStudyStreak({routine:yearRoutine,store:yearStore,now:yearNow});
   assert.equal(query(ordinary,'streak-day').length,7);assert.equal(query(ordinary,'streak-year-day').length,0);
+  assert.equal(query(ordinary,'streak-stat').length,2);
   assert.equal(query(ordinary,'streak-check-in').length,1);
   assert.equal(yearStore.writes,yearWrites);
+  const newStore=new Store(),fresh=renderStudyStreak({store:newStore,now:yearNow});
+  const action=query(fresh,'streak-check-in')[0];assert.equal(action.attributes['aria-disabled'],'false');
+  action.onclick();assert.equal(newStore.writes,1);assert.equal(action.attributes['aria-disabled'],'true');
+  assert.match(action.className,/streak-check-in-success/);action.events.animationend();
+  assert.doesNotMatch(action.className,/streak-check-in-success/);action.onclick();assert.equal(newStore.writes,1);
+  assert.doesNotMatch(action.className,/streak-check-in-success/);
+  const previousMedia=global.matchMedia;
+  try{global.matchMedia=()=>({matches:true});const quietStore=new Store(),quiet=renderStudyStreak({store:quietStore,now:yearNow});
+   const quietAction=query(quiet,'streak-check-in')[0];quietAction.onclick();assert.equal(quietStore.writes,1);assert.doesNotMatch(quietAction.className,/streak-check-in-success/);
+  }finally{if(previousMedia===undefined)delete global.matchMedia;else global.matchMedia=previousMedia}
  }finally{if(previousDocument===undefined)delete global.document;else global.document=previousDocument}
- console.log('Annual read-only Metrics calendar and unchanged seven-day Home markup passed.');
+ console.log('Calendar-year read-only Metrics navigation and Home one-shot check-in confirmation passed.');

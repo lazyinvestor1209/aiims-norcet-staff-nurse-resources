@@ -79,21 +79,20 @@
   }
   return [...dates].map(dayOrdinal).filter(n=>n!==null&&n<=upperBound).sort((a,b)=>a-b);
  }
- function getStudyActivityYear({routine={},store,now=new Date()}={}){
+ function getStudyActivityYear({routine={},store,now=new Date(),year}={}){
   const today=localStudyDay(now),todayOrd=dayOrdinal(today);
-  if(todayOrd===null)return {today:null,start:null,days:[],studiedDays:0};
-  const [year,month,date]=today.split('-').map(Number);
-  // Count the complete preceding civil year through today, including a leap day when present.
-  // If today is Feb 29, the previous-year anniversary is Feb 28.
-  const lastDay=new Date(Date.UTC(year-1,month,0)).getUTCDate();
-  const anniversary=Date.UTC(year-1,month-1,Math.min(date,lastDay))/DAY_MS;
-  const first=Math.max(anniversary+1,dayOrdinal('1000-01-01'));
-  // Future-dated travel records remain in the ledger, but are not displayed as past/today activity.
-  const counted=new Set(studyDayOrdinals(routine,store,todayOrd));
-  const days=Array.from({length:todayOrd-first+1},(_,i)=>{
-   const n=first+i;return {day:ordinalDay(n),done:counted.has(n),today:n===todayOrd};
+  if(todayOrd===null)return {year:null,today:null,start:null,end:null,days:[],studiedDays:0,years:[]};
+  const currentYear=Number(today.slice(0,4));
+  const ordinals=studyDayOrdinals(routine,store,todayOrd);
+  const years=[...new Set([currentYear,...(currentYear>1000?[currentYear-1]:[]),...ordinals.map(n=>Number(ordinalDay(n).slice(0,4)))])].sort((a,b)=>b-a);
+  const chosen=Number.isInteger(year)&&years.includes(year)?year:currentYear;
+  const start=dayOrdinal(chosen+'-01-01'),end=dayOrdinal(chosen+'-12-31');
+  // Future local-day records may exist after travel. Preserve them in storage but never show unearned activity.
+  const counted=new Set(ordinals);
+  const days=Array.from({length:end-start+1},(_,i)=>{
+   const n=start+i;return {day:ordinalDay(n),done:counted.has(n),today:n===todayOrd,future:n>todayOrd};
   });
-  return {today,start:ordinalDay(first),days,studiedDays:days.filter(d=>d.done).length};
+  return {year:chosen,today,start:ordinalDay(start),end:ordinalDay(end),days,studiedDays:days.filter(d=>d.done).length,years};
  }
  function getStudyStreak({routine={},store,now=new Date()}={}){
   const today=localStudyDay(now),todayOrd=dayOrdinal(today);
@@ -113,57 +112,88 @@
   });
   return {current,longest,today,todayDone:unique.has(todayOrd),solvedToday:answerCount(routine,today),recentDays,travelAhead:latest===todayOrd+1};
  }
- function createStudyActivityCalendar(doc){
+ function createStudyActivityCalendar(doc,countValue,countLabel){
   const make=(tag,cls,text)=>{const n=doc.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
   const container=make('div','streak-year'),header=make('div','streak-year-header');
-  const heading=make('h4','streak-year-heading','Study activity · past year'),count=make('strong','streak-year-count');
-  header.append(heading,count);container.append(header);
+  const heading=make('h4','streak-year-heading','Study activity'),pickerLabel=make('label','streak-year-picker');
+  const pickerText=make('span','streak-year-sr','Activity year'),picker=make('select','streak-year-select');
+  picker.setAttribute('aria-label','Activity year');pickerLabel.append(pickerText,picker);header.append(heading,pickerLabel);container.append(header);
   const range=make('p','streak-year-range');container.append(range);
   const scroll=make('div','streak-year-scroll');scroll.tabIndex=0;scroll.setAttribute('role','region');
-  scroll.setAttribute('aria-label','Daily activity calendar, scroll horizontally for earlier dates');
+  scroll.setAttribute('aria-label','Daily study activity calendar; scroll horizontally to see all months');
   const chart=make('div','streak-year-chart'),months=make('div','streak-year-months'),weekdays=make('div','streak-year-weekdays');
   months.setAttribute('aria-hidden','true');weekdays.setAttribute('aria-hidden','true');
   for(const [row,name] of [[1,'Mon'],[3,'Wed'],[5,'Fri']]){
    const label=make('span',null,name);label.style.gridRow=String(row);weekdays.append(label);
   }
-  const list=make('ol','streak-year-grid');list.setAttribute('role','list');list.setAttribute('aria-label','Local calendar dates in the past year');
+  const list=make('ol','streak-year-grid');list.setAttribute('role','list');
   chart.append(months,weekdays,list);scroll.append(chart);container.append(scroll);
-  const legend=make('p','streak-year-legend'),active=make('span','streak-year-swatch streak-year-swatch-done','✓'),empty=make('span','streak-year-swatch');
-  active.setAttribute('aria-hidden','true');empty.setAttribute('aria-hidden','true');
-  legend.append(active,make('span',null,'Studied'),empty,make('span',null,'No recorded study'),make('span','streak-year-scroll-hint','Swipe or scroll for earlier dates'));
+  const legend=make('p','streak-year-legend'),active=make('span','streak-year-swatch streak-year-swatch-done','✓'),empty=make('span','streak-year-swatch'),future=make('span','streak-year-swatch streak-year-swatch-future');
+  for(const n of [active,empty,future])n.setAttribute('aria-hidden','true');
+  legend.append(active,make('span',null,'Studied'),empty,make('span',null,'No recorded study'),future,make('span',null,'Upcoming'),make('span','streak-year-scroll-hint','Swipe or scroll to see all months'));
   container.append(legend);
   const dateLabel=new Intl.DateTimeFormat('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
   const rangeLabel=new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
-  const monthLabel=new Intl.DateTimeFormat('en-IN',{month:'short',timeZone:'UTC'});
+  const monthLabels=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   const dateObj=day=>new Date(dayOrdinal(day)*DAY_MS);
-  let renderedKey=null;
-  function draw(data){
-   count.textContent=data.studiedDays.toLocaleString('en-IN')+' / '+data.days.length+' days studied';
-   range.textContent=data.start?rangeLabel.format(dateObj(data.start))+' – '+rangeLabel.format(dateObj(data.today)):'No recorded dates available.';
-   const key=data.start+'|'+data.days.map(day=>day.done?'1':'0').join('');
-   if(key===renderedKey)return;
-   const keepRecent=renderedKey===null||scroll.scrollWidth-scroll.clientWidth-scroll.scrollLeft<24;
-   renderedKey=key;list.replaceChildren();months.replaceChildren();
+  let renderedKey=null,renderedYear=null,optionsKey=null,selectedYear=null,lastArgs=null,alignPending=false,alignCell=null,visibilityObserver=null;
+  function alignCalendar(){
+   if(!alignPending)return;
+   if(scroll.isConnected===false){visibilityObserver?.disconnect();visibilityObserver=null;return;}
+   if(!scroll.clientWidth){
+    if(!visibilityObserver&&typeof ResizeObserver==='function'){
+     visibilityObserver=new ResizeObserver(()=>{if(scroll.clientWidth||scroll.isConnected===false)alignCalendar()});
+     visibilityObserver.observe(scroll);
+    }
+    return;
+   }
+   visibilityObserver?.disconnect();visibilityObserver=null;alignPending=false;
+   if(alignCell&&scroll.scrollWidth>scroll.clientWidth&&typeof alignCell.getBoundingClientRect==='function'){
+    const cell=alignCell.getBoundingClientRect(),viewport=scroll.getBoundingClientRect();
+    scroll.scrollLeft=Math.max(0,Math.min(scroll.scrollWidth-scroll.clientWidth,scroll.scrollLeft+cell.left-viewport.left-scroll.clientWidth+cell.width+12));
+   }else scroll.scrollLeft=0;
+  }
+  function draw(args){
+   lastArgs=args;
+   let data=getStudyActivityYear({...args,year:selectedYear});
+   const nextOptions=data.years.join('|');
+   if(optionsKey!==nextOptions){
+    picker.replaceChildren();for(const y of data.years){const option=make('option',null,String(y));option.value=String(y);picker.append(option)}
+    optionsKey=nextOptions;
+   }
+   picker.value=String(data.year);picker.disabled=!data.days.length;
+   countLabel.textContent='Days studied'+(data.year?' · '+data.year:'');
+   countValue.textContent=data.studiedDays.toLocaleString('en-IN')+' / '+data.days.length;
+   countValue.setAttribute('aria-label',countValue.textContent+' days studied');
+   range.textContent=data.start?rangeLabel.format(dateObj(data.start))+' – '+rangeLabel.format(dateObj(data.end)):'No recorded dates available.';
+   if(data.days.some(d=>d.today))range.textContent+=' · Today: '+rangeLabel.format(dateObj(data.today));
+   list.setAttribute('aria-label','Local calendar dates in '+data.year);
+   const key=data.year+'|'+data.today+'|'+data.days.map(day=>day.done?'1':'0').join('');
+   if(key===renderedKey){if(alignPending&&typeof requestAnimationFrame==='function')requestAnimationFrame(alignCalendar);return;}
+   const align=renderedYear!==data.year;
+   renderedKey=key;renderedYear=data.year;list.replaceChildren();months.replaceChildren();
    if(!data.days.length)return;
    const offset=(dateObj(data.start).getUTCDay()+6)%7;
    const weekCount=Math.ceil((offset+data.days.length)/7);
    chart.style.setProperty('--streak-week-count',String(weekCount));
-   let lastMonthColumn=-10;
+   let todayCell=null;
    for(const [i,day] of data.days.entries()){
     const date=dateObj(day.day),column=Math.floor((offset+i)/7)+1,row=(offset+i)%7+1;
-    if(((i===0&&date.getUTCDate()<=14)||date.getUTCDate()===1)&&column-lastMonthColumn>=3){
-     const label=make('span',null,monthLabel.format(date));label.style.gridColumn=String(column);months.append(label);lastMonthColumn=column;
+    if(date.getUTCDate()===1){
+     const label=make('span',null,monthLabels[date.getUTCMonth()]);label.style.gridColumn=String(column);months.append(label);
     }
-    const item=make('li','streak-year-day'),status=day.done?'done':day.today?'today':'empty';
+    const item=make('li','streak-year-day'),status=day.done?'done':day.today?'today':day.future?'future':'empty';
     item.dataset.day=day.day;item.dataset.status=status;item.style.gridColumn=String(column);item.style.gridRow=String(row);
-    const label=dateLabel.format(date)+': '+(day.done?'Studied':'No recorded study')+(day.today?' (today)':'');
-    item.title=label;item.setAttribute('role','listitem');if(day.today)item.setAttribute('aria-current','date');
+    const label=dateLabel.format(date)+': '+(day.done?'Studied':day.future?'Upcoming':'No recorded study')+(day.today?' (today)':'');
+    item.title=label;item.setAttribute('role','listitem');if(day.today){item.setAttribute('aria-current','date');todayCell=item}
     const accessible=make('span','streak-year-sr',label),check=make('span','streak-year-mark',day.done?'✓':'');
     check.setAttribute('aria-hidden','true');item.append(accessible,check);list.append(item);
    }
-   // On narrow screens, initially reveal the most recent dates. Preserve the user's scroll on refresh.
-   if(keepRecent&&typeof requestAnimationFrame==='function')requestAnimationFrame(()=>{scroll.scrollLeft=scroll.scrollWidth});
+   // Full-width desktop starts at January. On small screens, reveal the current date rather than future December.
+   // Re-renders within the same selected year preserve the learner's chosen scroll position.
+   if(align||alignPending){alignPending=true;alignCell=todayCell;if(typeof requestAnimationFrame==='function')requestAnimationFrame(alignCalendar)}
   }
+  picker.onchange=()=>{selectedYear=Number(picker.value);if(lastArgs)draw(lastArgs)};
   return {container,draw};
  }
  function renderStudyStreak({routine={},getRoutine,store,now,readOnly=false,annual=false}={}){
@@ -174,7 +204,14 @@
   const counts=el('div',undefined,'streak-counts'),current=el('div',undefined,'streak-stat'),longest=el('div',undefined,'streak-stat');
   const currentValue=el('strong','0'),longestValue=el('strong','0');
   current.append(el('span','Current streak'),currentValue);longest.append(el('span','Best streak'),longestValue);counts.append(current,longest);section.append(counts);
-  const year=readOnly&&annual?createStudyActivityCalendar(doc):null;
+  let year=null;
+  if(readOnly&&annual){
+   section.className+=' study-streak-annual';
+   // A third stat keeps the selected calendar's denominator beside both streak counters.
+   const studied=el('div',undefined,'streak-stat streak-year-stat'),label=el('span','Days studied'),value=el('strong','0 / 0','streak-year-count');
+   studied.append(label,value);counts.append(studied);
+   year=createStudyActivityCalendar(doc,value,label);
+  }
   const week=year?null:el('ol',undefined,'streak-week');
   if(year)section.append(year.container);else{week.setAttribute('aria-label','Last seven local calendar days');section.append(week)}
   const detail=el('p',undefined,'streak-detail'),status=el('p',undefined,'streak-status');
@@ -191,7 +228,7 @@
    const instant=typeof now==='function'?now():now||new Date();
    state=getStudyStreak({routine:source,store,now:instant});
    currentValue.textContent=plural(state.current);longestValue.textContent=plural(state.longest);
-   if(year)year.draw(getStudyActivityYear({routine:source,store,now:instant}));
+   if(year)year.draw({routine:source,store,now:instant});
    if(week){week.replaceChildren();
    for(const day of state.recentDays){
     const item=el('li',undefined,'streak-day');item.dataset.status=day.done?'done':day.today?'today':'empty';
@@ -212,6 +249,10 @@
    const result=recordStudyDay('check-in',{store,now:typeof now==='function'?now():now||new Date()});
    refresh();
    if(!result.saved)status.textContent='Could not save your check-in on this device. Your study answers are unchanged.';
+   else if(!result.already&&state.todayDone&&!(typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
+    action.classList?.add('streak-check-in-success');
+    action.addEventListener?.('animationend',()=>action.classList?.remove('streak-check-in-success'),{once:true});
+   }
   };
   // Exposed for an existing page lifecycle refresh; no global listeners are attached per render.
   section.refreshStudyStreak=refresh;refresh();

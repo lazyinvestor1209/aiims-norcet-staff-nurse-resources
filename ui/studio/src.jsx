@@ -50,7 +50,7 @@ function Shell(){
    <div className="studio-route-title">{current}</div>
    <button ref={trigger} className="studio-find" type="button" onClick={show} aria-label="Find study destination"><Search size={18} aria-hidden="true"/><span>Find anything</span><kbd>Ctrl K</kbd></button>
    <ThemeControl/>
-   <nav className="studio-nav" aria-label="Main navigation">{(wide?[...pages.slice(0,2),mockSeries,...pages.slice(2),...extra.slice(1)]:pages).map(item=><NavLink key={item[0]} item={item}/>)}{!wide&&<details className="nav-more" id="nav-more"><summary title="More"><Ellipsis size={20} aria-hidden="true"/><span>More</span></summary><div className="nav-more-links">{extra.map(item=><NavLink key={item[0]} item={item}/>)}</div></details>}</nav>
+   <nav className="studio-nav" aria-label="Main navigation">{(wide?[...pages.slice(0,2),mockSeries,...pages.slice(2),...extra.slice(1)]:[...pages.slice(0,2),mockSeries,...pages.slice(2)]).map(item=><NavLink key={item[0]} item={item}/>)}{!wide&&<details className="nav-more" id="nav-more"><summary title="More"><Ellipsis size={20} aria-hidden="true"/><span>More</span></summary><div className="nav-more-links">{extra.slice(1).map(item=><NavLink key={item[0]} item={item}/>)}</div></details>}</nav>
   </div>
   <dialog ref={dialog} className="studio-search-dialog" onCancel={e=>{e.preventDefault();close()}} onClick={e=>{if(e.target===e.currentTarget)close()}} aria-label="Find study destination">{open&&<QuickFind close={close}/>}</dialog>
  </MotionConfig>

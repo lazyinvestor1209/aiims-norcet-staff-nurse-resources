@@ -24,6 +24,21 @@ jobs:
             node "website/$test.test.cjs"
           done
           python -m py_compile website/browser-smoke.py
+      - name: Verify locked Studio build matches committed bundle
+        id: studio-build
+        run: |
+          npm ci --prefix ui/studio --no-audit --no-fund
+          npm run build --prefix ui/studio
+          git diff --exit-code --quiet -- website/studio.js website/studio.js.LEGAL.txt || { sha256sum website/studio.js website/studio.js.LEGAL.txt; echo "Committed Studio bundle differs from locked build"; exit 1; }
+      - name: Retain regenerated Studio only on build mismatch
+        if: ${{ failure() && steps.studio-build.outcome == 'failure' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: locked-studio-build
+          path: |
+            website/studio.js
+            website/studio.js.LEGAL.txt
+          retention-days: 1
       - name: Install browser dependencies
         run: |
           python -m pip install playwright==1.56.0
