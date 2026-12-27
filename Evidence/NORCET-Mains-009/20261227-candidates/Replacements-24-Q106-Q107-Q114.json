@@ -1,0 +1,62 @@
+[
+  {
+    "id": "NM09-106",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "NP-NCD district linkages with de-addiction and tobacco cessation",
+    "stem": "A district NCD clinic identifies adults needing support to stop tobacco use as well as people with alcohol dependence. Under India's NP-NCD operational guidelines, what service linkage should the district hospital establish?",
+    "opts": [
+      "Link with existing tobacco cessation and de-addiction centres for referral when needed",
+      "Refer all patients only to a diabetes laboratory",
+      "Establish a separate surgical referral for every substance-use concern",
+      "Provide the same antihypertensive prescription for tobacco and alcohol dependence"
+    ],
+    "rationales": [
+      "The NP-NCD guidelines call for district hospitals to link with existing tobacco cessation and de-addiction centres so identified patients can receive appropriate support. This connects prevention of NCD risks with specific services.",
+      "Laboratory testing does not provide addiction treatment or tobacco cessation support.",
+      "Surgical referral is not the routine pathway for these concerns.",
+      "Antihypertensive medicine treats blood pressure, not tobacco or alcohol dependence."
+    ],
+    "src": "https://www.mohfw.gov.in/sites/default/files/NP-NCD%20Operational%20Guidelines_0.pdf#page=53"
+  },
+  {
+    "id": "NM09-107",
+    "d": "D",
+    "chapter": "Pharmacology",
+    "topic": "Nasal glucagon response with indomethacin interaction",
+    "stem": "A person with diabetes has received prescribed intranasal glucagon for severe hypoglycemia. The caregiver reports regular indomethacin use. While providing urgent care and glucose monitoring, which product-specific interaction should the nurse recognize?",
+    "opts": [
+      "Indomethacin may impair glucagon's glucose-raising effect or even worsen hypoglycemia",
+      "Indomethacin guarantees a stronger glucose response to glucagon",
+      "Indomethacin eliminates the need for reassessment after glucagon",
+      "Indomethacin makes intranasal glucagon an insulin replacement"
+    ],
+    "rationales": [
+      "The BAQSIMI product label warns that indomethacin may reduce glucagon's effect on raising blood glucose or even lead to hypoglycemia. Continued monitoring, urgent care and glucose as clinically indicated are essential.",
+      "The described interaction may reduce rather than enhance the response.",
+      "Hypoglycemia may persist or recur, so reassessment remains important.",
+      "Glucagon is used to raise blood glucose; it is not a substitute for insulin treatment."
+    ],
+    "src": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=32ba41fa-4158-40af-8cb2-03693c248994&type=pdf#page=7"
+  },
+  {
+    "id": "NM09-114",
+    "d": "M",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Infant suspected spine injury in-line stabilization using car seat",
+    "stem": "An infant is found in a secured car seat after a collision. The trained emergency team suspects spinal injury; there is no immediate threat requiring rapid extrication. Which additional pediatric immobilization consideration is included in NICE NG41?",
+    "opts": [
+      "Consider keeping the infant in the car seat if possible while maintaining appropriate in-line spinal stabilization",
+      "Immediately place every infant in an adult-size rigid cervical collar",
+      "Remove the infant rapidly without stabilization because a child cannot have spinal injury",
+      "Force the infant's neck into an adult neutral position before any assessment"
+    ],
+    "rationales": [
+      "NICE lists retaining an infant in the car seat if possible as a pediatric immobilization consideration, alongside age-appropriate in-line support. The trained team must assess scene safety, the airway and the need for extrication.",
+      "An adult collar may not fit the infant and may compromise positioning or airway care.",
+      "Children can sustain spinal injury and unnecessary movement can worsen it.",
+      "Age-specific anatomy and individual circumstances must guide alignment; forcing an adult position is unsafe."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng41/documents/spinal-injury-assessment-full-guideline2#page=95"
+  }
+]
