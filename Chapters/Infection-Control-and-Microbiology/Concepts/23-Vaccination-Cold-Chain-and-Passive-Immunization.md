@@ -4,7 +4,7 @@
 
 ## 1. Vaccine types and immune response
 
-Vaccine ko immune system ki safe training samjho. Vaccine antigen body ko specific immune response develop karne ka signal deta hai. Active immunity develop hone mein time lag sakta hai. Memory cells future exposure par faster response support kar sakte hain. Vaccine effectiveness aur protection duration product aur patient factors ke according vary karti hain.
+Think of a vaccine as a safe training exercise for the immune system. A vaccine antigen signals the body to develop a specific immune response. Active immunity can take time to develop. Memory cells may help the body respond faster to future exposure. Vaccine effectiveness and duration of protection vary with the product and patient factors.
 
 | Type | Example | Exam clue |
 |---|---|---|
@@ -14,21 +14,23 @@ Vaccine ko immune system ki safe training samjho. Vaccine antigen body ko specif
 | Recombinant subunit | Hepatitis B | Selected antigen |
 | Conjugate | Hib, pneumococcal conjugate | Protein carrier supports T cell help |
 
-Severe immunosuppression aur pregnancy mein live vaccine eligibility product-specific guidance se assess karo. Mild uncomplicated illness usually automatic contraindication nahi hoti. Prior severe allergic reaction to vaccine or relevant component requires clinical review. Missed doses ke liye documented history aur approved catch-up schedule use karo. Har interrupted series ko restart karna necessary nahi hota.
+Assess eligibility for live vaccines in people with severe immunosuppression or during pregnancy using product-specific guidance. Mild uncomplicated illness is usually not an automatic contraindication. A prior severe allergic reaction to a vaccine or relevant component requires clinical review. For missed doses, use documented vaccination history and the approved catch-up schedule. Not every interrupted series needs to be restarted.
 
-## 2. Cold chain ko basic se samjho
+<a name="2-cold-chain-ko-basic-se-samjho"></a>
 
-Cold chain manufacturer se vaccination site tak storage aur transport ka temperature-controlled system hai. Vaccine biological product hai. Incorrect temperature se potency permanently affect ho sakti hai. Routine service-level storage mein many vaccines +2 to +8 degrees Celsius par rakhi jaati hain. Har product ke storage instructions check karo. Heat-sensitive, freeze-sensitive aur light-sensitive properties alag hain.
+## 2. Understanding the cold chain
 
-DPT, hepatitis B aur many adsorbed combination products freezing se damage ho sakte hain. OPV generally freezing tolerate kar sakti hai under approved storage conditions. Freeze-dried antigen aur uske diluent ko same property wala mat samjho. Diluent freezing se vial damage ho sakta hai. Reconstituted vaccine ko next session ke liye freeze karna appropriate nahi hai.
+The cold chain is the temperature-controlled storage and transport system between the manufacturer and vaccination site. Vaccines are biological products. Incorrect temperatures can permanently reduce potency. At routine service-level storage, many vaccines are kept at +2 to +8 degrees Celsius. Check the instructions for each product. Sensitivity to heat, freezing and light differs between products.
 
-ILR ice-lined refrigerator hai. Designated baskets use karo aur freeze-sensitive products ko prescribed warmer position mein rakho. Deep freezer ka subdistrict cold-chain point par usual role ice pack preparation hai. Vaccine carrier small outreach session transport ke liye use hota hai. Conventional carriers mein ice packs condition karne ki requirement follow karo. Modern freeze-preventive carrier ka SOP different ho sakta hai.
+DPT, hepatitis B and many adsorbed combination products can be damaged by freezing. OPV can generally tolerate freezing under approved storage conditions. Do not assume a freeze-dried antigen and its diluent have the same properties. Freezing a diluent can damage the vial. Reconstituted vaccine should not be frozen for the next session.
+
+ILR means ice-lined refrigerator. Use designated baskets and keep freeze-sensitive products in the prescribed warmer position. At a subdistrict cold-chain point, a deep freezer is usually used to prepare ice packs. A vaccine carrier transports vaccines to small outreach sessions. Follow ice pack conditioning requirements for conventional carriers. Modern freeze-preventive carriers may have different standard operating procedures (SOPs).
 
 ## 3. VVM, shake test and temperature breach
 
-Vaccine vial monitor cumulative heat exposure indicate karta hai. Inner square outer reference circle se lighter hai toh heat indicator usable ho sakta hai, provided expiry, storage aur handling criteria bhi meet hote hain. Inner square same ya darker ho jaaye toh vaccine use mat karo. VVM freeze damage, contamination aur every form of potency loss detect nahi karta.
+A vaccine vial monitor (VVM) indicates cumulative heat exposure. If the inner square is lighter than the outer reference circle, the heat indicator may permit use, provided expiry, storage and handling criteria are also met. If the inner square becomes the same shade or darker, do not use the vaccine. A VVM does not detect freeze damage, contamination or every type of potency loss.
 
-Shake test suitable adsorbed vaccines ke suspected freezing damage assessment mein trained staff use kar sakte hain. Validated method mein suspect vial ko appropriate intentionally frozen and thawed control ke sedimentation behavior ke saath compare kiya jaata hai. Ye exact potency assay nahi hai. Known freeze-damaged vaccine ko shake karke restore nahi kar sakte.
+Trained staff can use the shake test to assess suspected freeze damage in suitable adsorbed vaccines. In the validated method, the sedimentation behavior of a suspect vial is compared with that of an appropriate intentionally frozen and thawed control. It is not an exact potency test. Shaking cannot restore a known freeze-damaged vaccine.
 
 ```mermaid
 flowchart TD
@@ -39,35 +41,35 @@ flowchart TD
  E --> F[Approved for use or disposal]
 ```
 
-Temperature breach par nurse current reading ke saath previous minimum, maximum aur duration record karti hai. Vials ko labeled quarantine mein rakho. Manufacturer aur programme guidance ke bina affected vaccine administer ya unnecessarily discard mat karo.
+When there is a temperature breach, record the current reading along with the previous minimum, maximum and duration. Place affected vials in labeled quarantine. Do not administer or unnecessarily discard them without manufacturer and programme guidance.
 
 ## 4. Open vial policy and reconstitution
 
-India UIP mein applicable multidose products ki partially used vials ko up to 28 days reuse kiya ja sakta hai when all eligibility conditions are met. Expiry, opening date/time, acceptable VVM, correct cold chain, aseptic withdrawal aur uncontaminated septum important hain. Product eligibility check karo. Missing opening time ko guess karke write nahi karna chahiye.
+Under India's UIP, partially used vials of eligible multidose products may be reused for up to 28 days when all eligibility conditions are met. Expiry, opening date and time, acceptable VVM, correct cold chain, aseptic withdrawal and an uncontaminated septum are important. Verify product eligibility. Do not guess a missing opening time.
 
-Reconstituted BCG, MR aur applicable JE products ke liye 28-day rule apply nahi hota. Indian programme guidance commonly four hours or session end, whichever is earlier, specify karti hai for relevant formulations. WHO multidose policy general six-hour limit ya session end for specified products describe karti hai. India ka stricter product-specific operational rule follow karo. Rotavirus formulations aur vial presentations vary kar sakti hain, isliye current programme instructions dekho.
+The 28-day rule does not apply to reconstituted BCG, MR and relevant JE products. Indian programme guidance commonly specifies four hours or the end of the session, whichever is earlier, for applicable formulations. WHO multidose policy describes a general six-hour limit or session end for specified products. Follow India's stricter product-specific operational rule. Rotavirus formulations and vial presentations can vary, so check current programme instructions.
 
-Manufacturer-approved matching diluent use karo. Dilution volume guess mat karo aur unused contents combine mat karo. Returned vials ki segregation, AEFI investigation retention aur biomedical waste disposal local SOP ke according karo. FEFO ka matlab first-expiry-first-out hai, provided vial all other quality checks pass karti hai.
+Use the matching manufacturer-approved diluent. Do not guess dilution volume or combine unused contents. Follow local SOP for returned vial segregation, retention for AEFI investigation and biomedical waste disposal. FEFO means first-expiry-first-out, provided the vial passes all other quality checks.
 
 ## 5. Safe session and adverse events
 
-Session plan mein eligible recipients, vaccine stock, carrier, temperature monitoring, appropriate single-use syringes, sharps container aur emergency readiness include karo. Vaccination ke baad record accurately update karo. Used sharp ko immediately designated puncture-resistant container mein dispose karo.
+Session planning should include eligible recipients, vaccine stock, a carrier, temperature monitoring, appropriate single-use syringes, a sharps container and emergency readiness. Update the record accurately after vaccination. Dispose of used sharps immediately into the designated puncture-resistant container.
 
-AEFI vaccination ke baad hone wala adverse event hai. Timing alone prove nahi karti ki vaccine cause tha. Mild pain aur fever possible expected reactions hain. Wheeze, hypotension, airway swelling aur systemic allergic symptoms anaphylaxis suggest kar sakte hain. Emergency response activate karo. IM epinephrine first-line treatment hai under anaphylaxis protocol. Antihistamine alone epinephrine ka substitute nahi hai. Fainting after injection vasovagal syncope ho sakti hai, lekin airway, circulation aur serious symptoms assess karo.
+An adverse event following immunization (AEFI) is an event that occurs after vaccination. Timing alone does not prove the vaccine caused it. Mild pain and fever can be expected reactions. Wheezing, hypotension, airway swelling and systemic allergic symptoms may suggest anaphylaxis. Activate the emergency response. Intramuscular epinephrine is the first-line treatment under the anaphylaxis protocol. Antihistamines alone cannot replace epinephrine. Fainting after an injection may be vasovagal syncope, but assess airway, circulation and serious symptoms.
 
-Cluster of abscesses ya other unusual adverse events mein lot, session records aur relevant vials preserve karo aur programme reporting activate karo.
+For a cluster of abscesses or other unusual adverse events, preserve the lot information, session records and relevant vials, and activate programme reporting.
 
 ## 6. Active and passive protection after exposure
 
-Immunoglobulin ready-made antibodies provide karti hai. Protection usually rapid aur temporary hoti hai. Kuch exposures mein vaccine aur immunoglobulin dono indicated ho sakte hain. Product-specific timing, site aur dosing protocol follow karo. Routine same-syringe mixing avoid karo. Antibody-containing products kuch live injectable vaccine responses interfere kar sakte hain. Exact interval check karo. Hepatitis B infected mother ke newborn ke liye timely vaccine aur indicated HBIG assessment important hai.
+Immunoglobulin provides ready-made antibodies. Protection is usually rapid and temporary. Some exposures may require both a vaccine and immunoglobulin. Follow the product-specific timing, injection site and dose protocol. Avoid routine mixing in the same syringe. Antibody-containing products can interfere with some live injectable vaccine responses, so check the exact interval. A newborn of a mother infected with hepatitis B needs timely vaccination and assessment for indicated hepatitis B immunoglobulin (HBIG).
 
 ## 7. Programme calculations
 
-Vaccine wastage rate = wasted doses / total issued doses × 100, for a defined closed-stock example with no remaining doses. Example: 100 doses issue hui aur 80 administer hui, toh 20 waste hui. Wastage rate 20 percent hai. Wastage factor = 100 / (100 − wastage percentage). Is example mein factor 1.25 hai.
+Vaccine wastage rate = wasted doses / total issued doses × 100, for a defined closed-stock example with no remaining doses. If 100 doses were issued and 80 administered, 20 were wasted. The wastage rate is 20 percent. Wastage factor = 100 / (100 − wastage percentage). In this example, the factor is 1.25.
 
-Coverage = number vaccinated / eligible target population × 100. Example: 90 of 100 children vaccinated means 90 percent coverage. Denominator and reporting period verify karo.
+Coverage = number vaccinated / eligible target population × 100. Example: 90 of 100 children vaccinated means 90 percent coverage. Verify the denominator and reporting period.
 
-eVIN electronic Vaccine Intelligence Network stock aur storage temperature visibility support karta hai. U-WIN individual vaccination records aur programme delivery support karta hai. Dono platforms ka function confuse mat karo.
+The electronic Vaccine Intelligence Network (eVIN) helps track vaccine stock and storage temperatures. U-WIN supports individual vaccination records and programme delivery. Do not confuse the roles of the two systems.
 
 ## Sources and videos
 
