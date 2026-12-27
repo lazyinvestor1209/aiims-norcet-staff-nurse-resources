@@ -683,16 +683,30 @@ def verify_master_series(page, inventory):
             expect(active).to_have_text("Mock series")
             assert active.locator("svg").inner_html()!=nav.get_by_role("link",name="My Progress").locator("svg").inner_html()
         else:
-            more=nav.locator(".master-mobile-nav")
-            more.locator("summary").click()
-            active=more.get_by_role("link",name="Mock series")
+            active=nav.locator(":scope > #master-series-nav")
             expect(active).to_be_visible()
             expect(active).to_have_attribute("aria-current","page")
-            active.press("Escape")
+            expect(active).to_have_text("Mock series")
+            assert active.locator("svg").inner_html()!=nav.get_by_role("link",name="My Progress").locator("svg").inner_html()
+            more=nav.locator(".master-mobile-nav")
+            expect(more.locator("summary")).to_be_visible()
+            links=nav.locator(":scope > a:visible, :scope > details > summary:visible")
+            expect(links).to_have_count(6)
+            assert links.all_text_contents()==["Home","Library","Mock series","My Progress","Metrics","More"]
+            for link in links.all():
+                box=link.bounding_box()
+                assert box and box["width"]>=44 and box["height"]>=44 and box["x"]>=0 and box["x"]+box["width"]<=exam.viewport_size["width"]+2
+            more.locator("summary").click()
+            expect(more.locator(".nav-more-links")).to_be_visible()
+            expect(more.get_by_role("link",name="Saved")).to_be_visible()
+            expect(more.get_by_role("link",name="Resume")).to_be_visible()
+            expect(more.get_by_role("link",name="Mock series")).to_have_count(0)
+            more.get_by_role("link",name="Saved").press("Escape")
             expect(more.locator(".nav-more-links")).to_be_hidden()
         start=card.get_by_role("button",name="Start new test")
         assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
         assert start.evaluate("e=>getComputedStyle(e,'::before').top")=="3px"
+        assert exam.locator(".series-overview").evaluate("e=>getComputedStyle(e).backgroundColor")==card.evaluate("e=>getComputedStyle(e).backgroundColor")
         if THEME_PRESETS_EXPECTED:
             picker=verify_native_theme_picker(exam,"#theme-slot select","button#theme")
             verify_picker_palette(exam,picker,"sky","light","#eef4fb","#215a9a")

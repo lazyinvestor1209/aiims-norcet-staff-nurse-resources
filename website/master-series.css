@@ -200,8 +200,10 @@ html[data-theme=dark] .top .brand-accent{color:#A5CCFF}
 
 .series-upcoming{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin:9px 0 0;padding:5px 0;font-size:12px;color:var(--muted)}.series-upcoming strong{font-weight:700;color:var(--ds-action-ink,var(--link))}
 
-/* Sky keeps the established blue action token while sharing the calm overview wash. */
-html[data-theme-preset="sky"] .series-overview{background:var(--workspace-canvas-wash,var(--paper))}
+/* A single ambient surface across the exam format and test-series cards. Keep
+ * urgency, attempt status and answer correctness separate from decorative tints. */
+.studio-react .master-series-page .series-overview,.studio-react .master-series-page .cards .card{background:color-mix(in srgb,var(--paper) 86%,var(--ds-action-subtle));}
+.master-series-page .overview-metric{background:var(--paper);border:1px solid var(--line)}
 
 /* Catalog and result navigation use the same Study Studio rail, links and theme
  * tokens as the rest of SarkariPe; timed papers retain their distraction-free
@@ -235,6 +237,7 @@ html[data-theme=dark] .master-series-page .master-topbar .brand-accent{color:#8f
  .studio-react .master-series-page .master-topbar .brand{font-size:16px}
  .studio-react .master-series-page .master-topbar .brand small{font-size:8px}
  .studio-react .master-series-page .master-topbar .master-find{min-width:44px;min-height:44px;width:44px}
+ .studio-react .master-series-page .studio-nav{grid-template-columns:repeat(6,minmax(0,1fr))}
  .studio-react .master-series-page .studio-nav>.master-desktop-nav{display:none}
  .studio-react .master-series-page .studio-nav>.master-mobile-nav{display:block}
  .studio-react .master-series-page #main{width:100%;margin:0;padding:10px 11px 12px;min-height:calc(100dvh - var(--studio-top) - 70px)}
