@@ -244,3 +244,10 @@ html[data-theme=dark] .master-series-page .master-topbar .brand-accent{color:#8f
  .studio-react .master-series-page .master-topbar .brand-mark img{width:34px;height:34px}
 }
 @media(max-width:340px){.master-series-page .exam-header{position:static}}
+
+/* Explain the authentic fixed-time section boundary instead of a disabled Next button. */
+.section-end-note{display:grid;gap:3px;margin:8px 0 0;padding:9px 10px;border:1px solid var(--ds-action-border);border-radius:var(--ds-radius);background:var(--ds-action-subtle);min-width:0;overflow-wrap:anywhere}
+.section-end-note strong{font-size:13px;font-weight:720;color:var(--ink)}
+.section-end-note p{margin:0;font-size:12px;line-height:1.4;color:var(--ink)}
+.section-end-note .section-end-count{color:var(--muted);font-weight:650}
+.section-end-clock{font-variant-numeric:tabular-nums;font-weight:750;color:var(--ds-action-ink,var(--link));white-space:nowrap}
