@@ -29,6 +29,11 @@ function QuickFind({close}){
    <div className="studio-search-results">{matches.map(([id,href,label,Icon])=><a key={id} href={href}><Icon size={18} aria-hidden="true"/><span>{label}</span><ChevronRight size={16} aria-hidden="true"/></a>)}{chapters.map(c=><a key={c.id} href={chapterRoute(c.id,'README.md')}><BookOpen size={18} aria-hidden="true"/><span>{c.name||c.id}</span><ChevronRight size={16} aria-hidden="true"/></a>)}{direct.map(([label,folder,Icon])=><a key={folder} href={chapterRoute(chapters[0].id,folder)}><Icon size={18} aria-hidden="true"/><span>{chapters[0].name||chapters[0].id} · {label}</span><ChevronRight size={16} aria-hidden="true"/></a>)}{query.trim()&&<a href={findChapter}><Search size={18} aria-hidden="true"/><span>Search chapters for “{query.trim()}”</span><ChevronRight size={16} aria-hidden="true"/></a>}</div>
  </motion.div>
 }
+function ThemeControl(){
+ const host=useRef(null),enabled=typeof window.SarkariPeThemes?.mount==='function';
+ useLayoutEffect(()=>{if(enabled&&host.current)return window.SarkariPeThemes.mount(host.current)},[enabled]);
+ return enabled?<span id="theme" className="theme-picker-slot" ref={host}/>:<button id="theme" className="theme-button" type="button" aria-label="Switch color theme">◐ Theme</button>
+}
 function Shell(){
  const [collapsed,setCollapsed]=useState(()=>{try{return localStorage.getItem('nursing-studio-rail')==='1'}catch{return false}}),[open,setOpen]=useState(false),[wide,setWide]=useState(()=>matchMedia('(min-width:701px)').matches);const dialog=useRef(null),trigger=useRef(null),opener=useRef(null);
  useEffect(()=>{const media=matchMedia('(min-width:701px)'),update=()=>setWide(media.matches);update();media.addEventListener('change',update);return()=>media.removeEventListener('change',update)},[]);
@@ -44,7 +49,7 @@ function Shell(){
    <button className="studio-rail-toggle" type="button" aria-label={collapsed?'Expand navigation':'Collapse navigation'} aria-pressed={collapsed} onClick={toggleRail}>{collapsed?<PanelLeftOpen size={20}/>:<PanelLeftClose size={20}/>}</button>
    <div className="studio-route-title">{current}</div>
    <button ref={trigger} className="studio-find" type="button" onClick={show} aria-label="Find study destination"><Search size={18} aria-hidden="true"/><span>Find anything</span><kbd>Ctrl K</kbd></button>
-   <button id="theme" className="theme-button" type="button" aria-label="Switch color theme">◐ Theme</button>
+   <ThemeControl/>
    <nav className="studio-nav" aria-label="Main navigation">{(wide?[...pages.slice(0,2),mockSeries,...pages.slice(2),...extra.slice(1)]:pages).map(item=><NavLink key={item[0]} item={item}/>)}{!wide&&<details className="nav-more" id="nav-more"><summary title="More"><Ellipsis size={20} aria-hidden="true"/><span>More</span></summary><div className="nav-more-links">{extra.map(item=><NavLink key={item[0]} item={item}/>)}</div></details>}</nav>
   </div>
   <dialog ref={dialog} className="studio-search-dialog" onCancel={e=>{e.preventDefault();close()}} onClick={e=>{if(e.target===e.currentTarget)close()}} aria-label="Find study destination">{open&&<QuickFind close={close}/>}</dialog>

@@ -48,6 +48,50 @@ assert not learner_hidden_resource(archive_fixture, {**expected["resources"][arc
 # The trusted checkout, not the live page, defines required version declarations.
 # Keep the fixed required asset set so a missing declaration cannot weaken the gate.
 REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","timing.js","media.js","favicon.svg","master-entry.js"}
+THEME_ASSETS = {"theme-presets.js", "theme-presets.css"}
+theme_source_assets = {name for name in THEME_ASSETS if (site/name).is_file()}
+assert not theme_source_assets or theme_source_assets == THEME_ASSETS, "Partial expected theme assets"
+THEME_PRESETS_EXPECTED = theme_source_assets == THEME_ASSETS
+if THEME_PRESETS_EXPECTED:
+    REQUIRED_VERSIONED_ASSETS |= THEME_ASSETS
+
+def capture_theme(page):
+    if THEME_PRESETS_EXPECTED:
+        return page.evaluate("SarkariPeThemes.get().preference")
+    return page.evaluate("document.documentElement.dataset.theme")
+
+def apply_test_theme(page, scheme):
+    if THEME_PRESETS_EXPECTED:
+        page.evaluate("scheme=>SarkariPeThemes.set(scheme==='dark'?'midnight':'sky')",scheme)
+    else:
+        page.evaluate("theme=>document.documentElement.dataset.theme=theme",scheme)
+
+def restore_test_theme(page, previous):
+    if THEME_PRESETS_EXPECTED:
+        page.evaluate("preference=>SarkariPeThemes.set(preference)",previous)
+    else:
+        page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
+
+def verify_native_theme_picker(page, selector, old_toggle):
+    picker=page.locator(selector)
+    expect(picker).to_have_count(1)
+    expect(picker).to_be_visible()
+    expect(page.get_by_role("combobox",name="Theme",exact=True)).to_have_count(1)
+    expect(page.locator(old_toggle)).to_have_count(0)
+    assert picker.bounding_box()["height"]>=44
+    assert picker.locator("option").all_text_contents()==["System","Sky","Mint","Warm sand","Midnight","Forest dark"]
+    assert picker.locator("option").evaluate_all("els=>els.map(e=>e.value)")==["system","sky","mint","sand","midnight","forest"]
+    return picker
+
+def verify_picker_palette(page, picker, preset, scheme, bg, accent):
+    picker.select_option(preset)
+    expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
+    expect(page.locator("html")).to_have_attribute("data-theme",scheme)
+    actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [...['--bg','--accent','--theme-action','--ds-action'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
+    assert actual==[bg,accent,accent,accent,scheme], (preset,actual)
+    assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')")==preset
+    assert page.evaluate("localStorage.getItem('nursing-theme')")==scheme
+
 
 class VersionedAssetParser(HTMLParser):
     def __init__(self):
@@ -126,9 +170,9 @@ def verify_ambient_cards(page,selector,count,distinct=True):
     expect(cards).to_have_count(count)
     # Verify neutral paper surfaces, a single accent for the continue action, and no clipped layout.
     for theme in ("light","dark"):
-        previous=page.evaluate("document.documentElement.dataset.theme")
+        previous=capture_theme(page)
         try:
-            page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
+            apply_test_theme(page,theme)
             # Read the settled styles; theme changes may be delivered across a render frame.
             page.wait_for_timeout(200)
             styles=cards.evaluate_all("""els=>{const probe=document.createElement('span');document.body.append(probe);probe.style.backgroundColor='var(--paper)';const paper=getComputedStyle(probe).backgroundColor;probe.style.backgroundColor='var(--accent-bg)';const accent=getComputedStyle(probe).backgroundColor;probe.remove();return els.map(e=>{const s=getComputedStyle(e);const primary=e.dataset.actionKind==='continue'||(e.classList.contains('primary-daily')&&!e.closest('.daily-actions').querySelector('[data-action-kind=continue]'));return {kind:e.dataset.actionKind||e.dataset.kind||e.dataset.category||e.dataset.period||'',border:parseFloat(s.borderTopWidth),image:s.backgroundImage,background:s.backgroundColor,expected:primary?accent:paper,tint:s.getPropertyValue('--surface-tint').trim()}})}""")
@@ -136,7 +180,7 @@ def verify_ambient_cards(page,selector,count,distinct=True):
             assert not distinct or len({s["tint"] for s in styles})==len(styles), (selector,theme,styles)
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         finally:
-            page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
+            restore_test_theme(page,previous)
 
 def verify_compact_theory_card(page):
     card=page.locator("#content .tracked-resource-card[data-resource-kind=theory]").filter(has=page.locator('a[href*="Day-01-Complete-Respiratory-Anatomy-Physiology.md"]'))
@@ -188,14 +232,14 @@ def verify_daily_palette(page):
     cards=page.locator("#daily-study .daily-action")
     verify_ambient_cards(page,"#daily-study .daily-action",cards.count())
     for theme in ("light","dark"):
-        previous=page.evaluate("document.documentElement.dataset.theme")
+        previous=capture_theme(page)
         try:
-            page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
+            apply_test_theme(page,theme)
             assert cards.evaluate_all("""els=>els.every(e=>{const c={quick:'violet',revision:'amber',mistakes:'rose',continue:'green'}[e.dataset.actionKind];const s=getComputedStyle(e);return c&&s.getPropertyValue('--surface-edge').trim()===s.getPropertyValue('--edge-'+c).trim()&&e.scrollWidth<=e.clientWidth+2&&e.getBoundingClientRect().height>=44})""")
             if page.viewport_size["width"]<=600:
                 assert cards.evaluate_all("els=>els.every((e,i)=>i===0||e.getBoundingClientRect().top>=els[i-1].getBoundingClientRect().bottom-1)")
         finally:
-            page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
+            restore_test_theme(page,previous)
 
 def verify_inventory_donut(page):
     donut=page.locator(".inventory-donut")
@@ -463,6 +507,17 @@ def verify_master_series(page, inventory):
         entry.click()
         card=exam.locator("[data-paper]").filter(has_text=rec["title"])
         expect(card).to_be_visible(timeout=30000)
+        if THEME_PRESETS_EXPECTED:
+            picker=verify_native_theme_picker(exam,"#theme-slot select","button#theme")
+            verify_picker_palette(exam,picker,"sky","light","#eef4fb","#215a9a")
+            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(33, 90, 154)"
+            verify_picker_palette(exam,picker,"midnight","dark","#111b2d","#a7ceff")
+            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(167, 206, 255)"
+            picker.select_option("sky")
+            exam.reload(wait_until="domcontentloaded")
+            expect(card).to_be_visible(timeout=30000)
+            expect(exam.locator("#theme-slot select")).to_have_value("sky")
+            expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
         card.get_by_role("button",name="Start new test").click()
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
@@ -603,27 +658,67 @@ with sync_playwright() as p:
         personal = ctx.new_page()
         personal.goto(base + "?saved=1")
         # First-paint guard must work even before deferred app initialization.
-        # A new visitor gets light mode even with a dark operating-system preference.
-        personal.emulate_media(color_scheme="dark")
-        personal.evaluate("localStorage.removeItem('nursing-theme')")
-        personal.route("**/app.js?*", lambda route: route.abort())
-        personal.goto(base + "?saved=1")
-        expect(personal.locator("html")).to_have_attribute("data-theme","light")
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(243, 244, 246)'")
-        personal.unroute("**/app.js?*")
-        personal.goto(base + "?saved=1")
-        expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
-        expect(personal.locator("html")).to_have_attribute("data-theme","light")
-        personal.evaluate("localStorage.setItem('nursing-theme','dark')")
-        personal.route("**/app.js?*", lambda route: route.abort())
-        personal.goto(base + "?resume=1")
-        expect(personal.locator("html")).to_have_attribute("data-theme","dark")
-        expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
-        expect(personal.locator("#home")).to_be_hidden()
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(20, 23, 29)'")
-        personal.unroute("**/app.js?*")
-        personal.evaluate("localStorage.removeItem('nursing-theme')")
-        personal.emulate_media(color_scheme="light")
+        if THEME_PRESETS_EXPECTED:
+            # New visitors follow OS; old explicit mode still wins without writing the new key.
+            personal.emulate_media(color_scheme="dark")
+            personal.evaluate("()=>{localStorage.removeItem('nursing-theme');localStorage.removeItem('sarkaripe-theme-preset-v1')}")
+            personal.route("**/app.js?*", lambda route: route.abort())
+            personal.goto(base + "?saved=1")
+            expect(personal.locator("html")).to_have_attribute("data-theme","dark")
+            expect(personal.locator("html")).to_have_attribute("data-theme-preset","midnight")
+            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(17, 27, 45)'")
+            assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
+            personal.unroute("**/app.js?*")
+            personal.goto(base + "?saved=1")
+            expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
+            expect(personal.locator("html")).to_have_attribute("data-theme","dark")
+            expect(personal.locator("#theme select")).to_have_value("system")
+            personal.evaluate("localStorage.setItem('nursing-theme','light')")
+            personal.route("**/app.js?*", lambda route: route.abort())
+            personal.goto(base + "?resume=1")
+            expect(personal.locator("html")).to_have_attribute("data-theme","light")
+            expect(personal.locator("html")).to_have_attribute("data-theme-preset","sky")
+            expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
+            expect(personal.locator("#home")).to_be_hidden()
+            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(238, 244, 251)'")
+            expect(personal.locator("#theme select")).to_have_value("sky")
+            assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
+            personal.unroute("**/app.js?*")
+            personal.emulate_media(color_scheme="light")
+            personal.evaluate("localStorage.setItem('nursing-theme','dark')")
+            personal.route("**/app.js?*", lambda route: route.abort())
+            personal.goto(base + "?resume=1")
+            expect(personal.locator("html")).to_have_attribute("data-theme","dark")
+            expect(personal.locator("html")).to_have_attribute("data-theme-preset","midnight")
+            expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
+            expect(personal.locator("#home")).to_be_hidden()
+            expect(personal.locator("#theme select")).to_have_value("midnight")
+            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(17, 27, 45)'")
+            assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
+            personal.unroute("**/app.js?*")
+            personal.evaluate("()=>{localStorage.removeItem('nursing-theme');localStorage.removeItem('sarkaripe-theme-preset-v1')}")
+        else:
+            # A new visitor gets light mode even with a dark operating-system preference.
+            personal.emulate_media(color_scheme="dark")
+            personal.evaluate("localStorage.removeItem('nursing-theme')")
+            personal.route("**/app.js?*", lambda route: route.abort())
+            personal.goto(base + "?saved=1")
+            expect(personal.locator("html")).to_have_attribute("data-theme","light")
+            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(243, 244, 246)'")
+            personal.unroute("**/app.js?*")
+            personal.goto(base + "?saved=1")
+            expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
+            expect(personal.locator("html")).to_have_attribute("data-theme","light")
+            personal.evaluate("localStorage.setItem('nursing-theme','dark')")
+            personal.route("**/app.js?*", lambda route: route.abort())
+            personal.goto(base + "?resume=1")
+            expect(personal.locator("html")).to_have_attribute("data-theme","dark")
+            expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
+            expect(personal.locator("#home")).to_be_hidden()
+            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(20, 23, 29)'")
+            personal.unroute("**/app.js?*")
+            personal.evaluate("localStorage.removeItem('nursing-theme')")
+            personal.emulate_media(color_scheme="light")
         personal.goto(base + "?saved=1")
         expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
         expect(personal.locator("#home")).to_be_hidden()
@@ -656,8 +751,36 @@ with sync_playwright() as p:
         verify_compact_challenges(page)
         verify_daily_palette(page)
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
-        assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
-        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "My Progress", "Metrics", "More"]
+        if THEME_PRESETS_EXPECTED:
+            picker=verify_native_theme_picker(page,"#theme select","button#theme")
+            assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
+            for preset,scheme,bg,canvas,accent,root_color in (
+                ("sky","light","#eef4fb","#f2f7f6","#215a9a","rgb(242, 247, 246)"),
+                ("mint","light","#eff7f3","#f2f7f6","#196550","rgb(242, 247, 246)"),
+                ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)"),
+                ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)"),
+                ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)")):
+                verify_picker_palette(page,picker,preset,scheme,bg,accent)
+                page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
+                assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--workspace-canvas').trim().toLowerCase()")==canvas
+            page.reload(wait_until="domcontentloaded")
+            expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+            picker=verify_native_theme_picker(page,"#theme select","button#theme")
+            expect(picker).to_have_value("forest")
+            expect(page.locator("html")).to_have_attribute("data-theme-preset","forest")
+            page.emulate_media(color_scheme="light")
+            picker.select_option("system")
+            expect(page.locator("html")).to_have_attribute("data-theme-preset","sky")
+            assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')")=="system"
+            page.emulate_media(color_scheme="dark")
+            expect(page.locator("html")).to_have_attribute("data-theme-preset","midnight")
+            page.emulate_media(color_scheme="light")
+            expect(page.locator("html")).to_have_attribute("data-theme-preset","sky")
+            picker.select_option("sky")
+        else:
+            assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
+        # Match the same responsive navigation contract as the pre-deploy browser gate.
+        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(page.locator("#chapters .chapter")).to_have_count(0)
@@ -698,14 +821,14 @@ with sync_playwright() as p:
         expect(page.locator(".week-breakdown-title")).to_have_text("Day-by-day activity")
         expect(page.locator(".study-week .study-day")).to_have_count(7)
         for theme in ("light","dark"):
-            previous=page.evaluate("document.documentElement.dataset.theme")
+            previous=capture_theme(page)
             try:
-                page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
+                apply_test_theme(page,theme)
                 assert page.locator(".study-week .study-day, .daily-target, .daily-progress, .daily-week-total").evaluate_all("els=>els.every(e=>parseFloat(getComputedStyle(e).borderTopWidth)<=1)")
                 assert page.locator(".study-week .study-day").evaluate_all("els=>els.every(e=>getComputedStyle(e).backgroundImage==='none'&&getComputedStyle(e).boxShadow==='none')")
                 assert page.locator(".week-highlight").first.evaluate("e=>getComputedStyle(e).backgroundImage==='none'")
             finally:
-                page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
+                restore_test_theme(page,previous)
         expect(page.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
         expect(page.locator(".week-summary-count")).to_contain_text("MCQs studied")
         period_height=page.locator(".performance-periods").bounding_box()["height"]
@@ -1505,7 +1628,10 @@ with sync_playwright() as p:
         expect(page.locator(".quiz-bank-progress-line strong").last).to_have_text("100%")
         second.close()
         # Test genuine dark mode and reduced-motion CSS without changing study data.
-        if page.locator("html").get_attribute("data-theme")!="dark":
+        if THEME_PRESETS_EXPECTED:
+            page.locator("#theme select").select_option("midnight")
+            expect(page.locator("html")).to_have_attribute("data-theme-preset","midnight")
+        elif page.locator("html").get_attribute("data-theme")!="dark":
             page.locator("#theme").click()
         expect(page.locator("html")).to_have_attribute("data-theme","dark")
         fit()
@@ -1558,8 +1684,15 @@ with sync_playwright() as p:
         page.get_by_role("button",name="Exit learning").click()
         page.goto(base+"?build="+commit)
         for theme in ("light","dark"):
-            page.evaluate("(t)=>localStorage.setItem('nursing-theme',t)",theme)
-            page.reload(wait_until="domcontentloaded")
+            if THEME_PRESETS_EXPECTED:
+                preset="midnight" if theme=="dark" else "sky"
+                page.locator("#theme select").select_option(preset)
+                page.reload(wait_until="domcontentloaded")
+                expect(page.locator("#theme select")).to_have_value(preset)
+                expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
+            else:
+                page.evaluate("(t)=>localStorage.setItem('nursing-theme',t)",theme)
+                page.reload(wait_until="domcontentloaded")
             expect(page.locator("html")).to_have_attribute("data-theme",theme)
             for panel in (page.locator("#weak-topics-panel"), page.locator("#test-history-panel")):
                 expect(panel).not_to_have_attribute("open","")
