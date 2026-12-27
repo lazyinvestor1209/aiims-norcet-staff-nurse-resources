@@ -129,3 +129,20 @@ assert.equal(normalizeVideoStatus('pending'),'pending');assert.equal(normalizeVi
 for(const value of [null,'all','active','invalid',''])assert.equal(normalizeVideoStatus(value),'');
 assert.equal(pendingVideoHref(),'./?progress=1&kind=videos&videoStatus=pending');
 assert.equal(pendingVideoHref('A & B'),'./?progress=1&kind=videos&videoStatus=pending&chapter=A%20%26%20B');
+
+const {verifiedVideoProvider,videoProviderBadge,videoRank,compareStudyVideos,recommendedStudyVideos}=require('./progress.js');
+const pw={id:'q4pI8nzTclw',kind:'mcq',title:'Aarogyam Prime NORCET FON MCQ'};
+const marathon={id:'12345678901',kind:'mcq',title:'NORCET MCQ 5 hour marathon'};
+const named={id:'abcdefghijk',kind:'mcq',title:'NPrep — NORCET MCQ'};
+assert.equal(verifiedVideoProvider(pw),'Nursing Wallah');
+assert.equal(videoProviderBadge(pw),'Nursing Wallah');
+assert.equal(videoProviderBadge(named),'NPrep · title match');
+assert.equal(verifiedVideoProvider(named),'');
+assert.equal(videoProviderBadge({id:'abcdefghijk',title:'Random practice'}),'');
+assert(videoRank(pw)>videoRank(marathon));
+assert.deepEqual([marathon,pw,named].sort(compareStudyVideos).map(v=>v.id),[pw.id,named.id,marathon.id]);
+assert.deepEqual(recommendedStudyVideos([pw,pw,named,marathon]).map(v=>v.id),[pw.id,named.id]);
+assert.equal(recommendedStudyVideos([pw]).length,0);
+assert.equal(recommendedStudyVideos([{...pw,kind:'theory'},marathon]).length,0);
+assert.equal(filterStudyVideos([pw,named],new Set(),'','nursing wallah').length,1);
+console.log('Verified creator badges, honest title-only labels, exam priority, marathon deprioritization, recommendation dedup and creator search passed.');

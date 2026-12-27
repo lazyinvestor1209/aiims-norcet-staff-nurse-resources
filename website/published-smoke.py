@@ -123,10 +123,8 @@ def verify_compact_theory_card(page):
     expect(card.locator(".tracked-resource-line")).to_contain_text("0 / 1 topic done")
     expect(card.locator(".tracked-resource-line strong")).to_have_text("0%")
     expect(card.locator("progress")).to_have_attribute("value","0")
-    expect(card.locator(".completion-reset")).to_have_attribute("title","Reset topic completion")
-    expect(card.locator(".completion-reset")).to_be_disabled()
+    expect(card.locator(".completion-reset")).to_have_count(0)
     assert card.locator(".completion-check").bounding_box()["height"]>=44
-    assert card.locator(".completion-reset").bounding_box()["height"]>=44
     assert card.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
     print(f"Compact theory card at {page.viewport_size['width']}px: {card.bounding_box()['height']:.1f}px, one inventory count and one progress status",flush=True)
 
@@ -178,7 +176,7 @@ def verify_inventory_donut(page):
     donut=page.locator(".inventory-donut")
     expect(donut).to_be_visible()
     expect(page.locator(".inventory-distribution")).to_have_count(0)
-    assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(e.querySelector('strong').textContent.replace(/,/g,''))===sum&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
+    assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(document.querySelector('.progress-inventory .inventory-heading strong').textContent.replace(/,/g,''))===sum&&!e.querySelector('strong')&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
     assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
 
 def verify_video_folders(page):
@@ -188,7 +186,7 @@ def verify_video_folders(page):
     page.evaluate("""async()=>{const d=await getMetrics();window.__donutTotals=d.chapters.map(c=>[c,c.totals]);for(const c of d.chapters)c.totals=Object.fromEntries(Object.keys(c.totals).map(k=>[k,0]));document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
     try:
         expect(page.locator(".inventory-donut")).to_have_attribute("data-empty","true")
-        expect(page.locator(".inventory-donut-center strong")).to_have_text("0")
+        expect(page.locator(".progress-inventory .inventory-heading strong")).to_have_text("0")
         expect(page.locator(".inventory-donut")).to_have_attribute("aria-label","No available questions")
         verify_inventory_donut(page)
     finally:
@@ -215,7 +213,8 @@ def verify_video_folders(page):
         assert group.evaluate("e=>{const s=getComputedStyle(e),key={theory:'blue',mcq:'violet',pyq:'amber'}[e.dataset.kind];return s.getPropertyValue('--surface-edge').trim()===s.getPropertyValue('--edge-'+key).trim()}")
         video_count=page.evaluate("async kind=>{const d=await getMetrics();return new Set(d.videoCatalog['Nursing-Foundations'].filter(v=>v.kind===kind).map(v=>v.id)).size}",kind)
         count_label={"theory":"YouTube theory lecture","mcq":"YouTube MCQ practice video","pyq":"YouTube PYQ discussion video"}[kind]
-        expect(group.locator(":scope > summary .section-count-title .study-tag")).to_have_text({"theory":"Theory","mcq":"MCQ","pyq":"PYQ"}[kind])
+        expect(group.locator(":scope > summary .section-count-title .study-tag")).to_have_count(0)
+        expect(group.locator(":scope > summary .section-count-title strong")).to_be_visible()
         expect(group.locator(":scope > summary .section-video-count")).to_have_attribute("aria-label",f"{video_count} {count_label}{'s' if video_count!=1 else ''}")
         expect(group.locator(":scope > summary .section-video-count")).to_contain_text(f"{video_count} video")
         expect(group.locator(":scope > summary .section-video-count .youtube-play-icon")).to_be_visible()
@@ -854,8 +853,11 @@ with sync_playwright() as p:
         expand_folders(page,"progress","mcq")
         metric=page.locator(".completion-resource").filter(has=page.locator(f'input[data-progress-path="{sample}"]')).first
         expect(metric.locator("input[type=checkbox]")).to_be_checked()
+        expect(metric.locator(".completion-reset")).to_have_count(0)
+        metric.locator("input[type=checkbox]").uncheck()
+        expect(metric.locator("input[type=checkbox]")).not_to_be_checked()
         page.once("dialog",lambda d:d.accept())
-        metric.locator(".completion-reset").click()
+        page.locator(".completion-chapter-actions .completion-reset").click()
         expect(metric.locator(".completion-question-label strong")).to_have_text("0% covered")
         page.goto(base+"?build="+commit)
         expect(page.locator(".daily-progress-label strong")).to_have_text("1 / 50 MCQs",timeout=30000)
@@ -928,8 +930,8 @@ with sync_playwright() as p:
         page.locator("#progress-filter").select_option("done")
         expand_folders(page,"progress","mcq")
         expect(page.locator(".completion-resource")).to_have_count(1)
-        page.once("dialog",lambda d:d.accept())
-        page.locator(".completion-resource .completion-reset").click()
+        expect(page.locator(".completion-resource .completion-reset")).to_have_count(0)
+        page.locator(".completion-resource input[type=checkbox]").uncheck()
         expect(page.locator(".completion-resource")).to_have_count(0)
         expect(page.locator(".completion-stat").first.locator("strong")).to_have_text("0%")
         fit()
@@ -938,8 +940,13 @@ with sync_playwright() as p:
         expand_folders(page,"progress","mock")
         mock=page.locator(".completion-resource").first
         expect(mock).to_be_visible()
+        page.evaluate("()=>{window.__progressStableNode=document.querySelector(\".completion-resource input\");}")
         mock.locator("input[type=checkbox]").check()
         expect(page.locator(".completion-resource input:checked").first).to_be_visible()
+        assert page.evaluate("()=>document.querySelector(\".completion-resource input\")===window.__progressStableNode"),"Unfiltered completion must preserve input DOM identity"
+        mock.locator("input[type=checkbox]").uncheck()
+        expect(mock.locator("input[type=checkbox]")).not_to_be_checked()
+        mock.locator("input[type=checkbox]").check()
         page.once("dialog",lambda d:d.accept())
         page.get_by_role("button",name="Reset chapter progress",exact=True).click()
         expect(page.locator(".completion-resource input:checked")).to_have_count(0)
@@ -1194,9 +1201,13 @@ with sync_playwright() as p:
         expand_folders(page,"progress","mcq")
         expect(page.locator(".completion-resource")).to_have_count(1)
         expect(page.locator(".completion-resource .completion-question-label")).to_contain_text("44 / 44 checked")
-        page.once("dialog",lambda d:d.accept())
-        page.locator(".completion-resource .completion-reset").click()
+        expect(page.locator(".completion-resource .completion-reset")).to_have_count(0)
+        page.locator(".completion-resource input[type=checkbox]").uncheck()
         expect(page.locator(".completion-resource")).to_have_count(0)
+        page.locator("#progress-filter").select_option("")
+        expand_folders(page,"progress","mcq")
+        page.once("dialog",lambda d:d.accept())
+        page.locator(".completion-chapter-actions .completion-reset").click()
         go({"doc":sample})
         ready()
         expect(page.locator(".quiz-bank-progress-line strong").last).to_have_text("0%")

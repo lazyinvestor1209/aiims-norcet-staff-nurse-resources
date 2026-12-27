@@ -242,6 +242,27 @@ function pyqPromptParts(extra){
  }
  return {notes:notes.join('\n').trim(),prompt:prompt.join('\n').trim()};
 }
+// Compact learner metadata. IDs and topics remain in the canonical question objects.
+function compactQuestionMetadata(q){
+ const extra=String(q.extra||''),parts=pyqPromptParts(extra);
+ const priority=extra.match(/(?:^|[|·])\s*(?:[-*]\s+)?(?:\*\*)?Priority(?:\*\*)?\s*:\s*(?:\*\*)?([^|·\n]+)/im)?.[1]?.replace(/\*\*/g,'').trim();
+ const examTags=[...extra.matchAll(/[🟢🔵🟣⚪]\s+[^|·\n]+/gu)].map(m=>m[0].replace(/\*\*/g,'').trim()).filter(t=>/\b(?:NORCET|AIIMS|exam|practice|concept|reported|source|verification|question|recruitment|officer|nurse|PSC|PGIMER|JIPMER|DSSSB|RRB|ESIC)\b/i.test(t)&&!/(?:Priority|Difficulty)\s*:/i.test(t));
+ const level=questionDifficulty(q),labels={easy:'🟢 Easy',medium:'🟡 Medium',difficult:'🔴 Difficult',unknown:'Unlabelled'};
+ const application=/(?:^|[|·])\s*Clinical application\s*(?:[|·\n]|$)/im.test(extra);return {level,difficulty:labels[level],priority,application,examTags:[...new Set(examTags)],prompt:parts.prompt,notes:parts.notes};
+}
+function appendCompactQuestionTags(host,q){
+ const info=compactQuestionMetadata(q),difficulty=node('span',undefined,'difficulty-label unified-pyq-difficulty question-tag');difficulty.dataset.difficulty=info.level;difficulty.dataset.level=info.level;const icon={easy:'🟢',medium:'🟡',difficult:'🔴'}[info.level];if(icon){const marker=node('span',icon,'difficulty-icon');marker.setAttribute('aria-hidden','true');difficulty.append(marker,document.createTextNode(' '+info.difficulty.replace(icon,'').trim()))}else difficulty.textContent=info.difficulty;host.append(difficulty);
+ if(info.priority)host.append(node('span',info.priority,'question-tag question-priority-tag'));
+ if(info.application)host.append(node('span','Clinical application','question-tag'));
+ for(const tag of info.examTags)host.append(node('span',tag,'question-tag question-exam-tag'));
+ return info;
+}
+function appendCompactQuestionSource(host,info,path){
+ // Keep question-level official/provenance text visible without repetitive ID/topic/priority rows.
+ const notes=info.notes.split('\n').filter(line=>/^\s*(?:[-*]\s+)?(?:\*\*)?(?:Historical qualification|Source locator|Source status|Source|Provenance|Reported exam|Exam evidence)\b/i.test(line)||/^\s*\[(?:Official (?:paper|key)|Question source)\]/i.test(line)).join('\n').trim();
+ if(!notes)return;
+ const source=node('div',undefined,'question-source-compact');renderQuiz(source,notes,path);host.append(source);
+}
 function unwrapPyqParagraph(host){if(host.childElementCount===1&&host.firstElementChild.tagName==='P'){const paragraph=host.firstElementChild;paragraph.replaceWith(...paragraph.childNodes)}}
 function pyqNormalized(value){return cleanTitle(value).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
 function pyqRecordVerified(record,bank){
@@ -312,10 +333,9 @@ function renderCollectionQuestion(row,card,meta,collectionTiming,updateSummary){
    const q=row.q,parts=pyqPromptParts(q.extra),fieldset=node('fieldset',undefined,'unified-pyq-options'),legend=node('legend',undefined,'unified-pyq-stem');fieldset.style.minWidth='0';
    // renderQuiz uses the same sanitization and resource resolution as the existing reader.
    renderQuiz(legend,q.stem,path);unwrapPyqParagraph(legend);fieldset.append(legend);
-   const difficulty=questionDifficulty(q);if(difficulty!=='unknown')meta.append(node('span',difficulty[0].toUpperCase()+difficulty.slice(1),'unified-pyq-difficulty'));
+   const info=appendCompactQuestionTags(meta,q);
    if(parts.prompt){const prompt=node('div',undefined,'unified-pyq-prompt');renderQuiz(prompt,parts.prompt,path);fieldset.append(prompt)}
-   if(parts.notes){const notes=node('details',undefined,'unified-pyq-question-source'),body=node('div');notes.append(node('summary','Question metadata and source links'),body);renderQuiz(body,parts.notes,path);card.append(notes)}
-   if(row.display.topic)card.append(node('p',row.display.topic,'unified-pyq-topic muted'));
+   appendCompactQuestionSource(card,info,path);
    const controls=node('div',undefined,'unified-pyq-actions'),check=node('button','Check answer','unified-pyq-check primary-action'),feedback=node('p','','unified-pyq-feedback');check.type='button';feedback.setAttribute('role','status');
    const explanation=node('details',undefined,'unified-pyq-explanation'),explanationBody=node('div');explanation.append(node('summary','Answer and explanation'),explanationBody);explanation.hidden=true;
    let selected='',checked=false;const choices=[];
@@ -335,7 +355,7 @@ function renderCollectionQuestion(row,card,meta,collectionTiming,updateSummary){
     const saved=recordRoutine(path,row.bank,{[q.id]:selected},false);
     checked=true;card.dataset.checked='true';card.dataset.outcome=selected===q.key?'correct':'incorrect';collectionTiming.complete(card,row,selected);
     feedback.textContent=(selected===q.key?'Correct!':'Incorrect. Correct answer: '+q.key+'.')+(saved.saved?' Progress saved.':' Progress could not be saved on this browser.');
-    check.disabled=true;for(const choice of choices){choice.radio.disabled=true;if(choice.letter===q.key)choice.label.dataset.outcome='correct';else if(choice.letter===selected)choice.label.dataset.outcome='incorrect'}
+    check.disabled=true;for(const choice of choices){choice.radio.disabled=true;const correct=choice.letter===q.key,wrong=choice.letter===selected&&!correct;if(correct||wrong){choice.label.dataset.outcome=correct?'correct':'incorrect';const indicator=node('span',correct?'✓ Correct':'✕ Your answer','question-outcome-label');choice.label.append(indicator)}}
     renderQuiz(explanationBody,q.explanation,path);explanation.hidden=false;explanation.open=true;updateSummary();
    };
    reflectSaved();controls.append(check,mark);card.dataset.questionKey=practiceKey(q);collectionTiming.enable(card,row);card.append(fieldset,controls,feedback,explanation);
@@ -439,13 +459,20 @@ async function unifiedMcqDirectory(p,content,files){
  const archive=node('details',undefined,'unified-pyq-resources unified-mcq-resources'),archiveBody=node('div',undefined,'unified-pyq-resources-list');archive.append(node('summary','Original question banks and progress'),archiveBody);
  function originalCard(path,isDir=false){const a=node('a',undefined,'file-card');a.href=route(path);const label=node('div'),tag=resourceTypeTag(path);tag.dataset.role='type';label.append(node('strong',knownTitle(path)),tag);a.append(node('span',isDir?'▱':'▤','file-icon'),label);archiveBody.append(resourceCardWithProgress(a,path,{count:false}))}
  const original=new Set();for(const f of files){const path=f.path+(f.type==='dir'?'/':'');if(!safe(path)||getResourceMeta(path).draft||original.has(path))continue;original.add(path);originalCard(path,f.type==='dir')}for(const r of records){if(original.has(r.path))continue;originalCard(r.path)}
- content.append(root);root.append(filters,summary,list,nav,archive);await enrichDirectory(p,archiveBody);
+ const toolbar=node('div',undefined,'collection-reader-toolbar'),focus=node('button','Focus mode','collection-tool'),timer=node('button','Start timer','collection-tool'),elapsed=node('span','00:00','collection-timer'),searchToggle=node('button','⌕','collection-tool collection-search-toggle');
+ focus.type=timer.type=searchToggle.type='button';focus.setAttribute('aria-pressed','false');searchToggle.setAttribute('aria-label','Show question filters');searchToggle.setAttribute('aria-expanded','false');filters.id='chapter-question-filters';searchToggle.setAttribute('aria-controls',filters.id);filters.hidden=true;let timerStart=null,elapsedMs=0,interval=null;
+ function updateElapsed(){const seconds=Math.floor((elapsedMs+(timerStart===null?0:performance.now()-timerStart))/1000);elapsed.textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')}
+ elapsed.setAttribute('aria-label','Session elapsed time');timer.onclick=()=>{if(timerStart===null){timerStart=performance.now();interval=setInterval(updateElapsed,1000);timer.textContent='Pause timer'}else{elapsedMs+=performance.now()-timerStart;timerStart=null;clearInterval(interval);interval=null;updateElapsed();timer.textContent='Resume timer'}};
+ focus.onclick=()=>{document.getElementById('focus-study')?.click();syncFocus()};function syncFocus(){const active=document.body.classList.contains('focus-study');focus.textContent=active?'Exit focus':'Focus mode';focus.setAttribute('aria-pressed',String(active))}const focusObserver=new MutationObserver(syncFocus);focusObserver.observe(document.body,{attributes:true,attributeFilter:['class']});
+ function showFilters(open){filters.hidden=!open;searchToggle.setAttribute('aria-expanded',String(open));searchToggle.setAttribute('aria-label',open?'Hide question filters':'Show question filters');if(open)search.focus()}searchToggle.onclick=()=>showFilters(filters.hidden);filters.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();showFilters(false);searchToggle.focus()}});toolbar.append(focus,timer,elapsed,searchToggle);
+ window.addEventListener('pagehide',()=>{if(timerStart!==null){elapsedMs+=performance.now()-timerStart;timerStart=null;clearInterval(interval);interval=null;timer.textContent='Resume timer';updateElapsed()}});
+ content.append(root);root.append(toolbar,filters,summary,list,nav,archive);await enrichDirectory(p,archiveBody);
  const timing=createCollectionTiming(root,'learning'),banks=new Map(),cards=new Map();let generation=0,page=0,matching=[];
  function stats(){const from=page*12,to=Math.min(from+12,matching.length);summary.textContent=matching.length?(from+1)+'–'+to+' of '+matching.length+' questions · '+rows.length+' scoreable in chapter':'No matching questions';prev.disabled=page===0;next.disabled=to>=matching.length}
  async function source(row){const r=row.record;if(!banks.has(r.path))banks.set(r.path,(async()=>{const bank=await fetchStructuredBank(r.path,undefined,r)||parseBank(await read(r.path));if(!pyqRecordVerified(r,bank))throw Error('Original question bank does not match deployment');return bank.items})().catch(error=>{banks.delete(r.path);throw error}));return banks.get(r.path)}
  async function draw(reset=false){if(reset)page=0;const terms=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean),routine=loadRoutine();matching=rows.filter(row=>{const q=row.indexed,state=routine.banks[row.record.path]?.questions?.[q.fingerprint];return(topic.value==='all'||topic.value===q.topic)&&(difficulty.value==='all'||difficulty.value===q.difficulty)&&(status.value==='all'||status.value==='unanswered'&&!state||status.value==='incorrect'&&state?.right===false)&&terms.every(t=>(q.stem+' '+q.topic+' '+row.record.title).toLowerCase().includes(t))});page=Math.min(page,Math.max(0,Math.ceil(matching.length/12)-1));const token=++generation;list.replaceChildren();stats();const pageRows=matching.slice(page*12,page*12+12);
- for(const indexedRow of pageRows){const row=indexedRow,path=row.record.path;let card=cards.get(row.ordinal);if(card){list.append(card);continue}const shell=node('article',undefined,'unified-pyq-card');shell.dataset.sourcePath=path;shell.dataset.mode='pending';const head=node('div',undefined,'unified-pyq-card-head'),meta=node('div',undefined,'unified-pyq-meta'),link=node('a','Original bank','unified-pyq-source-link');link.href=route(path)+'&question='+encodeURIComponent(row.indexed.stem);meta.append(node('span','Question '+row.ordinal,'unified-pyq-number'));head.append(meta,link);const loading=node('p','Loading question…','muted');shell.append(head,loading);list.append(shell);
- source(row).then(bank=>{if(token!==generation||!shell.isConnected)return;const q=bank[row.indexed.position-1];if(q.id!==row.indexed.id||practiceKey(q)!==row.indexed.fingerprint||q.stem!==row.indexed.stem)throw Error('Question identity changed');loading.remove();shell.dataset.mode='interactive';const actual={...row,q,bank,display:{topic:row.indexed.topic}};renderCollectionQuestion(actual,shell,meta,timing,stats);cards.set(row.ordinal,shell);timing.refresh()}).catch(()=>{if(token!==generation||!shell.isConnected)return;loading.textContent='This source could not be verified. Open the original question bank.';shell.dataset.mode='failure'})}
+ for(const indexedRow of pageRows){const row=indexedRow,path=row.record.path;let card=cards.get(row.ordinal);if(card){list.append(card);continue}const shell=node('article',undefined,'unified-pyq-card');shell.dataset.sourcePath=path;shell.dataset.mode='pending';const head=node('div',undefined,'unified-pyq-card-head'),meta=node('div',undefined,'unified-pyq-meta'),link=node('a','Original bank','unified-pyq-source-link');link.href=route(path)+'&question='+encodeURIComponent(row.indexed.stem);meta.append(node('span','Question '+row.ordinal,'unified-pyq-number'));head.append(meta);const loading=node('p','Loading question…','muted');shell.append(head,loading);list.append(shell);
+ source(row).then(bank=>{if(token!==generation||!shell.isConnected)return;const q=bank[row.indexed.position-1];if(q.id!==row.indexed.id||practiceKey(q)!==row.indexed.fingerprint||q.stem!==row.indexed.stem)throw Error('Question identity changed');loading.remove();shell.dataset.mode='interactive';const actual={...row,q,bank,display:{topic:row.indexed.topic}};renderCollectionQuestion(actual,shell,meta,timing,stats);cards.set(row.ordinal,shell);timing.refresh()}).catch(()=>{if(token!==generation||!shell.isConnected)return;loading.textContent='This source could not be verified. Open the original question bank.';head.append(link);shell.dataset.mode='failure'})}
  timing.refresh()
  }
  search.addEventListener('input',()=>draw(true));for(const el of [topic,difficulty,status])el.addEventListener('change',()=>draw(true));prev.onclick=()=>{page--;draw()};next.onclick=()=>{page++;draw()};draw(true);return true;
