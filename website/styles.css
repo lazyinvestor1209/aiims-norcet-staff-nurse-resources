@@ -1791,3 +1791,43 @@ html[data-theme=dark] :is(.study-tag[data-kind=pyq],.study-tag[data-kind=video-p
  #reader #practice .quiz-timer-digits { font-size:.8rem; }
 }
 @media(prefers-reduced-motion:reduce){#reader #practice .quiz-timer-ring,#reader #practice .quiz-timer-digits { animation:none!important;transition:none!important; }}
+
+/* Shared video rows: the play icon and actual title are separate flex roles.
+   Explicit specificity beats older Studio rules applying flex:1 to every span. */
+html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link{
+ display:flex;align-items:flex-start;gap:7px;min-width:0;max-width:100%;
+ min-height:44px;height:auto;white-space:normal;text-align:start;
+}
+html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link>.youtube-play-icon,
+html:root :is(#reader,#progress-page) :is(.reader-concept-videos,.progress-video-folder,.progress-video-topic)>summary>.youtube-play-icon{
+ display:inline-block;flex:0 0 20px;width:20px;min-width:20px;max-width:20px;
+ height:14px;min-height:14px;max-height:14px;align-self:flex-start;border-radius:4px;
+ margin-block-start:3px;position:relative;overflow:hidden;
+}
+html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link>.youtube-play-icon::after,
+html:root :is(#reader,#progress-page) :is(.reader-concept-videos,.progress-video-folder,.progress-video-topic)>summary>.youtube-play-icon::after{
+ left:8px;top:4px;border-left-width:5px;border-top-width:3px;border-bottom-width:3px;
+}
+html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link>.video-watch-title{
+ display:block;flex:1 1 0%;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;
+ font-size:13px;line-height:1.4;
+}
+html:root :is(#reader,#progress-page) .progress-video-item{
+ grid-template-columns:minmax(0,1fr) 76px;grid-auto-rows:auto;align-items:start;gap:2px 6px;min-width:0;
+}
+html:root :is(#reader,#progress-page) .progress-video-item .video-item-labels{
+ grid-column:1;grid-row:2;display:flex;flex-wrap:wrap;align-items:center;gap:4px;
+ min-width:0;max-width:none;padding:0 0 0 27px;position:static;
+}
+html:root :is(#reader,#progress-page) .progress-video-item .video-item-labels .study-tag{
+ max-width:100%;white-space:normal;overflow-wrap:anywhere;font-size:11px;line-height:1.25;
+}
+html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle{
+ grid-column:2;grid-row:1/span 2;align-self:center;min-width:76px;width:76px;max-width:76px;min-height:44px;box-sizing:border-box;
+}
+@media(max-width:600px){
+ html:root #progress-page .progress-video-folder>summary small[data-video-progress]{
+  grid-column:2/-1;grid-row:2;justify-self:start;white-space:normal;overflow-wrap:anywhere;min-width:0;
+ }
+ html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link>.video-watch-title{font-size:12px}
+}

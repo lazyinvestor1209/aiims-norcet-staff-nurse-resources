@@ -20,20 +20,20 @@ Suggested time: 135 minutes
 - **C.** Indian Council of Medical Research
 - **D.** C-DAC
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. C-DAC**
 
-- **A.** Galat: NHA ABDM and PM-JAY implements karta hai, platform technical developer nahi.
-- **B.** Galat: NIC government IT support body hai, specific eSanjeevani developer C-DAC hai.
-- **C.** Galat: ICMR biomedical research coordinate karta hai, platform technical developer C-DAC hai.
-- **D.** Sahi: Centre for Development of Advanced Computing ne MoHFW ke liye platform develop kiya, jo remote consultation enable karta hai.
+- **A.** Incorrect: NHA implements major digital health and health assurance initiatives, but it is not the identified technical developer of eSanjeevani.
+- **B.** Incorrect: NIC supports government digital infrastructure; the specific eSanjeevani developer is C-DAC.
+- **C.** Incorrect: ICMR coordinates biomedical research and is not the platform's technical developer.
+- **D.** Correct: The Centre for Development of Advanced Computing (C-DAC) developed the indigenous eSanjeevani national telemedicine platform for MoHFW, enabling remote consultations.
 
-**Exam clue:** eSanjeevani was developed by C-DAC for MoHFW.
+**Exam clue:** C-DAC developed eSanjeevani for MoHFW.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -49,20 +49,20 @@ Suggested time: 135 minutes
 - **C.** Ministry of Rural Development
 - **D.** Ministry of Agriculture and Farmers Welfare
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Ministry of Health and Family Welfare**
 
-- **A.** Galat: Education system ka administrative ministry hai.
-- **B.** Sahi: MoHFW national health services mein digital consultation integrate karta hai.
-- **C.** Galat: Rural development programmes coordinate karta hai but national telemedicine service health ministry ka hai.
-- **D.** Galat: Agricultural services ka ministry hai, telemedicine programme ka nahi.
+- **A.** Incorrect: The Ministry of Education is primarily responsible for education programmes.
+- **B.** Correct: The Ministry of Health and Family Welfare offers India's national eSanjeevani telemedicine service, connecting patients and providers remotely.
+- **C.** Incorrect: Rural Development administers rural development initiatives, not the identified telemedicine service.
+- **D.** Incorrect: Agriculture and Farmers Welfare manages agricultural programmes.
 
-**Exam clue:** Distinguish the sponsoring ministry from the technical developer.
+**Exam clue:** MoHFW offers eSanjeevani.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -78,20 +78,20 @@ Suggested time: 135 minutes
 - **C.** PM-JAY beneficiary identification service
 - **D.** Ayushman Apke Dwar 3.0
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. eSanjeevani OPD**
 
-- **A.** Sahi: Patient-to-provider OPD model directly remote outpatient consultation access deta hai.
-- **B.** Galat: Local health worker and remote clinician connect karta hai, direct patient-to-provider home variant nahi.
-- **C.** Galat: Hospitalization eligibility and card workflow remote outpatient consultation nahi.
-- **D.** Galat: Eligible beneficiaries card creation initiative tha, online clinical consultation variant nahi.
+- **A.** Correct: eSanjeevani OPD is the patient-to-doctor model designed to allow citizens to consult a practitioner remotely, including from home.
+- **B.** Incorrect: The assisted AAM or former AB-HWC model uses local healthcare staff to connect a patient to a remote clinician.
+- **C.** Incorrect: PM-JAY beneficiary identification verifies eligibility rather than provides the stated teleconsultation service.
+- **D.** Incorrect: Ayushman Apke Dwar 3.0 is associated with card creation and beneficiary access.
 
-**Exam clue:** Direct home access is the online OPD variant.
+**Exam clue:** eSanjeevani OPD is the direct patient-to-doctor pathway.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -107,20 +107,20 @@ Suggested time: 135 minutes
 - **C.** Village Health Sanitation and Nutrition Committee
 - **D.** District medicine warehouse
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. The medical hub**
 
-- **A.** Sahi: Hub district hospital, medical college or specialist centre ho sakta hai, remote guidance provide karta hai.
-- **B.** Galat: Spoke patient assessment and connectivity provide karti hai, remote specialist expertise hub se aati hai.
-- **C.** Galat: Committee mobilization and accountability role rakhti hai, remote specialist hub nahi.
-- **D.** Galat: Warehouse supply functions serve karta hai, specialist consultation centre nahi.
+- **A.** Correct: In a hub-and-spoke system, the medical hub provides remote clinical expertise, while a local spoke supports the patient's consultation and examination.
+- **B.** Incorrect: The spoke is the local point of care connecting patients and staff to the remote hub.
+- **C.** Incorrect: A village committee supports community health participation, not the usual specialist hub role.
+- **D.** Incorrect: A medicine warehouse supplies stock rather than providing remote specialist consultation.
 
-**Exam clue:** Hub supplies expertise while spoke serves the local patient.
+**Exam clue:** Hub provides remote expertise; spoke is the local care site.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -136,20 +136,20 @@ Suggested time: 135 minutes
 - **C.** 12 digits
 - **D.** 14 digits
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 14 digits**
 
-- **A.** Galat: Yeh common mobile number length hai, ABHA number specification nahi.
-- **B.** Galat: ABHA documentation 14 digits specify karta hai.
-- **C.** Galat: Aadhaar 12-digit identity number hai, ABHA separate identifier hai.
-- **D.** Sahi: ABHA number standard 14-digit health identifier hai, patient records interoperable ecosystem se link kar sakte hain.
+- **A.** Incorrect: Ten digits is not the documented ABHA identifier length.
+- **B.** Incorrect: Sixteen digits is not the ABHA number length.
+- **C.** Incorrect: Twelve digits is not the specified ABHA number length.
+- **D.** Correct: The Ayushman Bharat Health Account number is a unique 14-digit health identifier in ABDM documentation. It links a person to authorized digital health services.
 
-**Exam clue:** ABHA number is distinct from other identity numbers.
+**Exam clue:** ABHA number has 14 digits.
 
 **Academic reference:** [Official or academic reference](https://abdm.gov.in/strapicms/uploads/ABDM_STANDEE_24aabea939.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -165,20 +165,20 @@ Suggested time: 135 minutes
 - **C.** ABDM Sandbox
 - **D.** ABDM production environment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. ABDM Sandbox**
 
-- **A.** Galat: HFR facilities register karta hai, software interoperability test environment nahi.
-- **B.** Galat: HPR professional registration data host karta hai, API testing environment nahi.
-- **C.** Sahi: Sandbox controlled test environment hai jahan developers APIs and compliance validate kar sakte hain before production access.
-- **D.** Galat: Production environment live authorized system hai, preproduction testing sandbox mein hoti hai.
+- **A.** Incorrect: The Health Facility Registry is a directory of health facilities, not an integration test environment.
+- **B.** Incorrect: The Healthcare Professionals Registry is a directory of verified healthcare professionals.
+- **C.** Correct: The ABDM Sandbox provides a controlled environment for testing adherence to integration standards before relevant production approval and certification.
+- **D.** Incorrect: Production is the live environment and should not be used as an unrestricted testing substitute.
 
-**Exam clue:** Sandbox supports preproduction interoperability verification.
+**Exam clue:** ABDM Sandbox is for controlled integration testing.
 
 **Academic reference:** [Official or academic reference](https://abdm.gov.in/strapicms/uploads/HIP_HIU_Guidelines_f85df336ec.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -194,20 +194,20 @@ Suggested time: 135 minutes
 - **C.** Unified Health Interface
 - **D.** Unified Hospital Insurance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Unified Health Interface**
 
-- **A.** Galat: ABHA identity concept related hai, UHI ka expansion different hai.
-- **B.** Galat: Infrastructure implementation term UHI digital interface nahi hai.
-- **C.** Sahi: UHI digital health services discovery and transactions ke liye interoperable approach hai.
-- **D.** Galat: UHI health services interface hai, insurance name nahi.
+- **A.** Incorrect: Universal Health Identifier is not the expansion of UHI.
+- **B.** Incorrect: Urban Health Infrastructure is not the ABDM term.
+- **C.** Correct: Unified Health Interface is an interoperable digital health services network in the ABDM ecosystem.
+- **D.** Incorrect: Unified Hospital Insurance is not the expansion.
 
-**Exam clue:** UHI refers to interoperable service access.
+**Exam clue:** UHI means Unified Health Interface.
 
 **Academic reference:** [Official or academic reference](https://abdm.gov.in/strapicms/uploads/ABDM_STANDEE_24aabea939.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -223,20 +223,20 @@ Suggested time: 135 minutes
 - **C.** Federated architecture
 - **D.** Paper-only isolated storage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Federated architecture**
 
-- **A.** Galat: ABDM public unrestricted centralized record repository nahi hai.
-- **B.** Galat: Health data public social media par automatic share nahi hota.
-- **C.** Sahi: Records source systems mein remain kar sakte hain, standardized consent-based exchange distributed architecture enable karti hai.
-- **D.** Galat: Federated digital exchange paper-only isolation se different hai.
+- **A.** Incorrect: A single public record server is not the federated model and would expose private records improperly.
+- **B.** Incorrect: Health records are not intended for automatic social-media publication.
+- **C.** Correct: A federated system keeps records with originating organizations and permits standardized, authorized exchanges. Patient privacy and applicable consent rules still govern access.
+- **D.** Incorrect: Paper-only isolated storage does not provide electronic interoperability.
 
-**Exam clue:** Federated means records can remain distributed.
+**Exam clue:** Federated architecture supports controlled exchange without one public central record store.
 
 **Academic reference:** [Official or academic reference](https://mospi.gov.in/uploads/documents/documents/1782377248562-Data_Harmonisation_Playbook_25Jun.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -252,20 +252,20 @@ Suggested time: 135 minutes
 - **C.** Give a specialist diagnosis solely from a village register
 - **D.** Staff-assisted consultation at a local spoke
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Staff-assisted consultation at a local spoke**
 
-- **A.** Galat: Device access barrier healthcare delay justify nahi karta.
-- **B.** Galat: Patient device absent hai, assisted pathway relevant alternative hai.
-- **C.** Galat: Clinical consultation and assessment need appropriately trained provider.
-- **D.** Sahi: Local health worker vitals and history collect karke remote hub clinician connect kar sakta hai, personal smartphone required nahi.
+- **A.** Incorrect: Requiring a new smartphone creates an unnecessary access barrier.
+- **B.** Incorrect: A home pathway can be difficult for someone without their own suitable device.
+- **C.** Incorrect: A local register alone cannot substitute for an appropriate specialist consultation.
+- **D.** Correct: Staff-assisted telemedicine at a local spoke can use facility equipment and healthcare workers to connect a patient with a remote clinician. Assess suitability and refer in person if needed.
 
-**Exam clue:** Assisted model helps reduce digital access inequality.
+**Exam clue:** Assisted spoke consultations can help patients without personal devices.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -281,20 +281,20 @@ Suggested time: 135 minutes
 - **C.** Require the patient to register on a new platform before any help
 - **D.** Ask the dispensing staff to guess the prescription
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Provide an authorized usable copy of the prescription**
 
-- **A.** Sahi: Digital prescription ko agreed secure printed or otherwise accessible format mein dene se medicine dispensing patient ke liye possible hoti hai.
-- **B.** Galat: Authorized clinical order and details preserve karne chahiye.
-- **C.** Galat: Digital access barrier ko care delay karne ka reason nahi banana chahiye.
-- **D.** Galat: Unauthenticated verbal guesses medication errors create kar sakte hain.
+- **A.** Correct: Provide an authorized, legible prescription copy that the patient and dispensing point can use, protecting identity and privacy and following the clinical system's process.
+- **B.** Incorrect: An unrelated paper note does not communicate the authorized treatment plan.
+- **C.** Incorrect: Unnecessary new registration can obstruct continuity of care.
+- **D.** Incorrect: Guessing medication instructions is unsafe.
 
-**Exam clue:** Digital instructions need a usable route to care.
+**Exam clue:** Ensure the patient can use the authorized prescription after remote consultation.
 
 **Academic reference:** [Official or academic reference](https://esanjeevani.mohfw.gov.in/assets/guidelines/Guidelines_for_Telemedicine_Services.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -310,20 +310,20 @@ Suggested time: 135 minutes
 - **C.** Remove the patient from all referral lists
 - **D.** Invent missing specialist advice from prior visits
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Document interruption and arrange reliable completion**
 
-- **A.** Sahi: Incomplete connection se clinical decision and advice missing ho sakte hain, safe reconnection or in-person alternative coordinate karo.
-- **B.** Galat: False completion service quality distort karta hai and patient instructions incomplete reh sakti hain.
-- **C.** Galat: Interrupted service needs follow-up, not automatic exclusion.
-- **D.** Galat: Prior advice new clinical decision replace nahi karti.
+- **A.** Correct: Record the technical interruption, confirm what advice was actually delivered and arrange a reliable completion or alternative referral. Follow clinical urgency if the patient's condition changes.
+- **B.** Incorrect: An incomplete encounter should not be counted as finished merely because a session started.
+- **C.** Incorrect: Removing the patient from referral follow-up creates a care gap.
+- **D.** Incorrect: Do not invent advice the remote clinician did not provide.
 
-**Exam clue:** Measure completed clinical interactions, not only attempted connections.
+**Exam clue:** An interrupted teleconsultation requires documented follow-up and completion.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -339,20 +339,20 @@ Suggested time: 135 minutes
 - **C.** Guess lesion type from the blurred image
 - **D.** Crop the image until abnormal detail is invisible
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Obtain suitable consented images or arrange examination**
 
-- **A.** Sahi: Unclear image diagnostic accuracy limit karti hai, clinician should decide whether better image or in-person examination needed hai.
-- **B.** Galat: Private clinical image authorized pathway se hi share karni chahiye.
-- **C.** Galat: Poor image overconfidence misdiagnosis risk create karti hai.
-- **D.** Galat: Relevant clinical detail remove karna assessment compromise karta hai.
+- **A.** Correct: With appropriate consent and secure handling, obtain a clinically suitable image showing the necessary features, or arrange in-person assessment if adequate remote evaluation is not possible.
+- **B.** Incorrect: Public messaging groups can expose identifiable patient information without authorization.
+- **C.** Incorrect: A blurred image cannot reliably establish the lesion's diagnosis.
+- **D.** Incorrect: Removing relevant visual details degrades clinical assessment.
 
-**Exam clue:** Remote assessment requires adequate clinical information.
+**Exam clue:** Use clear consented images or arrange examination; protect privacy.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -368,20 +368,20 @@ Suggested time: 135 minutes
 - **C.** 100%
 - **D.** 19%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 81%**
 
-- **A.** Galat: 1000/810 × 100 reversed denominator hai.
-- **B.** Sahi: 810 divided by 1000 × 100 = 81 percent, initiated and completed separate indicators hain.
-- **C.** Galat: This assumes every initiated consultation completed, records disagree.
-- **D.** Galat: 19 percent not completed share hai.
+- **A.** Incorrect: This reverses the numerator and denominator.
+- **B.** Correct: Completion percentage = 810 completed ÷ 1000 initiated ×100 = 81%. Define completion consistently using documented clinician advice.
+- **C.** Incorrect: Not all initiated sessions were completed.
+- **D.** Incorrect: 19% is the proportion not successfully completed.
 
-**Exam clue:** Use initiated consultations denominator for this completion measure.
+**Exam clue:** Consultation completion rate = completed divided by initiated ×100.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -397,20 +397,20 @@ Suggested time: 135 minutes
 - **C.** Rely on sandbox success alone without confirming entity registration
 - **D.** Obtain production access before completing applicable compliance checks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Complete applicable certification and registry verification**
 
-- **A.** Galat: Production technical access does not automatically authorize all data sharing.
-- **B.** Sahi: Sandbox test success production authorization alone nahi hai, official certification and verified entity steps complete hone chahiye.
-- **C.** Galat: Entity registry verification and certification separate requirements hain.
-- **D.** Galat: Test success does not replace production authorization verification.
+- **A.** Incorrect: Technical approval does not authorize unrelated access to personal health data.
+- **B.** Correct: Complete the applicable integration certification, entity/registry verification and production compliance requirements. Data exchange must also follow authorized access and consent rules.
+- **C.** Incorrect: A successful sandbox test is not enough to establish production readiness or legal permission.
+- **D.** Incorrect: Do not exchange live records before required compliance checks.
 
-**Exam clue:** Passing sandbox testing is not automatic live-data permission.
+**Exam clue:** Sandbox success is not production authorization.
 
 **Academic reference:** [Official or academic reference](https://abdm.gov.in/strapicms/uploads/HIP_HIU_Guidelines_f85df336ec.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -426,20 +426,20 @@ Suggested time: 135 minutes
 - **C.** National Family Health Survey
 - **D.** Critical Care Block installation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Ayushman Apke Dwar 3.0**
 
-- **A.** Galat: Sabha community awareness and outreach meeting hai, construction-only component nahi.
-- **B.** Sahi: AAD 3.0 campaign eligible beneficiaries ki card creation and self-verification facilitate karta tha, eligibility remains distinct from identity alone.
-- **C.** Galat: NFHS household survey hai, card issuance campaign nahi.
-- **D.** Galat: CCB PM-ABHIM critical care capacity component hai, beneficiary card initiative nahi.
+- **A.** Incorrect: Ayushman Sabha has an awareness and community engagement role; it is not the specific card-creation component described.
+- **B.** Correct: Ayushman Apke Dwar 3.0, introduced in the 2023 Ayushman Bhav campaign, sought to reach remaining eligible PM-JAY beneficiaries through card creation and self-verification.
+- **C.** Incorrect: NFHS is a population survey, not a beneficiary card service.
+- **D.** Incorrect: Critical Care Block installation concerns health infrastructure.
 
-**Exam clue:** Ayushman Apke Dwar focused on remaining eligible cardholders.
+**Exam clue:** Ayushman Apke Dwar 3.0 addressed remaining beneficiary card creation.
 
 **Academic reference:** [Official or academic reference](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1987428&lang=2&reg=48)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -455,20 +455,20 @@ Suggested time: 135 minutes
 - **C.** Measure only total minutes the application is online
 - **D.** Track completed follow-up or referrals after consultation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Track completed follow-up or referrals after consultation**
 
-- **A.** Galat: Logins cannot demonstrate clinical follow-through.
-- **B.** Galat: Removing incomplete referrals artificially inflates performance.
-- **C.** Galat: System uptime is process measure, care continuity separately evaluate karo.
-- **D.** Sahi: Consultation count service output hai, actual recommended care completion continuum of care assess karta hai.
+- **A.** Incorrect: Login attempts measure platform activity, not receipt of recommended treatment.
+- **B.** Incorrect: Removing incomplete referrals biases the denominator and hides the gap.
+- **C.** Incorrect: Application uptime alone does not establish continuity of clinical care.
+- **D.** Correct: Track whether recommended follow-up visits, investigations or referrals are actually completed and identify barriers to access. Consultation counts alone cannot capture this outcome.
 
-**Exam clue:** Digital contact is not the same as a completed care pathway.
+**Exam clue:** Measure care completion after a digital consultation.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -484,20 +484,20 @@ Suggested time: 135 minutes
 - **C.** Provide only extra reminders in the existing dominant language
 - **D.** Analyze subgroup completion and improve language access
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Analyze subgroup completion and improve language access**
 
-- **A.** Galat: Exclusion apparent rate improve but care inequality hide karegi.
-- **B.** Galat: Aggregate rate unequal access hide kar sakti hai.
-- **C.** Galat: Language barrier remains, reminders alone insufficient hain.
-- **D.** Sahi: Group-wise results disparity show karte hain, interpreters or multilingual workflows and follow-up equity improve kar sakte hain.
+- **A.** Incorrect: Excluding a group conceals inequity in access.
+- **B.** Incorrect: Statewide averages can hide differences in completion for language groups.
+- **C.** Incorrect: More reminders in an inaccessible language may not address comprehension.
+- **D.** Correct: Compare completion and abandonment by language group using privacy-safe aggregate data; improve interpretation or language-access support and monitor the difference.
 
-**Exam clue:** Assess subgroup access and adapt the service to communication needs.
+**Exam clue:** Use subgroup evaluation to identify and address language-related barriers.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -513,20 +513,20 @@ Suggested time: 135 minutes
 - **C.** Three encounters but one distinct individual
 - **D.** Deduplicate the encounters by deleting two genuine clinical entries
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Three encounters but one distinct individual**
 
-- **A.** Galat: Unique person one hai but authentic service events three hain.
-- **B.** Galat: Same verified person ke three contacts unique individuals nahi hain.
-- **C.** Sahi: Repeated valid service contacts are not duplicate records, yet unique person denominator separately count karna chahiye.
-- **D.** Galat: Aggregation logic should count persons without deleting actual encounter records.
+- **A.** Incorrect: One person can have multiple valid encounters.
+- **B.** Incorrect: Different dates do not make the same ABHA identifier several distinct people.
+- **C.** Correct: Three clinical encounters can represent one distinct person. Keep legitimate clinical entries and deduplicate people only when calculating unique reach.
+- **D.** Incorrect: Deleting genuine encounters damages clinical records and activity measures.
 
-**Exam clue:** Separate unique individuals from authentic service events.
+**Exam clue:** Distinguish encounter count from unique people reached.
 
 **Academic reference:** [Official or academic reference](https://abdm.gov.in/strapicms/uploads/ABDM_STANDEE_24aabea939.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -542,20 +542,20 @@ Suggested time: 135 minutes
 - **C.** Attribute all improvement only to added medicine availability
 - **D.** Attribute the entire improvement to digital account creation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Separate digital adoption from concurrent service changes**
 
-- **A.** Galat: Linkage output health service outcome establish nahi karta.
-- **B.** Sahi: Treatment completion improvement digital infrastructure and physical resources both influence kar sakte hain, comparative evaluation and confounding assessment needed hai.
-- **C.** Galat: Multiple changes occurred, exclusive causal attribution unsupported hai.
-- **D.** Galat: Concurrent workforce and medicine expansion plausible alternative contributors hain.
+- **A.** Incorrect: Treatment outcomes remain essential to evaluate service improvement.
+- **B.** Correct: Because additional staffing and medicines also changed, digital uptake cannot be isolated as the cause from this comparison alone. Evaluate concurrent changes, baseline characteristics and outcomes.
+- **C.** Incorrect: Medicine availability is one plausible factor, not the proven entire cause.
+- **D.** Incorrect: Account creation alone does not establish causal improvement.
 
-**Exam clue:** A programme evaluation should examine cointerventions, not infer one cause from time sequence.
+**Exam clue:** Separate digital uptake from simultaneous service capacity changes.
 
 **Academic reference:** [Official or academic reference](https://abdm.gov.in/strapicms/uploads/ABDM_STANDEE_24aabea939.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -571,20 +571,20 @@ Suggested time: 135 minutes
 - **C.** Flag the discrepancy for qualified clinician review
 - **D.** Accept the recommendation without documenting the conflicting local observation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Flag the discrepancy for qualified clinician review**
 
-- **A.** Galat: Input manipulation clinical integrity and safety harm kar sakti hai.
-- **B.** Galat: Unverified incomplete input use karna immediate decision risk create karta hai.
-- **C.** Sahi: CDSS decision support hai, incomplete data and conflicting clinical findings verify karne chahiye before acting on recommendation.
-- **D.** Galat: Clinician needs full relevant information and uncertainty.
+- **A.** Incorrect: Changing truthful local measurements to force agreement corrupts clinical data.
+- **B.** Incorrect: Incomplete inputs and conflicting observations require review before relying on automated suggestions.
+- **C.** Correct: Flag the discrepancy, document accurate local findings and seek qualified clinician review. Decision support is an aid; the clinical team retains responsibility for assessment and treatment.
+- **D.** Incorrect: Ignoring conflicting clinical findings may lead to inappropriate treatment.
 
-**Exam clue:** Decision-support output assists, not substitutes, professional judgment.
+**Exam clue:** An automated suggestion with incomplete inputs needs qualified clinical review.
 
 **Academic reference:** [Official or academic reference](https://www.cdac.gov.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -602,20 +602,20 @@ Suggested time: 135 minutes
 - **C.** Ayushman Bharat Digital Mission
 - **D.** PM Ayushman Bharat Health Infrastructure Mission
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. PM Ayushman Bharat Health Infrastructure Mission**
 
-- **A.** Galat: ECRP separate pandemic-response package hai, PM-ABHIM infrastructure component distinct hai.
-- **B.** Galat: Hospitalization financial protection focus karta hai, infrastructure mission nahi.
-- **C.** Galat: Digital identification and exchange infrastructure hai, physical healthcare preparedness mission nahi.
-- **D.** Sahi: PM-ABHIM health system readiness and infrastructure strengthen karta hai, including block and district capacity.
+- **A.** Incorrect: Emergency COVID response packages addressed pandemic needs but are not the permanent named mission in the question.
+- **B.** Incorrect: PM-JAY provides health assurance for eligible hospitalization, not the specified preparedness infrastructure mission.
+- **C.** Incorrect: ABDM develops interoperable digital health systems, not the named critical care and laboratory infrastructure mission.
+- **D.** Correct: PM Ayushman Bharat Health Infrastructure Mission strengthens public health infrastructure including surveillance, laboratories and critical care readiness.
 
-**Exam clue:** Distinguish infrastructure mission from digital identity and insurance.
+**Exam clue:** PM-ABHIM focuses on health infrastructure and preparedness.
 
 **Academic reference:** [Official or academic reference](https://sansad.in/getFile/loksabhaquestions/annex/187/AS402_agsC1r.pdf?source=pqals)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -631,20 +631,20 @@ Suggested time: 135 minutes
 - **C.** District Integrated Public Health Laboratory
 - **D.** Jan Aushadhi Kendra
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Block Public Health Unit**
 
-- **A.** Sahi: BPHU local public health functions and outbreak response capacity strengthen karta hai.
-- **B.** Galat: CCB advanced hospital critical treatment capacity provide karta hai.
-- **C.** Galat: IPHL district diagnostic and confirmation hub hai.
-- **D.** Galat: Kendra affordable generic medicines dispense karta hai.
+- **A.** Correct: A Block Public Health Unit supports block-level disease surveillance, epidemiology, laboratory linkages and public health response. It complements clinical services at the block level.
+- **B.** Incorrect: A Critical Care Block is intended for advanced patient care.
+- **C.** Incorrect: An integrated district laboratory serves a district diagnostic and public health role, not the specified block unit.
+- **D.** Incorrect: A Janaushadhi Kendra provides affordable generic medicines.
 
-**Exam clue:** BPHU is a block-level public health function unit.
+**Exam clue:** BPHU strengthens public health functions at the block level.
 
 **Academic reference:** [Official or academic reference](https://sansad.in/getFile/loksabhaquestions/annex/187/AS402_agsC1r.pdf?source=pqals)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -660,20 +660,20 @@ Suggested time: 135 minutes
 - **C.** Integrated Public Health Laboratory
 - **D.** Critical Care Block
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Integrated Public Health Laboratory**
 
-- **A.** Galat: BPHU local surveillance and investigation coordinate karta hai, district lab hub distinct hai.
-- **B.** Galat: DEIC child developmental and health services se linked hai.
-- **C.** Sahi: District IPHL comprehensive lab testing, surveillance support and outbreak confirmation strengthen karta hai.
-- **D.** Galat: CCB treatment and critical care facility hai.
+- **A.** Incorrect: The block public health unit operates at block level.
+- **B.** Incorrect: A district early intervention centre provides services for child developmental and health concerns.
+- **C.** Correct: The Integrated Public Health Laboratory integrates district-level laboratory diagnostics and supports surveillance and outbreak investigation, including links to peripheral laboratories.
+- **D.** Incorrect: Critical Care Block provides advanced care rather than district laboratory integration.
 
-**Exam clue:** IPHL is district-level laboratory capacity.
+**Exam clue:** IPHL is the district integrated public health laboratory.
 
 **Academic reference:** [Official or academic reference](https://sansad.in/getFile/loksabhaquestions/annex/187/AS402_agsC1r.pdf?source=pqals)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -689,20 +689,20 @@ Suggested time: 135 minutes
 - **C.** Mobile vaccination session
 - **D.** Pharmacy supply depot
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Critical Care Block**
 
-- **A.** Sahi: CCB oxygen-supported capacity, critical care equipment and trained services strengthen karta hai.
-- **B.** Galat: Committee accountability strengthen karta hai, advanced inpatient care facility nahi.
-- **C.** Galat: Vaccination preventive outreach hai, district critical care infrastructure nahi.
-- **D.** Galat: Depot drug distribution facility hai, critical treatment ward nahi.
+- **A.** Correct: Critical Care Blocks are intended to augment hospital capacity for advanced care of seriously ill patients with appropriate staffing, equipment, connectivity and preparedness.
+- **B.** Incorrect: A community monitoring committee does not provide advanced critical care beds.
+- **C.** Incorrect: Mobile vaccination sessions support outreach immunization.
+- **D.** Incorrect: A medicine depot stores and distributes supplies.
 
-**Exam clue:** CCB augments treatment readiness for critical illness.
+**Exam clue:** Critical Care Block strengthens advanced care capacity.
 
 **Academic reference:** [Official or academic reference](https://sansad.in/getFile/loksabhaquestions/annex/187/AS402_agsC1r.pdf?source=pqals)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -718,20 +718,20 @@ Suggested time: 135 minutes
 - **C.** Health Management Information System
 - **D.** Reproductive and Child Health portal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Drugs and Vaccines Distribution Management System**
 
-- **A.** Galat: Disease surveillance data management ke liye hai, drug supply track karne ka named platform nahi.
-- **B.** Sahi: DVDMS inventory, procurement and distribution digital tracking support karta hai.
-- **C.** Galat: HMIS routine service reporting se related hai, DVDMS stock logistics specifically support karta hai.
-- **D.** Galat: RCH service beneficiary tracking system hai, associated medicine warehouse supply-chain tool nahi.
+- **A.** Incorrect: IHIP supports disease surveillance and health information reporting, not the named drug supply system.
+- **B.** Correct: The Drugs and Vaccines Distribution Management System (DVDMS) supports IT-backed procurement, inventory, distribution, monitoring and forecasting under the Free Drug Service Initiative.
+- **C.** Incorrect: HMIS collects health service information but is not the specific named drug-vaccine supply chain system.
+- **D.** Incorrect: The RCH portal supports reproductive and child health information.
 
-**Exam clue:** DVDMS is a medicine and vaccine supply-chain platform.
+**Exam clue:** DVDMS supports drug and vaccine supply-chain management.
 
 **Academic reference:** [Official or academic reference](https://nhm.gov.in/index1.php?lang=1&level=2&lid=192&sublinkid=1218)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -747,20 +747,20 @@ Suggested time: 135 minutes
 - **C.** Pradhan Mantri Matru Vandana Yojana
 - **D.** National Deworming Day
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Pradhan Mantri Bhartiya Janaushadhi Pariyojana**
 
-- **A.** Sahi: PMBJP affordable generic medicine access through dedicated retail outlets promote karta hai.
-- **B.** Galat: PM-JAY covered hospitalization benefits provide karta hai, generic retail scheme nahi.
-- **C.** Galat: PMMVY maternity benefit scheme hai.
-- **D.** Galat: NDD child deworming service programme hai.
+- **A.** Correct: Pradhan Mantri Bhartiya Janaushadhi Pariyojana aims to provide quality generic medicines at affordable prices through dedicated Janaushadhi Kendras.
+- **B.** Incorrect: PM-JAY is a health assurance scheme for eligible hospitalization.
+- **C.** Incorrect: PMMVY is a maternity benefit programme.
+- **D.** Incorrect: National Deworming Day targets worm infections through public health deworming.
 
-**Exam clue:** PMBJP offers affordable quality generic medicines.
+**Exam clue:** PMBJP supports affordable generic medicines via Janaushadhi Kendras.
 
 **Academic reference:** [Official or academic reference](https://janaushadhi.gov.in/about-pmbjb)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -776,20 +776,20 @@ Suggested time: 135 minutes
 - **C.** Pharmaceuticals and Medical Devices Bureau of India
 - **D.** Central Bureau of Health Intelligence
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Pharmaceuticals and Medical Devices Bureau of India**
 
-- **A.** Galat: ICMR biomedical research agency hai.
-- **B.** Galat: NHA PM-JAY and ABDM se related implementing body hai.
-- **C.** Sahi: PMBI generic medicine procurement, supply and marketing coordination karta hai under Department of Pharmaceuticals.
-- **D.** Galat: CBHI health statistics compilation karta hai.
+- **A.** Incorrect: ICMR coordinates biomedical and health research.
+- **B.** Incorrect: NHA implements major health assurance and digital health initiatives.
+- **C.** Correct: Pharmaceuticals and Medical Devices Bureau of India (PMBI) implements PMBJP under the Department of Pharmaceuticals.
+- **D.** Incorrect: CBHI is involved in health information and intelligence, not PMBJP operation.
 
-**Exam clue:** PMBI operates the Janaushadhi scheme.
+**Exam clue:** PMBI implements Janaushadhi.
 
 **Academic reference:** [Official or academic reference](https://janaushadhi.gov.in/about-pmbjb)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -805,20 +805,20 @@ Suggested time: 135 minutes
 - **C.** NABH accreditation only
 - **D.** NAAC accreditation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. NABL accreditation**
 
-- **A.** Sahi: National Accreditation Board for Testing and Calibration Laboratories laboratory competence assess karta hai, batch quality testing mein required hai.
-- **B.** Galat: School recognition medicine testing competence establish nahi karti.
-- **C.** Galat: NABH healthcare organizations ke standards assess karta hai, this scheme's lab accreditation NABL hai.
-- **D.** Galat: NAAC higher education institutions assess karta hai.
+- **A.** Correct: NABL-accredited laboratories test each procured medicine batch as part of programme quality assurance before distribution.
+- **B.** Incorrect: School board recognition does not establish testing laboratory competence.
+- **C.** Incorrect: NABH accreditation relates to healthcare organizations, not the specified batch-testing lab accreditation.
+- **D.** Incorrect: NAAC accredits higher education institutions rather than pharmaceutical testing laboratories.
 
-**Exam clue:** NABL refers to testing laboratory accreditation.
+**Exam clue:** Janaushadhi batch testing uses NABL-accredited laboratories.
 
 **Academic reference:** [Official or academic reference](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353042&lang=2&reg=48)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -834,20 +834,20 @@ Suggested time: 135 minutes
 - **C.** Close all existing test referral arrangements immediately
 - **D.** Record every planned test as delivered
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Construction completion differs from operational readiness**
 
-- **A.** Galat: Physical infrastructure does not prove capacity usable by patients or surveillance teams.
-- **B.** Sahi: Building alone comprehensive public health laboratory services enable nahi karta, personnel, equipment and processes required hain.
-- **C.** Galat: Alternative care needs continue until new service becomes functional.
-- **D.** Galat: Planned services actual test completion establish nahi karte.
+- **A.** Incorrect: A completed building does not prove tests, transport and services are functioning.
+- **B.** Correct: Construction is one infrastructure milestone; operational readiness additionally requires trained staff, functioning equipment, reagents, sample transport, quality assurance and reporting.
+- **C.** Incorrect: Keep existing referral arrangements until safe alternative services are demonstrably available.
+- **D.** Incorrect: Planned tests do not equal completed tests.
 
-**Exam clue:** Track functioning services separately from construction.
+**Exam clue:** Distinguish completed construction from operational service readiness.
 
 **Academic reference:** [Official or academic reference](https://nhsrcindia.org/sites/default/files/FINAL%20PM-ABHIM__15-12-21.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -863,20 +863,20 @@ Suggested time: 135 minutes
 - **C.** Create a separate unconnected unit without transfer planning
 - **D.** Integrate the block functionally with existing hospital services
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Integrate the block functionally with existing hospital services**
 
-- **A.** Galat: Bed numbers alone functional treatment pathway establish nahi karte.
-- **B.** Galat: Critical care needs direct hospital emergency assessment and transport capacity.
-- **C.** Galat: Physical disconnect emergency transfer delay cause kar sakta hai.
-- **D.** Sahi: CCB district hospital or medical college workflow, referral and support services ke saath coordinated hona chahiye.
+- **A.** Incorrect: Bed labels alone do not ensure medically safe transfer between services.
+- **B.** Incorrect: A remote call centre cannot replace an emergency department's clinical function.
+- **C.** Incorrect: An unconnected block can delay patient transfer and specialist support.
+- **D.** Correct: Plan integrated patient transfer, emergency access, diagnostic and other hospital linkages so the Critical Care Block functions within the wider care system.
 
-**Exam clue:** Critical care infrastructure must connect to an actual care pathway.
+**Exam clue:** Critical care infrastructure must be functionally connected to hospital services.
 
 **Academic reference:** [Official or academic reference](https://nhsrcindia.org/sites/default/files/FINAL%20PM-ABHIM__15-12-21.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -892,20 +892,20 @@ Suggested time: 135 minutes
 - **C.** Measure only the number of printed orders
 - **D.** Calculate only the pharmacy's total floor area
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Review prescribing quality and use of recommended treatment**
 
-- **A.** Galat: Standard guidance supports professional decisions, individual clinical needs matter.
-- **B.** Sahi: Audit therapeutic appropriateness, generic prescribing and adherence to relevant standards evaluate kar sakta hai, supply monitoring separate function hai.
-- **C.** Galat: Volume alone appropriate medicine use prove nahi karta.
-- **D.** Galat: Infrastructure measure prescription quality assess nahi karta.
+- **A.** Incorrect: Audit does not replace clinicians' individual prescriptions with one fixed list.
+- **B.** Correct: Prescription audit reviews whether medicines are appropriate, safe and aligned with relevant standard treatment guidance; findings support prescriber feedback and quality improvement.
+- **C.** Incorrect: Counting printed orders measures activity, not prescribing quality.
+- **D.** Incorrect: Pharmacy floor area is unrelated to rational prescribing review.
 
-**Exam clue:** Availability and rational prescribing are complementary.
+**Exam clue:** Prescription audit assesses quality and rational use, not just stock.
 
 **Academic reference:** [Official or academic reference](https://nhm.gov.in/index1.php?lang=1&level=2&lid=192&sublinkid=1218)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -921,20 +921,20 @@ Suggested time: 135 minutes
 - **C.** Outsource technologically demanding low-frequency tests with quality safeguards
 - **D.** Stop offering uncommon indicated tests entirely
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Outsource technologically demanding low-frequency tests with quality safeguards**
 
-- **A.** Galat: Low-frequency tests centralized or contracted models se more feasible ho sakte hain.
-- **B.** Galat: Guidelines local capacity and context consider karte hain, not every basic test must be sent out.
-- **C.** Sahi: Guidance high-volume basic tests local facilities mein and high-cost low-frequency specialist tests outside authorized provider se arrange kar sakti hai.
-- **D.** Galat: Timely referral/testing pathway access support karta hai.
+- **A.** Incorrect: Purchasing specialized equipment everywhere may be inefficient if tests are uncommon.
+- **B.** Incorrect: Basic tests can be provided through appropriate local or hub models; not all high-volume services should automatically be outsourced.
+- **C.** Correct: Free diagnostics guidance allows context-specific delivery models, including quality-assured outsourcing of specialized low-frequency tests according to state-approved arrangements.
+- **D.** Incorrect: Stopping indicated tests entirely reduces access and delays care.
 
-**Exam clue:** Match diagnostic delivery model to volume, complexity and capability.
+**Exam clue:** Use quality-assured flexible delivery for rare specialized tests.
 
 **Academic reference:** [Official or academic reference](https://nhm.gov.in/index1.php?lang=1&level=2&lid=192&sublinkid=1218)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -950,20 +950,20 @@ Suggested time: 135 minutes
 - **C.** Free generic drug procurement alone
 - **D.** Tele-radiology
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Tele-radiology**
 
-- **A.** Galat: Nutrition care radiology reporting function nahi hai.
-- **B.** Galat: Surveillance reports diagnostic imaging interpretation ka substitute nahi hain.
-- **C.** Galat: Medicine procurement radiograph interpretation gap solve nahi karta.
-- **D.** Sahi: Digitized radiographic images remote radiologist ko bhej kar timely reports receive kiye ja sakte hain.
+- **A.** Incorrect: Nutrition rehabilitation centres treat severe nutritional conditions, not radiology reporting gaps.
+- **B.** Incorrect: Household notification supports surveillance rather than radiograph interpretation.
+- **C.** Incorrect: Medicine procurement cannot replace imaging interpretation expertise.
+- **D.** Correct: Tele-radiology enables secure transmission of images for remote interpretation, expanding access where radiologists are unavailable locally. Ensure timely report return and quality assurance.
 
-**Exam clue:** Tele-radiology extends specialist interpretation access.
+**Exam clue:** Tele-radiology supports remote imaging interpretation.
 
 **Academic reference:** [Official or academic reference](https://nhm.gov.in/index1.php?lang=1&level=2&lid=192&sublinkid=1218)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -979,20 +979,20 @@ Suggested time: 135 minutes
 - **C.** Ayushman Sabha
 - **D.** National Blood Transfusion Council laboratory
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Ayushman Sabha**
 
-- **A.** Galat: CCB advanced inpatient infrastructure hai, community discussion event nahi.
-- **B.** Galat: AAD primarily Ayushman cards for eligible beneficiaries create karne ka initiative tha.
-- **C.** Sahi: Village or panchayat gatherings awareness and health-service linkage promote karte hain.
-- **D.** Galat: Blood service policy body village campaign event name nahi hai.
+- **A.** Incorrect: Critical care blocks provide infrastructure for advanced patient care.
+- **B.** Incorrect: Ayushman Apke Dwar 3.0 specifically promoted card creation and remaining beneficiary reach.
+- **C.** Correct: Ayushman Sabha was the 2023 campaign component for village-level awareness and engagement on health services, prevention and relevant schemes.
+- **D.** Incorrect: A blood transfusion laboratory does not perform the described community awareness function.
 
-**Exam clue:** Ayushman Sabha is community-level awareness and mobilization.
+**Exam clue:** Ayushman Sabha supports community awareness and engagement.
 
 **Academic reference:** [Official or academic reference](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1987428&lang=2&reg=48)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1008,20 +1008,20 @@ Suggested time: 135 minutes
 - **C.** Only digitizing household names without consultation
 - **D.** Rotating health melas by medical colleges
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Rotating health melas by medical colleges**
 
-- **A.** Galat: Outreach OPD access and local assessment programme intent se aligned hai.
-- **B.** Galat: Awareness helpful but specialist access specifically requires service provision.
-- **C.** Galat: Digital registration alone specialist assessment provide nahi karta.
-- **D.** Sahi: Campaign framework medical colleges ke rotational CHC specialist camps provide karta tha, local access and referrals improve karne ke liye.
+- **A.** Incorrect: CHCs provide local outpatient access and should not be replaced wholesale with tertiary inpatient care.
+- **B.** Incorrect: A lecture alone does not deliver specialist outpatient services.
+- **C.** Incorrect: Digitization of names does not provide clinical assessment.
+- **D.** Correct: The 2023 Ayushman Bhav campaign organized rotating health melas at CHCs by medical colleges to increase access to specialist services, with referral and continuity arrangements.
 
-**Exam clue:** Ayushman melas connect local care and specialist teams.
+**Exam clue:** Rotating CHC health melas provide specialist outreach.
 
 **Academic reference:** [Official or academic reference](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1987428&lang=2&reg=48)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1037,20 +1037,20 @@ Suggested time: 135 minutes
 - **C.** Require every patient to repeat each test privately
 - **D.** Quality assurance and documented result return
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Quality assurance and documented result return**
 
-- **A.** Galat: Outsourcing public service quality accountability eliminate nahi karta.
-- **B.** Galat: Referral slip actual test and result delivery proof nahi hai.
-- **C.** Galat: Unnecessary repeat costs free diagnostics objective harm karte hain.
-- **D.** Sahi: Outsourced services bhi quality standards, safe specimen handling and timely reporting require karte hain.
+- **A.** Incorrect: Outsourcing does not waive laboratory quality and safety responsibilities.
+- **B.** Incorrect: A referred specimen does not count as a completed result until the relevant reporting is achieved.
+- **C.** Incorrect: Unnecessary duplicate private testing increases cost and reduces access.
+- **D.** Correct: Regardless of delivery provider, ensure sample identification, transport, testing quality, timely documented result return and follow-up for patients and clinicians.
 
-**Exam clue:** Outsource capacity, not accountability.
+**Exam clue:** Quality assurance and result return apply to every diagnostic delivery model.
 
 **Academic reference:** [Official or academic reference](https://nhm.gov.in/index1.php?lang=1&level=2&lid=192&sublinkid=1218)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1066,20 +1066,20 @@ Suggested time: 135 minutes
 - **C.** Central national infrastructure components are routinely financed only through village untied grants
 - **D.** Only local committees approve and administer every national institution investment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. The mission has central and centrally sponsored components**
 
-- **A.** Galat: Infrastructure strengthening and insurance financing separate mechanisms hain.
-- **B.** Sahi: Support to States/UTs for district and block infrastructure occurs alongside central sector institution expansion. Actual component approvals and implementation roles verify karne chahiye.
-- **C.** Galat: Untied local grants national institution expansion ka equivalent funding source nahi hai.
-- **D.** Galat: Programme has central and state/UT implementation responsibilities, local committee authority alone insufficient hai.
+- **A.** Incorrect: PM-JAY insurance claims are distinct from infrastructure investment.
+- **B.** Correct: PM-ABHIM includes both Central Sector and Centrally Sponsored components; planning and funding differ across national, state and local responsibilities.
+- **C.** Incorrect: National institutions are not financed solely through village untied funds.
+- **D.** Incorrect: Local committees do not administer every national institutional investment.
 
-**Exam clue:** Distinguish Central Sector from Centrally Sponsored Scheme components.
+**Exam clue:** PM-ABHIM has central and centrally sponsored components.
 
 **Academic reference:** [Official or academic reference](https://sansad.in/getFile/loksabhaquestions/annex/187/AS402_agsC1r.pdf?source=pqals)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1095,20 +1095,20 @@ Suggested time: 135 minutes
 - **C.** Assess only hospital beneficiaries and exclude households with primary-care gaps
 - **D.** Report saturation based solely on the average even if specific groups remain underserved
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Card creation alone does not establish saturation of services**
 
-- **A.** Sahi: Campaign broad last-mile service access goal hai, eligible household gaps and actual services separately verify karne chahiye.
-- **B.** Galat: Administrative card creation not same as actual access to health services.
-- **C.** Galat: Campaign last-mile service coverage includes broader healthcare access.
-- **D.** Galat: Aggregate progress can hide gaps, subgroup and access data necessary hain.
+- **A.** Correct: Card creation is one measure of campaign reach, but saturation requires eligible underserved households to receive relevant services. Audit unmet needs and target remaining gaps.
+- **B.** Incorrect: Issuer activity cannot establish overall service saturation if access remains unequal.
+- **C.** Incorrect: Excluding primary-care service gaps conceals incomplete coverage.
+- **D.** Incorrect: Averages can hide underserved groups and do not prove full coverage.
 
-**Exam clue:** Saturation is about actual reach across eligible populations, not only card counts.
+**Exam clue:** Coverage saturation means actual reach and service access, not just card count.
 
 **Academic reference:** [Official or academic reference](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1987428&lang=2&reg=48)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1124,20 +1124,20 @@ Suggested time: 135 minutes
 - **C.** 86%
 - **D.** 100% of all collected specimens
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 86%**
 
-- **A.** Galat: 70/500 = 14 percent missed timely valid report, correct indicator reverse hai.
-- **B.** Galat: 500/430 reversed ratio hai and not specified collected denominator.
-- **C.** Sahi: 430/500 × 100 = 86 percent, valid report return service completion indicator hai.
-- **D.** Galat: Specimen collection and valid result within time are separate events.
+- **A.** Incorrect: 14% corresponds to specimens without a timely valid returned report.
+- **B.** Incorrect: This reverses the numerator and denominator.
+- **C.** Correct: 430 valid timely reports ÷ 500 specimens ×100 = 86%. Use the defined reporting timeframe and valid results as the numerator.
+- **D.** Incorrect: Only 430 of 500 met the stated reporting standard.
 
-**Exam clue:** Monitor laboratory turnaround and result availability, not specimen volume alone.
+**Exam clue:** Timely valid reporting rate = timely valid reports ÷ collected samples ×100.
 
 **Academic reference:** [Official or academic reference](https://nhm.gov.in/index1.php?lang=1&level=2&lid=192&sublinkid=1218)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1153,20 +1153,20 @@ Suggested time: 135 minutes
 - **C.** Report just the category of medicine and the outlet's daily sales
 - **D.** Declare the entire manufacturer's product range defective before verification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Record batch details, product identity and event circumstances**
 
-- **A.** Galat: Clinical symptoms valuable hain, batch and formulation details regulatory follow-up ke liye relevant hain.
-- **B.** Sahi: Batch number, strength, manufacturer and complaint details appropriate pharmacist/regulatory pathway mein product trace karne mein help karte hain.
-- **C.** Galat: Product and batch identity missing figures investigation cannot trace specific affected unit.
-- **D.** Galat: Specific batch investigation needed hai, unrelated products automatically defective assume nahi.
+- **A.** Incorrect: Missing product strength and batch identifier impedes traceability.
+- **B.** Correct: Record the medicine name, strength, formulation, manufacturer or batch, expiry where available, outlet, event history and relevant symptoms. Retain packaging, assess the patient and use the approved reporting and quality-investigation pathway.
+- **C.** Incorrect: Medicine category and outlet sales do not identify the affected batch or event.
+- **D.** Incorrect: Do not declare a whole product range defective before appropriate verification.
 
-**Exam clue:** Record the precise product and batch, and use authorized safety reporting.
+**Exam clue:** Report suspected quality concerns with exact product and batch traceability.
 
 **Academic reference:** [Official or academic reference](https://janaushadhi.gov.in/about-pmbjb)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1184,20 +1184,20 @@ Suggested time: 135 minutes
 - **C.** National Family Health Survey release conference
 - **D.** World Health Assembly session of 2026
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 16th Central Council of Health and Family Welfare meeting**
 
-- **A.** Galat: Workshop implementation orientation after operational guidance launch tha.
-- **B.** Sahi: Official NHM overview 29 June 2026 New Delhi mein 16th CCHFW meeting par guidelines launch record karta hai.
-- **C.** Galat: Population survey conference SSBSK operational guideline launch event nahi hai.
-- **D.** Galat: WHO Assembly global governance meeting hai, this national launch event not it.
+- **A.** Incorrect: The national orientation workshop for programme managers took place later in August 2026; it was not the June launch event.
+- **B.** Correct: NHM's programme overview states that the SSBSK operational guidelines were launched on 29 June 2026 at the 16th Central Council of Health and Family Welfare meeting in New Delhi.
+- **C.** Incorrect: NFHS releases survey findings and was not the named launch event.
+- **D.** Incorrect: The World Health Assembly was not the specified national launch event.
 
-**Exam clue:** The 2026 operational guidelines were launched at the national health council meeting.
+**Exam clue:** SSBSK launch: 16th CCHFW meeting, 29 June 2026.
 
 **Academic reference:** [Official or academic reference](https://nhm.gov.in/index4.php?lang=1&level=0&lid=818&linkid=514)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1213,20 +1213,20 @@ Suggested time: 135 minutes
 - **C.** District pharmacist
 - **D.** Anganwadi worker
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Anganwadi worker**
 
-- **A.** Galat: Radiologist diagnostic imaging specialist hai, village nutrition-care contact nahi.
-- **B.** Galat: Water quality surveillance function hai, child nutrition worker nahi.
-- **C.** Galat: Pharmacist medicine service coordinate karta hai, named joint nutrition outreach worker AWW hai.
-- **D.** Sahi: ASHA and AWW joint contacts nutrition and nurturing care coordination strengthen karte hain beyond immediate newborn visits.
+- **A.** Incorrect: A radiologist interprets clinical imaging rather than providing the specified village nutrition contacts.
+- **B.** Incorrect: Water-testing technicians are not the nominated joint home visit nutrition workers.
+- **C.** Incorrect: A district pharmacist is not the designated village-level partner for these visits.
+- **D.** Correct: The December 2026 SSBSK description specifies joint home visits with Anganwadi workers during day 28 and days 42–60, supporting nutrition, risk detection and continuity.
 
-**Exam clue:** SSBSK later joint contacts emphasize ASHA–AWW convergence.
+**Exam clue:** SSBSK joint AWW visits: day 28 and days 42–60 in the named December description.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1242,20 +1242,20 @@ Suggested time: 135 minutes
 - **C.** Nine visits
 - **D.** Six visits
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Four visits**
 
-- **A.** Sahi: Healthy institutional delivery schedule day 3, 7, 14 and 42 hai, old HBNC six visits se distinct.
-- **B.** Galat: Newborn follow-up repeated contacts involve karta hai.
-- **C.** Galat: Yeh at-risk SSBSK newborn category ka schedule hai.
-- **D.** Galat: 2011/2014 HBNC legacy institutional schedule six tha, new healthy SSBSK schedule different hai.
+- **A.** Correct: The 2026 updated SSBSK pathway specifies four routine healthy-newborn home visits after institutional delivery: days 3, 7, 14 and 42.
+- **B.** Incorrect: One contact is not the stated routine schedule.
+- **C.** Incorrect: Nine visits are specified for the at-risk newborn pathway.
+- **D.** Incorrect: Six visits reflect the older HBNC schedule for healthy institutional births, rather than the named updated SSBSK schedule.
 
-**Exam clue:** Always identify guideline version and newborn risk category.
+**Exam clue:** Healthy institutional newborn under 2026 SSBSK: four visits.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1271,20 +1271,20 @@ Suggested time: 135 minutes
 - **C.** No additional contact
 - **D.** A visit only at 12 months
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Day one visit**
 
-- **A.** Galat: This is not the additional home-delivery contact specified.
-- **B.** Sahi: Home delivery healthy newborn ko routine institutional schedule ke addition mein day 1 contact milta hai.
-- **C.** Galat: New framework specifically extra day 1 visit provides for home delivery.
-- **D.** Galat: Early postnatal assessment ka purpose miss ho jayega.
+- **A.** Incorrect: Day 30 is not the additional home-birth visit in the named guideline.
+- **B.** Correct: For a healthy home-born newborn, the 2026 pathway adds day 1 to the four routine contacts, giving five visits in total.
+- **C.** Incorrect: Home birth does require an additional specified contact.
+- **D.** Incorrect: The additional visit is in the newborn period, not at 12 months.
 
-**Exam clue:** Home delivery requires an early additional contact.
+**Exam clue:** Healthy home birth adds day-one contact.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1300,20 +1300,20 @@ Suggested time: 135 minutes
 - **C.** NTEP DOT centre
 - **D.** PMSMA antenatal clinic
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Shishu Shivir**
 
-- **A.** Sahi: Shishu Shivir targeted risk-based facility follow-up CHO-led arrangement hai.
-- **B.** Galat: Dialysis centre renal replacement services ke liye hai.
-- **C.** Galat: TB treatment support service SSBSK at-risk child contact nahi.
-- **D.** Galat: PMSMA special antenatal care pregnant women ke liye hai.
+- **A.** Correct: Shishu Shivir is the AAM-based assessment and follow-up contact for at-risk newborns and young children under SSBSK, involving the CHO and referral as indicated.
+- **B.** Incorrect: PMNDP provides dialysis services, not the newborn risk-assessment contact.
+- **C.** Incorrect: NTEP treatment services address tuberculosis.
+- **D.** Incorrect: PMSMA provides antenatal services, rather than the identified newborn/young child follow-up.
 
-**Exam clue:** Shishu Shivir is the targeted at-risk child contact.
+**Exam clue:** Shishu Shivir supports at-risk child follow-up at AAM.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1329,20 +1329,20 @@ Suggested time: 135 minutes
 - **C.** Ni-kshay
 - **D.** Poshan Tracker exclusively
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Shaishav App**
 
-- **A.** Galat: CoWIN COVID vaccination management platform ke liye known hai.
-- **B.** Sahi: Shaishav digital tracking line-list and risk-stratified follow-up support karta hai.
-- **C.** Galat: Ni-kshay TB notifications and care records se linked hai.
-- **D.** Galat: Poshan Tracker nutrition scheme tracking tool hai, named SSBSK digital follow-up app Shaishav hai.
+- **A.** Incorrect: CoWIN is associated with vaccination registration and tracking, not the named SSBSK application.
+- **B.** Correct: The December 2026 description names the Shaishav App for digital tracking of at-risk newborns and children, supporting follow-up and referral monitoring.
+- **C.** Incorrect: Ni-kshay supports tuberculosis programme clinical and surveillance information.
+- **D.** Incorrect: Poshan Tracker supports nutrition service tracking, but is not the specified SSBSK application.
 
-**Exam clue:** New child-health programme includes Shaishav tracking.
+**Exam clue:** Shaishav App tracks SSBSK at-risk follow-up.
 
 **Academic reference:** [Official or academic reference](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10752_20261214_17334401.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1358,20 +1358,20 @@ Suggested time: 135 minutes
 - **C.** District surgeon
 - **D.** ANM
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. ANM**
 
-- **A.** Galat: Lab personnel diagnostics help kar sakte hain but named routine session lead ANM hai.
-- **B.** Galat: Storekeeper supplies manage karta hai, well-baby assessment lead nahi hai.
-- **C.** Galat: Routine village well-baby contact surgery service nahi hai.
-- **D.** Sahi: ANM routine assessments and services conduct karti hai, ASHA AWW support and mobilization provide karte hain.
+- **A.** Incorrect: Laboratory technicians may support testing but do not lead the designated Well-Baby Sessions alone.
+- **B.** Incorrect: Pharmacy storekeepers manage medicines, not the clinical session role.
+- **C.** Incorrect: A district surgeon is not the routine village session provider.
+- **D.** Correct: The 2026 SSBSK overview describes ANM-led Well-Baby Sessions at VHSND/UHSND with support from ASHAs and AWWs for growth, development and care linkage.
 
-**Exam clue:** VHSND well-baby sessions are ANM-led.
+**Exam clue:** ANM conducts Well-Baby Sessions with ASHA/AWW support.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1387,20 +1387,20 @@ Suggested time: 135 minutes
 - **C.** 1 month
 - **D.** 3 months
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 3 months**
 
-- **A.** Galat: Legacy HBYC endpoint bhi 15 months tha, 36 months newer SSBSK horizon hai.
-- **B.** Galat: Yeh legacy first HBYC visit nahi hai.
-- **C.** Galat: One month legacy newborn follow-up period ke context mein aata hai.
-- **D.** Sahi: Legacy HBYC schedule includes 3, 6, 9, 12 and 15 month contacts.
+- **A.** Incorrect: Thirty-six months appears in the extended 2026 pathway, not the first legacy HBYC visit.
+- **B.** Incorrect: Eighteen months is not the first routine visit in the 2018 guideline.
+- **C.** Incorrect: One month belongs to the newborn follow-up period, not the first additional HBYC visit.
+- **D.** Correct: The 2018 HBYC guideline adds five home visits at 3, 6, 9, 12 and 15 months. The first is at three months.
 
-**Exam clue:** Read the year carefully: 2018 HBYC versus 2026 SSBSK.
+**Exam clue:** 2018 HBYC first additional home visit: 3 months.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/images/pdf/programmes/RBSK/Operational_Guidelines/HBYC_Guidelines.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1416,20 +1416,20 @@ Suggested time: 135 minutes
 - **C.** Remove the child from home follow-up because of risk
 - **D.** Wait until the child reaches three years before referral
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Reclassify risk and coordinate intensified follow-up**
 
-- **A.** Sahi: Risk category birth and subsequent visits par reassess ho sakti hai, team-directed additional contacts and referral arrange karte hain.
-- **B.** Galat: New risk features require changed follow-up pathway.
-- **C.** Galat: At-risk infants require more support, not loss of contact.
-- **D.** Galat: Timely identified risk needs prompt clinical assessment.
+- **A.** Correct: Risk status can change after birth; reassess when a new risk factor appears, update the care pathway and arrange intensified contacts or referral according to the child's needs.
+- **B.** Incorrect: The healthy schedule must not be retained regardless of emerging risk.
+- **C.** Incorrect: At-risk classification increases follow-up needs, not removes care.
+- **D.** Incorrect: Waiting until age three could delay urgent identification or treatment.
 
-**Exam clue:** Risk status can change during longitudinal care.
+**Exam clue:** Reassess risk at every relevant contact and update follow-up.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1445,20 +1445,20 @@ Suggested time: 135 minutes
 - **C.** Combine screening, weight monitoring and counseling
 - **D.** Defer growth assessment until age three
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Combine screening, weight monitoring and counseling**
 
-- **A.** Galat: Immunization contacts routine home visits replace nahi karte.
-- **B.** Galat: New framework explicitly growth and feeding counseling integrates karta hai.
-- **C.** Sahi: Existing 1.5 and 2.5 month VHSND/UIP contacts continuum strengthen karte hain, additional guidance and risk detection support hoti hai.
-- **D.** Galat: Early growth trend and risk identification important hain.
+- **A.** Incorrect: Routine immunization contacts complement rather than automatically cancel home visits.
+- **B.** Incorrect: The model uses contacts for integrated well-baby assessment, not vaccination alone.
+- **C.** Correct: Use immunization contacts for growth and weight assessment, developmental/risk review, counseling and care linkage according to the 2026 framework. Maintain scheduled home visits.
+- **D.** Incorrect: Waiting until age three misses the early-childhood intervention window.
 
-**Exam clue:** Leverage existing immunization contacts for integrated care.
+**Exam clue:** Use vaccine contacts for integrated screening and counseling.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1474,20 +1474,20 @@ Suggested time: 135 minutes
 - **C.** Monthly Shishu Shivir follow-up at AAM
 - **D.** Stop follow-up after one normal measurement
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Monthly Shishu Shivir follow-up at AAM**
 
-- **A.** Galat: Facility examination indicated when clinical risk requires it.
-- **B.** Galat: Child population age and risk require closer follow-up than yearly school visit.
-- **C.** Sahi: At-risk children ko targeted facility follow-up and team support milta hai alongside age-based contacts.
-- **D.** Galat: Risk status and trend review important hai, single measurement sufficient nahi.
+- **A.** Incorrect: A phone message does not replace necessary face-to-face assessment or care linkage.
+- **B.** Incorrect: School health visits are not the identified early-child targeted contact.
+- **C.** Correct: Monthly Shishu Shivir at AAM supplements targeted at-risk follow-up, with growth, development and clinical review/referral as needed under the 2026 pathway.
+- **D.** Incorrect: One normal measurement does not automatically remove a child from risk follow-up.
 
-**Exam clue:** At-risk care adds targeted contacts rather than substituting routine follow-up.
+**Exam clue:** Monthly Shishu Shivir complements at-risk home contacts.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1503,20 +1503,20 @@ Suggested time: 135 minutes
 - **C.** Wait only for self-referral to hospital
 - **D.** Mobilize the due-list household with ASHA and AWW support
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Mobilize the due-list household with ASHA and AWW support**
 
-- **A.** Galat: Reserved vaccine actual administration nahi hai.
-- **B.** Galat: Removing missed beneficiaries masks gaps and excludes child.
-- **C.** Galat: Community mobilization barriers address karne ke liye intended hai.
-- **D.** Sahi: Community workers local household contacts and hard-to-reach mobilisation coordinate karte hain, missed service tracking strengthen hoti hai.
+- **A.** Incorrect: Reserving a dose does not mean the child received it; record actual immunization only.
+- **B.** Incorrect: Removing the household hides an access barrier.
+- **C.** Incorrect: Passive hospital referral may not overcome geographical difficulty.
+- **D.** Correct: Use the due list to identify the missed household, coordinate ASHA and AWW mobilization and arrange access to an appropriate upcoming session. Track actual vaccination and ongoing follow-up.
 
-**Exam clue:** Due lists should guide outreach, not administrative exclusion.
+**Exam clue:** Act on the due list with frontline worker mobilization.
 
 **Academic reference:** [Official or academic reference](https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCHA/CH/Guidelines/National_Guidelines_on_VHSND_English_Low_Res.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1532,20 +1532,20 @@ Suggested time: 135 minutes
 - **C.** Arrange a suitably private examination area
 - **D.** Perform examinations in the public queue
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Arrange a suitably private examination area**
 
-- **A.** Galat: False reporting unethical hai and missed assessment mask karta hai.
-- **B.** Galat: Independent safe services continue ho sakti hain while privacy issue correct ho.
-- **C.** Sahi: VHSND site resources privacy and dignity protect karne chahiye, temporary appropriate screening or alternative space arrange karo.
-- **D.** Galat: Public exposure privacy and dignity violate kar sakta hai.
+- **A.** Incorrect: Claiming an unperformed assessment is inaccurate and unsafe.
+- **B.** Incorrect: Other services can continue where safe; correct the privacy gap for sensitive examinations.
+- **C.** Correct: Arrange a suitably private examination area, with confidentiality and comfort, before offering antenatal examinations. Coordinate necessary equipment and staffing.
+- **D.** Incorrect: Examination in the public queue compromises dignity and confidentiality.
 
-**Exam clue:** Privacy infrastructure matters in community outreach.
+**Exam clue:** Ensure privacy for sensitive VHSND assessments.
 
 **Academic reference:** [Official or academic reference](https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCHA/CH/Guidelines/National_Guidelines_on_VHSND_English_Low_Res.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1561,20 +1561,20 @@ Suggested time: 135 minutes
 - **C.** Ask all beneficiaries to return directly to tertiary hospital
 - **D.** Collect a list without arranging any supplies
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Coordinate supplies, beneficiary mobilization and staff roles**
 
-- **A.** Sahi: ANM indents required vaccines and supplies, ASHA and AWW household mobilization and role coordination help karte hain.
-- **B.** Galat: Integrated VHSND maternal and nutrition services also includes.
-- **C.** Galat: Routine outreach aims local access when services appropriate hain.
-- **D.** Galat: Due list alone service delivery ensure nahi karti.
+- **A.** Correct: Coordinate the due list, vaccine and other service supplies, staff roles, transport and beneficiary mobilization before the outreach session. This supports reliable integrated service delivery.
+- **B.** Incorrect: Vaccines alone do not address antenatal and nutritional assessments listed.
+- **C.** Incorrect: Sending all beneficiaries to tertiary care adds access barriers unnecessarily.
+- **D.** Incorrect: A beneficiary list without supplies and staff preparation does not ensure care occurs.
 
-**Exam clue:** Microplanning means matching supplies and staff to actual due services.
+**Exam clue:** Prepare supplies, people and roles together for outreach.
 
 **Academic reference:** [Official or academic reference](https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCHA/CH/Guidelines/National_Guidelines_on_VHSND_English_Low_Res.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1590,20 +1590,20 @@ Suggested time: 135 minutes
 - **C.** Routine school examination after age ten only
 - **D.** RBSK and District Early Intervention Centre where indicated
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. RBSK and District Early Intervention Centre where indicated**
 
-- **A.** Galat: Dialysis renal disease service hai, developmental evaluation pathway nahi.
-- **B.** Galat: Delay timely intervention opportunities reduce kar sakta hai.
-- **C.** Galat: Early developmental concerns early assessment and support require karte hain.
-- **D.** Sahi: Birth defects and developmental concerns RBSK, DEIC and relevant specialist referral pathways se assess kiye ja sakte hain.
+- **A.** Incorrect: Dialysis services are not the programme's developmental referral linkage.
+- **B.** Incorrect: Waiting until school delays early intervention.
+- **C.** Incorrect: Examination after age ten misses early developmental needs.
+- **D.** Correct: SSBSK links children with identified developmental or birth-defect concerns to Rashtriya Bal Swasthya Karyakram and District Early Intervention Centres where indicated, with referral tracking.
 
-**Exam clue:** SSBSK links developmental concerns to established child assessment services.
+**Exam clue:** Developmental concerns: RBSK/DEIC linkage where indicated.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1619,20 +1619,20 @@ Suggested time: 135 minutes
 - **C.** Offer counseling only and omit clinically indicated referral
 - **D.** Classify all nonattendance as refusal of care
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Identify barriers and coordinate a feasible referral and follow-up plan**
 
-- **A.** Sahi: Family context samajhkar local team service access and continuity coordinate karta hai, blame or exclusion avoid karo.
-- **B.** Galat: Tracking lost follow-up prevent karne ke liye needed hai.
-- **C.** Galat: Clinical risk may need professional evaluation, counseling alone always sufficient nahi.
-- **D.** Galat: Transport and family responsibilities access barriers hain, refusal automatically assume nahi karna chahiye.
+- **A.** Correct: Respect caregiver circumstances, identify travel or scheduling barriers, coordinate feasible visits and clinically indicated referral, and confirm follow-up rather than blaming nonattendance.
+- **B.** Incorrect: Deleting tracking conceals ongoing care needs.
+- **C.** Incorrect: Counseling alone may not address developmental or nutritional conditions requiring referral.
+- **D.** Incorrect: Travel difficulty does not necessarily mean refusal of care.
 
-**Exam clue:** Risk-based care includes addressing practical access barriers.
+**Exam clue:** Family-centered care addresses access barriers and maintains follow-up.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1648,20 +1648,20 @@ Suggested time: 135 minutes
 - **C.** Days 1/discharge, 3, 6, 7, 10, 14, 21, 28, 42
 - **D.** Days 1/discharge, 2, 5, 7, 10, 14, 21, 28, 42
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Days 1/discharge, 3, 5, 7, 10, 14, 21, 28, 42**
 
-- **A.** Galat: Day 12 incorrectly substitutes day 10.
-- **B.** Sahi: New at-risk schedule nine contacts including early intensified days and discharge reference where applicable hai.
-- **C.** Galat: Day 6 replaces specified day 5, not the named schedule.
-- **D.** Galat: Day 2 incorrectly substitutes required day 3.
+- **A.** Incorrect: Day 12 is not part of the specified nine-contact schedule; day 10 is.
+- **B.** Correct: The 2026 SSBSK at-risk newborn pathway specifies nine home contacts: day 1 or discharge, 3, 5, 7, 10, 14, 21, 28 and 42. The healthy newborn schedule is different.
+- **C.** Incorrect: Day 6 should be day 5 in this set.
+- **D.** Incorrect: Day 2 should be day 3 in the named schedule.
 
-**Exam clue:** Do not confuse legacy schedule with risk-stratified SSBSK.
+**Exam clue:** At-risk newborn visits: 1/discharge, 3, 5, 7, 10, 14, 21, 28, 42.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1677,20 +1677,20 @@ Suggested time: 135 minutes
 - **C.** ASHA with ANM and CHO on days 14 and 21
 - **D.** ASHA with AWW on days 28 and 42 only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. ASHA with ANM and CHO on days 3 and 7**
 
-- **A.** Galat: Urban team arrangement and listed days differ from rural early joint visit guidance.
-- **B.** Sahi: Rural at-risk newborn first week mein joint team contacts enhance assessment and referral coordination karte hain.
-- **C.** Galat: Team combination relevant hai but early joint contacts days 3 and 7 specified hain.
-- **D.** Galat: AWW has later joint nutrition contacts, this is not early at-risk clinical joint schedule.
+- **A.** Incorrect: The specified early rural joint visits are not day 5 and day 10 with MO only.
+- **B.** Correct: In the named 2026 guideline, rural at-risk newborn joint visits occur on days 3 and 7 by ASHA with ANM/CHO support; the guideline distinguishes urban ANM/MO support.
+- **C.** Incorrect: Days 14 and 21 are routine at-risk contacts, not the named early joint-visit pair.
+- **D.** Incorrect: AWW nutrition-related visits occur later, and do not replace early ANM/CHO contacts.
 
-**Exam clue:** Early at-risk joint visits are days 3 and 7 under rural guidance.
+**Exam clue:** Rural at-risk newborn joint contacts: ASHA with ANM/CHO on days 3 and 7.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1706,20 +1706,20 @@ Suggested time: 135 minutes
 - **C.** Use the extended 2026 schedule to 36 months
 - **D.** Allow later visits only if an at-risk classification is assigned
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Use the extended 2026 schedule to 36 months**
 
-- **A.** Galat: New framework includes 18 and 30 months as well.
-- **B.** Galat: Legacy endpoint cannot replace 2026 extended continuum.
-- **C.** Sahi: New unified framework routine home contacts 18, 24, 30 and 36 months include karta hai, legacy endpoint current named plan replace nahi karta.
-- **D.** Galat: Healthy children too have age-based routine contacts through 36 months.
+- **A.** Incorrect: The updated healthy-child schedule also includes intermediate ages, not only 24 and 36 months.
+- **B.** Incorrect: Ending at 15 months conflates the 2018 HBYC programme with 2026 SSBSK.
+- **C.** Correct: The 2026 pathway extends routine healthy-child visits to 36 months: 3, 6, 9, 12, 18, 24, 30 and 36 months, alongside care contacts as specified. Use the updated schedule for this block.
+- **D.** Incorrect: The extended routine schedule applies to healthy children as well, with additional contacts for at-risk children.
 
-**Exam clue:** Version-specific care schedule matters.
+**Exam clue:** Distinguish legacy 2018 HBYC ending at 15 months from 2026 SSBSK through 36 months.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1735,20 +1735,20 @@ Suggested time: 135 minutes
 - **C.** Re-establish risk follow-up and the scheduled facility pathway
 - **D.** Reclassify the child as healthy until next routine visit without assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Re-establish risk follow-up and the scheduled facility pathway**
 
-- **A.** Galat: At-risk follow-up includes additional facility contact and coordinated assessment.
-- **B.** Galat: Current child age and clinical risks guide follow-up, newborn schedule not appropriate.
-- **C.** Sahi: At-risk cohort mein ASHA with ANM and CHO/MO joint contacts, routine visits and monthly Shishu Shivir intended hain, missed contacts need coordinated catch-up and assessment.
-- **D.** Galat: Missed contacts not evidence that earlier risk resolved hai.
+- **A.** Incorrect: Missing joint risk contacts should not eliminate the targeted facility pathway.
+- **B.** Incorrect: A seven-month-old should not restart the newborn contact timetable without age-appropriate assessment.
+- **C.** Correct: Reassess the child's current risks and needs, restore the age-appropriate at-risk joint follow-up and Shishu Shivir pathway, coordinate any indicated referrals and address barriers that led to the missed visits.
+- **D.** Incorrect: Do not change the risk classification to healthy solely because the child missed visits.
 
-**Exam clue:** Missed risk contacts warrant active re-linkage rather than administrative closure.
+**Exam clue:** Restore missed age-appropriate at-risk follow-up and facility linkage.
 
 **Academic reference:** [Official or academic reference](https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1766,20 +1766,20 @@ Suggested time: 135 minutes
 - **C.** Young children
 - **D.** Only professional athletes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Young children**
 
-- **A.** Galat: Vaccination status lead toxicity vulnerability determine nahi karta.
-- **B.** Galat: Adults also affected ho sakte hain but young children specially vulnerable hain.
-- **C.** Sahi: Developing nervous system and frequent hand-to-mouth behavior children ko lead toxicity ke liye vulnerable banate hain.
-- **D.** Galat: Athletic status lead-specific neurodevelopmental vulnerability category nahi hai.
+- **A.** Incorrect: Lead can harm older adults, but vaccination status does not define the main developmental risk group.
+- **B.** Incorrect: Adults may also be harmed, but the question asks about brain development.
+- **C.** Correct: Young children are especially vulnerable because the developing nervous system is sensitive to lead, and hand-to-mouth behavior increases dust ingestion. Exposure may affect learning and behavior even without obvious symptoms.
+- **D.** Incorrect: Participation in professional sport does not define lead-related neurodevelopmental vulnerability.
 
-**Exam clue:** Lead exposure is especially concerning in developing children.
+**Exam clue:** Young children are especially vulnerable to lead's developmental effects.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1795,20 +1795,20 @@ Suggested time: 135 minutes
 - **C.** Routine boiling of uncontaminated water
 - **D.** Storage of unused plastic notebooks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Recycling lead-acid batteries without adequate controls**
 
-- **A.** Sahi: Battery recycling lead particles and soil contamination create kar sakta hai, ingestion and inhalation exposure possible hain.
-- **B.** Galat: Uncontaminated soil lead exposure source nahi hai.
-- **C.** Galat: Safe water boiling lead-acid battery contamination source nahi.
-- **D.** Galat: Ordinary notebooks alone lead recycling exposure pathway establish nahi karte.
+- **A.** Correct: Informal recycling of lead-acid batteries can generate contaminated dust and other emissions when controls are inadequate. Dust can spread to nearby homes or be carried on clothes and shoes, exposing children.
+- **B.** Incorrect: Growing plants in uncontaminated soil is not the specified lead source.
+- **C.** Incorrect: Boiling uncontaminated water does not introduce lead from informal recycling.
+- **D.** Incorrect: Ordinary unused notebooks are not the described source.
 
-**Exam clue:** Uncontrolled battery recycling can contaminate homes and neighbourhoods.
+**Exam clue:** Uncontrolled lead-acid battery recycling can contaminate nearby homes.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1824,20 +1824,20 @@ Suggested time: 135 minutes
 - **C.** Urinary glucose dipstick
 - **D.** Blood group typing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Blood lead concentration**
 
-- **A.** Sahi: Blood lead result recent and ongoing lead exposure assess karne mein central hai, professional interpretation required hai.
-- **B.** Galat: Electrolyte concentration lead-specific exposure marker nahi hai.
-- **C.** Galat: Glucose metabolism marker hai, lead burden quantify nahi karta.
-- **D.** Galat: ABO identity blood compatibility assess karta hai, lead amount nahi.
+- **A.** Correct: Blood lead concentration is the standard clinical test for recent or ongoing lead exposure. Interpret with exposure history, sampling method and clinical findings; venous confirmation may be needed.
+- **B.** Incorrect: Serum sodium measures an electrolyte and not lead burden.
+- **C.** Incorrect: Urinary glucose does not directly measure lead concentration.
+- **D.** Incorrect: Blood group typing does not measure environmental lead exposure.
 
-**Exam clue:** Blood lead testing is central to clinical assessment.
+**Exam clue:** Blood lead concentration assesses recent or ongoing lead exposure.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1853,20 +1853,20 @@ Suggested time: 135 minutes
 - **C.** Total organic carbon in groundwater
 - **D.** Inorganic arsenic
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Inorganic arsenic**
 
-- **A.** Galat: Carbonate different chemical species hai, arsenic exposure concern not same.
-- **B.** Galat: Common organic forms comparatively lower toxicity than inorganic groundwater arsenic hain.
-- **C.** Galat: Organic carbon water characteristic hai, arsenic species nahi.
-- **D.** Sahi: Natural groundwater may contain inorganic arsenic, long-term ingestion cancer and other toxicity risk increase karta hai.
+- **A.** Incorrect: Inorganic carbonate is not the named toxic chemical of concern.
+- **B.** Incorrect: Most organic arsenic compounds typically found in seafood are less toxic than inorganic arsenic in drinking water; chemical form matters.
+- **C.** Incorrect: Total organic carbon does not identify the toxic arsenic species.
+- **D.** Correct: Inorganic arsenic in groundwater is a major toxicological concern because chronic ingestion can cause serious health effects. Confirm water quality and reduce exposure.
 
-**Exam clue:** Chemical form matters when assessing arsenic risk.
+**Exam clue:** Inorganic arsenic is the major drinking-water toxicological concern.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/arsenic)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1882,20 +1882,20 @@ Suggested time: 135 minutes
 - **C.** Palmar and plantar hyperkeratosis
 - **D.** Isolated neonatal erythema toxicum
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Palmar and plantar hyperkeratosis**
 
-- **A.** Galat: Yeh herpes zoster jaise localized viral pattern suggest kar sakta hai.
-- **B.** Galat: Allergic edema chronic arsenic-specific finding nahi hai.
-- **C.** Sahi: Long-term arsenic exposure pigmentation changes and thickened areas palms and soles par cause kar sakta hai.
-- **D.** Galat: Normal newborn rash chronic arsenic exposure pattern nahi hai.
+- **A.** Incorrect: A localized dermatomal vesicular rash suggests another condition such as herpes zoster.
+- **B.** Incorrect: Allergic eyelid swelling is not a classic chronic arsenic finding.
+- **C.** Correct: Long-term inorganic arsenic exposure can cause thickening of skin on the palms and soles, called hyperkeratosis, along with pigmentary changes. Assess environmental history and refer for evaluation.
+- **D.** Incorrect: Erythema toxicum is a newborn skin finding.
 
-**Exam clue:** Chronic arsenicosis may present with pigment changes and hyperkeratosis.
+**Exam clue:** Chronic arsenic exposure can cause palmar and plantar hyperkeratosis.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/arsenic)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1911,20 +1911,20 @@ Suggested time: 135 minutes
 - **C.** Particulate matter with aerodynamic diameter up to 2.5 micrometres
 - **D.** Gas concentration of 2.5 litres per minute
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Particulate matter with aerodynamic diameter up to 2.5 micrometres**
 
-- **A.** Galat: PM designation individual particle mass nahi hai.
-- **B.** Galat: Fine particulate matter often visible individually nahi hoti.
-- **C.** Sahi: Fine particulate size respiratory tract penetration and health impact assess karne mein useful hai.
-- **D.** Galat: PM particle aerodynamic size refers karta hai, gas flow nahi.
+- **A.** Incorrect: PM2.5 is a particle diameter category, not total sample weight.
+- **B.** Incorrect: Many PM2.5 particles cannot be seen with the naked eye.
+- **C.** Correct: PM2.5 refers to particulate matter with aerodynamic diameter up to 2.5 micrometres. Small particles can reach deep lung regions and have significant health effects.
+- **D.** Incorrect: Gas volume flow is not particle diameter.
 
-**Exam clue:** PM2.5 is an aerodynamic size class.
+**Exam clue:** PM2.5 means fine particles up to 2.5 µm aerodynamic diameter.
 
 **Academic reference:** [Official or academic reference](https://cpcb.nic.in/displaypdf.php?id=bmF0aW9uYWwtYWlyLXF1YWxpdHktaW5kZXgvQWJvdXRfQVFJLnBkZg%3D%3D)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1940,20 +1940,20 @@ Suggested time: 135 minutes
 - **C.** Moderately polluted
 - **D.** Good
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Good**
 
-- **A.** Galat: Severe category upper range par hai.
-- **B.** Galat: Poor higher category hai, lower range Good hai.
-- **C.** Galat: Moderate band higher AQI values par hai.
-- **D.** Sahi: CPCB Indian AQI 0–50 Good category hai, other bands progressively adverse air quality describe karte hain.
+- **A.** Incorrect: The CPCB Severe category applies to a much higher AQI range.
+- **B.** Incorrect: Poor is a higher AQI category.
+- **C.** Incorrect: Moderate or moderately polluted begins above the stated range.
+- **D.** Correct: India's CPCB AQI classifies 0–50 as Good. The index is a public air-quality communication tool, not a measurement of an individual's health status.
 
-**Exam clue:** Always distinguish India's AQI categories from other national systems.
+**Exam clue:** India CPCB AQI 0–50 = Good.
 
 **Academic reference:** [Official or academic reference](https://cpcb.nic.in/displaypdf.php?id=bmF0aW9uYWwtYWlyLXF1YWxpdHktaW5kZXgvQWJvdXRfQVFJLnBkZg%3D%3D)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1969,20 +1969,20 @@ Suggested time: 135 minutes
 - **C.** 25 micrograms per cubic metre
 - **D.** 5 micrograms per cubic metre
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 5 micrograms per cubic metre**
 
-- **A.** Galat: 15 is WHO 2021 24-hour guideline, annual value nahi.
-- **B.** Galat: WHO 2021 recommended annual average this value nahi hai.
-- **C.** Galat: Yeh higher short-term value older guideline context mein use hota tha.
-- **D.** Sahi: WHO 2021 annual PM2.5 guideline 5 hai, this is health-based global recommendation not necessarily an Indian legal standard.
+- **A.** Incorrect: 15 µg/m³ is the WHO 2021 24-hour PM2.5 guideline, not its annual mean.
+- **B.** Incorrect: 60 µg/m³ is not the WHO annual guideline given here.
+- **C.** Incorrect: 25 µg/m³ is not the updated annual value.
+- **D.** Correct: The WHO 2021 annual PM2.5 guideline is 5 µg/m³. This differs from the 24-hour guideline of 15 µg/m³ and national standards.
 
-**Exam clue:** Distinguish annual average from 24-hour exposure and national standards.
+**Exam clue:** WHO 2021 annual PM2.5 guideline: 5 µg/m³.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news/item/07-09-2022-who-releases-new-repository-of-resources-for-air-quality-management)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1998,20 +1998,20 @@ Suggested time: 135 minutes
 - **C.** Separate contaminated clothes and control workplace dust
 - **D.** Allow children to play with discarded battery parts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Separate contaminated clothes and control workplace dust**
 
-- **A.** Galat: Cross-contamination household exposure increase kar sakti hai.
-- **B.** Galat: Dry sweeping dust aerosolize or redistribute kar sakti hai.
-- **C.** Sahi: Work clothes and shoes particles home environment tak le ja sakte hain, employer-controlled decontamination and safe handling reduce risk.
-- **D.** Galat: Lead residues ingestion risk create karte hain.
+- **A.** Incorrect: Washing contaminated clothing with children's clothing can spread lead dust.
+- **B.** Incorrect: Dry sweeping near a play area can redistribute contaminated particles.
+- **C.** Correct: Control lead exposure at the workplace and reduce take-home dust through appropriate clothing change, hygiene and separate handling/laundering of contaminated work items. Keep children away from contaminated materials.
+- **D.** Incorrect: Battery parts may contain lead and should not be used as toys.
 
-**Exam clue:** Prevent take-home transfer and address exposure at work source.
+**Exam clue:** Prevent workplace lead dust from being carried into the home.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2027,20 +2027,20 @@ Suggested time: 135 minutes
 - **C.** Normal appetite excludes lead exposure
 - **D.** Symptoms must be severe before any harm occurs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Asymptomatic exposure may still cause harm**
 
-- **A.** Sahi: Low-level lead exposure cognition and behavior affect kar sakta hai even without obvious signs, testing and source prevention clinically relevant hain.
-- **B.** Galat: Lead toxicity may occur without rash.
-- **C.** Galat: Appetite exposure rule-out test nahi hai.
-- **D.** Galat: Silent neurodevelopmental impact possible hai.
+- **A.** Correct: Lead exposure can cause subtle or long-term developmental harm even when a child appears well. Investigate risk, arrange appropriate testing and reduce exposure.
+- **B.** Incorrect: Lead poisoning does not require a visible rash.
+- **C.** Incorrect: Normal appetite cannot rule out lead exposure.
+- **D.** Incorrect: Waiting for severe symptoms risks preventable harm.
 
-**Exam clue:** Symptom absence does not establish a safe exposure level.
+**Exam clue:** Absence of symptoms does not make childhood lead exposure safe.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2056,20 +2056,20 @@ Suggested time: 135 minutes
 - **C.** Identify and terminate the exposure source
 - **D.** Rely only on one dietary change while source continues
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Identify and terminate the exposure source**
 
-- **A.** Galat: No known safe blood lead concentration, and value recommended action level se above hai.
-- **B.** Galat: Chelation decision depends on clinical severity, level and professional guidance, not automatic at 6.
-- **C.** Sahi: WHO at least 5 micrograms/dL par source identification and exposure reduction recommend karta hai, clinical evaluation and follow-up needed hain.
-- **D.** Galat: Nutrition can support care but ongoing exposure should be addressed.
+- **A.** Incorrect: No safe level of lead exposure has been established, and 6 µg/dL meets the named WHO intervention threshold.
+- **B.** Incorrect: Chelation is not automatically indicated at this concentration; treatment depends on confirmed levels, symptoms and specialist guidance.
+- **C.** Correct: WHO's 2021 guideline recommends identifying and reducing or terminating exposure sources at blood lead concentrations of at least 5 µg/dL. At 6 µg/dL, assess exposure and plan follow-up.
+- **D.** Incorrect: Dietary measures may support care but cannot replace eliminating exposure.
 
-**Exam clue:** Source control threshold is not the same as a chelation threshold.
+**Exam clue:** WHO 2021 ≥5 µg/dL calls for exposure identification and termination.
 
 **Academic reference:** [Official or academic reference](https://iris.who.int/bitstream/handle/10665/347360/9789240037045-eng.pdf?sequence=1)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2085,20 +2085,20 @@ Suggested time: 135 minutes
 - **C.** Use the same water for food preparation because only direct drinking matters
 - **D.** Use a verified low-arsenic and microbiologically safe source
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Use a verified low-arsenic and microbiologically safe source**
 
-- **A.** Galat: Alternative source chemical as well as microbiological safety verify chahiye.
-- **B.** Galat: Boiling microbes inactivate kar sakta hai but arsenic reliably remove nahi karta and evaporation may concentrate it.
-- **C.** Galat: Cooking and food exposure bhi relevant hain.
-- **D.** Sahi: Chemical and microbial safety separately assess hoti hain, safe alternative or validated removal needed hai.
+- **A.** Incorrect: Untreated surface water may contain pathogens and other contaminants, so it is not automatically safe.
+- **B.** Incorrect: Ordinary boiling disinfects many microbes but does not reliably remove dissolved arsenic and may concentrate it as water evaporates.
+- **C.** Incorrect: Food prepared with contaminated water can also contribute to arsenic exposure.
+- **D.** Correct: Use a tested low-arsenic source that is microbiologically safe for drinking and cooking, and coordinate reliable water testing and treatment where needed.
 
-**Exam clue:** Safe water requires both microbial and chemical quality.
+**Exam clue:** Arsenic mitigation needs both chemical and microbiological safety.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/arsenic)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2114,20 +2114,20 @@ Suggested time: 135 minutes
 - **C.** A normal taste is equivalent to a certified water analysis
 - **D.** Clear water rules out all toxic metals
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Sensory appearance cannot establish chemical safety**
 
-- **A.** Sahi: Dissolved arsenic color, smell or taste se reliably detect nahi hota, laboratory testing necessary hai.
-- **B.** Galat: Dissolved contaminant can be invisible.
-- **C.** Galat: Taste objective concentration measurement replace nahi karta.
-- **D.** Galat: Visibility contaminants absence establish nahi karti.
+- **A.** Correct: Arsenic can be dissolved in water without a noticeable colour, odour or taste; testing is needed to assess chemical safety.
+- **B.** Incorrect: Visible sediment is not required for arsenic contamination.
+- **C.** Incorrect: Taste cannot substitute for a validated laboratory analysis.
+- **D.** Incorrect: Clear water does not exclude dissolved toxic chemicals.
 
-**Exam clue:** Chemical safety needs testing, not sensory judgment.
+**Exam clue:** Clear, normal-tasting water can still contain arsenic.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/arsenic)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2143,20 +2143,20 @@ Suggested time: 135 minutes
 - **C.** Keep windows permanently closed while burning solid fuel
 - **D.** Move the stove into a sleeping room
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Transition to a clean cooking fuel or technology when feasible**
 
-- **A.** Galat: Cloth mask fine particles and gases ka reliable complete control nahi hai.
-- **B.** Sahi: Clean fuel and suitable technology source emissions reduce kar sakte hain, access and safe installation consider karni chahiye.
-- **C.** Galat: Poor ventilation indoor pollutant concentration worsen kar sakti hai.
-- **D.** Galat: Exposure living area mein increase ho sakti hai.
+- **A.** Incorrect: A cloth mask does not eliminate household smoke emissions and is not reliable source control.
+- **B.** Correct: Where feasible, replace polluting solid fuel or inefficient stove technology with cleaner cooking fuel or technology, with safe installation and ventilation. This directly reduces emissions at their source.
+- **C.** Incorrect: Closing windows during smoky cooking may worsen indoor pollution.
+- **D.** Incorrect: Moving combustion into a sleeping room exposes household members during rest.
 
-**Exam clue:** Source control is preferable to relying only on individual protection.
+**Exam clue:** Clean cooking fuel or technology reduces pollution at the source.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2172,20 +2172,20 @@ Suggested time: 135 minutes
 - **C.** Stop all prescribed asthma medicines because pollution is the cause
 - **D.** Check pollutant alerts and reduce strenuous exposure as indicated
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Check pollutant alerts and reduce strenuous exposure as indicated**
 
-- **A.** Galat: AQI ambient pollution index hai, SpO2 individual oxygenation measurement hai.
-- **B.** Galat: Sensitive populations may experience breathing discomfort even at moderate levels.
-- **C.** Galat: Treatment continuation and clinician advice essential hain.
-- **D.** Sahi: 155 CPCB Moderate category mein hai and sensitive respiratory patients may need adjusted activity plus prescribed action plan, individual symptoms guide care.
+- **A.** Incorrect: AQI describes ambient air-quality conditions, not blood oxygen saturation.
+- **B.** Incorrect: An Indian AQI of 155 lies in the Moderate range; people with asthma or other cardiorespiratory disease may have symptoms.
+- **C.** Incorrect: Maintain clinician-prescribed asthma medication and action plan; do not stop treatment because pollution is involved.
+- **D.** Correct: Check current pollutant alerts and health advice and reduce strenuous outdoor exposure when indicated, especially if symptomatic. Seek care for concerning symptoms and follow the asthma action plan.
 
-**Exam clue:** Translate population air quality alerts into individualized exposure advice.
+**Exam clue:** Moderate AQI can still affect sensitive groups.
 
 **Academic reference:** [Official or academic reference](https://cpcb.nic.in/displaypdf.php?id=bmF0aW9uYWwtYWlyLXF1YWxpdHktaW5kZXgvQWJvdXRfQVFJLnBkZg%3D%3D)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2201,20 +2201,20 @@ Suggested time: 135 minutes
 - **C.** A mass concentration alone identifies whether pollution is gaseous
 - **D.** Particle size has no relation to respiratory deposition
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Particle size affects penetration and interpretation**
 
-- **A.** Galat: PM10 includes larger fraction and concentrations may differ.
-- **B.** Sahi: Fine and coarse fractions respiratory deposition and guideline values differ karte hain, mass value alone not complete context hai.
-- **C.** Galat: Mass concentration can be used for gases or particles, pollutant name needed hai.
-- **D.** Galat: Aerodynamic size deposition influence karti hai.
+- **A.** Incorrect: PM2.5 and PM10 represent different aerodynamic size categories and are not interchangeable even when measured mass concentrations coincide.
+- **B.** Correct: Particle size affects where particles deposit in the respiratory tract and which guidelines or health interpretations apply. Report both concentration and pollutant size category.
+- **C.** Incorrect: Mass concentration alone does not identify a gaseous versus particulate pollutant.
+- **D.** Incorrect: Particle size influences respiratory deposition and penetration.
 
-**Exam clue:** Report pollutant, unit and averaging period together.
+**Exam clue:** Report pollutant identity and size, not only mass concentration.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/types-of-pollutants)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2230,20 +2230,20 @@ Suggested time: 135 minutes
 - **C.** 0.025 micrograms/L, below the reference
 - **D.** 250 micrograms/L, 25 times the guideline
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 25 micrograms/L, 2.5 times the guideline**
 
-- **A.** Galat: Incorrect mg to microgram conversion, 25 not 2.5.
-- **B.** Sahi: 1 mg = 1000 micrograms, so 0.025 mg/L × 1000 = 25 micrograms/L, divided by 10 gives 2.5.
-- **C.** Galat: Same number in different units incorrect hai.
-- **D.** Galat: Converting by 10,000 instead of 1,000 creates a tenfold error.
+- **A.** Incorrect: 0.025 mg/L equals 25 µg/L, not 2.5.
+- **B.** Correct: Multiply mg by 1000 to convert to micrograms: 0.025 mg/L =25 µg/L. Divide 25 by WHO's provisional 10 µg/L guideline to get 2.5 times the value.
+- **C.** Incorrect: The numerical value changes when converting mg to µg.
+- **D.** Incorrect: 250 µg/L is a tenfold overestimate.
 
-**Exam clue:** Convert both values to identical units before comparing.
+**Exam clue:** 0.025 mg/L arsenic =25 µg/L, 2.5× the WHO reference.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news-room/fact-sheets/detail/arsenic)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2259,20 +2259,20 @@ Suggested time: 135 minutes
 - **C.** Use annual guideline solely as the maximum allowable individual daily measurement
 - **D.** Single daily means below the daily limit prove annual compliance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A single daily value cannot establish an annual mean**
 
-- **A.** Galat: Single observation representative annual average establish nahi karti.
-- **B.** Sahi: 24-hour and annual averaging periods differ, representative long-term data required for annual comparison.
-- **C.** Galat: Annual health guideline specifies annual average, short-term guideline has separate averaging period.
-- **D.** Galat: Daily concentration and annual distribution separate metrics hain.
+- **A.** Incorrect: A single arbitrary day cannot establish a representative annual mean.
+- **B.** Correct: The WHO annual PM2.5 guideline applies to the annual average calculated over the appropriate period. One daily average of 12 µg/m³ cannot establish annual compliance, even if compared with a daily guideline.
+- **C.** Incorrect: The annual guideline is not a maximum for each individual daily measurement.
+- **D.** Incorrect: A single day below a daily guideline cannot establish the annual mean.
 
-**Exam clue:** Match measurement duration to the specific guideline.
+**Exam clue:** Match the observation period with the guideline averaging period.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/types-of-pollutants)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2288,20 +2288,20 @@ Suggested time: 135 minutes
 - **C.** 48, Good category
 - **D.** 93.75, Satisfactory
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 160, Moderate**
 
-- **A.** Sahi: Maximum subindex 160 overall AQI hai, 101–200 Moderate range applies under Indian categories.
-- **B.** Galat: Summation not the CPCB max-subindex approach.
-- **C.** Galat: Lowest subindex fails to represent the worst pollutant.
-- **D.** Galat: Arithmetic mean is 93.75, but CPCB index maximum subindex use karta hai.
+- **A.** Correct: The CPCB approach uses the maximum valid pollutant sub-index as the overall AQI; maximum of 48,92,160,75 is 160, within the 101–200 Moderate range.
+- **B.** Incorrect: Adding the sub-indices is not the prescribed overall AQI aggregation.
+- **C.** Incorrect: The smallest sub-index does not determine overall AQI.
+- **D.** Incorrect: Averaging the sub-indices is not the prescribed method.
 
-**Exam clue:** India's national AQI uses the highest valid pollutant subindex.
+**Exam clue:** Overall CPCB AQI is the maximum valid sub-index; 160 = Moderate.
 
 **Academic reference:** [Official or academic reference](https://cpcb.nic.in/displaypdf.php?id=bmF0aW9uYWwtYWlyLXF1YWxpdHktaW5kZXgvQWJvdXRfQVFJLnBkZg%3D%3D)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2317,20 +2317,20 @@ Suggested time: 135 minutes
 - **C.** Venous confirmation is unnecessary when exposure source is already known
 - **D.** Finger-prick screening always equals venous blood lead without external contamination
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Skin contamination may distort capillary screening results**
 
-- **A.** Galat: Blood confirmation does not establish environmental remediation.
-- **B.** Sahi: External lead dust finger sample contaminate kar sakta hai, venous confirmation helps assess circulating lead, appropriate timing clinician decides.
-- **C.** Galat: Source history and accurate measured blood level different information hain.
-- **D.** Galat: Lead-contaminated skin or dust may bias capillary sample.
+- **A.** Incorrect: A venous measurement confirms blood lead more reliably but does not show that a source has been removed.
+- **B.** Correct: Lead dust on the skin can contaminate a capillary finger-prick sample and falsely elevate the result. A properly collected venous sample helps confirm elevated screening values.
+- **C.** Incorrect: A known possible source does not remove the need for accurate clinical testing and follow-up.
+- **D.** Incorrect: Capillary screening results can differ due to external contamination and analytical factors.
 
-**Exam clue:** Confirm screening appropriately and address ongoing exposure.
+**Exam clue:** Confirm elevated capillary lead screening with a suitable venous sample.
 
 **Academic reference:** [Official or academic reference](https://www.cdc.gov/lead-prevention/testing/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2348,20 +2348,20 @@ Suggested time: 135 minutes
 - **C.** Global Polio Eradication Initiative
 - **D.** Global Vaccine Safety Initiative
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. GLASS**
 
-- **A.** Sahi: Global Antimicrobial Resistance and Use Surveillance System national AMR and AMU data standardize karne mein help karta hai.
-- **B.** Galat: ICD disease coding system hai, AMR surveillance platform nahi.
-- **C.** Galat: GPEI polio eradication coordination initiative hai, AMR data platform nahi.
-- **D.** Galat: Vaccine safety programme AMR surveillance ka dedicated platform nahi.
+- **A.** Correct: GLASS, WHO's Global Antimicrobial Resistance and Use Surveillance System, supports standardized collection, interpretation and sharing of antimicrobial resistance and use data to guide public health action.
+- **B.** Incorrect: ICD classifies diseases but is not this AMR/AMU surveillance platform.
+- **C.** Incorrect: The Global Polio Eradication Initiative focuses on poliovirus elimination.
+- **D.** Incorrect: Global vaccine safety work monitors vaccine safety rather than this surveillance system.
 
-**Exam clue:** GLASS is the WHO antimicrobial surveillance system.
+**Exam clue:** GLASS standardizes international AMR and AMU surveillance.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-routine-data-surveillance)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2377,20 +2377,20 @@ Suggested time: 135 minutes
 - **C.** NARS-Net
 - **D.** National Deworming Day network
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. NARS-Net**
 
-- **A.** Galat: NTEP TB programme hai, general NARS-Net se distinct.
-- **B.** Galat: NFHS household population survey hai.
-- **C.** Sahi: National AMR Surveillance Network selected laboratories se susceptibility surveillance data generate karta hai.
-- **D.** Galat: NDD deworming delivery programme hai, bacterial AMR lab network nahi.
+- **A.** Incorrect: NTEP focuses on tuberculosis and is not the specified NCDC national sentinel AMR network.
+- **B.** Incorrect: NFHS collects family health survey data, not sentinel laboratory resistance results.
+- **C.** Correct: NARS-Net is the NCDC-coordinated National AMR Surveillance Network supporting sentinel laboratory surveillance and quality data on resistance patterns.
+- **D.** Incorrect: National Deworming Day delivers preventive deworming, not laboratory AMR surveillance.
 
-**Exam clue:** NARS-Net is NCDC-coordinated sentinel AMR surveillance.
+**Exam clue:** NCDC coordinates NARS-Net sentinel AMR surveillance.
 
 **Academic reference:** [Official or academic reference](https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/amr.php?tab=tab7)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2406,20 +2406,20 @@ Suggested time: 135 minutes
 - **C.** 2020–2022
 - **D.** 2030–2040
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 2025–2029**
 
-- **A.** Sahi: Official NAP-AMR 2.0 national multisector strategy 2025 to 2029 ke liye hai.
-- **B.** Galat: Yeh earlier national plan period se related hai, 2.0 date nahi.
-- **C.** Galat: This is not the specified NAP-AMR 2.0 period.
-- **D.** Galat: Official 2.0 plan currently named 2025–2029 hai.
+- **A.** Correct: India's National Action Plan on AMR 2.0 specifies 2025–2029 and uses a One Health approach. This date is distinct from the earlier plan.
+- **B.** Incorrect: 2017–2021 corresponds to the earlier NAP-AMR period.
+- **C.** Incorrect: 2020–2022 is not the specified second-plan period.
+- **D.** Incorrect: 2030–2040 is not the plan stated in the official document.
 
-**Exam clue:** Use the plan version, not older years.
+**Exam clue:** India NAP-AMR 2.0: 2025–2029.
 
 **Academic reference:** [Official or academic reference](https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/National-Action-Plan-on-Antimicrobial-Resistance-2.0.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2435,20 +2435,20 @@ Suggested time: 135 minutes
 - **C.** United Nations Environment Programme
 - **D.** World Food Programme
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. United Nations Environment Programme**
 
-- **A.** Galat: ILO occupational and labour rights se related body hai, Quadripartite member nahi.
-- **B.** Galat: UNFPA reproductive health and population focus karta hai, this fourth organization not it.
-- **C.** Sahi: UNEP environment dimension bring karta hua partnership ko formal Quadripartite banaya.
-- **D.** Galat: WFP food assistance organization hai, FAO se distinct hai.
+- **A.** Incorrect: ILO focuses on labour standards and is not the fourth Quadripartite member.
+- **B.** Incorrect: UNFPA works primarily on population and reproductive health issues, not the specified partnership membership.
+- **C.** Correct: UNEP joined WHO, FAO and WOAH to form the Quadripartite, expanding environmental participation in One Health coordination.
+- **D.** Incorrect: WFP focuses on food assistance and is not the fourth partner.
 
-**Exam clue:** UNEP represents the environmental dimension in the Quadripartite.
+**Exam clue:** Quadripartite: WHO, FAO, WOAH and UNEP.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/publications/i/item/9789240059139)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2464,20 +2464,20 @@ Suggested time: 135 minutes
 - **C.** 2028
 - **D.** 2029
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 2029**
 
-- **A.** Galat: This is not the extension stated in the announcement.
-- **B.** Galat: Extension year 2027 alone nahi tha.
-- **C.** Galat: Official announced endpoint 2029 hai.
-- **D.** Sahi: August 2026 announcement implementation extension through 2029 confirm karta hai.
+- **A.** Incorrect: 2035 is not the year in the named announcement.
+- **B.** Incorrect: The extension goes beyond 2027.
+- **C.** Incorrect: 2028 is not the announced ending year.
+- **D.** Correct: WHO's 14 August 2026 announcement states that the original 2022–2026 One Health Joint Plan of Action was extended through 2029. Distinguish this from the renewed Quadripartite MoU through 2030.
 
-**Exam clue:** Date-specific update: WHO/FAO/UNEP/WOAH extension through 2029.
+**Exam clue:** One Health Joint Plan of Action extended through 2029.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/news/item/14-08-2026-quadripartite-collaboration-extends-the-one-health-joint-plan-of-action-to-2029)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2493,20 +2493,20 @@ Suggested time: 135 minutes
 - **C.** Mycobacterium tuberculosis exclusively
 - **D.** Plasmodium falciparum
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. ESBL-producing Escherichia coli**
 
-- **A.** Galat: MRSA AMR concern hai, Tricycle chosen common indicator different hai.
-- **B.** Sahi: Tricycle comparable indicator ESBL E. coli use karta hai across human samples, poultry and water sources.
-- **C.** Galat: TB resistance distinct programme focus hai.
-- **D.** Galat: Malaria parasite bacterial ESBL indicator nahi hai.
+- **A.** Incorrect: MRSA is important in AMR but is not the common Tricycle indicator across all three sectors.
+- **B.** Correct: WHO's Tricycle protocol uses ESBL-producing E. coli as a common indicator in human, poultry and water-environment surveillance, supporting harmonized cross-sector comparison.
+- **C.** Incorrect: Tuberculosis bacteria are not the Tricycle indicator organism.
+- **D.** Incorrect: Plasmodium is a malaria parasite, not the named AMR indicator.
 
-**Exam clue:** Tricycle monitors a selected common resistance indicator.
+**Exam clue:** Tricycle uses ESBL-producing E. coli.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-modules-7)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2522,20 +2522,20 @@ Suggested time: 135 minutes
 - **C.** Only companion dogs
 - **D.** Only untested aquarium fish
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Poultry**
 
-- **A.** Sahi: Protocol poultry sector samples include karta hai alongside human and environmental indicators.
-- **B.** Galat: Wildlife public health relevant but protocol specified animal sector poultry hai.
-- **C.** Galat: Dogs classic Tricycle animal sector defined nahi hai.
-- **D.** Galat: Fish not the named poultry surveillance component.
+- **A.** Correct: Poultry is the specified animal sector in the WHO Tricycle approach, alongside human and water-environment samples.
+- **B.** Incorrect: Wild elephants are not the protocol's designated animal sector.
+- **C.** Incorrect: Companion dogs are not the explicitly identified Tricycle animal sector.
+- **D.** Incorrect: Untested aquarium fish are not the specified protocol component.
 
-**Exam clue:** Tricycle samples comparable human, poultry and environmental sectors.
+**Exam clue:** Tricycle includes poultry as its animal sector.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-modules-7)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2551,20 +2551,20 @@ Suggested time: 135 minutes
 - **C.** GLASS-AMU
 - **D.** Global Polio Laboratory Network
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. GLASS-AMU**
 
-- **A.** Galat: AMR module susceptibility testing data focus karta hai, AMU module use data examine karta hai.
-- **B.** Galat: NFHS household health indicators collect karta hai, GLASS module nahi.
-- **C.** Sahi: AMU module quantities and types of antimicrobial use measure karta hai, resistance surveillance complementary hai.
-- **D.** Galat: Polio laboratory surveillance distinct pathogen programme hai.
+- **A.** Incorrect: GLASS-AMR monitors resistance; antimicrobial use has a separate designated module.
+- **B.** Incorrect: NFHS is a household health survey.
+- **C.** Correct: GLASS-AMU monitors antimicrobial use/consumption at the national level using standardized reporting methods. These data complement resistance surveillance.
+- **D.** Incorrect: The polio laboratory network monitors poliovirus.
 
-**Exam clue:** Resistance and use are separate surveillance modules.
+**Exam clue:** GLASS-AMU tracks antimicrobial use.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-amc-module)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2580,20 +2580,20 @@ Suggested time: 135 minutes
 - **C.** The geographical size of the hospital catchment
 - **D.** Comparability and reliability of laboratory testing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Comparability and reliability of laboratory testing**
 
-- **A.** Galat: Prescription volume antimicrobial use data hai, laboratory proficiency measure nahi.
-- **B.** Galat: Quality assessment continuous standardization support karta hai, future errors still possible hain.
-- **C.** Galat: Catchment size coverage analysis mein relevant hai, testing competence assessment nahi.
-- **D.** Sahi: External challenge and reference lab comparison susceptibility testing performance evaluate karte hain, data validity strengthen hoti hai.
+- **A.** Incorrect: External quality assessment evaluates laboratory test performance rather than outpatient prescription volume.
+- **B.** Incorrect: One successful assessment does not guarantee every future result; ongoing internal and external quality systems remain necessary.
+- **C.** Incorrect: Geographical catchment size does not test laboratory accuracy.
+- **D.** Correct: External quality assessment compares participating laboratories' performance using standardized samples or assessments, helping identify errors, improve reliability and harmonize data.
 
-**Exam clue:** Laboratory quality assurance underpins trustworthy surveillance.
+**Exam clue:** External quality assessment improves comparability and reliability.
 
 **Academic reference:** [Official or academic reference](https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/amr.php?tab=tab7)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2609,20 +2609,20 @@ Suggested time: 135 minutes
 - **C.** They establish that every resistant organism caused infection
 - **D.** They help contextualize resistance patterns
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. They help contextualize resistance patterns**
 
-- **A.** Galat: Patient descriptors laboratory data ka substitute nahi hain.
-- **B.** Galat: Specimen type and testing population both matter for comparisons.
-- **C.** Galat: Colonization and clinical context still consider karne hote hain.
-- **D.** Sahi: Demographic and epidemiologic variables distributions and healthcare exposure differences interpret karne mein help karte hain.
+- **A.** Incorrect: Demographic and epidemiological variables complement, not replace, organism identification and susceptibility results.
+- **B.** Incorrect: Specimen type remains important for interpreting resistance.
+- **C.** Incorrect: A resistant isolate does not automatically establish infection rather than colonization in every person.
+- **D.** Correct: Age and infection origin help compare results across relevant patient groups and settings, revealing patterns that aggregate results may hide.
 
-**Exam clue:** Contextual variables make surveillance data interpretable.
+**Exam clue:** Interpret AMR results with age, specimen and infection-origin context.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-routine-data-surveillance)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2638,20 +2638,20 @@ Suggested time: 135 minutes
 - **C.** Sales figures establish each patient's clinical diagnosis
 - **D.** A pharmacy purchase automatically demonstrates adherence
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Sales data are aggregate quantity proxies**
 
-- **A.** Galat: Pack sizes and treatment courses variable hote hain.
-- **B.** Sahi: Distribution and purchases medicine use estimate dete hain but individual ingestion and prescribed duration establish nahi karte.
-- **C.** Galat: Aggregate quantities diagnostic indications provide nahi karti.
-- **D.** Galat: Purchase and actual consumption different steps hain.
+- **A.** Incorrect: One package may represent several doses, unused medicines or treatment of different individuals.
+- **B.** Correct: Sales measure aggregate amounts supplied or sold, which can be a useful consumption proxy but do not show exactly who took a medicine or whether it was used as prescribed.
+- **C.** Incorrect: Sales figures do not establish patient-level diagnosis.
+- **D.** Incorrect: Purchasing does not prove adherence or ingestion.
 
-**Exam clue:** Use aggregate estimates for trends, not patient-level conclusions.
+**Exam clue:** Sales quantities are not exact individual antimicrobial use records.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-amc-module)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2667,20 +2667,20 @@ Suggested time: 135 minutes
 - **C.** Limit all activities to hospital pharmacy purchasing
 - **D.** Leave veterinary and environmental risks unaddressed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Develop a multisector operational plan**
 
-- **A.** Galat: Preventing infections reduces antibiotic demand and transmission risk.
-- **B.** Sahi: National action plan whole-of-government and infection prevention, laboratory capacity, access and appropriate use integrate karta hai.
-- **C.** Galat: AMR drivers wider human, animal and environmental systems mein exist karte hain.
-- **D.** Galat: One Health framework cross-sector collaboration require karta hai.
+- **A.** Incorrect: Infection prevention is essential to reducing transmission and antibiotic need.
+- **B.** Correct: NAP-AMR 2.0 applies a One Health approach encompassing human, animal and environmental health. Coordinate stewardship, access, medicine quality, surveillance, infection prevention and stakeholders across sectors.
+- **C.** Incorrect: Hospital purchasing alone leaves important AMR causes unaddressed.
+- **D.** Incorrect: Animal and environmental risks are integral to the One Health approach.
 
-**Exam clue:** NAP-AMR combines prevention, surveillance and responsible access.
+**Exam clue:** AMR plans require multisector One Health coordination.
 
 **Academic reference:** [Official or academic reference](https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/National-Action-Plan-on-Antimicrobial-Resistance-2.0.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2696,20 +2696,20 @@ Suggested time: 135 minutes
 - **C.** Use unrelated bacteria in each sector without harmonization
 - **D.** Replace all human sampling with one animal sample
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Include poultry and suitable water-environment samples**
 
-- **A.** Galat: Questionnaire exposure context provide kar sakta hai but resistance indicator detection replace nahi karta.
-- **B.** Sahi: Integrated common indicator across sectors measure karta hai, single-sector results full One Health comparison nahi dete.
-- **C.** Galat: Common indicator design cross-sector comparability support karta hai.
-- **D.** Galat: All three sectors required comparability structure ka part hain.
+- **A.** Incorrect: A questionnaire alone cannot generate microbiological resistance results.
+- **B.** Correct: The Tricycle design combines human, poultry and water-environment surveillance using a harmonized indicator and testing protocol. Add the missing sectors with suitable standardized sampling.
+- **C.** Incorrect: Unrelated organisms and methods undermine cross-sector comparability.
+- **D.** Incorrect: One animal specimen cannot replace systematic human sampling.
 
-**Exam clue:** Include the three linked sectors using validated standardized methods.
+**Exam clue:** Tricycle integrates human, poultry and water sampling.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-modules-7)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2725,20 +2725,20 @@ Suggested time: 135 minutes
 - **C.** Change the indicator organism each time without documentation
 - **D.** Compare raw positive counts without knowing sampling totals
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Align sampling protocols and report contextual differences**
 
-- **A.** Sahi: Standardized indicator and sampling design comparability support karte hain, timing and denominator differences transparent report karne chahiye.
-- **B.** Galat: Same framework local epidemiology and sampling differences eliminate nahi karta.
-- **C.** Galat: Inconsistent indicator comparability reduce karta hai.
-- **D.** Galat: Different sampling volumes resistance proportions distort kar sakte hain.
+- **A.** Correct: Use harmonized sampling definitions, periods, laboratory protocols and denominators where possible, and record environmental or contextual differences that remain. Comparable methods make sector comparisons more meaningful.
+- **B.** Incorrect: The One Health label does not guarantee identical sampling context or ecological conditions.
+- **C.** Incorrect: Changing the indicator without documentation undermines comparison.
+- **D.** Incorrect: Raw positives without sampling totals cannot establish prevalence or resistance proportions.
 
-**Exam clue:** Harmonized surveillance requires consistent methods and transparent context.
+**Exam clue:** Harmonize denominator and sampling methods before comparing sectors.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-modules-7)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2754,20 +2754,20 @@ Suggested time: 135 minutes
 - **C.** Measure success only by zero antibiotic prescriptions
 - **D.** Prohibit all community antibiotic access
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Improve appropriate access alongside stewardship**
 
-- **A.** Sahi: NAP-AMR access to effective quality-assured antimicrobials and responsible use both emphasize karta hai.
-- **B.** Galat: Inappropriate antimicrobial use resistance increase kar sakta hai.
-- **C.** Galat: Appropriate prescribing can remain necessary, zero use isn't the goal.
-- **D.** Galat: Needed treatment denial can cause preventable complications and inequity.
+- **A.** Correct: Stewardship should reduce unnecessary or inappropriate use while preserving timely access to quality-assured medically indicated antimicrobials. Address costs and supply gaps along with prescriber and community education.
+- **B.** Incorrect: Unrestricted purchase without assessment can promote misuse and treatment failure.
+- **C.** Incorrect: Zero prescriptions could represent denial of necessary treatment, not good stewardship.
+- **D.** Incorrect: Blanket restriction can prevent access to lifesaving treatment.
 
-**Exam clue:** Stewardship is appropriate use, not blanket denial.
+**Exam clue:** AMR stewardship balances appropriate access with rational use.
 
 **Academic reference:** [Official or academic reference](https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/National-Action-Plan-on-Antimicrobial-Resistance-2.0.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2783,20 +2783,20 @@ Suggested time: 135 minutes
 - **C.** Resistance can be measured without identifying the tested organism
 - **D.** Different specimen populations can have different resistance distributions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Different specimen populations can have different resistance distributions**
 
-- **A.** Galat: Multiple specimens may be correlated or duplicate under surveillance definitions.
-- **B.** Galat: Sampling context case mix and pathogen profiles affect karta hai.
-- **C.** Galat: Organism and testing context crucial hain.
-- **D.** Sahi: Urine and blood isolates different clinical contexts and pathogens represent kar sakte hain, combining may obscure meaningful differences.
+- **A.** Incorrect: Repeated specimens or isolates from one patient need the surveillance system's deduplication rules, not automatic counting as independent people.
+- **B.** Incorrect: Specimen type can influence the population and infection being sampled.
+- **C.** Incorrect: Resistance must be interpreted for the identified organism and antimicrobial tested.
+- **D.** Correct: Blood and urine isolates may reflect different diseases, populations and resistance distributions. Report specimen-specific findings and denominators where needed for valid comparison.
 
-**Exam clue:** Stratify surveillance by specimen and pathogen where appropriate.
+**Exam clue:** Stratify resistance by specimen, organism and relevant context.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-routine-data-surveillance)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2812,20 +2812,20 @@ Suggested time: 135 minutes
 - **C.** 22.5% of all isolates including those not tested
 - **D.** 75% of tested isolates
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 25%**
 
-- **A.** Galat: 90 is absolute count among 360, per 100 calculation yields 25.
-- **B.** Sahi: 90/360 × 100 = 25 percent. Untested isolates denominator mein include nahi kiye jate for measured resistance proportion.
-- **C.** Galat: 90/400 includes 40 missing susceptibility results, wrong denominator.
-- **D.** Galat: This is the nonresistant proportion 270/360, not resistant share.
+- **A.** Incorrect: 90 per 100 is not the calculated tested-isolate proportion.
+- **B.** Correct: 90 resistant ÷ 360 tested ×100 =25%. Untested isolates have unknown susceptibility and are not included in this tested-isolate denominator.
+- **C.** Incorrect: 90/400 is 22.5%, but it includes untested isolates in the denominator contrary to the stated measure.
+- **D.** Incorrect: 75% is the complement of the resistant proportion, not the resistant percentage.
 
-**Exam clue:** Use actual tested isolates for the relevant drug denominator.
+**Exam clue:** Resistance proportion uses resistant isolates divided by those tested.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-routine-data-surveillance)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2841,20 +2841,20 @@ Suggested time: 135 minutes
 - **C.** Changed sampling may affect observed resistance
 - **D.** Compare only resistant isolate counts without total cultures or severity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Changed sampling may affect observed resistance**
 
-- **A.** Galat: Data remain informative if sampling differences and limits transparently analyzed.
-- **B.** Galat: Referral case mix changed, so direct temporal community inference unsupported hai.
-- **C.** Sahi: Referral severity and culture selection case mix influence kar sakte hain, true population trend infer karne se pehle comparable sampling examine karo.
-- **D.** Galat: Raw counts and denominator differences can distort trends.
+- **A.** Incorrect: Testing changes require careful interpretation, not abandonment of surveillance.
+- **B.** Incorrect: A referred severe-case population may differ from the wider community and from earlier sampling.
+- **C.** Correct: More cultures from severely ill referral patients can increase the observed resistance proportion without establishing a population-wide increase. Review changes in sampling, case mix and denominators.
+- **D.** Incorrect: Raw resistance counts cannot distinguish increased testing from changing resistance frequency.
 
-**Exam clue:** Surveillance trends depend on which patients are tested.
+**Exam clue:** Sampling and case-mix changes can alter observed AMR patterns.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-routine-data-surveillance)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2870,20 +2870,20 @@ Suggested time: 135 minutes
 - **C.** Treat similar profiles as proof of a single animal-to-human route
 - **D.** Similarity alone does not establish transmission direction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Similarity alone does not establish transmission direction**
 
-- **A.** Galat: One Health samples can inform cross-sector hypotheses.
-- **B.** Galat: Different sample types and evidence roles remain distinct.
-- **C.** Galat: Phenotypic similarity alone does not demonstrate direction or specific source.
-- **D.** Sahi: Common exposure, multiple pathways or independent selection possible hain, additional epidemiology and molecular evidence needed hai.
+- **A.** Incorrect: Environmental and animal data are useful in integrated surveillance and should not be ignored.
+- **B.** Incorrect: Similar organisms or profiles do not establish identical infection events.
+- **C.** Incorrect: Profile similarity alone cannot prove a single transmission route.
+- **D.** Correct: Similar resistance profiles may suggest related reservoirs or shared selection pressure, but transmission direction and individual infection sources require further epidemiological and microbiological evidence. Avoid causal overclaims.
 
-**Exam clue:** Cross-sector surveillance generates hypotheses, not automatic causal attribution.
+**Exam clue:** Similar resistance patterns do not prove direction of transmission.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-modules-7)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2899,20 +2899,20 @@ Suggested time: 135 minutes
 - **C.** Standardize quantities by population and period
 - **D.** Compare raw annual distribution without catchment denominators
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Standardize quantities by population and period**
 
-- **A.** Galat: Same quantity in larger population implies lower crude per-person amount, not identical.
-- **B.** Galat: Cross-district measures require both standardized amount and period.
-- **C.** Sahi: Raw amount population size ignore karta hai, per population over defined duration comparable measure provide karta hai.
-- **D.** Galat: Absolute totals mask relative population exposure intensity.
+- **A.** Incorrect: With equal total distribution, a larger population can have a lower per-person quantity; raw totals alone do not show equal use intensity.
+- **B.** Incorrect: Population normalization must also use comparable drug units and reporting periods.
+- **C.** Correct: Compare standardized quantities per population over the same period and use consistent methods, such as the applicable defined daily dose measure where appropriate. Distribution remains a proxy for actual use.
+- **D.** Incorrect: Raw annual volumes without denominators can mislead comparisons across differently sized districts.
 
-**Exam clue:** Consumption rates need standardized quantities, population and time.
+**Exam clue:** Standardize use by comparable units, population and time.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/initiatives/glass/glass-amc-module)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2930,20 +2930,20 @@ Suggested time: 135 minutes
 - **C.** One equivalent year of healthy life lost
 - **D.** One hospital admission per person
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. One equivalent year of healthy life lost**
 
-- **A.** Galat: Prevalence proportion and DALY healthy-year loss different measures hain.
-- **B.** Galat: Yeh health gain metric QALY concept se related ho sakta hai, DALY loss measure hai.
-- **C.** Sahi: DALY premature mortality and disability related healthy years lost ko combine karta hai, burden measure hai.
-- **D.** Galat: Hospital admission utilization indicator hai, healthy life years lost ka measure nahi.
+- **A.** Incorrect: DALYs measure health loss in years of equivalent healthy life, not a percentage increase in prevalence.
+- **B.** Incorrect: A year in full health gained describes a health improvement concept rather than a DALY lost.
+- **C.** Correct: One disability-adjusted life year represents the equivalent of one year of full healthy life lost through premature death or time with reduced health. Higher DALYs represent greater burden.
+- **D.** Incorrect: A hospital admission is an event, not a standardized measure of healthy life loss.
 
-**Exam clue:** DALY is a health-loss metric.
+**Exam clue:** One DALY equals one healthy year lost.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/disability-adjusted-life-year-%28daly%29-estimates-for-0-4-year-olds)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2959,20 +2959,20 @@ Suggested time: 135 minutes
 - **C.** Incidence and prevalence percentages
 - **D.** Hospital admissions and discharge counts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Years of life lost and years lived with disability**
 
-- **A.** Sahi: YLL premature death and YLD time in ill-health weighted for severity represent karte hain, sum total burden hai.
-- **B.** Galat: Demography rates hain, DALY calculation components nahi.
-- **C.** Galat: Yeh disease occurrence measures hain, different units mein DALY components nahi.
-- **D.** Galat: Service utilization measures healthy years lost quantify nahi karte.
+- **A.** Correct: DALYs equal years of life lost due to premature mortality plus years lived with disability or ill-health, weighted according to the health loss. The combined measure estimates total disease burden.
+- **B.** Incorrect: Crude birth and death rates describe population events, not DALY components.
+- **C.** Incorrect: Incidence and prevalence can inform burden measures but are not the two directly summed terms.
+- **D.** Incorrect: Hospital admissions and discharge counts measure service use.
 
 **Exam clue:** DALY = YLL + YLD.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/disability-adjusted-life-year-%28daly%29-estimates-for-0-4-year-olds)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2988,20 +2988,20 @@ Suggested time: 135 minutes
 - **C.** Healthy life expectancy
 - **D.** Total fertility rate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Healthy life expectancy**
 
-- **A.** Galat: Simple life expectancy health-state quality adjustment nahi integrate karti.
-- **B.** Galat: Age structure relationship measure hai, health-adjusted years nahi.
-- **C.** Sahi: HALE mortality and morbidity ko integrate karke expected full-health-equivalent years estimate karta hai.
-- **D.** Galat: Average births per woman demographic indicator hai.
+- **A.** Incorrect: Ordinary life expectancy measures expected years of life without directly adjusting for nonfatal health loss.
+- **B.** Incorrect: Dependency ratio compares dependent age groups to the working-age population.
+- **C.** Correct: Healthy life expectancy (HALE) adjusts expected years lived for time spent in less than full health to estimate equivalent years in full health.
+- **D.** Incorrect: Total fertility rate estimates expected births per woman under given fertility rates.
 
-**Exam clue:** HALE incorporates health status in lifespan.
+**Exam clue:** HALE means expected years in full health.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-ghe-hale-healthy-life-expectancy)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3017,20 +3017,20 @@ Suggested time: 135 minutes
 - **C.** Discounting
 - **D.** Random allocation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Discounting**
 
-- **A.** Galat: Age subgroup analysis different population effects assess karta hai.
-- **B.** Galat: Summing undiscounted costs time preference address nahi karti.
-- **C.** Sahi: Discounting future amounts ko chosen rate se present value mein convert karta hai, assumptions clearly state karni chahiye.
-- **D.** Galat: Randomization selection bias reduce karne ka trial design method hai.
+- **A.** Incorrect: Age stratification separates population groups but does not account for timing of future values.
+- **B.** Incorrect: Adding nominal future costs without adjustment does not express present value.
+- **C.** Correct: Discounting converts future costs and health outcomes into present-value terms using an appropriate specified rate and time period. It allows consistent multi-year evaluation.
+- **D.** Incorrect: Random allocation assigns participants to study groups and does not adjust future values.
 
-**Exam clue:** Discounting aligns multi-year outcomes to a common valuation time.
+**Exam clue:** Discounting adjusts future costs or outcomes to present value.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3046,20 +3046,20 @@ Suggested time: 135 minutes
 - **C.** Unadjusted number of beds
 - **D.** Raw incidence percentage alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Quality-adjusted life years**
 
-- **A.** Galat: Budget currency amount cost side hai, utility outcome nahi.
-- **B.** Sahi: QALY life duration and health-related utility ko combine karta hai, cost per QALY compare ho sakta hai.
-- **C.** Galat: Bed capacity resource indicator hai, health utility outcome nahi.
-- **D.** Galat: Natural disease outcome CEA mein useful ho sakta hai, CUA characteristic measure QALY hai.
+- **A.** Incorrect: Budget allocation describes spending rather than a combined measure of length and quality of life.
+- **B.** Correct: Cost-utility analysis commonly measures health effects in quality-adjusted life years (QALYs), combining survival with health-related quality of life to compare interventions.
+- **C.** Incorrect: Bed count is infrastructure capacity, not a utility-weighted health measure.
+- **D.** Incorrect: Incidence percentage may measure a specific outcome but is not the usual cost-utility outcome unit.
 
-**Exam clue:** Cost-utility typically expresses health benefit in QALYs.
+**Exam clue:** Cost-utility analysis typically uses QALYs.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3075,20 +3075,20 @@ Suggested time: 135 minutes
 - **C.** Sunk cost
 - **D.** Fixed overhead
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Opportunity cost**
 
-- **A.** Galat: Price reduction opportunity cost ki definition nahi.
-- **B.** Sahi: Limited resources ko one intervention mein allocate karne se next-best alternative benefit forego hota hai.
-- **C.** Galat: Already incurred irrecoverable cost hai, future alternative benefit separate hai.
-- **D.** Galat: Output se short-run independent overhead hai, foregone alternative not definition.
+- **A.** Incorrect: A market discount reduces price and is not the value of a forgone option.
+- **B.** Correct: Opportunity cost is the value of the best alternative use of resources that must be forgone when choosing an intervention. It matters because staff time, funds and other resources are limited.
+- **C.** Incorrect: Sunk costs are past expenditures that cannot be recovered.
+- **D.** Incorrect: Fixed overhead describes costs that do not vary directly with service quantity in the relevant period.
 
-**Exam clue:** Choosing one option means forgoing another use of resources.
+**Exam clue:** Opportunity cost = value of the best alternative forgone.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3104,20 +3104,20 @@ Suggested time: 135 minutes
 - **C.** Case-control analysis
 - **D.** Cross-sectional prevalence survey
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Budget impact analysis**
 
-- **A.** Sahi: Budget impact target population uptake and costs assess karke affordability and annual fiscal implications inform karta hai.
-- **B.** Galat: Survival and mortality probabilities estimate karta hai.
-- **C.** Galat: Observational study exposure-disease association examine karta hai.
-- **D.** Galat: At a point-in-time burden estimate karta hai, payer costs directly assess nahi karta.
+- **A.** Correct: Budget impact analysis estimates the expected change in a particular payer's spending if an intervention is adopted during a defined period. It considers eligible population, expected uptake and net financial costs.
+- **B.** Incorrect: Life tables estimate survival and mortality patterns.
+- **C.** Incorrect: Case-control studies examine exposure-disease associations.
+- **D.** Incorrect: Cross-sectional surveys measure characteristics at a given time.
 
-**Exam clue:** Budget impact focuses on actual affordability.
+**Exam clue:** Budget impact asks how adoption affects spending over time.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3133,20 +3133,20 @@ Suggested time: 135 minutes
 - **C.** Internal clinical examination rate
 - **D.** Individual case exposure ratio
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Incremental cost-effectiveness ratio**
 
-- **A.** Sahi: ICER additional cost divided by additional health effect compare karta hai between alternatives.
-- **B.** Galat: Emergency service concept ICER definition nahi hai.
-- **C.** Galat: Yeh recognized economic evaluation acronym nahi hai.
-- **D.** Galat: Yeh standard HTA ratio expansion nahi hai.
+- **A.** Correct: ICER means incremental cost-effectiveness ratio, calculated as the difference in costs divided by the difference in health effects between an option and its comparator.
+- **B.** Incorrect: Integrated community emergency response is not the economic term.
+- **C.** Incorrect: Internal clinical examination rate is not the relevant expansion.
+- **D.** Incorrect: Individual case exposure ratio is not the defined comparative measure.
 
-**Exam clue:** ICER compares additional cost against additional benefit.
+**Exam clue:** ICER = incremental cost-effectiveness ratio.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3162,20 +3162,20 @@ Suggested time: 135 minutes
 - **C.** Equal DALYs prove identical treatment requirements
 - **D.** Equal total burden can reflect different mortality and disability profiles
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Equal total burden can reflect different mortality and disability profiles**
 
-- **A.** Galat: YLD nonfatal health loss measure hai, YLL mortality-related component hai.
-- **B.** Galat: YLL and YLD composition can differ despite equal sum.
-- **C.** Galat: Cause and severity mix services need determine karte hain.
-- **D.** Sahi: DALY sum equal hone par underlying components different ho sakte hain, prevention and rehabilitation priorities may differ.
+- **A.** Incorrect: YLD captures nonfatal health loss, not necessarily a greater number of deaths.
+- **B.** Incorrect: Equal total DALYs can occur with different premature mortality contributions.
+- **C.** Incorrect: Equal total burden does not prove identical causes, care needs or prevention options.
+- **D.** Correct: DALY combines mortality and disability loss. Equal totals may conceal different YLL and YLD profiles, requiring different prevention, treatment or rehabilitation priorities.
 
-**Exam clue:** Review burden composition, not only total DALYs.
+**Exam clue:** Equal DALYs do not imply identical mortality and disability burdens.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/disability-adjusted-life-year-%28daly%29-estimates-for-0-4-year-olds)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3191,20 +3191,20 @@ Suggested time: 135 minutes
 - **C.** 1.5 QALYs
 - **D.** 0.75 QALYs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 1.5 QALYs**
 
-- **A.** Galat: Duration and utility add nahi kiye jate.
-- **B.** Galat: Utility/years reversed calculation hai.
-- **C.** Sahi: 2 years × 0.75 = 1.5 quality-adjusted life years.
-- **D.** Galat: This omits second year of duration.
+- **A.** Incorrect: Adding the utility weight to years does not calculate QALYs.
+- **B.** Incorrect: Dividing utility by duration is incorrect.
+- **C.** Correct: QALYs = duration × utility weight under the stated constant, undiscounted assumptions: 2 ×0.75 =1.5 QALYs.
+- **D.** Incorrect: 0.75 is the utility value for one year, not two years at that utility.
 
-**Exam clue:** QALYs multiply duration by health-state utility in a simple constant-state exercise.
+**Exam clue:** QALYs = time × health utility weight in the simplified model.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3220,20 +3220,20 @@ Suggested time: 135 minutes
 - **C.** Cost-utility analysis requiring a new utility gain despite equivalent results
 - **D.** Cost-minimization analysis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Cost-minimization analysis**
 
-- **A.** Galat: No need for all health benefits monetization when equivalence robustly established hai.
-- **B.** Galat: Cost decision quantitative resource data maangta hai.
-- **C.** Galat: CUA broader utility-adjusted outcomes evaluate karta hai, question specifies equal outcomes only.
-- **D.** Sahi: Equivalent outcomes justified hon to cost differences compare karna CMA ka purpose hai.
+- **A.** Incorrect: Cost-benefit analysis values relevant costs and benefits in monetary terms, not simply a cost comparison for equivalent clinical outcomes.
+- **B.** Incorrect: An interview without cost measurement cannot compare total costs.
+- **C.** Incorrect: With robustly equivalent outcomes and safety, a new utility benefit is not required to compare costs alone.
+- **D.** Correct: Cost-minimization analysis can compare costs when equivalent clinical effectiveness and safety have been adequately demonstrated. If equivalence is uncertain, a broader analysis is needed.
 
-**Exam clue:** Cost minimization depends on demonstrated outcome equivalence.
+**Exam clue:** Use cost minimization only when outcomes are demonstrably equivalent.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3249,20 +3249,20 @@ Suggested time: 135 minutes
 - **C.** Count only the cost of initial training in every evaluation
 - **D.** Ensure late benefits are automatically counted as zero
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Capture relevant future costs and health effects**
 
-- **A.** Sahi: Short horizon long-term benefits or complications miss kar sakta hai, comparable time horizon justified hona chahiye.
-- **B.** Galat: Biased horizon selection comparison validity harm karti hai.
-- **C.** Galat: Ongoing costs and longer-term effects may be important.
-- **D.** Galat: Late relevant outcomes evaluation mein consider karne chahiye.
+- **A.** Correct: An appropriate time horizon includes clinically relevant future costs and outcomes for both options, including delayed benefits and long-term consequences. Choose based on the decision problem and disease course.
+- **B.** Incorrect: Using incompatible time horizons to favor one programme biases the comparison.
+- **C.** Incorrect: Initial training costs alone omit ongoing costs and benefits.
+- **D.** Incorrect: Later benefits are not automatically zero; include and discount as specified when appropriate.
 
-**Exam clue:** Economic horizon should reflect natural history and intervention effects.
+**Exam clue:** Choose a horizon long enough to capture important differences.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3278,20 +3278,20 @@ Suggested time: 135 minutes
 - **C.** ₹1.33
 - **D.** ₹700
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. ₹120,000**
 
-- **A.** Galat: 300 is participants, not rupee budget.
-- **B.** Sahi: 400 rupees × 300 additional participants = 120,000 rupees, assuming fixed per-participant estimate and no other changes.
-- **C.** Galat: 400/300 reverses the total budget calculation.
-- **D.** Galat: Cost and participants added incorrectly instead of multiplied.
+- **A.** Incorrect: 300 is the number of additional participants, not the budget amount.
+- **B.** Correct: ₹400 net cost per participant ×300 participants =₹120,000 additional budget under the stated simple assumptions. Real budget impact may also account for uptake and timing.
+- **C.** Incorrect: ₹1.33 results from an inappropriate division.
+- **D.** Incorrect: ₹700 adds two unlike quantities rather than multiplying cost and participants.
 
-**Exam clue:** Budget impact considers uptake and per-participant incremental resource cost.
+**Exam clue:** Simple budget impact = additional participants × net cost per participant.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3307,20 +3307,20 @@ Suggested time: 135 minutes
 - **C.** Only disease incidence
 - **D.** The specified analytic perspective
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. The specified analytic perspective**
 
-- **A.** Galat: Clinic sorting cost categories decide nahi karta.
-- **B.** Galat: Brand name perspective and patient expenses relevance establish nahi karta.
-- **C.** Galat: Incidence population burden inform karti hai, perspective cost inclusion define karta hai.
-- **D.** Sahi: Perspective societal, payer or patient-related cost inclusion define karti hai, transparency needed for consistency.
+- **A.** Incorrect: Alphabetical order of clinic names cannot determine relevant costs.
+- **B.** Incorrect: Brand name does not define which costs an economic evaluation includes.
+- **C.** Incorrect: Disease incidence can influence costs but does not determine the perspective.
+- **D.** Correct: The analytic perspective defines whose costs count. A narrow health-system perspective can exclude patient-paid travel, whereas patient or broader societal perspectives may include it. State assumptions transparently.
 
-**Exam clue:** State whose costs are being measured.
+**Exam clue:** Perspective determines whose costs and outcomes are included.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3336,20 +3336,20 @@ Suggested time: 135 minutes
 - **C.** Assume all technologies have identical costs
 - **D.** Report a single preferred estimate as certain
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Sensitivity analysis**
 
-- **A.** Galat: Important costs omit karne se bias aa sakta hai.
-- **B.** Sahi: Alternative plausible parameter values se result robustness and decision uncertainty examine ki jati hai.
-- **C.** Galat: Real resource variation evaluation ka essential part hai.
-- **D.** Galat: Parameter uncertainty acknowledge and test karni chahiye.
+- **A.** Incorrect: Removing uncertain costs arbitrarily can bias the assessment.
+- **B.** Correct: Sensitivity analysis varies uncertain input values over plausible ranges to assess their effect on conclusions. Describe assumptions and report how results respond.
+- **C.** Incorrect: Assuming identical cost without evidence hides meaningful variation.
+- **D.** Incorrect: A single estimate does not capture uncertainty.
 
-**Exam clue:** Sensitivity analysis examines robustness to assumptions.
+**Exam clue:** Sensitivity analysis tests how uncertain assumptions affect results.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3365,20 +3365,20 @@ Suggested time: 135 minutes
 - **C.** Equity and unmet need
 - **D.** Assume cost reduction proves greater population benefit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Equity and unmet need**
 
-- **A.** Galat: Cost alone unserved population welfare represent nahi karta.
-- **B.** Galat: Exclusion service inequity and data bias worsen karega.
-- **C.** Sahi: Low cost per treated person exclusion hide kar sakta hai, equitable access and distribution of benefits assess karna chahiye.
-- **D.** Galat: Savings may reflect reduced access rather than improved efficiency.
+- **A.** Incorrect: A low average cost is not sufficient to assess health-system performance if underserved people are excluded.
+- **B.** Incorrect: Removing households from reporting hides unequal access and unmet need.
+- **C.** Correct: Equity and unmet health needs matter alongside efficiency. Examine whether expenditure reductions result from genuine improvements or exclusion of people who need services, and assess outcomes across groups.
+- **D.** Incorrect: Lower spending does not automatically establish greater health benefit.
 
-**Exam clue:** Economic performance must be interpreted with equity.
+**Exam clue:** Evaluate equity and unmet need as well as average cost.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3394,20 +3394,20 @@ Suggested time: 135 minutes
 - **C.** B has greater net benefit and greater benefit-cost ratio
 - **D.** A has lower net benefit and higher benefit-cost ratio
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. A has greater net benefit, B has higher benefit-cost ratio**
 
-- **A.** Sahi: A net ₹550,000, B net ₹500,000 hai. A ratio 1.8/1.25 = 1.44, B ratio 1.5/1 = 1.5 hai. Ranking metrics differ ho sakte hain.
-- **B.** Galat: Both calculated results different hain.
-- **C.** Galat: B ka ratio higher hai but net ₹500,000 is less than A ₹550,000.
-- **D.** Galat: A net benefit higher hai, ratio lower hai, both claims reversed hain.
+- **A.** Correct: A net benefit = ₹1,800,000−₹1,250,000 =₹550,000; B =₹1,500,000−₹1,000,000 =₹500,000. A has greater net benefit, but B's benefit-cost ratio is 1.50 versus A's 1.44, so B has the higher ratio.
+- **B.** Incorrect: The calculated net benefits and ratios are not identical.
+- **C.** Incorrect: B's ratio is higher, but its net benefit is smaller.
+- **D.** Incorrect: A has higher net benefit and lower, not higher, benefit-cost ratio.
 
-**Exam clue:** Calculate net benefit and benefit-cost ratio separately.
+**Exam clue:** Net benefit and benefit-cost ratio can rank mutually exclusive options differently.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3423,20 +3423,20 @@ Suggested time: 135 minutes
 - **C.** The new option has an unfavorable positive ICER regardless of threshold
 - **D.** The new option dominates the comparator
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. The new option dominates the comparator**
 
-- **A.** Galat: Question states different cost and health benefits.
-- **B.** Galat: Comparator costs more and gives less health, so reverse relation incorrect hai.
-- **C.** Galat: Incremental cost is negative and incremental health positive in dominance case.
-- **D.** Sahi: Lower cost and higher effect means strict dominance, assuming valid analysis and comparable relevant alternatives.
+- **A.** Incorrect: The new option has lower cost and greater effect, so they are not equivalent.
+- **B.** Incorrect: The comparator is more expensive and less effective in this comparison.
+- **C.** Incorrect: A favorable lower-cost, greater-effect result is dominance rather than a necessarily unfavorable positive ICER.
+- **D.** Correct: The new option dominates the comparator because it costs less and provides more QALYs under the stated assumptions. Consider uncertainty and applicability before real implementation.
 
-**Exam clue:** Dominance occurs when one option is less costly and more effective.
+**Exam clue:** Lower cost plus greater health effectiveness indicates dominance.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3452,20 +3452,20 @@ Suggested time: 135 minutes
 - **C.** It rises from ₹120,000 to ₹180,000 per QALY
 - **D.** It rises from ₹40,000 to ₹60,000 per QALY
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. It rises from ₹40,000 to ₹60,000 per QALY**
 
-- **A.** Galat: Direction reverses effect of incremental cost increase.
-- **B.** Galat: Cost changes numerator of the ratio even at constant health gain.
-- **C.** Galat: These are absolute incremental costs, denominator of 3 QALYs missing.
-- **D.** Sahi: 120,000/3 = 40,000 initially and 180,000/3 = 60,000 after change, cost-effectiveness ratio higher hota hai.
+- **A.** Incorrect: A cost increase with unchanged benefit raises rather than lowers ICER.
+- **B.** Incorrect: Incremental cost enters the numerator and therefore changes the ratio.
+- **C.** Incorrect: These are incremental total costs, not cost per QALY.
+- **D.** Correct: Initially ₹120,000/3=₹40,000 per QALY. At ₹180,000/3=₹60,000 per QALY; the ratio rises by ₹20,000 per QALY.
 
-**Exam clue:** Sensitivity analysis can show how cost changes alter ICER.
+**Exam clue:** ICER = incremental cost divided by incremental effect.
 
 **Academic reference:** [Official or academic reference](https://htain.dhr.gov.in/images/pdf/HTAIn_Manual.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3481,20 +3481,20 @@ Suggested time: 135 minutes
 - **C.** ₹2,000 per remaining DALY
 - **D.** ₹0.0002 DALYs averted per rupee as the requested cost ratio
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. ₹5,000 per DALY averted**
 
-- **A.** Galat: Baseline 840 denominator cost per averted DALY calculate nahi karta.
-- **B.** Sahi: Averted DALYs 840 − 600 = 240. Incremental cost 1,200,000 / 240 = 5,000 rupees per DALY averted.
-- **C.** Galat: 1,200,000/600 remaining disease burden use karta hai, prevented DALYs denominator nahi.
-- **D.** Galat: 240/1,200,000 inverse health effect per rupee hai, rupee per DALY averted nahi.
+- **A.** Incorrect: The denominator should be DALYs averted, not baseline DALYs.
+- **B.** Correct: DALYs averted =840−600=240. Incremental cost divided by 240 =₹1,200,000/240=₹5,000 per DALY averted.
+- **C.** Incorrect: 600 is the projected remaining burden, not burden avoided.
+- **D.** Incorrect: DALYs averted per rupee is the reciprocal of the requested rupees per DALY measure.
 
-**Exam clue:** For prevention, averted DALYs represent health gain through avoided loss.
+**Exam clue:** Cost per DALY averted = incremental cost ÷ DALY reduction.
 
 **Academic reference:** [Official or academic reference](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/disability-adjusted-life-year-%28daly%29-estimates-for-0-4-year-olds)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 

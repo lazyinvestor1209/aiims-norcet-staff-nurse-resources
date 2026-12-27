@@ -20,20 +20,20 @@ Suggested time: 135 minutes
 - **C.** Congenital adrenal hyperplasia
 - **D.** Galactosemia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Cystic fibrosis**
 
-- **A.** Galat: Thyroid screen TSH aur T4 par based hota hai.
-- **B.** Sahi: IRT pancreatic injury ka screening marker hai aur CF ke follow-up test ki zarurat batata hai.
-- **C.** Galat: CAH screen 17-OHP par based hai.
-- **D.** Galat: Galactosemia screen galactose level ya GALT activity use karta hai.
+- **A.** Incorrect: Congenital hypothyroidism screening typically measures TSH and/or T4, not IRT.
+- **B.** Correct: Immunoreactive trypsinogen (IRT) is a pancreatic marker used in cystic fibrosis newborn screening. A raised result calls for programme-specific follow-up such as CFTR analysis and diagnostic sweat chloride testing; it is not itself a diagnosis.
+- **C.** Incorrect: Congenital adrenal hyperplasia screening generally uses 17-hydroxyprogesterone.
+- **D.** Incorrect: Galactosemia screening uses galactose-related markers and/or GALT activity.
 
-**Exam clue:** Screen positive ka matlab confirmed diagnosis nahi hai.
+**Exam clue:** Raised IRT flags possible cystic fibrosis, not confirmed disease.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -49,20 +49,20 @@ Suggested time: 135 minutes
 - **C.** Thyroxine
 - **D.** 17-hydroxyprogesterone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 17-hydroxyprogesterone**
 
-- **A.** Galat: IRT cystic fibrosis screening mein use hota hai.
-- **B.** Galat: Phenylalanine PKU screen ka marker hai.
-- **C.** Galat: T4 thyroid function ko reflect karta hai.
-- **D.** Sahi: 21-hydroxylase block se 17-OHP accumulate hota hai.
+- **A.** Incorrect: IRT is used in cystic fibrosis screening.
+- **B.** Incorrect: Phenylalanine elevation suggests possible phenylketonuria.
+- **C.** Incorrect: Thyroxine is assessed in congenital hypothyroidism screening.
+- **D.** Correct: 17-hydroxyprogesterone accumulates with classic 21-hydroxylase deficiency because cortisol synthesis is impaired. An abnormal screen requires urgent programme-specific assessment and confirmatory testing.
 
-**Exam clue:** Adrenal steroid pathway ka precursor yaad rakho.
+**Exam clue:** 17-OHP is the newborn screening marker for classic 21-hydroxylase deficiency.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -78,20 +78,20 @@ Suggested time: 135 minutes
 - **C.** Erythrocytes
 - **D.** Neutrophils
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. T lymphocytes**
 
-- **A.** Sahi: TREC naye T cells ke development ka indirect marker hai.
-- **B.** Galat: Platelets clotting mein kaam karte hain aur TREC nahi banate.
-- **C.** Galat: Red cells oxygen carry karte hain aur TREC marker nahi hai.
-- **D.** Galat: Neutrophil count innate immunity batata hai, T-cell production nahi.
+- **A.** Correct: T-cell receptor excision circles (TRECs) arise during T-cell receptor formation; low amounts suggest reduced production of new T lymphocytes and can flag SCID or other T-cell lymphopenia. Confirm urgently using specialist testing.
+- **B.** Incorrect: Platelets are involved in clotting and are not the main cells assessed by TRECs.
+- **C.** Incorrect: Erythrocytes carry oxygen and do not undergo T-cell receptor rearrangement.
+- **D.** Incorrect: Neutrophils are innate immune cells not directly assessed by TREC screening.
 
-**Exam clue:** TREC se thymic T-cell output ka idea milta hai.
+**Exam clue:** TREC screening assesses new T-cell production indirectly.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -107,20 +107,20 @@ Suggested time: 135 minutes
 - **C.** Alpha-glucosidase
 - **D.** Galactose-1-phosphate uridyltransferase
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Biotinidase**
 
-- **A.** Sahi: Biotinidase biotin ko recycle karne mein madad karta hai.
-- **B.** Galat: G6PD red-cell oxidative defense enzyme hai.
-- **C.** Galat: GAA activity Pompe disease screening mein relevant hai.
-- **D.** Galat: GALT galactose metabolism ka enzyme hai.
+- **A.** Correct: Biotinidase screening detects reduced enzyme activity needed to recycle biotin. Early diagnosis and specialist-prescribed biotin can prevent serious complications.
+- **B.** Incorrect: G6PD activity is assessed for susceptibility to oxidant-related hemolysis.
+- **C.** Incorrect: Acid alpha-glucosidase deficiency is associated with Pompe disease.
+- **D.** Incorrect: GALT deficiency causes classic galactosemia.
 
-**Exam clue:** Naam se enzyme defect connect karo.
+**Exam clue:** Biotinidase deficiency screening measures biotinidase activity.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -136,20 +136,20 @@ Suggested time: 135 minutes
 - **C.** Methionine
 - **D.** Histidine
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Methionine**
 
-- **A.** Galat: Glycine elevation doosre metabolic disorders mein mil sakta hai.
-- **B.** Galat: Alanine general amino acid hai aur specific marker nahi hai.
-- **C.** Sahi: CBS pathway block mein methionine badh sakta hai aur further testing chahiye.
-- **D.** Galat: Histidine CBS screening ka primary analyte nahi hai.
+- **A.** Incorrect: Glycine is not the primary marker specified for classical homocystinuria.
+- **B.** Incorrect: Alanine may reflect other metabolic findings, not the typical screening marker here.
+- **C.** Correct: Cystathionine beta-synthase deficiency impairs homocysteine metabolism and can cause increased methionine. Abnormal screening requires confirmatory biochemical and specialist assessment.
+- **D.** Incorrect: Histidine is not the principal newborn screening marker for this disorder.
 
-**Exam clue:** Homocysteine pathway methionine cycle se linked hai.
+**Exam clue:** Classic homocystinuria screening may show elevated methionine.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -165,20 +165,20 @@ Suggested time: 135 minutes
 - **C.** CFTR gene
 - **D.** DMD gene
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. SMN1 gene**
 
-- **A.** Sahi: SMA ka common genetic mechanism SMN1 exon 7 loss hai.
-- **B.** Galat: GALT variants classic galactosemia mein relevant hain.
-- **C.** Galat: CFTR variants cystic fibrosis se linked hain.
-- **D.** Galat: DMD variants Duchenne muscular dystrophy se linked hain.
+- **A.** Correct: Many SMA newborn screening programmes detect absence of SMN1 exon 7 or related changes. Positive screening requires urgent confirmatory genetic and specialist review.
+- **B.** Incorrect: GALT is associated with galactosemia.
+- **C.** Incorrect: CFTR is associated with cystic fibrosis.
+- **D.** Incorrect: DMD is associated with Duchenne muscular dystrophy.
 
-**Exam clue:** SMA ko SMN1 se associate karo.
+**Exam clue:** SMA screening targets SMN1.
 
 **Academic reference:** [Clinical reference](https://www.acmg.net/wp-content/uploads/2026/09/SMA-ACT-Sheet.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -194,20 +194,20 @@ Suggested time: 135 minutes
 - **C.** Total thyroxine
 - **D.** Citrulline
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. C8 acylcarnitine**
 
-- **A.** Sahi: Medium-chain fatty acid oxidation block mein octanoylcarnitine badh sakta hai.
-- **B.** Galat: Yeh biotin recycling disorder ka marker hai.
-- **C.** Galat: T4 thyroid testing ka analyte hai.
-- **D.** Galat: Citrulline urea cycle disorder screen mein relevant hai.
+- **A.** Correct: C8 (octanoylcarnitine) may rise in MCAD deficiency because medium-chain fatty acid oxidation is impaired. A positive screen is time-sensitive due to fasting intolerance and metabolic decompensation risk.
+- **B.** Incorrect: Biotinidase activity screens for biotinidase deficiency.
+- **C.** Incorrect: Thyroxine screens for thyroid dysfunction.
+- **D.** Incorrect: Citrulline may flag certain urea cycle disorders rather than MCAD deficiency.
 
-**Exam clue:** MCAD mein medium-chain acylcarnitine pattern dekho.
+**Exam clue:** MCAD screening marker: elevated C8 acylcarnitine.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -223,20 +223,20 @@ Suggested time: 135 minutes
 - **C.** Elevated C8 acylcarnitine
 - **D.** Succinylacetone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Succinylacetone**
 
-- **A.** Galat: Branched-chain amino acid elevation MSUD concern raise karta hai.
-- **B.** Galat: PKU screening mein phenylalanine elevated hota hai.
-- **C.** Galat: C8 fatty acid oxidation disorder MCAD ka marker hai.
-- **D.** Sahi: Tyrosine degradation pathway mein toxic succinylacetone accumulate karta hai.
+- **A.** Incorrect: Elevated leucine supports screening for maple syrup urine disease.
+- **B.** Incorrect: Phenylalanine is a phenylketonuria marker.
+- **C.** Incorrect: C8 acylcarnitine suggests MCAD deficiency.
+- **D.** Correct: Succinylacetone is a specific useful marker for tyrosinemia type I due to fumarylacetoacetate hydrolase deficiency. Arrange timely confirmation and specialist care.
 
-**Exam clue:** Type I tyrosinemia mein SUAC distinctive hai.
+**Exam clue:** Tyrosinemia I screening uses succinylacetone.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -252,20 +252,20 @@ Suggested time: 135 minutes
 - **C.** Repeat sampling confirms every genetic disorder
 - **D.** The first sample proves thyroid dysgenesis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Delayed TSH elevation can occur**
 
-- **A.** Galat: Prematurity se TSH hamesha absent nahi hota.
-- **B.** Sahi: Preterm babies mein initial hormone response delayed ho sakta hai aur repeat case detection improve karta hai.
-- **C.** Galat: Ek hormone test sab genetic diseases diagnose nahi karta.
-- **D.** Galat: Normal screening thyroid anatomy prove nahi karta.
+- **A.** Incorrect: TSH does not permanently become undetectable simply because an infant is premature.
+- **B.** Correct: Preterm or ill infants can have delayed TSH elevation after an initially reassuring screen. A repeat specimen according to the local programme helps identify delayed congenital hypothyroidism.
+- **C.** Incorrect: Repeat blood spots do not establish every genetic disorder.
+- **D.** Incorrect: A normal initial TSH does not demonstrate thyroid dysgenesis.
 
-**Exam clue:** Preterm repeat screen programme-specific hota hai.
+**Exam clue:** Preterm infants may need repeat thyroid screening for delayed TSH rise.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -281,20 +281,20 @@ Suggested time: 135 minutes
 - **C.** Live attenuated vaccination
 - **D.** Routine noninvasive weight measurement
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Live attenuated vaccination**
 
-- **A.** Galat: Pulse oximetry noninvasive assessment hai, live organism introduce nahi karta.
-- **B.** Galat: Temperature monitoring immunity compromise nahi karta.
-- **C.** Sahi: Suspected severe T-cell deficiency mein live vaccine infection cause kar sakti hai, immunology advice chahiye.
-- **D.** Galat: Weight monitoring infectious exposure nahi hai.
+- **A.** Incorrect: Pulse oximetry does not expose the infant to live vaccine organisms.
+- **B.** Incorrect: Axillary temperature measurement is noninvasive and does not carry the identified immunization risk.
+- **C.** Correct: Severe T-cell immunodeficiency makes live attenuated vaccines potentially dangerous. Urgently notify the immunology team and review or defer live vaccines according to the specialist and local programme, including BCG or rotavirus where relevant.
+- **D.** Incorrect: Routine weighing does not create the same infection risk.
 
-**Exam clue:** Suspected SCID requires vaccine-specific precautions.
+**Exam clue:** Suspected SCID: review live vaccine administration urgently.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -310,20 +310,20 @@ Suggested time: 135 minutes
 - **C.** Mycobacterium tuberculosis
 - **D.** Bordetella pertussis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Escherichia coli**
 
-- **A.** Galat: Syphilis transplacental infection hai, GALT deficiency association nahi.
-- **B.** Sahi: Classic galactosemia infants E coli sepsis ke increased risk mein ho sakte hain, urgent sepsis evaluation zaruri hai.
-- **C.** Galat: TB congenital infection possible but classic galactosemia association nahi.
-- **D.** Galat: Pertussis respiratory infection hai, galactosemia-specific sepsis association nahi.
+- **A.** Incorrect: Treponema pallidum causes syphilis and is not the characteristic association described.
+- **B.** Correct: Classic galactosemia may present after milk exposure with jaundice, liver dysfunction and severe systemic illness; E. coli sepsis is a recognized serious association. Escalate urgent neonatal and metabolic care.
+- **C.** Incorrect: Mycobacterium tuberculosis causes tuberculosis, not the classic bloodstream pathogen here.
+- **D.** Incorrect: Bordetella pertussis causes whooping cough.
 
-**Exam clue:** Galactosemia plus neonatal illness raises concern for E coli sepsis.
+**Exam clue:** Galactosemia may be complicated by E. coli sepsis.
 
 **Academic reference:** [Clinical reference](https://www.dshs.state.tx.us/sites/default/files/newborn/pdf/ActGalt.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -339,20 +339,20 @@ Suggested time: 135 minutes
 - **C.** Transfusion destroys all leukocyte DNA
 - **D.** Donor red cells may alter the pattern
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Donor red cells may alter the pattern**
 
-- **A.** Galat: Genetic hemoglobin variant transfusion se create nahi hota.
-- **B.** Galat: Yeh screening timing ka principal hemoglobin concern nahi hai.
-- **C.** Galat: Transfusion host leukocyte DNA destroy nahi karta.
-- **D.** Sahi: Transfused adult cells measured hemoglobin fractions ko mask kar sakte hain.
+- **A.** Incorrect: A transfusion introduces donor hemoglobin but does not create inherited variants in the baby.
+- **B.** Incorrect: Donor plasma does not permanently establish low thyroid hormone.
+- **C.** Incorrect: Transfusion does not destroy all leukocyte DNA.
+- **D.** Correct: Donor red blood cells can alter the measured hemoglobin fractions, potentially masking or introducing an apparent variant. Collect before transfusion when feasible and follow repeat-screening rules afterward.
 
-**Exam clue:** Sample type aur transfusion history document karo.
+**Exam clue:** Pretransfusion hemoglobinopathy specimens avoid donor red-cell interference.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -368,20 +368,20 @@ Suggested time: 135 minutes
 - **C.** Arrange recollection of a valid specimen
 - **D.** Report values as normal without testing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Arrange recollection of a valid specimen**
 
-- **A.** Galat: Heat analytes damage kar sakti hai.
-- **B.** Galat: Dilution specimen result distort karta hai.
-- **C.** Sahi: Layering se uneven concentration aur unreliable analyte measurement ho sakta hai.
-- **D.** Galat: Invalid specimen ko normal report nahi karna chahiye.
+- **A.** Incorrect: Direct heat can damage specimens and is not appropriate drying.
+- **B.** Incorrect: Diluting a blood spot invalidates sample quality.
+- **C.** Correct: Overlapping wet drops may oversaturate the filter paper and distort measured analytes. Follow the laboratory's rejection and recollection procedure using proper collection and air drying.
+- **D.** Incorrect: Never assume a normal result from an unsuitable specimen.
 
-**Exam clue:** Collection quality screening reliability ka part hai.
+**Exam clue:** Invalid overlapping blood spots require proper recollection.
 
 **Academic reference:** [Clinical reference](https://wadsworth.org/programs/newborn/screening/providers/specimen-collection)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -397,20 +397,20 @@ Suggested time: 135 minutes
 - **C.** Isolated rheumatic mitral stenosis
 - **D.** Hypertrophic cardiomyopathy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Hypertrophic cardiomyopathy**
 
-- **A.** Galat: ASD isolated structural shunt hai, lysosomal glycogen deposition ka characteristic consequence nahi.
-- **B.** Galat: Cardiac muscle thickening infantile Pompe ka classical finding hai, dilation defining initial pattern nahi.
-- **C.** Galat: Rheumatic valve disease enzyme deficiency mediated cardiomyopathy nahi hai.
-- **D.** Sahi: GAA deficiency se lysosomal glycogen cardiac muscle mein accumulate karke cardiomyopathy cause kar sakta hai.
+- **A.** Incorrect: An isolated atrial septal defect is not the characteristic cardiac manifestation of infantile Pompe disease.
+- **B.** Incorrect: Dilated cardiomyopathy is not the classic defining presentation described.
+- **C.** Incorrect: Rheumatic mitral stenosis is unrelated to glycogen storage disease.
+- **D.** Correct: Infantile Pompe disease may cause glycogen accumulation in cardiac muscle, leading to hypertrophic cardiomyopathy. Echocardiography evaluates cardiac structure and function during specialist workup.
 
-**Exam clue:** Pompe infantile form can affect cardiac muscle.
+**Exam clue:** Infantile Pompe disease classically causes hypertrophic cardiomyopathy.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -426,20 +426,20 @@ Suggested time: 135 minutes
 - **C.** Plasma ammonia
 - **D.** Serum bilirubin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Plasma ammonia**
 
-- **A.** Galat: Lipase pancreatic injury marker hai.
-- **B.** Galat: Ferritin iron storage aur inflammation reflect karta hai.
-- **C.** Sahi: Urea cycle nitrogen disposal fail hone par ammonia neurotoxic level tak badh sakta hai.
-- **D.** Galat: Bilirubin jaundice assess karta hai lekin ammonia ka substitute nahi hai.
+- **A.** Incorrect: Lipase assesses pancreatic injury, not urea cycle failure.
+- **B.** Incorrect: Ferritin reflects iron status and inflammation, not the immediate metabolic concern.
+- **C.** Correct: Plasma ammonia directly assesses hyperammonemia, which can cause vomiting, altered consciousness and respiratory alkalosis in a urea cycle disorder. Urgent testing and metabolic specialist escalation are necessary.
+- **D.** Incorrect: Bilirubin does not directly measure ammonia accumulation.
 
-**Exam clue:** Unexplained neonatal encephalopathy mein hyperammonemia consider karo.
+**Exam clue:** Suspected urea cycle crisis: urgently assess plasma ammonia.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -455,20 +455,20 @@ Suggested time: 135 minutes
 - **C.** Increased hemoglobin oxygen affinity
 - **D.** Failure of fasting energy production
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Failure of fasting energy production**
 
-- **A.** Galat: MCAD ka mechanism thyroid drug induced insulin nahi hai.
-- **B.** Galat: MCAD primary malabsorption disorder nahi hai.
-- **C.** Galat: Yeh lipid oxidation se directly related nahi hai.
-- **D.** Sahi: Fatty acid oxidation defect fasting mein alternate energy supply ko limit karta hai.
+- **A.** Incorrect: Thyroid replacement does not explain the inherited fatty acid oxidation failure.
+- **B.** Incorrect: The defect is in mitochondrial medium-chain fatty acid metabolism, not absorption of protein.
+- **C.** Incorrect: Hemoglobin oxygen affinity does not explain fasting decompensation.
+- **D.** Correct: MCAD deficiency impairs use of medium-chain fatty acids to generate energy during fasting or illness, risking hypoketotic hypoglycemia and metabolic crisis. Avoid prolonged fasting and urgently coordinate the specialist emergency feeding or glucose plan.
 
-**Exam clue:** Fasting intolerance is the metabolic clue.
+**Exam clue:** MCAD deficiency makes fasting and poor intake dangerous.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -484,20 +484,20 @@ Suggested time: 135 minutes
 - **C.** Excess intestinal bilirubin reabsorption
 - **D.** Increased renal filtration of albumin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Impaired conversion of nitrogen to urea**
 
-- **A.** Galat: Glycogen breakdown glucose supply deta hai, ammonia disposal explain nahi karta.
-- **B.** Sahi: Urea cycle fail hone par ammonia accumulate aur urea production kam ho sakta hai.
-- **C.** Galat: Yeh jaundice worsen karta hai, nitrogen pattern nahi.
-- **D.** Galat: Albumin filtration proteinuria karta hai, urea synthesis block nahi.
+- **A.** Incorrect: Glycogen breakdown does not directly convert toxic nitrogen to urea.
+- **B.** Correct: The urea cycle converts ammonia nitrogen to urea for excretion. A defective cycle causes high ammonia and may lower blood urea nitrogen, even without low glucose; this is a metabolic emergency.
+- **C.** Incorrect: Bilirubin recycling is unrelated to ammonia detoxification by the urea cycle.
+- **D.** Incorrect: Increased albumin filtration does not explain urea cycle failure.
 
-**Exam clue:** Ammonia high plus urea low nitrogen detoxification clue hai.
+**Exam clue:** High ammonia with low BUN suggests impaired urea formation.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -513,20 +513,20 @@ Suggested time: 135 minutes
 - **C.** Central hypothyroidism remains possible
 - **D.** Hyperthyroidism is the only explanation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Central hypothyroidism remains possible**
 
-- **A.** Galat: Low T4 ko context aur confirmatory tests ke bina normal nahi maan sakte.
-- **B.** Galat: Primary failure usually TSH elevation deta hai, screen alone proof nahi.
-- **C.** Sahi: Pituitary ya hypothalamic disorder mein T4 low ho sakta hai bina appropriate TSH rise ke.
-- **D.** Galat: Hyperthyroidism generally thyroid hormone excess se associated hai.
+- **A.** Incorrect: Low T4 cannot be dismissed as normal solely because TSH is not elevated.
+- **B.** Incorrect: Primary thyroid failure commonly raises TSH, but this pattern does not prove it.
+- **C.** Correct: Central hypothyroidism can cause low T4 with an inappropriately low or normal TSH because hypothalamic-pituitary stimulation is deficient. Illness or prematurity can also affect results; arrange appropriate confirmation.
+- **D.** Incorrect: Hyperthyroidism usually raises thyroid hormone, not low T4.
 
-**Exam clue:** TSH-only interpretation central disease miss kar sakti hai.
+**Exam clue:** Low T4 with non-elevated TSH still warrants evaluation.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -542,20 +542,20 @@ Suggested time: 135 minutes
 - **C.** Galactose conversion to glucose
 - **D.** Peroxisomal very-long-chain transport
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Branched-chain amino acid oxidation**
 
-- **A.** Galat: Purine salvage disorder elevated leucine ka cause nahi hai.
-- **B.** Sahi: MSUD mein branched-chain alpha-ketoacid dehydrogenase deficiency se leucine metabolites toxic ho sakte hain.
-- **C.** Galat: Galactosemia ka pathway different sugar metabolism hai.
-- **D.** Galat: Peroxisomal disorder ka marker VLCFA pattern hai.
+- **A.** Incorrect: HGPRT is involved in purine salvage, not leucine degradation.
+- **B.** Correct: Maple syrup urine disease impairs breakdown of branched-chain amino acids through the branched-chain alpha-ketoacid dehydrogenase complex. Leucine accumulation can cause severe neonatal neurological toxicity; urgent metabolic review is needed.
+- **C.** Incorrect: Galactose metabolism does not account for elevated leucine.
+- **D.** Incorrect: Peroxisomal very-long-chain fatty acid transport is a different pathway.
 
-**Exam clue:** Leucine, isoleucine aur valine branched-chain amino acids hain.
+**Exam clue:** Elevated leucine with neonatal deterioration suggests branched-chain amino acid metabolism disorder.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -571,20 +571,20 @@ Suggested time: 135 minutes
 - **C.** Antidiuretic hormone deficiency
 - **D.** Parathyroid hormone excess
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Aldosterone deficiency**
 
-- **A.** Sahi: Aldosterone kam hone se distal sodium retention aur potassium excretion kam hota hai.
-- **B.** Galat: Thyroid deficiency isolated mineralocorticoid pattern nahi banati.
-- **C.** Galat: ADH deficiency free water loss karata hai, typical hyperkalemic salt wasting nahi.
-- **D.** Galat: PTH primarily calcium phosphate balance regulate karta hai.
+- **A.** Correct: In salt-wasting congenital adrenal hyperplasia, reduced aldosterone impairs renal sodium retention and potassium excretion, leading to hyponatremia, hyperkalemia and dehydration; urgent adrenal crisis care is required.
+- **B.** Incorrect: Thyroxine deficiency does not directly explain this mineralocorticoid-type renal salt loss.
+- **C.** Incorrect: ADH mainly regulates water balance and does not explain the characteristic potassium pattern.
+- **D.** Incorrect: Parathyroid hormone regulates calcium and phosphate, not this salt-wasting mechanism.
 
-**Exam clue:** Mineralocorticoid loss ko sodium potassium pattern se pehchano.
+**Exam clue:** Aldosterone deficiency causes renal sodium loss and potassium retention.
 
 **Academic reference:** [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK55827/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -602,20 +602,20 @@ Suggested time: 135 minutes
 - **C.** Inferior displacement of the larynx
 - **D.** Anterior displacement of the tongue
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Posterior displacement of the tongue**
 
-- **A.** Sahi: Tongue piche shift hokar pharyngeal airway narrow kar sakta hai.
-- **B.** Galat: Vocal fold position glossoptosis ki definition nahi hai.
-- **C.** Galat: Larynx position change glossoptosis nahi hai.
-- **D.** Galat: Glossoptosis posterior tongue displacement hai.
+- **A.** Correct: Glossoptosis means the tongue is displaced posteriorly toward the pharynx. In Robin sequence, a small mandible can allow the tongue to obstruct the upper airway, particularly in certain positions.
+- **B.** Incorrect: Vocal-fold medial displacement describes a different laryngeal problem.
+- **C.** Incorrect: Inferior laryngeal displacement is not the definition of glossoptosis.
+- **D.** Incorrect: Anterior tongue displacement is the opposite of the typical finding.
 
-**Exam clue:** Glossoptosis ko tongue position se connect karo.
+**Exam clue:** Glossoptosis is posterior tongue displacement.
 
 **Academic reference:** [Clinical reference](https://www.health.wa.gov.au/-/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Pierre-Robin-Sequence.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -631,20 +631,20 @@ Suggested time: 135 minutes
 - **C.** Posterior nasal opening
 - **D.** Anterior oral vestibule
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Posterior nasal opening**
 
-- **A.** Galat: Bronchus lower respiratory tract mein hota hai.
-- **B.** Galat: Glottis vocal cords ke darmiyan hota hai.
-- **C.** Sahi: Choana nasal cavity ko nasopharynx se connect karti hai aur yahan obstruction hota hai.
-- **D.** Galat: Oral vestibule lips aur gums ke beech ka space hai.
+- **A.** Incorrect: The main bronchi are below the trachea and not the choanae.
+- **B.** Incorrect: The glottis is the opening between vocal folds.
+- **C.** Correct: Choanal atresia blocks one or both posterior nasal openings that normally connect the nasal cavity to the nasopharynx. Bilateral obstruction can cause severe newborn breathing difficulty.
+- **D.** Incorrect: The anterior oral vestibule is not the anatomical blockage site.
 
-**Exam clue:** Choana posterior nasal passage hai.
+**Exam clue:** Choanal atresia obstructs posterior nasal passages.
 
 **Academic reference:** [Clinical reference](https://www.health.qld.gov.au/__data/assets/pdf_file/0017/144026/g-stabil.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -660,20 +660,20 @@ Suggested time: 135 minutes
 - **C.** Within a main bronchus
 - **D.** Behind the nasal choanae
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Below the vocal folds**
 
-- **A.** Galat: Supraglottic region vocal folds ke upar hai.
-- **B.** Sahi: Subglottic region vocal folds ke neeche hote hue cricoid area tak jata hai.
-- **C.** Galat: Bronchial stenosis subglottic region se distal hai.
-- **D.** Galat: Choana posterior nasal passage hai.
+- **A.** Incorrect: Above the epiglottis is not the subglottic region.
+- **B.** Correct: Subglottic stenosis is narrowing of the airway immediately below the vocal folds, potentially causing stridor and increased work of breathing.
+- **C.** Incorrect: Main bronchial narrowing is in the lower conducting airway.
+- **D.** Incorrect: Posterior nasal narrowing is a choanal problem.
 
-**Exam clue:** Sub means below, glottis means vocal-fold region.
+**Exam clue:** Subglottic means below the vocal folds.
 
 **Academic reference:** [Clinical reference](https://www.health.qld.gov.au/__data/assets/pdf_file/0017/144026/g-stabil.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -689,20 +689,20 @@ Suggested time: 135 minutes
 - **C.** Pleural air accumulation
 - **D.** Dynamic supraglottic collapse
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Dynamic supraglottic collapse**
 
-- **A.** Galat: Bronchiolar obstruction usually wheeze produce karta hai.
-- **B.** Galat: Alveolar fluid tachypnea aur crackles de sakta hai.
-- **C.** Galat: Pneumothorax pleural space problem hai, supraglottic stridor nahi.
-- **D.** Sahi: Inspiration mein soft supraglottic structures andar collapse karke noisy airflow banate hain.
+- **A.** Incorrect: Bronchiolar narrowing generally affects lower-airway airflow rather than the typical inspiratory supraglottic noise.
+- **B.** Incorrect: Alveolar fluid causes pulmonary gas-exchange problems, not the defining laryngomalacia mechanism.
+- **C.** Incorrect: Pleural air may cause pneumothorax and breathing difficulty but is unrelated to supraglottic collapse.
+- **D.** Correct: Laryngomalacia involves inward movement of soft supraglottic tissue during inspiration, narrowing the airway and producing stridor. Assess severity, feeding and growth.
 
-**Exam clue:** Inspiratory stridor upper airway clue hai.
+**Exam clue:** Laryngomalacia causes dynamic supraglottic collapse during inspiration.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/stridor-upper-airway-obstruction-in-neonates)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -718,20 +718,20 @@ Suggested time: 135 minutes
 - **C.** Vascular ring
 - **D.** Isolated atrial septal defect
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Vascular ring**
 
-- **A.** Galat: Ventricular septal opening compression ring nahi hai.
-- **B.** Galat: Atrial communication external tracheal ring nahi banata.
-- **C.** Sahi: Abnormal aortic arch vessels airway aur food passage ko encircle kar sakte hain.
-- **D.** Galat: Atrial septal defect trachea ko encircle nahi karta.
+- **A.** Incorrect: A VSD is a communication between ventricles and does not normally encircle the airway and esophagus.
+- **B.** Incorrect: A patent foramen ovale is a persisting interatrial opening.
+- **C.** Correct: A vascular ring is an abnormal arrangement of great vessels that can surround and compress both the trachea and esophagus, causing respiratory or feeding symptoms.
+- **D.** Incorrect: An isolated ASD is an interatrial septal opening.
 
-**Exam clue:** Airway plus swallowing symptoms vascular compression suggest kar sakte hain.
+**Exam clue:** A vascular ring may compress the trachea and esophagus.
 
 **Academic reference:** [Clinical reference](https://www.health.qld.gov.au/__data/assets/pdf_file/0017/144026/g-stabil.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -747,20 +747,20 @@ Suggested time: 135 minutes
 - **C.** A widened cranial suture
 - **D.** An enlarged maxilla
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. An abnormally small mandible**
 
-- **A.** Sahi: Mandible small hone se tongue placement aur airway affected ho sakte hain.
-- **B.** Galat: Septal absence nasal defect hai.
-- **C.** Galat: Cranial suture skull bones ke beech hoti hai.
-- **D.** Galat: Maxilla upper jaw hai aur micrognathia ka meaning different hai.
+- **A.** Correct: Micrognathia means an abnormally small lower jaw (mandible). It may contribute to tongue-based obstruction and feeding difficulty in certain newborns.
+- **B.** Incorrect: Absent nasal septum is a different structural abnormality.
+- **C.** Incorrect: Wide cranial sutures describe skull development findings.
+- **D.** Incorrect: An enlarged upper jaw is not micrognathia.
 
-**Exam clue:** Micro small and gnathia jaw ko refer karta hai.
+**Exam clue:** Micrognathia is a small mandible.
 
 **Academic reference:** [Clinical reference](https://www.health.wa.gov.au/-/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Pierre-Robin-Sequence.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -776,20 +776,20 @@ Suggested time: 135 minutes
 - **C.** Diaphragm alone
 - **D.** Pleura alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Lungs**
 
-- **A.** Sahi: Thorax mein abdominal organs aane se fetal lung growth limited ho sakti hai.
-- **B.** Galat: Vascular abnormalities coexist kar sakti hain but lung hypoplasia parenchymal growth deficiency hai.
-- **C.** Galat: Diaphragm defect primary structural cause hai, lungs hypoplasia se affected hain.
-- **D.** Galat: Pleura covering membrane hai, pulmonary hypoplasia lung growth deficiency hai.
+- **A.** Correct: In congenital diaphragmatic hernia, abdominal organs can enter the chest and restrict fetal lung growth, producing pulmonary hypoplasia. Reduced lung tissue and abnormal pulmonary vasculature contribute to respiratory compromise.
+- **B.** Incorrect: Pulmonary arteries can also be affected, but hypoplasia of the lung itself is the primary term.
+- **C.** Incorrect: The diaphragmatic defect permits herniation; pulmonary hypoplasia refers to the lungs.
+- **D.** Incorrect: The pleura is the lining of the chest/lung, not the principal hypoplastic organ.
 
-**Exam clue:** Pulmonary ka direct relation lungs se hai.
+**Exam clue:** CDH can cause underdeveloped fetal lungs.
 
 **Academic reference:** [Clinical reference](https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Congenital-Diaphragmatic-Hernia-CDH.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -805,20 +805,20 @@ Suggested time: 135 minutes
 - **C.** Cyanosis relieved by crying
 - **D.** Persistent wheeze predominantly on expiration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Cyanosis relieved by crying**
 
-- **A.** Galat: Yeh classic bilateral nasal obstruction pattern ka reverse hai.
-- **B.** Galat: Feeding-related aspiration ya foregut anomaly suggest kar sakta hai.
-- **C.** Sahi: Crying mein oral breathing improve ho sakti hai while quiet nasal breathing obstructed hai.
-- **D.** Galat: Lower airway obstruction more typical pattern hai.
+- **A.** Incorrect: Bilateral nasal blockage can produce worse cyanosis when quiet or feeding, rather than necessarily during crying.
+- **B.** Incorrect: Coughing with each swallow suggests possible swallowing or aspiration difficulty but does not describe the characteristic cyclic cyanosis.
+- **C.** Correct: Newborns rely heavily on nasal breathing. In severe bilateral choanal atresia, oral breathing during crying may temporarily improve cyanosis. Urgently assess and establish a safe airway.
+- **D.** Incorrect: Predominantly expiratory wheezing suggests lower airway involvement rather than this nasal obstruction.
 
-**Exam clue:** Cyclic cyanosis improving with crying is a nasal obstruction clue.
+**Exam clue:** Cyanosis improving with crying can suggest bilateral choanal atresia.
 
 **Academic reference:** [Clinical reference](https://www.health.qld.gov.au/__data/assets/pdf_file/0017/144026/g-stabil.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -834,20 +834,20 @@ Suggested time: 135 minutes
 - **C.** It proves transient lung fluid retention
 - **D.** A fixed airway lesion may restrict flow
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. A fixed airway lesion may restrict flow**
 
-- **A.** Galat: Stridor ki presence obstruction exclude nahi karti.
-- **B.** Galat: Persistent distress ko simple congestion assume karna unsafe hai.
-- **C.** Galat: TTN lower respiratory transition condition hai, biphasic stridor diagnostic nahi.
-- **D.** Sahi: Biphasic sound fixed glottic ya subglottic narrowing ka clue ho sakta hai aur distress progression important hai.
+- **A.** Incorrect: Increasing work of breathing and biphasic stridor do not exclude significant obstruction.
+- **B.** Incorrect: Nasal congestion alone does not explain persistent biphasic stridor.
+- **C.** Incorrect: Transient pulmonary fluid does not prove the source of the airway noise.
+- **D.** Correct: Biphasic stridor may indicate fixed laryngeal or subglottic narrowing affecting inspiration and expiration. Escalate urgently for airway assessment and support.
 
-**Exam clue:** Distress ke saath stridor emergency assessment maangta hai.
+**Exam clue:** Persistent biphasic stridor with distress needs urgent airway evaluation.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/stridor-upper-airway-obstruction-in-neonates)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -863,20 +863,20 @@ Suggested time: 135 minutes
 - **C.** Polysomnography
 - **D.** Renal Doppler ultrasound
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Polysomnography**
 
-- **A.** Galat: Yeh retinal function assess karta hai.
-- **B.** Galat: Yeh hearing pathway test hai.
-- **C.** Sahi: Sleep study respiratory effort, oxygenation aur events ko monitor karke obstruction severity assess kar sakta hai.
-- **D.** Galat: Yeh renal blood flow assess karta hai.
+- **A.** Incorrect: Electroretinography evaluates retinal function, not sleep airway obstruction.
+- **B.** Incorrect: Auditory brainstem response evaluates hearing pathways.
+- **C.** Correct: Polysomnography records breathing, oxygenation and other sleep parameters, helping the specialist team quantify obstructive events and assess physiological impact.
+- **D.** Incorrect: Renal Doppler assesses blood flow in the kidneys.
 
-**Exam clue:** Sleep-related obstruction ko sleep study quantify kar sakti hai.
+**Exam clue:** Polysomnography can quantify sleep-related airway obstruction.
 
 **Academic reference:** [Clinical reference](https://www.health.wa.gov.au/-/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Pierre-Robin-Sequence.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -892,20 +892,20 @@ Suggested time: 135 minutes
 - **C.** Cranial ultrasonography
 - **D.** Echocardiography
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Flexible nasolaryngoscopy**
 
-- **A.** Galat: Yeh abdominal organs dekhta hai.
-- **B.** Sahi: Flexible scope laryngeal structures aur vocal-fold movement visualize kar sakta hai.
-- **C.** Galat: Yeh brain anatomy assess karta hai.
-- **D.** Galat: Yeh cardiac structure aur function dekhta hai.
+- **A.** Incorrect: Abdominal ultrasound cannot directly visualize vocal-fold motion.
+- **B.** Correct: Flexible nasolaryngoscopy allows trained specialists to observe upper airway anatomy and vocal-fold movement during spontaneous breathing. It is selected according to clinical stability and airway plan.
+- **C.** Incorrect: Cranial ultrasound evaluates intracranial anatomy.
+- **D.** Incorrect: Echocardiography assesses the heart.
 
-**Exam clue:** Airway motion ke liye direct laryngeal visualization chahiye.
+**Exam clue:** Flexible nasolaryngoscopy can visualize vocal-fold motion.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/stridor-upper-airway-obstruction-in-neonates)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -921,20 +921,20 @@ Suggested time: 135 minutes
 - **C.** Normal weight gain can be assumed
 - **D.** Feeding volume should be doubled immediately
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Feeding and airway safety need reassessment**
 
-- **A.** Galat: Feeding symptoms aur respiratory noise evaluation warrant karte hain.
-- **B.** Sahi: Stridor ke saath growth issue feeding compromise ya severe obstruction ka signal ho sakta hai.
-- **C.** Galat: Observed poor gain ko normal nahi maan sakte.
-- **D.** Galat: Unsafe swallowing mein volume badhana aspiration risk badha sakta hai.
+- **A.** Incorrect: Stridor associated with feeding difficulty and poor weight gain needs review.
+- **B.** Correct: Feeding can increase airway demand, and obstruction or aspiration may compromise intake. Assess work of breathing, feeding safety and growth, then communicate to the airway and feeding teams.
+- **C.** Incorrect: Poor weight gain cannot be assumed normal.
+- **D.** Incorrect: Increasing feed volume without assessment may worsen distress or aspiration risk.
 
-**Exam clue:** Stridor plus poor growth red flag hai.
+**Exam clue:** Stridor plus poor feeding/growth warrants airway and feeding review.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/stridor-upper-airway-obstruction-in-neonates)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -950,20 +950,20 @@ Suggested time: 135 minutes
 - **C.** Normal chest expansion during quiet breathing
 - **D.** A stable oxygen saturation during sleep
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. New retractions and falling saturation**
 
-- **A.** Galat: Isolated sneeze progressive obstruction prove nahi karta.
-- **B.** Sahi: Increased effort aur desaturation airway compromise ke objective signs hain.
-- **C.** Galat: Normal expansion ventilation adequate hone ka sign ho sakta hai.
-- **D.** Galat: Stable oxygenation immediate deterioration nahi dikhati.
+- **A.** Incorrect: Brief occasional sneezing without respiratory distress is less concerning in isolation.
+- **B.** Correct: New retractions and falling oxygen saturation suggest worsening airway obstruction or device problems. Escalate immediately, assess patency and support breathing according to the neonatal airway protocol.
+- **C.** Incorrect: Normal chest expansion is reassuring rather than a red flag.
+- **D.** Incorrect: Stable saturation during sleep does not indicate the stated deterioration.
 
-**Exam clue:** Trend of breathing effort and saturation dekho.
+**Exam clue:** Retractions and falling saturation despite an airway device require urgent assessment.
 
 **Academic reference:** [Clinical reference](https://www.health.qld.gov.au/__data/assets/pdf_file/0017/144026/g-stabil.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -979,20 +979,20 @@ Suggested time: 135 minutes
 - **C.** Cardiorespiratory stabilization
 - **D.** Elective hearing rescreening
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Cardiorespiratory stabilization**
 
-- **A.** Galat: Infant abhi critical stabilization phase mein hai.
-- **B.** Galat: Surgical condition mein feed plan team set karti hai, routine feeding priority nahi.
-- **C.** Sahi: CDH mein pulmonary hypertension aur hypoplastic lungs ke karan stable oxygenation aur perfusion pehle zaruri hain.
-- **D.** Galat: Hearing follow-up important hai par acute physiology se pehle nahi.
+- **A.** Incorrect: Discharge education comes after immediate stabilization and surgical management.
+- **B.** Incorrect: Enteral feeding may be unsafe during initial CDH stabilization, depending on the care pathway.
+- **C.** Correct: Before surgical repair, the team prioritizes adequate oxygenation, ventilation and hemodynamic stability, including pulmonary hypertension management, rather than treating surgery as the first intervention in every case.
+- **D.** Incorrect: Hearing rescreening is not an immediate priority during cardiorespiratory instability.
 
-**Exam clue:** CDH repair physiologic stabilization ke baad hota hai.
+**Exam clue:** CDH repair follows cardiorespiratory stabilization when feasible.
 
 **Academic reference:** [Clinical reference](https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Congenital-Diaphragmatic-Hernia-CDH.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1008,20 +1008,20 @@ Suggested time: 135 minutes
 - **C.** Complete esophageal atresia
 - **D.** Congenital bilateral pulmonary hypoplasia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Unilateral choanal atresia**
 
-- **A.** Sahi: One-sided posterior nasal obstruction mein opposite nare airflow allow karta hai, presentation subtle ho sakti hai.
-- **B.** Galat: Laryngeal palsy unilateral nasal discharge specifically explain nahi karta.
-- **C.** Galat: Esophageal obstruction feeding and secretion problems deta hai, unilateral nasal finding not typical.
-- **D.** Galat: Lung hypoplasia generalized respiratory impairment deta hai.
+- **A.** Correct: Unilateral choanal atresia may present with persistent obstruction or discharge on one side while the other nasal passage remains patent. It warrants airway review though may be less immediately critical than bilateral obstruction.
+- **B.** Incorrect: Bilateral vocal-fold paralysis would more typically cause laryngeal airway symptoms, not isolated unilateral nasal blockage.
+- **C.** Incorrect: Esophageal atresia causes swallowing and feeding problems, not isolated unilateral nasal discharge.
+- **D.** Incorrect: Bilateral pulmonary hypoplasia does not localize to one nasal passage.
 
-**Exam clue:** Unilateral choanal defect can be less dramatic than bilateral.
+**Exam clue:** Persistent unilateral nasal obstruction can suggest unilateral choanal atresia.
 
 **Academic reference:** [Clinical reference](https://www.health.qld.gov.au/__data/assets/pdf_file/0017/144026/g-stabil.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1037,20 +1037,20 @@ Suggested time: 135 minutes
 - **C.** Isolated transient tachypnea
 - **D.** Pulmonary hypertension
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Pulmonary hypertension**
 
-- **A.** Galat: Apnea may occur in preterm infant but CDH postoperative PH known complication hai.
-- **B.** Galat: CDH repair ke baad vascular and lung disease persist ho sakti hai.
-- **C.** Galat: TTN early delayed fluid clearance hai, repair ke baad new oxygen requirement mein PH reevaluate karna important hai.
-- **D.** Sahi: CDH lung and vascular development abnormal hone se PH persist ya recur kar sakta hai.
+- **A.** Incorrect: Apnea of prematurity is not a sufficient explanation for a new oxygen requirement following CDH repair.
+- **B.** Incorrect: Repair does not immediately eliminate established lung hypoplasia or abnormal pulmonary circulation.
+- **C.** Incorrect: Transient tachypnea is not the principal pre-existing complication to reassess in this setting.
+- **D.** Correct: Pulmonary hypertension can persist or recur after CDH repair and impair oxygenation through abnormal pulmonary blood flow and shunting. Urgently review cardiopulmonary status and other causes with the neonatal team.
 
-**Exam clue:** Surgery ke baad PH immediately disappear hona zaruri nahi.
+**Exam clue:** Pulmonary hypertension can persist after CDH repair.
 
 **Academic reference:** [Clinical reference](https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Congenital-Diaphragmatic-Hernia-CDH.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1066,20 +1066,20 @@ Suggested time: 135 minutes
 - **C.** Use a soft pillow to maintain head position
 - **D.** Stop monitoring because feeding is adequate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Reassess discharge airway and sleep plan**
 
-- **A.** Sahi: Inpatient monitored position ko unsupervised home advice mein convert nahi karna chahiye, team objective safety reassess kare.
-- **B.** Galat: Unmonitored prone sleep risk create kar sakta hai aur individualized plan chahiye.
-- **C.** Galat: Soft sleep objects unsafe hain aur airway plan replace nahi karte.
-- **D.** Galat: Feeding adequate hone se sleep obstruction resolve prove nahi hota.
+- **A.** Correct: Monitored prone care may improve selected Robin sequence obstruction in hospital but does not establish safe unmonitored home sleep. Persistent obstruction supine requires multidisciplinary reassessment, a documented individualized airway/sleep plan and safe discharge criteria.
+- **B.** Incorrect: Do not assume routine unmonitored prone home sleep is safe because inpatient monitoring showed improvement.
+- **C.** Incorrect: Soft pillows introduce sleep-related suffocation risks and are not a substitute for an airway plan.
+- **D.** Incorrect: Adequate feeding alone does not establish safe breathing during sleep.
 
-**Exam clue:** Specialist airway exception aur home safe sleep alag context hain.
+**Exam clue:** Persistent supine obstruction requires a specialist-directed safe discharge plan.
 
 **Academic reference:** [Clinical reference](https://www.health.wa.gov.au/-/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Pierre-Robin-Sequence.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1095,20 +1095,20 @@ Suggested time: 135 minutes
 - **C.** Isolated pulmonary hypertensive shunting
 - **D.** Unilateral phrenic nerve dysfunction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Vocal-fold movement impairment**
 
-- **A.** Galat: Chylothorax respiratory compromise cause kar sakta hai but weak cry and aspiration remain unexplained.
-- **B.** Sahi: Recurrent laryngeal nerve ya laryngeal injury se weak cry, airway protection aur movement affected ho sakte hain.
-- **C.** Galat: Shunting hypoxemia cause karta hai but voice and swallowing changes direct cause nahi.
-- **D.** Galat: Diaphragmatic weakness ventilation affect karti hai but weak cry and impaired glottic protection specifically explain nahi karti.
+- **A.** Incorrect: Thoracic duct leakage causes chylous drainage rather than directly explaining a weak cry.
+- **B.** Correct: Impaired vocal-fold movement, for example after recurrent laryngeal nerve injury, can cause stridor, weak cry and impaired airway protection during swallowing. Seek airway and feeding assessment.
+- **C.** Incorrect: Pulmonary hypertension affects circulation and oxygenation, not directly vocal-fold closure.
+- **D.** Incorrect: Phrenic nerve dysfunction affects diaphragmatic movement rather than vocal-fold motion.
 
-**Exam clue:** Cry plus swallowing plus stridor laryngeal dysfunction clue hai.
+**Exam clue:** Stridor, weak cry and aspiration after surgery suggest vocal-fold dysfunction.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/stridor-upper-airway-obstruction-in-neonates)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1124,20 +1124,20 @@ Suggested time: 135 minutes
 - **C.** A normal resting examination confirms unrestricted oral feeding is safe
 - **D.** Resting saturation does not establish feeding safety
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Resting saturation does not establish feeding safety**
 
-- **A.** Galat: Normal resting saturation functional obstruction exclude nahi karti.
-- **B.** Galat: Feeding distress upper airway coordination ka issue bhi ho sakta hai.
-- **C.** Galat: Feed-associated retractions direct safety reassessment require karte hain.
-- **D.** Sahi: Higher respiratory demand aur suck-swallow-breathe coordination feeding par compromise expose kar sakti hai.
+- **A.** Incorrect: Normal saturation when calm does not exclude obstruction during increased respiratory demand.
+- **B.** Incorrect: Feeding-related respiratory distress can arise from upper airway narrowing or swallowing problems.
+- **C.** Incorrect: A reassuring resting examination cannot establish safe unrestricted feeding.
+- **D.** Correct: Feeding increases coordination and respiratory demand; obstruction may appear only then. Marked retractions warrant airway and feeding safety reassessment before oral intake is increased.
 
-**Exam clue:** Assess functional airway across actual activities.
+**Exam clue:** Assess breathing during feeding, not just resting saturation.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/stridor-upper-airway-obstruction-in-neonates)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1153,20 +1153,20 @@ Suggested time: 135 minutes
 - **C.** Hypoplastic lungs need high pressures to expand fully before repair
 - **D.** Hypoplastic lungs are vulnerable to injury
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Hypoplastic lungs are vulnerable to injury**
 
-- **A.** Galat: Anatomic repair surgical decision hai, pressure defect close nahi karta.
-- **B.** Galat: Pulmonary vascular resistance multiple factors se affected hai and overdistension worsen kar sakti hai.
-- **C.** Galat: Excess pressures lung injury increase kar sakte hain, gentle ventilation goal hai.
-- **D.** Sahi: Small lung volume mein excessive pressures overdistension aur air leak precipitate kar sakte hain.
+- **A.** Incorrect: Ventilatory pressure cannot repair the anatomical diaphragmatic defect.
+- **B.** Incorrect: Excessive airway pressures may injure fragile lungs and worsen cardiopulmonary stability rather than reliably reduce pulmonary vascular resistance.
+- **C.** Incorrect: Hypoplastic lungs are small, not simply collapsed normal lungs needing high pressure.
+- **D.** Correct: Underdeveloped lungs have limited functional tissue and can be vulnerable to overdistension and injury. Specialist-directed gentle ventilation seeks adequate gas exchange with safer pressures while managing pulmonary hypertension.
 
-**Exam clue:** Gentle ventilation protects limited functional lung tissue.
+**Exam clue:** CDH lung-protective ventilation minimizes injury to hypoplastic lungs.
 
 **Academic reference:** [Clinical reference](https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Congenital-Diaphragmatic-Hernia-CDH.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1184,20 +1184,20 @@ Suggested time: 135 minutes
 - **C.** Erythrocytes
 - **D.** Neutrophils
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Platelets**
 
-- **A.** Galat: Albumin platelet antigen wala formed cell component nahi hai.
-- **B.** Sahi: Maternal antibody fetal platelet antigen ko recognize karke platelet destruction kar sakti hai.
-- **C.** Galat: Red cells immune hemolytic disease ka target hain.
-- **D.** Galat: Neutropenia mein neutrophil count affected hota hai.
+- **A.** Incorrect: Albumin is a plasma protein and is not the target of platelet alloantibodies.
+- **B.** Correct: In FNAIT, maternal antibodies against a fetal human platelet antigen can cross the placenta and destroy fetal platelets, causing thrombocytopenia and bleeding risk.
+- **C.** Incorrect: Red-cell alloimmunization causes a different hemolytic disease.
+- **D.** Incorrect: Neutrophil alloimmunization is a separate condition.
 
-**Exam clue:** FNAIT mein thrombocytes affected hote hain.
+**Exam clue:** FNAIT maternal alloantibodies target fetal platelets.
 
 **Academic reference:** [Clinical reference](https://professionaleducation.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1213,20 +1213,20 @@ Suggested time: 135 minutes
 - **C.** Aldosterone
 - **D.** Calcitriol
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Erythropoietin**
 
-- **A.** Sahi: Preterm infants ka EPO response immature ho sakta hai aur erythropoiesis inadequate reh sakti hai.
-- **B.** Galat: Renin blood pressure regulation karta hai, erythropoiesis ka direct signal nahi.
-- **C.** Galat: Aldosterone sodium retention promote karta hai.
-- **D.** Galat: Calcitriol calcium and phosphate regulation mein involved hai.
+- **A.** Correct: Erythropoietin stimulates marrow red-cell production. Preterm infants can have a relatively blunted erythropoietin response to falling hemoglobin, combined with rapid growth and shorter red-cell survival.
+- **B.** Incorrect: Renin regulates the renin-angiotensin system and BP.
+- **C.** Incorrect: Aldosterone controls sodium and potassium handling.
+- **D.** Incorrect: Calcitriol regulates calcium and phosphate metabolism, not red-cell stimulation.
 
-**Exam clue:** Anemia of prematurity partly reflects reduced EPO response.
+**Exam clue:** Anemia of prematurity involves a limited erythropoietin response.
 
 **Academic reference:** [Clinical reference](https://www.ahrq.gov/sites/default/files/wysiwyg/professionals/systems/hospital/nicu_toolkit/nicupacket-apb-anemia.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1242,20 +1242,20 @@ Suggested time: 135 minutes
 - **C.** Daily abdominal circumference measurement
 - **D.** Routine skin temperature assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Diagnostic blood sampling**
 
-- **A.** Sahi: Small infants mein total circulating blood volume low hota hai, repeated specimens cumulative loss de sakte hain.
-- **B.** Galat: Sensor blood remove nahi karta.
-- **C.** Galat: Measurement erythrocyte loss nahi karta.
-- **D.** Galat: Temperature monitoring blood loss cause nahi karta.
+- **A.** Correct: Preterm infants have a very small circulating blood volume, so repeated blood draws can contribute substantially to anemia. Track diagnostic losses and use approved blood-conservation techniques.
+- **B.** Incorrect: Pulse oximetry is noninvasive and does not remove blood.
+- **C.** Incorrect: Measuring abdominal circumference does not remove blood.
+- **D.** Incorrect: Skin temperature checks do not cause phlebotomy losses.
 
-**Exam clue:** Small repeated phlebotomy losses accumulate.
+**Exam clue:** Repeated diagnostic sampling can cause significant preterm blood loss.
 
 **Academic reference:** [Clinical reference](https://www.ahrq.gov/sites/default/files/wysiwyg/professionals/systems/hospital/nicu_toolkit/nicupacket-apb-anemia.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1271,20 +1271,20 @@ Suggested time: 135 minutes
 - **C.** Cranial ultrasound
 - **D.** Routine renal ultrasound
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Cranial ultrasound**
 
-- **A.** Galat: Skeletal imaging bone disorders assess karti hai.
-- **B.** Galat: Hearing screen intracranial bleeding identify nahi karta.
-- **C.** Sahi: Severe platelet deficiency mein intracranial hemorrhage assess karna zaruri hai.
-- **D.** Galat: Kidney structure bleed location ka primary assessment nahi hai.
+- **A.** Incorrect: Skeletal survey does not assess the main feared intracranial bleeding complication.
+- **B.** Incorrect: Hearing screening does not evaluate brain hemorrhage.
+- **C.** Correct: Severe FNAIT can cause intracranial hemorrhage even without obvious external signs. Cranial ultrasound is important for prompt assessment, alongside specialist-directed platelet support and further imaging when indicated.
+- **D.** Incorrect: Renal ultrasound does not image intracranial hemorrhage.
 
-**Exam clue:** Severe thrombocytopenia mein intracranial bleeding risk yaad rakho.
+**Exam clue:** Suspected severe FNAIT warrants cranial imaging for bleeding.
 
 **Academic reference:** [Clinical reference](https://professionaleducation.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1300,20 +1300,20 @@ Suggested time: 135 minutes
 - **C.** Inferior mesenteric artery
 - **D.** Renal vein
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Renal vein**
 
-- **A.** Galat: Renal artery arterial inflow provide karti hai.
-- **B.** Galat: Ureter urine transport karta hai, blood vessel nahi.
-- **C.** Galat: Yeh distal bowel blood supply vessel hai.
-- **D.** Sahi: Kidney se venous blood drainage renal vein se hoti hai, clot drainage impair karta hai.
+- **A.** Incorrect: Renal artery thrombosis is a distinct arterial condition.
+- **B.** Incorrect: The ureter drains urine rather than venous blood.
+- **C.** Incorrect: The inferior mesenteric artery supplies part of the bowel.
+- **D.** Correct: Renal vein thrombosis is a clot obstructing venous drainage from one or both kidneys, potentially injuring renal tissue.
 
-**Exam clue:** Venous obstruction is distinct from arterial inflow.
+**Exam clue:** Renal vein thrombosis affects the kidney's venous outflow.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/thrombosis-in-neonates)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1329,20 +1329,20 @@ Suggested time: 135 minutes
 - **C.** Voiding cystourethrography
 - **D.** Doppler ultrasonography
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Doppler ultrasonography**
 
-- **A.** Galat: GI contrast bowel anatomy assess karta hai.
-- **B.** Galat: Plain film vascular flow directly measure nahi karti.
-- **C.** Galat: VCUG urinary reflux and urethra assess karta hai.
-- **D.** Sahi: Doppler blood flow, vascular patency aur kidney size assess kar sakta hai.
+- **A.** Incorrect: Upper gastrointestinal contrast imaging assesses digestive anatomy.
+- **B.** Incorrect: A plain abdominal X-ray does not directly assess renal vascular flow.
+- **C.** Incorrect: Voiding cystourethrography evaluates bladder and urethral function and reflux.
+- **D.** Correct: Doppler ultrasonography can assess blood flow in renal vessels, helping evaluate suspected renal vein thrombosis with the clinical findings.
 
-**Exam clue:** Doppler evaluates flow rather than urinary contrast.
+**Exam clue:** Doppler ultrasound assesses renal vascular flow.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/thrombosis-in-neonates)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1358,20 +1358,20 @@ Suggested time: 135 minutes
 - **C.** Immature platelet fraction
 - **D.** Reticulocyte count
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Reticulocyte count**
 
-- **A.** Galat: Platelet size red-cell production measure nahi karta.
-- **B.** Galat: Yeh granulocyte number assess karta hai.
-- **C.** Galat: Yeh platelet production assess karta hai, erythropoiesis nahi.
-- **D.** Sahi: Reticulocytes immature red cells hain aur production response reflect karte hain.
+- **A.** Incorrect: Mean platelet volume describes platelet size.
+- **B.** Incorrect: Absolute neutrophil count measures circulating neutrophils.
+- **C.** Incorrect: Immature platelet fraction reflects platelet production rather than red-cell production.
+- **D.** Correct: Reticulocytes are newly released immature red cells. The count helps assess marrow response in anemia alongside age, transfusions and other clinical factors.
 
-**Exam clue:** Reticulocytes reflect erythropoietic response.
+**Exam clue:** Reticulocyte count estimates recent red-cell production.
 
 **Academic reference:** [Clinical reference](https://www.ahrq.gov/sites/default/files/wysiwyg/professionals/systems/hospital/nicu_toolkit/nicupacket-apb-anemia.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1387,20 +1387,20 @@ Suggested time: 135 minutes
 - **C.** Compatible platelets
 - **D.** Cryoprecipitate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Compatible platelets**
 
-- **A.** Galat: Red cells anemia correct karte hain, platelet count directly nahi.
-- **B.** Galat: Plasma coagulation factors provide karta hai, platelet component nahi.
-- **C.** Sahi: Platelet antigen compatibility maternal antibody mediated destruction kam karne mein help karti hai.
-- **D.** Galat: Cryoprecipitate fibrinogen rich hai, platelet replacement nahi.
+- **A.** Incorrect: Packed red cells restore oxygen-carrying capacity, not platelet count.
+- **B.** Incorrect: Fresh frozen plasma supplies clotting factors but does not replace platelets.
+- **C.** Correct: When available, HPA-compatible or antigen-negative platelets are preferred in FNAIT requiring transfusion because maternal antibodies target specific platelet antigens. Urgent support should not be delayed if matching stock is unavailable.
+- **D.** Incorrect: Cryoprecipitate supplies selected coagulation proteins, not platelets.
 
-**Exam clue:** Component ko deficiency se match karo.
+**Exam clue:** Use compatible antigen-negative platelets when available for FNAIT.
 
 **Academic reference:** [Clinical reference](https://professionaleducation.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1416,20 +1416,20 @@ Suggested time: 135 minutes
 - **C.** An affected sibling is required for diagnosis
 - **D.** Maternal sensitization always occurs after delivery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. FNAIT can affect a first pregnancy**
 
-- **A.** Sahi: Fetal platelet antigens first pregnancy mein bhi maternal alloimmune response induce kar sakte hain.
-- **B.** Galat: Affected first pregnancy documented possibility hai.
-- **C.** Galat: Prior affected sibling risk clue hai but diagnosis requirement nahi hai.
-- **D.** Galat: Antigen exposure pregnancy ke dauran bhi ho sakta hai.
+- **A.** Correct: Maternal sensitization to fetal platelet antigens can occur during the first pregnancy, so a first-born infant may be severely affected.
+- **B.** Incorrect: FNAIT is not restricted to later births.
+- **C.** Incorrect: A prior affected sibling strengthens risk history but is not required for diagnosis.
+- **D.** Incorrect: Sensitization can take place before delivery, not only afterward.
 
-**Exam clue:** First pregnancy mein bhi alloimmune platelet disease possible hai.
+**Exam clue:** FNAIT can affect a first pregnancy.
 
 **Academic reference:** [Clinical reference](https://professionaleducation.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1445,20 +1445,20 @@ Suggested time: 135 minutes
 - **C.** Use vitamin K as sole therapy
 - **D.** Wait indefinitely for antigen-matched units
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Do not delay emergency platelet support**
 
-- **A.** Galat: Red cells platelet hemostasis restore nahi karte.
-- **B.** Sahi: Life-threatening bleeding mein available suitable platelets se timely support matching delay se zyada important ho sakta hai.
-- **C.** Galat: Vitamin K coagulation factor synthesis help karta hai but immune platelet loss correct nahi.
-- **D.** Galat: Delay intracranial ya other serious hemorrhage risk badha sakta hai.
+- **A.** Incorrect: Red-cell transfusion does not correct severe isolated platelet deficiency.
+- **B.** Correct: Bleeding FNAIT is time critical. Under transfusion specialist guidance, provide available appropriate platelet support promptly rather than waiting for perfectly matched stock; prefer compatible platelets when available.
+- **C.** Incorrect: Vitamin K treats certain clotting-factor deficiencies but cannot replace platelets in FNAIT.
+- **D.** Incorrect: Waiting indefinitely for matched units risks severe ongoing hemorrhage.
 
-**Exam clue:** Emergency bleeding treatment matching workup ke saath parallel chalta hai.
+**Exam clue:** Do not delay clinically indicated urgent platelet transfusion while seeking compatible units.
 
 **Academic reference:** [Clinical reference](https://professionaleducation.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1474,20 +1474,20 @@ Suggested time: 135 minutes
 - **C.** Pediatric dental service
 - **D.** Routine adult respiratory clinic
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Maternal-fetal medicine and transfusion specialists**
 
-- **A.** Galat: Hearing assessment pregnancy alloimmune risk manage nahi karta.
-- **B.** Sahi: Prior FNAIT recurrence risk ke karan specialist antenatal planning aur antibody evaluation useful hai.
-- **C.** Galat: Dental referral fetal platelet risk address nahi karta.
-- **D.** Galat: Respiratory clinic maternal platelet antibodies ke liye relevant nahi hai.
+- **A.** Incorrect: Hearing services do not address recurrence risk or fetal platelet alloimmunization.
+- **B.** Correct: A prior affected infant creates important risk in a subsequent pregnancy. Refer preconception or early in pregnancy to maternal-fetal medicine and transfusion/hematology specialists for risk assessment, testing and planned fetal/neonatal management.
+- **C.** Incorrect: Dental services do not manage alloimmune thrombocytopenia.
+- **D.** Incorrect: Adult respiratory care does not address FNAIT recurrence.
 
-**Exam clue:** Prior affected infant next pregnancy risk marker hai.
+**Exam clue:** Previous FNAIT warrants specialist planning before another pregnancy.
 
 **Academic reference:** [Clinical reference](https://professionaleducation.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1503,20 +1503,20 @@ Suggested time: 135 minutes
 - **C.** Select red cells solely by bag volume
 - **D.** Choose a different donor for each small dose
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Use dedicated donor aliquots when available**
 
-- **A.** Galat: Pooling donor exposures increase kar sakta hai.
-- **B.** Sahi: One donor unit ke small reserved aliquots repeated transfusion donor exposures limit kar sakte hain.
-- **C.** Galat: Compatibility and product requirements volume se more important hain.
-- **D.** Galat: Isse donor exposures increase honge.
+- **A.** Incorrect: Unnecessary pooling can increase exposure to additional donor components.
+- **B.** Correct: Dedicated pediatric aliquots prepared from one suitable donor unit can provide repeated small doses while reducing exposure to multiple donors; follow blood bank storage and compatibility policy.
+- **C.** Incorrect: Bag volume alone does not establish appropriate neonatal component specifications.
+- **D.** Incorrect: Using a new donor every time increases donor exposures.
 
-**Exam clue:** Neonatal aliquots can reduce donor exposure.
+**Exam clue:** Dedicated donor aliquots can reduce repeated neonatal donor exposure.
 
 **Academic reference:** [Clinical reference](https://www.rch.org.au/bloodtrans/special_transfusions/Neonatal_transfusions/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1532,20 +1532,20 @@ Suggested time: 135 minutes
 - **C.** Posterior urethral obstruction
 - **D.** Isolated renal arterial stenosis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Renal vein thrombosis**
 
-- **A.** Galat: Hydronephrosis flank mass produce kar sakta hai but platelet consumption and hematuria combination vascular cause suggest karta hai.
-- **B.** Sahi: Classic neonatal RVT pattern hematuria, renal enlargement aur low platelets ke saath present ho sakta hai.
-- **C.** Galat: PUV bladder distension aur renal dysfunction cause kar sakta hai, unilateral flank enlargement with thrombocytopenia RVT concern hai.
-- **D.** Galat: Arterial stenosis hypertension se present ho sakti hai but classic triad RVT se associated hai.
+- **A.** Incorrect: Hydronephrosis may cause an abdominal mass but does not fully explain the vascular warning triad.
+- **B.** Correct: Hematuria, flank mass and thrombocytopenia form a classic concerning pattern for neonatal renal vein thrombosis. Prompt assessment of renal function and Doppler imaging are needed.
+- **C.** Incorrect: Urinary outflow obstruction can affect kidneys but does not best explain this characteristic thrombosis pattern.
+- **D.** Incorrect: Renal artery stenosis is a different vascular condition.
 
-**Exam clue:** Flank mass plus hematuria plus platelet fall suggests RVT.
+**Exam clue:** Hematuria, flank mass and low platelets suggest neonatal renal vein thrombosis.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/thrombosis-in-neonates)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1561,20 +1561,20 @@ Suggested time: 135 minutes
 - **C.** Clarify prescribed aliquot with transfusion service
 - **D.** Estimate dose by adult bag markings without verification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Clarify prescribed aliquot with transfusion service**
 
-- **A.** Galat: Adult unit volume neonatal fluid overload create kar sakta hai.
-- **B.** Galat: Blood component preparation transfusion service under validated process kare.
-- **C.** Sahi: Neonatal transfusion volume weight-based prescribed hota hai aur full unit default dose nahi hai.
-- **D.** Galat: Inaccurate volume administration unsafe hai.
+- **A.** Incorrect: Giving the full adult unit could greatly exceed the infant's prescribed volume and cause severe harm.
+- **B.** Incorrect: Ward staff should not improvise aliquot preparation or remove traceable labeling.
+- **C.** Correct: Stop and clarify the exact neonatal dose, component specifications and correctly prepared aliquot with the transfusion service. Verify patient identity and prescription before administration.
+- **D.** Incorrect: Adult bag markings do not substitute for a verified neonatal volume dose.
 
-**Exam clue:** Neonatal component volume must be explicitly verified.
+**Exam clue:** Verify the ordered neonatal millilitre aliquot with the blood bank.
 
 **Academic reference:** [Clinical reference](https://www.rch.org.au/bloodtrans/special_transfusions/Neonatal_transfusions/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1590,20 +1590,20 @@ Suggested time: 135 minutes
 - **C.** Chronic hypoxia-driven erythropoiesis
 - **D.** Complete suppression of marrow activity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Chronic hypoxia-driven erythropoiesis**
 
-- **A.** Galat: Red-cell destruction alone elevated mass explain nahi karta.
-- **B.** Galat: Low EPO generally red-cell production reduce karega.
-- **C.** Sahi: Placental insufficiency se chronic oxygen limitation erythropoietin stimulate kar sakti hai.
-- **D.** Galat: Marrow suppression anemia ki taraf le jata hai.
+- **A.** Incorrect: Destruction of red cells would generally reduce rather than increase red-cell mass.
+- **B.** Incorrect: Reduced erythropoietin would not stimulate excess red-cell production.
+- **C.** Correct: Chronic placental insufficiency and fetal hypoxia may increase erythropoietin stimulation and red-cell production, contributing to neonatal polycythemia. Interpret venous hematocrit and symptoms clinically.
+- **D.** Incorrect: Marrow suppression would limit red-cell formation.
 
-**Exam clue:** Chronic fetal hypoxia EPO response increase kar sakti hai.
+**Exam clue:** Chronic fetal hypoxia can stimulate erythropoiesis.
 
 **Academic reference:** [Clinical reference](https://medconnection.ucsfbenioffchildrens.org/polycythemia-guidelines)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1619,20 +1619,20 @@ Suggested time: 135 minutes
 - **C.** Use repeated punctures to monitor bleeding
 - **D.** Massage the site repeatedly
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Apply sustained gentle local pressure**
 
-- **A.** Sahi: Low platelets mein puncture site se bleeding ho sakti hai, pressure local hemostasis support karta hai.
-- **B.** Galat: Repeated dressing removal developing clot disturb karta hai.
-- **C.** Galat: Unnecessary punctures additional bleeding risk create karte hain.
-- **D.** Galat: Massage clot formation disturb kar sakta hai.
+- **A.** Correct: Apply sustained gentle direct pressure to an oozing venipuncture site, minimize trauma, assess bleeding and urgently inform the neonatal team. Definitive platelet management follows the clinical plan.
+- **B.** Incorrect: Repeated dressing removal disrupts clot formation and may worsen bleeding.
+- **C.** Incorrect: Avoid unnecessary punctures because of severe thrombocytopenia.
+- **D.** Incorrect: Massage adds mechanical trauma rather than promoting hemostasis.
 
-**Exam clue:** Bleeding precautions with clinical escalation are essential.
+**Exam clue:** Gentle sustained pressure supports local bleeding control while escalating.
 
 **Academic reference:** [Clinical reference](https://professionaleducation.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1648,20 +1648,20 @@ Suggested time: 135 minutes
 - **C.** The fetus produces all maternal antibodies
 - **D.** The mother may lack the target antigen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. The mother may lack the target antigen**
 
-- **A.** Galat: IgG platelet alloantibodies placenta cross kar sakte hain.
-- **B.** Galat: Mother specific antigen lack kar sakti hai, sab HPA antigens nahi.
-- **C.** Galat: Antibody maternal immune response se produce hoti hai.
-- **D.** Sahi: Mother antigen negative ho sakti hai aur fetal paternally inherited antigen par antibody effect karta hai.
+- **A.** Incorrect: Maternal IgG antibodies can cross the placenta.
+- **B.** Incorrect: The mother need not lack every platelet antigen, only the specific targeted antigen.
+- **C.** Incorrect: The mother produces the alloantibody against a fetal antigen.
+- **D.** Correct: The mother may lack HPA-1a while fetal platelets express it, for example from the father. Her own platelets lack the antibody target, so maternal platelet count may remain normal.
 
-**Exam clue:** Antigen mismatch creates fetal-specific target.
+**Exam clue:** Maternal platelets may be spared because they lack the target antigen.
 
 **Academic reference:** [Clinical reference](https://professionaleducation.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1677,20 +1677,20 @@ Suggested time: 135 minutes
 - **C.** Transient symmetrical acrocyanosis
 - **D.** Catheter-associated arterial compromise
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Catheter-associated arterial compromise**
 
-- **A.** Galat: Systemic hypotension usually bilateral perfusion compromise karti hai, asymmetric catheter side change local concern hai.
-- **B.** Galat: Venous thrombosis swelling and congestion cause kar sakti hai, cool pale ischemic leg arterial compromise suggest karta hai.
-- **C.** Galat: Normal acrocyanosis symmetric ho sakti hai, this new unilateral finding not typical.
-- **D.** Sahi: UAC-related thrombosis ya vasospasm limb perfusion reduce kar sakta hai, urgent team evaluation chahiye.
+- **A.** Incorrect: General systemic hypotension would more often cause broader perfusion changes, not isolated catheter-side limb compromise.
+- **B.** Incorrect: Venous thrombosis is possible in neonatal care but this cool pale leg suggests arterial flow impairment.
+- **C.** Incorrect: Symmetric transient acrocyanosis differs from unilateral cool pallor and delayed refill.
+- **D.** Correct: An umbilical arterial catheter may be associated with vasospasm or arterial thrombosis/compromise. Assess distal circulation urgently, escalate and follow the catheter team's protocol.
 
-**Exam clue:** Compare limbs and recognize acute vascular compromise.
+**Exam clue:** New unilateral poor limb perfusion with UAC needs urgent arterial assessment.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/thrombosis-in-neonates)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1706,20 +1706,20 @@ Suggested time: 135 minutes
 - **C.** 4.4%
 - **D.** 0.44%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 4.4%**
 
-- **A.** Galat: Yeh volume ratio invert karne jaisa incorrect result hai.
-- **B.** Galat: Yeh 90 mL/kg input ko percent samajhta hai.
-- **C.** Sahi: 0.95 × 90 = 85.5 mL estimated volume, 3.8/85.5 × 100 around 4.4 percent hai.
-- **D.** Galat: Decimal placement ten times low hai.
+- **A.** Incorrect: 22.5% is not supported by the given estimated blood volume.
+- **B.** Incorrect: 9% overestimates the stated fraction.
+- **C.** Correct: Estimated circulating volume =0.95 kg×90 mL/kg=85.5 mL. Blood sampled =3.8÷85.5×100≈4.4%. Even small absolute samples can be substantial for an extremely small infant.
+- **D.** Incorrect: 0.44% is a tenfold underestimate.
 
-**Exam clue:** Small specimen volumes are significant relative to tiny blood volume.
+**Exam clue:** Calculate percent blood loss using sampled volume ÷ estimated blood volume ×100.
 
 **Academic reference:** [Clinical reference](https://www.ahrq.gov/sites/default/files/wysiwyg/professionals/systems/hospital/nicu_toolkit/nicupacket-apb-anemia.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1735,20 +1735,20 @@ Suggested time: 135 minutes
 - **C.** Isolated thrombocytopenia indicates only a laboratory artifact
 - **D.** Normal clotting tests establish adequate primary hemostasis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Platelet-related bleeding remains possible**
 
-- **A.** Sahi: Normal clotting times plasma factors assess karte hain aur severe platelet deficiency ko rule out nahi karte.
-- **B.** Galat: Early hemoglobin occult bleed rule out nahi karta.
-- **C.** Galat: Artifact possible hai but verified severe low platelet count clinically important hai.
-- **D.** Galat: PT aur aPTT plasma coagulation factors assess karte hain, platelet plug formation nahi.
+- **A.** Correct: Very low platelets impair primary hemostasis and can cause mucocutaneous or occult bleeding even when initial hemoglobin and standard coagulation times are normal. Continue assessment and urgent clinician review.
+- **B.** Incorrect: Hemoglobin can remain normal early in bleeding and does not exclude occult loss.
+- **C.** Incorrect: Isolated thrombocytopenia may be genuine and requires confirmation where appropriate, not dismissal.
+- **D.** Incorrect: PT and aPTT assess coagulation-factor pathways rather than platelet plug formation.
 
-**Exam clue:** Primary hemostasis aur coagulation cascade different tests hain.
+**Exam clue:** Normal coagulation tests do not rule out platelet-related bleeding.
 
 **Academic reference:** [Clinical reference](https://professionaleducation.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1766,20 +1766,20 @@ Suggested time: 135 minutes
 - **C.** Increased parenchymal echogenicity
 - **D.** Increased ureteral caliber
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Increased parenchymal echogenicity**
 
-- **A.** Galat: Yeh collecting-system dilation quantify karta hai.
-- **B.** Galat: Yeh bladder filling ka measurement hai.
-- **C.** Sahi: Echogenicity renal tissue ki ultrasound brightness hai, abnormal finding dysplasia evaluation mein relevant ho sakti hai.
-- **D.** Galat: Yeh ureter size finding hai.
+- **A.** Incorrect: Anteroposterior pelvic diameter measures the size of the urine-collecting pelvis.
+- **B.** Incorrect: Bladder volume estimates urine contained within the bladder.
+- **C.** Correct: Parenchymal echogenicity describes how bright the kidney tissue appears on ultrasound. Abnormal echogenicity may suggest altered renal tissue and is considered with other urinary tract findings.
+- **D.** Incorrect: Ureteral caliber describes the diameter of the ureter.
 
-**Exam clue:** Parenchyma and collecting-system descriptors are distinct.
+**Exam clue:** Echogenicity concerns tissue appearance, not collecting-system diameter.
 
 **Academic reference:** [Clinical reference](https://cps.ca/en/documents/position/urinary-tract-dilation)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1795,20 +1795,20 @@ Suggested time: 135 minutes
 - **C.** Enlarged pulmonary artery
 - **D.** Dilated common bile duct
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Dilated ureter**
 
-- **A.** Galat: Gallbladder biliary system ka structure hai.
-- **B.** Sahi: Hydroureter term ureter dilation describe karta hai and nephrosis part collecting-system dilation se linked hai.
-- **C.** Galat: Yeh cardiovascular imaging finding hai.
-- **D.** Galat: Yeh hepatobiliary tract ka finding hai.
+- **A.** Incorrect: Gallbladder wall thickening is unrelated to urinary tract dilation.
+- **B.** Correct: Hydroureteronephrosis means dilation of the ureter as well as the renal collecting system. Imaging and specialist assessment determine the cause and severity.
+- **C.** Incorrect: Pulmonary artery enlargement involves the heart-lung circulation.
+- **D.** Incorrect: Common bile duct dilation concerns the biliary system.
 
-**Exam clue:** Hydroureter includes the ureter.
+**Exam clue:** Hydroureteronephrosis includes a dilated ureter.
 
 **Academic reference:** [Clinical reference](https://publications.aap.org/pediatrics/article/156/1/e2025071814/202166/Perinatal-Urinary-Tract-Dilation-Recommendations)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1824,20 +1824,20 @@ Suggested time: 135 minutes
 - **C.** Deficient diaphragmatic closure alone
 - **D.** Deficient abdominal wall musculature
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Deficient abdominal wall musculature**
 
-- **A.** Galat: Pyloric stenosis gastric outlet disorder hai.
-- **B.** Galat: Imperforate anus prune-belly classic triad component nahi hai.
-- **C.** Galat: Diaphragmatic hernia separate structural lesion hai.
-- **D.** Sahi: Poor muscle development se wrinkled abdominal wall appearance hoti hai.
+- **A.** Incorrect: Pyloric hypertrophy affects gastric outflow, not the classic triad.
+- **B.** Incorrect: Anal atresia is a separate congenital condition.
+- **C.** Incorrect: A diaphragmatic defect alone does not define prune-belly syndrome.
+- **D.** Correct: The classic triad includes deficient abdominal wall musculature, urinary tract abnormalities and bilateral undescended testes in affected boys. Renal and respiratory assessment may be important.
 
-**Exam clue:** Prune-belly triad includes abdominal muscle deficiency.
+**Exam clue:** Prune-belly syndrome includes weak or deficient abdominal wall muscles.
 
 **Academic reference:** [Clinical reference](https://medlineplus.gov/ency/article/001269.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1853,20 +1853,20 @@ Suggested time: 135 minutes
 - **C.** Upper gastrointestinal series
 - **D.** Retrograde cholangiogram
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Voiding cystourethrogram**
 
-- **A.** Galat: Barium swallow esophagus assess karta hai.
-- **B.** Sahi: VCUG bladder filling aur voiding urethral anatomy demonstrate kar sakta hai.
-- **C.** Galat: Yeh intestinal anatomy assess karta hai.
-- **D.** Galat: Yeh biliary ducts assess karta hai.
+- **A.** Incorrect: A barium swallow assesses swallowing and the upper digestive tract.
+- **B.** Correct: Voiding cystourethrogram (VCUG) uses contrast imaging of bladder and urethra during voiding. It helps identify posterior urethral valves and related reflux when suspected.
+- **C.** Incorrect: An upper GI series evaluates gastrointestinal anatomy.
+- **D.** Incorrect: Retrograde cholangiography evaluates bile ducts.
 
-**Exam clue:** Voiding contrast study urethral anatomy dikhata hai.
+**Exam clue:** VCUG can demonstrate posterior urethral obstruction.
 
 **Academic reference:** [Clinical reference](https://uroweb.org/guidelines/paediatric-urology/chapter/congenital-lower-urinary-tract-obstruction)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1882,20 +1882,20 @@ Suggested time: 135 minutes
 - **C.** An enlarged renal cortex
 - **D.** A dilated ureter only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. An enlarged urinary bladder**
 
-- **A.** Sahi: Mega large aur cystis bladder ko refer karta hai, obstruction possible underlying cause hai.
-- **B.** Galat: Stomach distension alag anatomy hai.
-- **C.** Galat: Yeh renal parenchymal finding hai.
-- **D.** Galat: Ureter dilation hydroureter hai.
+- **A.** Correct: Megacystis means an enlarged fetal urinary bladder on prenatal imaging. This may raise concern for bladder outlet obstruction or other causes depending on associated findings.
+- **B.** Incorrect: An enlarged fetal stomach is not megacystis.
+- **C.** Incorrect: Renal cortex enlargement concerns renal tissue.
+- **D.** Incorrect: A dilated ureter is hydroureter, not megacystis.
 
-**Exam clue:** Megacystis is a bladder finding, not a final diagnosis.
+**Exam clue:** Megacystis means enlarged urinary bladder.
 
 **Academic reference:** [Clinical reference](https://uroweb.org/guidelines/paediatric-urology/chapter/congenital-lower-urinary-tract-obstruction)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1911,20 +1911,20 @@ Suggested time: 135 minutes
 - **C.** Greater filtration surface per kidney than an adult
 - **D.** Complete absence of glomerular filtration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Lower glomerular filtration capacity**
 
-- **A.** Galat: Very preterm kidney filtration capacity mature nahi hoti.
-- **B.** Sahi: Immature renal development and small filtration surface area water and solute handling limit kar sakte hain.
-- **C.** Galat: Neonatal filtration surface substantially smaller hota hai.
-- **D.** Galat: Kidneys function karte hain but capacity immature hai.
+- **A.** Incorrect: Very preterm newborn kidneys do not have fully mature filtration reserve.
+- **B.** Correct: Glomerular filtration is limited and develops after birth, especially in preterm infants. This affects fluid, electrolyte and drug handling; monitor clinical status and renal trends.
+- **C.** Incorrect: Preterm kidneys have immature structure and filtration function, not necessarily greater surface area than adult kidneys.
+- **D.** Incorrect: Glomerular filtration does occur, although capacity is lower.
 
-**Exam clue:** Gestational maturity affects fluid handling.
+**Exam clue:** Preterm neonatal glomerular filtration capacity is immature and reduced.
 
 **Academic reference:** [Clinical reference](https://aspen.espen.org/files/ESPEN-Guidelines/Pediatrics/ESPGHAN_ESPEN_ESPR-guidelines-on-pediatric-parenteral-nutrition-Fluid-and-electrolytes.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1940,20 +1940,20 @@ Suggested time: 135 minutes
 - **C.** Anteroposterior renal pelvic diameter
 - **D.** Renal longitudinal length
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Anteroposterior renal pelvic diameter**
 
-- **A.** Galat: Yeh kidney parenchyma thickness hai, collecting system diameter nahi.
-- **B.** Galat: Yeh bladder dimension hai, renal pelvis measurement nahi.
-- **C.** Sahi: APRPD pelvis dilation quantify karne ka standard ultrasound measurement hai.
-- **D.** Galat: Yeh kidney size measure karta hai, pelvis AP width nahi.
+- **A.** Incorrect: Cortical thickness measures renal parenchyma.
+- **B.** Incorrect: Transverse bladder diameter measures the bladder across its width.
+- **C.** Correct: Anteroposterior renal pelvic diameter (APD) measures the renal pelvis from front to back on ultrasound and contributes to urinary tract dilation risk classification alongside other features.
+- **D.** Incorrect: Longitudinal renal length measures the kidney from upper to lower pole.
 
-**Exam clue:** AP renal pelvic diameter is measured at collecting-system level.
+**Exam clue:** AP renal pelvic diameter measures front-to-back renal pelvis width.
 
 **Academic reference:** [Clinical reference](https://publications.aap.org/pediatrics/article/156/1/e2025071814/202166/Perinatal-Urinary-Tract-Dilation-Recommendations)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1969,20 +1969,20 @@ Suggested time: 135 minutes
 - **C.** Endoscopic valve ablation
 - **D.** Nephrectomy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Endoscopic valve ablation**
 
-- **A.** Galat: Ureter bladder insertion correction hai.
-- **B.** Galat: PUJ obstruction repair ke liye hota hai.
-- **C.** Sahi: Endoscope se obstructing tissue treat karke urinary drainage improve ki jati hai.
-- **D.** Galat: Kidney removal valve obstruction ka direct treatment nahi.
+- **A.** Incorrect: Ureteric reimplantation addresses selected ureter or reflux problems, not directly the urethral valve leaflets.
+- **B.** Incorrect: Pyeloplasty repairs obstruction at the ureteropelvic junction.
+- **C.** Correct: Endoscopic valve ablation directly treats obstructing posterior urethral valve leaflets when the infant is suitable and stable. Prior bladder drainage and other interventions may be needed according to specialist assessment.
+- **D.** Incorrect: Nephrectomy removes kidney tissue and does not directly remove urethral valve obstruction.
 
-**Exam clue:** Valve treatment obstruction ki actual site target karta hai.
+**Exam clue:** Endoscopic valve ablation relieves posterior urethral valve obstruction.
 
 **Academic reference:** [Clinical reference](https://uroweb.org/guidelines/paediatric-urology/chapter/congenital-lower-urinary-tract-obstruction)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1998,20 +1998,20 @@ Suggested time: 135 minutes
 - **C.** Low urine flow can underfill the system
 - **D.** Renal pelvis disappears after birth
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Low urine flow can underfill the system**
 
-- **A.** Galat: Ultrasound fluid-filled structures visualize kar sakta hai.
-- **B.** Galat: Some dilation improves but persistent obstruction possible hai.
-- **C.** Sahi: First days fluid shift aur relatively low urine production dilation ko less apparent bana sakte hain.
-- **D.** Galat: Renal collecting anatomy normal birth se disappear nahi hoti.
+- **A.** Incorrect: Ultrasound can detect urinary collecting-system dilation.
+- **B.** Incorrect: A very early reassuring scan does not establish permanent resolution.
+- **C.** Correct: Early neonatal fluid shifts and low urine output may leave the collecting system relatively underfilled, underestimating dilation. Schedule repeat imaging based on risk, and do not delay urgent evaluation for suspected obstruction.
+- **D.** Incorrect: The renal pelvis remains present after birth.
 
-**Exam clue:** Timing depends on risk, urgent obstruction needs prompt evaluation.
+**Exam clue:** Early low urine flow can underestimate dilation on ultrasound.
 
 **Academic reference:** [Clinical reference](https://publications.aap.org/pediatrics/article/156/1/e2025071814/202166/Perinatal-Urinary-Tract-Dilation-Recommendations)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2027,20 +2027,20 @@ Suggested time: 135 minutes
 - **C.** Post-obstructive fluid and electrolyte losses
 - **D.** Absence of renal tubular function assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Post-obstructive fluid and electrolyte losses**
 
-- **A.** Galat: High output alone normal renal function prove nahi karta.
-- **B.** Galat: High urine output complete blockage suggest nahi karta.
-- **C.** Sahi: Obstruction relief ke baad impaired concentrating ability aur diuresis dehydration electrolyte imbalance create kar sakte hain.
-- **D.** Galat: Output trend aur electrolytes functional assessment ka part hain.
+- **A.** Incorrect: High urine output does not guarantee full renal recovery.
+- **B.** Incorrect: Large urine volumes after relief suggest restored flow rather than necessarily persistent complete obstruction.
+- **C.** Correct: Post-obstructive diuresis can cause substantial water and electrolyte loss. Record urine output closely, assess weight, perfusion and laboratory trends and administer prescribed replacement according to the clinical plan.
+- **D.** Incorrect: Renal tubular assessment and serial monitoring remain important.
 
-**Exam clue:** Post-obstructive diuresis monitor karo.
+**Exam clue:** After relief of obstruction, high urine output can cause dehydration and electrolyte losses.
 
 **Academic reference:** [Clinical reference](https://uroweb.org/guidelines/paediatric-urology/chapter/congenital-lower-urinary-tract-obstruction)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2056,20 +2056,20 @@ Suggested time: 135 minutes
 - **C.** 1.67 mL/kg
 - **D.** 3 mL/kg
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 10 mL/kg**
 
-- **A.** Sahi: 18 mL / 1.8 kg = 10 mL/kg, interval total hai hourly rate nahi.
-- **B.** Galat: Weight se multiply karna wrong dimensional calculation hai.
-- **C.** Galat: Yeh per kg per hour result hai, six-hour total nahi.
-- **D.** Galat: 18/6 gives volume per hour, weight adjustment missing hai.
+- **A.** Correct: 18 mL ÷1.8 kg =10 mL/kg over the six-hour interval. Include all administered medication carriers in the fluid record.
+- **B.** Incorrect: 32.4 results from multiplying volume by weight rather than dividing.
+- **C.** Incorrect: 1.67 is the approximate rate in mL/kg/hour, not the total six-hour amount.
+- **D.** Incorrect: 3 mL/hour is the unadjusted hourly volume, not mL/kg for the period.
 
-**Exam clue:** Read units carefully when reconciling neonatal fluids.
+**Exam clue:** Record all carrier volume: total mL divided by weight gives mL/kg.
 
 **Academic reference:** [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neonatal_and_Infant_Intravenous_Fluid_Management/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2085,20 +2085,20 @@ Suggested time: 135 minutes
 - **C.** Report the diaper weight as zero output
 - **D.** Record the mixed specimen as an estimate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Record the mixed specimen as an estimate**
 
-- **A.** Galat: Stool volume urine volume ko falsely inflate kar sakta hai.
-- **B.** Galat: Stool weight variable hai, fixed subtraction unreliable hoga.
-- **C.** Galat: Mixed specimen ka matlab no urine nahi hai.
-- **D.** Sahi: Stool weight urine-only measurement ko overestimate kar sakta hai, limitation communicate karo.
+- **A.** Incorrect: Stool contributes to diaper weight, so the entire gain cannot be recorded as exact urine.
+- **B.** Incorrect: Using an arbitrary fixed stool correction gives unreliable measurements.
+- **C.** Incorrect: A mixed specimen is not evidence of zero urine output.
+- **D.** Correct: Record the measured mixed diaper output as an estimate and identify that stool is present. Follow the unit's method for more accurate assessment where needed, especially in ill infants.
 
-**Exam clue:** Mixed diapers have measurement uncertainty.
+**Exam clue:** Mixed stool/urine diaper weights need clear estimate documentation.
 
 **Academic reference:** [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neonatal_and_Infant_Intravenous_Fluid_Management/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2114,20 +2114,20 @@ Suggested time: 135 minutes
 - **C.** Weigh immediately after variable feed volumes only
 - **D.** Include unmatched accessory weights without noting them
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Use consistent scale and comparable conditions**
 
-- **A.** Galat: Inter-scale differences trend distort kar sakte hain.
-- **B.** Sahi: Same calibrated scale aur clothing/device conditions acute change interpretation improve karte hain.
-- **C.** Galat: Feed timing variable hone se fluid trend confound ho sakta hai.
-- **D.** Galat: Equipment variation measurement bias create karta hai.
+- **A.** Incorrect: Changing scales introduces measurement variation.
+- **B.** Correct: Use the same calibrated scale and comparable timing, clothing, diaper and equipment conditions. Document any differences so trends can be interpreted with intake-output and examination.
+- **C.** Incorrect: Variable large feed amounts before weighing can change results independently of fluid balance.
+- **D.** Incorrect: Unmatched accessories can distort serial weights if not recorded.
 
-**Exam clue:** Consistent conditions matter more than isolated number.
+**Exam clue:** Consistent weighing conditions improve interpretation of fluid trends.
 
 **Academic reference:** [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neonatal_and_Infant_Intravenous_Fluid_Management/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2143,20 +2143,20 @@ Suggested time: 135 minutes
 - **C.** Use increasing force until urine returns
 - **D.** Insert a larger catheter without review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Stop and obtain skilled assistance**
 
-- **A.** Sahi: Resistance ko force karne se false passage ya urethral trauma ho sakta hai.
-- **B.** Galat: Incorrect balloon location urethral injury cause kar sakti hai.
-- **C.** Galat: Forced passage trauma worsen kar sakta hai.
-- **D.** Galat: Larger catheter obstruction aur trauma increase kar sakta hai.
+- **A.** Correct: Resistance during catheter insertion can indicate obstruction or risk of trauma. Stop, avoid force, and obtain skilled assistance under the neonatal/urology team's plan.
+- **B.** Incorrect: Inflating the balloon without confirmed placement can injure the urethra.
+- **C.** Incorrect: Increasing force may cause a false passage or bleeding.
+- **D.** Incorrect: Increasing catheter size without expert review may worsen trauma.
 
-**Exam clue:** Do not force catheter placement against resistance.
+**Exam clue:** Stop when resistance occurs; seek skilled assistance.
 
 **Academic reference:** [Clinical reference](https://uroweb.org/guidelines/paediatric-urology/chapter/congenital-lower-urinary-tract-obstruction)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2172,20 +2172,20 @@ Suggested time: 135 minutes
 - **C.** Creatinine reflects only dietary sodium intake
 - **D.** Maternal creatinine can influence early levels
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Maternal creatinine can influence early levels**
 
-- **A.** Galat: Muscle metabolism birth se pehle bhi hota hai.
-- **B.** Galat: Renal function immature hai but filtration absent nahi.
-- **C.** Galat: Creatinine muscle metabolism aur clearance se affected hai.
-- **D.** Sahi: Placental exchange ke through maternal creatinine initial neonatal concentration affect kar sakta hai.
+- **A.** Incorrect: Creatinine is present in newborns and is not produced exclusively after infancy.
+- **B.** Incorrect: Newborns filter creatinine, though filtration is immature.
+- **C.** Incorrect: Creatinine is influenced by muscle production and renal handling, not only sodium intake.
+- **D.** Correct: Maternal creatinine crosses the placenta and can influence neonatal values in the first days. Interpret serial trends, gestational age, urine output and clinical context to assess the infant's kidney function.
 
-**Exam clue:** Early values need trend and clinical context.
+**Exam clue:** Early neonatal creatinine can reflect maternal levels.
 
 **Academic reference:** [Clinical reference](https://aspen.espen.org/files/ESPEN-Guidelines/Pediatrics/ESPGHAN_ESPEN_ESPR-guidelines-on-pediatric-parenteral-nutrition-Fluid-and-electrolytes.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2201,20 +2201,20 @@ Suggested time: 135 minutes
 - **C.** Wait for symptoms before arranging any follow-up
 - **D.** Document imaging timing and responsible service
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Document imaging timing and responsible service**
 
-- **A.** Galat: Finding remove karne se continuity compromise hoti hai.
-- **B.** Galat: Voiding does not exclude partial obstruction or reflux.
-- **C.** Galat: Some significant anomalies asymptomatic ho sakte hain.
-- **D.** Sahi: Exact risk-based follow-up aur responsible clinician handover se missed obstruction assessment ka risk kam hota hai.
+- **A.** Incorrect: Removing the prenatal finding risks losing an essential diagnostic follow-up.
+- **B.** Incorrect: A wet diaper does not exclude urinary tract abnormalities or impaired drainage.
+- **C.** Incorrect: Waiting for symptoms may miss kidney damage or infection risk.
+- **D.** Correct: Record prenatal findings, risk-based imaging date, service responsible for reviewing results and follow-up, and caregiver instructions including warning signs. Confirm appointments or referral arrangements before discharge.
 
-**Exam clue:** Antenatal finding ko postnatal plan se connect karo.
+**Exam clue:** Assign clear responsibility and timing for postnatal imaging follow-up.
 
 **Academic reference:** [Clinical reference](https://publications.aap.org/pediatrics/article/156/1/e2025071814/202166/Perinatal-Urinary-Tract-Dilation-Recommendations)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2230,20 +2230,20 @@ Suggested time: 135 minutes
 - **C.** Congenital pulmonary lymphangiectasia
 - **D.** Meconium aspiration syndrome
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Pulmonary hypoplasia**
 
-- **A.** Sahi: Reduced amniotic fluid fetal lung development impair kar sakta hai, severe obstruction renal and respiratory impact karta hai.
-- **B.** Galat: TTN retained lung fluid transition disorder hai, prolonged oligohydramnios related lung growth deficiency nahi.
-- **C.** Galat: Lymphatic developmental disease respiratory distress cause kar sakti hai but oligohydramnios sequence ki classic problem pulmonary hypoplasia hai.
-- **D.** Galat: MAS airway and lung injury cause karta hai but fetal urine shortage linked developmental defect nahi.
+- **A.** Correct: Severe fetal lower urinary obstruction can reduce fetal urine contribution to amniotic fluid, causing oligohydramnios. Prolonged low amniotic fluid can limit fetal lung development and cause pulmonary hypoplasia.
+- **B.** Incorrect: Transient tachypnea can cause neonatal distress but is not the developmental complication associated with prolonged oligohydramnios.
+- **C.** Incorrect: Pulmonary lymphangiectasia is a separate disorder.
+- **D.** Incorrect: Meconium aspiration is not the characteristic consequence of fetal urinary obstruction.
 
-**Exam clue:** Obstructive uropathy plus oligohydramnios affects lung growth.
+**Exam clue:** Prolonged oligohydramnios can lead to pulmonary hypoplasia.
 
 **Academic reference:** [Clinical reference](https://uroweb.org/guidelines/paediatric-urology/chapter/congenital-lower-urinary-tract-obstruction)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2259,20 +2259,20 @@ Suggested time: 135 minutes
 - **C.** A normal initial creatinine rules out subsequent AKI
 - **D.** Serum creatinine is interpretable only in complete anuria
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. AKI can occur without complete anuria**
 
-- **A.** Galat: Urine flow aur filtration rate correlate hote hain but nonoliguric AKI possible hai.
-- **B.** Sahi: Kidney injury nonoliguric ya oliguria ke saath ho sakti hai, creatinine trend aur clinical context important hain.
-- **C.** Galat: Initial level early changes lag kar sakta hai, serial trend important hai.
-- **D.** Galat: Creatinine trend even with urine output renal function assess karta hai.
+- **A.** Incorrect: Urine output alone cannot establish preserved filtration; some kidney injury occurs with ongoing urine production.
+- **B.** Correct: AKI may be oliguric or nonoliguric. After poor perfusion, review serial creatinine, changing urine output, fluid balance and clinical status; escalate concerning trends.
+- **C.** Incorrect: Creatinine may rise later after injury, so a normal first result does not exclude subsequent AKI.
+- **D.** Incorrect: Creatinine is interpreted alongside clinical and urine findings, not only in complete anuria.
 
-**Exam clue:** Urine output alone does not rule out AKI.
+**Exam clue:** AKI can occur with continued urine production.
 
 **Academic reference:** [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neonatal_and_Infant_Intravenous_Fluid_Management/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2288,20 +2288,20 @@ Suggested time: 135 minutes
 - **C.** 38 mL/kg/day
 - **D.** 80 mL/kg/day
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 30 mL/kg/day**
 
-- **A.** Sahi: 110 − 72 − 8 equals 30, total all fluid sources include karta hai.
-- **B.** Galat: Yeh sirf carriers subtract karta hai.
-- **C.** Galat: Yeh medication carriers ko subtract nahi karta.
-- **D.** Galat: Yeh feeds plus carriers ka total hai, remaining nahi.
+- **A.** Correct: The arithmetic allowance is 110−72−8=30 mL/kg/day after subtracting feeds and medication carriers. Actual prescriptions must follow current clinical requirements.
+- **B.** Incorrect: 102 subtracts medication carriers only, omitting feeds.
+- **C.** Incorrect: 38 subtracts feeds but omits carriers.
+- **D.** Incorrect: 80 is the amount already supplied by feeds and carriers.
 
-**Exam clue:** Infusions, feeds and carriers total fluid prescription ka part hain.
+**Exam clue:** Subtract all counted inputs from the ordered daily total.
 
 **Academic reference:** [Clinical reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neonatal_and_Infant_Intravenous_Fluid_Management/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2317,20 +2317,20 @@ Suggested time: 135 minutes
 - **C.** Assume the increase is the normal maternal creatinine effect
 - **D.** Escalate renal and drainage reassessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Escalate renal and drainage reassessment**
 
-- **A.** Galat: Obstruction-related injury ongoing output ke bawajood possible hai.
-- **B.** Galat: Bilateral dilation obstruction risk create karti hai, drainage assess kiye bina single cause assume nahi.
-- **C.** Galat: Maternal influence initial value confound kar sakta hai, rising trend evaluation require karta hai.
-- **D.** Sahi: Maternal influence initial value ko confound kar sakti hai aur rising trend kidney function concern raise karta hai.
+- **A.** Incorrect: Rising creatinine deserves assessment even if urine is still passing.
+- **B.** Incorrect: Dehydration is a possible contributor but urinary obstruction and renal impairment must be evaluated.
+- **C.** Incorrect: Early maternal creatinine influence does not justify automatically dismissing a worsening serial trend.
+- **D.** Correct: Escalate for reassessment of renal function, drainage, urinary tract anatomy and fluid/electrolyte status with the neonatal/urology team. Assess risk of obstruction and arrange indicated intervention.
 
-**Exam clue:** Serial trend is more informative than one early value.
+**Exam clue:** Worsening serial creatinine in bilateral UTD requires prompt renal and drainage review.
 
 **Academic reference:** [Clinical reference](https://publications.aap.org/pediatrics/article/156/1/e2025071814/202166/Perinatal-Urinary-Tract-Dilation-Recommendations)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2348,20 +2348,20 @@ Suggested time: 135 minutes
 - **C.** Rapid plasma reagin
 - **D.** IgG antibody alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. CMV PCR**
 
-- **A.** Galat: Yeh tuberculosis exposure assessment ka test hai.
-- **B.** Sahi: PCR viral DNA detect karta hai aur early specimen congenital infection assess karta hai.
-- **C.** Galat: RPR syphilis nontreponemal test hai.
-- **D.** Galat: Maternal IgG placenta cross kar sakti hai, infant infection confirm nahi hoti.
+- **A.** Incorrect: Tuberculin skin testing assesses immune response to tuberculosis antigens, not CMV DNA.
+- **B.** Correct: CMV PCR detects viral DNA in appropriately collected newborn saliva, urine or blood. Testing within the first 2–3 weeks after birth is needed to distinguish congenital infection from later acquisition; a positive saliva result is generally confirmed in urine.
+- **C.** Incorrect: Rapid plasma reagin is a nontreponemal syphilis test.
+- **D.** Incorrect: IgG may be maternal or reflect previous exposure and is not sufficient to diagnose congenital CMV.
 
-**Exam clue:** Congenital CMV virologic confirmation requires timely specimen.
+**Exam clue:** Confirm congenital CMV by timely PCR, not antibody alone.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/cytomegalovirus/php/laboratories/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2377,20 +2377,20 @@ Suggested time: 135 minutes
 - **C.** Maternal saliva
 - **D.** Amniotic fluid collected after delivery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Urine**
 
-- **A.** Galat: Meconium standard confirmatory sample nahi hai.
-- **B.** Sahi: Saliva breast milk contamination se positive ho sakta hai aur urine confirmation appropriate hai.
-- **C.** Galat: Maternal specimen neonatal infection establish nahi karta.
-- **D.** Galat: Postnatal confirmation ke liye neonatal urine specimen relevant hai.
+- **A.** Incorrect: Meconium alone is not the specified standard confirmatory specimen.
+- **B.** Correct: Urine PCR is used to confirm a positive saliva CMV screen within the first three weeks. It helps avoid false-positive saliva results from CMV in breast milk.
+- **C.** Incorrect: Maternal saliva does not establish infection in the newborn.
+- **D.** Incorrect: Amniotic fluid is relevant to prenatal testing, not the stated postnatal confirmation.
 
-**Exam clue:** Positive saliva screen should be confirmed with urine.
+**Exam clue:** Confirm positive newborn saliva CMV PCR using urine within the diagnostic window.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/cytomegalovirus/php/laboratories/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2406,20 +2406,20 @@ Suggested time: 135 minutes
 - **C.** Olfactory acuity alone
 - **D.** Hearing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Hearing**
 
-- **A.** Galat: Taste routine targeted CMV follow-up ka main sensory concern nahi.
-- **B.** Galat: Position sense hearing loss assessment nahi hai.
-- **C.** Galat: Smell monitoring CMV late hearing risk replace nahi karta.
-- **D.** Sahi: Congenital CMV mein sensorineural hearing loss later develop kar sakta hai.
+- **A.** Incorrect: Taste monitoring alone does not address the characteristic long-term concern.
+- **B.** Incorrect: Proprioception alone is not the principal sensory follow-up measure described.
+- **C.** Incorrect: Olfactory acuity alone is not the usual focus of congenital CMV surveillance.
+- **D.** Correct: Congenital CMV can cause delayed-onset or progressive sensorineural hearing loss even after a passed newborn hearing screen. Arrange longitudinal audiology follow-up according to specialist guidance.
 
-**Exam clue:** Passing at birth does not exclude delayed hearing loss.
+**Exam clue:** Congenital CMV requires ongoing hearing surveillance despite a normal birth screen.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2435,20 +2435,20 @@ Suggested time: 135 minutes
 - **C.** Penicillin G
 - **D.** Oral azithromycin as definitive therapy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Penicillin G**
 
-- **A.** Galat: Doxycycline congenital syphilis standard neonatal regimen nahi hai.
-- **B.** Galat: Ceftriaxone routine preferred congenital syphilis therapy nahi, neonatal safety limitations bhi hain.
-- **C.** Sahi: Congenital syphilis ke recognized treatment regimens penicillin G par based hain.
-- **D.** Galat: Azithromycin neonatal congenital syphilis standard treatment nahi hai.
+- **A.** Incorrect: Doxycycline is not standard definitive neonatal treatment.
+- **B.** Incorrect: Ceftriaxone is not the routine preferred neonatal regimen and requires specialist consideration if used in exceptional cases.
+- **C.** Correct: Penicillin G is the standard treatment for congenital syphilis; the appropriate preparation, dose and duration depend on the infant's and mother's evaluation and clinical guideline.
+- **D.** Incorrect: Oral azithromycin is not standard definitive treatment for congenital syphilis.
 
-**Exam clue:** Penicillin G is foundational therapy.
+**Exam clue:** Penicillin G is standard for congenital syphilis requiring treatment.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2464,20 +2464,20 @@ Suggested time: 135 minutes
 - **C.** Infant total serum protein
 - **D.** Rubella-specific IgM
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Rubella-specific IgM**
 
-- **A.** Galat: Sodium electrolyte marker hai, rubella diagnosis nahi.
-- **B.** Galat: Maternal immunity does not prove infant congenital infection.
-- **C.** Galat: Total protein nonspecific hai.
-- **D.** Sahi: Infant IgM placenta se normally transfer nahi hota aur appropriate timing mein congenital infection evidence de sakta hai.
+- **A.** Incorrect: Serum sodium does not establish rubella infection.
+- **B.** Incorrect: Maternal IgG can cross the placenta and does not independently confirm congenital infection in the infant.
+- **C.** Incorrect: Total serum protein is nonspecific.
+- **D.** Correct: Infant rubella-specific IgM may support congenital rubella diagnosis because maternal IgM does not cross the placenta. Interpret with clinical features, epidemiology and virologic testing per surveillance guidance.
 
-**Exam clue:** Infant-specific IgM or viral testing can support diagnosis.
+**Exam clue:** Rubella-specific infant IgM supports diagnosis but requires contextual interpretation.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-15-congenital-rubella-syndrome.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2493,20 +2493,20 @@ Suggested time: 135 minutes
 - **C.** Coarctation of the aorta as the classic rubella lesion
 - **D.** Isolated ostium secundum ASD as the characteristic lesion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Peripheral pulmonary artery stenosis**
 
-- **A.** Galat: Bicuspid valve congenital hai but rubella specific classic association peripheral pulmonary stenosis hai.
-- **B.** Sahi: Congenital rubella pulmonary arterial branch narrowing se associated ho sakta hai.
-- **C.** Galat: Coarctation congenital heart lesion hai but branch pulmonary stenosis rubella recognized association hai.
-- **D.** Galat: ASD congenital defect ho sakta hai but CRS classical vascular association nahi.
+- **A.** Incorrect: Bicuspid aortic valve is not a characteristic additional rubella lesion.
+- **B.** Correct: Peripheral pulmonary artery stenosis is a recognized congenital rubella cardiac finding, alongside patent ductus arteriosus. Cardiac assessment is indicated as clinically appropriate.
+- **C.** Incorrect: Coarctation is not the classic additional rubella lesion described.
+- **D.** Incorrect: An isolated secundum ASD is not the characteristic vascular association.
 
-**Exam clue:** Pulmonary arterial stenosis is a recognized CRS association.
+**Exam clue:** Congenital rubella cardiac findings can include PDA and peripheral pulmonary artery stenosis.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-15-congenital-rubella-syndrome.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2522,20 +2522,20 @@ Suggested time: 135 minutes
 - **C.** Macrocephaly
 - **D.** Brachycephaly
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Microcephaly**
 
-- **A.** Sahi: Congenital CMV fetal brain development affect karke small head size cause kar sakta hai.
-- **B.** Galat: Elongated skull shape head circumference deficiency define nahi karti.
-- **C.** Galat: Macrocephaly increased head size hai.
-- **D.** Galat: Skull shape short and broad ho sakti hai, size definition different hai.
+- **A.** Correct: Microcephaly means head circumference below the expected range for age and sex, interpreted with gestational age and growth standards. Congenital CMV is one possible cause.
+- **B.** Incorrect: Dolichocephaly describes an elongated head shape.
+- **C.** Incorrect: Macrocephaly means an unusually large head circumference.
+- **D.** Incorrect: Brachycephaly describes a relatively broad/short head shape.
 
-**Exam clue:** Microcephaly is reduced head circumference.
+**Exam clue:** Microcephaly means unusually small head circumference.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2551,20 +2551,20 @@ Suggested time: 135 minutes
 - **C.** Vertebral column only
 - **D.** Long bones
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Long bones**
 
-- **A.** Galat: Congenital syphilis skeleton affect kar sakta hai, typical screening radiography long bones par focus karti hai.
-- **B.** Galat: Long-bone periostitis and osteochondritis evaluation mein limb radiographs relevant hain.
-- **C.** Galat: Isolated vertebral imaging typical infant long-bone metaphyseal changes detect nahi karti.
-- **D.** Sahi: Congenital syphilis developing long bones mein metaphyseal aur periosteal changes cause kar sakti hai.
+- **A.** Incorrect: Cranial imaging can assess other complications but is not the characteristic site of osteochondritis evaluation.
+- **B.** Incorrect: Pelvic joints alone do not cover typical long-bone abnormalities.
+- **C.** Incorrect: Spine-only imaging does not assess the classic findings.
+- **D.** Correct: Long-bone radiographs can show osteochondritis or periostitis in suspected congenital syphilis and are requested as part of the clinician-directed evaluation.
 
-**Exam clue:** Long-bone radiographs can support congenital syphilis evaluation.
+**Exam clue:** Long-bone radiographs can assess congenital syphilis skeletal involvement.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2580,20 +2580,20 @@ Suggested time: 135 minutes
 - **C.** Collect saliva during active sucking
 - **D.** Delay all testing for six weeks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Wait at least one hour after feeding**
 
-- **A.** Sahi: Breast milk CMV contamination saliva PCR affect kar sakti hai, specified interval reduce karta hai.
-- **B.** Galat: Nipple specimen infant diagnostic sample nahi hai.
-- **C.** Galat: Feeding-related contamination ka chance badh sakta hai.
-- **D.** Galat: Late testing congenital timing establish nahi kar pata.
+- **A.** Correct: CDC recommends collecting neonatal saliva more than one hour after breastfeeding and within three weeks of birth. Milk can contain CMV and contaminate a saliva sample, so observe the timing and confirm a positive result with urine.
+- **B.** Incorrect: A maternal nipple sample does not identify newborn infection.
+- **C.** Incorrect: Sampling while sucking can introduce breast milk contamination.
+- **D.** Incorrect: Delaying six weeks loses the recommended congenital diagnostic window.
 
-**Exam clue:** Collection timing after feeding matters.
+**Exam clue:** Wait more than one hour after breastfeeding before saliva CMV collection.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/cytomegalovirus/php/laboratories/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2609,20 +2609,20 @@ Suggested time: 135 minutes
 - **C.** Postnatal CMV acquisition is also possible
 - **D.** PCR cannot detect CMV after five weeks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Postnatal CMV acquisition is also possible**
 
-- **A.** Galat: Congenital infection se viral shedding continue ho sakti hai.
-- **B.** Galat: Congenital CMV antibody alone se confirm nahi hota.
-- **C.** Sahi: First three weeks ke baad positive result congenital versus acquired infection distinguish nahi kar pata.
-- **D.** Galat: PCR viral DNA later bhi detect kar sakta hai.
+- **A.** Incorrect: Congenital CMV is not expected to disappear by three weeks; the cutoff distinguishes timing of acquisition.
+- **B.** Incorrect: Maternal or infant IgG alone cannot establish congenital CMV.
+- **C.** Correct: At five weeks, PCR may detect CMV acquired during pregnancy or postnatally, including through breast milk. A timely newborn sample or appropriate retrospective specialist evaluation is needed to establish congenital acquisition.
+- **D.** Incorrect: PCR can still detect CMV later, but timing limits interpretation.
 
-**Exam clue:** Diagnostic window origin of infection establish karta hai.
+**Exam clue:** PCR after three weeks cannot independently prove congenital acquisition.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/cytomegalovirus/php/laboratories/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2638,20 +2638,20 @@ Suggested time: 135 minutes
 - **C.** Umbilical cord blood only
 - **D.** Neonatal saliva
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Newborn serum**
 
-- **A.** Sahi: Cord blood maternal blood contamination aur other issues se result distort kar sakta hai, infant serum preferred hai.
-- **B.** Galat: Infant serology establish nahi karta.
-- **C.** Galat: Maternal contamination false result bana sakti hai.
-- **D.** Galat: Quantitative serum RPR/VDRL ke liye saliva standard sample nahi hai.
+- **A.** Correct: Newborn serum is preferred for quantitative RPR or VDRL comparison with the mother's result, ideally using the same test and laboratory. Assess the complete maternal-neonatal history.
+- **B.** Incorrect: Breast milk is not the specimen for this serologic comparison.
+- **C.** Incorrect: Cord blood may be contaminated by maternal blood or affected by Wharton's jelly, so neonatal serum is preferred.
+- **D.** Incorrect: Saliva is not the specified nontreponemal serology specimen.
 
-**Exam clue:** Mother and infant use comparable serum nontreponemal tests.
+**Exam clue:** Use newborn serum for quantitative nontreponemal comparison.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2667,20 +2667,20 @@ Suggested time: 135 minutes
 - **C.** Document treatment timing for risk evaluation
 - **D.** Assume treatment timing never matters
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Document treatment timing for risk evaluation**
 
-- **A.** Galat: Birth weight alone congenital syphilis establish nahi karta.
-- **B.** Galat: Maternal results comparison and risk assessment ke liye necessary hain.
-- **C.** Sahi: CDC pathway mein delivery se shortly before treatment infant evaluation category affect karta hai.
-- **D.** Galat: Adequacy aur timing neonatal risk determine karte hain.
+- **A.** Incorrect: Birth weight alone does not diagnose or exclude congenital syphilis.
+- **B.** Incorrect: Maternal serology and treatment records are critical for neonatal evaluation.
+- **C.** Correct: Appropriate maternal therapy begun less than 30 days before delivery may not provide adequate time to prevent congenital infection under the CDC neonatal risk pathway. Document exact treatment, dates and titers and coordinate the risk-based neonatal evaluation.
+- **D.** Incorrect: Maternal treatment timing is important to the risk category.
 
-**Exam clue:** Maternal treatment documentation changes newborn evaluation.
+**Exam clue:** Document maternal syphilis treatment timing, particularly <30 days before delivery.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2696,20 +2696,20 @@ Suggested time: 135 minutes
 - **C.** Rubella can be spread only before delivery
 - **D.** Cataract itself transmits rubella mechanically
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Infants can shed rubella virus for months**
 
-- **A.** Galat: Viral infections bhi transmission precautions need kar sakti hain.
-- **B.** Sahi: Congenital infection prolonged shedding aur transmission risk create kar sakti hai.
-- **C.** Galat: Congenital infected infant postnatal virus shed kar sakta hai.
-- **D.** Galat: Lens opacity transmission route nahi hai, viral shedding concern hai.
+- **A.** Incorrect: Viral infections also require relevant infection prevention measures.
+- **B.** Correct: Infants with congenital rubella can shed virus for months, sometimes to one year or longer. Coordinate isolation and follow-up testing with infection prevention/public health teams to avoid exposing susceptible contacts.
+- **C.** Incorrect: Infants may transmit rubella after birth through infectious secretions.
+- **D.** Incorrect: Cataract is a manifestation of congenital rubella, not the transmission mechanism.
 
-**Exam clue:** CRS infection control continues beyond visible symptoms.
+**Exam clue:** Congenital rubella infants can remain infectious long after clinical improvement.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-15-congenital-rubella-syndrome.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2725,20 +2725,20 @@ Suggested time: 135 minutes
 - **C.** It is not counted toward the primary series
 - **D.** It can replace HBIG in the initial pathway
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. It is not counted toward the primary series**
 
-- **A.** Galat: CDC exposed infants below 2 kg mein birth dose series count nahi hota.
-- **B.** Galat: Maternal antiviral status birth-dose count rule replace nahi karta.
-- **C.** Sahi: Less than 2000 g exposed infants mein initial vaccine immunogenicity less reliable ho sakti hai, additional scheduled doses required hain.
-- **D.** Galat: HBIG passive immunization separate indication hai.
+- **A.** Incorrect: For infants under 2 kg born to HBsAg-positive mothers, the initial timely dose is not counted toward the subsequent primary vaccine series.
+- **B.** Incorrect: Maternal antiviral therapy does not determine whether the small infant's birth dose counts under this pathway.
+- **C.** Correct: CDC directs timely hepatitis B vaccine and HBIG for exposed infants regardless of birth weight. At <2000 g, the birth vaccine is not counted toward the primary series; three additional doses follow the applicable schedule.
+- **D.** Incorrect: The vaccine does not replace indicated HBIG in this birth prophylaxis pathway.
 
-**Exam clue:** CDC low-birth-weight exposed infant schedule distinguishes birth dose.
+**Exam clue:** Exposed infant <2 kg: birth dose is additional to the primary series.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2754,20 +2754,20 @@ Suggested time: 135 minutes
 - **C.** Maternal anti-HBc can persist passively
 - **D.** Anti-HBc measures only maternal viral load
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Maternal anti-HBc can persist passively**
 
-- **A.** Galat: Natural HBV infection core antibody induce kar sakti hai.
-- **B.** Galat: Vaccine surface antigen se antibody anti-HBs produce hoti hai.
-- **C.** Sahi: Placental maternal antibody infant mein up to 24 months detectable ho sakti hai aur interpretation confound hoti hai.
-- **D.** Galat: Core antibody serology viral DNA quantification nahi hai.
+- **A.** Incorrect: Anti-HBc can be produced during natural HBV infection.
+- **B.** Incorrect: Anti-HBs, not anti-HBc, is used to assess vaccine response.
+- **C.** Correct: Maternal anti-HBc can cross the placenta and persist in infancy, making interpretation misleading. CDC infant postvaccination serologic testing uses HBsAg and quantitative anti-HBs.
+- **D.** Incorrect: Anti-HBc is an antibody, not a measurement of maternal viral load.
 
-**Exam clue:** Infant PVST is designed to avoid maternal antibody confounding.
+**Exam clue:** PVST uses HBsAg and anti-HBs, not anti-HBc.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2783,20 +2783,20 @@ Suggested time: 135 minutes
 - **C.** Maternal antibody demonstrates infant disease
 - **D.** Nonprimary maternal infection can still transmit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Nonprimary maternal infection can still transmit**
 
-- **A.** Galat: Nonprimary maternal infection bhi transmission produce kar sakti hai.
-- **B.** Galat: CMV lifelong latency aur reinfection possibilities rakhta hai.
-- **C.** Galat: Maternal serology alone congenital infant infection confirm nahi karti.
-- **D.** Sahi: Reactivation ya reinfection ke context mein congenital transmission possible hai, prior immunity absolute protection nahi hai.
+- **A.** Incorrect: Nonprimary maternal CMV infection can also be transmitted to the fetus.
+- **B.** Incorrect: Prior infection does not guarantee complete protection against reactivation or reinfection.
+- **C.** Incorrect: Maternal antibodies alone do not establish congenital CMV in the newborn.
+- **D.** Correct: Congenital CMV may follow either primary maternal infection or nonprimary infection such as reinfection or reactivation. Use timely newborn testing when indicated rather than assuming immunity eliminates risk.
 
-**Exam clue:** Pre-existing maternal CMV immunity is not complete protection.
+**Exam clue:** Past maternal CMV does not eliminate congenital transmission risk.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2812,20 +2812,20 @@ Suggested time: 135 minutes
 - **C.** Eightfold higher
 - **D.** Twofold higher
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Fourfold higher**
 
-- **A.** Sahi: 1:16 versus 1:4 do dilution steps hai aur 16/4 = 4, congenital evaluation ko support karta hai.
-- **B.** Galat: Denominators clearly different hain.
-- **C.** Galat: Eightfold increase 1:32 hota.
-- **D.** Galat: Twofold increase 1:8 hota.
+- **A.** Correct: 1:4 to 1:8 to 1:16 represents two doubling dilutions, a fourfold higher infant titer. Compare the same test method and interpret with maternal treatment and infant evaluation.
+- **B.** Incorrect: The titers differ.
+- **C.** Incorrect: An eightfold rise from 1:4 would be 1:32.
+- **D.** Incorrect: A twofold rise would be 1:8.
 
-**Exam clue:** Two serial dilution increases = fourfold.
+**Exam clue:** 1:16 is fourfold higher than 1:4.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2841,20 +2841,20 @@ Suggested time: 135 minutes
 - **C.** Begin routine newborn vaccines instead of risk assessment
 - **D.** No evaluation is needed because infant test is negative
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Maternal risk still requires neonatal evaluation**
 
-- **A.** Sahi: Infant nonreactive result early infection exclude nahi karta aur high-risk maternal exposure management guide karti hai.
-- **B.** Galat: Treponema can transmit transplacentally.
-- **C.** Galat: Vaccination does not manage congenital syphilis exposure.
-- **D.** Galat: Serology alone in this setting infection rule out nahi karti.
+- **A.** Correct: A negative newborn nontreponemal test does not eliminate risk from untreated maternal early syphilis. Urgent risk-based neonatal evaluation and treatment decisions are required under the relevant congenital syphilis pathway.
+- **B.** Incorrect: Maternal syphilis can cross the placenta.
+- **C.** Incorrect: Routine vaccines do not replace congenital syphilis evaluation.
+- **D.** Incorrect: An initially negative test cannot safely exclude infection in a high-risk exposed newborn.
 
-**Exam clue:** Infant negative serology does not cancel maternal risk.
+**Exam clue:** Maternal untreated infection remains an important neonatal risk despite negative initial RPR.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2870,20 +2870,20 @@ Suggested time: 135 minutes
 - **C.** Negative initial IgM reliably excludes CRS despite exposure
 - **D.** Any repeat result after vaccination would necessarily prove congenital infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Repeat or additional virologic evaluation may be needed**
 
-- **A.** Galat: Maternal antibody infant diagnosis establish nahi karti.
-- **B.** Sahi: Early negative IgM congenital rubella exclude nahi karta, clinical exposure context and timing guide further testing.
-- **C.** Galat: Early IgM false-negative possible hai, timing and alternative testing important hain.
-- **D.** Galat: Later vaccine or exposure results confound interpretation kar sakte hain.
+- **A.** Incorrect: Maternal rubella IgG can be passively transferred and does not confirm infant congenital rubella syndrome.
+- **B.** Correct: An initial negative IgM result may not exclude congenital infection if clinical and exposure findings are strongly compatible. Coordinate repeat serology or appropriate RT-PCR/other virologic assessment and infection prevention with specialists.
+- **C.** Incorrect: A negative initial IgM does not reliably exclude CRS in a high-suspicion infant.
+- **D.** Incorrect: Vaccine-related results require interpretation; they do not automatically prove congenital acquisition.
 
-**Exam clue:** Negative initial assay does not close a strong clinical suspicion.
+**Exam clue:** Suspected CRS may need repeat or additional virologic testing.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-15-congenital-rubella-syndrome.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2899,20 +2899,20 @@ Suggested time: 135 minutes
 - **C.** Maternal HBV transmission is definitively proven
 - **D.** No antigen detected, inadequate vaccine response
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. No antigen detected, inadequate vaccine response**
 
-- **A.** Galat: Negative HBsAg chronic infection establish nahi karta.
-- **B.** Galat: 5 mIU/mL threshold 10 se kam hai.
-- **C.** Galat: HBsAg negative and low antibody do not prove maternal transmission.
-- **D.** Sahi: HBsAg negative hai aur anti-HBs protective cutoff 10 mIU/mL se below hai, follow-up revaccination pathway clinician review kare.
+- **A.** Incorrect: Negative HBsAg does not establish chronic infection.
+- **B.** Incorrect: Anti-HBs 5 mIU/mL is below the protective threshold of 10 mIU/mL used in the CDC pathway.
+- **C.** Incorrect: The results do not prove transmission from the mother.
+- **D.** Correct: Negative HBsAg means no surface antigen detected in this test; anti-HBs below 10 mIU/mL indicates an inadequate documented response. Follow clinician-directed revaccination and repeat serology under the perinatal HBV protocol.
 
-**Exam clue:** Interpret infection and antibody response separately.
+**Exam clue:** HBsAg negative with anti-HBs <10 means inadequate antibody response.
 
 **Academic reference:** [Clinical reference](https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/guidelines-for-post-vaccination-serologic-testing.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2930,20 +2930,20 @@ Suggested time: 135 minutes
 - **C.** Midline bowel within an intact membrane
 - **D.** Bowel prolapse through the rectum
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Exposed bowel without a covering sac**
 
-- **A.** Sahi: Gastroschisis full-thickness abdominal wall opening se bowel exposed aur membranous sac absent hota hai.
-- **B.** Galat: Yeh diaphragmatic hernia mein possible hai.
-- **C.** Galat: Yeh omphalocele morphology more consistent hai.
-- **D.** Galat: Rectal prolapse abdominal wall defect nahi hai.
+- **A.** Correct: Gastroschisis is an abdominal wall defect, commonly beside the umbilicus, through which bowel protrudes without a protective covering sac. Exposed bowel requires prompt sterile protection and surgical neonatal care.
+- **B.** Incorrect: Abdominal organs in the chest are characteristic of diaphragmatic hernia.
+- **C.** Incorrect: A membrane-covered midline herniation is more typical of omphalocele.
+- **D.** Incorrect: Rectal prolapse is a different condition.
 
-**Exam clue:** Exposed bowel without membrane suggests gastroschisis.
+**Exam clue:** Gastroschisis typically has exposed bowel without a covering sac.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/abdominal-wall-defects)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2959,20 +2959,20 @@ Suggested time: 135 minutes
 - **C.** A nasal CPAP mask
 - **D.** A surgical silo
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. A surgical silo**
 
-- **A.** Galat: Eye protection light therapy ke liye hoti hai.
-- **B.** Galat: UAC blood monitoring access hai, bowel reduction device nahi.
-- **C.** Galat: CPAP respiratory support hai, bowel containment device nahi.
-- **D.** Sahi: Silo sterile containment deta hai aur bowel gradual reduction surgical team perform karti hai.
+- **A.** Incorrect: A phototherapy eye shield protects the eyes during treatment of jaundice.
+- **B.** Incorrect: An umbilical arterial catheter provides vascular monitoring/access, not bowel containment.
+- **C.** Incorrect: A CPAP mask supports respiratory pressure.
+- **D.** Correct: A surgical silo contains and protects exteriorized bowel and allows gradual reduction by the surgical team when primary closure is unsuitable.
 
-**Exam clue:** Silo staged abdominal closure support karta hai.
+**Exam clue:** A silo can permit staged gastroschisis reduction.
 
 **Academic reference:** [Clinical reference](https://apsapedsurg.org/wp-content/uploads/2020/09/APSA-Gastroschisis-Brochure_FNL.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2988,20 +2988,20 @@ Suggested time: 135 minutes
 - **C.** Into the covering sac
 - **D.** Into an unrelated flank skin fold
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Into the covering sac**
 
-- **A.** Galat: Cord abdominal umbilical region se related hai.
-- **B.** Galat: Perineal insertion omphalocele defining feature nahi hai.
-- **C.** Sahi: Omphalocele midline umbilical ring defect hai aur cord sac mein insert karta hai.
-- **D.** Galat: Flank insertion usual anatomy nahi hai.
+- **A.** Incorrect: The cord does not normally insert into the chest in omphalocele.
+- **B.** Incorrect: Perineal skin is not the typical insertion site.
+- **C.** Correct: An omphalocele is a midline abdominal wall defect at the umbilical ring with a covering membrane; the umbilical cord usually inserts into the sac. Protect the intact membrane.
+- **D.** Incorrect: A flank skin fold is not the typical cord insertion.
 
-**Exam clue:** Cord insertion helps distinguish abdominal wall defects.
+**Exam clue:** Omphalocele: cord insertion into the covering sac.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/abdominal-wall-defects)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3017,20 +3017,20 @@ Suggested time: 135 minutes
 - **C.** Urinary bladder as a required defining feature
 - **D.** Both kidneys as a required defining feature
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Liver**
 
-- **A.** Galat: Pancreas alone is not typical defining content of giant omphalocele.
-- **B.** Sahi: Large midline defect mein liver sac ke andar herniate ho sakta hai.
-- **C.** Galat: Bladder exstrophy different defect hai, liver-containing giant omphalocele typical association hai.
-- **D.** Galat: Kidneys retroperitoneal organs hain and bilateral renal herniation not defining.
+- **A.** Incorrect: Pancreas alone is not the defining content.
+- **B.** Correct: Large or giant omphaloceles often contain liver as well as intestine. A larger liver-containing defect can make immediate closure challenging and may be associated with additional anomalies.
+- **C.** Incorrect: Bladder inclusion is not a required defining feature.
+- **D.** Incorrect: Both kidneys are not required contents.
 
-**Exam clue:** Large omphalocele may contain liver.
+**Exam clue:** Giant omphalocele may contain liver.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/abdominal-wall-defects)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3046,20 +3046,20 @@ Suggested time: 135 minutes
 - **C.** To provide parenteral nutrition
 - **D.** To constantly drain gastric contents
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. To provide parenteral nutrition**
 
-- **A.** Galat: Central line abdominal opening dilate nahi karti.
-- **B.** Galat: Retinal monitoring central venous line ka purpose nahi hai.
-- **C.** Sahi: Nonfunctional bowel mein IV nutrients prescribed central line se supply ho sakte hain.
-- **D.** Galat: Gastric decompression separate enteric tube se hoti hai.
+- **A.** Incorrect: A central venous line is not used to dilate the wall defect.
+- **B.** Incorrect: Retinal oxygen exposure is monitored through other clinical methods.
+- **C.** Correct: After gastroschisis repair, bowel motility and tolerance may take time to recover. A central line may deliver prescribed parenteral nutrition during prolonged inability to meet needs enterally; monitor line infection and metabolic complications.
+- **D.** Incorrect: Gastric decompression uses an appropriate gastric tube, not a central venous line.
 
-**Exam clue:** Prolonged ileus may require PN.
+**Exam clue:** Central access can provide parenteral nutrition while bowel function recovers.
 
 **Academic reference:** [Clinical reference](https://apsapedsurg.org/wp-content/uploads/2020/09/APSA-Gastroschisis-Brochure_FNL.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3075,20 +3075,20 @@ Suggested time: 135 minutes
 - **C.** An opening in the skull vault
 - **D.** A defect in the posterior urethra
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. An opening in the diaphragm**
 
-- **A.** Sahi: Diaphragm thoracic aur abdominal cavities separate karta hai, defect se herniation possible hai.
-- **B.** Galat: ASD cardiac chambers ke darmiyan hai.
-- **C.** Galat: Skull defect cranial tissues affect karta hai.
-- **D.** Galat: Urethral defect urinary flow affect karta hai.
+- **A.** Correct: A congenital defect in the diaphragm permits abdominal organs to herniate into the developing chest, reducing space for lung growth.
+- **B.** Incorrect: An atrial septal defect is an opening within the heart.
+- **C.** Incorrect: A skull vault defect does not cause this thoracic herniation.
+- **D.** Incorrect: A posterior urethral defect concerns urinary obstruction.
 
-**Exam clue:** Diaphragm defect connects chest and abdominal compartments.
+**Exam clue:** CDH results from an opening in the diaphragm.
 
 **Academic reference:** [Clinical reference](https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Congenital-Diaphragmatic-Hernia-CDH.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3104,20 +3104,20 @@ Suggested time: 135 minutes
 - **C.** Nissen fundoplication
 - **D.** Ramstedt pyloromyotomy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Ladd procedure**
 
-- **A.** Galat: Biliary atresia drainage procedure hai.
-- **B.** Sahi: Ladd surgery obstructing bands release aur mesenteric base broaden karne ke liye performed hoti hai.
-- **C.** Galat: Reflux management ke liye gastric fundus wrap hota hai.
-- **D.** Galat: Pyloric stenosis mein pyloric muscle divide hota hai.
+- **A.** Incorrect: Kasai portoenterostomy treats selected biliary atresia cases.
+- **B.** Correct: The Ladd procedure treats intestinal malrotation by addressing abnormal attachments and widening the mesenteric base when appropriate; urgent surgery is needed if volvulus is suspected.
+- **C.** Incorrect: Nissen fundoplication treats selected severe reflux, not malrotation.
+- **D.** Incorrect: Ramstedt pyloromyotomy treats hypertrophic pyloric stenosis.
 
-**Exam clue:** Malrotation = Ladd procedure.
+**Exam clue:** Ladd procedure is associated with intestinal malrotation.
 
 **Academic reference:** [Clinical reference](https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Malrotation-Volvulus-of-the-Intestines.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3133,20 +3133,20 @@ Suggested time: 135 minutes
 - **C.** Decreased bowel surface contact with air
 - **D.** Loss of normal abdominal wall protection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Loss of normal abdominal wall protection**
 
-- **A.** Galat: Bowel directly exposed hota hai, protective fat layer nahi.
-- **B.** Galat: Gastroschisis mein intact skin covering absent hota hai.
-- **C.** Galat: Exposure actually contact increase karta hai.
-- **D.** Sahi: Exposed wet bowel surface evaporation aur heat loss increase kar sakti hai.
+- **A.** Incorrect: Exposed bowel lacks protective fat coverage.
+- **B.** Incorrect: Gastroschisis bowel is not covered by intact normal abdominal skin.
+- **C.** Incorrect: Exposure increases rather than decreases contact with the environment.
+- **D.** Correct: Loss of the abdominal wall and covering makes bowel susceptible to evaporation, temperature loss, inflammation and injury. Protect bowel and maintain prescribed thermal/fluid support.
 
-**Exam clue:** Protect exposed viscera to reduce evaporative losses.
+**Exam clue:** Exposed bowel loses heat and water because normal protection is absent.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/abdominal-wall-defects)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3162,20 +3162,20 @@ Suggested time: 135 minutes
 - **C.** A securely supported bowel without tension
 - **D.** New dusky discoloration of bowel
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. New dusky discoloration of bowel**
 
-- **A.** Galat: Intact cover protective measure hai.
-- **B.** Galat: Pink appearance perfusion reassuring ho sakti hai.
-- **C.** Galat: Support tension reduce karti hai.
-- **D.** Sahi: Dusky color compromised perfusion suggest kar sakta hai aur urgent surgical assessment chahiye.
+- **A.** Incorrect: An intact sterile transparent protective covering is a positive care finding.
+- **B.** Incorrect: Stable pink colour generally supports bowel viability, although monitoring remains essential.
+- **C.** Incorrect: Support without tension helps protect circulation.
+- **D.** Correct: New dusky or dark bowel may indicate impaired mesenteric perfusion or ischemia. Escalate immediately, assess vital status and maintain gentle protection without compressing or manipulating bowel.
 
-**Exam clue:** Observe bowel color and avoid traction.
+**Exam clue:** New dusky bowel colour requires urgent surgical reassessment.
 
 **Academic reference:** [Clinical reference](https://apsapedsurg.org/wp-content/uploads/2020/09/APSA-Gastroschisis-Brochure_FNL.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3191,20 +3191,20 @@ Suggested time: 135 minutes
 - **C.** Improved pulmonary compliance after surgery
 - **D.** New isolated bronchiolitis unrelated to closure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Increased intra-abdominal pressure**
 
-- **A.** Galat: Ileus can coexist but respiratory and renal deterioration significant pressure concern hai.
-- **B.** Sahi: Tight closure diaphragm movement aur renal perfusion limit kar sakta hai.
-- **C.** Galat: Rising pressures improved compliance ka evidence nahi hai.
-- **D.** Galat: Temporal tight closure and renal output decline mechanical pressure concern raise karte hain.
+- **A.** Incorrect: Ileus may occur after surgery, but increasing airway pressures and reduced urine output suggest a broader pressure-related complication.
+- **B.** Correct: Tight abdominal closure can raise intra-abdominal pressure, restrict diaphragmatic movement and compromise renal and systemic perfusion. Urgently escalate for possible intra-abdominal hypertension or compartment syndrome assessment.
+- **C.** Incorrect: Rising ventilatory pressures suggest worsening rather than improved compliance.
+- **D.** Incorrect: Bronchiolitis does not adequately explain simultaneous respiratory and renal deterioration immediately after closure.
 
-**Exam clue:** Abdominal closure can affect breathing and perfusion.
+**Exam clue:** Increasing airway pressure plus falling urine output after closure may indicate dangerous abdominal pressure.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/abdominal-wall-defects)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3220,20 +3220,20 @@ Suggested time: 135 minutes
 - **C.** Apply tight circumferential adhesive directly to the sac
 - **D.** Remove the sac to inspect the organs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Avoid compression and maintain sterile protection**
 
-- **A.** Sahi: Sac rupture se exposed viscera aur infection risk badh sakta hai, gentle sterile handling important hai.
-- **B.** Galat: Unnecessary manipulation membrane or organs injure kar sakti hai.
-- **C.** Galat: Compression aur membrane damage ka risk hai.
-- **D.** Galat: Sac removal unauthorized invasive intervention hai.
+- **A.** Correct: Preserve the membrane with appropriate sterile protection and avoid compression or traction. Monitor temperature, perfusion and integrity while arranging surgical care.
+- **B.** Incorrect: Repeated palpation can damage the sac or underlying organs.
+- **C.** Incorrect: Tight adhesive may constrict and injure the sac.
+- **D.** Incorrect: Do not remove the covering membrane at the bedside.
 
-**Exam clue:** Preserve intact membrane and seek surgical guidance.
+**Exam clue:** Intact omphalocele sac: protect gently without compression.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/abdominal-wall-defects)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3249,20 +3249,20 @@ Suggested time: 135 minutes
 - **C.** Associated congenital cardiac anomalies may coexist
 - **D.** Every omphalocele causes an acquired myocardial infarction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Associated congenital cardiac anomalies may coexist**
 
-- **A.** Galat: Echo heart anatomy and function dekhta hai, bowel motility nahi.
-- **B.** Galat: Covering membrane cardiac tissue nahi hai.
-- **C.** Sahi: Omphalocele other structural and chromosomal anomalies se associated hai, cardiac assessment planning mein important hai.
-- **D.** Galat: Myocardial infarction universal congenital association nahi hai.
+- **A.** Incorrect: Echocardiography assesses cardiac structure and function, not bowel activity.
+- **B.** Incorrect: The sac is not made of cardiac muscle.
+- **C.** Correct: Omphalocele can coexist with congenital cardiac anomalies or syndromic conditions. Echocardiography helps identify associated defects and plan safe surgical and anesthetic care.
+- **D.** Incorrect: Omphalocele does not necessarily cause myocardial infarction.
 
-**Exam clue:** Omphalocele warrants associated anomaly assessment.
+**Exam clue:** Assess associated congenital heart anomalies in omphalocele.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/abdominal-wall-defects)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3278,20 +3278,20 @@ Suggested time: 135 minutes
 - **C.** Press directly on exposed bowel to test patency
 - **D.** Pull on the silo to accelerate reduction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Support the silo and avoid unintended traction**
 
-- **A.** Sahi: Team-directed secure support mesenteric tension aur accidental dislodgement ka risk reduce karta hai.
-- **B.** Galat: Sterile protection unnecessarily breach nahi karna chahiye.
-- **C.** Galat: Direct pressure injury aur vascular compromise ka risk hai.
-- **D.** Galat: Unplanned traction perfusion compromise kar sakti hai.
+- **A.** Correct: Secure and support the silo according to the surgical plan, protect its integrity and avoid accidental traction or pressure. Observe bowel colour and clinical status and notify the surgical team of changes.
+- **B.** Incorrect: Opening the silo routinely can contaminate or injure exposed bowel.
+- **C.** Incorrect: Direct pressure on exposed bowel is unsafe and does not prove viability.
+- **D.** Incorrect: Pulling the device to speed reduction can compromise tissues; reductions are surgeon-managed.
 
-**Exam clue:** Silo reduction is team-directed, not independent manipulation.
+**Exam clue:** Support the silo without unintended traction or manipulation.
 
 **Academic reference:** [Clinical reference](https://apsapedsurg.org/wp-content/uploads/2020/09/APSA-Gastroschisis-Brochure_FNL.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3307,20 +3307,20 @@ Suggested time: 135 minutes
 - **C.** A fixed number of postoperative days alone
 - **D.** Removal of all intravenous access first
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Recovery of bowel function and clinical tolerance**
 
-- **A.** Sahi: Postoperative gut motility, drainage, abdominal findings aur feeding tolerance team assess karti hai.
-- **B.** Galat: Hearing result intestinal function reflect nahi karta.
-- **C.** Galat: Recovery variation ke karan calendar alone adequate nahi hai.
-- **D.** Galat: PN need continue kar sakti hai until enteral intake adequate hai.
+- **A.** Correct: Feed advancement depends on recovery of bowel function and clinical tolerance such as prescribed assessment of gastric drainage, abdominal findings, stool and feeding response. The multidisciplinary team adjusts enteral and parenteral nutrition.
+- **B.** Incorrect: Hearing screening does not determine gastrointestinal readiness.
+- **C.** Incorrect: A postoperative day count alone cannot establish bowel tolerance.
+- **D.** Incorrect: Removing IV access before adequate enteral nutrition may interrupt essential fluid or nutritional support.
 
-**Exam clue:** Advance feeding according to gut recovery, not arbitrary dates.
+**Exam clue:** Advance enteral feeding according to bowel recovery and tolerance, not time alone.
 
 **Academic reference:** [Clinical reference](https://apsapedsurg.org/wp-content/uploads/2020/09/APSA-Gastroschisis-Brochure_FNL.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3336,20 +3336,20 @@ Suggested time: 135 minutes
 - **C.** Use body weight alone to exclude respiratory morbidity
 - **D.** Coordinated surgical, respiratory and nutrition follow-up
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Coordinated surgical, respiratory and nutrition follow-up**
 
-- **A.** Galat: Repair long-term complications automatically eliminate nahi karti.
-- **B.** Galat: Metabolic screen multidisciplinary CDH follow-up replace nahi karta.
-- **C.** Galat: Growth one metric hai, breathing assessment bhi chahiye.
-- **D.** Sahi: CDH survivors mein growth, reflux, lung issues aur recurrence surveillance needs vary kar sakti hain.
+- **A.** Incorrect: Surgical repair does not eliminate longer-term respiratory, feeding and developmental complications.
+- **B.** Incorrect: Metabolic newborn screening is not the main follow-up for persistent post-CDH feeding and respiratory risks.
+- **C.** Incorrect: Weight monitoring is important but cannot exclude pulmonary morbidity alone.
+- **D.** Correct: Coordinate long-term surgical, respiratory and nutritional assessment to evaluate feeding, growth, pulmonary hypoplasia or hypertension, reflux and other sequelae when relevant.
 
-**Exam clue:** CDH care extends beyond surgical closure.
+**Exam clue:** CDH survivors may need multidisciplinary follow-up after repair.
 
 **Academic reference:** [Clinical reference](https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Congenital-Diaphragmatic-Hernia-CDH.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3365,20 +3365,20 @@ Suggested time: 135 minutes
 - **C.** Forced bedside reduction by the nurse
 - **D.** Routine unrestricted handling without surgical planning
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Staged or delayed closure**
 
-- **A.** Galat: Membrane removal exposed organs and infection risk badhata hai.
-- **B.** Sahi: Abdominal domain limited hone par gradual or delayed strategy excessive pressure risk reduce kar sakti hai.
-- **C.** Galat: Forced reduction vascular and respiratory compromise cause kar sakta hai.
-- **D.** Galat: Complex defect specialist management require karta hai.
+- **A.** Incorrect: Sac excision is a surgical decision and should not occur during routine dressing care.
+- **B.** Correct: A giant omphalocele can exceed the abdominal cavity's ability to contain the organs safely. Staged or delayed closure may permit gradual accommodation and reduce pressure-related respiratory or circulatory compromise.
+- **C.** Incorrect: Forced bedside reduction can injure organs or dangerously raise abdominal pressure.
+- **D.** Incorrect: Unrestricted handling without a surgical plan risks sac damage.
 
-**Exam clue:** Closure timing depends on anatomy and physiologic tolerance.
+**Exam clue:** Giant omphalocele may require planned staged or delayed closure.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/abdominal-wall-defects)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3394,20 +3394,20 @@ Suggested time: 135 minutes
 - **C.** Give large fixed replacement volumes independent of response
 - **D.** Replace measured losses without considering cumulative fluid balance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Replace losses while avoiding edema**
 
-- **A.** Galat: Perfusion compromise untreated reh sakta hai.
-- **B.** Sahi: Exposed bowel fluid loss high ho sakta hai, excessive resuscitation bowel edema aur closure difficulty worsen kar sakti hai.
-- **C.** Galat: Fixed approach overresuscitation risk create kar sakta hai.
-- **D.** Galat: Unmeasured losses and clinical perfusion assessment ke saath cumulative balance bhi needed hai.
+- **A.** Incorrect: Restricting fluid despite poor perfusion may worsen circulatory compromise.
+- **B.** Correct: Exposed bowel and inflammation can cause fluid loss and increased requirements, but excessive fluid may increase tissue edema and hinder closure. Use measured losses, perfusion, urine output, weight and electrolyte trends to guide prescribed fluid treatment.
+- **C.** Incorrect: Fixed large volumes without monitoring can lead to overload or inadequate replacement.
+- **D.** Incorrect: Measured losses are important, but cumulative intake-output and clinical response also matter.
 
-**Exam clue:** Perfusion and bowel edema need careful balance.
+**Exam clue:** Gastroschisis fluid management balances adequate perfusion against excessive edema.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/abdominal-wall-defects)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3423,20 +3423,20 @@ Suggested time: 135 minutes
 - **C.** The bowel can rotate around a narrow vascular axis
 - **D.** A narrow attachment creates pyloric outlet obstruction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The bowel can rotate around a narrow vascular axis**
 
-- **A.** Galat: Narrow rather than broad base torsion risk karta hai.
-- **B.** Galat: Mesenteric twisting arterial and venous compromise create kar sakta hai.
-- **C.** Sahi: Narrow base torsion facilitate karta hai aur mesenteric vessels compromise ho sakte hain.
-- **D.** Galat: Pylorus gastric outlet hai, midgut torsion mechanism distinct hai.
+- **A.** Incorrect: Malrotation may leave a narrow rather than broad mesenteric base.
+- **B.** Incorrect: Twisting can compromise major intestinal blood vessels, not only lymphatic drainage.
+- **C.** Correct: With a narrow mesenteric attachment, bowel can twist around its vascular axis, creating midgut volvulus and threatening intestinal blood supply. Acute bilious vomiting requires urgent surgical evaluation.
+- **D.** Incorrect: Pyloric obstruction is a different gastric outlet condition.
 
-**Exam clue:** Ladd procedure broadens mesenteric base to reduce twisting risk.
+**Exam clue:** A narrow mesenteric base predisposes bowel to twist and become ischemic.
 
 **Academic reference:** [Clinical reference](https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Malrotation-Volvulus-of-the-Intestines.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3452,20 +3452,20 @@ Suggested time: 135 minutes
 - **C.** Leakage of lipid-rich intestinal lymph
 - **D.** Leakage of bile from the common bile duct
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Leakage of lipid-rich intestinal lymph**
 
-- **A.** Galat: Blood-rich effusion chylomicron-rich lymph fluid se different hai.
-- **B.** Galat: Plain transudate lipid-rich chyle explain nahi karta.
-- **C.** Sahi: Long-chain dietary lipid intestinal lymphatics mein chylomicrons ke form mein enter karta hai, chyle leak feed ke baad milky ho sakta hai.
-- **D.** Galat: Bile leak chyle ka source nahi hai.
+- **A.** Incorrect: Hemorrhage would produce blood-stained fluid rather than characteristic milky drainage after feeding.
+- **B.** Incorrect: A low-protein transudate does not explain lymphatic lipid-rich drainage.
+- **C.** Correct: Chylothorax is leakage of lymph into the pleural space; intestinally absorbed long-chain fat makes lymph rich in chylomicrons, producing a milky appearance after feeds. Confirm with pleural fluid testing and follow the specialist nutritional/drainage plan.
+- **D.** Incorrect: Bile leakage would reflect biliary pathology rather than intestinal lymph flow into the pleura.
 
-**Exam clue:** Chylomicron-containing lymph carries absorbed dietary lipid.
+**Exam clue:** Chylothorax involves lipid-rich intestinal lymph entering the pleural cavity.
 
 **Academic reference:** [Clinical reference](https://www.thoracic.org/professionals/clinical-resources/clinical-education/critical-care/clinical-care-cases/neonate-progressive-respiratory-distress.php)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3481,20 +3481,20 @@ Suggested time: 135 minutes
 - **C.** Transient physiologic tachypnea guaranteed to resolve after closure
 - **D.** Pulmonary hypoplasia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Pulmonary hypoplasia**
 
-- **A.** Galat: Secretions ventilation affect kar sakti hain but developmental concern exclude nahi karti.
-- **B.** Galat: Cardiac shunt contribute kar sakta hai but giant defect-associated lung growth limitation also assess karni hai.
-- **C.** Galat: Giant omphalocele associated pulmonary hypoplasia closure se immediately resolve nahi hoti.
-- **D.** Sahi: Giant abdominal wall defects abnormal thoracoabdominal development and reduced lung growth se associated ho sakte hain.
+- **A.** Incorrect: Airway secretions may contribute to distress but are not the only possible mechanism in giant omphalocele.
+- **B.** Incorrect: Ductal shunting can affect oxygenation but does not establish the sole cause of ventilation difficulty.
+- **C.** Incorrect: Respiratory compromise cannot be guaranteed to resolve immediately after closure.
+- **D.** Correct: Giant omphalocele can be associated with pulmonary hypoplasia and restricted lung development. Assess respiratory and pulmonary vascular status with the neonatal surgical team before planning closure.
 
-**Exam clue:** Giant omphalocele can have respiratory consequences beyond abdominal anatomy.
+**Exam clue:** Pulmonary hypoplasia can contribute to respiratory compromise in giant omphalocele.
 
 **Academic reference:** [Clinical reference](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/abdominal-wall-defects)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
