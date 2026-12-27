@@ -201,7 +201,7 @@ def verify_video_row_geometry(row):
     if provider: expect(badge).to_have_text(provider)
     else: expect(badge).to_have_count(0)
     assert "title match" not in labels.inner_text().lower()
-    assert row.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
+    assert row.evaluate("e=>e.scrollWidth<=e.clientWidth+2"),row.evaluate("""e=>({scroll:e.scrollWidth,client:e.clientWidth,box:e.getBoundingClientRect().toJSON(),children:[...e.querySelectorAll('*')].map(x=>({class:x.className,box:x.getBoundingClientRect().toJSON(),scroll:x.scrollWidth,client:x.clientWidth}))})""")
 
 def verify_compact_theory_card(page):
     notes=page.locator("#reader-theory-notes")

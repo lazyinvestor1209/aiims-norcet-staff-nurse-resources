@@ -1841,10 +1841,11 @@ html:root :is(#reader,#progress-page) .progress-video-item .video-item-labels{gr
 html:root :is(#reader,#progress-page) .progress-video-item .video-item-labels .study-tag{font-size:11px;line-height:1.25;padding:2px 5px}
 html:root :is(#reader,#progress-page) .progress-video-item .video-item-labels [data-kind=video-coaching]{font-size:12px;font-weight:700}
 html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle{grid-area:1/2;display:grid;place-items:center;min-height:44px;padding:0;border:0;background:transparent;box-shadow:none;color:var(--ink)}
-html:root :is(#reader,#progress-page) .progress-video-item .video-done-face{display:inline-flex;align-items:center;justify-content:center;min-height:25px;padding:2px 5px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);white-space:nowrap;font-size:11px;line-height:1.2;font-weight:650;box-sizing:border-box}
+html:root :is(#reader,#progress-page) .progress-video-item .video-done-face{display:inline-flex;align-items:center;justify-content:center;min-height:25px;max-width:100%;min-width:0;padding:2px 3px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);white-space:normal;overflow-wrap:anywhere;text-align:center;font-size:11px;line-height:1.2;font-weight:650;box-sizing:border-box}
 html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle[aria-pressed=true] .video-done-face{background:var(--good-bg);color:var(--good);border-color:var(--good)}
 html:root #reader .reader-theory-notes{padding:0;margin:0;border:1px solid var(--line);border-radius:9px;background:var(--paper);min-width:0}
 html:root #reader .reader-theory-notes>summary{min-height:44px;padding:8px 12px;font-size:13px;line-height:1.4;font-weight:700;cursor:pointer;box-sizing:border-box}
 html:root #reader .reader-theory-notes>#content{margin:0;min-width:0}
 @media(max-width:600px){html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link>.video-watch-title{font-size:12px}}
 html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle[aria-pressed=false] .video-done-face::before{content:"";display:inline-block;flex:0 0 9px;width:9px;height:9px;margin-inline-end:3px;border:1px solid currentColor;border-radius:2px;box-sizing:border-box}
+html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle{max-inline-size:100%;min-inline-size:0;justify-self:stretch}
