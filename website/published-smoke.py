@@ -47,7 +47,7 @@ assert not learner_hidden_resource(archive_fixture, {**expected["resources"][arc
 
 # The trusted checkout, not the live page, defines required version declarations.
 # Keep the fixed required asset set so a missing declaration cannot weaken the gate.
-REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","timing.js","media.js","favicon.svg","master-entry.js"}
+REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","timing.js","media.js","favicon.svg","master-entry.js","learning-insights.css","learning-insights.js","weekly-challenge.js","study-streak.css","study-streak.js"}
 THEME_ASSETS = {"theme-presets.js", "theme-presets.css"}
 theme_source_assets = {name for name in THEME_ASSETS if (site/name).is_file()}
 assert not theme_source_assets or theme_source_assets == THEME_ASSETS, "Partial expected theme assets"
@@ -271,6 +271,14 @@ def verify_compact_theory_card(page):
 def verify_compact_challenges(page):
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
+    history=page.locator("#full-syllabus-history-panel")
+    for panel in (insights,weekly,history):
+        expect(panel.locator(":scope > summary")).to_be_visible(timeout=30000)
+        expect(panel).not_to_have_attribute("open","")
+        expect(panel.locator(":scope > .study-panel-body")).to_be_hidden()
+        assert panel.locator(":scope > summary").bounding_box()["height"]>=44
+    insights.locator(":scope > summary").click()
+    weekly.locator(":scope > summary").click()
     expect(insights.locator(".learning-actions > a")).to_be_visible(timeout=30000)
     expect(insights.locator(".learning-actions > button")).to_be_visible()
     expect(weekly.locator(".panel-text-link")).to_be_visible(timeout=30000)
@@ -285,7 +293,7 @@ def verify_compact_challenges(page):
     width=page.viewport_size["width"]
     if width>600:
         assert insights.locator(".learning-actions").evaluate("e=>{const [a,b]=[...e.children].map(x=>x.getBoundingClientRect());return Math.abs(a.top+a.height/2-b.top-b.height/2)<=3&&a.right<=b.left+2}")
-    # Fresh fixtures must remain compact without concealing either feature.
+    # Expanded fresh fixtures remain compact; both features are discoverable.
     ih,wh=insights.bounding_box()["height"],weekly.bounding_box()["height"]
     print(f"Compact Home challenges at {width}px: insights {ih:.1f}px; weekly {wh:.1f}px",flush=True)
     assert ih <= (350 if width>600 else 450), ih
@@ -297,6 +305,13 @@ def verify_compact_challenges(page):
     expect(method.locator("p")).to_be_hidden()
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
 
+    insights.locator(":scope > summary").click()
+    weekly.locator(":scope > summary").click()
+    history.locator(":scope > summary").click()
+    expect(history.locator(".learning-card").first).to_be_visible()
+    expect(history).to_contain_text("No completed full-syllabus mocks yet.")
+    assert history.locator(".panel-text-link").bounding_box()["height"]>=44
+    history.locator(":scope > summary").click()
     page.evaluate("window.scrollTo(0,0)")
 
 def verify_daily_palette(page):
@@ -396,10 +411,16 @@ def verify_video_folders(page):
             home.goto(page.url.split("?")[0])
             expect(home.locator("#video-resume-panel")).to_be_visible()
             expect(home.locator("#video-resume-panel > summary .youtube-play-icon")).to_be_visible()
+            expect(home.locator("#video-resume-panel")).not_to_have_attribute("open","")
+            expect(home.locator("#home-video-resume")).to_be_hidden()
+            home.locator("#video-resume-panel > summary").click()
+            expect(home.locator("#home-video-resume .video-watch-link")).to_be_visible()
             expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
             expect(home.locator("#home-video-resume .video-watch-link")).to_have_attribute("href","https://www.youtube.com/watch?v="+vid)
             assert home.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
             home.reload()
+            expect(home.locator("#video-resume-panel")).not_to_have_attribute("open","")
+            home.locator("#video-resume-panel > summary").click()
             expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
             home.locator("#home-video-resume .video-done-toggle").click()
             expect(home.locator("#home-video-resume .video-watch-link")).to_have_count(0)
@@ -462,6 +483,16 @@ def verify_video_folders(page):
         expect(metric_status).to_have_attribute("data-video-completed",str(metric_before))
         expect(chapter_status).to_have_attribute("data-video-completed",str(metric_before))
         if kind=="theory":
+            # Pending shortcut disappears only when all exact linked IDs are done,
+            # and returns after the original saved state is restored.
+            pending_fixture=metrics_page.evaluate("""()=>{const old=localStorage.getItem(videoDoneKey),done=loadVideoDone();for(const v of studyInventory.videoCatalog['Nursing-Foundations'])if(validVideoId(v.id))done.add(v.id);storage(videoDoneKey,JSON.stringify([...done]));refreshVideoDone();return old}""")
+            try:
+                expect(tile.locator("[data-pending-videos]")).to_be_hidden()
+                expect(chapter_row.locator("[data-pending-videos]")).to_be_hidden()
+            finally:
+                metrics_page.evaluate("""old=>{if(old===null)localStorage.removeItem(videoDoneKey);else localStorage.setItem(videoDoneKey,old);refreshVideoDone()}""",pending_fixture)
+            expect(tile.locator("[data-pending-videos]")).to_be_visible()
+            expect(chapter_row.locator("[data-pending-videos]")).to_be_visible()
             # Both global and chapter-specific links must follow the current Metrics scope.
             metrics_page.evaluate("()=>{const s=document.querySelector('#metrics-chapter');s.value='';s.dispatchEvent(new Event('change'))}")
             expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending")
@@ -635,14 +666,32 @@ def verify_mission_goal(page, inventory):
     assert 0<=distinct<=scoreable<=active
     assert goal["remainingQuestions"]==max(0,48000-distinct)
     assert abs(goal["completionPercent"]-distinct*100/48000)<=0.0050001
-    section=page.locator("#mission-goal")
-    expect(section).to_have_count(1)
-    expect(section).to_be_visible()
-    expected_text=page.evaluate("(g)=>[g.distinctStems,g.targetQuestions,g.completionPercent,g.remainingQuestions].map(n=>n.toLocaleString('en-IN'))",goal)
-    expect(section.locator("p")).to_have_text(f"{expected_text[0]} / {expected_text[1]} distinct scoreable stems · {expected_text[2]}% · {expected_text[3]} remaining")
-    meter=section.locator("progress")
-    assert meter.evaluate("e=>[e.max,e.value]")==[48000,min(distinct,48000)]
+    # Publication mission is internal inventory, not personal study progress.
+    expect(page.locator("#mission-goal")).to_have_count(0)
+    expect(page.locator("#metrics-status")).to_be_hidden()
+    streak=page.locator("#metrics .metrics-streak")
+    expect(streak).to_be_visible()
+    expect(streak.locator(".streak-day")).to_have_count(7)
+    expect(streak.locator(".streak-check-in")).to_have_count(0)
+    expect(streak.locator(".streak-stat")).to_have_count(2)
+    expect(page.locator("#metrics-totals [data-category=videos] [data-pending-videos]")).to_have_text("Unwatched videos →")
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
+    # Metrics reports the same full-vs-mini split as the chapter Library, both
+    # inside the selected chapter and across the whole catalog.
+    selected=page.locator("#metrics-chapter").input_value()
+    for scope in dict.fromkeys((selected,"","Respiratory-System")):
+        page.evaluate("""scope=>{const e=document.getElementById('metrics-chapter');e.value=scope;e.dispatchEvent(new Event('change'))}""",scope)
+        records=[r for c in inventory["chapters"] if not scope or c["id"]==scope for r in c["records"] if r["category"]=="mock" and r["slots"] and inventory["resources"].get(r["path"],{}).get("type")=="Mock test" and not inventory["resources"].get(r["path"],{}).get("draft")]
+        full=[r for r in records if "/Mock-Tests/" in r["path"]]
+        mini=[r for r in records if "/Mock-Tests/" not in r["path"]]
+        tile=page.locator('#metrics-totals [data-category=mock]')
+        expect(tile.locator('strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",len(full)))
+        expect(tile.locator('.mock-question-total')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(r["slots"] for r in full))+(" question" if sum(r["slots"] for r in full)==1 else " questions"))
+        if mini:
+            expect(tile.locator('.mock-mini-total')).to_have_text(page.evaluate("(ns)=>ns[0].toLocaleString('en-IN')+(ns[0]===1?' mini mock':' mini mocks')+' · '+ns[1].toLocaleString('en-IN')+(ns[1]===1?' question':' questions')",[len(mini),sum(r["slots"] for r in mini)]))
+        else:
+            expect(tile.locator('.mock-mini-total')).to_have_count(0)
+    page.evaluate("""scope=>{const e=document.getElementById('metrics-chapter');e.value=scope;e.dispatchEvent(new Event('change'))}""",selected)
 
 
 def expand_chapter(page, kind="metric"):
@@ -857,12 +906,31 @@ with sync_playwright() as p:
             assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         # Match the same responsive navigation contract as the pre-deploy browser gate.
         assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
+        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./master-series.html")
+        expect(page.locator(".hero-mock-series")).to_be_visible()
+        assert page.locator(".hero-mock-series").bounding_box()["height"]>=44
+        expect(page.locator("#home > a[href*=master-series]")).to_have_count(0)
+        expect(page.locator(".topbar .brand-mark img")).to_have_attribute("src","./favicon.svg?v=2-sarkaripe")
+        expect(page.locator("footer a[href*=study-backup]")).to_have_count(0)
+        assert page.locator(".topbar .brand .brand-accent").evaluate("e=>parseFloat(getComputedStyle(e).marginInlineStart)>0 && e.textContent==='Pe'")
+        page.locator(".studio-find").click()
+        expect(page.locator(".studio-search-dialog")).to_be_visible()
+        assert page.locator(".studio-search-dialog").bounding_box()["width"]<=min(391,width-19)
+        expect(page.locator(".studio-search-box > svg")).to_have_count(0)
+        expect(page.locator(".studio-search-box input")).to_be_focused()
+        assert page.locator(".studio-search-box button").bounding_box()["height"]>=44
+        page.locator(".studio-search-box input").fill("respiratory")
+        expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FREADME.md']")).to_be_visible()
+        expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FMCQs%2F']")).to_be_visible()
+        page.keyboard.press("Escape")
+        expect(page.locator(".studio-search-dialog")).to_be_hidden()
+        expect(page.locator(".studio-find")).to_be_focused()
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(page.locator("#chapters .chapter")).to_have_count(0)
-        for panel_id in ("#performance-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         expect(page.locator(".daily-help")).to_have_count(0)
@@ -880,6 +948,8 @@ with sync_playwright() as p:
         expect(page.locator("#home-link")).to_have_attribute("aria-current","page")
         expect(page.locator("#library-overview")).to_be_hidden()
         expect(page.locator("#home #library-overview")).to_have_count(0)
+        expect(page.locator("#performance-panel")).not_to_have_attribute("open","")
+        page.locator("#performance-panel > summary").click()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
         verify_ambient_cards(page,".performance-period",3)
@@ -1203,10 +1273,11 @@ with sync_playwright() as p:
         expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",expected["totals"]["mcq"]))
         page.locator("#metrics-chapter").select_option(chapter["id"])
 
-        mocks=[f for f in chapter["records"] if f["category"]=="mock" and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
+        mocks=[f for f in chapter["records"] if f["category"]=="mock" and f["slots"] and "/Mock-Tests/" in f["path"] and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
         theory=learner_theory_paths(expected["resources"], "Chapters/"+chapter["id"]+"/")
         expected_values=page.evaluate("(values)=>values.map(n=>n.toLocaleString('en-IN'))",[len(theory),len({v["id"] for v in expected["videoCatalog"].get(chapter["id"],[])}),chapter["totals"]["mcq"],len(mocks),chapter["totals"]["pyq"],chapter["totals"]["imported"],chapter["totals"]["embedded"]])
-        expect(page.locator(".mock-question-total")).to_have_text(f"{sum(f['slots'] for f in mocks):,} questions")
+        mock_slots=sum(f["slots"] for f in mocks)
+        expect(page.locator(".mock-question-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",mock_slots)+(" question" if mock_slots==1 else " questions"))
         assert page.locator(".metric-tile strong").all_text_contents()==expected_values
         assert page.locator("#study-history-year option").count()>=5
         go({"progress":"1","chapter":chapter["id"]})
@@ -1382,10 +1453,14 @@ with sync_playwright() as p:
         expect(page.locator(".unified-pyq-document-link")).to_be_visible()
         card=page.locator(".pyq-card").first
         expect(card.locator(".pyq-options li")).to_have_count(4)
-        expect(card.locator(".pyq-exam-source a")).to_be_visible()
+        official_exam_source=card.locator(".pyq-exam-source a")
+        expect(official_exam_source).to_be_visible()
+        expect(official_exam_source).to_have_attribute("href","https://gmch.chdadmnrectt.in/pdf/qns-ans-booklet-2025.pdf")
+        expect(page.locator(".pyq-card a[href*='testbook.com']")).to_have_count(0)
         explanation=card.locator(".pyq-explanation")
         expect(explanation).not_to_have_attribute("open","")
         explanation.locator("summary").first.click()
+        expect(explanation).to_contain_text("Retrieved source")
         expect(explanation.locator(".video-link").first).to_be_visible()
         assert explanation.evaluate("""d=>[...d.querySelectorAll('.pyq-source-links a')].every(link=>[...d.querySelectorAll('a')].some(original=>!original.closest('.pyq-source-links')&&original.href===link.href))""")
         fit()
