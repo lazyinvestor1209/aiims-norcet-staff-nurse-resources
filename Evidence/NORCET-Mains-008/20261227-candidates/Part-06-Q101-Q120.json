@@ -1,0 +1,402 @@
+[
+  {
+    "id": "NM08-101",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "ERS children at bronchiectasis risk mucoactive use",
+    "stem": "A child is identified to be at risk for bronchiectasis but does not have established cystic fibrosis. During follow-up, the family asks about daily inhaled mucoactive agents solely because of this risk. What does the December 2026 ERS guideline suggest?",
+    "opts": [
+      "Do not use mucoactive agents routinely in this at-risk population; assess individual needs",
+      "Prescribe them to every at-risk child regardless of symptoms",
+      "Use them in place of evaluation of respiratory deterioration",
+      "Avoid all airway care even during an acute exacerbation"
+    ],
+    "rationales": [
+      "ERS suggests against routine mucoactive agents for children and adolescents at risk of bronchiectasis while allowing conditional use of airway clearance techniques during acute exacerbations. Individual treatment should be directed by the care team.",
+      "The recommendation is not universal prophylactic medicine.",
+      "Respiratory deterioration warrants assessment rather than automatic substitution of treatment.",
+      "The guideline separately allows selected airway clearance during exacerbations."
+    ],
+    "src": "https://publications.ersnet.org/content/erj/early/2026/12/07/1399300301724-2026"
+  },
+  {
+    "id": "NM08-102",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "RBSK pediatric diabetes dedicated weekly clinic",
+    "stem": "A district hospital is organising care after screening children for diabetes under the 2026 RBSK guidance. What scheduling arrangement does the guidance describe for management of children and adolescents at the NCD clinic?",
+    "opts": [
+      "Designate weekly clinic day(s) for pediatric diabetes care",
+      "Exclude children from NCD services until age 18",
+      "Make a one-time assessment with no follow-up",
+      "Require a separate tertiary admission for every routine follow-up"
+    ],
+    "rationales": [
+      "The document describes specifically designated weekly clinic day(s) for pediatric diabetes. Coordinated pediatric expertise and regular follow-up support diagnosis and long-term management.",
+      "Children are expressly included in the NCD clinic pathway.",
+      "Diabetes needs continuing management, not a one-time encounter.",
+      "Routine follow-up can occur through an appropriate district pathway."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf"
+  },
+  {
+    "id": "NM08-103",
+    "d": "M",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "Electronic care continuity from pediatric to adult diabetes",
+    "stem": "A young person receiving district diabetes care is approaching 18 years. Under India's RBSK 2026 guidance, why does the ABHA-linked record shared between the NCD and RBSK systems support care?",
+    "opts": [
+      "It helps preserve a continuous personal health record and linkage to adult NCD services",
+      "It makes a clinical handover unnecessary",
+      "It requires deleting childhood disease information at 18",
+      "It gives unrestricted public access to the person's health record"
+    ],
+    "rationales": [
+      "The guidance describes linked digital systems as a means of continuity across childhood and adult services. A planned handover, appropriate access controls and ongoing clinical follow-up are still required.",
+      "Records support clinical communication but cannot replace it.",
+      "Care continuity depends on retaining appropriate clinically relevant information.",
+      "A linked health record is not a public record; applicable privacy controls still matter."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf"
+  },
+  {
+    "id": "NM08-104",
+    "d": "D",
+    "chapter": "Endocrine-System",
+    "topic": "RBSK diabetes repeated counseling with changing circumstances",
+    "stem": "A diabetes nurse is reviewing an adolescent's self-management education plan after a new school excursion has been arranged. Under India's RBSK 2026 counseling checkpoints, which approach is appropriate for special occasions such as school camps or travel?",
+    "opts": [
+      "Reinforce relevant individualized diabetes planning at follow-up and when the new life event occurs",
+      "Discuss special occasions only once at diagnosis even when circumstances change",
+      "Wait until after the excursion to discuss supplies and management",
+      "Tell the adolescent to use the same insulin schedule regardless of access to food or activity"
+    ],
+    "rationales": [
+      "The guidance lists counseling on special occasions at ongoing visits and transitions. Planning before an excursion should address supplies, glucose checks, food, activity, contacts and the clinician-directed adjustment plan.",
+      "A single discussion at diagnosis may not address a later event.",
+      "Preparation before travel can reduce preventable complications.",
+      "Activity and intake can affect glucose; dosage decisions need an individualized plan."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf"
+  },
+  {
+    "id": "NM08-105",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "ICMR chronic dialysis monitoring interval",
+    "stem": "A hemodialysis unit updates routine observation charts using ICMR's July 2026 workflow. In addition to the initial and final checks, which routine intradialytic observation schedule does the workflow describe for stable patients?",
+    "opts": [
+      "Check blood pressure, pulse, symptoms and access/circuit every 30–60 minutes, increasing frequency when clinically indicated",
+      "Check blood pressure only once a month",
+      "Record access and circuit observations only if dialysis has ended",
+      "Avoid pulse assessment because dialysis interferes with all observations"
+    ],
+    "rationales": [
+      "The ICMR workflow advises observations every 30–60 minutes covering vital signs, symptoms and the extracorporeal circuit/access. Unstable patients require closer assessment and escalation under local protocols.",
+      "Monthly observation cannot detect acute intradialytic deterioration.",
+      "Circuit and access problems must be identified during treatment.",
+      "Pulse remains a relevant observation."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf"
+  },
+  {
+    "id": "NM08-106",
+    "d": "E",
+    "chapter": "Hepatobiliary-and-Pancreatic-System",
+    "topic": "Chronic liver disease manganese clearance",
+    "stem": "A patient with chronic liver disease asks why a high-dose manganese supplement requires particular caution. What physiological issue is identified in NIH ODS guidance?",
+    "opts": [
+      "Impaired biliary manganese elimination can increase susceptibility to neurotoxicity",
+      "The liver normally stores all ingested manganese permanently",
+      "Manganese is eliminated only as exhaled gas",
+      "Biliary disease always prevents all manganese absorption"
+    ],
+    "rationales": [
+      "Manganese disposal depends substantially on biliary pathways. Chronic liver disease can impair this elimination and increase susceptibility to excess-related neurological toxicity.",
+      "Manganese is regulated and eliminated, not permanently stored in full.",
+      "It is not mainly eliminated through respiration.",
+      "The issue described is elimination rather than guaranteed complete failure of absorption."
+    ],
+    "src": "https://ods.od.nih.gov/factsheets/Manganese-HealthProfessional/"
+  },
+  {
+    "id": "NM08-107",
+    "d": "D",
+    "chapter": "Biochemistry-and-Pathology",
+    "topic": "Molybdenum high intake and renal excretion",
+    "stem": "A teaching session compares trace element handling in healthy adults. The lecturer states that high food-derived molybdenum intake usually does not cause toxicity in healthy people in part because of its elimination pattern. Which mechanism is cited in NIH ODS?",
+    "opts": [
+      "Rapid urinary excretion",
+      "Complete enzymatic inactivation in saliva",
+      "Loss of all absorbed molybdenum through expired air",
+      "Permanent binding to plasma proteins under all circumstances"
+    ],
+    "rationales": [
+      "NIH ODS notes that relatively high food-derived intake is usually tolerated in healthy people partly because molybdenum is rapidly excreted in urine. This does not establish safety of extreme supplements or altered kidney function.",
+      "Salivary inactivation is not the indicated mechanism.",
+      "Expiration is not the principal elimination route.",
+      "Permanent complete binding would not explain efficient clearance."
+    ],
+    "src": "https://ods.od.nih.gov/factsheets/Molybdenum-HealthProfessional/"
+  },
+  {
+    "id": "NM08-108",
+    "d": "M",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Choline and intestinal microbial metabolism",
+    "stem": "A nutrition discussion examines how dietary choline relates to trimethylamine production. Which step occurs through intestinal bacteria according to NIH ODS?",
+    "opts": [
+      "Conversion of some dietary choline to trimethylamine",
+      "Conversion of choline directly to hemoglobin within the intestinal lumen",
+      "Conversion of all dietary choline into glucose before absorption",
+      "Destruction of all circulating trimethylamine by gut bacteria only"
+    ],
+    "rationales": [
+      "Certain intestinal bacteria metabolize choline and other dietary compounds to produce trimethylamine. The liver can further metabolize it to TMAO; clinical outcome associations should not automatically be interpreted as causal.",
+      "Hemoglobin is produced by developing erythroid cells, not by intestinal conversion of choline.",
+      "Choline has multiple metabolic roles and is not wholly converted into glucose.",
+      "Gut microbial production rather than universal destruction is the described step."
+    ],
+    "src": "https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/"
+  },
+  {
+    "id": "NM08-109",
+    "d": "M",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "WHO dietary health data relevance vs completeness",
+    "stem": "A nurse is appraising a real-world clinical dataset. Nearly all records have complete, accurate outcomes, but the participants are adults in a specialist clinic rather than the adolescent population in the research question. Which data suitability component is principally missing?",
+    "opts": [
+      "Relevance to the target population and clinical setting",
+      "Completeness of the recorded adult outcomes",
+      "The formatting of the page number field",
+      "The total number of available clinical variables as the only criterion"
+    ],
+    "rationales": [
+      "NICE distinguishes data quality such as completeness and accuracy from relevance to the question, patients and setting. Accurate adult specialist-clinic data may still be a poor fit for inference about adolescents.",
+      "Completeness is described as good in the scenario.",
+      "Page formatting is unrelated to the main suitability problem.",
+      "Variable count alone does not establish fit to a target population."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ecd9/resources/nice-realworld-evidence-framework-pdf-1124020816837"
+  },
+  {
+    "id": "NM08-110",
+    "d": "E",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "WHO digital event-based surveillance provisional signals",
+    "stem": "A surveillance nurse reads a WHO Weekly Epidemiological Record table that labels an event 'Not yet diagnosed.' What should the nurse understand about that status?",
+    "opts": [
+      "The causative hazard or disease is still under clinical and epidemiological investigation",
+      "It proves no health event has occurred",
+      "It confirms a specific diagnosis regardless of the pending investigation",
+      "It requires every clinician to report a confirmed case of the same disease without further evidence"
+    ],
+    "rationales": [
+      "The report uses this designation when investigations are still working to establish the cause. An event can be significant before a final diagnosis, but provisional information should not be presented as confirmed.",
+      "Uncertainty about cause does not establish absence of an event.",
+      "The label specifically indicates an unresolved diagnosis.",
+      "Reporting should distinguish suspected and confirmed cases according to applicable guidance."
+    ],
+    "src": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48"
+  },
+  {
+    "id": "NM08-111",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Lorundrostat aldosterone synthesis inhibitor electrolyte assessment",
+    "stem": "Before administering a newly prescribed lorundrostat (LohYPTO) in an adult with resistant hypertension, which paired baseline electrolytes does the December 2026 US label emphasize assessing?",
+    "opts": [
+      "Serum potassium and sodium",
+      "Urine chloride and stool sodium only",
+      "Serum copper and manganese",
+      "Serum fluoride and iodine"
+    ],
+    "rationales": [
+      "Lorundrostat inhibits aldosterone synthesis and has safety warnings for hyperkalemia and hyponatremia. Assess both serum potassium and sodium before starting and periodically during treatment, more frequently in higher-risk patients.",
+      "Urine or stool tests do not replace the specified serum safety monitoring.",
+      "Copper and manganese are not the principal labeled baseline electrolyte safety tests.",
+      "Fluoride and iodine do not address the identified risks."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221027s000lbl.pdf"
+  },
+  {
+    "id": "NM08-112",
+    "d": "M",
+    "chapter": "Immunology-Allergy-and-Rheumatology",
+    "topic": "Ianalumab first injection corticosteroid premedication",
+    "stem": "An adult with severe Sjögren disease is scheduled for the first ianalumab (Khondaya) subcutaneous injection under its US prescribing information. Which premedication timing is specified?",
+    "opts": [
+      "A corticosteroid one to two hours before the first injection",
+      "A corticosteroid one week after the first injection as the only precaution",
+      "No premedication for the first dose regardless of clinical plan",
+      "A vaccine as an immediate replacement for the corticosteroid premedication"
+    ],
+    "rationales": [
+      "The label directs premedication with corticosteroids one to two hours before the first injection. This is part of injection-related risk management; use the specific prescription and maintain readiness to assess reactions.",
+      "Premedication should occur before the injection, not a week later.",
+      "The first-dose corticosteroid requirement is explicit.",
+      "Vaccination planning addresses an independent risk and is not a substitute for this premedication."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761479Orig1s000lbl.pdf"
+  },
+  {
+    "id": "NM08-113",
+    "d": "D",
+    "chapter": "Cardiovascular-System",
+    "topic": "Glemway cardiovascular benefit inference",
+    "stem": "An adult with known cardiovascular disease and obesity considers fixed-dose semaglutide/cagrilintide (Glemway). A colleague assumes that because semaglutide alone has an established cardiovascular indication, the combination automatically has the same demonstrated outcome benefit. Which statement matches its December 2026 US label?",
+    "opts": [
+      "The combination's effectiveness in reducing major cardiovascular events in that population has not yet been established",
+      "Every combination containing semaglutide automatically has identical cardiovascular outcome evidence",
+      "The combination is guaranteed to prevent all future major cardiovascular events",
+      "The absence of an established combination outcome means semaglutide alone has never shown benefit"
+    ],
+    "rationales": [
+      "The label distinguishes the evidence for semaglutide alone from the fixed combination. Although one component has an established indication, reduction in major cardiovascular events has not been established for Glemway in this population.",
+      "Evidence from a component cannot automatically establish an outcome for the combination.",
+      "Neither trial evidence nor labeling can guarantee individual event prevention.",
+      "This distinction does not erase the component's established evidence."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf"
+  },
+  {
+    "id": "NM08-114",
+    "d": "E",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "FDA accelerated approval disclosure",
+    "stem": "A patient reads a medication information sheet for a medicine that received FDA accelerated approval. Under the FDA's November 2026 communication, what should the nurse explain about confirmatory study obligations?",
+    "opts": [
+      "The manufacturer must continue studies to confirm clinical benefit after accelerated approval",
+      "Accelerated approval permanently removes the need to study the drug",
+      "The approval guarantees all long-term outcomes are already known",
+      "Patient information sheets should conceal the accelerated approval status"
+    ],
+    "rationales": [
+      "FDA introduced clearer patient-label information to support shared decision-making. Accelerated approval can permit earlier access, with required continued studies to verify clinical benefit.",
+      "Post-approval confirmation remains part of the accelerated pathway.",
+      "Long-term effects may still need confirmation.",
+      "The new communication supports transparent disclosure rather than concealment."
+    ],
+    "src": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-start-including-accelerated-approval-program-information-patient-labeling"
+  },
+  {
+    "id": "NM08-115",
+    "d": "M",
+    "chapter": "Nervous-System",
+    "topic": "Cemdisiran complement mechanism",
+    "stem": "A patient with antibody-positive generalized myasthenia gravis is prescribed cemdisiran (Livsayis). Which action in the US label helps explain the particular risk of meningococcal infection?",
+    "opts": [
+      "Reduction of complement component C5 levels",
+      "Increase in pancreatic insulin secretion",
+      "Direct inhibition of gastric proton pumps",
+      "Depletion of circulating red blood cells as its intended action"
+    ],
+    "rationales": [
+      "Cemdisiran reduces complement C5 levels. Complement helps defend against meningococcal bacteria, so patients need vaccine/prophylaxis guidance and urgent evaluation of infection warning signs in accordance with the label.",
+      "Insulin secretion is unrelated to the mechanism described.",
+      "Proton pump inhibition acts on gastric acid secretion.",
+      "The intended action is reduced C5 rather than direct red-cell depletion."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221251Orig1s000lbl.pdf"
+  },
+  {
+    "id": "NM08-116",
+    "d": "M",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Venglustat pediatric pretreatment eye examination",
+    "stem": "A child is scheduled to begin venglustat (Infilbray) for neurological manifestations of type 3 Gaucher disease. Which specific baseline examination does the November 2026 US label direct in pediatric patients?",
+    "opts": [
+      "Ophthalmological examination",
+      "Diagnostic colonoscopy for every child",
+      "Elective coronary angiography for every child",
+      "Audiometry as the only required pretreatment examination"
+    ],
+    "rationales": [
+      "The prescribing information specifies an ophthalmological examination in pediatric patients before treatment, alongside other applicable assessments. The eye evaluation establishes a baseline and helps address the labeled safety concern.",
+      "Colonoscopy is not the specified general pediatric baseline test.",
+      "Coronary angiography is not routinely directed before this medicine.",
+      "Audiometry does not substitute for the eye examination or other required assessments."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221144s000lbl.pdf"
+  },
+  {
+    "id": "NM08-117",
+    "d": "D",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Neladalkib creatine phosphokinase monitoring",
+    "stem": "A patient starts neladalkib (Nelkarmi) for ALK-positive lung cancer. The nurse checks the early monitoring plan for severe creatine phosphokinase elevation. What schedule does the US label describe?",
+    "opts": [
+      "Serum CPK at baseline and every two weeks during the first two months, then periodically as indicated",
+      "Serum CPK once after two years with no baseline value",
+      "CPK only if cardiopulmonary arrest occurs",
+      "Urine CPK only once on treatment day one"
+    ],
+    "rationales": [
+      "Neladalkib may cause significant CPK elevation, an indicator of muscle injury. The label directs baseline and two-weekly serum checks in the first two months, with subsequent monitoring guided by clinical status.",
+      "Waiting years can miss important early toxicity.",
+      "Testing is scheduled before severe deterioration.",
+      "The label specifies serum CPK monitoring, not isolated urine testing."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220936s000lbl.pdf"
+  },
+  {
+    "id": "NM08-118",
+    "d": "E",
+    "chapter": "Neurological-System",
+    "topic": "Adrabetadex boxed hearing safety evaluation",
+    "stem": "A child with Niemann-Pick disease type C is prescribed intrathecal adrabetadex (Lembaz). Under its US boxed warning, which baseline assessment is required to help monitor a key treatment risk?",
+    "opts": [
+      "Comprehensive audiology assessment",
+      "Routine assessment of all skin nevi as the only safety test",
+      "A food-allergy elimination challenge",
+      "No hearing assessment until loss becomes obvious"
+    ],
+    "rationales": [
+      "Adrabetadex is associated with hearing impairment that can be permanent. The boxed warning calls for comprehensive baseline hearing evaluation, with further monitoring and clinician-directed dose decisions.",
+      "Skin review does not address the boxed hearing concern.",
+      "Food-allergy testing is not the specified assessment.",
+      "Waiting for obvious hearing loss can delay identification and appropriate management."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220996s000lbl.pdf"
+  },
+  {
+    "id": "NM08-119",
+    "d": "E",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Ribitol packet reconstitution",
+    "stem": "A patient with the specific limb-girdle muscular dystrophy indication is prescribed Welgemda ribitol packets. Which basic administration step does the November 2026 US label require?",
+    "opts": [
+      "Reconstitute the packet contents according to the product instructions before oral administration",
+      "Inject the powder directly into a muscle",
+      "Swallow the dry packet wrapper whole",
+      "Apply the powder to the skin over weak muscles"
+    ],
+    "rationales": [
+      "Welgemda is supplied as powder for oral solution. The contents need to be reconstituted as directed before use; the prescription determines the appropriate strength and dose.",
+      "The product is not an intramuscular injection.",
+      "The packaging should not be swallowed.",
+      "It is not a topical muscle treatment."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220905Orig1s000lbl.pdf"
+  },
+  {
+    "id": "NM08-120",
+    "d": "M",
+    "chapter": "Gastrointestinal-System",
+    "topic": "Bezuclastinib swallowed whole",
+    "stem": "An adult is receiving the newly approved bezuclastinib (Ekitna) oral treatment with sunitinib for advanced gastrointestinal stromal tumor. Because of swallowing difficulty, the patient asks whether the Ekitna tablets can be crushed into food. What does the US label specify?",
+    "opts": [
+      "Tablets must be swallowed whole; seek a clinician or pharmacist's review of swallowing difficulty",
+      "Crush all tablets and add them to a meal without review",
+      "Break and dissolve the tablets before every administration",
+      "Administer crushed tablets through any feeding tube without checking compatibility"
+    ],
+    "rationales": [
+      "Bezuclastinib tablets must be swallowed whole and not crushed, broken or dissolved under the label. Additionally, food timing is specified. Swallowing difficulty requires assessment and an appropriate alternative plan rather than improvised alteration.",
+      "Crushing conflicts with the administration instructions and meal timing.",
+      "Breaking or dissolving is expressly excluded.",
+      "Feeding-tube administration should not be improvised when product suitability is unestablished."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221283s000lbl.pdf"
+  }
+]
