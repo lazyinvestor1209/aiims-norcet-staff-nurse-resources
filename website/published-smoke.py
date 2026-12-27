@@ -59,6 +59,10 @@ theme_menu_css = THEME_PRESETS_EXPECTED and ".theme-preset-trigger" in (site/"th
 assert theme_menu_js == theme_menu_css, "Expected theme menu assets disagree"
 THEME_MENU_EXPECTED = theme_menu_js and theme_menu_css
 
+def overview_filter_target(page):
+    # Match the approved design-system rule exactly, not merely viewport width.
+    return 36 if page.evaluate("matchMedia('(min-width:900px) and (hover:hover) and (pointer:fine)').matches") else 44
+
 def capture_theme(page):
     if THEME_PRESETS_EXPECTED:
         return page.evaluate("SarkariPeThemes.get().preference")
@@ -1011,7 +1015,9 @@ with sync_playwright() as p:
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         expect(page.locator("#home")).to_be_hidden()
         assert "library=1" in page.url and not page.url.endswith("#library")
-        assert page.locator("#library .library-toolbar .panel-icon").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44)")
+        library_min=overview_filter_target(page)
+        expect(page.locator("#library .library-toolbar :is(#library-search-toggle,#library-panel-toggle)")).to_have_count(2)
+        assert page.locator("#library .library-toolbar .panel-icon").evaluate_all("""(els,min)=>els.every(e=>{const floor=['library-search-toggle','library-panel-toggle'].includes(e.id)?min:44,r=e.getBoundingClientRect();return r.width>=floor&&r.height>=floor})""",library_min), "Library toolbar targets must follow the exact pointer/viewport policy"
         print(f"V12.5 live dedicated Library and expanded Home passed at {width}x{height}.",flush=True)
         if width<600:
             expect(page.locator("#library-filters")).to_be_hidden()
@@ -1669,14 +1675,16 @@ with sync_playwright() as p:
         expect(filter_icon).to_have_attribute("aria-expanded","false")
         expect(page.locator("#progress-filter-panel")).to_be_hidden()
         expect(page.locator("#progress-filter-panel>summary")).to_be_hidden()
-        assert filter_icon.bounding_box()["width"]>=44
-        assert filter_icon.bounding_box()["height"]>=44
+        filter_min=overview_filter_target(page)
+        assert filter_icon.bounding_box()["width"]>=filter_min
+        assert filter_icon.bounding_box()["height"]>=filter_min
         filter_icon.click()
         expect(page.locator("#progress-chapter")).to_have_value("Respiratory-System")
         for panel_id,inside in (("#progress-summary-panel","#progress-summary"),("#progress-filter-panel","#progress-search")):
             panel=page.locator(panel_id)
             summary=page.locator("#progress-filter-toggle") if panel_id=="#progress-filter-panel" else panel.locator(":scope > summary")
-            assert summary.bounding_box()["height"]>=44
+            target_min=filter_min if panel_id=="#progress-filter-panel" else 44
+            assert summary.bounding_box()["height"]>=target_min
             summary.click()
             expect(page.locator(inside)).to_be_hidden()
             summary.click()
