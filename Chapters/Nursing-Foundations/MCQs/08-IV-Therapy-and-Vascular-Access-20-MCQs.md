@@ -4,7 +4,7 @@
 
 ### Q1. A peripheral IV site becomes swollen, cool and pale during infusion of a nonvesicant fluid. Which complication is most likely?
 
-**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · **🟣 AIIMS Bhatinda Nursing Officer 29 September 2019 — related tested concept only**
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · **[🟣 AIIMS Bhatinda Nursing Officer 29 September 2019 — related tested concept only](https://testbook.com/question-answer/which-assessment-finding-would-lead-the-nurse-to-s--61766870613e4705166811dc)**
 
 - **A.** Infiltration
 - **B.** Phlebitis with classic warmth and erythema
@@ -72,7 +72,7 @@ Extravasation of a vesicant can damage surrounding tissue. Stop administration i
 
 ### Q3. Which finding is characteristic of peripheral IV phlebitis?
 
-**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · **🟣 ESIC Staff Nurse 26 February 2019 Shift III — related tested concept only**
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · **[🟣 ESIC Staff Nurse 26 February 2019 Shift III — related tested concept only](https://testbook.com/question-answer/patient-complains-of-pain-and-has-redness-with-swe--619ce31a248341eb1e6ab242)**
 
 - **A.** An intact site without symptoms
 - **B.** A normal oral temperature alone
@@ -616,7 +616,7 @@ Every unnecessary invasive vascular catheter exposes the patient to continued in
 
 ### Q19. A patient receiving a blood product through an IV develops chills, dyspnea and back pain. Which immediate nursing response is appropriate?
 
-**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · **🟣 AIIMS NORCET 9 Mains 27 September 2025 — related tested concept only**
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · **[🟣 AIIMS NORCET 9 Mains 27 September 2025 — related tested concept only](https://testbook.com/question-answer/during-a-blood-transfusion-a-patient-suddenly-dev--692ee9e35f2b488969718e97)**
 
 - **A.** Discard the bag and tubing before notifying anyone
 - **B.** Give the next blood unit without investigation
