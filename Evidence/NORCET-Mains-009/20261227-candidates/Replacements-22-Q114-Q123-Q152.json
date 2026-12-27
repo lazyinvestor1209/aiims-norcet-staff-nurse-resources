@@ -1,0 +1,62 @@
+[
+  {
+    "id": "NM09-114",
+    "d": "M",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Clinical governance photographing open fracture",
+    "stem": "A trauma nurse needs to photograph a patient's open fracture wound for the orthoplastic team. According to NICE complex fracture guidance, what should the hospital provide?",
+    "opts": [
+      "An approved information-governance pathway supporting clinical wound photography at any time",
+      "Permission to use any personal messaging account for rapid image transfer",
+      "A system that only permits wound documentation during daytime hours",
+      "Instructions to photograph every patient without privacy safeguards"
+    ],
+    "rationales": [
+      "NICE calls for information-governance policies for taking and using open-fracture photographs for clinical decisions 24 hours a day. Approved secure handling and local consent/privacy processes remain important.",
+      "Personal messaging may compromise patient confidentiality and record security.",
+      "Urgent trauma care may occur around the clock, so daytime-only arrangements create delays.",
+      "Clinical imagery requires appropriate privacy safeguards and a valid care purpose."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng37/chapter/recommendations"
+  },
+  {
+    "id": "NM09-123",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Suspected pediatric cervical column injury persistent concern below MRI threshold",
+    "stem": "A 12-year-old has neck discomfort after an accident. Repeat assessment leaves the trauma team concerned about cervical injury, but the child does not meet NICE criteria for immediate MRI. Which investigation may the team consider?",
+    "opts": [
+      "Plain cervical spine radiographs when suspicion persists after repeated assessment",
+      "Routine whole-body CT solely because discomfort persists",
+      "No further imaging regardless of persistent clinical concern",
+      "Ultrasound of the carotid artery as the sole test for cervical column injury"
+    ],
+    "rationales": [
+      "NICE spinal injury guidance allows consideration of plain radiographs in children under 16 who do not meet MRI criteria but have continuing suspicion after repeated assessment. The treating team selects imaging with radiation and clinical risks in mind.",
+      "Whole-body CT is not automatically indicated for isolated concern in a child.",
+      "Persistent clinical concern warrants reassessment and consideration of imaging.",
+      "Carotid ultrasound does not assess cervical vertebral injury adequately."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng41/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-152",
+    "d": "M",
+    "chapter": "Immunology-Allergy-and-Rheumatology",
+    "topic": "Anaphylaxis continuing allergen absorption after symptoms resolve",
+    "stem": "A patient has recovered after anaphylaxis caused by a slow-release medicine. Which feature may justify a longer observation period despite current stability?",
+    "opts": [
+      "Possible continuing absorption of the allergen from the slow-release preparation",
+      "A normal blood pressure after recovery automatically eliminates all risk",
+      "The medication's brand name alone determines observation duration",
+      "Absence of a rash guarantees that recurrence cannot occur"
+    ],
+    "rationales": [
+      "NICE NG258 identifies continued allergen absorption, such as from slow-release medicines, as a reason for prolonged observation after symptom resolution. Clinical severity and other risk factors also guide the plan.",
+      "Current stable vital signs do not rule out recurrence.",
+      "Release characteristics may matter, not brand name alone.",
+      "Anaphylaxis and its recurrence may occur without prominent skin symptoms."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng258/resources/anaphylaxis-assessment-and-referral-after-emergency-treatment-pdf-66144023784133#page=8"
+  }
+]
