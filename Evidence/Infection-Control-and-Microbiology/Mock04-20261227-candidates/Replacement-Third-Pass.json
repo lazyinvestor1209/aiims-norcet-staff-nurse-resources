@@ -1,0 +1,80 @@
+{
+  "status": "third-pass exclusion and final difficulty calibration",
+  "questions": [
+    {
+      "id": "IPC-M04-20261227-065",
+      "d": "M",
+      "topic": "CDC reopened healthcare facility targeted environmental microbial sampling",
+      "stem": "After a flood-damaged hospital reopens, infection surveillance detects an unexpected rise in infections from environmental organisms. The IPC team has identified the need for an active investigation. What role may environmental microbial sampling have?",
+      "opts": [
+        "Check whether microbial quality of the facility water and effectiveness of mold remediation meet the applicable investigation objectives",
+        "Perform the same broad surveillance without examining the suspected sources",
+        "Collect samples solely to determine staff hand hygiene compliance",
+        "Use the environmental sample result as a substitute for each patient’s diagnostic testing"
+      ],
+      "rationales": [
+        "CDC identifies targeted environmental sampling as a possible step when active investigation is indicated. It can assess water quality or whether remediation reduced contamination; results must be interpreted with epidemiologic and clinical findings.",
+        "Surveillance identifies a signal but may not identify whether environmental sources remain contaminated.",
+        "The described sampling addresses water or mold remediation, not staff handwashing adherence.",
+        "Environmental samples investigate the source; they do not replace appropriate individual patient testing."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    },
+    {
+      "id": "IPC-M04-20261227-098",
+      "d": "M",
+      "topic": "CDC HVAC remediation occupational asbestos assessment before work",
+      "stem": "A hospital is preparing to repair contaminated ventilation equipment following severe flooding. Which additional occupational hazard does CDC advise the remediation team to assess before starting work on the affected HVAC system?",
+      "opts": [
+        "Whether asbestos is present in the system",
+        "Whether all patient charts contain allergy histories",
+        "Whether staff uniforms have recently been changed",
+        "Whether the latest ward hand-hygiene score has been posted"
+      ],
+      "rationales": [
+        "CDC identifies possible asbestos in the ventilation system as an issue to establish before remediation. Disturbing asbestos-containing components can expose workers to harmful airborne fibers, so qualified assessment and safe controls are necessary.",
+        "Patient allergy histories do not identify asbestos within building equipment.",
+        "Uniform changes do not identify or control an asbestos hazard.",
+        "Hand hygiene audit results cannot establish whether hazardous material is present in ventilation components."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    },
+    {
+      "id": "IPC-M04-20261227-008",
+      "d": "M",
+      "topic": "CDC flood remediation professional referral area threshold",
+      "stem": "After a flood, a hospital identifies water damage across approximately 45 square feet of a single patient-care space. Which planning decision does CDC guidance support for this extent of damage?",
+      "opts": [
+        "Seek professional remediation assessment and recovery support because the affected space exceeds 32 square feet",
+        "Apply the limited-damage approach solely because the affected room is a single room",
+        "Reopen the space immediately if no mold is visible",
+        "Treat the area as safe once it has been painted"
+      ],
+      "rationales": [
+        "CDC identifies areas exceeding 32 square feet in a given space as extensive water damage that would benefit from professional remediation assessment and recovery. The area and nature of contamination guide the cleanup plan.",
+        "A single room can contain extensive damage; room count does not determine the affected surface area.",
+        "Mold spores may remain even when visible growth is absent.",
+        "Painting cannot establish whether damaged materials have been safely remediated."
+      ],
+      "src": "https://cdc.gov/infection-control/hcp/reopen-health-facilities/water-wind-damage.html"
+    }
+  ],
+  "difficultySwaps": [
+    [
+      "008",
+      "006"
+    ],
+    [
+      "018",
+      "020"
+    ],
+    [
+      "046",
+      "056"
+    ],
+    [
+      "080",
+      "062"
+    ]
+  ]
+}
