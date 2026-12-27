@@ -50,8 +50,15 @@ function getMarks(){return getList('nursing-marks-v1').filter(m=>m&&typeof m.pat
 function getRecent(){return getList('nursing-recent-v1').filter(m=>m&&typeof m.path==='string'&&safe(m.path)&&!isLearnerHiddenDoc(m.path)).slice(0,6)}
 function remember(p){storage('nursing-last',p);storage('nursing-recent-v1',JSON.stringify([{path:p},...getRecent().filter(m=>m.path!==p)].slice(0,6)))}
 function themeUI(t){document.documentElement.dataset.theme=t;$('theme').textContent=t==='dark'?'☀ Light':'◐ Dark';$('theme').setAttribute('aria-label',t==='dark'?'Switch to light theme':'Switch to dark theme')}
-themeUI(storage('nursing-theme')==='dark'?'dark':'light');
-$('theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';themeUI(t);storage('nursing-theme',t)};
+const themePresets=window.SarkariPeThemes;
+if(typeof themePresets?.mount==='function'){
+ // The React shell mounts its own control. Use this fallback only if the original static button remains.
+ const original=$('theme');
+ if(original?.tagName==='BUTTON'){const host=node('span');host.id='theme';host.className='theme-picker-slot';original.replaceWith(host);themePresets.mount(host)}
+}else{
+ themeUI(storage('nursing-theme')==='dark'?'dark':'light');
+ $('theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';themeUI(t);storage('nursing-theme',t)};
+}
 function updateNavigation(){
  const active=params.get('progress')==='1'?'progress-link':params.get('metrics')==='1'?'metrics-link':path||libraryPage?'library-link':savedPage?'saved-link':resumePage?'resume':location.hash==='#bookmarks'?'saved-link':'home-link';
  for(const a of document.querySelectorAll('.topbar nav a')){if(a.id===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
@@ -72,7 +79,7 @@ function initReadingTools(){
  addEventListener('keydown',e=>{if(e.key==='Escape'&&body.classList.contains('focus-study')){apply(false);focus.focus()}});
 }
 initReadingTools();
-window.addEventListener('storage',e=>{if(e.key===completionKey||e.key===routineKey||e.key===null)document.dispatchEvent(new CustomEvent('study-progress-change'));if(e.key==='nursing-marks-v1'||e.key===null){if(!$('home').hidden||savedPage)drawMarks();document.dispatchEvent(new CustomEvent('study-bookmarks-change'))}if(e.key==='nursing-theme'&&['light','dark'].includes(e.newValue))themeUI(e.newValue)});
+window.addEventListener('storage',e=>{if(e.key===completionKey||e.key===routineKey||e.key===null)document.dispatchEvent(new CustomEvent('study-progress-change'));if(e.key==='nursing-marks-v1'||e.key===null){if(!$('home').hidden||savedPage)drawMarks();document.dispatchEvent(new CustomEvent('study-bookmarks-change'))}if(!themePresets&&e.key==='nursing-theme'&&['light','dark'].includes(e.newValue))themeUI(e.newValue)});
 window.addEventListener('pageshow',e=>{if(e.persisted){document.dispatchEvent(new CustomEvent('study-progress-change'));if(!$('home').hidden||savedPage)drawMarks();document.dispatchEvent(new CustomEvent('study-bookmarks-change'))}});
 // Dedicated resume workspace retains existing last-path storage.
 function drawMarks(){const box=$('marks'),marks=getMarks(),search=$('saved-search'),q=search.value.trim().toLowerCase(),matches=marks.filter(m=>(m.stem+' '+knownTitle(m.path)).toLowerCase().includes(q));$('mark-total').textContent=marks.length;$('saved-tools').hidden=!savedPage||!marks.length;const previewCount=$('saved-panel-count');if(previewCount)previewCount.textContent=marks.length?marks.length.toLocaleString('en-IN')+' saved':'';$('saved-count').textContent=matches.length+' of '+marks.length+' saved questions';box.replaceChildren();if(!matches.length){box.append(node('div',marks.length?'No saved questions match your search.':'No bookmarks yet. Save important questions during practice.','empty-state'));return}for(const m of (savedPage?matches:matches.slice(0,3))){const row=node('div',undefined,'mark-row'),wrap=node('div',undefined,'saved-question-copy'),a=node('a',m.stem),b=node('button','Remove');a.href=route(m.path)+'&question='+encodeURIComponent(m.stem);const practice=node('a','Practise saved question →','saved-practice-link');practice.href=a.href+'&session=saved';const chapter=pretty(m.path.split('/')[1]||'Library'),meta=node('div',undefined,'saved-card-meta');meta.append(node('span',chapter,'saved-chapter'));if(savedPage)meta.append(node('small',knownTitle(m.path),'saved-resource'));a.classList.add('saved-stem');wrap.append(meta,a);if(savedPage)wrap.append(practice);b.type='button';b.setAttribute('aria-label','Remove saved question: '+m.stem);b.onclick=()=>{try{localStorage.setItem('nursing-marks-v1',JSON.stringify(marks.filter(x=>x.path!==m.path||x.stem!==m.stem)));drawMarks()}catch{b.textContent='Could not save'}};row.append(wrap);if(savedPage)row.append(b);box.append(row)}}
