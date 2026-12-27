@@ -31,13 +31,15 @@
   if(!Number.isFinite(d.getTime())||d.getUTCFullYear()<1000||d.getUTCFullYear()>9999)return null;
   return d.toISOString().slice(0,10);
  }
- function answerCount(routine,day){
+ function answerCount(routine,day,forStreak=false){
   const row=routine?.days?.[day];
   if(!row||typeof row!=='object'||Array.isArray(row))return 0;
   let count=0;
-  for(const ids of Object.values(row)){
+  for(const [bank,ids] of Object.entries(row)){
    if(!Array.isArray(ids))continue;
-   count+=new Set(ids.filter(id=>typeof id==='string'&&id.trim())).size;
+   const excluded=routine?.streakDeferred?.[day]?.[bank];
+   const deferred=forStreak&&Array.isArray(excluded)?new Set(excluded):null;
+   count+=new Set(ids.filter(id=>typeof id==='string'&&id.trim()&&!deferred?.has(id))).size;
   }
   return count;
  }
@@ -75,7 +77,7 @@
   const dates=new Set(readRecordedDays(store));
   const days=routine?.days;
   if(days&&typeof days==='object'&&!Array.isArray(days)){
-   for(const day of Object.keys(days))if(dayOrdinal(day)!==null&&answerCount(routine,day)>0)dates.add(day);
+   for(const day of Object.keys(days))if(dayOrdinal(day)!==null&&answerCount(routine,day,true)>0)dates.add(day);
   }
   // Accept one recorded future civil day to preserve a streak after westbound date-line travel.
   // Do not accept distant future records or invent missing days.

@@ -55,3 +55,32 @@ try{
  assert.equal(localStudyDay(new Date('2026-12-27T18:30:00Z')),'2026-12-28');
 }finally{if(savedTZ===undefined)delete process.env.TZ;else process.env.TZ=savedTZ}
 console.log('Daily streak: actual answers, explicit check-in, one day per date, missed day, storage failure, date-line travel and DST passed.');
+
+ // A new timed answer's study day is its persisted selection day, not completion.
+ const midnightStore=new Store(), midnightRoutine=emptyRoutine();
+ recordStudyDay('timed-answer',{store:midnightStore,now:at('2026-12-26')});
+ updateRoutine(midnightRoutine,bank,items,{'1':'B'},'2026-12-27',true,false);
+ s=getStudyStreak({routine:midnightRoutine,store:midnightStore,now});
+ assert.equal(s.current,1);assert.equal(s.todayDone,false);assert.equal(s.solvedToday,1);
+ assert.equal(s.recentDays.find(x=>x.day==='2026-12-26').done,true);
+ assert.equal(s.recentDays.find(x=>x.day==='2026-12-27').done,false);
+ // Repeat/finalize and skipped-only auto-expiry cannot add a day; day counts retained.
+ updateRoutine(midnightRoutine,bank,items,{'1':'B'},'2026-12-27',true,false);
+ updateRoutine(midnightRoutine,'skipped-bank',items,{},'2026-12-27',true,false);
+ assert.equal(getStudyStreak({routine:midnightRoutine,store:midnightStore,now}).todayDone,false);
+ assert.equal(midnightRoutine.days['2026-12-27'][bank].length,1);
+ // A genuine learning answer on the finish date makes that day count, even for same bank/key.
+ updateRoutine(midnightRoutine,bank,items,{'1':'A'},'2026-12-27',false,true);
+ assert.equal(getStudyStreak({routine:midnightRoutine,store:midnightStore,now}).current,2);
+ // A prior legitimate same-day entry is never marked as deferred by a later timed finish.
+ const old=emptyRoutine();updateRoutine(old,bank,items,{'1':'B'},'2026-12-26');
+ const legacySnapshot=JSON.stringify(old.days);
+ updateRoutine(old,bank,items,{'1':'A'},'2026-12-26',true,false);
+ assert.equal(JSON.stringify(old.days),legacySnapshot);assert.equal(old.streakDeferred,undefined);
+ assert.equal(getStudyStreak({routine:old,store:new Store(),now}).current,1);
+ // Conscious Mark done counts once, with no answer count or fabricated prior date.
+ const marked=new Store();assert.equal(recordStudyDay('mark-done',{store:marked,now}).saved,true);
+ assert.equal(recordStudyDay('mark-done',{store:marked,now}).already,true);
+ assert.equal(getStudyStreak({store:marked,now}).current,1);
+ assert.equal(getStudyStreak({store:marked,now}).solvedToday,0);
+ console.log('Midnight timed submission provenance, skipped expiry, legacy history, genuine same-day learning and mark-done streak passed.');
