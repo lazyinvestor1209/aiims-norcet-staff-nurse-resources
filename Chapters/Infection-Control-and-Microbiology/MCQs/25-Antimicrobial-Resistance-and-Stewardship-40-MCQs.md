@@ -11,17 +11,17 @@
 - **C.** Resistance is the same as drug allergy
 - **D.** Resistance means the patient has permanent immunity
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Microorganisms can become resistant to the drug**
 
-**Kyun sahi hai:** Resistance microorganism ki drug susceptibility mein change hai, patient ki body ka antibiotic-resistant hona nahi.
+**Why this is correct:** Antibiotic resistance occurs when microorganisms are no longer sufficiently affected by a medicine that would otherwise inhibit or kill them. It is the infecting bacteria, not the patient's body itself, that become resistant.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Repeated exposure universal tissue destruction mechanism nahi hai.
-- **C.** Allergy immune adverse reaction hai.
-- **D.** Immunity aur microbial resistance different concepts hain.
+- **B.** Human tissues do not invariably destroy antibiotics after repeated courses.
+- **C.** Drug allergy is an adverse immune response in the patient, not resistance in the organism.
+- **D.** Resistance makes infection harder to treat rather than granting permanent immunity to the patient.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Resistance necessarily disappears after one dose
 - **D.** Susceptible organisms decline while resistant organisms may be selected
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Susceptible organisms decline while resistant organisms may be selected**
 
-**Kyun sahi hai:** Drug pressure resistant variants ko relative survival advantage de sakta hai.
+**Why this is correct:** Antibiotics may reduce the number of susceptible bacteria while allowing some less susceptible organisms to survive. Over time these organisms can represent a larger proportion of the population, illustrating why appropriate antibiotic use matters.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mutations simultaneously identical hona necessary nahi hai.
-- **B.** Susceptible bacteria generally drug se more affected hote hain.
-- **C.** Single dose resistance eliminate guarantee nahi karti.
+- **A.** Organisms do not all acquire identical genetic changes simultaneously.
+- **B.** Antibiotics do not generally protect susceptible bacteria from their effects.
+- **C.** Resistance does not necessarily disappear after a single antibiotic dose.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Enzymatic drug inactivation
 - **D.** Reduced gastrointestinal absorption by the patient
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Enzymatic drug inactivation**
 
-**Kyun sahi hai:** Beta-lactamase antibiotic structure break karke activity reduce kar sakti hai.
+**Why this is correct:** Beta-lactamases are bacterial enzymes that can break the beta-lactam ring of certain antibiotics. This chemical change can reduce the drug's ability to act on its intended bacterial target, illustrating enzymatic inactivation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ribosomal protection different resistance mechanism hai.
-- **B.** Antibody neutralization host defense hai.
-- **D.** Patient absorption bacterial enzyme mechanism nahi hai.
+- **A.** Ribosomal protection affects different antibiotic targets rather than hydrolyzing the beta-lactam ring.
+- **B.** Antibody neutralization is a host immune response rather than this bacterial enzyme mechanism.
+- **D.** Gastrointestinal absorption relates to the patient and drug formulation, not enzymatic resistance within bacteria.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Increased viral replication
 - **D.** Complete loss of bacterial membrane integrity
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Reduced affinity of certain beta-lactams for their target**
 
-**Kyun sahi hai:** Altered PBP drug binding reduce kar sakta hai, jaise MRSA mein PBP2a.
+**Why this is correct:** Penicillin-binding proteins participate in forming bacterial cell walls and are targets of beta-lactam antibiotics. Changes to these proteins can reduce the ability of certain antibiotics to bind and inhibit their target, contributing to resistance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Patient absorption microbial target binding se different hai.
-- **C.** Viral replication unrelated hai.
-- **D.** Membrane loss necessary nahi hai.
+- **A.** Altered bacterial target proteins do not directly increase the patient's oral drug absorption.
+- **C.** This bacterial resistance mechanism does not cause viral replication.
+- **D.** Target modification does not directly mean that the bacterial membrane has been completely destroyed.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Antigenic shift
 - **D.** Osmotic hemolysis of the patient
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Active efflux**
 
-**Kyun sahi hai:** Efflux pumps intracellular drug concentration reduce kar sakte hain.
+**Why this is correct:** Some bacteria contain transport proteins that remove certain drugs from the cell. This process, called efflux, can reduce the amount of an antimicrobial reaching its target and contribute to ineffective treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Passive antibodies host protection hain.
-- **C.** Antigenic shift viral genome variation se related hai.
-- **D.** Hemolysis RBC destruction hai.
+- **A.** Passive antibody transfer provides temporary immune protection rather than pumping drugs out of bacteria.
+- **C.** Antigenic shift is a major antigen change associated with influenza A.
+- **D.** Osmotic hemolysis concerns red blood cell damage rather than bacterial drug transport.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Increased bacterial uptake of all drugs
 - **D.** Loss of every bacterial resistance gene
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Reduced permeability to the drug**
 
-**Kyun sahi hai:** Porin alteration se drug entry kam ho sakti hai.
+**Why this is correct:** Some antimicrobial drugs enter Gram-negative bacteria through channels called porins. Loss or changes in relevant channels may reduce the amount of drug that reaches its intended target inside the bacterium.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Host immunity separate mechanism hai.
-- **C.** Drug entry kam ho rahi hai, badh nahi rahi.
-- **D.** Porin loss other genes remove nahi karta.
+- **B.** Reduced bacterial permeability is not the same as increased human antigen-specific immunity.
+- **C.** The loss of channels can reduce rather than universally increase drug uptake.
+- **D.** A change in permeability does not remove every genetic resistance determinant.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Transcription in a human lymphocyte
 - **D.** Conjugation
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Conjugation**
 
-**Kyun sahi hai:** Conjugation genetic material transfer ka mechanism hai. Plasmids resistance genes carry kar sakte hain.
+**Why this is correct:** Conjugation is a form of genetic transfer in which some bacteria pass genetic material to another bacterium through direct cell-to-cell contact. It is clinically important because resistance determinants can spread among organisms.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Binary fission multiplication hai.
-- **B.** Antigen presentation immune process hai.
-- **C.** Human lymphocyte transcription bacterial transfer explain nahi karti.
+- **A.** Binary fission is multiplication of a bacterial cell and is not the direct transfer process described.
+- **B.** Antigen presentation exposes immune cells to antigen rather than transferring bacterial plasmids.
+- **C.** Transcription in a human lymphocyte is unrelated to bacterial DNA transfer.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Resistance inherent to the organism's usual biology
 - **D.** Resistance acquired only after the patient's first dose
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Resistance inherent to the organism's usual biology**
 
-**Kyun sahi hai:** Intrinsic resistance species ki normal characteristics se arise karti hai.
+**Why this is correct:** Intrinsic resistance is a naturally occurring feature of an organism or group of organisms, such as the absence of a target needed for a drug to work. It differs from a susceptible organism developing or acquiring resistance later.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Allergy host response hai.
-- **B.** Handwriting error resistance mechanism nahi hai.
-- **D.** Acquired resistance exposure ke baad select ho sakti hai but intrinsic alag hai.
+- **A.** Drug allergy is a reaction in the patient rather than an inherent bacterial characteristic.
+- **B.** Prescription handwriting does not determine the organism's natural drug susceptibility.
+- **D.** Intrinsic resistance can be present before the patient ever takes the antibiotic.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Biofilm-associated physiology and protection can reduce antimicrobial effectiveness
 - **D.** A susceptible isolate guarantees immediate device sterilization
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Biofilm-associated physiology and protection can reduce antimicrobial effectiveness**
 
-**Kyun sahi hai:** Biofilm matrix aur altered microbial metabolism tolerance aur persistent infection contribute kar sakte hain.
+**Why this is correct:** A biofilm is a community of microorganisms attached to a surface and surrounded by protective material. Organisms in a device-associated biofilm can behave differently from freely suspended bacteria, so laboratory susceptibility must be interpreted alongside the patient's clinical status and need for source control.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Biofilm microbial community aur matrix hai.
-- **B.** Source assessment important reh sakta hai.
-- **D.** Lab susceptibility alone device cure guarantee nahi karti.
+- **A.** Biofilms are communities of microorganisms and extracellular material, not only human antibodies.
+- **B.** The presence of an implanted device makes assessment of the infection source especially important.
+- **D.** Susceptibility is useful but does not guarantee immediate removal of infection from a device.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Multiresistant Streptococcus agalactiae
 - **D.** A virus resistant to every antiviral
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Methicillin-resistant Staphylococcus aureus**
 
-**Kyun sahi hai:** MRSA Staphylococcus aureus ka methicillin resistance phenotype hai. Specific treatment susceptibility aur site par depend karta hai.
+**Why this is correct:** MRSA is Staphylococcus aureus with resistance to methicillin and related agents according to laboratory criteria. This identifies an important resistance pattern that can affect treatment and infection-control decisions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vancomycin-resistant enterococcus VRE hai.
-- **C.** Species incorrect hai.
-- **D.** MRSA bacterium hai, virus nahi.
+- **A.** Vancomycin-resistant Enterococcus is a different organism and resistance category.
+- **C.** Streptococcus agalactiae is a different bacterial species.
+- **D.** MRSA refers to a bacterium, not a virus or all antiviral medicines.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Resistance to every available antimicrobial
 - **D.** Resistance to disinfectants in every situation
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Vancomycin resistance**
 
-**Kyun sahi hai:** VRE vancomycin-resistant enterococci hai.
+**Why this is correct:** VRE means vancomycin-resistant Enterococcus, identifying organisms in the Enterococcus group that resist vancomycin. Further laboratory data and clinical context guide treatment choices when infection is present.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Rifampicin definition ka part nahi hai.
-- **C.** All drugs resistance automatically prove nahi hoti.
-- **D.** Antibiotic resistance universal disinfectant failure nahi hai.
+- **B.** Rifampicin resistance alone is not the definition of VRE.
+- **C.** Vancomycin resistance does not establish resistance to every available drug.
+- **D.** The term indicates antibiotic resistance, not universal resistance to disinfectants.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** The patient necessarily requires lifelong antibiotics
 - **D.** Resistance to many extended-spectrum cephalosporins may occur
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Resistance to many extended-spectrum cephalosporins may occur**
 
-**Kyun sahi hai:** ESBL some extended-spectrum beta-lactams hydrolyze kar sakti hai. Actual susceptibility report guide karti hai.
+**Why this is correct:** Extended-spectrum beta-lactamases can inactivate many expanded-spectrum cephalosporins, making some standard antibiotic options unsuitable. Interpret the complete susceptibility result with the clinical team because suitable alternatives depend on the infection and isolate.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Every agent resistance automatic nahi hai.
-- **B.** Enterobacterales Gram-negative hain.
-- **C.** Duration clinical infection se decide hoti hai.
+- **A.** The presence of an ESBL does not guarantee resistance to every antibiotic class.
+- **B.** Enterobacterales are Gram-negative bacteria rather than necessarily Gram-positive organisms.
+- **C.** An ESBL result does not mean that every patient needs lifelong antibiotic therapy.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Molecular panels detect every resistance mechanism
 - **D.** Other resistance mechanisms or untested genes may explain the phenotype
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Other resistance mechanisms or untested genes may explain the phenotype**
 
-**Kyun sahi hai:** Carbapenem resistance porin changes plus enzymes ya untested genes se ho sakti hai.
+**Why this is correct:** A limited molecular resistance panel tests only particular genetic markers. Carbapenem resistance found by susceptibility testing may therefore reflect a different mechanism or a genetic marker that was not included, so further laboratory and clinical interpretation is needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Negative panel phenotypic result invalidate nahi karta.
-- **B.** Susceptibility verify karni hoti hai.
-- **C.** Panels predefined targets detect karte hain.
+- **A.** A negative genetic result does not automatically invalidate the measured resistance phenotype.
+- **B.** A negative limited panel cannot establish effectiveness of all carbapenems.
+- **C.** Molecular panels do not detect every possible resistance mechanism.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Choose therapy considering infection site, exposure and patient factors
 - **D.** Susceptibility guarantees cure at any dose
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Choose therapy considering infection site, exposure and patient factors**
 
-**Kyun sahi hai:** Susceptibility standardized lab conditions ka result hai. Site penetration, dose aur host factors matter karte hain.
+**Why this is correct:** A susceptible result indicates that a drug may be effective under the conditions used to interpret testing. Clinicians still need to consider whether the medicine reaches the infection site adequately, the patient's organ function and allergy history, and whether source control is required.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Safety aur efficacy cost ke saath consider hoti hain.
-- **B.** Abscess or infected device source review required ho sakta hai.
-- **D.** Any dose sufficient nahi hoti.
+- **A.** Cost alone does not determine the suitability or safety of treatment.
+- **B.** Appropriate drainage or device management may be necessary even with an active drug.
+- **D.** Susceptibility does not guarantee success regardless of dose or clinical situation.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Independently double the dose
 - **D.** Assume any susceptible drug is equivalent at every site
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Seek prompt prescriber and pharmacist review**
 
-**Kyun sahi hai:** Infection site aur drug pharmacology therapy selection affect karte hain. Concern promptly escalate karo.
+**Why this is correct:** An antibiotic may appear active on laboratory testing yet be unsuitable for a particular infection because of its distribution, exposure requirements or clinical indication. Promptly seek review by the prescriber and pharmacist when the regimen may not be appropriate for bloodstream infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Delay inadequate treatment prolong kar sakta hai.
-- **C.** Independent dose adjustment unsafe hai.
-- **D.** All drugs same tissue exposure nahi deti.
+- **A.** Waiting until discharge could delay correction of an important treatment problem.
+- **C.** Doubling doses without review risks toxicity and may not solve the issue.
+- **D.** Not every susceptible drug achieves effective treatment at every infection site.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Use oral antibiotics regardless of severity
 - **D.** Continue the broadest treatment indefinitely without review
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Prompt appropriate empiric treatment followed by reassessment**
 
-**Kyun sahi hai:** Severe infection mein timely empiric therapy essential hai. Later data se regimen optimize karo.
+**Why this is correct:** Septic shock is a time-sensitive emergency where appropriate empiric antibiotic therapy may be needed before an organism is identified. Stewardship includes delivering effective treatment promptly and reassessing it when clinical findings and microbiology results become available.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Waiting can be dangerous.
-- **C.** Route severity aur clinical condition se decide hoti hai.
-- **D.** Indefinite broad therapy unnecessary harm badha sakti hai.
+- **B.** Waiting for complete susceptibility results can dangerously delay initial treatment.
+- **C.** Route of administration depends on clinical severity and the patient's ability to absorb medication.
+- **D.** Broad therapy should not continue indefinitely without reassessment of need.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Adding another broad-spectrum drug automatically
 - **D.** Reducing the dose below an effective exposure
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Changing to a narrower effective regimen under prescriber guidance**
 
-**Kyun sahi hai:** De-escalation unnecessary coverage reduce karti hai while effective treatment maintain hota hai.
+**Why this is correct:** De-escalation means adjusting initial broad empiric treatment to a suitable narrower effective regimen when organism and clinical information support the change. This reduces unnecessary exposure while continuing adequate treatment of the infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Premature stopping unsafe ho sakta hai.
-- **C.** Extra coverage unnecessary ho sakti hai.
-- **D.** Subtherapeutic dosing appropriate narrowing nahi hai.
+- **B.** Stopping all treatment regardless of whether infection remains would be inappropriate.
+- **C.** Adding more broad-spectrum medicine automatically is not narrowing treatment.
+- **D.** Using a dose below what is needed compromises effective treatment rather than supporting stewardship.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** Withholding all laboratory results until treatment ends
 - **D.** An antibiotic review for possible discontinuation or modification
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. An antibiotic review for possible discontinuation or modification**
 
-**Kyun sahi hai:** Antibiotic time-out clinical response aur diagnostic data se ongoing need reassess karta hai.
+**Why this is correct:** An early antibiotic review allows the team to evaluate the original indication against clinical progress, diagnostic results and other possible causes of illness. If bacterial infection is no longer likely, the prescriber may stop or modify therapy to avoid unnecessary exposure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Second drug without indication inappropriate hai.
-- **B.** Duration diagnosis-specific honi chahiye.
-- **C.** Lab information timely communicate karo.
+- **A.** Adding a second antibiotic automatically does not address whether antibiotics are needed.
+- **B.** A fixed course should not replace appropriate reassessment when the diagnosis changes.
+- **C.** Laboratory results should be available promptly to help guide treatment decisions.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Clinician-directed IV-to-oral switch
 - **D.** Continuing IV therapy until every inflammatory marker is normal
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Clinician-directed IV-to-oral switch**
 
-**Kyun sahi hai:** Clinical stability aur suitable oral option mein IV-to-oral switch catheter risk reduce kar sakta hai.
+**Why this is correct:** When a patient is clinically improving, able to take and absorb oral medicines, and has a suitable active oral option, the team may consider switching from IV therapy to oral treatment. The infection site and individual treatment requirements still need review.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vitamins antimicrobial therapy replace nahi karti.
-- **B.** Oral bioavailability aur indication matter karte hain.
-- **D.** Every marker normalization necessary nahi hai.
+- **A.** Vitamin supplements do not replace indicated antimicrobial treatment.
+- **B.** Oral drug selection must consider effective exposure and absorption.
+- **D.** Normalization of every inflammatory marker is not invariably required before a clinically appropriate switch.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Assume duplicate coverage is always superior
 - **D.** Omit both doses without communication
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Clarify the indication and request regimen review**
 
-**Kyun sahi hai:** Unnecessary duplication toxicity aur ecological pressure badha sakti hai. Prescriber review karwao.
+**Why this is correct:** Overlapping antibiotic activity may expose a patient to unnecessary medicines, interactions and side effects unless a clear indication exists. Clarify the rationale with the prescriber or pharmacist and support review of the treatment plan.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Extra antibiotic resistance prevent guarantee nahi karta.
-- **C.** More coverage automatically better nahi hai.
-- **D.** Independent omission unsafe ho sakti hai.
+- **A.** Adding another antibiotic increases exposure without establishing benefit.
+- **C.** Duplicate coverage is not always clinically advantageous.
+- **D.** Independently omitting both medicines could interrupt essential infection treatment.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** Only the tablet color
 - **D.** Only the manufacturer's advertisement
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Indication, intended duration and reassessment plan**
 
-**Kyun sahi hai:** Clear indication aur duration safe continuation aur stop decisions support karte hain.
+**Why this is correct:** Every antimicrobial prescription should have a clear reason, intended treatment length and review plan. Clarifying these details helps the team reassess clinical response and limit unnecessary prolonged treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Patient preference alone duration establish nahi karti.
-- **C.** Color duration guide nahi karti.
-- **D.** Advertisement clinical evidence replace nahi karta.
+- **A.** A patient's request for a longer course should not replace clinical assessment of the appropriate duration.
+- **C.** Tablet colour does not explain treatment indication or follow-up timing.
+- **D.** Advertising is not a substitute for appropriate clinical prescribing guidance.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Assume renal function never affects antibiotic exposure
 - **D.** Stop every medication independently
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Report the change for renal-dose and toxicity review**
 
-**Kyun sahi hai:** Reduced clearance drug accumulation cause kar sakti hai. Dose review clinician/pharmacist karta hai.
+**Why this is correct:** Kidneys help eliminate many antimicrobials, so worsening renal function can lead to drug accumulation and toxicity. Report the change and seek review of the dose, timing and monitoring plan based on the particular drug and patient's condition.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Dose increase toxicity worsen kar sakti hai.
-- **C.** Renal function many drugs affect karti hai.
-- **D.** Unreviewed discontinuation unsafe hai.
+- **B.** Increasing doses automatically can worsen accumulation when renal clearance is reduced.
+- **C.** Renal function can substantially influence drug exposure for certain antimicrobials.
+- **D.** Stopping every medicine independently may interrupt essential treatment and requires clinical review.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** Replace clinical monitoring entirely
 - **D.** Support effective exposure while limiting toxicity
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Support effective exposure while limiting toxicity**
 
-**Kyun sahi hai:** Therapeutic monitoring drug exposure optimize karne mein help karti hai. Renal function aur clinical response bhi assess karo.
+**Why this is correct:** Therapeutic monitoring helps the clinical team assess whether vancomycin exposure is adequate for the infection while reducing excessive exposure that may cause toxicity, especially kidney injury. Results are considered with kidney function and clinical progress.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Drug levels bloodstream clearance prove nahi karte.
-- **B.** Species identification microbiology se hoti hai.
-- **C.** Clinical monitoring essential hai.
+- **A.** Drug monitoring does not demonstrate that all blood cultures are negative.
+- **B.** Measuring drug exposure does not identify the infecting organism.
+- **C.** Clinical observation and other monitoring remain necessary even when drug concentrations are assessed.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** Specific symptoms, timing and severity for formal allergy assessment
 - **D.** Definite anaphylaxis without asking further
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Specific symptoms, timing and severity for formal allergy assessment**
 
-**Kyun sahi hai:** Detailed history intolerance aur true allergy distinguish karne mein help karti hai.
+**Why this is correct:** Nausea after penicillin may represent intolerance or another adverse effect rather than an immune-mediated allergy. Record the exact symptoms, timing, severity and any treatment or review already undertaken so the history can be evaluated safely.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Nausea possible adverse effect hai.
-- **B.** Delabeling approved assessment se hona chahiye.
-- **D.** Nausea alone anaphylaxis prove nahi karti.
+- **A.** Nausea is a possible adverse effect and should not be dismissed.
+- **B.** Deleting allergy information independently may remove important patient safety details.
+- **D.** Nausea alone without the described systemic warning signs does not establish previous anaphylaxis.
 
 </details>
 
@@ -563,17 +563,17 @@
 - **C.** Stop the suspected infusion and activate emergency anaphylaxis management
 - **D.** Finish the infusion to ensure bacterial killing
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Stop the suspected infusion and activate emergency anaphylaxis management**
 
-**Kyun sahi hai:** Anaphylaxis life-threatening ho sakti hai. Exposure stop aur emergency protocol including indicated IM epinephrine priority hai.
+**Why this is correct:** Generalized hives with low blood pressure during an antibiotic infusion are possible symptoms of anaphylaxis. Stop the suspected infusion, activate emergency care and initiate anaphylaxis management according to protocol, including prompt IM epinephrine when indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Immediate treatment needed hai.
-- **B.** Re-exposure unsafe hai.
-- **D.** Continued exposure harm kar sakta hai.
+- **A.** Documentation is important but must not delay emergency care.
+- **B.** Another dose could worsen a serious reaction before assessment.
+- **D.** Finishing the infusion exposes the patient to more of the suspected trigger.
 
 </details>
 
@@ -586,17 +586,17 @@
 - **C.** Guaranteed normal treatment response
 - **D.** Vaccine failure by definition
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Antibiotic-associated Clostridioides difficile infection**
 
-**Kyun sahi hai:** Antibiotic-associated microbiota disruption CDI risk badha sakti hai. Symptoms aur precautions assess karo.
+**Why this is correct:** Prolonged or unnecessary broad-spectrum antibiotics may disrupt intestinal microbial balance and increase the risk of Clostridioides difficile infection. New frequent diarrhea warrants clinical assessment, appropriate precautions and consideration of testing when indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Adherence CDI risk exclude nahi karti.
-- **C.** Diarrhea ko harmless assume nahi karna hai.
-- **D.** Vaccine failure unrelated hai.
+- **A.** Frequent watery stools are a possible adverse consequence rather than simply evidence of adherence.
+- **C.** The symptom should not be assumed harmless or expected without assessment.
+- **D.** Antibiotic-associated intestinal illness is not defined as vaccine failure.
 
 </details>
 
@@ -609,17 +609,17 @@
 - **C.** Share leftover antibiotics with family
 - **D.** Take antibiotics only until the first symptom disappears without review
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Antibiotics do not treat the viral cause and unnecessary use can harm**
 
-**Kyun sahi hai:** Viral cold routine antibacterial therapy se cure nahi hoti. Unnecessary drugs adverse effects aur resistance select kar sakti hain.
+**Why this is correct:** Antibiotics target bacterial infections and do not directly treat the viruses responsible for an uncomplicated cold. Unnecessary antibiotic use can cause adverse effects and contribute to antimicrobial resistance, so explain suitable supportive care and warning signs.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Universal prevention guarantee nahi hai.
-- **C.** Sharing unsafe hai.
-- **D.** Self-directed duration inappropriate hai.
+- **B.** Antibiotics do not prevent every complication of a viral illness.
+- **C.** Sharing leftover antibiotics can expose others to inappropriate treatment and harm.
+- **D.** A prescribed treatment course should be followed as directed rather than stopped arbitrarily without appropriate review.
 
 </details>
 
@@ -632,17 +632,17 @@
 - **C.** Double doses if symptoms return
 - **D.** Do not self-start or share leftovers and follow the current prescribed plan
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Do not self-start or share leftovers and follow the current prescribed plan**
 
-**Kyun sahi hai:** Leftover antibiotic current disease ke liye inappropriate ho sakti hai. Clinician-guided course follow karo.
+**Why this is correct:** Leftover antibiotics may not be suitable for a new illness, and self-starting or sharing them can delay correct diagnosis or cause adverse effects. Follow only the current treatment plan and use appropriate advice for safe disposal of unused medicines.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fever causes vary karte hain.
-- **B.** Sharing unsafe hai.
-- **C.** Dose doubling harmful ho sakti hai.
+- **A.** New fevers can have many causes and should not automatically be treated with old antibiotics.
+- **B.** Saving medicine for relatives can result in unsuitable dosing and treatment.
+- **C.** Doubling doses without clinical instructions is unsafe.
 
 </details>
 
@@ -655,17 +655,17 @@
 - **C.** Measure the patient's drug allergy severity
 - **D.** Summarize local organism susceptibility patterns to inform empiric policy
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Summarize local organism susceptibility patterns to inform empiric policy**
 
-**Kyun sahi hai:** Antibiogram aggregate local susceptibility trends show karta hai. Individual result aur patient factors still important hain.
+**Why this is correct:** An antibiogram summarizes susceptibility results of organisms collected in a particular institution or region over time. These aggregate patterns can help the clinical team choose empiric treatment policies before individual culture results become available.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Individual isolate pattern differ kar sakta hai.
-- **B.** Culture indicated cases mein important hai.
-- **C.** Allergy severity separate assessment hai.
+- **A.** An aggregate pattern cannot guarantee that an individual patient's organism is susceptible.
+- **B.** Patient cultures remain important when clinically indicated.
+- **C.** An antibiogram describes microbial susceptibility, not the severity of a patient's drug allergy.
 
 </details>
 
@@ -678,17 +678,17 @@
 - **C.** Prefer appropriate Access options when clinically indicated
 - **D.** Use them for every illness including viral colds
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prefer appropriate Access options when clinically indicated**
 
-**Kyun sahi hai:** Access group suitable indications mein preferred options include karta hai. Local guidance follow karo.
+**Why this is correct:** WHO's Access group includes antibiotics that should be readily available for common infections when their use is appropriate. Selecting an effective suitable Access option where clinically indicated can help reduce unnecessary reliance on broader or more restricted agents.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** All drugs adverse effects cause kar sakti hain.
-- **B.** Reserve failure prerequisite nahi hai.
-- **D.** Viral illness mein antibiotic unnecessary ho sakti hai.
+- **A.** Access antibiotics can still cause adverse reactions and interactions.
+- **B.** They may be preferred earlier when suitable, not only after Reserve medicines fail.
+- **D.** They should not be prescribed merely because they belong to Access, particularly for uncomplicated viral illness.
 
 </details>
 
@@ -701,17 +701,17 @@
 - **C.** Watch antibiotics never treat bacterial infection
 - **D.** Watch antibiotics are all vaccines
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Many have higher resistance-selection concern and require stewardship attention**
 
-**Kyun sahi hai:** Watch agents important indications mein useful hain but resistance potential monitoring needed hai.
+**Why this is correct:** Many Watch-group antibiotics have higher concerns about selection of resistance and should be monitored carefully. They remain clinically valuable for appropriate indications, so stewardship supports targeted use rather than automatic avoidance or overuse.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Watch category patient-specific prohibition nahi hai.
-- **C.** They can treat bacterial infections.
-- **D.** Antibiotics vaccines nahi hain.
+- **A.** Watch is a classification for antibiotic use and does not tell every patient to avoid medicines.
+- **C.** These drugs can treat certain bacterial infections when indicated.
+- **D.** Watch antibiotics are antimicrobial medicines, not vaccines.
 
 </details>
 
@@ -724,17 +724,17 @@
 - **C.** They can be used without stewardship oversight
 - **D.** They have guaranteed activity against all pathogens
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. They should be preserved for selected serious infections where appropriate alternatives are limited**
 
-**Kyun sahi hai:** Reserve agents selected difficult infections ke liye preserve kiye jaate hain, susceptibility aur specialist guidance important hai.
+**Why this is correct:** Reserve antibiotics should be protected for selected serious infections when suitable alternative treatments are limited, especially in certain resistant infections. Their use benefits from clinical review and stewardship oversight to preserve effectiveness.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Mild infections mein routine Reserve use inappropriate hai.
-- **C.** Oversight useful hai.
-- **D.** Universal activity guarantee nahi hai.
+- **B.** Reserve drugs should not be used routinely as first choice for every mild infection.
+- **C.** Stewardship and clinical oversight remain important for these medicines.
+- **D.** No antibiotic has guaranteed effectiveness against every pathogen.
 
 </details>
 
@@ -747,17 +747,17 @@
 - **C.** Zero
 - **D.** Four
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Two**
 
-**Kyun sahi hai:** DOT each agent ke administered day ko separately count karta hai. Two agents on one day equals two DOT.
+**Why this is correct:** Days of therapy count each antibiotic agent received by a patient on a calendar day. If the patient receives two different agents on that day, this contributes one day for each, or two total days of therapy.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** One patient-day hai, total agent DOT nahi.
-- **C.** Both administered hue hain.
-- **D.** Four count unjustified hai.
+- **B.** One would count the calendar day only and overlook the fact that two agents were administered.
+- **C.** A day with administered antibiotics does contribute to this measurement.
+- **D.** Four cannot be inferred merely from the two different agents given on one day.
 
 </details>
 
@@ -770,17 +770,17 @@
 - **C.** 1200
 - **D.** 300
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 300**
 
-**Kyun sahi hai:** 120 divided by 400 multiplied by 1000 equals 300 DOT per 1000 patient-days.
+**Why this is correct:** The rate of antibiotic days of therapy per 1,000 patient-days is calculated by dividing antibiotic days of therapy by patient-days and multiplying by 1,000. Here 120 divided by 400 multiplied by 1,000 equals 300.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** 30 per 100 patient-days hota.
-- **B.** 480 wrong arithmetic hai.
-- **C.** 1200 denominator ignore karta hai.
+- **A.** 30 is one tenth of the calculated rate.
+- **B.** 480 does not follow the stated numerator and denominator calculation.
+- **C.** 1,200 is four times the correct rate for these data.
 
 </details>
 
@@ -793,17 +793,17 @@
 - **C.** DDD is a standardized population metric, not the actual prescribed dose for each patient
 - **D.** DDD directly measures clinical cure
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. DDD is a standardized population metric, not the actual prescribed dose for each patient**
 
-**Kyun sahi hai:** DDD technical standard average maintenance dose ko represent karta hai. Individual prescribing dose different ho sakti hai.
+**Why this is correct:** A defined daily dose is an assumed standard maintenance dose for a drug's main adult indication, used to compare medication consumption across populations. The actual dose prescribed may differ because of age, weight, infection or organ function.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Pediatric doses weight-dependent hain.
-- **B.** Susceptibility laboratory result hai.
-- **D.** Clinical cure separate outcome hai.
+- **A.** A standard adult-based DDD is not automatically the amount prescribed to every child.
+- **B.** It measures standardized medicine consumption rather than organism susceptibility.
+- **D.** The DDD does not directly identify whether any patient is clinically cured.
 
 </details>
 
@@ -816,17 +816,17 @@
 - **C.** Nurse independently changes all orders
 - **D.** Hospital prohibits every antibiotic
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Stewardship team reviews ongoing prescriptions and discusses recommendations with prescribers**
 
-**Kyun sahi hai:** Audit and feedback ongoing therapy optimize karne ka collaborative process hai.
+**Why this is correct:** Prospective audit and feedback involves reviewing ongoing antimicrobial prescriptions and sharing recommendations with the responsible prescribers. This can improve appropriateness, duration and drug selection while keeping treatment decisions coordinated with the clinical team.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Resistance data communication important hai.
-- **C.** Independent changes scope aur safety issue hain.
-- **D.** Antibiotics indicated infections mein essential hain.
+- **A.** Withholding laboratory resistance data would impair informed prescribing.
+- **C.** Nurses should communicate concerns and coordinate reviews rather than independently change every order.
+- **D.** Prohibiting all antibiotics would prevent necessary treatment of serious infections.
 
 </details>
 
@@ -839,17 +839,17 @@
 - **C.** Universal passive immunization
 - **D.** Routine environmental disinfection
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Preauthorization or formulary restriction**
 
-**Kyun sahi hai:** Selected agent approval requirements use optimize aur preserve karne mein help karte hain.
+**Why this is correct:** Preauthorization or formulary restriction requires selected antibiotics to meet defined criteria or approval before use. It is a stewardship strategy intended to promote appropriate initiation while maintaining necessary access for patients who require treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Clinical judgment still necessary hai.
-- **C.** Immunization unrelated hai.
-- **D.** Disinfection transmission control hai.
+- **A.** The aim is to support informed clinical judgment rather than eliminate it.
+- **C.** Passive immunization provides ready-made antibodies and is a different intervention.
+- **D.** Environmental disinfection reduces contamination but does not regulate antibiotic prescribing.
 
 </details>
 
@@ -862,17 +862,17 @@
 - **C.** Ignore precautions because there are no symptoms
 - **D.** Cancel all essential procedures indefinitely
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Communicate colonization and apply indicated IPC without automatic treatment solely for colonization**
 
-**Kyun sahi hai:** Colonization transmission risk ho sakti hai, but routine systemic treatment infection indication ke bina necessary nahi.
+**Why this is correct:** A patient may carry resistant bacteria without symptoms or active infection. Communicate colonization status and follow indicated infection-control measures, while avoiding automatic systemic treatment solely because screening has identified colonization.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Unnecessary therapy harm kar sakti hai.
-- **C.** Asymptomatic transmission possible hai.
-- **D.** Essential care appropriate precautions ke saath continue honi chahiye.
+- **B.** Prolonged antibiotics for every asymptomatic colonized patient can cause unnecessary harm and promote resistance.
+- **C.** Microorganisms can spread even when a patient has no symptoms.
+- **D.** Essential procedures can often proceed with appropriate clinical planning and precautions rather than indefinite cancellation.
 
 </details>
 
@@ -885,17 +885,17 @@
 - **C.** Monitoring human infections without considering wastewater or animal health
 - **D.** Coordinating human, animal and environmental efforts to reduce inappropriate antimicrobial use and spread
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Coordinating human, animal and environmental efforts to reduce inappropriate antimicrobial use and spread**
 
-**Kyun sahi hai:** One Health human, animal aur environment connections recognize karta hai.
+**Why this is correct:** A One Health approach recognizes that antimicrobial use and resistant microorganisms are connected across human health, animals and the environment. Coordinating these sectors can improve prevention, surveillance and responsible use across transmission pathways.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Single ward focus comprehensive nahi hai.
-- **B.** Animal sector important hai.
-- **C.** Environmental pathways AMR spread mein contribute kar sakte hain.
+- **A.** Focusing on only one ward overlooks important wider sources and contributors.
+- **B.** Agricultural antibiotic use can influence antimicrobial resistance and should not be excluded.
+- **C.** Environmental and animal factors can contribute to spread of resistant organisms and require consideration.
 
 </details>
 
@@ -908,19 +908,21 @@
 - **C.** Review both antibiotic use and patient safety outcomes and correct harmful delays
 - **D.** Celebrate lower use without investigating harm
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Review both antibiotic use and patient safety outcomes and correct harmful delays**
 
-**Kyun sahi hai:** Stewardship ka goal appropriate use aur patient outcomes optimize karna hai, sirf consumption kam karna nahi.
+**Why this is correct:** Stewardship should optimize antibiotic use while protecting patients from delays in necessary treatment. If lower use coincides with harmful sepsis treatment delays, investigate the process, assess patient outcomes and correct unsafe barriers to prompt therapy.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Emergency antibiotics indicated ho sakti hain.
-- **B.** Outcome tracking essential hai.
-- **D.** Safety harm ignore nahi karna chahiye.
+- **A.** Prohibiting emergency antibiotics risks worsening serious bacterial infection.
+- **B.** Outcome measurement is essential to detect unintended harm.
+- **D.** Reduced consumption is not a success if serious safety problems remain unaddressed.
 
 </details>
 
 ## Sources
 [WHO AWaRe 2025 classification](https://www.who.int/publications/i/item/B09489) · [WHO AWaRe antibiotic book](https://www.who.int/publications/i/item/9789240062382) · [CDC hospital stewardship core elements](https://www.cdc.gov/antibiotic-use/hcp/core-elements/hospital.html) · [IDSA AMR guidance](https://www.idsociety.org/practice-guideline/amr-guidance/)
+
+[WHO defined daily dose methodology](https://www.who.int/toolkits/atc-ddd-toolkit/about-ddd) · [CDC antimicrobial resistance overview](https://www.cdc.gov/antimicrobial-resistance/about/index.html)
