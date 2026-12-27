@@ -1831,3 +1831,44 @@ html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle{
  }
  html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link>.video-watch-title{font-size:12px}
 }
+
+/* Video-first theory folders and compact readable rows. Link target includes title and verified labels; completion remains separate. */
+html:root :is(#reader,#progress-page) .progress-video-item{grid-template-columns:minmax(0,1fr) 76px;align-items:center;gap:5px 8px;padding-block:3px}
+html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link{display:grid;grid-template-columns:20px minmax(0,1fr);grid-template-rows:auto auto;align-content:center;align-items:start;gap:2px 7px;min-height:44px;padding-block:3px}
+html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link>.youtube-play-icon{grid-area:1/1;justify-self:start}
+html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link>.video-watch-title{grid-area:1/2;font-size:13px;line-height:1.4}
+html:root :is(#reader,#progress-page) .progress-video-item .video-item-labels{grid-area:2/2;gap:3px;padding:0;align-self:start;min-width:0}
+html:root :is(#reader,#progress-page) .progress-video-item .video-item-labels .study-tag{font-size:11px;line-height:1.25;padding:2px 5px}
+html:root :is(#reader,#progress-page) .progress-video-item .video-item-labels [data-kind=video-coaching]{font-size:12px;font-weight:700}
+html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle{grid-area:1/2;display:grid;place-items:center;min-height:44px;padding:0;border:0;background:transparent;box-shadow:none;color:var(--ink)}
+html:root :is(#reader,#progress-page) .progress-video-item .video-done-face{display:inline-flex;align-items:center;justify-content:center;min-height:25px;max-width:100%;min-width:0;padding:2px 3px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);white-space:normal;overflow-wrap:anywhere;text-align:center;font-size:11px;line-height:1.2;font-weight:650;box-sizing:border-box}
+html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle[aria-pressed=true] .video-done-face{background:var(--good-bg);color:var(--good);border-color:var(--good)}
+html:root #reader .reader-theory-notes{padding:0;margin:0;border:1px solid var(--line);border-radius:9px;background:var(--paper);min-width:0}
+html:root #reader .reader-theory-notes>summary{min-height:44px;padding:8px 12px;font-size:13px;line-height:1.4;font-weight:700;cursor:pointer;box-sizing:border-box}
+html:root #reader .reader-theory-notes>#content{margin:0;min-width:0}
+@media(max-width:600px){html:root :is(#reader,#progress-page) .progress-video-item .video-watch-link>.video-watch-title{font-size:12px}}
+html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle[aria-pressed=false] .video-done-face::before{content:"";display:inline-block;flex:0 0 9px;width:9px;height:9px;margin-inline-end:3px;border:1px solid currentColor;border-radius:2px;box-sizing:border-box}
+html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle{max-inline-size:100%;min-inline-size:0;justify-self:stretch}
+
+/* Compact chapter reader: remove empty header column and keep section
+   disclosure immediately beside its actual navigation without smaller text. */
+html.studio-react #reader .reader-head{grid-template-columns:minmax(0,1fr);row-gap:2px}
+html.studio-react #reader #reader-sections-panel{margin:0;padding:0}
+html.studio-react #reader #reader-sections-panel>summary{min-height:44px;padding:4px 8px}
+html.studio-react #reader #reader-sections-panel .study-panel-body{padding:3px 5px 5px}
+html.studio-react #reader #reader-sections-panel .tabs{gap:4px;margin:0}
+html.studio-react #reader #reader-sections-panel .tabs a{min-height:44px;padding:4px 7px}
+html.studio-react #reader .reader-head #resource-subtitle:empty{display:none}
+html.studio-react body.focus-study #reader:has(.collection-reader-toolbar) :is(.reader-head,.reading-location){display:none!important}
+/* Checked state should be neutral blue only until feedback is available.
+   Explicit graded state wins over the selected-radio style in every theme. */
+html.studio-react #reader #content .unified-pyq-choice[data-outcome=correct]{border-color:var(--good);background:var(--good-bg);color:var(--ink)}
+html.studio-react #reader #content .unified-pyq-choice[data-outcome=incorrect]{border-color:var(--bad);background:var(--bad-bg);color:var(--ink)}
+html.studio-react #reader #content .unified-pyq-choice[data-outcome=correct] input{accent-color:var(--good)}
+html.studio-react #reader #content .unified-pyq-choice[data-outcome=incorrect] input{accent-color:var(--bad)}
+@media(max-width:600px){
+ html.studio-react #reader .reader-head{padding-block:5px}
+ html.studio-react #reader #reader-sections-panel .study-panel-body{padding:3px}
+}
+html.studio-react #reader .quiz-panel[data-view=practice] .quiz-option.wrong-choice:has(input:checked){box-shadow:0 0 0 1px var(--bad)}
+html.studio-react #reader .quiz-panel[data-view=practice] .quiz-option.correct-choice:has(input:checked){box-shadow:0 0 0 1px var(--good)}

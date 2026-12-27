@@ -243,7 +243,7 @@ const nursingVideoProviders=[['Nursing Wallah',/\bnursing wallah\b/i],['Utkarsh 
 const verifiedVideoProviders=Object.freeze({q4pI8nzTclw:'Nursing Wallah',xZ3swc0zCeM:'Nursing Wallah',FEQ2SnUTFUw:'Concept RNA','6GR1zf147Ow':'Concept RNA',mdwz2JXbHtM:'Adda247 Nursing',P2pQTAGTo2s:'Utkarsh Nursing','zA2-dwg-Asw':'Vijay Education','TlYZorDiWrc':'NPrep','6W-NS9SVn0Y':'NPrep','oA6i1T-reQs':'NPrep','jPZamlPvg-I':'NPrep','WQ9oa9FOHuU':'NPrep','zPX2ytmeTWE':'NPrep','ej2ZsPmZ9IM':'Nursing Wallah'});
 function verifiedVideoProvider(v){return Object.hasOwn(verifiedVideoProviders,v.id)?verifiedVideoProviders[v.id]:''}
 function videoProvider(v){const title=v.title||'';return verifiedVideoProvider(v)||nursingVideoProviders.find(([name,pattern])=>pattern.test(title))?.[0]||''}
-function videoProviderBadge(v){const provider=videoProvider(v);return provider?verifiedVideoProvider(v)?provider:provider+' · title match':''}
+function videoProviderBadge(v){return verifiedVideoProvider(v)}
 function videoSearchText(v,chapterName=''){return [v.title,v.topic,v.source,chapterName,videoProvider(v)].filter(Boolean).join(' ').toLowerCase()}
 function videoRank(v){
  const title=v.title||'',exam=/\b(?:NORCET|nursing officer|staff nurse|HPRCA|PGIMER|RRB|ESIC)\b/i.test(title);
@@ -294,9 +294,10 @@ function bindVideoProgress(el,videos,kind,meter){
  el.dataset.videoProgress='';videoProgressBindings.set(el,update);update(loadVideoDone());return el;
 }
 function setVideoDone(id,done){if(!validVideoId(id))return false;const now=new Date(),ids=loadVideoDone(),wasDone=ids.has(id);if(done)ids.add(id);else ids.delete(id);const saved=storage(videoDoneKey,JSON.stringify([...ids]));if(done&&!wasDone&&parseVideoDone(saved).has(id)&&typeof NursingStreak!=='undefined')NursingStreak.recordStudyDay('mark-done',{now});refreshVideoDone();drawVideoResume();document.dispatchEvent(new Event('video-progress-change'));return parseVideoDone(saved).has(id)===done}
-function refreshVideoDone(){const ids=loadVideoDone();for(const el of document.querySelectorAll('[data-video-progress]'))videoProgressBindings.get(el)?.(ids);for(const el of document.querySelectorAll('[data-video-section][data-video-chapter]')){const videos=studyInventory?.videoCatalog?.[el.dataset.videoChapter]||[],unique=new Set(videos.filter(v=>v.kind===el.dataset.videoSection&&validVideoId(v.id)).map(v=>v.id));const complete=[...unique].filter(id=>ids.has(id)).length;el.hidden=complete===0;el.textContent=complete+' / '+unique.size+' videos done'}for(const button of document.querySelectorAll('button[data-video-done]')){const done=ids.has(button.dataset.videoDone);button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Done':'Mark done';button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+button.dataset.videoTitle)}refreshPendingVideoLinks(ids)}
+function refreshVideoDone(){const ids=loadVideoDone();for(const el of document.querySelectorAll('[data-video-progress]'))videoProgressBindings.get(el)?.(ids);for(const el of document.querySelectorAll('[data-video-section][data-video-chapter]')){const videos=studyInventory?.videoCatalog?.[el.dataset.videoChapter]||[],unique=new Set(videos.filter(v=>v.kind===el.dataset.videoSection&&validVideoId(v.id)).map(v=>v.id));const complete=[...unique].filter(id=>ids.has(id)).length;el.hidden=complete===0;el.textContent=complete+' / '+unique.size+' videos done'}for(const button of document.querySelectorAll('button[data-video-done]')){const done=ids.has(button.dataset.videoDone);renderVideoDoneButton(button,done)}refreshPendingVideoLinks(ids)}
 if(typeof window!=='undefined')window.addEventListener('storage',e=>{if(e.key===videoDoneKey||e.key===null){refreshVideoDone();document.dispatchEvent(new Event('video-progress-change'))}});
-function videoDoneButton(v){const button=node('button',undefined,'video-done-toggle');button.type='button';button.dataset.videoDone=v.id;button.dataset.videoTitle=v.title;const update=()=>{const done=loadVideoDone().has(v.id);button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Done':'Mark done';button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+v.title)};update();button.onclick=()=>{setVideoDone(v.id,!loadVideoDone().has(v.id));update()};return button}
+function renderVideoDoneButton(button,done){button.setAttribute('aria-pressed',String(done));button.replaceChildren(node('span',done?'✓ Done':'Mark done','video-done-face'));button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+button.dataset.videoTitle)}
+function videoDoneButton(v){const button=node('button',undefined,'video-done-toggle');button.type='button';button.dataset.videoDone=v.id;button.dataset.videoTitle=v.title;const update=()=>renderVideoDoneButton(button,loadVideoDone().has(v.id));update();button.onclick=()=>{setVideoDone(v.id,!loadVideoDone().has(v.id));update()};return button}
 // Remember the most recently opened unfinished video; external YouTube controls playback position.
 const videoRecentKey='nursing-video-recent-v1';
 function parseVideoRecent(raw){try{const rows=JSON.parse(raw||'[]');return Array.isArray(rows)?rows.filter(v=>v&&validVideoId(v.id)&&typeof v.title==='string'&&['theory','mcq','pyq'].includes(v.kind)&&typeof v.chapter==='string').slice(0,20):[]}catch{return []}}
@@ -321,9 +322,10 @@ function studyVideoItem(v,chapterId){
  const item=node('div',undefined,'progress-video-item'),watch=node('a',undefined,'video-watch-link');
  watch.href='https://www.youtube.com/watch?v='+v.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.append(youtubeIcon(),node('span',v.title,'video-watch-title'));watch.onclick=()=>rememberVideo(v,chapterId);
  const labels=node('div',undefined,'video-item-labels');labels.append(studyTag(videoLabels[v.kind],'video-'+v.kind));const provider=videoProviderBadge(v);if(provider)labels.append(studyTag(provider,'video-coaching'));
- item.append(watch,labels,videoDoneButton(v));return item;
+ watch.append(labels);item.append(watch,videoDoneButton(v));return item;
 }
-// A Concepts folder opens its catalog videos in one disclosure; a topic shows its own videos immediately.
+// Prioritize catalog videos; written topic links remain available in a closed native disclosure.
+function collapseWrittenTheoryNotes(){const content=document.getElementById('content');if(!content?.classList.contains('resource-directory')||!content.querySelector('.file-card')||document.getElementById('reader-theory-notes'))return;const notes=node('details',undefined,'reader-theory-notes');notes.id='reader-theory-notes';notes.append(node('summary','Written theory notes'));content.before(notes);notes.append(content)}
 function readerConceptVideoPanel(p){
  const parts=p.split('/').filter(Boolean);if(parts[2]!=='Concepts'||getResourceMeta(p).type==='Mixed theory and MCQ practice')return null;
  const directory=parts.length===3&&(p.endsWith('/')||parts[2]==='Concepts'),unique=new Map();
@@ -334,7 +336,7 @@ function readerConceptVideoPanel(p){
  const summary=node('summary');summary.append(youtubeIcon(),node('strong',directory?'Watch concept videos':'Watch this topic'),bindVideoProgress(node('small'),videos),videoChevron());panel.append(summary);
  const body=node('div',undefined,'progress-video-links');panel.append(body);
  function populate(){if(!body.children.length)body.append(...videos.map(v=>studyVideoItem(v,parts[1])))}
- panel.open=!directory;if(panel.open)populate();panel.addEventListener('toggle',()=>{if(panel.open)populate()});return panel;
+ panel.open=true;populate();if(directory)queueMicrotask(collapseWrittenTheoryNotes);return panel;
 }
 function youtubeVideoFolder(chapter,type,videos,records,search='',expanded=new Set()){
  const section=node('details',undefined,'progress-video-folder');section.dataset.videoKind=type;section.dataset.videoDisclosure=JSON.stringify([chapter.id,type]);

@@ -674,7 +674,7 @@ html:not(.studio-react) #home .hero-category-active{display:flex;gap:7px;flex-wr
 #reader:has(.collection-reader-toolbar) #focus-study{display:none!important}
 .home-community-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;padding:0 4px;margin:-3px 0 8px;font-size:.82rem;color:var(--muted)}
 .home-community-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
-.home-community-links a:hover{color:var(--theme-action,var(--accent))}
+.home-community-links a:hover{color:var(--ds-action-ink,var(--accent))}
 
 /* Keep the brand identity clear at the existing header height. */
 html .topbar .brand{font-size:18px}
@@ -682,8 +682,8 @@ html .topbar .brand{font-size:18px}
 @media(max-width:360px){html .topbar .brand{font-size:15px}}
 /* The exam list has its own decorative clipboard icon, not the progress icon. */
 :root{--sarkaripe-exam-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='8' y='2' width='8' height='4' rx='1'/%3E%3Cpath d='M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M8 11h8M8 15h8M8 19h5'/%3E%3C/svg%3E")}
-html.studio-react :is(#master-series-nav,.hero-mock-series)>svg:first-child{display:none}
-html.studio-react :is(#master-series-nav,.hero-mock-series)::before{content:"";display:block;width:19px;height:19px;flex:0 0 19px;background:currentColor;mask:var(--sarkaripe-exam-icon) center/contain no-repeat;-webkit-mask:var(--sarkaripe-exam-icon) center/contain no-repeat;pointer-events:none}
+html.studio-react body:not(.master-series-page) :is(#master-series-nav,.hero-mock-series)>svg:first-child{display:none}
+html.studio-react body:not(.master-series-page) :is(#master-series-nav,.hero-mock-series)::before{content:"";display:block;width:19px;height:19px;flex:0 0 19px;background:currentColor;mask:var(--sarkaripe-exam-icon) center/contain no-repeat;-webkit-mask:var(--sarkaripe-exam-icon) center/contain no-repeat;pointer-events:none}
 html.studio-react #home .hero-mock-series::before{width:23px;height:23px;justify-self:center}
 @media(max-width:700px){html.studio-react #home .hero-mock-series::before{width:19px;height:19px}}
 /* Desktop Daily Study: greeting, goal and streak share one real grid row. No
@@ -712,3 +712,12 @@ html.studio-react #home .hero-mock-series::before{width:23px;height:23px;justify
 #home .study-streak .streak-day[aria-current="date"][data-status="done"]{border-color:#008000;background:color-mix(in srgb,#008000 9%,var(--paper))}
 #home .study-streak .streak-day[aria-current="date"][data-status="done"] :is(.streak-weekday,.streak-date){color:var(--good)}
 #home .study-week .study-day.today.active{border-color:var(--good);box-shadow:inset 3px 0 var(--good)}
+
+/* Keep six direct touch destinations on small screens, More = Saved/Resume.
+   The standalone mock series owns its equivalent local responsive shell. */
+@media(max-width:700px){
+ html.studio-react body:not(.master-series-page) .studio-nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:2px}
+ html.studio-react body:not(.master-series-page) .studio-nav>a,
+ html.studio-react body:not(.master-series-page) .studio-nav .nav-more>summary{min-width:0;min-height:55px;padding-inline:1px}
+}
+@media(min-width:701px){.studio-react #home .hero h1{font-size:clamp(28px,3.1vw,40px)}}

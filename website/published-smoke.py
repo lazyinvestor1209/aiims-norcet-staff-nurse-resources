@@ -177,8 +177,9 @@ def verify_picker_palette(page, picker, preset, scheme, bg, accent):
     select_theme(page,picker,preset)
     expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
     expect(page.locator("html")).to_have_attribute("data-theme",scheme)
-    actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [...['--bg','--accent','--theme-action','--ds-action'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-    assert actual==[bg,accent,accent,accent,scheme], (preset,actual)
+    actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [...['--bg','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
+    action,on_action,border=("#70b8e9","#12324a","#216a9f") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+    assert actual==[bg,accent,action,action,on_action,border,scheme], (preset,actual)
     assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')")==preset
     assert page.evaluate("localStorage.getItem('nursing-theme')")==scheme
 
@@ -282,10 +283,23 @@ def verify_video_row_geometry(row):
     assert 18<=ib["width"]<=22 and 12<=ib["height"]<=16, (ib,tb,wb)
     assert tb["width"]>20 and tb["x"]>=ib["x"]+ib["width"], (ib,tb,wb)
     assert tb["x"]+tb["width"]<=wb["x"]+wb["width"]+2, (ib,tb,wb)
-    assert row.locator(".video-done-toggle").bounding_box()["height"]>=44
-    assert row.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
+    done=row.locator(".video-done-toggle")
+    assert done.bounding_box()["height"]>=44
+    assert 20<=done.locator(".video-done-face").bounding_box()["height"]<35
+    labels=row.locator(".video-item-labels")
+    lb=labels.bounding_box()
+    assert 0<=lb["y"]-(tb["y"]+tb["height"])<=5,(lb,tb)
+    provider=row.evaluate("e=>verifiedVideoProvider({id:e.querySelector('.video-done-toggle').dataset.videoDone})")
+    badge=labels.locator("[data-kind=video-coaching]")
+    if provider: expect(badge).to_have_text(provider)
+    else: expect(badge).to_have_count(0)
+    assert "title match" not in labels.inner_text().lower()
+    assert row.evaluate("e=>e.scrollWidth<=e.clientWidth+2"),row.evaluate("""e=>({scroll:e.scrollWidth,client:e.clientWidth,box:e.getBoundingClientRect().toJSON(),children:[...e.querySelectorAll('*')].map(x=>({class:x.className,box:x.getBoundingClientRect().toJSON(),scroll:x.scrollWidth,client:x.clientWidth}))})""")
 
 def verify_compact_theory_card(page):
+    notes=page.locator("#reader-theory-notes")
+    expect(notes).not_to_have_attribute("open","")
+    notes.locator(":scope > summary").click()
     card=page.locator("#content .tracked-resource-card[data-resource-kind=theory]").filter(has=page.locator('a[href*="Day-01-Complete-Respiratory-Anatomy-Physiology.md"]'))
     expect(card).to_have_count(1)
     expect(card.locator(".resource-question-count [data-role=theory-count]")).to_have_text("1 theory topic")
@@ -300,6 +314,8 @@ def verify_compact_theory_card(page):
     assert card.locator(".completion-check").bounding_box()["height"]>=44
     assert card.evaluate("e=>e.scrollWidth<=e.clientWidth+2")
     print(f"Compact theory card at {page.viewport_size['width']}px: {card.bounding_box()['height']:.1f}px, one inventory count and one progress status",flush=True)
+    notes.locator(":scope > summary").click()
+    expect(card).to_be_hidden()
 
 def verify_compact_challenges(page):
     # Shared brand and desktop greeting/goal/streak must occupy the same
@@ -475,7 +491,7 @@ def verify_video_folders(page):
         if kind=="theory":
             assert page.evaluate("""async()=>{const d=await getMetrics(),all=Object.values(d.videoCatalog).flat(),practice=new Set(all.filter(v=>v.kind!=='theory').map(v=>v.id));return all.every(v=>v.kind!=='theory'||!practice.has(v.id))}""")
             watch=row.locator(".video-watch-link")
-            title=watch.locator("span").last.text_content()
+            title=watch.locator(".video-watch-title").text_content()
             # Exercise the real click handler, but avoid opening an external tab in CI.
             watch.evaluate("e=>{e.addEventListener('click',x=>x.preventDefault(),{once:true});e.click()}")
             home=page.context.new_page()
@@ -689,20 +705,34 @@ def verify_master_series(page, inventory):
             expect(active).to_have_text("Mock series")
             assert active.locator("svg").inner_html()!=nav.get_by_role("link",name="My Progress").locator("svg").inner_html()
         else:
-            more=nav.locator(".master-mobile-nav")
-            more.locator("summary").click()
-            active=more.get_by_role("link",name="Mock series")
+            active=nav.locator(":scope > #master-series-nav")
             expect(active).to_be_visible()
             expect(active).to_have_attribute("aria-current","page")
-            active.press("Escape")
+            expect(active).to_have_text("Mock series")
+            assert active.locator("svg").inner_html()!=nav.get_by_role("link",name="My Progress").locator("svg").inner_html()
+            more=nav.locator(".master-mobile-nav")
+            expect(more.locator("summary")).to_be_visible()
+            links=nav.locator(":scope > a:visible, :scope > details > summary:visible")
+            expect(links).to_have_count(6)
+            assert links.all_text_contents()==["Home","Library","Mock series","My Progress","Metrics","More"]
+            for link in links.all():
+                box=link.bounding_box()
+                assert box and box["width"]>=44 and box["height"]>=44 and box["x"]>=0 and box["x"]+box["width"]<=exam.viewport_size["width"]+2
+            more.locator("summary").click()
+            expect(more.locator(".nav-more-links")).to_be_visible()
+            expect(more.get_by_role("link",name="Saved")).to_be_visible()
+            expect(more.get_by_role("link",name="Resume")).to_be_visible()
+            expect(more.get_by_role("link",name="Mock series")).to_have_count(0)
+            more.get_by_role("link",name="Saved").press("Escape")
             expect(more.locator(".nav-more-links")).to_be_hidden()
         start=card.get_by_role("button",name="Start new test")
         assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
         assert start.evaluate("e=>getComputedStyle(e,'::before').top")=="3px"
+        assert exam.locator(".series-overview").evaluate("e=>getComputedStyle(e).backgroundColor")==card.evaluate("e=>getComputedStyle(e).backgroundColor")
         if THEME_PRESETS_EXPECTED:
             picker=verify_native_theme_picker(exam,"#theme-slot select","button#theme")
-            verify_picker_palette(exam,picker,"sky","light","#eef4fb","#215a9a")
-            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(33, 90, 154)"
+            verify_picker_palette(exam,picker,"sky","light","#f3f8fc","#215a9a")
+            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(112, 184, 233)"
             verify_picker_palette(exam,picker,"midnight","dark","#111b2d","#a7ceff")
             assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(167, 206, 255)"
             select_theme(exam,picker,"sky")
@@ -784,25 +814,44 @@ def verify_mission_goal(page, inventory):
     # Metrics presents the actual civil-year activity, not the duplicate seven-day Home row.
     expect(streak.locator(".streak-day")).to_have_count(0)
     expect(streak.locator(".streak-check-in")).to_have_count(0)
-    expect(streak.locator(".streak-stat")).to_have_count(2)
+    expect(streak.locator(".streak-stat")).to_have_count(3)
     year=streak.locator(".streak-year-scroll")
     expect(year).to_be_visible()
     expect(year).to_have_attribute("tabindex","0")
     expected=page.evaluate("() => NursingStreak.getStudyActivityYear({routine:loadRoutine()})")
     assert len(expected["days"]) in (365,366)
+    assert expected["start"]==str(expected["year"])+"-01-01"
+    assert expected["end"]==str(expected["year"])+"-12-31"
+    expect(streak.locator(".streak-year-count")).to_have_text(str(expected["studiedDays"])+" / "+str(len(expected["days"])))
     expect(year.locator(".streak-year-day")).to_have_count(len(expected["days"]))
     expect(year.locator(".streak-year-day[data-status=done]")).to_have_count(expected["studiedDays"])
+    expect(year.locator(".streak-year-day[data-status=future]")).to_have_count(sum(d["future"] for d in expected["days"]))
     expect(year.locator(".streak-year-day[aria-current=date]")).to_have_attribute("data-day",expected["today"])
     assert year.locator(".streak-year-day").evaluate_all("(els)=>els.map(el=>el.dataset.day)") == [d["day"] for d in expected["days"]]
-    assert year.locator(".streak-year-day[data-status=done]").evaluate_all("(els)=>els.every(el=>el.querySelector('.streak-year-mark').textContent==='✓')") 
+    assert year.locator(".streak-year-months span").all_text_contents()==["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
+    assert year.locator(".streak-year-day[data-status=done]").evaluate_all("(els)=>els.every(el=>el.querySelector('.streak-year-mark').textContent==='✓')")
     assert year.evaluate("(el)=>el.clientWidth<=el.closest('.metrics-streak').clientWidth+1 && getComputedStyle(el).overflowX==='auto'")
+    assert year.evaluate("(el)=>el.querySelector('.streak-year-chart').getBoundingClientRect().width>=el.clientWidth-8")
+    if year.evaluate("(el)=>el.clientWidth>=770"):
+        assert year.evaluate("(el)=>el.scrollWidth<=el.clientWidth+1")
     assert year.locator(".streak-year-day").first.get_attribute("title")
+    picker=streak.locator(".streak-year-select")
+    expect(picker).to_have_value(str(expected["year"]))
     if page.viewport_size and page.viewport_size["width"]<600:
         assert year.evaluate("(el)=>el.scrollWidth>el.clientWidth")
         year.evaluate("(el)=>el.scrollLeft=0")
         assert year.evaluate("(el)=>el.scrollLeft===0")
         year.evaluate("(el)=>el.scrollLeft=el.scrollWidth")
         assert year.evaluate("(el)=>el.scrollLeft>0")
+    # Previous-year navigation is read-only and restores the current-year view.
+    prior=page.evaluate("(y)=>NursingStreak.getStudyActivityYear({routine:loadRoutine(),year:y})",expected["year"]-1)
+    picker.select_option(str(prior["year"]))
+    expect(year.locator(".streak-year-day").first).to_have_attribute("data-day",prior["start"])
+    expect(year.locator(".streak-year-day[aria-current=date]")).to_have_count(0)
+    expect(year.locator(".streak-year-day[data-status=future]")).to_have_count(0)
+    expect(streak.locator(".streak-year-count")).to_have_text(str(prior["studiedDays"])+" / "+str(len(prior["days"])))
+    picker.select_option(str(expected["year"]))
+    expect(year.locator(".streak-year-day[aria-current=date]")).to_have_attribute("data-day",expected["today"])
     expect(page.locator("#metrics-totals [data-category=videos] [data-pending-videos]")).to_have_text("Unwatched videos →")
     expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
     # Metrics reports the same full-vs-mini split as the chapter Library, both
@@ -929,7 +978,7 @@ with sync_playwright() as p:
             expect(personal.locator("html")).to_have_attribute("data-theme-preset","sky")
             expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
             expect(personal.locator("#home")).to_be_hidden()
-            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(238, 244, 251)'")
+            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(243, 248, 252)'")
             expect_theme_preference(personal,"#theme","sky")
             assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
             personal.unroute("**/app.js?*")
@@ -1004,7 +1053,7 @@ with sync_playwright() as p:
             picker=verify_native_theme_picker(page,"#theme select","button#theme")
             assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
             for preset,scheme,bg,canvas,accent,root_color in (
-                ("sky","light","#eef4fb","#f2f7f6","#215a9a","rgb(242, 247, 246)"),
+                ("sky","light","#f3f8fc","#f3f8fc","#215a9a","rgb(243, 248, 252)"),
                 ("mint","light","#eff7f3","#eaf6ef" if THEME_MENU_EXPECTED else "#f2f7f6","#196550","rgb(234, 246, 239)" if THEME_MENU_EXPECTED else "rgb(242, 247, 246)"),
                 ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)"),
                 ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)"),
@@ -1013,10 +1062,10 @@ with sync_playwright() as p:
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
                 assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--workspace-canvas').trim().toLowerCase()")==canvas
                 if THEME_MENU_EXPECTED:
-                    tokens={"sky":("#ffffff","#f7fbff","#e1edfa"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d")}
+                    tokens={"sky":("#ffffff","#f3f8fc","#e1edfa"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d")}
                     paper,nav,tint=tokens[preset]
                     assert page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return ['--paper','--theme-nav-surface','--accent-bg'].map(v=>s.getPropertyValue(v).trim().toLowerCase())}""")==[paper,nav,tint]
-                    assert page.evaluate("""()=>{const resolve=value=>{const p=document.createElement('span');p.style.color=value;document.body.append(p);const r=getComputedStyle(p).color;p.remove();return r};const n=document.querySelector('.studio-nav'),a=n.querySelector('a[aria-current=page]'),card=document.querySelector('#home .performance-period'),button=document.querySelector('#home .hero-actions .cta');return getComputedStyle(n).backgroundColor===resolve('var(--theme-nav-surface)')&&getComputedStyle(a).backgroundColor===resolve('var(--accent-bg)')&&getComputedStyle(a).color===resolve('var(--accent)')&&getComputedStyle(a).borderTopColor===resolve('var(--theme-action)')&&getComputedStyle(card).backgroundColor===resolve('var(--paper)')&&getComputedStyle(button).backgroundColor===resolve('var(--theme-action)')}""")
+                    assert page.evaluate("""()=>{const resolve=value=>{const p=document.createElement('span');p.style.color=value;document.body.append(p);const r=getComputedStyle(p).color;p.remove();return r};const n=document.querySelector('.studio-nav'),a=n.querySelector('a[aria-current=page]'),card=document.querySelector('#home .performance-period'),button=document.querySelector('#home .hero-actions .cta');return getComputedStyle(n).backgroundColor===resolve('var(--theme-nav-surface)')&&getComputedStyle(a).backgroundColor===resolve('var(--accent-bg)')&&getComputedStyle(a).color===resolve('var(--accent)')&&getComputedStyle(a).borderTopColor===resolve('var(--ds-action-border)')&&getComputedStyle(card).backgroundColor===resolve('var(--paper)')&&getComputedStyle(button).backgroundColor===resolve('var(--theme-action)')}""")
             page.reload(wait_until="domcontentloaded")
             expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
             picker=verify_native_theme_picker(page,"#theme select","button#theme")
@@ -1034,7 +1083,7 @@ with sync_playwright() as p:
         else:
             assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         # Match the same responsive navigation contract as the pre-deploy browser gate.
-        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
+        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "Mock series", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
         expect(page.locator(".hero-mock-series")).to_have_attribute("href","./master-series.html")
         expect(page.locator(".hero-mock-series")).to_be_visible()
         assert page.locator(".hero-mock-series").bounding_box()["height"]>=44
@@ -1057,9 +1106,9 @@ with sync_playwright() as p:
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(page.locator("#chapters .chapter")).to_have_count(0)
-        for panel_id in ("#recent-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel","#performance-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
+        for panel_id in ("#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         expect(page.locator(".daily-help")).to_have_count(0)
@@ -1077,8 +1126,6 @@ with sync_playwright() as p:
         expect(page.locator("#home-link")).to_have_attribute("aria-current","page")
         expect(page.locator("#library-overview")).to_be_hidden()
         expect(page.locator("#home #library-overview")).to_have_count(0)
-        expect(page.locator("#performance-panel")).not_to_have_attribute("open","")
-        page.locator("#performance-panel > summary").click()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
         verify_ambient_cards(page,".performance-period",3)
@@ -1493,6 +1540,10 @@ with sync_playwright() as p:
         ready()
         for name in mixed_names:
             expect(page.locator(".file-card[href*='"+name+"']")).to_have_count(0)
+        mixed_notes=page.locator("#reader-theory-notes")
+        if mixed_notes.count():
+            expect(mixed_notes).not_to_have_attribute("open","")
+            mixed_notes.locator(":scope > summary").click()
         expect(page.locator(".file-card").first).to_be_visible()
         go({"doc":"Chapters/Cardiovascular-System/MCQs/"})
         ready()
@@ -1544,9 +1595,10 @@ with sync_playwright() as p:
         expect(page.locator("#original-index")).to_have_count(0)
         expect(page.locator("#reader-concept-videos")).to_be_visible()
         videos=page.locator("#reader-concept-videos")
-        expect(videos).not_to_have_attribute("open","")
-        videos.locator(":scope > summary").click()
+        expect(videos).to_have_attribute("open","")
         verify_video_row_geometry(videos.locator(".progress-video-item").first)
+        videos.locator(":scope > summary").click()
+        expect(videos.locator(".video-watch-link").first).to_be_hidden()
         videos.locator(":scope > summary").click()
         fit()
         go({"doc":"Chapters/Child-Health-Nursing/Concepts/"})
@@ -1588,6 +1640,16 @@ with sync_playwright() as p:
         interactive_count=clean_pyq.get_attribute("data-interactive")
         expect(summary).to_contain_text(interactive_count+" practice questions")
         assert "matching questions" not in summary.inner_text()
+        expect(page.locator(".reader-progress-link")).to_have_count(0)
+        toolbar=clean_pyq.locator(".collection-reader-toolbar")
+        expect(toolbar.get_by_role("button",name="Focus mode")).to_be_visible()
+        toolbar.get_by_role("button",name="Focus mode").click()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","true")
+        toolbar.get_by_role("button",name="Exit focus").click()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","false")
+        toolbar.get_by_role("button",name="Start timer").click()
+        toolbar.get_by_role("button",name="Pause timer").click()
+        expect(toolbar.get_by_role("button",name="Resume timer")).to_be_visible()
         clean_pyq.get_by_role("searchbox",name="Search previous year questions").fill("no matching pyq phrase xyz")
         expect(summary).to_contain_text("0 matching questions · "+interactive_count+" practice questions")
         pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
