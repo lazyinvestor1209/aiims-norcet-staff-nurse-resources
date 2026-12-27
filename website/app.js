@@ -338,9 +338,34 @@ function compactTheoryReferences(target,p){
   if(seen.has(key))para.remove();else seen.add(key);
  }
 }
+// Marked collapses a soft line break inside a paragraph. Make complete,
+ // consecutively labelled A–D choice groups a semantic list for display only.
+ // Leave canonical Markdown, scoring and all pre-existing lists untouched.
+function standaloneOptionLists(md){
+ const lines=String(md).split('\n'),output=[];let fence=null;
+ const choice=/^[ \t]{0,3}(?:\*\*|__)?([A-D])(?:\*\*|__)?[.)](?:\*\*|__)?[ \t]+\S/;
+ for(let i=0;i<lines.length;i++){
+  const line=lines[i],marker=line.match(/^ {0,3}(`{3,}|~{3,})/);
+  if(marker){if(!fence)fence=marker[1];else if(marker[1][0]===fence[0]&&marker[1].length>=fence.length)fence=null;output.push(line);continue}
+  if(!fence&&i+3<lines.length&&['A','B','C','D'].every((letter,j)=>lines[i+j].match(choice)?.[1]===letter)){
+   if(output.length&&output.at(-1).trim())output.push('');
+   for(let j=0;j<4;j++)output.push('- '+lines[i+j].trimStart());
+   if(lines[i+4]?.trim())output.push('');
+   i+=3;continue;
+  }
+  output.push(line);
+ }
+ return output.join('\n');
+}
+function decorateStandaloneOptions(target){
+ for(const list of target.querySelectorAll('ul,ol')){
+  const items=[...list.children];
+  if(items.length===4&&items.every((item,i)=>item.tagName==='LI'&&new RegExp('^'+'ABCD'[i]+'[.)]\\s').test(item.textContent.trim())))list.classList.add('raw-choice-options');
+ }
+}
 let learnerLinkCatalog=null;
 function renderQuiz(target,md,p){
- target.innerHTML=DOMPurify.sanitize(marked.parse(md,{gfm:true}),{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});
+ target.innerHTML=DOMPurify.sanitize(marked.parse(standaloneOptionLists(md),{gfm:true}),{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});
  // Repository-backed references are linked only to known, published same-origin resources.
  const catalog=learnerLinkCatalog;
  const hideRepoLink=(a)=>{a.removeAttribute('href');a.removeAttribute('target');a.removeAttribute('rel');a.title='Study reference is not available in this resource';if(/(?:github\.com|githubusercontent\.com)/i.test(a.textContent)||MEDIA_REPO_ALIASES.some(repo=>a.textContent.toLowerCase().includes(repo.split('/')[0].toLowerCase())))a.textContent='Study reference';};
@@ -356,7 +381,7 @@ function renderQuiz(target,md,p){
   else if(typeof t==='string'&&!/[?#%\\\u0000-\u001f]/.test(t)&&!t.split('/').some(x=>!x||x==='..'||x==='.')&&catalog?.assets?.includes(t))a.href='./media-cache/'+encodeRepoPath(t)+r.hash;
   if(a.hasAttribute('href'))a.removeAttribute('title');
  }
- compactTheoryReferences(target,p);decorateQuestionDifficulty(target);decorateQuestionPriority(target);decorateImages(target,p);decorateDiagrams(target,p);
+ decorateStandaloneOptions(target);compactTheoryReferences(target,p);decorateQuestionDifficulty(target);decorateQuestionPriority(target);decorateImages(target,p);decorateDiagrams(target,p);
 }
 function makeBreadcrumb(p){
  const parts=p.split('/').filter(Boolean),nav=$('breadcrumbs');nav.replaceChildren();const list=node('ol');nav.append(list);

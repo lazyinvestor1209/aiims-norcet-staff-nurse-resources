@@ -1649,6 +1649,12 @@ try:
         overview_img.scroll_into_view_if_needed()
         page.wait_for_function("Array.from(document.querySelectorAll('#content img')).some(i => i.src.includes('/Chapters/Respiratory-System/Assets/respiratory-tract.svg') && i.complete && i.naturalWidth > 0)",timeout=30000)
         print("Chapter-relative README image resolved and decoded.",flush=True)
+        raw_choices="Chapters/Nursing-Foundations/MCQs/04B-Patient-Identification-and-Procedure-Safety-28-MCQs.md"
+        page.goto(base+"?"+urlencode({"doc":raw_choices}))
+        page.wait_for_selector("body.reader-ready")
+        expect(page.locator("#content > .raw-choice-options")).to_have_count(28)
+        assert page.locator("#content > .raw-choice-options").evaluate_all("""lists=>lists.every(list=>{const rows=[...list.children].map(e=>e.getBoundingClientRect());return rows.length===4&&rows.every((r,i)=>r.height>0&&(i===0||r.top>=rows[i-1].bottom-1))})"""),"Raw A–D options must be separate vertical rows"
+        assert page.evaluate("""async p=>{const original=await read(p),bank=parseBank(original);return bank.items.length===28&&original.includes('A. Hospital record number')}""",raw_choices)
         raw_mock="Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-04-120.md"
         page.goto(base+"?"+urlencode({"doc":raw_mock}))
         ready(page)
