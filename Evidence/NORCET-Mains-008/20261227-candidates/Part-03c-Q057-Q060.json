@@ -1,0 +1,85 @@
+{
+  "status": "provisional; original candidates; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-057",
+      "d": "M",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "ONUREG antiemetic duration early treatment cycles",
+      "stem": "A patient with acute myeloid leukemia is starting prescribed oral azacitidine (ONUREG) maintenance. Which scheduled antiemetic approach should the nurse verify under the US label for the initial treatment period?",
+      "opts": [
+        "Give the prescribed antiemetic before each dose for at least the first two cycles",
+        "Withhold all antiemetics until severe vomiting develops",
+        "Give an antiemetic only once before the first tablet of the first cycle",
+        "Automatically stop prescribed antiemetic therapy after the second day"
+      ],
+      "rationales": [
+        "The ONUREG label recommends antiemetic administration before each dose for at least the first two treatment cycles. Subsequent need is assessed according to tolerance and the prescribing team's plan.",
+        "Waiting for severe vomiting does not follow the preventive approach stated in the label.",
+        "The recommendation applies to each dose during the early cycles, not only the first tablet.",
+        "There is no automatic two-day stop rule in the labeled initial regimen."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e95e33f-8aba-4f19-b332-2416580d358b"
+    },
+    {
+      "id": "NM08-058",
+      "d": "E",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "NxStage VersiHD touchscreen correction immediate lock",
+      "stem": "A trained home dialysis patient using an affected NxStage VersiHD checks prescribed therapy settings on the touchscreen. What action does the FDA December 2026 early alert advise immediately after the screen is used?",
+      "opts": [
+        "Lock the touchscreen and closely observe therapy settings whenever it remains unlocked",
+        "Leave the touchscreen unlocked throughout dialysis to allow unintentional changes",
+        "Use the unlocked touchscreen as the only evidence that all therapy settings are correct",
+        "Disable all equipment safety warnings"
+      ],
+      "rationales": [
+        "The early alert advises locking the screen promptly after every use and monitoring settings while it is unlocked. Unintended touchscreen inputs could change prescribed flow settings; continued clinical and device safety procedures are essential.",
+        "Leaving it unlocked can increase opportunity for accidental input.",
+        "An unlocked screen does not establish that the displayed therapy is correct; verify the prescribed settings.",
+        "Disabling warnings is not an approved risk-control measure."
+      ],
+      "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-nxstage-medical-updates-use-instructions-nxstage-versihd"
+    },
+    {
+      "id": "NM08-059",
+      "d": "D",
+      "chapter": "Pharmacology",
+      "topic": "INQOVI combination timing apart from venetoclax",
+      "stem": "An adult with acute myeloid leukemia has been prescribed INQOVI together with venetoclax under specialist care. The patient plans to swallow both medicines together for convenience. Under the May 2026 US INQOVI label, which timing instruction should the nurse reinforce?",
+      "opts": [
+        "Separate INQOVI from venetoclax by at least two hours before or after",
+        "Take both tablets together immediately after every meal",
+        "Separate the two medicines by exactly five days within each cycle",
+        "Alternate the two medicines on different weeks without a prescriber-directed change"
+      ],
+      "rationales": [
+        "The updated label advises taking INQOVI two hours before or after venetoclax when given together, and following INQOVI's empty-stomach instructions. The exact combination schedule and venetoclax directions should be coordinated with the oncology team.",
+        "Simultaneous administration after meals does not follow INQOVI's stated instructions.",
+        "An arbitrary five-day separation is not the labeled administration timing.",
+        "Changing treatment weeks independently could compromise the prescribed combination regimen."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=91a0f80b-f865-4d06-a40d-4d148d99ee71&type=display"
+    },
+    {
+      "id": "NM08-060",
+      "d": "M",
+      "chapter": "Nursing-Foundations",
+      "topic": "Ivenix pump drop or severe impact removal despite intact appearance",
+      "stem": "A large-volume Ivenix infusion pump falls from a trolley onto the floor. It has no obvious visible damage and the display powers on. Under the FDA device correction, what should the nurse arrange before further patient use?",
+      "opts": [
+        "Remove the dropped pump from clinical use immediately and follow the facility device assessment procedure",
+        "Return it to use because an intact display proves internal components are undamaged",
+        "Use it exclusively for high-risk medication infusions to test its reliability",
+        "Simply record the fall without restricting use"
+      ],
+      "rationales": [
+        "The FDA correction advises removal from use after a drop or severe impact even if the device appears intact. Internal damage may not be visible; arrange assessment according to the manufacturer's and facility's instructions and use an appropriate alternative if treatment is needed.",
+        "The external display does not establish that internal mechanical or electronic functions remain reliable.",
+        "Testing potentially damaged equipment using a patient's high-risk infusion creates avoidable harm.",
+        "Documentation is important, but the stated safety action also requires removal from clinical use."
+      ],
+      "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/infusion-pump-correction-fresenius-kabi-issues-correction-dropped-or-jarred-ivenix-large-volume"
+    }
+  ]
+}

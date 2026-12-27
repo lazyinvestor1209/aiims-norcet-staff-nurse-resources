@@ -1,0 +1,165 @@
+{
+  "status": "provisional; original candidates; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-049",
+      "d": "M",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "ZAYNICH dialysis-day dosing coordination",
+      "stem": "A patient receiving prescribed ZAYNICH (cefepime and zidebactam) for a susceptible complicated urinary tract infection has intermittent hemodialysis scheduled today. The dose time falls shortly before the session. What administration detail should the nurse clarify under the US label?",
+      "opts": [
+        "On dialysis days the recommended dose is given after the hemodialysis session",
+        "All doses should be stopped permanently when hemodialysis is required",
+        "The drug should always be injected into the dialysis circuit without any separate prescription",
+        "The entire maintenance dose should be repeated before and after every dialysis session automatically"
+      ],
+      "rationales": [
+        "The ZAYNICH label specifies dosing after the hemodialysis session on hemodialysis days. Verify the renal-adjusted prescription and coordinate timing with nephrology and pharmacy to support appropriate exposure.",
+        "The product has labeled dosing guidance for patients receiving hemodialysis; dialysis does not itself mandate permanent discontinuation.",
+        "The drug is administered by prescribed IV infusion; injection into the circuit requires applicable validated instructions.",
+        "Unplanned duplicate dosing can increase toxicity risk in renal impairment."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c84e652e-5e76-4568-8812-bd5fa34803b6"
+    },
+    {
+      "id": "NM08-050",
+      "d": "E",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "CANASA photosensitivity in pre-existing skin conditions",
+      "stem": "A patient with a pre-existing skin condition has been prescribed CANASA mesalamine suppositories. Which sun-exposure advice is highlighted in the product information?",
+      "opts": [
+        "Use protective clothing and appropriate broad-spectrum sunscreen and avoid excessive sun exposure",
+        "Use intentional prolonged direct sunlight to prevent any mesalamine-related reaction",
+        "The rectal route rules out skin-related effects and need for sun protection",
+        "Stop all dermatologic treatment without discussing it with the clinician"
+      ],
+      "rationales": [
+        "The CANASA label warns of photosensitivity, particularly in patients with pre-existing skin conditions, and recommends sun protection and avoiding exposure. Discuss individualized precautions with the treatment team.",
+        "Intentional ultraviolet exposure may worsen photosensitivity.",
+        "Systemic or skin adverse effects can occur despite rectal administration.",
+        "Prescribed dermatologic therapy should be reviewed with the clinician rather than stopped independently."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89d91601-152b-4398-bebe-af1c023e9935"
+    },
+    {
+      "id": "NM08-051",
+      "d": "E",
+      "chapter": "Pharmacology",
+      "topic": "SKYRIZI pediatric plaque psoriasis age indication",
+      "stem": "A family asks about prescribed risankizumab for their 7-year-old child with moderate-to-severe plaque psoriasis who is a candidate for systemic treatment. What age indication appears in the updated US SKYRIZI information?",
+      "opts": [
+        "The plaque psoriasis indication includes children aged six years and older when they meet the specified clinical criteria",
+        "The product is restricted to adults older than 65 years for plaque psoriasis",
+        "The product is authorized for all infants with any skin rash",
+        "The indication applies only to mild psoriasis treated solely with moisturizers"
+      ],
+      "rationales": [
+        "The updated US label includes patients aged six and older with moderate-to-severe plaque psoriasis who qualify for systemic therapy or phototherapy. A specialist determines whether treatment is appropriate and which regimen applies.",
+        "The labeled plaque psoriasis population includes younger eligible patients.",
+        "This is not an indication for infants or for unspecified rashes.",
+        "The stated indication involves qualifying moderate-to-severe disease rather than all mild skin symptoms."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858&type=display"
+    },
+    {
+      "id": "NM08-052",
+      "d": "M",
+      "chapter": "Respiratory-System",
+      "topic": "Arformoterol nebulizer combination compatibility not established",
+      "stem": "A patient with COPD has separate prescribed nebulized medicines, including arformoterol solution. A trainee proposes combining all solutions in the same nebulizer cup to save time. What does the arformoterol product information specify about mixing with other nebulized drugs?",
+      "opts": [
+        "Physical and chemical compatibility, efficacy and safety of such mixing have not been established",
+        "All liquid nebulized medicines are compatible in any combination",
+        "Always combine arformoterol with a second long-acting beta agonist",
+        "Mixing guarantees that the prescribed doses reach the airway unchanged"
+      ],
+      "rationales": [
+        "The label states that compatibility, efficacy and safety of mixing arformoterol with other nebulized drugs have not been established. Follow the specific drug/device instructions and verify the treatment sequence rather than improvising.",
+        "Liquid appearance does not establish chemical or physical compatibility.",
+        "Concurrent use of another long-acting beta agonist can cause excessive exposure and serious effects.",
+        "Mixing may affect delivery and stability; equivalent dose delivery cannot be assumed."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc1e77b8-de28-498f-8aa4-6ee0fbd4a2e1"
+    },
+    {
+      "id": "NM08-053",
+      "d": "M",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "topic": "Risankizumab baseline liver tests for inflammatory bowel indication",
+      "stem": "An adult will start risankizumab for active Crohn disease. The nurse is reconciling the baseline investigations under the updated US SKYRIZI label. Which specific tests are recommended because of liver injury risk during induction?",
+      "opts": [
+        "Liver enzymes and bilirubin before initiation",
+        "Only a routine visual acuity screen because liver injury is not described",
+        "An antibody titer after completing treatment instead of baseline testing",
+        "No baseline laboratory tests in any patient receiving this medication"
+      ],
+      "rationales": [
+        "For the Crohn disease and ulcerative colitis indications, the label advises obtaining baseline liver enzymes and bilirubin because drug-related liver injury has occurred during induction. Follow the prescribing team's monitoring plan.",
+        "An eye examination cannot assess liver injury.",
+        "Testing only after treatment misses the baseline comparison and does not replace the named investigations.",
+        "The inflammatory bowel disease indication has explicit baseline hepatic monitoring requirements."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858&type=display"
+    },
+    {
+      "id": "NM08-054",
+      "d": "D",
+      "chapter": "Gastrointestinal-System",
+      "topic": "LIALDA mesalamine laboratory assay interference with normetanephrine",
+      "stem": "A patient receiving oral delayed-release mesalamine is undergoing evaluation involving a urinary normetanephrine assay measured by liquid chromatography with electrochemical detection. Which medication-related issue should be communicated to the laboratory and clinician?",
+      "opts": [
+        "Mesalamine may cause a falsely elevated urinary normetanephrine result with this method",
+        "The medication guarantees a falsely low result with every available assay method",
+        "Mesalamine converts urine normetanephrine into blood glucose",
+        "The assay result cannot be affected by a prescribed medication"
+      ],
+      "rationales": [
+        "The LIALDA label identifies possible spuriously elevated urinary normetanephrine results when measured using liquid chromatography with electrochemical detection. Inform the laboratory and clinician so the result can be interpreted in the context of the assay method and alternative testing where appropriate.",
+        "The stated direction and method specificity differ from a universal falsely low result.",
+        "The medicine does not convert the measured substance into glucose.",
+        "Assay interference from medications is a recognized issue and requires appropriate communication."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3098a080-be86-4265-9818-7fc4beab77b7"
+    },
+    {
+      "id": "NM08-055",
+      "d": "M",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Regional analgesia traumatic rib fractures effectiveness beyond resting pain",
+      "stem": "A patient with multiple rib fractures receives clinician-directed regional analgesia. The resting pain score improves substantially. Which additional measures best evaluate whether treatment is helping functional respiratory recovery?",
+      "opts": [
+        "Pain on movement, ability to breathe deeply and cough, oxygen needs and participation in mobilization",
+        "Resting pain alone, with no further clinical assessment",
+        "Only the number of fractures on the initial radiograph",
+        "The amount of opioid prescribed without observing the patient's respiratory response"
+      ],
+      "rationales": [
+        "ASRA's clinical education on traumatic rib fracture analgesia describes multidimensional assessment, including dynamic pain, respiratory capacity, cough, oxygen need, mobilization and opioid adverse effects. Resting comfort does not establish safe respiratory function.",
+        "Resting pain scores can miss pain that limits necessary deep breathing, coughing or movement.",
+        "Radiographic fracture number does not measure current analgesic function.",
+        "The prescribed amount is relevant but cannot substitute for assessment of analgesic effect and respiratory safety."
+      ],
+      "src": "https://asra.com/news-publications/asra-updates/blog-landing/legacy-b-blog-posts/2026/12/18/analgesic-management-of-traumatic-rib-fractures"
+    },
+    {
+      "id": "NM08-056",
+      "d": "E",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "One standard clinical handoff structure across setting",
+      "stem": "A ward introduces three different handoff forms for the same shift transition, and staff are uncertain which one to use. Which implementation approach does AHRQ TeamSTEPPS favor for routine transfer within one organization?",
+      "opts": [
+        "Choose a standard handoff approach and ensure all relevant staff know when and how to use it",
+        "Require each staff member to invent a separate handoff form every shift",
+        "Use no handoff structure because all information exists somewhere in the electronic record",
+        "Make multiple redundant forms mandatory without clarifying responsibility"
+      ],
+      "rationales": [
+        "AHRQ advises that a single standardized handoff approach understood and used by the team is preferable to multiple active competing tools. This promotes consistent transfer of important information and responsibility.",
+        "Individually invented forms risk omissions and inconsistency.",
+        "An electronic record supports handoff but does not by itself confirm that authority and responsibility have transferred.",
+        "Redundant forms can confuse users if the workflow and responsibilities remain unclear."
+      ],
+      "src": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html"
+    }
+  ]
+}

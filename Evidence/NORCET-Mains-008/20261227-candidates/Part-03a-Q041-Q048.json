@@ -1,0 +1,165 @@
+{
+  "status": "provisional; original candidates; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-041",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "Heel skin inspection with mirror when lateral positioning impossible",
+      "stem": "A patient needs regular heel skin inspection but clinical restrictions prevent safe lateral positioning. Which practical alternative does the International Pressure Injury Guideline suggest to improve visualization?",
+      "opts": [
+        "Use a mirror where appropriate to inspect the heel surface",
+        "Omit the heel assessment until the patient can stand",
+        "Inspect only the top of the foot and assume the heel is normal",
+        "Remove the pressure-relieving support permanently to avoid repeating the assessment"
+      ],
+      "rationales": [
+        "The guideline suggests that a mirror can make heel inspection easier when lateral positioning is not possible. Continue regular site inspection and appropriate pressure relief without violating the patient's positioning restrictions.",
+        "Pressure damage may develop while the patient remains bedbound, so the assessment should not be indefinitely delayed.",
+        "The upper foot does not reveal all changes on the pressure-bearing heel.",
+        "Maintaining appropriate heel offloading remains important; changing the support solely for convenience can increase risk."
+      ],
+      "src": "https://www.internationalguideline.com/heels"
+    },
+    {
+      "id": "NM08-042",
+      "d": "D",
+      "chapter": "Cardiovascular-System",
+      "topic": "Abnormal uterine bleeding during anticoagulation after pulmonary embolism",
+      "stem": "A patient on prescribed anticoagulation for a recent pulmonary embolism develops recurrent heavy menstrual bleeding. She is hemodynamically stable and is seeking advice before the next dose. According to the 2026 acute PE guideline, which management discussion is appropriate?",
+      "opts": [
+        "Coordinate evaluation of gynecologic and anticoagulant strategies rather than routinely stopping the anticoagulant independently",
+        "Advise stopping anticoagulation indefinitely as the default response to any menstrual bleeding",
+        "Ignore the bleeding because only intestinal bleeding matters during anticoagulation",
+        "Increase the anticoagulant dose to reverse heavy menstrual bleeding"
+      ],
+      "rationales": [
+        "The 2026 joint PE guideline supports discussion of options such as medical or gynecologic treatment and alternative anticoagulant approaches to manage abnormal uterine bleeding. Assess the severity and obtain prompt individualized review, balancing bleeding risk with recurrent PE risk.",
+        "Unplanned cessation can expose the patient to recurrent thrombosis; urgent changes should be clinician-directed when indicated.",
+        "Heavy uterine bleeding can be clinically important and may cause anemia or instability.",
+        "Increasing anticoagulant treatment does not correct uterine bleeding and could worsen it."
+      ],
+      "src": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005"
+    },
+    {
+      "id": "NM08-043",
+      "d": "M",
+      "chapter": "Community-Health-Nursing",
+      "topic": "CDC domestic measles outbreak travel early infant MMR",
+      "stem": "A 9-month-old infant is scheduled to travel within the United States to an area experiencing a measles outbreak. The destination's health department specifically recommends an early MMR dose for infants in this age range. Which vaccination plan reflects the December 2026 CDC travel advice?",
+      "opts": [
+        "Arrange clinician-directed early MMR vaccination before travel under the local outbreak recommendation",
+        "Wait until the first birthday even though the destination health department recommends earlier protection",
+        "Give every infant traveling domestically MMR before six months of age regardless of local circumstances",
+        "Count an early infant dose as proof that no future routine vaccine doses are needed"
+      ],
+      "rationales": [
+        "CDC advises early MMR for infants aged 6–11 months traveling to a US outbreak area when the destination health authority recommends it. After an early dose, the routine schedule still needs to be completed as applicable.",
+        "The stated outbreak recommendation permits early protection in eligible infants rather than waiting solely for routine age.",
+        "The recommendation is age- and outbreak-specific; it is not blanket early vaccination for all infants.",
+        "An early dose does not replace later age-appropriate routine doses."
+      ],
+      "src": "https://www.cdc.gov/measles/travel/index.html"
+    },
+    {
+      "id": "NM08-044",
+      "d": "M",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Congenital measles neonatal rash timing",
+      "stem": "A baby develops fever and a compatible rash on day 7 of life after documented maternal measles before delivery. Which timing makes congenital measles a relevant diagnostic consideration according to CDC?",
+      "opts": [
+        "Congenital measles may present as a febrile rash syndrome within the first ten days of life",
+        "A rash before age one year excludes measles under all circumstances",
+        "Measles cannot be acquired before birth under any circumstances",
+        "Congenital measles always presents exclusively after the fifth birthday"
+      ],
+      "rationales": [
+        "CDC describes transplacental transmission of measles with a congenital illness characterized by a febrile rash within ten days of birth. Prompt neonatal assessment, appropriate infection controls and laboratory confirmation are important; the timing alone does not prove diagnosis.",
+        "Infants can develop measles, including congenital infection.",
+        "Transmission to a fetus has been documented.",
+        "Congenital disease can present during the neonatal period rather than waiting until childhood."
+      ],
+      "src": "https://www.cdc.gov/measles/hcp/clinical-overview/index.html"
+    },
+    {
+      "id": "NM08-045",
+      "d": "M",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Pediatric TB palliative care alongside disease-directed treatment",
+      "stem": "An adolescent receiving treatment for drug-resistant tuberculosis has distressing breathlessness and the illness is disrupting schooling and family life. The family assumes palliative care can be discussed only after anti-TB treatment has ended. Which explanation follows WHO childhood TB guidance?",
+      "opts": [
+        "Age-appropriate palliative care can support symptoms and family needs alongside tuberculosis treatment",
+        "Palliative care must replace all potentially disease-directed treatment immediately",
+        "Family circumstances are unrelated to childhood palliative assessment",
+        "Only medication for breathlessness is relevant; psychosocial needs should never be discussed"
+      ],
+      "rationales": [
+        "WHO describes pediatric palliative care as support for symptoms, psychosocial needs, communication, development and families, and it may be offered while TB treatment continues. The patient's needs and goals guide the plan.",
+        "Palliative care and disease-directed treatment are not mutually exclusive.",
+        "Family circumstances can affect the child's well-being and care and should be considered.",
+        "Holistic pediatric palliative care includes psychological, social and other needs as well as symptom management."
+      ],
+      "src": "https://hth-ksp.who.int/tb/operational-handbooks/children-and-adolescents/module-5-management-of-tuberculosis-in-children-and-adolescents/content?id=2093"
+    },
+    {
+      "id": "NM08-046",
+      "d": "E",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "Advanced pressure injury assessment technology does not replace visual exam",
+      "stem": "A nurse educator introduces a thermographic device that can detect tissue temperature patterns in people at risk of pressure injuries. Which principle should accompany training under the International Guideline?",
+      "opts": [
+        "Treat technological results as additional information and continue standard visual and tactile skin assessment",
+        "Diagnose pressure injury solely from any change on a thermographic display",
+        "Stop skin inspection once the device becomes available",
+        "Use only a device result to exclude all causes of skin changes"
+      ],
+      "rationales": [
+        "The guideline describes advanced technologies as adjuncts to standard clinical assessment. Their readings can support prevention decisions, but temperature or other changes may also occur in conditions unrelated to pressure.",
+        "A change in the device result cannot by itself establish a pressure injury.",
+        "Visual and tactile assessment remain essential for evaluating skin and tissue.",
+        "Clinical context and accepted diagnostic criteria are required to distinguish causes of abnormalities."
+      ],
+      "src": "https://www.internationalguideline.com/advancedtech"
+    },
+    {
+      "id": "NM08-047",
+      "d": "D",
+      "chapter": "Respiratory-System",
+      "topic": "WHO bronchiolitis nebulized hypertonic saline bronchoconstriction caveat",
+      "stem": "An infant with bronchiolitis receives a clinician-directed trial of nebulized 3% saline according to the 2026 WHO guidance. Which potential treatment-related effect should the nurse monitor and communicate?",
+      "opts": [
+        "Bronchoconstriction, because hypertonic saline can provoke airway narrowing and may require clinician-directed bronchodilator coadministration",
+        "Hypertonic saline cannot narrow the airways under any circumstances",
+        "The nebulized solution always abolishes respiratory distress immediately",
+        "Airway monitoring is no longer needed once the first dose has been given"
+      ],
+      "rationales": [
+        "WHO conditionally suggests a trial of nebulized hypertonic saline in bronchiolitis and warns that it can induce bronchoconstriction; clinicians may need to consider bronchodilator coadministration. Observe respiratory effort, oxygenation and treatment tolerance and escalate deterioration.",
+        "The possibility of airway narrowing is explicitly recognized.",
+        "The guideline notes variable individual effectiveness; it is not an immediate guaranteed cure.",
+        "Infants with bronchiolitis still require ongoing respiratory assessment."
+      ],
+      "src": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622563/"
+    },
+    {
+      "id": "NM08-048",
+      "d": "M",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Case-specific radiography in bronchiolitis after persistent symptoms",
+      "stem": "An infant admitted with suspected bronchiolitis remains symptomatic more than two weeks without improvement despite the care plan. Under WHO's 2026 bronchiolitis guidance, which change may the clinician consider?",
+      "opts": [
+        "Chest imaging on a case-by-case basis to investigate alternative diagnoses or complications",
+        "Routine chest radiography for every infant with the first episode of uncomplicated bronchiolitis",
+        "Continue observation indefinitely because imaging can never help",
+        "Start antibiotics solely to treat characteristic nonspecific chest X-ray appearances without clinical review"
+      ],
+      "rationales": [
+        "WHO discourages routine initial radiography in typical bronchiolitis, but persisting symptoms beyond two weeks without improvement are among the situations where case-specific imaging can be considered. The clinician determines its purpose and timing.",
+        "Uncomplicated bronchiolitis is usually diagnosed clinically without routine imaging.",
+        "Ongoing symptoms can warrant investigation for an alternative cause or complication.",
+        "Nonspecific radiographic findings alone do not establish bacterial disease or justify antibiotic use."
+      ],
+      "src": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622567/"
+    }
+  ]
+}

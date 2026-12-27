@@ -1,0 +1,45 @@
+{
+  "status": "provisional; original candidates; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-032",
+      "d": "M",
+      "chapter": "Neurological-System",
+      "topic": "2026 small-fiber neuropathy diagnosis no stand-alone gold standard",
+      "stem": "A patient with suspected small-fiber neuropathy has an inconclusive diagnostic study. The clinician explains that several findings may need integration. What conclusion does the 2026 AANEM evidence review support?",
+      "opts": [
+        "No single available test has sufficient sensitivity and specificity to be treated as a stand-alone gold standard",
+        "A normal large-fiber study excludes all small-fiber neuropathy",
+        "Only corneal confocal microscopy can identify every case",
+        "One normal diagnostic result eliminates any need to consider clinical findings"
+      ],
+      "rationales": [
+        "The AANEM task force identifies skin biopsy as the best-validated direct test but concludes that no single test has sufficient accuracy to serve as a stand-alone gold standard. Findings should be interpreted together with the clinical evaluation.",
+        "Routine large-fiber studies can be normal in small-fiber disorders.",
+        "Corneal confocal microscopy has potential but requires further validation in isolated small-fiber neuropathy.",
+        "An inconclusive or normal test should not replace appropriate clinical assessment and specialist-directed investigation."
+      ],
+      "src": "https://pubmed.ncbi.nlm.nih.gov/41670166/"
+    },
+    {
+      "id": "NM08-036",
+      "d": "M",
+      "chapter": "Endocrine-System",
+      "topic": "Glucagon continuous infusion and necrolytic migratory erythema",
+      "stem": "A patient receiving clinician-directed continuous glucagon infusion develops a new red, erosive rash. The clinical team is considering a possible medication reaction. Which unusual skin reaction is described in the US glucagon injection label after continuous infusion?",
+      "opts": [
+        "Necrolytic migratory erythema",
+        "A permanent blue skin tattoo as an expected pharmacologic effect",
+        "A characteristic untreated herpes zoster infection caused by the glucagon molecule",
+        "An inevitable pressure ulcer at all bony prominences"
+      ],
+      "rationales": [
+        "The label describes necrolytic migratory erythema reported after continuous glucagon infusion and resolving after discontinuation. A new rash requires clinical evaluation and communication with the prescribing team; the cause must be established rather than assumed.",
+        "Blue tattooing is not a described expected glucagon effect.",
+        "Herpes zoster is viral reactivation and is not established as a predictable reaction to glucagon itself.",
+        "Pressure injuries relate to pressure and shear; they are not an inevitable glucagon effect."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d8c92cf-9263-4126-8a5b-4cd761e31bc1"
+    }
+  ]
+}
