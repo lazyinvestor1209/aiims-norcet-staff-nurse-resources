@@ -138,3 +138,10 @@ The current study app stores learner state in origin-specific browser local stor
 6. Keep canonical preview and GitHub Pages health checks during transition, and retain rollback ability. No paid service, account migration, domain purchase, external leaderboard activation or site deletion is part of the backup feature.
 
 The transfer tool is an explicit local file operation. Unit and browser regression use synthetic records only and do not collect or upload actual learner state.
+
+
+### Shared resource workspace and structured question banks
+
+Chapter overviews retain their direct study destinations, original index links, expandable study topics and anchors. Section indexes also discover active resources from the generated inventory, and defer individual progress rows until their group opens. The same compact row pattern serves individual topics, directories and My Progress.
+
+The build emits `question-bank-cache/<original path>.json` (schema 1) from the established parser. It retains exact IDs, stems, option order, keys, rationales and rejected-heading metadata. The unified MCQ browser validates the structured bank against the existing inventory before loading it; legacy or invalid caches fall back to canonical Markdown. Individual readers retain original Markdown notes and also verify the source fingerprint. This is a presentation/data-layer migration, not a rewrite of the editorial source or learner storage. Root full-syllabus mocks retain their existing independent workflow. Generated caches must not be manually edited.

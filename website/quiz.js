@@ -17,6 +17,24 @@ function parseBank(md){
  }
  return {items,rejected,total:starts.length};
 }
+// Generated question-bank data preserves the original parser IDs, keys and explanations.
+function sourceFingerprint(md){
+ let h=2166136261;for(let i=0;i<md.length;i++){h^=md.charCodeAt(i);h=Math.imul(h,16777619)}
+ return (h>>>0).toString(16)+'-'+md.length;
+}
+function compileQuestionBank(md,path,bank=parseBank(md)){
+ return {schema:1,path,sourceFingerprint:sourceFingerprint(md),signature:bankSignature(bank.items),cacheFingerprint:sourceFingerprint(JSON.stringify(bank)),bank};
+}
+function isCompiledBank(value,path,md){
+ if(!value||value.schema!==1||value.path!==path||(md!==undefined&&value.sourceFingerprint!==sourceFingerprint(md))||!/^([0-9a-f]+)-\d+$/.test(value.sourceFingerprint||''))return false;
+ const b=value.bank;if(!b||!Array.isArray(b.items)||!Array.isArray(b.rejected)||!Number.isSafeInteger(b.total)||b.total<0||b.total!==b.items.length+b.rejected.length)return false;
+ if(!b.rejected.every(x=>typeof x==='string'))return false;
+ const ids=new Set();for(const q of b.items){
+  if(!q||typeof q.id!=='string'||ids.has(q.id)||typeof q.stem!=='string'||!q.stem.trim()||typeof q.extra!=='string'||typeof q.explanation!=='string'||!Array.isArray(q.options)||q.options.length!==4||!q.options.every(x=>typeof x==='string')||!['A','B','C','D'].includes(q.key))return false;
+  ids.add(q.id);
+ }
+ return value.signature===bankSignature(b.items)&&value.cacheFingerprint===sourceFingerprint(JSON.stringify(b));
+}
 function scoreBank(items,selected,penalty){
  let correct=0,wrong=0,skipped=0;
  for(const q of items){const a=selected[q.id];if(!a)skipped++;else if(a===q.key)correct++;else wrong++}
@@ -144,8 +162,8 @@ function addStudyCelebration(host,animate=true){
  host.append(burst);burst.addEventListener('animationend',()=>burst.remove(),{once:true});
 }
 function answerStatus(q,selected){return !selected[q.id]?'skipped':selected[q.id]===q.key?'correct':'incorrect'}
-function mountQuiz(md,path,content,render,route){
- const bank=parseBank(md);if(!bank.total)return;
+function mountQuiz(md,path,content,render,route,bank=parseBank(md)){
+ if(!bank.total)return;
  const historical=typeof successorBankPath==='function'&&Boolean(successorBankPath(path));
  const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
  const btn=(label,fn,cls)=>{const b=el('button',label,cls);b.type='button';b.onclick=fn;
@@ -175,7 +193,7 @@ function mountQuiz(md,path,content,render,route){
  let difficulty='all',completedAt=null;
  const difficultyLabel=el('label','Learning difficulty '),difficultySelect=el('select');const counts=difficultyCounts(bank.items);
  for(const [level,label] of [['all','All'],['easy','Easy'],['medium','Medium'],['difficult','Difficult'],['unknown','Unlabelled']]){const option=el('option',label+' ('+counts[level]+')');option.value=level;option.disabled=counts[level]===0;difficultySelect.append(option)}difficultyLabel.append(difficultySelect);difficultyLabel.className='learning-difficulty';difficultySelect.setAttribute('aria-label','Learning difficulty');difficultySelect.title='Learning and quick practice only. Timed tests use the full bank.';config.append(difficultyLabel);difficultySelect.onchange=()=>{difficulty=difficultySelect.value;drawStartActions()};
- if(typeof attachBankProgress==='function')attachBankProgress(root,path);
+ if(typeof attachBankProgress==='function'){attachBankProgress(root,path);const panel=root.querySelector('.quiz-bank-progress');if(panel)actions.after(panel);}
  function attemptPayload(){return {signature,selected,finished,deadline,penalty,at,submitReason,completedAt,...(durationMs>0?{durationMs}:{}),...(timingVersion===1?{timingVersion:1,startedAt,questionMs:timedVisitClock?.snapshot()||{}}:{})}}
  function persist(){try{localStorage.setItem(attemptKey,JSON.stringify(attemptPayload()));lastTimingCheckpoint=Date.now();return true}catch{return false}}
  function getSaved(){try{return validateAttempt(JSON.parse(localStorage.getItem(attemptKey)||'null'),bank.items)}catch{return null}}
@@ -335,4 +353,4 @@ function mountQuiz(md,path,content,render,route){
  }
  drawStartActions();const saved=getSaved(),session=new URLSearchParams(location.search).get('session');if(session==='saved'){const query=new URLSearchParams(location.search),stem=query.get('question'),key=query.get('questionKey'),matches=bank.items.filter(q=>key?practiceKey(q)===key:q.stem===stem);if(matches.length===1)startLearning('saved',matches);else{setView('setup');state.textContent='This saved question has changed or could not be found. Choose a practice mode or read the original notes.'}}else if(['quick','review','remaining','mistakes','weak'].includes(session)){startLearning(session)}else if(new URLSearchParams(location.search).get('view')==='results'){if(saved?.finished)begin(saved);else{setView('setup');state.textContent='No saved result is available for this question bank.'}}
 }
-if(typeof module!=='undefined')module.exports={parseBank,scoreBank,bankSignature,validateAttempt,timedClock,resultMetrics,answerStatus,performanceFeedback,questionDifficulty,difficultyCounts,filterDifficulty,historyRow,saveHistoryRow,readHistoryRows,weakTopicRows,latestTopicOutcomes};
+if(typeof module!=='undefined')module.exports={parseBank,compileQuestionBank,isCompiledBank,sourceFingerprint,scoreBank,bankSignature,validateAttempt,timedClock,resultMetrics,answerStatus,performanceFeedback,questionDifficulty,difficultyCounts,filterDifficulty,historyRow,saveHistoryRow,readHistoryRows,weakTopicRows,latestTopicOutcomes};

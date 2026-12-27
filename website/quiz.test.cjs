@@ -96,3 +96,19 @@ require('./master-mocks.test.cjs');
  const race=new Store(),pp=Backup.plan(file,race);race.setItem(pp.changes[0].key,'changed');assert.throws(()=>Backup.apply(pp,race),/Preview again/);assert.equal(race.length,1);
  console.log('Study backup allowlist, round trip, compatible merge, conflicts, tamper, quota rollback and concurrent-write protection passed.');
 }
+
+// Generated browser banks preserve the parser output, existing IDs and rationales.
+{
+ const {compileQuestionBank,isCompiledBank,sourceFingerprint}=require('./quiz.js');
+ const path='Chapters/Test/MCQs/Example.md',compiled=compileQuestionBank(md,path);
+ assert.deepEqual(compiled.bank,bank);
+ assert.equal(isCompiledBank(JSON.parse(JSON.stringify(compiled)),path,md),true);
+ assert.equal(isCompiledBank(compiled,path),true);
+ assert.equal(isCompiledBank(compiled,path,md+'\nChanged source'),false);
+ assert.equal(isCompiledBank(compiled,path+'-renamed',md),false);
+ const changed=JSON.parse(JSON.stringify(compiled));
+ changed.bank.items[0].explanation+=' Modified rationale.';
+ assert.equal(isCompiledBank(changed,path),false);
+ assert.equal(compiled.cacheFingerprint,sourceFingerprint(JSON.stringify(compiled.bank)));
+ console.log('Structured cache preserves full parser output and rejects stale or altered payloads.');
+}
