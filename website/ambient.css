@@ -272,7 +272,9 @@ footer { color:var(--muted);border-top:1px solid var(--line); }
 /* Quiet mint workspace canvas: match the live full-mock catalog's base
    (#f2f7f6 day, #102426 night). Only the four overview destinations use
    this canvas; reader/exam/focus surfaces and white card faces stay intact.
-   The bounded, static wash adds no background animation or fixed layer. */
+   The bounded, static wash adds no background animation or fixed layer.
+   The preflight data-initial-page guard excludes transient Home markup on
+   inner routes even before app.js has initialized the route. */
 :root{
   --workspace-canvas:#f2f7f6;
   --workspace-canvas-wash:#e8f3ed;
@@ -285,17 +287,17 @@ html[data-theme=dark]{
 @media(max-width:600px){
   :root{--workspace-canvas-depth:14rem}
 }
-html.studio-react:has(#main > :is(#home,#library,#progress-page,#metrics):not([hidden])):not(:has(#main > #reader:not([hidden]))),
-html.studio-react:has(#main > :is(#home,#library,#progress-page,#metrics):not([hidden])):not(:has(#main > #reader:not([hidden]))) body{
+html.studio-react:is(:not([data-initial-page="inner"]):has(#main > #home:not([hidden])),:has(#main > :is(#library,#progress-page,#metrics):not([hidden]))):not(:has(#main > :is(#reader,#saved-page,#resume-page):not([hidden]))),
+html.studio-react:is(:not([data-initial-page="inner"]):has(#main > #home:not([hidden])),:has(#main > :is(#library,#progress-page,#metrics):not([hidden]))):not(:has(#main > :is(#reader,#saved-page,#resume-page):not([hidden]))) body{
   background-color:var(--workspace-canvas);
 }
-html.studio-react:has(#main > :is(#home,#library,#progress-page,#metrics):not([hidden])):not(:has(#main > #reader:not([hidden]))) body{
+html.studio-react:is(:not([data-initial-page="inner"]):has(#main > #home:not([hidden])),:has(#main > :is(#library,#progress-page,#metrics):not([hidden]))):not(:has(#main > :is(#reader,#saved-page,#resume-page):not([hidden]))) body{
   background-image:linear-gradient(180deg,var(--workspace-canvas-wash) 0,var(--workspace-canvas) var(--workspace-canvas-depth));
   background-repeat:no-repeat;
 }
 @media(forced-colors:active){
-  html.studio-react:has(#main > :is(#home,#library,#progress-page,#metrics):not([hidden])):not(:has(#main > #reader:not([hidden]))),
-  html.studio-react:has(#main > :is(#home,#library,#progress-page,#metrics):not([hidden])):not(:has(#main > #reader:not([hidden]))) body{
+  html.studio-react:is(:not([data-initial-page="inner"]):has(#main > #home:not([hidden])),:has(#main > :is(#library,#progress-page,#metrics):not([hidden]))):not(:has(#main > :is(#reader,#saved-page,#resume-page):not([hidden]))),
+  html.studio-react:is(:not([data-initial-page="inner"]):has(#main > #home:not([hidden])),:has(#main > :is(#library,#progress-page,#metrics):not([hidden]))):not(:has(#main > :is(#reader,#saved-page,#resume-page):not([hidden]))) body{
     background-color:Canvas;
     background-image:none;
   }
