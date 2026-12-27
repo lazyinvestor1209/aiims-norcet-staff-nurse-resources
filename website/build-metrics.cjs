@@ -2,7 +2,7 @@
 // Inventory of detected question occurrences, not a deduplicated or authenticated exam count.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process');
-const {parseBank,bankSignature,questionDifficulty}=require('./quiz.js');
+const {parseBank,bankSignature,questionDifficulty,compileQuestionBank}=require('./quiz.js');
 const {createHash}=require('node:crypto');
 const {buildMasterCatalog,masterPaperProfile}=require('./master-mocks.cjs');
 const {resourceMeta,historicalBankVersions,historicalBankExpectedOverlap,successorBankPath}=require('./titles.js');
@@ -85,6 +85,17 @@ assert.equal(resourceEditorialPriority('# Topic\n\nPriority: High yield'),'high'
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: Very important'),'high');
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: Basic'),'foundation');
 const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={},historicalRecords=[],draftRecords=[],conceptPracticeAudit=[];
+// Build versioned, structured practice data without rewriting any editorial source.
+const questionCache=path.join(__dirname,'question-bank-cache');
+fs.rmSync(questionCache,{recursive:true,force:true});
+function writeQuestionBankCache(rel,md,bank){
+ if(!bank.total)return null;
+ const target=path.join(questionCache,rel+'.json');
+ fs.mkdirSync(path.dirname(target),{recursive:true});
+ const payload=compileQuestionBank(md,rel,bank);
+ fs.writeFileSync(target,JSON.stringify(payload)+'\n');
+ return payload.cacheFingerprint;
+}
 // Count scoreable active stems only; option order, draft records and superseded banks do not earn mission credit.
 const missionStems=new Set();
 function normalizeMissionStem(stem){return String(stem).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
@@ -117,9 +128,10 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
    assert(meta.type!=='Theory'||slots===0,'Question-bearing document cannot remain pure Theory: '+rel);
   }
   if(!slots){if(kind==='pyq'){evidenceFiles++;evidencePaths.push(rel)}continue}
-  const items=parseBank(md).items,scoreable=items.length,questionKeys=items.map(practiceKey),signature=bankSignature(items);
+  const parsedBank=parseBank(md),items=parsedBank.items,scoreable=items.length,questionKeys=items.map(practiceKey),signature=bankSignature(items);
+  const cacheFingerprint=meta.draft||meta.type==='Draft question set'?null:writeQuestionBankCache(rel,md,parsedBank);
   const heading=md.match(/^#\s+(.+)$/m)?.[1]||path.basename(f,'.md').replace(/-/g,' ');
-  const record={path:rel,title:meta.title,category:kind,slots,scoreable,questionKeys,signature};
+  const record={path:rel,title:meta.title,category:kind,slots,scoreable,questionKeys,signature,cacheFingerprint};
   if(successorBankPath(rel)){historicalRecords.push({...record,successor:successorBankPath(rel)});continue}
   if(meta.draft||meta.type==='Draft question set'){draftRecords.push(record);continue}
   for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem){missionStems.add(stem);if(exclusiveVersionedStemCounts.has(stem))exclusiveVersionedStemCounts.set(stem,exclusiveVersionedStemCounts.get(stem)+1)}}
