@@ -187,6 +187,11 @@ def verify_compact_theory_card(page):
     print(f"Compact theory card at {page.viewport_size['width']}px: {card.bounding_box()['height']:.1f}px, one inventory count and one progress status",flush=True)
 
 def verify_compact_challenges(page):
+    telegram=page.locator("#home .home-community-links a")
+    expect(telegram).to_have_attribute("href","https://t.me/sarkaripenursing")
+    expect(telegram).to_be_visible()
+    assert telegram.bounding_box()["height"]>=44
+    expect(page.locator("footer a[href='https://t.me/sarkaripenursing']")).to_be_visible()
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
     history=page.locator("#full-syllabus-history-panel")
@@ -1384,6 +1389,24 @@ try:
         expect(page.locator("#unified-pyq .unified-pyq-card[data-source-path='"+archive_path+"']")).to_have_count(0)
         page.locator("#unified-pyq .unified-pyq-resources > summary").click()
         expect(page.locator('#unified-pyq .unified-pyq-resources a[href*="Biochemistry-and-Pathology-Past-Paper-Research-Register.md"]')).to_be_visible()
+        audit_path="Chapters/Nursing-Foundations/Concepts/Individual-Topic-Coverage-Audit.md"
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Concepts/"}))
+        ready(page)
+        expect(page.locator(".file-card[href*=Individual-Topic-Coverage-Audit]")).to_have_count(0)
+        assert page.evaluate("p=>isArchivalEvidenceDoc(p)&&!isLearnerHiddenDoc(p,{slots:1,type:'Theory'})",audit_path)
+        page.goto(base+"?"+urlencode({"doc":audit_path}))
+        ready(page)
+        assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p",audit_path)
+        theory_path="Chapters/Nursing-Foundations/Concepts/01A-Nursing-Process-and-Care-Planning.md"
+        page.goto(base+"?"+urlencode({"doc":theory_path}))
+        ready(page)
+        expect(page.locator("#content")).not_to_contain_text("Allocation does not duplicate authorship")
+        expect(page.locator("#content")).to_contain_text("Think of the nursing process as a systematic way to care for a patient")
+        expect(page.locator('#content > p a[href*="A_Y7DtgZbyg"]')).to_have_count(1)
+        expect(page.locator('#content > p a[href*="Nczi2xT76QA"]')).to_have_count(1)
+        page.goto(base+"?"+urlencode({"doc":theory_path,"source":"1"}))
+        ready(page)
+        expect(page.locator("#content")).to_contain_text("Allocation does not duplicate authorship")
         guide_path="Chapters/Nursing-Management-and-Education/Concepts/04-Quality-Improvement-and-Audit.md"
         page.goto(base+"?"+urlencode({"doc":guide_path}))
         ready(page)
@@ -1705,6 +1728,13 @@ try:
             if folder=="MCQs":
                 collection=page.locator("#unified-mcq")
                 expect(collection.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible()
+                expect(page.locator("#focus-study")).to_be_hidden()
+                focus=collection.locator(".collection-reader-toolbar button[aria-pressed]")
+                expect(focus).to_have_count(1)
+                focus.click()
+                expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","true")
+                focus.click()
+                expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","false")
                 assert collection.locator(".unified-pyq-card").count()<=12
                 expect(collection.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
                 collection.locator(".unified-mcq-resources > summary").click()

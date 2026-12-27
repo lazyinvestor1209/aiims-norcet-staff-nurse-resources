@@ -29,6 +29,8 @@ def learner_hidden_resource(path, meta):
     if not re.fullmatch(r"Chapters/[^/]+/.+\.md", path, re.I) or meta.get("slots") != 0 or meta.get("draft") or meta.get("historical"):
         return False
     name = path.rsplit("/", 1)[-1]
+    if re.fullmatch(r"Chapters/[^/]+/Concepts/(?:[^/]+-)?Individual-Topic-Coverage-Audit\.md", path, re.I):
+        return True
     if meta.get("type") == "Study guide" and re.fullmatch(r"Chapters/[^/]+/Concepts/[^/]+-(?:Topic-Coverage-Map|Cross-Chapter-Allocation)\.md", path, re.I):
         return True
     return bool(re.search(r"-Candidate-(?:Checkpoint|Index|Inventory|Review)\.md$|^WORK-CHECKPOINT\.md$|-(?:Original-MCQ-Inventory|Run-\d+-Inventory|\d+-Expansion-Inventory)\.md$|^PR\d+-PR\d+-Initial-Overlap-Allocation-Register\.md$|^Batch-\d+-.+(?:Evidence-Ledger|Corrective-Audit(?:-and-Evidence)?|Curriculum-and-Evidence-Ledger|Evidence-and-Curriculum-Ledger)\.md$|-Mock-?\d+-Evidence-and-Release-Register\.md$|-Past-Paper-Research-Register\.md$", name, re.I))
@@ -280,6 +282,11 @@ def verify_compact_theory_card(page):
     print(f"Compact theory card at {page.viewport_size['width']}px: {card.bounding_box()['height']:.1f}px, one inventory count and one progress status",flush=True)
 
 def verify_compact_challenges(page):
+    telegram=page.locator("#home .home-community-links a")
+    expect(telegram).to_have_attribute("href","https://t.me/sarkaripenursing")
+    expect(telegram).to_be_visible()
+    assert telegram.bounding_box()["height"]>=44
+    expect(page.locator("footer a[href='https://t.me/sarkaripenursing']")).to_be_visible()
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
     history=page.locator("#full-syllabus-history-panel")
@@ -1093,6 +1100,13 @@ with sync_playwright() as p:
         respiratory.get_by_role("link",name="Respiratory System MCQs",exact=True).click()
         ready()
         expect(page.locator("#unified-mcq .unified-pyq-card[data-mode=interactive]").first).to_be_visible()
+        expect(page.locator("#focus-study")).to_be_hidden()
+        collection_focus=page.locator("#unified-mcq .collection-reader-toolbar button[aria-pressed]")
+        expect(collection_focus).to_have_count(1)
+        collection_focus.click()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","true")
+        collection_focus.click()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","false")
         expect(page.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
         page.locator(".unified-mcq-resources > summary").click()
         sample="Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md"
