@@ -1,0 +1,85 @@
+{
+  "status": "provisional; original alternatives; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-037",
+      "d": "M",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Postpartum influenza temporary maternal-infant separation individualized duration",
+      "stem": "A hospitalized mother with confirmed influenza temporarily chooses separation from her newborn after counseling. The team asks whether CDC specifies one mandatory number of hours of separation for all affected mothers. Which answer is correct?",
+      "opts": [
+        "The optimal separation length is not established; weigh transmission risk and bonding individually",
+        "A seven-day separation is compulsory for every mother regardless of symptoms or precautions",
+        "Separation must last until the infant reaches six months",
+        "Separation must always end immediately after the first antiviral dose"
+      ],
+      "rationales": [
+        "CDC states that the best duration of temporary hospital separation has not been established. The care team and mother should balance infection transmission risk with bonding and feeding needs, considering clinical status and precautions rather than imposing one fixed duration.",
+        "The influenza precautions guidance does not turn into a universal requirement for mother-infant separation of a fixed duration.",
+        "A six-month separation is not supported and would be harmful to bonding and feeding.",
+        "One antiviral dose does not establish that the transmission risk is negligible."
+      ],
+      "src": "https://www.cdc.gov/flu/hcp/infection-control/peri-post-settings.html"
+    },
+    {
+      "id": "NM08-038",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "Phytonadione ampule shattering recall and staff safety",
+      "stem": "The medication safety nurse receives the December 2026 FDA notice for specified phytonadione ampule lots. Which physical safety hazard is described, separate from the medicine's intended pharmacological effect?",
+      "opts": [
+        "The glass ampule may break or shatter during opening and injure the user's hand",
+        "The unopened ampule routinely produces a dangerous gas as a normal property of vitamin K",
+        "The medicine causes a wound merely by being displayed on the medication chart",
+        "The ampule automatically sterilizes glass fragments after opening"
+      ],
+      "rationales": [
+        "The notice identifies affected ampules as potentially breaking or shattering when opened, creating a risk of cuts or lacerations. Facilities should verify lot identification and follow the recall procedure to avoid use of affected stock.",
+        "The notice concerns glass breakage, not normal gas generation.",
+        "Medication chart entry does not cause a physical glass injury.",
+        "Glass fragments are a physical hazard and are not sterilized by the ampule."
+      ],
+      "src": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml"
+    },
+    {
+      "id": "NM08-039",
+      "d": "D",
+      "chapter": "Child-Health-Nursing",
+      "topic": "WHO pneumonia antibiotic evidence gap age 5–9",
+      "stem": "A nurse educator is preparing a session on WHO's guideline on childhood pneumonia and diarrhoea. A trainee proposes stating that WHO identified one antibiotic as having the highest effectiveness for suspected pneumonia in all children aged 5–9 years. Which correction reflects the guideline?",
+      "opts": [
+        "WHO makes no recommendation about the highest-effectiveness antibiotic in this age group because of an evidence gap",
+        "WHO recommends withholding all antibiotics in every child aged 5–9 years with pneumonia",
+        "WHO states that all antibiotics are equally effective at every dose",
+        "WHO recommends using only the same regimen used for all children under two months"
+      ],
+      "rationales": [
+        "The guideline notes insufficient evidence to recommend which antibiotic is most effective for suspected pneumonia at ages 5–9 years. This does not mean treatment should be withheld; use the appropriate clinical evaluation and applicable local treatment pathway.",
+        "A lack of a comparative recommendation is not an instruction to leave bacterial pneumonia untreated.",
+        "The evidence gap does not prove all medicines or doses have equivalent effects.",
+        "Infant regimens are not automatically appropriate for all older children."
+      ],
+      "src": "https://iris.who.int/bitstream/handle/10665/380059/9789240103412-eng.pdf"
+    },
+    {
+      "id": "NM08-040",
+      "d": "E",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Postpartum influenza expressed breast milk healthy caregiver",
+      "stem": "A mother with symptomatic influenza wishes to provide expressed breast milk while being temporarily separated from her newborn. According to CDC breastfeeding guidance, who should give the expressed milk if feasible?",
+      "opts": [
+        "A healthy caregiver who does not have influenza",
+        "An unassessed symptomatic visitor whenever available",
+        "Only a person who is also receiving antiviral treatment",
+        "No one, because influenza is necessarily transmitted through breast milk"
+      ],
+      "rationales": [
+        "CDC advises that a healthy caregiver without influenza can feed the expressed milk when possible. This supports nutrition while reducing the infant's close exposure to respiratory secretions; appropriate milk handling and hand hygiene remain important.",
+        "A symptomatic visitor may expose the infant to respiratory infection.",
+        "Antiviral treatment is not a requirement for a healthy caregiver to give expressed milk.",
+        "Influenza is not considered transmitted through breast milk, and expressed milk can be useful in this situation."
+      ],
+      "src": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/flu.html"
+    }
+  ]
+}

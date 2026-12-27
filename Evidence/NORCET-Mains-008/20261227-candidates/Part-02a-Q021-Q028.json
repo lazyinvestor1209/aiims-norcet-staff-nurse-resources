@@ -1,0 +1,165 @@
+{
+  "status": "provisional; original alternatives; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-021",
+      "d": "M",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Immediate polio protection during pregnancy",
+      "stem": "A pregnant traveler must enter a location with substantial poliovirus exposure risk, and the clinician determines that immediate protection is necessary. Under CDC's US pregnancy vaccination guidance, what is the applicable principle for inactivated polio vaccine?",
+      "opts": [
+        "It can be administered when increased exposure risk requires immediate protection after clinical assessment",
+        "Pregnancy is an absolute contraindication to IPV even when exposure risk is high",
+        "A live oral polio vaccine should automatically be substituted in pregnancy",
+        "The vaccine must always be deferred until six months postpartum"
+      ],
+      "rationales": [
+        "CDC generally advises avoiding IPV during pregnancy on theoretical grounds, but it may be given according to adult schedules when elevated infection risk requires immediate protection. The decision is individualized and follows the applicable local guidance.",
+        "The stated precaution is not an absolute prohibition in the high-risk circumstance described.",
+        "The named guidance is for IPV, which is inactivated; switching to a live vaccine is not the stated recommendation.",
+        "Waiting until months after birth would fail to address immediate exposure when protection is considered necessary."
+      ],
+      "src": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/"
+    },
+    {
+      "id": "NM08-022",
+      "d": "D",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "topic": "Vaccine two half-volume doses administered same day",
+      "stem": "During a clinic audit, an adult who required a full-volume formulation was found to have received two half-volume formulations of the same vaccine during the same clinic day. Under CDC's general vaccine administration guidance, how may these doses be counted?",
+      "opts": [
+        "They may together count as one full dose",
+        "They must be counted as two complete series doses",
+        "Neither dose can ever count, even when both half volumes were given the same day",
+        "They automatically count as a booster and a separate primary vaccination"
+      ],
+      "rationales": [
+        "CDC states that two half-volume formulations already administered on the same clinic day to a person for whom a full-volume formulation is recommended may together count as one full dose. The incident still requires appropriate documentation and error review.",
+        "Two half volumes equal the product volume of one full dose, not two complete doses.",
+        "The cited guidance specifically allows same-day half-dose aggregation in the stated circumstance.",
+        "This is one full dose equivalence, not two schedule positions or a particular booster designation."
+      ],
+      "src": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/vaccine-administration.html"
+    },
+    {
+      "id": "NM08-023",
+      "d": "M",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "ADAKVEO delayed scheduled infusion over 2 weeks",
+      "stem": "A patient receiving prescribed crizanlizumab missed a maintenance infusion and returns 19 days after the scheduled date. According to the ADAKVEO label, what schedule should the nurse verify with the hematology team?",
+      "opts": [
+        "Give the missed dose as soon as appropriate and continue every four weeks thereafter",
+        "Give two infusions on the same day to restore the original calendar",
+        "Wait until the next original appointment without administering the missed dose",
+        "Restart the full loading schedule automatically for every delayed infusion"
+      ],
+      "rationales": [
+        "The label says to administer a missed ADAKVEO dose as soon as possible. When this occurs more than two weeks after the missed date, the subsequent schedule is every four weeks from that administration.",
+        "Two infusions on one day are not the recommended correction.",
+        "Delaying further would not follow the instruction to administer the missed dose promptly.",
+        "The label gives a maintenance scheduling adjustment rather than an automatic restart of loading therapy."
+      ],
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b2b7f8b4-fe9a-4a86-8129-9e43f99a20c6"
+    },
+    {
+      "id": "NM08-024",
+      "d": "E",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hemoglobin S red cell susceptibility to oxidative injury",
+      "stem": "A hematology nurse explains a biochemical characteristic of sickle erythrocytes related to chronic hemolysis. Which property is described in the US L-glutamine oral powder information?",
+      "opts": [
+        "Sickle red cells are more vulnerable to oxidative damage than normal red cells",
+        "Sickle red cells cannot suffer any oxidative injury",
+        "Sickle red cells lack hemoglobin throughout their lifespan",
+        "Sickle red cells permanently stop using cellular energy after birth"
+      ],
+      "rationales": [
+        "The label describes an increased vulnerability of sickle red cells to oxidative damage. This can contribute to shortened cell survival and vaso-occlusive problems in sickle cell disease.",
+        "Sickle red cells are susceptible to oxidative injury rather than protected from it.",
+        "The abnormality involves hemoglobin S; the cells do not lack all hemoglobin.",
+        "Red cells need metabolic pathways for energy and maintenance of cell function."
+      ],
+      "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f324755-159b-40ee-a9f4-e6800558acf3"
+    },
+    {
+      "id": "NM08-025",
+      "d": "M",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "NCI severe cancer treatment diarrhea count above baseline",
+      "stem": "A patient receiving systemic cancer treatment usually passes one formed stool each day. Today he has had eight watery stools, and the nurse is contacting the oncology team. According to NCI's patient guidance, which feature supports urgent evaluation for potentially severe diarrhea?",
+      "opts": [
+        "Seven additional stools above his usual daily frequency",
+        "Only the fact that the patient ate solid food today",
+        "An unchanged stool count from his personal baseline",
+        "The absence of any bowel movement for eight days"
+      ],
+      "rationales": [
+        "NCI describes seven or more bowel movements above a patient's usual daily number as potentially severe and potentially requiring hospital treatment. Assess hydration, vital signs, associated symptoms and the treatment history, and promptly contact the oncology team.",
+        "Food intake alone does not determine diarrhea severity.",
+        "The count has materially increased from baseline; it is not unchanged.",
+        "No bowel movements would raise a different concern, not explain this diarrhea episode."
+      ],
+      "src": "https://www.cancer.gov/about-cancer/treatment/side-effects/diarrhea"
+    },
+    {
+      "id": "NM08-026",
+      "d": "M",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "topic": "Hepatitis B vaccination in pregnancy risk to fetus",
+      "stem": "A pregnant patient has not completed hepatitis B vaccination and asks whether the vaccine could transmit HBV to the fetus. Under CDC's US guidance, which explanation is correct?",
+      "opts": [
+        "Available hepatitis B vaccines contain a noninfectious surface antigen and cannot cause HBV infection in the fetus",
+        "The vaccine contains replicating hepatitis B virus and usually infects the fetus",
+        "A vaccine given during pregnancy always produces fetal hepatitis",
+        "Hepatitis B vaccine can protect the mother only if it is administered after breastfeeding ends"
+      ],
+      "rationales": [
+        "CDC explains that the available hepatitis B vaccines contain noninfectious hepatitis B surface antigen. Pregnancy is not a contraindication; vaccination when indicated protects the pregnant patient without causing hepatitis B infection.",
+        "The vaccine antigen does not replicate as a complete virus.",
+        "Fetal HBV infection is not an expected result of administering a noninfectious antigen vaccine.",
+        "Breastfeeding does not require delaying indicated vaccination."
+      ],
+      "src": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/"
+    },
+    {
+      "id": "NM08-027",
+      "d": "E",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Vaccination of household contacts of pregnant patient against varicella",
+      "stem": "A household contact of a pregnant woman has no evidence of immunity to varicella and asks whether living with the pregnant person rules out varicella vaccination. Under CDC guidance, what should the nurse explain?",
+      "opts": [
+        "A pregnant household member is not itself a contraindication to vaccination of the susceptible contact",
+        "All contacts of pregnant people must avoid vaccination until the pregnancy ends",
+        "Varicella vaccination is required for the pregnant woman instead of the contact",
+        "The household contact must be considered immune without vaccination because pregnancy is present"
+      ],
+      "rationales": [
+        "CDC distinguishes the contraindication in a pregnant vaccine recipient from vaccination of nonimmune household contacts. Having a pregnant person at home is not itself a reason to withhold indicated varicella vaccine from an otherwise eligible contact.",
+        "A blanket deferment leaves susceptible contacts vulnerable to infection.",
+        "Live varicella vaccine is contraindicated during pregnancy; the question concerns the contact.",
+        "Another person's pregnancy does not establish immunity in a susceptible individual."
+      ],
+      "src": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/"
+    },
+    {
+      "id": "NM08-028",
+      "d": "D",
+      "chapter": "Perioperative-Nursing",
+      "topic": "FDA scope reprocessor import alert clinical continuity guidance",
+      "stem": "A facility has an Olympus endoscope reprocessor previously purchased and is reviewing the October 2026 FDA import alert for certain Japan-manufactured devices. What should the sterile-processing nurse distinguish before deciding whether the existing equipment must be withdrawn?",
+      "opts": [
+        "An import restriction is not automatically equivalent to a recall of all previously purchased devices; verify the specific affected products and current FDA/manufacturer instructions",
+        "Every import alert automatically means all existing equipment from that manufacturer must be immediately discarded",
+        "An import alert removes the need to follow device reprocessing instructions",
+        "A facility may ignore product-specific safety communications if the equipment is already owned"
+      ],
+      "rationales": [
+        "The October 2026 FDA alert restricts future imports of specified models. It allows existing affected devices to continue in use if functioning without problems, but a separate recall may require specific actions. Continue approved reprocessing, leak testing, maintenance and patient safety procedures; do not use a damaged device.",
+        "The alert does not by itself prove all existing equipment is subject to a discard instruction.",
+        "Reprocessing instructions remain essential to safe use.",
+        "Prior purchase does not eliminate the need to review applicable safety notices and actions."
+      ],
+      "src": "https://www.fda.gov/medical-devices/letters-health-care-providers/update-import-alert-certain-olympus-medical-devices-manufactured-japan-letter-health-care-providers"
+    }
+  ]
+}

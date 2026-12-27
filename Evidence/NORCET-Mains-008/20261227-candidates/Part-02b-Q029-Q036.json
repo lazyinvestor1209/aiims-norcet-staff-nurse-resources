@@ -1,0 +1,165 @@
+{
+  "status": "provisional; original alternatives; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-029",
+      "d": "E",
+      "chapter": "Nervous-System",
+      "topic": "Sudomotor axon reflex testing measurement",
+      "stem": "A patient with possible autonomic neuropathy is scheduled for quantitative sudomotor axon reflex testing (QSART). Which function does this investigation assess?",
+      "opts": [
+        "Sweating responses at selected body sites",
+        "Visual acuity in each eye",
+        "Electrical conduction through the coronary arteries",
+        "The amount of hemoglobin in circulating blood"
+      ],
+      "rationales": [
+        "NINDS identifies QSART as an autonomic test that measures the ability to sweat at several limb sites. Abnormal responses may contribute to an assessment of peripheral autonomic nerve dysfunction.",
+        "Visual acuity is evaluated by vision testing rather than a sudomotor study.",
+        "Coronary evaluation requires cardiovascular investigations, not a sweat-response test.",
+        "Hemoglobin is assessed from a blood specimen."
+      ],
+      "src": "https://www.ninds.nih.gov/health-information/disorders/peripheral-neuropathy"
+    },
+    {
+      "id": "NM08-030",
+      "d": "M",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Vascularized bone graft for osteonecrosis concept",
+      "stem": "During surgical teaching for osteonecrosis, a patient asks what distinguishes a vascularized bone graft from an ordinary graft. Which explanation reflects NIAMS guidance?",
+      "opts": [
+        "The transplanted healthy bone is transferred with its blood supply to help the affected area heal",
+        "The bone is transferred without any living tissue or blood supply by definition",
+        "The operation removes all blood supply from the affected joint permanently",
+        "The graft is a medication injected into the joint rather than transplanted tissue"
+      ],
+      "rationales": [
+        "NIAMS describes a vascularized bone graft as transferring healthy bone together with its blood supply. Restoring living tissue and circulation may support healing in appropriately selected patients.",
+        "The vascular component is the defining feature of this type of graft.",
+        "Its purpose is to provide viable tissue and circulation, not permanently remove circulation.",
+        "A graft is surgically transferred tissue, distinct from a medication injection."
+      ],
+      "src": "https://www.niams.nih.gov/health-topics/osteonecrosis/diagnosis-treatment-and-steps-to-take"
+    },
+    {
+      "id": "NM08-031",
+      "d": "M",
+      "chapter": "Psychology-and-Sociology",
+      "topic": "Social anxiety exposure therapy graded participation",
+      "stem": "A patient with social anxiety is learning to participate in short, structured interactions during psychotherapy before attempting larger social situations. Which psychological treatment method uses gradual confrontation of feared activities?",
+      "opts": [
+        "Exposure therapy",
+        "Free association without structured confrontation",
+        "Thought suppression whenever anxiety starts",
+        "Punishment for avoiding social interactions"
+      ],
+      "rationales": [
+        "NIMH describes exposure therapy as a cognitive-behavioral method of progressively addressing feared situations, so the person can engage in activities they have avoided. It should be planned collaboratively at a suitable pace.",
+        "Free association can be part of other psychotherapeutic approaches but is not the defined gradual exposure method.",
+        "Forcibly suppressing a thought does not describe structured, evidence-based exposure.",
+        "Punishment is not required to support therapeutic learning and may increase distress."
+      ],
+      "src": "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness"
+    },
+    {
+      "id": "NM08-032",
+      "d": "M",
+      "chapter": "Neurological-System",
+      "topic": "Functional neurological disorder can coexist organic conditions",
+      "stem": "A patient has a specialist diagnosis of functional neurological disorder. The patient now reports a new symptom unlike previous episodes. Which principle should guide nursing assessment?",
+      "opts": [
+        "Other neurological or medical conditions may coexist, so evaluate and escalate new symptoms appropriately",
+        "All future neurological symptoms must be assigned to the functional diagnosis without assessment",
+        "Normal previous imaging proves there can never be another neurological disorder",
+        "The patient's new symptom is necessarily an intentionally produced behavior"
+      ],
+      "rationales": [
+        "NINDS notes that functional neurological disorder may coexist with other disorders. New or changed symptoms need appropriate evaluation, and functional symptoms are genuine rather than voluntarily produced.",
+        "A previous diagnosis should not prevent assessment of a new clinical presentation.",
+        "Prior normal imaging does not exclude a newly developed condition or all possible disorders.",
+        "Functional symptoms are not intentionally fabricated, so this conclusion is unjustified."
+      ],
+      "src": "https://www.ninds.nih.gov/health-information/disorders/functional-neurologic-disorder"
+    },
+    {
+      "id": "NM08-033",
+      "d": "E",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Seasonal influenza environmental cleaning in aerosol areas",
+      "stem": "A respiratory ward is revising environmental cleaning guidance for routine rooms where aerosol-generating procedures have been performed on seasonal influenza patients. According to CDC, what approach is adequate for influenza environmental control, in addition to required ventilation and PPE precautions?",
+      "opts": [
+        "Use the usual appropriate cleaning and disinfection procedures with the specified product contact time",
+        "Sterilize every wall and ceiling using surgical autoclaves after each procedure",
+        "Switch to dry dusting alone because influenza transmission is respiratory",
+        "Omit surface cleaning whenever a respiratory isolation room is used"
+      ],
+      "rationales": [
+        "CDC states that appropriate routine environmental cleaning and disinfection are adequate for influenza, including areas in which aerosol-generating procedures are performed. This does not remove additional respiratory protection or air-handling requirements.",
+        "Whole-room surfaces are not processed in autoclaves; the appropriate environmental product and procedure should be used.",
+        "Respiratory secretions can contaminate surfaces, so dry dusting alone does not provide the recommended control.",
+        "Isolation and environmental cleaning are complementary safeguards."
+      ],
+      "src": "https://www.cdc.gov/flu/hcp/infection-control/healthcare-settings.html"
+    },
+    {
+      "id": "NM08-034",
+      "d": "D",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Short bowel syndrome fluid choices after colectomy",
+      "stem": "An adult with short bowel syndrome and no remaining colon reports increasing dehydration despite drinking very large amounts of plain water and other low-electrolyte beverages. What issue should the nurse discuss with the intestinal rehabilitation clinician?",
+      "opts": [
+        "Excess low-electrolyte fluid can worsen fluid losses in some patients; review the prescribed oral rehydration and fluid plan",
+        "Unlimited plain water always corrects sodium and fluid loss in short bowel syndrome",
+        "The absence of a colon prevents fluid losses and rules out dehydration",
+        "All oral fluid should be stopped indefinitely without specialist review"
+      ],
+      "rationales": [
+        "NIDDK notes that excess intake of some liquids can worsen dehydration, particularly after colon removal. The team should assess losses and electrolytes and provide an individualized oral rehydration and fluid plan.",
+        "Plain water is not a complete replacement for substantial electrolyte-rich intestinal losses and may worsen net losses in certain patients.",
+        "The colon contributes to water and electrolyte recovery; its absence can increase vulnerability to dehydration.",
+        "Stopping fluids independently could worsen dehydration and is not an appropriate general response."
+      ],
+      "src": "https://www.niddk.nih.gov/health-information/digestive-diseases/short-bowel-syndrome/treatment"
+    },
+    {
+      "id": "NM08-035",
+      "d": "M",
+      "chapter": "Cardiovascular-System",
+      "topic": "Rheumatic heart disease endocarditis prophylaxis prosthetic valve distinction",
+      "stem": "An adult with rheumatic heart disease without a prosthetic valve asks whether antibiotics are automatically required before every dental procedure because of the rheumatic diagnosis itself. What distinction does CDC make when summarizing AHA guidance?",
+      "opts": [
+        "Rheumatic heart disease alone does not establish an endocarditis prophylaxis indication; a prosthetic valve is a relevant specific high-risk condition",
+        "Every patient with rheumatic heart disease needs antibiotic prophylaxis before every dental procedure regardless of valve status",
+        "No patient with a prosthetic valve should ever receive dental prophylaxis",
+        "Prophylactic antibiotics are appropriate after routine dental brushing every day"
+      ],
+      "rationales": [
+        "CDC notes that AHA recommendations no longer indicate endocarditis prophylaxis solely for rheumatic heart disease unless a prosthetic valve is present. Other specific high-risk criteria and the type of procedure must be evaluated, so confirm the individualized indication.",
+        "A blanket rule for all rheumatic disease is not the cited recommendation.",
+        "Prosthetic valves are relevant high-risk conditions in which specified procedures may require prophylaxis.",
+        "Daily antibiotics after brushing are not the recommended endocarditis prevention approach."
+      ],
+      "src": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html"
+    },
+    {
+      "id": "NM08-036",
+      "d": "M",
+      "chapter": "Endocrine-System",
+      "topic": "FDA TRUE METRIX E-5 ambiguous glucose meter code",
+      "stem": "A patient using an affected TRUE METRIX blood glucose meter sees the E-5 error code. Under the FDA's 2026 alert, why is it unsafe to treat the displayed code as definite evidence of extreme hyperglycemia?",
+      "opts": [
+        "The same code can indicate very high glucose or a test-strip error with actual glucose low, normal or high",
+        "E-5 always indicates blood glucose greater than 600 mg/dL regardless of strip function",
+        "E-5 indicates that the patient has no measurable blood glucose",
+        "The error code is a reliable substitute for a valid measured glucose result"
+      ],
+      "rationales": [
+        "FDA states that affected meters can show E-5 both for very high glucose exceeding 600 mg/dL and for strip errors. The actual glucose may be low, normal or high. Patients should follow their safety plan, promptly obtain professional help if symptomatic, and arrange alternative monitoring as recommended.",
+        "The code is ambiguous and cannot establish severe hyperglycemia by itself.",
+        "The display is not a measurement of zero glucose.",
+        "A code is not a valid numerical glucose result and should not replace appropriate testing or clinical assessment."
+      ],
+      "src": "https://www.fda.gov/medical-devices/safety-communications/risks-using-true-metrix-blood-glucose-monitoring-systems-trividia-health-fda-safety-communication"
+    }
+  ]
+}

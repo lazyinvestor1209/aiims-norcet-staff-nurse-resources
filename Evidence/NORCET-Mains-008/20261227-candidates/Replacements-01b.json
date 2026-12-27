@@ -1,0 +1,25 @@
+{
+  "status": "provisional; original alternatives; full clinical and semantic QA pending",
+  "questions": [
+    {
+      "id": "NM08-009",
+      "d": "M",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "Short bowel syndrome pediatric development of oral feeding skills",
+      "stem": "A young child receiving nutritional support for short bowel syndrome is now clinically able to take limited food and fluid by mouth. The intestinal rehabilitation team is reviewing whether to introduce oral experiences. What developmental reason does NIDDK describe for doing so when safe?",
+      "opts": [
+        "Early safe eating and drinking can help prevent later difficulties with oral feeding",
+        "Avoid all oral experiences until school age to ensure normal feeding development",
+        "Oral feeding is unnecessary whenever the child receives nutrition through another route",
+        "Offer an unrestricted oral diet despite the prescribed intestinal rehabilitation plan"
+      ],
+      "rationales": [
+        "NIDDK notes that infants and young children with short bowel syndrome may benefit from eating and drinking as soon as they can safely do so, to reduce later feeding difficulties. The rehabilitation team determines appropriate amount, texture and monitoring.",
+        "Delaying age-appropriate oral experience without clinical need may contribute to later feeding difficulty.",
+        "Alternative nutrition supports growth but does not replace the developmental experience of safe oral feeding.",
+        "The child still requires an individualized intestinal rehabilitation plan because absorption, fluid losses and tolerance vary."
+      ],
+      "src": "https://www.niddk.nih.gov/health-information/digestive-diseases/short-bowel-syndrome/treatment"
+    }
+  ]
+}
