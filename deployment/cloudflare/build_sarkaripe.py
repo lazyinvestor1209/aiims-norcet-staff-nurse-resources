@@ -1,0 +1,71 @@
+#!/usr/bin/env python3
+"""Build the SarkariPe public-launch artifact, not the legacy preview.
+
+Cloudflare Pages build command: python3 deployment/cloudflare/build_sarkaripe.py
+Output: deployment/cloudflare/public
+Default noindex is intentional until the actual public deployment is verified.
+No source questions, storage keys, or GitHub Pages assets are modified.
+"""
+import os
+from pathlib import Path
+
+import build
+
+PUBLIC_HOST = "https://sarkaripe.pages.dev"
+OLD_MARK = '<span>Nursing<span class="brand-accent">Study</span><small>H U B</small></span>'
+NEW_MARK = '<span>Sarkari<span class="brand-accent">Pe</span><small>NURSING</small></span>'
+HTML_FILES = (
+    "index.html", "about.html", "editorial.html", "privacy.html",
+    "terms.html", "contact.html", "study-backup.html", "404.html",
+)
+OLD_PREVIEW = "https://govprep-preview.pages.dev/study-backup.html"
+
+
+def rewrite(path, transform):
+    original = path.read_text(encoding="utf-8")
+    changed = transform(original)
+    if changed != original:
+        path.write_text(changed, encoding="utf-8")
+
+
+def brand(site):
+    site = Path(site)
+    for name in HTML_FILES:
+        path = site / name
+
+        def transform(value):
+            if name == "index.html":
+                if value.count(OLD_MARK) != 1:
+                    raise RuntimeError("Review the changed home brand markup before launch")
+                value = value.replace(OLD_MARK, NEW_MARK)
+                value = value.replace(
+                    "<title>Nursing Study Hub | Study workspace</title>",
+                    "<title>SarkariPe Nursing | NORCET &amp; Staff Nurse Practice</title>",
+                )
+            if name == "study-backup.html":
+                value = value.replace(OLD_PREVIEW, PUBLIC_HOST + "/study-backup.html")
+            value = value.replace("Nursing Study Hub", "SarkariPe Nursing")
+            return value.replace("GovtPrep", "SarkariPe").replace("GovPrep", "SarkariPe")
+
+        rewrite(path, transform)
+
+    # Exact display-name substitutions only; preserve app/storage identifiers.
+    for name in ("app.js", "favicon.svg"):
+        rewrite(site / name, lambda value: value.replace("Nursing Study Hub", "SarkariPe Nursing"))
+    # No release-wide change to preview headers or GitHub Pages. Indexing
+    # is a deliberate opt-in exclusively for the verified main release.
+    if os.environ.get("SARKARIPE_ENABLE_INDEX") == "1":
+        if os.environ.get("CF_PAGES") != "1" or os.environ.get("CF_PAGES_BRANCH") != "main":
+            raise RuntimeError("Indexing is only allowed for the main Cloudflare build")
+        headers = site / "_headers"
+        rewrite(headers, lambda value: value.replace("  X-Robots-Tag: noindex\n", ""))
+
+
+def main():
+    build.main()
+    brand(build.OUTPUT)
+    print("SarkariPe presentation applied; question inventory and IDs unchanged.")
+
+
+if __name__ == "__main__":
+    main()
