@@ -837,3 +837,5 @@ html[data-theme=dark]{
 .studio-react .unified-pyq-choice[data-outcome=correct] .question-outcome-label{color:var(--good)}
 .studio-react .unified-pyq-choice[data-outcome=incorrect] .question-outcome-label{color:var(--bad)}
 @media(max-width:600px){.studio-react #reader #content .unified-mcq .unified-pyq-stem{font-size:clamp(14px,3.6vw,15px);line-height:1.4;margin-bottom:3px}.studio-react #reader #content .unified-mcq .unified-pyq-choice{font-size:13px;min-height:44px}.studio-react #reader #content .unified-mcq .unified-pyq-filters>label{font-size:11px}.studio-react #reader #content .unified-mcq .unified-pyq-filters :is(input,select){font-size:16px;min-height:44px}.studio-react .question-outcome-label{font-size:10px}}
+
+@media(max-width:600px){.studio-react #reader #content .unified-mcq input[type=search]::placeholder{font-size:13px}}
