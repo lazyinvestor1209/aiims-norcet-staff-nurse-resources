@@ -103,8 +103,7 @@ function mountLearningInsights(){
   let timings=[];try{if(typeof readQuestionTimings==='function')timings=readQuestionTimings()}catch{}
   const chapterRows=LearningInsights.chapterRows(metrics,routine,latestTopicOutcomes(routine),timings,today);
   const challenge=LearningInsights.chooseChallenge(metrics,routine,today,LearningInsights.savedChallenge(localStorage));LearningInsights.saveChallenge(localStorage,challenge);
-  const daily=card('Daily practice');daily.classList.add('learning-challenge');const dailyHeading=node('div',undefined,'learning-heading-row');
-  dailyHeading.append(node('h3','Daily nursing challenge'),node('p','Study streak: '+streak.current+' day'+(streak.current===1?'':'s')+' · Best: '+streak.longest+' days','muted'));daily.append(dailyHeading);
+  const daily=card(null);daily.classList.add('learning-challenge');daily.append(node('h3','Daily nursing challenge','learning-label'));
   if(challenge){
    const challengeMeta=node('div',undefined,'learning-heading-row');challengeMeta.append(node('p',label(challenge.path)),node('strong',challenge.checked+' / '+challenge.target+' questions checked today'));daily.append(challengeMeta);
    const progress=node('progress');progress.max=challenge.target;progress.value=challenge.checked;progress.setAttribute('aria-label','Daily nursing challenge progress');daily.append(progress);
@@ -114,7 +113,7 @@ function mountLearningInsights(){
    actions.append(share);daily.append(actions,status);
   }else daily.append(node('p','No eligible challenge bank is available.','muted'));
   const analytics=node('section',undefined,'learning-analytics');analytics.append(node('h3','Chapter performance'));
-  if(!chapterRows.length){const empty=card('Your insights');empty.append(node('p','Answer a few questions to see your accuracy, revision priorities and timing.','muted'));analytics.append(empty)}
+  if(!chapterRows.length){const empty=card(null);empty.append(node('p','Answer a few questions to see your accuracy, revision priorities and timing.','muted'));analytics.append(empty)}
   const method=node('details',undefined,'learning-method');method.open=methodOpen;method.append(node('summary','How performance is calculated'),node('p','Accuracy uses the latest checked result for each current question. A weak chapter has at least five checked questions and less than 60% accuracy. Time averages use recorded active question-view time, not entire exam elapsed time.','muted'));analytics.append(method);
   for(const row of chapterRows){
    const item=card('Chapter review'),copy=node('div',undefined,'insight-copy'),tags=node('div',undefined,'insight-metrics');
