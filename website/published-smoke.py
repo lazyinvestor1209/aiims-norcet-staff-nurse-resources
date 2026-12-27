@@ -931,8 +931,15 @@ with sync_playwright() as p:
         expand_folders(page,"progress","mcq")
         expect(page.locator(".completion-resource")).to_have_count(1)
         expect(page.locator(".completion-resource .completion-reset")).to_have_count(0)
-        page.locator(".completion-resource input[type=checkbox]").uncheck()
+        # Done-filtered rows leave the DOM synchronously after a real checkbox click.
+        # Playwright uncheck() expects the same element to remain, so assert the
+        # initial checked state, click, then verify both removal and saved state.
+        done_checkbox=page.locator(".completion-resource input[type=checkbox]")
+        expect(done_checkbox).to_be_checked()
+        done_path=done_checkbox.get_attribute("data-progress-path")
+        done_checkbox.click()
         expect(page.locator(".completion-resource")).to_have_count(0)
+        assert page.evaluate("p=>!completionState(progressCatalog.find(r=>r.path===p),loadCompletion(),loadRoutine()).done",done_path),"Done toggle must persist as not completed"
         expect(page.locator(".completion-stat").first.locator("strong")).to_have_text("0%")
         fit()
         page.locator("#progress-filter").select_option("")
@@ -1202,8 +1209,15 @@ with sync_playwright() as p:
         expect(page.locator(".completion-resource")).to_have_count(1)
         expect(page.locator(".completion-resource .completion-question-label")).to_contain_text("44 / 44 checked")
         expect(page.locator(".completion-resource .completion-reset")).to_have_count(0)
-        page.locator(".completion-resource input[type=checkbox]").uncheck()
+        # Done-filtered rows leave the DOM synchronously after a real checkbox click.
+        # Playwright uncheck() expects the same element to remain, so assert the
+        # initial checked state, click, then verify both removal and saved state.
+        done_checkbox=page.locator(".completion-resource input[type=checkbox]")
+        expect(done_checkbox).to_be_checked()
+        done_path=done_checkbox.get_attribute("data-progress-path")
+        done_checkbox.click()
         expect(page.locator(".completion-resource")).to_have_count(0)
+        assert page.evaluate("p=>!completionState(progressCatalog.find(r=>r.path===p),loadCompletion(),loadRoutine()).done",done_path),"Done toggle must persist as not completed"
         page.locator("#progress-filter").select_option("")
         expand_folders(page,"progress","mcq")
         page.once("dialog",lambda d:d.accept())
