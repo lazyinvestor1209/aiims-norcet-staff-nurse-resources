@@ -2,7 +2,7 @@
 
 [Day 3 disease Concepts](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/blob/main/Chapters/Respiratory-System/Concepts/Day-03-Asthma-COPD-Chronic-Bronchitis-Emphysema.md) · [Day 3 nursing Concepts](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/blob/main/Chapters/Respiratory-System/Concepts/Day-03-Inhalers-Oxygen-Nebulization-Nursing-Management.md) · [Chapter](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/tree/main/Chapters/Respiratory-System) · [Previous Year Questions](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/tree/main/Chapters/Respiratory-System/Previous-Year-Questions) · [Revision](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/tree/main/Chapters/Respiratory-System/Revision)
 
-**55 unattempted original practice MCQs.** English stems/options, Roman Hinglish solutions. Ye official previous-year paper nahi hai. Mock mein concepts revisit hote hain, stems/scenarios naye hain. Pehle solve karo, phir answer dropdown kholo.
+**55 unattempted original practice MCQs.** English questions and options with detailed plain-English explanations. This is not an official previous-year paper. The mock tests revisit concepts with new stems and scenarios. Try each question before opening its answer.
 
 [Research and reported Previous Year Question leads](Research-and-Paper-Leads.md)
 
@@ -21,13 +21,13 @@
 
 **Correct answer: A. Bronchospasm, inflammation and excess mucus**
 
-**Kyun sahi hai?** Asthma attack mein airway ki smooth muscles contract karti hain, lining swollen ho sakti hai aur mucus lumen ko aur narrow kar sakta hai. Isliye air ko bahar nikalna mushkil hota hai aur wheeze aa sakti hai.
+**Why this is correct:** During an asthma attack, smooth muscle around the airways tightens. The airway lining may swell, and mucus may further narrow the opening. This makes breathing out more difficult and can cause wheezing.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Alveolar wall destruction emphysema ka characteristic feature hai.
-- **C.** Pleural fluid, fibrosis aur RBC changes asthma ke typical immediate airway mechanism nahi hain.
-- **D.** Nasal obstruction alone lower airway narrowing explain nahi karti.
+- **B.** Destruction of alveolar walls is characteristic of emphysema, not the immediate airway narrowing in asthma.
+- **C.** Pleural fluid, scarring of tissue and changes in red blood cells are not the typical immediate causes of asthma obstruction.
+- **D.** A blocked nose alone does not explain narrowing of the lower airways.
 
 **Exam trick:** 3S: spasm, swelling, secretions.
 
@@ -52,13 +52,13 @@
 
 **Correct answer: D. Variable respiratory symptoms associated with triggers**
 
-**Kyun sahi hai?** Asthma mein symptoms ki frequency aur intensity time ke saath change hoti hai. Dust jaise trigger se wheeze ho sakti hai aur episodes ke beech patient theek feel kar sakta hai. Diagnosis ko objective airflow variability se support karna chahiye.
+**Why this is correct:** Asthma symptoms change in frequency and intensity over time. Dust exposure may trigger wheezing, and the patient may feel well between attacks. Objective tests showing variable airflow help support the diagnosis.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Isolated pleural pain asthma ka characteristic variable symptom pattern nahi hai.
-- **B.** Fixed progressive breathlessness alone doosre chronic lung disorders ka clue ho sakti hai.
-- **C.** Daily purulent sputum without variation chronic airway infection ya bronchiectasis jaise causes ki assessment maangta hai.
+- **A.** Pleural pain alone is not the usual variable symptom pattern of asthma.
+- **B.** Progressive breathlessness that does not vary may suggest another chronic lung disorder.
+- **C.** Daily pus-containing sputum without variation warrants assessment for infection or bronchiectasis, a condition involving widened and damaged airways.
 
 **Exam trick:** Asthma varies over time.
 
@@ -83,13 +83,13 @@
 
 **Correct answer: C. Narrowed lower airways increase resistance to outflow**
 
-**Kyun sahi hai?** Jab bronchi narrow ho jaati hain, air ko bahar nikalne mein resistance badhta hai. Isliye expiration prolonged ho sakti hai aur severe obstruction mein air trapping ho sakti hai.
+**Why this is correct:** When the bronchi narrow, air meets more resistance on its way out of the lungs. Breathing out may take longer, and severe narrowing may trap air inside the lungs.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Alveolar rupture har asthma episode mein nahi hoti.
-- **B.** Pleural bleeding asthma obstruction ka usual mechanism nahi hai.
-- **D.** Diaphragm paralysis asthma ki defining feature nahi hai.
+- **A.** Alveolar rupture is not a usual feature of every asthma attack.
+- **B.** Bleeding into the pleural space is not the normal mechanism of asthma obstruction.
+- **D.** Diaphragm paralysis is not a defining feature of asthma.
 
 **Exam trick:** Airway narrowing makes outflow difficult.
 
@@ -114,13 +114,13 @@
 
 **Correct answer: A. Critically reduced air movement**
 
-**Kyun sahi hai?** Wheeze tab sunai deti hai jab narrowed airway se air move karti hai. Worsening effort ke saath wheeze almost disappear ho toh airflow critically low ho sakta hai. ABC assessment aur emergency escalation karo.
+**Why this is correct:** Wheezing requires air to move through narrowed airways. If the wheeze nearly disappears while respiratory effort increases, very little air may be moving. Assess airway, breathing and circulation promptly and escalate as an emergency.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Kam wheeze ke saath badhta distress recovery prove nahi karta.
-- **C.** Normal sleep worsening respiratory effort explain nahi karti.
-- **D.** Wheeze ka kam hona inflammation resolve hone ka proof nahi hai.
+- **B.** Less wheezing with increasing distress is not proof of recovery.
+- **C.** Normal sleep does not explain worsening respiratory effort.
+- **D.** A quieter chest does not show that airway inflammation has resolved.
 
 **Exam trick:** Quiet chest can be dangerous.
 
@@ -147,13 +147,13 @@
 
 **Correct answer: A. Possible respiratory muscle fatigue and impending ventilatory failure**
 
-**Kyun sahi hai?** Early attack mein hyperventilation se PaCO2 kam ho sakti hai. Agar distress badh raha hai aur CO2 28 se 43 ho gayi hai, toh effective ventilation girne aur respiratory muscles fatigue hone ka concern hai. Emergency team ko involve karo, normal-range value se reassure mat ho.
+**Why this is correct:** Early in an attack, rapid breathing may lower arterial carbon dioxide (PaCO2). If distress worsens as PaCO2 rises from 28 to 43 mmHg, ventilation may be failing because the breathing muscles are tiring. Involve the emergency team rather than being reassured by a value in the normal range.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** pH aur bicarbonate ke bina primary metabolic alkalosis confirm nahi hoti.
-- **C.** Worsening distress mein repeated assessment zaroori hai.
-- **D.** Normal-range CO2 deteriorating patient mein recovery prove nahi karti.
+- **B.** Primary metabolic alkalosis cannot be confirmed without the pH and bicarbonate results.
+- **C.** Worsening respiratory distress requires repeated assessment.
+- **D.** A normal-range carbon dioxide reading during deterioration does not prove recovery.
 
 **Exam trick:** Trend + patient, not number alone.
 
@@ -178,13 +178,13 @@
 
 **Correct answer: D. PaCO2 decreases and pH tends to rise**
 
-**Kyun sahi hai?** Hyperventilation mein CO2 elimination production se zyada ho sakti hai. PaCO2 girti hai aur pH alkaline side ja sakta hai. Severe attack mein gas exchange impaired ho sakta hai, isliye oxygenation bhi assess karo.
+**Why this is correct:** During hyperventilation, the lungs may remove carbon dioxide faster than the body produces it. PaCO2 falls, so blood pH may rise. Gas exchange can still be impaired in a severe attack, so assess oxygenation too.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** PaO2 har exacerbation mein normal nahi hoti.
-- **B.** Immediate primary change CO2 ka fall hai, bicarbonate rise nahi.
-- **C.** CO2 rise generally pH ko acidic direction mein le jaati hai.
+- **A.** Arterial oxygen may be decreased during an asthma exacerbation.
+- **B.** The immediate primary change is a fall in carbon dioxide, not a rise in bicarbonate.
+- **C.** An increase in carbon dioxide usually pushes blood pH toward acidity.
 
 **Exam trick:** Early asthma may be alkalotic.
 
@@ -211,13 +211,13 @@
 
 **Correct answer: C. Yellow zone**
 
-**Kyun sahi hai?** 375 ko personal best 500 se divide karke 100 se multiply karo. Result 75% hai. Common traffic-light plan mein 50% se below 80% yellow zone hai. Patient prescribed written action plan follow kare aur symptoms ko bhi assess kare.
+**Why this is correct:** Divide the current reading of 375 by the personal best of 500 and multiply by 100. The result is 75%. In a common traffic-light action plan, 50% to less than 80% is the yellow zone. Follow the prescribed written asthma plan and assess symptoms too.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Personal best aur current reading dono diye gaye hain, calculation possible hai.
-- **B.** Red zone usually 50% se kam hota hai.
-- **D.** Green zone usually 80% ya usse zyada hota hai.
+- **A.** Both the current reading and personal best are provided, so the calculation is possible.
+- **B.** The red zone is usually below 50% of personal best.
+- **D.** The green zone is usually at least 80% of personal best.
 
 **Exam trick:** PEF divide by personal best.
 
@@ -244,13 +244,13 @@
 
 **Correct answer: A. 310 L/min; yellow**
 
-**Kyun sahi hai?** Teen acceptable efforts mein highest reading 310 L/min record karo. 310 ÷ 400 × 100 = 77.5%, jo usual yellow zone hai. Average nahi lena hai. Individual written action plan aur symptoms ko bhi follow karo.
+**Why this is correct:** Record the highest of three acceptable attempts, which is 310 L/min. The percentage is 310 ÷ 400 × 100 = 77.5%, usually the yellow zone. Do not average the readings. Follow the patient's written action plan and consider symptoms as well.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** 287 average ke paas hai, highest reading nahi. Ye green zone bhi nahi hai.
-- **C.** 260 highest nahi hai aur 65% red nahi, yellow hai.
-- **D.** 290 highest nahi hai aur 72.5% bhi yellow hai.
+- **B.** 287 is close to the average, not the highest reading. It also does not fall in the green zone.
+- **C.** 260 is not the highest reading, and 65% is yellow rather than red.
+- **D.** 290 is not the highest reading, and 72.5% is also yellow.
 
 **Exam trick:** Best of three, not average.
 
@@ -275,13 +275,13 @@
 
 **Correct answer: C. Green zone, interpret symptoms too**
 
-**Kyun sahi hai?** 350 ÷ 420 × 100 = 83.3%. Usual green zone mein 80–100% aata hai. Lekin symptoms present hon toh unhe ignore nahi karna hai, patient ka action plan follow karo.
+**Why this is correct:** 350 ÷ 420 × 100 = 83.3%. The usual green zone spans 80–100% of personal best. However, symptoms should not be ignored even when the reading is green. Follow the patient's action plan.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Personal best se thoda kam hona automatically yellow zone nahi hai.
-- **B.** 83.3% red threshold ke neeche nahi hai.
-- **D.** Green reading se asthma diagnosis exclude nahi hota.
+- **A.** A reading below the personal best does not automatically mean the yellow zone.
+- **B.** 83.3% is not below the red-zone threshold.
+- **D.** A green-zone reading does not rule out asthma.
 
 **Exam trick:** Green does not exclude symptoms.
 
@@ -308,13 +308,13 @@
 
 **Correct answer: D. Increase of 240 mL and 15% supports variable airflow limitation**
 
-**Kyun sahi hai?** FEV1 difference 1.84 − 1.60 = 0.24 L, yaani 240 mL. Baseline 1.60 se divide karke 100 multiply karo toh 15% increase milta hai. GINA 2026 adult asthma criterion mein FEV1 ya FVC ka baseline se kam se kam 12% aur 200 mL rise supportive hai. Ye alone asthma aur COPD ko definitively differentiate nahi karta.
+**Why this is correct:** FEV1 rises by 1.84 − 1.60 = 0.24 L, or 240 mL. Dividing 0.24 by the baseline of 1.60 and multiplying by 100 gives 15%. GINA 2026 uses an adult increase of at least 12% and 200 mL in FEV1 or FVC as evidence supporting asthma. This response alone cannot definitively distinguish asthma from COPD.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Absolute rise 240 mL hai, lekin percentage 15% hai, 5% nahi.
-- **B.** Bronchodilator response alone COPD prove ya asthma exclude nahi karta.
-- **C.** 0.24 L = 240 mL, 24 mL nahi.
+- **A.** The volume increase is 240 mL, but the percentage increase is 15%, not 5%.
+- **B.** A bronchodilator response alone neither proves COPD nor excludes asthma.
+- **C.** 0.24 L equals 240 mL, not 24 mL.
 
 **Exam trick:** Both volume and percentage.
 
@@ -339,13 +339,13 @@
 
 **Correct answer: C. Percentage is sufficient but absolute improvement is too small**
 
-**Kyun sahi hai?** 1.15 − 1.00 = 0.15 L, yaani 150 mL. Baseline se 15% increase hai, par 200 mL criterion meet nahi hota. GINA adult criterion mein dono conditions chahiye. Ek negative test se asthma exclude nahi hota, clinician repeat testing consider kar sakta hai.
+**Why this is correct:** The change is 1.15 − 1.00 = 0.15 L, or 150 mL. This is a 15% increase from baseline, but it does not reach 200 mL. Both conditions are required for the stated GINA adult criterion. A single negative test does not rule out asthma, and the clinician may consider repeat testing.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Percentage 15% hai, 1.5% nahi.
-- **B.** Absolute change 150 mL hai, jo 200 mL se kam hai.
-- **D.** Single negative response asthma ko definitively rule out nahi karta.
+- **A.** The percentage increase is 15%, not 1.5%.
+- **B.** The absolute increase is 150 mL, below 200 mL.
+- **D.** A single negative response cannot definitively exclude asthma.
 
 **Exam trick:** AND means both criteria.
 
@@ -372,13 +372,13 @@
 
 **Correct answer: B. ICS-containing therapy**
 
-**Kyun sahi hai?** ICS ka matlab inhaled corticosteroid hai. Ye airway inflammation control karne aur future exacerbations ka risk kam karne mein help karta hai. GINA mein ICS-containing treatment central hai. Prescribed regimen aur inhaler technique patient ko samjhao.
+**Why this is correct:** ICS means inhaled corticosteroid. It helps control airway inflammation and lowers the risk of future flare-ups. ICS-containing treatment is central to GINA management. Explain the prescribed treatment and check the patient's inhaler technique.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Oxygen hypoxemia treat kar sakti hai, underlying chronic inflammation control nahi karti.
-- **C.** SABA airway temporarily open karta hai, lekin long-term SABA-only strategy recommended nahi hai.
-- **D.** Har asthma episode bacterial infection ki wajah se nahi hota, antibiotics routine nahi hain.
+- **A.** Oxygen treats low blood oxygen but does not control the underlying long-term airway inflammation.
+- **C.** A short-acting beta agonist temporarily opens airways, but long-term SABA-only treatment is not recommended.
+- **D.** Not every asthma attack is caused by bacterial infection, so antibiotics are not routine.
 
 **Exam trick:** Controller targets inflammation.
 
@@ -403,13 +403,13 @@
 
 **Correct answer: A. Ipratropium**
 
-**Kyun sahi hai?** Ipratropium short-acting muscarinic antagonist hai. Ye airway smooth muscle ki cholinergic narrowing ko reduce karta hai. Severe acute asthma mein prescribed SABA ke saath adjunct ho sakta hai. Response monitor karo aur escalation delay mat karo.
+**Why this is correct:** Ipratropium is a short-acting muscarinic antagonist. It helps reduce airway muscle tightening caused by cholinergic nerve signals. In severe acute asthma, it may be added to prescribed SABA treatment. Monitor the response and do not delay emergency escalation.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Budesonide alone immediate bronchodilator rescue nahi hai.
-- **C.** Montelukast immediate sole emergency bronchodilator nahi hai.
-- **D.** Cromoglycate preventive role rakhta hai, acute rescue ka substitute nahi hai.
+- **B.** Budesonide alone does not provide immediate bronchodilator rescue.
+- **C.** Montelukast does not act as a sole immediate emergency bronchodilator.
+- **D.** Cromoglycate has a preventive role and cannot replace acute rescue treatment.
 
 **Exam trick:** Severe exacerbation may use SABA + SAMA.
 
@@ -434,13 +434,13 @@
 
 **Correct answer: B. Intravenous magnesium sulphate**
 
-**Kyun sahi hai?** IV magnesium sulphate selected severe attacks mein initial appropriate treatment ke inadequate response par clinician consider kar sakta hai. Ye routine first-line treatment nahi hai. Nurse prescribed infusion aur monitoring protocol follow kare, respiratory support assessment delay na ho.
+**Why this is correct:** A clinician may consider intravenous magnesium sulphate in selected severe attacks that respond poorly to appropriate initial treatment. It is not routine first-line therapy. Follow the prescribed infusion and monitoring protocol without delaying assessment for respiratory support.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Tiotropium maintenance medicine ho sakti hai, sole acute rescue nahi hai.
-- **C.** Oral water severe bronchospasm ka definitive treatment nahi hai.
-- **D.** Routine sedative respiratory drive depress kar sakta hai aur deterioration mask kar sakta hai.
+- **A.** Tiotropium may be used for maintenance but is not the sole acute rescue treatment.
+- **C.** Drinking water cannot definitively treat severe bronchospasm.
+- **D.** Routine sedation may reduce the drive to breathe and hide clinical deterioration.
 
 **Exam trick:** Magnesium is an adjunct, not routine first line.
 
@@ -465,13 +465,13 @@
 
 **Correct answer: C. Increasing drowsiness with reduced air entry**
 
-**Kyun sahi hai?** Drowsiness aur reduced air entry worsening ventilation aur impending respiratory failure ke signs ho sakte hain. Immediate ABC assessment, emergency escalation aur prescribed treatment ki preparation karo.
+**Why this is correct:** Increasing drowsiness and reduced air entry can indicate failing ventilation and impending respiratory failure. Immediately assess airway, breathing and circulation, escalate as an emergency, and prepare the prescribed treatment.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Mild cough with normal breathing alone same severity signal nahi hai.
-- **B.** Clear clinical improvement ke saath effort kam hona alag context hai.
-- **D.** Speech improve hona generally response ka supportive clue hai, lekin overall assessment zaroori hai.
+- **A.** Mild coughing with normal breathing is not an equivalent warning of severe deterioration.
+- **B.** Reduced effort with clear signs of improvement represents a different clinical situation.
+- **D.** Improved speech usually supports treatment response, but the overall condition must still be assessed.
 
 **Exam trick:** Consciousness + airflow = red flags.
 
@@ -500,13 +500,13 @@
 
 **Correct answer: A. IgE**
 
-**Kyun sahi hai?** Allergic asthma mein allergen-specific IgE mast cells ki activation se linked ho sakti hai. Isse inflammatory mediators release ho sakte hain. Har asthma allergic ya IgE-mediated nahi hota.
+**Why this is correct:** In allergic asthma, allergen-specific IgE may activate mast cells and cause the release of inflammatory chemicals. Not every case of asthma is allergic or mediated by IgE.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** IgA mucosal defense mein important hai, classical immediate allergic pathway ka main antibody nahi.
-- **C.** IgG ke multiple immune roles hain, par classical allergic sensitization IgE se associated hai.
-- **D.** IgM early immune response mein important hai, usual allergic asthma association nahi.
+- **B.** IgA is important for protection at mucosal surfaces but is not the principal antibody of the classic immediate allergic response.
+- **C.** IgG has several immune functions, but classic allergic sensitisation is associated with IgE.
+- **D.** IgM helps in early immune responses rather than the typical allergic asthma pathway.
 
 **Exam trick:** Allergy = IgE.
 
@@ -533,13 +533,13 @@
 
 **Correct answer: C. Eosinophils**
 
-**Kyun sahi hai?** Type 2 airway inflammation mein eosinophils commonly involved hote hain. Inke inflammatory mediators airway injury aur symptoms mein contribute kar sakte hain. Normal eosinophil count asthma exclude nahi karta.
+**Why this is correct:** Eosinophils are often involved in type 2 airway inflammation. Chemicals released by these cells can contribute to airway injury and symptoms. A normal eosinophil count does not rule out asthma.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Platelets clotting mein primary role rakhte hain.
-- **B.** Osteocytes bone cells hain.
-- **D.** Erythrocytes oxygen transport karte hain, typical type 2 inflammatory cells nahi.
+- **A.** Platelets mainly help blood clot.
+- **B.** Osteocytes are mature bone cells, not the inflammatory cells characteristic of this process.
+- **D.** Red blood cells carry oxygen and are not the usual type 2 inflammatory cells.
 
 **Exam trick:** Eosinophil is classic, not universal.
 
@@ -564,13 +564,13 @@
 
 **Correct answer: D. Coiled mucus plugs**
 
-**Kyun sahi hai?** Curschmann spirals airway mucus ke coiled casts hain jo respiratory secretions mein mil sakte hain. Ye classic asthma pathology clue hain, lekin asthma-specific diagnostic proof nahi.
+**Why this is correct:** Curschmann spirals are coiled casts of airway mucus that can be found in respiratory secretions. They are a classic asthma pathology clue but do not specifically prove asthma.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Pleural cholesterol crystals alag finding hain.
-- **B.** Alveoli mein normal bone fragments nahi hote.
-- **C.** RBC casts urinary sediment mein renal pathology se related hote hain.
+- **A.** Pleural cholesterol crystals are a separate finding in pleural fluid.
+- **B.** Normal alveoli do not contain fragments of bone.
+- **C.** Red blood cell casts are found in urine and are linked to kidney disease.
 
 **Exam trick:** Spiral = mucus.
 
@@ -595,13 +595,13 @@
 
 **Correct answer: A. They arise from eosinophil-derived proteins**
 
-**Kyun sahi hai?** Charcot-Leyden crystals eosinophil-associated protein galectin-10 se bante hain. Ye eosinophilic inflammation mein mil sakte hain. Inhe asthma ka exclusive diagnostic sign nahi maana jaata.
+**Why this is correct:** Charcot-Leyden crystals form from galectin-10, a protein associated with eosinophils. They may be present in eosinophilic inflammation but are not a sign unique to asthma.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Ye bacterial colonies nahi hain.
-- **C.** Ye ribs se aayi calcium deposits nahi hain.
-- **D.** Curschmann spirals mucus casts hain, jabki Charcot-Leyden crystals protein crystals hain.
+- **B.** The crystals are not colonies of bacteria.
+- **C.** They are not calcium deposits originating from the ribs.
+- **D.** Curschmann spirals are mucus casts, whereas Charcot-Leyden crystals are protein crystals.
 
 **Exam trick:** Crystal = eosinophil protein.
 
@@ -626,13 +626,13 @@
 
 **Correct answer: B. A 14 mmHg inspiratory fall suggests pulsus paradoxus**
 
-**Kyun sahi hai?** 128 − 114 = 14 mmHg inspiratory systolic BP fall hai. Usual definition mein 10 mmHg se zyada inspiratory fall pulsus paradoxus suggest karta hai. Severe asthma mein ho sakta hai, par doosri conditions mein bhi milta hai. Distress ki urgent assessment karo.
+**Why this is correct:** 128 − 114 = 14 mmHg. This is a drop in systolic blood pressure during inspiration. A common definition of pulsus paradoxus is an inspiratory systolic fall greater than 10 mmHg. Severe asthma can cause it, but other diseases can too. Assess respiratory distress urgently.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Pulsus paradoxus asthma-specific nahi hai.
-- **C.** Difference 14 mmHg hai, 4 nahi.
-- **D.** BP rise nahi, fall hua hai aur magnitude normal threshold se zyada hai.
+- **A.** Pulsus paradoxus does not establish asthma by itself.
+- **C.** The difference is 14 mmHg, not 4 mmHg.
+- **D.** The pressure fell rather than rose, and the fall exceeds the usual threshold.
 
 **Exam trick:** Inspiratory SBP drop >10.
 
@@ -659,13 +659,13 @@
 
 **Correct answer: A. Persistent airflow obstruction and air trapping**
 
-**Kyun sahi hai?** COPD mein small airway disease aur loss of elastic recoil ki wajah se expiratory airflow limited ho sakta hai. Air trapping aur hyperinflation se patient ko lungs empty karne mein difficulty feel ho sakti hai.
+**Why this is correct:** In COPD, disease of the small airways and loss of the lung's elastic recoil may limit how quickly air can flow out. Trapped air and overinflation can make emptying the lungs difficult.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Nasal obstruction har COPD patient ka mechanism nahi hai.
-- **C.** Tidal volume zero nahi hota jab patient spontaneous breathing kar raha ho.
-- **D.** Pleural fluid COPD ki compulsory feature nahi hai.
+- **B.** Nasal obstruction is not the mechanism of COPD in every patient.
+- **C.** A spontaneously breathing patient does not always have a tidal volume of zero.
+- **D.** Pleural fluid is not a required feature of COPD.
 
 **Exam trick:** COPD = difficulty breathing out.
 
@@ -692,13 +692,13 @@
 
 **Correct answer: C. Long-term biomass smoke exposure**
 
-**Kyun sahi hai?** Indoor biomass fuel smoke, jaise wood ya dung fuel ka prolonged exposure, COPD ka risk factor ho sakta hai. Nonsmoker mein cooking smoke, occupational dust aur other exposures bhi assess karo.
+**Why this is correct:** Prolonged exposure to smoke from indoor biomass fuels, such as wood or animal dung, may increase the risk of COPD. Assess cooking smoke, workplace dust and other exposures even if the patient has never smoked cigarettes.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Routine water intake typical inhaled pollutant exposure nahi hai.
-- **B.** Tooth brushing COPD ka established inhalation exposure nahi hai.
-- **D.** Occasional reading COPD risk exposure nahi hai.
+- **A.** Drinking water is not a typical inhaled pollutant exposure.
+- **B.** Brushing the teeth is not an established inhalation risk for COPD.
+- **D.** Occasional reading is not a recognised COPD risk exposure.
 
 **Exam trick:** Smoking is not the only cause.
 
@@ -723,13 +723,13 @@
 
 **Correct answer: A. Ratio about 0.64 supports persistent obstruction**
 
-**Kyun sahi hai?** 1.4 ÷ 2.2 = 0.636, approximately 0.64. GOLD ka post-bronchodilator threshold 0.70 se kam hai, appropriate symptoms aur risk factors ke saath obstruction support hoti hai. Ratio 0.60–0.80 ho toh separate occasion par repeat spirometry se confirm karna recommended hai.
+**Why this is correct:** 1.4 ÷ 2.2 = 0.636, approximately 0.64. GOLD uses a post-bronchodilator ratio below 0.70 to establish persistent obstruction in the appropriate clinical setting. A ratio between 0.60 and 0.80 should be confirmed by repeat spirometry on a separate occasion.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Low ratio restriction confirm nahi karta.
-- **C.** 1.57 inverse division se aata hai, correct ratio nahi.
-- **D.** FEV1 alone diagnostic ratio aur clinical context replace nahi karta.
+- **B.** A low FEV1/FVC ratio does not establish restriction.
+- **C.** 1.57 is obtained by reversing the division and is not the correct ratio.
+- **D.** FEV1 alone cannot replace the diagnostic ratio and relevant clinical history.
 
 **Exam trick:** Post-BD ratio <0.70 with context.
 
@@ -754,13 +754,13 @@
 
 **Correct answer: D. GOLD 2**
 
-**Kyun sahi hai?** Confirmed COPD mein post-bronchodilator FEV1 63% predicted GOLD 2 airflow obstruction grade mein aata hai, jo 50 se below 80% hai. Ye overall disease severity ya A/B/E symptom-exacerbation group ke barabar nahi hai.
+**Why this is correct:** In confirmed COPD, a post-bronchodilator FEV1 of 63% predicted falls within GOLD 2 airflow obstruction, which covers 50% to below 80%. This spirometric grade does not equal overall disease severity or the symptom and exacerbation A/B/E groups.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** GOLD 4 mein FEV1 30% predicted se kam hai.
-- **B.** GOLD 1 mein FEV1 80% predicted ya zyada hai.
-- **C.** GOLD 3 mein FEV1 30 se below 50% predicted hai.
+- **A.** GOLD 4 means FEV1 below 30% predicted.
+- **B.** GOLD 1 means FEV1 of 80% predicted or more.
+- **C.** GOLD 3 covers FEV1 of 30% to below 50% predicted.
 
 **Exam trick:** Grade uses % predicted, not ratio.
 
@@ -785,13 +785,13 @@
 
 **Correct answer: B. GOLD 4**
 
-**Kyun sahi hai?** Confirmed COPD mein post-bronchodilator FEV1 27% predicted GOLD 4 spirometric airflow obstruction grade hai, kyunki ye 30% se kam hai. Symptoms, exacerbations aur comorbidities separately assess hoti hain.
+**Why this is correct:** In confirmed COPD, post-bronchodilator FEV1 of 27% predicted is GOLD 4 spirometric airflow obstruction because it is below 30%. Symptoms, exacerbations and other diseases need their own assessment.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** GOLD 1 ka cutoff 80% ya zyada hai.
-- **C.** GOLD 3 mein FEV1 30 se below 50% hai.
-- **D.** GOLD 2 mein FEV1 50 se below 80% hai.
+- **A.** GOLD 1 begins at 80% predicted.
+- **C.** GOLD 3 covers 30% to below 50% predicted.
+- **D.** GOLD 2 covers 50% to below 80% predicted.
 
 **Exam trick:** <30 = grade 4.
 
@@ -818,13 +818,13 @@
 
 **Correct answer: C. Obstruction with GOLD 1 spirometric grade in confirmed COPD**
 
-**Kyun sahi hai?** Yahan do alag cheezein assess karni hain. FEV1/FVC 0.58 hai, jo persistent obstruction support karta hai. Confirmed COPD mein FEV1 82% predicted hone se GOLD 1 airflow obstruction grade milta hai. Symptoms aur exacerbations se overall care needs separately decide hoti hain.
+**Why this is correct:** The ratio and the percentage predicted measure different things. FEV1/FVC of 0.58 supports persistent airflow obstruction. For confirmed COPD, FEV1 of 82% predicted places the obstruction in GOLD 1. Symptoms and exacerbations still determine other care needs.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** 0.58 ratio ko percent-predicted FEV1 samajhna galat hai. GOLD 3 ke liye FEV1 30 se below 50% hota hai.
-- **B.** Low ratio restriction confirm nahi karta. TLC ki zaroorat hoti hai.
-- **D.** FEV1 80% se upar hone par bhi reduced ratio obstruction support kar sakta hai.
+- **A.** A ratio of 0.58 is not FEV1 percentage predicted. GOLD 3 is based on FEV1 of 30% to below 50% predicted.
+- **B.** A low ratio does not confirm restriction. Total lung capacity is needed to establish restriction.
+- **D.** Even with FEV1 above 80% predicted, a reduced ratio can still support persistent obstruction.
 
 **Exam trick:** Two different numbers, two purposes.
 
@@ -851,13 +851,13 @@
 
 **Correct answer: B. Smoking cessation support**
 
-**Kyun sahi hai?** Tobacco smoke airway inflammation aur lung tissue injury ko continue kar sakta hai. Smoking cessation support mein counseling, follow-up aur suitable prescribed medicines include ho sakti hain. Ye future damage reduce karne ka important intervention hai, destroyed alveoli ko wapas banana nahi.
+**Why this is correct:** Tobacco smoke can continue to injure lung tissue and inflame the airways. Smoking cessation support may include counselling, follow-up and suitable prescribed medicines. It reduces further harm but does not rebuild destroyed alveoli.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Rescue inhaler symptoms relieve karta hai, smoke-related injury ko stop nahi karta.
-- **C.** Exposure badhana further damage kar sakta hai.
-- **D.** Permanent inactivity se deconditioning aur functional limitation badh sakti hai.
+- **A.** A rescue inhaler can relieve symptoms but does not stop smoke-related damage.
+- **C.** Increasing exposure may cause more injury.
+- **D.** Permanent inactivity can reduce fitness and worsen limitations in everyday activity.
 
 **Exam trick:** Stop cause, not only symptoms.
 
@@ -882,13 +882,13 @@
 
 **Correct answer: C. Improved exercise tolerance and daily function**
 
-**Kyun sahi hai?** Pulmonary rehabilitation ek structured program hai jisme individualized exercise, education aur self-management support milta hai. Isse patient ki exercise capacity, daily activity aur quality of life improve ho sakti hai, even if structural damage persists.
+**Why this is correct:** Pulmonary rehabilitation combines individualised exercise, education and self-management support. It can improve exercise capacity, daily function and quality of life even when existing lung damage remains.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Rehabilitation COPD ka guaranteed cure nahi hai.
-- **B.** Destroyed alveolar walls regenerate hone ka assurance nahi hai.
-- **D.** Medicines ki need clinician assessment par depend karti hai.
+- **A.** Rehabilitation does not guarantee a cure for COPD.
+- **B.** It cannot guarantee regrowth of destroyed alveolar walls.
+- **D.** The need for medication depends on clinical assessment.
 
 **Exam trick:** Rehab improves function.
 
@@ -913,13 +913,13 @@
 
 **Correct answer: B. New increase in dyspnea and sputum purulence**
 
-**Kyun sahi hai?** Exacerbation mein baseline se symptoms acutely worsen hote hain, jaise dyspnea, cough aur sputum changes. New purulence infection ka clue ho sakti hai, lekin har attack bacterial nahi hota. Nurse oxygenation, vitals aur work of breathing assess kare aur pneumonia, heart failure ya PE jaise alternatives ke liye alert rahe.
+**Why this is correct:** An exacerbation means symptoms worsen acutely compared with the patient's baseline, such as increased breathlessness, coughing or sputum changes. New purulence may suggest infection, but not every attack is bacterial. Assess oxygenation, vital signs and breathing effort and remain alert to pneumonia, heart failure or pulmonary embolism.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Stable oxygen requirement alone new worsening nahi dikhati.
-- **C.** Unchanged exercise tolerance acute change nahi hai.
-- **D.** Unchanged chronic cough baseline symptom hai.
+- **A.** An unchanged oxygen requirement alone does not show an acute worsening.
+- **C.** Stable exercise tolerance is not an acute change.
+- **D.** An unchanged chronic cough is a baseline symptom rather than evidence of new deterioration.
 
 **Exam trick:** Compare with patient's baseline.
 
@@ -944,13 +944,13 @@
 
 **Correct answer: A. Non-invasive ventilation such as BiPAP**
 
-**Kyun sahi hai?** pH 7.29 acidemia hai aur PaCO2 62 high hai. Ye acute hypercapnic respiratory failure with acidosis ka concern hai. Suitable patient mein prescribed bilevel NIV ventilation improve aur work of breathing reduce kar sakti hai. Mental status, airway protection, secretions aur hemodynamics assess karo. NIV failure ya contraindication mein urgent escalation zaroori hai.
+**Why this is correct:** A pH of 7.29 indicates acidemia and a PaCO2 of 62 is high, raising concern for acute hypercapnic respiratory failure with acidosis. In suitable patients, prescribed bilevel non-invasive ventilation can improve ventilation and reduce breathing effort. Assess mental status, airway protection, secretions and circulation. Escalate urgently if NIV is contraindicated or fails.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Hypoxemia ko untreated nahi chhodna hai. Controlled oxygen target aur ABG reassessment follow karo.
-- **C.** Incentive spirometry acute acidotic ventilatory failure ka definitive treatment nahi hai.
-- **D.** Oral hydration alone respiratory support provide nahi karti.
+- **B.** Do not leave hypoxemia untreated. Follow controlled oxygen targets and reassess arterial blood gases.
+- **C.** Incentive spirometry alone cannot definitively treat acute ventilatory failure with acidosis.
+- **D.** Drinking fluids alone does not provide respiratory support.
 
 **Exam trick:** Acidosis + CO2 high → assess NIV.
 
@@ -977,13 +977,13 @@
 
 **Correct answer: B. They are used when clinically indicated, not automatically for every attack**
 
-**Kyun sahi hai?** COPD exacerbation viral infection, bacterial infection ya noninfectious triggers se ho sakti hai. Antibiotic tab diya jaata hai jab clinical findings, severity, microbiology ya ventilatory support ki need usko justify kare. Prescribed regimen aur allergy, adverse effects aur response monitor karo.
+**Why this is correct:** COPD exacerbations may be triggered by viral or bacterial infection or noninfectious causes. Antibiotics are used when clinical findings, severity, microbiology or the need for ventilation justify them. Follow the prescription and monitor allergies, adverse effects and response.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Antibiotics bronchodilation ka substitute nahi hain.
-- **C.** Antibiotic destroyed alveolar tissue restore nahi karti.
-- **D.** Lifelong antibiotic har COPD patient ke liye indicated nahi hai.
+- **A.** Antibiotics do not replace medicines that open narrowed airways.
+- **C.** Antibiotics cannot restore destroyed alveolar tissue.
+- **D.** Lifelong antibiotics are not indicated for every COPD patient.
 
 **Exam trick:** Antibiotics for indication, not label.
 
@@ -1008,13 +1008,13 @@
 
 **Correct answer: D. Assessment for prescribed long-term oxygen therapy**
 
-**Kyun sahi hai?** Stable patient ka repeatedly confirmed resting PaO2 53 mmHg severe chronic hypoxemia range mein hai. GOLD guidance mein PaO2 55 mmHg ya usse kam hone par long-term oxygen therapy assessment appropriate hai. Prescription, oxygen safety aur follow-up assessment trained team decide karegi.
+**Why this is correct:** A stable patient with repeatedly confirmed resting PaO2 of 53 mmHg has severe chronic hypoxemia. GOLD guidance supports assessment for long-term oxygen therapy when PaO2 is 55 mmHg or less. A trained team must determine the prescription, oxygen safety measures and follow-up.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Low PaO2 ke saath oxygen automatically discontinue karna unsafe ho sakta hai.
-- **B.** COPD oxygen therapy ki absolute contraindication nahi hai.
-- **C.** Fixed five-minute oxygen plan severe chronic hypoxemia ka appropriate replacement nahi hai.
+- **A.** Automatically stopping oxygen in a patient with low PaO2 may be unsafe.
+- **B.** COPD is not an absolute contraindication to oxygen treatment.
+- **C.** A fixed daily five-minute oxygen treatment is not an appropriate substitute for assessed treatment of severe chronic hypoxemia.
 
 **Exam trick:** LTOT for confirmed severe resting hypoxemia.
 
@@ -1039,13 +1039,13 @@
 
 **Correct answer: D. Elevated red cell mass**
 
-**Kyun sahi hai?** Chronic hypoxemia mein kidneys erythropoietin release badha sakti hain. Ye bone marrow ko more RBCs banane ka signal deta hai, jisse secondary erythrocytosis ho sakti hai. Har hypoxemic patient mein ye finding zaroori nahi hai aur other causes bhi assess hote hain.
+**Why this is correct:** With chronic hypoxemia, the kidneys may release more erythropoietin. This hormone signals the bone marrow to produce extra red blood cells, sometimes causing secondary erythrocytosis. It is not inevitable in every hypoxemic patient, and other causes should be assessed.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Platelet count alone RBC production ka measure nahi hai.
-- **B.** Bone calcium erythropoiesis ka marker nahi hai.
-- **C.** Hypoxia ke response mein RBC production increase ho sakti hai, hamesha decrease nahi.
+- **A.** The platelet count alone does not measure red blood cell production.
+- **B.** Bone calcium does not measure red blood cell production.
+- **C.** In response to hypoxia, red cell production may increase rather than always decrease.
 
 **Exam trick:** Hypoxia → EPO → RBC.
 
@@ -1070,13 +1070,13 @@
 
 **Correct answer: B. Cor pulmonale**
 
-**Kyun sahi hai?** Long-standing pulmonary hypertension right ventricle par pressure load badhati hai. Lung disease se related right ventricular structural ya functional change ko cor pulmonale kehte hain. Raised JVP, peripheral edema aur worsening dyspnea jaise findings assess karo.
+**Why this is correct:** Long-standing pulmonary hypertension increases the pressure load on the right ventricle. Changes in the structure or function of the right ventricle caused by lung disease are called cor pulmonale. Assess for signs such as raised neck vein pressure, swelling of the limbs and worsening breathlessness.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Congenital septal defect acquired lung-related pressure overload ka usual result nahi hai.
-- **C.** Mitral stenosis left-sided valve disease hai aur har COPD patient mein nahi hoti.
-- **D.** Cor pulmonale right ventricular involvement se related hai, isolated LV disease se nahi.
+- **A.** A congenital septal defect is not the usual result of acquired pressure overload from lung disease.
+- **C.** Mitral stenosis affects a left-sided heart valve and is not present in every COPD patient.
+- **D.** Cor pulmonale involves the right ventricle, not isolated left ventricular disease.
 
 **Exam trick:** Lung pressure burdens right heart.
 
@@ -1103,13 +1103,13 @@
 
 **Correct answer: D. Symptoms and exacerbation history also matter**
 
-**Kyun sahi hai?** FEV1 airflow obstruction ki degree batata hai, lekin patient kitna breathless hai, kitni exacerbations hui hain, exercise capacity aur comorbidities alag information deti hain. GOLD A/B/E grouping symptoms aur exacerbation history use karti hai, jabki GOLD 1–4 spirometry grading hai. Dono ko confuse mat karo.
+**Why this is correct:** FEV1 indicates the degree of airflow obstruction, but breathlessness, exacerbations, exercise capacity and other diseases supply additional information. GOLD A/B/E groups use symptoms and exacerbation history, whereas GOLD 1–4 are spirometric grades. They should not be confused.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Oxygenation assessment clinical care ke liye important hai.
-- **B.** FEV1 har symptom ya functional limitation directly measure nahi karta.
-- **C.** Alag patients ki treatment aur monitoring needs alag ho sakti hain.
+- **A.** Oxygenation remains important for clinical assessment.
+- **B.** FEV1 does not directly measure every symptom or functional limitation.
+- **C.** Patients at different clinical risk may need different treatment and monitoring.
 
 **Exam trick:** Grade plus clinical picture.
 
@@ -1138,13 +1138,13 @@
 
 **Correct answer: D. Productive cough for at least 3 months in each of 2 consecutive years**
 
-**Kyun sahi hai?** Classic chronic bronchitis definition mein productive cough most days par kam se kam 3 months har year, do consecutive years tak hota hai, jab other causes exclude ho chuke hon. Ye symptom-based definition hai. COPD confirmation ke liye spirometry ka separate role hai.
+**Why this is correct:** The classic definition of chronic bronchitis requires a productive cough on most days for at least three months in each of two consecutive years, after excluding other causes. This definition is based on symptoms. Spirometry plays a separate role in confirming COPD.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Ek week ka dry cough classic duration ya sputum criterion meet nahi karta.
-- **B.** 24-hour dyspnea chronic productive cough definition nahi hai.
-- **C.** Ek baar do months ka cough duration criterion meet nahi karta.
+- **A.** A dry cough for one week meets neither the sputum nor the duration requirement.
+- **B.** Breathlessness for 24 hours does not meet the definition of chronic productive cough.
+- **C.** A two-month episode of cough on one occasion does not meet the required duration.
 
 **Exam trick:** 3 months × 2 years.
 
@@ -1169,13 +1169,13 @@
 
 **Correct answer: A. Increased mucus production by goblet cells and glands**
 
-**Kyun sahi hai?** Chronic airway irritation se goblet cells aur mucus-secreting glands ki activity aur size badh sakte hain. Extra mucus aur impaired ciliary clearance ki wajah se sputum accumulate ho sakta hai.
+**Why this is correct:** Long-term airway irritation may increase the activity and size of goblet cells and mucus-producing glands. Excess mucus and reduced clearance by the airway's tiny hair-like cilia can allow sputum to accumulate.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Airway inflammation chronic bronchitis mein important role rakhti hai.
-- **C.** Mucus-producing cells ka complete loss excessive mucus ka explanation nahi hai.
-- **D.** Alveolar bone formation chronic bronchitis ki mechanism nahi hai.
+- **B.** Airway inflammation plays an important role in chronic bronchitis.
+- **C.** The complete loss of mucus-producing cells would not explain excessive mucus production.
+- **D.** Bone formation in alveoli is not the mechanism of chronic bronchitis.
 
 **Exam trick:** Bronchi + mucus.
 
@@ -1200,13 +1200,13 @@
 
 **Correct answer: A. Excess secretions and impaired clearance**
 
-**Kyun sahi hai?** Excess mucus aur impaired mucociliary clearance se secretions airway mein ruk sakti hain. Isse microbes remove karna difficult ho sakta hai aur infections ka risk badh sakta hai. Sputum changes, fever aur breathing assess karo.
+**Why this is correct:** Excess mucus and reduced clearance by cilia can allow secretions to remain in the airways. This makes it harder to clear microorganisms and may increase infection risk. Assess changes in sputum, fever and breathing.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Widened alveoli all pathogens ko block nahi karti.
-- **C.** Mucus protective hai, par airway ko completely sterile nahi banata.
-- **D.** RBC count alone infection risk determine nahi karta.
+- **B.** Enlarged alveoli cannot prevent every pathogen from entering the lungs.
+- **C.** Mucus helps protect the airway but cannot make it completely sterile.
+- **D.** The red blood cell count alone does not determine infection risk.
 
 **Exam trick:** Stagnant mucus → infection risk.
 
@@ -1231,13 +1231,13 @@
 
 **Correct answer: D. Blue bloater**
 
-**Kyun sahi hai?** Blue bloater purana exam mnemonic hai jo chronic bronchitis-predominant COPD ke cyanosis aur edema wale traditional description se associated hai. Aaj ise reliable clinical subtype nahi maana jaata. Cyanosis aur edema ki actual cause assessment zaroori hai.
+**Why this is correct:** Blue bloater is an old exam mnemonic associated with the traditional description of chronic bronchitis-predominant COPD, including bluish skin colour and swelling. It is not a dependable modern clinical subtype. The actual causes of cyanosis and edema must be assessed.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Cyanosis aur edema ko normal aging assume nahi karna chahiye.
-- **B.** Pink puffer historically emphysema-predominant description se related hai.
-- **C.** Silent chest severe airflow limitation ka sign ho sakta hai, chronic bronchitis ka defining label nahi.
+- **A.** Cyanosis and edema should not be dismissed as normal ageing.
+- **B.** Pink puffer was historically associated with emphysema-predominant disease.
+- **C.** A silent chest can indicate severely reduced airflow but is not a defining label for chronic bronchitis.
 
 **Exam trick:** Classic labels are not universal.
 
@@ -1262,13 +1262,13 @@
 
 **Correct answer: D. Pulmonary vasoconstriction increases right ventricular workload**
 
-**Kyun sahi hai?** Alveolar hypoxia pulmonary vessels ko constrict kar sakti hai. Chronic widespread hypoxia se pulmonary pressure aur right ventricular workload badh sakta hai. Right heart failure develop ho toh systemic venous pressure aur fluid retention peripheral edema mein contribute karte hain.
+**Why this is correct:** Low oxygen in the alveoli can cause nearby pulmonary blood vessels to narrow. Widespread chronic hypoxia may raise pulmonary pressure and increase the workload of the right ventricle. If right heart failure develops, increased systemic venous pressure and fluid retention can contribute to peripheral edema.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Left atrial rupture usual explanation nahi hai.
-- **B.** Pulmonary pressure kam hone ke bajay badh sakta hai.
-- **C.** Mucus airway mein rehta hai, ankle tissue mein directly enter nahi karta.
+- **A.** Rupture of the left atrium is not the usual mechanism.
+- **B.** Pulmonary pressure may increase, not decrease.
+- **C.** Airway mucus does not travel directly into the tissues of the ankle.
 
 **Exam trick:** Hypoxia → pulmonary HTN → right heart.
 
@@ -1295,13 +1295,13 @@
 
 **Correct answer: D. The classic duration criterion is not yet met**
 
-**Kyun sahi hai?** Classic definition mein dono consecutive years mein kam se kam three months productive cough chahiye. Last year four months the, lekin this year one month hai, isliye stated history duration criterion meet nahi karti. Patient ko symptoms ke liye evaluate karna phir bhi zaroori hai.
+**Why this is correct:** The classic definition requires at least three months of productive cough in each of two consecutive years. Four months last year and one month this year do not meet this requirement. The patient still needs evaluation for the symptoms.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Sirf total five months add karne se criterion complete nahi hota.
-- **B.** Cough duration emphysema confirm nahi karti.
-- **C.** Classic chronic bronchitis criterion na milne se COPD permanently exclude nahi hota.
+- **A.** Adding the two periods to produce five months does not fulfil the criterion for each year.
+- **B.** Cough duration alone does not confirm emphysema.
+- **C.** Not meeting the classic chronic bronchitis definition does not permanently rule out COPD.
 
 **Exam trick:** Each year must qualify.
 
@@ -1328,13 +1328,13 @@
 
 **Correct answer: C. Bronchial airways**
 
-**Kyun sahi hai?** Chronic bronchitis mainly bronchial airways mein mucus hypersecretion aur inflammation se related hai. Small airways bhi involved ho sakti hain. Emphysema mein distal airspaces aur alveolar walls ki destruction prominent hoti hai.
+**Why this is correct:** Chronic bronchitis mainly involves mucus overproduction and inflammation in the bronchial airways. Smaller airways can also be involved. In contrast, destruction of distal airspaces and alveolar walls is prominent in emphysema.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Pulmonary veins alone primary site nahi hain.
-- **B.** Diaphragm alone airway mucus disease ka site nahi hai.
-- **D.** Pleural cavity ka fluid accumulation alag disorder hai.
+- **A.** The pulmonary veins alone are not the primary site.
+- **B.** The diaphragm alone is not the site of airway mucus disease.
+- **D.** Accumulation of fluid in the pleural cavity is a separate disorder.
 
 **Exam trick:** Bronchitis = bronchi.
 
@@ -1359,13 +1359,13 @@
 
 **Correct answer: B. Assess for acute exacerbation and possible infection and report promptly**
 
-**Kyun sahi hai?** New fever, purulent sputum aur worsening breathlessness baseline se change hain. Nurse vital signs, SpO2, respiratory effort aur mental status assess kare. Possible exacerbation, pneumonia ya sepsis ko consider karke promptly report karo. Unstable patient mein emergency escalation karo.
+**Why this is correct:** New fever, pus-containing sputum and worse breathlessness represent changes from baseline. Assess vital signs, oxygen saturation, respiratory effort and mental status. Report promptly because exacerbation, pneumonia or sepsis may be present. Escalate as an emergency if the patient is unstable.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Sputum change ignore karna deterioration miss kar sakta hai.
-- **C.** New fever aur worsening dyspnea ko stable baseline nahi maana ja sakta.
-- **D.** Assessment se pehle activity increase karna unsafe ho sakta hai.
+- **A.** Ignoring sputum changes may lead to missed deterioration.
+- **C.** New fever and worse breathlessness cannot safely be treated as an unchanged baseline.
+- **D.** Increasing activity before assessing the patient may be unsafe.
 
 **Exam trick:** New change from baseline matters.
 
@@ -1390,13 +1390,13 @@
 
 **Correct answer: B. Secretions in larger airways alter airflow**
 
-**Kyun sahi hai?** Rhonchi low-pitched continuous airway sounds ho sakti hain. Larger airways mein secretions airflow ko disturb kar sakti hain aur cough ke baad sound change ho sakti hai. Auscultation finding alone specific diagnosis establish nahi karti.
+**Why this is correct:** Rhonchi can be continuous, low-pitched airway sounds. Secretions in larger airways can disturb airflow, and the sound may change after coughing. Listening to breath sounds alone does not establish a specific diagnosis.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Pleural rubbing se friction rub associated hota hai.
-- **C.** Harsh neck sound stridor suggest kar sakti hai.
-- **D.** Arterial pH directly audible lung sound produce nahi karta.
+- **A.** Rubbing of pleural surfaces is associated with a pleural friction rub.
+- **C.** A harsh sound heard over the neck may suggest stridor.
+- **D.** Blood pH does not directly produce an audible lung sound.
 
 **Exam trick:** Rhonchi may change with cough.
 
@@ -1421,13 +1421,13 @@
 
 **Correct answer: D. Chronic bronchitis symptoms may occur without spirometrically confirmed COPD**
 
-**Kyun sahi hai?** Chronic productive cough aur mucus hypersecretion normal post-bronchodilator ratio ke saath bhi ho sakte hain. Chronic bronchitis symptom phenotype hai, jabki COPD mein persistent obstruction establish karna zaroori hai. Normal ratio ke bawajood persistent symptoms ki further evaluation chahiye.
+**Why this is correct:** Chronic productive coughing and excess mucus can occur even when the post-bronchodilator FEV1/FVC ratio is normal. Chronic bronchitis describes a symptom pattern, whereas COPD requires persistent airflow obstruction. Persistent symptoms still need evaluation despite a normal ratio.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Normal spirometry chronic bronchitis symptoms ko impossible nahi banati.
-- **B.** Cough alone COPD confirm nahi karta.
-- **C.** Emphysema hona compulsory nahi hai.
+- **A.** Normal spirometry does not make chronic bronchitis symptoms impossible.
+- **B.** Coughing alone does not confirm a diagnosis of COPD.
+- **C.** Emphysema is not required for chronic bronchitis to occur.
 
 **Exam trick:** Symptom definition ≠ COPD diagnosis.
 
@@ -1456,13 +1456,13 @@
 
 **Correct answer: D. Destruction of alveolar walls with enlarged distal airspaces**
 
-**Kyun sahi hai?** Emphysema mein terminal bronchiole ke distal airspaces abnormally enlarge hote hain aur alveolar walls destroy hoti hain. Isse gas-exchange surface aur elastic support kam ho sakte hain.
+**Why this is correct:** In emphysema, airspaces beyond the terminal bronchioles become abnormally enlarged and alveolar walls are destroyed. This may reduce the surface available for gas exchange and the elastic support of the lungs.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Nasal congestion upper airway finding hai.
-- **B.** Intact alveolar walls ki number badhna emphysema ki pathology nahi hai.
-- **C.** Pleural fluid alone emphysema define nahi karta.
+- **A.** Nasal congestion is a finding in the upper airway.
+- **B.** An increase in intact alveolar walls is not the pathology of emphysema.
+- **C.** Pleural fluid alone does not define emphysema.
 
 **Exam trick:** Emphysema = enlarged damaged airspaces.
 
@@ -1489,13 +1489,13 @@
 
 **Correct answer: D. Available alveolar-capillary surface area decreases**
 
-**Kyun sahi hai?** Alveolar septa destroy hone se alveolar-capillary interface ka area kam ho sakta hai. Isse gas diffusion ki capacity reduce ho sakti hai. Actual oxygenation ventilation-perfusion matching aur disease extent par bhi depend karti hai.
+**Why this is correct:** Destruction of the walls between alveoli reduces the surface shared by alveoli and blood capillaries. This can reduce the lungs' capacity for gas diffusion. Actual oxygenation also depends on matching between ventilation and blood flow and the extent of disease.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Healthy septa increase nahi, destroy ho sakte hain.
-- **B.** Pulmonary blood flow completely stop hona emphysema ki definition nahi hai.
-- **C.** Inspired oxygen permanently zero nahi hoti.
+- **A.** Healthy alveolar walls are lost rather than increased.
+- **B.** Complete cessation of pulmonary blood flow does not define emphysema.
+- **C.** Emphysema does not make inspired oxygen permanently zero.
 
 **Exam trick:** Grapes analogy: lost walls, lost area.
 
@@ -1520,13 +1520,13 @@
 
 **Correct answer: A. Reduced elastic recoil impairs expiration**
 
-**Kyun sahi hai?** Alveolar tissue ka elastic recoil aur small airways ko open rakhne wala radial support kam ho sakta hai. Expiration mein small airways collapse kar sakti hain, jisse air trapping aur hyperinflation hoti hai.
+**Why this is correct:** Elastic recoil of alveolar tissue and the outward support that helps hold small airways open may be reduced. Small airways can then collapse during expiration, causing trapped air and excessive lung inflation.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Elastic recoil emphysema mein commonly reduce hota hai, increase nahi.
-- **C.** Air inhale karna completely impossible nahi hota.
-- **D.** Pleural fluid compulsory mechanism nahi hai.
+- **B.** Elastic recoil in emphysema commonly decreases rather than increases.
+- **C.** Inhaling air is not completely impossible.
+- **D.** Compression by pleural fluid is not a necessary mechanism of emphysema.
 
 **Exam trick:** Recoil loss → air trapping.
 
@@ -1553,13 +1553,13 @@
 
 **Correct answer: C. Centriacinar emphysema**
 
-**Kyun sahi hai?** Centriacinar ya centrilobular emphysema mein acinus ka central part affected hota hai. Tobacco smoking ke saath upper-lobe predominance classic association hai, lekin distribution alone definitive diagnosis nahi hai. Ye pathology enrichment hai.
+**Why this is correct:** Centriacinar, also called centrilobular, emphysema affects the central part of the acinus. An upper-lobe distribution is classically associated with smoking, but distribution alone is not enough for a definitive diagnosis. This is a pathology distinction.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Pleural effusion airspace destruction subtype nahi hai.
-- **B.** Sinusitis upper airway disorder hai.
-- **D.** Panacinar emphysema A1AT deficiency ke saath classically lower lobes mein mil sakta hai, par exclusive nahi hai.
+- **A.** Pleural effusion is fluid in the pleural space, not a subtype of airspace destruction.
+- **B.** Sinusitis is an upper-airway disorder.
+- **D.** Panacinar emphysema may classically affect lower lobes in alpha-1 antitrypsin deficiency, but the association is not exclusive.
 
 **Exam trick:** Centriacinar = cigarette association.
 
@@ -1584,13 +1584,13 @@
 
 **Correct answer: C. Alpha-1 antitrypsin deficiency**
 
-**Kyun sahi hai?** Alpha-1 antitrypsin ek protective protein hai jo neutrophil elastase jaise enzymes ki lung tissue damage ko limit karta hai. Inherited deficiency se relatively young age mein emphysema develop ho sakta hai, often lower lobes mein. Clinician appropriate testing arrange kar sakta hai. Pattern alone deficiency prove nahi karta.
+**Why this is correct:** Alpha-1 antitrypsin is a protective protein that limits lung tissue damage from enzymes such as neutrophil elastase. An inherited deficiency may lead to emphysema at a relatively young age, often affecting the lower lobes. A clinician can arrange appropriate tests. The pattern alone does not prove the deficiency.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Vitamin C deficiency emphysema ka classic inherited cause nahi hai.
-- **B.** Insulin deficiency diabetes se related hai.
-- **D.** Hemoglobin deficiency anemia se related hai, characteristic inherited emphysema mechanism nahi.
+- **A.** Vitamin C deficiency is not the classic inherited cause of emphysema.
+- **B.** Insulin deficiency is associated with diabetes.
+- **D.** Haemoglobin deficiency is associated with anemia rather than this characteristic inherited emphysema mechanism.
 
 **Exam trick:** Young nonsmoker + emphysema = consider A1AT.
 
@@ -1615,13 +1615,13 @@
 
 **Correct answer: B. Paraseptal**
 
-**Kyun sahi hai?** Paraseptal emphysema distal acinus aur pleura ke paas regions ko affect karta hai. Subpleural bullae rupture ho toh spontaneous pneumothorax ho sakta hai. Ye association classic hai, other emphysema patterns mein bhi pneumothorax possible hai.
+**Why this is correct:** Paraseptal emphysema affects the outer part of the acinus near the pleura. Fragile air-filled spaces below the pleura may rupture and allow air into the pleural space, causing spontaneous pneumothorax. This association is classic, but pneumothorax can occur in other emphysema types as well.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Centriacinar type alone is association ka best answer nahi hai.
-- **C.** Allergic rhinitis nasal inflammation hai.
-- **D.** Chronic bronchitis primarily airway mucus phenotype hai.
+- **A.** Centriacinar emphysema alone is not the best match for this classic association.
+- **C.** Allergic rhinitis is inflammation of the nose.
+- **D.** Chronic bronchitis primarily involves excess mucus in the airways.
 
 **Exam trick:** Paraseptal near pleura.
 
@@ -1646,13 +1646,13 @@
 
 **Correct answer: D. Chronic lung hyperinflation**
 
-**Kyun sahi hai?** Chronic air trapping aur hyperinflation se chest ka anteroposterior diameter increase ho sakta hai. Barrel chest advanced emphysema ka possible finding hai, lekin diagnosis ke liye compulsory nahi hai.
+**Why this is correct:** Long-term air trapping and lung hyperinflation may increase the front-to-back diameter of the chest. A barrel-shaped chest may occur in advanced emphysema but is not required for diagnosis.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Thoracic volume sudden kam hona barrel chest ka mechanism nahi hai.
-- **B.** Mucus alone hyperinflation ka exclusive cause nahi hai.
-- **C.** Rib bone growth defining pathology nahi hai.
+- **A.** A sudden reduction in chest volume does not explain a barrel-shaped chest.
+- **B.** Mucus alone is not the only possible cause of hyperinflation.
+- **C.** Increased rib bone growth is not the defining pathology.
 
 **Exam trick:** Barrel chest = hyperinflation.
 
@@ -1677,13 +1677,13 @@
 
 **Correct answer: B. Urgent assessment for possible pneumothorax**
 
-**Kyun sahi hai?** Emphysema mein bullae rupture se pneumothorax develop ho sakta hai. Sudden unilateral pleuritic pain aur severe dyspnea urgent warning hain. ABC assessment aur emergency escalation karo, hemodynamic instability mein routine imaging ka wait mat karo. PE aur other serious causes bhi consider hote hain.
+**Why this is correct:** In emphysema, bullae may rupture and cause pneumothorax. Sudden one-sided chest pain that worsens with breathing, together with severe breathlessness, is an urgent warning. Assess airway, breathing and circulation and escalate as an emergency. If the patient is hemodynamically unstable, do not delay emergency management for routine imaging. Consider pulmonary embolism and other serious causes as well.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Exercise acute respiratory distress mein priority nahi hai.
-- **C.** Next appointment ka wait unsafe ho sakta hai.
-- **D.** Sudden new symptoms ko usual baseline assume nahi karna hai.
+- **A.** Exercise is not the first priority during sudden respiratory distress.
+- **C.** Waiting for the next appointment may be unsafe.
+- **D.** Sudden new symptoms must not be assumed to represent the patient's usual chronic breathlessness.
 
 **Exam trick:** Sudden unilateral pain + dyspnea = urgent.
 
@@ -1710,13 +1710,13 @@
 
 **Correct answer: A. Prominent dyspnea and hyperinflation**
 
-**Kyun sahi hai?** Traditional emphysema description mein dyspnea aur hyperinflation prominent ho sakti hain. Purana pink-puffer mnemonic clinical classification ka reliable substitute nahi hai. Individual patients mein cough, sputum aur oxygenation vary karte hain.
+**Why this is correct:** In traditional descriptions of emphysema, breathlessness and hyperinflation may be prominent. The old pink-puffer mnemonic is not a reliable substitute for modern clinical assessment. Cough, sputum and oxygenation vary among patients.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Productive cough emphysema ka mandatory criterion nahi hai aur pleural fluid compulsory nahi hai.
-- **C.** Alveolar surface aur elastic recoil reduce ho sakte hain.
-- **D.** Acute fever universal finding nahi hai.
+- **B.** Productive cough is not required to diagnose emphysema, and pleural fluid is not a compulsory feature.
+- **C.** Alveolar surface area and elastic recoil may decrease rather than remain normal or increase.
+- **D.** Acute fever is not present in every patient with emphysema.
 
 **Exam trick:** Emphysema = dyspnea + air trapping.
 
@@ -1743,13 +1743,13 @@
 
 **Correct answer: C. Bronchitis and emphysema features can overlap within COPD**
 
-**Kyun sahi hai?** COPD heterogeneous condition hai. Ek hi patient mein airway mucus disease aur alveolar destruction dono present ho sakte hain. Symptoms aur imaging patterns vary karte hain. Isliye rigid old phenotype labels se treatment decide nahi karna hai.
+**Why this is correct:** COPD is a varied condition. Excess mucus in the airways and destruction of alveoli can occur in the same patient. Symptoms and imaging patterns differ between people. Treatment should not be determined by rigid historical phenotype labels.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Destroyed alveolar walls ki reversal guaranteed nahi hai.
-- **B.** Sputum production COPD diagnosis ke liye compulsory nahi hai.
-- **D.** Bronchitis aur emphysema coexist kar sakte hain.
+- **A.** Destroyed alveolar walls are not guaranteed to recover.
+- **B.** Sputum production is not required for a COPD diagnosis.
+- **D.** Chronic bronchitis and emphysema can coexist.
 
 **Exam trick:** COPD is heterogeneous.
 
