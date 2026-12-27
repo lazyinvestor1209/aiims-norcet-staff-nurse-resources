@@ -79,8 +79,8 @@ function drawMarks(){const box=$('marks'),marks=getMarks(),search=$('saved-searc
 $('saved-search').oninput=drawMarks;
 // Shared collapsed search control; retain original input and filter state.
 function mountInlineSearch(input,container){
- const bar=node('div',undefined,'inline-search-bar'),button=node('button','Filter items','panel-icon inline-search-toggle');button.type='button';const field=container||input;field.before(bar);bar.append(button);
- function set(open){field.hidden=!open;button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Hide search':'Show search');button.textContent=open?'Hide filter':'Filter items';if(open)input.focus()}
+ const bar=node('div',undefined,'inline-search-bar'),button=node('button','Filter items','panel-icon inline-search-toggle');button.type='button';const field=container||input,iconOnly=Boolean(field.closest('.compact-index'));if(iconOnly)bar.classList.add('compact-index-filter-control');field.before(bar);bar.append(button);
+ function set(open){field.hidden=!open;button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Hide search':'Show search');button.textContent=iconOnly?(open?'×':'⌕'):(open?'Hide filter':'Filter items');if(open)input.focus()}
  set(false);button.onclick=()=>set(field.hidden);input.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();set(false);button.focus()}})
 }
 mountInlineSearch($('saved-search'),$('saved-search').closest('label'));

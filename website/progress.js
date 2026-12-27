@@ -324,7 +324,8 @@ function readerConceptVideoPanel(p){
  const parts=p.split('/').filter(Boolean);if(parts[2]!=='Concepts'||getResourceMeta(p).type==='Mixed theory and MCQ practice')return null;
  const directory=parts.length===3&&(p.endsWith('/')||parts[2]==='Concepts'),unique=new Map();
  for(const v of studyInventory?.videoCatalog?.[parts[1]]||[]){if(v.kind==='theory'&&validVideoId(v.id)&&(directory||v.source===p)&&!unique.has(v.id))unique.set(v.id,v)}
- const videos=[...unique.values()].sort(compareStudyVideos);if(!videos.length)return null;
+ const preferred=v=>['NPrep','Utkarsh Nursing','Nursing Wallah'].includes(verifiedVideoProvider(v))?1:0;
+ const videos=[...unique.values()].sort((a,b)=>preferred(b)-preferred(a)||compareStudyVideos(a,b));if(!videos.length)return null;
  const panel=node('details',undefined,'reader-concept-videos study-panel');panel.id='reader-concept-videos';
  const summary=node('summary');summary.append(youtubeIcon(),node('strong',directory?'Watch concept videos':'Watch this topic'),bindVideoProgress(node('small'),videos),videoChevron());panel.append(summary);
  const body=node('div',undefined,'progress-video-links');panel.append(body);
