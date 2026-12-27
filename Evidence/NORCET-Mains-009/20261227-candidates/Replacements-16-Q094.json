@@ -1,0 +1,22 @@
+[
+  {
+    "id": "NM09-094",
+    "d": "M",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Inpatient falls and vitamin D evidence distinction",
+    "stem": "A hospital ward plans to advertise routine vitamin D supplementation as a proven stand-alone way to prevent inpatient falls. What distinction does NICE NG249 make?",
+    "opts": [
+      "Evidence is insufficient for vitamin D specifically to reduce inpatient falls, although bone and muscle health advice remains appropriate",
+      "Vitamin D reliably prevents inpatient falls without other interventions",
+      "Vitamin D must be avoided in every hospitalized older patient",
+      "Vitamin D replaces individualized mobility and medication assessment"
+    ],
+    "rationales": [
+      "NICE distinguishes insufficient evidence for inpatient falls prevention from vitamin D's established nutritional role in maintaining bone and muscle health. Individualized falls measures remain needed.",
+      "Falls have multiple causes, and the guideline does not establish vitamin D as a proven independent prevention intervention in hospital.",
+      "Vitamin D may be appropriate for bone health or other indications; insufficient falls evidence is not a blanket contraindication.",
+      "Mobility, medication, environmental and other assessed risks must still be addressed."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+  }
+]

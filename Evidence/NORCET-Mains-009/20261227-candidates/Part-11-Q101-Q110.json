@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-101",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "HBV repeat testing at delivery after ongoing risk",
+    "stem": "A pregnant woman previously had a negative hepatitis B surface antigen screening result, but has since had a new recognized high-risk exposure. What additional step is described in CDC perinatal testing guidance at admission for birth?",
+    "opts": [
+      "Repeat hepatitis B testing at admission if ongoing risk is present",
+      "Assume the first negative antenatal result excludes any later infection",
+      "Test only the newborn after maternal discharge",
+      "Cancel all testing because the woman is nearing delivery"
+    ],
+    "rationales": [
+      "CDC identifies testing at hospital admission for pregnant patients at high risk of acquiring HBV or with clinical viral hepatitis. New exposure can change infection status after earlier screening.",
+      "An early negative result does not exclude later infection.",
+      "Identifying maternal status helps arrange appropriate newborn immunoprophylaxis and care without avoidable delay.",
+      "Testing remains relevant at delivery when risk has changed."
+    ],
+    "src": "https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/clinical-testing-guidelines.html"
+  },
+  {
+    "id": "NM09-102",
+    "d": "E",
+    "chapter": "Neonatal-Nursing",
+    "topic": "Maternal hepatitis B original laboratory report handover",
+    "stem": "A woman with a confirmed positive HBsAg result plans delivery at another facility. Which specific documentation should accompany referral to support newborn care?",
+    "opts": [
+      "A copy of the original positive maternal laboratory report",
+      "Only a handwritten note saying pregnancy is uncomplicated",
+      "Only the newborn's intended name",
+      "No laboratory documentation until after birth"
+    ],
+    "rationales": [
+      "CDC recommends transmitting the original positive laboratory report to the delivery facility and newborn care provider. Reliable maternal status supports timely prevention and follow-up.",
+      "A general note does not reliably communicate important HBV information.",
+      "Identification information alone cannot establish maternal infection status.",
+      "Waiting until after birth may delay essential newborn interventions."
+    ],
+    "src": "https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/index.html"
+  },
+  {
+    "id": "NM09-103",
+    "d": "D",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "HCV occupational final follow-up with pre-existing antibody",
+    "stem": "A nurse has occupational blood exposure from a source with detectable HCV RNA. Baseline nurse testing showed HCV antibody positive but RNA negative, and the follow-up RNA test at 3–6 weeks remains negative. Which final testing method is recommended at 4–6 months by CDC?",
+    "opts": [
+      "Repeat HCV RNA testing rather than relying on a repeat antibody result",
+      "Repeat only the HCV antibody because it should become negative after each exposure",
+      "Use hepatitis B surface antigen to confirm HCV status",
+      "End all follow-up because baseline HCV antibody already indicates immunity"
+    ],
+    "rationales": [
+      "CDC recommends RNA testing at final follow-up when the worker was already antibody positive but RNA negative at baseline. Antibody cannot distinguish a new event in someone already positive.",
+      "HCV antibodies may remain detectable after past infection, so repeating antibody alone is insufficient for this scenario.",
+      "HBsAg relates to hepatitis B, not HCV infection.",
+      "HCV antibody positivity does not establish protective immunity against reinfection."
+    ],
+    "src": "https://www.cdc.gov/hepatitis-c/hcp/infection-control/index.html"
+  },
+  {
+    "id": "NM09-104",
+    "d": "M",
+    "chapter": "Cardiovascular-System",
+    "topic": "Heart failure intensive early postdischarge contact",
+    "stem": "A patient leaving hospital after heart failure admission has several high-risk features and has agreed to an enhanced postdischarge care plan. Under AHA's TARGET:HF discharge checklist, which time frame is identified for an early telephone follow-up component of more intensive management?",
+    "opts": [
+      "No later than three days after discharge",
+      "No sooner than six weeks after discharge",
+      "Once per year if symptoms remain stable",
+      "Only after the patient is admitted again"
+    ],
+    "rationales": [
+      "The checklist includes more intensive postdischarge support, such as visiting nurse care, a home scale and telephone follow-up within three days. Early contact can identify barriers to treatment and changes in symptoms.",
+      "Waiting six weeks would not meet the enhanced early follow-up component.",
+      "Annual review is not an adequate substitute for the immediate transition period.",
+      "The plan aims to prevent or address deterioration before another admission occurs."
+    ],
+    "src": "https://www.heart.org/-/media/files/professional/quality-improvement/target-heart-failure/targethf-discharge-checklist-ucm_496869.pdf#page=1"
+  },
+  {
+    "id": "NM09-105",
+    "d": "M",
+    "chapter": "Perioperative-Nursing",
+    "topic": "AKI risk information before surgery",
+    "stem": "A patient with known risk factors for acute kidney injury is preparing for elective surgery. The nurse reviews the planned discussion of benefits and risks. What information should be included according to NICE AKI guidance?",
+    "opts": [
+      "The individual's risk of developing acute kidney injury",
+      "A guarantee that kidney function cannot worsen after surgery",
+      "A direction to stop every prescribed medicine without assessment",
+      "Only the risks related to the operation site's skin incision"
+    ],
+    "rationales": [
+      "NICE recommends including AKI risk in the routine surgical risk-benefit discussion. This supports informed decisions and planning for prevention and monitoring.",
+      "No surgery-related guarantee can exclude all renal complications.",
+      "Medication management requires an individualized plan, not blanket cessation.",
+      "Potential complications outside the operative site, including renal injury, matter to informed care."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-106",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Hand sanitizer and antimicrobial resistance misconception",
+    "stem": "A patient refuses alcohol-based hand sanitizer in a healthcare facility because they have heard it directly causes bacterial antibiotic resistance. What should the nurse explain using CDC patient guidance?",
+    "opts": [
+      "Appropriate alcohol hand sanitizer use does not cause antimicrobial resistance",
+      "Hand sanitizer always makes bacteria resistant to every antibiotic",
+      "Antibiotic tablets should replace hand hygiene",
+      "Patients should use undiluted disinfectants intended for surfaces on their hands"
+    ],
+    "rationales": [
+      "CDC explains that using alcohol-based hand sanitizers for hand cleaning does not cause antimicrobial resistance. Appropriate hand hygiene helps reduce spread of infection, including resistant organisms.",
+      "This is an incorrect explanation of how resistance develops and spreads.",
+      "Antibiotics are used for indicated infections and are not a substitute for hand cleaning.",
+      "Surface disinfectants may harm skin and are not necessarily safe for hand hygiene."
+    ],
+    "src": "https://www.cdc.gov/clean-hands/about/hand-hygiene-for-healthcare.html"
+  },
+  {
+    "id": "NM09-107",
+    "d": "D",
+    "chapter": "Pharmacology",
+    "topic": "Naloxone response to partial opioid agonist overdose",
+    "stem": "A patient has suspected buprenorphine overdose with profound respiratory depression. Initial assisted ventilation and naloxone are provided, but reversal is incomplete. According to the naloxone nasal product information, what drug-specific issue should guide the emergency team's reassessment?",
+    "opts": [
+      "Partial agonist-related respiratory depression may require repeated naloxone dosing or higher doses under clinical care",
+      "Buprenorphine cannot cause respiratory depression because it is a partial agonist",
+      "Incomplete reversal proves opioids were not involved and further support is unnecessary",
+      "Naloxone should replace ventilation and emergency assessment completely"
+    ],
+    "rationales": [
+      "The REZENOPY label explains that reversal with partial or mixed agonists may be incomplete and repeated or higher doses may be necessary. Emergency ventilation and ongoing assessment remain essential.",
+      "A partial agonist can still cause severe respiratory depression in overdose.",
+      "Incomplete response does not exclude opioid toxicity, particularly with these agents.",
+      "Naloxone is an adjunct to emergency care and does not eliminate the need for respiratory support or urgent evaluation."
+    ],
+    "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bb502aa-014f-4a36-8972-42a9439168fe"
+  },
+  {
+    "id": "NM09-108",
+    "d": "M",
+    "chapter": "Hepatobiliary-and-Pancreatic-System",
+    "topic": "HCV RNA detected below quantitation limit",
+    "stem": "Following exposure assessment, a hepatitis C RNA laboratory report states that viral RNA is detected but below the assay's lower limit of quantitation. What is the important interpretation in CDC guidance?",
+    "opts": [
+      "RNA has still been detected although its amount cannot be reliably quantified",
+      "The result must be treated as completely RNA negative",
+      "The test proves that infection was never present",
+      "The result reports an antibody concentration rather than viral RNA"
+    ],
+    "rationales": [
+      "CDC notes that low-level RNA may be reported as detected below the quantitation limit. It is not the same as an undetectable result and requires appropriate clinical interpretation.",
+      "A detected result should not be reclassified as negative merely because the quantity is uncertain.",
+      "Detection warrants clinical assessment rather than ruling out infection.",
+      "This laboratory test measures viral nucleic acid, not antibody concentration."
+    ],
+    "src": "https://www.cdc.gov/hepatitis-c/hcp/infection-control/index.html"
+  },
+  {
+    "id": "NM09-109",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Vaccination sitting position child comfort",
+    "stem": "A cooperative five-year-old becomes frightened when asked to lie flat for routine vaccination. CDC's Pink Book identifies which positioning option that may reduce fear and pain in children of this age?",
+    "opts": [
+      "Sitting upright with suitable support",
+      "Prone with the face obscured",
+      "Standing unsupported on an examination table",
+      "Lying down for every child regardless of comfort and safety"
+    ],
+    "rationales": [
+      "Children aged three years and older may feel less fear and pain during vaccination when sitting upright rather than lying down. The position should be secure and adapted to clinical needs.",
+      "A prone position is not the stated comfort strategy and may interfere with communication.",
+      "An elevated table without support creates avoidable fall risk.",
+      "Routine positioning should reflect safety, patient needs and comfort rather than being identical for every child."
+    ],
+    "src": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html"
+  },
+  {
+    "id": "NM09-110",
+    "d": "M",
+    "chapter": "Cardiovascular-System",
+    "topic": "AF caffeine routine avoidance evidence",
+    "stem": "A patient with atrial fibrillation drinks a moderate amount of coffee and reports no related symptoms. The patient asks whether the guideline requires everyone with AF to stop caffeine to prevent episodes. How should the nurse explain the AHA guidance?",
+    "opts": [
+      "Routine caffeine abstinence solely to prevent AF episodes has no demonstrated benefit; review individual triggers",
+      "All patients with atrial fibrillation must eliminate caffeine to prevent stroke",
+      "Caffeine is an alternative to prescribed rhythm control medication",
+      "Any amount of coffee proves the person's rhythm symptoms are caffeine-related"
+    ],
+    "rationales": [
+      "The guideline as summarized by AHA distinguishes universal caffeine abstinence from individual symptom management. Cutting back may help a person who identifies caffeine as a specific trigger.",
+      "Routine abstinence is not the stated prevention requirement, and stroke prevention depends on appropriate clinical assessment.",
+      "Caffeine does not substitute for indicated medication or other care.",
+      "A temporal or causal link cannot be assumed for every patient."
+    ],
+    "src": "https://www.heart.org/en/news/2026/09/29/how-to-manage-afib-with-healthy-lifestyle-changes"
+  }
+]

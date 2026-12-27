@@ -1,0 +1,162 @@
+[
+  {
+    "id": "NM09-082",
+    "d": "M",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "DR-TB regimen change and program registration",
+    "stem": "A district TB register shows some patients with drug-resistant disease were registered again after treatment had to change because of serious adverse events. How does the WHO 2026 tuberculosis report explain this occurrence?",
+    "opts": [
+      "A necessary change in treatment regimen can require re-registration, rather than proving a new infection",
+      "Every re-registration confirms a new strain of TB",
+      "Re-registration always means the patient has never received medicines before",
+      "An adverse event automatically invalidates the original diagnosis"
+    ],
+    "rationales": [
+      "The WHO report notes that patients can be re-registered when a change in treatment is required, for example because of adverse events. Programme staff should distinguish the treatment-record change from new disease where appropriate.",
+      "A repeated registration does not independently establish a new strain or transmission event.",
+      "These patients may have received prior treatment and require changed management.",
+      "An adverse reaction to a treatment does not itself overturn a valid TB diagnosis."
+    ],
+    "src": "https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-4-drug-resistant-tb-treatment"
+  },
+  {
+    "id": "NM09-084",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "MS fatigue hyperbaric oxygen unsupported",
+    "stem": "An adult with MS-related fatigue asks whether to purchase a course of hyperbaric oxygen to improve energy. What is the specific NICE NG220 recommendation for this indication?",
+    "opts": [
+      "Do not offer hyperbaric oxygen specifically to treat fatigue in MS",
+      "Offer hyperbaric oxygen before discussing other fatigue management",
+      "Treat all MS fatigue using oxygen at home without assessment",
+      "Offer the course only if the patient cannot afford physiotherapy"
+    ],
+    "rationales": [
+      "NICE recommends against offering hyperbaric oxygen for MS-related fatigue because clinical evidence is lacking. The patient should instead have individualized assessment and evidence-based fatigue support.",
+      "It is not recommended as the first approach to this problem.",
+      "Ordinary oxygen is prescribed for appropriate clinical indications, not as routine fatigue treatment.",
+      "Financial circumstances do not establish clinical efficacy for an unsupported intervention."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng220/resources/multiple-sclerosis-in-adults-manage%20ment-pdf-66143828948677#page=16"
+  },
+  {
+    "id": "NM09-092",
+    "d": "M",
+    "chapter": "Immunology-Allergy-and-Rheumatology",
+    "topic": "Vaccination topical anesthetic methemoglobinemia risk",
+    "stem": "Before vaccination of an infant younger than 12 months, a caregiver wants to apply topical lidocaine-prilocaine. The infant is receiving prescribed dapsone. According to CDC vaccine administration guidance, which safety concern should the nurse raise?",
+    "opts": [
+      "Avoid the topical combination because the infant has an additional risk of methemoglobinemia",
+      "Apply twice the usual quantity to reduce vaccine pain",
+      "Use the cream because dapsone eliminates all methemoglobinemia risk",
+      "Apply without review because age and medicines do not affect suitability"
+    ],
+    "rationales": [
+      "CDC advises against topical lidocaine-prilocaine in infants under 12 months who receive certain medicines that can induce methemoglobinemia, including dapsone. The care team should choose an appropriate alternative.",
+      "Increasing anesthetic exposure may increase toxicity rather than safety.",
+      "Dapsone can itself contribute to methemoglobinemia risk.",
+      "Age, concurrent medication and product-specific cautions are important for safe topical anesthetic use."
+    ],
+    "src": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/vaccine-administration.html"
+  },
+  {
+    "id": "NM09-094",
+    "d": "M",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Hearing management strategy follow-up beyond hearing aids",
+    "stem": "An older person with hearing loss chooses an assistive listening device and communication strategies rather than conventional hearing aids. Which follow-up principle does NICE NG98 support?",
+    "opts": [
+      "Arrange a review when the effectiveness of the chosen device or strategy can be evaluated",
+      "Do not arrange any follow-up unless hearing aids are purchased",
+      "Replace the chosen strategy despite the patient's informed preference",
+      "Assess the person's benefit only at a fixed annual blood test"
+    ],
+    "rationales": [
+      "NICE recommends follow-up for people who choose alternative hearing-management strategies so their effectiveness can be assessed and adjusted. This supports informed choice and functional benefit.",
+      "A decision not to use hearing aids does not remove the need for follow-up care.",
+      "The patient's informed preference should guide appropriate management review.",
+      "A blood test does not determine whether communication and hearing strategies are effective."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations"
+  },
+  {
+    "id": "NM09-095",
+    "d": "D",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "PPCM continued heart failure treatment after recovery",
+    "stem": "A woman treated for peripartum cardiomyopathy has complete normalization of left ventricular volumes and ejection fraction. The specialist believes a reversible course is likely. Under ESC 2025 guidance, what continued therapy duration may be considered?",
+    "opts": [
+      "At least twelve months after complete left ventricular recovery",
+      "Stop all heart failure treatment immediately after the first normal scan",
+      "Continue treatment for only twenty-four hours after recovery",
+      "Decide treatment duration solely from the completion of breastfeeding"
+    ],
+    "rationales": [
+      "ESC advises considering ongoing guideline-directed heart failure treatment for at least 12 months after complete ventricular recovery when a reversible course is assumed. Specialist review and individualized decisions remain necessary.",
+      "Initial improvement does not automatically justify stopping medication immediately.",
+      "A single day of continued treatment is shorter than the cited recommendation.",
+      "Breastfeeding may affect drug selection, but it does not alone determine the necessary duration of heart failure therapy."
+    ],
+    "src": "https://dam-assets.escardio.org/download/2e3a5faabfa911f0bc75c26c190718e2#page=57"
+  },
+  {
+    "id": "NM09-097",
+    "d": "M",
+    "chapter": "Neonatal-Nursing",
+    "topic": "Maternal influenza and milk production review",
+    "stem": "A new mother recovering from influenza reports lower milk output after several days of illness and expressing milk less frequently. What support is specifically useful according to CDC breastfeeding guidance?",
+    "opts": [
+      "Arrange lactation assistance to maintain supply and address risk of breast infection",
+      "Conclude the mother can never breastfeed again after influenza",
+      "Advise the mother to stop expressing milk until the infant is six months old",
+      "Ignore milk supply because acute maternal illness cannot influence it"
+    ],
+    "rationales": [
+      "Some mothers experience reduced production while ill. Lactation support can help maintain milk removal, address supply concerns and reduce risk of breast infection, while infant feeding is assessed.",
+      "Influenza does not establish permanent breastfeeding inability.",
+      "Unnecessary prolonged interruption can reduce milk production and interfere with infant nutrition.",
+      "Acute illness and reduced breast stimulation can affect milk supply."
+    ],
+    "src": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/flu.html"
+  },
+  {
+    "id": "NM09-099",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "RA hand exercise stable drug regimen duration",
+    "stem": "An adult with rheumatoid arthritis has hand and wrist pain and wants to start a tailored strengthening and stretching programme. Before arranging this, the therapist checks that the medicine regimen is stable. What minimum duration is identified in NICE NG100 for adults already taking a drug regimen?",
+    "opts": [
+      "At least three months on a stable regimen",
+      "One day after a change in antirheumatic treatment",
+      "At least ten years on the same medicine",
+      "Only when all hand discomfort has resolved"
+    ],
+    "rationales": [
+      "NICE considers tailored hand exercise in people not taking antirheumatic medicines or those on a stable regimen for at least three months. The programme should be delivered by a suitably trained practitioner.",
+      "A change the previous day does not meet the stated stable-regimen condition.",
+      "The guideline does not require a decade of unchanged treatment.",
+      "Pain and reduced function are reasons to consider the intervention rather than wait for all symptoms to disappear."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng100/resources/%20rheumatoid-arthritis-in-adults-management-pdf-66141531233989#page=24"
+  },
+  {
+    "id": "NM09-100",
+    "d": "E",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Homocysteine specimen handling in suspected nitrous oxide B12 deficiency",
+    "stem": "A patient is being assessed for B12 dysfunction related to nitrous oxide exposure. The clinician selects a plasma homocysteine test. What practical sample-handling requirement does NICE cite?",
+    "opts": [
+      "Prompt laboratory transport with the specimen kept on ice",
+      "Keep the blood specimen in a warm room for several hours",
+      "Collect only a dry swab because no blood sample is required",
+      "Leave the specimen at the bedside until the next clinic visit"
+    ],
+    "rationales": [
+      "NICE notes that the homocysteine sample must be put on ice and promptly delivered to the laboratory. Specialist phlebotomy can ensure correct handling for reliable results.",
+      "Prolonged storage without appropriate cooling may affect the measurement.",
+      "Plasma homocysteine requires an appropriately collected blood sample.",
+      "Unnecessary delay can compromise sample quality."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng239/resources/vitamin-b12-deficiency-in-over-16s-diagnosis-and-management-pdf-66143904531397#page=37"
+  }
+]

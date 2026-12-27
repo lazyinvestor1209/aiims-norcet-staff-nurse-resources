@@ -1,0 +1,22 @@
+[
+  {
+    "id": "NM09-094",
+    "d": "M",
+    "chapter": "Geriatric-Nursing",
+    "topic": "ICOPE private caregiver support assessment",
+    "stem": "An older adult attends a review with a family caregiver. During WHO ICOPE basic assessment, the nurse wants to understand the caregiver's confidence and support needs without creating pressure in front of the older person. Which approach is specifically described?",
+    "opts": [
+      "Ask the caregiver privately if possible about support and confidence in the role",
+      "Ask the older person to answer all caregiver questions on the caregiver's behalf",
+      "Ask about caregiver support only after an injury to the older person",
+      "Exclude caregiver wellbeing because it is not part of older people's integrated care"
+    ],
+    "rationales": [
+      "ICOPE recommends asking the caregiver in private when feasible about adequate support and confidence, and considering physical, emotional, financial and social impacts. These findings may identify needs for further assessment.",
+      "The older person's perspective matters, but the caregiver needs an opportunity to describe their own circumstances.",
+      "Support needs can be identified before a harmful event occurs.",
+      "Caregiver capacity and wellbeing are relevant parts of integrated care planning."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/mca-documents/ageing/icope-training-programme/revised-modules-19-may-2025/who-icope_m7_generic-care-pathways_fg.pdf#page=22"
+  }
+]
