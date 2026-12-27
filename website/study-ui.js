@@ -251,7 +251,7 @@ function compactQuestionMetadata(q){
  const application=/(?:^|[|·])\s*Clinical application\s*(?:[|·\n]|$)/im.test(extra);return {level,difficulty:labels[level],priority,application,examTags:[...new Set(examTags)],prompt:parts.prompt,notes:parts.notes};
 }
 function appendCompactQuestionTags(host,q){
- const info=compactQuestionMetadata(q),difficulty=node('span',info.difficulty,'difficulty-label unified-pyq-difficulty question-tag');difficulty.dataset.difficulty=info.level;difficulty.dataset.level=info.level;host.append(difficulty);
+ const info=compactQuestionMetadata(q),difficulty=node('span',undefined,'difficulty-label unified-pyq-difficulty question-tag');difficulty.dataset.difficulty=info.level;difficulty.dataset.level=info.level;const icon={easy:'🟢',medium:'🟡',difficult:'🔴'}[info.level];if(icon){const marker=node('span',icon,'difficulty-icon');marker.setAttribute('aria-hidden','true');difficulty.append(marker,document.createTextNode(' '+info.difficulty.replace(icon,'').trim()))}else difficulty.textContent=info.difficulty;host.append(difficulty);
  if(info.priority)host.append(node('span',info.priority,'question-tag question-priority-tag'));
  if(info.application)host.append(node('span','Clinical application','question-tag'));
  for(const tag of info.examTags)host.append(node('span',tag,'question-tag question-exam-tag'));
