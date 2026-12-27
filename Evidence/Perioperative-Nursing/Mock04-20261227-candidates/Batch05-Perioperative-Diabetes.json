@@ -1,0 +1,386 @@
+{
+  "status": "provisional original candidates, not scoring or released; source-specific review and global semantic screening outstanding",
+  "source": "2026 Association of Anaesthetists and JBDS consensus (doi 10.1111/anae.70181), primary guideline; context-specific safe care, medication and device management.",
+  "questions": [
+    {
+      "id": "PERI-M04-20261227-081",
+      "d": "D",
+      "topic": "2026 perioperative diabetes differing glucose target by therapy",
+      "stem": "Two stable adult surgical patients have blood glucose of 5.2 mmol/L. One is taking a sulfonylurea, while the other has diet-controlled diabetes only. Under the 2026 Association of Anaesthetists/JBDS statement, which interpretation is right?",
+      "opts": [
+        "For sulfonylurea therapy the value is below the 6–10 target; for diet-only diabetes it is within the 4–10 target",
+        "Both are below an identical 8–12 target",
+        "Both require treatment because every glucose below 7 is hypoglycemia",
+        "The diet-controlled patient is at greater medication-related hypoglycemia risk"
+      ],
+      "rationales": [
+        "The statement uses a higher lower-bound target of 6 mmol/L for insulin, sulfonylureas or meglitinides because these medicines can cause glucose to fall further. Diet or medicines without that risk have a 4–10 mmol/L target.",
+        "The named statement does not use an 8–12 mmol/L target for both groups.",
+        "A reading below seven does not universally define hypoglycemia or require identical rescue treatment.",
+        "The patient taking a sulfonylurea has the greater relevant medicine-related risk in this example."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-082",
+      "d": "E",
+      "topic": "2026 perioperative intravenous insulin glucose hourly",
+      "stem": "An adult surgical patient is receiving a prescribed variable-rate intravenous insulin infusion. How often does the 2026 Association of Anaesthetists/JBDS statement recommend capillary glucose checks?",
+      "opts": [
+        "Every hour",
+        "Every eight hours",
+        "Once after discharge",
+        "Only if the patient reports hunger"
+      ],
+      "rationales": [
+        "Intravenous insulin can change blood glucose rapidly. Hourly checks help identify both hypoglycemia and hyperglycemia early enough for the team to adjust the prescribed plan.",
+        "An eight-hour gap can miss significant glucose changes.",
+        "Checking only after discharge offers no protection during an active infusion.",
+        "Anesthetized or unwell patients may not be able to report symptoms, and symptoms alone are not reliable."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-083",
+      "d": "M",
+      "topic": "2026 perioperative persistent hyperglycemia ketone escalation",
+      "stem": "A stable adult with diabetes has successive blood glucose readings of 13.7 and 14.1 mmol/L during perioperative care. Which additional bedside test is recommended by the 2026 Association of Anaesthetists/JBDS statement?",
+      "opts": [
+        "Capillary blood ketones",
+        "Daily visual acuity measurement",
+        "A peak expiratory flow measurement instead of metabolic testing",
+        "A repeat temperature measurement only"
+      ],
+      "rationales": [
+        "Two consecutive readings above 13 mmol/L meet the specified persistent hyperglycemia condition for ketone measurement. Ketones help identify possible insulin deficiency and risk of ketoacidosis.",
+        "Visual acuity does not establish whether the patient has developed ketosis.",
+        "Peak flow assesses airway function, not metabolic response to insufficient insulin.",
+        "Temperature may help assess infection but cannot determine ketone levels."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-084",
+      "d": "M",
+      "topic": "2026 perioperative HbA1c above threshold individualized surgery decision",
+      "stem": "An adult is prepared for elective surgery and has HbA1c above 69 mmol/mol. The treating team must decide whether to proceed or optimize diabetes first. Which approach reflects the 2026 Association of Anaesthetists/JBDS guidance?",
+      "opts": [
+        "Use individual clinical judgment on the benefits, timing, risks and possible diabetes optimization rather than an automatic cancellation",
+        "Cancel every operation irrespective of urgency or overall clinical circumstances",
+        "Ignore HbA1c entirely because surgical outcomes are unrelated to glucose control",
+        "Allow the nurse to independently change the surgical decision without the team"
+      ],
+      "rationales": [
+        "Higher HbA1c may be associated with surgical complications, but the consensus recommends weighing the patient's situation and considering referral for optimization. It is not a universal absolute cancellation rule.",
+        "An automatic cancellation could cause inappropriate delay when individualized benefits and risks support proceeding.",
+        "Glucose control is associated with perioperative outcomes and should be considered.",
+        "The decision requires the responsible clinicians and patient, using the care plan and shared discussion."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-085",
+      "d": "E",
+      "topic": "2026 perioperative day case diabetes not sole exclusion",
+      "stem": "An adult with well-managed diabetes meets the ordinary clinical criteria for an appropriate day-case procedure. What principle follows the 2026 Association of Anaesthetists/JBDS statement?",
+      "opts": [
+        "Diabetes alone should not exclude the patient from a day-case pathway",
+        "Every person with diabetes requires overnight admission for any procedure",
+        "The patient must have all diabetes medicines permanently stopped first",
+        "Day-case eligibility depends only on a single capillary glucose reading"
+      ],
+      "rationales": [
+        "An individualized assessment determines day-case suitability. Diabetes itself is not a blanket reason to exclude an otherwise suitable patient from this pathway.",
+        "Routine overnight admission for all diabetic patients is not the stated recommendation.",
+        "Long-term diabetes treatment often needs modification rather than discontinuation.",
+        "One glucose result cannot replace the wider clinical assessment, procedure evaluation and postoperative safety plan."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-086",
+      "d": "D",
+      "topic": "2026 emergency surgery metabolic crisis deferral exception",
+      "stem": "A patient has diabetic ketoacidosis before a proposed urgent operation that is not immediately life-, limb- or organ-saving. Under the 2026 Association of Anaesthetists/JBDS statement, what plan should the nurse expect?",
+      "opts": [
+        "Treat the metabolic crisis with the appropriate fixed-rate intravenous insulin protocol and defer surgery until it can safely proceed",
+        "Begin the procedure normally while leaving ketoacidosis untreated",
+        "Use a routine elective variable-rate insulin plan as the only treatment for ketoacidosis",
+        "Provide no insulin because the patient is fasting"
+      ],
+      "rationales": [
+        "Diabetic ketoacidosis is a metabolic emergency requiring a dedicated treatment protocol with specialist management. The guidance recommends deferring surgery unless immediate intervention is needed to save life, limb or an organ.",
+        "Untreated ketoacidosis creates serious anesthetic and operative risk.",
+        "A variable-rate elective surgical insulin infusion is not the same as the fixed-rate treatment protocol for DKA.",
+        "Fasting does not remove the need for insulin in a metabolic crisis."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-087",
+      "d": "M",
+      "topic": "2026 perioperative variable-rate insulin selection missed-meal threshold",
+      "stem": "An adult needing surgery is physiologically stable, has no metabolic derangement, and will miss only one meal. Which approach is consistent with the 2026 UK consensus statement?",
+      "opts": [
+        "Prefer a planned modification of the usual diabetes regimen when appropriate rather than automatically starting variable-rate IV insulin",
+        "Start IV insulin in all stable patients who miss one meal regardless of condition",
+        "Omit every diabetes medicine until the patient returns home",
+        "Do not develop a glycemic monitoring plan because the fasting period is short"
+      ],
+      "rationales": [
+        "The statement reserves consideration of variable-rate IV insulin for metabolic derangement or when more than one meal will be missed. In a stable patient with short fasting and functioning gut, an individualized usual-regimen plan may avoid unnecessary IV insulin risks.",
+        "Automatic IV insulin for one missed meal may expose the patient to avoidable infusion-related harm.",
+        "Stopping all treatment may allow hyperglycemia or ketosis and is not individualized care.",
+        "Even short fasting requires planned glucose monitoring and medication decisions."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-088",
+      "d": "E",
+      "topic": "2026 insulin pump Teflon cannula perioperative approval",
+      "stem": "A surgical patient meets the other conditions for safe continuation of an insulin pump under the 2026 Association of Anaesthetists/JBDS statement. Which infusion cannula type should the nurse confirm?",
+      "opts": [
+        "A Teflon cannula rather than a steel cannula",
+        "A metal needle left in place because the operation is short",
+        "Any cannula selected without checking material",
+        "A cannula that is hidden and inaccessible during the procedure"
+      ],
+      "rationales": [
+        "The stated continuation criteria specify Teflon rather than steel for the pump infusion set. This is part of a carefully planned device safety approach, together with accessibility and monitoring.",
+        "The guideline excludes a steel cannula from the specified continuation arrangement.",
+        "Cannula material is one of the criteria and should not be ignored.",
+        "The site and pump must remain visible and accessible, not hidden from monitoring."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-089",
+      "d": "M",
+      "topic": "2026 perioperative insulin pump avoid electrosurgical current path",
+      "stem": "The team has agreed that continued subcutaneous insulin infusion is suitable for a short operation. Electrosurgery will be used. Which pump-positioning condition does the named 2026 consensus specify?",
+      "opts": [
+        "Keep the pump away from the surgical site and out of the path between diathermy and its return plate",
+        "Place the pump directly between the active diathermy instrument and return plate",
+        "Cover the pump so the anesthetist cannot inspect it",
+        "Attach it to a metal electrode without checking the device plan"
+      ],
+      "rationales": [
+        "The pump should remain accessible and positioned away from the operative site and the electrosurgical current path. These precautions reduce possible electromagnetic interference or unsafe energy exposure.",
+        "The path between the electrode and plate is specifically to be avoided.",
+        "Device access is needed to observe function and respond to problems.",
+        "Attaching the device to an electrode is not an approved safety method and may create new risk."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-090",
+      "d": "E",
+      "topic": "2026 wearable diabetes devices MRI removal requirement",
+      "stem": "A patient with an insulin pump and continuous glucose sensor will undergo a procedure involving MRI. According to the 2026 Association of Anaesthetists/JBDS consensus, what device precaution applies?",
+      "opts": [
+        "Remove the diabetes wearable devices and arrange safe alternative insulin delivery as needed",
+        "Keep every wearable attached regardless of MRI compatibility",
+        "Place the devices closer to the magnet so they can communicate",
+        "Disable device alarms and ignore the MRI exposure"
+      ],
+      "rationales": [
+        "The consensus identifies MRI as a contraindication to continuing these diabetes wearables in the procedure. Safe alternative insulin must be planned before disruption, particularly in insulin-dependent patients.",
+        "The named guidance requires removal for MRI, not unconditional continuation.",
+        "Closer magnetic exposure does not make the equipment safer.",
+        "Disabling alarms does not prevent magnetic or electromagnetic device problems."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-091",
+      "d": "D",
+      "topic": "2026 intraoperative pump disruption immediate alternative insulin",
+      "stem": "During an approved short operation a patient's insulin pump cannula becomes blocked, and the pump is no longer delivering insulin. Which immediate safety action does the 2026 UK consensus specify?",
+      "opts": [
+        "Arrange an alternative source of insulin immediately, using an appropriate IV or subcutaneous regimen",
+        "Wait for the patient to develop severe symptoms before addressing insulin delivery",
+        "Stop all insulin until the patient returns to the ward",
+        "Remove the pump and give only plain water for the rest of the procedure"
+      ],
+      "rationales": [
+        "Pump interruption can rapidly leave an insulin-dependent patient without insulin because the pump typically delivers rapid-acting insulin. An appropriate replacement regimen should begin immediately under the clinical plan.",
+        "Delayed recognition can allow hyperglycemia and ketosis to develop before obvious symptoms appear.",
+        "Stopping all insulin can create a dangerous insulin gap.",
+        "Water cannot supply insulin or prevent the metabolic effects of interrupted insulin delivery."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-092",
+      "d": "M",
+      "topic": "2026 hybrid closed-loop point of care 30 min criterion",
+      "stem": "A surgical team experienced with diabetes technology is considering continuing an adult patient's hybrid closed-loop system during a suitable short procedure. Which point-of-care monitoring capability is required by the 2026 consensus as one of the additional criteria?",
+      "opts": [
+        "Capillary blood glucose measurement every 30 minutes",
+        "A single capillary glucose result at discharge",
+        "Only the sensor's once-daily trend summary",
+        "No independent glucose monitoring if the algorithm is switched on"
+      ],
+      "rationales": [
+        "A hybrid closed-loop system adjusts insulin delivery based on a sensor, but the guideline requires capability for point-of-care glucose testing every 30 minutes when continuing that mode perioperatively. This is in addition to other suitability criteria.",
+        "A discharge measurement cannot identify changing glucose during the operation.",
+        "A daily sensor trend is insufficient for rapid intraoperative decisions.",
+        "An automated algorithm does not remove the need to confirm glucose readings in the anesthetized surgical setting."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-093",
+      "d": "E",
+      "topic": "2026 hybrid closed loop elevated perioperative target criterion",
+      "stem": "When a suitable patient continues a hybrid closed-loop insulin system during surgery in an experienced service, what adjustment capability is listed as an additional prerequisite?",
+      "opts": [
+        "Ability to raise the glucose target above the usual outpatient target as appropriate",
+        "Ability to disable every safety target permanently",
+        "Ability to force glucose into a lower range than usual regardless of risk",
+        "Ability to calculate glucose using body temperature alone"
+      ],
+      "rationales": [
+        "The consensus includes adjustment of the glucose target to an appropriate perioperative range, normally 6–10 mmol/L. A higher lower-bound target can help avoid dangerous hypoglycemia during anesthesia.",
+        "Safety targets help control insulin delivery and should not be disabled arbitrarily.",
+        "A tighter lower glucose target may increase hypoglycemia risk in a fasted anesthetized patient.",
+        "Temperature does not determine blood glucose concentration."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-094",
+      "d": "M",
+      "topic": "2026 closed-loop recommencement after perioperative IV insulin",
+      "stem": "After surgery, a patient who normally uses a hybrid closed-loop pump is temporarily treated with prescribed intravenous insulin. Under the 2026 consensus, when may managed recommencement of closed-loop technology be appropriate?",
+      "opts": [
+        "When the patient is stable, eating and drinking, and able to self-manage the pump",
+        "Immediately while deeply sedated and before assessing readiness",
+        "Only after permanently stopping all insulin for a day",
+        "When the family says the pump looks charged, regardless of the patient's condition"
+      ],
+      "rationales": [
+        "Recommencement should be managed when the patient can participate safely, is clinically stable, and has resumed oral intake. The team must avoid an insulin gap while changing back to the device.",
+        "Deep sedation prevents reliable self-management and may require the temporary alternative regimen to continue.",
+        "Stopping insulin for a day can lead to severe metabolic deterioration.",
+        "Battery charge alone does not establish clinical stability, ability to manage the device or safe insulin transition."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-095",
+      "d": "E",
+      "topic": "2026 removed wearable labeled storage and documentation",
+      "stem": "The anesthetist has ordered a patient's diabetes wearable device removed before surgery under the agreed care plan. What should the nurse do with the device after removal?",
+      "opts": [
+        "Label it for the patient, store it safely and document removal",
+        "Leave it unidentified in the common equipment drawer",
+        "Discard the expensive equipment automatically without checking its plan",
+        "Hand it to an unrelated patient who has a similar device"
+      ],
+      "rationales": [
+        "The consensus recommends labeling removed devices, storing them safely and documenting their removal. This protects personal equipment and supports correct return and continuity of diabetes management.",
+        "Unidentified storage creates a risk of loss or return to the wrong patient.",
+        "Removal for a procedure does not normally mean that an individual's device must be discarded.",
+        "Devices are patient-specific and incorrect transfer can cause privacy, infection and treatment risks."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-096",
+      "d": "M",
+      "topic": "2026 CGM sensor compression falsely low during positioning",
+      "stem": "An anesthetized patient with diabetes lies directly on their continuous glucose sensor. Its displayed glucose falls unexpectedly despite an otherwise stable assessment. Which device limitation should the nurse recognize?",
+      "opts": [
+        "Compression of the sensor can cause a falsely low reading; verify with point-of-care blood glucose",
+        "Compression always causes a true systemic glucose fall",
+        "The sensor is more accurate under direct pressure than when uncompressed",
+        "Any sensor reading is definitive and should never be confirmed"
+      ],
+      "rationales": [
+        "Direct pressure on an interstitial glucose sensor can disturb local measurement and produce falsely low values. A point-of-care capillary test helps determine whether the patient is truly hypoglycemic.",
+        "A local compression artifact does not necessarily reduce glucose throughout the bloodstream.",
+        "Pressure can reduce accuracy rather than improve it.",
+        "The perioperative guidance recommends independent glucose monitoring even with a wearable sensor."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-097",
+      "d": "E",
+      "topic": "2026 diabetic neuropathy regional anesthesia prolonged block",
+      "stem": "A patient with diabetic neuropathy receives a prescribed regional nerve block. Which duration-related concern is highlighted in the 2026 perioperative diabetes consensus?",
+      "opts": [
+        "The block may last longer because neuropathic nerves have altered sensitivity and blood flow",
+        "The block must wear off immediately when surgery stops",
+        "Neuropathy guarantees that the anesthetic will never act",
+        "Regional anesthesia eliminates every possibility of nerve-related complications"
+      ],
+      "rationales": [
+        "Neuropathic nerves may be more sensitive to local anesthetics and have reduced blood flow, increasing block duration. Postoperative observation and fall precautions should reflect the individual response.",
+        "Block duration depends on the drug, technique and patient factors, not simply the end of surgery.",
+        "Neuropathy does not guarantee that a local anesthetic will fail to block conduction.",
+        "Regional techniques still have risks, including possible nerve injury and prolonged sensory or motor block."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-098",
+      "d": "M",
+      "topic": "2026 perioperative insulin secretagogue low glucose anesthetized",
+      "stem": "A fasting adult who uses a prescribed meglitinide has a capillary glucose of 5.5 mmol/L during perioperative monitoring. The 2026 Association of Anaesthetists/JBDS statement describes intervention below 6 for glucose-lowering medicines. Why does this matter particularly during anesthesia?",
+      "opts": [
+        "Anesthesia can blunt symptom reporting and glucose may fall further toward dangerous hypoglycemia",
+        "Anesthetics make every below-target glucose reading harmless",
+        "A fasted patient can always recognize and report early hypoglycemia",
+        "The medicine removes the need for postoperative glucose monitoring"
+      ],
+      "rationales": [
+        "Medicines such as meglitinides stimulate insulin secretion. A glucose below six may be an early warning, and anesthesia can prevent the patient from reporting symptoms. The team should follow the individualized prevention and treatment plan.",
+        "Anesthesia does not eliminate the effects of glucose deficiency on the brain and other organs.",
+        "An anesthetized or sedated person may be unable to communicate symptoms reliably.",
+        "Medication use and fasting make continued glucose monitoring particularly important."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-099",
+      "d": "E",
+      "topic": "2026 transfer continuity variable-rate IV insulin infusion",
+      "stem": "A patient receiving variable-rate IV insulin is moved from operating theatre to PACU. What continuity precaution is emphasized in the 2026 consensus?",
+      "opts": [
+        "Do not disconnect the active insulin infusion during transfer without the appropriate clinical transition plan",
+        "Stop the infusion whenever the bed moves through a doorway",
+        "Restart the infusion only after the patient asks for it",
+        "Use a disconnected line as proof the glucose has normalized"
+      ],
+      "rationales": [
+        "Continuous insulin delivery may be essential to prevent an insulin gap and ketosis, especially in insulin-treated diabetes. Transfer arrangements should maintain the authorized regimen and communicate it clearly.",
+        "Physical movement is not an indication to abruptly interrupt treatment.",
+        "The patient may be sedated and unable to request essential medication.",
+        "Line disconnection gives no information about the glucose level; monitoring and safe clinical decisions are needed."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    },
+    {
+      "id": "PERI-M04-20261227-100",
+      "d": "E",
+      "topic": "2026 diabetic regional catheter colonization risk",
+      "stem": "A peripheral nerve catheter is planned for postoperative analgesia in a patient with diabetes. Which additional risk consideration is described by the 2026 perioperative diabetes consensus?",
+      "opts": [
+        "Perineural catheters may be more prone to bacterial colonization",
+        "A catheter in a person with diabetes can never become colonized",
+        "Diabetes makes infection prevention unnecessary",
+        "Any colonization automatically guarantees severe sepsis"
+      ],
+      "rationales": [
+        "The consensus notes greater likelihood of bacterial colonization of perineural catheters in diabetes. Aseptic care and appropriate observation remain important, while decisions about placement and duration are individualized.",
+        "Catheters can become colonized, so absence of risk cannot be assumed.",
+        "Diabetes may influence infection risk rather than remove the need for prevention.",
+        "Colonization does not necessarily equal infection or sepsis, but it deserves appropriate assessment."
+      ],
+      "src": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70181"
+    }
+  ]
+}
