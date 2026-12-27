@@ -11,17 +11,17 @@
 - **C.** Arrange worker baseline and indicated follow-up testing
 - **D.** End follow-up because the source is unavailable
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Arrange worker baseline and indicated follow-up testing**
 
-**Kyun sahi hai:** Source testing unavailable ho toh HCV follow-up pathway indicated hai. Other pathogen-specific risks bhi separately assess karo.
+**Why this is correct:** When a qualifying occupational exposure has occurred and the source cannot be tested, infection cannot be excluded using source results. CDC recommends prompt baseline testing of the worker and the indicated follow-up schedule, including HCV RNA at 3–6 weeks and final testing at 4–6 months.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Baseline information miss ho sakti hai.
-- **B.** HBV vaccine HCV status nahi batati.
-- **D.** Source unknown hone se risk exclude nahi hota.
+- **A.** HCV can be asymptomatic, so do not wait for clinical hepatitis.
+- **B.** Hepatitis B vaccination records cannot determine hepatitis C infection status.
+- **D.** The unavailability of a source result is an indication to follow up rather than to close the case.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Close the case because RNA positivity is unconfirmed
 - **D.** Treat the worker as confirmed HCV infected
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Continue the indicated HCV follow-up pathway**
 
-**Kyun sahi hai:** Reactive source antibody with unknown RNA is a CDC follow-up indication. Source RNA obtain when possible.
+**Why this is correct:** A reactive HCV antibody may represent current infection, a previous resolved infection or a false-positive result. If the source's RNA status is unavailable, CDC recommends exposed-worker follow-up because active viremia has not been ruled out.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye HBV response marker hai.
-- **C.** RNA unknown hai, negative established nahi hai.
-- **D.** Exposure infection prove nahi karti.
+- **A.** Anti-HBs assesses hepatitis B immunity, not hepatitis C infection.
+- **C.** An unavailable RNA result cannot establish that the source lacks active HCV infection.
+- **D.** A source antibody result does not prove transmission to the exposed worker.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** HCV vaccine antibody titre
 - **D.** Serum bilirubin alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. HCV RNA nucleic acid test**
 
-**Kyun sahi hai:** Recent acquisition concern mein source NAT preferred hai because antibodies may not yet be detectable. Consent and local testing protocol follow karo.
+**Why this is correct:** A nucleic acid test detects HCV RNA directly and can identify current infection before antibodies appear. CDC prefers this source-testing approach, particularly when recent acquisition is possible, because an initially negative antibody test may miss infection during the window period.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Early antibody window possible hai.
-- **C.** Approved HCV vaccine available nahi hai.
-- **D.** Liver marker viral detection nahi karta.
+- **B.** An antibody test alone may be negative during early infection.
+- **C.** There is no approved hepatitis C vaccine antibody titre for this purpose.
+- **D.** Bilirubin may reflect liver dysfunction but does not specifically detect HCV.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Collect only a sample from the discarded device
 - **D.** Collect source and worker specimens promptly, preferably within 48 hours
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Collect source and worker specimens promptly, preferably within 48 hours**
 
-**Kyun sahi hai:** Early baseline samples pre-existing status aur source risk assess karte hain. This is not a reason to delay HIV or HBV assessment.
+**Why this is correct:** Prompt source and exposed-worker testing, preferably within 48 hours, establishes information for risk assessment and a baseline for comparison with later results. This is distinct from the 3–6 week follow-up test for qualifying exposures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Earlier baseline status establish karna difficult ho jayega.
-- **B.** Clinical symptoms ka wait unnecessary hai.
-- **C.** Validated patient/worker testing replace nahi hoti.
+- **A.** Waiting several weeks undermines the value of a baseline result.
+- **B.** Jaundice is not necessary for infection and can occur much later or not at all.
+- **C.** Testing discarded equipment is not the routine source and worker testing pathway.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** HCV RNA only after a positive HBsAg
 - **D.** Anti-HBs followed by Widal
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Anti-HCV with reflex HCV RNA if the antibody result is positive**
 
-**Kyun sahi hai:** Reflex RNA reactive antibody ka meaning clarify karta hai. Baseline testing ko source assessment ke saath coordinate karo.
+**Why this is correct:** A baseline anti-HCV test identifies whether the worker already has detectable antibodies. If positive, reflex RNA testing determines whether the virus is currently detectable, helping distinguish pre-existing infection from possible acquisition during subsequent follow-up.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Baseline missing ho jayega.
-- **C.** Different viruses ke markers mix ho rahe hain.
-- **D.** HCV baseline testing nahi hai.
+- **A.** The baseline test should be obtained promptly, not postponed to the final visit.
+- **C.** Hepatitis B surface antigen does not determine whether HCV testing is necessary.
+- **D.** Anti-HBs and Widal tests do not assess HCV infection.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** It measures the worker's immunity to hepatitis B
 - **D.** It eliminates the need for source consent
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. It allows virological assessment after a reactive screen without unnecessary return visits**
 
-**Kyun sahi hai:** Reflex pathway testing completion improve karta hai and unresolved RNA status reduce kar sakta hai.
+**Why this is correct:** Reflex testing means the laboratory automatically performs HCV RNA testing after a reactive antibody result under the specified order. This helps distinguish current viremia from previously resolved infection and reduces extra collection or follow-up steps.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** RNA se current viremia clarify hoti hai.
-- **C.** Different pathogen aur test hai.
-- **D.** Consent and legal rules still apply.
+- **B.** A reactive antibody does not always indicate current active infection.
+- **C.** HCV RNA detects hepatitis C viral genetic material, not hepatitis B immunity.
+- **D.** Reflex testing does not remove applicable consent or confidentiality requirements.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Assume vaccination caused the RNA result
 - **D.** Investigate possible infection predating the current event and refer for care
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Investigate possible infection predating the current event and refer for care**
 
-**Kyun sahi hai:** Baseline detectable RNA suggests pre-existing infection rather than proving same-day acquisition. Qualified clinician full timeline review kare.
+**Why this is correct:** A positive RNA result collected only two hours after a reported exposure is much too early to attribute definitively to that event. Investigate possible pre-existing infection and arrange appropriate evaluation and care, while documenting the current exposure separately.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Itni jaldi new acquisition ko establish nahi kar sakte.
-- **B.** Existing infection clinically important hai.
-- **C.** HCV vaccine available nahi hai.
+- **A.** The timing does not establish that this incident caused the detectable RNA.
+- **B.** Detectable HCV RNA requires clinical review, even when a new exposure has just occurred.
+- **C.** There is no HCV vaccine that could account for a positive viral RNA result.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Absence of baseline status makes it harder to distinguish prior infection from new acquisition
 - **D.** The delayed test proves every infection came from the reported source
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Absence of baseline status makes it harder to distinguish prior infection from new acquisition**
 
-**Kyun sahi hai:** Test chronology, previous results and other exposure histories assess karo. Lack of baseline evidence should not delay treatment assessment.
+**Why this is correct:** A prompt baseline result helps distinguish infection already present from later evidence of acquisition. Without it, a positive follow-up test still warrants clinical care, but attributing the infection to the reported source is more difficult and requires additional epidemiological evidence.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** RNA and antibody tests can still be clinically useful.
-- **B.** Age exposure pathway establish nahi karti.
-- **D.** Causation ke liye more evidence needed hai.
+- **A.** Later testing can detect infection, but may not establish its timing.
+- **B.** Age alone cannot identify the source of infection.
+- **D.** Delayed detection does not prove that the reported exposure caused the infection.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Discard all worker follow-up records
 - **D.** Assume the source is definitely infected
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Arrange repeat valid testing and review the worker's follow-up plan**
 
-**Kyun sahi hai:** Specimen integrity concern mein result repeat karna appropriate hai. Until clarified, risk-based follow-up maintain karo.
+**Why this is correct:** A specimen-handling error may make a negative result unreliable. Arrange repeat testing using a valid specimen where possible and review whether the worker requires follow-up while the source's status remains uncertain.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Sample integrity uncertain hai.
-- **C.** Clinical traceability lose hogi.
-- **D.** Invalid negative result infection prove nahi karta.
+- **B.** The compromised result should not be accepted as definitive.
+- **C.** Worker records remain important for clinical assessment and traceability.
+- **D.** A handling problem does not prove the source has HCV.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Cancel HBV and HIV assessment automatically
 - **D.** No routine further HCV testing is required for that exposure under the applicable assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. No routine further HCV testing is required for that exposure under the applicable assessment**
 
-**Kyun sahi hai:** Reliable negative source assessment can remove routine HCV follow-up indication. Recent infection or specimen concerns may alter the plan.
+**Why this is correct:** A reliably negative source result without concern for recent infection or test validity generally removes the indication for further HCV-specific follow-up from this exposure. Other potential pathogens and any clinical circumstances must still be assessed separately.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Routine HCV PEP recommended nahi hai.
-- **B.** Unnecessary testing hai.
-- **C.** Other pathogen risks independently assess hote hain.
+- **A.** Routine direct-acting antiviral prophylaxis is not recommended for occupational HCV exposures.
+- **B.** Daily year-long antibody testing is not indicated.
+- **C.** HBV and HIV assessment have their own exposure pathways and cannot be canceled on the basis of an HCV result.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Early infection can have intermittent viremia, so a single early negative test is not the final endpoint
 - **D.** HCV RNA tests are never useful
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Early infection can have intermittent viremia, so a single early negative test is not the final endpoint**
 
-**Kyun sahi hai:** Early RNA detection and later serology complement one another. Named CDC schedule complete karo unless clinician revises it.
+**Why this is correct:** During recently acquired HCV infection, RNA levels can sometimes fluctuate below detection before rising again. CDC therefore recommends final testing at 4–6 months after a negative 3–6 week RNA result in the indicated follow-up pathway, rather than relying on a single early negative result.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Different viruses hain.
-- **B.** Negative result infection prove nahi karta.
-- **D.** Early virological detection useful hai.
+- **A.** Hepatitis B antibody development is unrelated to HCV detection.
+- **B.** A negative early result does not prove infection is present.
+- **D.** RNA testing is important for detecting early active HCV infection.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Ignore the new antibody result because RNA is negative
 - **D.** Diagnose persistent viremia from antibody alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Refer for clinical assessment of seroconversion and appropriate interpretation**
 
-**Kyun sahi hai:** New antibody positivity may reflect infection followed by clearance or a testing issue. Clinical evaluation and further testing as indicated needed hai.
+**Why this is correct:** A new positive antibody after prior negativity is called seroconversion. Although the same specimen has no detectable RNA, CDC recommends referral for clinical assessment to interpret possible resolved infection, intermittent viremia or other explanations and determine the appropriate next steps.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HBIG HCV treatment nahi hai.
-- **C.** Seroconversion clinically relevant hai.
-- **D.** RNA negative hai, current viremia established nahi hai.
+- **A.** Hepatitis B immunoglobulin is not HCV treatment.
+- **C.** A newly positive antibody needs interpretation even when RNA is undetectable.
+- **D.** Persistent viremia cannot be established from antibody alone.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Treat with a hepatitis B vaccine booster alone
 - **D.** Arrange timely referral for evaluation and treatment of acute HCV
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Arrange timely referral for evaluation and treatment of acute HCV**
 
-**Kyun sahi hai:** RNA detection warrants linkage to care. Modern acute HCV treatment guidance supports assessment without unnecessary delay.
+**Why this is correct:** Newly detectable HCV RNA indicates possible current infection, which can be present without symptoms. Arrange timely clinical evaluation and linkage to appropriate treatment rather than waiting for advanced symptoms or starting unsupervised medication.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Acute HCV asymptomatic ho sakti hai.
-- **B.** PEP and treatment different hain.
-- **C.** Vaccine HCV infection treat nahi karti.
+- **A.** Jaundice may never occur and waiting delays care.
+- **B.** Lifelong prophylaxis is not an appropriate automatic response.
+- **C.** Hepatitis B vaccination does not treat hepatitis C.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** HCV RNA testing
 - **D.** Wait for the final antibody appointment only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. HCV RNA testing**
 
-**Kyun sahi hai:** Symptoms and raised enzymes are nonspecific. RNA testing can help assess acute HCV before antibody seroconversion.
+**Why this is correct:** Unexplained illness or elevated liver enzymes after a qualifying exposure may suggest acute HCV infection but are not diagnostic. CDC recommends HCV RNA testing when symptoms compatible with acute infection develop at any point, without waiting for the routine final appointment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ye HBV immunity marker hai.
-- **B.** Enteric serology HCV detect nahi karti.
-- **D.** Compatible illness warrants testing now.
+- **A.** Anti-HBs assesses hepatitis B immunity.
+- **B.** Widal testing does not diagnose HCV.
+- **D.** Waiting for final antibody testing may delay diagnosis of acute infection.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Normal ALT proves HCV cannot replicate
 - **D.** ALT directly measures viral RNA
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Normal liver enzymes do not exclude HCV infection**
 
-**Kyun sahi hai:** Clinical chemistry and virological testing serve different purposes. Follow the exposure-specific testing plan.
+**Why this is correct:** ALT is an enzyme released from injured liver cells. A normal ALT does not establish that HCV is absent, so complete the indicated RNA and antibody testing schedule based on source status and exposure risk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Source assessment independent hai.
-- **C.** Asymptomatic infection possible hai.
-- **D.** ALT liver injury marker hai.
+- **A.** A worker's normal ALT does not invalidate source testing.
+- **C.** HCV replication may occur without elevated ALT.
+- **D.** ALT measures liver injury, not viral RNA.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Start preventive DAA therapy after final negative testing
 - **D.** Repeat only hepatitis B vaccination to prove HCV negativity
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Close routine HCV follow-up after clinical review**
 
-**Kyun sahi hai:** Completed negative follow-up ordinarily ends routine testing for this exposure. New exposures require fresh assessment.
+**Why this is correct:** An immunocompetent worker who has completed the recommended testing schedule and remains antibody-negative at 4–6 months typically needs no further routine HCV follow-up when there are no additional clinical or specimen concerns. Review and document closure through occupational health.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Routine ongoing testing not generally needed for this event.
-- **C.** No routine HCV PEP indication hai.
-- **D.** Different pathogen hai.
+- **B.** Indefinite monthly testing is not the usual recommended pathway after a completed negative assessment.
+- **C.** Preventive antiviral therapy is not indicated after negative final testing.
+- **D.** Hepatitis B vaccination does not establish that HCV infection is absent.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Consider HCV RNA testing
 - **D.** Assume liver disease guarantees HCV infection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Consider HCV RNA testing**
 
-**Kyun sahi hai:** Chronic liver disease is one circumstance in which additional RNA testing may be considered even after negative final antibody. Clinical review guides the decision.
+**Why this is correct:** CDC identifies underlying liver disease and immunocompromise as circumstances in which HCV RNA testing may be considered despite a negative final antibody result. Clinical review helps decide whether additional virological testing is appropriate.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Wrong marker hai.
-- **B.** Approved vaccine nahi hai.
-- **D.** Liver disease multiple causes se hoti hai.
+- **A.** Anti-HBs cannot exclude hepatitis C.
+- **B.** There is no approved HCV vaccine for this purpose.
+- **D.** Liver disease can have many causes and does not itself establish HCV infection.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** DAAs have no activity against HCV
 - **D.** Every exposure inevitably requires indefinite medication
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. The benefit and optimal duration of routine HCV PEP are unestablished, and most exposures do not result in infection**
 
-**Kyun sahi hai:** Routine prophylaxis and treatment of detected infection alag strategies hain. CDC recommends testing and linkage to care rather than universal DAA prophylaxis.
+**Why this is correct:** Direct-acting antivirals are effective treatments for HCV infection, but routine prophylaxis for every occupational exposure has no established optimal regimen or proven benefit under the cited CDC guidance. Most exposures do not result in infection, so indicated early testing and prompt treatment of detected infection are preferred.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Early detection is central to follow-up.
-- **C.** They are effective treatments for established infection.
-- **D.** Transmission is not inevitable.
+- **A.** HCV RNA is an important component of postexposure follow-up.
+- **C.** DAAs have antiviral activity against HCV and are used to treat infection.
+- **D.** An exposure does not inevitably result in infection or require indefinite medication.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Treat only the exposed worker and ignore the source's health needs
 - **D.** Assume the source must have advanced cirrhosis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Link the source patient to appropriate HCV evaluation and treatment**
 
-**Kyun sahi hai:** Source patient ko appropriate care offer karo. Authorized occupational health information sharing and consent follow karo.
+**Why this is correct:** A source patient found to have detectable HCV RNA should receive appropriate clinical evaluation and linkage to care, including treatment assessment. Occupational health must protect the source patient's confidentiality while using necessary results to guide the exposed worker's management.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Confidentiality breach hai.
-- **C.** Source infection also deserves clinical care.
-- **D.** RNA positivity does not establish fibrosis stage.
+- **B.** Broad disclosure of personal results is inappropriate.
+- **C.** The source patient's own health needs remain important.
+- **D.** Detectable HCV RNA does not establish advanced cirrhosis.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Publicly disclose the worker's exposure to all patients
 - **D.** Exposure alone does not automatically require removal from patient care
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Exposure alone does not automatically require removal from patient care**
 
-**Kyun sahi hai:** Occupational health follows clinical status and applicable policy. Standard precautions and follow-up remain important, not automatic exclusion solely for exposure.
+**Why this is correct:** An exposure is not equivalent to infection, so exposure alone does not automatically require removal from routine patient care. Continue standard precautions, occupational follow-up and any individualized restrictions required by clinical or institutional assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Exposure is not confirmed infection.
-- **B.** Precautions always apply.
-- **C.** Unnecessary confidentiality violation hai.
+- **A.** Permanent exclusion is not justified by exposure alone.
+- **B.** Standard precautions remain essential for all healthcare workers.
+- **C.** Public disclosure of a worker's personal exposure history is inappropriate.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** 2%, because there were two cases
 - **D.** 20%, because the denominator is 1,000
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 0.2%, a group estimate rather than a prediction for each individual injury**
 
-**Kyun sahi hai:** 2 divided by 1000 multiplied by 100 equals 0.2%. Individual risk route, source and circumstances ke according vary karta hai.
+**Why this is correct:** Divide the number of observed infections by the number of qualifying exposures: 2 divided by 1000 multiplied by 100 equals 0.2%. This is an observed group proportion, not a precise prediction for an individual injury, whose risk depends on the circumstances.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Observed infections present hain.
-- **C.** Denominator ko ignore kar diya.
-- **D.** Incorrect scaling hai.
+- **A.** There were two infections, so the observed proportion is not zero.
+- **C.** Two is the case count, not the percentage.
+- **D.** Twenty percent incorrectly scales the denominator.
 
 </details>
 
@@ -494,17 +494,19 @@
 - **C.** Post worker names on the ward noticeboard
 - **D.** Replace follow-up with one annual lecture
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Provide confidential follow-up tracking and flexible testing appointments**
 
-**Kyun sahi hai:** Reliable scheduling and secure reminders reduce loss to follow-up. Audit completed testing and link positive results to care.
+**Why this is correct:** Flexible appointments, confidential reminders and a secure mechanism to track indicated tests can reduce missed follow-up when staff work changing shifts. Monitor completion and link any abnormal results to appropriate clinical care.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Missing data cannot establish infection status.
-- **C.** Privacy violate hoti hai.
-- **D.** Education does not ensure testing completion.
+- **B.** A missed test is unknown, not a negative result.
+- **C.** Posting names breaches privacy and may discourage reporting.
+- **D.** Education alone cannot ensure that individual time-sensitive tests are completed.
 
 </details>
 
+## Sources
+[CDC occupational HCV exposure guidance](https://www.cdc.gov/hepatitis-c/hcp/infection-control/) · [CDC 2020 MMWR testing guidance, official PDF](https://www.cdc.gov/mmwr/volumes/69/rr/pdfs/rr6906a1-H.pdf)

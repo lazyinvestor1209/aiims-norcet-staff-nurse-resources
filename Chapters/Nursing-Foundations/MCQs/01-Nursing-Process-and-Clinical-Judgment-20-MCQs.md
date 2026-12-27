@@ -14,25 +14,25 @@
 - **C.** Planning
 - **D.** Evaluation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assessment**
 
 <!-- job5-rationale -->
-Dekho, ADPIE nursing process ke paanch steps hain. Inmein Assessment, Diagnosis, Planning, Implementation aur Evaluation aate hain. Assessment mein nurse patient ki baat sunti hai aur uski condition se related findings collect karti hai. Is question mein patient ne severe nausea, yaani ulti jaisa lagne ki problem, batayi hai. Lekin nurse ne abhi vital signs aur hydration check nahi ki hai. Woh vomiting, fluid intake, urine output aur vital signs assess karegi, taaki samajh sake ki dehydration ya condition kharab hone ka risk hai ya nahi. Agar severe symptoms hain, toh rapid assessment aur urgent care saath-saath chal sakti hain. Isliye B sahi hai.
+The nursing process is a cycle of assessment, diagnosis, planning, implementation and evaluation (ADPIE). Here the nurse has an important symptom but still needs current vital signs, hydration information and other relevant findings before deciding on a care plan. If serious deterioration is apparent, rapid assessment and urgent treatment can happen together.
 
 **Option-by-option reasoning**
 
-- **A:** Implementation ka matlab hai ki nurse planned care ko actually deti hai. Is situation mein routine care ka plan follow karne se pehle nurse ko patient ki current problem aur safety samajhni hai. Isliye implementation is question ka best answer nahi hai.
-- **B:** Assessment mein nurse patient se information leti hai aur examination ya measurements se zaroori findings collect karti hai. Yahan hydration aur vital signs abhi check nahi hue hain. Isliye assessment karna sahi step hai.
-- **C:** Planning mein nurse patient ke liye goals aur suitable interventions decide karti hai. Lekin agar zaroori assessment data nahi hai, toh individualized plan banana mushkil hoga. Isliye planning se pehle assessment ki zaroorat hai.
-- **D:** Evaluation mein nurse care dene ke baad actual result ko goal se compare karti hai. Is question mein abhi patient ki problem ka initial assessment bhi complete nahi hua hai. Isliye evaluation current step nahi hai.
+- **A:** Implementation means carrying out a planned intervention; current safety findings are still needed.
+- **B:** Assessment collects subjective symptoms and objective information such as vital signs and fluid balance. This identifies the immediate concern.
+- **C:** Planning sets individualized goals and interventions based on assessment data, which is not yet complete.
+- **D:** Evaluation compares a patient's response with the intended result after care.
 
-**Exam clue:** Jab question mein zaroori patient information abhi collect nahi hui ho, toh assessment ko consider karo. Jab care ke baad result check karna ho, toh evaluation hoti hai.
+**Exam clue:** Missing clinical information points to assessment; checking the response after treatment points to evaluation.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
-**Exam evidence:** 🟣 Same tested concept only — [AIIMS Jodhpur Nursing Officer, 10 December 2019 memory-based report](https://testbook.com/question-answer/which-of-the-following-is-a-stage-of-the-nursing-p--625d555433fbce0163e0cb79). Not an exact match.
+**Exam evidence:** 🟣 Same tested concept only — AIIMS Jodhpur Nursing Officer, 10 December 2019 memory-based report. Not an exact match.
 
 **Related study:** [Concept](../Concepts/01A-Nursing-Process-and-Care-Planning.md#assessment-and-data-validation) · [Learning reference](https://openstax.org/books/fundamentals-nursing/pages/12-3-collection-of-assessment-data)
 <!-- /job4-metadata -->
@@ -56,25 +56,25 @@ Dekho, ADPIE nursing process ke paanch steps hain. Inmein Assessment, Diagnosis,
 - **C.** Urine output is 20 mL/hour
 - **D.** The abdomen is visibly distended
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The patient reports burning pain on urination**
 
 <!-- job5-rationale -->
-Subjective data woh information hai jo patient apne experience ke baare mein batata hai. Maan lo patient kehta hai ki urine pass karte waqt jalan hoti hai. Nurse is jalan ko khud patient ki tarah feel nahi kar sakti, lekin patient ki baat clinical assessment ke liye bahut important hai. Nurse pooch sakti hai ki jalan kab shuru hui, kitni zyada hai aur saath mein koi doosri urinary problem toh nahi hai. Urine test se cause investigate kiya ja sakta hai, lekin patient ne jo sensation batayi hai, woh subjective data hi rahega.
+Subjective information comes from the patient's own experience. Burning when passing urine is a symptom the patient describes, even if the nurse cannot measure the feeling directly. The nurse can ask about onset and severity and obtain objective findings as appropriate.
 
 **Option-by-option reasoning**
 
-- **A:** Patient khud bata raha hai ki urine pass karte waqt burning pain hota hai. Ye uska personal experience hai, isliye A subjective data hai.
-- **B:** Nurse thermometer se 38.4°C temperature measure kar sakti hai. Kyunki ye measured value hai, isliye ye objective data hai.
-- **C:** Nurse ek specific time mein collect hue urine ko measure karke output record karti hai. Yahan 20 mL/hour measured finding hai, isliye ye objective data hai.
-- **D:** Nurse physical examination ke dauran abdomen ka phoolna dekh sakti hai. Ye observed finding hai, isliye ye objective data hai.
+- **A:** The burning sensation is reported by the patient, so it is subjective.
+- **B:** A thermometer reading is measurable objective information.
+- **C:** Measured urine volume per hour is objective.
+- **D:** Visible abdominal distension is an observed sign, so it is objective.
 
-**Exam clue:** Patient apne symptoms batata hai. Nurse signs ko observe ya measure karti hai. Dono types ki information assessment mein important hoti hain.
+**Exam clue:** Patient-reported symptoms are subjective; measured or observed signs are objective.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
-**Exam evidence:** 🟣 Related tested concept only — [GMCH Nursing Officer, 29 June 2025 third-party transcription](https://testbook.com/question-answer/while-using-the-nursing-process-a-nurse-formulate--6866268d04e56c1c826323ab). Not an exact match or official key verification.
+**Exam evidence:** 🟣 Related tested concept only — GMCH Nursing Officer, 29 June 2025 third-party transcription. Not an exact match or official key verification.
 
 **Related study:** [Concept](../Concepts/01A-Nursing-Process-and-Care-Planning.md#assessment-and-data-validation) · [Learning reference](https://openstax.org/books/fundamentals-nursing/pages/12-3-collection-of-assessment-data)
 <!-- /job4-metadata -->
@@ -100,25 +100,25 @@ Subjective data woh information hai jo patient apne experience ke baare mein bat
 - **C.** Patient says the wound feels itchy
 - **D.** Respiratory rate of 28/min
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Respiratory rate of 28/min**
 
 <!-- job5-rationale -->
-Objective data woh finding hai jo nurse examination, observation ya measurement se collect kar sakti hai. Respiratory rate ka matlab hai ki patient ek minute mein kitni baar saans leta hai. Nurse chest movements count karke rate document karti hai. Resting adult mein 28 breaths per minute aam taur par raised rate hota hai, lekin patient ki age aur clinical condition bhi dekhni hoti hai. Nurse ko cause abhi pata na ho tab bhi measured respiratory rate objective finding hi hai. Isliye D sahi hai.
+Objective assessment data can be observed or measured by the nurse or another reliable instrument. A respiratory rate of 28 per minute is a countable finding and should be interpreted with the patient's overall condition and symptoms.
 
 **Option-by-option reasoning**
 
-- **A:** Chakkar aana patient ka apna experience hai. Patient ki report subjective data hai. Agar nurse balance test karke koi abnormal finding observe karti hai, toh woh alag objective finding hogi.
-- **B:** Patient jab apni anxiety ke baare mein batata hai, toh woh subjective data hota hai. Agar nurse haathon ka tremor observe kare, toh woh objective finding ho sakti hai.
-- **C:** Patient ko wound mein khujli feel hona uska personal experience hai, isliye ye subjective data hai. Agar nurse skin par scratch marks dekhe, toh woh alag objective finding hogi.
-- **D:** Nurse patient ki breathing count karke respiratory rate measure kar sakti hai. Isliye 28/min objective data hai.
+- **A:** Dizziness as described by the patient is subjective.
+- **B:** Anxiety as described by the patient is subjective.
+- **C:** Itching reported by the patient is subjective.
+- **D:** A counted respiratory rate is measurable objective data.
 
-**Exam clue:** Jab patient apni feeling report karta hai, toh subjective data consider karo. Jab nurse koi finding observe ya measure karti hai, toh woh objective data ho sakti hai.
+**Exam clue:** Numbers obtained by examination or measurement are objective.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
-**Exam evidence:** 🟣 Related tested concept only — [GMCH Nursing Officer, 29 June 2025 third-party transcription](https://testbook.com/question-answer/while-using-the-nursing-process-a-nurse-formulate--6866268d04e56c1c826323ab). Not an exact match or official key verification.
+**Exam evidence:** 🟣 Related tested concept only — GMCH Nursing Officer, 29 June 2025 third-party transcription. Not an exact match or official key verification.
 
 **Related study:** [Concept](../Concepts/01A-Nursing-Process-and-Care-Planning.md#assessment-and-data-validation) · [Learning reference](https://openstax.org/books/fundamentals-nursing/pages/12-3-collection-of-assessment-data)
 <!-- /job4-metadata -->
@@ -144,21 +144,21 @@ Objective data woh finding hai jo nurse examination, observation ya measurement 
 - **C.** Impaired oxygenation
 - **D.** Disturbed sleep pattern
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Impaired oxygenation**
 
 <!-- job5-rationale -->
-Operation ke baad patient bechain hai, ek minute mein 32 baar saans le raha hai aur SpO2 86% hai. SpO2 blood mein hemoglobin ke oxygen se jude hone ka approximate percentage batata hai. Ye findings milkar serious breathing problem ka signal de sakti hain. Body ke organs ko energy banane ke liye oxygen ki zaroorat hoti hai, isliye oxygenation ki problem ko routine care se pehle address karna chahiye. Nurse rapid ABCDE assessment karti hai, urgent help bulati hai aur protocol ke hisaab se oxygen aur zaroori support deti hai. Reading ki reliability bhi check karti hai, lekin reading dobara lene ke chakkar mein emergency care delay nahi karti. Actual cause ko assessment ke saath investigate karna padta hai.
+Restlessness, rapid breathing and an oxygen saturation of 86% after surgery suggest potentially serious respiratory deterioration. Assess airway and breathing promptly, verify oxygenation and escalate according to emergency protocol while providing indicated support. This takes priority over routine care needs.
 
 **Option-by-option reasoning**
 
-- **A:** Discharge diet samjhana patient ki recovery ke liye important hai. Lekin abhi patient ki breathing unstable ho sakti hai. Isliye diet teaching ko tab tak postpone karna chahiye jab tak urgent problem address nahi ho jaati.
-- **B:** Constipation ka risk operation ke baad ho sakta hai, lekin question mein oxygen ki kami ka current serious signal mil raha hai. Isliye constipation prevention se pehle breathing aur oxygenation ko assess karna zaroori hai.
-- **C:** Impaired oxygenation ka matlab hai ki body ko oxygen milne ki process mein dikkat hai. Patient ki low saturation, fast breathing aur restlessness isi urgent concern ko support karti hain. Isliye C pehli priority hai.
-- **D:** Sleep pattern disturb hona patient ke comfort aur recovery ko affect kar sakta hai. Lekin breathing ki serious problem ko address kiye bina sleep par focus karna unsafe hoga.
+- **A:** Discharge education can wait until urgent breathing concerns are addressed.
+- **B:** Constipation prevention is important but does not outweigh acute impaired oxygenation.
+- **C:** A severely low oxygen saturation with tachypnea requires urgent assessment and action.
+- **D:** Sleep disturbance is not the immediate threat described.
 
-**Exam clue:** Jab breathing ya oxygenation mein life-threatening problem ka signal mile, toh ABCDE assessment aur urgent help ko priority do. Monitor ki reading ke saath patient ki actual condition bhi dekho.
+**Exam clue:** Prioritize airway and breathing when oxygenation is acutely impaired.
 
 **Supporting reference:** [Clinical or nursing concept](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -188,21 +188,21 @@ Operation ke baad patient bechain hai, ek minute mein 32 baar saans le raha hai 
 - **C.** The patient will walk 20 meters with assistance by 6 PM
 - **D.** The nurse will provide excellent care
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The patient will walk 20 meters with assistance by 6 PM**
 
 <!-- job5-rationale -->
-Nursing outcome ka matlab hai ki care ke baad patient mein hum kya result dekhna chahte hain. SMART ka matlab Specific, Measurable, Achievable, Relevant aur Time-bound hai. Maan lo patient ko walking mein help chahiye. Agar hum kehte hain ki patient 6 PM tak assistance ke saath 20 meters chalega, toh distance aur time dono clear hain. Assistance ki condition bhi bata di gayi hai. Goal patient ki actual ability aur safety ke hisaab se select karna chahiye. Baad mein nurse check kar sakti hai ki patient ne goal achieve kiya ya nahi.
+An effective nursing outcome describes a result expected from the patient and includes a measurable criterion and timeframe. Walking 20 metres with assistance by 6 PM gives the nurse a clear way to evaluate progress against a safe individualized mobility goal.
 
 **Option-by-option reasoning**
 
-- **A:** Improve someday se pata nahi chalta ki patient mein kaunsa improvement chahiye ya kab tak chahiye. Nurse is statement ko use karke reliably result measure nahi kar sakti.
-- **B:** Nurse mobility ko samajh le, ye nurse ki learning se related hai. Isse patient ki walking ability mein kitna improvement hua, ye measure nahi hota.
-- **C:** Is statement mein patient, walking distance, assistance aur deadline sab clear hain. Nurse actual performance ko target se compare kar sakti hai. Isliye C patient-centered measurable outcome hai.
-- **D:** Excellent care ek vague phrase hai aur nurse ke action par focus karta hai. Ismein patient ka specific measurable result nahi bataya gaya hai.
+- **A:** Someday is not a measurable deadline, and improve is vague.
+- **B:** This describes the nurse's understanding rather than the patient's outcome.
+- **C:** This includes the patient, a measurable distance, required assistance and time.
+- **D:** Providing excellent care is a broad statement about the nurse rather than a measurable patient result.
 
-**Exam clue:** Outcome padhte waqt dekho ki patient kya karega, kitna karega aur kab tak karega.
+**Exam clue:** Look for a specific patient result with measurable criteria and a timeframe.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -230,21 +230,21 @@ Nursing outcome ka matlab hai ki care ke baad patient mein hum kya result dekhna
 - **C.** Impaired skin integrity proven by an open ulcer
 - **D.** Acute pain due to a documented wound
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Risk for impaired skin integrity**
 
 <!-- job5-rationale -->
-Immobility ka matlab hai ki patient aasani se apni position nahi badal paa raha hai. Jab body ka koi hissa lambe samay tak pressure mein rehta hai, toh wahan tissue ko blood supply milne mein dikkat ho sakti hai. Incontinence mein urine ya stool control nahi ho paata, jisse skin par moisture aur irritation badh sakti hai. Question mein skin abhi intact hai, yaani skin tootne ka evidence nahi diya gaya hai. Isliye nurse ko skin breakdown ke risk ko identify karna chahiye. Nurse skin inspect karti hai aur patient ki condition ke hisaab se pressure relief aur moisture management ka plan banati hai.
+Immobility and incontinence increase pressure injury and moisture-associated skin damage risk, even when the skin is currently intact. A risk diagnosis identifies the vulnerability and supports prevention such as repositioning, skin checks and moisture management.
 
 **Option-by-option reasoning**
 
-- **A:** Effective tissue perfusion ka matlab hai ki tissues tak blood supply theek se pahunch rahi hai. Di gayi findings se perfusion ke baare mein aisa confirmed conclusion nahi nikal sakte. Isliye A current skin concern ko sahi tarah describe nahi karta.
-- **B:** Patient move nahi kar paa raha hai aur incontinence bhi hai, isliye skin damage hone ka risk badh sakta hai. Lekin skin abhi intact hai. Isliye B risk diagnosis ke roop mein sahi hai.
-- **C:** Agar open ulcer hota, toh actual skin breakdown ka evidence milta. Question mein koi open ulcer nahi bataya gaya hai, isliye existing injury assume nahi karni chahiye.
-- **D:** Acute pain ko documented wound se jodne ke liye pain aur wound ka evidence chahiye. Question mein dono ka evidence nahi diya gaya hai.
+- **A:** The stem does not establish a confirmed tissue-perfusion problem.
+- **B:** This is a risk diagnosis supported by the stated factors without claiming a current wound.
+- **C:** An open ulcer is not present in the question.
+- **D:** The stem does not establish acute pain or an existing wound.
 
-**Exam clue:** Risk factor hone se actual injury confirm nahi ho jaati. Skin intact hone par prevention ki zaroorat ko pehchaano.
+**Exam clue:** Risk factors without current defining signs support a risk diagnosis.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -272,21 +272,21 @@ Immobility ka matlab hai ki patient aasani se apni position nahi badal paa raha 
 - **C.** Expected outcomes
 - **D.** Independent nursing interventions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Defining characteristics**
 
 <!-- job5-rationale -->
-Problem-focused nursing diagnosis mein nurse existing problem, usse jude contributing factors aur problem ko support karne wale signs aur symptoms identify karti hai. Is question mein patient ka cough weak hai. Iska matlab ho sakta hai ki woh secretions ko aasani se bahar nahi nikaal paa raha hai. Coarse breath sounds bhi retained secretions ke saath mil sakti hain. Given statement mein weak cough aur breath sounds ko evidence ke roop mein likha gaya hai. In supporting signs ko defining characteristics kehte hain. Nurse actual assessment se cause aur problem ki severity validate karti hai.
+A problem-focused nursing diagnosis links the human response, contributing factors and evidence showing the problem is present. Weak cough and coarse breath sounds are observable findings supporting ineffective airway clearance; retained secretions are the stated related factor.
 
 **Option-by-option reasoning**
 
-- **A:** Weak cough aur coarse breath sounds patient ki existing airway problem ko support karte hain. Ye woh observed cues hain jinke basis par diagnosis ko evidence milta hai. Isliye A sahi hai.
-- **B:** Etiology ka matlab contributing cause hai. Is statement mein retained secretions ko related factor bataya gaya hai. Weak cough aur breath sounds ko sirf etiology kehna signs aur cause ko mix kar deta hai.
-- **C:** Expected outcome woh result hai jo care ke baad chahiye, jaise patient ka cough effective ho ya airway clearance improve ho. Yahan signs current problem ko describe kar rahe hain, future target ko nahi.
-- **D:** Independent nursing intervention nurse ke authorized care action ko kehte hain, jaise suitable airway clearance support dena. Weak cough aur breath sounds patient ki findings hain, nurse ke actions nahi hain.
+- **A:** These findings are defining characteristics, meaning evidence of the current problem.
+- **B:** Etiology is the contributing factor, here retained secretions, rather than the observable findings.
+- **C:** Expected outcomes describe desired improvement after treatment.
+- **D:** Interventions are actions taken by the nurse, not existing cough or breath sounds.
 
-**Exam clue:** PES structure mein problem, related factor aur supporting signs ko alag-alag pehchaano.
+**Exam clue:** As evidenced by introduces the clinical findings supporting the diagnosis.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -314,21 +314,21 @@ Problem-focused nursing diagnosis mein nurse existing problem, usse jude contrib
 - **C.** Admission registration
 - **D.** Evaluation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Evaluation**
 
 <!-- job5-rationale -->
-Analgesic ek medicine hai jo pain kam karne ke liye di jaati hai. Care plan ke according medicine dena implementation hai. Ab nurse appropriate interval ke baad patient ka pain aur sedation, yaani medicine se neend ya alertness mein change, check karti hai. Medicine aur patient ki condition ke hisaab se breathing aur adverse effects bhi assess karna chahiye. Nurse new findings ko baseline aur target se compare karti hai, taaki pata chale ki treatment se fayda hua aur patient safe hai ya plan mein change ki zaroorat hai. Is process ko evaluation kehte hain.
+Evaluation determines whether care has produced the intended result and whether the plan remains safe. After administering analgesia, reassessing pain and sedation checks both benefit and potential adverse effects, guiding further action under the prescribed plan.
 
 **Option-by-option reasoning**
 
-- **A:** Initial diagnosis mein nurse assessment data se patient ki problem identify karti hai. Yahan problem pehle identify ho chuki hai aur treatment bhi diya gaya hai. Isliye ye sirf initial diagnosis nahi hai.
-- **B:** Planning mein desired result aur intervention decide kiye jaate hain. Is question mein nurse pehle se diye gaye intervention ka effect check kar rahi hai, isliye ye evaluation hai.
-- **C:** Admission registration mein patient ki administrative entry aur basic registration information record hoti hai. Medicine ke effect ko assess karna registration ka kaam nahi hai.
-- **D:** Nurse treatment ke baad pain aur sedation ko dobara check karke result samajh rahi hai. Ye care plan ke outcome ko evaluate karne ka step hai. Isliye D sahi hai.
+- **A:** Diagnosis identifies a nursing problem, rather than reassessing the response to an intervention.
+- **B:** Planning establishes goals and strategies before implementation.
+- **C:** Registration is an administrative task.
+- **D:** Rechecking pain and sedation after treatment is evaluation of results and safety.
 
-**Exam clue:** Medicine dena implementation hota hai. Medicine dene ke baad patient par kya effect hua, ye check karna evaluation hota hai.
+**Exam clue:** Assessment after an intervention to compare outcomes is evaluation.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation)
 <!-- /job5-rationale -->
@@ -358,21 +358,21 @@ Analgesic ek medicine hai jo pain kam karne ke liye di jaati hai. Care plan ke a
 - **C.** Order a new anesthetic without authorization
 - **D.** Reposition an immobile patient according to the individualized prevention plan
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Reposition an immobile patient according to the individualized prevention plan**
 
 <!-- job5-rationale -->
-Independent nursing intervention ka matlab hai ki nurse apni competence, professional scope aur facility policy ke andar zaroori care de sakti hai. Jab patient move nahi kar paa raha ho, toh same position mein lambe samay tak rehne se kuch body areas par pressure bana reh sakta hai. Repositioning se pressure redistribute karne aur injury ka risk kam karne mein madad milti hai. Nurse movement restrictions, pain, medical devices, skin risk aur available assistance check karti hai. Turning ka interval har patient ki individual condition ke hisaab se decide hota hai. Independent care ka matlab unlimited prescribing authority nahi hota.
+Independent nursing actions are those permitted within the nurse's competence, scope and policy without a new independent prescriber decision. Repositioning according to an individualized prevention plan is part of routine nursing care, with attention to mobility restrictions and patient safety.
 
 **Option-by-option reasoning**
 
-- **A:** Nayi antibiotic prescribe karne ke liye appropriate prescribing authority chahiye. General bedside nurse ke independent scope mein ye authority automatically assume nahi kar sakte.
-- **B:** Operation ka plan surgeon aur authorized treatment team ki responsibility hoti hai. Nurse safety concern ko communicate kar sakti hai, lekin operative plan ko khud independently change nahi karti.
-- **C:** Anesthetic medicine ka unauthorized order patient ke liye serious risk create kar sakta hai. Nurse apni approved authority ke bahar aisa order nahi deti.
-- **D:** Individualized prevention plan ke hisaab se patient ko safely reposition karna nurse ka appropriate care action hai. Ye nurse ke competence aur facility policy ke andar kiya ja sakta hai. Isliye D sahi hai.
+- **A:** Prescribing a new antibiotic requires appropriate prescribing authority.
+- **B:** The surgeon's operative plan is not independently changed by the bedside nurse.
+- **C:** A new anesthetic order requires appropriate clinical authority.
+- **D:** Repositioning under the established prevention plan is a nursing intervention within scope.
 
-**Exam clue:** Independent intervention ka matlab hai apne authorized nursing scope mein action lena, na ki bina authority kisi bhi treatment ko prescribe karna.
+**Exam clue:** Distinguish independent bedside care from actions requiring prescribing authority.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -400,21 +400,21 @@ Independent nursing intervention ka matlab hai ki nurse apni competence, profess
 - **C.** Stop the planned activity and assess the acute symptoms urgently
 - **D.** Complete the planned walk before reassessment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Stop the planned activity and assess the acute symptoms urgently**
 
 <!-- job5-rationale -->
-Patient ko walking session se pehle naya chest pain aur diaphoresis ho raha hai. Diaphoresis ka matlab unusual sweating hai. Ye combination heart ko blood supply kam milne, yaani cardiac ischemia, ya kisi doosri serious acute problem ka warning sign ho sakta hai. Nurse ko final diagnosis ka wait nahi karna chahiye. Woh walking rok deti hai, patient ko safe position mein rakhti hai, ABCDE aur vital signs assess karti hai aur urgent help bulati hai. Facility chest-pain protocol ke hisaab se ECG aur further management arrange kiya jaata hai. Routine care plan ko patient ki new clinical condition ke according adjust karna padta hai.
+New chest pain and sweating during preparation for exercise may indicate an acute cardiac or other serious event. Stop the proposed activity, assess the patient urgently and activate the appropriate response pathway. The original care plan can be revised after stabilization.
 
 **Option-by-option reasoning**
 
-- **A:** Patient ne walk complete nahi ki hai. Isliye goal achieve ho gaya likhna inaccurate documentation hoga aur actual condition ka important change chhup sakta hai.
-- **B:** Naya chest pain aur unusual sweating ko ignore karna unsafe hai. Isse serious condition pehchaanne aur urgent treatment milne mein delay ho sakta hai.
-- **C:** Activity rokne se further exertion avoid hota hai aur nurse acute symptoms ko turant assess kar sakti hai. Urgent safety response routine walking goal se zyada important hai. Isliye C sahi hai.
-- **D:** Walking continue karne se patient ka exertion badh sakta hai. Assessment ko walk ke baad tak postpone karna unsafe hai, kyunki chest pain ka cause abhi clear nahi hai.
+- **A:** Documenting an unmet goal as achieved is inaccurate and unsafe.
+- **B:** Ignoring chest pain and diaphoresis can delay urgent assessment.
+- **C:** Stopping activity and assessing the acute change protects safety before routine mobility continues.
+- **D:** Exercise could worsen an unstable condition.
 
-**Exam clue:** Jab patient ki condition achanak badle, toh pehle urgent safety assessment aur escalation karo. Routine schedule baad mein adjust kiya ja sakta hai.
+**Exam clue:** A new urgent symptom overrides a scheduled routine intervention.
 
 **Supporting reference:** [Clinical or nursing concept](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -444,21 +444,21 @@ Patient ko walking session se pehle naya chest pain aur diaphoresis ho raha hai.
 - **C.** Acute pain evidenced by a pain score of 8/10
 - **D.** Impaired skin integrity evidenced by an open wound
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Risk for falls related to impaired balance**
 
 <!-- job5-rationale -->
-Risk diagnosis tab use hota hai jab patient mein kisi problem ke hone ki possibility badh gayi ho, lekin woh specific problem abhi establish nahi hui ho. Impaired balance ka matlab hai ki patient ko apna balance maintain karne mein dikkat ho rahi hai. Is wajah se girne ka risk badh sakta hai. Nurse fall history, walking pattern, medicines aur environment ko assess karke suitable prevention plan banati hai. Question mein actual fall ya usse hui injury ka evidence nahi diya gaya hai.
+A risk nursing diagnosis identifies the patient's increased likelihood of developing a problem without asserting that the problem is already present. Impaired balance increases fall risk, whereas the other options describe actual clinical findings.
 
 **Option-by-option reasoning**
 
-- **A:** Retained sputum existing airway clearance concern ko support karta hai. Is statement mein current problem ka evidence diya gaya hai, isliye ye problem-focused diagnosis hai.
-- **B:** Impaired balance ek risk factor hai jo fall ki possibility badha sakta hai. Yahan actual fall ka evidence nahi diya gaya hai. Isliye B risk diagnosis ka sahi example hai.
-- **C:** Pain score 8/10 patient ke current pain ka evidence hai. Ye sirf future pain hone ki possibility ko describe nahi karta.
-- **D:** Open wound se pata chalta hai ki skin integrity already impair ho chuki hai. Isliye ye current problem ka evidence hai, risk-only diagnosis nahi hai.
+- **A:** Retained sputum is evidence of a current airway-clearance problem.
+- **B:** Impaired balance increases the risk of falling without requiring a fall to have occurred.
+- **C:** A reported pain score supports a current pain diagnosis.
+- **D:** An open wound supports an existing skin-integrity problem.
 
-**Exam clue:** Risk diagnosis mein risk factors hote hain. Usi specific problem ke current defining signs hon, toh problem-focused diagnosis consider karo.
+**Exam clue:** Risk diagnoses describe vulnerability; actual diagnoses include defining signs or symptoms.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -486,21 +486,21 @@ Risk diagnosis tab use hota hai jab patient mein kisi problem ke hone ki possibi
 - **C.** Record that the bath was completed
 - **D.** Cancel all hygiene care permanently
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Discuss the patient's preference and reschedule or modify care safely**
 
 <!-- job5-rationale -->
-Individualized care ka matlab hai ki nurse har patient ki condition, needs aur preferences ko dekhkar care plan banati aur adjust karti hai. Maan lo patient thakaan ki wajah se scheduled bath nahi lena chahta. Nurse pehle samajhti hai ki thakaan kitni hai aur kyun ho rahi hai. Agar nayi acute weakness hai, toh further assessment zaroori ho sakta hai. Agar patient stable hai, toh nurse rest, baad mein bath ya partial hygiene jaise safe alternatives discuss kar sakti hai. Patient ne kya refuse kiya aur kaunsa plan agree hua, nurse use accurately document karti hai.
+Individualized care respects the patient's preferences and changing condition. Explore the reason for refusal, assess fatigue and safety, and agree on a suitable alternative or later time while documenting the decision and continuing appropriate hygiene support.
 
 **Option-by-option reasoning**
 
-- **A:** Patient ki choice ka respect karte hue nurse safety ko bhi consider karti hai. Bath ka time ya method modify karke hygiene ki zaroorat ko address kiya ja sakta hai. Isliye A individualized care ka sahi example hai.
-- **B:** Written schedule hone ka matlab ye nahi hai ki patient ko force kiya jaaye. Aisa karne se patient ki autonomy, yaani apne care ke decisions lene ka haq, aur dignity violate ho sakti hai.
-- **C:** Bath actually complete nahi hua hai. Isliye usse complete record karna false documentation hoga.
-- **D:** Abhi patient bath nahi lena chahta, lekin future mein hygiene care ki zaroorat phir bhi ho sakti hai. Permanent cancellation patient ki ongoing needs ko ignore karti hai.
+- **A:** Discussing and adapting care respects autonomy and preserves the care goal.
+- **B:** A care schedule does not justify forcing nonurgent care against an informed refusal.
+- **C:** Recording care not performed is inaccurate.
+- **D:** One refusal should not permanently remove necessary hygiene care.
 
-**Exam clue:** Patient-centered care ka matlab rigid timetable follow karna nahi hai. Patient ki choice aur safety ko dhyan mein rakhkar alternatives discuss karo.
+**Exam clue:** Modify the plan with the patient when safe, rather than forcing or abandoning care.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -528,21 +528,21 @@ Individualized care ka matlab hai ki nurse har patient ki condition, needs aur p
 - **C.** A visitor who has not met the patient before
 - **D.** A ward census sheet
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The patient**
 
 <!-- job5-rationale -->
-Primary source woh direct source hai jisse patient ki health history milti hai. Agar conscious patient reliably communicate kar sakta hai, toh aam taur par patient khud apne symptoms, allergies, past illnesses aur medicines ke baare mein sabse direct information deta hai. Agar communication ya cognition mein dikkat ho, toh nurse appropriate interpreter, caregiver aur records ki madad se information supplement ya verify kar sakti hai.
+A conscious patient who can communicate is generally the primary source of their own health history, including symptoms, preferences and experiences. Other records and knowledgeable caregivers can supplement or verify information when appropriate.
 
 **Option-by-option reasoning**
 
-- **A:** Patient apni health history directly bata sakta hai. Isliye reliably communicate karne wala patient aam taur par primary source hota hai aur A sahi hai.
-- **B:** Previous discharge summary mein purani clinical information hoti hai. Ye useful secondary source hai, lekin patient ki current history ko sirf isi se replace nahi karna chahiye.
-- **C:** Jo visitor patient ko pehle se nahi jaanta, uske paas patient ki health history ke baare mein reliable direct information hone ki umeed nahi ki ja sakti.
-- **D:** Ward census sheet se ward mein beds ya patients ki sankhya pata chal sakti hai. Ye individual patient ki detailed health history nahi deti hai.
+- **A:** The patient provides firsthand information about their current experience and history.
+- **B:** A discharge summary is useful secondary information but may be incomplete or outdated.
+- **C:** An unfamiliar visitor lacks reliable firsthand information.
+- **D:** A census sheet lists administrative information rather than the patient's history.
 
-**Exam clue:** Agar patient reliably communicate kar sakta hai, toh patient ko primary source samjho. Family, records aur team se milne wali information zaroorat ke hisaab se secondary sources hoti hai.
+**Exam clue:** The patient is usually the primary source; records and relatives can supplement.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -570,21 +570,21 @@ Primary source woh direct source hai jisse patient ki health history milti hai. 
 - **C.** Ask an unrelated visitor to decide whether the patient understood
 - **D.** Use a qualified interpreter and ask the patient to explain the schedule in their own words
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Use a qualified interpreter and ask the patient to explain the schedule in their own words**
 
 <!-- job5-rationale -->
-Maan lo nurse medication schedule samjha rahi hai aur patient haan mein sir hila raha hai, lekin apne words mein schedule nahi bata paa raha hai. Sir hilana polite response ho sakta hai, isse understanding confirm nahi hoti. Qualified interpreter ki madad se nurse patient ki language mein medicine ki dose aur timing samjhati hai. Phir nurse patient se kehti hai ki woh apne words mein bataye ki medicine kab aur kaise lega. Is method ko teach-back kehte hain. Agar confusion milta hai, toh nurse patient ko blame nahi karti. Woh apni explanation ko aur clear banati hai aur teach-back dobara karti hai.
+Nodding may indicate politeness or an attempt to cooperate rather than understanding. Use a qualified interpreter and ask the patient to explain the medication schedule in their own words. Correct misunderstandings and repeat teach-back in a supportive manner.
 
 **Option-by-option reasoning**
 
-- **A:** Sir hilane se ye confirm nahi hota ki patient medicine ka schedule samajh gaya hai. Agar nurse assume kar le, toh medicine lene mein galti ka risk ho sakta hai.
-- **B:** Unfamiliar language mein wahi instructions zyada zor se bolne se language barrier solve nahi hota. Patient ko samajh aane wali language mein explanation chahiye.
-- **C:** Unrelated visitor patient ki understanding directly establish nahi kar sakta. Ismein privacy ka concern bhi ho sakta hai, isliye visitor par decision chhodna appropriate nahi hai.
-- **D:** Qualified interpreter language barrier kam karne mein madad karta hai aur teach-back se nurse dekh sakti hai ki patient actual schedule samjha hai ya nahi. Dono milkar understanding evaluate karte hain. Isliye D sahi hai.
+- **A:** Nodding alone does not verify comprehension.
+- **B:** Speaking louder does not solve a language barrier.
+- **C:** An unrelated visitor is not an appropriate substitute for qualified interpretation and patient assessment.
+- **D:** Interpreter-supported teach-back checks how the patient actually understands the instructions.
 
-**Exam clue:** Teach-back patient ki exam lene ka tareeka nahi hai. Isse nurse check karti hai ki usne baat kitni clear samjhai hai.
+**Exam clue:** Teach-back asks the patient to explain or demonstrate the information, not just agree.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -612,21 +612,21 @@ Maan lo nurse medication schedule samjha rahi hai aur patient haan mein sir hila
 - **C.** Reassess and revise the diagnosis or care plan as indicated
 - **D.** Continue an ineffective plan indefinitely
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Reassess and revise the diagnosis or care plan as indicated**
 
 <!-- job5-rationale -->
-Nursing process ek continuous cycle hai. Evaluation mein nurse check karti hai ki planned care ke baad patient mein kya result hua. Agar is dauran nayi problem milti hai, toh nurse usse ignore nahi karti. Woh fresh assessment data collect karti hai, problem ki urgency samajhti hai aur findings ke hisaab se nursing diagnosis ya care plan revise karti hai. Accurate purani observations record mein rehni chahiye, kyunki unse patient ka clinical trend samajh aata hai. Agar nayi finding urgent hai, toh immediate action bhi zaroori ho sakta hai.
+The nursing process is continuous, not a one-way checklist. A new problem identified during evaluation requires further assessment, analysis and an updated diagnosis or care plan where indicated. Preserve existing observations for comparison and document changes.
 
 **Option-by-option reasoning**
 
-- **A:** Purani accurate observations delete karne se patient ki condition ka timeline aur record ki integrity kharab ho sakti hai. Nayi finding ko purane record ke saath document karna chahiye.
-- **B:** Evaluation ADPIE ka last named step hai, lekin patient ki care yahin khatam nahi hoti. Nayi problem ke liye reassessment zaroori hoti hai.
-- **C:** Reassessment se nayi problem ke baare mein information milti hai. Us information ke hisaab se nurse diagnosis ya care plan revise kar sakti hai. Isliye C continuous nursing process ko sahi tarah describe karta hai.
-- **D:** Agar plan effective nahi hai, toh use bina review ke continue karne se patient ki actual needs address nahi hongi. Nurse ko findings ke hisaab se plan adjust karna chahiye.
+- **A:** Deleting earlier observations removes relevant clinical history.
+- **B:** Evaluation may identify the need to return to assessment.
+- **C:** Reassessment and revision adapt the plan to new findings.
+- **D:** Continuing an ineffective plan without review does not meet changing needs.
 
-**Exam clue:** ADPIE ko ek cycle samjho. Evaluation mein nayi problem milne par assessment aur planning dobara shuru ho sakti hai.
+**Exam clue:** Evaluation findings can direct the nurse back to assessment and planning.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -654,21 +654,21 @@ Nursing process ek continuous cycle hai. Evaluation mein nurse check karti hai k
 - **C.** A nursing diagnosis always names the underlying pathogen
 - **D.** A medical diagnosis is simply a nursing intervention
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A nursing diagnosis describes human responses that nursing care can address**
 
 <!-- job5-rationale -->
-Medical diagnosis se pata chalta hai ki patient ko kaunsi disease ya pathological condition hai. Nursing diagnosis mein focus is baat par hota hai ki patient us condition ko kaise experience kar raha hai, uski kya actual problem hai aur kis problem ka risk hai. Maan lo do patients ko pneumonia hai. Ek ko secretions clear karne mein difficulty ho sakti hai aur doosre ko movement ke waqt saans lene mein dikkat ho sakti hai. Medical diagnosis same hone par bhi nursing needs alag ho sakti hain. Nurse assessment se response identify karti hai aur uske hisaab se goals aur care plan banati hai.
+A nursing diagnosis describes a person's response to health problems or life processes that nursing care can address, such as impaired mobility or anxiety. A medical diagnosis identifies a disease or pathological condition; both may guide different aspects of the same patient's care.
 
 **Option-by-option reasoning**
 
-- **A:** Medical diagnosis aur nursing diagnosis dono patient care mein important hain, lekin dono ka focus alag hota hai. Isliye in terms ko hamesha ek doosre ki jagah use nahi kar sakte.
-- **B:** Nursing diagnosis patient ki actual ya potential response ko describe karti hai jise nursing care address kar sakti hai. Isliye B nursing diagnosis ka sahi distinction batata hai.
-- **C:** Pathogen kisi infection ka cause ho sakta hai. Nursing diagnosis ka purpose hamesha pathogen ka naam batana nahi hai, balki patient ki relevant response aur care needs identify karna hai.
-- **D:** Nursing intervention woh action hai jo patient care ke liye kiya jaata hai. Medical diagnosis disease identify karti hai, isliye woh sirf nursing intervention nahi hai.
+- **A:** The two diagnoses have related but distinct purposes.
+- **B:** Human responses amenable to nursing intervention are the focus of nursing diagnoses.
+- **C:** Naming a pathogen is usually part of medical or laboratory diagnosis, not every nursing diagnosis.
+- **D:** A medical diagnosis identifies a disease, not a care action.
 
-**Exam clue:** Disease aur patient response ko alag samjho. Pneumonia medical diagnosis ho sakti hai, jabki ineffective airway clearance relevant nursing concern ho sakta hai.
+**Exam clue:** Nursing diagnosis focuses on human response; medical diagnosis focuses on disease.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -696,21 +696,21 @@ Medical diagnosis se pata chalta hai ki patient ko kaunsi disease ya pathologica
 - **C.** A stable patient awaiting a routine bath
 - **D.** A patient requesting a blanket
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A patient with sudden stridor after medication administration**
 
 <!-- job5-rationale -->
-Stridor ek abnormal harsh breathing sound hai jo upper airway narrow hone par sunai de sakti hai. Maan lo medicine dene ke baad patient ko achanak stridor hone lagta hai. Ye anaphylaxis, yaani serious allergic reaction, ya doosri acute airway obstruction ka warning sign ho sakta hai. Nurse turant emergency help bulati hai, ABCDE assessment aur indicated airway support shuru karti hai. Suspected anaphylaxis mein facility emergency protocol ke hisaab se authorized intramuscular adrenaline management ko delay nahi karna chahiye. Skin rash aane ka wait karna safe nahi hai, kyunki serious airway reaction rash ke bina bhi ho sakta hai.
+Sudden stridor is a harsh respiratory sound suggesting possible upper-airway narrowing, particularly concerning after medication administration. Assess airway and breathing immediately, summon emergency help and follow the appropriate urgent protocol before routine requests.
 
 **Option-by-option reasoning**
 
-- **A:** Discharge leaflet dena patient teaching ka routine hissa hai. Ye important hai, lekin sudden airway problem ke comparison mein wait kar sakta hai.
-- **B:** Medicine ke baad achanak stridor se upper airway danger ka signal milta hai. Patient ki airway aur breathing turant compromise ho sakti hai. Isliye B ko sabse pehle assess karna zaroori hai.
-- **C:** Stable patient ka routine bath hygiene ke liye important hai, lekin immediate life-threatening problem ko address karne tak postpone kiya ja sakta hai.
-- **D:** Blanket dene se patient ke comfort mein madad milti hai. Lekin immediate airway threat comfort need se zyada urgent hai.
+- **A:** Discharge information is a nonurgent need.
+- **B:** Potential airway compromise is an immediate life-threatening priority.
+- **C:** A stable patient's routine bath can wait.
+- **D:** A comfort request does not outweigh a threatened airway.
 
-**Exam clue:** Jab medicine ke baad sudden stridor ho, toh airway emergency consider karo aur urgent help bulane mein delay mat karo.
+**Exam clue:** Airway threats take priority over routine education, hygiene and comfort needs.
 
 **Supporting reference:** [Clinical or nursing concept](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -740,21 +740,21 @@ Stridor ek abnormal harsh breathing sound hai jo upper airway narrow hone par su
 - **C.** The patient receives a diagnosis of hypertension
 - **D.** The patient never needs assessment again
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The patient's heels remain intact without new nonblanchable discoloration during the shift**
 
 <!-- job5-rationale -->
-Pressure injury prevention ka result patient ki skin aur underlying tissue ki condition se evaluate kiya jaata hai. Nonblanchable discoloration ka matlab hai ki skin ka abnormal colour gentle pressure se check karne par temporarily fade nahi hota. Ye pressure-related damage ka warning sign ho sakta hai. Darker skin mein colour change dekhna mushkil ho sakta hai, isliye nurse temperature, firmness aur pain jaise findings bhi compare karti hai. Agar target hai ki shift ke dauran heels intact rahen aur koi naya nonblanchable discoloration na ho, toh nurse defined time ke andar result check kar sakti hai. Baaki pressure areas aur ongoing risk ka assessment bhi zaroori hai.
+Evaluation of pressure injury prevention checks whether skin integrity has been maintained and whether new warning signs have developed. Intact heels without new nonblanchable discoloration during the shift provide a specific observable outcome to compare with the prevention goal.
 
 **Option-by-option reasoning**
 
-- **A:** Statement mein heels ki expected skin condition aur shift ka time interval clear hai. Nurse skin assess karke planned outcome evaluate kar sakti hai. Isliye A pressure injury prevention ka suitable outcome hai.
-- **B:** Nurse busy reh rahi hai ya nahi, isse directly pata nahi chalta ki patient ki skin safe rahi hai. Prevention ka result patient ki condition se measure karna chahiye.
-- **C:** Hypertension ka diagnosis blood pressure se related hai. Ye pressure injury prevention plan successful hua ya nahi, iska direct indicator nahi hai.
-- **D:** Patient mein pressure injury ka risk ongoing reh sakta hai. Isliye goal achieve hone ke baad bhi zaroorat ke hisaab se skin assessment jaari rehni chahiye.
+- **A:** This describes patient skin status and a defined evaluation period.
+- **B:** The nurse's workload does not directly measure the patient's skin integrity.
+- **C:** Hypertension diagnosis is unrelated to this prevention outcome.
+- **D:** Ongoing risk and skin assessment may still be necessary even when prevention succeeds.
 
-**Exam clue:** Prevention ka outcome patient mein kya result hua, isse judge karo. Sirf staff kitna busy tha, isse patient outcome establish nahi hota.
+**Exam clue:** Evaluate a prevention plan using specific findings related to the problem it addresses.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -782,21 +782,21 @@ Pressure injury prevention ka result patient ki skin aur underlying tissue ki co
 - **C.** Stop pain assessment for the remainder of admission
 - **D.** Reassess pain characteristics and discuss an adjusted plan with the treatment team
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Reassess pain characteristics and discuss an adjusted plan with the treatment team**
 
 <!-- job5-rationale -->
-Operation ke baad prescribed intervention ke bawajood pain relief nahi mil raha hai. Ye evaluation ka important finding hai. Nurse patient se poochti hai ki pain kahan hai, kitna zyada hai, kaisa feel hota hai aur kab se ho raha hai. Woh daily movement par effect, last medicine ka time aur possible adverse effects bhi assess karti hai. Agar nayi red flag milti hai, toh urgent escalation zaroori hai. Question mein koi nayi emergency finding nahi di gayi hai, isliye assessment findings ke basis par treatment team se safe authorized adjustment discuss karna appropriate hai. Nurse reassessment aur action ko document karti hai.
+Persistent postoperative pain calls for reassessment of intensity, location, characteristics, timing and response to the intervention. Check available authorized orders, assess for adverse effects or new warning signs, and discuss an adjustment with the treating team rather than giving an unprescribed dose.
 
 **Option-by-option reasoning**
 
-- **A:** Unprescribed extra dose dene se medicine ki total dose unsafe ho sakti hai. Overdose, excessive sedation aur respiratory depression ka risk ho sakta hai, isliye nurse bina authorization extra dose nahi deti.
-- **B:** Patient ka pain abhi present hai. Pain resolve ho gaya likhne se record inaccurate ho jaayega aur actual care need chhup sakti hai.
-- **C:** Pain assessment band karne se nurse ko uncontrolled pain ya condition mein change ka pata nahi chalega. Isliye further assessment aur follow-up zaroori hain.
-- **D:** Reassessment se nurse samajh sakti hai ki existing intervention se expected relief kyun nahi mil raha. Findings treatment team ke saath discuss karke authorized plan adjust kiya ja sakta hai. Isliye D sahi hai.
+- **A:** An extra unprescribed medication dose may be unsafe and outside authorization.
+- **B:** Documenting resolution when pain persists is inaccurate.
+- **C:** Ongoing pain assessment helps protect safety and guide treatment.
+- **D:** Reassessment and communication support a safer individualized change to the care plan.
 
-**Exam clue:** Agar goal achieve nahi hua hai, toh patient ko reassess karo, findings communicate karo aur adjusted care ka effect dobara evaluate karo.
+**Exam clue:** When a goal is unmet, reassess the cause and revise care appropriately.
 
 **Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation)
 <!-- /job5-rationale -->
@@ -826,21 +826,21 @@ Operation ke baad prescribed intervention ke bawajood pain relief nahi mil raha 
 - **C.** Assist the patient with prescribed range-of-motion exercises twice daily
 - **D.** The patient will report pain below 3/10
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Assist the patient with prescribed range-of-motion exercises twice daily**
 
 <!-- job5-rationale -->
-Intervention woh planned action hai jo nurse ya healthcare team patient ke goal ko achieve karne mein madad ke liye karti hai. Range-of-motion ka matlab hai ki joint ko uski allowed range mein move karna. Patient ko prescribed exercises karne mein assist karna ek care action hai. Nurse restrictions aur pain check karke exercises safely karwati hai. Outcome isse alag hai. Outcome mein bataya jaata hai ki care ke baad patient ke function ya symptoms mein kya desired result dekhna hai.
+An intervention describes the action a healthcare worker will perform, while an outcome describes the result expected in the patient. Assistance with prescribed range-of-motion exercise twice daily states what the nurse will do and how often.
 
 **Option-by-option reasoning**
 
-- **A:** Patient ka walker safely use karke dikhana desired performance hai. Ismein patient se expected result bataya gaya hai, isliye ye outcome hai.
-- **B:** Patient ki skin intact rehna prevention care ka desired result hai. Isliye ye outcome hai, na ki nurse ka specific care action.
-- **C:** Patient ko prescribed range-of-motion exercises mein assist karna nurse ka planned action hai. Statement mein twice daily frequency bhi di gayi hai. Isliye C intervention hai.
-- **D:** Patient ka pain score 3/10 se kam report karna desired symptom result hai. Ismein nurse ka action nahi bataya gaya hai, isliye ye outcome hai.
+- **A:** Demonstrating safe walker use is a patient performance outcome.
+- **B:** Remaining free of skin breakdown is a patient outcome.
+- **C:** Assisting with exercises twice daily describes a nursing action and frequency.
+- **D:** Reporting pain below 3/10 is a measurable patient symptom outcome.
 
-**Exam clue:** Intervention mein dekho ki nurse kya action legi. Outcome mein dekho ki patient mein kaunsa result chahiye.
+**Exam clue:** Interventions describe actions; outcomes describe expected results.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -857,6 +857,6 @@ Intervention woh planned action hai jo nurse ya healthcare team patient ke goal 
 </details>
 
 ## Study references
-[INC curriculum](https://apnc.nic.in/pdf/syllabus/BSc%20nursing%20syllabus%20%281%29.pdf) · [OpenStax Fundamentals of Nursing](https://openstax.org/books/fundamentals-nursing/pages/index) · [NPrep exam preparation guide](https://nprep.in/blogs/fundamentals-of-nursing-for-norcet)
+[INC curriculum](https://apnc.nic.in/pdf/syllabus/BSc%20nursing%20syllabus%20%281%29.pdf) · [OpenStax Fundamentals of Nursing](https://openstax.org/books/fundamentals-nursing/pages/index)
 
 Clinical practice follows facility protocols, current orders and scope of practice.

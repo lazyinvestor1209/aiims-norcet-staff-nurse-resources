@@ -19,3 +19,7 @@ button{padding:.45rem .7rem;min-height:44px;border-radius:.65rem;font-size:.86re
 @media(max-width:620px){.series-overview{grid-template-columns:1fr;gap:.6rem;padding:.8rem}.overview-metrics{gap:.3rem}.overview-metric{padding:.45rem .2rem}.overview-metric strong{font-size:.9rem}.overview-metric span{font-size:.66rem}.cards{grid-template-columns:minmax(0,1fr)}main{padding:.85rem .7rem 1.2rem}.top{padding:.35rem .65rem;gap:.4rem}.top .brand{font-size:.9rem}.top .brand span{font-size:.72rem}.top button{font-size:.75rem;padding:.4rem}.card{padding:.75rem;gap:.45rem}.catalog-heading{margin:.85rem 0 .5rem}.question .buttons button{flex:1 1 44%}.exam-header{position:sticky;top:0}.question h3{font-size:1rem}.question,.review-panel{margin:.5rem 0}.save-leave small{max-width:16ch}}
 @media(max-width:340px){.top .brand span{display:none}.overview-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.exam-header{position:static}}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
+
+/* Programmatic screen focus announces the new region without framing its entire surface.
+   Buttons, links, summaries, choices and deep-linked cards retain :focus-visible. */
+#catalog:focus,#exam:focus,#results:focus{outline:none}
