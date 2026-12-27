@@ -542,19 +542,37 @@ def verify_master_series(page, inventory):
         expect(card).to_be_visible(timeout=30000)
         expect(exam.locator(".top .brand img")).to_be_visible()
         expect(exam.locator(".top .brand img")).to_have_attribute("src","./favicon.svg?v=2-sarkaripe")
-        theme_picker=exam.locator("#theme-slot select")
+        theme_picker=exam.locator("#theme-slot .theme-preset-trigger")
+        theme_menu=exam.locator("#theme-slot .theme-preset-menu")
         expect(theme_picker).to_be_visible()
-        expect(theme_picker.locator("option")).to_have_count(6)
-        assert theme_picker.bounding_box()["height"]>=44
+        expect(theme_picker).to_have_text("◐")
+        expect(theme_picker).to_have_attribute("aria-label","Theme")
+        expect(theme_picker).to_have_attribute("aria-haspopup","menu")
+        expect(theme_picker).to_have_attribute("aria-expanded","false")
+        expect(theme_menu).to_be_hidden()
+        assert theme_picker.bounding_box()["height"]>=44 and theme_picker.bounding_box()["width"]>=44
         expect(exam.locator("#theme")).to_have_count(0)
-        theme_picker.select_option("sky")
+        theme_picker.click()
+        expect(theme_picker).to_have_attribute("aria-expanded","true")
+        expect(theme_menu).to_be_visible()
+        expect(theme_menu.locator('[role="menuitemradio"]')).to_have_count(6)
+        expect(theme_menu.locator('[role="menuitemradio"][aria-checked="true"]')).to_have_count(1)
+        box=theme_menu.bounding_box()
+        assert box["x"]>=0 and box["x"]+box["width"]<=exam.viewport_size["width"]+2
+        theme_menu.locator('[data-theme-option="sky"]').click()
+        expect(theme_menu).to_be_hidden()
+        expect(theme_picker).to_have_attribute("aria-expanded","false")
         expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
         expect(exam.locator("html")).to_have_attribute("data-theme","light")
         assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")== "rgb(33, 90, 154)"
-        theme_picker.select_option("midnight")
+        theme_picker.click()
+        expect(theme_menu.locator('[data-theme-option="sky"]')).to_have_attribute("aria-checked","true")
+        theme_menu.locator('[data-theme-option="midnight"]').click()
         expect(exam.locator("html")).to_have_attribute("data-theme-preset","midnight")
         expect(exam.locator("html")).to_have_attribute("data-theme","dark")
-        theme_picker.select_option("sky")
+        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e).backgroundColor")== "rgb(167, 206, 255)"
+        theme_picker.click()
+        theme_menu.locator('[data-theme-option="sky"]').click()
         if len(records)<50:
             expect(exam.locator(".series-upcoming")).to_contain_text("More Mains mocks in preparation")
             expect(exam.locator(".series-upcoming a,.series-upcoming button")).to_have_count(0)
@@ -583,8 +601,12 @@ def verify_master_series(page, inventory):
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+45*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
         exam.reload(wait_until="domcontentloaded")
         expect(card.get_by_role("button",name="Resume timed attempt")).to_be_visible(timeout=30000)
-        expect(exam.locator("#theme-slot select")).to_have_value("sky")
         expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
+        theme_picker.click()
+        expect(theme_menu.locator('[data-theme-option="sky"]')).to_have_attribute("aria-checked","true")
+        theme_menu.locator('[data-theme-option="sky"]').press("Escape")
+        expect(theme_menu).to_be_hidden()
+        expect(theme_picker).to_be_focused()
         card.get_by_role("button",name="Resume timed attempt").click()
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 2 of 4",timeout=10000)
         expect(exam.locator("#exam .palette button")).to_have_count(40)
@@ -732,7 +754,8 @@ try:
         personal.goto(base + "?saved=1")
         expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
         expect(personal.locator("html")).to_have_attribute("data-theme","dark")
-        expect(personal.locator("#theme select")).to_have_value("system")
+        expect(personal.locator("#theme .theme-preset-trigger")).to_be_visible()
+        assert personal.evaluate("SarkariPeThemes.get().preference")=="system"
         personal.evaluate("localStorage.setItem('nursing-theme','light')")
         personal.route("**/app.js?*", lambda route: route.abort())
         personal.goto(base + "?resume=1")
@@ -741,7 +764,8 @@ try:
         expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
         expect(personal.locator("#home")).to_be_hidden()
         assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(238, 244, 251)'")
-        expect(personal.locator("#theme select")).to_have_value("sky")
+        expect(personal.locator("#theme .theme-preset-trigger")).to_be_visible()
+        assert personal.evaluate("SarkariPeThemes.get().preference")=="sky"
         assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
         personal.unroute("**/app.js?*")
         personal.emulate_media(color_scheme="light")
@@ -750,7 +774,8 @@ try:
         personal.goto(base + "?resume=1")
         expect(personal.locator("html")).to_have_attribute("data-theme","dark")
         expect(personal.locator("html")).to_have_attribute("data-theme-preset","midnight")
-        expect(personal.locator("#theme select")).to_have_value("midnight")
+        expect(personal.locator("#theme .theme-preset-trigger")).to_be_visible()
+        assert personal.evaluate("SarkariPeThemes.get().preference")=="midnight"
         assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(17, 27, 45)'")
         assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
         personal.unroute("**/app.js?*")
@@ -973,29 +998,49 @@ try:
         assert 0 < cards.count() < count
         page.locator("#group-filter").select_option("")
         expect(cards).to_have_count(count)
-        theme_picker=page.locator("#theme select")
+        theme_picker=page.locator("#theme .theme-preset-trigger")
+        theme_menu=page.locator("#theme .theme-preset-menu")
         expect(theme_picker).to_have_count(1)
         expect(theme_picker).to_be_visible()
+        expect(page.locator("#theme select")).to_have_count(0)
         assert theme_picker.bounding_box()["height"]>=44
-        assert theme_picker.locator("option").all_text_contents()==["System","Sky","Mint","Warm sand","Midnight","Forest dark"]
-        # Library is an overview: Sky and Mint intentionally retain the approved mint canvas.
-        # The preset's generic background, accent and action still change independently.
-        for preset,scheme,bg,canvas,accent,root_color in (
-            ("sky","light","#eef4fb","#f2f7f6","#215a9a","rgb(242, 247, 246)"),
-            ("mint","light","#eff7f3","#f2f7f6","#196550","rgb(242, 247, 246)"),
-            ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)"),
-            ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)"),
-            ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)")):
-            theme_picker.select_option(preset)
+        expect(theme_picker).to_have_attribute("aria-expanded","false")
+        theme_picker.focus()
+        theme_picker.press("Enter")
+        expect(theme_menu).to_be_visible()
+        expect(theme_picker).to_have_attribute("aria-expanded","true")
+        assert theme_menu.locator('[role="menuitemradio"]').evaluate_all("items=>items.map(e=>e.dataset.themeOption)")==["system","sky","mint","sand","midnight","forest"]
+        page.keyboard.press("Escape")
+        expect(theme_menu).to_be_hidden()
+        expect(theme_picker).to_be_focused()
+        # Library is an overview: default Sky keeps approved mint canvas; explicit Mint is distinct.
+        for preset,scheme,bg,canvas,accent,root_color,paper,nav_surface,active_tint in (
+            ("sky","light","#eef4fb","#f2f7f6","#215a9a","rgb(242, 247, 246)","#ffffff","#f7fbff","#e1edfa"),
+            ("mint","light","#eff7f3","#eaf6ef","#196550","rgb(234, 246, 239)","#f9fefa","#f0faf4","#e0f2e9"),
+            ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)","#fffcf6","#fff8ec","#f3e7d4"),
+            ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)","#1b293d","#17243a","#2b4160"),
+            ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)","#1d3329","#1a3026","#304e3d")):
+            theme_picker.click()
+            expect(theme_menu).to_be_visible()
+            option=theme_menu.locator(f'[role="menuitemradio"][data-theme-option="{preset}"]')
+            expect(option).to_be_visible()
+            option.click()
+            expect(theme_menu).to_be_hidden()
+            expect(theme_picker).to_be_focused()
+            assert page.evaluate("SarkariPeThemes.get().preference")==preset
             expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
             expect(page.locator("html")).to_have_attribute("data-theme",scheme)
-            # Wait for the computed overview canvas to settle after the native change event.
             try:
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
             finally:
                 actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [s.backgroundColor,...['--bg','--workspace-canvas','--accent','--theme-action','--ds-action'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
                 assert actual==[root_color,bg,canvas,accent,accent,accent,scheme], (preset,actual,[root_color,bg,canvas,accent,accent,accent,scheme])
-        theme_picker.select_option("sky")
+            rgb=lambda value: "rgb("+", ".join(str(int(value[i:i+2],16)) for i in (1,3,5))+")"
+            role_colors=page.evaluate("""()=>{const q=s=>getComputedStyle(document.querySelector(s));return [q('.topbar').backgroundColor,q('.studio-nav').backgroundColor,q('#library-link').backgroundColor,q('#library-link').color,q('#library-link').borderTopColor,q('.chapter-card').backgroundColor]}""")
+            assert role_colors==[rgb(nav_surface),rgb(nav_surface),rgb(active_tint),rgb(accent),rgb(accent),rgb(paper)], (preset,role_colors)
+        theme_picker.click()
+        theme_menu.locator('[data-theme-option="sky"]').click()
+        expect(theme_menu).to_be_hidden()
         expect(page.locator("html")).to_have_attribute("data-theme","light")
         hrefs = cards.evaluate_all("(items) => items.map(a => a.href)")
         assert len(set(hrefs)) == count
@@ -1787,21 +1832,37 @@ try:
             expect(card.locator(".chapter-links")).to_be_visible()
             assert mobile.locator(".chapter-card-progress>a").first.bounding_box()["height"]>=43
             assert mobile.locator(".chapter-card-progress").first.bounding_box()["height"]<=100
-            mobile.locator("#theme select").select_option("forest")
-            expect(mobile.locator("#theme select")).to_have_count(1)
-            assert mobile.locator("#theme select").bounding_box()["height"]>=44
+            mobile_theme=mobile.locator("#theme .theme-preset-trigger")
+            mobile_menu=mobile.locator("#theme .theme-preset-menu")
+            expect(mobile_theme).to_have_count(1)
+            assert mobile_theme.bounding_box()["height"]>=44
+            mobile_theme.tap()
+            expect(mobile_menu).to_be_visible()
+            option=mobile_menu.locator('[data-theme-option="forest"]')
+            assert option.bounding_box()["height"]>=44
+            option.tap()
+            expect(mobile_menu).to_be_hidden()
             expect(mobile.locator("html")).to_have_attribute("data-theme-preset","forest")
+            assert mobile.locator("#library-link").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(48, 78, 61)"
+            assert mobile.locator("#library-link").evaluate("e=>getComputedStyle(e).color")=="rgb(160, 225, 188)"
             theme = mobile.locator("html").get_attribute("data-theme")
             mobile.reload()
             expect(mobile.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
             assert mobile.locator("html").get_attribute("data-theme") == theme
-            expect(mobile.locator("#theme select")).to_have_value("forest")
+            expect(mobile.locator("#theme .theme-preset-trigger")).to_be_visible()
+            assert mobile.evaluate("SarkariPeThemes.get().preference")=="forest"
             expect(mobile.locator("html")).to_have_attribute("data-theme-preset","forest")
+            mobile.locator("#theme .theme-preset-trigger").tap()
+            expect(mobile.locator('#theme .theme-preset-menu [data-theme-option="forest"]')).to_have_attribute("aria-checked","true")
+            mobile.keyboard.press("Escape")
+            expect(mobile.locator("#theme .theme-preset-menu")).to_be_hidden()
             no_overflow(mobile)
             mobile.goto(base + "?" + urlencode({"doc": sample}))
             ready(mobile)
             no_overflow(mobile)
             expect(mobile.locator("#sections [aria-current=page]")).to_contain_text("MCQs")
+            assert mobile.locator("#sections [aria-current=page]").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(48, 78, 61)"
+            assert mobile.locator("#sections [aria-current=page]").evaluate("e=>getComputedStyle(e).color")=="rgb(160, 225, 188)"
             if width<=600:
                 panels=("#reader-sections-panel","#reader-outline-panel","#reading-tools-panel")
                 for i,panel_id in enumerate(panels):
@@ -1865,6 +1926,7 @@ try:
             print(f"V12.3 reader controls and compact practice passed at {width}x{height}.",flush=True)
             mobile.clock.install()
             mobile.locator(".quiz-config input[type=number]").fill("1")
+            assert mobile.get_by_role("button", name="Start timed practice").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(160, 225, 188)"
             mobile.get_by_role("button", name="Start timed practice").tap()
             ring=mobile.locator(".quiz-timer-ring")
             expect(ring).to_be_visible()
@@ -1891,6 +1953,9 @@ try:
             if width <= 900:
                 mobile.goto(base+"?metrics=1&chapter=Nursing-Foundations")
                 expect(mobile.locator("#metrics-personal .history-month")).to_have_count(12)
+                expect(mobile.locator("#metrics-link")).to_have_attribute("aria-current","page")
+                assert mobile.locator("#metrics-link").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(48, 78, 61)"
+                assert mobile.locator("#metrics .metric-tile").first.evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(29, 51, 41)"
                 expect(mobile.locator("#metrics-personal .history-period")).to_have_count(3)
                 no_overflow(mobile)
                 expect(mobile.locator(".metric-chapter")).to_have_count(0)
@@ -1925,6 +1990,9 @@ try:
                 print(f"V12.4 compact Metrics filter and activity cards passed at {width}x{height}.",flush=True)
                 mobile.goto(base+"?progress=1&chapter=Nursing-Foundations")
                 expect(mobile.locator("#progress-list .completion-chapter").first).to_be_visible(timeout=30000)
+                expect(mobile.locator("#progress-link")).to_have_attribute("aria-current","page")
+                assert mobile.locator("#progress-link").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(48, 78, 61)"
+                assert mobile.locator("#progress-list .completion-chapter").first.evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(29, 51, 41)"
                 if width<=600:
                     filter_icon=mobile.locator("#progress-filter-toggle")
                     expect(filter_icon).to_be_visible()

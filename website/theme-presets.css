@@ -2,7 +2,7 @@
    Load after the page's existing styles. No layout, scoring or history changes. */
 html[data-theme-preset="sky"] {
  color-scheme:light;--bg:#eef4fb; --paper:#ffffff; --ink:#162b42; --muted:#465c73; --line:#c6d5e5; --accent:#215a9a; --accent-bg:#e1edfa; --link:#214f91; --theme-action:#215a9a; --theme-on-action:#ffffff; --theme-action-hover:#184779; --hero:#143450; --theme-hero-glow:#245781; --hero-text:#e2effd; --theme-hero-em:#c7e1ff; --focus:#215a9a;
- --card:var(--paper);--hit:var(--accent-bg);
+ --theme-nav-surface:#f7fbff;--card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
  --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
@@ -11,18 +11,18 @@ html[data-theme-preset="sky"] {
  --workspace-canvas:#f2f7f6;--workspace-canvas-wash:#e8f3ed;
 }
 html[data-theme-preset="mint"] {
- color-scheme:light;--bg:#eff7f3; --paper:#ffffff; --ink:#163831; --muted:#48635b; --line:#c8ded3; --accent:#196550; --accent-bg:#e0f2e9; --link:#165947; --theme-action:#196550; --theme-on-action:#ffffff; --theme-action-hover:#134c3d; --hero:#163d33; --theme-hero-glow:#266b53; --hero-text:#e0f5e9; --theme-hero-em:#bcf1d5; --focus:#196550;
- --card:var(--paper);--hit:var(--accent-bg);
+ color-scheme:light;--bg:#eff7f3; --paper:#f9fefa; --ink:#163831; --muted:#48635b; --line:#c8ded3; --accent:#196550; --accent-bg:#e0f2e9; --link:#165947; --theme-action:#196550; --theme-on-action:#ffffff; --theme-action-hover:#134c3d; --hero:#163d33; --theme-hero-glow:#266b53; --hero-text:#e0f5e9; --theme-hero-em:#bcf1d5; --focus:#196550;
+ --theme-nav-surface:#f0faf4;--card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
  --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
  --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
  --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
- --workspace-canvas:#f2f7f6;--workspace-canvas-wash:#e8f3ed;
+ --workspace-canvas:#eaf6ef;--workspace-canvas-wash:#dcefe2;
 }
 html[data-theme-preset="sand"] {
  color-scheme:light;--bg:#f8f3e9; --paper:#fffcf6; --ink:#3b2b1d; --muted:#695744; --line:#ddcfba; --accent:#825021; --accent-bg:#f3e7d4; --link:#754317; --theme-action:#825021; --theme-on-action:#ffffff; --theme-action-hover:#693d17; --hero:#49301d; --theme-hero-glow:#784c26; --hero-text:#fff1d9; --theme-hero-em:#ffdfaa; --focus:#825021;
- --card:var(--paper);--hit:var(--accent-bg);
+ --theme-nav-surface:#fff8ec;--card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
  --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
@@ -32,7 +32,7 @@ html[data-theme-preset="sand"] {
 }
 html[data-theme-preset="midnight"] {
  color-scheme:dark;--bg:#111b2d; --paper:#1b293d; --ink:#eff5ff; --muted:#b2c4df; --line:#425673; --accent:#a7ceff; --accent-bg:#2b4160; --link:#b6d7ff; --theme-action:#a7ceff; --theme-on-action:#15273d; --theme-action-hover:#c1dfff; --hero:#172a48; --theme-hero-glow:#31517f; --hero-text:#e3efff; --theme-hero-em:#c6e0ff; --focus:#a7ceff;
- --card:var(--paper);--hit:var(--accent-bg);
+ --theme-nav-surface:#17243a;--card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
  --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
@@ -42,7 +42,7 @@ html[data-theme-preset="midnight"] {
 }
 html[data-theme-preset="forest"] {
  color-scheme:dark;--bg:#14241e; --paper:#1d3329; --ink:#eff8f1; --muted:#b8d1c2; --line:#476455; --accent:#a0e1bc; --accent-bg:#304e3d; --link:#b7eccb; --theme-action:#a0e1bc; --theme-on-action:#162e22; --theme-action-hover:#c1efd3; --hero:#1c3829; --theme-hero-glow:#315b42; --hero-text:#e2f6e8; --theme-hero-em:#c2f3d1; --focus:#a0e1bc;
- --card:var(--paper);--hit:var(--accent-bg);
+ --theme-nav-surface:#1a3026;--card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
  --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
@@ -80,13 +80,61 @@ html[data-theme-preset] :is(a,button,input,select,summary):focus-visible {
 }
 /* Keep difficulty, right/wrong answers, alert/timer colors semantic and unchanged.
    Native select supports keyboard, screen readers and platform pickers. */
-.theme-preset-control {display:inline-flex;align-items:center;gap:.35rem;min-width:0}
-.theme-preset-control label {font-size:.78rem;font-weight:650;color:var(--muted)}
-.theme-preset-control select {font:inherit;font-size:.78rem;line-height:1.2;min-height:44px;max-width:100%;padding:.3rem .5rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px}
-@media(prefers-reduced-motion:reduce) {
- .theme-preset-control,.theme-preset-control select {transition:none;animation:none}
+/* Keep the old compact half-circle icon; a positioned menu never expands the header. */
+.theme-preset-control {position:relative;display:inline-flex;align-items:center;flex:0 0 auto;min-width:0}
+.theme-preset-control .theme-preset-trigger {
+ display:inline-grid;place-items:center;flex:none;inline-size:44px;block-size:44px;min-inline-size:44px;min-block-size:44px;
+ margin:0;padding:0;border-radius:9px;border:1px solid var(--line);background:var(--paper);color:var(--accent);
+ font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;box-sizing:border-box;
 }
+.theme-preset-icon {display:block;font-size:21px;line-height:1;font-weight:600}
+.theme-preset-control .theme-preset-trigger[aria-expanded=true] {background:var(--accent-bg);border-color:var(--accent)}
+.theme-preset-menu {
+ position:absolute;z-index:100;inset-block-start:calc(100% + 6px);inset-inline-end:0;display:grid;gap:2px;
+ inline-size:min(212px,calc(100vw - 24px));max-block-size:min(20rem,calc(100dvh - 78px));overflow-y:auto;
+ padding:5px;border:1px solid var(--line);border-radius:10px;background:var(--paper);
+ color:var(--ink);box-shadow:0 10px 26px rgba(0,0,0,.16);box-sizing:border-box;
+}
+.theme-preset-menu[hidden] {display:none}
+.theme-preset-control .theme-preset-option {
+ display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;width:100%;
+ padding:6px 10px;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--ink);
+ text-align:start;font:inherit;font-size:.82rem;line-height:1.25;cursor:pointer;box-sizing:border-box;
+}
+.theme-preset-control .theme-preset-option[aria-checked=true] {background:var(--accent-bg);color:var(--accent);border-color:var(--accent);font-weight:650}
+.theme-preset-check {inline-size:1rem;flex:none;visibility:hidden;text-align:center}
+.theme-preset-option[aria-checked=true] .theme-preset-check {visibility:visible}
+@media(hover:hover) {
+ .theme-preset-control .theme-preset-trigger:hover,.theme-preset-control .theme-preset-option:hover {background:var(--accent-bg);color:var(--accent)}
+}
+.theme-preset-control :is(.theme-preset-trigger,.theme-preset-option):focus-visible {outline:2px solid var(--focus);outline-offset:1px}
+@media(prefers-reduced-motion:reduce) {
+ .theme-preset-control * {transition:none;animation:none}
+}
+/* Coordinated section/navigation surfaces and active states. These are visual
+   roles only: keep correct/wrong, difficulty, review and timer colors semantic. */
+html[data-theme-preset].studio-react :is(.topbar,.studio-nav),html[data-theme-preset] .top {
+ background-color:var(--theme-nav-surface);
+}
+html[data-theme-preset].studio-react .studio-nav :is(a[aria-current=page],.nav-more:has(a[aria-current=page])>summary) {
+ background:var(--accent-bg);color:var(--accent);border-color:var(--theme-action);
+}
+html[data-theme-preset].studio-react #reader #reader-sections-panel .tabs a[aria-current=page] {
+ background:var(--accent-bg);color:var(--accent);border-color:var(--theme-action);
+}
+html[data-theme-preset].studio-react :is(#home,#library,#progress-page,#metrics) :is(.study-panel,.library-overview)[open]>summary {
+ color:var(--accent);
+}
+html[data-theme-preset] .series-overview {background:var(--workspace-canvas-wash,var(--paper))}
 @media(forced-colors:active) {
  html[data-theme-preset],html[data-theme-preset] body {background:Canvas;color:CanvasText}
  html[data-theme-preset] .result-hero,html[data-theme-preset] #home .hero {background:Canvas;color:CanvasText}
+ .theme-preset-control .theme-preset-trigger,.theme-preset-control .theme-preset-option[aria-checked=true] {border-color:ButtonText}
+ .theme-preset-control :is(.theme-preset-trigger,.theme-preset-option):focus-visible {outline-color:Highlight}
+}
+
+/* Only during the synchronous root palette commit: do not animate old-to-new
+   surface colors. Normal hover/selection transitions resume immediately. */
+html[data-theme-switching],html[data-theme-switching] *,html[data-theme-switching] *::before,html[data-theme-switching] *::after {
+ transition:none!important;
 }
