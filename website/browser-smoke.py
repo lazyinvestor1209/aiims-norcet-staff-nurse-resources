@@ -831,6 +831,8 @@ try:
         assert page.locator(".study-day-date").first.evaluate("e=>e.textContent===new Date(localDay()+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'})")
         expect(page.locator(".topbar .github-link")).to_have_count(0)
         assert page.evaluate("()=>DOMPurify.version==='3.4.17'")
+        # Presentation-only source link policy: retain evidence labels, official PDFs and videos.
+        assert page.evaluate("""()=>{const holder=document.createElement('div'),raw='[**Provider report**](https://www.nprep.in/example) · [Provider file](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/example.pdf) · [Official PDF](https://www.aiims.edu/example.pdf) · [Video](https://www.youtube.com/watch?v=example) · [Lookalike host](https://nprep.in.example.org/sample)',before=raw;renderQuiz(holder,raw,'Chapters/Respiratory-System/MCQs/Example.md');const links=[...holder.querySelectorAll('a[href]')].map(a=>[a.textContent,a.href]);return raw===before&&holder.querySelector('span strong')?.textContent==='Provider report'&&holder.textContent.includes('Provider file')&&!links.some(([label])=>label.startsWith('Provider'))&&links.some(([label,href])=>label==='Official PDF'&&href==='https://www.aiims.edu/example.pdf')&&links.some(([label,href])=>label==='Video'&&href.startsWith('https://www.youtube.com/'))&&links.some(([label,href])=>label==='Lookalike host'&&href==='https://nprep.in.example.org/sample')}""")
         assert page.evaluate("""()=>{const holder=document.createElement('div');holder.innerHTML=DOMPurify.sanitize('<details><summary>Answer</summary><p>Safe text</p></details><script>unsafe</script><img src=x onerror=unsafe>',{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});return !!holder.querySelector('details summary')&&!holder.querySelector('script,[onerror]')}""")
         assert page.locator(".topbar").evaluate("e=>getComputedStyle(e).position")== "sticky"
         # React shell deliberately changes desktop navigation to a collapsible rail.
@@ -846,6 +848,11 @@ try:
         expect(page.locator("body")).not_to_have_class(__import__("re").compile(r"studio-rail-collapsed"))
         page.locator(".studio-find").click()
         expect(page.locator(".studio-search-dialog")).to_be_visible()
+        assert page.locator(".studio-search-dialog").bounding_box()["width"]<=391
+        expect(page.locator(".studio-search-box > svg")).to_have_count(0)
+        expect(page.locator(".studio-search-box input")).to_be_focused()
+        assert page.locator(".studio-search-box button").bounding_box()["height"]>=44
+        assert page.locator(".topbar .brand .brand-accent").evaluate("e=>parseFloat(getComputedStyle(e).marginInlineStart)>0 && e.textContent==='Pe'")
         page.locator(".studio-search-box input").fill("respiratory")
         expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FREADME.md']")).to_be_visible()
         expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FMCQs%2F']")).to_be_visible()
@@ -1077,9 +1084,13 @@ try:
         ready(page)
         expect(page.locator(".pyq-card").first).to_be_visible()
         expect(page.locator(".pyq-card").first.locator(".pyq-options li")).to_have_count(4)
-        expect(page.locator(".pyq-card").first.locator(".pyq-exam-source a")).to_be_visible()
+        official_exam_source=page.locator(".pyq-card").first.locator(".pyq-exam-source a")
+        expect(official_exam_source).to_be_visible()
+        expect(official_exam_source).to_have_attribute("href","https://gmch.chdadmnrectt.in/pdf/qns-ans-booklet-2025.pdf")
+        expect(page.locator(".pyq-card a[href*='testbook.com']")).to_have_count(0)
         expect(page.locator(".pyq-card").first.locator(".pyq-explanation")).not_to_have_attribute("open","")
         page.locator(".pyq-card").first.locator(".pyq-explanation summary").click()
+        expect(page.locator(".pyq-card").first.locator(".pyq-explanation")).to_contain_text("Retrieved source")
         expect(page.locator(".pyq-card").first.locator(".pyq-source-links a.video-link").first).to_be_visible()
         no_overflow(page)
         print("Metrics totals, topic filter, PYQ cards, original explanation and source video links passed.",flush=True)
@@ -1724,6 +1735,15 @@ try:
                     box=mobile.locator(selector).bounding_box()
                     assert bar["y"] <= box["y"] and box["y"]+box["height"] <= bar["y"]+bar["height"]+1
 
+                if width in (320,390):
+                    mobile.locator(".studio-find").tap()
+                    expect(mobile.locator(".studio-search-dialog")).to_be_visible()
+                    assert mobile.locator(".studio-search-dialog").bounding_box()["width"]<=width-19
+                    assert mobile.locator(".studio-search-results a").first.bounding_box()["height"]>=44
+                    assert mobile.locator(".studio-search-box button").bounding_box()["height"]>=44
+                    mobile.keyboard.press("Escape")
+                    expect(mobile.locator(".studio-search-dialog")).to_be_hidden()
+                    expect(mobile.locator(".studio-find")).to_be_focused()
                 mobile.locator("#nav-more>summary").tap()
                 mobile.keyboard.press("Escape")
                 expect(mobile.locator("#saved-link")).not_to_be_visible()

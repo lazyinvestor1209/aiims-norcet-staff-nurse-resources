@@ -330,7 +330,7 @@ function renderQuiz(target,md,p){
  for(const a of target.querySelectorAll('a[href]')){
   const href=a.getAttribute('href');if(href.startsWith('#'))continue;const r=resolveResource(href,p);
   if(!r){a.removeAttribute('href');continue}
-  if(r.external){if(ownRepoLink(r.url)){hideRepoLink(a);continue}a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';continue}
+  if(r.external){if(ownRepoLink(r.url)){hideRepoLink(a);continue}if(typeof isNonofficialProviderHref==='function'&&isNonofficialProviderHref(r.url)){const label=node('span');label.append(...a.childNodes);a.replaceWith(label);continue}a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';continue}
   hideRepoLink(a);
   const t=r.path,destination=studyDocumentPath(r);
   if(destination&&safe(destination)&&localDocument(catalog,destination))a.href=route(destination,r.hash);
