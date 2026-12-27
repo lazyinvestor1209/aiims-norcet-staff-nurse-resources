@@ -13,17 +13,17 @@
 - **C.** Varicella
 - **D.** Measles
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Measles**
 
-**Kyun sahi hai:** Koplik spots and three Cs measles suggest karte hain. Airborne precautions and confirmation important hain.
+**Why this is correct:** Measles classically begins with fever, cough, coryza (runny nose) and conjunctivitis, followed by a rash. Tiny white spots inside the cheeks are known as Koplik spots and are a strong clinical clue requiring prompt assessment and precautions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Parotid swelling classical clue hai.
-- **B.** Often milder rash and lymphadenopathy hoti hai.
-- **C.** Vesicular crops typical hain.
+- **A.** Mumps commonly causes swelling of the salivary glands rather than this classic combination.
+- **B.** Rubella can cause a mild rash and enlarged lymph nodes but does not characteristically produce Koplik spots.
+- **C.** Varicella usually produces itchy vesicles in crops rather than this pattern.
 
 </details>
 
@@ -36,17 +36,17 @@
 - **C.** Separate promptly and use airborne precautions
 - **D.** Wait in common area until rash confirmed
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Separate promptly and use airborne precautions**
 
-**Kyun sahi hai:** Measles highly contagious airborne infection hai. Early triage and isolation essential hain.
+**Why this is correct:** Measles can spread through airborne particles before a diagnosis is confirmed. Promptly separating a suspected case and applying airborne precautions according to facility protocol helps prevent exposure in a crowded clinic.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Airborne particles address nahi hote.
-- **B.** Airborne protection additionally required hai.
-- **D.** Transmission risk badhta hai.
+- **A.** Gloves do not protect against inhalation of airborne particles.
+- **B.** Standard precautions alone are insufficient for suspected contagious measles.
+- **D.** Waiting in a common area can expose vulnerable people unnecessarily.
 
 </details>
 
@@ -59,17 +59,17 @@
 - **C.** Virus survives only while patient is visibly present
 - **D.** All particles fall instantly
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Infectious airborne particles may persist for a period**
 
-**Kyun sahi hai:** Room clearance ventilation and IPC guidance ke according decide hota hai. CDC up to two hours consider karta hai.
+**Why this is correct:** Measles virus may remain suspended in the air of an enclosed area after an infectious patient leaves. Follow facility ventilation, room-clearance and respiratory protection protocols before allowing unprotected access.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Respiratory spread main route hai.
-- **C.** Airborne persistence possible hai.
-- **D.** Aerosols remain suspended ho sakte hain.
+- **A.** Measles is primarily transmitted through respiratory exposure, not contaminated food alone.
+- **C.** Airborne virus can persist even when the infected patient is no longer present.
+- **D.** Small airborne particles do not all settle immediately.
 
 </details>
 
@@ -82,17 +82,17 @@
 - **C.** Normal rash resolution
 - **D.** Simple dental eruption
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Pneumonia**
 
-**Kyun sahi hai:** Measles viral or secondary bacterial pneumonia cause kar sakta hai. Breathing and oxygenation priority hain.
+**Why this is correct:** Rapid breathing and low oxygen levels after measles can indicate pneumonia, which is a potentially serious complication. Prompt respiratory assessment and escalation help identify deterioration and provide necessary support.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Hypoxemia explain nahi hoti.
-- **C.** Respiratory deterioration abnormal hai.
-- **D.** Pneumonia signs explain nahi hote.
+- **B.** Dry skin does not explain low blood oxygen.
+- **C.** Rash improvement does not make respiratory deterioration normal.
+- **D.** Tooth eruption does not account for hypoxemia.
 
 </details>
 
@@ -105,17 +105,17 @@
 - **C.** Administer age-appropriate prescribed dose and avoid excessive unsupervised dosing
 - **D.** Vitamin A replaces measles immunization
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Administer age-appropriate prescribed dose and avoid excessive unsupervised dosing**
 
-**Kyun sahi hai:** Vitamin A in indicated measles care guideline-directed hota hai. Correct age-specific dose essential hai.
+**Why this is correct:** Vitamin A is sometimes prescribed in measles management to reduce the risk of complications, particularly in children. Administer the prescribed age-appropriate amount and avoid extra doses because excessive vitamin A can be harmful.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Toxicity risk hai.
-- **B.** Supportive intervention hai, specific cure nahi.
-- **D.** Vaccination prevention ka separate role hai.
+- **A.** Adult doses are not automatically appropriate for infants.
+- **B.** Vitamin A is not a direct antiviral cure.
+- **D.** Vitamin A does not provide measles-specific vaccine immunity.
 
 </details>
 
@@ -128,17 +128,17 @@
 - **C.** Acute appendicitis
 - **D.** Tetanus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Subacute sclerosing panencephalitis**
 
-**Kyun sahi hai:** SSPE persistent measles-related CNS disease hai. Progressive symptoms require specialist assessment.
+**Why this is correct:** Subacute sclerosing panencephalitis is a rare progressive neurological complication that can occur years after measles infection. It may cause changes in learning, movement and other brain functions as the condition advances.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Poststreptococcal complication hai.
-- **C.** Measles-specific late neurological complication nahi hai.
-- **D.** Different bacterial toxin disease hai.
+- **A.** Rheumatic fever is associated with group A streptococcal infection.
+- **C.** Appendicitis does not explain progressive neurological decline after measles.
+- **D.** Tetanus causes acute muscle spasms through a bacterial toxin rather than this delayed complication.
 
 </details>
 
@@ -151,17 +151,17 @@
 - **C.** Painful tetanic spasms
 - **D.** Descending flaccid paralysis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Posterior auricular and suboccipital lymphadenopathy**
 
-**Kyun sahi hai:** Rubella lymph node enlargement and mild rash de sakti hai. Clinical appearance alone confirmation nahi hai.
+**Why this is correct:** Rubella often presents with a relatively mild febrile rash and enlargement of lymph nodes behind the ears and at the back of the head. These clues can support rubella assessment, although clinical features alone may not establish diagnosis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Measles classical clue hai.
-- **C.** Tetanus pattern hai.
-- **D.** Botulism pattern hai.
+- **B.** Koplik spots are characteristic of measles.
+- **C.** Painful tetanic spasms suggest tetanus rather than rubella.
+- **D.** Descending flaccid paralysis is classically associated with botulism.
 
 </details>
 
@@ -174,17 +174,17 @@
 - **C.** Assume exposure proves fetal infection
 - **D.** Prompt obstetric and public health evaluation of immunity and exposure
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Prompt obstetric and public health evaluation of immunity and exposure**
 
-**Kyun sahi hai:** Rubella especially early pregnancy mein congenital defects cause kar sakti hai. Timely risk assessment important hai.
+**Why this is correct:** Rubella infection during pregnancy can harm the developing fetus, even when maternal symptoms are mild. Prompt evaluation of exposure, immunity and appropriate testing helps guide obstetric and public health management.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Live vaccine pregnancy mein generally contraindicated hai.
-- **B.** Fetal risk possible hai.
-- **C.** Testing and specialist evaluation needed hai.
+- **A.** Rubella-containing live vaccine is generally not administered during pregnancy.
+- **B.** Mild symptoms do not exclude maternal infection or fetal risk.
+- **C.** Exposure alone does not establish fetal infection.
 
 </details>
 
@@ -197,17 +197,17 @@
 - **C.** Struvite stones and dysuria
 - **D.** Trismus and opisthotonus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Sensorineural deafness, cataracts and congenital heart disease**
 
-**Kyun sahi hai:** Congenital rubella fetal development affect kar sakti hai. Hearing, eye and cardiac assessment important hain.
+**Why this is correct:** Congenital rubella can affect development of several organs. The characteristic combination includes sensorineural hearing loss, eye abnormalities such as cataracts, and congenital heart defects.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cholera pattern hai.
-- **C.** Urinary infection pattern hai.
-- **D.** Tetanus signs hain.
+- **A.** Rice-water diarrhea and shock are associated with severe cholera rather than congenital rubella.
+- **C.** Urinary stones and painful urination do not form the characteristic congenital rubella pattern.
+- **D.** Trismus and opisthotonus are classically associated with tetanus.
 
 </details>
 
@@ -220,17 +220,17 @@
 - **C.** It replaces newborn immunization
 - **D.** It permanently excludes all rash illnesses
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. It can protect future pregnancies while avoiding live vaccination during pregnancy**
 
-**Kyun sahi hai:** Postpartum vaccination susceptible individuals mein future protection build karne ka opportunity hai.
+**Why this is correct:** Rubella-containing vaccine can be offered to eligible nonimmune people after delivery when no longer pregnant. This helps develop protection before future pregnancies, when live rubella vaccination is avoided.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Vaccination existing infection cure nahi karti.
-- **C.** Infant schedule separate hai.
-- **D.** Protection virus-specific hai.
+- **B.** Vaccination after delivery cannot treat an infection that has already affected the fetus.
+- **C.** Maternal immunization does not replace the newborn's routine immunization schedule.
+- **D.** It does not protect against every possible rash illness.
 
 </details>
 
@@ -243,17 +243,17 @@
 - **C.** Norovirus
 - **D.** Mumps virus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Mumps virus**
 
-**Kyun sahi hai:** Mumps salivary gland inflammation cause kar sakta hai. Other parotitis causes bhi evaluate hote hain.
+**Why this is correct:** Mumps virus is a classic cause of painful enlargement of the parotid salivary glands, often with fever. Clinical assessment is needed because other conditions can also cause parotid swelling.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Gastroenteritis cause karta hai.
-- **B.** Neurological weakness possible hai.
-- **C.** Acute vomiting and diarrhea cause karta hai.
+- **A.** Rotavirus primarily causes gastrointestinal illness.
+- **B.** Poliovirus can cause paralysis rather than classic parotid swelling.
+- **C.** Norovirus usually causes acute vomiting and diarrhea.
 
 </details>
 
@@ -266,17 +266,17 @@
 - **C.** Orchitis
 - **D.** Keratitis from contact lens contamination
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Orchitis**
 
-**Kyun sahi hai:** Mumps testicular inflammation cause kar sakta hai. Pain and swelling clinician evaluate kare.
+**Why this is correct:** Orchitis means inflammation of a testis and is a recognized complication of mumps, particularly after puberty. Painful testicular swelling warrants assessment and management according to severity.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mumps classical complication nahi hai.
-- **B.** Different disease hai.
-- **D.** Pseudomonas association possible hai.
+- **A.** Struvite stones are associated with certain urinary infections and are not an inevitable mumps complication.
+- **B.** Tetanus rigidity results from a different infection.
+- **D.** Contact lens-related keratitis does not describe the classic reproductive complication of mumps.
 
 </details>
 
@@ -289,17 +289,17 @@
 - **C.** Rubella
 - **D.** Mumps
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Varicella**
 
-**Kyun sahi hai:** Chickenpox lesions successive crops mein appear kar sakte hain. Different stages coexist karte hain.
+**Why this is correct:** Varicella often causes itchy skin lesions that emerge in successive crops. Papules, fluid-filled vesicles and crusts can therefore be present at the same time, which is a useful recognition clue.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Usually maculopapular rash hai.
-- **C.** Usually nonvesicular rash hai.
-- **D.** Parotitis common hai.
+- **B.** Measles typically causes a maculopapular rash without characteristic itchy vesicles in successive crops.
+- **C.** Rubella more commonly causes a mild nonvesicular rash.
+- **D.** Mumps usually causes salivary gland swelling rather than this skin pattern.
 
 </details>
 
@@ -312,17 +312,17 @@
 - **C.** No precautions if fever absent
 - **D.** Airborne and contact precautions
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Airborne and contact precautions**
 
-**Kyun sahi hai:** Varicella respiratory and lesion-associated spread kar sakti hai. Appropriate room and PPE follow karo.
+**Why this is correct:** Varicella can spread through airborne particles and contact with material from skin lesions. Airborne and contact precautions in hospitalized cases address both transmission routes and help protect susceptible patients and staff.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Airborne and lesion contact risks address nahi hote.
-- **B.** Source control nahi hai.
-- **C.** Lesions infectious ho sakte hain.
+- **A.** Droplet precautions alone do not cover the relevant airborne risk.
+- **B.** Protective isolation alone does not prevent transmission from a contagious patient.
+- **C.** Absence of fever does not establish that the patient is no longer infectious.
 
 </details>
 
@@ -335,17 +335,17 @@
 - **C.** Reactivation of latent varicella-zoster virus
 - **D.** New primary measles infection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Reactivation of latent varicella-zoster virus**
 
-**Kyun sahi hai:** VZV sensory ganglia mein latent reh sakta hai. Reactivation dermatome mein painful rash cause karti hai.
+**Why this is correct:** Herpes zoster occurs when varicella-zoster virus reactivates after remaining latent in sensory nerve ganglia following earlier infection. The rash often follows a dermatome, an area of skin supplied by a particular nerve.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Classical zoster mechanism nahi hai.
-- **B.** HAV chronic latency pattern nahi hai.
-- **D.** Different virus hai.
+- **A.** Poliovirus does not cause the characteristic zoster reactivation pattern.
+- **B.** Hepatitis A is not the latent virus responsible for this rash.
+- **D.** Measles does not produce herpes zoster through new primary infection.
 
 </details>
 
@@ -358,17 +358,17 @@
 - **C.** Treat as harmless localized rash
 - **D.** Only cover a single lesion and ignore others
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Prompt airborne and contact precautions with specialist assessment**
 
-**Kyun sahi hai:** Disseminated zoster needs enhanced IPC and urgent treatment evaluation.
+**Why this is correct:** Widespread lesions in an immunocompromised person may indicate disseminated zoster, a serious form of viral spread beyond a localized nerve area. Prompt specialist evaluation and airborne and contact precautions help manage clinical and transmission risks.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Assessment delay ho sakti hai.
-- **C.** Dissemination severe risk hai.
-- **D.** Widespread transmission concern hai.
+- **A.** Waiting for pain to resolve may delay assessment of serious disseminated infection.
+- **C.** Widespread disease in an immunocompromised patient should not be treated as a harmless rash.
+- **D.** Covering a single lesion does not address widespread lesions or airborne risk.
 
 </details>
 
@@ -381,17 +381,17 @@
 - **C.** Use aspirin instead of clinical assessment
 - **D.** Avoid aspirin unless specifically prescribed for another indication
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Avoid aspirin unless specifically prescribed for another indication**
 
-**Kyun sahi hai:** Aspirin in children with viral illness is associated with Reye syndrome. Appropriate antipyretic advice follow karo.
+**Why this is correct:** Aspirin use during certain viral illnesses in children, including varicella, is associated with the risk of Reye syndrome, a rare serious brain and liver condition. Avoid routine aspirin for fever unless specifically directed by an appropriate clinician for another indication.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Reye syndrome association concern hai.
-- **B.** Toxicity risk hai.
-- **C.** Severe symptoms require evaluation.
+- **A.** Routine aspirin for every childhood viral fever is unsafe.
+- **B.** An arbitrary adult dose, especially a doubled dose, can cause serious harm.
+- **C.** Aspirin is not a substitute for evaluating fever and the child's condition.
 
 </details>
 
@@ -404,17 +404,17 @@
 - **C.** Hemagglutinin
 - **D.** Neuraminidase
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Hemagglutinin**
 
-**Kyun sahi hai:** Hemagglutinin sialic acid receptors bind karta hai. Influenza antigen changes vaccine updates influence karte hain.
+**Why this is correct:** Hemagglutinin is an influenza surface protein that binds suitable receptors on host cells, allowing viral attachment and facilitating entry. It is an important target of immune recognition.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Retroviral enzyme hai.
-- **B.** HBV surface antigen hai.
-- **D.** Mainly virion release facilitate karta hai.
+- **A.** Integrase is an enzyme associated with retroviral replication rather than influenza attachment.
+- **B.** HBsAg is hepatitis B surface antigen.
+- **D.** Neuraminidase primarily helps release new influenza virus particles.
 
 </details>
 
@@ -427,17 +427,17 @@
 - **C.** gp120
 - **D.** p24
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Neuraminidase**
 
-**Kyun sahi hai:** Neuraminidase sialic acid cleavage facilitate karta hai. Some antivirals is function target karti hain.
+**Why this is correct:** Neuraminidase removes certain sialic acid residues from cell surfaces and nearby molecules, helping newly formed influenza particles separate from the host cell. This supports spread to additional cells.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Bacterial lipid hai.
-- **C.** HIV attachment protein hai.
-- **D.** HIV capsid protein hai.
+- **A.** Mycolic acid is a lipid associated with mycobacterial cell walls.
+- **C.** gp120 is an HIV envelope protein involved in attachment.
+- **D.** p24 is an HIV capsid protein.
 
 </details>
 
@@ -450,17 +450,17 @@
 - **C.** Bacterial conjugation
 - **D.** Endospore formation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Antigenic drift**
 
-**Kyun sahi hai:** Drift mutations accumulate hone se hoti hai. Seasonal strain changes contribute karte hain.
+**Why this is correct:** Antigenic drift describes small genetic changes accumulating in influenza viruses over time. These changes may alter surface antigens, affecting recognition by immunity and contributing to changing seasonal influenza strains.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Shift abrupt reassortment se associated hai.
-- **C.** Bacterial gene transfer hai.
-- **D.** Bacterial survival mechanism hai.
+- **B.** Antigenic shift is a larger abrupt antigenic change, not the gradual process described.
+- **C.** Bacterial conjugation is genetic transfer between bacteria.
+- **D.** Endospore formation is a bacterial survival mechanism.
 
 </details>
 
@@ -473,17 +473,17 @@
 - **C.** Segmented genomes can reassort during coinfection
 - **D.** It has no genetic material
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Segmented genomes can reassort during coinfection**
 
-**Kyun sahi hai:** Different influenza A viruses coinfect cell toh segment reassortment possible hai. Major antigen changes pandemic risk contribute kar sakte hain.
+**Why this is correct:** Influenza A has a genome divided into segments. If appropriate strains infect a cell together, their progeny can acquire combinations of segments from both, potentially causing a major antigenic change known as shift.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Variation possible hai.
-- **B.** Reassortment viral segments exchange se related hai.
-- **D.** RNA genome present hai.
+- **A.** Virus populations can change genetically over time.
+- **B.** Antibodies do not directly replace viral genetic material.
+- **D.** Influenza A contains an RNA genome.
 
 </details>
 
@@ -496,17 +496,17 @@
 - **C.** Antivirals can never help after 48 hours
 - **D.** Wait for every test result before evaluation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Prompt clinician-directed antiviral assessment even if more than 48 hours have elapsed**
 
-**Kyun sahi hai:** Severe and high-risk influenza mein early treatment ideal hai but later treatment may be indicated. Clinical protocol follow karo.
+**Why this is correct:** Early antiviral treatment is preferred, but patients who are hospitalized or have severe suspected influenza may still benefit from treatment started later. Prompt clinician-directed assessment is important and should not be delayed simply because the first 48 hours have passed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibiotics viral replication target nahi karti.
-- **C.** Severe hospitalized cases benefit may remain.
-- **D.** Delay harmful ho sakta hai.
+- **A.** Antibiotics do not directly treat influenza virus, although bacterial complications may need them.
+- **C.** The 48-hour window does not mean treatment is never useful later in severe or hospitalized illness.
+- **D.** Waiting for every test result can delay appropriate evaluation and time-sensitive treatment.
 
 </details>
 
@@ -519,17 +519,17 @@
 - **C.** Routine vaccine response
 - **D.** Simple thirst only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Secondary bacterial pneumonia or other complication**
 
-**Kyun sahi hai:** Postviral bacterial infection possible hai. Prompt respiratory and sepsis assessment needed hai.
+**Why this is correct:** New fever and a worsening productive cough after initial improvement from influenza can indicate secondary bacterial pneumonia or another complication. Prompt respiratory and clinical assessment is needed rather than interpreting the initial improvement as complete recovery.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** New deterioration concerning hai.
-- **C.** Illness pattern se establish nahi hota.
-- **D.** Respiratory signs require assessment.
+- **B.** Initial improvement does not guarantee that no complication can follow.
+- **C.** The worsening pattern should not be attributed automatically to vaccination.
+- **D.** Thirst alone does not explain new fever and respiratory deterioration.
 
 </details>
 
@@ -542,17 +542,17 @@
 - **C.** Appetite alone
 - **D.** Work of breathing, oxygenation and hydration
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Work of breathing, oxygenation and hydration**
 
-**Kyun sahi hai:** Small airway inflammation infant breathing and feeding affect kar sakti hai. Escalate severe distress or apnea.
+**Why this is correct:** Retractions indicate increased effort to breathe, and poor intake may lead to dehydration in a young infant. Assess breathing rate and effort, oxygenation and hydration together to identify the need for urgent support.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Respiratory severity assess nahi hoti.
-- **B.** Comprehensive assessment needed hai.
-- **C.** Respiratory failure miss ho sakti hai.
+- **A.** Hair growth is unrelated to the acute respiratory condition.
+- **B.** Skin colour alone cannot adequately evaluate oxygenation or hydration.
+- **C.** Appetite is relevant, but it does not replace respiratory assessment and evaluation of fluid status.
 
 </details>
 
@@ -565,17 +565,17 @@
 - **C.** Only healthy school-age children
 - **D.** Only patients with tetanus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Young infants and selected older or high-risk adults**
 
-**Kyun sahi hai:** Age extremes and underlying disease severe RSV risk badha sakte hain. Prevention eligibility local guidance follow karti hai.
+**Why this is correct:** Young infants have small airways and limited respiratory reserve, making severe RSV disease more concerning. Selected older adults and people with relevant chronic illness or immune suppression can also develop serious lower respiratory disease.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HBV vaccination risk factor nahi hai.
-- **C.** Other vulnerable groups recognized hain.
-- **D.** RSV risk separate hai.
+- **A.** HBV vaccination alone does not define RSV vulnerability.
+- **C.** Severe RSV risk is not limited to healthy school-age children.
+- **D.** Tetanus is unrelated to the main groups at increased RSV risk.
 
 </details>
 
@@ -588,17 +588,17 @@
 - **C.** Routine corticosteroids in every case
 - **D.** Force oral feeds despite severe distress
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Supportive care with respiratory and hydration assessment**
 
-**Kyun sahi hai:** Supportive oxygen and hydration as indicated mainstay hain. Severe cases specialist care require kar sakte hain.
+**Why this is correct:** Most uncomplicated bronchiolitis is managed with supportive care rather than medicines that directly eliminate the virus. Monitor work of breathing, oxygenation and hydration, and provide appropriate support when clinically indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Viral disease mein universal antibiotics indicated nahi hain.
-- **C.** Routine use recommended nahi hota.
-- **D.** Aspiration risk ho sakta hai.
+- **B.** Antibiotics are not routinely required for a viral illness without evidence of bacterial infection.
+- **C.** Corticosteroids are not routinely needed for every case of uncomplicated bronchiolitis.
+- **D.** Forcing feeds in severe respiratory distress can be unsafe and requires a feeding safety plan.
 
 </details>
 
@@ -611,17 +611,17 @@
 - **C.** HIV alone
 - **D.** Parainfluenza viruses
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Parainfluenza viruses**
 
-**Kyun sahi hai:** Parainfluenza laryngotracheal inflammation cause kar sakta hai. Stridor at rest requires urgent evaluation.
+**Why this is correct:** Parainfluenza viruses are common causes of croup, which involves inflammation around the larynx and upper airway. Barking cough, hoarse voice and inspiratory stridor are classic clues requiring assessment of breathing severity.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Liver infection hai.
-- **B.** Gastroenteritis hai.
-- **C.** Classic croup pathogen nahi hai.
+- **A.** Hepatitis B primarily affects the liver.
+- **B.** Norovirus mainly causes acute gastroenteritis.
+- **C.** HIV alone is not the classic viral cause of croup.
 
 </details>
 
@@ -634,17 +634,17 @@
 - **C.** Follow current facility respiratory IPC guidance and assess severity
 - **D.** Ignore isolation requirements because symptoms mild
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Follow current facility respiratory IPC guidance and assess severity**
 
-**Kyun sahi hai:** SARS-CoV-2 respiratory spread kar sakta hai. Precautions and treatment guidance current policy-based honi chahiye.
+**Why this is correct:** A positive SARS-CoV-2 result requires appropriate assessment of clinical severity and relevant transmission precautions. Follow current facility respiratory infection guidance, as precautions may depend on the clinical setting and patient risk.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibiotics virus target nahi karti.
-- **B.** IPC essential hai.
-- **D.** Transmission possible hai.
+- **A.** Antibiotics do not prevent transmission of this virus.
+- **B.** Hand hygiene remains important for infection prevention.
+- **D.** Mild symptoms do not automatically remove infection-control requirements.
 
 </details>
 
@@ -657,17 +657,17 @@
 - **C.** Rabies
 - **D.** HDV
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Adenovirus**
 
-**Kyun sahi hai:** Adenovirus pharyngoconjunctival fever and outbreaks cause kar sakta hai. Clinical and lab assessment useful hai.
+**Why this is correct:** Adenoviruses can cause a syndrome of fever, pharyngitis and conjunctivitis known as pharyngoconjunctival fever. Exposure in swimming environments can be a relevant epidemiological clue, particularly if water hygiene is inadequate.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Bloodborne liver infection hai.
-- **C.** Neurological infection hai.
-- **D.** HBV-dependent infection hai.
+- **B.** Hepatitis B does not cause this typical respiratory and eye syndrome.
+- **C.** Rabies causes a distinct neurological infection associated with animal exposure.
+- **D.** Hepatitis D depends on HBV and affects the liver.
 
 </details>
 
@@ -680,17 +680,17 @@
 - **C.** Rubella
 - **D.** Norovirus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Norovirus**
 
-**Kyun sahi hai:** Norovirus highly contagious gastroenteritis outbreaks cause kar sakta hai. Rapid IPC response needed hai.
+**Why this is correct:** Norovirus spreads readily between people and through contaminated material, causing sudden vomiting and diarrhea. Clusters involving staff and patients warrant prompt outbreak recognition and infection-control measures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Blood and sexual routes important hain.
-- **B.** Parotitis pattern hai.
-- **C.** Febrile rash illness hai.
+- **A.** HIV does not spread through this typical acute gastroenteritis outbreak pattern.
+- **B.** Mumps mainly causes salivary gland swelling.
+- **C.** Rubella usually causes fever and rash rather than widespread acute vomiting and diarrhea.
 
 </details>
 
@@ -703,17 +703,17 @@
 - **C.** Soap and water according to outbreak protocol
 - **D.** Use gloves as replacement for hygiene
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Soap and water according to outbreak protocol**
 
-**Kyun sahi hai:** Soap-water mechanical removal support karta hai. Facility outbreak hand hygiene guidance follow karo.
+**Why this is correct:** Handwashing with soap and water helps physically remove norovirus from hands, especially during an outbreak. Follow the facility's outbreak protocol and perform hand hygiene after glove removal.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Spread risk badhta hai.
-- **B.** Transmission may persist.
-- **D.** Gloves contamination prevent nahi karte entirely.
+- **A.** Wiping hands on clothing spreads contamination.
+- **B.** Improving symptoms do not remove the need for handwashing.
+- **D.** Gloves reduce direct contamination but do not replace hand hygiene.
 
 </details>
 
@@ -726,17 +726,17 @@
 - **C.** Dry sweep without PPE
 - **D.** Cover with paper and leave indefinitely
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Prompt safe cleaning and disinfection with an approved effective product**
 
-**Kyun sahi hai:** Appropriate PPE, cleaning and effective disinfectant contact time follow karo. IPC team outbreak response coordinate karti hai.
+**Why this is correct:** Vomitus can contain norovirus and contaminate nearby surfaces. Staff should promptly use appropriate protective equipment, safe cleaning procedures and an approved disinfectant effective against norovirus with the required contact time.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Disinfection nahi hoti.
-- **C.** Contamination spread risk hai.
-- **D.** Surface remains contaminated.
+- **A.** Perfume does not disinfect contaminated surfaces.
+- **C.** Dry sweeping without protection can spread infectious material.
+- **D.** Leaving contamination covered indefinitely allows it to remain a transmission risk.
 
 </details>
 
@@ -749,17 +749,17 @@
 - **C.** Unsegmented retroviral DNA only
 - **D.** Segmented double-stranded RNA
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Segmented double-stranded RNA**
 
-**Kyun sahi hai:** Rotavirus dsRNA segmented genome rakhta hai. Infants and children mein diarrhea concern hai.
+**Why this is correct:** Rotavirus has a genome made of multiple segments of double-stranded RNA. Its segmented genome distinguishes it from viruses with DNA genomes or unsegmented genetic material.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** HBV ka feature hai.
-- **B.** Virus genetic material contain karta hai.
-- **C.** Rotavirus RNA virus hai.
+- **A.** Partially double-stranded DNA is characteristic of hepatitis B rather than rotavirus.
+- **B.** Rotavirus contains genetic material.
+- **C.** It is not an unsegmented retroviral DNA genome.
 
 </details>
 
@@ -772,17 +772,17 @@
 - **C.** Urgent dehydration and shock assessment with prescribed rehydration
 - **D.** Wait for stool virus confirmation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Urgent dehydration and shock assessment with prescribed rehydration**
 
-**Kyun sahi hai:** Severe fluid losses hypovolemia cause kar sakte hain. Immediate ABC and severity-based fluid plan important hai.
+**Why this is correct:** Lethargy, poor circulation and very low urine output suggest significant dehydration and possible shock. Urgent assessment and clinician-directed rehydration are needed to restore fluid balance and protect organ function.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Volume deficit worsen ho sakta hai.
-- **B.** Shock correct nahi hoga.
-- **D.** Resuscitation delay dangerous hai.
+- **A.** Restricting fluids would worsen the fluid deficit.
+- **B.** An antidiarrheal does not correct circulatory compromise or dehydration.
+- **D.** Waiting for laboratory confirmation could delay urgently needed care.
 
 </details>
 
@@ -795,17 +795,17 @@
 - **C.** Intradermal
 - **D.** Intravenous
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Oral**
 
-**Kyun sahi hai:** Rotavirus vaccine oral product hai. Age limits and doses local schedule follow karte hain.
+**Why this is correct:** Routine rotavirus vaccine is administered orally, meaning it is given into the infant's mouth. The vaccine helps protect against severe rotavirus diarrhea and dehydration when given according to the immunization schedule.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unsafe and not indicated hai.
-- **C.** BCG classical route hai.
-- **D.** Routine vaccine route nahi hai.
+- **A.** Intrathecal injection is not the route for rotavirus vaccination.
+- **C.** Intradermal injection is not the route for routine rotavirus vaccine.
+- **D.** Intravenous administration is not indicated for this vaccine.
 
 </details>
 
@@ -818,17 +818,17 @@
 - **C.** Wait until next vaccine visit
 - **D.** Force feeding during episodes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Urgent assessment for possible intussusception**
 
-**Kyun sahi hai:** Intussusception rare association hai and can occur independently. Red flags need urgent assessment.
+**Why this is correct:** Intussusception occurs when part of the bowel slides into an adjacent segment, potentially obstructing blood flow and bowel contents. Repeated severe crying, vomiting and bloody stool are warning signs that require urgent assessment after vaccination or at any other time.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Serious abdominal condition possible hai.
-- **C.** Delay risk hai.
-- **D.** Vomiting and aspiration risk hai.
+- **B.** These symptoms should not be dismissed as normal vaccine reactions.
+- **C.** Waiting until the next vaccine visit could delay treatment of bowel obstruction.
+- **D.** Force feeding can be unsafe in an infant with vomiting and a possible intestinal obstruction.
 
 </details>
 
@@ -841,17 +841,17 @@
 - **C.** Hand, foot and mouth disease
 - **D.** Measles
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Hand, foot and mouth disease**
 
-**Kyun sahi hai:** Enteroviruses including coxsackieviruses HFMD cause kar sakte hain. Hydration and severe symptoms assess karo.
+**Why this is correct:** Hand, foot and mouth disease is often caused by enteroviruses and can present with painful oral sores and lesions on the palms and soles. Assess hydration because mouth discomfort may reduce drinking.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Parotitis classical hai.
-- **B.** Acute hepatitis pattern hai.
-- **D.** Three Cs and maculopapular rash typical hain.
+- **A.** Mumps predominantly causes swelling of the salivary glands.
+- **B.** Hepatitis E typically causes acute liver illness.
+- **D.** Measles produces a different rash and respiratory symptom pattern.
 
 </details>
 
@@ -864,17 +864,17 @@
 - **C.** Wait until paralysis becomes permanent
 - **D.** Assume polio is impossible after vaccination
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Promptly notify AFP surveillance and arrange evaluation per programme**
 
-**Kyun sahi hai:** AFP surveillance detects possible poliovirus and other causes. Programme reporting and stool collection protocol follow karo.
+**Why this is correct:** Acute flaccid paralysis is a key event monitored by public health programmes to detect possible poliovirus and other causes. Notify the surveillance system promptly and arrange appropriate evaluation and specimen collection according to programme instructions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Surveillance specimen requirements specific hain.
-- **C.** Surveillance opportunity miss hogi.
-- **D.** AFP has multiple causes and suspected polio needs investigation.
+- **A.** Collecting only a throat swab without following programme requirements may miss essential surveillance testing.
+- **C.** Waiting for permanent weakness delays diagnosis and public health action.
+- **D.** Vaccination lowers polio risk but does not remove the need to report AFP.
 
 </details>
 
@@ -887,17 +887,17 @@
 - **C.** Both contain only toxoid
 - **D.** OPV is an antibiotic
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. IPV is inactivated injectable and OPV is live attenuated oral vaccine**
 
-**Kyun sahi hai:** IPV and OPV immunity strategies differ karti hain. National schedule and contraindications follow karo.
+**Why this is correct:** Inactivated polio vaccine, or IPV, contains killed virus and is administered by injection. Oral polio vaccine, or OPV, contains weakened live virus and is given by mouth, so the two formulations have different routes and characteristics.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** IPV inactivated hai.
-- **C.** Polio vaccines toxoid nahi hain.
-- **D.** Vaccine hai.
+- **B.** Neither vaccine combination fits the description of both being live injectable products.
+- **C.** Polio vaccines use viral material rather than a bacterial toxoid.
+- **D.** OPV is a vaccine, not an antibiotic.
 
 </details>
 
@@ -910,17 +910,17 @@
 - **C.** Rely solely on prior tetanus vaccine
 - **D.** Thorough wound washing and urgent PEP assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Thorough wound washing and urgent PEP assessment**
 
-**Kyun sahi hai:** Soap and running water wound washing and urgent vaccination/immunoglobulin eligibility assessment important hain. National protocol follow karo.
+**Why this is correct:** Prompt thorough washing of the bite with soap and water helps reduce infectious material at the wound. Seek urgent clinical assessment for rabies post-exposure prophylaxis, including vaccination or immunoglobulin when indicated, because rabies is very serious once symptoms begin.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Rabies prevention time-critical hai.
-- **B.** Wound damage worsen ho sakta hai.
-- **C.** Rabies-specific prevention separate hai.
+- **A.** Waiting for neurological symptoms misses the opportunity for prevention before disease develops.
+- **B.** Irritant substances are not a substitute for proper wound washing and may injure tissue.
+- **C.** Tetanus vaccination protects against tetanus, not rabies.
 
 </details>
 
