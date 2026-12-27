@@ -6,16 +6,16 @@
  * The content, routes, exam keys, and learner storage are not changed by this layer.
  */
 :root {
-  --ds-action:#2563a8;
+  --ds-action:#635bff;
   --ds-on-action:#fff;
-  --ds-action-hover:#1d4f91;
-  --ds-action-border:#8abaff;
-  --ds-action-subtle:#eaf3ff;
-  --ds-action-ink:#1d4f91;
-  --ds-focus:#2563a8;
+  --ds-action-hover:#5148e5;
+  --ds-action-border:#5148e5;
+  --ds-action-subtle:#eeedff;
+  --ds-action-ink:#453bc7;
+  --ds-focus:#5148e5;
   --ds-control:44px;
   --ds-control-compact:36px;
-  --ds-transition:150ms ease;
+  --ds-transition:150ms ease-out;
   --ds-priority-basic-bg:#f1f5f9;
   --ds-priority-basic-ink:#475569;
   --ds-priority-basic-border:#b8c3d2;
@@ -686,6 +686,12 @@ html.studio-react{
 .studio-react .studio-search-dialog .studio-search-box{padding:3px 5px;gap:5px}
 .studio-react .studio-search-dialog .studio-search-box input{min-height:var(--ds-control);padding:4px 0}
 .studio-react .studio-search-dialog .studio-search-results a{padding:6px 8px;min-height:var(--ds-control)}
+/* On touch layouts, leave a small geometry allowance while the search panel enters.
+   The scrollable grid retains each full touch target; rows never compress. */
+@media(max-width:700px){
+ .studio-react .studio-search-dialog .studio-search-results{grid-auto-rows:minmax(46px,auto);align-content:start}
+ .studio-react .studio-search-dialog .studio-search-results a{min-height:46px}
+}
 @media(max-width:600px){
  .studio-react #reader .reader-head{padding:6px 8px}
  .studio-react #reader .reader-head #reader-title{font-size:20px}
