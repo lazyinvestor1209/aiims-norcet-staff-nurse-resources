@@ -11,17 +11,17 @@
 - **C.** Freeze all vials to restore potency
 - **D.** Discard the temperature record
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Segregate and assess the vials using temperature records and programme guidance**
 
-**Kyun sahi hai:** Heat exposure vaccine potency affect kar sakti hai. Vials ko use se alag rakhkar documented assessment karna chahiye.
+**Why this is correct:** Suspected heat exposure may affect vaccine potency even if the vials look normal. Keep the affected stock separate under appropriate conditions, document the temperature excursion and obtain programme guidance before determining whether it can be used.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Intact label potency guarantee nahi karta.
-- **C.** Freezing heat damage reverse nahi karti.
-- **D.** Temperature record assessment ke liye important hai.
+- **B.** An intact label does not establish that potency has been maintained.
+- **C.** Freezing cannot restore potency lost through heat and may damage freeze-sensitive vaccines.
+- **D.** Temperature records are needed to assess what happened and make a safe decision.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Cover the monitor with tape
 - **D.** Do not administer that vial
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Do not administer that vial**
 
-**Kyun sahi hai:** VVM discard point reach hone par vaccine use nahi karni chahiye.
+**Why this is correct:** A vaccine vial monitor indicates cumulative heat exposure through a comparison of its inner square and outer reference circle. When the inner square becomes as dark as the outer circle, the vial has reached the discard point and should not be administered.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Discard point ke baad immediate use safe nahi hai.
-- **B.** Cooling accumulated heat exposure reverse nahi karti.
-- **C.** Monitor cover karna safety information hide karta hai.
+- **A.** Administering a vial at its discard point is inappropriate even if the square has not yet become darker.
+- **B.** Freezing does not reverse the monitor colour or restore vaccine potency.
+- **C.** Covering the monitor removes an important safety indicator without addressing the heat exposure.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** A usable VVM does not exclude freeze damage
 - **D.** VVM confirms protection against both heat and freezing
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. A usable VVM does not exclude freeze damage**
 
-**Kyun sahi hai:** VVM cumulative heat exposure ka indicator hai, freezing ka reliable detector nahi. Freeze-sensitive vaccine ko assess karna chahiye.
+**Why this is correct:** A VVM provides information about cumulative heat exposure but does not show whether an adsorbed vaccine has been frozen. A possible freezing incident must therefore be assessed separately before determining if the affected stock is suitable for use.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Freezing adsorbed vaccine damage kar sakti hai.
-- **B.** Logger ki information relevant hai.
-- **D.** VVM dono risks confirm nahi karta.
+- **A.** Freezing can damage adsorbed vaccines rather than make them more potent.
+- **B.** The temperature logger provides essential evidence about the excursion.
+- **D.** A VVM does not protect or certify a vial against every form of temperature damage.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Minus 25 to minus 15 degrees Celsius for every vaccine
 - **D.** 15 to 25 degrees Celsius
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 2 to 8 degrees Celsius**
 
-**Kyun sahi hai:** Routine service-level cold chain mein many vaccines 2–8 degrees Celsius par store hoti hain. Product instructions follow karo.
+**Why this is correct:** Routine vaccine refrigerators at primary health centres generally maintain vaccine stock at 2–8°C under immunization guidance. This range helps protect vaccines from excessive warmth and avoids freezing those sensitive to ice formation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** High temperature potency damage kar sakta hai.
-- **C.** Frozen storage sab vaccines ke liye safe nahi hai.
-- **D.** Room temperature routine refrigerated storage nahi hai.
+- **A.** A temperature of 35–40°C can expose vaccines to excessive heat.
+- **C.** Not every vaccine should be stored frozen, as many formulations are damaged by freezing.
+- **D.** Temperatures of 15–25°C are above the usual routine vaccine refrigerator range.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Unopened freeze-dried BCG antigen alone
 - **D.** Unopened oral polio vaccine
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. DPT vaccine**
 
-**Kyun sahi hai:** DPT ka adjuvant freezing se physically alter ho sakta hai aur potency affect ho sakti hai.
+**Why this is correct:** DPT vaccine contains antigens adsorbed onto an adjuvant that helps stimulate immune response. Freezing can damage adsorbed formulations and affect their suitability, so these vaccines require careful storage above freezing under the applicable programme guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Measles freeze-dried antigen adsorbed DPT se different hai.
-- **C.** Unreconstituted BCG antigen freeze-sensitive adsorbed formulation nahi hai, lekin diluent freeze nahi karna hai.
-- **D.** OPV generally freeze tolerant hai under applicable conditions.
+- **A.** Unopened freeze-dried measles antigen is not the adsorbed vaccine in this question.
+- **C.** Unopened freeze-dried BCG antigen is not an example of the specified adsorbed formulation.
+- **D.** Oral polio vaccine is principally associated with heat sensitivity rather than the classic adsorbed freeze-sensitive formulation.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Fill the carrier with hot water
 - **D.** Leave the carrier open throughout travel
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Condition the ice packs before packing as instructed**
 
-**Kyun sahi hai:** Conditioning direct freezing risk kam karne mein help karti hai. Approved carrier instructions follow karo.
+**Why this is correct:** A freshly frozen ice pack can expose nearby vaccines to temperatures below freezing. Conditioning packs as prescribed and packing the carrier correctly helps maintain the required cold chain while protecting freeze-sensitive vaccines.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Direct frozen contact damage kar sakta hai.
-- **C.** Hot water cold chain compromise karega.
-- **D.** Open carrier heat exposure badhata hai.
+- **B.** Direct uncontrolled contact with freshly frozen packs can freeze sensitive products.
+- **C.** Hot water does not maintain the required vaccine carrier temperature.
+- **D.** An open carrier allows unnecessary heat exchange and can undermine the cold chain.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Dry heat sterilizer
 - **D.** Vaccine carrier
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Vaccine carrier**
 
-**Kyun sahi hai:** Vaccine carrier insulated transport container hai jo appropriate packs ke saath cold chain maintain karne mein help karta hai.
+**Why this is correct:** A vaccine carrier is an insulated container designed to carry smaller vaccine quantities safely to immunization sessions using the required cooling equipment. Appropriate packing, monitoring and keeping the lid closed help maintain vaccine quality.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Autoclave sterilization ke liye hai.
-- **B.** Incubator vaccine cold chain ke liye suitable nahi hai.
-- **C.** Dry heat sterilizer high temperature use karta hai.
+- **A.** An autoclave sterilizes items using steam and pressure rather than transporting vaccines.
+- **B.** An incubator maintains a warm controlled temperature and does not serve this purpose.
+- **C.** A dry heat sterilizer is used for sterilization, not cold-chain vaccine transport.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Preparing ice packs according to programme instructions
 - **D.** Storing every routine vaccine below freezing
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Preparing ice packs according to programme instructions**
 
-**Kyun sahi hai:** Subdistrict level par deep freezer ice packs prepare karne ke liye use hota hai. Vaccine storage policy alag hai.
+**Why this is correct:** Deep freezers at relevant routine immunization cold-chain points are used for preparing ice packs according to programme procedures. Routine vaccine stock at primary health centres should be handled using the appropriate refrigerator and product-specific conditions rather than freezing all vials.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Reconstitution aseptic technique se hoti hai.
-- **B.** Freezer needles sterilize nahi karta.
-- **D.** All vaccines freeze nahi kar sakte.
+- **A.** Reconstitution requires the correct vaccine, diluent and aseptic procedures rather than a deep freezer.
+- **B.** Deep freezers are not equipment designed to sterilize needles.
+- **D.** Many routine vaccines are freeze-sensitive and must not all be stored below freezing.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Use the designated basket position away from the coldest zone
 - **D.** Remove all baskets to increase direct cold contact
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Use the designated basket position away from the coldest zone**
 
-**Kyun sahi hai:** Freeze-sensitive vials ko ILR ke specified upper basket area mein rakhna freeze risk reduce karta hai. Equipment SOP follow karo.
+**Why this is correct:** An ice-lined refrigerator can have colder and warmer zones depending on its design. Freeze-sensitive vaccines should be stored in their designated basket positions away from the coldest area and floor, following the applicable layout and temperature guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Deep freezing damage kar sakti hai.
-- **B.** Food vaccine storage mein allowed nahi hona chahiye.
-- **D.** Baskets remove karne se inappropriate cold exposure ho sakta hai.
+- **A.** Transferring freeze-sensitive vaccines into a freezer can damage them.
+- **B.** Food should not be stored alongside routine immunization vaccines in a dedicated vaccine refrigerator.
+- **D.** Removing baskets and placing vials directly against cold surfaces increases the risk of damage.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Only the current room temperature
 - **D.** Only the number of staff on duty
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Minimum and maximum temperatures, duration, products and lot details**
 
-**Kyun sahi hai:** Temperature extent aur duration ke saath product-specific stability information assessment guide karti hai.
+**Why this is correct:** Assessing a vaccine excursion requires knowledge of the temperature range reached, how long it lasted and exactly which products and batches were exposed. This information helps the appropriate cold-chain authority determine whether stock remains usable.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Equipment color irrelevant hai.
-- **C.** Current room temperature past excursion describe nahi karti.
-- **D.** Staff count potency evidence nahi hai.
+- **A.** The refrigerator's colour has no role in judging product stability.
+- **C.** Current room temperature alone does not show what happened inside the refrigerator overnight.
+- **D.** Staff numbers alone do not establish the extent of the temperature excursion.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Remove expiry labels to avoid confusion
 - **D.** Mix unusable stock with usable stock
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. First-expiry-first-out with appropriate eligibility checks**
 
-**Kyun sahi hai:** FEFO mein earliest eligible expiry stock priority par use hota hai. VVM aur other safety checks phir bhi required hain.
+**Why this is correct:** First-expiry-first-out means eligible stock with the earliest expiry date is generally used first. Rotating stock in this way while checking condition and usability reduces the likelihood of vaccines expiring unused.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Newest first older stock waste kar sakta hai.
-- **C.** Expiry label essential hai.
-- **D.** Unusable stock separate rehna chahiye.
+- **B.** Using newest stock first may leave older eligible stock to expire.
+- **C.** Removing expiry dates eliminates an important safety check.
+- **D.** Separating unusable and usable stock prevents inappropriate administration.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Ignore expiry if doses remain
 - **D.** Confirm product eligibility, expiry, opening label, VVM and aseptic handling
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Confirm product eligibility, expiry, opening label, VVM and aseptic handling**
 
-**Kyun sahi hai:** Open vial policy sirf eligible product aur fulfilled criteria ke liye apply hoti hai.
+**Why this is correct:** The open vial policy applies only to eligible products that satisfy all conditions, not simply vials opened less than 28 days ago. Confirm the expiry date, marked opening date and time, VVM, appropriate storage and aseptic handling before reuse.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Time alone sufficient nahi hai.
-- **B.** Contamination reuse unsafe bana sakti hai.
-- **C.** Expiry passed vaccine use nahi karni chahiye.
+- **A.** Being within 28 days is insufficient without the other checks.
+- **B.** A contaminated or submerged septum may compromise safe use.
+- **C.** An expired vial must not be used even when it contains remaining doses.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Estimate the date from the remaining dose count
 - **D.** Segregate as not for use and follow programme retention and disposal instructions
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Segregate as not for use and follow programme retention and disposal instructions**
 
-**Kyun sahi hai:** Opening date unknown hone par reuse eligibility reliably establish nahi hoti.
+**Why this is correct:** The opening date or time is necessary to determine whether an opened vial meets reuse conditions. Without a reliable recorded opening time, segregate the vial as not for use and follow the applicable retention, investigation and disposal procedure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** False date record unsafe hai.
-- **B.** Remaining doses safety prove nahi karti.
-- **C.** Dose count opening time nahi batata.
+- **A.** Writing today's date would create inaccurate documentation.
+- **B.** Using it until empty ignores the safe reuse requirements.
+- **C.** Remaining dose count cannot reliably establish the opening date or time.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Do not carry it forward under the 28-day open vial policy
 - **D.** Reuse it for four weeks if the VVM is usable
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Do not carry it forward under the 28-day open vial policy**
 
-**Kyun sahi hai:** Reconstituted BCG time-limited use ke liye hai. India programme discard deadline aur session-end instructions follow karo.
+**Why this is correct:** Reconstituted BCG is not an eligible product for carry-forward under the 28-day open vial policy. Observe the applicable reconstitution time limit and session-end rules, then retain or dispose of remaining vials according to programme procedures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mixing contamination aur dosing risk badhati hai.
-- **B.** Freezing reconstituted product next session ke liye appropriate nahi hai.
-- **D.** OVP reconstituted BCG par apply nahi hoti.
+- **A.** Mixing contents of old and new vials risks contamination and inaccurate dosing.
+- **B.** Freezing reconstituted BCG does not make it suitable for the next session.
+- **D.** A usable VVM cannot override the time limit for a reconstituted vaccine.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Use any available sterile water without checking
 - **D.** Use another vaccine as diluent
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Obtain the specified compatible diluent before reconstitution**
 
-**Kyun sahi hai:** Vaccine manufacturer ka designated diluent formulation aur dose ke liye important hai.
+**Why this is correct:** Freeze-dried vaccines must be reconstituted with the designated compatible diluent and the correct amount. Using the wrong diluent can affect vaccine contents or safety, so wait for the appropriate one before reconstitution.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Estimated volume dosing error cause kar sakta hai.
-- **C.** Sterile water universal substitute nahi hai.
-- **D.** Other vaccine diluent nahi hai.
+- **A.** Guessing the quantity may lead to incorrect concentration and dosing.
+- **C.** Sterile water is not automatically the correct designated diluent for every vaccine.
+- **D.** Another vaccine cannot be substituted for the specified diluent.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Exposure restores lost potency
 - **D.** A usable VVM detects every form of damage
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Light and heat may affect product stability**
 
-**Kyun sahi hai:** Some vaccines light-sensitive hoti hain. Product-specific handling aur exposure limits follow karni chahiye.
+**Why this is correct:** Some vaccines, especially after reconstitution, are sensitive to light as well as temperature. Protect vials from sunlight and assess the effect of exposure according to product and programme guidance rather than assuming they remain usable.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Sunlight validated sterilization nahi hai.
-- **C.** Damage reverse nahi hota.
-- **D.** VVM all damage types detect nahi karta.
+- **B.** Sunlight is not a dependable process for sterilizing the contents of a vaccine vial.
+- **C.** Light exposure does not restore potency lost through improper handling.
+- **D.** A VVM measures cumulative heat exposure and does not detect every source of damage.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** It reverses freezing damage
 - **D.** It detects every viral contaminant
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. It is used to assess suspected freeze damage for suitable adsorbed vaccines under a validated protocol**
 
-**Kyun sahi hai:** Shake test selected adsorbed vaccines mein sedimentation pattern compare karke suspected freeze damage assess karta hai.
+**Why this is correct:** A validated shake test can help assess suspected freeze damage in certain adsorbed vaccines. It is performed for suitable products under applicable procedures by trained staff and does not replace other storage and safety checks.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Exact potency assay nahi hai.
-- **C.** Damage reverse nahi karta.
-- **D.** Microbial contamination test nahi hai.
+- **B.** The test cannot quantify the exact potency of every vaccine.
+- **C.** A damaged vaccine is not repaired by shaking.
+- **D.** The shake test is not a general test for viral contamination.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** Ignore contamination if the VVM is acceptable
 - **D.** Exclude it from further administration and follow disposal protocol
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Exclude it from further administration and follow disposal protocol**
 
-**Kyun sahi hai:** Aseptic handling aur uncontaminated septum reuse ke conditions hain. Contamination risk par vial use nahi karna chahiye.
+**Why this is correct:** A contaminated vial septum can introduce microorganisms into the vaccine during dose collection. Exclude the vial from further use even if it would otherwise be eligible under the open vial policy and handle it according to programme procedures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** One wipe safe reuse guarantee nahi karta.
-- **B.** Mixing contamination spread kar sakti hai.
-- **C.** VVM heat exposure assess karta hai, contamination nahi.
+- **A.** Wiping once does not establish that contaminated vial contents are safe.
+- **B.** Mixing contents could contaminate an additional vial and lead to inaccurate dosing.
+- **C.** An acceptable VVM does not assess microbial contamination of the septum.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Cross-transmission of bloodborne and other infectious agents
 - **D.** Development of normal vaccine memory
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Cross-transmission of bloodborne and other infectious agents**
 
-**Kyun sahi hai:** Single-use injection equipment patient-to-patient contamination prevent karne mein help karta hai.
+**Why this is correct:** Using a new sterile syringe and needle for every individual prevents transfer of blood, tissue material and infectious agents from previous injections. This is a fundamental safe injection practice.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Pain completely prevent nahi hoti.
-- **B.** Passive immunity equipment reuse se related nahi hai.
-- **D.** Immune memory vaccine ka expected benefit hai.
+- **A.** A new syringe and needle do not eliminate all expected mild injection discomfort.
+- **B.** Passive maternal antibody transfer is unrelated to injection equipment reuse.
+- **D.** The aim is infection prevention, not preventing normal vaccine-induced immune memory.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Recap it with both hands
 - **D.** Reuse it for the next child after rinsing
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Dispose of the sharp immediately in the designated puncture-resistant container**
 
-**Kyun sahi hai:** Immediate safe sharps disposal occupational injury aur reuse risk reduce karta hai.
+**Why this is correct:** Disposing of the used sharp immediately into a designated puncture-resistant sharps container reduces the chance of injury and accidental exposure. Follow facility and biomedical waste procedures and avoid unnecessary handling.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Exposed sharps injury cause kar sakte hain.
-- **C.** Two-handed recapping needlestick risk badhata hai.
-- **D.** Used equipment reuse unsafe hai.
+- **A.** Leaving exposed sharps on a table increases the risk of injury.
+- **C.** Recapping with both hands can cause an accidental needlestick.
+- **D.** Auto-disable syringes must not be reused, even after rinsing.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** State that any local pain proves anaphylaxis
 - **D.** Guarantee no adverse event can occur later
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Explain expected local reactions and red flags requiring assessment**
 
-**Kyun sahi hai:** Mild local pain common ho sakti hai. Severe ya unexpected symptoms par assessment ki teaching do.
+**Why this is correct:** Mild pain and other local symptoms can occur after vaccination. Explain common expected reactions and provide clear instructions on warning signs, such as breathing difficulty, significant swelling or serious deterioration, that require assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Red flags par help seek karni chahiye.
-- **C.** Local pain alone anaphylaxis establish nahi karti.
-- **D.** Future reactions guarantee se exclude nahi hoti.
+- **A.** Patients should know when and how to seek medical help.
+- **C.** Local pain alone does not establish anaphylaxis.
+- **D.** A vaccination reaction cannot be guaranteed never to develop later.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Ask the patient to walk outside
 - **D.** Delay treatment until a laboratory test confirms allergy
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Activate emergency care and give IM epinephrine according to anaphylaxis protocol**
 
-**Kyun sahi hai:** Anaphylaxis airway aur circulation threaten karti hai. IM epinephrine first-line hai aur emergency support zaroori hai.
+**Why this is correct:** Wheeze, hypotension and generalized hives after vaccination are emergency signs of possible anaphylaxis. Prompt IM epinephrine according to emergency protocol, activation of emergency care and assessment of airway, breathing and circulation are essential.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Antihistamine epinephrine ka substitute nahi hai.
-- **C.** Walking collapse risk badha sakti hai.
-- **D.** Confirmation ka wait unsafe hai.
+- **B.** An oral antihistamine alone does not adequately treat severe respiratory or circulatory compromise.
+- **C.** Walking may be unsafe in a patient with low blood pressure.
+- **D.** Waiting for a laboratory allergy confirmation can dangerously delay emergency treatment.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** Give another vaccine while unconscious
 - **D.** Assess vital signs, prevent injury and distinguish syncope from serious reactions
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Assess vital signs, prevent injury and distinguish syncope from serious reactions**
 
-**Kyun sahi hai:** Vasovagal syncope possible hai, lekin airway, circulation aur other symptoms assess karne chahiye.
+**Why this is correct:** Brief fainting after an injection may be vasovagal syncope, especially if rapid improvement follows lying down. Assess the person, prevent falls, monitor vital signs and look for features of anaphylaxis or other serious conditions rather than assuming the cause.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fainting alone anaphylaxis prove nahi karti.
-- **B.** Assessment ke bina discharge unsafe ho sakta hai.
-- **C.** Unconscious patient ko further vaccination nahi deni chahiye.
+- **A.** Fainting alone does not establish anaphylaxis.
+- **B.** Assessment is needed before allowing the patient to leave.
+- **C.** An unconscious patient should not receive another vaccine before recovery and appropriate medical evaluation.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** Temporal association alone does not establish that the vaccine caused the event
 - **D.** Every event after vaccination is necessarily vaccine-caused
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Temporal association alone does not establish that the vaccine caused the event**
 
-**Kyun sahi hai:** AEFI vaccination ke baad event hai, causal relation investigation se assess hoti hai.
+**Why this is correct:** An adverse event following immunization is an event occurring after vaccination, but timing alone does not prove that vaccination caused it. Document and report events as required so investigation can assess potential vaccine-related and unrelated causes.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Uncertain causality reporting ko prevent nahi karti.
-- **B.** Programme reporting criteria other serious events bhi cover karte hain.
-- **D.** Timing alone proof nahi hai.
+- **A.** Reporting is important even when the cause is not yet known.
+- **B.** Nonfatal events may require reporting and investigation under applicable programme rules.
+- **D.** A temporal association is not the same as established causation.
 
 </details>
 
@@ -563,17 +563,17 @@
 - **C.** Notify programme authorities and preserve relevant lot and session records
 - **D.** Destroy all relevant records
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Notify programme authorities and preserve relevant lot and session records**
 
-**Kyun sahi hai:** Cluster programme error ya other cause ka signal ho sakta hai. Records aur timely reporting investigation support karte hain.
+**Why this is correct:** Several abscesses associated with one session may indicate a problem with handling, injection practices or another common exposure. Notify the programme and retain relevant vaccine lot numbers, administration and session records to support investigation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cause evidence se establish hota hai.
-- **B.** Suspect stock ko assess kiye bina use nahi karna chahiye.
-- **D.** Records destroy karne se tracing difficult hoti hai.
+- **A.** A cluster deserves review rather than being dismissed as coincidental without assessment.
+- **B.** Suspect products and practices need appropriate evaluation before further use.
+- **D.** Destroying records would hinder investigation and prevention of additional events.
 
 </details>
 
@@ -586,17 +586,17 @@
 - **C.** Restart every series automatically
 - **D.** Administer all doses at random intervals
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Review prior documented doses and use the applicable catch-up schedule**
 
-**Kyun sahi hai:** Many interrupted vaccine series restart nahi karni padti. Age, intervals aur product guidance check karo.
+**Why this is correct:** A missed vaccine dose is usually addressed through a recommended catch-up schedule that considers the child's previous documented doses, age and appropriate minimum intervals. Previously valid doses generally do not need to be repeated simply because the schedule was delayed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Missed dose future vaccination contraindication nahi hai.
-- **C.** Automatic restart unnecessary doses cause kar sakta hai.
-- **D.** Random intervals appropriate nahi hain.
+- **A.** A delayed vaccine does not mean permanent withholding is appropriate.
+- **C.** Restarting every series can give unnecessary doses and is generally not the routine rule.
+- **D.** Intervals should follow the relevant catch-up schedule rather than be chosen randomly.
 
 </details>
 
@@ -609,17 +609,17 @@
 - **C.** Give all vaccines without checking the history
 - **D.** Treat mild illness with immunoglobulin instead of vaccination
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Assess actual contraindications rather than defer automatically for mild illness**
 
-**Kyun sahi hai:** Mild illness usually routine vaccination ka contraindication nahi hai. Individual assessment zaroori hai.
+**Why this is correct:** Mild uncomplicated illness is often not a contraindication to routine vaccination. Review the child's current condition, vaccine-specific contraindications and precautions before deciding whether to proceed or defer.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Automatic deferral missed opportunity create kar sakta hai.
-- **C.** History check essential hai.
-- **D.** Immunoglobulin routine vaccination replace nahi karta.
+- **B.** Automatically delaying every vaccine for minor symptoms may create unnecessary missed opportunities.
+- **C.** Vaccination still requires appropriate history and eligibility checks.
+- **D.** Immunoglobulin is not a routine treatment for mild respiratory illness instead of vaccination.
 
 </details>
 
@@ -632,17 +632,17 @@
 - **C.** Use antibiotics to remove every vaccine risk
 - **D.** Check vaccine-specific contraindications with the treating clinician
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Check vaccine-specific contraindications with the treating clinician**
 
-**Kyun sahi hai:** Live vaccine weakened replicating organism contain kar sakti hai. Severe immunosuppression mein specialist assessment needed hai.
+**Why this is correct:** Live attenuated vaccines contain weakened organisms that can replicate and may cause problems in patients with certain forms of severe immune deficiency. Check individual vaccine contraindications and obtain relevant clinical guidance before administration.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unreviewed administration unsafe ho sakti hai.
-- **B.** Live attenuated organism replicate kar sakta hai.
-- **C.** Antibiotic contraindication remove nahi karta.
+- **A.** Giving every live vaccine routinely can expose a susceptible person to avoidable risk.
+- **B.** Live attenuated does not mean that replication is impossible.
+- **C.** Antibiotics cannot eliminate all risks of live vaccines and do not replace eligibility assessment.
 
 </details>
 
@@ -655,17 +655,17 @@
 - **C.** Antibiotic solution
 - **D.** Toxoid vaccine
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Toxoid vaccine**
 
-**Kyun sahi hai:** Toxoid toxin ka modified non-toxic form hai jo protective antibody response stimulate karta hai.
+**Why this is correct:** A toxoid is a bacterial toxin that has been treated so it no longer has its harmful action but can stimulate protective immunity. Tetanus and diphtheria toxoid-containing vaccines are common examples.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Immunoglobulin ready antibodies deta hai.
-- **B.** Active toxin vaccine antigen ke roop mein unsafe ho sakta hai.
-- **C.** Antibiotic bacterial treatment ke liye hai.
+- **A.** Immunoglobulin consists of preformed antibodies and gives passive rather than toxoid-induced active protection.
+- **B.** Unmodified active toxin would be harmful and is not the appropriate vaccine formulation.
+- **C.** An antibiotic is prescribed to treat susceptible infections rather than functioning as a toxoid vaccine.
 
 </details>
 
@@ -678,17 +678,17 @@
 - **C.** It contains inactivated poliovirus
 - **D.** It contains live virus that always replicates indefinitely
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. It contains inactivated poliovirus**
 
-**Kyun sahi hai:** IPV mein inactivated virus hota hai jo replicate nahi kar sakta.
+**Why this is correct:** IPV contains poliovirus that has been inactivated and therefore cannot replicate in the vaccinated person. This is why it cannot cause vaccine-associated paralytic disease through replication of vaccine virus.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** IPV antibiotic nahi hai.
-- **B.** Ye active vaccine hai, maternal antibody transfer nahi.
-- **D.** Live replicating vaccine description IPV par fit nahi hoti.
+- **A.** IPV is a vaccine rather than a preparation of antibiotics.
+- **B.** Its main action is stimulation of active immunity, not transfer of maternal antibodies.
+- **D.** IPV does not contain live replicating poliovirus.
 
 </details>
 
@@ -701,17 +701,17 @@
 - **C.** It supplies preformed antibodies only
 - **D.** It contains no antigen
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. A protein carrier promotes T cell-dependent immune responses to polysaccharide**
 
-**Kyun sahi hai:** Protein carrier T helper support recruit karta hai aur memory response improve kar sakta hai.
+**Why this is correct:** A conjugate vaccine links a polysaccharide antigen to a protein carrier. This helps involve T helper cells in the B-cell response, improving immune memory and antibody responses particularly in age groups that respond poorly to a plain polysaccharide alone.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Universal lifelong protection guarantee nahi hai.
-- **C.** Conjugate vaccine active immunization hai.
-- **D.** Polysaccharide antigen present hota hai.
+- **A.** Conjugate vaccines target specific pathogens or antigens rather than preventing every future infection.
+- **C.** They stimulate the recipient's immune response rather than merely supplying ready-made antibodies.
+- **D.** A conjugate vaccine contains relevant antigenic material.
 
 </details>
 
@@ -724,17 +724,17 @@
 - **C.** It replaces every future vaccine in all patients
 - **D.** It requires weeks before antibodies become available
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Protection is usually rapid and temporary, and vaccination may also be indicated**
 
-**Kyun sahi hai:** Ready antibodies quickly available ho sakti hain. Exposure-specific protocol active vaccination bhi recommend kar sakta hai.
+**Why this is correct:** Pathogen-specific immunoglobulin supplies antibodies that are already available to provide protection soon after administration. Their effect decreases with time, and the exposure protocol may also call for vaccination to develop longer-term active immunity.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Passive antibodies own immune memory necessarily induce nahi karti.
-- **C.** Future vaccination eligibility separate assessment hai.
-- **D.** Antibodies directly administered hoti hain.
+- **B.** Passive antibodies alone do not induce permanent active immune memory in the recipient.
+- **C.** Immunoglobulin does not replace every future vaccine.
+- **D.** Since the antibodies are supplied directly, protection does not require weeks of antibody production by the recipient.
 
 </details>
 
@@ -747,17 +747,17 @@
 - **C.** Inject them at an identical site regardless of guidance
 - **D.** Withhold both because active and passive protection cannot coexist
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Use separate sites and product-specific timing according to the exposure protocol**
 
-**Kyun sahi hai:** Some exposures mein active aur passive protection saath indicated hoti hai. Separate sites aur protocol follow karna important hai.
+**Why this is correct:** When active vaccination and passive immunoglobulin are both indicated, separate administration sites and appropriate product-specific timing help avoid unnecessary interaction and ensure correct delivery. Follow the specific exposure protocol rather than assuming one arrangement fits every product.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Routine mixing compatibility aur efficacy compromise kar sakti hai.
-- **C.** Same site administration recommended nahi ho sakti.
-- **D.** Dono indicated ho sakte hain.
+- **B.** Mixing vaccine and immunoglobulin in the same syringe routinely is not recommended.
+- **C.** Giving them at the identical site without checking protocol may interfere with the intended administration.
+- **D.** Active and passive protection can complement each other when given appropriately.
 
 </details>
 
@@ -770,17 +770,17 @@
 - **C.** Use a double vaccine dose without guidance
 - **D.** Product-specific interval because passive antibodies may interfere with some live vaccines
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Product-specific interval because passive antibodies may interfere with some live vaccines**
 
-**Kyun sahi hai:** Passive antibodies some live injectable vaccines ke response ko interfere kar sakti hain. Exact product aur interval guidance check karo.
+**Why this is correct:** Passive antibodies from certain blood products can interfere with the immune response to some live vaccines, including measles-containing vaccines. Check the particular blood product, vaccine and recommended interval so vaccination is effective and appropriately timed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** All vaccines same interference pattern nahi rakhti.
-- **B.** Interference possible hai.
-- **C.** Unprescribed extra dose appropriate nahi hai.
+- **A.** The recommended delay varies by vaccine and antibody-containing product rather than being identical for all.
+- **B.** Some blood products contain antibodies that can affect live vaccine response.
+- **C.** An arbitrary double dose does not safely overcome interference and is not a substitute for guidance.
 
 </details>
 
@@ -793,17 +793,17 @@
 - **C.** Prompt birth-dose vaccination and assessment for indicated immunoglobulin according to protocol
 - **D.** Delay all prevention until school age
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prompt birth-dose vaccination and assessment for indicated immunoglobulin according to protocol**
 
-**Kyun sahi hai:** Perinatal HBV prevention timely vaccine aur selected immunoglobulin planning se support hoti hai. Local protocol follow karo.
+**Why this is correct:** Exposure to maternal hepatitis B can lead to infection around birth and a high risk of chronic HBV in the infant. Prompt birth-dose vaccination and assessment for hepatitis B immunoglobulin when indicated provide important early protection according to the relevant protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Antibiotics HBV prevention nahi hain.
-- **B.** Maternal antibody permanent protection guarantee nahi karti.
-- **D.** Delay exposure protection miss kar sakta hai.
+- **A.** Antibiotics do not prevent this viral infection.
+- **B.** Maternal antibodies cannot be assumed to provide dependable permanent protection.
+- **D.** Delaying until school age misses the perinatal prevention opportunity.
 
 </details>
 
@@ -816,17 +816,17 @@
 - **C.** 80 percent
 - **D.** 25 percent
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 20 percent**
 
-**Kyun sahi hai:** Wastage 20 doses divided by 100 issued doses multiplied by 100 hai, yani 20 percent.
+**Why this is correct:** Vaccine wastage percentage is the wasted doses divided by the total issued doses in this stated scenario, multiplied by 100. Here 20 divided by 100 multiplied by 100 equals 20 percent.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** 125 percent is scenario mein correct nahi hai.
-- **C.** 80 percent utilization hai.
-- **D.** 25 percent wasted divided by administered hai, requested denominator nahi.
+- **A.** 125 percent does not represent the proportion wasted out of the 100 issued doses.
+- **C.** 80 percent is the proportion administered, rather than the wasted proportion.
+- **D.** 25 percent would result from comparing wastage with doses administered rather than the total issued in this question.
 
 </details>
 
@@ -839,17 +839,17 @@
 - **C.** 10 percent
 - **D.** 111 percent
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 90 percent**
 
-**Kyun sahi hai:** Coverage vaccinated divided by target multiplied by 100 hai. 90 divided by 100 se 90 percent milta hai.
+**Why this is correct:** Recorded coverage is the number vaccinated divided by the relevant target population, multiplied by 100. In this example 90 divided by 100 multiplied by 100 equals 90 percent.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** 190 percent addition se nahi calculate hota.
-- **C.** 10 percent remaining gap hai.
-- **D.** 111 percent denominator reverse karne se aata hai.
+- **A.** 190 percent incorrectly adds numbers rather than computing coverage.
+- **C.** 10 percent represents the unvaccinated proportion of the stated target.
+- **D.** 111 percent comes from reversing the numerator and denominator rather than calculating coverage.
 
 </details>
 
@@ -862,17 +862,17 @@
 - **C.** Replacing aseptic injection technique
 - **D.** Eliminating the need for vaccine labels
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Tracking vaccine inventory and cold-chain temperature information**
 
-**Kyun sahi hai:** eVIN stock aur temperature visibility support karta hai. Staff ko alarms aur stock records par action lena chahiye.
+**Why this is correct:** The electronic Vaccine Intelligence Network helps track vaccine stock and cold-chain temperature information. This supports better inventory management and detection of storage problems within immunization services.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** eVIN diagnostic test nahi hai.
-- **C.** Aseptic practice still necessary hai.
-- **D.** Labels identification aur safety ke liye important hain.
+- **B.** The network does not diagnose all vaccine-preventable diseases.
+- **C.** It supports storage and logistics but cannot replace aseptic injection techniques.
+- **D.** Accurate physical vaccine labels and product identification remain essential.
 
 </details>
 
@@ -885,17 +885,17 @@
 - **C.** Discard the card and give no counseling
 - **D.** Verify available records, document administered doses accurately and plan follow-up
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Verify available records, document administered doses accurately and plan follow-up**
 
-**Kyun sahi hai:** Accurate record catch-up decisions aur continuity of care support karta hai.
+**Why this is correct:** Incomplete records should be checked against available reliable documentation rather than guessed. Record doses actually administered accurately and plan follow-up based on verified history and the applicable catch-up schedule.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Invented dates unsafe hain.
-- **B.** Administration se pehle completed dose record false ho sakta hai.
-- **C.** Card aur follow-up counseling useful hain.
+- **A.** Inventing dates produces unreliable medical records and can lead to inappropriate scheduling.
+- **B.** Recording a dose before administration can falsely document a dose that was never given.
+- **C.** Discarding the card without counseling loses useful information and continuity of care.
 
 </details>
 
@@ -908,19 +908,21 @@
 - **C.** Confirm eligible recipients, usable stock, cold-chain equipment, injection supplies and emergency readiness
 - **D.** Bring vaccines without checking storage conditions
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Confirm eligible recipients, usable stock, cold-chain equipment, injection supplies and emergency readiness**
 
-**Kyun sahi hai:** Safe session mein microplanning, stock, cold chain, asepsis aur AEFI readiness combine hote hain.
+**Why this is correct:** A remote immunization session requires advance planning of eligible recipients, appropriate vaccine stock and diluents, safe cold-chain transport, injection and disposal supplies, correct records and emergency preparedness. These checks help protect both vaccine quality and patient safety.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Emergency readiness necessary hai.
-- **B.** Records aur vaccine eligibility bhi important hain.
-- **D.** Storage check essential hai.
+- **A.** Leaving emergency supplies behind may delay treatment of a serious adverse reaction.
+- **B.** Planning syringes alone does not ensure correct vaccine selection, documentation or safe logistics.
+- **D.** Storage conditions must be assessed before the vaccines can safely be administered.
 
 </details>
 
 ## References
 [India NHM immunization guidelines](https://nhm.gov.in/contact/index1.php?lang=1&level=3&lid=378&sublinkid=944) · [ITSU cold chain FAQ](https://itsu.org.in/faqs-on-cold-chain/) · [WHO VVM](https://www.who.int/publications/m/item/vaccine-vial-monitor) · [WHO multidose vial policy](https://www.who.int/publications/i/item/WHO-IVB-14.07) · [WHO vaccine supply chain guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/essential-programme-on-immunization/supply-chain/guidanceandtools)
+
+[MoHFW cold chain and logistics guidance](https://www.mohfw.gov.in/sites/default/files/Unit4ColdChainandLogisticsManagement.pdf) · [MoHFW National AEFI operational guidelines 2024](https://mohfw.gov.in/sites/default/files/National%20AEFI%20Surveillance%20and%20Response%20Operational%20Guidelines%202024.pdf)
