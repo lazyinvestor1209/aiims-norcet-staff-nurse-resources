@@ -248,11 +248,12 @@ function compactQuestionMetadata(q){
  const priority=extra.match(/(?:^|[|·])\s*(?:[-*]\s+)?(?:\*\*)?Priority(?:\*\*)?\s*:\s*(?:\*\*)?([^|·\n]+)/im)?.[1]?.replace(/\*\*/g,'').trim();
  const examTags=[...extra.matchAll(/[🟢🔵🟣⚪]\s+[^|·\n]+/gu)].map(m=>m[0].replace(/\*\*/g,'').trim()).filter(t=>/\b(?:NORCET|AIIMS|exam|practice|concept|reported|source|verification|question|recruitment|officer|nurse|PSC|PGIMER|JIPMER|DSSSB|RRB|ESIC)\b/i.test(t)&&!/(?:Priority|Difficulty)\s*:/i.test(t));
  const level=questionDifficulty(q),labels={easy:'🟢 Easy',medium:'🟡 Medium',difficult:'🔴 Difficult',unknown:'Unlabelled'};
- return {level,difficulty:labels[level],priority,examTags:[...new Set(examTags)],prompt:parts.prompt,notes:parts.notes};
+ const application=/(?:^|[|·])\s*Clinical application\s*(?:[|·\n]|$)/im.test(extra);return {level,difficulty:labels[level],priority,application,examTags:[...new Set(examTags)],prompt:parts.prompt,notes:parts.notes};
 }
 function appendCompactQuestionTags(host,q){
  const info=compactQuestionMetadata(q),difficulty=node('span',info.difficulty,'unified-pyq-difficulty question-tag');difficulty.dataset.difficulty=info.level;host.append(difficulty);
  if(info.priority)host.append(node('span',info.priority,'question-tag question-priority-tag'));
+ if(info.application)host.append(node('span','Clinical application','question-tag'));
  for(const tag of info.examTags)host.append(node('span',tag,'question-tag question-exam-tag'));
  return info;
 }
