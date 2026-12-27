@@ -653,7 +653,7 @@ html:not(.studio-react) #home .hero-category-active{display:flex;gap:7px;flex-wr
 .studio-search-body{display:grid;grid-template-rows:auto minmax(0,1fr);max-height:min(76vh,480px);padding:7px}
 .studio-search-box{gap:5px;padding:0 3px 5px}
 .studio-search-box input{flex:1;min-height:44px;padding:6px 7px;font-size:14px;line-height:1.25;border-radius:7px}
-.studio-search-box button{display:grid;place-items:center;padding:4px;min-width:44px;min-height:44px;border-radius:7px}
+.studio-react .studio-search-dialog .studio-search-box>button{display:grid;place-items:center;flex:0 0 46px;width:46px;height:46px;min-width:46px;min-height:46px;padding:4px;border-radius:7px}
 .studio-search-results{min-height:0;overflow:auto;overscroll-behavior:contain;gap:2px;padding-top:5px}
 .studio-search-results a{min-height:36px;gap:8px;padding:6px 8px;border-radius:7px;font-size:13px;line-height:1.3}
 .studio-search-results a svg{width:16px;height:16px;flex:none}

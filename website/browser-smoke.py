@@ -314,10 +314,16 @@ def verify_video_folders(page):
             home.goto(page.url.split("?")[0])
             expect(home.locator("#video-resume-panel")).to_be_visible()
             expect(home.locator("#video-resume-panel > summary .youtube-play-icon")).to_be_visible()
+            expect(home.locator("#video-resume-panel")).not_to_have_attribute("open","")
+            expect(home.locator("#home-video-resume")).to_be_hidden()
+            home.locator("#video-resume-panel > summary").click()
+            expect(home.locator("#home-video-resume .video-watch-link")).to_be_visible()
             expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
             expect(home.locator("#home-video-resume .video-watch-link")).to_have_attribute("href","https://www.youtube.com/watch?v="+vid)
             assert home.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
             home.reload()
+            expect(home.locator("#video-resume-panel")).not_to_have_attribute("open","")
+            home.locator("#video-resume-panel > summary").click()
             expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
             home.locator("#home-video-resume .video-done-toggle").click()
             expect(home.locator("#home-video-resume .video-watch-link")).to_have_count(0)
@@ -813,9 +819,9 @@ try:
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
-        for panel_id in ("#performance-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         count = int(page.locator("#chapter-total").text_content())
@@ -873,6 +879,8 @@ try:
         total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
         expect(page.locator("#home-question-inventory")).to_have_count(0)
         expect(page.locator("#library-overview")).to_be_hidden()
+        expect(page.locator("#performance-panel")).not_to_have_attribute("open","")
+        page.locator("#performance-panel > summary").click()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
         verify_ambient_cards(page,".performance-period",3)
@@ -949,9 +957,9 @@ try:
         page.locator("#home-link").click()
         expect(page.locator("#home")).to_be_visible()
         expect(page.locator("#library")).to_be_hidden()
-        for panel_id in ("#performance-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         page.locator("#library-link").click()
@@ -1524,7 +1532,8 @@ try:
         assert "questionKey=" in history.locator(".timing-history-row a").first.get_attribute("href")
         history.locator(".timing-history > summary").click()
         history.locator(":scope > summary").click()
-        page.locator("#recent-panel > summary").click()
+        if page.locator("#recent-panel").get_attribute("open") is None:
+            page.locator("#recent-panel > summary").click()
         expect(page.locator("#recent .recent-card").first).to_be_visible()
         expect(page.locator("#recent .recent-continue").first).to_have_text("Resume study →")
         expect(page.locator("#home .recent-labels, #home .recent-entry .study-tag, #home .recent-entry .tracked-resource-status")).to_have_count(0)
@@ -1679,14 +1688,16 @@ try:
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
             expect(mobile.locator("#chapters .chapter")).to_have_count(0)
-            for panel_id in ("#performance-panel","#daily-panel"):
+            for panel_id in ("#recent-panel","#daily-panel"):
                 expect(mobile.locator(panel_id)).to_have_attribute("open","")
-            for panel_id in ("#recent-panel","#saved-panel"):
+            for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
                 expect(mobile.locator(panel_id)).not_to_have_attribute("open","")
                 expect(mobile.locator(panel_id+" > .study-panel-body")).to_be_hidden()
             no_overflow(mobile)
             if width<=600:
                 expect(mobile.locator("#library-overview")).to_be_hidden()
+                expect(mobile.locator("#performance-panel")).not_to_have_attribute("open","")
+                mobile.locator("#performance-panel > summary").tap()
                 expect(mobile.locator("#performance-panel")).to_have_attribute("open","")
                 expect(mobile.locator(".performance-period")).to_have_count(3)
                 verify_ambient_cards(mobile,".performance-period",3)
