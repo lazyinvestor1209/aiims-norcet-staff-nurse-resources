@@ -1,6 +1,6 @@
 # NORCET Mains full-syllabus series
 
-**Status:** Papers 001–004 are live. Paper 005 is complete and pinned by its exact review digest; production verification is pending. Further papers remain planned.
+**Status:** Papers 001–005 have been released. Paper 006 is complete and pinned by its exact review digest; production verification is pending. Further papers remain planned.
 
 ## Current exam pattern
 
@@ -12,11 +12,11 @@ The learner requested 50–100 full tests, numbered 001–100. Fifty released fu
 
 ## Evidence and limitations
 
-- [NPrep NORCET 10 Mains analysis](https://nprep.in/blogs/aiims-norcet-10-mains-exam-analysis-2026-difficulty-subject-weightage--key-insights) describes 122 recalled questions, with roughly 30% easy, 53% moderate, 17% difficult and approximately 45% clinical scenarios. The article's 122 is sample coverage, not the official test length. MSN, obstetrics, pediatrics are its largest reported groups. No precise weightage is asserted as official.
-- [PW NORCET 11 Mains analysis](https://www.pw.live/nursing/exams/aiims-norcet-11-mains-exam-analysis-2026) reports moderate-to-difficult level, emergency medication, pediatric development, obstetric emergencies, psychiatry, medical-surgical and critical care, and cold-chain topics.
-- [Careers360 NORCET 11 Mains analysis](https://medicine.careers360.com/articles/norcet-11-stage-2-exam-analysis-2026) describes case studies, concepts and application questions reported by candidates. Its [recall article](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026) notes direct concepts, images, ECGs and calculations, with no official paper. Use these as broad style indicators only.
-- [Adda247 NORCET 11 Mains recall](https://www.adda247.com/exams/nursing/aiims-norcet-11-question-paper-2026/) is explicitly memory-based, not official.
-- Coaching searches on 26 Dec 2026: Nursing Wallah by PW [Mains analysis](https://www.youtube.com/watch?v=Ie1vUVb_5w8); Utkarsh Nursing Classes [NORCET 11 prelim review](https://www.youtube.com/watch?v=vnqT_cmE1cw); NPrep Nursing Classes [public channel](https://www.youtube.com/@NPrepnursingclasses) lists Mains recall videos by MSN, OBG, CHN, FON, psychiatric, child health and pharmacology; Adda247 Nursing search found its recall article but no verified direct Mains video specific to the first questions; Vijay Education search found primarily entrance preparation and nursing officer FON/CHN leads but no verified Mains analysis video. Exact-question video coverage and timestamp/playback are not yet verified. All five providers will be searched again for each authored question group. No exact question from any recalled or proprietary source is reproduced or claimed as authenticated.
+- NPrep NORCET 10 Mains analysis describes 122 recalled questions, with roughly 30% easy, 53% moderate, 17% difficult and approximately 45% clinical scenarios. The article's 122 is sample coverage, not the official test length. MSN, obstetrics, pediatrics are its largest reported groups. No precise weightage is asserted as official.
+- PW NORCET 11 Mains analysis reports moderate-to-difficult level, emergency medication, pediatric development, obstetric emergencies, psychiatry, medical-surgical and critical care, and cold-chain topics.
+- Careers360 NORCET 11 Mains analysis describes case studies, concepts and application questions reported by candidates. Its recall article notes direct concepts, images, ECGs and calculations, with no official paper. Use these as broad style indicators only.
+- Adda247 NORCET 11 Mains recall is explicitly memory-based, not official.
+- Coaching searches on 26 Dec 2026: Nursing Wallah by PW Mains analysis; Utkarsh Nursing Classes NORCET 11 prelim review; NPrep Nursing Classes public channel lists Mains recall videos by MSN, OBG, CHN, FON, psychiatric, child health and pharmacology; Adda247 Nursing search found its recall article but no verified direct Mains video specific to the first questions; Vijay Education search found primarily entrance preparation and nursing officer FON/CHN leads but no verified Mains analysis video. Exact-question video coverage and timestamp/playback are not yet verified. All five providers will be searched again for each authored question group. No exact question from any recalled or proprietary source is reproduced or claimed as authenticated.
 
 ## Release
 
@@ -28,6 +28,7 @@ Only independently authored, clinically sourced, fully reviewed and duplicate-sc
 | [NORCET-Mains-Test-Series-002-160.md](NORCET-Mains-Test-Series-002-160.md) | 160 | Published |
 | [NORCET-Mains-Test-Series-003-160.md](NORCET-Mains-Test-Series-003-160.md) | 160 | Published |
 | [NORCET-Mains-Test-Series-004-160.md](NORCET-Mains-Test-Series-004-160.md) | 160 | Published |
-| [NORCET-Mains-Test-Series-005-160.md](NORCET-Mains-Test-Series-005-160.md) | 160 | Complete; exact review digest pinned, production verification pending |
-| NORCET-Mains-Test-Series-006–050 | 160 each | Planned, unassigned |
+| [NORCET-Mains-Test-Series-005-160.md](NORCET-Mains-Test-Series-005-160.md) | 160 | Published |
+| [NORCET-Mains-Test-Series-006-160.md](NORCET-Mains-Test-Series-006-160.md) | 160 | Complete; exact review digest pinned, production verification pending |
+| NORCET-Mains-Test-Series-007–050 | 160 each | Planned, unassigned |
 | NORCET-Mains-Test-Series-051–100 | 160 each | Stretch goal, unassigned |
