@@ -11,17 +11,17 @@
 - **C.** Build the captive plant without authorization
 - **D.** Use municipal landfill for untreated waste instead
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Do not establish an on-site final-treatment facility when the prescribed common service is available within 75 km**
 
-**Kyun sahi hai:** Rule 7 common service available within 75 km hone par captive disposal plant establish karne ko restrict karti hai. Required pretreatment alag duty hai.
+**Why this is correct:** Rule 7 of India's biomedical waste framework prohibits an occupier from establishing its own final treatment and disposal facility when an authorized common service is available within the prescribed 75 km distance. Required pretreatment of specified laboratory and highly infectious waste must still occur before transfer.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Required laboratory pretreatment continue hoti hai.
-- **C.** Authorization requirements ignore nahi kar sakte.
-- **D.** Untreated BMW ordinary landfill mein nahi bhejna hai.
+- **A.** Access to a common facility does not remove mandatory on-site pretreatment.
+- **C.** A captive plant cannot be built or operated outside applicable authorization requirements.
+- **D.** Untreated biomedical waste must not enter ordinary municipal landfill.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Select treatment solely according to purchase cost
 - **D.** Obtain authorization and arrange compliant treatment and disposal infrastructure
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Obtain authorization and arrange compliant treatment and disposal infrastructure**
 
-**Kyun sahi hai:** Common service unavailable hone par authorized compliant infrastructure arrange karna hota hai.
+**Why this is correct:** When a common treatment facility is unavailable, the occupier must arrange suitable treatment and disposal equipment under the prescribed authorization and technical standards. The selected processes must match the waste categories and protect workers, the public and the environment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Open burning approved method nahi hai.
-- **B.** Untreated waste recycling unsafe hai.
-- **C.** Cost ke saath regulatory aur safety criteria bhi required hain.
+- **A.** Open burning without permission is unsafe and noncompliant.
+- **B.** Untreated material can expose informal recyclers to infectious or other hazards.
+- **C.** Cost alone does not establish technical suitability or regulatory compliance.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Recycle the plastic immediately after cutting
 - **D.** Use shredding alone as microbial decontamination
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Complete the required disinfection or sterilization before applicable shredding**
 
-**Kyun sahi hai:** Treatment pehle infection risk reduce karti hai. Applicable mutilation aur authorized recycling baad mein hoti hai.
+**Why this is correct:** Contaminated recyclable plastic in the red waste category is treated using the permitted disinfection or sterilization process before applicable shredding or mutilation and authorized onward recovery. Use a validated combined process only where permitted by the applicable standards.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Untreated material handling exposure badhati hai.
-- **C.** Cutting pathogens reliably eliminate nahi karti.
-- **D.** Shredding physical destruction hai, validated microbial treatment nahi.
+- **B.** Open shredding of untreated waste can disperse infectious material and expose workers.
+- **C.** Cutting alone does not make contaminated plastic safe to recycle.
+- **D.** Shredding changes the physical form but does not reliably kill microorganisms.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** A recycler holding the required valid authorization or registration
 - **D.** Any scrap dealer offering the highest price
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. A recycler holding the required valid authorization or registration**
 
-**Kyun sahi hai:** Treated recyclables authorized recycler ko traceable records ke saath bheje jaate hain.
+**Why this is correct:** Recyclable biomedical waste must undergo the required treatment and then be transferred through authorized or registered recovery pathways, with appropriate records. This helps prevent uncontrolled reuse of contaminated medical items.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Treated BMW ordinary municipal waste ke saath mix nahi karna hai.
-- **B.** Visitor approved recycler nahi hai.
-- **D.** Price authorization replace nahi karti.
+- **A.** Mixed municipal collection lacks the required regulated recycling pathway.
+- **B.** Hospital visitors are not authorized waste recipients merely because they volunteer.
+- **D.** Price is not a substitute for valid authorization or registration.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Record a successful cycle despite the failure
 - **D.** Hold the affected waste and arrange investigation and compliant retreatment
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Hold the affected waste and arrange investigation and compliant retreatment**
 
-**Kyun sahi hai:** Failed treatment ka waste untreated maana jaata hai until compliant process verified ho. Record aur corrective action zaroori hai.
+**Why this is correct:** A failed treatment cycle means its intended microbial reduction cannot be assured. Hold and identify the affected waste, investigate the failure and arrange compliant reprocessing before release to a downstream treatment or recycling route.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Warm bags microbial reduction prove nahi karti.
-- **B.** Mixing traceability compromise karti hai.
-- **C.** False record unsafe aur noncompliant hai.
+- **A.** Warm bags do not demonstrate that validated treatment conditions were achieved.
+- **B.** Mixing the affected batch can compromise segregation and traceability.
+- **C.** False records conceal a safety failure.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Select treatment by bag size alone
 - **D.** Dispose of all treated materials as ordinary household waste
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Select treatment according to Schedule I category-specific permitted methods and equipment limitations**
 
-**Kyun sahi hai:** Different BMW streams ke liye different permitted methods hain. Equipment limits aur authorization check karo.
+**Why this is correct:** Indian Schedule I assigns permitted treatment and disposal routes according to waste type, with Schedule II specifying applicable technical standards. Microwave treatment is suitable only for designated compatible waste and not a universal solution for anatomical materials.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Microwave universal method nahi hai.
-- **C.** Bag size alone method decide nahi karta.
-- **D.** Final disposal bhi prescribed pathway se hoti hai.
+- **B.** Universal microwave use ignores category-specific restrictions.
+- **C.** Bag size does not determine appropriate microbial or hazardous waste treatment.
+- **D.** Some treated materials require authorized recycling or disposal, not ordinary household waste.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Burn them in an open pit
 - **D.** Dilute the drugs into the wastewater system
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Use the authorized special pharmaceutical or cytotoxic disposal route**
 
-**Kyun sahi hai:** Cytotoxic drugs chemical toxicity aur special treatment requirements rakhti hain. Authorized return or treatment route choose karo.
+**Why this is correct:** Cytotoxic drugs may cause serious harm to workers and the environment and require the designated authorized pharmaceutical or cytotoxic disposal pathway. Ordinary burning, informal recycling or release into wastewater is not safe management.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Residue recyclable plastic ko contaminate kar sakta hai.
-- **C.** Open burning uncontrolled emissions cause kar sakti hai.
-- **D.** Dilution safe disposal nahi hai.
+- **A.** Residual hazardous drug can contaminate recycled materials.
+- **C.** Open burning can release harmful substances and does not meet treatment standards.
+- **D.** Dilution does not eliminate the hazardous chemical exposure or authorize wastewater discharge.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Maintain complete treatment-equipment logs with waste category, batch weight and cycle details
 - **D.** Record only monthly electricity expenditure
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Maintain complete treatment-equipment logs with waste category, batch weight and cycle details**
 
-**Kyun sahi hai:** Complete log treatment traceability aur compliance review support karta hai.
+**Why this is correct:** Treatment records should document the type and weight of waste and relevant operating or cycle parameters, as required for the equipment and facility. Complete records allow verification of treatment performance and investigation of any process failures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Photos cycle conditions establish nahi karti.
-- **B.** Successful aur failed operations dono document karne hain.
-- **D.** Electricity cost process evidence nahi hai.
+- **A.** Photographs do not prove operating conditions or complete traceability.
+- **B.** Successful as well as failed batches need records.
+- **D.** Electricity expenditure does not establish proper treatment of a specific batch.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Whether the ash is visibly gray
 - **D.** Whether the original bags were yellow
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Applicable ash characterization and authorized disposal requirements**
 
-**Kyun sahi hai:** Ash mein hazardous residues ho sakte hain. Applicable standards aur authorized destination verify karo.
+**Why this is correct:** Incinerator ash may contain harmful residues from the original waste and combustion process. Determine its applicable characterization and disposal requirements, and use authorized facilities rather than an unrestricted dump.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Distance authorization replace nahi karti.
-- **C.** Color toxicity establish nahi karta.
-- **D.** Original color ash disposal decision alone nahi karta.
+- **A.** Proximity does not establish that disposal is legally or environmentally suitable.
+- **C.** Color cannot establish chemical safety.
+- **D.** The original bag color does not determine the ash's final classification.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** A visible change in bag color
 - **D.** A fixed volume of disinfectant irrespective of concentration and load
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. The applicable prescribed microbial reduction and validated process conditions**
 
-**Kyun sahi hai:** Rule 8(8) applicable pretreatment mein disinfection to log 4 ya sterilization to log 6 specify karta hai. Validated conditions follow karo.
+**Why this is correct:** Pretreatment must achieve the required microbial reduction using validated conditions appropriate to the waste and approved disinfectant or equipment. Concentration, contact time, temperature where relevant and load characteristics should meet the applicable standards.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Odor microbial reduction prove nahi karta.
-- **C.** Color process validation nahi hai.
-- **D.** Concentration, contact aur load matter karte hain.
+- **B.** Odor does not measure microbial killing.
+- **C.** A color change in the bag does not validate disinfection.
+- **D.** A fixed volume alone ignores concentration, contact conditions and the size of the load.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** It makes container labeling unnecessary
 - **D.** It reduces infectious risk during subsequent handling and transport
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. It reduces infectious risk during subsequent handling and transport**
 
-**Kyun sahi hai:** Required pretreatment infectious burden kam karti hai. Further authorized treatment aur disposal still required hain.
+**Why this is correct:** Blood culture and other specified highly infectious laboratory waste may carry concentrated viable microorganisms. Required pretreatment reduces infectious risk to staff and transport workers before onward processing, while segregation and final authorized treatment remain necessary.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Segregation aur final disposal continue hoti hain.
-- **B.** Pretreatment BMW classification automatically remove nahi karti.
-- **C.** Identification traceability ke liye required hai.
+- **A.** Pretreatment does not remove all further handling and disposal obligations.
+- **B.** The material does not automatically become ordinary municipal waste.
+- **C.** Required labeling and traceability still apply.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Maintain daily category-wise records and display monthly records as required
 - **D.** Record only the total weight once a year
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Maintain daily category-wise records and display monthly records as required**
 
-**Kyun sahi hai:** Daily register aur monthly category-wise website disclosure bedded facilities ki duty hai.
+**Why this is correct:** Amended Rule 4 requires bedded healthcare units to keep the biomedical waste register updated daily by category and color, and display monthly records on their website as specified. Accurate ongoing records help detect segregation or collection problems promptly.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** All applicable categories include karo.
-- **B.** Routine records inspection dependent nahi hain.
-- **D.** Annual aggregate alone required detail miss karta hai.
+- **A.** All applicable categories must be recorded, not just yellow.
+- **B.** Records must be maintained routinely rather than only for inspections.
+- **D.** A single annual total cannot meet daily and category-specific record requirements.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Authorization applies only to facilities with more than 100 beds
 - **D.** An ordinary business licence automatically substitutes for BMW authorization
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Authorization obligations apply irrespective of the quantity generated**
 
-**Kyun sahi hai:** Rule 10 quantity se independent authorization application require karta hai. Non-bedded facilities ka applicable authorization procedure check karo.
+**Why this is correct:** Authorization under the biomedical waste rules applies to occupiers or operators handling biomedical waste irrespective of quantity. Non-bedded facilities may have a different applicable authorization process, but small generation alone is not an exemption.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Small quantity automatic exemption nahi hai.
-- **C.** Bed threshold universal authorization exemption nahi hai.
-- **D.** Business licence separate requirement hai.
+- **B.** Generating a small quantity does not remove the authorization obligation.
+- **C.** A threshold of 100 beds is not the general authorization rule.
+- **D.** An ordinary business license does not replace biomedical waste authorization.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Form I
 - **D.** Form IV
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Form II**
 
-**Kyun sahi hai:** Form II authorization application hai.
+**Why this is correct:** Form II is the application for authorization under Rule 10 of the biomedical waste framework. The prescribed authority assesses the application and applicable requirements before issuing authorization in the relevant form.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Form III authorization issuance se linked hai.
-- **C.** Form I major accident reporting se linked hai.
-- **D.** Form IV annual report hai.
+- **A.** Form III is the authorization document, not the application.
+- **C.** Form I relates to accident reporting.
+- **D.** Form IV is the annual report.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Form IV on or before 30 June
 - **D.** Form I on 31 December of every year
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Form IV on or before 30 June**
 
-**Kyun sahi hai:** Rule 13 annual report Form IV mein preceding calendar year ke liye 30 June tak prescribed authority ko submit hoti hai.
+**Why this is correct:** The annual report under Rule 13 uses Form IV and covers waste management activities during the previous January to December period. Submit it to the prescribed authority on or before 30 June, as specified in the rules.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Form II authorization application hai.
-- **B.** Form III annual reporting form nahi hai.
-- **D.** Form I accident report hai.
+- **A.** Form II is the authorization application, not the annual report.
+- **B.** Form III is the authorization form, not an annual reporting format.
+- **D.** Form I is associated with reporting major accidents.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Form IV alone
 - **D.** Form I
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Form I**
 
-**Kyun sahi hai:** Major accident aur remedial measures Form I mein prescribed authority ko report hote hain. Annual report mein bhi relevant record include hota hai.
+**Why this is correct:** A major accident such as a fire during biomedical waste handling requires emergency response first, followed by prompt reporting to the prescribed authority and the relevant remedial-action documentation. Form I is the specified accident reporting form.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Form II application hai.
-- **B.** Form III authorization form hai.
-- **C.** Annual report alone immediate major accident reporting replace nahi karti.
+- **A.** Form II is used for authorization applications.
+- **B.** Form III concerns authorization.
+- **C.** Form IV is the annual report and does not replace the immediate accident reporting requirement.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Five years
 - **D.** One month
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Five years**
 
-**Kyun sahi hai:** Authorized person ko generation se disposal tak handling records generally five years retain karne hote hain.
+**Why this is correct:** Rule 14 specifies that relevant biomedical waste handling and treatment records should be maintained for five years. Retention allows regulatory review, tracing of waste movements and investigation of compliance or accidents.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Six months insufficient hai.
-- **B.** Collection completion record-retention duty end nahi karti.
-- **D.** One month insufficient hai.
+- **A.** Six months is shorter than the specified retention period.
+- **B.** The next collection date has no bearing on statutory record retention.
+- **D.** One month is not the prescribed record retention period.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** Only after a major accident
 - **D.** Once at the opening of the hospital
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Once every six months**
 
-**Kyun sahi hai:** Committee six-monthly meeting aur minutes annual report ke saath submit karne ka rule hai.
+**Why this is correct:** Rule 4 requires a biomedical waste monitoring committee for establishments using this arrangement to meet once every six months, with its minutes submitted along with the annual report. Regular review helps identify continuing compliance and safety problems.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Five years too infrequent hai.
-- **C.** Accident-only meeting preventive monitoring nahi hai.
-- **D.** One-time meeting ongoing review nahi hai.
+- **B.** A five-year interval is far longer than the specified routine meeting interval.
+- **C.** Monitoring is required even when no major accident has occurred.
+- **D.** Opening-day review alone does not provide continuing oversight.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Replace monitoring with a verbal assurance from the recycler
 - **D.** Designate a qualified person to review and monitor BMW activities and submit the annual report
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Designate a qualified person to review and monitor BMW activities and submit the annual report**
 
-**Kyun sahi hai:** Less than 30 beds mein qualified person designation allowed hai. Annual reporting duty still applies.
+**Why this is correct:** Healthcare establishments with fewer than 30 beds may designate a qualified person to review and monitor biomedical waste activities and submit the annual report under Rule 4. This provides an alternative monitoring arrangement rather than an exemption from oversight.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Small facility monitoring exemption nahi hai.
-- **B.** Qualification important hai.
-- **C.** Recycler assurance facility review replace nahi karti.
+- **A.** Small establishments still have monitoring responsibilities.
+- **B.** An untrained visitor does not meet the qualified-person requirement.
+- **C.** A recycler's verbal assurance cannot replace the occupier's monitoring and reporting responsibility.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Only after an injury occurs
 - **D.** Every ten years
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. At least annually thereafter**
 
-**Kyun sahi hai:** Induction ke baad at least yearly training required hai. Training records maintain karo.
+**Why this is correct:** The biomedical waste rules require training at induction and at least once each year thereafter for workers handling such waste. Regular refresher training supports correct segregation, safe handling and appropriate response to exposures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Ongoing competency support zaroori hai.
-- **C.** Injury ka wait prevention nahi hai.
-- **D.** Ten years specified interval nahi hai.
+- **A.** Induction alone is insufficient because continuing training is specified.
+- **C.** Training must be preventive rather than delayed until injury.
+- **D.** A ten-year interval does not meet the annual requirement.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** No assessment until the first needlestick
 - **D.** Routine antibiotics throughout employment
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Occupational health assessment and indicated hepatitis B and tetanus immunization under applicable guidance**
 
-**Kyun sahi hai:** Rules waste handlers ki protection mein HBV aur tetanus immunization aur health assessment include karti hain.
+**Why this is correct:** Workers handling biomedical waste may encounter sharps or contaminated materials, so conduct occupational health assessment at induction and arrange indicated hepatitis B and tetanus protection under applicable guidance. Document vaccination and other required health checks and provide appropriate PPE.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Influenza alone bloodborne aur wound risk address nahi karti.
-- **C.** Prevention exposure se pehle start hoti hai.
-- **D.** Routine antibiotics immunization substitute nahi hain.
+- **B.** Influenza vaccination alone does not address the specified bloodborne and wound-related hazards.
+- **C.** Waiting for a needlestick misses opportunities to prevent occupational illness.
+- **D.** Routine antibiotics do not replace vaccination, safe handling or protective equipment.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Inform the prescribed authority promptly and arrange safe interim management
 - **D.** Keep the missed collection secret
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Inform the prescribed authority promptly and arrange safe interim management**
 
-**Kyun sahi hai:** Rule 4 missed intended collection par prescribed authority ko immediately inform karne ko kehti hai. Safe storage arrange karo.
+**Why this is correct:** Rule 4 requires the occupier to inform the prescribed authority promptly when the collection operator fails to collect waste within the intended or agreed time. Arrange safe storage and an authorized solution while preventing excessive accumulation or unauthorized disposal.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Untreated waste municipal route unsafe hai.
-- **B.** False records compliance compromise karte hain.
-- **D.** Nonreporting risk prolong karti hai.
+- **A.** Untreated biomedical waste must not be transferred to municipal collection.
+- **B.** Falsifying dates interferes with traceability and regulatory review.
+- **D.** Concealing missed collections can delay corrective action.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** A patient's clinical diagnosis written publicly on every bag
 - **D.** A consumer loyalty card for the vehicle
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Global positioning system according to applicable CPCB transport guidance**
 
-**Kyun sahi hai:** CBWTF operator barcoding aur GPS traceability maintain karta hai under applicable guidelines.
+**Why this is correct:** The biomedical waste framework requires common treatment facility operators to implement applicable barcoding and GPS tracking arrangements under CPCB guidance. Barcodes identify waste packages and GPS supports monitoring of the collection vehicle's movements.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Driver name prescribed labels replace nahi karta.
-- **C.** Unnecessary patient disclosure privacy risk hai.
-- **D.** Loyalty card waste tracking nahi hai.
+- **A.** Driver identification cannot replace package labels or route tracking.
+- **C.** Patient diagnoses are not required public labels and may violate confidentiality.
+- **D.** A consumer card is unrelated to regulatory vehicle tracking.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** It abolished biomedical waste authorization
 - **D.** It added Ayush representation to specified advisory and district monitoring arrangements
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. It added Ayush representation to specified advisory and district monitoring arrangements**
 
-**Kyun sahi hai:** April 2026 amendment rules 11 and 12 mein Ayush representation add karti hai. Color scheme change is notification ka subject nahi hai.
+**Why this is correct:** The April 2026 amendment G.S.R. 293(E) inserted Ayush representation into the specified Rule 11 advisory committee and Rule 12(6) district monitoring arrangements. It amended parts of the existing 2016 framework rather than changing Schedule I's waste colors.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fifth color claim supported nahi hai.
-- **B.** 2016 framework amended hai, repealed nahi.
-- **C.** Authorization abolition specified nahi hai.
+- **A.** The amendment did not create a fifth segregation category.
+- **B.** The underlying 2016 biomedical waste framework continues as amended.
+- **C.** The amendment did not remove the authorization requirement.
 
 </details>
 
@@ -563,19 +563,19 @@
 - **C.** Measure only the total number of bags purchased
 - **D.** Ignore increased sharps in other streams
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Review category-specific waste weights, segregation observations and downstream treatment compliance together**
 
-**Kyun sahi hai:** Reduced yellow load appropriate segregation reflect kar sakta hai ya misclassification. Process and outcome evidence combine karo.
+**Why this is correct:** A lower yellow-waste weight may reflect better separation of eligible materials or incorrect disposal into other streams. Review category-specific weights, direct segregation audits and authorized downstream treatment together to determine whether the change improved safety and compliance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Reduction alone safe practice prove nahi karti.
-- **C.** Bag purchases actual segregation nahi batati.
-- **D.** Misplaced sharps serious hazard hain.
+- **B.** A numerical reduction alone does not prove appropriate segregation.
+- **C.** Bag purchases do not show how waste was classified or processed.
+- **D.** Misplaced sharps create serious exposure risk and must be assessed regardless of the yellow-waste total.
 
 </details>
 
 ## Sources
-[Rules 2016 amended text](https://indiankanoon.org/doc/103509590/) · [Rules and forms](https://indiankanoon.org/doc/159820889/) · [MPCB regulatory resource](https://mpcb.gov.in/index.php/en/waste-management/biomedical-waste) · [April 2026 amendment gazette transcription](https://gazettetracker.com/g/CG-DL-E-20042026-271923)
+[Official 2016 Rules and Forms PDF](https://www.mpcb.gov.in/sites/default/files/biomedical-waste/BiomedicalWasteMangementRules201603032020.pdf) · [Official 2019 amendment PDF (daily records)](https://www.mpcb.gov.in/sites/default/files/biomedical-waste/BiomedicalWasteManagementRules2016Amended19022019.pdf) · [MPCB regulatory resource](https://mpcb.gov.in/index.php/en/waste-management/biomedical-waste) · [Official CPCB implementation report](https://cpcb.nic.in/uploads/Projects/Bio-Medical-Waste/AR_BMWM_2017.pdf) · [MoEFCC government review confirming 2026 G.S.R. 293(E) Ayush amendment](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354870&lang=1&reg=3)
