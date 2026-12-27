@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM08-079",
+    "d": "E",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Selenium supplementation during cisplatin evidence",
+    "stem": "A person receiving cisplatin chemotherapy asks whether taking selenium supplements is proven to prevent the side effects of treatment. What does NIH ODS say about the available clinical evidence?",
+    "opts": [
+      "Evidence is insufficient to establish that supplementation relieves chemotherapy side effects",
+      "Selenium is recommended to replace all supportive cancer care",
+      "Selenium guarantees prevention of kidney damage at every dosage",
+      "Cisplatin cannot alter selenium levels"
+    ],
+    "rationales": [
+      "Cisplatin may alter selenium levels, but evidence is insufficient to conclude that supplements reliably reduce chemotherapy adverse effects. The patient should discuss any supplement with the oncology team.",
+      "Selenium cannot replace supportive cancer care.",
+      "No such guarantee has been demonstrated and doses can themselves create risks.",
+      "NIH notes that cisplatin can reduce selenium levels in hair and serum."
+    ],
+    "src": "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/"
+  },
+  {
+    "id": "NM08-080",
+    "d": "M",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "Mpox preventive vaccination outside outbreaks",
+    "stem": "A local public-health team asks whether mpox vaccination can ever be considered during a period without a declared outbreak. According to the October 2026 SAGE meeting report published in December, which approach is supported?",
+    "opts": [
+      "Countries may consider preventive vaccination for people at heightened exposure or severe-disease risk based on local epidemiology",
+      "Vaccinate all people regardless of risk or local epidemiology as an unconditional rule",
+      "Prohibit preventive vaccination whenever there is no declared outbreak",
+      "Vaccinate only after severe disease has been confirmed"
+    ],
+    "rationales": [
+      "SAGE recommends considering targeted primary prevention outside outbreak settings for adults and adolescents with increased risk, guided by local transmission and epidemiology. National policy and approved products determine implementation.",
+      "The recommendation is risk-based, not an unconditional mass programme.",
+      "The report explicitly addresses prevention outside outbreaks.",
+      "Vaccines aim to prevent disease and severe outcomes before infection or in suitable post-exposure use."
+    ],
+    "src": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50"
+  },
+  {
+    "id": "NM08-086",
+    "d": "E",
+    "chapter": "Perioperative-Nursing",
+    "topic": "Caresite Micro valve mechanism",
+    "stem": "After disconnecting a male luer from an affected Caresite Micro valve, the nurse notices the needle-free port does not return to its closed position. The FDA correction identifies which underlying malfunction?",
+    "opts": [
+      "The internal piston can remain depressed, permitting backflow and leakage",
+      "The dressing changes the chemical composition of the infused medicine",
+      "The port automatically opens only when the patient develops fever",
+      "A normal piston closure always causes blood loss"
+    ],
+    "rationales": [
+      "The affected piston may remain depressed after disconnection, preventing the valve from closing normally. Backflow or leakage requires appropriate approved safety response; this differs from the choice of replacement set.",
+      "An external dressing does not explain the fault mechanism.",
+      "The malfunction is mechanical, not governed by body temperature.",
+      "A normal closure is intended to maintain the pathway's integrity."
+    ],
+    "src": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=223876"
+  },
+  {
+    "id": "NM08-089",
+    "d": "E",
+    "chapter": "Child-Health-Nursing",
+    "topic": "ERS airway clearance otherwise healthy pneumonia",
+    "stem": "An otherwise healthy school-age child is hospitalised with uncomplicated pneumonia. No chronic secretion-retention disorder is present. What does the December 2026 ERS airway-clearance guideline suggest about routine airway clearance techniques in this group?",
+    "opts": [
+      "Do not use them routinely for this group",
+      "Apply forceful techniques to every child regardless of condition",
+      "Replace indicated pneumonia treatment with airway clearance alone",
+      "Use routine airway-clearance techniques only because the patient is a child"
+    ],
+    "rationales": [
+      "The ERS task force suggests against airway clearance techniques for otherwise healthy children hospitalised with pneumonia. Individual indications and respiratory deterioration still require assessment.",
+      "Universal forceful treatment is not recommended.",
+      "Airway clearance cannot replace appropriate pneumonia management.",
+      "Age alone does not create a routine indication."
+    ],
+    "src": "https://publications.ersnet.org/content/erj/early/2026/12/07/1399300301724-2026"
+  },
+  {
+    "id": "NM08-091",
+    "d": "M",
+    "chapter": "Respiratory-System",
+    "topic": "Exercise not a substitute for pediatric chronic suppurative airway clearance",
+    "stem": "A child with chronic suppurative lung disease enjoys regular exercise and asks to stop the individualized airway clearance programme. What does the December 2026 ERS guideline advise?",
+    "opts": [
+      "Exercise can be helpful but should not be considered a replacement for prescribed airway clearance techniques",
+      "All exercise should cease permanently",
+      "Replace every airway clearance session with any form of exercise",
+      "Use exercise alone even during a clinically significant exacerbation without review"
+    ],
+    "rationales": [
+      "ERS conditionally supports airway clearance techniques using device-based or non-device-based approaches in children with CSLD or bronchiectasis. Exercise is not recommended as a substitute for these techniques.",
+      "Exercise is not universally prohibited.",
+      "It may be an adjunct but should not automatically replace the individualized airway plan.",
+      "Changes during exacerbations require assessment and a suitable care plan."
+    ],
+    "src": "https://publications.ersnet.org/content/erj/early/2026/12/07/1399300301724-2026"
+  },
+  {
+    "id": "NM08-092",
+    "d": "D",
+    "chapter": "Cardiovascular-System",
+    "topic": "ECLIPTIS clip detachment stroke risk",
+    "stem": "A patient with atrial fibrillation has received an affected ECLIPTIS left atrial appendage clip. Imaging identifies complete detachment. Under the December 2026 FDA early alert, why is this clinically important?",
+    "opts": [
+      "The intended appendage exclusion may be lost, increasing potential thromboembolic stroke risk",
+      "Detachment automatically restores normal atrial rhythm",
+      "The finding establishes permanent protection from embolic stroke",
+      "The only possible consequence is an external skin rash"
+    ],
+    "rationales": [
+      "The device aims to exclude the left atrial appendage. If it completely detaches, the intended exclusion can be lost and thromboembolic stroke risk may increase. The cardiology team should evaluate and individualize management.",
+      "An appendage clip is not a rhythm-restoring device.",
+      "Loss of exclusion cannot guarantee protection from stroke.",
+      "The concern is internal cardiovascular function and thromboembolic risk."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system"
+  },
+  {
+    "id": "NM08-093",
+    "d": "E",
+    "chapter": "Geriatric-Nursing",
+    "topic": "ICOPE periodic basic assessment after acute event",
+    "stem": "An older adult recently had a significant acute illness and is recovering at home. The ICOPE team has previously recorded a normal basic assessment of intrinsic capacity. What additional assessment timing does the second-edition WHO handbook support?",
+    "opts": [
+      "Repeat assessment following the acute illness when appropriate, even if the previous assessment was normal",
+      "Wait for a fixed five-year interval despite the acute illness",
+      "Assume normal previous findings exclude new impairment",
+      "Repeat screening only after a permanent disability diagnosis"
+    ],
+    "rationales": [
+      "The ICOPE handbook describes periodic assessment and reassessment after acute illness or events. This helps detect new declines and prompt support before difficulties become established.",
+      "A rigid long interval can miss changes after illness.",
+      "Intrinsic capacity can change with new health events.",
+      "Earlier recognition and care are appropriate; a formal permanent disability diagnosis is not required."
+    ],
+    "src": "https://iris.who.int/bitstream/handle/10665/380175/9789240103726-eng.pdf"
+  },
+  {
+    "id": "NM08-097",
+    "d": "M",
+    "chapter": "Hepatobiliary-and-Pancreatic-System",
+    "topic": "Hepatitis A IgM and EBV cross-reactivity",
+    "stem": "A patient being evaluated for infectious mononucleosis has a positive anti-HAV IgM result but no clear clinical or epidemiological evidence of recent hepatitis A. Which interpretation is supported by CDC hepatitis A surveillance guidance?",
+    "opts": [
+      "Recognize that Epstein-Barr virus infection can cause cross-reactivity in anti-HAV IgM testing and seek clinical and laboratory review",
+      "Treat a single IgM result as infallible regardless of the clinical context",
+      "Assume Epstein-Barr virus always causes hepatitis A infection",
+      "Conclude that hepatitis A vaccination cannot affect antibody tests"
+    ],
+    "rationales": [
+      "CDC notes anti-HAV IgM false-positive or cross-reactive results in some conditions including EBV infection. Interpret results with symptoms, exposure history and further testing as indicated.",
+      "No laboratory test is infallible, especially when pre-test likelihood is low.",
+      "EBV and HAV are distinct viruses.",
+      "Recent vaccination and previous exposure can complicate interpretation; clinical context matters."
+    ],
+    "src": "https://www.cdc.gov/hepatitis/php/surveillance-guidance/hepatitis-a.html"
+  },
+  {
+    "id": "NM08-098",
+    "d": "D",
+    "chapter": "Fluids-Electrolytes-and-Acid-Base",
+    "topic": "ICMR peritoneal catheter leak temporary rest",
+    "stem": "A person receiving peritoneal dialysis develops dialysate leakage around the catheter. The nephrology team identifies a peri-catheter leak. Under the July 2026 ICMR workflow, which management interval is described for catheter rest?",
+    "opts": [
+      "Approximately two to four weeks under the specialist management plan",
+      "Continue usual exchanges without any review for six months",
+      "Remove every catheter permanently without assessment",
+      "Double the fill volume immediately to seal the leak"
+    ],
+    "rationales": [
+      "ICMR describes catheter rest for about two to four weeks when a peri-catheter leak occurs. Nephrology must arrange safe fluid, electrolyte and renal-replacement management while the access is rested.",
+      "Continued usual exchanges may worsen leakage.",
+      "Definitive catheter removal is not the routine response stated for every peri-catheter leak.",
+      "Increasing fill volume raises intra-abdominal pressure and is not an approved correction."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf"
+  },
+  {
+    "id": "NM08-099",
+    "d": "E",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "FSSAI forthcoming fortified food tagline optional",
+    "stem": "A nutrition educator is reviewing the December 2026 FSSAI consolidated labelling document for a change explicitly scheduled from 1 July 2027. Under the forthcoming fortified-food label provision, what is the status of the specified tagline under the logo?",
+    "opts": [
+      "The Sampoorna Poshan Swasth Jeevan tagline may be included but is optional",
+      "The tagline replaces the required declaration of the fortificant",
+      "Every package must omit the fortification logo",
+      "The provision applies retrospectively to all labels before its specified commencement"
+    ],
+    "rationales": [
+      "The forthcoming provision requires the fortified-with wording and logo as specified, while the tagline is optional. Because its stated commencement is July 2027, it should not be represented as an already-effective change in December 2026.",
+      "The nutrient-specific fortification wording is a separate requirement.",
+      "The fortification logo remains in the provision.",
+      "An explicitly future commencement must be respected."
+    ],
+    "src": "https://fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf"
+  }
+]
