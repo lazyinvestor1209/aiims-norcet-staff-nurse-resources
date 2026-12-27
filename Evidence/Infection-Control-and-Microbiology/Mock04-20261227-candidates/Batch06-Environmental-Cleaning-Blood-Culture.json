@@ -1,0 +1,385 @@
+{
+  "status": "provisional non-scoring candidates; full-board, internal and peer review pending",
+  "questions": [
+    {
+      "id": "IPC-M04-20261227-101",
+      "d": "E",
+      "topic": "CDC EVS environmental cleaning retraining after observed weakness",
+      "stem": "An environmental cleaning audit identifies that several staff consistently miss a specific high-touch surface. What does CDC's core surface-cleaning programme recommend for this finding?",
+      "opts": [
+        "Retrain the personnel to address the identified weakness",
+        "Wait for the next annual training regardless of the audit",
+        "Change the audit result to compliant",
+        "Remove the surface from every checklist"
+      ],
+      "rationales": [
+        "The core components call for corrective retraining when routine monitoring identifies gaps. Training should address the actual missed task.",
+        "Delaying action leaves a known prevention gap.",
+        "Changing data does not change unsafe practice.",
+        "Deleting the target surface hides the performance problem."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html"
+    },
+    {
+      "id": "IPC-M04-20261227-102",
+      "d": "M",
+      "topic": "CDC EVS cleaning time determination observed protocol",
+      "stem": "A hospital wants a realistic minimum time for terminal cleaning of a specific room type. Which approach does CDC suggest to establish that minimum?",
+      "opts": [
+        "Observe experienced staff completing the standardized cleaning protocol",
+        "Set the time equal to the shortest room turnover in the past month",
+        "Base the time on the distance from the nurse station alone",
+        "Use one arbitrary time without evaluating the room or protocol"
+      ],
+      "rationales": [
+        "Observing trained personnel performing the required steps helps establish a realistic time for the specific environment. It accounts for the work needed for safe cleaning.",
+        "The quickest turnover might have omitted critical steps.",
+        "Distance from the nursing station does not capture protocol workload.",
+        "Different room types and procedures can require different times."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html"
+    },
+    {
+      "id": "IPC-M04-20261227-103",
+      "d": "E",
+      "topic": "CDC EVS minimum cleaning time communication bed flow",
+      "stem": "The hospital has established evidence-informed minimum cleaning times for routine and discharge cleaning. Which non-EVS groups should be informed to avoid unsafe turnover pressure?",
+      "opts": [
+        "Bed control and nursing personnel involved in patient flow",
+        "Only retail suppliers",
+        "Only patients who have already been discharged",
+        "Only the external laboratory"
+      ],
+      "rationales": [
+        "CDC recommends sharing these minimum times with staff responsible for patient flow, including bed control and nursing, so scheduling allows safe cleaning.",
+        "Suppliers are not the patient-flow groups described.",
+        "Discharged patients cannot manage bed turnover.",
+        "The external laboratory is not the primary group responsible for room availability."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html"
+    },
+    {
+      "id": "IPC-M04-20261227-104",
+      "d": "D",
+      "topic": "CDC EVS minimum cleaning time staffing alignment",
+      "stem": "An ICU's validated minimum terminal-cleaning time is regularly missed during high occupancy because the cleaning team is assigned overlapping room turnovers. Which system correction best matches CDC guidance?",
+      "opts": [
+        "Align staffing and patient flow with the established minimum times, track causes of variation and correct them",
+        "Keep the current staffing and instruct the team to skip lower-priority required steps",
+        "Change all recorded cleaning durations to the target value",
+        "Treat the minimum time as optional whenever a patient is waiting"
+      ],
+      "rationales": [
+        "The programme should align minimum cleaning times with staff planning, communicate these limits, empower staff to enforce them and track barriers to completion.",
+        "Skipping required steps compromises cleaning and disinfection.",
+        "Falsifying times prevents the team from identifying systemic barriers.",
+        "Bed demand does not eliminate the need for effective room preparation."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html"
+    },
+    {
+      "id": "IPC-M04-20261227-105",
+      "d": "E",
+      "topic": "CDC EVS product repeated exposure surface damage",
+      "stem": "A committee selects a disinfectant for repeatedly cleaned patient-care monitors. In addition to contact time and germ reduction, which device-related factor does CDC advise evaluating?",
+      "opts": [
+        "The effect of repeated disinfectant exposure on the equipment surface and compatibility with its instructions",
+        "The color of the procurement form",
+        "The number of visitors expected in the cafeteria",
+        "Whether the disinfectant has an attractive perfume"
+      ],
+      "rationales": [
+        "Repeated chemical exposure can damage surfaces and affect safe equipment operation. Compatibility with the manufacturer's instructions is important.",
+        "Form color does not address safe product selection.",
+        "Cafeteria visitor volume is unrelated to the monitor's surface compatibility.",
+        "Fragrance alone does not establish safety or effectiveness."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html"
+    },
+    {
+      "id": "IPC-M04-20261227-106",
+      "d": "M",
+      "topic": "CDC EVS personal clutter room cleaning policies",
+      "stem": "Cleaning teams report that excessive personal belongings on over-bed tables prevent effective cleaning around patients. Which system intervention is described in CDC's surface-cleaning guidance?",
+      "opts": [
+        "Establish policies for storing patient and visitor belongings so necessary surfaces remain accessible",
+        "Move every patient's belongings without consent into public corridors",
+        "Stop cleaning all tables with personal items",
+        "Clean only visible floor areas instead of accessible high-touch surfaces"
+      ],
+      "rationales": [
+        "The guidance includes storage policies for personal items because clutter may prevent effective room cleaning. Use a respectful and secure process that preserves access.",
+        "Unsecured movement can violate patient privacy and create hazards.",
+        "Skipping high-touch surfaces leaves a known risk.",
+        "Floor cleaning alone does not replace cleaning appropriate patient-zone surfaces."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html"
+    },
+    {
+      "id": "IPC-M04-20261227-107",
+      "d": "E",
+      "topic": "CDC EVS recognized clean equipment tagging system",
+      "stem": "A shared noncritical device is disinfected and moved into a storage area. Staff frequently cannot tell which devices are ready for another patient. What system can improve this distinction under CDC guidance?",
+      "opts": [
+        "A clear ready-for-use identification method such as a clean tag or designated clean area",
+        "Use identical unmarked storage for clean and used equipment",
+        "Ask each nurse to guess based on surface appearance",
+        "Label all devices ready even before cleaning"
+      ],
+      "rationales": [
+        "CDC recommends an easy method to identify properly processed equipment or rooms ready for use. Clean tagging and designated areas are examples.",
+        "Undifferentiated storage risks using untreated devices.",
+        "Visual appearance alone does not establish cleaning status.",
+        "A false ready label creates a patient-safety risk."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html"
+    },
+    {
+      "id": "IPC-M04-20261227-108",
+      "d": "D",
+      "topic": "CDC EVS monitoring strategy data validation",
+      "stem": "During a surface-cleaning quality project, two monitoring teams mark the same rooms but use different surface criteria, and their reported scores cannot be compared. What component should the programme define?",
+      "opts": [
+        "A consistent method, assessed surfaces, frequency and data-validation process",
+        "Only the colors of the report cover",
+        "Only the names of staff who have the highest scores",
+        "Change the outcome definitions each week without documentation"
+      ],
+      "rationales": [
+        "CDC lists who monitors, which methods and surfaces are used, frequency, and how data are validated. Consistent monitoring supports meaningful comparison.",
+        "A report cover does not standardize observations.",
+        "Selecting staff by scores does not fix comparable measurement.",
+        "Changing undocumented criteria introduces measurement bias."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html"
+    },
+    {
+      "id": "IPC-M04-20261227-109",
+      "d": "M",
+      "topic": "CDC EVS contracted staff training facility alignment",
+      "stem": "An outsourced cleaning company trains its employees using its own generic programme, which omits the hospital's new isolation cleaning protocol. Which action follows CDC's core components?",
+      "opts": [
+        "Ensure contracted training meets the facility's exact requirements and document relevant competency",
+        "Assume contracted workers need no hospital-specific training",
+        "Allow them to follow generic instructions even when patient risks differ",
+        "Remove outsourced employees from all quality monitoring"
+      ],
+      "rationales": [
+        "CDC recommends alignment of contracted training with facility requirements, including new protocols and documented competency. Contracting does not transfer away patient safety responsibilities.",
+        "Outsourced staff still need relevant facility-specific instruction.",
+        "Different isolation risks require the applicable cleaning protocol.",
+        "Monitoring includes all personnel responsible for cleaning."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html"
+    },
+    {
+      "id": "IPC-M04-20261227-110",
+      "d": "E",
+      "topic": "CDC BCC adult bottle volume documentation",
+      "stem": "A nurse collects a blood culture set using the appropriate local method. Which measurement for every bottle does CDC's adult collection SOP model specifically require recording?",
+      "opts": [
+        "Actual blood volume collected in each bottle",
+        "Volume of the empty specimen trolley",
+        "Number of staff members on the ward",
+        "Volume of the patient's oral fluid intake"
+      ],
+      "rationales": [
+        "Adequate blood volume is critical for blood-culture sensitivity. Measuring the amount in each bottle helps detect underfilling and improve practice.",
+        "The trolley volume does not describe the specimen.",
+        "Staff count is unrelated to bottle adequacy.",
+        "Oral intake is separate from the amount of collected blood."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/collect.html"
+    },
+    {
+      "id": "IPC-M04-20261227-111",
+      "d": "M",
+      "topic": "CDC BCC facility collection location documentation",
+      "stem": "A hospital wants to investigate whether contamination rates differ between the ED and medical ward. Which extra blood culture collection detail does the CDC SOP describe for supporting this quality analysis?",
+      "opts": [
+        "The facility location where the culture was collected",
+        "The patient's preferred food",
+        "The retail cost of the culture bottle only",
+        "The location of the nearest public bus stop"
+      ],
+      "rationales": [
+        "Documenting the collection unit allows contamination events to be traced by practice setting. Anatomic site and time are also recorded.",
+        "Food preference is not useful for attributing the collection practice.",
+        "Costs do not identify the unit responsible for the collection technique.",
+        "Public transport locations are unrelated to patient specimen collection."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/collect.html"
+    },
+    {
+      "id": "IPC-M04-20261227-112",
+      "d": "M",
+      "topic": "CDC BCC primary measure two-set eligibility",
+      "stem": "An adult has only one blood culture set collected in a 24-hour period. Which of the CDC blood-culture quality measures should include this event?",
+      "opts": [
+        "The single-set sub-measure, not the primary contamination-rate measure",
+        "Only the primary contamination-rate measure",
+        "Both measures as a completed two-set specimen",
+        "Neither measure because single-set specimens are always ignored"
+      ],
+      "rationales": [
+        "The primary measure requires at least two sets in 24 hours, whereas the single-set metric captures inadequate set collection.",
+        "The primary contamination denominator excludes one-set episodes.",
+        "Recording the event as two sets fabricates data.",
+        "The single-set metric is intended to capture this exact quality problem."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/sub-measure-single-set.html"
+    },
+    {
+      "id": "IPC-M04-20261227-113",
+      "d": "M",
+      "topic": "CDC BCC single-set result comment awareness false negative",
+      "stem": "A laboratory received only one adult blood culture set for a suspected bloodstream infection. Why may it add a comment to the report recommending discussion of additional clinically indicated sets?",
+      "opts": [
+        "Inadequate total blood volume can reduce detection and produce a false-negative result",
+        "A single-set result is always false-positive",
+        "An additional set guarantees the patient never needs antibiotics",
+        "The clinician must ignore the first specimen result completely"
+      ],
+      "rationales": [
+        "CDC notes that one set may provide insufficient volume to detect bloodstream infection reliably. A comment makes the limitation visible and supports clinical judgment.",
+        "One set may contain real pathogens and is not automatically false-positive.",
+        "Additional samples do not rule out every need for treatment.",
+        "The result may still be relevant but needs interpretation in clinical context."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/sub-measure-single-set.html"
+    },
+    {
+      "id": "IPC-M04-20261227-114",
+      "d": "D",
+      "topic": "CDC BCC single-set quality rate calculation denominator",
+      "stem": "A lab audit identifies 30 single-set blood culture events and 270 sets belonging to episodes with two or more sets. Using the CDC sub-measure definition, what is the single-set rate?",
+      "opts": [
+        "10%",
+        "11.1%",
+        "90%",
+        "30%"
+      ],
+      "rationales": [
+        "The numerator is 30 and the denominator includes all 300 sets: 30 ÷ 300 × 100 = 10%.",
+        "Dividing 30 by 270 incorrectly omits the single sets from the denominator.",
+        "Ninety percent is the percentage of sets in multi-set episodes.",
+        "Thirty is the numerator count, not the percentage."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/sub-measure-single-set.html"
+    },
+    {
+      "id": "IPC-M04-20261227-115",
+      "d": "M",
+      "topic": "CDC BCC primary measure rate eligibility calculation",
+      "stem": "A monthly adult blood-culture contamination audit finds 12 eligible sets containing a single-set skin commensal without a matching organism in the companion set. There are 400 eligible sets from two-or-more-set episodes and 20 ineligible single-set collections. What is the primary contamination rate?",
+      "opts": [
+        "3%",
+        "2.86%",
+        "6%",
+        "60%"
+      ],
+      "rationales": [
+        "The primary measure uses 12 ÷ 400 × 100 = 3%. The 20 single-set episodes are evaluated separately.",
+        "Using 420 as the denominator wrongly includes ineligible single-set collections.",
+        "Six percent would require 24 probable contaminated sets out of 400.",
+        "Sixty percent results from using the unrelated single-set count as denominator."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/primary-measure.html"
+    },
+    {
+      "id": "IPC-M04-20261227-116",
+      "d": "E",
+      "topic": "CDC BCC probable commensal reporting clinical correlation",
+      "stem": "A skin commensal is found in one of two adult blood culture sets. CDC's contamination-quality tool suggests what qualification be included in the clinician's report?",
+      "opts": [
+        "Possible skin contaminant; clinical correlation is required",
+        "Definite bloodstream infection requiring an identical treatment in all patients",
+        "Definite contamination, never clinically important",
+        "No comment or communication is relevant"
+      ],
+      "rationales": [
+        "The pattern can suggest a contaminant but must be interpreted in clinical context, especially in patients with devices or signs of infection.",
+        "A quality classification cannot establish infection or a treatment regimen automatically.",
+        "Commensals may cause true infections in some circumstances.",
+        "A qualification supports appropriate decision-making rather than assumed certainty."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/primary-measure.html"
+    },
+    {
+      "id": "IPC-M04-20261227-117",
+      "d": "M",
+      "topic": "CDC BCC number of bottles may differ per culture system",
+      "stem": "A nurse assumes every recommended adult blood culture set must always consist of exactly two bottles, even when the validated local system uses smaller-volume bottles. What does CDC's March 2026 collection guidance clarify?",
+      "opts": [
+        "A set targets an appropriate volume and may require more than two bottles depending on the system and policy",
+        "Two bottles are mandatory regardless of bottle capacity and policy",
+        "One small bottle always provides the optimal adult volume",
+        "Bottle number is selected by the patient's room location"
+      ],
+      "rationales": [
+        "The guidance describes 20–30 mL per adult set and allows bottle count to depend on the culture system and institutional policy. Follow the specified collection protocol.",
+        "A fixed bottle number does not ensure the intended volume with every system.",
+        "A small single bottle may be inadequate for the intended adult set.",
+        "Room location does not establish bottle capacity or volume."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/collect.html"
+    },
+    {
+      "id": "IPC-M04-20261227-118",
+      "d": "E",
+      "topic": "CDC BCC collection staff identity tracking",
+      "stem": "What personnel-related detail does CDC's blood culture collection SOP model include to help quality teams assess collection practice?",
+      "opts": [
+        "The identity of the staff member who collected the blood cultures",
+        "The patient's visitor's employment history",
+        "The identity of the manufacturer’s sales representative",
+        "The hospital's parking attendant"
+      ],
+      "rationales": [
+        "Documenting the person who collected the blood culture helps trace collection practice and identify training needs.",
+        "Visitors' employment is irrelevant to collection technique.",
+        "A sales representative did not perform the collection.",
+        "The parking attendant is not part of the specimen collection."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/collect.html"
+    },
+    {
+      "id": "IPC-M04-20261227-119",
+      "d": "D",
+      "topic": "CDC BCC adult collection volume versus timing priority",
+      "stem": "An adult's two blood culture sets are required promptly under the sepsis-care plan. A trainee proposes collecting each with very small volume solely to achieve distinct clock times. What principle does the CDC SOP model emphasize?",
+      "opts": [
+        "Adequate blood volume is more critical than the timing interval, and collections should follow the clinical plan without unnecessary treatment delay",
+        "Distinct clock times are always more important than collecting sufficient blood",
+        "Reduced blood volume has no effect on detection",
+        "Separate timing alone reliably differentiates all contamination"
+      ],
+      "rationales": [
+        "CDC explicitly emphasizes specimen volume over timing for diagnostic sensitivity. Use the prescribed protocol and coordinate timely therapy; do not delay lifesaving treatment.",
+        "Clock-time separation does not compensate for inadequate blood volume.",
+        "Low volume can reduce detection.",
+        "Timing by itself cannot resolve all potential contamination events."
+      ],
+      "src": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/collect.html"
+    },
+    {
+      "id": "IPC-M04-20261227-120",
+      "d": "E",
+      "topic": "CDC EVS cleaning monitoring feedback leadership",
+      "stem": "An IPC team reviews the monthly surface-cleaning audit and identifies a persistent issue. Which group should also receive the monitoring data to help troubleshoot and validate corrective actions?",
+      "opts": [
+        "Facility leadership in addition to EVS staff and relevant teams",
+        "Only the external stationery supplier",
+        "No one beyond the auditor",
+        "Patients' family members instead of the responsible clinical leadership"
+      ],
+      "rationales": [
+        "CDC recommends presenting monitoring data to leadership to help validate effectiveness and address ongoing issues, while staff receive useful feedback.",
+        "Stationery vendors are not responsible for structural cleaning improvements.",
+        "Private retention prevents the programme from correcting problems.",
+        "Public feedback does not replace accountable internal response."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html"
+    }
+  ]
+}
