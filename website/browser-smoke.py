@@ -1060,6 +1060,19 @@ try:
         expect(mcq.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible()
         assert mcq.locator(".unified-pyq-card").count()<=12
         expect(mcq.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
+        # Compact reader: filters start closed and remain keyboard-reversible.
+        expect(mcq.locator("#chapter-question-filters")).to_be_hidden()
+        toggle=mcq.get_by_role("button",name="Show question filters")
+        toggle.click()
+        expect(mcq.get_by_role("searchbox",name="Search chapter MCQs")).to_be_visible()
+        mcq.get_by_role("searchbox",name="Search chapter MCQs").press("Escape")
+        expect(mcq.locator("#chapter-question-filters")).to_be_hidden()
+        expect(mcq.get_by_role("button",name="Start timer")).to_be_visible()
+        mcq.get_by_role("button",name="Start timer").click()
+        expect(mcq.get_by_role("button",name="Pause timer")).to_be_visible()
+        mcq.get_by_role("button",name="Pause timer").click()
+        expect(mcq.get_by_role("button",name="Resume timer")).to_be_visible()
+        expect(mcq.locator(".unified-pyq-card[data-mode=interactive] .unified-pyq-source-link")).to_have_count(0)
         # An indexed practice answer must retain the original bank identity and timing.
         item=mcq.locator(".unified-pyq-card[data-mode=interactive]").first
         item_path,item_key=item.get_attribute("data-source-path"),item.get_attribute("data-question-key")
@@ -1071,6 +1084,7 @@ try:
             item.locator("input[type=radio][value='"+answer+"']").check()
             item.get_by_role("button",name="Check answer").click()
             expect(item).to_have_attribute("data-outcome","correct")
+            expect(item.locator(".question-outcome-label")).to_have_text("✓ Correct")
             assert page.evaluate("([p,k])=>loadRoutine().banks[p].questions[k].right",[item_path,item_key])
             times=page.evaluate("([p,k,b])=>readQuestionTimings(p,k).filter(r=>!b.includes(questionTimingKey(r)))",[item_path,item_key,saved_timing])
             assert len(times)==1 and times[0]["mode"]=="learning" and times[0]["durationMs"] is not None,times
