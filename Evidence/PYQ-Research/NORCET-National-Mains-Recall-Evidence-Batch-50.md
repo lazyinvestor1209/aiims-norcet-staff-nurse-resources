@@ -1,6 +1,6 @@
 # National NORCET Mains recall-linked practice — Batch 50 evidence register
 
-Four independently authored question objectives, no official paper or key claimed. Reviewed December 27 2026. Third-party reported topic locator for internal research only: [NORCET 7 Mains report](https://nextnurse.in/pyq/norcet/norcet-norcet-7-mains). No competitor links in chapter banks.
+Four independently authored question objectives, no official paper or key claimed. Reviewed December 27 2026. Third-party reported topic locator for internal research only: NORCET 7 Mains report. No competitor links in chapter banks.
 
 - 1. Dukoral primary schedule interruption: reported Q10 (Oral cholera vaccine). [Official reference](https://www.ema.europa.eu/en/documents/product-information/dukoral-epar-product-information_en.pdf). New decision rather than original report wording or answer. [Bank](../../Chapters/Infection-Control-and-Microbiology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2024-Recall-Linked-Practice-Batch-50.md).
 - 2. Amplatzer ASD closure contraindication: reported Q131 (Atrial septal defect). [Official reference](https://www.accessdata.fda.gov/cdrh_docs/pdf/P000039C.pdf). New decision rather than original report wording or answer. [Bank](../../Chapters/Cardiovascular-System/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2024-Recall-Linked-Practice-Batch-50.md).
@@ -11,7 +11,7 @@ Four independently authored question objectives, no official paper or key claime
 - Nursing Wallah by PW: searched NORCET 7 Mains Dukoral, enzyme and ASD topics, exact video/segment not verified.
 - Utkarsh Nursing Classes: searched NORCET 7 Mains analysis, exact direct coverage not verified.
 - NPrep: searched NORCET 7 Mains analysis, exact direct coverage not verified.
-- Adda247 Nursing: [NORCET 7 previous paper analysis](https://www.youtube.com/watch?v=t8mK26jmZd0) verified title/provider from public index only, not playback or specific objective. [Prelims analysis](https://www.youtube.com/watch?v=-GUV4ohBDsA) not mains-specific.
+- Adda247 Nursing: NORCET 7 previous paper analysis verified title/provider from public index only, not playback or specific objective. Prelims analysis not mains-specific.
 - Vijay Education: searched NORCET 7 Mains analysis, exact direct coverage not verified.
 
 No provider claims used for clinical answers. Clinical sources above are official product/device instructions. No timestamps or completion claimed.
