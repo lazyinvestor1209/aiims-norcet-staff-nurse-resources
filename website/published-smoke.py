@@ -1,6 +1,7 @@
 """Verify the actual published UI and exact deployment inventory, not just a local fixture."""
 import json
 import os
+import re
 import time
 from pathlib import Path
 from html.parser import HTMLParser
@@ -19,6 +20,30 @@ for c in expected["chapters"]:
         assert total==sum(f["slots"] for f in c["records"] if f["category"]==key)
     print("LIVE INVENTORY CHAPTER:",c["id"],json.dumps(c["totals"],sort_keys=True),flush=True)
 
+
+# The catalog preserves editorial and evidence records for audit history. The
+# learner-visible inventory excludes only the same narrowly defined zero-slot
+# internal records; derive the exact expected paths independently from the
+# trusted checkout, not by calling the implementation under test.
+def learner_hidden_resource(path, meta):
+    if not re.fullmatch(r"Chapters/[^/]+/.+\.md", path, re.I) or meta.get("slots") != 0 or meta.get("draft") or meta.get("historical"):
+        return False
+    name = path.rsplit("/", 1)[-1]
+    if meta.get("type") == "Study guide" and re.fullmatch(r"Chapters/[^/]+/Concepts/[^/]+-(?:Topic-Coverage-Map|Cross-Chapter-Allocation)\.md", path, re.I):
+        return True
+    return bool(re.search(r"-Candidate-(?:Checkpoint|Index|Inventory|Review)\.md$|^WORK-CHECKPOINT\.md$|-(?:Original-MCQ-Inventory|Run-\d+-Inventory|\d+-Expansion-Inventory)\.md$|^PR\d+-PR\d+-Initial-Overlap-Allocation-Register\.md$|^Batch-\d+-.+(?:Evidence-Ledger|Corrective-Audit(?:-and-Evidence)?|Curriculum-and-Evidence-Ledger|Evidence-and-Curriculum-Ledger)\.md$|-Mock-?\d+-Evidence-and-Release-Register\.md$|-Past-Paper-Research-Register\.md$", name, re.I))
+
+def learner_theory_paths(resources, scope="Chapters/"):
+    return [path for path, meta in resources.items() if path.startswith(scope) and meta["type"] == "Theory" and not meta["draft"] and not learner_hidden_resource(path, meta)]
+
+hidden_paths = {path for path,meta in expected["resources"].items() if learner_hidden_resource(path,meta)}
+# A named archive ledger is retained in source but excluded from study inventory.
+archive_fixture = "Chapters/Child-Health-Nursing/Concepts/Batch-05-Curriculum-and-Evidence-Ledger.md"
+assert archive_fixture in hidden_paths and expected["resources"][archive_fixture]["slots"] == 0
+assert "Chapters/Child-Health-Nursing/Concepts/Batch-05A-RBSK-DEIC-Continuity-of-Care.md" in learner_theory_paths(expected["resources"])
+assert not learner_hidden_resource("Chapters/Nursing-Management-and-Education/Concepts/04-Quality-Improvement-and-Audit.md", expected["resources"]["Chapters/Nursing-Management-and-Education/Concepts/04-Quality-Improvement-and-Audit.md"])
+assert not learner_hidden_resource(archive_fixture, {**expected["resources"][archive_fixture], "slots": 1})
+assert not learner_hidden_resource(archive_fixture, {**expected["resources"][archive_fixture], "historical": True})
 
 # The trusted checkout, not the live page, defines required version declarations.
 # Keep the fixed required asset set so a missing declaration cannot weaken the gate.
@@ -751,7 +776,9 @@ with sync_playwright() as p:
         assert page.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName")=="none"
         assert page.locator("#welcome-date").evaluate("e=>e.dateTime===localDay()")
         print(f"V11.5 exact complete chapter inventory and reduced-motion welcome passed at {width}x{height}.",flush=True)
-        theory_all=[p for p,m in expected["resources"].items() if m["type"]=="Theory" and not m["draft"]]
+        theory_all=learner_theory_paths(expected["resources"])
+        actual_hidden=set(page.evaluate("""async()=>Object.entries((await getMetrics()).resources).filter(([p,m])=>isLearnerHiddenDoc(p,m)).map(([p])=>p)"""))
+        assert actual_hidden==hidden_paths, {"missing": sorted(hidden_paths-actual_hidden), "unexpected": sorted(actual_hidden-hidden_paths)}
         expect(page.locator("#theory-total")).to_have_text(str(len(theory_all)))
         for c in page.locator(".chapter-card .primary-chapter-links a[data-study-section=Concepts]").evaluate_all("""els=>els.map(e=>({id:new URL(e.href).searchParams.get('doc').split('/')[1],text:e.querySelector('.study-tag[data-role=theory-count]')?.textContent,video:e.querySelector('.study-tag[data-kind=video-theory]')?.textContent}))"""):
             n=sum(p.startswith("Chapters/"+c["id"]+"/Concepts/") for p in theory_all)
@@ -978,7 +1005,7 @@ with sync_playwright() as p:
         page.locator("#metrics-chapter").select_option(chapter["id"])
 
         mocks=[f for f in chapter["records"] if f["category"]=="mock" and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
-        theory=[p for p,m in expected["resources"].items() if p.startswith("Chapters/"+chapter["id"]+"/") and m["type"]=="Theory" and not m["draft"]]
+        theory=learner_theory_paths(expected["resources"], "Chapters/"+chapter["id"]+"/")
         expected_values=page.evaluate("(values)=>values.map(n=>n.toLocaleString('en-IN'))",[len(theory),len({v["id"] for v in expected["videoCatalog"].get(chapter["id"],[])}),chapter["totals"]["mcq"],len(mocks),chapter["totals"]["pyq"],chapter["totals"]["imported"],chapter["totals"]["embedded"]])
         expect(page.locator(".mock-question-total")).to_have_text(f"{sum(f['slots'] for f in mocks):,} questions")
         assert page.locator(".metric-tile strong").all_text_contents()==expected_values
@@ -1109,6 +1136,14 @@ with sync_playwright() as p:
         expect(page.locator("#original-index")).to_have_count(0)
         expect(page.locator("#reader-concept-videos")).to_be_visible()
         fit()
+        go({"doc":"Chapters/Child-Health-Nursing/Concepts/"})
+        ready()
+        assert archive_fixture not in page.locator(".file-card[href]").evaluate_all("els=>els.map(a=>new URL(a.href).searchParams.get('doc'))")
+        go({"doc":archive_fixture})
+        ready()
+        assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p&&isArchivalEvidenceDoc(p)&&!isEditorialCoverageMap(p)", archive_fixture)
+        expect(page.locator("#content h1").first).to_contain_text("evidence and curriculum checkpoint")
+        expect(page.locator("#content")).to_contain_text("Publication gates")
         go({"doc":"Chapters/Respiratory-System/Revision/"})
         ready()
         expect(page.locator(".file-card").first).to_be_visible()
