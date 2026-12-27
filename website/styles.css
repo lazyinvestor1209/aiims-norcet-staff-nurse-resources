@@ -1836,7 +1836,7 @@ html:root :is(#reader,#progress-page) .progress-video-item .video-done-toggle{
    disclosure immediately beside its actual navigation without smaller text. */
 html.studio-react #reader .reader-head{grid-template-columns:minmax(0,1fr);row-gap:2px}
 html.studio-react #reader #reader-sections-panel{margin:0;padding:0}
-html.studio-react #reader #reader-sections-panel>summary{min-height:38px;padding:4px 8px}
+html.studio-react #reader #reader-sections-panel>summary{min-height:44px;padding:4px 8px}
 html.studio-react #reader #reader-sections-panel .study-panel-body{padding:3px 5px 5px}
 html.studio-react #reader #reader-sections-panel .tabs{gap:4px;margin:0}
 html.studio-react #reader #reader-sections-panel .tabs a{min-height:44px;padding:4px 7px}
