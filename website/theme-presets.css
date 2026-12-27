@@ -5,15 +5,17 @@ html[data-theme-preset="sky"] {
  --card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
  --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
  --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
- --workspace-canvas:var(--bg);--workspace-canvas-wash:var(--accent-bg);
+ --workspace-canvas:#f2f7f6;--workspace-canvas-wash:#e8f3ed;
 }
 html[data-theme-preset="mint"] {
  color-scheme:light;--bg:#eff7f3; --paper:#ffffff; --ink:#163831; --muted:#48635b; --line:#c8ded3; --accent:#196550; --accent-bg:#e0f2e9; --link:#165947; --theme-action:#196550; --theme-on-action:#ffffff; --theme-action-hover:#134c3d; --hero:#163d33; --theme-hero-glow:#266b53; --hero-text:#e0f5e9; --theme-hero-em:#bcf1d5; --focus:#196550;
  --card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
  --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
  --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
  --workspace-canvas:#f2f7f6;--workspace-canvas-wash:#e8f3ed;
@@ -23,6 +25,7 @@ html[data-theme-preset="sand"] {
  --card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
  --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
  --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
  --workspace-canvas:var(--bg);--workspace-canvas-wash:var(--accent-bg);
@@ -32,6 +35,7 @@ html[data-theme-preset="midnight"] {
  --card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
  --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
  --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
  --workspace-canvas:var(--bg);--workspace-canvas-wash:var(--accent-bg);
@@ -41,17 +45,26 @@ html[data-theme-preset="forest"] {
  --card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action);--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
  --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
  --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
  --workspace-canvas:var(--bg);--workspace-canvas-wash:var(--accent-bg);
 }
-html[data-theme-preset] { background:var(--bg); }
-html[data-theme-preset] body { background:var(--bg);color:var(--ink); }
+html[data-theme-preset] { background-color:var(--bg); }
+html[data-theme-preset] body { background-color:var(--bg);color:var(--ink); }
 html[data-theme-preset] .result-hero {
  background:radial-gradient(ellipse at 95% 0,var(--theme-hero-glow) 0,transparent 64%),var(--hero);color:#fff;
 }
 html[data-theme-preset] #home .hero h1 em {color:var(--accent)}
 html[data-theme-preset] #home .hero-copy>p:not(.eyebrow) {color:var(--muted)}
+/* Studio's existing hero has a dark surface in every scheme. Its copy uses
+   the measured light-on-dark hero roles, never the page's dark muted ink. */
+html[data-theme-preset].studio-react #home .hero {
+ background:radial-gradient(ellipse at 100% 0,var(--theme-hero-glow),transparent 61%),var(--studio-hero);
+ color:var(--studio-onhero);
+}
+html[data-theme-preset].studio-react #home .hero h1 em {color:var(--theme-hero-em)}
+html[data-theme-preset].studio-react #home .hero-copy>p:not(.eyebrow) {color:var(--studio-subhero)}
 html[data-theme-preset] :is(button.primary,.primary-action,.quiz-panel .primary-action,#home .hero-actions .cta) {
  background:var(--theme-action);color:var(--theme-on-action);border-color:var(--theme-action);
 }
@@ -60,6 +73,8 @@ html[data-theme-preset] :is(button.primary,.primary-action,.quiz-panel .primary-
   background:var(--theme-action-hover);color:var(--theme-on-action);border-color:var(--theme-action-hover);
  }
 }
+html[data-theme-preset].studio-react #home .hero-actions .cta {border-color:var(--theme-hero-em)}
+html[data-theme-preset].studio-react #home .hero :is(a,button):focus-visible {outline-color:var(--theme-hero-em)}
 html[data-theme-preset] :is(a,button,input,select,summary):focus-visible {
  outline-color:var(--focus);
 }

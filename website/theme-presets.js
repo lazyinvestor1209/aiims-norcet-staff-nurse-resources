@@ -18,10 +18,10 @@
   Object.freeze({id:'forest',label:'Forest dark',scheme:'dark'})
  ]);
  const valid=value=>OPTIONS.some(o=>o.id===value);
- const migrate=value=>value==='dark'?'midnight':value==='light'?'mint':'system';
+ const migrate=value=>value==='dark'?'midnight':value==='light'?'sky':'system';
  function resolve(value,dark){
   const id=valid(value)?value:'system';
-  return id==='system'?(dark?'midnight':'mint'):id;
+  return id==='system'?(dark?'midnight':'sky'):id;
  }
  function scheme(id){return OPTIONS.find(o=>o.id===id)?.scheme||'light'}
  function getStored(key){try{return env.localStorage?.getItem(key)||null}catch{return null}}
