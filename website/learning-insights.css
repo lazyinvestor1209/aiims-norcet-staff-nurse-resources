@@ -33,3 +33,20 @@
  #home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel) .learning-card{padding:8px;gap:5px}
  #home :is(#chapter-insights-panel,#weekly-challenge-panel,#full-syllabus-history-panel)>summary{font-size:.9rem}
 }
+
+/* History navigation uses a stable 10-record window; controls are compact and
+   stay reachable when a large history is scrolled on a touch screen. */
+#home .history-pagination,#recent .history-pagination,.home-video-resume-history .history-pagination {
+ display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px;align-items:center;min-width:0;margin:2px 0;padding:2px 0;grid-column:1/-1;
+}
+#home .history-pagination button,#recent .history-pagination button,.home-video-resume-history .history-pagination button {
+ min-width:44px;min-height:44px;width:auto;padding:4px 8px;font-size:.78rem;line-height:1.25;border:1px solid var(--line);border-radius:var(--ds-radius,9px);background:var(--paper);color:var(--accent);white-space:nowrap;
+}
+#home .history-pagination button:disabled,#recent .history-pagination button:disabled,.home-video-resume-history .history-pagination button:disabled{opacity:.5;cursor:default}
+#home .history-pagination button:focus-visible,#recent .history-pagination button:focus-visible,.home-video-resume-history .history-pagination button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.history-page-range{font-size:.75rem;line-height:1.3;text-align:center;color:var(--muted);overflow-wrap:anywhere;min-width:0}
+#test-history-panel .insight-filter>select,#test-history-panel .timing-history .insight-filter>select{width:auto;max-width:100%;min-width:0;flex:0 1 auto;padding-inline:8px}
+@media(max-width:360px){#home .history-pagination,#recent .history-pagination,.home-video-resume-history .history-pagination{gap:4px}#home .history-pagination button,#recent .history-pagination button,.home-video-resume-history .history-pagination button{padding-inline:6px}}
+
+#home .history-video-filter{justify-self:start;width:auto;min-height:44px;min-width:44px;padding:4px 8px;font-size:.78rem;border:1px solid var(--line);border-radius:var(--ds-radius,9px);background:var(--paper);color:var(--accent)}
+#home .history-video-filter:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
