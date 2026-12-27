@@ -29,7 +29,7 @@
 
 **Exam clue:** Do not extrapolate a cold-chain test to vaccines for which it is unsuitable.
 
-**Source locator:** [Adda247 NORCET10 Mains topic table — vaccine shake test](https://www.adda247.com/exams/nursing/aiims-norcet-10-exam-analysis/). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** Adda247 NORCET10 Mains topic table — vaccine shake test. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported vaccine shake-test topic; independent limitation of the method.
 

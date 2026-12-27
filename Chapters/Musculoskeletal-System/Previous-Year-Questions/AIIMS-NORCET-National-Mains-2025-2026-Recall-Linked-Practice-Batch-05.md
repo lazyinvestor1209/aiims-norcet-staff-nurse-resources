@@ -29,7 +29,7 @@
 
 **Exam clue:** Bone adapts to mechanical stress; do not advance weight bearing before authorization.
 
-**Source locator:** [NextNurse Q45](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q45. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported Q45 mentions bone remodelling and Wolff law; adapted post-union rehabilitation concept.
 

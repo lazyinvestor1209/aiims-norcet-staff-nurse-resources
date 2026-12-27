@@ -29,7 +29,7 @@
 
 **Exam clue:** Gluten-free labeling does not eliminate contamination during meal preparation.
 
-**Source locator:** [NextNurse Q122 celiac dietary restrictions](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q122 celiac dietary restrictions. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported grain restriction; adaptation addresses a separate food preparation safety objective.
 

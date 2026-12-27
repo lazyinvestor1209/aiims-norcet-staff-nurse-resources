@@ -29,7 +29,7 @@
 
 **Exam clue:** BSGE/ESGE operative hysteroscopy fluid guidance, lower thresholds for renal/cardiac disease.
 
-**Source locator:** [NextNurse reported Q95 hysteroscopic distension medium](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q95 hysteroscopic distension medium. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Independently written clinical or programme application of a reported topic; not verbatim or an official AIIMS answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** BSGE/ESGE monitoring section specifies repeated calculation and communication; this is distinct from the individual maximum deficit threshold.
 
-**Source locator:** [NextNurse NORCET11 Mains reported Q95 hysteroscopic distension medium](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET11 Mains reported Q95 hysteroscopic distension medium. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Independent operative-fluid documentation practice inspired by reported use of distension fluid, not official wording/key.
 

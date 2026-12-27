@@ -29,7 +29,7 @@
 
 **Exam clue:** Health anxiety can present as avoidance, not only repeated reassurance seeking.
 
-**Source locator:** [NextNurse Q28 illness anxiety disorder](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q28 illness anxiety disorder. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported diagnostic name; independent subtype recognition.
 

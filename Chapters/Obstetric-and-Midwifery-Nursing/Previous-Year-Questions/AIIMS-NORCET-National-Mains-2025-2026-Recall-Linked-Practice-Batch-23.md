@@ -29,7 +29,7 @@
 
 **Exam clue:** Carboprost prescribing information: transient temperature elevations may occur with postpartum use.
 
-**Source locator:** [NextNurse reported NORCET11 Mains carboprost PPH topic](https://nextnurse.in/pyq/norcet/subjects/obstetrics-and-gynaecology). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET11 Mains carboprost PPH topic. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical or programme application inspired by a reported NORCET topic; not actual exam wording or official answer key.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Look-alike sound-alike medicine safety.
 
-**Source locator:** [NextNurse NORCET-10 Mains (reported 2026) Q120 (current listing; previous snapshot Q138) — Look-alike sound-alike medicine safety.](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-10 Mains (reported 2026) Q120 (current listing; previous snapshot Q138) — Look-alike sound-alike medicine safety.. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** New prescription indication objective, not original reported tall-man lettering question. Original practice, not actual exam wording or official answer key.
 

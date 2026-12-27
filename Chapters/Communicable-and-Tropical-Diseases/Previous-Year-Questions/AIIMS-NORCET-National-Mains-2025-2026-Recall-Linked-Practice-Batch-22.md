@@ -29,7 +29,7 @@
 
 **Exam clue:** WHO prevention of sexual transmission: partners of pregnant women returning from transmission areas should use precautions throughout pregnancy.
 
-**Source locator:** [Adda247 NORCET10 Mains reported topics: Community/Pediatrics: Zika virus](https://www.adda247.com/exams/nursing/aiims-norcet-10-exam-analysis/). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** Adda247 NORCET10 Mains reported topics: Community/Pediatrics: Zika virus. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical decision inspired by the reported topic; no verbatim exam content or official key claimed.
 

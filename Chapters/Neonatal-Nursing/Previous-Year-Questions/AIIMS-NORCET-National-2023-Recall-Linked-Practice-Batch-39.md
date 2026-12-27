@@ -29,7 +29,7 @@
 
 **Exam clue:** AAP 2022 neonatal hyperbilirubinemia guideline KAS16 post-phototherapy follow-up.
 
-**Source locator:** [NextNurse reported NORCET4 Q122 and Q128 neonatal phototherapy](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q122 and Q128 neonatal phototherapy. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** WHO guidelines on drawing blood, section 7.2.2 pediatric/neonatal capillary skin antisepsis.
 
-**Source locator:** [NextNurse reported NORCET4 Q123 neonatal heel-prick sample](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q123 neonatal heel-prick sample. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -95,7 +95,7 @@
 
 **Exam clue:** Spina Bifida Association neurosurgery guideline, prenatal to infant care and early closure.
 
-**Source locator:** [NextNurse reported NORCET4 Q118 and Q131 myelomeningocele protection](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q118 and Q131 myelomeningocele protection. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

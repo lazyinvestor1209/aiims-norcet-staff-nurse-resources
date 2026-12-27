@@ -29,7 +29,7 @@
 
 **Exam clue:** Healthy life expectancy modifies ordinary survival estimates using measured health loss.
 
-**Source locator:** [NextNurse reported Q131 (Sullivan index)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q131 (Sullivan index). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported index name; adaptation tests the necessary methodological input, not the same index identification.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** General marital fertility rate differs from the general fertility rate in the denominator used.
 
-**Source locator:** [NextNurse reported Q60 (fertility rates)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q60 (fertility rates). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported combined GFR and GMFR computation; adaptation isolates the official denominator to avoid ambiguity over numerators.
 

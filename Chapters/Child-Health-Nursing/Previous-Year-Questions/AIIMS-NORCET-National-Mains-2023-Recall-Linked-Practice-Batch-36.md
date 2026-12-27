@@ -29,7 +29,7 @@
 
 **Exam clue:** CDC Pink Book measles, vaccine precautions and spacing.
 
-**Source locator:** [NextNurse reported NORCET5 Q33 live measles vaccine](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q33 live measles vaccine. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** CDC Pink Book measles, contraindications when first-degree relative has inherited immunodeficiency.
 
-**Source locator:** [NextNurse reported NORCET5 Q33 live measles vaccine](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q33 live measles vaccine. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 

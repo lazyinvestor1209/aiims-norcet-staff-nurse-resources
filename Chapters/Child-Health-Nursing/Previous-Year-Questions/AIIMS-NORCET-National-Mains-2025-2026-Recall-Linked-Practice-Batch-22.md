@@ -29,7 +29,7 @@
 
 **Exam clue:** CF Foundation, New Issues 1: screen pancreatic-sufficient patients annually.
 
-**Source locator:** [Careers360 NORCET11 Mains topic list: Topic list: cystic fibrosis](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** Careers360 NORCET11 Mains topic list: Topic list: cystic fibrosis. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical decision inspired by the reported topic; no verbatim exam content or official key claimed.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Complete transection without tissue loss distinguishes classic grade IV from III and V.
 
-**Source locator:** [NextNurse Q58 AAST colon trauma](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q58 AAST colon trauma. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported grade III injury; independent case tests the adjacent grade IV definition using explicitly classic AAST classification.
 

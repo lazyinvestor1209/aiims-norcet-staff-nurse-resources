@@ -29,7 +29,7 @@
 
 **Exam clue:** CFF pancreatic enzyme dosing limits and review above 2,500 units/kg/meal.
 
-**Source locator:** [NextNurse reported NORCET7 Q129 pancreatic enzymes in cystic fibrosis](https://nextnurse.in/pyq/norcet/norcet-norcet-7-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET7 Q129 pancreatic enzymes in cystic fibrosis. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET7 Mains reported topic; not actual exam wording or official answer key.
 

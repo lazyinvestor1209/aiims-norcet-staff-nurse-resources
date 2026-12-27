@@ -29,7 +29,7 @@
 
 **Exam clue:** Cholinesterase inhibition can prolong blockade from drugs metabolized by that enzyme.
 
-**Source locator:** [NextNurse Q131 organophosphorus poisoning](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q131 organophosphorus poisoning. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported early airway management; independent medication-safety issue during clinician-directed intubation.
 

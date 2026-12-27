@@ -29,7 +29,7 @@
 
 **Exam clue:** Specify the classification system and whether the change is relative or absolute.
 
-**Source locator:** [NextNurse Q17 AKIN staging](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q17 AKIN staging. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported AKIN purpose; independent comparison of historical and KDIGO time-window definitions.
 

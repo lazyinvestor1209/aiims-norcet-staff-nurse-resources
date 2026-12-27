@@ -29,7 +29,7 @@
 
 **Exam clue:** RIFLE is historical; use current local AKI classification for clinical care.
 
-**Source locator:** [NextNurse Q53 historical AKI classification](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q53 historical AKI classification. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported classification topic; independent case tests the specific historical duration criterion.
 

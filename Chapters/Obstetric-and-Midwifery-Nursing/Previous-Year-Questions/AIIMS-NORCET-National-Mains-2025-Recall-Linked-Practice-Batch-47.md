@@ -29,7 +29,7 @@
 
 **Exam clue:** Congenital infection associated with hydrops; parvovirus listed among reported possibilities.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q141 — Congenital infection associated with hydrops; parvovirus listed among reported possibilities.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q141 — Congenital infection associated with hydrops; parvovirus listed among reported possibilities.. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Independent maternal parvovirus care objective; no assertion about correctness of original recalled options.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Methadone product warning on existing sedation; an individual clinical review precedes further dosing.
 
-**Source locator:** [NextNurse reported NORCET11 Mains Q12 pharmacology: opioid substitution](https://nextnurse.in/pyq/norcet/subjects/pharmacology). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET11 Mains Q12 pharmacology: opioid substitution. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical or programme application inspired by a reported NORCET topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Indian Psychiatric Society ECT guideline, informed consent section; reassess capacity and obtain own consent once regained.
 
-**Source locator:** [NextNurse reported Q151 electroconvulsive therapy](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q151 electroconvulsive therapy. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical or programme application inspired by a reported NORCET topic; not actual exam wording or official answer key.
 

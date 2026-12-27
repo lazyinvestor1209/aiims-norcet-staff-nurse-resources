@@ -29,7 +29,7 @@
 
 **Exam clue:** Avoid delaying definitive emergency birth for a redundant intervention.
 
-**Source locator:** [NextNurse Q110 cord prolapse maternal position](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q110 cord prolapse maternal position. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported cord prolapse position; independent evaluation of proposed added bladder filling.
 

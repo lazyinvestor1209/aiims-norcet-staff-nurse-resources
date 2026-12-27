@@ -29,7 +29,7 @@
 
 **Exam clue:** ARUP Consult CSF leak laboratory testing, caveat for vitreous humor.
 
-**Source locator:** [NextNurse reported NORCET4 Q16 cerebrospinal fluid leak](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q16 cerebrospinal fluid leak. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Consortium for Spinal Cord Medicine guideline, recommendation 2.16.
 
-**Source locator:** [NextNurse reported NORCET4 Q70 autonomic dysreflexia](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q70 autonomic dysreflexia. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -95,7 +95,7 @@
 
 **Exam clue:** Consortium for Spinal Cord Medicine guideline, recommendation 4.5 rationale on diagnostic urodynamics.
 
-**Source locator:** [NextNurse reported NORCET4 Q70 autonomic dysreflexia](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q70 autonomic dysreflexia. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

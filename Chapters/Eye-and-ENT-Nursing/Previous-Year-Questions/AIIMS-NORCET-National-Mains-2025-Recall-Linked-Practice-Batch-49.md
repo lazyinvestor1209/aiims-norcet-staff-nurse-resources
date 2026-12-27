@@ -29,7 +29,7 @@
 
 **Exam clue:** Peritonsillar abscess (quinsy).
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q86 — Peritonsillar abscess (quinsy).](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q86 — Peritonsillar abscess (quinsy).. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** New escalation for possible extension, not original terminology.
 

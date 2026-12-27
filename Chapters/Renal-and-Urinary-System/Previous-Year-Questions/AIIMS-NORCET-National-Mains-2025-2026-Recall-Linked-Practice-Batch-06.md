@@ -29,7 +29,7 @@
 
 **Exam clue:** Alport can affect kidney, hearing and ocular basement membranes; anterior lenticonus is characteristic.
 
-**Source locator:** [Adda247 PDF p10 Alport syndrome topic](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** Adda247 PDF p10 Alport syndrome topic. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported Alport clinical combination; adaptation isolates a specific ocular feature in an already diagnosed patient.
 

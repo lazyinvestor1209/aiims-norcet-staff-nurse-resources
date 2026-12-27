@@ -29,7 +29,7 @@
 
 **Exam clue:** JSSK sick newborn entitlements.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q62 — JSSK sick newborn entitlements.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q62 — JSSK sick newborn entitlements.. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** New outborn newborn mother's admission diet application, not general infant service entitlement.
 

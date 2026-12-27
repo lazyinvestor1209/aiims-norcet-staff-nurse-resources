@@ -29,7 +29,7 @@
 
 **Exam clue:** Compare pressure with the individual's baseline, not only general population ranges.
 
-**Source locator:** [NextNurse Q52 autonomic dysreflexia](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q52 autonomic dysreflexia. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported severe hypertension with spinal cord injury; independent subtle-relative-rise recognition.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Conditioning on unaffected status changes the carrier probability from 1/2 to 2/3 in the simplified pedigree.
 
-**Source locator:** [NextNurse Q6 CF inheritance](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q6 CF inheritance. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported affected-child chance; adaptation tests a distinct conditional genetic counseling calculation.
 

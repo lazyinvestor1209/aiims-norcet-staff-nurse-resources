@@ -29,7 +29,7 @@
 
 **Exam clue:** Recognition of Kawasaki disease and related care.
 
-**Source locator:** [NextNurse NORCET-9 Prelims (reported 2025), Q59 (current listing; earlier snapshot Q74) — Recognition of Kawasaki disease and related care.](https://nextnurse.in/pyq/norcet/norcet-norcet-9-prelims). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-9 Prelims (reported 2025), Q59 (current listing; earlier snapshot Q74) — Recognition of Kawasaki disease and related care.. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** New ongoing medication safety objective, not reported diagnostic signs. Original current-guidance practice, not actual exam wording or official answer key.
 

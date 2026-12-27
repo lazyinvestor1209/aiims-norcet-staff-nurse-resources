@@ -29,7 +29,7 @@
 
 **Exam clue:** India NHM immunization handbook, cold-chain shake-test control.
 
-**Source locator:** [NextNurse reported NORCET5 reported vaccine freeze-damage assessment](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 reported vaccine freeze-damage assessment. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 

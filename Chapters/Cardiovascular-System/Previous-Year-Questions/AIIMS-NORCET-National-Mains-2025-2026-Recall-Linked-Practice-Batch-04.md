@@ -29,7 +29,7 @@
 
 **Exam clue:** Record pedal pulse baseline before femoral access.
 
-**Source locator:** [NPrep reported NORCET 11 Mains (2026) item](https://nprep.in/question-answer/a-patient-underwent-femoral-artery-catheterization-after-the-procedure-the-affected-leg-OUjOsIj4M_0jKkUuM5Njd). Coaching-reported answer or concept: Immediate assessment and escalation; adapted answer C. No official AIIMS key verified.
+**Source locator:** NPrep reported NORCET 11 Mains (2026) item. Coaching-reported answer or concept: Immediate assessment and escalation; adapted answer C. No official AIIMS key verified.
 
 **Historical qualification:** Original recall tests emergency response after access; that objective is already covered, so the independent related question tests the verified preprocedural pedal pulse baseline to distinguish pre-existing PAD from an acute change.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Assess postoperative fever and cause of tachycardia.
 
-**Source locator:** [NPrep reported NORCET 11 Mains (2026) item](https://nprep.in/question-answer/a-client-is-on-postoperative-day-5-after-coronary-artery-bypass-grafting-3FnzAOk8bEBMQMFMcDjsp). Coaching-reported answer or concept: Address fever/underlying cause and review; adapted answer D. No official AIIMS key verified.
+**Source locator:** NPrep reported NORCET 11 Mains (2026) item. Coaching-reported answer or concept: Address fever/underlying cause and review; adapted answer D. No official AIIMS key verified.
 
 **Historical qualification:** Independent case avoids the original numeric details and does not imply fever alone proves infection.
 

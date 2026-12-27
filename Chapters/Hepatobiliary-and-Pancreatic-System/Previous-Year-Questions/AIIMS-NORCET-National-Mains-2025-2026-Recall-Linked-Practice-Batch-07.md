@@ -29,7 +29,7 @@
 
 **Exam clue:** After Kasai, stool color and jaundice trends are useful observations alongside formal surveillance.
 
-**Source locator:** [NextNurse reported Q57 (Kasai operation)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q57 (Kasai operation). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported indication question; adaptation assesses a distinct post-operative nursing observation.
 

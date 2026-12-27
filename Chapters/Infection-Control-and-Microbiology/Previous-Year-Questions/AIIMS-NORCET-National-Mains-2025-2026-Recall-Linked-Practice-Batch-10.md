@@ -29,7 +29,7 @@
 
 **Exam clue:** For meningococcal occupational assessment, distinguish actual secretion exposure from routine brief contact.
 
-**Source locator:** [NextNurse Q144 bacterial meningitis](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q144 bacterial meningitis. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported isolation and antibiotics for meningitis; distinct staff occupational exposure assessment.
 

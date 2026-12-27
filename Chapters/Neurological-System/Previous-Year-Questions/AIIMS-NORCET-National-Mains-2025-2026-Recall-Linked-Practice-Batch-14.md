@@ -29,7 +29,7 @@
 
 **Exam clue:** Persistent high clinical suspicion deserves further investigation even after a negative assay.
 
-**Source locator:** [NextNurse Q18 nasal CSF testing](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q18 nasal CSF testing. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported nasal-fluid testing; independent follow-up of negative specific assay.
 

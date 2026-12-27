@@ -29,7 +29,7 @@
 
 **Exam clue:** Silverman-Andersen uses five components, each scored 0 to 2.
 
-**Source locator:** [NextNurse Q19 respiratory distress scoring](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q19 respiratory distress scoring. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported scale identification; adaptation independently tests scoring on one specific component.
 

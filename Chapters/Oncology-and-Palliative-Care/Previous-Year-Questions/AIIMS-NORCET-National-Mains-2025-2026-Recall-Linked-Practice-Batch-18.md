@@ -29,7 +29,7 @@
 
 **Exam clue:** Venous obstruction can affect the route by which IV medicines reach central circulation.
 
-**Source locator:** [NextNurse Q76 superior vena cava syndrome](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q76 superior vena cava syndrome. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported SVCS presentation; independent access planning.
 

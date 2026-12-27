@@ -29,7 +29,7 @@
 
 **Exam clue:** Simulation performance should not be generalized to clinical outcome superiority.
 
-**Source locator:** [NextNurse Q18 fluid resuscitation push-pull](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q18 fluid resuscitation push-pull. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported rapid fluid delivery technique; independent interpretation of comparative study evidence.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Know which population a pediatric maintenance-fluid guideline actually addresses.
 
-**Source locator:** [NextNurse Q34 pediatric maintenance volume](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q34 pediatric maintenance volume. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported maintenance-volume calculation; independent scope and neonatal exclusion.
 

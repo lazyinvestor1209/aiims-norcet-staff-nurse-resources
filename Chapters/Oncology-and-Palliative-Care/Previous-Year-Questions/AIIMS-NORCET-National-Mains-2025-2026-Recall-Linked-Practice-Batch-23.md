@@ -29,7 +29,7 @@
 
 **Exam clue:** ZUSDURI prescribing information 2.4 and patient counselling; recommendations apply specifically to this product.
 
-**Source locator:** [NextNurse reported Q44 intravesical mitomycin](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q44 intravesical mitomycin. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical or programme application inspired by a reported NORCET topic; not actual exam wording or official answer key.
 

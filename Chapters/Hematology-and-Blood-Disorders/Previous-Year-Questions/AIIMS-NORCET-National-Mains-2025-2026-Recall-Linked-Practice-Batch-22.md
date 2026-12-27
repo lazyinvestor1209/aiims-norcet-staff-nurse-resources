@@ -29,7 +29,7 @@
 
 **Exam clue:** DARZALEX FASPRO prescribing information, serological testing: Kell antigens are sensitive to DTT.
 
-**Source locator:** [Careers360 NORCET11 Mains topic list: Topic list: multiple myeloma](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** Careers360 NORCET11 Mains topic list: Topic list: multiple myeloma. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical decision inspired by the reported topic; no verbatim exam content or official key claimed.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Prescriber-directed withdrawal matters; sudden cessation can produce significant reactions.
 
-**Source locator:** [NextNurse Q42 phenelzine dietary advice](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q42 phenelzine dietary advice. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported phenelzine food interactions; independent abrupt-withdrawal recognition.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Support the family through an accessible evidence-based format.
 
-**Source locator:** [NextNurse Q67 conduct disorder](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q67 conduct disorder. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported conduct disorder definition; independent programme-access decision.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Local calcium deposition may be recognized after administration, not only during an overt leak.
 
-**Source locator:** [NextNurse Q133 IV calcium administration](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q133 IV calcium administration. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported IV calcium rate safety; independent post-infusion lesion recognition.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** New exposure risk changes the testing plan even after earlier negative results.
 
-**Source locator:** [NextNurse Q140 HIV prevention of vertical transmission](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q140 HIV prevention of vertical transmission. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported vertical HIV prevention; independent maternal-viremia-triggered infant assessment under named guideline.
 

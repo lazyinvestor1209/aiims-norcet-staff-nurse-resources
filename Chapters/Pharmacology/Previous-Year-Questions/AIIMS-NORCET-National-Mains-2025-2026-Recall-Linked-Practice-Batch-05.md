@@ -29,7 +29,7 @@
 
 **Exam clue:** Conventional solvent-based paclitaxel: verify compatible non-PVC equipment and label-specified filtration.
 
-**Source locator:** [NextNurse Q48](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q48. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported Q48 concerns paclitaxel equipment; narrowed to conventional solution formulation to avoid confusion with other paclitaxel products.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** New methyldopa may cause temporary sedation; assess and counsel safely.
 
-**Source locator:** [NPrep direct item methyldopa effects](https://nprep.in/question-answer/in-a-child-with-high-blood-pressure-receiving-methyldopa-what-should-the-A7Kq6I6d_2n0IFgZEEBXd). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NPrep direct item methyldopa effects. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported NORCET9 directly asks methyldopa adverse effects; independent stable adult case rather than the reported pediatric wording.
 

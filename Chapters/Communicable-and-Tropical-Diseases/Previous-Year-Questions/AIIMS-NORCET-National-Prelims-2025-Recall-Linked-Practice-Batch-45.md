@@ -29,7 +29,7 @@
 
 **Exam clue:** Asymptomatic pathogen carriage.
 
-**Source locator:** [NextNurse NORCET-9 Prelims (reported 2025) Q7 (current listing; earlier Q1) — Asymptomatic pathogen carriage.](https://nextnurse.in/pyq/norcet/norcet-norcet-9-prelims). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-9 Prelims (reported 2025) Q7 (current listing; earlier Q1) — Asymptomatic pathogen carriage.. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** New named-guideline carrier investigation objective, not original terminology. Original current-guidance practice.
 

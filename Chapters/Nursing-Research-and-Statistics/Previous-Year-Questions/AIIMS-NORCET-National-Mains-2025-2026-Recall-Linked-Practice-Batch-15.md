@@ -29,7 +29,7 @@
 
 **Exam clue:** Person-time is counted while a participant is under observation and at risk of the defined event.
 
-**Source locator:** [NextNurse Q117 incidence person-years](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q117 incidence person-years. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported incidence-density arithmetic; independent construction of denominator at first event.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Comparing crude and age-stratified estimates helps identify confounding.
 
-**Source locator:** [NextNurse Q116 confounding](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q116 confounding. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported confounder recognition; independent stratified-data interpretation.
 

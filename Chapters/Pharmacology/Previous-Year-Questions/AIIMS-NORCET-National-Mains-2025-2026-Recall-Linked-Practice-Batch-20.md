@@ -29,7 +29,7 @@
 
 **Exam clue:** Reduction in secretions can have a downside when mucus becomes difficult to clear.
 
-**Source locator:** [NextNurse Q84 preoperative atropine use](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q84 preoperative atropine use. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported atropine secretion effect; independent drug-specific respiratory safety recognition.
 

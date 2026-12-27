@@ -29,7 +29,7 @@
 
 **Exam clue:** NHA FAQ specifically addresses a newborn joining a five-member family with benefits remaining.
 
-**Source locator:** [NextNurse reported NORCET11 Mains Q4 financial protection scheme](https://nextnurse.in/pyq/norcet/subjects/community-health-nursing). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET11 Mains Q4 financial protection scheme. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical or programme application inspired by a reported NORCET topic; not actual exam wording or official answer key.
 

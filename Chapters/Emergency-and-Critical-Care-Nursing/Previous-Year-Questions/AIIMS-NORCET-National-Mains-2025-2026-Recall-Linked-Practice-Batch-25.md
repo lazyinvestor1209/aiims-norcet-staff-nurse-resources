@@ -29,7 +29,7 @@
 
 **Exam clue:** WHO South-East Asia snakebite guideline criteria for repeating antivenom.
 
-**Source locator:** [NextNurse NORCET8 Mains reported Q10 snakebite initial care](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported Q10 snakebite initial care. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application of a reported NORCET8 Mains nursing topic, not verbatim and not an official AIIMS key.
 

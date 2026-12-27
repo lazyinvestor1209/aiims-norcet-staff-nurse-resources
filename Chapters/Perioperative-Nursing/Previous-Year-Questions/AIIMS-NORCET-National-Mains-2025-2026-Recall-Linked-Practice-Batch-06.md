@@ -29,7 +29,7 @@
 
 **Exam clue:** After appropriate assessment, diaphragmatic irritation can explain referred shoulder-tip pain.
 
-**Source locator:** [NextNurse Q127 laparoscopic referred pain](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q127 laparoscopic referred pain. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported gas-related mechanism; independent item specifically tests the nerve pathway rather than asking which complication occurred.
 

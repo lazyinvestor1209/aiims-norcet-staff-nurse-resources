@@ -29,7 +29,7 @@
 
 **Exam clue:** Hemarthrosis management.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q88 — Hemarthrosis management.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q88 — Hemarthrosis management.. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** New post-bleed assessment objective, distinct from original acute treatment.
 
