@@ -636,7 +636,9 @@ def verify_master_series(page, inventory):
             # Use an isolated mock catalog only; no attempt is started. IST Monday
             # rollover and midweek publication may not silently change the featured paper.
             from datetime import datetime, timezone
-            week_page=ctx.new_page()
+            # A dedicated context prevents Playwright's fixed clock from leaking into timed-attempt checks.
+            week_ctx=page.context.browser.new_context(viewport=page.viewport_size)
+            week_page=week_ctx.new_page()
             try:
                 initial=list(records[:8])
                 added=dict(initial[-1], path="Mock-Tests/NORCET-Mains-Test-Series-009-160.md", title="Synthetic test only")
@@ -656,7 +658,7 @@ def verify_master_series(page, inventory):
                 expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-006-160.md")
                 expect(week_page.locator("#catalog [data-paper]")).to_have_count(9)
             finally:
-                week_page.close()
+                week_ctx.close()
         exam=ctx.new_page()
         exam.goto(base+"?library=1", wait_until="domcontentloaded")
         entry=exam.locator("#master-series-entry")
