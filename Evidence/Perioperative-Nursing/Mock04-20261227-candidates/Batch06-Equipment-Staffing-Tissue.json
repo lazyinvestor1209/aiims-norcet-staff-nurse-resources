@@ -1,0 +1,386 @@
+{
+  "status": "provisional original candidates, not scoring or released; source-specific review and global semantic screening outstanding",
+  "source": "AORN 2026 official instrument cleaning, energy devices, staffing, RNFA and autologous tissue updates; FDA electrosurgical recommended labeling.",
+  "questions": [
+    {
+      "id": "PERI-M04-20261227-101",
+      "d": "E",
+      "topic": "AORN instrument decontamination extended fitted glove cuff",
+      "src": "https://www.aorn.org/article/key-takeaways-3-new-instrument-cleaning-guideline-updates-to-improve-sterilization-safety",
+      "stem": "A sterile-processing worker cleans instruments with the hands repeatedly below the water surface. Under AORN's 2026 instrument cleaning update, what PPE feature helps reduce fluid entering between the gown and glove?",
+      "opts": [
+        "General-purpose utility gloves with extended fitted cuffs",
+        "Short examination gloves with the wrists exposed",
+        "Gloves removed during underwater cleaning",
+        "A loose cloth sleeve placed outside bare hands"
+      ],
+      "rationales": [
+        "Extended fitted cuffs help protect the junction between the gown and utility glove, where liquid can otherwise enter during manual cleaning. Other fluid-protective PPE is still required.",
+        "Short gloves can leave the wrist area vulnerable to contaminated fluid.",
+        "Removing gloves exposes skin directly to contaminated instruments and fluids.",
+        "A cloth sleeve does not provide reliable fluid protection for the hands or wrists."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-102",
+      "d": "M",
+      "topic": "AORN cooling under PPE versus fans decontamination",
+      "src": "https://www.aorn.org/article/key-takeaways-3-new-instrument-cleaning-guideline-updates-to-improve-sterilization-safety",
+      "stem": "Staff in an instrument decontamination room are uncomfortable from heat while wearing required PPE. Which approach aligns with AORN's 2026 update?",
+      "opts": [
+        "Consider an appropriate cooling device under PPE while avoiding fans that disrupt airflow",
+        "Remove face and hand protection during each cleaning task",
+        "Install a standing fan aimed directly at contaminated instruments",
+        "Open instrument containers and use forced air to cool the worker"
+      ],
+      "rationales": [
+        "The guideline conditionally allows cooling devices under PPE to reduce heat stress, with proper instructions for water-containing devices. Fans are discouraged because they disturb airflow and may aerosolize contaminants.",
+        "Removing essential protection increases exposure to contaminated droplets.",
+        "A fan directed at dirty instruments can spread potentially contaminated particles.",
+        "Opening containers and blowing air over dirty instruments can disperse contamination."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-103",
+      "d": "D",
+      "topic": "AORN borescope assessment new repaired loaned devices",
+      "src": "https://www.aorn.org/article/key-takeaways-3-new-instrument-cleaning-guideline-updates-to-improve-sterilization-safety",
+      "stem": "A hospital receives a repaired complex reusable surgical instrument containing narrow internal channels. The external surface looks clean and undamaged. What specific verification is emphasized in AORN's 2026 update?",
+      "opts": [
+        "Use trained borescope inspection as appropriate to assess internal channels before use",
+        "Rely exclusively on the polished external appearance",
+        "Assume repaired instruments cannot contain residual soil",
+        "Apply a new outer pack without internal inspection or validated processing"
+      ],
+      "rationales": [
+        "A borescope allows trained staff to inspect hidden internal surfaces where residue or damage may remain. The revised recommendations extend this verification to new, repaired, refurbished and loaned instruments, in addition to routine cleaning verification.",
+        "The outside of a device can look clean while inaccessible channels remain soiled or damaged.",
+        "Repair is not evidence that all internal surfaces meet cleaning and integrity requirements.",
+        "Packaging does not remove retained debris or confirm internal integrity."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-104",
+      "d": "M",
+      "topic": "AORN transport shock vibration mitigation offsite processing",
+      "src": "https://www.aorn.org/article/key-takeaways-3-new-instrument-cleaning-guideline-updates-to-improve-sterilization-safety",
+      "stem": "Contaminated surgical instruments travel by road from a hospital to an off-site processing center. Which transport concern is newly emphasized by AORN's instrument cleaning update in addition to required hazardous-material rules?",
+      "opts": [
+        "Minimize shock and vibration during transport to help prevent instrument damage",
+        "Load loose instruments so they can move freely against each other",
+        "Maximize vehicle vibration to shake off contamination",
+        "Ignore instrument protection because processing occurs later"
+      ],
+      "rationales": [
+        "Repeated vibration or impact during transport can damage delicate instruments. Appropriate transport arrangements help preserve their integrity while meeting the relevant contamination-control and transport requirements.",
+        "Loose instruments striking each other can increase physical damage.",
+        "Vibration is not a validated cleaning process and can harm instrument components.",
+        "Later processing does not necessarily repair damage incurred in transit."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-105",
+      "d": "E",
+      "topic": "AORN transport temperature humidity monitoring contaminated instruments",
+      "src": "https://www.aorn.org/article/key-takeaways-3-new-instrument-cleaning-guideline-updates-to-improve-sterilization-safety",
+      "stem": "An off-site sterile-processing service reviews conditions during transport of used surgical instruments. Which environmental factors may be monitored under the 2026 AORN update to reduce soil drying and manage microbial risk?",
+      "opts": [
+        "Temperature and humidity",
+        "Vehicle paint colour and passenger seating",
+        "Only road distance without considering instrument conditions",
+        "Only the brand of the transport trolley"
+      ],
+      "rationales": [
+        "Temperature and humidity can affect drying of organic material and microbial conditions. Monitoring them where appropriate helps maintain conditions that support effective later cleaning.",
+        "Vehicle colour and seating do not measure conditions relevant to soiled instruments.",
+        "Duration matters but does not capture the temperature and moisture exposure throughout a journey.",
+        "Trolley brand alone does not demonstrate that transport conditions are suitable."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-106",
+      "d": "M",
+      "topic": "AORN complex lumen mechanical perfusion supplementary cleaning",
+      "src": "https://www.aorn.org/article/key-takeaways-3-new-instrument-cleaning-guideline-updates-to-improve-sterilization-safety",
+      "stem": "A complex lumened surgical instrument has narrow channels that are difficult to clean manually. Which conditional recommendation is described in AORN's 2026 revision?",
+      "opts": [
+        "Use validated mechanical perfusion to supplement manual brushing and flushing as appropriate",
+        "Replace every manual cleaning step with an unvalidated blast of air",
+        "Skip lumen cleaning when the external surface is clean",
+        "Seal the device's lumen before all cleaning steps"
+      ],
+      "rationales": [
+        "Mechanical perfusion may help move cleaning solution through complex channels as an additional measure. Device instructions, required manual brushing and cleaning verification still guide the validated process.",
+        "An unvalidated air stream is not equivalent to approved cleaning or mechanical perfusion.",
+        "Hidden lumens can retain organic residue even when exterior surfaces look clean.",
+        "Sealing internal channels before cleaning prevents contact with required cleaning solutions."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-107",
+      "d": "D",
+      "topic": "FDA monopolar mixed metal plastic trocar risk",
+      "src": "https://www.fda.gov/media/87995/download",
+      "stem": "A laparoscopic team using monopolar electrosurgery discovers a hybrid trocar system made from metal and plastic. What patient safety issue is identified in the FDA's general surgical electrosurgery labeling guidance?",
+      "opts": [
+        "Hybrid trocars may allow unintended energy transfer and alternate-site burns; use compatible all-metal or all-plastic systems as directed",
+        "A hybrid trocar is required to prevent all capacitive coupling",
+        "The metal-plastic combination automatically neutralizes electrical current",
+        "The trocar type is irrelevant regardless of device labeling"
+      ],
+      "rationales": [
+        "The FDA's recommended labeling cautions against mixed metal-plastic trocar systems with monopolar active components because capacitive coupling may cause burns away from the target tissue. Correct equipment compatibility must be confirmed.",
+        "The mixed construction is specifically identified as a potential risk, not a required safeguard.",
+        "Metal and plastic do not automatically cancel the electrical energy that can be transferred through coupling.",
+        "Device compatibility and instructions for use are essential in preventing surgical energy injury."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-108",
+      "d": "M",
+      "topic": "FDA electrosurgery conductive fluid unintended thermal injury",
+      "src": "https://www.fda.gov/media/87995/download",
+      "stem": "During monopolar electrosurgery, blood and saline collect close to the active electrode. Why does the FDA's recommended labeling advise clearing conductive fluid before activation?",
+      "opts": [
+        "Fluid can conduct current or heat away from the intended tissue and cause unintended burns",
+        "Saline creates an insulating barrier that removes every burn risk",
+        "Blood automatically improves localization of energy to the target",
+        "Fluid near an electrode stops all electrical current and makes the device harmless"
+      ],
+      "rationales": [
+        "Blood and saline can conduct electrical energy or heat from the active electrode to tissue outside the intended area. Following the device's instructions and the surgical team's plan helps prevent unintended injury.",
+        "Saline conducts electricity rather than reliably insulating tissue from it.",
+        "Blood near the active electrode can create an unintended conduction pathway.",
+        "Fluid does not reliably stop the energy produced by the device."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-109",
+      "d": "E",
+      "topic": "FDA electrosurgery connecting accessories only energy off",
+      "src": "https://www.fda.gov/media/87995/download",
+      "stem": "Before a compatible electrosurgical accessory is connected to an electrosurgical unit, which safety condition should the circulating nurse confirm according to FDA-recommended labeling?",
+      "opts": [
+        "The electrosurgical energy is switched off",
+        "The unit is delivering maximum energy",
+        "The active electrode is in contact with a staff member",
+        "The return electrode alarm has been deliberately disabled"
+      ],
+      "rationales": [
+        "Connecting accessories while energy is off reduces the risk of an unexpected electrical shock or energy delivery to the patient or staff. Other manufacturer instructions still apply.",
+        "Maximum energy increases the danger of unintended activation during connection.",
+        "Contact with staff creates a risk of injury and is not a test procedure.",
+        "Disabling alarms removes safety information and does not make accessory connection safe."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-110",
+      "d": "D",
+      "topic": "FDA electrosurgery contact quality monitor neutral electrode compatibility",
+      "src": "https://www.fda.gov/media/87995/download",
+      "stem": "A monopolar electrosurgical unit has a contact quality monitoring function. A team member proposes using a return electrode that is not compatible with that function. Which warning should the nurse recognize?",
+      "opts": [
+        "Loss of safe contact may not trigger an alarm unless a compatible monitoring return electrode is used",
+        "The contact quality monitor detects every problem regardless of electrode compatibility",
+        "An incompatible electrode improves the ability to detect burns",
+        "The return electrode is unnecessary when contact quality monitoring exists"
+      ],
+      "rationales": [
+        "The FDA's recommended warning explains that contact monitoring depends on use of a compatible return electrode. A unit with the feature does not necessarily alarm if an unsuitable electrode is used.",
+        "Monitoring functions are not a guarantee when incompatible accessories are connected.",
+        "Incompatible equipment may prevent the warning system from working as intended.",
+        "The return electrode completes the monopolar circuit; a monitor does not replace its function."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-111",
+      "d": "M",
+      "topic": "AORN multiple energy generators separate return electrodes",
+      "src": "https://www.aorn.org/article/whats-new-in-aorns-guideline-for-the-safe-use-of-surgical-energy-devices-2026-update",
+      "stem": "In an emergency, simultaneous use of two compatible electrosurgical generators cannot be avoided. Each uses a single-use conductive return electrode. What arrangement does the 2026 AORN guidance recommend?",
+      "opts": [
+        "Use one return electrode per generator near its respective site, without overlap, following manufacturer instructions",
+        "Attach both generators to one ordinary single-use pad without verification",
+        "Place the two pads directly over each other",
+        "Switch the active cables between generators throughout the case"
+      ],
+      "rationales": [
+        "Separate correctly placed conductive electrodes allow each generator to complete its intended circuit. The team must first verify compatibility and follow the applicable instructions when simultaneous use is unavoidable.",
+        "A single pad is not automatically suitable for two generators and can create unexpected current pathways.",
+        "Overlapping pads can prevent proper contact and interfere with safe use.",
+        "Switching cables risks confusion about which generator and accessory are working together."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-112",
+      "d": "E",
+      "topic": "AORN battery electrocautery pencil disposal ignition prevention",
+      "src": "https://www.aorn.org/article/whats-new-in-aorns-guideline-for-the-safe-use-of-surgical-energy-devices-2026-update",
+      "stem": "A disposable battery-operated electrocautery pencil has been used in an operation and is ready for disposal. Which precaution is highlighted in the 2026 AORN guidance?",
+      "opts": [
+        "Remove the wire loop or batteries as appropriate before disposal to prevent ignition",
+        "Leave the hot active tip operating in the waste container",
+        "Activate the device to check that it still heats the waste",
+        "Place the device beside flammable used preparation materials without precaution"
+      ],
+      "rationales": [
+        "Removing the wire loop or batteries as appropriate can prevent inadvertent heating and ignition after use. Follow facility disposal procedures and product instructions.",
+        "An energized or hot tip can ignite flammable material in the waste container.",
+        "Activation in waste creates a needless fire hazard.",
+        "Flammable materials near an energy device can contribute to a fire if the device activates."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-113",
+      "d": "M",
+      "topic": "AORN retained jewelry modern electrosurgery individualized risk",
+      "src": "https://www.aorn.org/article/whats-new-in-aorns-guideline-for-the-safe-use-of-surgical-energy-devices-2026-update",
+      "stem": "A patient cannot remove a particular item of jewelry before a procedure using a modern electrosurgical unit. Which 2026 AORN approach should the perioperative nurse support?",
+      "opts": [
+        "Notify the team, assess risks and benefits, and consider an alternative energy method if needed",
+        "Proceed without telling the team because jewelry can never create a hazard",
+        "Cancel every operation solely because jewelry remains",
+        "Pull the jewelry off with force regardless of possible tissue injury"
+      ],
+      "rationales": [
+        "AORN notes the evidence does not establish alternate-site burns from jewelry in ordinary modern electrosurgery, but retained jewelry needs an individualized risk assessment and team communication. Other mechanical or fire-related hazards may also matter.",
+        "Remaining jewelry may still create risks that require planning, so the team needs to know.",
+        "Universal cancellation is not the recommended individualized approach.",
+        "Forceful removal may injure the patient and is not automatically justified."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-114",
+      "d": "D",
+      "topic": "AORN Phase I PACU critically unstable staffing",
+      "src": "https://www.aorn.org/docs/default-source/guidelines-resources/position-statements/personnel-staffing/posstat-staffingoncall-042226.pdf",
+      "stem": "A single critically ill, unstable postoperative patient with major complications is admitted to Phase I recovery. What staffing classification is described in AORN's April 2026 statement, reflecting ASPAN criteria?",
+      "opts": [
+        "Two nurses to one patient, with competent immediate monitoring and care",
+        "One nurse to three patients regardless of acuity",
+        "One unlicensed assistant alone",
+        "One nurse to five patients awaiting transport"
+      ],
+      "rationales": [
+        "The named guidance lists a critically ill, unstable and complicated Phase I patient in the 2:1 classification. A high-acuity patient may require simultaneous airway, hemodynamic and treatment support.",
+        "A 1:3 ratio is not the indicated staffing classification for this critically ill Phase I patient.",
+        "An unlicensed assistant cannot substitute for competent registered nurse care of an unstable recovery patient.",
+        "Patients awaiting routine transport have a different level of care and do not define staffing for critical instability."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-115",
+      "d": "E",
+      "topic": "AORN Phase I recovery second competent RN immediately available",
+      "src": "https://www.aorn.org/docs/default-source/guidelines-resources/position-statements/personnel-staffing/posstat-staffingoncall-042226.pdf",
+      "stem": "A patient receives Phase I postanesthesia care during an on-call night procedure. What staffing minimum does AORN's April 2026 statement specify for the same room or unit?",
+      "opts": [
+        "Two registered nurses, one competent in Phase I postanesthesia nursing and the other immediately available to assist",
+        "A single nurse with no nearby person available to assist",
+        "One clerical staff member and a remote security guard",
+        "No registered nurse if the case happened overnight"
+      ],
+      "rationales": [
+        "The statement specifies two registered nurses in the same Phase I area, including a competent Phase I nurse caring for the patient and another able to hear and immediately respond to a call for help. The principle applies during on-call situations.",
+        "A lone nurse may be unable to summon immediate clinical assistance during a recovery emergency.",
+        "Clerical and security roles cannot fulfill the required registered nurse support.",
+        "Night or on-call timing does not remove the requirement for safe clinical coverage."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-116",
+      "d": "M",
+      "topic": "AORN Phase II postoperative child family absent staffing",
+      "src": "https://www.aorn.org/docs/default-source/guidelines-resources/position-statements/personnel-staffing/posstat-staffingoncall-042226.pdf",
+      "stem": "Two stable children aged seven years are recovering at Phase II level of care. Their family or support staff members are not present. Which patient classification is described in AORN's April 2026 position statement?",
+      "opts": [
+        "One nurse to two patients",
+        "One nurse to four patients",
+        "Two nurses to one patient in every stable Phase II case",
+        "No nurse because the children are past Phase I"
+      ],
+      "rationales": [
+        "For a child aged eight years or under without family or support staff present, the named Phase II classification is 1:2. Staffing levels may need adjustment for additional clinical needs.",
+        "One nurse to four children would exceed the patient classification stated for this situation.",
+        "A 2:1 assignment is appropriate for some critically unstable patients, not automatically for these stable Phase II children.",
+        "Phase II recovery still requires competent nursing care even after the earlier recovery phase."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-117",
+      "d": "M",
+      "topic": "AORN Phase I unconscious child age eight staffing",
+      "src": "https://www.aorn.org/docs/default-source/guidelines-resources/position-statements/personnel-staffing/posstat-staffingoncall-042226.pdf",
+      "stem": "A seven-year-old remains unconscious in Phase I postoperative recovery. The unit is arranging the bedside nursing assignment under the 2026 AORN statement. Which classification is described for an unconscious patient aged eight or younger?",
+      "opts": [
+        "One nurse to one patient, with a second nurse available to assist",
+        "One nurse to three unconscious children",
+        "One nurse to two children irrespective of consciousness",
+        "Family member alone providing bedside monitoring"
+      ],
+      "rationales": [
+        "The statement lists unconscious patients aged eight or younger in the Phase I 1:1 classification, with a second nurse available. Younger unconscious patients require close direct observation and rapid access to assistance.",
+        "Multiple unconscious children assigned to one nurse beyond the stated classification may compromise immediate monitoring.",
+        "Consciousness matters in the patient classification; the category cannot be chosen solely by age.",
+        "Family support may help comfort a patient but cannot replace qualified clinical observation of an unconscious child."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-118",
+      "d": "E",
+      "topic": "AORN RN first assistant separate intraoperative roles",
+      "src": "https://www.aorn.org/docs/default-source/guidelines-resources/position-statements/first-assisting/posstat-rn-first-assistants-041726.pdf",
+      "stem": "The operating room staffing plan assigns a registered nurse first assistant (RNFA). What distinction does AORN's 2026 position statement make about the RNFA's intraoperative role?",
+      "opts": [
+        "The RNFA assists the surgeon and does not simultaneously serve as scrub person or RN circulator",
+        "The RNFA must serve as both the scrub and circulating nurse during every case",
+        "The RNFA independently replaces the surgeon for every operation",
+        "The RNFA has only clerical responsibilities outside the room"
+      ],
+      "rationales": [
+        "The RNFA is a qualified expanded perioperative role working under the surgeon's direction during surgery. Concurrent scrub or circulation duties are excluded by the named statement because the roles have distinct responsibilities.",
+        "Performing multiple incompatible roles at the same time may compromise dedicated patient-care and sterile responsibilities.",
+        "First assistance is not equivalent to independently assuming a surgeon's role.",
+        "The RNFA's scope includes clinical preoperative, intraoperative and postoperative responsibilities."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-119",
+      "d": "D",
+      "topic": "AORN cranial bone flap storage planning method individualization",
+      "src": "https://www.aorn.org/article/critical-aorn-guidelines-update--autologous-tissue-management",
+      "stem": "A patient requires later reimplantation of an autologous cranial bone flap. The perioperative team is deciding how to preserve it. Which planning factors are highlighted in the 2026 AORN autologous tissue guidance?",
+      "opts": [
+        "Consider patient-specific factors, expected storage duration and availability of an ultra-low-temperature freezer",
+        "Choose the same method for every patient regardless of context",
+        "Base preservation only on the patient's room number",
+        "Keep the bone flap at any temperature as long as the container is labelled"
+      ],
+      "rationales": [
+        "Autologous tissue is the patient's own tissue. The guidance advises an interdisciplinary decision based on relevant patient factors and practical preservation requirements, including anticipated storage time and available ultra-low-temperature facilities.",
+        "A single method may not be appropriate for every patient or facility circumstance.",
+        "Room assignment has no clinical relevance to the appropriate preservation method.",
+        "Labeling establishes traceability but cannot substitute for validated preservation conditions."
+      ]
+    },
+    {
+      "id": "PERI-M04-20261227-120",
+      "d": "E",
+      "topic": "AORN ectopic limb preservation evidence no recommendation",
+      "src": "https://www.aorn.org/article/critical-aorn-guidelines-update--autologous-tissue-management",
+      "stem": "The surgical team is reviewing experimental preservation of an amputated limb by banking it at an alternative body site for possible future replantation. What is AORN's position in the 2026 autologous tissue update?",
+      "opts": [
+        "No specific recommendation is currently offered because additional research is needed",
+        "It should be routine for every amputated limb",
+        "It is proven superior to all other preservation strategies",
+        "It requires no patient-specific specialist assessment"
+      ],
+      "rationales": [
+        "AORN identifies new research on ectopic banking of limbs but does not make a recommendation because evidence remains insufficient. It is therefore not established routine nursing or surgical care.",
+        "Available evidence does not establish universal routine use for this specialized approach.",
+        "The guideline does not conclude that it is superior to all competing strategies.",
+        "An experimental or highly specialized technique needs appropriate clinical expertise and individualized assessment."
+      ]
+    }
+  ]
+}
