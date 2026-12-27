@@ -29,7 +29,7 @@
 
 **Exam clue:** For one-to-one matched case-control analysis, use discordant pairs rather than the ordinary unmatched 2x2 table.
 
-**Source locator:** [Adda247 PDF p6 case-control measure](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** Adda247 PDF p6 case-control measure. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported ordinary case-control measure; adaptation teaches matched-pair computation as a distinct application.
 

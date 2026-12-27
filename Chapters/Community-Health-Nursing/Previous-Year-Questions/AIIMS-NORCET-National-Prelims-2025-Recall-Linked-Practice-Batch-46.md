@@ -29,7 +29,7 @@
 
 **Exam clue:** National Deworming Day programme.
 
-**Source locator:** [NextNurse NORCET-8 Prelims (reported 2025) Q47 — National Deworming Day programme.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-prelims). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Prelims (reported 2025) Q47 — National Deworming Day programme.. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** New supervised observation period, not original dates.
 

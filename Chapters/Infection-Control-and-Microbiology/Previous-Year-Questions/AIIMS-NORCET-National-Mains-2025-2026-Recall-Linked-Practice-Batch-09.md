@@ -29,7 +29,7 @@
 
 **Exam clue:** A low stable titer after an adequate decline may represent serofast reactivity; continue indicated follow-up.
 
-**Source locator:** [NextNurse Q106 syphilis](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q106 syphilis. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported syphilis topic; independently tests a treatment-monitoring term rather than disease nickname.
 

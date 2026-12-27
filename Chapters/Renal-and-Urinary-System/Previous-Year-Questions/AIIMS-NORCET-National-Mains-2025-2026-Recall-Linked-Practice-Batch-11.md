@@ -29,7 +29,7 @@
 
 **Exam clue:** New proteinuria after kidney transplant should be assessed rather than presumed benign.
 
-**Source locator:** [NextNurse Q51 transplant rejection](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q51 transplant rejection. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported rejection indicators; independent investigation trigger for proteinuria.
 

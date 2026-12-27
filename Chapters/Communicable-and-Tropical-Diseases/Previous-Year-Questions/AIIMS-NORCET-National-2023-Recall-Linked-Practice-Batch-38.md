@@ -29,7 +29,7 @@
 
 **Exam clue:** CDC Yellow Book dengue fluid management, overweight and obese patients.
 
-**Source locator:** [NextNurse reported NORCET4 Q78 dengue hemorrhagic fever](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q78 dengue hemorrhagic fever. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** CDC Clinical Care of Dengue, home prevention guidance.
 
-**Source locator:** [NextNurse reported NORCET4 Q78 dengue hemorrhagic fever](https://nextnurse.in/pyq/norcet/norcet-norcet-4). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET4 Q78 dengue hemorrhagic fever. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

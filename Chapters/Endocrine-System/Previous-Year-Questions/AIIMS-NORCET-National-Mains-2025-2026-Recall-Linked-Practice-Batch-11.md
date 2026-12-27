@@ -29,7 +29,7 @@
 
 **Exam clue:** Automated insulin suspension may reduce the initial oral rescue requirement.
 
-**Source locator:** [NextNurse Q90 hypoglycemia glucose](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q90 hypoglycemia glucose. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported schoolchild conventional rescue; independent adult technology-specific scenario.
 

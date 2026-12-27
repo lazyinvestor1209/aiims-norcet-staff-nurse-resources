@@ -29,7 +29,7 @@
 
 **Exam clue:** ABM recurrent mastitis recommendations: recurrent episodes in one location warrant imaging.
 
-**Source locator:** [NextNurse reported NORCET8 Q112 lactational mastitis](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q112 lactational mastitis. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** CDC U.S. SPR 2024 late DMPA reinjection >15 weeks, additional protection seven days; WHO grace period differs.
 
-**Source locator:** [NextNurse reported NORCET8 Q122 DMPA duration](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q122 DMPA duration. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 

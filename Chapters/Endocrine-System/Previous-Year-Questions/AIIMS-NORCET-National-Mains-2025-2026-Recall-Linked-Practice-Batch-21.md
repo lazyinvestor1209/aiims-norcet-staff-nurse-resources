@@ -29,7 +29,7 @@
 
 **Exam clue:** Pituitary hormone needs may change after treatment of cortisol excess.
 
-**Source locator:** [Adda247 NORCET10 Mains topic table — Cushing disease](https://www.adda247.com/exams/nursing/aiims-norcet-10-exam-analysis/). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** Adda247 NORCET10 Mains topic table — Cushing disease. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported Cushing disease topic; independent postoperative replacement assessment.
 

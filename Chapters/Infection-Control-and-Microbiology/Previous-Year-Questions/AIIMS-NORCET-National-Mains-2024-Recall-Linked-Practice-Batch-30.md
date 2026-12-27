@@ -29,7 +29,7 @@
 
 **Exam clue:** CDC blood culture single-set quality sub-measure and primary calculation exclusion.
 
-**Source locator:** [NextNurse reported NORCET7 Q11 blood culture specimen collection](https://nextnurse.in/pyq/norcet/norcet-norcet-7-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET7 Q11 blood culture specimen collection. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET7 Mains reported topic; not actual exam wording or official answer key.
 

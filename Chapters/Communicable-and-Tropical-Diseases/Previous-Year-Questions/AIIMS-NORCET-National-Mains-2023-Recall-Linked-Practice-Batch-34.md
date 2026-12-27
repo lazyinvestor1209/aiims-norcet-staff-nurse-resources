@@ -29,7 +29,7 @@
 
 **Exam clue:** IDSA/AAN/ACR Lyme guidelines, atypical erythema migrans diagnostic testing.
 
-**Source locator:** [NextNurse reported NORCET5 Q14 Lyme disease](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q14 Lyme disease. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** IDSA/AAN/ACR 2020 guideline, Lyme carditis admission criteria.
 
-**Source locator:** [NextNurse reported NORCET5 Q14 Lyme disease](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q14 Lyme disease. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 

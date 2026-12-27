@@ -29,7 +29,7 @@
 
 **Exam clue:** DailyMed sapropterin patient education and biochemical response assessment.
 
-**Source locator:** [NextNurse reported NORCET6 Q63 phenylketonuria](https://nextnurse.in/pyq/norcet/norcet-norcet-6-mains-2024). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET6 Q63 phenylketonuria. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET6 Mains reported topic; not actual exam wording or official answer key.
 

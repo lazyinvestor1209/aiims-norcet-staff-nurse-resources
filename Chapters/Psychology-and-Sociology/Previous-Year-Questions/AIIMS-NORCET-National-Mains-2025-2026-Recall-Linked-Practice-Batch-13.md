@@ -29,7 +29,7 @@
 
 **Exam clue:** Adaptive functioning should be assessed directly rather than inferred from an IQ score alone.
 
-**Source locator:** [NextNurse Q36 intellectual functioning](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q36 intellectual functioning. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported inference from IQ; independent instrument-based assessment avoids assuming capacity from IQ.
 

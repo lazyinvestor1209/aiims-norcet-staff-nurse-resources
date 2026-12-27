@@ -4,31 +4,31 @@ Five independently written nursing items across two chapters. NextNurse NORCET4 
 
 ## 01 — Localizing nonradiopaque histrelin implant
 - [Chapter practice bank](../../Chapters/Child-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-2023-Recall-Linked-Practice-Batch-40.md).
-- Reported exam: NORCET 4 (2023); [NextNurse reported NORCET4 Q162 precocious puberty](https://nextnurse.in/pyq/norcet/norcet-norcet-4).
+- Reported exam: NORCET 4 (2023); NextNurse reported NORCET4 Q162 precocious puberty.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d8fb000e-3cc9-4803-b71d-2cc597661977).
 - Adaptation: Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
 ## 02 — Restarting oxytocin after abnormal CTG
 - [Chapter practice bank](../../Chapters/Obstetric-and-Midwifery-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-2023-Recall-Linked-Practice-Batch-40.md).
-- Reported exam: NORCET 4 (2023); [NextNurse reported NORCET4 Q173 oxytocin induction](https://nextnurse.in/pyq/norcet/norcet-norcet-4).
+- Reported exam: NORCET 4 (2023); NextNurse reported NORCET4 Q173 oxytocin induction.
 - Clinical source: [Independent reference](https://www.nice.org.uk/guidance/ng235/chapter/Rationale-and-impact).
 - Adaptation: Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
 ## 03 — Magnesium sulfate IV incompatibility with bicarbonate
 - [Chapter practice bank](../../Chapters/Obstetric-and-Midwifery-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-2023-Recall-Linked-Practice-Batch-40.md).
-- Reported exam: NORCET 4 (2023); [NextNurse reported NORCET4 Q166 magnesium sulfate for preeclampsia](https://nextnurse.in/pyq/norcet/norcet-norcet-4).
+- Reported exam: NORCET 4 (2023); NextNurse reported NORCET4 Q166 magnesium sulfate for preeclampsia.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a).
 - Adaptation: Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
 ## 04 — Symptomatic breastfed preterm infant blood pressure
 - [Chapter practice bank](../../Chapters/Obstetric-and-Midwifery-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-2023-Recall-Linked-Practice-Batch-40.md).
-- Reported exam: NORCET 4 (2023); [NextNurse reported NORCET4 Q166 labetalol and hypertension](https://nextnurse.in/pyq/norcet/norcet-norcet-4).
+- Reported exam: NORCET 4 (2023); NextNurse reported NORCET4 Q166 labetalol and hypertension.
 - Clinical source: [Independent reference](https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-andmanagementpdf-66141717671365).
 - Adaptation: Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 
 ## 05 — India CEmONC IV iron sucrose during acute infection
 - [Chapter practice bank](../../Chapters/Obstetric-and-Midwifery-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-2023-Recall-Linked-Practice-Batch-40.md).
-- Reported exam: NORCET 4 (2023); [NextNurse reported NORCET4 Q167 pregnancy anemia management](https://nextnurse.in/pyq/norcet/norcet-norcet-4).
+- Reported exam: NORCET 4 (2023); NextNurse reported NORCET4 Q167 pregnancy anemia management.
 - Clinical source: [Independent reference](https://nhm.gov.in/pdf/2024/Revised_CEmONC_Curriculum-2024-Part-1.pdf).
 - Adaptation: Original clinical application inspired by a national NORCET4 2023 reported topic; not actual exam wording or official answer key.
 

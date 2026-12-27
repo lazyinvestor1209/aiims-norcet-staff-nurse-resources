@@ -29,7 +29,7 @@
 
 **Exam clue:** CDC ethylene oxide guidance, microbicidal activity and dental handpieces.
 
-**Source locator:** [NextNurse reported NORCET8 Q79 low-temperature sterilization](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q79 low-temperature sterilization. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 

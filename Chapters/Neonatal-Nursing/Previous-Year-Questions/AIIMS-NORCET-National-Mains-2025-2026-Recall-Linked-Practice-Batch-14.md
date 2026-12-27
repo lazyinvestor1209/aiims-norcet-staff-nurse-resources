@@ -29,7 +29,7 @@
 
 **Exam clue:** Distinguish timing of the published target table from timing of needed resuscitation.
 
-**Source locator:** [NextNurse Q134 preductal saturation at first minute](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q134 preductal saturation at first minute. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported one-minute target; independent update rationale, not reuse of historical value.
 

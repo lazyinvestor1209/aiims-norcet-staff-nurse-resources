@@ -29,7 +29,7 @@
 
 **Exam clue:** QVAR RediHaler US device-specific patient instructions.
 
-**Source locator:** [NextNurse reported NORCET5 Q48 inhaled beclomethasone](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q48 inhaled beclomethasone. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 

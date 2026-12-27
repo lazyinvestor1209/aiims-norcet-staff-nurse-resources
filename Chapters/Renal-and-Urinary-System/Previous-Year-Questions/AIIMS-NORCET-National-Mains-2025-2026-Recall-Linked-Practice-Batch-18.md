@@ -29,7 +29,7 @@
 
 **Exam clue:** Potential donor safety includes inherited long-term kidney risk.
 
-**Source locator:** [NextNurse Q73 Alport syndrome](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q73 Alport syndrome. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported Alport diagnosis; independent donor counseling under a guideline.
 

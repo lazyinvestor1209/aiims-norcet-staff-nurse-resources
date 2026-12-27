@@ -29,7 +29,7 @@
 
 **Exam clue:** CDC pertussis PCR timing and antibiotic exposure recommendations.
 
-**Source locator:** [NextNurse NORCET8 Mains reported Q78 whooping cough pathogen topic](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported Q78 whooping cough pathogen topic. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical or programme application inspired by a reported national NORCET8 Mains topic; neither official wording nor an official answer key.
 

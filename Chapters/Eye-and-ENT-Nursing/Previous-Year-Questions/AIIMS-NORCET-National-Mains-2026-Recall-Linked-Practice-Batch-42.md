@@ -29,7 +29,7 @@
 
 **Exam clue:** Examination of lens opacity.
 
-**Source locator:** [NextNurse NORCET-11 Mains (reported 2026) Q14 (current listing; previous snapshot Q18) — Examination of lens opacity.](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-11 Mains (reported 2026) Q14 (current listing; previous snapshot Q18) — Examination of lens opacity.. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** New test selection when fundus is obscured, not the reported slit-lamp confirmation. Original practice, not actual exam wording or official answer key.
 

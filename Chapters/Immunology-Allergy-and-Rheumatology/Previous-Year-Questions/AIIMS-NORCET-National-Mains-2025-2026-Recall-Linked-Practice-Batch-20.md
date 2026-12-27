@@ -29,7 +29,7 @@
 
 **Exam clue:** Safety of a non-live vaccine and adequacy of the immune response are separate questions.
 
-**Source locator:** [NextNurse Q82 inactivated vaccines](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q82 inactivated vaccines. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported inactivated vaccine properties; independent treatment-related revaccination plan.
 

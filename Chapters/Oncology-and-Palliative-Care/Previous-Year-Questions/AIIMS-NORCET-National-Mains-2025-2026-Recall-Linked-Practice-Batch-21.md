@@ -29,7 +29,7 @@
 
 **Exam clue:** Consider whether a drug can alter a measurement after specimen collection.
 
-**Source locator:** [NextNurse Q24 tumor lysis syndrome](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q24 tumor lysis syndrome. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported tumor lysis recognition; independent drug-related laboratory safety.
 

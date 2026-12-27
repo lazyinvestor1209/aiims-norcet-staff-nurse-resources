@@ -29,7 +29,7 @@
 
 **Exam clue:** Lip pigmentation plus hamartomatous polyps suggests Peutz-Jeghers; STK11 is the associated gene.
 
-**Source locator:** [NextNurse Q51](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q51. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported Q51 covers STK11 and polyposis features. Independently composed single-gene case; no official key asserted.
 

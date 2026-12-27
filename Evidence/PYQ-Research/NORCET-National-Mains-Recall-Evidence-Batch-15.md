@@ -6,37 +6,37 @@ Clinical or programme sources were checked independently. Item stems/options/rat
 
 ## 01 — Humulin N pen in-use discard interval
 - [Chapter practice bank](../../Chapters/Endocrine-System/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-15.md).
-- Reported exam: NORCET 10 Mains 2026; [NextNurse Q50 NPH insulin characteristics](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains).
+- Reported exam: NORCET 10 Mains 2026; NextNurse Q50 NPH insulin characteristics.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=456e226e-e7b0-4850-b649-3d9e5533893c).
 - Adaptation: Reported NPH route and pharmacology; independent product-specific home medication safety.
 
 ## 02 — I-131 breastfeeding restart restriction
 - [Chapter practice bank](../../Chapters/Endocrine-System/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-15.md).
-- Reported exam: NORCET 10 Mains 2026; [NextNurse Q59 radioactive iodine discharge](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains).
+- Reported exam: NORCET 10 Mains 2026; NextNurse Q59 radioactive iodine discharge.
 - Clinical source: [Independent reference](https://www.thyroid.org/radioactive-iodine/).
 - Adaptation: Reported post-radioiodine discharge advice; independent infant feeding counseling.
 
 ## 03 — Peutz–Jeghers pancreatic cancer risk
 - [Chapter practice bank](../../Chapters/Oncology-and-Palliative-Care/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-15.md).
-- Reported exam: NORCET 10 Mains 2026; [NextNurse Q51 Peutz–Jeghers syndrome](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains).
+- Reported exam: NORCET 10 Mains 2026; NextNurse Q51 Peutz–Jeghers syndrome.
 - Clinical source: [Independent reference](https://www.cancer.gov/types/colorectal/hp/colorectal-genetics-pdq).
 - Adaptation: Reported genetic/pathologic features; independent surveillance counseling about pancreatic malignancy.
 
 ## 04 — Person-time denominator at event onset
 - [Chapter practice bank](../../Chapters/Nursing-Research-and-Statistics/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-15.md).
-- Reported exam: NORCET 10 Mains 2026; [NextNurse Q117 incidence person-years](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains).
+- Reported exam: NORCET 10 Mains 2026; NextNurse Q117 incidence person-years.
 - Clinical source: [Independent reference](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html).
 - Adaptation: Reported incidence-density arithmetic; independent construction of denominator at first event.
 
 ## 05 — Crude vs stratum-specific confounding assessment
 - [Chapter practice bank](../../Chapters/Nursing-Research-and-Statistics/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-15.md).
-- Reported exam: NORCET 10 Mains 2026; [NextNurse Q116 confounding](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains).
+- Reported exam: NORCET 10 Mains 2026; NextNurse Q116 confounding.
 - Clinical source: [Independent reference](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html).
 - Adaptation: Reported confounder recognition; independent stratified-data interpretation.
 
 ## 06 — MMR inadvertent intramuscular route validity
 - [Chapter practice bank](../../Chapters/Child-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-15.md).
-- Reported exam: NORCET 10 Mains 2026; [NextNurse Q47 vaccine administration routes](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains).
+- Reported exam: NORCET 10 Mains 2026; NextNurse Q47 vaccine administration routes.
 - Clinical source: [Independent reference](https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html).
 - Adaptation: Reported vaccine route identification; independent error-management exception.
 

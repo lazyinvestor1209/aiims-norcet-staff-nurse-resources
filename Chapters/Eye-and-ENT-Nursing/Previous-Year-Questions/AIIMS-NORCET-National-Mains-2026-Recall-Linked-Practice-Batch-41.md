@@ -29,7 +29,7 @@
 
 **Exam clue:** AAO-HNS nasal packing patient FAQs, resorbable packing follow-up.
 
-**Source locator:** [NextNurse reported NORCET11 Mains Q130 epistaxis](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET11 Mains Q130 epistaxis. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET11 Mains 2026 reported topic; not actual exam wording or official answer key.
 

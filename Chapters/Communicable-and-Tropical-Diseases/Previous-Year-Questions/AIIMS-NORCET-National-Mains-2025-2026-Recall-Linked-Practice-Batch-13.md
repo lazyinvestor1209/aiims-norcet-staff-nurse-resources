@@ -29,7 +29,7 @@
 
 **Exam clue:** Positive bacteriological evidence overrides the low lesion count for treatment classification.
 
-**Source locator:** [NextNurse Q20 leprosy treatment classification](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q20 leprosy treatment classification. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported low-lesion negative-smear classification; independently tests positive-smear contrast.
 

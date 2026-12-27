@@ -29,7 +29,7 @@
 
 **Exam clue:** Furosemide injection product label, section 7.2.
 
-**Source locator:** [NextNurse reported NORCET5 Q56 furosemide nursing](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q56 furosemide nursing. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Furosemide injection US label, interaction section 7.1.
 
-**Source locator:** [NextNurse reported NORCET5 Q56 furosemide nursing](https://nextnurse.in/pyq/norcet/norcet-norcet-5-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET5 Q56 furosemide nursing. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET5 Mains reported topic; not actual exam wording or official answer key.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Follow-up outcome documentation supports continuity and quality review.
 
-**Source locator:** [Careers360 topic 10 epistaxis](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** Careers360 topic 10 epistaxis. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported epistaxis topic; independent post-intervention quality documentation.
 

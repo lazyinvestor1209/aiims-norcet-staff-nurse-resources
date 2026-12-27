@@ -29,7 +29,7 @@
 
 **Exam clue:** CDC varicella vaccination for specific groups, healthcare personnel postvaccination testing.
 
-**Source locator:** [NextNurse reported NORCET8 Q118 Varicella vaccine documentation related topic](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q118 Varicella vaccine documentation related topic. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 

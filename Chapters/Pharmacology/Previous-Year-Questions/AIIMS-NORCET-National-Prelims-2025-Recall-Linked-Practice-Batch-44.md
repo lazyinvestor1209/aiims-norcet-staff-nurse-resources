@@ -29,7 +29,7 @@
 
 **Exam clue:** Continuous nitroglycerin infusion preparation.
 
-**Source locator:** [NextNurse NORCET-9 Prelims (reported 2025), Q19 (current listing; earlier snapshot Q22) — Continuous nitroglycerin infusion preparation.](https://nextnurse.in/pyq/norcet/norcet-norcet-9-prelims). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-9 Prelims (reported 2025), Q19 (current listing; earlier snapshot Q22) — Continuous nitroglycerin infusion preparation.. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** New safe concentration-change technique, not the reported pump-rate arithmetic. Original current-guidance practice, not actual exam wording or official answer key.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** CDC recurrent acute rheumatic fever section: three minor manifestations after excluding more likely causes with preceding infection documented.
 
-**Source locator:** [NextNurse reported NORCET8 Q133 revised Jones criteria](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q133 revised Jones criteria. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 

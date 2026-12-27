@@ -29,7 +29,7 @@
 
 **Exam clue:** Past treatment does not exclude reinfection; the timing and type of repeat testing matter.
 
-**Source locator:** [NextNurse Q106 syphilis recognition](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q106 syphilis recognition. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported syphilis topic; independent serologic follow-up.
 

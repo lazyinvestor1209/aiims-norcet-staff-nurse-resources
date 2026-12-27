@@ -29,7 +29,7 @@
 
 **Exam clue:** For suitable adsorbed products, equal or faster sedimentation than a frozen control is a failure.
 
-**Source locator:** [Adda247 PDF p10 vaccine freezing assessment](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** Adda247 PDF p10 vaccine freezing assessment. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported test identification; adaptation tests interpretation rather than naming the test.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Do not confuse the conditional third 95 with suppression as a percentage of everyone living with HIV.
 
-**Source locator:** [Adda247 PDF p5 UNAIDS cascade targets](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** Adda247 PDF p5 UNAIDS cascade targets. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported meaning of 95-95-95; adaptation calculates all-population suppression and uses program-specific rather than general aptitude math.
 

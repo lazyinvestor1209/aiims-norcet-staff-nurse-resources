@@ -29,7 +29,7 @@
 
 **Exam clue:** Vaccine dose and schedule depend on the named product and jurisdiction.
 
-**Source locator:** [NextNurse Q5 chikungunya vaccine type](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q5 chikungunya vaccine type. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported new chikungunya vaccine platform; independent schedule verification under U.S. label, not Indian UIP.
 

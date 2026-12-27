@@ -29,7 +29,7 @@
 
 **Exam clue:** Jones criteria use different ESR thresholds according to population risk.
 
-**Source locator:** [NextNurse Q49 Jones criteria](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q49 Jones criteria. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported Jones criteria scenario; adapted to a specific risk-stratum laboratory threshold, not the reported patient.
 

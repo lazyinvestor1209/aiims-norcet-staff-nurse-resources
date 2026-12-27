@@ -4,31 +4,31 @@ Five independently written nursing items across five chapters. Adda247 NORCET10 
 
 ## 01 — CVS and amniocentesis
 - [Chapter practice bank](../../Chapters/Obstetric-and-Midwifery-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-22.md).
-- Reported exam: NORCET 10; [Adda247 NORCET10 Mains reported topics: OBG: prenatal diagnostic procedures](https://www.adda247.com/exams/nursing/aiims-norcet-10-exam-analysis/).
+- Reported exam: NORCET 10; Adda247 NORCET10 Mains reported topics: OBG: prenatal diagnostic procedures.
 - Clinical source: [Independent reference](https://www.rcog.org.uk/media/nttart4p/ca6b-cvs.pdf#page=4).
 - Adaptation: Original clinical decision inspired by the reported topic; no verbatim exam content or official key claimed.
 
 ## 02 — Daratumumab DTT-treated cell testing
 - [Chapter practice bank](../../Chapters/Hematology-and-Blood-Disorders/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-22.md).
-- Reported exam: NORCET 11; [Careers360 NORCET11 Mains topic list: Topic list: multiple myeloma](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026).
+- Reported exam: NORCET 11; Careers360 NORCET11 Mains topic list: Topic list: multiple myeloma.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4bb241af-4299-4373-8762-2d6709515db0).
 - Adaptation: Original clinical decision inspired by the reported topic; no verbatim exam content or official key claimed.
 
 ## 03 — Annual pancreatic function screen
 - [Chapter practice bank](../../Chapters/Child-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-22.md).
-- Reported exam: NORCET 11; [Careers360 NORCET11 Mains topic list: Topic list: cystic fibrosis](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026).
+- Reported exam: NORCET 11; Careers360 NORCET11 Mains topic list: Topic list: cystic fibrosis.
 - Clinical source: [Independent reference](https://www.cff.org/medical-professionals/pancreatic-enzymes-clinical-care-guidelines).
 - Adaptation: Original clinical decision inspired by the reported topic; no verbatim exam content or official key claimed.
 
 ## 04 — Cross infection distancing in clinic
 - [Chapter practice bank](../../Chapters/Respiratory-System/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-22.md).
-- Reported exam: NORCET 11; [Careers360 NORCET11 Mains topic list: Topic list: cystic fibrosis](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026).
+- Reported exam: NORCET 11; Careers360 NORCET11 Mains topic list: Topic list: cystic fibrosis.
 - Clinical source: [Independent reference](https://www.cff.org/medical-professionals/infection-prevention-and-control-clinical-care-guidelines).
 - Adaptation: Original clinical decision inspired by the reported topic; no verbatim exam content or official key claimed.
 
 ## 05 — Pregnancy sexual transmission precautions
 - [Chapter practice bank](../../Chapters/Communicable-and-Tropical-Diseases/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-22.md).
-- Reported exam: NORCET 10; [Adda247 NORCET10 Mains reported topics: Community/Pediatrics: Zika virus](https://www.adda247.com/exams/nursing/aiims-norcet-10-exam-analysis/).
+- Reported exam: NORCET 10; Adda247 NORCET10 Mains reported topics: Community/Pediatrics: Zika virus.
 - Clinical source: [Independent reference](https://www.who.int/news-room/fact-sheets/detail/zika-virus).
 - Adaptation: Original clinical decision inspired by the reported topic; no verbatim exam content or official key claimed.
 

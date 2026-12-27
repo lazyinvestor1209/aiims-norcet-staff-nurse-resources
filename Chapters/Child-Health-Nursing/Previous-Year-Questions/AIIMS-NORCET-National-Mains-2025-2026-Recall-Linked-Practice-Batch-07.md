@@ -29,7 +29,7 @@
 
 **Exam clue:** Selected specialist oral experiences do not authorize normal unsupervised feeding before repair.
 
-**Source locator:** [NextNurse reported Q33 (sham feeding)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q33 (sham feeding). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported purpose of sham feeding; adaptation asks specifically about a safety boundary and caregiver teaching.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** First-rank symptoms are historical clinical descriptors, not a standalone diagnosis.
 
-**Source locator:** [NextNurse Q64 Schneider first-rank symptoms](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q64 Schneider first-rank symptoms. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported symptom-list question; independent diagnostic reasoning limitation.
 

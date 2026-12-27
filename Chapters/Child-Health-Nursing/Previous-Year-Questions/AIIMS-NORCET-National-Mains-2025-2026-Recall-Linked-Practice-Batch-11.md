@@ -29,7 +29,7 @@
 
 **Exam clue:** Severity rather than fever alone determines this general precaution.
 
-**Source locator:** [NextNurse Q56 vaccination with mild illness](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q56 vaccination with mild illness. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported mild illness vaccination; independent contrasting moderate illness scenario.
 

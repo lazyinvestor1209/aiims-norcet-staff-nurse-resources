@@ -29,7 +29,7 @@
 
 **Exam clue:** Distinguish initial stabilization from rehabilitation; do not start routine supplemental iron prematurely.
 
-**Source locator:** [NextNurse Q19 severe acute malnutrition](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q19 severe acute malnutrition. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported first-day SAM management; independent item focuses on later routine iron timing in explicitly traditional protocol.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** High time spent alone is insufficient; evaluate control and effect on function.
 
-**Source locator:** [NextNurse Q27 gaming disorder](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q27 gaming disorder. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported gaming disorder diagnosis; independent item focuses on distinction from non-disordered high engagement.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Positive examination signs can distinguish functional weakness; do not infer intentional behavior.
 
-**Source locator:** [Adda247 PDF p4 functional neurological symptoms topic](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** Adda247 PDF p4 functional neurological symptoms topic. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported conversion disorder identification; adaptation tests a specific recognized examination finding rather than the generic diagnosis.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Repeated gastric acid exposure may damage teeth as well as alter electrolytes.
 
-**Source locator:** [NextNurse Q148 bulimia electrolyte topic](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q148 bulimia electrolyte topic. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported bulimia electrolyte topic; adaptation addresses a distinct nursing recognition and referral finding associated with the same condition.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Cross-sectional study design for community prevalence.
 
-**Source locator:** [NextNurse NORCET-11 Prelims (reported 2026), Q13 (current listing; earlier snapshot Q9) — Cross-sectional study design for community prevalence.](https://nextnurse.in/pyq/norcet/norcet-norcet-11-prelims). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-11 Prelims (reported 2026), Q13 (current listing; earlier snapshot Q9) — Cross-sectional study design for community prevalence.. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** New transparent analysis-reporting objective; not naming the study design. Original practice, not actual exam wording or official answer key.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** 2026 NACO presentation on WHO SEARO site, SOCH district overview; dashboard uses 95:95:99, not the 95:95:95 wording seen in some recalls.
 
-**Source locator:** [NextNurse reported Q130 NACO district categorization](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q130 NACO district categorization. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Independently written clinical or programme application of a reported topic; not verbatim or an official AIIMS answer key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** WHO indicator metadata gives exact ages 30 to 70 and four specified NCD cause groups.
 
-**Source locator:** [NextNurse reported Q91 SDG 3.4 target](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q91 SDG 3.4 target. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Independently written clinical or programme application of a reported topic; not verbatim or an official AIIMS answer key.
 
@@ -95,7 +95,7 @@
 
 **Exam clue:** Indian immunization handbook unit 4: early expiry first out, then earliest-opened eligible partial vial when expiry matches.
 
-**Source locator:** [NextNurse NORCET11 Mains reported childhood vaccination/reconstitution topic](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET11 Mains reported childhood vaccination/reconstitution topic. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Independent cold-chain logistics practice related to reported vaccination handling concepts, not official paper/key.
 

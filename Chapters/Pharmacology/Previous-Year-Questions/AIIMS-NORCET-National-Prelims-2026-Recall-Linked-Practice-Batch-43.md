@@ -29,7 +29,7 @@
 
 **Exam clue:** Breastfeeding advice after therapeutic radioiodine.
 
-**Source locator:** [NextNurse NORCET-10 Prelims (reported 2026), Q41 (current listing; earlier snapshot Q54) — Breastfeeding advice after therapeutic radioiodine.](https://nextnurse.in/pyq/norcet/norcet-norcet-10-prelims). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-10 Prelims (reported 2026), Q41 (current listing; earlier snapshot Q54) — Breastfeeding advice after therapeutic radioiodine.. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** New pre-treatment cessation timing objective, not the original reported post-dose breastfeeding advice. Original practice, not actual exam wording or official answer key.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** A refusal is not the same as an observed successful task.
 
-**Source locator:** [Careers360 topic 15 Denver II](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** Careers360 topic 15 Denver II. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported Denver II scale; independent refusal-specific classification.
 

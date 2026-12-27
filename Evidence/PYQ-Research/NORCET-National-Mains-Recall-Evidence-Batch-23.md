@@ -4,31 +4,31 @@ Five independently written nursing items across four chapters. NextNurse NORCET9
 
 ## 01 — Product-specific urine handling after Zusduri
 - [Chapter practice bank](../../Chapters/Oncology-and-Palliative-Care/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-23.md).
-- Reported exam: NORCET 9; [NextNurse reported Q44 intravesical mitomycin](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9; NextNurse reported Q44 intravesical mitomycin.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8dc68793-bca8-4e3d-b672-622961b58255).
 - Adaptation: Original clinical or programme application inspired by a reported NORCET topic; not actual exam wording or official answer key.
 
 ## 02 — Methadone sedation before supervised dose
 - [Chapter practice bank](../../Chapters/Mental-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-23.md).
-- Reported exam: NORCET 11; [NextNurse reported NORCET11 Mains Q12 pharmacology: opioid substitution](https://nextnurse.in/pyq/norcet/subjects/pharmacology).
+- Reported exam: NORCET 11; NextNurse reported NORCET11 Mains Q12 pharmacology: opioid substitution.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d7b30c78-c531-4dc5-9552-d68daa3210d1).
 - Adaptation: Original clinical or programme application inspired by a reported NORCET topic; not actual exam wording or official answer key.
 
 ## 03 — ECT consent after recovery of capacity
 - [Chapter practice bank](../../Chapters/Mental-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-23.md).
-- Reported exam: NORCET 9; [NextNurse reported Q151 electroconvulsive therapy](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains).
+- Reported exam: NORCET 9; NextNurse reported Q151 electroconvulsive therapy.
 - Clinical source: [Independent reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC10096214/).
 - Adaptation: Original clinical or programme application inspired by a reported NORCET topic; not actual exam wording or official answer key.
 
 ## 04 — PM-JAY newborn family size and remaining cover
 - [Chapter practice bank](../../Chapters/Community-Health-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-23.md).
-- Reported exam: NORCET 11; [NextNurse reported NORCET11 Mains Q4 financial protection scheme](https://nextnurse.in/pyq/norcet/subjects/community-health-nursing).
+- Reported exam: NORCET 11; NextNurse reported NORCET11 Mains Q4 financial protection scheme.
 - Clinical source: [Independent reference](https://supportbeta.nha.gov.in/kb/faq.php?id=25).
 - Adaptation: Original clinical or programme application inspired by a reported NORCET topic; not actual exam wording or official answer key.
 
 ## 05 — Carboprost-related transient elevated temperature
 - [Chapter practice bank](../../Chapters/Obstetric-and-Midwifery-Nursing/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2025-2026-Recall-Linked-Practice-Batch-23.md).
-- Reported exam: NORCET 11; [NextNurse reported NORCET11 Mains carboprost PPH topic](https://nextnurse.in/pyq/norcet/subjects/obstetrics-and-gynaecology).
+- Reported exam: NORCET 11; NextNurse reported NORCET11 Mains carboprost PPH topic.
 - Clinical source: [Independent reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ce9f0ea6-69f9-6b68-2811-3b51e34acea6).
 - Adaptation: Original clinical or programme application inspired by a reported NORCET topic; not actual exam wording or official answer key.
 

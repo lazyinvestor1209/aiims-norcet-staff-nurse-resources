@@ -29,7 +29,7 @@
 
 **Exam clue:** Validate distress without confirming the delusion; offer safe choices.
 
-**Source locator:** [NPrep reported NORCET 9 Mains (2025) item](https://nprep.in/question-answer/a-patient-with-schizophrenia-refuses-to-eat-saying-it-s-poisoned-what-lX4MlFxiM6BkZvEqQi6XJ). Coaching-reported answer or concept: C (acknowledge concern and find acceptable food); adapted answer A. No official AIIMS key verified.
+**Source locator:** NPrep reported NORCET 9 Mains (2025) item. Coaching-reported answer or concept: C (acknowledge concern and find acceptable food); adapted answer A. No official AIIMS key verified.
 
 **Historical qualification:** NPrep page is labelled NORCET 9 Mains; independently written case tests non-confrontational support combined with intake monitoring.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** External agency controlling actions: delusion of control.
 
-**Source locator:** [NPrep reported NORCET 9 Mains (2025) item](https://nprep.in/question-answer/a-schizophrenia-patient-believes-that-the-neighbor-has-installed-a-circuit-inside-mk4WptQc1BScFwlpqoCHt). Coaching-reported answer or concept: Delusion of control; adapted answer B. No official AIIMS key verified.
+**Source locator:** NPrep reported NORCET 9 Mains (2025) item. Coaching-reported answer or concept: Delusion of control; adapted answer B. No official AIIMS key verified.
 
 **Historical qualification:** Independent example specifies external control of actions, avoiding ambiguous persecution-versus-control wording in the reported recall.
 

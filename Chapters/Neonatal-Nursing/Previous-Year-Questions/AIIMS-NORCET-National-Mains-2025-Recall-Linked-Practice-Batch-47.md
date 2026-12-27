@@ -29,7 +29,7 @@
 
 **Exam clue:** Surfactant treatment effects.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q138 — Surfactant treatment effects.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q138 — Surfactant treatment effects.. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** New current guidance on adjunct drug, not original expected response.
 

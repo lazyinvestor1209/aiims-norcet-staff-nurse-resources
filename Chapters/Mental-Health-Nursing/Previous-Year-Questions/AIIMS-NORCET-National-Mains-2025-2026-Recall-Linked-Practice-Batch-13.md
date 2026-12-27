@@ -29,7 +29,7 @@
 
 **Exam clue:** Monitor actual bowel function and complications rather than relying only on symptom perception.
 
-**Source locator:** [NextNurse Q28 clozapine emergency](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q28 clozapine emergency. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported clozapine acute adverse reaction; independent separate drug-specific monitoring limitation.
 

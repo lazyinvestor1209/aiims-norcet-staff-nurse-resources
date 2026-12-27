@@ -29,7 +29,7 @@
 
 **Exam clue:** Safe digoxin administration.
 
-**Source locator:** [NextNurse NORCET-8 Prelims (reported 2025) Q8 — Safe digoxin administration.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-prelims). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Prelims (reported 2025) Q8 — Safe digoxin administration.. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** New malabsorption effect, not original pulse check.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Magnesium toxicity and safety.
 
-**Source locator:** [NextNurse NORCET-8 Prelims (reported 2025) Q2 — Magnesium toxicity and safety.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-prelims). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Prelims (reported 2025) Q2 — Magnesium toxicity and safety.. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** New labelled interaction caution, not original toxicity signs.
 

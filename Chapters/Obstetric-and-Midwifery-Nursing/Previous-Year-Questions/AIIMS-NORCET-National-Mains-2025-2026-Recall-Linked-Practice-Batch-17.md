@@ -29,7 +29,7 @@
 
 **Exam clue:** Prior uterine scar plus low placental location remains relevant even when imaging is not definitive.
 
-**Source locator:** [Careers360 topic 4 placenta praevia](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** Careers360 topic 4 placenta praevia. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported placenta previa topic; independent antenatal risk counseling.
 

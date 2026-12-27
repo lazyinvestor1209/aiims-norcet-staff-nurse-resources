@@ -29,7 +29,7 @@
 
 **Exam clue:** Herd protection against transmission does not replace personal tetanus prevention.
 
-**Source locator:** [NextNurse Q99 herd immunity](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q99 herd immunity. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported herd immunity definition; adaptation concerns a disease for which interrupted person-to-person spread is not relevant.
 

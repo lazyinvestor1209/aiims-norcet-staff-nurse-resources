@@ -29,7 +29,7 @@
 
 **Exam clue:** DailyMed adenosine bolus label, drug interactions.
 
-**Source locator:** [NextNurse reported NORCET6 Q50 adenosine medication administration](https://nextnurse.in/pyq/norcet/norcet-norcet-6-mains-2024). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET6 Q50 adenosine medication administration. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET6 Mains reported topic; not actual exam wording or official answer key.
 

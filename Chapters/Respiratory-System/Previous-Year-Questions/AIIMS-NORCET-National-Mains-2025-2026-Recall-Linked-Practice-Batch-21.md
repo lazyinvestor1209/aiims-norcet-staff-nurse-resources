@@ -29,7 +29,7 @@
 
 **Exam clue:** Precaution duration depends on the confirmed cause and effective treatment timing.
 
-**Source locator:** [Adda247 NORCET10 Mains topic table — epiglottitis](https://www.adda247.com/exams/nursing/aiims-norcet-10-exam-analysis/). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** Adda247 NORCET10 Mains topic table — epiglottitis. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported epiglottitis clinical features; independent pathogen-specific isolation duration.
 

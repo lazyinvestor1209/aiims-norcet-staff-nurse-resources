@@ -29,7 +29,7 @@
 
 **Exam clue:** ACC/AHA Marfan imaging recommendations: baseline and six-month TTE followed by annual imaging if stable.
 
-**Source locator:** [NextNurse NORCET8 Mains reported Q124 Marfan syndrome](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported Q124 Marfan syndrome. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application of a reported NORCET8 Mains nursing topic, not verbatim and not an official AIIMS key.
 

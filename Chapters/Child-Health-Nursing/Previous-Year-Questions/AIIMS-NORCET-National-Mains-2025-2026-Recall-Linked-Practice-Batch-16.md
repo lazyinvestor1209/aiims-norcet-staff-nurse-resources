@@ -29,7 +29,7 @@
 
 **Exam clue:** A screening result is not a lifetime diagnostic guarantee.
 
-**Source locator:** [NextNurse Q6 cystic fibrosis inheritance](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q6 cystic fibrosis inheritance. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported recessive inheritance; independent diagnostic follow-up decision for symptoms.
 

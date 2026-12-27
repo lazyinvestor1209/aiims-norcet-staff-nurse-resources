@@ -29,7 +29,7 @@
 
 **Exam clue:** AARC 2022 artificial airway suction guideline, neonatal indications.
 
-**Source locator:** [NextNurse reported NORCET7 Q89 airway suctioning](https://nextnurse.in/pyq/norcet/norcet-norcet-7-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET7 Q89 airway suctioning. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET7 Mains reported topic; not actual exam wording or official answer key.
 

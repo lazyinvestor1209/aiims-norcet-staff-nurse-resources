@@ -29,7 +29,7 @@
 
 **Exam clue:** Precautions in assessment of Wilms tumour.
 
-**Source locator:** [NextNurse NORCET-8 Mains (reported 2025) Q18 — Precautions in assessment of Wilms tumour.](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-8 Mains (reported 2025) Q18 — Precautions in assessment of Wilms tumour.. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** New staging consequence, not reported palpation precaution.
 

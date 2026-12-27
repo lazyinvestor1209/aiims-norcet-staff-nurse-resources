@@ -29,7 +29,7 @@
 
 **Exam clue:** Larvivorous fish are a biological control tool only for programme-approved contained habitats.
 
-**Source locator:** [NextNurse Q71](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q71. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported Q71 covers larvivorous fish; this independent item tests site selection and environmental safety rather than claiming fish are universally best.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Pause during significant administration-related reactions and assist airway support.
 
-**Source locator:** [NextNurse Q63 lung surfactant route](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q63 lung surfactant route. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported intratracheal route; independent medication safety case focuses on a specific administration reaction.
 

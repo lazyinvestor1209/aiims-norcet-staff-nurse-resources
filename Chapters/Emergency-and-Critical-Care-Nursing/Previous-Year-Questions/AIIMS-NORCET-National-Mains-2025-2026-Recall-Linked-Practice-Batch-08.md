@@ -29,7 +29,7 @@
 
 **Exam clue:** Recognize combined pressure and oxygenator output trends; escalate to the ECMO team.
 
-**Source locator:** [NextNurse Q125 ECMO deterioration](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q125 ECMO deterioration. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported ECMO deterioration; adaptation uses objective circuit measurements and a clearly bounded nursing role.
 

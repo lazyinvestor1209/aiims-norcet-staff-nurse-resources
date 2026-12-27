@@ -29,7 +29,7 @@
 
 **Exam clue:** Kawasaki disease recognition and treatment.
 
-**Source locator:** [NextNurse NORCET-9 Prelims (reported 2025) Q59 (current listing; earlier Q74) — Kawasaki disease recognition and treatment.](https://nextnurse.in/pyq/norcet/norcet-norcet-9-prelims). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET-9 Prelims (reported 2025) Q59 (current listing; earlier Q74) — Kawasaki disease recognition and treatment.. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** New refractory-therapy drug-level timing, not original diagnostic signs. Original current-guidance practice.
 

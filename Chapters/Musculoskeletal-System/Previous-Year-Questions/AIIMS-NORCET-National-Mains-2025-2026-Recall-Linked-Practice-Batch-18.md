@@ -29,7 +29,7 @@
 
 **Exam clue:** Perfusion falls when tissue pressure approaches arterial pressure; clinical context and urgent assessment matter.
 
-**Source locator:** [NextNurse Q121 compartment syndrome after casting](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q121 compartment syndrome after casting. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported post-cast compartment syndrome recognition; independent calculation and interpretation.
 

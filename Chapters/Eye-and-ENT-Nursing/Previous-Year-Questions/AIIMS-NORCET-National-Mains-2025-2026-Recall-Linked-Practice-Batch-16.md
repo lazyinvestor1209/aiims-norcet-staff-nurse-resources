@@ -29,7 +29,7 @@
 
 **Exam clue:** Screening cannot replace specialist examination when family history is significant.
 
-**Source locator:** [NextNurse Q14 lens opacity and eye examination](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q14 lens opacity and eye examination. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported red reflex and lens examination; independent high-risk follow-up decision.
 
