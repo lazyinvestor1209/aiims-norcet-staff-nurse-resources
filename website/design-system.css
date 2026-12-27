@@ -1073,9 +1073,9 @@ html.studio-react{
   .studio-react #library .library-toolbar :is(#library-search-toggle,#library-panel-toggle),
   .studio-react #progress-page #progress-filter-toggle,
   .studio-react #metrics #metrics-filter-toggle{
-    width:var(--ds-control-compact);height:var(--ds-control-compact);
-    min-width:var(--ds-control-compact);min-height:var(--ds-control-compact);
-    flex:0 0 var(--ds-control-compact);padding:0;transform:none;
+    width:36px;height:36px;
+    min-width:36px;min-height:36px;
+    flex:0 0 36px;padding:0;transform:none;
   }
   .studio-react :is(#library,#progress-page,#metrics) .filter-summary .quiet-action,
   .studio-react :is(#home,#library,#progress-page,#metrics,#reader) .panel-text-link[data-pending-videos]{
