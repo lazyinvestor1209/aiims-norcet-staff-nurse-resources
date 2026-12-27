@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-121",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Restrictive infusion set low-flow delivery vulnerability",
+    "stem": "A critically ill child receives a vasoactive medicine through a large-volume pump at a very low programmed rate. A safety alert describes reduced performance of certain compatible sets with in-line filters. Why is the prescribed low-flow use a particular concern?",
+    "opts": [
+      "Small delivery errors or delayed occlusion warnings may have a large clinical effect",
+      "Low rates guarantee the pump's stated performance",
+      "A filter prevents every possible delivery error",
+      "The equipment cannot affect medicine delivery once the rate is entered"
+    ],
+    "rationales": [
+      "FDA warns that restrictive infusion set components may impair performance, especially at low flow and small bolus volumes. In children, small changes in delivery of a potent drug can have important clinical effects.",
+      "A low programmed rate does not guarantee actual delivery accuracy.",
+      "Filters serve important purposes but cannot eliminate every performance problem.",
+      "The device and tubing both influence delivery even after programming."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/infusion-set-recall-bd-and-carefusion-303-inc-remove-bd-alaris-pump-infusion-sets"
+  },
+  {
+    "id": "NM09-122",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Pump drop hidden mechanical failure",
+    "stem": "An infusion pump is accidentally knocked to the floor. It looks undamaged, but the device is included in the manufacturer's alert for dropped or jarred Ivenix large-volume pumps. What action is appropriate?",
+    "opts": [
+      "Remove it from clinical service and follow the specific manufacturer correction instructions",
+      "Return it immediately to a patient because the exterior is intact",
+      "Cover scratches and continue if the display lights up",
+      "Ignore the fall unless the patient complains"
+    ],
+    "rationales": [
+      "The alert explains that impact can loosen internal components even if damage is not visible. Removal from service and review according to the alert protect the next patient.",
+      "The external appearance cannot establish internal safety.",
+      "Powering up does not prove that all components work correctly.",
+      "The equipment should be assessed before further use rather than waiting for harm."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/infusion-pump-correction-fresenius-kabi-issues-correction-dropped-or-jarred-ivenix-large-volume"
+  },
+  {
+    "id": "NM09-123",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Resuscitation pump flow capacity check",
+    "stem": "A medical team has ordered urgent fluid boluses for an adult with suspected sepsis and has selected a flow controller. What device capability does NICE identify as an example of an appropriate adult resuscitation rate?",
+    "opts": [
+      "At least 2,000 mL per hour if required",
+      "A maximum rate of 25 mL per hour",
+      "A fixed rate of 100 mL per hour for every bolus",
+      "Only a maintenance-fluid rate regardless of clinical status"
+    ],
+    "rationales": [
+      "NICE advises ensuring the selected device can deliver the required bolus rate. At least 2,000 mL per hour is given as an example for adults, with prescribed volume and clinical monitoring still determining actual use.",
+      "A very low maximum rate could delay the urgent bolus.",
+      "A fixed slow rate would not reliably achieve prescribed resuscitation timing.",
+      "Maintenance administration differs from urgent fluid boluses and cannot automatically substitute for them."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis"
+  },
+  {
+    "id": "NM09-124",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "At-risk newborn mandatory facility followup",
+    "stem": "An at-risk newborn identified by the 2026 SSBSK programme has no current danger signs. The family asks whether planned facility follow-up is still required. What does the guideline specify?",
+    "opts": [
+      "Arrange the mandatory facility follow-up within eight days",
+      "Wait until the child becomes symptomatic",
+      "Replace all facility contact with a telephone call at three years",
+      "Discontinue follow-up because immediate referral was not required"
+    ],
+    "rationales": [
+      "SSBSK distinguishes children at increased risk from those with current danger signs. At-risk newborns still require mandatory facility follow-up within eight days and additional support.",
+      "Waiting for symptoms would defeat early identification and prevention.",
+      "A distant telephone contact cannot replace the specified early clinical assessment.",
+      "Absence of urgent signs does not remove the need for planned intensified follow-up."
+    ],
+    "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=80"
+  },
+  {
+    "id": "NM09-125",
+    "d": "E",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "SSBSK continuity digital tracking",
+    "stem": "A frontline nurse enters a referral and outcome for an at-risk child under SSBSK. Which digital application is specifically named in the operational guidance for tracking these services?",
+    "opts": [
+      "Shaishav App",
+      "The passport appointment portal",
+      "A generic banking application",
+      "A hospital meal ordering application"
+    ],
+    "rationales": [
+      "The Shaishav App records services, referrals and outcomes for SSBSK and integrates with other national platforms to improve care continuity.",
+      "The passport portal is for travel documentation, not child health tracking.",
+      "Banking tools are unrelated to the specified health programme.",
+      "Meal ordering is not a national child health tracking mechanism."
+    ],
+    "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=47"
+  },
+  {
+    "id": "NM09-126",
+    "d": "M",
+    "chapter": "Endocrine-System",
+    "topic": "Diabetes caregiver insulin support glucose monitoring",
+    "stem": "A frail adult with type 2 diabetes needs a care worker to administer a daily insulin injection and record glucose readings. Under NICE guidance, which monitoring option should be offered despite the injection being only once daily?",
+    "opts": [
+      "Intermittently scanned continuous glucose monitoring",
+      "No glucose measurements because insulin is once daily",
+      "Only annual urine glucose screening",
+      "Glucose measurement only during loss of consciousness"
+    ],
+    "rationales": [
+      "NICE recommends offering intermittently scanned CGM to people requiring help with insulin injection from a care worker or professional, even with once-daily injections. Quick glucose readings can support safe care.",
+      "Once-daily insulin still carries risk of altered blood glucose.",
+      "Annual urine testing cannot provide the timely glucose information needed for insulin care.",
+      "Waiting until unconsciousness delays detection of a potentially dangerous problem."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng28/chapter/Blood-glucose-management"
+  },
+  {
+    "id": "NM09-127",
+    "d": "M",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Individualized glycemic targets frailty",
+    "stem": "An older adult with type 2 diabetes and increasing frailty is worried that a strict glycemic target might cause recurrent low glucose. Which principle does NICE support?",
+    "opts": [
+      "Discuss and consider relaxing the HbA1c goal individually",
+      "Set the same tight goal for every older adult without discussion",
+      "Ignore hypoglycemia if the HbA1c is low",
+      "Stop all diabetes follow-up at once"
+    ],
+    "rationales": [
+      "NICE recommends considering a less stringent HbA1c target case by case, particularly for older or frail adults. The patient's risks and preferences should guide the decision.",
+      "Uniform targets may expose some people to unnecessary treatment harms.",
+      "Hypoglycemia is clinically important even with an apparently good HbA1c.",
+      "Individualized targets do not remove the need for ongoing assessment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng28/chapter/Blood-glucose-management"
+  },
+  {
+    "id": "NM09-128",
+    "d": "D",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "Pediatric LTBI liver enzyme risk-based testing",
+    "stem": "A child is receiving isoniazid for TB infection. The child has no known risk factors for liver toxicity and has no symptoms. Which CDC monitoring principle is appropriate?",
+    "opts": [
+      "Routine serum liver enzyme monitoring is not necessary in the absence of risk factors, but monitor for adverse effects",
+      "Perform no clinical monitoring throughout treatment",
+      "Perform liver biopsies monthly",
+      "Stop preventive treatment whenever a laboratory appointment is missed"
+    ],
+    "rationales": [
+      "CDC notes that isoniazid-related hepatitis is less common in children than older age groups and routine serum liver enzymes are unnecessary absent hepatotoxicity risks. Clinical monitoring and adherence support remain essential.",
+      "Adverse effects and symptoms must still be reviewed.",
+      "Invasive liver biopsy is not a routine screening test.",
+      "A missed appointment needs appropriate follow-up rather than automatic discontinuation of treatment."
+    ],
+    "src": "https://www.cdc.gov/tb/hcp/clinical-care/children.html"
+  },
+  {
+    "id": "NM09-129",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Hypertension task-sharing accountability",
+    "stem": "A primary health centre expands nurse-led blood pressure measurement and follow-up as part of the India Hypertension Control Initiative. What organisational safeguard is required when sharing tasks?",
+    "opts": [
+      "Define each staff member's role and monitor performance with feedback",
+      "Assign every task informally without training",
+      "Remove medical officer oversight entirely",
+      "Avoid documenting patient details to save time"
+    ],
+    "rationales": [
+      "The IHCI training manual calls for defined roles, staff preparation, monitoring and feedback. This allows team members to perform suitable tasks consistently under clinical oversight.",
+      "Training and clarity reduce errors when duties change.",
+      "The manual describes a physician or medical officer guiding the team.",
+      "Patient records support safe follow-up and cannot be omitted for convenience."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/india-news/india-hypertension-control-initiative/medical-officer-training-manual-using-simple-app.pdf#page=47"
+  },
+  {
+    "id": "NM09-130",
+    "d": "M",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "SSBSK infant anthropometric parameter",
+    "stem": "A nurse screens infants younger than six months in a community programme. Which growth indicator is identified in SSBSK as the most reliable anthropometric parameter for detecting infants who may be at risk?",
+    "opts": [
+      "Weight for age",
+      "Head circumference alone",
+      "Arm span alone",
+      "Standing height alone"
+    ],
+    "rationales": [
+      "SSBSK describes weight for age as the most reliable anthropometric screening parameter in this age group. It is interpreted with other clinical observations and growth information.",
+      "Head circumference is valuable for development but is not the specified primary nutritional risk parameter.",
+      "Arm span is not the specified indicator for this age group.",
+      "Very young infants are measured lying down, and standing height alone is not the stated screening parameter."
+    ],
+    "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=47"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "NM09-111",
+    "d": "E",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Infusion incident identifying information",
+    "stem": "After an unexpected delivery error involving a large-volume infusion pump and tubing, the nurse manager is preparing a safety report. What device information does FDA specifically encourage including?",
+    "opts": [
+      "Identification of both the infusion pump and the infusion set",
+      "Only the name of the person who discovered the error",
+      "Only the room number where the event occurred",
+      "Only the unit's total number of infusion pumps"
+    ],
+    "rationales": [
+      "Reporting the identifiers of both components helps investigators trace the equipment combination and identify relevant performance problems.",
+      "Staff details alone cannot identify the pump and tubing involved.",
+      "The room number is insufficient to investigate the device-related problem.",
+      "A total inventory does not identify the particular devices used."
+    ],
+    "src": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion"
+  },
+  {
+    "id": "NM09-112",
+    "d": "M",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Dialysis observation minimum sample catheter exit site",
+    "stem": "A dialysis surveillance nurse follows the CDC January 2026 prevention process measures protocol. Which monthly minimum observation count applies specifically to catheter exit-site care if this surveillance module is selected?",
+    "opts": [
+      "Five observations",
+      "Thirty observations",
+      "Twenty observations",
+      "One observation every year"
+    ],
+    "rationales": [
+      "The protocol specifies at least five observations per month for the selected catheter exit-site care measure. Distinguishing the process categories supports accurate reporting.",
+      "Thirty is the specified monthly minimum for the hand-hygiene observation module, not exit-site care.",
+      "Twenty is specified for injection safety medication administration observations.",
+      "Yearly observation does not meet the monthly protocol requirement."
+    ],
+    "src": "https://portugues.cdc.gov/nhsn/pdfs/dialysis/ppm/ppm-hand-hygiene-protocol-current.pdf#page=1"
+  },
+  {
+    "id": "NM09-118",
+    "d": "D",
+    "chapter": "Community-Health-Nursing",
+    "topic": "At-risk newborn referral resource planning",
+    "stem": "An ANM is helping improve referral readiness under India's 2026 SSBSK operational guidance. A facility list exists but workers frequently lose time arranging transport. Which information should be added and shared during monthly reviews?",
+    "opts": [
+      "Village-specific travel distances and estimated times, with the National Ambulance Service call centre number",
+      "The name of the hospital alone, without travel information",
+      "Only newborns' weights from the previous year",
+      "A list of pharmacies without emergency transport details"
+    ],
+    "rationales": [
+      "SSBSK calls for sharing the facility list with practical travel details and ambulance contact information. Workers can use these details to plan timely, appropriate referrals.",
+      "Names alone do not help workers estimate travel time or quickly obtain transport.",
+      "Previous weights may support monitoring but cannot guide urgent transport logistics.",
+      "Pharmacy details cannot replace the designated referral and ambulance network."
+    ],
+    "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=80"
+  },
+  {
+    "id": "NM09-119",
+    "d": "E",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Rotavirus vaccine eye splash awareness",
+    "stem": "A nursing educator is reviewing safe handling of oral rotavirus vaccine. Which occupational exposure hazard is specifically noted in CDC's report on administration errors?",
+    "opts": [
+      "Vaccine splashing into the eyes",
+      "Radiation exposure from the vaccine vial",
+      "Electrical shock from the oral applicator",
+      "Heat burns from the vaccine cap"
+    ],
+    "rationales": [
+      "CDC highlights the possibility of eye splashes when oral rotavirus vaccine is administered. Gentle delivery against the cheek helps reduce coughing and spitting.",
+      "The vaccine does not emit ionizing radiation.",
+      "An oral applicator does not require electricity.",
+      "The vaccine cap is not a heat-producing device."
+    ],
+    "src": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6304a4.htm"
+  },
+  {
+    "id": "NM09-120",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "B12 intramuscular treatment measurement limitation",
+    "stem": "A patient receiving regular intramuscular vitamin B12 injections has a normal measured serum concentration but ongoing symptoms. Why should the nurse not treat the concentration alone as evidence that the problem has resolved?",
+    "opts": [
+      "The measured concentration may reflect the injected medicine rather than tissue status",
+      "Intramuscular injections always cause permanent laboratory errors",
+      "A normal value rules out every other disease",
+      "The blood concentration has no relation to treatment at any time"
+    ],
+    "rationales": [
+      "NICE notes limited benefit from routine B12 measurement in a person receiving and adhering to intramuscular replacement, as it reflects the pharmacological dose. Clinical symptoms and alternate diagnoses still require review.",
+      "The assay is not permanently invalidated merely by an injection.",
+      "Other conditions can cause persistent symptoms.",
+      "B12 concentrations do respond to replacement, which is precisely why isolated values can mislead."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng239/evidence/f-follow-up-pdf-13316000802#page=16"
+  },
+  {
+    "id": "NM09-084",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Post-neonatal meningitis antiepileptic medication review",
+    "stem": "A baby who recovered from bacterial meningitis remains on antiepileptic medication at discharge. Under NICE neonatal infection guidance, which specialist medication review should be arranged?",
+    "opts": [
+      "A review three months after discharge",
+      "A review only on the child's fifth birthday",
+      "A review only after the first missed dose",
+      "No review if no new seizures are reported"
+    ],
+    "rationales": [
+      "NICE specifies a medicines review three months after discharge for babies receiving antiepileptic drugs after meningitis. A clinician with epilepsy expertise should reassess ongoing treatment.",
+      "Waiting several years could expose the child to unnecessarily prolonged or inappropriate treatment.",
+      "Missed doses should be addressed but are not a substitute for scheduled follow-up.",
+      "Absence of new seizures alone does not determine the continued need for medication."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng195/chapter/Meningitis-babies-with-early-onset-or-late-onset-infection-in-neonatal-units"
+  }
+]
