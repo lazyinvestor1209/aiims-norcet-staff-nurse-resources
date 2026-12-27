@@ -1,0 +1,62 @@
+[
+  {
+    "id": "NM09-134",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Imminent birth before transfer decision",
+    "stem": "A woman in a midwife-led birth unit develops a new indication for obstetric-led care just as the baby's head is visible at the perineum. Under NICE intrapartum guidance, which action should guide the immediate plan?",
+    "opts": [
+      "Assess whether birth at the current location is preferable to urgent transfer and discuss with the woman and coordinating midwife",
+      "Transfer immediately regardless of whether birth will occur during transport",
+      "Ignore the new risk because she chose midwife-led care initially",
+      "Delay any assessment until the placenta is delivered"
+    ],
+    "rationales": [
+      "When a transfer indication emerges and birth is imminent, NICE advises assessing whether giving birth at the present location is safer than transfer, discussing with the woman and coordinating midwife. Appropriate urgent clinical support is still needed.",
+      "Transport during imminent birth may create risk and the decision needs clinical assessment.",
+      "A new risk factor remains relevant regardless of the initial plan.",
+      "Assessment and escalation should happen now, not after placental birth."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-%2066143897812933#page=47"
+  },
+  {
+    "id": "NM09-142",
+    "d": "E",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Separation of staff occupational health records",
+    "stem": "A facility proposes keeping staff occupational health infection records in the same unrestricted system used for general patient documentation. Which risk should the infection-control nurse highlight?",
+    "opts": [
+      "Staff may gain unauthorized access to coworkers' confidential health information",
+      "Occupational records cannot legally contain vaccination status in any setting",
+      "An unrestricted record prevents occupational health from evaluating trends",
+      "The combined database automatically removes the need for authorization"
+    ],
+    "rationales": [
+      "CDC identifies confidentiality risks when healthcare personnel health records share patient-care systems. Access should be limited to authorized staff with appropriate safeguards.",
+      "Vaccination and immunity records are legitimate occupational health information.",
+      "Trend evaluation can be supported through appropriately authorized aggregation and de-identification.",
+      "A combined database does not remove confidentiality or access-control requirements."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-infrastructure-routine-practices/records-management.html"
+  },
+  {
+    "id": "NM09-149",
+    "d": "E",
+    "chapter": "Gynecological-and-Reproductive-Nursing",
+    "topic": "Outpatient diagnostic hysteroscopy miniature instrument standard",
+    "stem": "A woman is scheduled for outpatient diagnostic hysteroscopy because of heavy menstrual bleeding. Which equipment and technique are recommended by NICE to help minimize discomfort?",
+    "opts": [
+      "Miniature hysteroscope of 3.5 mm or smaller using vaginoscopy",
+      "A large hysteroscope with routine cervical dilation in every case",
+      "A laparoscope introduced through an abdominal incision",
+      "A rigid urinary catheter used to visualize the uterine cavity"
+    ],
+    "rationales": [
+      "NICE recommends the vaginoscopic technique using miniature hysteroscopes no larger than 3.5 mm as the standard diagnostic approach for outpatient hysteroscopy. This helps reduce discomfort.",
+      "Routine larger equipment and cervical dilation are not the recommended standard for every diagnostic outpatient case.",
+      "Laparoscopy visualizes the abdominal or pelvic cavity and is a different procedure.",
+      "A urinary catheter is not a device for inspecting the uterine cavity."
+    ],
+    "src": "https://www.nice.org.uk/guidance/qs47/resources/heavy-menstrual-bleeding-pdf-2098671748549#page=9"
+  }
+]
