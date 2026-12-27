@@ -668,7 +668,7 @@ def verify_master_series(page, inventory):
         expect(theme_picker).to_have_attribute("aria-expanded","false")
         expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
         expect(exam.locator("html")).to_have_attribute("data-theme","light")
-        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(33, 90, 154)"
+        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(112, 184, 233)"
         theme_picker.click()
         expect(theme_menu.locator('[data-theme-option="sky"]')).to_have_attribute("aria-checked","true")
         theme_menu.locator('[data-theme-option="midnight"]').click()
@@ -911,7 +911,7 @@ try:
         expect(personal.locator("html")).to_have_attribute("data-theme-preset","sky")
         expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
         expect(personal.locator("#home")).to_be_hidden()
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(238, 244, 251)'")
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(243, 248, 252)'")
         expect(personal.locator("#theme .theme-preset-trigger")).to_be_visible()
         assert personal.evaluate("SarkariPeThemes.get().preference")=="sky"
         assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
@@ -986,9 +986,9 @@ try:
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
-        for panel_id in ("#recent-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel","#performance-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
+        for panel_id in ("#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         count = int(page.locator("#chapter-total").text_content())
@@ -1046,8 +1046,6 @@ try:
         total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
         expect(page.locator("#home-question-inventory")).to_have_count(0)
         expect(page.locator("#library-overview")).to_be_hidden()
-        expect(page.locator("#performance-panel")).not_to_have_attribute("open","")
-        page.locator("#performance-panel > summary").click()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
         verify_ambient_cards(page,".performance-period",3)
@@ -1124,9 +1122,9 @@ try:
         page.locator("#home-link").click()
         expect(page.locator("#home")).to_be_visible()
         expect(page.locator("#library")).to_be_hidden()
-        for panel_id in ("#recent-panel","#daily-panel"):
+        for panel_id in ("#recent-panel","#daily-panel","#performance-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
-        for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
+        for panel_id in ("#video-resume-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         page.locator("#library-link").click()
@@ -1170,9 +1168,9 @@ try:
         page.keyboard.press("Escape")
         expect(theme_menu).to_be_hidden()
         expect(theme_picker).to_be_focused()
-        # Library is an overview: default Sky keeps approved mint canvas; explicit Mint is distinct.
+        # Library is an overview: new Sky uses one pale-blue canvas; explicit Mint is distinct.
         for preset,scheme,bg,canvas,accent,root_color,paper,nav_surface,active_tint in (
-            ("sky","light","#eef4fb","#f2f7f6","#215a9a","rgb(242, 247, 246)","#ffffff","#f7fbff","#e1edfa"),
+            ("sky","light","#f3f8fc","#f3f8fc","#215a9a","rgb(243, 248, 252)","#ffffff","#f3f8fc","#e1edfa"),
             ("mint","light","#eff7f3","#eaf6ef","#196550","rgb(234, 246, 239)","#f9fefa","#f0faf4","#e0f2e9"),
             ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)","#fffcf6","#fff8ec","#f3e7d4"),
             ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)","#1b293d","#17243a","#2b4160"),
@@ -1190,11 +1188,12 @@ try:
             try:
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
             finally:
-                actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [s.backgroundColor,...['--bg','--workspace-canvas','--accent','--theme-action','--ds-action'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-                assert actual==[root_color,bg,canvas,accent,accent,accent,scheme], (preset,actual,[root_color,bg,canvas,accent,accent,accent,scheme])
+                actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [s.backgroundColor,...['--bg','--workspace-canvas','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
+                action,on_action,border=("#70b8e9","#12324a","#216a9f") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+                assert actual==[root_color,bg,canvas,accent,action,action,on_action,border,scheme], (preset,actual)
             rgb=lambda value: "rgb("+", ".join(str(int(value[i:i+2],16)) for i in (1,3,5))+")"
             role_colors=page.evaluate("""()=>{const q=s=>getComputedStyle(document.querySelector(s));return [q('.topbar').backgroundColor,q('.studio-nav').backgroundColor,q('#library-link').backgroundColor,q('#library-link').color,q('#library-link').borderTopColor,q('.chapter-card').backgroundColor]}""")
-            assert role_colors==[rgb(nav_surface),rgb(nav_surface),rgb(active_tint),rgb(accent),rgb(accent),rgb(paper)], (preset,role_colors)
+            assert role_colors==[rgb(nav_surface),rgb(nav_surface),rgb(active_tint),rgb(accent),rgb(border),rgb(paper)], (preset,role_colors)
         theme_picker.click()
         theme_menu.locator('[data-theme-option="sky"]').click()
         expect(theme_menu).to_be_hidden()
@@ -1898,23 +1897,21 @@ try:
             verify_daily_palette(mobile)
             assert mobile.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName==='none'")
             assert mobile.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
-            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
+            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "Mock series", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
             expect(mobile.locator(".hero-mock-series")).to_be_visible()
             assert mobile.locator(".hero-mock-series").bounding_box()["height"] >= 44
             expect(mobile.locator("#home-question-inventory")).to_have_count(0)
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
             expect(mobile.locator("#chapters .chapter")).to_have_count(0)
-            for panel_id in ("#recent-panel","#daily-panel"):
+            for panel_id in ("#recent-panel","#daily-panel","#performance-panel"):
                 expect(mobile.locator(panel_id)).to_have_attribute("open","")
-            for panel_id in ("#performance-panel","#video-resume-panel","#saved-panel"):
+            for panel_id in ("#video-resume-panel","#saved-panel"):
                 expect(mobile.locator(panel_id)).not_to_have_attribute("open","")
                 expect(mobile.locator(panel_id+" > .study-panel-body")).to_be_hidden()
             no_overflow(mobile)
             if width<=600:
                 expect(mobile.locator("#library-overview")).to_be_hidden()
-                expect(mobile.locator("#performance-panel")).not_to_have_attribute("open","")
-                mobile.locator("#performance-panel > summary").tap()
                 expect(mobile.locator("#performance-panel")).to_have_attribute("open","")
                 expect(mobile.locator(".performance-period")).to_have_count(3)
                 verify_ambient_cards(mobile,".performance-period",3)
@@ -1950,6 +1947,9 @@ try:
                 mobile.locator("#performance-panel>summary").tap()
                 expect(mobile.locator("#home-performance")).to_be_visible()
                 print(f"V11.7 compact mobile {width}: hero {mobile.locator('.hero').bounding_box()['height']:.0f}px, inventory {mobile.locator('#performance-panel').bounding_box()['height']:.0f}px.",flush=True)
+                expect(mobile.locator(".studio-nav > #master-series-nav")).to_be_visible()
+                assert mobile.locator(".studio-nav > #master-series-nav").bounding_box()["width"]>=44
+                expect(mobile.locator(".nav-more-links #master-series-nav")).to_have_count(0)
                 expect(mobile.locator("#nav-more")).not_to_have_attribute("open","")
                 mobile.locator("#nav-more>summary").tap()
                 expect(mobile.locator("#saved-link")).to_be_visible()
