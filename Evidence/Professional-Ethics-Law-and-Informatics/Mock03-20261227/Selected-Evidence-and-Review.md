@@ -1,0 +1,18 @@
+# Mock 03 selection and audit — Professional Ethics, Law and Nursing Informatics
+
+Non-scoring research register, 27 December 2026. The six candidate files are retained as submitted research checkpoints; only the selected chapter bank is scoreable. No old mock, topic bank, reported paper, held draft, exam attempt, or learner history is edited. The selected question identifiers refer to original candidate positions; the practice order and keys are balanced independently. This is not a verified previous-year or official AIIMS paper.
+
+## Exam calibration
+Internal comparison of public coaching metadata, not an academic or previous-paper source. Nursing Wallah by PW, NORCET 7 Ethical & Legal Issue of Nursing, video identifier lB3tAfiA8SA, published 30 May 2024: rights, consent and confidentiality context. NPrep nursing ethics and foundations topic pages: applied ethical decisions and legal aspects of records. Adda247 NORCET 12 course and sample exam description: applied nursing scenarios. Vijay Education channel identifier UC21CWNbgiZhbNhNP2E4C_JA: nursing exam course scope; exact matching ethics question metadata not established. Utkarsh: targeted nursing ethics/law search completed; no matching item-level result verified. No third-party question text, claimed timestamps, coaching URLs or exact recalled exam labels appear in the selected bank. Research gaps are explicit; learner-facing references are authoritative only.
+
+## Source basis
+- Ministry of Electronics and Information Technology, notified Digital Personal Data Protection Rules 2025 (Rule 4, First Schedule), distinct questions about consent manager organization, process and duties; statements limited to notified text and not assumed current commencement.
+- Gazette of India, National Nursing and Midwifery Commission Act 2023: enacted statutory provisions, not a claim that every provision is already operative.
+- National AIDS Control Organisation, HIV and AIDS (Prevention and Control) Act 2017: statutory safeguards, including State care and court identity protection.
+- WHO Patient Safety Rights Charter, ICN Code of Ethics for Nurses, official SNOMED International documentation and HL7 FHIR R4 specification, ICMR ethical guidance for AI, NOTTO transplantation legislation and official rules.
+
+## Selection and screening
+- Reviewed 120 submitted candidate positions, with 14 final substantive replacements: 25, 28, 29, 30, 31, 35, 36, 37, 49, 80, 90, 94, 100 and 116. Replacements removed repeated learning outcomes found in board or within-candidate comparison and introduced new primary-source objectives. Correct-option length calibration and rationale checks retained four independently explained choices.
+- Main question board: 41,907 raw rows including non-scoring Evidence; 35,507 active-path rows excluding Evidence (historical bank rows may remain in these raw counts). Compared normalized stems and stem-plus-answer TF-IDF candidates, manually reviewed nearest objectives; 252 pending peer rows from parallel content rollup also screened. Mains peer owner reported no direct objective overlap. Zero exact current-board and within-bank stems in selected final set. Candidate duplicates in Evidence are deliberately non-scoring provenance.
+- Canonical repository quiz parser: six 20-item blocks, 120 parsed, zero rejects, 480 option rationales, 48 Easy / 48 Medium / 24 Difficult, 30 correctly keyed options in each A/B/C/D position. Whole-bank scoring signature: bc22cf5c-120.
+- All question explanations are custom plain English. Source-linked statutory questions are study material, not legal advice or proof of active implementation of all provisions.

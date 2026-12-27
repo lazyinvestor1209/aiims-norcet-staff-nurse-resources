@@ -11,17 +11,17 @@
 - **C.** Choose a device based only on the patient's bed number
 - **D.** Use a central line solely to simplify routine blood sampling
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Choose the least invasive suitable device for the anticipated treatment**
 
-**Kyun sahi hai:** Therapy aur patient ki condition ke hisaab se suitable device choose karne se unnecessary central access ka risk kam hota hai.
+**Why this is correct:** A short course of medication that is safe for peripheral veins usually does not require a central line. Choosing the least invasive suitable access avoids unnecessary punctures and lowers the risk of bloodstream infection and other complications.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Central line har IV drug ke liye necessary nahi hai.
-- **C.** Bed number clinical indication nahi batata.
-- **D.** Convenience alone invasive line justify nahi karti.
+- **B.** Central lines have special risks and are not needed for every IV medication.
+- **C.** The patient's treatment, vein condition and expected duration guide selection, not their bed.
+- **D.** Blood sampling convenience alone does not justify an invasive device.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Always place two separate central lines
 - **D.** Use the minimum number of lumens needed for care
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Use the minimum number of lumens needed for care**
 
-**Kyun sahi hai:** Har additional lumen manipulation ka opportunity badha sakta hai. Required lumens hi choose karna chahiye.
+**Why this is correct:** Each additional lumen provides another connection that staff must maintain aseptically. Using only the lumens needed for prescribed care reduces unnecessary access points and maintenance work.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Extra lumens automatically protection nahi dete.
-- **B.** Dressing color lumen requirement decide nahi karti.
-- **C.** Two lines unnecessary exposure badha sakti hain.
+- **A.** Extra lumens create more access points, not fewer.
+- **B.** Dressing color does not determine whether a lumen is clinically needed.
+- **C.** Two lines expose the patient to unnecessary insertion and maintenance risks.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Balance infection risk with mechanical complications and patient-specific factors
 - **D.** Choose femoral access for every adult regardless of condition
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Balance infection risk with mechanical complications and patient-specific factors**
 
-**Kyun sahi hai:** Site selection mein infection aur pneumothorax ya bleeding jaise complications balance karne padte hain.
+**Why this is correct:** The choice of insertion site depends on infection risk, bleeding risk, anatomy, urgency and possible complications such as pneumothorax. The safest site for one patient may not be safest for another.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Subclavian stenosis dialysis access compromise kar sakti hai.
-- **B.** Bleeding risk clinical decision ka important part hai.
-- **D.** Femoral site adult mein generally higher infection concern rakhti hai.
+- **A.** Subclavian access may damage veins needed for dialysis access.
+- **B.** Bleeding risk is an important part of the site assessment.
+- **D.** Femoral placement is not the preferred option for every adult.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** It always causes immediate bacterial sepsis
 - **D.** It prevents all future blood sampling
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Central venous stenosis can compromise future dialysis access**
 
-**Kyun sahi hai:** Subclavian vein narrow ho sakti hai aur future dialysis access affect ho sakta hai.
+**Why this is correct:** Scarring or narrowing of central veins after subclavian catheterization may interfere with blood flow from a future arm dialysis fistula. Preserving these veins helps protect future dialysis options.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Site par dressing lag sakti hai.
-- **C.** Immediate sepsis guaranteed nahi hai.
-- **D.** Blood sampling universally impossible nahi hoti.
+- **A.** A subclavian catheter site can be covered with a sterile dressing.
+- **C.** Infection is a possible complication, not an inevitable immediate outcome.
+- **D.** Future blood sampling is not universally prevented.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Accept gloves as the entire required barrier
 - **D.** Cover only the patient's shoes
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Request maximal sterile barrier precautions before proceeding when feasible**
 
-**Kyun sahi hai:** Maximal barrier mein cap, mask, sterile gown, sterile gloves aur full-body sterile drape include hote hain. Nurse breach identify karke correct karwati hai.
+**Why this is correct:** Maximal sterile barriers include a cap, mask, sterile gown, sterile gloves and a full-body sterile drape. These reduce the chance that microorganisms from skin, clothing or the surrounding environment reach the insertion site.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Clean gloves sterile insertion ke liye sufficient nahi hain.
-- **C.** Gloves alone complete barrier nahi hain.
-- **D.** Shoes cover karna full sterile drape replace nahi karta.
+- **A.** Clean gloves cannot replace sterile gloves for this invasive procedure.
+- **C.** Gloves alone leave other sources of contamination uncontrolled.
+- **D.** Covering shoes does not provide the required sterile field.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Cover the probe with a used examination glove
 - **D.** Skip ultrasound cleaning because a cover is used
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Use a sterile probe cover and sterile gel according to protocol**
 
-**Kyun sahi hai:** Sterile cover aur gel field contamination reduce karte hain. Probe cleaning bhi manufacturer guidance se karni chahiye.
+**Why this is correct:** A sterile cover and sterile gel keep the probe and gel from contaminating the sterile field while ultrasound helps guide the needle. The probe also needs appropriate cleaning and disinfection before use.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Nonsterile material field contaminate kar sakta hai.
-- **C.** Used glove sterile barrier nahi hai.
-- **D.** Cover cleaning requirement eliminate nahi karta.
+- **B.** A disinfected but uncovered probe and nonsterile gel can contaminate the field.
+- **C.** A used examination glove is not a sterile equipment cover.
+- **D.** A cover does not replace appropriate probe cleaning and disinfection.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Dip it briefly into saline and reuse
 - **D.** Discard it and obtain a new sterile guidewire
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Discard it and obtain a new sterile guidewire**
 
-**Kyun sahi hai:** Guidewire bloodstream tak ja sakta hai. Contamination ke baad sterile replacement necessary hai.
+**Why this is correct:** A guidewire will travel into a blood vessel, so contamination may introduce microorganisms directly into the bloodstream. Replace the contaminated wire with a sterile one rather than relying on appearance or wiping.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Gauze sterility restore nahi karti.
-- **B.** Microorganisms naked eye se visible nahi hote.
-- **C.** Saline sterilant nahi hai.
+- **A.** Ordinary gauze cannot restore sterility.
+- **B.** Microorganisms may be present even when no dirt is visible.
+- **C.** Saline rinsing is not validated sterilization.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Alcoholic chlorhexidine preparation above 0.5 percent with adequate drying
 - **D.** Sterile water alone
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Alcoholic chlorhexidine preparation above 0.5 percent with adequate drying**
 
-**Kyun sahi hai:** Alcoholic chlorhexidine skin microbes reduce karta hai. Product ka contact aur drying instruction follow karo.
+**Why this is correct:** CDC guidance recommends a chlorhexidine preparation above 0.5% with alcohol for adult central venous catheter insertion when suitable. Allow the antiseptic to dry according to its instructions before puncturing the skin.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Moisturizer antiseptic nahi hai.
-- **B.** Dry wiping recommended skin preparation replace nahi karti.
-- **D.** Water adequate antisepsis nahi deti.
+- **A.** Moisturizer is not an appropriate insertion-site antiseptic.
+- **B.** Dry gauze may remove visible material but does not provide the required antisepsis.
+- **D.** Sterile water is not an effective skin antiseptic by itself.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Use a suitable approved alternative antiseptic according to protocol
 - **D.** Apply chlorhexidine despite the allergy
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Use a suitable approved alternative antiseptic according to protocol**
 
-**Kyun sahi hai:** Allergy mein approved alternatives jaise iodophor ya alcohol consider kiye ja sakte hain. Clinician aur product protocol follow karo.
+**Why this is correct:** A serious chlorhexidine allergy requires an alternative approved preparation, such as an iodophor or another suitable agent under local policy. The aim is to reduce skin microorganisms without exposing the patient to a known allergen.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Asepsis still necessary hai.
-- **B.** Household detergent sterile skin prep substitute nahi hai.
-- **D.** Known serious allergy mein re-exposure unsafe hai.
+- **A.** Omitting skin antisepsis increases contamination risk.
+- **B.** Household detergent is not a validated insertion-site antiseptic.
+- **D.** Re-exposure could cause a serious allergic reaction.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Retain it indefinitely because it was inserted in an emergency
 - **D.** Change only the external label
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Arrange replacement as soon as possible and within 48 hours under CDC guidance**
 
-**Kyun sahi hai:** Emergency mein asepsis uncertain thi toh CDC timely replacement recommend karta hai. Clinical safety aur access needs review karo.
+**Why this is correct:** Emergency treatment may require immediate insertion before full aseptic measures are possible. CDC recommends replacing such a line as soon as possible, within 48 hours, after essential stabilization and review.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Prophylaxis replacement review ka substitute nahi hai.
-- **C.** Indefinite retention avoidable infection risk hai.
-- **D.** Label change contamination address nahi karta.
+- **A.** Routine antibiotics are not a substitute for reassessing a potentially contaminated device.
+- **C.** Emergency placement does not make indefinite retention safe.
+- **D.** Changing the label does nothing about contamination during insertion.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** A nonsterile adhesive bandage
 - **D.** Cotton wool secured without sterile cover
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Sterile gauze dressing**
 
-**Kyun sahi hai:** Gauze blood aur moisture absorb kar sakti hai while sterile cover maintain hota hai.
+**Why this is correct:** Sterile gauze can absorb bleeding or fluid from the insertion site while maintaining a protective sterile barrier. Use the appropriate dressing under the catheter protocol and reassess when the oozing stops.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Uncovered site contamination risk hai.
-- **C.** Nonsterile bandage appropriate nahi hai.
-- **D.** Loose cotton validated sterile dressing nahi hai.
+- **B.** An uncovered site is exposed to contamination.
+- **C.** A nonsterile bandage can introduce microorganisms.
+- **D.** Unprotected cotton wool does not provide an appropriate sterile barrier.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Only when the catheter is removed
 - **D.** At least every seven days and sooner if compromised
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. At least every seven days and sooner if compromised**
 
-**Kyun sahi hai:** CDC transparent dressing ke liye seven-day interval aur compromise par earlier change recommend karta hai. Facility aur product instructions follow karo.
+**Why this is correct:** An intact transparent dressing on a short-term adult CVC is changed at least every seven days under CDC guidance, with earlier aseptic replacement if damp, loose or visibly soiled. The dressing must continue to protect the insertion site.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Loose dressing immediately assess aur replace karni chahiye.
-- **B.** Unnecessary frequent changes manipulation badha sakti hain.
-- **C.** Removal tak wait recommended routine care nahi hai.
+- **A.** A loose dressing needs prompt replacement rather than waiting twelve days.
+- **B.** Unnecessary changes create additional handling of the site.
+- **C.** The dressing requires maintenance while the catheter remains in place.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Only when fever develops
 - **D.** Every two days or sooner if compromised
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Every two days or sooner if compromised**
 
-**Kyun sahi hai:** Gauze dressing routine two-day change aur dampness ya looseness par earlier change chahiye.
+**Why this is correct:** CDC recommends changing sterile gauze dressings on short-term CVCs every two days, and replacing any compromised dressing sooner. Gauze and transparent dressings have different routine change intervals.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Seven days transparent dressing interval se linked hai.
-- **B.** Fourteen days routine gauze interval nahi hai.
-- **C.** Fever ka wait appropriate maintenance nahi hai.
+- **A.** A damp gauze dressing requires earlier replacement.
+- **B.** Fourteen days is longer than the recommended routine interval.
+- **C.** Fever is not the only reason to replace a dressing.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Arrange prompt aseptic dressing replacement
 - **D.** Wait until the scheduled seventh day
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Arrange prompt aseptic dressing replacement**
 
-**Kyun sahi hai:** Wet dressing protective barrier compromise karti hai. Schedule se pehle bhi sterile replacement needed hai.
+**Why this is correct:** A wet dressing no longer reliably protects the catheter insertion site. Replace it promptly using the prescribed aseptic technique, even if the next scheduled dressing change is several days away.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Internal moisture remain kar sakti hai.
-- **B.** Extra nonsterile cover asepsis restore nahi karta.
-- **D.** Scheduled date compromised dressing ko safe nahi banati.
+- **A.** Surface wiping cannot restore the protection of a dressing wet underneath.
+- **B.** Covering moisture with a nonsterile dressing can trap contamination.
+- **D.** The scheduled interval applies only while the dressing remains intact and suitable.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Routine topical antibiotics at every insertion site
 - **D.** Daily removal and reinsertion of the catheter
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. A clinically indicated chlorhexidine-impregnated dressing**
 
-**Kyun sahi hai:** Appropriate adult CVC mein approved chlorhexidine dressing infection prevention support kar sakti hai. Skin sensitivity aur product labeling check karo.
+**Why this is correct:** CDC recommends appropriately labeled chlorhexidine-impregnated dressings for eligible adults with short-term non-tunneled central lines. These can reduce microorganisms at the insertion site when used as part of standard catheter care.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Uncovered site protective barrier lose karta hai.
-- **C.** Routine topical antibiotic use generally avoid hota hai except selected dialysis protocols.
-- **D.** Daily reinsertion unnecessary risk hai.
+- **A.** An uncovered site loses the protective dressing barrier.
+- **C.** Routine antibiotic ointment is not recommended for most catheter insertion sites.
+- **D.** Repeated reinsertion adds procedural risks and is not routine prevention.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Increase chlorhexidine concentration automatically
 - **D.** Ignore neonatal skin integrity
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Do not use them routinely because serious skin reactions are a concern**
 
-**Kyun sahi hai:** Premature neonatal skin fragile hoti hai aur serious reaction risk ke kaaran CDC in dressings ko recommend nahi karta.
+**Why this is correct:** CDC advises against chlorhexidine-impregnated dressings in premature neonates because of the risk of serious skin reactions. Their delicate skin requires neonatal-specific catheter care and appropriate alternatives.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Adult recommendation premature neonate par directly apply nahi hoti.
-- **C.** Higher concentration skin harm badha sakti hai.
-- **D.** Skin integrity essential assessment hai.
+- **B.** Adult recommendations cannot automatically be applied to premature infants.
+- **C.** Increasing concentration may increase skin injury risk.
+- **D.** Neonatal skin protection is a central part of safe catheter care.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Wipe with ordinary tap water
 - **D.** Touch the disinfected surface to check whether it is dry
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Disinfect the connector using the approved method and allow appropriate drying**
 
-**Kyun sahi hai:** Hub bloodstream ka entry point ban sakta hai. Approved friction aur drying method follow karne se contamination kam hoti hai.
+**Why this is correct:** The connector is a direct route into the catheter lumen. Disinfect it with the approved antiseptic using the correct contact and drying technique before each access, even when hand hygiene is complete.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Hand hygiene connector disinfection replace nahi karti.
-- **C.** Tap water validated disinfectant nahi hai.
-- **D.** Touch se connector dobara contaminate ho sakta hai.
+- **B.** Hand hygiene does not disinfect the connector surface.
+- **C.** Tap water is not an appropriate connector disinfectant.
+- **D.** Touching the cleaned surface can contaminate it again.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** Flush the exposed connector using a nonsterile syringe
 - **D.** Repeat connector disinfection according to protocol before access
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Repeat connector disinfection according to protocol before access**
 
-**Kyun sahi hai:** Blanket contact se contamination reintroduce ho sakti hai. Access se pehle correct disinfection repeat karo.
+**Why this is correct:** The blanket can carry microorganisms that transfer to the recently cleaned connector. Repeat the approved disinfection process and allow drying before attaching sterile equipment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Prior disinfection later contamination prevent nahi karti.
-- **B.** Tape sterile access restore nahi karta.
-- **C.** Nonsterile syringe bloodstream exposure risk hai.
+- **A.** Disinfection does not provide indefinite protection against later contact.
+- **B.** Tape does not disinfect a contaminated connector.
+- **C.** A nonsterile syringe creates another route for contamination.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Stop use of the affected lumen and escalate for device assessment
 - **D.** Continue the infusion at a slower rate
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Stop use of the affected lumen and escalate for device assessment**
 
-**Kyun sahi hai:** Device integrity breach infection aur air entry risk create kar sakti hai. Use stop karke urgent review karo.
+**Why this is correct:** A cracked connector or hub may allow contamination, fluid leakage or air entry. Stop using the damaged lumen, protect it according to protocol and seek device assessment rather than trying an improvised repair.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unapproved repair unsafe hai.
-- **B.** Forceful flush complication worsen kar sakta hai.
-- **D.** Slow infusion crack fix nahi karti.
+- **A.** Household adhesive is not approved for sterile catheter repairs.
+- **B.** Forcing fluid through damaged equipment may worsen leakage or other complications.
+- **D.** Slower infusion does not make damaged access safe.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Submerge it if the water looks clean
 - **D.** Remove the dressing before swimming
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Avoid submerging the catheter and its site in water**
 
-**Kyun sahi hai:** Water exposure catheter site contaminate kar sakta hai. Approved impermeable protection ke saath shower guidance follow karo.
+**Why this is correct:** Submerging a catheter site or connection in water can introduce microorganisms. Patients should keep catheter components protected during bathing as instructed and avoid swimming with the device unless their specialist care protocol permits it.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Open caps bloodstream contamination risk hain.
-- **C.** Clear water sterile nahi hota.
-- **D.** Dressing removal site expose karti hai.
+- **A.** Open caps expose the catheter lumen to contamination.
+- **C.** Clear-looking pool water is not sterile.
+- **D.** Removing the dressing leaves the insertion site unprotected.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** Cover the purulence without documenting it
 - **D.** Wait until the next routine dressing change
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Promptly report findings and arrange clinical evaluation of the line and infection**
 
-**Kyun sahi hai:** Purulence aur tenderness local infection suggest kar sakte hain. Timely assessment aur clinician-directed management needed hai.
+**Why this is correct:** Tenderness and pus can indicate a catheter exit-site infection. Prompt reporting, documentation and clinical evaluation allow the care team to decide whether cultures, treatment or catheter removal are needed.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Flushing infection treat nahi karti.
-- **C.** Finding hide karne se care delay hoti hai.
-- **D.** Routine schedule emergency signs override nahi karta.
+- **A.** Flushing does not treat tissue infection and could worsen risk.
+- **C.** Concealing the drainage delays assessment and prevents accurate reporting.
+- **D.** Waiting may allow the infection to progress.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Ignore fever because the site is clean
 - **D.** Diagnose a catheter infection from temperature alone
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Evaluate possible sources rather than remove the CVC solely because of fever**
 
-**Kyun sahi hai:** Fever multiple causes se ho sakta hai. Line removal decision clinical findings aur alternative sources ke basis par hota hai.
+**Why this is correct:** Fever in a catheterized patient may arise from the line or another infection. Assess severity and possible sources promptly, and make catheter management decisions according to the overall findings rather than fever alone.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Fever alone automatic removal indication nahi hai.
-- **C.** Clean site bloodstream infection exclude nahi karti.
-- **D.** Temperature alone source establish nahi karta.
+- **B.** Automatic removal may sacrifice necessary access without identifying the infection source.
+- **C.** A clean site does not exclude infection inside a catheter or elsewhere.
+- **D.** Temperature alone cannot establish catheter-related infection.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** Assume the symptoms are a normal nutrition response
 - **D.** Activate urgent sepsis assessment and clinician-directed management
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Activate urgent sepsis assessment and clinician-directed management**
 
-**Kyun sahi hai:** Rigors aur hypotension serious bloodstream infection indicate kar sakte hain. ABC assessment aur urgent escalation karo.
+**Why this is correct:** Rigors and low blood pressure can indicate severe bloodstream infection and impaired circulation. Activate the urgent sepsis response, assess vital signs and facilitate clinician-directed investigations and treatment without unnecessary delay.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dressing schedule emergency care delay nahi karna chahiye.
-- **B.** Tomorrow tak delay unsafe hai.
-- **C.** Systemic instability ko normal assume nahi karna hai.
+- **A.** A scheduled dressing change is not a response to possible shock.
+- **B.** Waiting until tomorrow could allow rapid deterioration.
+- **C.** These symptoms are not a normal response to nutrition infusion.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** Paired appropriately labeled peripheral and catheter-drawn cultures when indicated
 - **D.** One unlabeled sample from a drainage container
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Paired appropriately labeled peripheral and catheter-drawn cultures when indicated**
 
-**Kyun sahi hai:** Paired samples aur collection time source assessment mein help karte hain. Urgent treatment materially delay nahi karna hai.
+**Why this is correct:** Paired peripheral and catheter blood cultures can help compare organisms and the timing of growth when catheter-related bloodstream infection is suspected. Collect and label them according to protocol, ideally before antibiotics if this does not delay urgent treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dressing culture bloodstream source establish nahi karti.
-- **B.** Pretreatment collection feasible ho toh better yield de sakti hai.
-- **D.** Unlabeled specimen unreliable hai.
+- **A.** External dressing culture cannot establish bloodstream infection.
+- **B.** Antibiotics may reduce culture yield, so avoid delaying samples when possible.
+- **D.** An unlabeled drainage sample cannot provide a valid paired blood culture comparison.
 
 </details>
 
@@ -563,17 +563,17 @@
 - **C.** Possible catheter-related bloodstream infection
 - **D.** Definitive exclusion of catheter involvement
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Possible catheter-related bloodstream infection**
 
-**Kyun sahi hai:** Differential time to positivity catheter source support kar sakta hai. Full clinical aur microbiology criteria review karne chahiye.
+**Why this is correct:** When properly collected paired cultures grow the same organism and the catheter sample becomes positive at least two hours earlier, this supports a possible catheter source. The result is interpreted with clinical findings and validated collection conditions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Urinary retention unrelated hai.
-- **B.** Contamination automatic conclusion nahi hai.
-- **D.** Earlier catheter positivity source exclude nahi karti.
+- **A.** This culture pattern is unrelated to bladder emptying.
+- **B.** Earlier catheter growth does not automatically imply contamination.
+- **D.** It supports rather than excludes possible catheter involvement.
 
 </details>
 
@@ -586,17 +586,17 @@
 - **C.** Culture all removed tips to diagnose bloodstream infection automatically
 - **D.** Send the tip in formalin for viable culture
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Do not culture every removed tip without clinical indication**
 
-**Kyun sahi hai:** Routine tip culture without suspicion unnecessary testing aur misleading colonization findings create kar sakti hai.
+**Why this is correct:** Routine catheter tip culture is not indicated when removal is for completed treatment and infection is not suspected. Culture results must be interpreted with clinical findings because microorganisms on a catheter alone do not prove bloodstream infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Sepsis clinical assessment require karti hai.
-- **C.** Positive tip alone bloodstream infection prove nahi karti.
-- **D.** Formalin viable culture compromise karta hai.
+- **A.** A positive tip alone does not establish sepsis.
+- **C.** Routine testing without indication may identify colonization and lead to unnecessary treatment.
+- **D.** Formalin prevents recovery of viable organisms in standard culture.
 
 </details>
 
@@ -609,17 +609,17 @@
 - **C.** Aseptic management of the existing site
 - **D.** Evaluation of the patient's hemodynamic status
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Routine exchange over the same guidewire**
 
-**Kyun sahi hai:** Suspected infection mein same guidewire exchange microorganisms new catheter tak transfer kar sakta hai. Alternate plan clinician decide karta hai.
+**Why this is correct:** Exchanging a suspected infected non-tunneled catheter over the same guidewire can carry contamination into the replacement catheter. The care team should evaluate safer alternative access and the patient's condition.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Alternate access review useful hai.
-- **C.** Aseptic care appropriate hai.
-- **D.** Hemodynamic assessment safety ke liye necessary hai.
+- **B.** Alternative access assessment helps plan a safe replacement.
+- **C.** Aseptic management remains essential while catheter decisions are made.
+- **D.** Circulation and clinical stability must be assessed.
 
 </details>
 
@@ -632,17 +632,17 @@
 - **C.** Use systemic antibiotics after every scheduled exchange
 - **D.** Avoid scheduled routine CVC replacement solely for prevention
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Avoid scheduled routine CVC replacement solely for prevention**
 
-**Kyun sahi hai:** Routine replacement infection prevention ke liye recommended nahi hai. Indication, complications aur necessity evaluate karo.
+**Why this is correct:** Scheduled replacement of functioning central lines has not been recommended solely to prevent infection. Maintain aseptic care, reassess the need daily and replace or remove a line when clinically indicated.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Daily replacement unnecessary procedural harm hai.
-- **B.** Unneeded catheter promptly remove karni chahiye.
-- **C.** Routine antibiotic prophylaxis indicated nahi hai.
+- **A.** Daily replacement exposes patients to unnecessary insertion risks.
+- **B.** Unnecessary lines should be removed promptly.
+- **C.** Routine systemic antibiotics are not a substitute for proper catheter care.
 
 </details>
 
@@ -655,17 +655,17 @@
 - **C.** Add a second line for backup
 - **D.** Prompt removal after clinical review under approved procedure
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Prompt removal after clinical review under approved procedure**
 
-**Kyun sahi hai:** Har extra line-day infection exposure badha sakta hai. No indication hone par removal facilitate karo.
+**Why this is correct:** Once a central line is no longer essential, removing it promptly under approved procedure reduces ongoing exposure to bloodstream infection and mechanical complications. Review treatment needs first so necessary access is maintained.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Discharge tak retention unnecessary ho sakti hai.
-- **B.** Prophylaxis risk eliminate nahi karti.
-- **C.** Backup line unnecessary invasive exposure hai.
+- **A.** Discharge timing does not determine whether the catheter is still necessary.
+- **B.** Prophylaxis does not remove the risks of retaining an unnecessary line.
+- **C.** An additional line increases rather than reduces exposure.
 
 </details>
 
@@ -678,17 +678,17 @@
 - **C.** Prophylactic antimicrobial lock therapy
 - **D.** Routine systemic antibiotics for every patient with any line
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prophylactic antimicrobial lock therapy**
 
-**Kyun sahi hai:** Selected recurrent infection cases mein antimicrobial lock specialist consider kar sakta hai. Product aur protocol carefully follow hote hain.
+**Why this is correct:** Antimicrobial lock therapy may be considered for selected patients with long-term catheters and repeated infections despite optimal aseptic care. The specialist team must select the suitable agent, concentration and protocol because locks can cause harm if misused.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Household antiseptic bloodstream ke liye unsafe hai.
-- **B.** Lock aseptic hub care replace nahi karta.
-- **D.** Universal prophylaxis recommended nahi hai.
+- **A.** Household antiseptics must never be instilled into vascular access.
+- **B.** Lock therapy supplements rather than replaces hub disinfection.
+- **D.** Routine systemic antibiotics for all catheterized patients are not recommended.
 
 </details>
 
@@ -701,17 +701,17 @@
 - **C.** Force the flush using increasing pressure
 - **D.** Use a sharp instrument to clear the lumen
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Stop and assess for occlusion or mechanical problems according to protocol**
 
-**Kyun sahi hai:** Resistance occlusion ya mechanical issue suggest kar sakti hai. Force se catheter damage ya other harm ho sakta hai.
+**Why this is correct:** Resistance during flushing can indicate a kink, clamp, occlusion or other device problem. Stop and assess according to the device protocol rather than increasing pressure, which may damage the catheter or cause harm.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Medication administration se pehle patency review chahiye.
-- **C.** Increasing pressure unsafe hai.
-- **D.** Sharp instrument device damage kar sakta hai.
+- **A.** Giving medication through a resistant lumen may be unsafe.
+- **C.** Forceful flushing can rupture the line or dislodge obstructing material.
+- **D.** Sharp instruments can damage the catheter and contaminate it.
 
 </details>
 
@@ -724,17 +724,17 @@
 - **C.** Cover the swelling and continue infusion
 - **D.** Assume peripheral devices cannot cause infection
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Stop the infusion and assess for phlebitis, infiltration or infection under protocol**
 
-**Kyun sahi hai:** Local changes phlebitis ya other complication indicate kar sakti hain. Prompt assessment aur appropriate removal or management chahiye.
+**Why this is correct:** Redness, pain and swelling may signal inflammation of the vein, fluid leakage into tissues or infection. Stop the infusion, assess the site and follow the specific protocol, including any extravasation precautions when relevant.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Fast infusion injury worsen kar sakti hai.
-- **C.** Cover karna cause address nahi karta.
-- **D.** Peripheral IV bhi infection cause kar sakti hai.
+- **B.** Increasing flow may worsen tissue injury.
+- **C.** Covering the swelling does not address the cause.
+- **D.** Peripheral catheters can cause local or bloodstream infection.
 
 </details>
 
@@ -747,17 +747,17 @@
 - **C.** It can never contribute to central line-days
 - **D.** It is a urinary catheter for reporting
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. It can qualify as a central line despite peripheral insertion**
 
-**Kyun sahi hai:** PICC peripheral vein se enter hota hai but tip central location mein hoti hai. NHSN full device criteria apply karo.
+**Why this is correct:** A peripherally inserted central catheter enters through a peripheral vein, but its tip can terminate in an eligible central location. NHSN surveillance classification depends on qualifying tip location and applicable device criteria, not the skin entry site alone.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Insertion site alone classification decide nahi karta.
-- **C.** Eligible PICC central line-days contribute kar sakta hai.
-- **D.** Urinary catheter unrelated hai.
+- **B.** Arm insertion does not make a catheter peripheral if its tip is central.
+- **C.** An eligible PICC can contribute to central line-days.
+- **D.** A PICC is a vascular device, not a urinary catheter.
 
 </details>
 
@@ -770,17 +770,17 @@
 - **C.** It counts as two central lines
 - **D.** It is not a central line under the tip-location definition
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. It is not a central line under the tip-location definition**
 
-**Kyun sahi hai:** Midline tip central qualifying vessel mein terminate nahi hoti. Device definition apply karo.
+**Why this is correct:** A midline normally terminates outside the central vessels recognized by NHSN. If its tip is not at an eligible central location, it does not count as a central line for CLABSI surveillance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** All intravascular catheters central nahi hain.
-- **B.** Culture result device location change nahi karta.
-- **C.** Double counting incorrect hai.
+- **A.** A midline is not automatically a central line.
+- **B.** A positive blood culture does not change the catheter tip location.
+- **C.** Number of lines is not determined by catheter name or lumen count.
 
 </details>
 
@@ -793,17 +793,17 @@
 - **C.** One central line-day
 - **D.** Two central line-days
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. One central line-day**
 
-**Kyun sahi hai:** NHSN standard location denominator mein patient with one or more central lines ko one central line-day count karte hain. Special categories ke protocol check karo.
+**Why this is correct:** For the usual NHSN central line-day denominator, an eligible central line present in a patient at the daily count contributes one central line-day for that patient in the location. Having two eligible lines does not double that denominator.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Eligible device exposure present hai.
-- **B.** Lumens denominator count nahi karte.
-- **D.** Two devices generally double count nahi hote.
+- **A.** The presence of two devices does not reduce the count to zero.
+- **B.** Lumens are not counted separately in this denominator.
+- **D.** Counting each catheter would inflate the usual patient-level denominator.
 
 </details>
 
@@ -816,17 +816,17 @@
 - **C.** Count a CLABSI for every positive blood culture with a line
 - **D.** Ignore the other site infection
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Secondary BSI attribution rather than automatically counting CLABSI**
 
-**Kyun sahi hai:** CLABSI surveillance primary eligible BSI aur eligible line require karti hai. Secondary attribution criteria check karo.
+**Why this is correct:** NHSN surveillance checks whether bloodstream organisms can be attributed to another qualifying infection using its specific attribution rules. A line present during a positive culture does not automatically establish a CLABSI event.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dressing date source attribution decide nahi karti.
-- **C.** Line presence alone sufficient nahi hai.
-- **D.** Other site evidence important hai.
+- **A.** Dressing timing alone cannot determine secondary bloodstream infection attribution.
+- **C.** Not every positive blood culture in a patient with a line meets CLABSI criteria.
+- **D.** Ignoring the other infection may lead to incorrect classification.
 
 </details>
 
@@ -839,17 +839,17 @@
 - **C.** It proves the insertion nurse caused infection
 - **D.** It is identical to every clinical CRBSI diagnostic criterion
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. The classification does not by itself prove microbiological catheter causation**
 
-**Kyun sahi hai:** CLABSI standardized association measure hai. CRBSI clinical diagnosis mein catheter source evidence ki zaroorat ho sakti hai.
+**Why this is correct:** CLABSI is a standardized surveillance classification based on defined laboratory, device and attribution criteria. It helps monitor infection rates but does not by itself prove that organisms entered the bloodstream through the catheter.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Patient care assessment still required hai.
-- **C.** Individual negligence prove nahi hoti.
-- **D.** Definitions identical nahi hain.
+- **A.** Clinical evaluation is still needed to guide treatment.
+- **C.** A surveillance event cannot identify individual staff blame.
+- **D.** Clinical CRBSI diagnosis uses separate evidence of catheter involvement.
 
 </details>
 
@@ -862,17 +862,17 @@
 - **C.** 25
 - **D.** 250
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 4**
 
-**Kyun sahi hai:** 3 divided by 750 multiplied by 1000 equals 4. Denominator central line exposure represent karta hai.
+**Why this is correct:** Divide the number of infections by central line-days and multiply by 1000: 3 divided by 750 times 1000 equals 4 CLABSIs per 1000 central line-days.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** 0.4 per 100 line-days hota.
-- **C.** 25 incorrect calculation hai.
-- **D.** 250 denominator ko numerator se divide karne par milta hai.
+- **B.** 0.4 applies the multiplier incorrectly.
+- **C.** 25 is not the result of the required rate calculation.
+- **D.** 250 does not use the number of infections correctly.
 
 </details>
 
@@ -885,17 +885,17 @@
 - **C.** 111 percent
 - **D.** 90 percent
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 90 percent**
 
-**Kyun sahi hai:** 18 divided by 20 multiplied by 100 equals 90 percent. All required elements meet hone par procedure compliant count hota hai.
+**Why this is correct:** All-or-none compliance counts only procedures that met every required element. Divide 18 fully compliant procedures by 20 observed procedures and multiply by 100 to obtain 90%.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** 80 percent correct fraction nahi hai.
-- **B.** 10 percent noncompliance hai.
-- **C.** 111 percent denominator reverse karta hai.
+- **A.** 80% does not represent 18 out of 20.
+- **B.** 10% is the percentage that did not meet every element.
+- **C.** Compliance evaluated this way cannot exceed 100%.
 
 </details>
 
@@ -908,17 +908,17 @@
 - **C.** Validate observations and denominators and review access practices and patient risk
 - **D.** Assume the surveillance results must be false
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Validate observations and denominators and review access practices and patient risk**
 
-**Kyun sahi hai:** Reported adherence aur actual practice differ kar sakti hain. Data quality, insertion, maintenance aur patient factors multidisciplinary review karo.
+**Why this is correct:** Persistent infection despite apparently strong compliance calls for checking how observations and denominator data were collected and reviewing real insertion and maintenance practices. This can reveal missed connector contamination, device necessity issues or patient-specific risks.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Essential access blanket prohibition unsafe hai.
-- **B.** Routine antibiotic prophylaxis recommended nahi hai.
-- **D.** High adherence infection impossible nahi banati.
+- **A.** Essential catheter therapy must not be stopped indiscriminately.
+- **B.** Routine antibiotics expose patients to unnecessary adverse effects and resistance.
+- **D.** Surveillance results should be investigated rather than dismissed without evidence.
 
 </details>
 

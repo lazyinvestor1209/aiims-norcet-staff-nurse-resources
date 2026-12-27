@@ -1,8 +1,8 @@
 # NORCET 12 / Staff Nurse — full-syllabus master test series
 
-**Mains 001–004 published; Mains 005 complete, exact release digest pinned; production verification pending.** [Start the full Mains series](https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/master-series.html). Earlier Prelims rows remain planning only.
+**Mains 001–005 published; Mains 006 complete, exact release digest pinned; production verification pending.** [Start the full Mains series](https://sarkaripe.pages.dev/master-series.html). Earlier Prelims rows remain planning only.
 
-Current learner priority: [NORCET Mains full-syllabus series](NORCET-Mains-Series-Plan.md), 50 minimum and 100 preferred, using the latest official nursing-only 160-question stage II pattern. The 100-question Prelims ledger below is retained, but new GK/aptitude content is paused. Learner authorization: [Issue 72, 7344296189](https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/issues/72#issuecomment-7344296189). The approved existing 36-chapter curriculum and the 48,000 question mission remain intact.
+Current learner priority: [NORCET Mains full-syllabus series](NORCET-Mains-Series-Plan.md), 50 minimum and 100 preferred, using the latest official nursing-only 160-question stage II pattern. The 100-question Prelims ledger below is retained, but new GK/aptitude content is paused. Learner authorization: Issue 72, 7344296189. The approved existing 36-chapter curriculum and the 48,000 question mission remain intact.
 
 ## Phase gates
 
@@ -163,11 +163,11 @@ All rows are unassigned and not authored. Reserve individual numbers in Issue 72
 
 ## Initial research and limitations
 
-- AIIMS [NORCET 10 listing](https://www.aiimsexams.ac.in/advertisement/699d90c3a5c5ab7d59ac721b), [notice copy p.10](https://govtjoblink.com/wp-content/uploads/2026/02/AIIMS-10th-NORCET-2026-Notification.pdf), [NORCET 11 listing](https://www.aiimsexams.ac.in/landingpage/courses/advertisement/66ab7926ebb3815a4b707804). Recent pattern checked from notice p.10. Recheck NORCET 12 notice when issued.
-- NPrep [prelims recall analysis](https://nprep.in/blogs/aiims-norcet-10-2026-exam-analysis-subject-wise-breakdown-difficulty-level--key-takeaways-) and [mains recall analysis](https://nprep.in/blogs/aiims-norcet-10-mains-exam-analysis-2026-difficulty-subject-weightage--key-insights). Mains sample 122 recalled items, not full official paper; ~30/53/17 easy/moderate/hard. No official chapter weights inferred.
-- HP [HPRCA official listing](https://hprca.hp.gov.in/homepage?id=2), [secondary pattern summary](https://www.improvam.com/govt-exams/himachal-pradesh/hprca-assistant-staff-nurse), [HPSSC historic index](https://nextnurse.in/pyq/hpssc-staff-nurse) (direct access failed). Official post-code notice and papers/keys still require individual verification.
+- AIIMS [NORCET 10 listing](https://www.aiimsexams.ac.in/advertisement/699d90c3a5c5ab7d59ac721b), notice copy p.10, [NORCET 11 listing](https://www.aiimsexams.ac.in/landingpage/courses/advertisement/66ab7926ebb3815a4b707804). Recent pattern checked from notice p.10. Recheck NORCET 12 notice when issued.
+- NPrep prelims recall analysis and mains recall analysis. Mains sample 122 recalled items, not full official paper; ~30/53/17 easy/moderate/hard. No official chapter weights inferred.
+- HP [HPRCA official listing](https://hprca.hp.gov.in/homepage?id=2), secondary pattern summary, HPSSC historic index (direct access failed). Official post-code notice and papers/keys still require individual verification.
 - [Kerala PSC paper/key archive](https://keralapsc.gov.in/index.php/ml/answerkey_omrexams?page=23&tid=All), [RRB CEN 03/2025](https://www.rrbcdg.gov.in/uploads/2025/03-PMED/CEN%2003_2025.pdf), [JIPMER notice](https://jipmer.edu.in/sites/default/files/Detailed%20Advertisement%20for%20Nursing%20Officer%20%202022.pdf). Detailed extraction pending. Extend to PGIMER, SGPGI, ESIC, DSSSB, KGMU and all state/UT nurse recruitment. CHO-only deprioritized.
-- Five coaching provider initial indexed leads: [PW NORCET 11 Mains](https://www.youtube.com/watch?v=Ie1vUVb_5w8), [Utkarsh NORCET 11](https://www.youtube.com/watch?v=vnqT_cmE1cw), NPrep analyses above, [Adda247 PYQ](https://www.youtube.com/watch?v=PPVwxUeW_t8), [Vijay Education nursing MCQs](https://www.youtube.com/watch?v=CvlMkbTYIXU). No question-specific playback, timestamps, authentication or counted new video placements. Every batch requires five-provider topic/question searches with explicit gaps.
+- Five coaching provider initial indexed leads: PW NORCET 11 Mains, Utkarsh NORCET 11, NPrep analyses above, Adda247 PYQ, Vijay Education nursing MCQs. No question-specific playback, timestamps, authentication or counted new video placements. Every batch requires five-provider topic/question searches with explicit gaps.
 
 ## Release contract
 
