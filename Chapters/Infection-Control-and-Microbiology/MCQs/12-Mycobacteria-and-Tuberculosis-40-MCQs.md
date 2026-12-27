@@ -11,17 +11,17 @@
 - **C.** Cellulose
 - **D.** Lipid A
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Mycolic acids**
 
-**Kyun sahi hai:** Waxy mycolic acid-rich envelope acid-alcohol decolorization resist karta hai.
+**Why this is correct:** Mycolic acids are long-chain fatty acids in the waxy TB envelope. They help the bacterium retain the stain even after acid-alcohol is applied, which explains the term acid-fast.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Fungal membrane component hai.
-- **C.** TB lipid nahi hai.
-- **D.** Gram-negative LPS component hai.
+- **B.** Ergosterol is found in fungal cell membranes.
+- **C.** Cellulose is a polysaccharide, not the acid-fast cell-wall lipid.
+- **D.** Lipid A is part of the outer membrane of Gram-negative bacteria.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Species always confirmed
 - **D.** Acid-fast bacilli are present
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Acid-fast bacilli are present**
 
-**Kyun sahi hai:** AFB detection initial clue hai. Species and DST additional tests se assess hote hain.
+**Why this is correct:** Ziehl–Neelsen staining shows organisms that retain the red dye despite acid-alcohol washing. This confirms acid-fast bacilli in the sample, but not their identity or resistance pattern.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Resistance microscopy se establish nahi hoti.
-- **B.** Staining viability prove nahi karti.
-- **C.** Other acid-fast organisms possible hain.
+- **A.** Multidrug resistance requires specific susceptibility testing.
+- **B.** A stained bacillus can be dead or alive.
+- **C.** Other mycobacteria may also appear acid-fast.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Auramine
 - **D.** India ink
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Auramine**
 
-**Kyun sahi hai:** Auramine fluorescence AFB screening facilitate karti hai.
+**Why this is correct:** Auramine binds to the mycobacterial cell wall and fluoresces under suitable microscopy, making acid-fast bacilli easier to locate in sputum screening.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fungal structures ke liye hai.
-- **B.** Diphtheria granules se related hai.
-- **D.** Capsule visualization se related hai.
+- **A.** Lactophenol cotton blue shows fungal structures.
+- **B.** Albert stain highlights metachromatic granules of diphtheria bacteria.
+- **D.** India ink is used to visualize capsules, especially in fungal work.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** MacConkey
 - **D.** TCBS
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Lowenstein–Jensen**
 
-**Kyun sahi hai:** LJ egg-based mycobacterial culture medium hai.
+**Why this is correct:** Lowenstein–Jensen medium contains nutrients from eggs and other ingredients that support mycobacterial growth over several weeks. It is a traditional solid culture medium.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fungal medium hai.
-- **C.** Enteric bacteria ke liye hai.
-- **D.** Vibrio selective medium hai.
+- **A.** Sabouraud medium is used for fungi.
+- **C.** MacConkey agar selects many Gram-negative enteric bacteria.
+- **D.** TCBS is designed for isolating Vibrio species.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Detects only viral RNA
 - **D.** Can shorten time to growth detection
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Can shorten time to growth detection**
 
-**Kyun sahi hai:** Liquid system earlier growth detection support kar sakta hai.
+**Why this is correct:** Automated liquid culture can detect bacterial growth earlier than conventional solid culture because it monitors changes in the liquid medium. This can shorten the time to identification.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Biosafety essential hai.
-- **B.** Growth aur DST time lete hain.
-- **C.** Ye bacterial culture hai.
+- **A.** Handling viable mycobacteria still requires appropriate biosafety.
+- **B.** Susceptibility testing takes time and is not guaranteed to be immediate.
+- **C.** This is a method for growing bacteria, not detecting viral RNA.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Programme-approved molecular NAAT
 - **D.** Widal test
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Programme-approved molecular NAAT**
 
-**Kyun sahi hai:** NAAT organism genetic material aur selected resistance markers detect karti hai. NTEP algorithm follow karo.
+**Why this is correct:** Nucleic acid amplification tests detect genetic material from the TB organism and selected mutations associated with drug resistance. The nurse should follow the applicable national diagnostic pathway.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Active disease confirm nahi karta.
-- **B.** Organism detect nahi karta.
-- **D.** Enteric fever serology hai.
+- **A.** Mantoux detects an immune response, not active disease or drug resistance by itself.
+- **B.** Hemoglobin measures the oxygen-carrying protein in red cells.
+- **D.** Widal is a serological test associated with enteric fever, not TB.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Accept all saliva as equivalent
 - **D.** Use an open cup bedside
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Explain and arrange suitable repeat sputum collection**
 
-**Kyun sahi hai:** Lower airway sputum appropriate ventilated collection area mein protocol se collect karo.
+**Why this is correct:** A good sputum sample comes from the lower respiratory tract rather than the mouth. Explain how to cough up sputum and arrange safe repeat collection using the facility protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Dilution and contamination ho sakti hai.
-- **C.** Sample quality affect hoti hai.
-- **D.** Aerosol aur contamination risk hai.
+- **A.** Adding tap water can dilute or contaminate the specimen.
+- **C.** Saliva may not contain enough organisms to give a reliable result.
+- **D.** An open cup at the bedside creates avoidable exposure and contamination risks.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Isolation always ends
 - **D.** Only viral infection possible
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. TB remains possible**
 
-**Kyun sahi hai:** Further molecular testing, imaging ya specimens indicated ho sakte hain.
+**Why this is correct:** Smear microscopy may miss TB when there are too few bacilli to be seen. A negative result therefore needs appropriate further investigation if symptoms and clinical risk suggest disease.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Sensitivity limited hai.
-- **C.** Risk assessment chahiye.
-- **D.** Other causes possible hain.
+- **B.** A single negative smear cannot rule out TB permanently.
+- **C.** Stopping airborne precautions requires clinical and facility assessment.
+- **D.** TB and other bacterial causes remain possible.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Evaluation to exclude active TB
 - **D.** Assume cavitary TB confirmed
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Evaluation to exclude active TB**
 
-**Kyun sahi hai:** TB infection aur disease distinguish karna essential hai.
+**Why this is correct:** A positive interferon-gamma release assay indicates a TB-related immune response but cannot distinguish TB infection from active disease. Evaluate for active disease before starting preventive treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Active disease miss ho sakti hai.
-- **B.** Resistance aur disease status unknown hain.
-- **D.** IGRA disease site nahi batata.
+- **A.** Starting preventive drugs without assessment could miss active TB.
+- **B.** Drug-resistant TB treatment requires a diagnosis and resistance assessment.
+- **D.** An immune test cannot identify a lung cavity or disease site.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Redness alone
 - **D.** Bleeding amount
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Transverse palpable induration**
 
-**Kyun sahi hai:** Induration delayed immune response reflect karti hai. Cutoff risk and guideline-specific hai.
+**Why this is correct:** The raised, firm area felt under the skin is called induration. Its width across the forearm is measured in millimetres, with interpretation based on the person's risk and guidelines.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Skin response measure nahi karta.
-- **C.** Erythema standard measurement nahi hai.
-- **D.** Result parameter nahi hai.
+- **A.** Pulse rate does not measure the skin immune reaction.
+- **C.** Redness alone is not the standard measurement.
+- **D.** Bleeding is not used to interpret the test.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Adults cannot test positive
 - **D.** TST measures hemoglobin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Impaired cell-mediated response**
 
-**Kyun sahi hai:** Anergy response weaken kar sakti hai. Negative TST active disease exclude nahi karta.
+**Why this is correct:** A tuberculin skin test depends on functioning immune cells responding to TB antigens. Severe immune suppression may weaken that reaction so the skin test appears negative despite infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Antigens present hain.
-- **C.** Adults positive ho sakte hain.
-- **D.** Ye immune response hai.
+- **B.** Mycobacteria contain antigens that can stimulate immunity.
+- **C.** Adults can have a positive skin test.
+- **D.** Hemoglobin is unrelated to the delayed immune response measured here.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Osteocyte
 - **D.** Alveolar macrophage
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Alveolar macrophage**
 
-**Kyun sahi hai:** Macrophage MTB engulf karta hai aur granulomatous response develop ho sakta hai.
+**Why this is correct:** Alveolar macrophages are immune cells in the air sacs of the lungs. They take up inhaled organisms, including TB bacilli, and can initiate the inflammatory response.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Principal phagocyte nahi hai.
-- **B.** Hemostasis se related hai.
-- **C.** Bone cell hai.
+- **A.** Red cells carry oxygen rather than engulfing bacilli.
+- **B.** Platelets help blood clot.
+- **C.** Osteocytes are mature bone cells.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Rifampicin resistance confirmed
 - **D.** Fungal infection excluded
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. TB differential needing correlation**
 
-**Kyun sahi hai:** Caseous necrosis classical clue hai but specific confirmation required hai.
+**Why this is correct:** Caseating granulomas are organized inflammatory lesions with a centre of dead tissue. They are suggestive of TB but require clinical and microbiological correlation because other infections can produce similar lesions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Disease site and bacteriology matter karte hain.
-- **C.** Histology resistance detect nahi karti.
-- **D.** Other infections granulomas de sakti hain.
+- **A.** Biopsy appearance alone does not determine infectiousness.
+- **C.** Drug resistance must be evaluated through appropriate microbiological tests.
+- **D.** Fungal infections can also cause granulomas.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Bronchospasm
 - **D.** Simple pleural rub
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Miliary TB**
 
-**Kyun sahi hai:** Bloodstream spread multiple organs mein tiny lesions produce kar sakta hai.
+**Why this is correct:** Miliary TB occurs when bacilli spread through the blood to multiple organs, often producing many tiny lesions. This is a serious disseminated form of tuberculosis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Clinical dissemination nahi hai.
-- **C.** Airway narrowing hai.
-- **D.** Disseminated disease definition nahi hai.
+- **B.** Contained TB infection has not developed into disseminated disease.
+- **C.** Bronchospasm means tightening of the airway muscles.
+- **D.** A pleural rub is a physical finding, not a form of disseminated TB.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Topical itch treatment
 - **D.** Urgent cord compression evaluation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Urgent cord compression evaluation**
 
-**Kyun sahi hai:** Pott disease compression cause kar sakti hai. Emergency referral needed hai.
+**Why this is correct:** New leg weakness and bladder dysfunction can mean that spinal TB is compressing the spinal cord. These are urgent neurological warning signs that require immediate specialist assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Deficit worsen ho sakta hai.
-- **B.** Delay dangerous hai.
-- **C.** Neurological deficit address nahi hota.
+- **A.** Exercise before assessment may worsen injury.
+- **B.** An annual review is too late for a new neurological deficit.
+- **C.** Itch treatment does not address possible spinal cord compression.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Hydrocephalus
 - **D.** Wrist sprain
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Hydrocephalus**
 
-**Kyun sahi hai:** Basal inflammation CSF flow disrupt kar sakti hai.
+**Why this is correct:** Hydrocephalus means abnormal accumulation of cerebrospinal fluid in the brain. Inflammation around the brain in TB meningitis can obstruct fluid circulation and raise intracranial pressure, requiring neurological monitoring.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Neurological complication nahi hai.
-- **B.** CNS complication nahi hai.
-- **D.** Unrelated injury hai.
+- **A.** Dental plaque is not a neurological complication.
+- **B.** An ingrown nail does not affect cerebrospinal fluid circulation.
+- **D.** A wrist sprain is unrelated to meningitis.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Wait for lab confirmation
 - **D.** Gloves only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Early identification, separation and fast-track assessment**
 
-**Kyun sahi hai:** Early triage exposure duration reduce karti hai.
+**Why this is correct:** Early recognition and separation of patients with likely infectious TB limits their time near other patients. Rapid assessment improves safety without waiting for laboratory confirmation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Exposure badhta hai.
-- **C.** Presumptive disease infectious ho sakti hai.
-- **D.** Airborne spread address nahi hoti.
+- **B.** A crowded queue exposes people for longer.
+- **C.** Suspected infectious patients may spread TB before confirmation.
+- **D.** Gloves alone do not prevent inhalation of airborne particles.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** Disabled exhaust
 - **D.** Verified negative pressure
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Verified negative pressure**
 
-**Kyun sahi hai:** Negative pressure adjacent area se room mein airflow support karta hai.
+**Why this is correct:** Verified negative pressure draws air into the isolation room and helps prevent contaminated air escaping into the corridor. It must be maintained and monitored according to the facility's engineering requirements.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Infectious air bahar ja sakti hai.
-- **B.** Particles accumulate ho sakte hain.
-- **C.** Airflow control compromise hota hai.
+- **A.** Positive pressure can push contaminated air outward.
+- **B.** A sealed room with no effective ventilation does not control airborne contamination.
+- **C.** Disabling exhaust defeats the purpose of the isolation ventilation system.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Fit-tested particulate respirator
 - **D.** Head cover
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Fit-tested particulate respirator**
 
-**Kyun sahi hai:** Suitable respirator inhalation exposure reduce karta hai. Correct fit important hai.
+**Why this is correct:** A fit-tested particulate respirator provides respiratory protection against inhalable particles. Correct fit and consistent wearing are important during airborne precautions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Airborne particles filter nahi karte.
-- **B.** Respirator replace nahi karta.
-- **D.** Inhalation protection nahi hai.
+- **A.** Gloves protect hands but do not filter inhaled air.
+- **B.** A face shield protects against splashes but does not replace a respirator.
+- **D.** A head cover does not protect the airways.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Remove mask in corridor
 - **D.** No communication
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Patient source-control mask as tolerated and receiving-team notification**
 
-**Kyun sahi hai:** Planned transport, mask aur communication exposure reduce karte hain.
+**Why this is correct:** A mask worn by the patient can reduce respiratory particles released during necessary transport, if tolerated. Inform the receiving team so appropriate precautions are ready.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Respiratory source control nahi hai.
-- **C.** Spread risk hai.
-- **D.** Receiving staff unprepared honge.
+- **A.** Shoe covers do not control airborne spread.
+- **C.** Removing the mask in the corridor defeats source control.
+- **D.** Without communication, the receiving area may not be prepared.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** Pyrazinamide only
 - **D.** At least isoniazid and rifampicin resistance
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. At least isoniazid and rifampicin resistance**
 
-**Kyun sahi hai:** INH aur rifampicin resistance MDR definition ka base hai.
+**Why this is correct:** MDR-TB means resistance to at least isoniazid and rifampicin. These are two essential first-line TB medicines, so effective treatment needs appropriate resistance testing and specialist planning.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** MDR criteria nahi hai.
-- **B.** Specific definition nahi hai.
-- **C.** MDR criteria nahi hai.
+- **A.** Ethambutol resistance alone does not meet the definition.
+- **B.** Resistance to one drug alone does not establish MDR-TB.
+- **C.** Pyrazinamide resistance alone is insufficient.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Pre-XDR-TB
 - **D.** Drug susceptible TB
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Pre-XDR-TB**
 
-**Kyun sahi hai:** Pre-XDR MDR/RR plus fluoroquinolone resistance hai. DST further classification guide karti hai.
+**Why this is correct:** Pre-XDR-TB describes rifampicin-resistant TB with additional resistance to a fluoroquinolone. XDR-TB has further resistance criteria, so do not assume that category without testing.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Resistance disease category describe karti hai.
-- **B.** Additional group A resistance required hai.
-- **D.** Resistance present hai.
+- **A.** Drug resistance relates to the infecting strain, not simply the latent infection label.
+- **B.** XDR requires additional specified drug resistance.
+- **D.** The given results demonstrate resistance rather than drug susceptibility.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** All drugs identical hain
 - **D.** No toxicity possible
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Reduce resistance selection and target bacterial populations**
 
-**Kyun sahi hai:** Effective combination treatment resistance selection reduce karti hai.
+**Why this is correct:** TB bacteria may be present in different physiological states and some may already resist individual drugs. A combination of effective medicines targets more bacterial populations and reduces selection of resistant organisms.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Drug activity important hai.
-- **C.** Mechanisms differ karte hain.
-- **D.** Adverse effects still possible hain.
+- **A.** Tablet colour does not determine antimicrobial action.
+- **C.** TB drugs have different mechanisms, indications and toxicities.
+- **D.** Drug combinations still require monitoring for adverse effects.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** Ethambutol
 - **D.** Pyrazinamide
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Isoniazid**
 
-**Kyun sahi hai:** INH mycolic acid synthesis interfere karke cell wall affect karta hai.
+**Why this is correct:** Isoniazid is activated inside mycobacteria and interferes with synthesis of mycolic acids, important components of the waxy cell wall. This is its characteristic action.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** RNA polymerase inhibit karta hai.
-- **C.** Arabinosyl transferase inhibit karta hai.
-- **D.** Different mechanism hai.
+- **B.** Rifampicin acts primarily on bacterial RNA polymerase.
+- **C.** Ethambutol interferes with cell-wall arabinogalactan synthesis.
+- **D.** Pyrazinamide has a different action and is not the classic mycolic acid synthesis inhibitor.
 
 </details>
 
@@ -563,17 +563,17 @@
 - **C.** Expected discoloration can occur, review warning signs
 - **D.** Diagnose renal failure from color
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Expected discoloration can occur, review warning signs**
 
-**Kyun sahi hai:** Rifampicin secretions discolor kar sakta hai. Actual warning symptoms assess karo.
+**Why this is correct:** Rifampicin can turn urine, sweat and tears orange-red, even without illness. Explain the expected colour change and discuss warning symptoms such as jaundice, pain or suspected bleeding that need assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Clinician review needed hai.
-- **B.** Discoloration hematuria prove nahi karti.
-- **D.** Color alone diagnostic nahi hai.
+- **A.** Stopping prescribed treatment independently risks treatment failure.
+- **B.** Orange-red urine does not always mean bleeding.
+- **D.** Colour alone cannot establish kidney failure.
 
 </details>
 
@@ -586,17 +586,17 @@
 - **C.** Permanent enhanced efficacy
 - **D.** No interactions possible
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Enzyme induction may reduce contraceptive effectiveness**
 
-**Kyun sahi hai:** Prescriber interaction and alternative contraception review kare.
+**Why this is correct:** Rifampicin can speed up the body's breakdown of certain contraceptive hormones through enzyme induction. Arrange appropriate contraceptive counselling and alternatives with the prescribing team.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unplanned pregnancy risk hai.
-- **C.** Opposite effect possible hai.
-- **D.** Rifampicin inducer hai.
+- **A.** Stopping contraception without another method can increase unintended pregnancy risk.
+- **C.** The interaction may reduce effectiveness rather than permanently improve it.
+- **D.** Rifampicin has clinically important drug interactions.
 
 </details>
 
@@ -609,17 +609,17 @@
 - **C.** Ethambutol
 - **D.** Rifampicin
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Pyrazinamide**
 
-**Kyun sahi hai:** Pyrazinamide urate handling affect kar sakti hai. Symptoms report karo.
+**Why this is correct:** Pyrazinamide can reduce uric acid excretion, causing raised uric acid levels and sometimes joint pain. Assess symptoms and report significant adverse effects.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Neuropathy classical hai.
-- **C.** Optic toxicity concern hai.
-- **D.** Interactions and discoloration classical hain.
+- **B.** Isoniazid is associated with neuropathy and liver injury rather than the characteristic uric acid effect.
+- **C.** Ethambutol is particularly associated with optic toxicity.
+- **D.** Rifampicin has other important adverse effects and interactions.
 
 </details>
 
@@ -632,17 +632,17 @@
 - **C.** Wait until treatment ends
 - **D.** Urgent evaluation for liver injury
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Urgent evaluation for liver injury**
 
-**Kyun sahi hai:** Several TB medicines hepatotoxic ho sakti hain. Urgent clinician assessment needed hai.
+**Why this is correct:** Jaundice and persistent vomiting may signal medication-related liver injury. Urgent evaluation is needed to determine the cause and safely manage treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Jaundice warning sign hai.
-- **B.** Toxicity worsen ho sakti hai.
-- **C.** Serious harm ho sakta hai.
+- **A.** Jaundice should not be dismissed as harmless rifampicin-related colour changes.
+- **B.** Doubling doses could worsen toxicity.
+- **C.** Waiting until treatment ends delays assessment of potentially serious liver damage.
 
 </details>
 
@@ -655,17 +655,17 @@
 - **C.** Vitamin K
 - **D.** Folic acid alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Pyridoxine**
 
-**Kyun sahi hai:** INH B6 metabolism interfere kar sakta hai. Prescribed pyridoxine helps.
+**Why this is correct:** Pyridoxine is vitamin B6. Isoniazid can interfere with vitamin B6 metabolism, and prescribed supplementation helps reduce peripheral neuropathy risk in indicated patients.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Specific prevention nahi hai.
-- **C.** Clotting se related hai.
-- **D.** B6 issue directly address nahi karta.
+- **A.** Vitamin C does not replace pyridoxine for this purpose.
+- **C.** Vitamin K supports clotting and is not the indicated vitamin.
+- **D.** Folic acid is not the specific supplement for isoniazid-related neuropathy prevention.
 
 </details>
 
@@ -678,17 +678,17 @@
 - **C.** Dental plaque
 - **D.** Hearing only
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Visual acuity and color discrimination**
 
-**Kyun sahi hai:** Optic neuropathy possible hai. New vision change urgently report karo.
+**Why this is correct:** Ethambutol may injure the optic nerve, causing blurred vision or altered colour perception. Baseline and follow-up visual assessment help detect toxicity so it can be reported promptly.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Toxicity monitor nahi hai.
-- **C.** Optic toxicity detect nahi karti.
-- **D.** Classical ethambutol concern vision hai.
+- **B.** Hair length is not a relevant toxicity measure.
+- **C.** Dental plaque does not assess optic nerve function.
+- **D.** Hearing tests alone would not detect optic toxicity.
 
 </details>
 
@@ -701,17 +701,17 @@
 - **C.** Peak flow only
 - **D.** CBC
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. CBC**
 
-**Kyun sahi hai:** Linezolid marrow suppression cause kar sakta hai. CBC cytopenia identify karta hai.
+**Why this is correct:** Linezolid can suppress bone marrow and reduce blood cell counts. Bruising may indicate low platelets and fatigue may reflect anemia, so a complete blood count is important.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Enteric fever test hai.
-- **B.** Cytopenia detect nahi hoti.
-- **C.** Blood count assess nahi karta.
+- **A.** Widal tests for an unrelated infection.
+- **B.** A skin patch test would not assess blood cell counts.
+- **C.** Peak flow measures airflow rather than bone marrow health.
 
 </details>
 
@@ -724,17 +724,17 @@
 - **C.** QT prolongation and arrhythmia
 - **D.** Myopia
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. QT prolongation and arrhythmia**
 
-**Kyun sahi hai:** Bedaquiline QT prolongation de sakti hai. ECG aur urgent assessment chahiye.
+**Why this is correct:** Bedaquiline can prolong the heart's electrical recovery interval, called the QT interval. Fainting may indicate a dangerous arrhythmia and needs urgent clinical and ECG assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cardiac concern nahi hai.
-- **B.** Fainting explain nahi karta.
-- **D.** Syncope explain nahi karti.
+- **A.** Dental erosion does not explain this cardiac warning symptom.
+- **B.** Dandruff is unrelated to the urgent concern.
+- **D.** Myopia is not an explanation for suspected arrhythmia.
 
 </details>
 
@@ -747,17 +747,17 @@
 - **C.** Existing MDR-TB cure
 - **D.** All bacterial pneumonia
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Severe childhood meningeal and disseminated TB**
 
-**Kyun sahi hai:** BCG severe childhood TB ke against useful protection deti hai.
+**Why this is correct:** BCG vaccination offers important protection against severe childhood TB, especially meningitis and disseminated disease. It does not eliminate every risk of TB.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Protection variable hai.
-- **C.** Vaccine treatment nahi hai.
-- **D.** Protection specific hai.
+- **B.** Protection against pulmonary TB is variable rather than lifelong and complete.
+- **C.** Vaccination cannot cure existing drug-resistant TB.
+- **D.** BCG does not prevent all bacterial pneumonias.
 
 </details>
 
@@ -770,17 +770,17 @@
 - **C.** HBsAg subunit
 - **D.** Live attenuated M. bovis-derived vaccine
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Live attenuated M. bovis-derived vaccine**
 
-**Kyun sahi hai:** Attenuated mycobacterial vaccine eligibility guidance ke according di jaati hai.
+**Why this is correct:** BCG contains a weakened strain derived from Mycobacterium bovis that stimulates an immune response without routinely causing disease in eligible recipients. Eligibility must follow immunization guidance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** IPV hai.
-- **B.** Different vaccine hai.
-- **C.** HBV vaccine hai.
+- **A.** Killed poliovirus vaccine protects against polio.
+- **B.** Tetanus toxoid stimulates immunity against tetanus toxin.
+- **C.** HBsAg is an antigen used in hepatitis B vaccine.
 
 </details>
 
@@ -793,17 +793,17 @@
 - **C.** Contact screening and preventive treatment eligibility assessment
 - **D.** Wait for severe symptoms
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Contact screening and preventive treatment eligibility assessment**
 
-**Kyun sahi hai:** Contact investigation aur active disease exclusion preventive care guide karte hain.
+**Why this is correct:** Household contacts can have TB infection or early disease without symptoms. Screening and assessment for appropriate preventive treatment help detect active disease and prevent future illness.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Regimen individualized hai.
-- **B.** Complete protection nahi hai.
-- **D.** Early prevention miss ho sakti hai.
+- **A.** Sharing the index patient's drugs is unsafe and not a prescribed regimen.
+- **B.** BCG does not eliminate all risk of TB.
+- **D.** Waiting for severe symptoms misses early opportunities for prevention and diagnosis.
 
 </details>
 
@@ -816,17 +816,17 @@
 - **C.** Shame patient
 - **D.** Restart random drugs
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Explore barriers and coordinate patient-centered support**
 
-**Kyun sahi hai:** Practical barriers identify karke treatment team follow-up coordinate karo.
+**Why this is correct:** Transport costs and access barriers can prevent people taking medicines as prescribed. Ask about the difficulty without blame and coordinate suitable programme support and follow-up.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Interruption important hai.
-- **C.** Adherence worsen ho sakti hai.
-- **D.** Regimen review needed hai.
+- **A.** Ignoring missed doses can allow disease progression and resistance.
+- **C.** Shaming patients may discourage communication and adherence.
+- **D.** Restarting medicines randomly can cause unsafe or ineffective treatment.
 
 </details>
 
@@ -839,17 +839,17 @@
 - **C.** Widal registry
 - **D.** Ni-kshay
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Ni-kshay**
 
-**Kyun sahi hai:** Ni-kshay notification and case management support karta hai. Privacy maintain karo.
+**Why this is correct:** Ni-kshay is India's TB programme platform for case notification and management. Use authorised procedures and protect patient information when recording cases.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** COVID vaccination platform hai.
-- **B.** Vaccine logistics se related hai.
-- **C.** TB notification platform nahi hai.
+- **A.** CoWIN is associated with COVID-19 vaccination.
+- **B.** eVIN supports vaccine supply and logistics.
+- **C.** Widal is an enteric fever test, not a TB notification system.
 
 </details>
 
@@ -862,17 +862,17 @@
 - **C.** DNA may persist after bacilli are no longer viable
 - **D.** NAAT never detects DNA
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. DNA may persist after bacilli are no longer viable**
 
-**Kyun sahi hai:** DNA detection viability prove nahi karti. Monitoring programme guidance follow karta hai.
+**Why this is correct:** NAAT detects genetic material rather than proving organisms are alive. DNA can remain after bacilli die, so treatment response requires the appropriate programme monitoring approach.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Pulmonary function test nahi hai.
-- **B.** Resistance separate marker hai.
-- **D.** Ye genetic detection test hai.
+- **A.** NAAT does not measure lung volumes.
+- **B.** A positive result alone does not establish resistance unless relevant markers are detected.
+- **D.** Detection of bacterial DNA is a central purpose of many TB NAATs.
 
 </details>
 
@@ -885,17 +885,17 @@
 - **C.** All NTM is contagious MTB
 - **D.** All need standard TB regimen
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Correlate clinical, radiological and microbiological evidence**
 
-**Kyun sahi hai:** NTM isolation may represent contamination, colonization or disease. Clinical assessment zaroori hai.
+**Why this is correct:** Nontuberculous mycobacteria may appear in a specimen because of contamination, temporary airway presence or true infection. Symptoms, imaging and microbiological evidence must be considered together.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** True disease possible hai.
-- **C.** Different organisms hain.
-- **D.** Species-specific management hai.
+- **A.** Some NTM species cause significant disease.
+- **C.** NTM are distinct from the TB complex and do not automatically imply contagious TB.
+- **D.** Treatment depends on species, susceptibility and clinical disease.
 
 </details>
 
@@ -908,17 +908,17 @@
 - **C.** Ignore every isolate
 - **D.** Cough syrup indefinitely
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Specialist NTM evaluation**
 
-**Kyun sahi hai:** MAC can cause chronic pulmonary disease. Specialist criteria and regimen decide kare.
+**Why this is correct:** Repeated Mycobacterium avium complex isolates with worsening symptoms in bronchiectasis raise concern for NTM pulmonary disease. Specialist evaluation can confirm whether diagnosis and treatment criteria are met.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** NTM treatment different ho sakti hai.
-- **C.** Persistent disease possible hai.
-- **D.** Underlying condition assess nahi hogi.
+- **B.** The standard TB regimen is not automatically appropriate for MAC.
+- **C.** Repeated positive specimens with worsening symptoms should not be ignored.
+- **D.** Symptom relief alone does not evaluate or treat underlying disease.
 
 </details>
 
