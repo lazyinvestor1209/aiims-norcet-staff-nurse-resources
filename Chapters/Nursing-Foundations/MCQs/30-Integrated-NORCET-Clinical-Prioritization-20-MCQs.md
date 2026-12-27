@@ -11,19 +11,21 @@
 - **C.** A patient with sudden chest tightness, wheeze and facial swelling after an injection
 - **D.** A patient requesting routine oral care
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. A patient with sudden chest tightness, wheeze and facial swelling after an injection**
 
-**A kyun galat hai:** Discharge teaching patient ko ghar par safe care karne mein madad karti hai. Lekin stable patient ki teaching kuch samay ke liye postpone ya doosri qualified nurse ko handover ki ja sakti hai, kyunki doosre patient ki breathing ko immediate threat hai.
+**A.** Incorrect: Discharge teaching is important for safe care at home, but the patient is stable. The teaching can be handed over or briefly rescheduled while the breathing emergency is addressed.
 
-**B kyun galat hai:** Lunch choose karne mein help dena bhi nursing care ka part hai. Lekin is request mein acute deterioration ka koi clue nahi hai, isliye emergency ko pehle handle karna chahiye.
+**B.** Incorrect: Choosing lunch is a normal care request and gives no indication of immediate deterioration. The nurse should respond to it after the unstable patient receives help.
 
-**C kyun sahi hai:** Injection ke baad chest tightness, wheeze aur facial swelling ek severe allergic reaction, yaani anaphylaxis, ke signs ho sakte hain. Airway swell ho sakti hai aur circulation fail ho sakta hai. Nurse turant emergency help bulati hai, airway, breathing aur circulation assess karti hai aur protocol ke according IM adrenaline aur resuscitation support mein delay nahi karti.
+**C.** Correct: Sudden chest tightness, wheezing and facial swelling following an injection suggest possible anaphylaxis, a severe allergic reaction that can rapidly obstruct breathing or impair circulation. Call emergency help, assess airway, breathing and circulation, and give intramuscular adrenaline and other support promptly according to protocol.
 
-**D kyun galat hai:** Routine mouth care comfort aur infection prevention mein help karti hai. Stable patient ke liye yeh care airway emergency ke baad ya suitable assistance se ki ja sakti hai.
+**D.** Incorrect: Routine mouth care prevents discomfort and supports oral health. For a stable patient, it can be safely delegated or delayed briefly while urgent breathing needs are managed.
 
-**Exam clue:** Sudden airway ya breathing problem ko stable routine tasks se pehle address karo.
+**Exam clue:** A sudden airway or breathing threat takes priority over stable routine requests.
+
+**Clinical reference:** [Resuscitation Council UK — anaphylaxis emergency guidance](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines).
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -40,19 +42,21 @@
 - **C.** A stable patient waiting for a routine dressing change
 - **D.** A patient requesting a medication information leaflet
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A patient with a new drop in consciousness and unequal pupils after a fall**
 
-**A kyun galat hai:** Longstanding unchanged constipation ko assess aur manage karna chahiye, lekin is patient mein nayi acute deterioration nahi batayi gayi hai. Head injury ke warning signs zyada urgent hain.
+**A.** Incorrect: Constipation should be assessed and treated, but longstanding unchanged symptoms are less urgent than a new neurological deterioration.
 
-**B kyun sahi hai:** Fall ke baad consciousness girna aur pupils unequal hona brain injury, bleeding ya increased intracranial pressure ka warning sign ho sakta hai. Nurse patient ka airway, breathing aur circulation check karti hai, neurological observations leti hai aur emergency clinical review activate karti hai. Trauma precautions bhi condition ke according follow hoti hain.
+**B.** Correct: A sudden fall in consciousness and unequal pupils after trauma may indicate serious brain injury, bleeding or raised pressure inside the skull. Assess airway, breathing, circulation and neurological signs, take appropriate trauma precautions, and activate emergency review.
 
-**C kyun galat hai:** Stable dressing change infection prevention aur wound healing ke liye important hai. Lekin jab acute neurological deterioration present ho, toh routine dressing ko safely postpone ya handover kar sakte hain.
+**C.** Incorrect: A stable dressing change is important for wound care, but it can be safely handed over or briefly postponed when another patient has a new urgent neurological warning sign.
 
-**D kyun galat hai:** Medication leaflet patient education ke liye useful hai. Is request mein immediate physiological threat nahi hai, isliye yeh emergency neurological assessment se pehle nahi aati.
+**D.** Incorrect: Medication information supports education and informed care, but this stable request does not indicate an immediate physiological threat.
 
-**Exam clue:** New consciousness change aur unequal pupils after head injury urgent assessment maangte hain.
+**Exam clue:** Falling consciousness and new unequal pupils after head trauma require urgent assessment and escalation.
+
+**Clinical reference:** [NICE — head injury assessment and early management](https://www.nice.org.uk/guidance/ng232/resources/head-injury-assessment-and-early-management-pdf-66143892774085#page=35).
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -69,22 +73,22 @@
 - **C.** A normal finding that always needs no intervention
 - **D.** A pulmonary embolism proven by local redness
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Phlebitis requiring assessment and appropriate line management**
 
-**A kyun sahi hai:** Phlebitis ka matlab vein ki inflammation hai. Cannula wali vein ke along burning, warmth aur redness iski taraf ishara karte hain. Nurse infusion pause ya stop karti hai, site assess karti hai aur local protocol ke according line remove ya manage karti hai. Agar vesicant leakage ka doubt ho toh specific extravasation protocol follow karti hai, kyunki management alag ho sakti hai.
+**A.** Correct: Phlebitis means inflammation of a vein. Redness, warmth and burning along a cannulated vein support this suspicion; pause or stop the infusion, assess the site, and manage or remove the line according to local guidance. If a vesicant drug may have leaked, follow the specific extravasation protocol because removing the cannula immediately may not be appropriate.
 
-**B kyun galat hai:** Infiltration mein nonvesicant fluid vein se surrounding tissue mein leak hota hai. Cool swelling, tightness ya slow flow common clues hain. Yahan warm redness vein ke along hai, isliye phlebitis better fit hai, lekin nurse complete assessment se doosri complications bhi consider karti hai.
+**B.** Incorrect: Infiltration is leakage of nonvesicant fluid into surrounding tissue. It often causes cool swelling, discomfort or reduced infusion flow. The warm redness along the vein in this stem favors phlebitis, although other complications should be assessed.
 
-**C kyun galat hai:** Cannula site par new burning, redness ya warmth normal maan kar ignore karna unsafe hai. Inflammation ya infection worsen ho sakti hai aur line reassessment chahiye.
+**C.** Incorrect: New pain, redness or warmth at an IV site is not a finding to ignore. Continuing an affected infusion can worsen inflammation or another line complication.
 
-**D kyun galat hai:** Local redness se pulmonary embolism diagnose nahi hota. PE ke liye breathlessness, chest pain ya circulatory findings aur appropriate clinical evaluation chahiye.
+**D.** Incorrect: Local redness does not prove a pulmonary embolism. A pulmonary embolism requires clinical assessment of symptoms such as breathlessness and chest pain and appropriate investigation.
 
-**Exam clue:** Vein ke along warm redness phlebitis suggest karti hai, jabki cool swelling infiltration ka common clue hai.
+**Exam clue:** Warm redness along the vein suggests phlebitis; cool swelling is a common clue to infiltration.
 
 
-**Topic reference:** [OpenStax — principles of IV therapy](https://openstax.org/books/clinical-nursing-skills/pages/13-1-principles-of-intravenous-therapy). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [OpenStax — principles of IV therapy](https://openstax.org/books/clinical-nursing-skills/pages/13-1-principles-of-intravenous-therapy). Use this reference to review the topic.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -100,19 +104,19 @@
 - **C.** Give an unprescribed stimulant to raise BP
 - **D.** Assess symptoms and current BP, review hold parameters and clarify the dose as needed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Assess symptoms and current BP, review hold parameters and clarify the dose as needed**
 
-**A kyun galat hai:** BP reading verify kiye bina antihypertensive dene se hypotension worsen ho sakti hai. Nurse patient ki current condition aur authorized administration parameters check karti hai.
+**A.** Incorrect: Giving an antihypertensive without checking a new low blood pressure could worsen hypotension. Confirm the reading and assess the patient first.
 
-**B kyun galat hai:** Ek low BP reading se har future dose permanently cancel karna justified nahi hai. Medicine plan cause, trend aur prescriber ke review se decide hota hai.
+**B.** Incorrect: One low reading does not justify permanently cancelling all future doses. The overall medicine plan depends on ongoing assessment, the prescription and clinician review.
 
-**C kyun galat hai:** Unprescribed stimulant dene se heart rate, BP ya drug interactions ki problem ho sakti hai. Nurse independently aisi medication start nahi karti.
+**C.** Incorrect: An unprescribed stimulant can cause an unexpected blood pressure or heart rate change and interactions. It is not a safe independent action.
 
-**D kyun sahi hai:** Nurse BP dobara appropriate technique se measure karti hai aur dizziness, altered consciousness ya poor perfusion jaise symptoms assess karti hai. Hold parameters aur prescription check karke dose clarify karti hai. Agar patient unstable hai toh urgent assessment aur escalation pehle hoti hai.
+**D.** Correct: Repeat the blood pressure using an appropriate technique, check for symptoms such as dizziness, confusion or poor perfusion, and review the authorized hold parameters. Clarify the dose with the clinical team when needed; if the patient is unstable, urgent assessment and escalation come first.
 
-**Exam clue:** New hypotension mein routine medication se pehle patient assess karo aur authorized dose plan verify karo.
+**Exam clue:** New hypotension requires patient assessment and verification of the dose plan before routine administration.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -129,24 +133,24 @@
 - **C.** Use the tube because the external marking is visible
 - **D.** Withhold tube use and obtain approved placement confirmation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Withhold tube use and obtain approved placement confirmation**
 
-**A kyun galat hai:** Tube placement confirm nahi hui toh thoda sa water bhi respiratory tract mein ja sakta hai. Isliye test flush ya test dose ko placement check ke substitute ke roop mein use nahi karte.
+**A.** Incorrect: Even a small water flush can enter the airway if the tube is misplaced. Do not use the tube until initial placement has been confirmed by an approved method.
 
-**B kyun galat hai:** Whoosh test mein air inject karke sound suna jaata hai, lekin sound se tube ka stomach mein hona reliably establish nahi hota. Current safety guidance initial placement ke liye is method ko accept nahi karti.
+**B.** Incorrect: The sound of injected air, sometimes called the whoosh test, does not reliably show where a tube is located. It must not be used to establish safe gastric placement.
 
-**C kyun galat hai:** External marking tube ki visible length track karne mein useful ho sakti hai. Lekin initial insertion ke baad tip ka correct location sirf marking se prove nahi hota.
+**C.** Incorrect: The external marking may help detect movement later, but on its own it does not confirm that the tube tip lies in the stomach.
 
-**D kyun sahi hai:** Agar tube stomach ki jagah airway mein ho toh feed ya medicine lungs ko serious harm kar sakti hai. Nurse tube use withhold karti hai aur tube type ke approved confirmation protocol ko follow karti hai. Gastric NG tube ke liye accepted methods mein suitable aspirate pH ya correctly interpreted X-ray aate hain. Confirmation document hone se pehle kuch instill nahi karna chahiye.
+**D.** Correct: Withhold medicines, water and feed via the tube until the initial position is confirmed using approved local guidance. For a nasogastric tube, validated gastric aspirate pH or appropriate X-ray confirmation are accepted initial methods under NHS guidance; document the result and follow the clinical team's instructions.
 
-**Exam clue:** Unconfirmed feeding tube ko water, feed ya medicine ke liye use mat karo.
+**Exam clue:** Do not use an unconfirmed feeding tube; external marks and the whoosh test are not safe placement confirmation.
 
 
-**Topic reference:** [NHS England — medical device safety and NG tube placement](https://www.england.nhs.uk/patient-safety/patient-safety-insight/patient-safety-alerts/enduring-standards/standards-that-remain-valid/medical-device-safety/). Yeh reference is topic ko revise karne mein madad karta hai.
+**Topic reference:** [NHS England — medical device safety and NG tube placement](https://www.england.nhs.uk/patient-safety/patient-safety-insight/patient-safety-alerts/enduring-standards/standards-that-remain-valid/medical-device-safety/). Use this reference to review the topic.
 
-**Related historical evidence:** [JIPMER Staff Nurse 23 Feb 2020 — third-party report](https://testbook.com/question-answer/a-nurse-has-just-performed-an-ng-tube-insertion-pr--625e730a1f273d67e1fab908) aur [AIIMS Delhi Nursing Officer 15 Sep 2019 — memory-based report](https://testbook.com/question-answer/a-doctor-has-asked-the-nurse-to-insert-ryles--62c25be118da6c0e88eff2ff). In reports mein tube placement confirmation aur whoosh test ke baare mein poochha gaya hai. JIPMER report ki explanation mein purane unsafe methods bhi diye gaye hain, isliye current safety guidance follow karo. Whoosh ya bubble test ko placement confirmation ke liye use mat karo. Yeh related concepts hain, exact historical match nahi hain aur official keys independently authenticate nahi hui hain.
+**Related historical evidence:** JIPMER Staff Nurse 23 Feb 2020 — third-party report and AIIMS Delhi Nursing Officer 15 Sep 2019 — memory-based report. These reports discuss feeding-tube placement confirmation and the whoosh test. The third-party JIPMER report includes outdated unsafe methods, so follow current safety guidance instead. Neither an air-auscultation whoosh nor a bubble test confirms placement. These are related reported concepts, not exact historical matches; official keys have not been independently authenticated.
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 </details>
@@ -162,19 +166,19 @@
 - **C.** Check tubing, bladder distension and patient vital status before escalating appropriately
 - **D.** Increase balloon volume immediately
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Check tubing, bladder distension and patient vital status before escalating appropriately**
 
-**A kyun galat hai:** Low drainage ka cause kink, obstruction, retention ya genuinely low urine production ho sakta hai. Bina assessment diuretic dene se dehydration ya hypotension worsen ho sakti hai aur blocked catheter clear nahi hota.
+**A.** Incorrect: Giving a diuretic without assessment may worsen the patient's condition and does not address a kinked or obstructed catheter. Medication requires an appropriate order and clinical review.
 
-**B kyun galat hai:** Low catheter output akela renal failure prove nahi karta. Bladder mein urine retain bhi ho sakta hai agar drainage system blocked hai.
+**B.** Incorrect: Low drainage may result from catheter obstruction, tubing position, low fluid intake, poor circulation, kidney dysfunction or other causes. Do not assume a single diagnosis.
 
-**C kyun sahi hai:** Nurse tubing ke kinks, drainage bag ki position aur flow check karti hai. Saath hi suprapubic pain, bladder distension, vital signs aur urine output trend assess karti hai. Persistent obstruction, severe pain ya deterioration par prompt clinical escalation zaroori hai. Bina authorized indication system ko open ya balloon ko manipulate nahi karti.
+**C.** Correct: Check for kinks, dependent loops or a drainage bag positioned incorrectly; assess bladder distension, suprapubic pain, urine output and vital signs. Escalate promptly if the problem persists or the patient is unstable, and follow the catheter-management protocol.
 
-**D kyun galat hai:** Balloon volume badhane se drainage lumen ki obstruction solve nahi hoti. Extra inflation bladder neck ya urethra ko injure kar sakti hai.
+**D.** Incorrect: Increasing balloon volume without assessment can cause pain and bladder or urethral injury. It does not safely correct poor drainage.
 
-**Exam clue:** Low drainage ke saath bladder pain ho toh patient aur catheter system dono assess karo.
+**Exam clue:** Low catheter output with new suprapubic pain needs tubing, bladder and patient assessment before any intervention.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -191,24 +195,26 @@
 - **C.** Continue until a reaction is definitively proven
 - **D.** Give the next unit before investigating
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Stop the transfusion and initiate assessment and reaction protocol**
 
-**A kyun galat hai:** Fever ka cause nonspecific ho sakta hai, lekin transfusion ke dauran chills serious reaction ka warning sign ho sakte hain. Monitoring kam karna unsafe hai.
+**A.** Incorrect: Fever can be nonspecific, but fever with shaking chills during blood administration is a warning that cannot be dismissed. Continue appropriate monitoring and assess urgently.
 
-**B kyun sahi hai:** Nurse suspected reaction par transfusion turant stop karti hai. Airway, breathing, circulation aur vital signs assess karke emergency help, clinician aur transfusion service ko protocol ke according notify karti hai. Vascular access suitable separate line ya new set se maintain hota hai aur implicated unit ko investigation ke liye preserve karte hain. Diagnosis confirm hone ka wait nahi karte.
+**B.** Correct: Stop the transfusion immediately when a reaction is suspected. Assess vital signs and airway, breathing and circulation, call the appropriate clinical team and transfusion service, and follow the reaction protocol, including required samples and documentation. Do not restart without authorized review.
 
-**C kyun galat hai:** Reaction confirm hone tak blood continue karne se patient aur implicated product ke exposure mein reh sakta hai. Serious hemolysis ya bacterial contamination mein deterioration rapid ho sakti hai.
+**C.** Incorrect: Waiting for a confirmed diagnosis can expose the patient to more potentially harmful blood. Initial safety steps should begin when the reaction is suspected.
 
-**D kyun galat hai:** Next unit dene se investigation delay aur further exposure ho sakta hai. Further transfusion ka decision authorized transfusion team clinical assessment ke baad leti hai.
+**D.** Incorrect: Giving another unit before investigating the symptoms may worsen the reaction and make its cause harder to identify.
 
-**Exam clue:** Suspected transfusion reaction mein pehla action transfusion stop karna hai.
+**Exam clue:** A suspected transfusion reaction is enough to stop the transfusion and begin the reaction protocol.
+
+**Clinical reference:** [Australian Red Cross Lifeblood — management of suspected transfusion reactions](https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions).
 
 
-**Related historical evidence:** [AIIMS NORCET 9 Mains 27 Sep 2025 — memory-based report](https://testbook.com/question-answer/during-a-blood-transfusion-a-patient-suddenly-dev--692ee9e35f2b488969718e97). Is report mein suspected transfusion reaction mein immediate nursing priority poochhi gayi hai. Yeh related concept hai, exact match nahi hai aur official key independently authenticate nahi hui hai.
+**Related historical evidence:** AIIMS NORCET 9 Mains 27 Sep 2025 — memory-based report. This report discusses the immediate nursing priority in suspected transfusion reactions. This is a related concept, not an exact match; the official key has not been independently authenticated.
 
-**▶️ [YouTube MCQ practice — transfusion reaction priority, Nursing Wallah by PW](https://www.youtube.com/watch?v=RpMSsU42K4o&t=1070s).** Indexed publisher chapter 17:50 reaction protocol ki priority interventions cover karta hai. Exact question aur playback verify nahi hue hain.
+**▶️ [YouTube MCQ practice — transfusion reaction priority, Nursing Wallah by PW](https://www.youtube.com/watch?v=RpMSsU42K4o&t=1070s).** The indexed publisher chapter at 17:50 describes priority interventions for a transfusion reaction. The exact question and video playback have not been verified.
 </details>
 
 [Legacy revision reuse: Mock 02, Q101](../Mock-Tests/Nursing-Foundations-Mock-02-120.md#q101-a-patient-receiving-blood-develops-fever-and-shaking-chills-but-the-nurse-is-unsure-whether-the-symptoms-are-transfusion-related-what-is-the-safest-action)
@@ -222,19 +228,19 @@
 - **C.** Apply strong heat and ignore symptoms
 - **D.** Document the mobility goal as met
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Hold routine ambulation until prompt assessment of possible thrombosis and follow team guidance**
 
-**A kyun sahi hai:** New unilateral calf pain aur swelling postoperative patient mein possible DVT ka clue hai. Nurse routine ambulation pause karke prompt clinical assessment arrange karti hai. Breathlessness ya chest pain ho toh emergency pathway follow karti hai. Confirmed DVT ke baad appropriate anticoagulation aur team guidance ke hisaab se mobility resume ho sakti hai, indefinite bed rest automatically required nahi hai.
+**A.** Correct: New unilateral calf pain and swelling may indicate deep vein thrombosis. Pause routine mobilization and arrange prompt assessment, then follow the team's individualized mobility and treatment plan.
 
-**B kyun galat hai:** Painful swollen calf ko massage karke turant walk karwana suspected thrombosis ka appropriate assessment nahi hai. Isse urgent review delay hoti hai.
+**B.** Incorrect: Massaging the calf and walking immediately may delay recognition of a possible clot. Do not massage the symptomatic limb while awaiting assessment.
 
-**C kyun galat hai:** Heat lagane se clot ki diagnosis ya treatment nahi hoti. New swelling ko ignore karne se possible serious condition miss ho sakti hai.
+**C.** Incorrect: Applying strong heat does not establish the cause of swelling and may injure skin or delay appropriate evaluation.
 
-**D kyun galat hai:** Mobility goal meet hua hai ya nahi, actual activity se document karna chahiye. New symptoms ke bawajood false completion unsafe hai.
+**D.** Incorrect: Marking the goal complete without completing the activity is inaccurate. Document the symptoms and the actual change to the care plan.
 
-**Exam clue:** Suspected DVT mein routine activity pause karke prompt evaluation lo, long-term bed rest automatically mat prescribe karo.
+**Exam clue:** New one-sided calf pain and swelling after surgery should be assessed promptly before routine mobilization.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -251,19 +257,19 @@
 - **C.** Give an unprescribed sedative
 - **D.** Leave the patient alone behind raised rails
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Assess reversible causes and use supervision, orientation and other least restrictive alternatives**
 
-**A kyun sahi hai:** Confusion pain, infection, hypoxia, medicine effect, urinary retention ya delirium se related ho sakti hai. Nurse cause aur immediate safety assess karti hai, patient ko calmly orient karti hai aur supervision aur suitable environmental measures arrange karti hai. Agar serious harm ka immediate risk ho toh least restrictive authorized safety plan follow hota hai.
+**A.** Correct: Confusion and unsafe behavior may result from pain, hypoxia, infection, medication effects, urinary retention or other reversible factors. Assess the cause and try observation, orientation, assistance and the least restrictive options; follow local restraint policy if safety cannot otherwise be maintained.
 
-**B kyun galat hai:** Staff convenience restraint ka valid clinical reason nahi hai. Restriction se distress, injury aur immobility badh sakti hai aur patient ke rights affect hote hain.
+**B.** Incorrect: Restraints can cause distress, injury and reduced mobility. Staff convenience alone is not a reason to restrain a patient.
 
-**C kyun galat hai:** Unprescribed sedative cause ko treat kiye bina consciousness aur breathing affect kar sakti hai. Medication sirf appropriate assessment aur authorized plan ke under use hoti hai.
+**C.** Incorrect: An unprescribed sedative may worsen confusion, breathing or fall risk. Medication decisions require assessment and authorization.
 
-**D kyun galat hai:** Raised rails se climbing patient ke fall risk mein kabhi aur danger badh sakta hai. Rails direct supervision ya individualized risk assessment ka replacement nahi hain.
+**D.** Incorrect: Leaving a confused patient unsupervised behind raised side rails does not address their needs and may create entrapment or climbing-related injury.
 
-**Exam clue:** Restraint se pehle reversible causes aur least restrictive safety alternatives assess karo.
+**Exam clue:** Assess reversible causes and use the least restrictive safe approach before considering routine restraint.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -280,19 +286,19 @@
 - **C.** Continue care without notifying anyone
 - **D.** Attend to breathing and summon help, abandoning or replacing the sterile setup as needed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Attend to breathing and summon help, abandoning or replacing the sterile setup as needed**
 
-**A kyun galat hai:** Sterile dressing ka purpose wound ko contamination se bachana hai. Lekin severe respiratory distress mein breathing ko immediate threat ho sakta hai, isliye dressing completion priority nahi hai.
+**A.** Incorrect: A sterile dressing matters, but it must not delay assistance for a patient in severe respiratory distress. The dressing can be restarted safely later.
 
-**B kyun galat hai:** Patient ko wait karne ko kehne se oxygenation aur ventilation problem worsen ho sakti hai. Nurse symptoms ko turant assess karti hai.
+**B.** Incorrect: Asking someone in severe respiratory distress to wait may allow a life-threatening situation to worsen. They need immediate assessment.
 
-**C kyun galat hai:** Bina kisi ko notify kiye routine care continue karne se emergency support delay hota hai. Early help se team parallel assessment aur interventions kar sakti hai.
+**C.** Incorrect: Continuing routine care without assessing the emergency or calling help delays potentially lifesaving treatment.
 
-**D kyun sahi hai:** Nurse dressing preparation pause karti hai aur patient ki airway, breathing aur circulation assess karke emergency help activate karti hai. Appropriate respiratory support protocol follow karti hai. Sterile field unattended ya contaminated ho gaya ho toh baad mein fresh setup banaya jaata hai.
+**D.** Correct: Stop the routine dressing task, assess airway and breathing, summon emergency help and provide support according to protocol. Replace the sterile setup later if it has been contaminated.
 
-**Exam clue:** Sterile field replace ho sakta hai, lekin airway aur breathing emergency wait nahi kar sakti.
+**Exam clue:** Airway and breathing emergencies take priority over maintaining a routine sterile procedure.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -309,19 +315,19 @@
 - **C.** Stop and resolve the identity discrepancy before administering
 - **D.** Use the diagnosis to decide identity
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Stop and resolve the identity discrepancy before administering**
 
-**A kyun galat hai:** Mismatch ke bawajood antibiotic dene se wrong-patient medication error ho sakta hai. Wristband later correct karna unsafe exposure ko reverse nahi karta.
+**A.** Incorrect: Administering before resolving the discrepancy creates a risk of giving medication to the wrong patient. Correct identification is required before treatment.
 
-**B kyun galat hai:** Visitor information provide kar sakta hai, lekin uska signature approved patient identification process replace nahi karta. Nurse ko official records se discrepancy resolve karni hai.
+**B.** Incorrect: A visitor's assurance is not a substitute for the approved identification process. Use the required verified patient identifiers.
 
-**C kyun sahi hai:** Nurse administration rok kar local policy ke according kam se kam do approved patient identifiers, jaise name aur date of birth ya unique hospital number, compare karti hai. Medication record, wristband aur correct patient details match hone par hi medicine deti hai. Unresolved mismatch ko responsible team tak escalate karti hai.
+**C.** Correct: Stop the administration and reconcile the wristband, medication record and approved identifiers according to local policy. Correct the documentation discrepancy and proceed only when the patient's identity is confirmed.
 
-**D kyun galat hai:** Same diagnosis multiple patients mein ho sakti hai. Diagnosis patient ka unique identifier nahi hai, isliye medicine uske basis par nahi deni chahiye.
+**D.** Incorrect: A diagnosis can be shared by more than one patient and is not a safe identifier. It cannot establish which patient should receive the medicine.
 
-**Exam clue:** Identity mismatch ho toh medication hold karo aur approved identifiers verify karo.
+**Exam clue:** An identity mismatch is a stop signal: resolve it before administering medication.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -338,19 +344,19 @@
 - **C.** Give the opioid because pain is severe
 - **D.** Ask the patient to drink water before assessment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Prioritize airway and breathing assessment and urgent opioid safety management**
 
-**A kyun galat hai:** Respiratory rate 8/min aur difficult arousal respiratory depression ke warning signs hain. Routine pain reassessment tak wait karna unsafe ho sakta hai.
+**A.** Incorrect: A respiratory rate of eight per minute and difficulty waking the patient suggest significant breathing depression. Waiting for a routine pain review is unsafe.
 
-**B kyun sahi hai:** Opioids breathing drive aur alertness kam kar sakte hain. Nurse additional opioid withhold karti hai, airway aur breathing assess karti hai aur urgent help bulati hai. Oxygenation aur ventilation support, naloxone jab indicated ho aur repeated monitoring authorized emergency protocol ke according hoti hai. Severe pain ko patient stable hone ke baad reassess karte hain.
+**B.** Correct: Prioritize airway and breathing, stop or withhold further opioid administration and call urgent clinical help. Support ventilation and follow the prescribed opioid-reversal protocol, including naloxone when indicated, while monitoring the patient.
 
-**C kyun galat hai:** Severe pain important hai, lekin extra opioid reduced breathing ko worsen kar sakta hai. Pehle life-threatening respiratory issue address karna chahiye.
+**C.** Incorrect: Giving more opioid to a patient with depressed breathing and reduced consciousness can make the emergency worse, even when pain is severe.
 
-**D kyun galat hai:** Difficult-to-arouse patient ka swallowing aur airway protection impaired ho sakta hai. Water dene se aspiration ho sakti hai aur emergency care delay hoti hai.
+**D.** Incorrect: Giving water to a patient who is hard to arouse risks choking or aspiration. Do not delay airway assessment.
 
-**Exam clue:** Opioid patient mein slow breathing aur reduced alertness ho toh airway-breathing safety pain score se pehle hai.
+**Exam clue:** Reduced consciousness with a slow respiratory rate is an opioid safety emergency, not a reason to give another dose.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -367,22 +373,24 @@
 - **C.** Offer sweet juice orally regardless of swallowing ability
 - **D.** Give the scheduled rapid-acting insulin
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Initiate urgent hypoglycemia protocol using an appropriate nonoral treatment route**
 
-**A kyun galat hai:** Family ko inform karna useful ho sakta hai, lekin severe hypoglycemia mein brain ko glucose ki kami se immediate harm ho sakta hai. Treatment delay nahi karna chahiye.
+**A.** Incorrect: Waiting for a family member delays potentially urgent treatment of a dangerously low blood glucose. Begin the appropriate clinical response now.
 
-**B kyun sahi hai:** Confused patient jo safely swallow nahi kar sakta, usko oral sugar dena aspiration risk badhata hai. Nurse urgent hypoglycemia protocol activate karti hai, appropriate route jaise IV glucose ya glucagon available access aur protocol ke according use karti hai, aur glucose aur consciousness dobara assess karti hai.
+**B.** Correct: A confused patient who cannot swallow safely needs an urgent hypoglycemia protocol using a nonoral route. Depending on access, orders and local guidance, this may include IV glucose or glucagon, with reassessment of glucose, consciousness and breathing.
 
-**C kyun galat hai:** Sweet juice alert patient ke liye useful ho sakta hai jo safely swallow kar sake. Yahan swallowing unsafe hai, isliye oral route appropriate nahi hai.
+**C.** Incorrect: Sweet drinks can help an alert patient who can swallow. They are unsafe here because the patient may aspirate.
 
-**D kyun galat hai:** Rapid-acting insulin blood glucose aur kam karegi. Active hypoglycemia mein scheduled dose dene se pehle urgent treatment aur authorized medicine review chahiye.
+**D.** Incorrect: Rapid-acting insulin lowers blood glucose and could worsen hypoglycemia. The medication plan must be reviewed in light of the low glucose.
 
-**Exam clue:** Hypoglycemia mein oral treatment tabhi do jab patient safely swallow kar sake.
+**Exam clue:** If the patient cannot swallow safely, do not give oral sugar. Use the approved urgent nonoral hypoglycemia treatment.
+
+**Clinical reference:** [American Diabetes Association — severe hypoglycemia emergency care](https://diabetes.org/living-with-diabetes/hypoglycemia-low-blood-glucose/severe).
 
 
-**▶️ [YouTube MCQ practice — hypoglycemia emergency, Nursing Wallah by PW](https://www.youtube.com/watch?v=wW3_7KoMytI).** Indexed publisher description mein hypoglycemia emergency aur glucagon ka mention hai. Exact question aur playback verify nahi hue hain.
+**▶️ [YouTube MCQ practice — hypoglycemia emergency, Nursing Wallah by PW](https://www.youtube.com/watch?v=wW3_7KoMytI).** The indexed publisher description mentions hypoglycemia emergencies and glucagon. The exact question and video playback have not been verified.
 </details>
 
 [Legacy revision reuse: Mock 04, Q38](../Mock-Tests/Nursing-Foundations-Mock-04-120.md#q38-a-patients-glucose-is-low-and-the-patient-is-confused-and-unable-to-swallow-safely-which-action-is-correct)
@@ -396,19 +404,19 @@
 - **C.** Only the medication list
 - **D.** Only the bandage brand
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Distal pulses, capillary refill, sensation and movement**
 
-**A kyun sahi hai:** Bandage ke distal side par pallor aur tingling blood flow ya nerve compression ke signs ho sakte hain. Nurse pulses, capillary refill, skin colour aur temperature, sensation, movement aur pain turant check karti hai. Harmful pressure ko protocol ke according relieve karke urgent clinical review leti hai, kyunki pulses present hone par bhi serious compartment problem possible hai.
+**A.** Correct: Pallor and tingling beyond a bandage may indicate reduced blood flow or pressure on a nerve. Assess distal pulses, capillary refill, color, warmth, sensation and movement immediately, and act on abnormalities according to the bandaging and escalation protocol.
 
-**B kyun galat hai:** Temperature measurement overall condition mein useful hai, lekin sirf body temperature se limb ka neurovascular status nahi pata chalta.
+**B.** Incorrect: Temperature alone does not assess blood flow and nerve function distal to a bandage. A full neurovascular check is needed.
 
-**C kyun galat hai:** Medication list bleeding risk ya disease context samajhne mein useful ho sakti hai. Lekin acute distal circulation aur sensation assessment ko replace nahi karti.
+**C.** Incorrect: The medication list may be relevant background information, but does not assess the immediate circulation or sensation change.
 
-**D kyun galat hai:** Bandage brand product information batata hai, lekin tissue perfusion ya nerve compression establish nahi karta. Actual limb assessment chahiye.
+**D.** Incorrect: A bandage's brand does not establish whether the limb has adequate circulation. Assess the patient's actual findings.
 
-**Exam clue:** New pallor, pain ya tingling distal to bandage mein neurovascular assessment aur pressure relief ko priority do.
+**Exam clue:** New pallor, numbness or tingling below a bandage requires immediate neurovascular assessment.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -425,19 +433,21 @@
 - **C.** Keep the patient on the affected area to test tolerance
 - **D.** Relieve pressure, document the assessment and revise the individualized prevention plan
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Relieve pressure, document the assessment and revise the individualized prevention plan**
 
-**A kyun galat hai:** Nonblanchable discoloration mein tissue pressure se already injured ho sakta hai. Vigorous massage se fragile tissue par additional damage ho sakta hai.
+**A.** Incorrect: Vigorous massage over vulnerable pressure-damaged tissue may cause further injury. Avoid rubbing the affected area.
 
-**B kyun galat hai:** Pressure injury intact skin ke saath bhi start ho sakti hai. Open ulcer ka wait karne se prevention ka valuable mauka chhoot jaata hai.
+**B.** Incorrect: Intact skin with a nonblanchable color change may already indicate a pressure injury. Early intervention matters; do not wait for an open ulcer.
 
-**C kyun galat hai:** Affected area par continued pressure tissue perfusion aur kam kar sakta hai. Tolerance test ke liye pressure maintain karna unsafe hai.
+**C.** Incorrect: Keeping the patient on the affected area adds further pressure and can worsen tissue damage. Relieve pressure as soon as possible.
 
-**D kyun sahi hai:** Nurse sacral area par pressure relieve karti hai aur skin colour, warmth, firmness, pain aur moisture assess karti hai. Intact nonblanchable change early pressure injury ya deeper damage ka clue ho sakta hai, isliye correct classification assessment se hoti hai. Repositioning, support surface aur skin prevention plan individualize karke findings document karti hai.
+**D.** Correct: Relieve pressure, assess and document the area, and review the individualized prevention plan, including safe repositioning, pressure redistribution, moisture control and appropriate clinical review. Color changes may be less obvious in darker skin tones, so assess related temperature and tissue changes too.
 
-**Exam clue:** Nonblanchable skin change ko pressure relief ka early warning samjho, skin tootne ka wait mat karo.
+**Exam clue:** Nonblanchable change over a pressure point requires prompt pressure relief even when the skin is intact.
+
+**Clinical reference:** [NICE — pressure ulcer prevention and management](https://www.nice.org.uk/guidance/cg179/resources/pressure-ulcers-prevention-and-management-35109760631749#page=12).
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -454,19 +464,19 @@
 - **C.** Reassess, verify current orders, and clarify who will follow up the pending result
 - **D.** Follow the preprocedure care plan without review
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Reassess, verify current orders, and clarify who will follow up the pending result**
 
-**A kyun galat hai:** Pending test ka result abhi unknown hai. Normal document karne se false reassurance milti hai aur abnormal result follow-up miss ho sakta hai.
+**A.** Incorrect: A pending laboratory result cannot be recorded as normal. It must be tracked and acted on appropriately when reported.
 
-**B kyun galat hai:** Responsibility transfer karte samay new oxygen need aur pending urgent test clearly communicate karna zaroori hai. Silent transfer se team ko risk ka pata nahi chalega.
+**B.** Incorrect: Transferring care without communicating new oxygen needs or pending investigations can cause important information to be missed. Provide a clear handover.
 
-**C kyun sahi hai:** Procedure ke baad patient ki condition pehle jaisi nahi ho sakti. Nurse airway, breathing, oxygen saturation aur current vital status reassess karti hai, new oxygen need ko appropriately escalate karti hai aur current orders verify karti hai. Pending urgent lab result ka follow-up kaun karega, yeh explicit handover mein confirm karti hai.
+**C.** Correct: Reassess vital signs and breathing, confirm current oxygen and monitoring orders, and communicate the new condition. Identify and document who will review the urgent pending test and escalate deterioration as indicated.
 
-**D kyun galat hai:** Preprocedure care plan current deterioration aur new oxygen requirement address nahi kar sakta. Reassessment ke according plan update karna zaroori hai.
+**D.** Incorrect: A care plan written before the procedure may no longer match the patient's condition. New clinical needs require review and updated instructions.
 
-**Exam clue:** Postprocedure change mein reassessment ke saath pending-result ownership clear rakho.
+**Exam clue:** A safe postprocedure handover includes current assessment, orders and clear ownership of pending urgent results.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -483,19 +493,19 @@
 - **C.** Assess the patient, activate appropriate urgent clinical management and report accurately
 - **D.** Complete paperwork before checking the patient
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Assess the patient, activate appropriate urgent clinical management and report accurately**
 
-**A kyun galat hai:** High-alert medicine ka double dose patient ko abhi symptoms na hone par bhi delayed harm de sakta hai. Error hide karne se monitoring aur timely treatment miss ho sakte hain.
+**A.** Incorrect: Hiding a medication error risks patient harm and prevents timely treatment or learning from the incident. The absence of immediate symptoms does not prove safety.
 
-**B kyun galat hai:** Future doses indefinitely skip karna bhi harm kar sakta hai, kyunki underlying illness untreated reh sakti hai. Next dose ka decision authorized clinician current assessment se karta hai.
+**B.** Incorrect: Automatically skipping future doses may create a separate safety problem. The ongoing medicine plan must be reviewed by the appropriate clinician.
 
-**C kyun sahi hai:** Nurse turant patient assess karti hai, medicine ka name, actual dose, time aur route verify karti hai aur appropriate urgent clinical help activate karti hai. High-alert medicine mein required monitoring aur treatment drug-specific protocol ke according hota hai. Patient safety ke saath factual documentation, notification aur institutional error reporting bhi complete karti hai.
+**C.** Correct: Assess the patient's immediate condition and vital signs, check the medication, amount and time given, and activate appropriate urgent clinical guidance or treatment. Notify the required team and document/report the error accurately once immediate safety is addressed.
 
-**D kyun galat hai:** Paperwork important hai, lekin first priority patient ki condition aur urgent treatment hai. Documentation emergency response ko delay nahi karni chahiye.
+**D.** Incorrect: Paperwork is important but must not delay assessment or treatment of a potentially serious overdose.
 
-**Exam clue:** Medication error mein pehle patient safety, phir accurate reporting aur follow-up.
+**Exam clue:** After a high-alert medication error, patient assessment and urgent management come before reporting paperwork.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -512,19 +522,19 @@
 - **C.** Independently determine a new nursing diagnosis
 - **D.** Adjust a high-alert medication infusion
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Assist with routine hygiene within the established plan and report changes**
 
-**A kyun galat hai:** Critical laboratory result interpret karna aur treatment choose karna clinical judgment aur authorized scope maangta hai. Isko routine assistant task ke roop mein delegate nahi karte.
+**A.** Incorrect: Interpreting a critical laboratory result and deciding treatment requires a qualified clinician's judgment. It is not a routine assistant task.
 
-**B kyun sahi hai:** Stable patient ki established routine hygiene care trained assistant ko policy aur competency ke according delegate ki ja sakti hai. Nurse clear instructions deti hai ki kaunse changes turant report karne hain. Registered nurse appropriate supervision, assessment aur care evaluation ki responsibility retain karti hai.
+**B.** Correct: A trained assistant can help with routine hygiene for a stable patient under an established plan when local delegation rules permit. Provide clear instructions, report changes and retain appropriate supervision and accountability.
 
-**C kyun galat hai:** New nursing diagnosis banane ke liye assessment data interpret karna padta hai. Yeh professional nursing judgment hai, routine assistant activity nahi.
+**C.** Incorrect: Formulating a new nursing diagnosis requires assessment and professional nursing judgment, not independent delegation to an assistant.
 
-**D kyun galat hai:** High-alert infusion adjust karne se serious drug error ka risk hai. Iske liye appropriate licensure, competency aur authorized order chahiye, routine assistant delegation nahi.
+**D.** Incorrect: Changing a high-alert infusion involves clinical decisions and medication safety responsibilities. It is not a routine delegated hygiene task.
 
-**Exam clue:** Stable predictable routine task delegate ho sakta hai, clinical judgment aur accountability nahi.
+**Exam clue:** Delegate suitable predictable tasks, not clinical assessment, diagnosis or high-risk treatment decisions.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -541,19 +551,19 @@
 - **C.** Ask the stridor patient to wait for routine rounds
 - **D.** Cancel every medication dose for the entire ward
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Assess the patient with stridor immediately and arrange coverage for the medication task**
 
-**A kyun sahi hai:** Stridor ek harsh high-pitched breathing sound hai jo upper airway narrowing ka warning sign ho sakta hai. Nurse turant airway aur breathing assess karti hai, emergency help bulati hai aur appropriate support arrange karti hai. Stable patient ki medicine ke liye doosri authorized qualified staff member se safe coverage arrange karti hai.
+**A.** Correct: New stridor, a high-pitched sound during breathing, can signal upper-airway obstruction. Assess the airway immediately, activate appropriate emergency help, and arrange safe coverage of the stable patient's scheduled medication.
 
-**B kyun galat hai:** Medicine ka scheduled time important hai, lekin possible airway obstruction life-threatening ho sakti hai. Emergency assessment ko sirf due-time ki wajah se delay nahi karte.
+**B.** Incorrect: Being scheduled does not make a stable medication task more urgent than possible airway obstruction. Address the immediate threat first.
 
-**C kyun galat hai:** Routine rounds ka wait karne se airway narrowing worsen ho sakti hai. New stridor prompt assessment maangta hai.
+**C.** Incorrect: Waiting for routine rounds risks progression of airway obstruction and respiratory failure. Stridor requires prompt assessment.
 
-**D kyun galat hai:** Poore ward ki saari medicine cancel karne se unnecessary missed doses aur harm ho sakta hai. Nurse priorities adjust karke qualified coverage arrange karti hai.
+**D.** Incorrect: Cancelling all ward medicines is unnecessarily broad and may cause harm. Arrange appropriate coverage for competing stable tasks.
 
-**Exam clue:** Airway threat pehle handle karo aur time-sensitive routine care ke liye safe staff coverage arrange karo.
+**Exam clue:** New stridor is an airway warning; prioritize it and safely delegate or reschedule the stable task.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
@@ -570,19 +580,19 @@
 - **C.** Wait for the next shift to notice the deterioration
 - **D.** Recognize the change, reassess priorities, escalate as indicated and revise the plan
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Recognize the change, reassess priorities, escalate as indicated and revise the plan**
 
-**A kyun galat hai:** Patient deteriorate ho raha hai toh original plan effective nahi ho sakta. Findings ignore karke same intervention continue karna unsafe hai.
+**A.** Incorrect: Continuing an ineffective plan without review may worsen deterioration. The nurse must respond to new assessment findings.
 
-**B kyun galat hai:** Goal meet nahi hua toh achieved document karna inaccurate hai. Actual findings aur patient response record karne se team correct decisions le sakti hai.
+**B.** Incorrect: Recording a goal as achieved when the patient has worsened is inaccurate and prevents appropriate follow-up.
 
-**C kyun galat hai:** Next shift ka wait karne se deterioration worsen ho sakti hai. Current nurse ko new changes assess aur escalate karne chahiye.
+**C.** Incorrect: Waiting for a later shift delays recognition and treatment of deterioration. Act on the findings now.
 
-**D kyun sahi hai:** Nursing process mein evaluation se pata chalta hai ki intervention ka expected benefit mila ya nahi. Jab patient deteriorate kare, nurse immediate threats assess karti hai, priorities dobara decide karti hai aur needed help activate karti hai. Current findings aur treatment response ke according care plan revise aur document hota hai.
+**D.** Correct: Recognize the deterioration, reassess the patient's condition and immediate priorities, escalate as appropriate, and revise the care plan with the clinical team. Reassess again to check whether the updated interventions help.
 
-**Exam clue:** Clinical judgment mein evaluation ke baad zaroorat padne par reassessment aur revised plan hota hai.
+**Exam clue:** Clinical judgment is a cycle: assess, act, reassess and revise when the outcome is not as expected.
 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
