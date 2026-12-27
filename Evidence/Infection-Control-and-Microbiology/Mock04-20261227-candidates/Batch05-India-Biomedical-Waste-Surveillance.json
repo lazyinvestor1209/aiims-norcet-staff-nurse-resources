@@ -1,0 +1,385 @@
+{
+  "status": "provisional non-scoring candidates; full-board, internal and peer review pending",
+  "questions": [
+    {
+      "id": "IPC-M04-20261227-081",
+      "d": "E",
+      "topic": "CPCB authorized vendor utilization collection",
+      "stem": "An Indian hospital is considering transfer of specified biomedical waste for a regulated commercial utilization process. Which vendor condition must be confirmed under the CPCB guideline before handing it over?",
+      "opts": [
+        "Authorization from the relevant State Pollution Control Board or Pollution Control Committee for collection and transport",
+        "Only a general business registration",
+        "Only a signed invoice from the vendor",
+        "Verbal approval from the ward manager alone"
+      ],
+      "rationales": [
+        "The CPCB guideline requires the hospital to provide such material only to a vendor authorized by the concerned pollution-control authority.",
+        "A commercial registration does not establish biomedical-waste authorization.",
+        "A normal invoice is not regulatory approval.",
+        "A ward manager cannot substitute for the specified authority."
+      ],
+      "src": "https://cpcb.nic.in/uploads/Projects/Bio-Medical-Waste/Handling_Biomedical_Waste_Utilization.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-082",
+      "d": "M",
+      "topic": "CPCB HCF notify authorization modification utilization",
+      "stem": "An Indian hospital adds a new regulated biomedical-waste utilization arrangement with an eligible vendor. What should the healthcare facility do about its existing authorization?",
+      "opts": [
+        "Inform the prescribed pollution-control authority and include the waste details when applying for or renewing authorization",
+        "Continue without telling the authority because the vendor is already approved",
+        "Replace the hospital's authorization with the vendor's invoice",
+        "Submit the details only if an infection occurs"
+      ],
+      "rationales": [
+        "The facility has its own notification and authorization responsibilities. A change in regulated handover requires disclosure to the relevant authority as stated in the CPCB guideline.",
+        "Vendor authorization does not remove the facility's own obligations.",
+        "An invoice is not an amended authorization.",
+        "Compliance is proactive, not conditional on harm occurring."
+      ],
+      "src": "https://cpcb.nic.in/uploads/Projects/Bio-Medical-Waste/Handling_Biomedical_Waste_Utilization.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-083",
+      "d": "E",
+      "topic": "CPCB biomedical utilization direct nursing collection vendor container",
+      "stem": "Nursing staff collect a designated biomedical waste stream specifically approved for regulated utilization. Under CPCB guidance, which container should be used?",
+      "opts": [
+        "The authorized vendor’s leak-resistant, puncture-resistant and tamper-resistant container",
+        "An open household bucket",
+        "A food container without a secure closure",
+        "An unmarked ordinary linen trolley"
+      ],
+      "rationales": [
+        "The guideline describes direct collection in the approved suitable vendor-provided container to limit spills, injury and accidental access.",
+        "An open bucket increases exposure and spill risk.",
+        "A food container does not establish the required safeguards.",
+        "A linen trolley is not a suitable secure waste container."
+      ],
+      "src": "https://cpcb.nic.in/uploads/Projects/Bio-Medical-Waste/Handling_Biomedical_Waste_Utilization.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-084",
+      "d": "M",
+      "topic": "CPCB special utilization records generation collection times",
+      "stem": "A hospital's regulated biomedical-waste utilization programme records only the quantity transferred but not the date or time of generation. What should the nurse administrator add to the record?",
+      "opts": [
+        "Waste type, quantity, generation date and time, and date of vendor collection",
+        "Only the vendor's advertising slogan",
+        "Only the hospital's annual budget",
+        "Only the room number after the waste has left"
+      ],
+      "rationales": [
+        "These records are specified to support traceability from generation through handover in the regulated utilization programme.",
+        "Marketing information does not track waste safety.",
+        "The annual budget does not link a particular batch to collection.",
+        "A room number alone cannot establish the type, amount and timing of the material."
+      ],
+      "src": "https://cpcb.nic.in/uploads/Projects/Bio-Medical-Waste/Handling_Biomedical_Waste_Utilization.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-085",
+      "d": "D",
+      "topic": "CPCB utilization vendor residual disposal authorized facility",
+      "stem": "A licensed industry completes its approved use of a biomedical waste stream and has residual material and used transport containers. What disposal responsibility does the CPCB guideline assign to the industry?",
+      "opts": [
+        "Arrange disposal of residual material and used containers through an authorized common biomedical waste treatment facility near the utilization facility",
+        "Send the residual material into ordinary municipal refuse because initial use was authorized",
+        "Return every residual container to patient-care areas for general reuse",
+        "Leave disposal to the original ward without notifying the waste-management team"
+      ],
+      "rationales": [
+        "The regulated utilization process does not remove responsibility for residual waste. CPCB specifies authorized common treatment for remaining material and used containers.",
+        "Prior authorization does not make residual biomedical waste ordinary refuse.",
+        "Used containers require appropriate disposal, not general clinical reuse.",
+        "Disposal obligations are assigned to the vendor/industry under this arrangement."
+      ],
+      "src": "https://cpcb.nic.in/uploads/Projects/Bio-Medical-Waste/Handling_Biomedical_Waste_Utilization.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-086",
+      "d": "E",
+      "topic": "CPCB utilization label receiving vendor identification",
+      "stem": "A regulated biomedical-waste utilization container has the sending hospital name and ward, but not the name or contact details of the receiving vendor. What does CPCB specify for labeling?",
+      "opts": [
+        "Include receiver identification and contact details in durable writing along with the required sending information",
+        "The receiver is never identified on any waste container",
+        "Write only the driver's nickname in washable ink",
+        "Replace the biohazard label with a shipping price sticker"
+      ],
+      "rationales": [
+        "The guideline lists receiver name, address and contact number as label details, with indelible marking. This supports traceability.",
+        "The receiving entity is one of the specified identifiers.",
+        "A nickname and removable ink cannot provide reliable tracing.",
+        "Pricing information does not substitute for the biohazard symbol or required label details."
+      ],
+      "src": "https://cpcb.nic.in/uploads/Projects/Bio-Medical-Waste/Handling_Biomedical_Waste_Utilization.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-087",
+      "d": "M",
+      "topic": "CPCB utilization vendor environmental transport liability",
+      "stem": "A licensed vendor transporting a regulated biomedical-waste stream has a leak during transit. Under CPCB’s specific utilization guidance, which party is liable for environmental and health risks from that transport?",
+      "opts": [
+        "The vendor or industry responsible for collecting and transporting that waste",
+        "The patients from whom the material originally arose",
+        "The nearest hospital that has no connection to the shipment",
+        "Only the nurse who completed the previous shift"
+      ],
+      "rationales": [
+        "The utilization guidance assigns vendor/industry liability for risks arising during transport, handling and disposal within its responsibility. Facilities retain their separate obligations.",
+        "Patients are not the authorized transporting party.",
+        "An unrelated hospital is not assigned this responsibility.",
+        "The individual shift nurse is not the licensed transporter named by the guideline."
+      ],
+      "src": "https://cpcb.nic.in/uploads/Projects/Bio-Medical-Waste/Handling_Biomedical_Waste_Utilization.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-088",
+      "d": "E",
+      "topic": "CPCB common treatment vehicle dedicated exclusive use",
+      "stem": "The hospital reviews a vehicle used by its common biomedical waste treatment facility. What use is specified in the CPCB guideline for the transportation vehicle?",
+      "opts": [
+        "Dedicated transportation of biomedical waste only",
+        "Transport biomedical waste in the morning and hospital meals in the afternoon",
+        "Transport clean patient linen together with waste",
+        "Transport general passenger groups beside waste containers"
+      ],
+      "rationales": [
+        "A dedicated vehicle limits cross-contamination and is specified for this waste transport. It must also meet other regulatory requirements.",
+        "Sharing the vehicle with food transport risks contamination.",
+        "Clean textiles must not travel with hazardous waste in this arrangement.",
+        "Passenger transport is outside the dedicated use specification."
+      ],
+      "src": "https://cpcb.nic.in/openpdffile.php?id=TGF0ZXN0RmlsZS80NDBfMTc0NDgwMDgzMl9tZWRpYXBob3RvMTA1MjUucGRm"
+    },
+    {
+      "id": "IPC-M04-20261227-089",
+      "d": "M",
+      "topic": "CPCB common waste vehicle leakproof cabin floor",
+      "stem": "During inspection of a dedicated biomedical-waste collection vehicle, the auditor finds liquid can flow through its cabin floor onto the road. What feature does the CPCB guideline require?",
+      "opts": [
+        "A leakproof waste cabin base",
+        "Open drainage holes to release the liquid during travel",
+        "A loose piece of absorbent paper as the only barrier",
+        "Removal of the waste compartment covers"
+      ],
+      "rationales": [
+        "A leakproof floor helps contain accidentally released liquid during transport and prevents environmental exposure.",
+        "Draining hazardous liquid to the road creates a serious safety hazard.",
+        "Absorbent paper alone cannot reliably contain liquid.",
+        "Removing covers increases exposure without fixing floor leakage."
+      ],
+      "src": "https://cpcb.nic.in/openpdffile.php?id=TGF0ZXN0RmlsZS80NDBfMTc0NDgwMDgzMl9tZWRpYXBob3RvMTA1MjUucGRm"
+    },
+    {
+      "id": "IPC-M04-20261227-090",
+      "d": "D",
+      "topic": "CPCB common treatment narrow lane two-wheeler exception",
+      "stem": "A small Indian clinic is on a lane too narrow for a four-wheeled waste collection vehicle. Under the CPCB common treatment facility guideline, what exception may be used if all listed safeguards and registration are met?",
+      "opts": [
+        "A registered two-wheeler with a compliant fixed, covered biomedical-waste collection box and emergency provisions",
+        "An unregistered motorcycle carrying loose waste bags",
+        "A pedestrian carrying contaminated containers openly",
+        "Any bicycle regardless of a collection box or documentation"
+      ],
+      "rationales": [
+        "The guideline provides a specific option for clinics or dispensaries in inaccessible lanes, with a registered vehicle, compliant collection box, labeling and spill/first-aid provisions.",
+        "An unregistered motorcycle and loose bags do not meet the conditions.",
+        "Open transport increases exposure risk and is not this exception.",
+        "An arbitrary bicycle without safeguards is not the specified compliant arrangement."
+      ],
+      "src": "https://cpcb.nic.in/openpdffile.php?id=TGF0ZXN0RmlsZS80NDBfMTc0NDgwMDgzMl9tZWRpYXBob3RvMTA1MjUucGRm"
+    },
+    {
+      "id": "IPC-M04-20261227-091",
+      "d": "E",
+      "topic": "CPCB common waste collection register authorized handover signature",
+      "stem": "At the authorized common biomedical waste transporter's handover, which item should accompany the waste type, amount and collection time in the collection record?",
+      "opts": [
+        "Signature of the authorized healthcare facility representative",
+        "Patient’s own signature on every waste bag",
+        "Only a photograph of the vehicle",
+        "The ward’s cafeteria menu for that day"
+      ],
+      "rationales": [
+        "The collection register records the authorized healthcare unit representative's signature as part of the documented handover.",
+        "Clinical waste handover is not normally signed by individual patients.",
+        "A photo does not verify the agreed transfer record.",
+        "Food-service menus have no role in the waste manifest."
+      ],
+      "src": "https://cpcb.nic.in/openpdffile.php?id=TGF0ZXN0RmlsZS80NDBfMTc0NDgwMDgzMl9tZWRpYXBob3RvMTA1MjUucGRm"
+    },
+    {
+      "id": "IPC-M04-20261227-092",
+      "d": "M",
+      "topic": "CPCB common waste transport segregated matching container colors",
+      "stem": "Red and yellow biomedical-waste bags have been correctly segregated at an Indian hospital. Which transfer arrangement does CPCB prescribe at common treatment facility collection?",
+      "opts": [
+        "Collect the colored bags in correspondingly colored covered containers",
+        "Place all colors into one common unmarked container",
+        "Empty the bags into a mixed open bin before weighing",
+        "Remove all labels before transport"
+      ],
+      "rationales": [
+        "Keeping matching covered containers maintains the segregation throughout transport and allows correct treatment and traceability.",
+        "Combining different streams defeats segregation.",
+        "Opening and mixing bags unnecessarily exposes staff and complicates treatment.",
+        "Labels must remain to support identification."
+      ],
+      "src": "https://cpcb.nic.in/openpdffile.php?id=TGF0ZXN0RmlsZS80NDBfMTc0NDgwMDgzMl9tZWRpYXBob3RvMTA1MjUucGRm"
+    },
+    {
+      "id": "IPC-M04-20261227-093",
+      "d": "D",
+      "topic": "ICMR HAI report associated fatal outcome not attributable mortality",
+      "stem": "The 2024 ICMR AMR surveillance report records an associated 14-day fatal outcome in patients with bloodstream infections. A clinical educator calls this the percentage of deaths directly caused by BSI. What is the important correction?",
+      "opts": [
+        "The reported association does not establish attributable BSI mortality because underlying illness and other factors contribute",
+        "All deaths within 14 days are automatically caused by the BSI",
+        "The report establishes deaths only from medication toxicity",
+        "The deaths demonstrate the absence of other medical conditions"
+      ],
+      "rationales": [
+        "The report explicitly distinguishes associated outcomes from deaths caused by the infection. Critically ill patients may have multiple contributors to death.",
+        "Timing alone does not establish causation.",
+        "No conclusion about medication toxicity follows from this outcome measure.",
+        "The report acknowledges underlying illness and other infections as possible contributors."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/Report/1763981012_icmramrsnannualreport2024.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-094",
+      "d": "M",
+      "topic": "ICMR HAI report varying tested antibiotic panels interpretation",
+      "stem": "A nurse compares resistance percentages from different hospitals in the ICMR 2024 HAI network. What testing difference should be considered while interpreting these data?",
+      "opts": [
+        "Hospitals did not all use identical antimicrobial panels and species identification was not uniform",
+        "Every hospital used an identical complete test panel for every isolate",
+        "Any resistance percentage automatically applies to every Indian hospital",
+        "All organism results were based solely on symptoms with no laboratory data"
+      ],
+      "rationales": [
+        "The report notes differences in local test panels and species identification; standardization and quality assurance improve comparability.",
+        "The report specifically states differences across hospitals.",
+        "Network data represent participating services and need contextual interpretation.",
+        "The report describes laboratory-derived microbiology and susceptibility data."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/Report/1763981012_icmramrsnannualreport2024.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-095",
+      "d": "E",
+      "topic": "NCDC limited resources priority-directed surveillance",
+      "stem": "A small Indian hospital has no existing HAI rate data and limited trained IPC personnel. Under national guidance, where should initial surveillance efforts be concentrated?",
+      "opts": [
+        "High-risk areas and procedures such as ICUs or surgery where patients are vulnerable",
+        "Only administrative offices with no patient care",
+        "Only the hospital's accounts department",
+        "Randomly selected low-contact rooms regardless of infection risk"
+      ],
+      "rationales": [
+        "National guidance supports targeted surveillance in vulnerable units and high-risk procedures when resources are limited.",
+        "Administrative areas do not provide the priority clinical HAI events.",
+        "Accounts data cannot identify infection-prevention performance.",
+        "Priority is based on patient and procedure risk, not arbitrary low-contact selection."
+      ],
+      "src": "https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-096",
+      "d": "M",
+      "topic": "NCDC prevalence survey chart review screening clues",
+      "stem": "A designated Indian HAI prevalence-survey team has limited resources and reviews medical charts for potential cases. Which combination is described as a sensitive initial screening clue?",
+      "opts": [
+        "Patients with fever and receiving antimicrobial therapy, followed by clinical and microbiology review",
+        "Patients with the longest surname",
+        "Patients who received a routine vitamin",
+        "Only patients with normal temperature and no antimicrobial treatment"
+      ],
+      "rationales": [
+        "The national IPC guidance identifies fever with antimicrobial therapy as a sensitive chart-review clue. This is not definitive diagnosis and further criteria are needed.",
+        "Names do not indicate healthcare-associated infection.",
+        "Routine vitamin administration is not the stated screening clue.",
+        "Excluding febrile treated patients would miss relevant potential cases."
+      ],
+      "src": "https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-097",
+      "d": "E",
+      "topic": "NCDC HAI prevalence survey denominator present patients",
+      "stem": "A resource-limited hospital performs a one-day prevalence survey of existing HAIs in a ward. Which denominator does the national IPC guidance describe for this point-prevalence assessment?",
+      "opts": [
+        "Number of patients present or admitted in the ward on that day",
+        "The annual number of staff leave days",
+        "The total number of outpatient prescriptions in the previous year",
+        "The number of hospital beds ever purchased"
+      ],
+      "rationales": [
+        "A point-prevalence survey uses the patients present on the selected day as the population assessed.",
+        "Staff leave is not the population at risk in the survey.",
+        "Annual outpatient prescriptions do not represent the ward patients surveyed.",
+        "Purchased beds are not a count of assessed people."
+      ],
+      "src": "https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-098",
+      "d": "M",
+      "topic": "NCDC HAI surveillance priority compared comprehensive distinction",
+      "stem": "An infection-control nurse sets surveillance objectives for central-line events and high-risk patients rather than tracking every HAI event in the hospital. What surveillance approach is described in India's national IPC guideline?",
+      "opts": [
+        "Priority-directed surveillance",
+        "A comprehensive surveillance programme of all patients and all events",
+        "No surveillance because only selected patients are involved",
+        "A clinical diagnosis requiring an antibiotic prescription for every case"
+      ],
+      "rationales": [
+        "Priority-directed surveillance selects specific events, procedures, organisms or populations. It is a practical approach when resources must be focused.",
+        "Comprehensive surveillance covers all relevant patients and events and requires greater resources.",
+        "Targeted systematic monitoring is still surveillance.",
+        "Surveillance criteria are separate from clinical antibiotic prescribing."
+      ],
+      "src": "https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf"
+    },
+    {
+      "id": "IPC-M04-20261227-099",
+      "d": "E",
+      "topic": "CPCB common treatment within 75km existing service choice",
+      "stem": "An Indian hospital already has an authorized common biomedical waste treatment facility service available 50 km away. Under the cited CPCB guideline, which proposed action should the hospital leadership flag?",
+      "opts": [
+        "Setting up a separate captive on-site treatment and disposal facility despite the available authorized service within 75 km",
+        "Using the existing authorized common service",
+        "Checking the existing service's regulatory authorization",
+        "Maintaining safe segregation and handover records"
+      ],
+      "rationales": [
+        "The guideline describes the restriction on on-site captive treatment/disposal when a common facility service is available within 75 km. Site-specific decisions follow the relevant authority.",
+        "Using the available authorized common facility is the intended arrangement.",
+        "Authorization verification supports regulatory compliance.",
+        "Waste segregation and records remain the generator's responsibilities."
+      ],
+      "src": "https://cpcb.nic.in/openpdffile.php?id=TGF0ZXN0RmlsZS80NDBfMTc0NDgwMDgzMl9tZWRpYXBob3RvMTA1MjUucGRm"
+    },
+    {
+      "id": "IPC-M04-20261227-100",
+      "d": "D",
+      "topic": "ICMR HAI report ICU patient days versus device exposure rate",
+      "stem": "A hospital educator compares the 2024 ICMR network total bloodstream infection rate expressed per 1,000 patient days with its own ventilator-associated pneumonia rate per 1,000 ventilator days. What should they note before drawing a conclusion about relative occurrence?",
+      "opts": [
+        "The denominators describe different exposure populations, so the numerical rates cannot be directly compared without context",
+        "Both denominators are identical whenever patients are admitted to an ICU",
+        "The larger number proves the more dangerous infection regardless of exposure",
+        "Convert both numbers into a count of beds without knowing exposure days"
+      ],
+      "rationales": [
+        "Patient-days describe general population time, while ventilator-days describe exposure to a specific device. Rate comparison requires consistent outcome definitions and denominators.",
+        "Not every ICU patient-day is a ventilator-day.",
+        "A rate alone with differing denominators cannot establish relative danger.",
+        "Bed count is not a substitute for the time-at-risk denominators."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/Report/1763981012_icmramrsnannualreport2024.pdf"
+    }
+  ]
+}
