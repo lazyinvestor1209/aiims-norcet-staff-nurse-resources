@@ -11,13 +11,13 @@
 - **C.** Blue
 - **D.** Yellow
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Yellow**
 
-Gauze blood se gandi ho gayi hai aur ye soiled waste hai. Isliye ise yellow bag mein daalna chahiye.
+Blood-soiled gauze is soiled waste and should be put in the yellow bag.
 
-**Baaki options kyun sahi nahi hain?** Red recyclable contaminated plastic ke liye hai. White metal sharps ke liye hai. Blue specified glass aur metal implants ke liye hai.
+**Why are the other options incorrect?** Red is for recyclable contaminated plastic, white for metal sharps, and blue for specified glass and metallic implants.
 
 </details>
 
@@ -30,13 +30,13 @@ Gauze blood se gandi ho gayi hai aur ye soiled waste hai. Isliye ise yellow bag 
 - **C.** Red
 - **D.** Yellow
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Red**
 
-Urinary catheter contaminated recyclable plastic ka example hai. Isliye ise red category mein segregate karna chahiye.
+A urinary catheter is contaminated recyclable plastic and should be segregated in the red category.
 
-**Baaki options kyun sahi nahi hain?** Yellow soiled waste ke liye hai. White sharps ke liye hai. Blue glass aur metal implants ke liye hai.
+**Why are the other options incorrect?** Yellow is for soiled waste, white for sharps and blue for glass and metallic implants.
 
 </details>
 
@@ -49,13 +49,13 @@ Urinary catheter contaminated recyclable plastic ka example hai. Isliye ise red 
 - **C.** Both in red
 - **D.** Both in blue
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Plastic cannula in red and metal needle in white translucent**
 
-Plastic cannula recyclable contaminated plastic hai aur needle puncture injury kar sakti hai. Dono ka risk alag hai, isliye alag containers use hote hain.
+A plastic cannula is contaminated recyclable plastic, while the needle creates a puncture hazard. Their risks differ, so separate containers are used.
 
-**Baaki options kyun sahi nahi hain?** Both red mein needle se injury ho sakti hai. Blue glass category hai. Yellow plastic cannula ka usual category nahi hai.
+**Why are the other options incorrect?** Putting both in red risks needle injury. Blue is the glass category. Yellow is not the usual category for a plastic cannula.
 
 </details>
 
@@ -68,13 +68,13 @@ Plastic cannula recyclable contaminated plastic hai aur needle puncture injury k
 - **C.** Yellow ordinary bag
 - **D.** Blue glassware box
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. White translucent puncture-resistant container**
 
-Scalpel blade sharp metal hai jo bag ko puncture karke worker ko injure kar sakta hai. White sharps container is risk ke liye designed hota hai.
+A scalpel blade is sharp metal that can puncture a bag and injure a worker. A white sharps container is designed for this hazard.
 
-**Baaki options kyun sahi nahi hain?** Red aur yellow bags loose blades ke liye safe nahi hain. Blue glassware category metal sharps ke liye nahi hai.
+**Why are the other options incorrect?** Red and yellow bags are unsafe for loose blades. Blue glassware containers are not for metal sharps.
 
 </details>
 
@@ -87,13 +87,13 @@ Scalpel blade sharp metal hai jo bag ko puncture karke worker ko injure kar sakt
 - **C.** Yellow
 - **D.** White translucent
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Blue**
 
-Specified discarded glass ampoules blue category mein jaati hain. Container suitable aur breakage-safe hona chahiye.
+Specified discarded glass ampoules belong in the blue category. The container should be suitable and resist breakage.
 
-**Baaki options kyun sahi nahi hain?** Red contaminated plastic hai. Yellow cytotoxic medicines aur other specified waste cover karta hai. White routine metal sharps ke liye hai.
+**Why are the other options incorrect?** Red is for contaminated plastic. Yellow covers cytotoxic medicines and other specified waste. White is for routine metal sharps.
 
 </details>
 
@@ -106,13 +106,13 @@ Specified discarded glass ampoules blue category mein jaati hain. Container suit
 - **C.** Empty it into a sink and recycle the vial
 - **D.** Use the designated yellow cytotoxic waste pathway
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Use the designated yellow cytotoxic waste pathway**
 
-Cytotoxic drug residue hazardous hai. Isliye normal glass category ke bajay designated cytotoxic waste process follow karna chahiye.
+Cytotoxic drug residue is hazardous. Follow the designated cytotoxic waste process instead of the ordinary glass category.
 
-**Baaki options kyun sahi nahi hain?** Blue ordinary glass route cytotoxic risk ignore karta hai. Red plastic route inappropriate hai. Sink disposal environmental exposure create kar sakta hai.
+**Why are the other options incorrect?** Ordinary blue glass disposal ignores the cytotoxic risk. Red plastic disposal is inappropriate. Sink disposal can cause environmental exposure.
 
 </details>
 
@@ -125,13 +125,13 @@ Cytotoxic drug residue hazardous hai. Isliye normal glass category ke bajay desi
 - **C.** Yellow
 - **D.** Red
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Yellow**
 
-Human tissue anatomical waste hai. Authorized disposal ke liye yellow category use ki jaati hai.
+Human tissue is anatomical waste. Use the yellow category for authorized disposal.
 
-**Baaki options kyun sahi nahi hain?** Red plastics, white sharps aur blue specified glass-metal waste ke liye hain.
+**Why are the other options incorrect?** Red is for plastics, white for sharps and blue for specified glass and metal waste.
 
 </details>
 
@@ -144,13 +144,13 @@ Human tissue anatomical waste hai. Authorized disposal ke liye yellow category u
 - **C.** Red bag because most of the item is plastic
 - **D.** Yellow bag because it contains blood
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. White translucent sharps container**
 
-Fixed needle poori syringe ko puncture hazard banati hai. Isliye assembly ko approved sharps container mein directly discard karna chahiye.
+A fixed needle makes the entire syringe a puncture hazard. Discard the assembly directly into an approved sharps container.
 
-**Baaki options kyun sahi nahi hain?** Red aur yellow bags puncture se protection nahi deti. Blue ordinary glass-metal implant category hai.
+**Why are the other options incorrect?** Red and yellow bags do not protect against punctures. Blue covers ordinary glass and metallic implants.
 
 </details>
 
@@ -163,13 +163,13 @@ Fixed needle poori syringe ko puncture hazard banati hai. Isliye assembly ko app
 - **C.** White translucent
 - **D.** Blue
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Red**
 
-Needle safely separate ho chuki hai aur syringe barrel contaminated recyclable plastic hai. Isliye red category suitable hai.
+The needle has already been safely separated and the syringe barrel is contaminated recyclable plastic. red is the suitable category.
 
-**Baaki options kyun sahi nahi hain?** White needle jaise sharps ke liye hai. Blue glass category hai. Yellow ordinary plastic barrel ka usual stream nahi hai.
+**Why are the other options incorrect?** White is for sharps such as needles, blue is for glass, and yellow is not the usual stream for an ordinary plastic barrel.
 
 </details>
 
@@ -182,13 +182,13 @@ Needle safely separate ho chuki hai aur syringe barrel contaminated recyclable p
 - **C.** White translucent
 - **D.** Municipal dry paper recycling
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Red**
 
-Used gloves contaminated recyclable plastic or rubber waste ke listed examples hain. Facility segregation policy ke according red category use hoti hai.
+Used gloves are listed examples of contaminated recyclable plastic or rubber waste. Use the red category according to facility segregation policy.
 
-**Baaki options kyun sahi nahi hain?** Blue glass aur white sharps ke liye hain. Contaminated gloves municipal clean paper stream mein nahi jaati.
+**Why are the other options incorrect?** Blue is for glass and white for sharps. Contaminated gloves do not belong in municipal clean paper waste.
 
 </details>
 
@@ -201,13 +201,13 @@ Used gloves contaminated recyclable plastic or rubber waste ke listed examples h
 - **C.** General municipal waste
 - **D.** Yellow with required on-site pretreatment and authorized disposal
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Yellow with required on-site pretreatment and authorized disposal**
 
-Blood bag specified laboratory and blood-related waste hai. Required pretreatment ke baad authorized yellow pathway follow karna chahiye.
+A blood bag is specified laboratory and blood-related waste. Follow the authorized yellow pathway after required pretreatment.
 
-**Baaki options kyun sahi nahi hain?** Red recycling untreated blood exposure create kar sakti hai. Blue glass stream hai. Municipal waste infectious material ke liye inappropriate hai.
+**Why are the other options incorrect?** Red recycling may expose workers to untreated blood. Blue is the glass stream. Municipal waste is inappropriate for infectious materials.
 
 </details>
 
@@ -220,13 +220,13 @@ Blood bag specified laboratory and blood-related waste hai. Required pretreatmen
 - **C.** Blue
 - **D.** Red
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Blue**
 
-Indian rules mein discarded metallic body implants blue category mein listed hain. Processing approved facility ke through hoti hai.
+Discarded metallic body implants are listed in the blue category under Indian rules. Processing is through an approved facility.
 
-**Baaki options kyun sahi nahi hain?** Red plastic ke liye hai. White needles aur blades jaise metal sharps ke liye hai. Yellow anatomical aur other specified waste hai.
+**Why are the other options incorrect?** Red is for plastic, white for metal sharps such as needles and blades, and yellow for anatomical and other specified waste.
 
 </details>
 
@@ -239,13 +239,13 @@ Indian rules mein discarded metallic body implants blue category mein listed hai
 - **C.** Isolate the hazard and contact trained waste staff for approved correction without hand sorting
 - **D.** Put a hand into the bag and remove each needle
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Isolate the hazard and contact trained waste staff for approved correction without hand sorting**
 
-Mixed bag mein hidden needle se injury ho sakti hai. Trained team approved equipment aur procedure se risk manage karti hai.
+A hidden needle in mixed waste may cause injury. Trained staff manage the risk with approved equipment and procedures.
 
-**Baaki options kyun sahi nahi hain?** Hand sorting aur compression puncture injury badhate hain. Municipal disposal exposure others tak pahunchata hai.
+**Why are the other options incorrect?** Hand sorting and compression increase puncture risk. Municipal disposal may expose others.
 
 </details>
 
@@ -258,13 +258,13 @@ Mixed bag mein hidden needle se injury ho sakti hai. Trained team approved equip
 - **C.** After mixing all ward waste at central storage
 - **D.** Only at the treatment plant
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. At the place and time of generation**
 
-Jahan waste generate hoti hai, wahin correct container mein daalne se mixing aur unnecessary handling kam hoti hai.
+Putting waste into the correct container where it is generated reduces mixing and unnecessary handling.
 
-**Baaki options kyun sahi nahi hain?** Central storage, treatment plant ya municipal collection tak wait karna hazardous mixing badha sakta hai.
+**Why are the other options incorrect?** Waiting until central storage, the treatment plant or municipal collection may increase hazardous mixing.
 
 </details>
 
@@ -277,13 +277,13 @@ Jahan waste generate hoti hai, wahin correct container mein daalne se mixing aur
 - **C.** Always place it in white sharps waste
 - **D.** Autoclave it as a critical instrument
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Use the applicable general dry recyclable waste stream**
 
-Clean packaging infectious biomedical waste nahi hai. General waste stream mein correct recycling se hazardous waste volume kam rehta hai.
+Clean packaging is not infectious biomedical waste. Recycling through the general waste stream reduces hazardous waste volume.
 
-**Baaki options kyun sahi nahi hain?** Yellow aur white unnecessary hazardous classification karte hain. Cardboard critical surgical instrument nahi hai.
+**Why are the other options incorrect?** Yellow and white would unnecessarily classify it as hazardous. Cardboard is not a critical surgical instrument.
 
 </details>
 
@@ -296,13 +296,13 @@ Clean packaging infectious biomedical waste nahi hai. General waste stream mein 
 - **C.** A cloth bag without a lid
 - **D.** Puncture-proof, leak-proof and tamper-proof construction
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Puncture-proof, leak-proof and tamper-proof construction**
 
-Sharps container ko needle puncture, fluid leakage aur unauthorized access rokne ke liye suitable hona chahiye.
+Sharps containers must be suitable for preventing needle puncture, leaks and unauthorized access.
 
-**Baaki options kyun sahi nahi hain?** Thin plastic, paper aur cloth needles se puncture ho sakte hain aur exposure create karte hain.
+**Why are the other options incorrect?** Thin plastic, paper and cloth may be punctured by needles and create exposure.
 
 </details>
 
@@ -315,13 +315,13 @@ Sharps container ko needle puncture, fluid leakage aur unauthorized access rokne
 - **C.** Transfer the contents to another container manually
 - **D.** Close and replace it according to policy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Close and replace it according to policy**
 
-Fill line cross hone par needle protrude kar sakti hai. Container safely close karke replacement lagana chahiye.
+Needles may protrude above the fill line. Safely close the container and install a replacement.
 
-**Baaki options kyun sahi nahi hain?** Hand compression, overfilling aur manual transfer sharps injury risk badhate hain.
+**Why are the other options incorrect?** Hand compression, overfilling and manual transfer increase sharps injury risk.
 
 </details>
 
@@ -334,13 +334,13 @@ Fill line cross hone par needle protrude kar sakti hai. Container safely close k
 - **C.** Discard it promptly in an accessible approved sharps container without routine recapping
 - **D.** Carry it in a pocket until rounds finish
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Discard it promptly in an accessible approved sharps container without routine recapping**
 
-Point-of-use disposal se exposed needle ko handle karne ka time kam hota hai. Isse accidental injury risk reduce hota hai.
+Disposal at the point of use reduces the time spent handling exposed needles and the risk of accidental injury.
 
-**Baaki options kyun sahi nahi hain?** Pocket storage, bending aur two-handed recapping extra hazardous handling create karte hain.
+**Why are the other options incorrect?** Pocket storage, bending and two-handed recapping create unnecessary hazardous handling.
 
 </details>
 
@@ -353,13 +353,13 @@ Point-of-use disposal se exposed needle ko handle karne ka time kam hota hai. Is
 - **C.** Carry it against the uniform
 - **D.** Pour the contents into a corridor drain
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Contain the leak using approved secondary packaging and report according to policy**
 
-Leaking bag se infectious material surfaces aur staff ko expose kar sakta hai. Approved secondary containment aur spill management use karna chahiye.
+A leaking bag may expose surfaces and staff to infectious material. Use approved secondary containment and spill procedures.
 
-**Baaki options kyun sahi nahi hain?** Uniform contact, drain disposal aur public walkway exposure spread karte hain.
+**Why are the other options incorrect?** Contact with uniforms, drain disposal and public walkways can spread exposure.
 
 </details>
 
@@ -372,13 +372,13 @@ Leaking bag se infectious material surfaces aur staff ko expose kar sakta hai. A
 - **C.** Clinical Biomedical Ward Transfer Form
 - **D.** Community Bacterial Waste Transport Fund
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Common Bio-medical Waste Treatment Facility**
 
-CBWTF multiple healthcare facilities ka segregated biomedical waste authorized manner mein treat aur dispose karne wali facility hoti hai.
+A CBWTF treats and disposes of segregated biomedical waste from multiple healthcare facilities in an authorized manner.
 
-**Baaki options kyun sahi nahi hain?** Other expansions official waste-treatment facility ko describe nahi karte.
+**Why are the other options incorrect?** The other expansions do not describe the official waste-treatment facility.
 
 </details>
 
@@ -391,13 +391,13 @@ CBWTF multiple healthcare facilities ka segregated biomedical waste authorized m
 - **C.** Bury all waste on hospital grounds
 - **D.** Sell untreated contaminated plastic directly to informal recyclers
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Send segregated waste through the approved authorized system**
 
-Authorized common facility category-specific treatment aur environmental controls use karti hai. Facility ko approved collection aur handover maintain karna hota hai.
+An authorized common treatment facility uses category-specific treatment and environmental controls. The healthcare facility maintains approved collection and handover.
 
-**Baaki options kyun sahi nahi hain?** Open burning, unapproved burial aur untreated recycling environmental aur worker risk create karte hain.
+**Why are the other options incorrect?** Open burning, unapproved burial and untreated recycling put workers and the environment at risk.
 
 </details>
 
@@ -410,13 +410,13 @@ Authorized common facility category-specific treatment aur environmental control
 - **C.** No limit if the bag is closed
 - **D.** 48 hours unless the required exception safeguards are followed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 48 hours unless the required exception safeguards are followed**
 
-Specified untreated waste ko generally 48 hours se zyada store nahi karna chahiye. Exceptional situation mein required safeguards aur authority information follow hoti hai.
+Specified untreated waste generally should not be stored for longer than 48 hours. Follow required safeguards and authority notification for exceptional situations.
 
-**Baaki options kyun sahi nahi hain?** Seven days, 30 days aur unlimited storage routine rule nahi hain.
+**Why are the other options incorrect?** Seven days, 30 days and unlimited storage are not routine rules.
 
 </details>
 
@@ -429,13 +429,13 @@ Specified untreated waste ko generally 48 hours se zyada store nahi karna chahiy
 - **C.** Apply required protective measures and inform the prescribed authority as required
 - **D.** Ignore the delay if the bag has a label
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Apply required protective measures and inform the prescribed authority as required**
 
-Extended storage se infection aur environmental risk badh sakta hai. Rules ke exception process mein safety measures aur prescribed authority ko information dena important hai.
+Extended storage may increase infection and environmental risks. The exception process requires safety measures and informing the prescribed authority.
 
-**Baaki options kyun sahi nahi hain?** Label alone extended storage safe nahi banata. Secret disposal aur outdoor exposure inappropriate hain.
+**Why are the other options incorrect?** A label alone does not make extended storage safe. Secret disposal and outdoor exposure are inappropriate.
 
 </details>
 
@@ -448,13 +448,13 @@ Extended storage se infection aur environmental risk badh sakta hai. Rules ke ex
 - **C.** Open burning without control
 - **D.** Direct recycling without processing
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Approved disinfection or sterilization followed by shredding or mutilation and authorized recycling**
 
-Red plastics ko approved treatment se decontaminate karke authorized recycling pathway mein bheja jaata hai. Shredding ya mutilation unsafe reuse rokne mein help karti hai.
+Red plastics are decontaminated by approved treatment and sent for authorized recycling. Shredding or mutilation helps prevent unsafe reuse.
 
-**Baaki options kyun sahi nahi hain?** Open burning pollution kar sakti hai. Untreated recycling aur wet waste disposal exposure create karte hain.
+**Why are the other options incorrect?** Open burning may pollute. Untreated recycling and wet waste disposal create exposure.
 
 </details>
 
@@ -467,13 +467,13 @@ Red plastics ko approved treatment se decontaminate karke authorized recycling p
 - **C.** Every plastic item is inherently radioactive
 - **D.** Recycling itself always sterilizes contaminated plastic
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. It may carry infectious material that can expose handlers and other users**
 
-Used tubing aur other plastics par body fluids ya germs ho sakte hain. Processing microbial risk aur unsafe reuse reduce karti hai.
+Used tubing and other plastics may carry body fluids or germs. Processing reduces microbial risk and unsafe reuse.
 
-**Baaki options kyun sahi nahi hain?** Radioactivity universal nahi hai. Recycling alone validated sterilization nahi hai. Plastic glass mein convert nahi hota.
+**Why are the other options incorrect?** Radioactivity is not universal. Recycling alone is not validated sterilization. Plastic does not turn into glass.
 
 </details>
 
@@ -486,13 +486,13 @@ Used tubing aur other plastics par body fluids ya germs ho sakte hain. Processin
 - **C.** Blue
 - **D.** White translucent
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Yellow**
 
-Expired medicines Indian biomedical waste rules ke yellow pharmaceutical waste pathway mein listed hain. Cytotoxic drugs ke liye specific requirements bhi hoti hain.
+Expired medicines are listed under the yellow pharmaceutical waste pathway in Indian biomedical waste rules. Cytotoxic drugs have specific requirements.
 
-**Baaki options kyun sahi nahi hain?** Red plastic, blue specified glass aur white sharps category hain. Drug residue ka risk separately consider karna hai.
+**Why are the other options incorrect?** Red is for plastics, blue for specified glass and white for sharps. Drug residue risk must be considered separately.
 
 </details>
 
@@ -505,13 +505,13 @@ Expired medicines Indian biomedical waste rules ke yellow pharmaceutical waste p
 - **C.** Add random disinfectants until the color changes
 - **D.** Use the designated chemical liquid waste collection and treatment system according to rules
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Use the designated chemical liquid waste collection and treatment system according to rules**
 
-Chemical liquid waste toxicity aur environmental pollution cause kar sakti hai. Separate collection aur authorized effluent treatment requirements follow karne chahiye.
+Liquid chemical waste may cause toxicity and environmental pollution. Follow separate collection and authorized effluent treatment requirements.
 
-**Baaki options kyun sahi nahi hain?** Stormwater disposal, solid waste mixing aur random chemical mixing unsafe hain.
+**Why are the other options incorrect?** Stormwater disposal, mixing with solid waste and random chemical mixing are unsafe.
 
 </details>
 
@@ -524,13 +524,13 @@ Chemical liquid waste toxicity aur environmental pollution cause kar sakti hai. 
 - **C.** Use designated closed or covered transport equipment and planned routes
 - **D.** Carry open bags through crowded food areas
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Use designated closed or covered transport equipment and planned routes**
 
-Designated trolley aur planned route leakage aur patient-public contact reduce karte hain. Equipment cleaning bhi zaroori hai.
+A designated trolley and planned route reduce leakage and contact with patients or the public. Equipment cleaning is also needed.
 
-**Baaki options kyun sahi nahi hain?** Open bags, dragging aur food trolley sharing contamination spread karte hain.
+**Why are the other options incorrect?** Open bags, dragging waste and sharing food trolleys spread contamination.
 
 </details>
 
@@ -543,13 +543,13 @@ Designated trolley aur planned route leakage aur patient-public contact reduce k
 - **C.** Training, appropriate PPE, recommended immunization and exposure reporting access
 - **D.** Only gloves with no training
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Training, appropriate PPE, recommended immunization and exposure reporting access**
 
-Waste handler ko sharps aur body fluid exposure ho sakta hai. Training, PPE aur indicated hepatitis B and tetanus protection worker safety support karte hain.
+Waste handlers may encounter sharps and body fluids. Training, PPE and indicated hepatitis B and tetanus protection support their safety.
 
-**Baaki options kyun sahi nahi hain?** Gloves alone sufficient nahi hain. Job title risk eliminate nahi karta. Accident ke baad training ka wait unsafe hai.
+**Why are the other options incorrect?** Gloves alone are insufficient. Job title does not eliminate risk. Waiting until an accident to train workers is unsafe.
 
 </details>
 
@@ -562,13 +562,13 @@ Waste handler ko sharps aur body fluid exposure ho sakta hai. Training, PPE aur 
 - **C.** Sterilize the waste chemically
 - **D.** Replace segregation by color
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Trace the waste from generation through authorized collection and treatment**
 
-Barcode waste ki tracking aur accountability improve karta hai. Isse collection aur treatment record match karne mein help milti hai.
+Barcodes improve waste tracking and accountability, helping match collection and treatment records.
 
-**Baaki options kyun sahi nahi hain?** Barcode sterilization nahi karta. Color segregation aur patient identification separate processes hain.
+**Why are the other options incorrect?** A barcode does not sterilize waste. Color segregation and patient identification are separate processes.
 
 </details>
 
@@ -581,13 +581,13 @@ Barcode waste ki tracking aur accountability improve karta hai. Isse collection 
 - **C.** Place untreated plates into ordinary ward paper waste
 - **D.** Send live cultures for informal plastic recycling
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Required on-site pretreatment followed by the authorized microbiological waste pathway**
 
-Culture mein organisms concentrated amount mein ho sakte hain. On-site approved pretreatment aur authorized disposal exposure risk reduce karte hain.
+Cultures may contain concentrated organisms. Approved on-site pretreatment and authorized disposal reduce exposure risk.
 
-**Baaki options kyun sahi nahi hain?** Municipal recycling, paper waste aur untreated informal recycling infectious cultures ke liye inappropriate hain.
+**Why are the other options incorrect?** Municipal recycling, paper waste and untreated informal recycling are inappropriate for infectious cultures.
 
 </details>
 
@@ -600,13 +600,13 @@ Culture mein organisms concentrated amount mein ho sakte hain. On-site approved 
 - **C.** An unrelated patient diet label
 - **D.** Biohazard symbol and required labeling
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Biohazard symbol and required labeling**
 
-Biohazard marking infectious exposure ka warning signal deti hai. Required waste label aur barcode identification support karte hain.
+The biohazard marking warns of infectious exposure. Required labels and barcodes help identify the waste.
 
-**Baaki options kyun sahi nahi hain?** Food, voltage aur diet labels infectious waste identify nahi karte.
+**Why are the other options incorrect?** Food, voltage and diet labels do not identify infectious waste.
 
 </details>
 
@@ -619,13 +619,13 @@ Biohazard marking infectious exposure ka warning signal deti hai. Required waste
 - **C.** It is permitted for all radioactive waste without review
 - **D.** It is restricted to eligible remote situations without common-facility access and requires applicable approval and standards
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. It is restricted to eligible remote situations without common-facility access and requires applicable approval and standards**
 
-Deep burial routine urban disposal method nahi hai. Eligible remote areas mein prescribed conditions aur approval follow karna hota hai.
+Deep burial is not routine urban disposal. Eligible remote areas must follow prescribed conditions and approval.
 
-**Baaki options kyun sahi nahi hain?** Urban universal burial, public park disposal aur radioactive waste mixing inappropriate hain.
+**Why are the other options incorrect?** Universal urban burial, public park disposal and mixing radioactive waste are inappropriate.
 
 </details>
 
@@ -638,13 +638,13 @@ Deep burial routine urban disposal method nahi hai. Eligible remote areas mein p
 - **C.** Red
 - **D.** White translucent
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Red**
 
-IV tubing contaminated recyclable plastic hai. Sharp attachment absent hone par red pathway generally appropriate hota hai.
+IV tubing is contaminated recyclable plastic. If no sharp attachment remains, the red pathway is generally appropriate.
 
-**Baaki options kyun sahi nahi hain?** White metal sharps ke liye hai. Blue glass-metal implants ke liye hai. Yellow tubing ka normal category nahi hai.
+**Why are the other options incorrect?** White is for metal sharps, blue for glass and metallic implants, and yellow is not the normal tubing category.
 
 </details>
 
@@ -657,13 +657,13 @@ IV tubing contaminated recyclable plastic hai. Sharp attachment absent hone par 
 - **C.** Carry used needles across the room routinely
 - **D.** Use the red bag for needles temporarily
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Place an approved sharps container safely within reach of the point of use**
 
-Sharps container nearby hone se nurse needle ko immediately discard kar sakti hai. Unnecessary transport aur temporary storage injury risk badhate hain.
+A nearby sharps container allows the nurse to dispose of a needle immediately. Unnecessary transport or temporary storage increases injury risk.
 
-**Baaki options kyun sahi nahi hain?** Walking with exposed needles, red bag disposal aur trolley storage unsafe hain.
+**Why are the other options incorrect?** Walking with exposed needles, red bag disposal and trolley storage are unsafe.
 
 </details>
 
@@ -676,13 +676,13 @@ Sharps container nearby hone se nurse needle ko immediately discard kar sakti ha
 - **C.** Use color alone without checking required specifications
 - **D.** Use damaged bags if the waste is light
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Use compliant bags or containers specified for the applicable category**
 
-Bag material aur strength approved requirements ke according honi chahiye. Color identification ke saath safe containment bhi important hai.
+Bag material and strength must meet approved requirements. Safe containment matters in addition to identifying the color.
 
-**Baaki options kyun sahi nahi hain?** Household bags, color alone aur damaged packaging required protection guarantee nahi karte.
+**Why are the other options incorrect?** Household bags, color alone and damaged packaging do not guarantee required protection.
 
 </details>
 
@@ -695,13 +695,13 @@ Bag material aur strength approved requirements ke according honi chahiye. Color
 - **C.** Burn plastics openly to avoid transport costs
 - **D.** Treat color coding as optional
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Segregate red plastics for their prescribed treatment and authorized recycling pathway**
 
-Category-specific processing environmental aur infection risks ko balance karti hai. Red plastics ka route generally treatment ke baad authorized recycling hai.
+Category-specific processing balances environmental and infection risks. Red plastics generally go to authorized recycling after treatment.
 
-**Baaki options kyun sahi nahi hain?** Universal incineration aur open burning inappropriate ho sakti hain. Color segregation optional nahi hai.
+**Why are the other options incorrect?** Universal incineration and open burning may be inappropriate. Color segregation is not optional.
 
 </details>
 
@@ -714,13 +714,13 @@ Category-specific processing environmental aur infection risks ko balance karti 
 - **C.** 111%
 - **D.** 90%
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 90%**
 
-Correct segregation percentage = 36 divided by 40 multiplied by 100. Result 90% hai.
+Correct segregation percentage = 36 ÷ 40 × 100 = 90%.
 
-**Baaki options kyun sahi nahi hain?** 36 correct items ka count hai. 40 observations hain. 111% reverse denominator se approximately aata hai.
+**Why are the other options incorrect?** 36 is the count of correct items, 40 observations are the denominator, and about 111% results from reversing the denominator.
 
 </details>
 
@@ -733,13 +733,13 @@ Correct segregation percentage = 36 divided by 40 multiplied by 100. Result 90% 
 - **C.** Check point-of-use bin availability, labels and workflow, then give observed-practice feedback
 - **D.** Repeat only the same written test indefinitely
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Check point-of-use bin availability, labels and workflow, then give observed-practice feedback**
 
-Written knowledge hone ke baad bhi missing bins ya confusing layout errors cause kar sakta hai. Observation aur system correction actual practice improve karte hain.
+Even with written knowledge, missing bins or confusing layouts may cause errors. Observation and system correction improve actual practice.
 
-**Baaki options kyun sahi nahi hain?** Repeated test alone workflow issue solve nahi karta. Labels remove karna aur blind punishment errors badha sakte hain.
+**Why are the other options incorrect?** Repeated tests alone do not solve workflow problems. Removing labels and indiscriminate punishment may increase errors.
 
 </details>
 
@@ -752,13 +752,13 @@ Written knowledge hone ke baad bhi missing bins ya confusing layout errors cause
 - **C.** Finish the collection round before reporting
 - **D.** Hide the event if the wound is small
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Arrange first aid and urgent occupational exposure assessment, then investigate the segregation failure**
 
-Needlestick bloodborne infection ka risk create kar sakti hai. Worker ko prompt washing aur urgent exposure assessment chahiye. Baad mein system failure investigate karna bhi important hai.
+Needlestick injuries can create bloodborne infection risk. The worker needs prompt washing and urgent exposure assessment. Investigate the system failure afterward.
 
-**Baaki options kyun sahi nahi hain?** Delay aur concealment time-sensitive prophylaxis miss karwa sakte hain. Discarded needle testing worker assessment replace nahi karti.
+**Why are the other options incorrect?** Delay and concealment may cause time-sensitive prophylaxis to be missed. Testing the discarded needle does not replace worker assessment.
 
 </details>
 
