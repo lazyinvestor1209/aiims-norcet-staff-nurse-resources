@@ -11,17 +11,17 @@
 - **C.** Lipopolysaccharide
 - **D.** Mycolic acid
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Ergosterol**
 
-**Kyun sahi hai:** Ergosterol fungal membrane ko stable rakhta hai. Amphotericin B isse bind karke membrane permeability badhata hai.
+**Why this is correct:** Ergosterol is an important sterol in fungal cell membranes. Amphotericin B binds it and disrupts the membrane's ability to maintain normal cellular contents, helping explain its antifungal effect.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Peptidoglycan bacterial wall mein hota hai.
-- **C.** LPS gram-negative bacterial outer membrane mein hota hai.
-- **D.** Mycolic acid mycobacterial wall ka component hai.
+- **B.** Peptidoglycan is primarily a bacterial cell-wall component.
+- **C.** Lipopolysaccharide is found in the outer membrane of Gram-negative bacteria.
+- **D.** Mycolic acid is characteristic of the waxy walls of mycobacteria.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Bacterial DNA gyrase
 - **D.** Beta-1,3-D-glucan in the cell wall
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Beta-1,3-D-glucan in the cell wall**
 
-**Kyun sahi hai:** Glucan fungal cell wall ki strength mein role play karta hai. Echinocandin iski synthesis inhibit karta hai.
+**Why this is correct:** Beta-1,3-D-glucan is a structural polysaccharide that helps maintain the strength of the fungal cell wall. Echinocandins interfere with production of this glucan, weakening the wall and affecting susceptible fungi.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** 30S bacterial protein synthesis target hai.
-- **B.** Capsid viral structure hai.
-- **C.** DNA gyrase antibacterial target hai.
+- **A.** The 30S ribosomal subunit is the target of certain antibacterial medicines.
+- **B.** A capsid is the protein coat of a virus, not a fungal wall component.
+- **C.** DNA gyrase is an enzyme targeted by certain antibacterial drugs.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Review potential drug interactions with the prescriber and pharmacist
 - **D.** Assume all azoles have no interactions
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Review potential drug interactions with the prescriber and pharmacist**
 
-**Kyun sahi hai:** Kuch azoles drug-metabolizing enzymes ko affect karte hain. Medication review toxicity ya ineffective treatment prevent karne mein help karta hai.
+**Why this is correct:** Azole antifungals can affect how the body processes other medicines, and some medicines can alter azole concentrations. Reviewing the medication list with the prescriber and pharmacist helps reduce toxicity and treatment failure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Independent discontinuation harm kar sakti hai.
-- **B.** Dose bina review badhana unsafe hai.
-- **D.** Azoles interactions kar sakte hain.
+- **A.** Independently stopping all prescribed medicines may harm the patient.
+- **B.** Changing doses without checking the interaction can cause toxicity or ineffective treatment.
+- **D.** Drug interactions are an important concern with several azoles.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Ignore changes as expected and harmless
 - **D.** Give an extra infusion without review
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Promptly report findings and review renal and electrolyte monitoring**
 
-**Kyun sahi hai:** Amphotericin B kidney injury aur electrolyte loss cause kar sakta hai. Prompt review aur prescribed correction important hai.
+**Why this is correct:** Amphotericin B can impair kidney function and cause loss of electrolytes such as potassium. Rising creatinine and falling potassium need timely reporting and review of laboratory monitoring and prescribed replacement or treatment adjustments.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Potassium restriction low potassium worsen kar sakti hai.
-- **C.** Expected adverse effect bhi serious ho sakta hai.
-- **D.** Extra dose toxicity badha sakti hai.
+- **A.** Restricting potassium automatically can worsen a low potassium level.
+- **C.** Kidney injury and electrolyte depletion are clinically important rather than harmless changes.
+- **D.** An extra dose without review could increase the risk of toxicity.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Fungi are viruses lacking membranes
 - **D.** All fungi have bacterial ribosomes
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Fungal and bacterial cellular targets differ**
 
-**Kyun sahi hai:** Fungi eukaryotic organisms hain aur unki membrane aur wall bacterial structures se different hoti hain.
+**Why this is correct:** Fungi have different cellular structures from bacteria, including eukaryotic membranes and distinctive cell-wall components. An antifungal targets suitable fungal structures or functions, whereas a typical antibacterial ointment is not designed for those targets.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fungal infection actual organism growth se ho sakti hai.
-- **C.** Fungi viruses nahi hain.
-- **D.** Fungi eukaryotic ribosomes use karte hain.
+- **A.** Fungal infections are caused by fungi, although some may also trigger inflammation.
+- **C.** Fungi are organisms with cell membranes and are not viruses.
+- **D.** Fungi have eukaryotic ribosomes rather than ordinary bacterial ribosomes.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Measure circulating fungal antibody concentration
 - **D.** Determine antibiotic susceptibility directly
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Clear keratin and debris to visualize fungal elements**
 
-**Kyun sahi hai:** KOH keratin aur cellular debris clear karta hai taaki fungal hyphae microscope mein better dikh sakein.
+**Why this is correct:** Potassium hydroxide helps dissolve keratin and other material from the skin sample. This makes fungal structures such as hyphae more visible under a microscope and can support diagnosis of a superficial fungal infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** RNA testing molecular technique hai.
-- **C.** Antibodies serology se assess hoti hain.
-- **D.** KOH drug susceptibility test nahi hai.
+- **B.** KOH microscopy does not identify viral genetic sequences.
+- **C.** This preparation does not measure antibodies in blood.
+- **D.** It is a microscopy technique, not a direct antimicrobial susceptibility test.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Scrapings exclusively from normal distant skin
 - **D.** Scrapings from the active scaly edge
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Scrapings from the active scaly edge**
 
-**Kyun sahi hai:** Active edge par fungal elements milne ka chance better ho sakta hai. Clinician lesion se appropriate sample collect karta hai.
+**Why this is correct:** The active scaly edge of a ring-shaped fungal lesion usually provides a useful sample because fungal growth is occurring at the expanding margin. Collect scrapings there using appropriate clinical and laboratory instructions.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Blood sample superficial dermatophyte diagnosis ka usual test nahi hai.
-- **B.** Saliva lesion represent nahi karti.
-- **C.** Normal distant skin infection focus represent nahi karti.
+- **A.** Blood alone is not the usual specimen for a superficial dermatophyte lesion.
+- **B.** Saliva does not represent a lesion on the trunk.
+- **C.** Normal distant skin is less likely to contain the organisms causing the lesion.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Keratinized skin, hair and nails
 - **D.** Red blood cell cytoplasm exclusively
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Keratinized skin, hair and nails**
 
-**Kyun sahi hai:** Dermatophytes keratin use karte hain, isliye superficial skin, hair aur nails ko infect kar sakte hain.
+**Why this is correct:** Dermatophytes are fungi able to use keratin, a structural protein in the outer skin, hair and nails. They typically cause superficial infections of these keratin-rich tissues.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cardiac valve infection different syndrome hai.
-- **B.** Motor neurons typical dermatophyte target nahi hain.
-- **D.** Red cells inka typical target nahi hain.
+- **A.** Heart valves are not their primary tissue target.
+- **B.** Spinal motor neurons are not the usual site of dermatophyte infection.
+- **D.** They primarily affect keratinized tissues rather than red blood cells.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Systemic antifungal therapy is usually needed under clinician guidance
 - **D.** Topical powder alone always cures scalp disease
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Systemic antifungal therapy is usually needed under clinician guidance**
 
-**Kyun sahi hai:** Hair shaft aur follicle involvement ke kaaran oral treatment usually required hota hai. Prescribed duration follow karo.
+**Why this is correct:** Tinea capitis involves the scalp and hair shafts, where topical medicines alone may not penetrate adequately. Clinician-directed oral antifungal treatment is usually needed, alongside measures to reduce transmission.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Shared combs transmission contribute kar sakte hain.
-- **B.** Early discontinuation treatment failure kar sakti hai.
-- **D.** Topical powder alone adequate nahi hota.
+- **A.** Sharing combs can spread fungal material to other people.
+- **B.** Early reduction in itching does not guarantee the infection is cured.
+- **D.** Topical powder alone may fail to treat fungi within hair shafts.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Keep feet continuously moist
 - **D.** Share damp towels
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Dry interdigital spaces and avoid sharing footwear**
 
-**Kyun sahi hai:** Moisture fungal growth ko favor kar sakti hai. Feet dry rakhna aur personal footwear use karna helpful hai.
+**Why this is correct:** Dermatophytes thrive in warm, moist conditions, especially between the toes. Drying these spaces after washing and avoiding shared footwear or towels helps reduce conditions that favour infection and reinfection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unnecessary occlusion moisture trap kar sakti hai.
-- **C.** Continuous moisture recurrence risk badha sakti hai.
-- **D.** Damp towels organisms transfer kar sakte hain.
+- **A.** Long-term occlusion may trap moisture and should not be applied without assessment.
+- **C.** Continuous moisture promotes fungal growth.
+- **D.** Sharing damp towels can spread infected skin material.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** Bacterial endospore germination due to steroid alone
 - **D.** Definitive proof of a viral rash
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Steroid-modified dermatophyte infection**
 
-**Kyun sahi hai:** Steroid local immune response suppress karke fungal rash ka appearance change aur spread kar sakta hai. Isko tinea incognito keh sakte hain.
+**Why this is correct:** Potent steroid creams can suppress local inflammation without treating a fungal infection. This may allow dermatophytes to spread and change their typical appearance, a condition often called tinea incognito.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Steroid antifungal treatment nahi hai.
-- **C.** Ye bacterial spore diagnosis establish nahi karta.
-- **D.** Rash response viral etiology prove nahi karta.
+- **B.** Reduced redness after steroid use does not establish that fungi have been eliminated.
+- **C.** Bacterial spores do not explain the characteristic spread of a steroid-modified dermatophyte infection.
+- **D.** Response to steroids alone does not prove a viral diagnosis.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Pneumocystis jirovecii
 - **D.** Malassezia species
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Malassezia species**
 
-**Kyun sahi hai:** Malassezia skin-associated yeast hai jo pityriasis versicolor cause kar sakta hai.
+**Why this is correct:** Malassezia yeasts can overgrow on the skin and cause pityriasis versicolor, which appears as fine scaly patches lighter or darker than surrounding skin. The upper trunk is a common location.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cryptococcus pulmonary ya CNS disease se associated hai.
-- **B.** Rhizopus invasive mucormycosis cause kar sakta hai.
-- **C.** Pneumocystis pneumonia se linked hai.
+- **A.** Cryptococcus is more associated with serious pulmonary or central nervous system infection.
+- **B.** Rhizopus is associated with mucormycosis rather than typical pityriasis versicolor.
+- **C.** Pneumocystis causes an opportunistic lung infection.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** Share mouthpieces with family
 - **D.** Rinse the mouth after corticosteroid inhalation
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Rinse the mouth after corticosteroid inhalation**
 
-**Kyun sahi hai:** Inhaled steroid oral local defense reduce kar sakta hai. Mouth rinsing prescribed inhaler use ke baad thrush risk kam karne mein help karti hai.
+**Why this is correct:** Inhaled corticosteroid residue can remain in the mouth and reduce local defenses, increasing the risk of oral thrush. Rinsing the mouth after use helps remove residue while allowing prescribed inhaled treatment to continue.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Inhalers suddenly stop karna breathing control worsen kar sakta hai.
-- **B.** Dose review clinician karta hai.
-- **C.** Shared mouthpieces contamination spread kar sakte hain.
+- **A.** Stopping all inhalers without review could worsen the patient's respiratory condition.
+- **B.** Increasing the steroid dose independently could worsen adverse effects.
+- **C.** Sharing mouthpieces is not a preventive measure and can spread contamination.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** Arrange clinical evaluation for possible esophageal involvement
 - **D.** Treat as uncomplicated dental plaque only
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Arrange clinical evaluation for possible esophageal involvement**
 
-**Kyun sahi hai:** Odynophagia yani painful swallowing esophageal candidiasis ka clue ho sakta hai. Clinical review zaroori hai.
+**Why this is correct:** Painful swallowing in a severely immunosuppressed person with oral candidiasis may indicate esophageal candidiasis. Clinical evaluation is important because involvement beyond the mouth may require systemic treatment and other causes may also need assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Force feeding unsafe ho sakti hai.
-- **B.** Fungal esophagitis painful swallowing cause kar sakti hai.
-- **D.** Dental plaque esophageal symptoms explain nahi karta.
+- **A.** Forcing solid food could worsen pain or be unsafe if swallowing is impaired.
+- **B.** Swallowing pain can be an important sign of esophageal disease rather than excluding it.
+- **D.** Ordinary dental plaque does not explain this pattern of illness.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Candidiasis always proves sexual transmission
 - **D.** All vaginal discharge is caused by Candida
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Evaluate recurrent symptoms and contributing factors rather than assume an STI**
 
-**Kyun sahi hai:** Candida overgrowth sexual transmission ke bina bhi ho sakti hai. Recurrent symptoms mein diagnosis aur diabetes jaise factors assess karna helpful hai.
+**Why this is correct:** Recurrent vaginal symptoms should be evaluated to confirm whether Candida is responsible and identify possible contributing factors such as diabetes or medication exposure. Candidiasis is not necessarily a sexually transmitted infection.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Repeated self-treatment alternative diagnosis miss kar sakta hai.
-- **C.** Ye generally STI classify nahi hoti.
-- **D.** Discharge ke multiple causes hote hain.
+- **A.** Repeated self-treatment can delay identification of another cause or resistant infection.
+- **C.** Candida can overgrow without sexual transmission.
+- **D.** Vaginal discharge has several infectious and noninfectious causes.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Wait for discharge before reporting
 - **D.** Treat only with a topical cream
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Urgently communicate candidemia and review invasive infection management**
 
-**Kyun sahi hai:** Bloodstream Candida serious invasive infection suggest karta hai. Prompt clinician assessment aur source review essential hain.
+**Why this is correct:** Candida in a blood culture can indicate candidemia, a serious invasive bloodstream infection. A patient with a central line and parenteral nutrition has relevant risk factors, so prompt reporting and clinical management are essential.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Candida bloodstream mein routine harmless flora nahi hai.
-- **C.** Delayed reporting unsafe hai.
-- **D.** Topical cream bloodstream infection treat nahi karti.
+- **B.** Candida can colonize body surfaces but should not be dismissed as normal flora in blood.
+- **C.** Waiting until discharge delays treatment of a potentially dangerous infection.
+- **D.** A topical cream cannot adequately treat bloodstream infection.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Bloodstream infection is confirmed
 - **D.** Immediate antifungal therapy is mandatory regardless of findings
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Colonization is common and clinical context is required**
 
-**Kyun sahi hai:** Respiratory Candida growth commonly colonization represent karti hai. Invasive disease ke liye additional evidence chahiye.
+**Why this is correct:** Candida commonly colonizes the airways of intubated patients without causing invasive pneumonia. A respiratory isolate alone requires interpretation with the clinical findings and other diagnostic evidence rather than automatic treatment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Isolate alone pneumonia establish nahi karta.
-- **C.** Respiratory culture blood culture nahi hai.
-- **D.** Automatic therapy unnecessary harm kar sakti hai.
+- **B.** A positive respiratory culture does not always demonstrate tissue invasion.
+- **C.** Bloodstream infection cannot be confirmed from respiratory secretions alone.
+- **D.** Antifungal treatment decisions should depend on the overall clinical evidence.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** Susceptibility results determine the patient's blood group
 - **D.** Antifungal susceptibility varies across Candida species
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Antifungal susceptibility varies across Candida species**
 
-**Kyun sahi hai:** Species aur resistance pattern therapy selection influence karte hain.
+**Why this is correct:** Different Candida species can have different patterns of resistance to antifungal medicines. Accurate identification and appropriate susceptibility testing help clinicians choose effective treatment, especially in invasive disease.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Har species same susceptibility nahi rakhti.
-- **B.** Clinical monitoring phir bhi important hai.
-- **C.** Blood group susceptibility se determine nahi hota.
+- **A.** Candida species are not equally susceptible to every antifungal.
+- **B.** Species identification supports but does not replace assessment of clinical response and complications.
+- **C.** Antifungal susceptibility results do not determine a patient's blood group.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** Colonization status and required IPC precautions
 - **D.** Only the patient's diet preference
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Colonization status and required IPC precautions**
 
-**Kyun sahi hai:** C. auris colonized patient se bhi healthcare transmission ho sakti hai. Receiving facility ko timely information chahiye.
+**Why this is correct:** Candida auris can be carried on skin without symptoms and spread through patient contact, contaminated equipment or the environment. Communicating colonization status and required precautions to the receiving team helps maintain infection control during transfer.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Asymptomatic status transmission eliminate nahi karta.
-- **B.** Precautions facility guidance se decide hoti hain.
-- **D.** Diet IPC status convey nahi karti.
+- **A.** Absence of symptoms does not eliminate the transmission risk.
+- **B.** Precautions should not be stopped simply because the patient is being transferred.
+- **D.** Diet preference alone does not communicate important infection-control information.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Give antifungals until every skin swab is negative
 - **D.** Ignore the result entirely
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Implement indicated IPC measures without routine antifungal treatment solely for colonization**
 
-**Kyun sahi hai:** Colonization mein fungus present hai par disease establish nahi hui. IPC necessary ho sakti hai aur routine decolonization treatment recommended nahi hai.
+**Why this is correct:** A positive screening swab without symptoms indicates colonization rather than necessarily active infection. Continue indicated infection prevention measures because the fungus can spread, while avoiding routine antifungals solely to clear asymptomatic colonization.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Clinical care needs discharge decision guide karti hain.
-- **C.** Antifungals unnecessary toxicity aur resistance risk badha sakte hain.
-- **D.** Result ignore karna transmission risk badhata hai.
+- **A.** Colonization alone does not determine discharge arrangements.
+- **C.** Treating every positive colonization swab is not routinely recommended.
+- **D.** Ignoring the result could expose other patients to the organism.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** Only scalp hair tips
 - **D.** Only fingernail clippings
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Bilateral axillae and groin**
 
-**Kyun sahi hai:** Axilla aur groin skin colonization detect karne ke standard screening sites hain. Lab and local protocol follow karo.
+**Why this is correct:** Candida auris is commonly detected by a composite skin swab sampling the armpits on both sides and the groin. These sites provide a useful screening approach under CDC guidance and are interpreted according to facility protocol.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Saliva preferred composite screening sample nahi hai.
-- **C.** Hair tips recommended composite sites nahi hain.
-- **D.** Nail clippings standard screening method nahi hain.
+- **A.** Saliva alone is not the usual recommended composite screening specimen.
+- **C.** Hair tips are not the standard sites for this screening method.
+- **D.** Nail clippings alone do not represent the recommended composite swab sites.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Skip cleaning because there is no visible soil
 - **D.** Assume all disinfectants have identical effectiveness
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Clean and disinfect using a compatible product effective against C. auris**
 
-**Kyun sahi hai:** Shared equipment contaminated ho sakta hai. Product ki organism-specific efficacy aur manufacturer instructions follow karo.
+**Why this is correct:** Shared equipment can carry Candida auris between patients even when surfaces look clean. Use an effective compatible disinfectant according to facility policy and product contact time before reusing the device.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Dry wiping validated disinfection nahi hai.
-- **C.** Invisible contamination possible hai.
-- **D.** Disinfectants ki efficacy organism ke hisaab se vary karti hai.
+- **B.** A dry cloth alone does not provide dependable disinfection.
+- **C.** Absence of visible soil does not prove the equipment is free of fungi.
+- **D.** Not every disinfectant is equally effective against Candida auris.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** Pityriasis versicolor
 - **D.** Invasive pulmonary aspergillosis
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Invasive pulmonary aspergillosis**
 
-**Kyun sahi hai:** Neutropenia invasive mold infection ka major risk factor hai. Pulmonary findings urgent diagnostic review maangte hain.
+**Why this is correct:** Prolonged neutropenia weakens defense against invasive fungal disease, and persistent fever with pleuritic chest pain and pulmonary nodules can suggest invasive pulmonary aspergillosis. Urgent clinical investigation is important because treatment delay can be dangerous.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Tinea pedis superficial skin infection hai.
-- **B.** Oral thrush alone nodules explain nahi karti.
-- **C.** Pityriasis versicolor superficial disease hai.
+- **A.** Tinea pedis is a superficial skin condition and does not explain these pulmonary findings.
+- **B.** Localized thrush alone does not explain persistent pulmonary nodules in this setting.
+- **C.** Pityriasis versicolor is a superficial skin infection rather than invasive lung disease.
 
 </details>
 
@@ -540,17 +540,17 @@
 - **C.** Airborne fungal spores released with dust
 - **D.** Fungal transmission exclusively through blood transfusion
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Airborne fungal spores released with dust**
 
-**Kyun sahi hai:** Construction dust Aspergillus exposure increase kar sakti hai. Facility protective environment measures follow karo.
+**Why this is correct:** Construction and dust disturbance can release airborne mold spores, including Aspergillus, into nearby areas. Patients with marked immune suppression are particularly vulnerable to inhaled spores, making environmental controls important.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Mosquito usual route nahi hai.
-- **B.** Fungi environment mein survive kar sakte hain.
-- **D.** Aspergillus mainly environmental inhalation se linked hai.
+- **A.** Mosquitoes are not the principal route of exposure to construction-related airborne mold.
+- **B.** Fungal spores can occur in outdoor and indoor environments.
+- **D.** Exposure is not limited to blood transfusion.
 
 </details>
 
@@ -563,17 +563,17 @@
 - **C.** Allergic bronchopulmonary aspergillosis
 - **D.** Clostridial myonecrosis
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Allergic bronchopulmonary aspergillosis**
 
-**Kyun sahi hai:** ABPA Aspergillus antigens ke against hypersensitivity response hai. Asthma aur eosinophilia diagnostic context provide karte hain.
+**Why this is correct:** Allergic bronchopulmonary aspergillosis is an immune reaction to Aspergillus in the airways, often in people with asthma or another susceptible lung condition. Recurrent wheeze, eosinophilia and evidence of sensitization support this possibility.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Nail infection pulmonary symptoms explain nahi karti.
-- **B.** Cryptococcal meningitis CNS infection hai.
-- **D.** Myonecrosis bacterial muscle disease hai.
+- **A.** Dermatophyte nail infection does not cause an allergic lung syndrome.
+- **B.** Cryptococcal meningitis is a central nervous system infection rather than this asthma-associated pattern.
+- **D.** Clostridial myonecrosis causes deep muscle tissue destruction.
 
 </details>
 
@@ -586,17 +586,17 @@
 - **C.** Pseudomembrane of colitis
 - **D.** Tetanus granuloma
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Aspergilloma**
 
-**Kyun sahi hai:** Aspergilloma pre-existing cavity mein fungal mass ho sakta hai. Hemoptysis possible hai.
+**Why this is correct:** An aspergilloma is a fungal ball that can grow in an existing lung cavity. It consists of fungal material and other debris, and can cause complications such as coughing up blood.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Viral inclusion body cellular finding hai.
-- **C.** Colonic pseudomembrane CDI se linked hai.
-- **D.** Tetanus neurotoxin disease hai.
+- **A.** A viral inclusion body is not a fungal ball growing in a lung cavity.
+- **C.** The pseudomembrane of colitis develops in the bowel rather than a lung cavity.
+- **D.** Tetanus does not characteristically produce an intracavitary fungal ball.
 
 </details>
 
@@ -609,17 +609,17 @@
 - **C.** Encapsulated budding yeast alone
 - **D.** Intracellular acid-fast rods
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Septate hyphae with acute-angle branching**
 
-**Kyun sahi hai:** Aspergillus narrow septate hyphae aur acute-angle branching ka classical pattern show kar sakta hai. Definitive identification additional testing se hoti hai.
+**Why this is correct:** Aspergillus classically has septate hyphae, meaning internal dividing walls, with branching at acute angles. This appearance can guide the differential, although tissue appearance alone does not always identify the fungus precisely.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Broad pauciseptate pattern Mucorales suggest karta hai.
-- **C.** Encapsulated yeast Cryptococcus suggest kar sakta hai.
-- **D.** Acid-fast rods mycobacteria suggest karte hain.
+- **B.** Broad, sparsely septate hyphae with irregular wider branching suggest Mucorales more than Aspergillus.
+- **C.** Encapsulated budding yeast describes a different fungal form.
+- **D.** Acid-fast rods are associated with organisms such as mycobacteria.
 
 </details>
 
@@ -632,17 +632,17 @@
 - **C.** Wait for black eschar before referral
 - **D.** Urgent specialist assessment for possible invasive mucormycosis
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Urgent specialist assessment for possible invasive mucormycosis**
 
-**Kyun sahi hai:** DKA invasive mucormycosis ka risk factor hai. Facial aur orbital symptoms urgent evaluation maangte hain.
+**Why this is correct:** Diabetic ketoacidosis increases susceptibility to invasive mucormycosis, which may affect the sinuses and spread into nearby eye or brain structures. New facial swelling and visual impairment are urgent warning signs requiring specialist attention.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Delay invasion worsen kar sakta hai.
-- **B.** Cosmetic cream invasive disease manage nahi karti.
-- **C.** Black eschar absent hone par bhi infection possible hai.
+- **A.** Waiting a month risks progression of a rapidly invasive infection.
+- **B.** Cosmetic cream cannot treat suspected deep fungal invasion.
+- **C.** A black eschar may not be present early, so do not delay referral waiting for it.
 
 </details>
 
@@ -655,17 +655,17 @@
 - **C.** It causes only superficial keratin loss
 - **D.** Fungal invasion of blood vessels can impair perfusion
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Fungal invasion of blood vessels can impair perfusion**
 
-**Kyun sahi hai:** Angioinvasion mein fungus vessels invade karta hai, jisse thrombosis aur blood supply loss ho sakta hai.
+**Why this is correct:** Some Mucorales invade blood vessel walls and can cause clotting or obstruction. Reduced circulation then deprives tissue of oxygen and nutrients, causing infarction and tissue death known as necrosis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Fungus insulin production se necrosis nahi karta.
-- **B.** Oxygen delivery reduce ho sakti hai.
-- **C.** Disease deep tissue invade kar sakti hai.
+- **A.** These fungi do not cause tissue death by producing insulin.
+- **B.** The problem is reduced rather than increased blood supply.
+- **C.** Invasive mucormycosis can damage deep tissues and is not limited to superficial keratin loss.
 
 </details>
 
@@ -678,17 +678,17 @@
 - **C.** It does not rule out mucormycosis
 - **D.** It confirms absence of every invasive fungal disease
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. It does not rule out mucormycosis**
 
-**Kyun sahi hai:** Galactomannan mainly Aspergillus-related diagnostic marker hai aur Mucorales reliably detect nahi karta.
+**Why this is correct:** Galactomannan testing is used mainly as a marker in Aspergillus assessment. A negative result cannot exclude mucormycosis, because this different group of fungi requires its own diagnostic evaluation and often tissue-based assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Bacterial cause confirm nahi hota.
-- **B.** Tissue diagnosis indicated ho sakti hai.
-- **D.** Negative marker all fungi exclude nahi karta.
+- **A.** The negative fungal marker does not establish a bacterial infection.
+- **B.** Tissue examination or other testing may be needed to identify mucormycosis.
+- **D.** A single negative Aspergillus-associated test does not rule out every invasive fungal infection.
 
 </details>
 
@@ -701,17 +701,17 @@
 - **C.** Delay until fever exceeds 40 degrees
 - **D.** Give unrestricted oral fluids despite unsafe swallowing
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Urgent assessment including clinician-directed evaluation of intracranial pressure**
 
-**Kyun sahi hai:** Cryptococcal meningitis mein raised intracranial pressure serious complication ho sakti hai. Prompt neurological assessment aur specialist management chahiye.
+**Why this is correct:** Cryptococcal meningitis can cause raised pressure within the skull, which may lead to severe headache, confusion and neurological deterioration. Arrange urgent specialist assessment, including clinician-directed evaluation and management of intracranial pressure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Topical drug CNS infection treat nahi karti.
-- **C.** High fever mandatory nahi hai.
-- **D.** Unsafe swallowing aspiration risk hai.
+- **A.** Topical medication cannot treat infection inside the central nervous system.
+- **C.** Waiting for an extremely high fever misses serious warning signs.
+- **D.** Unrestricted oral fluids can be unsafe if swallowing is impaired.
 
 </details>
 
@@ -724,17 +724,17 @@
 - **C.** Hepatitis B surface antigen
 - **D.** Urinary nitrite
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Cryptococcal antigen**
 
-**Kyun sahi hai:** Cryptococcal antigen capsular polysaccharide detect karta hai. Clinical context aur sample site matter karte hain.
+**Why this is correct:** Cryptococcal antigen can be detected in appropriately collected blood or cerebrospinal fluid and helps identify cryptococcal disease. Interpret the result with the clinical presentation and appropriate specialist evaluation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Widal enteric fever serology se linked hai.
-- **C.** HBsAg HBV marker hai.
-- **D.** Nitrite bacterial urinary test clue hai.
+- **B.** Widal serology is associated with enteric fever, not cryptococcal diagnosis.
+- **C.** Hepatitis B surface antigen identifies HBV-related markers.
+- **D.** Urinary nitrite is used in assessment of certain bacterial urinary infections.
 
 </details>
 
@@ -747,17 +747,17 @@
 - **C.** Candida auris
 - **D.** Malassezia furfur
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Histoplasma capsulatum**
 
-**Kyun sahi hai:** Histoplasma contaminated environmental material se inhaled ho sakta hai. Exposure history clinician ko batana useful hai.
+**Why this is correct:** Histoplasma can be found in soil enriched with bird or bat droppings. Inhalation of fungal particles from disturbed contaminated soil can cause pulmonary illness, particularly after relevant exposure.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Trichophyton dermatophyte hai.
-- **C.** C. auris primarily healthcare concern hai.
-- **D.** Malassezia superficial skin disease se linked hai.
+- **B.** Trichophyton is commonly associated with superficial dermatophyte infections.
+- **C.** Candida auris is mainly a healthcare-associated yeast concern.
+- **D.** Malassezia is associated with certain superficial skin conditions.
 
 </details>
 
@@ -770,17 +770,17 @@
 - **C.** Pneumocystis pneumonia
 - **D.** Sporotrichosis
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Sporotrichosis**
 
-**Kyun sahi hai:** Sporothrix traumatic inoculation ke baad lymphocutaneous spread cause kar sakta hai.
+**Why this is correct:** Sporothrix fungi can enter skin through thorn injuries or other contact with contaminated plant material. It may cause nodular lesions spreading along lymphatic drainage pathways, a characteristic pattern called lymphocutaneous sporotrichosis.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Cryptococcal meningitis CNS disease hai.
-- **B.** Central-line candidemia bloodstream infection hai.
-- **C.** Pneumocystis pulmonary disease hai.
+- **A.** Cryptococcal meningitis involves infection of the central nervous system.
+- **B.** Central-line candidemia is an invasive bloodstream infection rather than this thorn-associated skin pattern.
+- **C.** Pneumocystis pneumonia primarily affects the lungs of susceptible patients.
 
 </details>
 
@@ -793,17 +793,17 @@
 - **C.** Pneumocystis jirovecii pneumonia
 - **D.** Tinea corporis
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Pneumocystis jirovecii pneumonia**
 
-**Kyun sahi hai:** Pneumocystis immunocompromised patients mein hypoxemic pneumonia cause kar sakta hai. Oxygenation assessment urgent hai.
+**Why this is correct:** Pneumocystis jirovecii pneumonia is a serious opportunistic infection in advanced HIV and other immune-suppressed states. Subacute breathlessness, dry cough and reduced oxygen levels on exertion are important clues requiring timely respiratory assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Vaginal candidiasis pulmonary desaturation explain nahi karti.
-- **B.** Onychomycosis nail disease hai.
-- **D.** Tinea corporis superficial skin infection hai.
+- **A.** Vulvovaginal candidiasis affects genital tissues rather than pulmonary oxygen exchange.
+- **B.** Onychomycosis is a fungal nail infection.
+- **D.** Tinea corporis is a superficial skin infection.
 
 </details>
 
@@ -816,17 +816,17 @@
 - **C.** Topical clotrimazole alone
 - **D.** Acyclovir
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Trimethoprim-sulfamethoxazole**
 
-**Kyun sahi hai:** Pneumocystis fungus hai lekin TMP-SMX standard treatment aur selected prophylaxis mein useful hai. Prescribed regimen aur tolerance monitor karo.
+**Why this is correct:** Trimethoprim-sulfamethoxazole is commonly used for treatment and preventive therapy for Pneumocystis pneumonia when indicated. The specific regimen and monitoring should follow clinical guidance and patient factors.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Isoniazid TB drug hai.
-- **C.** Topical clotrimazole pulmonary disease treat nahi karti.
-- **D.** Acyclovir herpesvirus drug hai.
+- **A.** Isoniazid is used for TB-related treatment or prevention rather than Pneumocystis infection.
+- **C.** Topical clotrimazole alone cannot adequately treat an opportunistic lung infection.
+- **D.** Acyclovir is an antiviral used for certain herpesvirus infections.
 
 </details>
 
@@ -839,17 +839,17 @@
 - **C.** Lowenstein-Jensen medium
 - **D.** Thayer-Martin medium
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Sabouraud dextrose agar**
 
-**Kyun sahi hai:** Sabouraud dextrose agar fungal growth support karta hai. Lab sample aur organism ke according appropriate media choose karti hai.
+**Why this is correct:** Sabouraud dextrose agar is a traditional laboratory medium used to support growth of many fungi, including dermatophytes. Culture findings are interpreted along with the clinical presentation and appropriate identification procedures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** TCBS Vibrio selection mein useful hai.
-- **C.** LJ mycobacteria ke liye classical medium hai.
-- **D.** Thayer-Martin pathogenic Neisseria ke liye useful hai.
+- **A.** TCBS is used especially in laboratory isolation of Vibrio species.
+- **C.** Lowenstein-Jensen medium is associated with mycobacterial culture.
+- **D.** Thayer-Martin medium is used for certain Neisseria species rather than fungal culture.
 
 </details>
 
@@ -862,17 +862,17 @@
 - **C.** All yeasts are dermatophytes
 - **D.** A germ tube is a bacterial flagellum
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Candida albicans or C. dubliniensis may be considered with confirmatory identification**
 
-**Kyun sahi hai:** Germ tube formation C. albicans aur C. dubliniensis ka classical clue ho sakti hai. Definitive species identification necessary ho sakti hai.
+**Why this is correct:** A germ tube test can support preliminary identification of Candida albicans, but Candida dubliniensis may also produce germ tubes. Further validated identification methods are needed if precise identification matters.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** C. auris is test se uniquely identify nahi hota.
-- **C.** Yeasts aur dermatophytes different groups hain.
-- **D.** Germ tube fungal growth structure hai.
+- **B.** The germ tube test does not uniquely establish Candida auris.
+- **C.** Yeasts and dermatophytes are not the same fungal group.
+- **D.** A germ tube is a fungal growth structure rather than a bacterial flagellum.
 
 </details>
 
@@ -885,17 +885,17 @@
 - **C.** All molds produce only identical yeasts in tissue
 - **D.** Morphology can change with temperature and growth conditions
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Morphology can change with temperature and growth conditions**
 
-**Kyun sahi hai:** Dimorphic fungi environmental mold aur host-associated form ke beech change kar sakte hain. Species-specific exceptions important hain.
+**Why this is correct:** Thermally dimorphic fungi can display different forms depending on their growth temperature and conditions, such as mold-like growth in one setting and a different tissue form in another. Histoplasma is a classic example.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Har fungus dimorphic nahi hai.
-- **B.** Morphology change taxonomic conversion nahi hai.
-- **C.** Tissue forms species ke hisaab se vary karti hain.
+- **A.** Not every fungal species is thermally dimorphic.
+- **B.** Temperature changes fungal form rather than converting fungi into bacteria.
+- **C.** Different molds and dimorphic fungi do not all form identical yeast cells in tissue.
 
 </details>
 
@@ -908,17 +908,17 @@
 - **C.** Escalate for risk-based assessment without waiting for a classic fungal sign
 - **D.** Assume all fever is harmless drug reaction
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Escalate for risk-based assessment without waiting for a classic fungal sign**
 
-**Kyun sahi hai:** Immunosuppression mein invasive fungal infection nonspecific symptoms se present ho sakti hai. Prompt clinician review important hai.
+**Why this is correct:** Chemotherapy can impair immune defenses and make invasive fungal infection possible even without obvious surface findings. Persistent or new fever needs urgent risk-based clinical assessment, particularly with neutropenia or clinical deterioration.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Prescribing clinician-directed hai.
-- **B.** Normal skin deep fungal infection exclude nahi karti.
-- **D.** Fever ka cause assess karna zaroori hai.
+- **A.** Independent prescription of antifungals is not appropriate nursing practice.
+- **B.** Normal-looking skin does not exclude invasive lung, bloodstream or deep tissue infection.
+- **D.** Fever in an immunosuppressed patient should not be assumed to be a harmless drug reaction.
 
 </details>
 
