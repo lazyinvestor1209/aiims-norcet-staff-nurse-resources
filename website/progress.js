@@ -325,7 +325,7 @@ function studyVideoItem(v,chapterId){
  watch.append(labels);item.append(watch,videoDoneButton(v));return item;
 }
 // Prioritize catalog videos; written topic links remain available in a closed native disclosure.
-function collapseWrittenTheoryNotes(){const content=document.getElementById('content');if(!content?.classList.contains('resource-directory')||!content.querySelector('.file-card'))return;const children=[...content.childNodes],notes=node('details',undefined,'reader-theory-notes');notes.id='reader-theory-notes';const summary=node('summary','Written theory notes'),body=node('div',undefined,'reader-theory-list');body.append(...children);notes.append(summary,body);content.append(notes)}
+function collapseWrittenTheoryNotes(){const content=document.getElementById('content');if(!content?.classList.contains('resource-directory')||!content.querySelector('.file-card')||document.getElementById('reader-theory-notes'))return;const notes=node('details',undefined,'reader-theory-notes');notes.id='reader-theory-notes';notes.append(node('summary','Written theory notes'));content.before(notes);notes.append(content)}
 function readerConceptVideoPanel(p){
  const parts=p.split('/').filter(Boolean);if(parts[2]!=='Concepts'||getResourceMeta(p).type==='Mixed theory and MCQ practice')return null;
  const directory=parts.length===3&&(p.endsWith('/')||parts[2]==='Concepts'),unique=new Map();
@@ -336,7 +336,7 @@ function readerConceptVideoPanel(p){
  const summary=node('summary');summary.append(youtubeIcon(),node('strong',directory?'Watch concept videos':'Watch this topic'),bindVideoProgress(node('small'),videos),videoChevron());panel.append(summary);
  const body=node('div',undefined,'progress-video-links');panel.append(body);
  function populate(){if(!body.children.length)body.append(...videos.map(v=>studyVideoItem(v,parts[1])))}
- panel.open=true;populate();if(directory)collapseWrittenTheoryNotes();return panel;
+ panel.open=true;populate();if(directory)queueMicrotask(collapseWrittenTheoryNotes);return panel;
 }
 function youtubeVideoFolder(chapter,type,videos,records,search='',expanded=new Set()){
  const section=node('details',undefined,'progress-video-folder');section.dataset.videoKind=type;section.dataset.videoDisclosure=JSON.stringify([chapter.id,type]);

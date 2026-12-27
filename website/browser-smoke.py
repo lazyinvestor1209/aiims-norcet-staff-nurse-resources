@@ -30,6 +30,12 @@ def ready(page):
         expect(page.locator("#reader-sections-panel")).to_be_hidden()
         expect(page.locator("#content h1:visible")).to_have_count(0)
     elif page.locator("#content>.folder-summary").count():
+        theory_notes=page.locator("#reader-theory-notes")
+        if theory_notes.count():
+            expect(page.locator("#reader-concept-videos")).to_have_attribute("open","")
+            expect(theory_notes).not_to_have_attribute("open","")
+            expect(page.locator("#content .file-card").first).to_be_hidden()
+            theory_notes.locator(":scope > summary").click()
         expect(page.locator("#content>.folder-summary")).to_be_visible(timeout=10000)
         expect(page.locator("#content>h1:visible")).to_have_count(0)
         # Status and the first satisfying frame are not proof that asynchronous
@@ -59,6 +65,9 @@ def ready(page):
         assert b["h"]>=44 and abs(r["center"]-b["center"])<=3 and r["right"]<=b["x"]+2, "Folder item count and filter should share one row"
         if page.viewport_size["width"]<=600 or "Anatomy-and-Physiology" in page.url:
             print("Stable folder geometry:",page.url,page.viewport_size,measured,flush=True)
+        if theory_notes.count():
+            theory_notes.locator(":scope > summary").click()
+            expect(page.locator("#content .file-card").first).to_be_hidden()
     elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
@@ -1386,6 +1395,10 @@ try:
         ready(page)
         for name in mixed_names:
             expect(page.locator(".file-card[href*='"+name+"']")).to_have_count(0)
+        mixed_notes=page.locator("#reader-theory-notes")
+        if mixed_notes.count():
+            expect(mixed_notes).not_to_have_attribute("open","")
+            mixed_notes.locator(":scope > summary").click()
         expect(page.locator(".file-card").first).to_be_visible()
         page.goto(base+"?"+urlencode({"doc":"Chapters/Cardiovascular-System/MCQs/"}))
         ready(page)
