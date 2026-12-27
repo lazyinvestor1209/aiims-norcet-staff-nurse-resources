@@ -231,7 +231,9 @@ def verify_compact_challenges(page):
     expect(page.locator("#home .hero-exam-category")).not_to_contain_text("HPRCA")
     brand=page.locator(".topbar .brand")
     assert brand.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)") >= (18 if page.viewport_size["width"]>700 else 15)
-    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===getComputedStyle(document.querySelector('#home .hero-actions .cta')).backgroundColor")
+    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===getComputedStyle(document.querySelector('#home .hero-actions .cta'),'::before').backgroundColor")
+    primary=page.locator("#home .hero-actions .cta")
+    assert primary.evaluate("e=>{const s=getComputedStyle(e,'::before');return e.getBoundingClientRect().height>=44&&getComputedStyle(e).backgroundColor==='rgba(0, 0, 0, 0)'&&s.top==='6px'&&s.bottom==='6px'}")
     daily=page.locator("#daily-study")
     expect(daily.locator(".study-streak")).to_be_visible(timeout=30000)
     if page.viewport_size["width"]>=1100:
@@ -706,7 +708,7 @@ def verify_master_series(page, inventory):
         expect(theme_picker).to_have_attribute("aria-expanded","false")
         expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
         expect(exam.locator("html")).to_have_attribute("data-theme","light")
-        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(99, 91, 255)"
+        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(23, 102, 176)"
         theme_picker.click()
         expect(theme_menu.locator('[data-theme-option="sky"]')).to_have_attribute("aria-checked","true")
         theme_menu.locator('[data-theme-option="midnight"]').click()
@@ -1004,7 +1006,7 @@ try:
         expect(personal.locator("html")).to_have_attribute("data-theme-preset","sky")
         expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
         expect(personal.locator("#home")).to_be_hidden()
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(244, 246, 249)'")
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(237, 246, 255)'")
         expect(personal.locator("#theme .theme-preset-trigger")).to_be_visible()
         assert personal.evaluate("SarkariPeThemes.get().preference")=="sky"
         assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
@@ -1261,9 +1263,18 @@ try:
         page.keyboard.press("Escape")
         expect(theme_menu).to_be_hidden()
         expect(theme_picker).to_be_focused()
-        # Library is an overview: new Sky uses one pale-blue canvas; explicit Mint is distinct.
+        page.emulate_media(color_scheme="light")
+        theme_picker.click()
+        theme_menu.locator('[data-theme-option="system"]').click()
+        expect(page.locator("html")).to_have_attribute("data-theme-preset","daylight")
+        assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--theme-action').trim()")=="#635bff"
+        page.emulate_media(color_scheme="dark")
+        expect(page.locator("html")).to_have_attribute("data-theme-preset","midnight")
+        page.emulate_media(color_scheme="light")
+        expect(page.locator("html")).to_have_attribute("data-theme-preset","daylight")
+        # Explicit Sky has its own blue action and canvas, unlike System daylight.
         for preset,scheme,bg,canvas,accent,root_color,paper,nav_surface,active_tint in (
-            ("sky","light","#f4f6f9","#f4f6f9","#5148e5","rgb(244, 246, 249)","#ffffff","#f4f6f9","#eeedff"),
+            ("sky","light","#edf6ff","#edf6ff","#1766b0","rgb(237, 246, 255)","#ffffff","#edf6ff","#dcecff"),
             ("mint","light","#eff7f3","#eaf6ef","#196550","rgb(234, 246, 239)","#f9fefa","#f0faf4","#e0f2e9"),
             ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)","#fffcf6","#fff8ec","#f3e7d4"),
             ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)","#1b293d","#17243a","#2b4160"),
@@ -1282,7 +1293,7 @@ try:
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
             finally:
                 actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [s.backgroundColor,...['--bg','--workspace-canvas','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-                action,on_action,border=("#635bff","#ffffff","#5148e5") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+                action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
                 assert actual==[root_color,bg,canvas,accent,action,action,on_action,border,scheme], (preset,actual)
             rgb=lambda value: "rgb("+", ".join(str(int(value[i:i+2],16)) for i in (1,3,5))+")"
             role_colors=page.evaluate("""()=>{const q=s=>getComputedStyle(document.querySelector(s));return [q('.topbar').backgroundColor,q('.studio-nav').backgroundColor,q('#library-link').backgroundColor,q('#library-link').color,q('#library-link').borderTopColor,q('.chapter-card').backgroundColor]}""")
@@ -2168,6 +2179,8 @@ try:
             for shortcut in shortcuts.all():
                 expect(shortcut).to_be_visible()
                 assert shortcut.bounding_box()["height"]>=43
+                if width<=700:
+                    assert shortcut.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)>=13")
             expect(card.locator(".chapter-links")).to_be_hidden()
             card.locator(":scope > summary").tap()
             expect(card.locator(".chapter-links")).to_be_visible()
@@ -2350,6 +2363,8 @@ try:
                     filter_icon.tap()
                     expect(mobile.locator("#progress-filter-panel")).to_be_hidden()
                     expect(mobile.locator("#progress-list .completion-chapter").first).to_be_visible()
+                    if width<=700:
+                        assert mobile.locator("#progress-list .completion-chapter>summary>div>strong").first.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)>=15")
                     filter_icon.tap()
                     mobile.locator("#progress-search").focus()
                     mobile.keyboard.press("Escape")
