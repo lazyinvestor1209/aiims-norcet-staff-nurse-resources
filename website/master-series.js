@@ -63,7 +63,7 @@
   const p=mains.length?series.profiles[mains[0].profile]:null;
   if(p){for(const [value,label] of [[String(p.questions),'Questions'],[String(p.minutes)+' min','Duration'],[String(p.sections)+' × '+p.sectionQuestions,'Locked sections'],['−⅓','Wrong answer']]){const metric=node('div',undefined,'overview-metric');metric.append(node('strong',value),node('span',label));metrics.append(metric)}}
   ready.append(metrics);
-  const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p','Each section locks when its time runs out. Leaving does not pause the timer. +1 correct, −⅓ incorrect, 0 unanswered.','muted'));ready.append(rules);catalog.append(ready);
+  const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p','Each section locks when its time runs out. Saving or leaving does not pause the timer. +1 correct, −⅓ incorrect, 0 unanswered.','muted'));ready.append(rules);catalog.append(ready);
   const head=node('div',undefined,'catalog-heading');head.append(node('h2','Full mock tests'),node('span',list.length+' available','count-chip'));catalog.append(head);
   const grid=node('div',undefined,'cards');catalog.append(grid);
   for(const r of list){
