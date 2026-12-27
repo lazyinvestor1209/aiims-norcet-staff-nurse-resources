@@ -1,0 +1,385 @@
+{
+  "status": "provisional non-scoring candidates; full-board, internal and peer review pending",
+  "questions": [
+    {
+      "id": "IPC-M04-20261227-001",
+      "d": "E",
+      "topic": "WHO CVC dressing schedule intact dry",
+      "stem": "An adult has a clean, dry and fully adherent central venous catheter dressing. If the unit adopts a formal scheduled dressing-change programme, what interval does WHO 2026 conditionally suggest?",
+      "opts": [
+        "Three days or longer",
+        "Every six hours",
+        "At the end of every nursing shift",
+        "Whenever any IV medication is administered"
+      ],
+      "rationales": [
+        "The recommendation applies to an intact dressing under a fixed schedule; change earlier if a clinical indication develops.",
+        "A six-hour schedule is much more frequent than suggested.",
+        "Shift handover is not a reason to disturb an intact dressing.",
+        "Medication administration does not itself require replacing the dressing."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/recommendations/84d0569f1c6db4c4e3d527fcc7ea619a43625a38"
+    },
+    {
+      "id": "IPC-M04-20261227-002",
+      "d": "M",
+      "topic": "WHO CVC continuous vs intermittent maintenance",
+      "stem": "Two mobile, stable adults have equivalent central-line indications. One receives a prescribed continuous infusion and one has intermittent infusions. Which approach does WHO 2026 support for infection prevention?",
+      "opts": [
+        "Either approach may be selected according to clinical need, with aseptic access in both",
+        "Continuous infusion is always required to prevent bloodstream infection",
+        "Intermittent infusion makes aseptic hub handling unnecessary",
+        "The infusion type should be selected solely by the patient’s age"
+      ],
+      "rationales": [
+        "Both patterns are conditionally acceptable; selection depends on therapy, patient needs and setting, with infection-prevention technique for each.",
+        "The evidence did not establish continuous infusion as universally superior for preventing infection.",
+        "Intermittent access still requires aseptic handling.",
+        "Age alone does not determine the prescribed maintenance method."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/recommendations/fa445e960002b3c9952bd66e1dbc4db81ed04c98"
+    },
+    {
+      "id": "IPC-M04-20261227-003",
+      "d": "E",
+      "topic": "WHO CVC hub access system choice",
+      "stem": "A resource-limited hospital is developing its central-line access policy and both approved closed and open hub systems are available. What does WHO 2026 conditionally suggest?",
+      "opts": [
+        "Either hub system may be used with the appropriate aseptic access technique",
+        "Only an open system can be used safely",
+        "Only a closed system is allowed in all resource settings",
+        "Neither hub type needs cleaning before use"
+      ],
+      "rationales": [
+        "The WHO guidance recognizes both options, with availability, cost and safe handling influencing selection.",
+        "Open access is not the only allowed option.",
+        "Closed systems provide benefits, but the guideline does not mandate them everywhere.",
+        "Neither arrangement removes the need for appropriate hub handling."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/recommendations/d4c2bb84b84afcaaa8f79089970be4a52831859b"
+    },
+    {
+      "id": "IPC-M04-20261227-004",
+      "d": "D",
+      "topic": "WHO CVC antiseptic caps conditional choice",
+      "stem": "A quality team proposes mandatory purchase of antiseptic-impregnated central-line caps despite good infection outcomes and reliable use of approved non-impregnated caps. Which interpretation fits WHO 2026?",
+      "opts": [
+        "Either type is conditionally acceptable; local clinical and resource factors still matter",
+        "Only antiseptic-impregnated caps meet the recommendation",
+        "Non-impregnated caps are recommended only for adults",
+        "The recommendation permits leaving catheter access uncapped"
+      ],
+      "rationales": [
+        "WHO conditionally accepts impregnated or non-impregnated caps for short- and long-term CVCs; a compliant existing policy is not automatically invalid.",
+        "The guideline has not required antiseptic-impregnated caps in every setting.",
+        "It does not restrict ordinary approved caps to adults only.",
+        "Both options concern use of suitable caps, not abandonment of protective closure."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/guidelines/72ab9176496a62b2e716159081d16ad6319e1116"
+    },
+    {
+      "id": "IPC-M04-20261227-005",
+      "d": "E",
+      "topic": "WHO CVC routine fluids-only administration set interval",
+      "stem": "For a central venous catheter administering routine IV fluids only, what scheduled giving-set replacement interval does WHO 2026 conditionally favor over two-, three- or four-day schedules?",
+      "opts": [
+        "Seven days",
+        "One day",
+        "Two days",
+        "Four days"
+      ],
+      "rationales": [
+        "The guideline supports a seven-day schedule for routine fluids alone; actual replacement follows local policy, compatibility and clinical indications.",
+        "Daily replacement is not the preferred routine-fluids-only schedule named here.",
+        "The two-day interval is a comparator, not the favored interval.",
+        "Four days is another comparator in the recommendation."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/recommendations/f8eeb4d59a6ac21b8cf6c795bc9c09ec3c3b56ca"
+    },
+    {
+      "id": "IPC-M04-20261227-006",
+      "d": "M",
+      "topic": "WHO CVC giving set after lipid nutrition no universal schedule",
+      "stem": "A ward intends to apply its seven-day routine-fluid giving-set schedule to central-line tubing used for lipid-containing parenteral nutrition. What should the IPC nurse advise?",
+      "opts": [
+        "Use a frequent replacement plan after lipid or PN administration following product instructions; the WHO guideline does not define one fixed interval",
+        "Apply the same seven-day routine-fluid schedule without adjustment",
+        "Keep the tubing until the patient’s CVC is removed",
+        "Change the CVC itself after every lipid infusion"
+      ],
+      "rationales": [
+        "Lipid and PN preparations have different microbial-growth risks. WHO advises frequent giving-set changes after their use and notes an example within 24 hours for lipid products without establishing one universal schedule.",
+        "The seven-day suggestion specifically addresses routine fluids only.",
+        "Leaving tubing in place indefinitely ignores the different infection risk.",
+        "The recommendation addresses the administration set, not routinely replacing the central catheter."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/recommendations/1930e98baa0b24d5148ef55ccd4585c91356d1a7"
+    },
+    {
+      "id": "IPC-M04-20261227-007",
+      "d": "M",
+      "topic": "WHO CVC antibiotic coating local high risk interpretation",
+      "stem": "An adult oncology service considers antibiotic-impregnated central catheters in selected high-risk patients, while another unit uses standard devices with a reliable bundle. Which WHO 2026 interpretation is most accurate?",
+      "opts": [
+        "Both antibiotic-impregnated and ordinary catheters are conditionally acceptable; reserve coating for specific assessed indications",
+        "Only antibiotic-coated catheters may be used for all adult patients",
+        "Standard catheters are automatically unsafe",
+        "Antibiotic coating replaces aseptic insertion and maintenance"
+      ],
+      "rationales": [
+        "The guideline accepts either in adults, with high-risk indications and local cost or antimicrobial-resistance implications guiding the decision.",
+        "It does not mandate antibiotic-impregnated devices for everyone.",
+        "A standard device may be appropriate when basic prevention is effective.",
+        "Antibiotic coating is not a substitute for the prevention bundle."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/recommendations/0d70f8b1b26be6c7185d7a5a99e4aa6a960af8bf"
+    },
+    {
+      "id": "IPC-M04-20261227-008",
+      "d": "D",
+      "topic": "WHO CVC ultrasound infection-specific evidence no recommendation",
+      "stem": "A nurse educator says WHO 2026 requires ultrasound-guided CVC placement specifically because it conclusively prevents bloodstream infection. How should the statement be corrected?",
+      "opts": [
+        "Ultrasound may improve placement and reduce mechanical complications, but WHO gives no infection-specific recommendation because evidence is inconclusive",
+        "WHO recommends avoiding ultrasound in every CVC insertion",
+        "WHO proves ultrasound eliminates all catheter-associated infections",
+        "Ultrasound replaces all skin preparation measures"
+      ],
+      "rationales": [
+        "The guideline recognizes ultrasound's procedural and mechanical-safety benefits but does not make an infection-outcome recommendation because the evidence is uncertain.",
+        "The absence of an infection-specific recommendation is not a prohibition on ultrasound.",
+        "No evidence establishes complete prevention of bloodstream infection.",
+        "Ultrasound does not remove the requirement for aseptic insertion and skin preparation."
+      ],
+      "src": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/"
+    },
+    {
+      "id": "IPC-M04-20261227-009",
+      "d": "E",
+      "topic": "WHO long term central line lumen selection",
+      "stem": "An adult needs a long-term central line for a single compatible intermittent treatment. No clinical reason for multiple lumens is present. Which device does WHO 2026 conditionally favor?",
+      "opts": [
+        "A single-lumen catheter",
+        "A triple-lumen catheter solely to keep spare lumens",
+        "A four-lumen catheter in every case",
+        "A catheter without a sterile access mechanism"
+      ],
+      "rationales": [
+        "A single lumen is preferred for long-term treatment unless a specific need justifies more lumens.",
+        "An unused additional lumen does not establish a clinical requirement.",
+        "The number of lumens should match treatment needs, not default to four.",
+        "A long-term central line must have a suitable safe access system."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/guidelines/72ab9176496a62b2e716159081d16ad6319e1116"
+    },
+    {
+      "id": "IPC-M04-20261227-010",
+      "d": "M",
+      "topic": "WHO Hickman vs port long-term preference",
+      "stem": "A patient needs long-term central venous access, and both a Hickman catheter and implanted Port-a-Cath are suitable. Which factor should guide the choice under WHO 2026?",
+      "opts": [
+        "Clinical needs and the patient’s preference, because either device is conditionally acceptable",
+        "Only the cheapest device without considering treatment",
+        "A Port-a-Cath in every patient regardless of clinical needs",
+        "A Hickman line in every patient regardless of preference"
+      ],
+      "rationales": [
+        "The guideline accepts either option for long-term access and encourages individual decisions, including treatment requirements and patient preference.",
+        "Cost can matter but cannot override clinical suitability.",
+        "The guideline does not give a universal preference for implanted ports.",
+        "A tunneled external catheter is not mandatory in every suitable situation."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/recommendations/1cc309c9281cd379b6fe082adc02ffeaa4ef3ac4"
+    },
+    {
+      "id": "IPC-M04-20261227-011",
+      "d": "E",
+      "topic": "WHO CVC suture versus sutureless securement",
+      "stem": "Which securement methods does the WHO 2026 CVC infection prevention guideline conditionally allow for appropriately selected patients?",
+      "opts": [
+        "Either approved suture-based or sutureless securement",
+        "No securement when the patient lies quietly",
+        "Only unapproved tape applied directly to the catheter hub",
+        "A dressing alone regardless of movement and device type"
+      ],
+      "rationales": [
+        "Either suture-based or sutureless securement can be selected according to the line and local policy.",
+        "Even a quiet patient can move and dislodge a poorly secured line.",
+        "Improvised tape is not an approved alternative.",
+        "A dressing should not automatically be treated as an adequate securement system."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/guidelines/72ab9176496a62b2e716159081d16ad6319e1116"
+    },
+    {
+      "id": "IPC-M04-20261227-012",
+      "d": "M",
+      "topic": "WHO short-term central line antimicrobial lock prevention",
+      "stem": "A stable patient has a short-term CVC and no current infection. A staff member suggests an antibiotic lock solely for routine infection prevention. What does WHO 2026 suggest?",
+      "opts": [
+        "Do not routinely use an antimicrobial lock for prevention in short-term lines",
+        "Give an antimicrobial lock to every short-term line",
+        "Substitute an antimicrobial lock for all hub disinfection",
+        "Use the lock until the patient leaves even after the catheter is unnecessary"
+      ],
+      "rationales": [
+        "The recommendation is against routine preventive antimicrobial-lock use in short-term catheters. Specialist plans for other clinical indications are separate.",
+        "Routine use in every short-term catheter is not supported.",
+        "The lock does not replace aseptic catheter access.",
+        "An unnecessary central line should be reviewed promptly for removal."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/guidelines/72ab9176496a62b2e716159081d16ad6319e1116"
+    },
+    {
+      "id": "IPC-M04-20261227-013",
+      "d": "M",
+      "topic": "WHO central line antiseptic dressing basic measures first",
+      "stem": "A hospital with high CLABSI rates and limited resources plans to spend its entire IPC budget on antiseptic CVC insertion-site dressings. Basic aseptic supplies and maintenance training remain unreliable. Which priority follows the WHO recommendation?",
+      "opts": [
+        "Establish the basic prevention measures first, then consider antiseptic dressings as an added intervention",
+        "Use antiseptic dressings instead of staff training and adequate supplies",
+        "Use these dressings uniformly for newborns because no age-specific caution exists",
+        "Stop reviewing CLABSI rates once antiseptic dressings are purchased"
+      ],
+      "rationales": [
+        "WHO says antiseptic dressings are an additional preventive intervention; basic infection control measures should be established before prioritizing this resource.",
+        "A dressing alone cannot remedy failures in aseptic technique.",
+        "This antiseptic insertion-site dressing recommendation does not extend to neonates because of chemical-injury concerns.",
+        "Outcome surveillance remains important after any intervention."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/recommendations/d63b3c292ed7b6265a0f2602cd95c8221a8ad4ac"
+    },
+    {
+      "id": "IPC-M04-20261227-014",
+      "d": "D",
+      "topic": "WHO closed central line continuous infusion fluid burden",
+      "stem": "A hospital wants to maintain all central lines with continuous fluid infusion solely to prevent infection. A stable patient has limited ability to tolerate extra fluid and needs only intermittent medication. What reasoning aligns with the WHO 2026 remarks?",
+      "opts": [
+        "Continuous infusion has no established CLABSI prevention advantage over intermittent infusion and may contribute to fluid overload",
+        "Continuous infusion must be selected because it always prevents infection and fluid overload",
+        "Intermittent infusion is not allowed when a patient is fluid-sensitive",
+        "Fluid balance is unrelated to the choice of maintenance regimen"
+      ],
+      "rationales": [
+        "The guideline allows both regimens and specifically highlights avoiding excessive fluid during continuous maintenance. Clinical fluid requirements matter.",
+        "The claimed universal infection and fluid advantages are unsupported.",
+        "Intermittent infusion is an acceptable option with aseptic technique and individual clinical planning.",
+        "Fluid burden is one of the key considerations when deciding the regimen."
+      ],
+      "src": "https://bigg-rec.bvsalud.org/en/recommendations/fa445e960002b3c9952bd66e1dbc4db81ed04c98"
+    },
+    {
+      "id": "IPC-M04-20261227-015",
+      "d": "E",
+      "topic": "CDC 2026 respiratory virus HCP asymptomatic exposure work allowance",
+      "stem": "A healthcare worker has a qualifying exposure to a respiratory virus covered by the CDC September 2026 general healthcare personnel guidance. They remain asymptomatic and occupational health has no separate restriction. What work exclusion is routinely required?",
+      "opts": [
+        "No routine work exclusion, while following the specified source-control and symptom monitoring precautions",
+        "Immediate seven-day work exclusion in every case",
+        "Permanent reassignment away from patients",
+        "Return only after completing an antiviral course in every case"
+      ],
+      "rationales": [
+        "The general guidance does not require asymptomatic exposed staff to stop working, but they should use source control and monitor symptoms for the stated interval.",
+        "The general rule does not require a seven-day exclusion of asymptomatic exposed personnel.",
+        "Permanent reassignment is not the stated response.",
+        "Routine antiviral treatment is not a condition for working after asymptomatic exposure."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/viral-respiratory-infections.html"
+    },
+    {
+      "id": "IPC-M04-20261227-016",
+      "d": "M",
+      "topic": "CDC 2026 respiratory virus HCP exposed source control first day without",
+      "stem": "An asymptomatic healthcare worker’s last qualifying exposure to a respiratory virus covered by the September 2026 CDC general guidance is Monday (day 0). With no further exposure or symptoms, what is the first possible day without the exposure-related source-control requirement?",
+      "opts": [
+        "Sunday (day 6)",
+        "Thursday (day 3)",
+        "Saturday (day 5)",
+        "Tuesday (day 1)"
+      ],
+      "rationales": [
+        "Source control continues through at least day 5 after the last exposure; the first possible day without this exposure-specific requirement is day 6. Other applicable facility precautions still apply.",
+        "Day 3 is too early.",
+        "Day 5 remains inside the stated minimum interval.",
+        "Day 1 is the first day after exposure and is still covered."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/viral-respiratory-infections.html"
+    },
+    {
+      "id": "IPC-M04-20261227-017",
+      "d": "E",
+      "topic": "CDC 2026 viral respiratory HCP symptom monitoring minimum",
+      "stem": "For an asymptomatic healthcare worker with a qualifying exposure covered by the September 2026 CDC general respiratory virus guidance, what minimum symptom-monitoring period follows the last exposure?",
+      "opts": [
+        "Five days",
+        "One hour",
+        "One day",
+        "Thirty days in every case"
+      ],
+      "rationales": [
+        "CDC advises monitoring for symptoms for at least five days after the last exposure. If illness develops, the symptomatic work-restriction guidance applies.",
+        "An hour is too short to cover this period.",
+        "One day is shorter than the stated minimum.",
+        "A blanket thirty-day duration is not the guidance for this group."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/viral-respiratory-infections.html"
+    },
+    {
+      "id": "IPC-M04-20261227-018",
+      "d": "D",
+      "topic": "CDC 2026 viral respiratory HCP return conjunctive conditions",
+      "stem": "An otherwise healthy healthcare worker in the CDC September 2026 general respiratory-virus group developed symptoms on Monday (day 0). On Friday they have improved and feel well, but took fever-reducing medication eight hours ago for fever. What should occupational health conclude?",
+      "opts": [
+        "They have not met return criteria because the 24-hour fever-free interval without antipyretics has not been established",
+        "They may return solely because day 4 has begun",
+        "They may return if their mask fits regardless of fever",
+        "They may return solely because symptoms have improved"
+      ],
+      "rationales": [
+        "Return requires all criteria together: elapsed time, fever-free period without antipyretics, improving symptoms and feeling well enough. Meeting the day threshold alone is insufficient.",
+        "Day 4 is the earliest possible day, not automatic clearance.",
+        "Source control supports safe return but does not replace clearance criteria.",
+        "Improving symptoms is one requirement, not the only one."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/viral-respiratory-infections.html"
+    },
+    {
+      "id": "IPC-M04-20261227-019",
+      "d": "E",
+      "topic": "CDC respiratory viral staff break source control",
+      "stem": "A healthcare worker returning after a respiratory viral infection is still required to wear source control. Where should the worker take a break to eat or drink?",
+      "opts": [
+        "Privately away from other people",
+        "In the occupied staff room with the mask removed",
+        "At a patient’s bedside with the mask removed",
+        "At the crowded nursing station if they eat quickly"
+      ],
+      "rationales": [
+        "CDC advises private breaks away from everyone during the source-control period to reduce unmasked exposure.",
+        "An occupied break room exposes colleagues to respiratory secretions.",
+        "Removing the mask near a patient creates unnecessary exposure.",
+        "A short unmasked period in a crowded area can still expose others."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/viral-respiratory-infections.html"
+    },
+    {
+      "id": "IPC-M04-20261227-020",
+      "d": "M",
+      "topic": "CDC 2026 respiratory HCP severe immune compromise case by case",
+      "stem": "A healthcare worker with significant immunocompromise is recovering from a severe viral respiratory illness. What approach does CDC September 2026 describe for return-to-work decisions in this situation?",
+      "opts": [
+        "Individual occupational-health determination instead of automatic application of the minimum timeline",
+        "Automatic return after the shortest time threshold regardless of immune status",
+        "A permanent work ban following any respiratory virus",
+        "Return solely upon improvement of a single symptom"
+      ],
+      "rationales": [
+        "People with severe illness or immune compromise may remain infectious longer. Occupational health should make an individualized assessment.",
+        "The minimum general timeline may not account for prolonged infectiousness.",
+        "Immune compromise does not automatically require a permanent ban.",
+        "One symptom alone does not establish safe return."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/viral-respiratory-infections.html"
+    }
+  ]
+}
