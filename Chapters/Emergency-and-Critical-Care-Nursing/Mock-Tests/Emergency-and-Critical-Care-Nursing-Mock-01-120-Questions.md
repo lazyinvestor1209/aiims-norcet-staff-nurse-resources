@@ -1,6 +1,6 @@
 # Emergency and Critical Care Nursing Mock 01 — 120 questions
 
-**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, Suggested time: 135 minutes, +1 correct, −1/3 incorrect and 0 skipped. Yeh custom NORCET-style practice hai, official examination paper ya distribution nahi hai. Answers hidden hain aur detailed Roman Hinglish explanations ke saath milenge. Clinical actions local approved protocols, scope aur treating team ke direction mein perform honge. [Evidence and source register](../Previous-Year-Questions/Emergency-Critical-Care-Mock-01-Evidence-and-Release-Register.md).
+**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six blocks of 20, Suggested time: 135 minutes, +1 correct, −1/3 incorrect and 0 skipped. This is original NORCET-style practice, not an official examination paper or an official question distribution. Answers are hidden until viewed and include detailed plain-English explanations. Follow approved local clinical protocols, professional scope and the treating team's instructions. [Evidence and source register](../Previous-Year-Questions/Emergency-Critical-Care-Mock-01-Evidence-and-Release-Register.md).
 
 ## Practice block 1 — 20 questions
 
@@ -13,20 +13,20 @@
 - **C.** Time of injury
 - **D.** Time the receiving hospital accepted referral
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Time of injury**
 
-- **A.** Galat: Routine follow-up baseline de sakta hai, par acute injury interval establish nahi karta hai.
-- **B.** Galat: Documentation time injury ke actual time se different ho sakta hai.
-- **C.** Sahi: Injury ka estimated time treatment delay aur change in condition ko samajhne mein madad karta hai.
-- **D.** Galat: Referral time useful logistics hai, lekin injury onset ka interval nahi batata hai.
+- **A.** Incorrect: A routine visit may provide baseline health information but does not establish time since the injury.
+- **B.** Incorrect: Documentation can occur later than the injury itself.
+- **C.** Correct: The estimated injury time helps judge how long bleeding, impaired breathing or other complications may have been developing. Record and communicate the best available estimate.
+- **D.** Incorrect: Referral acceptance is a logistics milestone, not injury onset.
 
-**Exam clue:** Injury ka actual time documentation mein clearly record karo.
+**Exam clue:** Record injury onset accurately when handing over trauma care.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -39,20 +39,20 @@
 - **C.** Discharge because saturation was normal
 - **D.** Arrange routine outpatient imaging next week
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Urgent assessment for internal bleeding with simultaneous resuscitation**
 
-- **A.** Galat: Analgesia helpful hai, lekin shock evaluation delay nahi karni chahiye.
-- **B.** Sahi: Lower rib injury ke saath abdominal organ injury possible hai. Falling BP aur dizziness concealed bleeding ke concerning signs hain.
-- **C.** Galat: SpO2 blood loss se circulating volume ki adequacy establish nahi karti hai.
-- **D.** Galat: Delayed imaging unstable circulation mein unsafe hai.
+- **A.** Incorrect: Pain relief matters but must not delay assessment for shock.
+- **B.** Correct: Lower rib fractures may accompany abdominal organ injury. Falling blood pressure, dizziness and abdominal tenderness suggest concealed hemorrhage. Begin urgent assessment and resuscitation together, following trauma protocol.
+- **C.** Incorrect: Normal oxygen saturation does not rule out blood loss or shock.
+- **D.** Incorrect: Progressive circulatory deterioration requires emergency, not outpatient, evaluation.
 
-**Exam clue:** Normal SpO2 se internal bleeding rule out nahi hoti.
+**Exam clue:** Normal saturation does not exclude internal bleeding.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -65,20 +65,20 @@
 - **C.** Allergies
 - **D.** Signs and symptoms
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Last meal**
 
-- **A.** Sahi: Last meal se aspiration aur procedure planning ke liye zaroori jankari milti hai.
-- **B.** Galat: Yeh illness se pehle kya hua tha, usko batata hai.
-- **C.** Galat: Yeh medicine ya food reaction history ke liye hai.
-- **D.** Galat: Yeh patient ke present complaints ko record karta hai.
+- **A.** Correct: The last meal/last oral intake records timing and contents to inform aspiration risk and procedure planning.
+- **B.** Incorrect: Events describes circumstances leading up to illness or injury.
+- **C.** Incorrect: Allergies records reactions to medicines, foods or other substances.
+- **D.** Incorrect: Signs and symptoms records the presenting problems.
 
-**Exam clue:** SAMPLE mein L last meal ko yaad rakho.
+**Exam clue:** SAMPLE: L is last oral intake.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -91,20 +91,20 @@
 - **C.** 1.25 to 0.83, reassuring improvement
 - **D.** 0.80 to 1.20, concerning deterioration requiring urgent reassessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 0.80 to 1.20, concerning deterioration requiring urgent reassessment**
 
-- **A.** Galat: Second calculation incorrect hai, 114 divided by 95 is 1.2.
-- **B.** Galat: Sirf pulse use karna shock index calculation nahi hai.
-- **C.** Galat: Yeh reverse division hai aur deteriorating vital signs ko ignore karta hai.
-- **D.** Sahi: Shock index HR divided by SBP hai. Dono values 0.8 aur 1.2 hain aur worsening trend circulation concern badhata hai.
+- **A.** Incorrect: The second calculation is incorrect: 114 divided by 95 equals 1.20.
+- **B.** Incorrect: Shock index uses both heart rate and systolic blood pressure.
+- **C.** Incorrect: This reverses the trend and falsely suggests improvement.
+- **D.** Correct: Shock index = heart rate divided by systolic BP. Initially 96/120 = 0.80; later 114/95 = 1.20. A rising value with tachycardia and falling BP is a warning of worsening circulation requiring urgent reassessment.
 
-**Exam clue:** Shock index ke trend ko clinical findings ke saath interpret karo.
+**Exam clue:** Rising shock index alongside falling BP is concerning.
 
 **Academic reference:** [Direct source](https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -117,20 +117,20 @@
 - **C.** Cool mottled extremities with delayed capillary refill
 - **D.** Normal warm skin with brisk refill
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Cool mottled extremities with delayed capillary refill**
 
-- **A.** Galat: Bowel findings GI illness se related ho sakte hain, peripheral circulation ka direct measure nahi hai.
-- **B.** Galat: Pupil assessment neurological information deta hai, peripheral perfusion ka direct marker nahi.
-- **C.** Sahi: Poor circulation mein skin blood flow kam ho sakta hai, jo urgent assessment ko support karta hai.
-- **D.** Galat: Yeh current peripheral flow satisfactory hone ka clue hai, poor perfusion ko directly support nahi karta hai.
+- **A.** Incorrect: Reduced bowel sounds can accompany abdominal illness but do not directly establish peripheral perfusion.
+- **B.** Incorrect: Equal pupils describe a neurological finding, not limb circulation.
+- **C.** Correct: Cool mottled skin and slow capillary refill may reflect reduced blood supply to the extremities. Interpret alongside pulse, BP, mental state and other signs of shock.
+- **D.** Incorrect: Warm skin with brisk refill does not support this particular finding of impaired peripheral perfusion.
 
-**Exam clue:** Volume loss ke saath peripheral perfusion bhi dekho.
+**Exam clue:** Assess skin, capillary refill and the wider circulation together.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -143,20 +143,20 @@
 - **C.** Transient disorientation with normal ventilation
 - **D.** Gradually resolving fatigue with normal breathing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Persistent abnormal breathing with poor chest movement**
 
-- **A.** Sahi: Ventilation inadequate ho sakti hai, isliye postictal drowsiness ko normal maan kar delay nahi karna chahiye.
-- **B.** Galat: Amnesia seizure recovery mein ho sakti hai, par respiratory support ka direct indication nahi hai.
-- **C.** Galat: Postictal disorientation assess karna important hai, par normal ventilation immediate breathing failure ko support nahi karti hai.
-- **D.** Galat: Recovery fatigue expected ho sakti hai. Inadequate breathing zyada urgent priority hai.
+- **A.** Correct: Poor chest expansion and persistent abnormal breathing suggest ineffective ventilation after a seizure. Assess and escalate airway support immediately according to emergency protocol.
+- **B.** Incorrect: Amnesia can occur after seizure recovery but does not directly show respiratory failure.
+- **C.** Incorrect: Brief confusion with normal ventilation is less directly concerning for airway support.
+- **D.** Incorrect: Resolving fatigue with adequate breathing is not the strongest sign of ventilatory failure.
 
-**Exam clue:** Seizure ke baad breathing ko priority se check karo.
+**Exam clue:** Do not assume abnormal breathing is merely postictal drowsiness.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -169,20 +169,20 @@
 - **C.** Rubbing the affected tissue
 - **D.** Arranging urgent clinical evaluation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Rubbing the affected tissue**
 
-- **A.** Galat: Protection additional trauma ko kam karti hai.
-- **B.** Galat: Swelling se jewelry constrict kar sakti hai, isliye safe removal useful hai.
-- **C.** Sahi: Frozen tissue fragile hota hai aur rubbing mechanical injury ko badha sakti hai.
-- **D.** Galat: Frostbite ko timely assessment ki zaroorat hoti hai.
+- **A.** Incorrect: Protecting frozen fingers limits additional mechanical injury.
+- **B.** Incorrect: Swelling can make jewellery constrictive; careful safe removal can prevent pressure injury.
+- **C.** Correct: Frostbitten tissues are vulnerable to mechanical damage. Do not rub or massage them.
+- **D.** Incorrect: Urgent clinical assessment is appropriate.
 
-**Exam clue:** Frozen tissue ko rubbing se protect karo.
+**Exam clue:** Avoid rubbing or friction on frostbitten tissue.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -195,20 +195,20 @@
 - **C.** The first check of responsiveness and breathing
 - **D.** A routine outpatient review after discharge
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. A detailed head-to-toe assessment after immediate life threats have been addressed**
 
-- **A.** Sahi: Secondary survey injuries ki systematic detailed assessment hai after initial resuscitation. Deterioration par primary survey repeat hota hai.
-- **B.** Galat: Staffing assessment trauma injury survey nahi hai.
-- **C.** Galat: Yeh primary assessment se related hai.
-- **D.** Galat: Secondary survey acute trauma care ka stage hai, delayed routine visit nahi.
+- **A.** Correct: After immediate life-threatening problems are addressed, the secondary survey looks systematically from head to toe for additional injuries. Repeat the primary survey if the patient deteriorates.
+- **B.** Incorrect: Staffing risk assessment is unrelated to this trauma examination.
+- **C.** Incorrect: The first responsiveness and breathing check belongs to initial assessment.
+- **D.** Incorrect: Outpatient follow-up is not the trauma secondary survey.
 
-**Exam clue:** Secondary survey initial life threats ke baad hota hai.
+**Exam clue:** Primary survey addresses immediate threats; secondary survey identifies further injuries.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -221,20 +221,20 @@
 - **C.** Pleural rub
 - **D.** Gurgling
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Gurgling**
 
-- **A.** Galat: Yeh normal peripheral lung sound hai.
-- **B.** Galat: Crackles chhote lower airways ya alveoli se aa sakte hain.
-- **C.** Galat: Pleural rub inflamed pleural surfaces ki friction se hota hai.
-- **D.** Sahi: Gurgling mein hawa liquid ke beech se guzarti hai, isliye airway ko turant assess karna chahiye.
+- **A.** Incorrect: Vesicular breath sounds are normal peripheral lung sounds.
+- **B.** Incorrect: Fine crackles generally arise from smaller airways or alveoli, not upper airway fluid.
+- **C.** Incorrect: A pleural rub reflects friction between pleural surfaces.
+- **D.** Correct: Gurgling suggests airflow through liquid or secretions in the upper airway. Assess airway clearance and use suction or other support according to protocol.
 
-**Exam clue:** Gurgling sunai de toh upper airway mein liquid ka concern socho.
+**Exam clue:** Gurgling suggests fluid or secretions obstructing the upper airway.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -247,20 +247,20 @@
 - **C.** Chest percussion
 - **D.** Jaw thrust
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Jaw thrust**
 
-- **A.** Galat: Abdominal thrust severe foreign-body obstruction ke specific context mein use hota hai.
-- **B.** Galat: Head tilt mein neck position change hoti hai, so yeh described maneuver nahi hai.
-- **C.** Galat: Percussion chest wall technique hai aur jaw displacement nahi karta hai.
-- **D.** Sahi: Jaw thrust mandible ko aage lift karke tongue-related obstruction kam kar sakta hai. Suspected cervical injury mein trained responders alignment ka dhyan rakhte hain.
+- **A.** Incorrect: Abdominal thrusts are used in the appropriate foreign-body airway obstruction setting.
+- **B.** Incorrect: Head tilt changes neck position and is not the described maneuver.
+- **C.** Incorrect: Chest percussion does not move the lower jaw forward.
+- **D.** Correct: Jaw thrust moves the mandible forward to open the airway while minimizing intentional neck extension. If ineffective, airway and ventilation take priority under the resuscitation protocol.
 
-**Exam clue:** Jaw thrust mandible ko aage laata hai.
+**Exam clue:** Jaw thrust is a lower-jaw airway maneuver.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -273,20 +273,20 @@
 - **C.** Evisceration
 - **D.** Ecchymosis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Evisceration**
 
-- **A.** Galat: Crepitus crackling sensation hai, organs protrude nahi hote.
-- **B.** Galat: Contusion blunt tissue injury hai aur skin necessarily open nahi hoti.
-- **C.** Sahi: Evisceration mein internal organs abdominal wall opening se bahar exposed ho sakte hain, jo urgent trauma care demand karta hai.
-- **D.** Galat: Ecchymosis skin ke neeche blood collection discoloration hai.
+- **A.** Incorrect: Crepitus describes a crackling sensation, not organ protrusion.
+- **B.** Incorrect: A contusion is bruising from blunt tissue injury.
+- **C.** Correct: Evisceration is protrusion of internal organs through an abdominal wall opening. It needs urgent surgical assessment and tissue protection.
+- **D.** Incorrect: Ecchymosis is bruising or discolouration from blood in tissue.
 
-**Exam clue:** Evisceration mein viscera exposed ho sakti hain.
+**Exam clue:** Evisceration means exposed protruding viscera.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -299,20 +299,20 @@
 - **C.** Wait for the scheduled morning round
 - **D.** Document only the original pain score
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Reassess distal neurovascular status and promptly escalate concern**
 
-- **A.** Galat: Movement injured limb ko stress kar sakti hai.
-- **B.** Sahi: Numbness nerve compression ya compromised blood flow ka sign ho sakti hai, isliye repeat assessment zaroori hai.
-- **C.** Galat: Delay se ischemic injury miss ho sakti hai.
-- **D.** Galat: Old pain score current neurovascular change ko capture nahi karta hai.
+- **A.** Incorrect: Forceful movement can worsen injury.
+- **B.** Correct: New numbness may indicate nerve compression or disturbed blood supply. Recheck distal sensation, movement and circulation and promptly escalate for further assessment.
+- **C.** Incorrect: Waiting until morning risks delayed recognition of neurovascular compromise.
+- **D.** Incorrect: An earlier pain score does not describe the new neurological symptom.
 
-**Exam clue:** Distal numbness aaye toh neurovascular status repeat karo.
+**Exam clue:** New distal numbness after splinting needs urgent reassessment.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -325,20 +325,20 @@
 - **C.** 10 to 8, representing verbal deterioration
 - **D.** 12 to 14, indicating improvement
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 14 to 12, requiring prompt escalation of new motor deterioration**
 
-- **A.** Sahi: Total 14 se 12 hua. Motor response ka two-point fall significant change hai aur immediate reassessment aur escalation chahiye.
-- **B.** Galat: Motor component total mein include hota hai, so score unchanged nahi hai.
-- **C.** Galat: Stated verbal score unchanged V4 hai aur total calculation incorrect hai.
-- **D.** Galat: Motor response worsened hai, so direction reverse hai.
+- **A.** Correct: GCS initially equals 4+4+6=14 and later 4+4+4=12. New motor deterioration after head injury requires prompt escalation and repeat neurological assessment.
+- **B.** Incorrect: Motor response contributes to total GCS; the total changes.
+- **C.** Incorrect: These totals omit components and the verbal score did not worsen.
+- **D.** Incorrect: The score fell rather than improved.
 
-**Exam clue:** GCS ke individual components aur trend record karo.
+**Exam clue:** GCS deterioration: assess each component, not simply the total.
 
 **Academic reference:** [Direct source](https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-English.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -351,20 +351,20 @@
 - **C.** A statement that absence of pain excludes injury
 - **D.** Only the size of the shoulder bruise
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Distal motor and sensory findings suggesting possible nerve involvement**
 
-- **A.** Galat: Pain score motor deficit ka information provide nahi karta hai.
-- **B.** Sahi: Wrist extension loss nerve involvement suggest kar sakta hai even without severe pain. Distal neurovascular examination document karna important hai.
-- **C.** Galat: Pain absence significant nerve injury exclude nahi karti hai.
-- **D.** Galat: Bruise measurement useful ho sakta hai but neurological finding separately report honi chahiye.
+- **A.** Incorrect: Pain alone does not describe loss of muscle function.
+- **B.** Correct: New inability to extend the wrist may indicate nerve involvement even with little shoulder pain. Document distal movement, sensation and circulation; promptly communicate the deficit.
+- **C.** Incorrect: Absence of pain does not rule out tissue or nerve injury.
+- **D.** Incorrect: Bruise size alone does not describe neurological function.
 
-**Exam clue:** Nerve function ko pain score se alag assess karo.
+**Exam clue:** A new distal motor deficit warrants neurovascular assessment.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -377,20 +377,20 @@
 - **C.** Seasonal allergy
 - **D.** Subarachnoid hemorrhage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Subarachnoid hemorrhage**
 
-- **A.** Galat: Usually gradual mild ya moderate pressure pain hota hai, sudden severe red flags fit nahi hote hain.
-- **B.** Galat: Eye strain gradual discomfort kar sakta hai, sudden meningeal symptoms nahi.
-- **C.** Galat: Allergy nasal itching aur sneezing deti hai, thunderclap headache nahi.
-- **D.** Sahi: Abrupt maximal headache aur meningism intracranial bleeding ka concern raise karte hain.
+- **A.** Incorrect: Tension headache is generally not a sudden worst-ever headache with meningeal symptoms.
+- **B.** Incorrect: Refractive error can cause eye strain but cannot explain this red-flag pattern.
+- **C.** Incorrect: Seasonal allergy more often causes itching, congestion and sneezing.
+- **D.** Correct: Abrupt severe headache, vomiting and neck stiffness can indicate subarachnoid hemorrhage, even without fever. Arrange urgent assessment.
 
-**Exam clue:** Thunderclap headache urgent warning hai.
+**Exam clue:** Sudden severe headache with neck stiffness is an emergency red flag.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -403,20 +403,20 @@
 - **C.** Continue urgent head-injury evaluation because correction of one reversible cause does not exclude intracranial injury
 - **D.** Discharge because glucose normalized
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Continue urgent head-injury evaluation because correction of one reversible cause does not exclude intracranial injury**
 
-- **A.** Galat: Persistent altered state after trauma time-sensitive concern hai.
-- **B.** Galat: Improvement after treatment glucose result ko invalid prove nahi karti.
-- **C.** Sahi: Hypoglycemia confusion ka treatable cause hai, lekin trauma aur anticoagulation intracranial bleeding risk maintain karte hain. Persistent change urgent review demand karta hai.
-- **D.** Galat: Normalized glucose head injury exclude nahi karta hai.
+- **A.** Incorrect: Persistent altered mental state after head trauma is time-critical.
+- **B.** Incorrect: Glucose improvement after treatment does not invalidate the initial measurement.
+- **C.** Correct: Hypoglycemia may be one reversible cause of confusion, but persistent confusion after injury, especially with anticoagulant use, still requires urgent assessment for intracranial injury.
+- **D.** Incorrect: Normal glucose alone does not make discharge safe.
 
-**Exam clue:** Corrected glucose se head injury exclude mat karo.
+**Exam clue:** Correction of one abnormality does not exclude other serious causes.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -429,20 +429,20 @@
 - **C.** Offer water to rinse the throat
 - **D.** Leave the vomit in place until imaging
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Coordinate assisted turning with spinal alignment and suction as needed**
 
-- **A.** Galat: Isse cervical movement badh sakta hai aur body alignment disturb hota hai.
-- **B.** Sahi: Vomiting airway ko threaten karta hai. Team alignment maintain karke secretions clear karne mein madad kar sakti hai.
-- **C.** Galat: Reduced protection mein water aspiration ka risk badha sakta hai.
-- **D.** Galat: Imaging tak wait karne se aspiration ka risk badhta hai.
+- **A.** Incorrect: Turning only the head sharply may move the neck and compromise alignment.
+- **B.** Correct: Vomiting threatens airway patency. Coordinate assistance to clear the airway, with suction as required, while maintaining spinal alignment as much as possible. Follow the emergency team's protocol.
+- **C.** Incorrect: Oral fluids may worsen aspiration risk.
+- **D.** Incorrect: Leaving vomit in place threatens ventilation and aspiration safety.
 
-**Exam clue:** Vomiting mein airway aur spine dono protect karo.
+**Exam clue:** Maintain airway while minimizing unnecessary spinal movement.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -455,20 +455,20 @@
 - **C.** Unresponsive
 - **D.** Responds to Pain
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Responds to Voice**
 
-- **A.** Sahi: V ka matlab verbal stimulus par response hai, jo yahan observed hai.
-- **B.** Galat: Alert patient spontaneously awake aur responsive hota hai.
-- **C.** Galat: U mein koi appropriate response nahi milta hai.
-- **D.** Galat: P tab use hota hai jab response sirf painful stimulus se aaye.
+- **A.** Correct: V in AVPU describes a response only to spoken stimulus, as observed here.
+- **B.** Incorrect: Alert means the patient is spontaneously awake and appropriately responsive.
+- **C.** Incorrect: Unresponsive means no response to the assessed stimuli.
+- **D.** Incorrect: Pain response applies when a verbal stimulus does not produce a response but a painful stimulus does.
 
-**Exam clue:** AVPU mein V ka matlab voice par response hai.
+**Exam clue:** AVPU: V means responding to voice.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -481,20 +481,20 @@
 - **C.** A definite absence of underlying trauma because skin is intact
 - **D.** Possible separation of subcutaneous tissues with a hidden fluid collection requiring specialist evaluation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Possible separation of subcutaneous tissues with a hidden fluid collection requiring specialist evaluation**
 
-- **A.** Galat: Large fluctuating swelling isolated superficial abrasion se explain nahi hoti hai.
-- **B.** Galat: Traumatic mechanism aur localized collection allergic reaction establish nahi karte hain.
-- **C.** Galat: Closed soft-tissue injury skin intact hone par bhi significant ho sakti hai.
-- **D.** Sahi: Blunt shearing se tissue planes separate ho kar fluid collect kar sakte hain. Skin intact hone ke bawajood deeper injury possible hai.
+- **A.** Incorrect: A broad fluctuant swelling cannot be explained by a minor scratch alone.
+- **B.** Incorrect: Traumatic swelling does not prove allergy.
+- **C.** Incorrect: Intact skin does not rule out deep tissue injury.
+- **D.** Correct: Blunt shear can separate tissue layers and produce a hidden collection of fluid or blood. Communicate this possible closed degloving injury for specialist evaluation.
 
-**Exam clue:** Intact skin ke neeche bhi serious trauma ho sakta hai.
+**Exam clue:** Intact skin can hide significant soft tissue damage.
 
 **Academic reference:** [Direct source](https://pmc.ncbi.nlm.nih.gov/articles/PMC11292933/)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -507,20 +507,20 @@
 - **C.** Test vision by repeatedly pressing both eyes
 - **D.** Pull out the object at the triage desk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Protect the eye with a rigid shield without pressure**
 
-- **A.** Galat: Direct pressure se ocular contents aur damage ka risk badhta hai.
-- **B.** Sahi: Rigid shield further contact aur pressure se globe ko protect karta hai.
-- **C.** Galat: Pressure test penetrating injury mein unsafe hai.
-- **D.** Galat: Removal specialist setting mein plan honi chahiye, triage mein nahi.
+- **A.** Incorrect: Direct pressure may worsen an open globe injury.
+- **B.** Correct: A rigid protective eye shield resting without pressure reduces accidental contact while urgent ophthalmology care is arranged.
+- **C.** Incorrect: Pressing injured eyes can worsen damage.
+- **D.** Incorrect: Do not remove an embedded object at triage; urgent specialist care is necessary.
 
-**Exam clue:** Penetrating eye injury mein direct pressure avoid karo.
+**Exam clue:** Suspected open globe: avoid pressure, protect and urgently refer.
 
 **Academic reference:** [Direct source](https://eyewiki.aao.org/Pre-Ophthalmologist_Management_of_Eye_Trauma)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -535,20 +535,20 @@
 - **C.** Choose a higher energy solely to correct sensing errors
 - **D.** Deliver the shock despite inconsistent markers
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Correct rhythm sensing and synchronization to appropriate ventricular complexes**
 
-- **A.** Sahi: Incorrect sensing se shock vulnerable repolarization phase mein ho sakta hai. Team ko markers aur settings verify karne chahiye.
-- **B.** Galat: Synchronization ECG detection par depend karti hai.
-- **C.** Galat: Energy change sensing problem resolve nahi karta hai.
-- **D.** Galat: Unsafe synchronization cardiac rhythm complications cause kar sakti hai.
+- **A.** Correct: Before a synchronized shock, verify reliable R-wave/QRS sensing and synchronization markers. Mistimed shocks on vulnerable repolarization can provoke dangerous arrhythmias. If synchronization cannot be achieved in a critically unstable patient, the trained team follows the emergency alternate pathway without inappropriate delay.
+- **B.** Incorrect: ECG sensing remains essential for synchronized cardioversion.
+- **C.** Incorrect: Energy level does not correct incorrect sensing.
+- **D.** Incorrect: Inconsistent synchronization risks mistimed shock delivery.
 
-**Exam clue:** Synchronization markers verify karna zaroori hai.
+**Exam clue:** Confirm correct synchronization before a synchronized shock.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -561,20 +561,20 @@
 - **C.** Let the team leader take every task personally
 - **D.** Continue the duplicated action until completed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Assign explicit roles and confirm each person's responsibility**
 
-- **A.** Sahi: Clear roles duplication aur missed time-sensitive actions kam karte hain.
-- **B.** Galat: Retrospective memory se exact timing errors ho sakte hain.
-- **C.** Galat: Leader ka workload increase hoga aur oversight compromise ho sakti hai.
-- **D.** Galat: Duplicated task ke dauran doosri essential responsibility miss ho sakti hai.
+- **A.** Correct: Clearly assign airway, compressions, medication and time-recording roles and confirm who owns each task to prevent duplication and missed interventions.
+- **B.** Incorrect: Memory alone is unreliable during a busy emergency; record events as they occur.
+- **C.** Incorrect: The leader should coordinate tasks, not personally attempt everything.
+- **D.** Incorrect: Continuing duplicate work leaves the essential timing role vacant.
 
-**Exam clue:** Code roles ko clear assign aur confirm karo.
+**Exam clue:** Explicit roles and closed-loop communication reduce omissions.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -587,20 +587,20 @@
 - **C.** Treat cardiac arrest immediately, identify the pulseless rhythm and follow the appropriate arrest pathway
 - **D.** Wait for spontaneous breathing because the monitor shows electrical activity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Treat cardiac arrest immediately, identify the pulseless rhythm and follow the appropriate arrest pathway**
 
-- **A.** Galat: Arrest rhythm aur perfusion status treatment decision change karte hain.
-- **B.** Galat: History important hai par pulseless arrest resuscitation delay nahi karni chahiye.
-- **C.** Sahi: Clinical status unstable perfusing rhythm se arrest mein change hua hai. CPR aur rhythm-specific arrest algorithm urgently follow karna chahiye.
-- **D.** Galat: Electrical activity effective circulation prove nahi karti hai.
+- **A.** Incorrect: Loss of responsiveness, pulse and normal breathing changes the situation to cardiac arrest; a prior pulse-dependent plan is no longer appropriate.
+- **B.** Incorrect: History taking must not delay resuscitation.
+- **C.** Correct: Start cardiac arrest care immediately, identify the pulseless rhythm, and follow the appropriate shockable or nonshockable pathway.
+- **D.** Incorrect: Electrical activity may occur without a pulse; do not wait for spontaneous recovery.
 
-**Exam clue:** Pulse loss par arrest pathway reassess karo.
+**Exam clue:** Treat pulselessness as cardiac arrest regardless of the previous plan.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -613,20 +613,20 @@
 - **C.** Time of ROSC
 - **D.** Time of ECG cable purchase
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Time of ROSC**
 
-- **A.** Galat: Discharge teaching baad ka event hai.
-- **B.** Galat: Meal resuscitation outcome ka timing marker nahi hai.
-- **C.** Sahi: ROSC spontaneous circulation wapas aane ka time record karta hai.
-- **D.** Galat: Purchase record patient event se related nahi hai.
+- **A.** Incorrect: Discharge teaching occurs later and does not document return of circulation.
+- **B.** Incorrect: Meal times do not identify resuscitation outcome.
+- **C.** Correct: ROSC means return of spontaneous circulation. Document the time effective circulation returns to establish the timeline for subsequent care.
+- **D.** Incorrect: Equipment purchase time is unrelated to the patient's clinical course.
 
-**Exam clue:** ROSC ka actual time note karo.
+**Exam clue:** ROSC time records return of spontaneous circulation.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -639,20 +639,20 @@
 - **C.** Treat as simple faint and do not report arm weakness
 - **D.** Activate urgent emergency assessment for possible concurrent cardiac and neurological pathology
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Activate urgent emergency assessment for possible concurrent cardiac and neurological pathology**
 
-- **A.** Galat: Concurrent cardiac risk ko delay nahi karna chahiye.
-- **B.** Galat: Focal deficit mein dysphagia possible hai, oral intake se aspiration risk ho sakta hai.
-- **C.** Galat: Focal deficit syncope ke baad ignore karna unsafe hai.
-- **D.** Sahi: Transient loss of consciousness aur focal weakness time-sensitive red flags hain. Dono pathways coordinate karne chahiye.
+- **A.** Incorrect: Focal limb weakness and possible cardiac pathology both require urgent assessment.
+- **B.** Incorrect: Check neurological status and swallowing before oral intake when stroke is suspected.
+- **C.** Incorrect: New unilateral weakness is a significant focal deficit and should not be dismissed as a faint.
+- **D.** Correct: Activate emergency assessment for both conditions; a cardiac presentation does not exclude an acute neurological event.
 
-**Exam clue:** New focal neurological finding urgent escalation demand karti hai.
+**Exam clue:** Treat new focal neurological signs as urgent alongside cardiac symptoms.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -665,20 +665,20 @@
 - **C.** Document the energy setting alone
 - **D.** Assess the paper speed of the printed strip only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Check pulse, blood pressure, consciousness and breathing**
 
-- **A.** Galat: Height immediate perfusion ka marker nahi hai.
-- **B.** Sahi: Organized ECG ke saath perfusion aur ventilation confirm karna important hai.
-- **C.** Galat: Energy record treatment detail hai, clinical outcome nahi.
-- **D.** Galat: Paper speed ECG interpretation mein useful hai, circulation confirm nahi karti hai.
+- **A.** Incorrect: Height does not confirm perfusion after a shock.
+- **B.** Correct: Check actual pulse, BP, breathing and responsiveness to ensure electrical improvement corresponds to clinical circulation and stability.
+- **C.** Incorrect: Recorded shock energy alone does not show whether the patient recovered.
+- **D.** Incorrect: Strip paper speed cannot establish blood flow or consciousness.
 
-**Exam clue:** Electrical improvement ke baad clinical response confirm karo.
+**Exam clue:** Confirm clinical perfusion, not merely monitor rhythm.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -691,20 +691,20 @@
 - **C.** Electrical capture
 - **D.** Mechanical capture
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Electrical capture**
 
-- **A.** Galat: Shunt mein blood ventilated alveoli ko bypass karta hai.
-- **B.** Galat: Interference artifact generate kar sakta hai lekin intended depolarization nahi hai.
-- **C.** Sahi: Electrical capture ka matlab pacing stimulus ke baad myocardial electrical response dikhna hai.
-- **D.** Galat: Mechanical capture mein corresponding effective pulse ya pressure confirm karna hota hai.
+- **A.** Incorrect: A pulmonary shunt describes blood flow that bypasses adequately ventilated lung tissue.
+- **B.** Incorrect: Interference produces artifacts without necessarily representing depolarization.
+- **C.** Correct: Electrical capture is a pacing stimulus followed by the expected depolarization complex on the ECG.
+- **D.** Incorrect: Mechanical capture requires evidence of effective contraction and blood flow, not the electrical tracing alone.
 
-**Exam clue:** Electrical capture ke baad circulation bhi confirm karo.
+**Exam clue:** Electrical capture on ECG does not prove mechanical capture.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -717,20 +717,20 @@
 - **C.** To ventilate the lungs
 - **D.** To time the shock with a detected R wave
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. To time the shock with a detected R wave**
 
-- **A.** Galat: Potassium lab investigation se assess hota hai.
-- **B.** Galat: Temperature monitoring cardioversion synchronization ka role nahi hai.
-- **C.** Galat: Ventilation ke liye separate airway support chahiye.
-- **D.** Sahi: Synchronization R wave ko identify karke vulnerable repolarization phase par shock risk kam karta hai.
+- **A.** Incorrect: Synchronization does not measure potassium.
+- **B.** Incorrect: Temperature is measured separately.
+- **C.** Incorrect: Cardioversion delivers electrical therapy, not ventilation.
+- **D.** Correct: The device times the shock to a detected R wave to avoid the vulnerable repolarization phase when possible.
 
-**Exam clue:** Synchronized shock ke liye R wave detection important hai.
+**Exam clue:** Synchronized cardioversion timing follows detected ventricular activity.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -743,20 +743,20 @@
 - **C.** Atrial flutter with controlled ventricular rate
 - **D.** First-degree AV block
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Ventricular fibrillation**
 
-- **A.** Sahi: VF mein ventricles ka organized contraction nahi hota, isliye effective circulation absent hoti hai.
-- **B.** Galat: Sinus bradycardia mein organized rhythm slow hoti hai.
-- **C.** Galat: Atrial rhythm abnormal ho sakti hai par ventricular pumping necessarily absent nahi hoti hai.
-- **D.** Galat: PR interval prolonged hota hai, lekin conduction maintained rehti hai.
+- **A.** Correct: Ventricular fibrillation is chaotic ventricular electrical activity without coordinated pumping or effective circulation. It is a shockable arrest rhythm.
+- **B.** Incorrect: Sinus bradycardia is a slow sinus rhythm, not disorganized ventricular fibrillation.
+- **C.** Incorrect: Atrial flutter can have a controlled organized ventricular response.
+- **D.** Incorrect: First-degree AV block delays conduction while each atrial impulse still conducts.
 
-**Exam clue:** VF mein effective ventricular pumping nahi hoti.
+**Exam clue:** VF has disorganized ventricular activity and ineffective circulation.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -769,20 +769,20 @@
 - **C.** R-R interval
 - **D.** QRS duration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. R-R interval**
 
-- **A.** Galat: ST segment ventricular depolarization ke baad ka phase hai.
-- **B.** Galat: PR segment atrial conduction aur AV delay ka part hai.
-- **C.** Sahi: R-R interval consecutive ventricular depolarization peaks ke beech ka time hai.
-- **D.** Galat: QRS duration ek ventricular complex ki width hai.
+- **A.** Incorrect: The ST segment lies after the QRS complex, not between successive R waves.
+- **B.** Incorrect: The PR segment reflects conduction after atrial depolarization before the QRS.
+- **C.** Correct: R-R interval is the time between consecutive R-wave peaks; it is used to assess ventricular rate and regularity.
+- **D.** Incorrect: QRS duration measures ventricular depolarization time.
 
-**Exam clue:** R-R interval consecutive R peaks ke beech hota hai.
+**Exam clue:** R-R interval is beat-to-beat ventricular timing.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -795,20 +795,20 @@
 - **C.** Assume an implanted device makes external defibrillation unnecessary
 - **D.** Use appropriate external pad positioning and avoid placing a pad directly over the implanted generator
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Use appropriate external pad positioning and avoid placing a pad directly over the implanted generator**
 
-- **A.** Galat: Direct over-device placement desirable nahi hai.
-- **B.** Galat: Arrest mein definitive external shock delay unsafe hai.
-- **C.** Galat: Indicated external defibrillation still necessary ho sakti hai.
-- **D.** Sahi: Generator ke upar direct placement avoid karna recommended hai. Indicated life-saving shock ko unnecessary delay nahi karna chahiye.
+- **A.** Incorrect: A pad directly over the implanted generator may interfere with effective external current delivery.
+- **B.** Incorrect: Removal is not required before urgently indicated external defibrillation.
+- **C.** Incorrect: An implanted device does not eliminate the need for external shock when indicated.
+- **D.** Correct: Position external electrodes according to the resuscitation protocol and avoid direct placement over the generator without delaying necessary defibrillation.
 
-**Exam clue:** Implanted generator ke upar external pad directly mat rakho.
+**Exam clue:** Avoid direct pad placement over implanted generators.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -821,20 +821,20 @@
 - **C.** Synesthesia
 - **D.** Dysuria
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Presyncope**
 
-- **A.** Sahi: Presyncope mein faint hone jaisa feel hota hai, par complete consciousness loss nahi hota.
-- **B.** Galat: Dysphagia swallowing difficulty hai.
-- **C.** Galat: Yeh sensory perception ka different phenomenon hai.
-- **D.** Galat: Dysuria painful urination hai.
+- **A.** Correct: Presyncope is a feeling of impending fainting without complete loss of consciousness.
+- **B.** Incorrect: Dysphagia means difficulty swallowing.
+- **C.** Incorrect: Synesthesia describes a cross-sensory perceptual experience.
+- **D.** Incorrect: Dysuria means painful or difficult urination.
 
-**Exam clue:** Presyncope mein consciousness completely lost nahi hoti.
+**Exam clue:** Presyncope means nearly fainting.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -847,20 +847,20 @@
 - **C.** 90 beats/min, proving the underlying rhythm is sinus
 - **D.** 54 beats/min and proof of a regular rhythm
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 90 beats/min, as an estimate over the sample rather than proof of regular rhythm**
 
-- **A.** Sahi: Nine beats six seconds mein hain. Ten times multiply karke approximate 90 per minute milta hai, lekin intervals irregular hain.
-- **B.** Galat: Six-second count ko per-minute scale par convert karna chahiye.
-- **C.** Galat: Rate alone P-wave pattern aur atrioventricular relationship confirm nahi karta hai.
-- **D.** Galat: Nine times six rate calculation nahi hai aur intervals irregular given hain.
+- **A.** Correct: Nine ventricular complexes in 6 seconds times ten gives approximately 90 beats per minute. The sample is irregular, so this is an average estimate.
+- **B.** Incorrect: Nine is the number in 6 seconds, not a full minute.
+- **C.** Incorrect: The calculated rate cannot establish sinus origin; rhythm interpretation needs additional ECG features.
+- **D.** Incorrect: 54 per minute is incorrect and irregular intervals do not show regularity.
 
-**Exam clue:** Irregular ECG mein defined interval se average rate estimate karo.
+**Exam clue:** Six-second QRS count ×10 estimates rate, not rhythm diagnosis.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -873,20 +873,20 @@
 - **C.** Implantable loop recorder
 - **D.** Implantable cardioverter-defibrillator
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Implantable cardioverter-defibrillator**
 
-- **A.** Galat: Port vascular access provide karta hai, rhythm therapy nahi.
-- **B.** Galat: Valve blood direction control karta hai, electrical therapy nahi deta.
-- **C.** Galat: Loop recorder rhythm events record karta hai, therapeutic shocks deliver nahi karta.
-- **D.** Sahi: ICD dangerous ventricular rhythms identify karke programmed pacing ya shock therapy deliver kar sakta hai.
+- **A.** Incorrect: A venous port provides vascular access, not antiarrhythmic electrical treatment.
+- **B.** Incorrect: A prosthetic valve replaces or repairs valve function.
+- **C.** Incorrect: A loop recorder monitors rhythm without delivering defibrillation therapy.
+- **D.** Correct: An ICD monitors selected rhythms and can deliver programmed pacing or shocks for dangerous ventricular arrhythmias.
 
-**Exam clue:** ICD selected serious rhythms detect aur treat kar sakta hai.
+**Exam clue:** ICD detects and treats selected ventricular arrhythmias.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -899,20 +899,20 @@
 - **C.** Pacing is fully effective because the QRS follows every spike
 - **D.** The patient has a normal cardiac output
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Electrical capture has not established mechanical capture or adequate circulation**
 
-- **A.** Galat: Paper speed adjustment absent perfusion ka treatment nahi hai.
-- **B.** Sahi: ECG depolarization alone effective cardiac contraction prove nahi karti hai. Immediate team assessment aur appropriate resuscitation chahiye.
-- **C.** Galat: Electrical capture ko mechanical response confirm kiye bina success nahi keh sakte hain.
-- **D.** Galat: Absent arterial perfusion is conclusion ke against evidence hai.
+- **A.** Incorrect: Paper speed does not establish whether pacing produces effective circulation.
+- **B.** Correct: A paced QRS indicates electrical capture only. Absent independent arterial waveform and central pulse raise concern that effective mechanical capture or circulation is absent. Reassess urgently and follow the arrest pathway if pulseless.
+- **C.** Incorrect: Every paced complex can still lack an effective perfusing contraction.
+- **D.** Incorrect: Absent independent evidence of blood flow cannot establish normal output.
 
-**Exam clue:** ECG capture se mechanical capture independently confirm karo.
+**Exam clue:** Confirm mechanical capture independently of the ECG.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -925,20 +925,20 @@
 - **C.** Prompt emergency ECG and clinical assessment for possible ACS
 - **D.** Delay assessment until pain reaches its original intensity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Prompt emergency ECG and clinical assessment for possible ACS**
 
-- **A.** Galat: Diaphoresis aur pressure-like discomfort cardiac assessment demand karte hain.
-- **B.** Galat: Transient improvement risk ko eliminate nahi karta hai.
-- **C.** Sahi: Ischemic symptoms fluctuate ho sakte hain, isliye relief se ACS exclude nahi hota hai.
-- **D.** Galat: Recurrence ka wait dangerous delay create kar sakta hai.
+- **A.** Incorrect: The pressure sensation with sweating raises concern for ACS rather than merely a musculoskeletal cause.
+- **B.** Incorrect: Pain relief does not exclude ischemia or acute coronary syndrome.
+- **C.** Correct: Prompt clinical assessment and 12-lead ECG are important even if symptoms have eased; subsequent care follows the urgent ACS pathway.
+- **D.** Incorrect: Waiting for pain to recur delays time-sensitive assessment.
 
-**Exam clue:** Chest pain relief se ACS exclude nahi hota.
+**Exam clue:** Recent concerning chest pain still requires timely ECG and assessment.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -951,20 +951,20 @@
 - **C.** Only an elevated temperature matters
 - **D.** The rhythm is benign because it is regular
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. The bradycardia is associated with signs of inadequate perfusion**
 
-- **A.** Galat: Yahan symptoms aur abnormal pressure hain, sleep ka assumption incorrect hai.
-- **B.** Sahi: Confusion aur hypotension hemodynamic compromise suggest karte hain. Urgent clinical intervention required ho sakti hai.
-- **C.** Galat: Hypoperfusion temperature alone se identify nahi hoti hai.
-- **D.** Galat: Regular rhythm bhi inadequate cardiac output produce kar sakti hai.
+- **A.** Incorrect: Slow rate during sleep may be physiological in some patients but cannot explain hypotension and confusion safely.
+- **B.** Correct: Bradycardia accompanied by low BP and altered consciousness can reflect inadequate perfusion. Escalate according to the symptomatic bradycardia protocol.
+- **C.** Incorrect: Temperature alone does not define hemodynamic stability.
+- **D.** Incorrect: Regularity does not prove adequate circulation.
 
-**Exam clue:** Slow rhythm ke saath perfusion signs bhi dekho.
+**Exam clue:** Bradycardia with poor perfusion requires urgent evaluation.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -977,20 +977,20 @@
 - **C.** Place both pads adjacent on the same tiny area
 - **D.** Remove the patch safely and clear the application site without delaying the shock unnecessarily
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Remove the patch safely and clear the application site without delaying the shock unnecessarily**
 
-- **A.** Galat: Defibrillation ko unnecessarily delay karna unsafe hai.
-- **B.** Galat: Patch adhesion ya shock delivery disturb kar sakta hai.
-- **C.** Galat: Recommended pad placement current path ke liye important hai.
-- **D.** Sahi: Patch contact aur current delivery mein problem kar sakta hai, isliye safe removal ke baad pad lagana appropriate hai.
+- **A.** Incorrect: Waiting for medication absorption delays lifesaving defibrillation.
+- **B.** Incorrect: Do not place a pad over the medication patch; it can impair pad adhesion or cause skin injury.
+- **C.** Incorrect: Pads should use an appropriate position that directs current across the heart.
+- **D.** Correct: Remove a patch at the intended site safely, clear residue if needed and apply pads promptly without unnecessarily delaying shock.
 
-**Exam clue:** Pad site ko clean aur clear rakho.
+**Exam clue:** Clear the pad site promptly; do not delay indicated defibrillation.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1003,20 +1003,20 @@
 - **C.** Arterial transducer
 - **D.** Oropharyngeal thermometer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Self-inflating bag-valve-mask**
 
-- **A.** Galat: ECG lead electrical signal detect karta hai, breath deliver nahi karta.
-- **B.** Sahi: Bag-valve-mask se manual positive pressure breaths deliver ki ja sakti hain.
-- **C.** Galat: Transducer arterial pressure measurement ke liye hai.
-- **D.** Galat: Thermometer temperature measure karta hai, ventilation nahi.
+- **A.** Incorrect: An ECG lead records electrical activity and cannot ventilate.
+- **B.** Correct: A self-inflating bag-valve-mask provides assisted ventilation through a face mask, ideally with trained technique and appropriate oxygen support.
+- **C.** Incorrect: Arterial transducers measure pressure.
+- **D.** Incorrect: A thermometer measures temperature.
 
-**Exam clue:** Bag-valve-mask assisted breaths deta hai.
+**Exam clue:** A BVM supports ventilation before an advanced airway.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1029,20 +1029,20 @@
 - **C.** Choose the syringe nearest the airway trolley
 - **D.** Administer the verbally recalled volume without checking the label
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Verify the intended dose, concentration and route with closed-loop confirmation before administration**
 
-- **A.** Galat: Same medicine ki different strengths ho sakti hain, label aur intended dose check zaroori hai.
-- **B.** Sahi: Different concentrations mein volume-to-dose error ho sakta hai. Clear read-back aur label check safety improve karte hain.
-- **C.** Galat: Storage location concentration verify nahi karta hai.
-- **D.** Galat: Volume alone mass dose establish nahi karta hai.
+- **A.** Incorrect: Identical drug names do not establish identical concentrations.
+- **B.** Correct: Verify the ordered dose, syringe concentration, route and correct volume. Repeat the instruction back and obtain confirmation before administration, following emergency medication safety procedures.
+- **C.** Incorrect: Syringe location cannot determine the correct concentration.
+- **D.** Incorrect: Memory of volume without checking the label risks a serious dosing error.
 
-**Exam clue:** Dose, concentration aur route read-back karo.
+**Exam clue:** Closed-loop verification protects against concentration-related dosing errors.
 
 **Academic reference:** [Direct source](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1057,20 +1057,20 @@
 - **C.** No change because both values have an absolute magnitude of two
 - **D.** A confirmed doubling of arterial oxygen concentration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A transition from reduced arousal toward agitation that needs contextual assessment**
 
-- **A.** Galat: Positive RASS agitation direction hai, deeper sedation nahi.
-- **B.** Sahi: RASS negative values sedation aur positive values agitation describe karte hain. Change ka cause aur target assess karna chahiye.
-- **C.** Galat: Signs different states represent karte hain, so direction matters.
-- **D.** Galat: RASS oxygen concentration measure nahi karta hai.
+- **A.** Incorrect: More negative RASS values indicate deeper sedation, not a positive score.
+- **B.** Correct: RASS −2 indicates reduced arousal/light sedation; +2 indicates agitation. Reassess the patient, sedation goals, pain and contributing problems instead of interpreting the numbers alone.
+- **C.** Incorrect: The sign changes meaning; equal absolute values are not equivalent.
+- **D.** Incorrect: RASS is an arousal scale, not an oxygen measurement.
 
-**Exam clue:** RASS ka positive aur negative sign alag meaning rakhta hai.
+**Exam clue:** RASS negative = sedation, positive = agitation.
 
 **Academic reference:** [Direct source](https://www.sccm.org/SCCM/media/SCCM/PDFs/Agitation-Richmond-Agitation-Sedation-Scale.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1083,20 +1083,20 @@
 - **C.** It measures heart rhythm
 - **D.** It continuously measures core temperature
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. It provides access to the inflation system of the tube cuff**
 
-- **A.** Galat: ET cuff system feeding route nahi hai.
-- **B.** Sahi: Pilot balloon cuff inflation system se connected hota hai aur pressure assessment mein help karta hai.
-- **C.** Galat: Heart rhythm ke liye ECG leads chahiye.
-- **D.** Galat: Core temperature ke liye appropriate thermometer chahiye.
+- **A.** Incorrect: Enteral nutrition is given through a feeding tube.
+- **B.** Correct: The pilot balloon communicates with the cuff inflation system and allows cuff inflation or deflation through its valve. Measure pressure with a suitable device rather than firmness alone.
+- **C.** Incorrect: Cardiac rhythm requires ECG monitoring.
+- **D.** Incorrect: A pilot balloon is not a thermometer.
 
-**Exam clue:** Pilot balloon cuff inflation system se connected hai.
+**Exam clue:** The pilot balloon belongs to the endotracheal cuff inflation system.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1109,20 +1109,20 @@
 - **C.** Central venous pressure
 - **D.** Plateau pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Plateau pressure**
 
-- **A.** Galat: Cuff pressure airway seal ka assessment hai, alveolar pressure nahi.
-- **B.** Galat: Peak pressure mein flow resistance aur elastic load dono contribute karte hain.
-- **C.** Galat: CVP central venous circulatory pressure hai.
-- **D.** Sahi: Zero flow pause mein resistive pressure component kam ho jata hai, jisse alveolar pressure ka estimate milta hai.
+- **A.** Incorrect: Intracuff pressure describes pressure inside the tube cuff, not alveolar pressure.
+- **B.** Incorrect: Peak airway pressure includes flow-related airway resistance.
+- **C.** Incorrect: Central venous pressure estimates venous pressure, not airway pressure.
+- **D.** Correct: Plateau pressure measured during a passive end-inspiratory pause with no flow estimates pressure within the respiratory system at end inspiration.
 
-**Exam clue:** Plateau pressure no-flow pause mein measure hota hai.
+**Exam clue:** Plateau pressure is measured at zero inspiratory flow.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1135,20 +1135,20 @@
 - **C.** Repeat the validated screen when the mental state changes and review possible contributors
 - **D.** Diagnose chronic dementia solely from the new symptom
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Repeat the validated screen when the mental state changes and review possible contributors**
 
-- **A.** Galat: A single earlier result current status reflect nahi karta hai.
-- **B.** Galat: Hypoactive delirium bhi ho sakta hai, agitation mandatory nahi hai.
-- **C.** Sahi: Delirium fluctuating ho sakta hai aur new medicine contributor ho sakti hai. Earlier negative screen later change exclude nahi karti hai.
-- **D.** Galat: Sudden inattention acute causes ka evaluation demand karti hai.
+- **A.** Incorrect: A morning screen describes the patient's state then, not necessarily now.
+- **B.** Incorrect: Delirium may be hypoactive or present with inattention without agitation.
+- **C.** Correct: Delirium can fluctuate. A new abrupt change requires repeating an appropriate validated screen, assessing possible medication or medical causes and communicating findings.
+- **D.** Incorrect: An acute fluctuating symptom alone does not establish chronic dementia.
 
-**Exam clue:** Mental state change ho toh screen repeat karo.
+**Exam clue:** Repeat delirium screening when mental status changes.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/iculiberation-home/abcdef-bundles)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1161,20 +1161,20 @@
 - **C.** RASS alone
 - **D.** Glasgow Coma Scale alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. A validated behavioral pain assessment scale**
 
-- **A.** Sahi: Behavioral tool facial expression aur movement jaise observable indicators se pain assessment support karta hai.
-- **B.** Galat: Patient reliably self-report nahi kar sakta, so behavior-based method appropriate hai.
-- **C.** Galat: RASS agitation aur sedation assess karta hai, dedicated pain score nahi.
-- **D.** Galat: GCS consciousness describe karta hai, pain-specific behavior quantify nahi karta hai.
+- **A.** Correct: A validated behavioral tool such as CPOT or BPS helps assess pain-related behaviors when reliable self-report is unavailable. Reassess after intervention.
+- **B.** Incorrect: A standard verbal rating without adaptation is unreliable when the patient cannot communicate it.
+- **C.** Incorrect: RASS measures arousal or sedation, not pain independently.
+- **D.** Incorrect: GCS assesses consciousness and cannot substitute for a pain scale.
 
-**Exam clue:** Self-report unavailable ho toh validated behavior tool use karo.
+**Exam clue:** Use self-report when possible, otherwise validated behavioral assessment.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/iculiberation-home/abcdef-bundles)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1187,20 +1187,20 @@
 - **C.** Ask family to answer every question without addressing the patient
 - **D.** Assume incapacity because speech is absent
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Use an appropriate communication board or reliable yes/no method and verify comprehension**
 
-- **A.** Galat: Nonverbal methods se pain assessment possible hai.
-- **B.** Sahi: Intubation voice block kar sakti hai, cognition necessarily absent nahi hoti. Alternative communication autonomy support karta hai.
-- **C.** Galat: Patient communication available ho toh usko involve karna important hai.
-- **D.** Galat: Inability to speak alone decision-making capacity establish nahi karti hai.
+- **A.** Incorrect: Inability to speak does not mean absence of pain or inability to communicate.
+- **B.** Correct: A communication board, writing or consistent yes/no signals can allow the patient to express preferences and show understanding. Verify comprehension and assess capacity for the particular decision.
+- **C.** Incorrect: Family may support communication but should not automatically replace a capable patient's own responses.
+- **D.** Incorrect: Absent speech alone does not imply lack of decision-making capacity.
 
-**Exam clue:** Voice absence ko cognition absence mat samjho.
+**Exam clue:** Adapt communication, do not assume incapacity.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/iculiberation-home/abcdef-bundles)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1213,20 +1213,20 @@
 - **C.** Require the patient to handle every line independently
 - **D.** Remove essential monitoring without an agreed plan
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Explain the plan and assign team members to protect essential lines and monitoring during mobilization**
 
-- **A.** Galat: Appropriate support se selected ICU patients mobilize kar sakte hain.
-- **B.** Sahi: Patient ko plan samajhne se anxiety kam ho sakti hai aur staff line safety ensure kar sakte hain.
-- **C.** Galat: Weakness ya line complexity ke saath unsafe ho sakta hai.
-- **D.** Galat: Monitoring safety compromise ho sakti hai.
+- **A.** Incorrect: Attached lines do not automatically rule out rehabilitation if the patient is otherwise ready.
+- **B.** Correct: Explain the mobility plan, assign trained staff to protect airway, lines and monitoring, and coordinate safe movement after readiness assessment.
+- **C.** Incorrect: The patient should not manage all essential equipment unaided.
+- **D.** Incorrect: Removing required monitoring without a plan can compromise safety.
 
-**Exam clue:** Mobilization se pehle line safety plan karo.
+**Exam clue:** Team coordination and line protection support safe ICU mobility.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/iculiberation-home/abcdef-bundles)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1239,20 +1239,20 @@
 - **C.** 38 cm H2O
 - **D.** 18 cm H2O
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 18 cm H2O**
 
-- **A.** Galat: Yeh PEEP value hai, driving pressure nahi.
-- **B.** Galat: Ratio calculate karna pressure difference nahi hai.
-- **C.** Galat: PEEP ko add karna driving pressure calculation incorrect hai.
-- **D.** Sahi: Driving pressure plateau minus total PEEP hai. 28 minus 10 equals 18.
+- **A.** Incorrect: 10 cm H2O is the total PEEP.
+- **B.** Incorrect: Dividing plateau pressure by PEEP is not the formula.
+- **C.** Incorrect: Adding the two pressures is incorrect.
+- **D.** Correct: Driving pressure is plateau pressure minus total PEEP: 28−10=18 cm H2O. Interpret within the patient's respiratory mechanics and ventilation plan.
 
-**Exam clue:** Driving pressure mein total PEEP subtract karo.
+**Exam clue:** Driving pressure = plateau minus total PEEP.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1265,20 +1265,20 @@
 - **C.** 150 mL difference, requiring assessment of possible leak and measurement validity
 - **D.** 150 mL difference, proving the lungs absorb that entire gas volume
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 150 mL difference, requiring assessment of possible leak and measurement validity**
 
-- **A.** Galat: Displayed values different hain, so mismatch assess karna chahiye.
-- **B.** Galat: Volumes add karne se difference nahi milta aur obstruction prove nahi hoti hai.
-- **C.** Sahi: 500 minus 350 equals 150 mL. Difference circuit leak, airway seal ya measurement issue ka clue ho sakta hai, diagnosis alone nahi.
-- **D.** Galat: Inspired-expired mismatch direct oxygen uptake measure nahi hai.
+- **A.** Incorrect: Measured inspired and expired volumes can differ because of leaks or measurement issues.
+- **B.** Incorrect: Adding volumes gives 850 mL, not their difference.
+- **C.** Correct: 500−350=150 mL. A discrepancy can suggest a leak or inaccurate measurement; assess airway, circuit and measurement conditions with the respiratory team.
+- **D.** Incorrect: The discrepancy cannot establish that 150 mL was absorbed by the lungs.
 
-**Exam clue:** Inspired aur expired volume mismatch ka cause assess karo.
+**Exam clue:** Inspired minus expired tidal volume may indicate a leak; verify the measurement.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1291,20 +1291,20 @@
 - **C.** 16 mL/cm H2O
 - **D.** 5880 mL/cm H2O
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 30 mL/cm H2O**
 
-- **A.** Sahi: Compliance tidal volume divided by pressure difference hai. 420 divided by 14 equals 30.
-- **B.** Galat: 420 divided by 12 uses PEEP alone, pressure change nahi.
-- **C.** Galat: Plateau pressure alone use karne se baseline PEEP ignore hota hai.
-- **D.** Galat: Multiplication compliance formula nahi hai.
+- **A.** Correct: Static compliance = tidal volume divided by plateau pressure minus total PEEP: 420/(26−12)=30 mL/cm H2O under passive measurement conditions.
+- **B.** Incorrect: 35 uses a divisor of 12 rather than driving pressure.
+- **C.** Incorrect: 16 is approximately 420/26, ignoring PEEP.
+- **D.** Incorrect: 5880 multiplies volume by driving pressure rather than dividing.
 
-**Exam clue:** Static compliance ke liye pressure change calculate karo.
+**Exam clue:** Static compliance = tidal volume ÷ driving pressure.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1317,20 +1317,20 @@
 - **C.** Humidifier
 - **D.** Arterial filter
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Humidifier**
 
-- **A.** Galat: Glucometer glucose measure karta hai.
-- **B.** Galat: Yeh blood pressure device hai.
-- **C.** Sahi: Artificial airway upper airway ka natural humidification bypass karta hai, isliye humidification useful hai.
-- **D.** Galat: Blood circuit filter inspired gas humidity provide nahi karta hai.
+- **A.** Incorrect: A glucometer measures glucose.
+- **B.** Incorrect: A sphygmomanometer measures BP.
+- **C.** Correct: A humidifier adds moisture to inspired gas because an artificial airway bypasses normal upper-airway humidification. The chosen device must suit the patient and circuit.
+- **D.** Incorrect: An arterial filter is not the airway humidification device.
 
-**Exam clue:** Artificial airway mein suitable humidification chahiye.
+**Exam clue:** Artificial airways require appropriate gas humidification.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1343,20 +1343,20 @@
 - **C.** Assume the patient is deliberately refusing every breath
 - **D.** Discontinue all monitoring until the next shift
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Possible patient-ventilator trigger asynchrony with airway and respiratory mechanics review**
 
-- **A.** Sahi: Patient effort machine-assisted breath trigger nahi kar pa raha ho sakta hai. Waveforms, settings aur clinical status qualified team ko assess karne chahiye.
-- **B.** Galat: Visible effort aur missed assistance mismatch ko suggest karte hain.
-- **C.** Galat: Effort mismatch physiological aur technical causes se ho sakta hai.
-- **D.** Galat: Asynchrony distress aur ineffective support cause kar sakti hai, so assessment urgent hai.
+- **A.** Correct: Missed ventilator-assisted breaths despite patient effort can reflect ineffective triggering or another form of asynchrony. Assess the patient, airway, circuit, respiratory mechanics and ventilator waveforms with the trained team.
+- **B.** Incorrect: Purposeful movement does not prove patient-ventilator synchrony.
+- **C.** Incorrect: Patient effort may be genuine and should not be dismissed as refusal.
+- **D.** Incorrect: Monitoring is necessary to detect ineffective ventilation and distress.
 
-**Exam clue:** Patient effort aur ventilator response ko compare karo.
+**Exam clue:** Patient effort without supported breath warrants trigger assessment.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1369,20 +1369,20 @@
 - **C.** Use the feeling of balloon firmness as a precise pressure reading
 - **D.** Use an appropriate calibrated cuff pressure measurement device under protocol
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Use an appropriate calibrated cuff pressure measurement device under protocol**
 
-- **A.** Galat: Excess pressure tracheal tissue injury risk badha sakta hai.
-- **B.** Galat: Movement aur conditions cuff pressure affect kar sakte hain.
-- **C.** Galat: Subjective palpation unreliable ho sakti hai.
-- **D.** Sahi: Finger feel exact pressure quantify nahi kar sakta hai. Manometer se cuff pressure objectively assess hota hai.
+- **A.** Incorrect: Excess cuff inflation can injure airway tissue.
+- **B.** Incorrect: Cuff pressure can change during transport or repositioning.
+- **C.** Incorrect: Finger pressure on the pilot balloon cannot precisely measure cuff pressure.
+- **D.** Correct: Measure cuff pressure using an appropriate calibrated device according to local protocol and reassess cuff seal and safety.
 
-**Exam clue:** Cuff pressure ko objectively measure karo.
+**Exam clue:** Measure cuff pressure; do not estimate it by touch.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1395,20 +1395,20 @@
 - **C.** Respiratory rate
 - **D.** Inspiratory time
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Exhaled tidal volume**
 
-- **A.** Sahi: Exhaled tidal volume ek breath mein bahar nikli gas ka measurement hai.
-- **B.** Galat: PEEP end-expiration par pressure maintain karta hai.
-- **C.** Galat: Rate minute mein breaths count karta hai, volume nahi.
-- **D.** Galat: Time inspiration ki duration batata hai.
+- **A.** Correct: Exhaled tidal volume is gas volume measured during expiration of one breath.
+- **B.** Incorrect: PEEP describes pressure at end expiration.
+- **C.** Incorrect: Respiratory rate is breaths per minute.
+- **D.** Incorrect: Inspiratory time measures duration of inspiration.
 
-**Exam clue:** Exhaled tidal volume ek breath ka measured volume hai.
+**Exam clue:** Exhaled tidal volume is measured expired breath volume.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1421,20 +1421,20 @@
 - **C.** Only the pre-prone temperature
 - **D.** Only pre-prone skin inspection without further checks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Pressure on the face and eyes and secure airway tubing**
 
-- **A.** Galat: Rate alone tube displacement ya position-related tissue damage exclude nahi karta.
-- **B.** Sahi: Prone position face pressure aur tube displacement risk badhata hai. Regular position-specific checks important hain.
-- **C.** Galat: Temperature important hai, par face pressure aur line displacement identify nahi karta hai.
-- **D.** Galat: Position ka risk ongoing hai, so repeated assessment chahiye.
+- **A.** Incorrect: Respiratory rate alone misses airway fixation and tissue injury.
+- **B.** Correct: Prone positioning can create pressure on the face and eyes and can strain airway tubing. Repeatedly inspect these areas and verify secure airway position with the trained team.
+- **C.** Incorrect: Pre-prone temperature cannot detect new pressure damage.
+- **D.** Incorrect: One earlier skin check is insufficient; injury can develop after repositioning.
 
-**Exam clue:** Prone patient mein airway aur pressure points protect karo.
+**Exam clue:** Prone care requires repeated pressure-point and airway checks.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1447,20 +1447,20 @@
 - **C.** 21 cm H2O, because both values must be added
 - **D.** 13 cm H2O, proving absence of air trapping
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 5 cm H2O, suggesting additional trapped pressure requiring contextual assessment**
 
-- **A.** Sahi: Total PEEP minus set PEEP equals 5. Intrinsic pressure incomplete emptying aur hemodynamic effects se related ho sakti hai.
-- **B.** Galat: Set external pressure intrinsic pressure ka measurement nahi hai.
-- **C.** Galat: Total value already external aur intrinsic components include karti hai.
-- **D.** Galat: 13 total hai, extra 5 cm H2O possible intrinsic component hai.
+- **A.** Correct: Intrinsic PEEP = total PEEP minus external set PEEP: 13−8=5 cm H2O. This can reflect incomplete exhalation and trapped gas; assess the cause and clinical effects.
+- **B.** Incorrect: External set PEEP does not represent all intrinsic pressure.
+- **C.** Incorrect: Adding values double-counts external PEEP.
+- **D.** Incorrect: Total PEEP includes both components and does not rule out air trapping.
 
-**Exam clue:** Total PEEP aur set PEEP ka difference samjho.
+**Exam clue:** Intrinsic PEEP = total minus set external PEEP.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1473,20 +1473,20 @@
 - **C.** Increase humidification without assessing the saturated exchanger
 - **D.** Promptly inspect the exchanger and coordinate replacement or an appropriate humidification strategy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Promptly inspect the exchanger and coordinate replacement or an appropriate humidification strategy**
 
-- **A.** Galat: Exchanger itself obstruction create kar sakta hai, so full circuit assess karna chahiye.
-- **B.** Galat: Artificial airway ko suitable gas conditioning chahiye, long-term elimination appropriate nahi.
-- **C.** Galat: Additional moisture obstruction resolve nahi karti hai.
-- **D.** Sahi: Saturated exchanger airflow resistance increase kar sakta hai. Patient ventilation aur device condition promptly assess karni chahiye.
+- **A.** Incorrect: Resistance may originate in the airway or the circuit, including a saturated exchanger.
+- **B.** Incorrect: Indefinitely removing humidification risks drying secretions and airway injury.
+- **C.** Incorrect: Increasing humidification without assessing the saturated device may worsen the problem.
+- **D.** Correct: Saturation or secretions can obstruct a heat and moisture exchanger and raise resistance. Inspect promptly and coordinate a safe replacement or alternative humidification plan.
 
-**Exam clue:** Resistance badhne par exchanger condition bhi check karo.
+**Exam clue:** Inspect the HME when circuit resistance rises.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1499,20 +1499,20 @@
 - **C.** Arterial blood
 - **D.** Sweat
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Arterial blood**
 
-- **A.** Galat: Saliva arterial gas measurement ka substitute nahi hai.
-- **B.** Galat: Urine pH systemic arterial gas values directly provide nahi karta hai.
-- **C.** Sahi: ABG arterial pH aur partial pressures provide karta hai.
-- **D.** Galat: Sweat specimen PaCO2 measure nahi karta hai.
+- **A.** Incorrect: Saliva cannot directly measure arterial gas tension and pH.
+- **B.** Incorrect: Urine tests do not directly provide arterial blood gases.
+- **C.** Correct: Arterial blood gas sampling measures arterial pH and PaCO2 directly, along with other respiratory and acid-base values.
+- **D.** Incorrect: Sweat is not the specimen for arterial blood gas analysis.
 
-**Exam clue:** ABG arterial pH aur PaCO2 directly measure karta hai.
+**Exam clue:** ABG means arterial blood gas.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1525,20 +1525,20 @@
 - **C.** FiO2
 - **D.** PaCO2
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. FiO2**
 
-- **A.** Galat: Paw airway pressure denote kar sakta hai.
-- **B.** Galat: EtCO2 exhalation ke end par carbon dioxide measurement hai.
-- **C.** Sahi: FiO2 inspired mixture mein oxygen ka fraction hai.
-- **D.** Galat: PaCO2 arterial blood mein carbon dioxide pressure hai.
+- **A.** Incorrect: Paw refers to airway pressure.
+- **B.** Incorrect: EtCO2 means end-tidal carbon dioxide.
+- **C.** Correct: FiO2 is the fraction of inspired oxygen supplied to the patient, expressed as a fraction or percentage.
+- **D.** Incorrect: PaCO2 is arterial partial pressure of carbon dioxide.
 
-**Exam clue:** FiO2 inspired oxygen fraction ko refer karta hai.
+**Exam clue:** FiO2 is inspired oxygen fraction.
 
 **Academic reference:** [Direct source](https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1551,20 +1551,20 @@
 - **C.** Arterial oxygen content
 - **D.** Level of agitation or sedation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Level of agitation or sedation**
 
-- **A.** Galat: Liver synthetic function ke liye coagulation aur other clinical measures use hote hain.
-- **B.** Galat: Renal filtration eGFR ya renal measures se assess hoti hai.
-- **C.** Galat: Oxygen content hemoglobin aur saturation jaise variables se estimate hota hai.
-- **D.** Sahi: RASS bedside arousal aur agitation ko standardized scale par describe karta hai.
+- **A.** Incorrect: Liver synthetic function requires other clinical and laboratory tests.
+- **B.** Incorrect: Renal filtration is assessed with renal measures such as creatinine-based estimates.
+- **C.** Incorrect: Arterial oxygen content depends on oxygenation and hemoglobin, not RASS.
+- **D.** Correct: RASS is a structured bedside scale for levels of agitation and sedation, from increased agitation to reduced responsiveness. Use it alongside context and the sedation target.
 
-**Exam clue:** RASS arousal aur agitation describe karta hai.
+**Exam clue:** RASS measures agitation and sedation.
 
 **Academic reference:** [Direct source](https://www.sccm.org/SCCM/media/SCCM/PDFs/Agitation-Richmond-Agitation-Sedation-Scale.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1579,20 +1579,20 @@
 - **C.** Organ flow and microcirculatory effectiveness can differ despite the same arterial pressure
 - **D.** Urine output is irrelevant whenever MAP values match
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Organ flow and microcirculatory effectiveness can differ despite the same arterial pressure**
 
-- **A.** Galat: Pressure cardiac output alone establish nahi karta hai.
-- **B.** Galat: Mottling poor perfusion ka possible sign hai, context zaroori hai.
-- **C.** Sahi: MAP pressure marker hai, lekin cardiac flow, vascular distribution, venous pressure aur organ status vary kar sakte hain. Clinical endpoints bhi assess karne hain.
-- **D.** Galat: Oliguria organ function concern ho sakta hai even if pressure similar ho.
+- **A.** Incorrect: Mean arterial pressure is affected by both cardiac output and vascular resistance, so equal pressure does not establish equal flow.
+- **B.** Incorrect: Mottling may reflect inadequate blood supply and warrants evaluation.
+- **C.** Correct: Organ blood flow and small-vessel perfusion can differ at an identical MAP. Compare examination, urine output, mental status, lactate and other monitoring rather than relying on pressure alone.
+- **D.** Incorrect: Urine output is relevant to the broader organ perfusion assessment.
 
-**Exam clue:** Same pressure se same tissue flow assume mat karo.
+**Exam clue:** Pressure alone does not establish adequate tissue perfusion.
 
 **Academic reference:** [Direct source](https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1605,20 +1605,20 @@
 - **C.** Cardiac output
 - **D.** Respiratory minute volume
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Cardiac output**
 
-- **A.** Galat: Saturation hemoglobin oxygen binding percentage describe karti hai.
-- **B.** Galat: SVR opposition to blood flow hai, output itself nahi.
-- **C.** Sahi: Cardiac output heart rate times stroke volume se calculate hota hai.
-- **D.** Galat: Minute ventilation breathed gas volume hai.
+- **A.** Incorrect: Arterial oxygen saturation measures hemoglobin oxygenation, not volume pumped per minute.
+- **B.** Incorrect: Systemic vascular resistance reflects opposition to blood flow.
+- **C.** Correct: Cardiac output equals heart rate multiplied by stroke volume, commonly expressed in litres per minute.
+- **D.** Incorrect: Respiratory minute volume measures ventilation per minute.
 
-**Exam clue:** Cardiac output per-minute flow hota hai.
+**Exam clue:** Cardiac output = heart rate × stroke volume.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1631,20 +1631,20 @@
 - **C.** Lactate is improving, but persistent clinical hypoperfusion still requires urgent reassessment
 - **D.** The initial lactate must have been a laboratory error
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Lactate is improving, but persistent clinical hypoperfusion still requires urgent reassessment**
 
-- **A.** Galat: Trend improvement alone ongoing shock resolve hona establish nahi karta hai.
-- **B.** Galat: Lactate normal physiology mein present hota hai aur clinical delay unsafe hai.
-- **C.** Sahi: Lactate decrease encouraging ho sakta hai, lekin continuing organ perfusion signs concerning hain. Patient endpoints jointly assess karne chahiye.
-- **D.** Galat: Improving value first result ko invalid prove nahi karti hai.
+- **A.** Incorrect: An improving laboratory marker alone does not establish a successful resuscitation.
+- **B.** Incorrect: Assessment should not wait for lactate normalization when concerning clinical signs persist.
+- **C.** Correct: Lactate has decreased, but hypotension, mottling and confusion remain serious signs of possible hypoperfusion. Urgently reassess circulation, cause and response to treatment.
+- **D.** Incorrect: A decrease after intervention does not prove the initial result was erroneous.
 
-**Exam clue:** Improving marker ke saath clinical trajectory bhi dekho.
+**Exam clue:** Interpret lactate trends alongside clinical perfusion.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1657,20 +1657,20 @@
 - **C.** Remove the patient identification from the monitor
 - **D.** Measurement system integrity and dynamic response following the equipment change
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Measurement system integrity and dynamic response following the equipment change**
 
-- **A.** Galat: Unverified reading se dose change unsafe ho sakta hai.
-- **B.** Galat: Equipment change alone arrhythmia prove nahi karti hai.
-- **C.** Galat: Identification measurement quality fix nahi karti aur safety risk badhati hai.
-- **D.** Sahi: Line components measurement response alter kar sakte hain. Function verify aur clinical correlation karna important hai before titration.
+- **A.** Incorrect: Changing medication solely because a newly altered measurement system reports a different pressure may be unsafe.
+- **B.** Incorrect: A measurement change after equipment adjustment does not establish arrhythmia.
+- **C.** Incorrect: Removing identification is unrelated and unsafe.
+- **D.** Correct: Check the arterial-line system, connections, transducer setup and dynamic response according to protocol. Correlate with other clinical pressure measurements before titration based on a potentially inaccurate reading.
 
-**Exam clue:** Equipment change ke baad pressure signal verify karo.
+**Exam clue:** Verify changed measurement equipment before acting on a new reading.
 
 **Academic reference:** [Direct source](https://assets.hse.ie/media/documents/Arterial_lines_management_2023.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1683,20 +1683,20 @@
 - **C.** Cancel all antimicrobial doses without confirmation
 - **D.** Continue both regimens indefinitely without review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Verify the revised order and ensure the new schedule replaces rather than unintentionally duplicates the prior regimen**
 
-- **A.** Galat: Culture results treatment refinement mein useful ho sakte hain.
-- **B.** Sahi: De-escalation mein duplicate administration prevent karna important hai. Updated prescription aur timing verify honi chahiye.
-- **C.** Galat: Antimicrobial plan clinician direction se modify hota hai.
-- **D.** Galat: Unintended overlap adverse effect aur unnecessary exposure badha sakta hai.
+- **A.** Incorrect: Microbiology helps clinicians select targeted therapy.
+- **B.** Correct: De-escalation means narrowing treatment when clinically appropriate. Verify the new prescription and schedule and ensure the old regimen is discontinued as ordered to avoid unintended duplication.
+- **C.** Incorrect: Do not independently cancel prescribed therapy without confirmation.
+- **D.** Incorrect: Unreviewed duplicate treatment increases adverse effects and unnecessary exposure.
 
-**Exam clue:** Updated antimicrobial regimen reconcile karo.
+**Exam clue:** Check reconciliation when an antimicrobial regimen changes.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1709,20 +1709,20 @@
 - **C.** An isolated thyroid hormone excess
 - **D.** Primary left ventricular failure causing pulmonary edema
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Reduced effective circulating volume**
 
-- **A.** Sahi: Fluid loss aur low filling signs hypovolemia support karte hain, clinical evaluation zaroori hai.
-- **B.** Galat: Presentation mein primary intracranial process ka evidence nahi diya gaya hai.
-- **C.** Galat: Hormone excess tachycardia cause kar sakta hai, but acute GI fluid loss aur low venous filling stronger clues hain.
-- **D.** Galat: Yahan fluid loss aur congestion absence volume depletion ko zyada support karte hain.
+- **A.** Correct: Fluid losses can reduce circulating volume, venous return and tissue perfusion. The low filling signs and lack of pulmonary congestion support hypovolemia.
+- **B.** Incorrect: Raised intracranial pressure does not explain the fluid-loss pattern.
+- **C.** Incorrect: Thyroid hormone excess is not the most direct explanation for these findings.
+- **D.** Incorrect: Primary left ventricular failure with pulmonary edema usually has evidence of congestion, absent here.
 
-**Exam clue:** Mechanism ko volume loss aur filling signs se match karo.
+**Exam clue:** Fluid loss and low filling signs support reduced circulating volume.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1735,20 +1735,20 @@
 - **C.** 80% increase, mandating unlimited fluids
 - **D.** 25% increase, indicating the observed preload response but not automatically proving further IV fluid is safe
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 25% increase, indicating the observed preload response but not automatically proving further IV fluid is safe**
 
-- **A.** Galat: Volume rise hua, decrease nahi. Contractility conclusion alone possible nahi.
-- **B.** Galat: 12 mL absolute difference hai, percent change 25% hai.
-- **C.** Galat: 48 divided by 60 ratio 80% hai, increase nahi. Unlimited fluid unsafe hai.
-- **D.** Sahi: Difference 12 mL hai. 12 divided by 48 times 100 equals 25%. Fluid responsiveness aur fluid tolerance separate assessments hain.
+- **A.** Incorrect: Stroke volume increased, not decreased.
+- **B.** Incorrect: The absolute rise is 12 mL, but the relative rise is not 12%.
+- **C.** Incorrect: The relative change is not 80%, and fluid responsiveness does not establish unlimited safety.
+- **D.** Correct: (60−48)/48 ×100=25%. This shows a response during the reversible assessment. Consider tissue perfusion, fluid overload risk and the clinical team's plan before administering further fluids.
 
-**Exam clue:** Fluid responsiveness aur fluid tolerance separate hain.
+**Exam clue:** Fluid responsiveness is not the same as an indication for more fluid.
 
 **Academic reference:** [Direct source](https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1761,20 +1761,20 @@
 - **C.** Mean arterial pressure
 - **D.** Pulse pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Pulse pressure**
 
-- **A.** Galat: CVP central venous system pressure hai.
-- **B.** Galat: ICP skull ke andar pressure represent karta hai.
-- **C.** Galat: MAP cardiac cycle ka average pressure estimate karta hai.
-- **D.** Sahi: Pulse pressure systolic minus diastolic BP hai, jo pulsatile pressure difference batata hai.
+- **A.** Incorrect: Central venous pressure measures pressure in the central veins.
+- **B.** Incorrect: Intracranial pressure is the pressure within the skull.
+- **C.** Incorrect: MAP estimates average arterial pressure over the cardiac cycle.
+- **D.** Correct: Pulse pressure equals systolic minus diastolic arterial pressure.
 
-**Exam clue:** Pulse pressure systolic minus diastolic hota hai.
+**Exam clue:** Pulse pressure = systolic BP − diastolic BP.
 
 **Academic reference:** [Direct source](https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1787,20 +1787,20 @@
 - **C.** Obstructive shock
 - **D.** Hypovolemic shock
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Obstructive shock**
 
-- **A.** Galat: Distributive shock abnormal vascular distribution aur tone se hota hai.
-- **B.** Galat: Cardiogenic shock mein primary pump function impaired hota hai.
-- **C.** Sahi: Mechanical blockage filling ya outflow restrict karta hai, jaise tamponade ya severe PE mein ho sakta hai.
-- **D.** Galat: Hypovolemic shock circulating volume ki kami se hota hai.
+- **A.** Incorrect: Distributive shock involves abnormal vascular tone and distribution of blood.
+- **B.** Incorrect: Cardiogenic shock is primarily failure of the heart's pump function.
+- **C.** Correct: Obstructive shock occurs when a mechanical impediment prevents adequate filling or outflow despite potentially intact myocardial contraction.
+- **D.** Incorrect: Hypovolemic shock results from insufficient effective circulating blood volume.
 
-**Exam clue:** Obstructive shock mein circulation ka mechanical blockage hota hai.
+**Exam clue:** Obstructive shock: impaired filling or outflow from a mechanical cause.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1813,20 +1813,20 @@
 - **C.** Replace clinical assessment with a repeat cholesterol measurement
 - **D.** Wait for fever to exceed a fixed threshold before assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Continue urgent clinical assessment because a normal lactate alone cannot exclude sepsis**
 
-- **A.** Sahi: Sepsis clinical diagnosis hai. Single normal biomarker organ dysfunction aur infection concern ko remove nahi karta hai.
-- **B.** Galat: Normal lactate se sepsis reliably rule out nahi hota hai.
-- **C.** Galat: Cholesterol acute infection evaluation ka appropriate substitute nahi hai.
-- **D.** Galat: Sepsis fever ke bina bhi ho sakta hai.
+- **A.** Correct: Sepsis is a clinical syndrome of infection with organ dysfunction. A normal lactate cannot exclude it. Continue urgent evaluation and treatment coordination.
+- **B.** Incorrect: A single normal biomarker cannot rule out sepsis.
+- **C.** Incorrect: Cholesterol does not replace acute infection and organ dysfunction assessment.
+- **D.** Incorrect: A fixed fever threshold is not required; patients with sepsis may lack fever.
 
-**Exam clue:** Normal biomarker se sepsis rule out nahi hota.
+**Exam clue:** Normal lactate does not rule out sepsis.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1839,20 +1839,20 @@
 - **C.** Fluid restriction
 - **D.** Antipyresis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Source control**
 
-- **A.** Sahi: Source control infection ke continuing anatomical focus ko address karta hai.
-- **B.** Galat: Sedation titration comfort aur alertness target karta hai, infection focus nahi.
-- **C.** Galat: Fluid restriction infection focus remove nahi karti hai.
-- **D.** Galat: Antipyresis temperature symptoms reduce kar sakti hai, focus eliminate nahi karti.
+- **A.** Correct: Source control identifies and addresses the anatomical focus, for example drainage of an infected collection when indicated, along with appropriate antimicrobials and supportive care.
+- **B.** Incorrect: Sedation titration adjusts sedative dosing.
+- **C.** Incorrect: Fluid restriction alters fluid intake but does not remove an infection focus.
+- **D.** Incorrect: Antipyresis reduces fever rather than eliminating the infectious source.
 
-**Exam clue:** Source control ongoing infection focus ko address karta hai.
+**Exam clue:** Source control addresses the underlying anatomical infection focus.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1865,20 +1865,20 @@
 - **C.** Cardiac output
 - **D.** Pulse pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Stroke volume**
 
-- **A.** Sahi: Stroke volume ek heartbeat mein eject hua blood volume hai.
-- **B.** Galat: Ejection fraction end-diastolic volume ka ejected percentage hai.
-- **C.** Galat: Cardiac output ek minute ka total blood flow hai.
-- **D.** Galat: Pulse pressure systolic aur diastolic pressure ka difference hai.
+- **A.** Correct: Stroke volume is the amount of blood ejected by a ventricle during one heartbeat.
+- **B.** Incorrect: Ejection fraction is the percentage of end-diastolic blood ejected per contraction.
+- **C.** Incorrect: Cardiac output is the volume pumped per minute.
+- **D.** Incorrect: Pulse pressure is the difference between systolic and diastolic BP.
 
-**Exam clue:** Stroke volume ek beat ka eject hua volume hai.
+**Exam clue:** Stroke volume is mL per beat; cardiac output is volume per minute.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1891,20 +1891,20 @@
 - **C.** Apply direct pressure and ignore subsequent symptoms
 - **D.** Increase the infusion despite the abnormal site
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Suspect extravasation and promptly activate the local medication-specific management protocol**
 
-- **A.** Sahi: Vasoactive drug tissue mein leak ho kar ischemic injury kar sakta hai, isliye prompt protocol action zaroori hai.
-- **B.** Galat: Systemic response local tissue safety establish nahi karta hai.
-- **C.** Galat: Pressure alone extravasation management ka substitute nahi hai.
-- **D.** Galat: Leak suspicion mein increase se tissue injury badh sakti hai.
+- **A.** Correct: New local blanching and discomfort during a peripheral vasopressor infusion may indicate extravasation, which can injure tissue. Stop infusion through the affected site according to the medication-specific protocol, obtain prompt help and coordinate continued hemodynamic support safely.
+- **B.** Incorrect: Systemic BP improvement does not prove the IV site is safe.
+- **C.** Incorrect: Pressure and ignoring symptoms can delay appropriate treatment.
+- **D.** Incorrect: Increasing infusion through a potentially infiltrated site may worsen tissue injury.
 
-**Exam clue:** Peripheral vasoactive infusion mein site changes report karo.
+**Exam clue:** Suspect vasopressor extravasation with new local blanching or pain.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1917,20 +1917,20 @@
 - **C.** Interpret only the last normal pressure reading
 - **D.** Assume oliguria always means more fluid is needed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Catheter patency, output trend, fluid status and overall perfusion with clinical escalation**
 
-- **A.** Galat: Measured output inaccurate ho sakta hai if tubing compromised ho, so patency verify karna chahiye.
-- **B.** Sahi: Adequate BP alone renal perfusion guarantee nahi karta. Obstruction aur renal dysfunction dono consider karne hain.
-- **C.** Galat: Historical BP current renal output concern resolve nahi karti hai.
-- **D.** Galat: Oliguria ke multiple causes hain aur blind fluid administration unsafe ho sakti hai.
+- **A.** Incorrect: A single recorded urine volume may be misleading if drainage is obstructed.
+- **B.** Correct: Assess catheter drainage/patency, output trend and fluid status as well as perfusion signs. Escalate new oliguria because low output may reflect obstruction, impaired kidney perfusion or other causes.
+- **C.** Incorrect: An earlier normal pressure does not establish current renal flow.
+- **D.** Incorrect: Oliguria does not always mean more fluid is appropriate; fluid overload and non-volume causes are possible.
 
-**Exam clue:** Urine output ke saath drainage aur perfusion assess karo.
+**Exam clue:** Check drainage and clinical perfusion before interpreting new oliguria.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1943,20 +1943,20 @@
 - **C.** The serum sodium concentration alone
 - **D.** Total recorded fluid input minus total recorded output over a defined period
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Total recorded fluid input minus total recorded output over a defined period**
 
-- **A.** Galat: Rate actual intake aur output ka full record nahi hai.
-- **B.** Galat: Urine color intake-output difference nahi batata hai.
-- **C.** Galat: Serum sodium concentration fluid balance se linked ho sakti hai, par same value nahi.
-- **D.** Sahi: Accumulated input aur output ka difference fluid balance ka documented estimate hai.
+- **A.** Incorrect: An infusion rate is only one part of intake.
+- **B.** Incorrect: Urine colour is not a volume-based balance.
+- **C.** Incorrect: Serum sodium reflects concentration, not net recorded fluid.
+- **D.** Correct: Cumulative fluid balance is all recorded intake minus all recorded output over the specified interval. Interpret with clinical assessment and documentation accuracy.
 
-**Exam clue:** Fluid balance mein time period aur measured volumes include karo.
+**Exam clue:** Net balance = input minus output over time.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1969,20 +1969,20 @@
 - **C.** All antibiotics must be independently stopped immediately
 - **D.** The pain should be ignored until antibiotics are completed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A possible unaddressed infectious focus needing source-control review**
 
-- **A.** Galat: Pressure response alone source eradication proof nahi hai.
-- **B.** Sahi: Antibiotics ke bawajood anatomical focus persist kar sakta hai. New local symptoms team ko source control consider karne mein help karte hain.
-- **C.** Galat: Medication modification treating clinician ke assessment se honi chahiye.
-- **D.** Galat: New concerning local symptoms timely review require karte hain.
+- **A.** Incorrect: Improved pressure does not prove infection has resolved.
+- **B.** Correct: New focal pain despite antimicrobial therapy may indicate an unaddressed anatomical infection source or another complication. Promptly communicate the finding for source-control and clinical review.
+- **C.** Incorrect: Do not independently stop antibiotics based on this symptom.
+- **D.** Incorrect: Ignoring worsening focal findings may delay necessary treatment.
 
-**Exam clue:** Improved pressure se infection focus resolution prove nahi hoti.
+**Exam clue:** New local findings require reassessment even after circulation improves.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1995,20 +1995,20 @@
 - **C.** Serum total cholesterol
 - **D.** Serum vitamin D
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Blood lactate**
 
-- **A.** Galat: HbA1c long-term glucose exposure batata hai, immediate resuscitation response nahi.
-- **B.** Sahi: Lactate ka trend illness severity aur perfusion context samajhne mein madad karta hai, lekin yeh specific diagnosis nahi hai.
-- **C.** Galat: Cholesterol acute sepsis perfusion trend ka usual marker nahi hai.
-- **D.** Galat: Vitamin D nutritional status se related hai, rapid shock monitoring nahi.
+- **A.** Incorrect: HbA1c assesses longer-term glucose exposure rather than acute perfusion.
+- **B.** Correct: Blood lactate is often measured and trended as one indicator of acute illness severity and response, with clinical context because elevated lactate is not specific to hypoperfusion.
+- **C.** Incorrect: Cholesterol is not routinely used to trend acute sepsis resuscitation.
+- **D.** Incorrect: Vitamin D is not an acute resuscitation marker.
 
-**Exam clue:** Lactate ko context ke saath interpret karo.
+**Exam clue:** Trend lactate alongside examination and organ function.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2021,20 +2021,20 @@
 - **C.** +690 mL
 - **D.** +990 mL
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. +990 mL**
 
-- **A.** Galat: Dono corrections balance increase karte hain, reduce nahi.
-- **B.** Galat: Yeh carrier omission ignore karta hai.
-- **C.** Galat: Yeh drain duplicate ko wrong direction mein adjust karta hai.
-- **D.** Sahi: Omitted intake +240 add karta hai aur duplicated output 150 remove karne se +150 add hota hai. 600 plus 240 plus 150 equals 990.
+- **A.** Incorrect: Subtracting both omissions incorrectly reduces the balance.
+- **B.** Incorrect: Adding only the duplicate-output correction misses omitted input.
+- **C.** Incorrect: Adding 240 but subtracting the duplicate 150 uses the wrong direction.
+- **D.** Correct: Corrected balance is +600+240+150=+990 mL. The omitted intake raises the balance, and removing extra recorded output raises it further.
 
-**Exam clue:** Balance correction mein intake aur output errors ki direction dekho.
+**Exam clue:** Omitted intake and double-counted output both require positive corrections.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2047,20 +2047,20 @@
 - **C.** Intrathoracic pressure
 - **D.** Diastolic pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Systolic pressure**
 
-- **A.** Galat: Venous system normally lower pressure compartment hai.
-- **B.** Sahi: Systolic pressure ventricular ejection ke dauran arterial pressure ka peak hai.
-- **C.** Galat: Intrathoracic pressure breathing aur thoracic mechanics se linked hai.
-- **D.** Galat: Diastolic pressure ventricular relaxation ke dauran lower value hai.
+- **A.** Incorrect: Venous pressure refers to the venous side of circulation.
+- **B.** Correct: Systolic pressure is the peak arterial pressure during ventricular ejection.
+- **C.** Incorrect: Intrathoracic pressure is pressure within the chest.
+- **D.** Incorrect: Diastolic pressure is the lower arterial pressure between beats.
 
-**Exam clue:** Systolic pressure ejection phase ka peak hai.
+**Exam clue:** Systolic pressure is the peak during ventricular contraction.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2073,20 +2073,20 @@
 - **C.** Promptly escalate the difficulty so cultures and timely treatment can be coordinated without undue delay
 - **D.** Collect specimens from an unlabeled tube and guess the identity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Promptly escalate the difficulty so cultures and timely treatment can be coordinated without undue delay**
 
-- **A.** Galat: Treating team ko difficulty aur decision communicate karna zaroori hai.
-- **B.** Galat: Sepsis time-sensitive emergency hai, indefinite delay harmful ho sakta hai.
-- **C.** Sahi: Cultures diagnostic value rakhte hain, lekin urgent antimicrobial therapy ko unnecessary delay nahi karna chahiye.
-- **D.** Galat: Incorrect identification result attribution unsafe banati hai.
+- **A.** Incorrect: Do not abandon an authorized culture order without communicating the problem.
+- **B.** Incorrect: Cultures should ideally precede antimicrobials but difficulty must not cause undue treatment delay.
+- **C.** Correct: Escalate promptly so the team can coordinate safe specimen collection and time-critical antimicrobial therapy; follow identification and local sepsis protocols.
+- **D.** Incorrect: Unlabeled samples risk serious identification error and are unacceptable.
 
-**Exam clue:** Cultures aur urgent treatment ko promptly coordinate karo.
+**Exam clue:** Obtain cultures promptly, ideally before antibiotics, without undue treatment delay.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2101,20 +2101,20 @@
 - **C.** Assume widened QRS is a normal variation because the first tracing was narrower
 - **D.** Escalate immediately for specialist toxicology and cardiovascular support based on evolving clinical abnormalities
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Escalate immediately for specialist toxicology and cardiovascular support based on evolving clinical abnormalities**
 
-- **A.** Galat: Waiting dangerous cardiovascular deterioration ko miss kar sakta hai.
-- **B.** Galat: Antidote selection exposure aur clinical findings par depend karta hai. Specialist direction necessary hai.
-- **C.** Galat: New change acute toxicity ya other pathology ka concern badhata hai.
-- **D.** Sahi: Worsening ECG conduction aur BP toxicity severity indicate kar sakte hain. Exact drug identification pending hone par bhi urgent care chahiye.
+- **A.** Incorrect: Uncertain medication identity does not justify delaying urgent reporting of worsening circulation.
+- **B.** Incorrect: Antidotes depend on the exposure and clinical findings and should be administered only with appropriate authorized guidance.
+- **C.** Incorrect: A newly widened QRS in a deteriorating poisoned patient is an important change, not automatically normal variation.
+- **D.** Correct: Recurrent hypotension and new QRS widening may indicate serious cardiotoxicity or conduction disturbance. Escalate immediately for toxicology and cardiovascular assessment and support while identifying the exposure.
 
-**Exam clue:** New ECG changes toxicity escalation demand kar sakte hain.
+**Exam clue:** Manage evolving physiological toxicity before the exact substance is known.
 
 **Academic reference:** [Direct source](https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001380)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2127,20 +2127,20 @@
 - **C.** Primary bacterial skin infection
 - **D.** Primary dehydration without breathing impairment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Respiratory impairment from submersion or immersion**
 
-- **A.** Sahi: Drowning process mein liquid exposure se breathing impair hoti hai aur hypoxia develop ho sakti hai.
-- **B.** Galat: Hearing loss respiratory impairment nahi hai.
-- **C.** Galat: Infection later complication ho sakti hai, defining immediate mechanism nahi.
-- **D.** Galat: Dehydration drowning process define nahi karta hai.
+- **A.** Correct: Drowning is respiratory impairment resulting from submersion or immersion in liquid. Immediate care focuses on breathing and oxygenation.
+- **B.** Incorrect: Hearing loss does not define drowning.
+- **C.** Incorrect: Skin infection is not the primary immediate physiological problem.
+- **D.** Incorrect: Dehydration alone does not define drowning.
 
-**Exam clue:** Drowning respiratory impairment ka process hai.
+**Exam clue:** Drowning is respiratory impairment after immersion or submersion.
 
 **Academic reference:** [Direct source](https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001380)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2153,20 +2153,20 @@
 - **C.** Diagnose heat rash from confusion alone
 - **D.** Encourage unrestricted water intake before assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Urgent clinical assessment including electrolyte status and appropriate temperature evaluation**
 
-- **A.** Galat: Severe exertional illness mein skin burn mandatory sign nahi hai.
-- **B.** Sahi: Heat illness aur dilutional hyponatremia both possible hain. Confusion mein targeted assessment zaroori hai.
-- **C.** Galat: Heat rash skin disorder hai aur confusion explain nahi karta hai.
-- **D.** Galat: Excess water possible hyponatremia worsen kar sakta hai.
+- **A.** Incorrect: Heat-related illness can occur without a skin burn.
+- **B.** Correct: Confusion after exertion and excessive plain-water intake can reflect heat illness, electrolyte disturbance or both. Urgently assess clinical status, core temperature and electrolyte findings according to protocol.
+- **C.** Incorrect: Heat rash is a skin condition and does not explain altered consciousness.
+- **D.** Incorrect: Unrestricted extra water could worsen dilutional hyponatremia before assessment.
 
-**Exam clue:** Exertional confusion mein temperature aur electrolytes dono consider karo.
+**Exam clue:** Exertional confusion requires temperature and electrolyte assessment.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2179,20 +2179,20 @@
 - **C.** Hemoglobin
 - **D.** Creatinine
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Hemoglobin**
 
-- **A.** Galat: Albumin plasma transport protein hai, COHb form nahi karta hai.
-- **B.** Galat: Fibrinogen coagulation protein hai.
-- **C.** Sahi: Carbon monoxide hemoglobin se bind karke oxygen transport impair kar sakta hai.
-- **D.** Galat: Creatinine muscle metabolism waste marker hai.
+- **A.** Incorrect: Albumin is a plasma protein, not the primary oxygen-carrying component forming carboxyhemoglobin.
+- **B.** Incorrect: Fibrinogen participates in blood clot formation.
+- **C.** Correct: Carbon monoxide binds hemoglobin to form carboxyhemoglobin, impairing normal oxygen transport and tissue oxygenation.
+- **D.** Incorrect: Creatinine is a metabolic waste marker, not the oxygen-carrying protein.
 
-**Exam clue:** CO hemoglobin se bind karke COHb bana sakta hai.
+**Exam clue:** Carbon monoxide binds hemoglobin.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2205,20 +2205,20 @@
 - **C.** Local improvement does not rule out evolving neurotoxic respiratory risk
 - **D.** Delay assessment until complete inability to breathe occurs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Local improvement does not rule out evolving neurotoxic respiratory risk**
 
-- **A.** Galat: Local swelling systemic neurotoxic effects ka reliable measure nahi hai.
-- **B.** Galat: New weakness ko harmless assume karna unsafe hai.
-- **C.** Sahi: Ptosis aur weak cough neuromuscular weakness suggest karte hain. Airway aur ventilation review urgently chahiye despite local improvement.
-- **D.** Galat: Weak cough early respiratory compromise ka sign ho sakta hai.
+- **A.** Incorrect: Local swelling can improve while systemic venom effects progress.
+- **B.** Incorrect: New drooping eyelids may indicate neurotoxicity and should not be dismissed.
+- **C.** Correct: Ptosis and weak cough can signal developing neuromuscular weakness after snakebite, including respiratory muscle involvement. Urgently reassess breathing and escalate to the specialist team.
+- **D.** Incorrect: Waiting for complete respiratory failure delays lifesaving support.
 
-**Exam clue:** Local improvement systemic weakness rule out nahi karti.
+**Exam clue:** Local snakebite improvement does not exclude evolving neurotoxicity.
 
 **Academic reference:** [Direct source](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2025/01/Standard-Treatment-Guidelines-for-Management-of-Snake-Bite.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2231,20 +2231,20 @@
 - **C.** Toxidrome
 - **D.** Prodrome of infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Toxidrome**
 
-- **A.** Galat: Antibiogram antimicrobial susceptibility ka record hai.
-- **B.** Galat: Dermatome spinal nerve ke sensory skin area ko kehte hain.
-- **C.** Sahi: Toxidrome signs aur symptoms ka pattern hai jo toxin category suggest kar sakta hai.
-- **D.** Galat: Prodrome illness se pehle symptoms ka general phase hai, toxic pattern specifically nahi.
+- **A.** Incorrect: An antibiogram summarizes antimicrobial susceptibility patterns.
+- **B.** Incorrect: A dermatome describes skin supplied by a spinal nerve root.
+- **C.** Correct: A toxidrome is a recognizable cluster of signs and symptoms associated with a class of toxic exposures; it helps guide assessment but does not prove the substance.
+- **D.** Incorrect: An infection prodrome refers to early symptoms before the full illness develops.
 
-**Exam clue:** Toxidrome ek characteristic clinical pattern hai.
+**Exam clue:** Toxidrome = pattern of findings suggesting a toxic exposure class.
 
 **Academic reference:** [Direct source](https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001380)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2257,20 +2257,20 @@
 - **C.** Tears on intact skin alone
 - **D.** Sweat from intact skin alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Saliva**
 
-- **A.** Sahi: Rabies virus infected animal ke saliva se commonly transmit ho sakta hai, especially broken skin aur mucosa contact par.
-- **B.** Galat: Yeh recognized usual rabies exposure nahi hai.
-- **C.** Galat: Intact skin contact alone typical exposure category nahi hai.
-- **D.** Galat: Intact skin contact without relevant exposure generally rabies transmission route nahi hai.
+- **A.** Correct: Saliva from a potentially rabid mammal can transmit rabies virus through broken skin or mucous membranes. Prompt risk assessment and post-exposure care are important.
+- **B.** Incorrect: Urine contact with intact skin alone is not the described rabies transmission route.
+- **C.** Incorrect: Tears on intact skin alone do not describe the exposure in the question.
+- **D.** Incorrect: Sweat from intact skin alone is not the identified infectious saliva exposure.
 
-**Exam clue:** Saliva aur broken skin contact rabies risk mein important hai.
+**Exam clue:** Rabies risk includes potentially infectious saliva on broken skin or mucosa.
 
 **Academic reference:** [Direct source](https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/National-Guidelines-for-Rabies-Prophylaxis.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2283,20 +2283,20 @@
 - **C.** Cellulitis
 - **D.** Heat rash
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Heat rash**
 
-- **A.** Galat: Frostbite freezing tissue injury hai.
-- **B.** Galat: Cold urticaria cold stimulus ke baad wheals deti hai.
-- **C.** Galat: Cellulitis deeper skin infection hoti hai aur usually focal warmth erythema se present hoti hai.
-- **D.** Sahi: Sweat duct obstruction se prickly small lesions ho sakte hain, especially hot humid settings mein.
+- **A.** Incorrect: Frostbite is injury from freezing, not sweat-related skin irritation.
+- **B.** Incorrect: Cold urticaria is triggered by cold exposure.
+- **C.** Incorrect: Cellulitis is a bacterial skin infection typically involving spreading tenderness and warmth.
+- **D.** Correct: Heat rash occurs when sweat ducts become blocked or irritated, often causing itchy small bumps in hot, sweaty areas.
 
-**Exam clue:** Heat rash sweat-related skin condition hai.
+**Exam clue:** Heat and sweat with small itchy papules suggest heat rash.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2309,20 +2309,20 @@
 - **C.** Keep the prescribed prophylaxis schedule unless the qualified clinician changes it
 - **D.** Stop the schedule once the wound closes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Keep the prescribed prophylaxis schedule unless the qualified clinician changes it**
 
-- **A.** Galat: Ointment vaccine-induced immunity ka substitute nahi hai.
-- **B.** Galat: Rabies symptoms aane ke baad prevention ka opportunity lost ho sakta hai.
-- **C.** Sahi: Skin healing rabies exposure risk resolve hona prove nahi karti. Prescribed course follow karna important hai.
-- **D.** Galat: Wound closure prophylaxis completion criterion nahi hai.
+- **A.** Incorrect: Ointment cannot substitute for prescribed rabies prophylaxis.
+- **B.** Incorrect: Rabies prophylaxis is intended to prevent disease before symptoms develop; waiting for symptoms is dangerous.
+- **C.** Correct: Wound healing does not prove the rabies risk has ended. Keep the prescribed vaccine and follow-up schedule unless the treating clinician changes it after appropriate assessment.
+- **D.** Incorrect: Closing of the wound does not establish immune protection.
 
-**Exam clue:** Wound healing prophylaxis completion ka substitute nahi hai.
+**Exam clue:** Continue prescribed rabies prophylaxis even after wound healing.
 
 **Academic reference:** [Direct source](https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/National-Guidelines-for-Rabies-Prophylaxis.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2335,20 +2335,20 @@
 - **C.** A reliable core temperature measurement
 - **D.** A recent outdoor ambient temperature reading
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. A reliable core temperature measurement**
 
-- **A.** Galat: Touch severe thermal illness severity accurately quantify nahi karta hai.
-- **B.** Galat: Skin temperature environment se affected ho kar core ko miss kar sakti hai.
-- **C.** Sahi: Core measurement internal body temperature better reflect karta hai, jo severe thermal illness assessment mein important hai.
-- **D.** Galat: Ambient temperature exposure batata hai, patient core temperature nahi.
+- **A.** Incorrect: Touch is an unreliable estimate of deep body temperature.
+- **B.** Incorrect: A skin strip measures surface temperature and may be misleading in severe thermal illness.
+- **C.** Correct: Reliable core temperature measurement better reflects internal temperature during suspected severe hypothermia or hyperthermia. Use suitable equipment and do not delay urgent care.
+- **D.** Incorrect: Ambient temperature describes the environment, not the patient's core.
 
-**Exam clue:** Reliable core temperature severe thermal illness mein important hai.
+**Exam clue:** Severe thermal illness calls for reliable core temperature assessment.
 
 **Academic reference:** [Direct source](https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001380)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2361,20 +2361,20 @@
 - **C.** The result can always be ignored if gums are normal
 - **D.** An invasive procedure is risk-free because skin is intact
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Coagulopathy may precede obvious bleeding and needs clinical review**
 
-- **A.** Galat: Abnormal clotting systemic venom effect suggest kar sakta hai.
-- **B.** Sahi: Bleeding visible na ho phir bhi venom-related clotting disturbance possible hai, so lab concern report karna chahiye.
-- **C.** Galat: Absence of gum bleeding systemic coagulopathy exclude nahi karta hai.
-- **D.** Galat: Coagulopathy invasive procedure bleeding risk affect kar sakti hai.
+- **A.** Incorrect: Abnormal coagulation can indicate venom effects, so cannot establish a dry bite.
+- **B.** Correct: Venom-related clotting disturbance may develop before visible bleeding. Communicate the abnormal test urgently and follow the snakebite assessment and bleeding precautions protocol.
+- **C.** Incorrect: Absence of gum bleeding does not exclude a systemic coagulation problem.
+- **D.** Incorrect: Impaired clotting can increase bleeding risk during invasive procedures even when skin initially looks intact.
 
-**Exam clue:** Visible bleeding se pehle clotting disturbance possible hai.
+**Exam clue:** Coagulopathy after snakebite may precede visible bleeding.
 
 **Academic reference:** [Direct source](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2025/01/Standard-Treatment-Guidelines-for-Management-of-Snake-Bite.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2387,20 +2387,20 @@
 - **C.** Duration of therapy
 - **D.** Elimination half-life
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Latency period**
 
-- **A.** Sahi: Latency period exposure aur symptom onset ke beech interval describe karta hai.
-- **B.** Galat: Peak flow respiratory measurement hai, exposure timing nahi.
-- **C.** Galat: Yeh treatment kitni der diya gaya, usko batata hai.
-- **D.** Galat: Half-life body concentration half hone ka pharmacokinetic time hai.
+- **A.** Correct: Latency period is the interval between toxic exposure and onset of symptoms. Delays vary by substance and circumstances.
+- **B.** Incorrect: Peak expiratory flow measures airflow.
+- **C.** Incorrect: Duration of therapy describes treatment length.
+- **D.** Incorrect: Elimination half-life describes the time for drug concentration to fall by half under specified kinetics.
 
-**Exam clue:** Latency exposure aur symptoms ke beech ka interval hai.
+**Exam clue:** Latency means time from exposure to symptoms.
 
 **Academic reference:** [Direct source](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2413,20 +2413,20 @@
 - **C.** Pregnancy prevents the need for oxygen assessment
 - **D.** Mild maternal symptoms always exclude fetal risk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Pregnancy changes fetal risk assessment and may alter specialist oxygen-treatment decisions**
 
-- **A.** Sahi: Fetal exposure risk maternal symptoms se fully assess nahi hota hai. Pregnancy toxicology consultation aur treatment planning mein important hai.
-- **B.** Galat: Exposure circumstances aur maternal evaluation bhi essential hain.
-- **C.** Galat: Oxygen delivery risks pregnancy mein especially important ho sakte hain.
-- **D.** Galat: Maternal clinical state alone fetal exposure severity establish nahi karti hai.
+- **A.** Correct: Carbon monoxide exposure can threaten fetal oxygen delivery even when maternal symptoms are mild. Pregnancy is important for assessment and specialist decisions about oxygen treatment, including potential hyperbaric oxygen.
+- **B.** Incorrect: Gestational age is relevant but does not replace exposure and clinical assessment.
+- **C.** Incorrect: Pregnancy is a reason for careful oxygen assessment, not to omit it.
+- **D.** Incorrect: Mild maternal symptoms do not guarantee fetal safety.
 
-**Exam clue:** CO exposure mein pregnancy risk ko promptly communicate karo.
+**Exam clue:** Always report pregnancy promptly in suspected CO poisoning.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2439,20 +2439,20 @@
 - **C.** Wait for an exact laboratory level before calling help
 - **D.** Maintain airway and effective ventilation while urgent toxicology assessment proceeds
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Maintain airway and effective ventilation while urgent toxicology assessment proceeds**
 
-- **A.** Galat: Identification useful hai but urgent ventilation support higher priority hai.
-- **B.** Galat: Vomiting aspiration ka risk badha sakti hai, especially altered consciousness mein.
-- **C.** Galat: Exact level delayed ho sakta hai aur immediate clinical support urgent hai.
-- **D.** Sahi: Respiratory failure immediate life threat hai. Support ko toxin identification ke liye delay nahi karna chahiye.
+- **A.** Incorrect: Waiting to identify the medication delays management of impaired breathing.
+- **B.** Incorrect: Inducing vomiting in a confused patient risks aspiration and is not appropriate.
+- **C.** Incorrect: Laboratory confirmation should not delay emergency airway support.
+- **D.** Correct: Depressed breathing is an immediate threat. Assess and support airway and ventilation, call urgent help, and continue toxicology evaluation in parallel.
 
-**Exam clue:** Exact toxin pending ho toh bhi life threats treat karo.
+**Exam clue:** Airway and effective ventilation take priority over drug identification.
 
 **Academic reference:** [Direct source](https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001380)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2465,20 +2465,20 @@
 - **C.** Discharge because alertness improved
 - **D.** Repeat the temperature alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Prompt ECG and cardiac injury assessment as clinically indicated**
 
-- **A.** Sahi: CO oxygen delivery impair kar sakta hai aur myocardial injury cause kar sakta hai. Chest pain ko urgent review chahiye.
-- **B.** Galat: Visual assessment chest pain cause identify nahi karta hai.
-- **C.** Galat: Neurological improvement cardiac injury exclude nahi karti hai.
-- **D.** Galat: Temperature alone myocardial injury assess nahi karti hai.
+- **A.** Correct: CO can injure the heart through impaired oxygen delivery and cellular dysfunction. Persistent chest discomfort warrants prompt ECG and clinical cardiac injury assessment as indicated.
+- **B.** Incorrect: Visual acuity does not address possible cardiac injury.
+- **C.** Incorrect: Improved alertness does not rule out cardiac complications.
+- **D.** Incorrect: Temperature alone cannot assess myocardial injury.
 
-**Exam clue:** CO exposure ke baad cardiac symptoms ko report karo.
+**Exam clue:** Persistent chest symptoms after CO exposure require cardiac assessment.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2491,20 +2491,20 @@
 - **C.** A wound exposed to air after dressing removal
 - **D.** A bite in which no clinically relevant venom is injected
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. A bite in which no clinically relevant venom is injected**
 
-- **A.** Galat: Environment dry bite define nahi karta hai.
-- **B.** Galat: Neurotoxicity injected venom effect ka evidence ho sakti hai.
-- **C.** Galat: Wound drying venom injection status establish nahi karta hai.
-- **D.** Sahi: Dry bite mein venom injection absent ho sakta hai. Observation zaroori hai kyunki early symptoms absent hone se alone dry bite prove nahi hota.
+- **A.** Incorrect: A bite's geographic location does not define whether venom was injected.
+- **B.** Incorrect: Severe neurotoxicity indicates clinically significant envenomation.
+- **C.** Incorrect: An uncovered wound is not a dry bite by definition.
+- **D.** Correct: A dry bite is a venomous snakebite without clinically relevant injected venom. Do not assume this at presentation; observe and assess for delayed signs according to specialist guidance.
 
-**Exam clue:** Dry bite ko early appearance se prove mat karo.
+**Exam clue:** Dry bite means no clinically relevant injected venom, not merely no immediate symptoms.
 
 **Academic reference:** [Direct source](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2025/01/Standard-Treatment-Guidelines-for-Management-of-Snake-Bite.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2517,20 +2517,20 @@
 - **C.** Use ambient air temperature as the patient's temperature
 - **D.** Document the lowest displayable number as the true core temperature
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Use suitable low-reading core temperature equipment while continuing necessary assessment and care**
 
-- **A.** Galat: Severe cold illness care measurement limitation ki wajah se delay nahi honi chahiye.
-- **B.** Sahi: Ordinary thermometer ka lower range limited ho sakta hai. Valid core measurement aur clinical state ko consider karna important hai.
-- **C.** Galat: Room temperature core measurement replace nahi karti hai.
-- **D.** Galat: Instrument limit exact patient temperature establish nahi karti hai.
+- **A.** Incorrect: Do not delay essential assessment and care because a standard thermometer cannot read a very low temperature.
+- **B.** Correct: Use appropriate low-reading core temperature equipment while continuing necessary assessment and temperature management according to protocol.
+- **C.** Incorrect: Ambient air temperature cannot substitute for the person's core temperature.
+- **D.** Incorrect: The device's lowest displayable value is not the measured core temperature.
 
-**Exam clue:** Low-range measurement device ki suitability verify karo.
+**Exam clue:** Use thermometers suited to the suspected temperature range.
 
 **Academic reference:** [Direct source](https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001380)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2543,20 +2543,20 @@
 - **C.** Assume every drowning victim has an identical spinal injury
 - **D.** Wait for water to drain before any ventilation assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Provide urgent breathing support while trained staff protect cervical alignment as feasible**
 
-- **A.** Galat: Imaging delay hypoxia ko worsen kar sakta hai.
-- **B.** Sahi: Drowning-related hypoxia immediate threat hai aur injury possibility spinal precautions demand karti hai. Airway aur breathing support priority rehte hain.
-- **C.** Galat: Precautions actual mechanism aur clinical assessment par depend karti hain.
-- **D.** Galat: Breathing support ko unnecessary delay nahi karna chahiye.
+- **A.** Incorrect: Spinal imaging must not delay urgent breathing support.
+- **B.** Correct: Abnormal breathing after submersion requires urgent support. When trauma is plausible, trained staff protect cervical alignment as feasible without compromising lifesaving ventilation.
+- **C.** Incorrect: Spinal injury should be considered based on the mechanism and findings, not presumed in every drowning case.
+- **D.** Incorrect: Do not wait for water drainage before assessing and supporting ventilation.
 
-**Exam clue:** Submersion mein hypoxia aur credible injury dono assess karo.
+**Exam clue:** Prioritize breathing while protecting the spine when trauma is suspected.
 
 **Academic reference:** [Direct source](https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001380)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2569,20 +2569,20 @@
 - **C.** Improved thermoregulation in all circumstances
 - **D.** Impaired evaporative heat loss
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Impaired evaporative heat loss**
 
-- **A.** Galat: Heat aur fluid loss risk still present ho sakte hain.
-- **B.** Galat: Reduced sweating is claim ke against hai.
-- **C.** Galat: Heat adaptation aur medication effects individualized hote hain, guarantee nahi hai.
-- **D.** Sahi: Sweating reduce hone par evaporation se body cooling kam ho sakti hai, especially humidity mein.
+- **A.** Incorrect: Reduced sweating can worsen heat illness rather than eliminate dehydration risk.
+- **B.** Incorrect: Lack of sweat reduces evaporation, not increases it.
+- **C.** Incorrect: Reduced sweating can impair temperature regulation in hot conditions.
+- **D.** Correct: Sweat evaporation normally removes heat, particularly when the body is hot. Drugs that reduce sweating can impair this cooling response; humidity further limits evaporation.
 
-**Exam clue:** Evaporative cooling mein sweating important hai.
+**Exam clue:** Reduced sweating impairs evaporative cooling.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2595,20 +2595,20 @@
 - **C.** Glycated hemoglobin
 - **D.** Fetal hemoglobin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Methemoglobin**
 
-- **A.** Galat: HbA2 normal minor adult hemoglobin component hai.
-- **B.** Sahi: Methemoglobin iron oxidized state mein hota hai aur normal oxygen transport impair karta hai. Co-oximetry abnormal fraction assess kar sakti hai.
-- **C.** Galat: HbA1c long-term glucose exposure marker hai, acute cyanosis form nahi.
-- **D.** Galat: HbF normal developmental hemoglobin hai, exposure-specific oxidized form nahi.
+- **A.** Incorrect: Hemoglobin A2 is a normal minor adult hemoglobin variant.
+- **B.** Correct: Oxidizing exposure can convert hemoglobin iron into a form that cannot carry oxygen effectively, creating methemoglobin. Co-oximetry helps assess dyshemoglobinemia because ordinary pulse oximetry can be misleading.
+- **C.** Incorrect: Glycated hemoglobin reflects longer-term glucose exposure.
+- **D.** Incorrect: Fetal hemoglobin is a normal developmental hemoglobin variant, not the oxidized form.
 
-**Exam clue:** Co-oximetry abnormal hemoglobin fractions assess kar sakti hai.
+**Exam clue:** Oxidizing exposure with unexplained cyanosis can suggest methemoglobinemia.
 
 **Academic reference:** [Direct source](https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001380)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2623,20 +2623,20 @@
 - **C.** Discard the pump without recording the event
 - **D.** Ignore the error if the display remains lit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Ensure safe continuation with verified backup equipment, escalate the fault and preserve device information**
 
-- **A.** Galat: Device fault therapy delivery compromise kar sakta hai.
-- **B.** Sahi: Patient care continuity first hai. Fault report aur device information later investigation support karte hain.
-- **C.** Galat: Fault investigation ke liye event data aur device traceability important hain.
-- **D.** Galat: Display lit hona accurate operation prove nahi karta hai.
+- **A.** Incorrect: Continuing with an unexplained pump error risks incorrect or interrupted delivery.
+- **B.** Correct: Maintain essential therapy safely with verified backup equipment, monitor the patient, escalate the fault and preserve pump details for incident review according to policy.
+- **C.** Incorrect: Discarding without documentation prevents investigation of a potentially unsafe device.
+- **D.** Incorrect: A lit display does not prove accurate delivery.
 
-**Exam clue:** Device fault mein patient care continuity protect karo.
+**Exam clue:** Protect continuous therapy, then report and isolate the malfunctioning pump.
 
 **Academic reference:** [Direct source](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2649,20 +2649,20 @@
 - **C.** Reconcile the conflicting instructions and actual ongoing delivery with the treating team urgently
 - **D.** Give the intermittent dose because electronic orders always prove the infusion has stopped
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Reconcile the conflicting instructions and actual ongoing delivery with the treating team urgently**
 
-- **A.** Galat: Unrelated therapy abruptly stopping patient ko harm kar sakta hai.
-- **B.** Galat: Receiving team ko current therapy uncertainty clearly pata honi chahiye.
-- **C.** Sahi: Active infusion plus new order unintended duplicate dose risk banate hain. Actual delivery aur valid order verify karna chahiye.
-- **D.** Galat: Electronic entry physical delivery status guarantee nahi karti hai.
+- **A.** Incorrect: Stopping unrelated critical infusions may create a separate emergency.
+- **B.** Incorrect: Uncommunicated inconsistent records risk duplicate or omitted doses.
+- **C.** Correct: Reconcile actual infused medicine, active rate, sending documentation and new orders with the treating team before giving the additional dose. Clarify and communicate the verified plan.
+- **D.** Incorrect: An electronic order does not prove an infusion has physically stopped.
 
-**Exam clue:** Record aur actual infusion status reconcile karo.
+**Exam clue:** Reconcile actual delivery and orders before adding medication.
 
 **Academic reference:** [Direct source](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2675,20 +2675,20 @@
 - **C.** Known volume overage
 - **D.** Key vascular occlusion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Keep vein open**
 
-- **A.** Sahi: KVO small maintenance flow setting ko refer karta hai, device aur clinical order ke hisab se meaning use hota hai.
-- **B.** Galat: Ventilation metric infusion setting nahi hai.
-- **C.** Galat: Yeh standard KVO expansion nahi hai.
-- **D.** Galat: Occlusion restricted flow hai, KVO ka intended meaning nahi.
+- **A.** Correct: KVO means keep vein open, a device-specific low-rate infusion mode intended to maintain access. Verify actual setting and clinical order because rates and device behavior can vary.
+- **B.** Incorrect: KVO does not describe ventilation output.
+- **C.** Incorrect: KVO does not mean known volume overage.
+- **D.** Incorrect: KVO does not identify a vascular occlusion.
 
-**Exam clue:** KVO behavior ko device aur prescribed plan se verify karo.
+**Exam clue:** KVO means keep vein open; check the device-specific rate.
 
 **Academic reference:** [Direct source](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2701,20 +2701,20 @@
 - **C.** The complete past medication list alone
 - **D.** The most recent diagnosis without action criteria
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Escalation trigger**
 
-- **A.** Galat: Vague instruction deterioration response delay kar sakti hai.
-- **B.** Sahi: Escalation trigger deterioration par next action aur urgency clear karta hai.
-- **C.** Galat: Medication history useful hai, specific action threshold ko replace nahi karta hai.
-- **D.** Galat: Diagnosis informative hai lekin new deterioration mein next action clear nahi karta hai.
+- **A.** Incorrect: A vague instruction to observe does not identify when rapid response is needed.
+- **B.** Correct: An escalation trigger is a clearly defined finding or threshold for contacting a clinician or activating rapid review. It should be patient-specific and handed over with the action plan.
+- **C.** Incorrect: A medication list alone cannot define deterioration thresholds.
+- **D.** Incorrect: A diagnosis without action criteria does not set an escalation trigger.
 
-**Exam clue:** Escalation trigger next action clear karta hai.
+**Exam clue:** State the finding that should prompt action and who to contact.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/cg83)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2727,20 +2727,20 @@
 - **C.** Prevent every clot without other precautions
 - **D.** Determine the medication dose
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Distinguish arterial access from venous access**
 
-- **A.** Galat: Label blood gas measurement nahi karta hai.
-- **B.** Sahi: Clear arterial label inadvertent venous-medication administration through arterial line ka risk kam karta hai.
-- **C.** Galat: Label mechanical catheter care ka substitute nahi hai.
-- **D.** Galat: Dose prescription se establish hota hai, line label se nahi.
+- **A.** Incorrect: A catheter label cannot calculate oxygen values.
+- **B.** Correct: A clear label identifies arterial rather than venous access, reducing risk of inappropriate arterial medication administration or access confusion.
+- **C.** Incorrect: Labeling alone does not prevent clotting.
+- **D.** Incorrect: Medication dose depends on the prescription and clinical situation.
 
-**Exam clue:** Arterial aur venous routes ko distinctly label karo.
+**Exam clue:** Label arterial access to distinguish it from IV access.
 
 **Academic reference:** [Direct source](https://assets.hse.ie/media/documents/Arterial_lines_management_2023.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2753,20 +2753,20 @@
 - **C.** Low battery alone
 - **D.** Downstream occlusion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Downstream occlusion**
 
-- **A.** Galat: Door alarm set loading issue indicate kar sakta hai, downstream resistance nahi.
-- **B.** Galat: Completion programmed delivery end ko indicate karta hai.
-- **C.** Galat: Low battery electrical power warning hai, fluid path resistance specifically nahi.
-- **D.** Sahi: Downstream occlusion pump ke baad tubing ya catheter flow resistance indicate kar sakta hai.
+- **A.** Incorrect: An open pump door is a distinct device fault.
+- **B.** Incorrect: Completed infusion means intended volume delivery has finished, not necessarily resistance.
+- **C.** Incorrect: Low battery concerns device power.
+- **D.** Correct: A downstream occlusion alarm signals increased resistance on the patient side of the pump. Assess possible tubing or access blockage according to protocol.
 
-**Exam clue:** Occlusion restricted flow ka alarm ho sakta hai.
+**Exam clue:** Downstream occlusion means resistance in the path from pump to patient.
 
 **Academic reference:** [Direct source](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2779,20 +2779,20 @@
 - **C.** Tighten the dressing to maintain the waveform
 - **D.** Continue routine observation because the waveform remains visible
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Assess distal neurovascular status and urgently escalate possible circulation compromise**
 
-- **A.** Sahi: Arterial trace present hone se distal hand perfusion guaranteed nahi hai. New ischemic findings immediate clinical review demand karte hain.
-- **B.** Galat: Arterial line routine IV medication route nahi hai.
-- **C.** Galat: Constriction circulation compromise worsen kar sakti hai.
-- **D.** Galat: Proximal pressure trace distal tissue circulation establish nahi karta hai.
+- **A.** Correct: New pale cool fingers and delayed capillary refill may indicate compromised distal circulation despite a functioning pressure trace. Assess neurovascular status and urgently escalate for arterial-line review.
+- **B.** Incorrect: An arterial line is not intended for routine venous medication administration.
+- **C.** Incorrect: Tightening a dressing could worsen circulation.
+- **D.** Incorrect: A visible pressure waveform does not establish adequate blood flow to the fingers.
 
-**Exam clue:** Pressure waveform ke saath distal perfusion bhi assess karo.
+**Exam clue:** A pressure trace does not rule out distal ischemia.
 
 **Academic reference:** [Direct source](https://assets.hse.ie/media/documents/Arterial_lines_management_2023.pdf)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2805,20 +2805,20 @@
 - **C.** Push against unusual resistance to clear the cannula
 - **D.** Override every alarm and continue without inspection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Assess the limb and tubing, stop unsafe delivery as indicated, and investigate the cause before restarting**
 
-- **A.** Galat: Rate increase obstruction resolve nahi karta aur harm badha sakta hai.
-- **B.** Sahi: Pain aur occlusion infiltrated ya blocked access suggest kar sakte hain. Cause resolve hone se pehle restart unsafe hai.
-- **C.** Galat: Force se tissue injury ya catheter complications ho sakti hain.
-- **D.** Galat: Override underlying obstruction ya tissue injury remove nahi karta hai.
+- **A.** Incorrect: Increasing pump rate cannot resolve an unknown obstruction and may worsen injury.
+- **B.** Correct: Assess cannula site and limb, trace tubing for kinks or clamps and stop delivery through an unsafe site as indicated. Investigate the cause under policy before resuming; coordinate alternative access if needed.
+- **C.** Incorrect: Forcing fluid against unexplained resistance can damage tissue or the catheter.
+- **D.** Incorrect: Ignoring alarms and pain risks extravasation or other complications.
 
-**Exam clue:** Alarm par patient aur access pathway assess karo.
+**Exam clue:** Occlusion alarm plus pain requires patient and line assessment, not override.
 
 **Academic reference:** [Direct source](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2831,20 +2831,20 @@
 - **C.** Only record the preadmission independence
 - **D.** Avoid discussing rehabilitation until another injury occurs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Current functional assistance requirements and an individualized rehabilitation plan**
 
-- **A.** Sahi: Movement present hone ke baad bhi functional weakness ho sakti hai. Safe activity aur rehab need communicate karna important hai.
-- **B.** Galat: Arm movement transfer aur walking safety guarantee nahi karta hai.
-- **C.** Galat: Baseline current assistance need describe nahi karti hai.
-- **D.** Galat: Early assessment safe recovery support karta hai.
+- **A.** Correct: Assess current mobility, transfer and assistance needs; arrange a patient-specific rehabilitation and safe discharge plan. Pre-ICU ability does not guarantee present function.
+- **B.** Incorrect: Arm movement does not demonstrate safe independent standing or transfers.
+- **C.** Incorrect: Preadmission function is a baseline, not a current safety assessment.
+- **D.** Incorrect: Delaying rehabilitation discussion may increase avoidable injury and dependence.
 
-**Exam clue:** Current functional assistance needs document karo.
+**Exam clue:** Discharge planning must reflect present functional ability.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/cg83)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2857,20 +2857,20 @@
 - **C.** Assume the patient is refusing to cooperate
 - **D.** Remove all participation from rehabilitation indefinitely
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Break the activity into short steps and verify each step with the patient**
 
-- **A.** Galat: Information load increase hone se task harder ho sakta hai.
-- **B.** Sahi: Cognitive difficulty ke saath simple stepwise cues functional participation support kar sakte hain.
-- **C.** Galat: Memory or executive difficulty refusal se distinct hai.
-- **D.** Galat: Supported activity individualized recovery ko help kar sakti hai.
+- **A.** Incorrect: Long faster instructions may worsen cognitive overload.
+- **B.** Correct: Break the task into single manageable steps, allow time and confirm understanding at each stage. Adapt to cognitive and physical goals.
+- **C.** Incorrect: Difficulty remembering sequence is not evidence of refusal.
+- **D.** Incorrect: Removing all participation unnecessarily reduces opportunities for rehabilitation.
 
-**Exam clue:** Complex task ko short steps mein divide karo.
+**Exam clue:** Small steps and verification support cognitive rehabilitation.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/cg83)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2883,20 +2883,20 @@
 - **C.** Assume the receiving team will infer both tasks from the diagnosis
 - **D.** Document each pending assessment, its responsible clinician and the action threshold including current oral intake precautions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Document each pending assessment, its responsible clinician and the action threshold including current oral intake precautions**
 
-- **A.** Galat: Ward care ke dauran timely tasks needed hain.
-- **B.** Galat: Temperature both specific pending issues communicate nahi karta hai.
-- **C.** Galat: Inference unreliable hai aur electrolyte or swallowing risks miss ho sakte hain.
-- **D.** Sahi: Diagnosis aur medicine list alone pending risks manage nahi karte hain. Explicit owner, timing aur safety action receiving team ko care continue karne mein help karte hain.
+- **A.** Incorrect: Delaying documentation risks missing necessary assessments.
+- **B.** Incorrect: Temperature alone does not communicate pending tests or swallowing risk.
+- **C.** Incorrect: A diagnosis cannot reliably tell the receiving team which tests remain outstanding.
+- **D.** Correct: Specify pending electrolyte reassessment and swallowing review, who owns each task, timing or escalation thresholds, and current oral intake precautions. Confirm receipt in the handover.
 
-**Exam clue:** Pending assessment ka owner, timing aur precaution transfer karo.
+**Exam clue:** Pending tasks need named responsibility and safety precautions.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/cg50)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2909,20 +2909,20 @@
 - **C.** A dated narrative may help reconstruct the ICU experience, but recovery support is individualized
 - **D.** A diary replaces the need for professional psychological assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. A dated narrative may help reconstruct the ICU experience, but recovery support is individualized**
 
-- **A.** Galat: Diary personal information contain kar sakti hai, privacy protect karna important hai.
-- **B.** Galat: Research results mixed ho sakte hain, so guaranteed preventive claim unsupported hai.
-- **C.** Sahi: Diary events ko chronological context de sakti hai. Psychological recovery individual hoti hai aur diary guaranteed cure nahi hai.
-- **D.** Galat: Persistent distress mein qualified support ki zaroorat ho sakti hai.
+- **A.** Incorrect: A diary may contain sensitive personal information; share only as agreed with the patient.
+- **B.** Incorrect: Diaries do not guarantee prevention of PTSD.
+- **C.** Correct: A dated patient-approved narrative can help some survivors understand gaps or fragmented ICU memories. Provide individualized support and respect the patient's preferences.
+- **D.** Incorrect: A diary is not a replacement for psychological assessment or treatment when needed.
 
-**Exam clue:** ICU diary context de sakti hai, guaranteed cure nahi.
+**Exam clue:** ICU diaries may help reconstruct memories; recovery remains individualized.
 
 **Academic reference:** [Direct source](https://pubmed.ncbi.nlm.nih.gov/33139163/)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2935,20 +2935,20 @@
 - **C.** Identifying likely distressing symptoms and preparing an individualized response before they worsen
 - **D.** Withholding all observation until symptoms become severe
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Identifying likely distressing symptoms and preparing an individualized response before they worsen**
 
-- **A.** Galat: Comfort-focused care mein ongoing nursing contact aur reassessment important hai.
-- **B.** Galat: Diagnosis alone symptom burden establish nahi karta hai.
-- **C.** Sahi: Expected distress ko pehle recognize karke appropriate care plan banaya jata hai.
-- **D.** Galat: Delay patient discomfort badha sakta hai.
+- **A.** Incorrect: Comfort-focused care requires ongoing nursing support, not abandonment.
+- **B.** Incorrect: Diagnosis alone cannot identify distressing symptoms or response needs.
+- **C.** Correct: Anticipatory assessment means considering foreseeable distress such as pain, breathlessness or anxiety and preparing individualized interventions and review before symptoms become severe.
+- **D.** Incorrect: Waiting for distress to become severe undermines proactive comfort care.
 
-**Exam clue:** Comfort plan mein distress ko anticipate aur reassess karo.
+**Exam clue:** Anticipatory care plans for symptoms before they worsen.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/iculiberation-home/abcdef-bundles)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2961,20 +2961,20 @@
 - **C.** Disconnect the first device before confirming the replacement is ready
 - **D.** A verified transition using the approved changeover procedure and monitoring
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. A verified transition using the approved changeover procedure and monitoring**
 
-- **A.** Galat: Estimation actual prescribed dose verify nahi karta hai.
-- **B.** Galat: Identification ambiguity transfer ke dauran medication error risk badhati hai.
-- **C.** Galat: Unplanned gap therapy interrupt kar sakta hai.
-- **D.** Sahi: Short-acting medicine interruption ka rapid hemodynamic effect ho sakta hai, isliye changeover planned aur monitored hona chahiye.
+- **A.** Incorrect: Visual estimation risks inaccurate infusion rate.
+- **B.** Incorrect: Delayed labeling risks confusion during critical transfer.
+- **C.** Incorrect: Disconnecting before the replacement is ready creates an avoidable therapy interruption.
+- **D.** Correct: Coordinate a verified pump transition under the approved procedure: confirm preparation, ordered dose, rate, connection and monitoring before changeover and minimize unintended interruption.
 
-**Exam clue:** Essential infusion ka safe changeover plan verify karo.
+**Exam clue:** Verify equipment and continuity before switching essential pumps.
 
 **Academic reference:** [Direct source](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2987,20 +2987,20 @@
 - **C.** 4 mL/h to 4 mL/h because the medicine name is unchanged
 - **D.** 4 mL/h to 2 mL/h, with the concentration change independently verified
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 4 mL/h to 2 mL/h, with the concentration change independently verified**
 
-- **A.** Galat: Stronger solution ke saath volume increase mass dose ko fourfold kar dega.
-- **B.** Galat: Yeh rates reverse concentrations ke liye hain, stated order match nahi hota.
-- **C.** Galat: Concentration doubled hai, unchanged flow mass dose double karega.
-- **D.** Sahi: 8 divided by 2 is 4 mL/h and 8 divided by 4 is 2 mL/h. Stronger concentration mein same dose ke liye lower volume chahiye. Independent check zaroori hai.
+- **A.** Incorrect: Increasing to 8 mL/h with the stronger concentration would deliver 32 mg/h, not 8 mg/h.
+- **B.** Incorrect: The old rate is 8/2=4 mL/h, not 2 mL/h.
+- **C.** Incorrect: A 4 mL/h rate with 4 mg/mL delivers 16 mg/h, twice the order.
+- **D.** Correct: Rate = dose divided by concentration. Old 8/2=4 mL/h, new 8/4=2 mL/h. Independently confirm the concentration change and ordered dose according to medication safety policy.
 
-**Exam clue:** Concentration change par volume rate recalculate karo.
+**Exam clue:** When concentration doubles, halve the volume rate to maintain the same dose.
 
 **Academic reference:** [Direct source](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3013,20 +3013,20 @@
 - **C.** Nocturia
 - **D.** Reflux
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Reflux**
 
-- **A.** Galat: Polyuria increased total urine volume hai, flow direction nahi.
-- **B.** Galat: Diuresis increased urine production denote karta hai.
-- **C.** Galat: Nocturia night mein urination ke liye waking hai.
-- **D.** Sahi: Reflux backward flow hai jo urinary drainage system mein infection risk contribute kar sakta hai.
+- **A.** Incorrect: Polyuria is unusually high urine output.
+- **B.** Incorrect: Diuresis is urine production or increased urine excretion.
+- **C.** Incorrect: Nocturia refers to waking to urinate during the night.
+- **D.** Correct: Reflux means backward urine movement; prevent urine returning from the drainage system by maintaining correct bag position and unobstructed flow.
 
-**Exam clue:** Reflux backward flow hota hai.
+**Exam clue:** Reflux means backward flow toward the bladder.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3039,20 +3039,20 @@
 - **C.** 30 mL less than planned
 - **D.** 80 mL less than planned
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 30 mL less than planned**
 
-- **A.** Galat: Correct settings interruption ke bawajood actual delivery establish nahi karte hain.
-- **B.** Galat: Actual volume planned se lower hai, higher nahi.
-- **C.** Sahi: Planned delivery 80 times 4 equals 320 mL. Actual 290 hai, difference 30 mL. Clinical team ko verify aur reconcile karna chahiye.
-- **D.** Galat: Difference actual 320 minus 290 equals 30 mL, one hour ka rate nahi.
+- **A.** Incorrect: Correctly programmed settings do not guarantee the expected volume was delivered.
+- **B.** Incorrect: The delivered volume is less, not more, than planned.
+- **C.** Correct: Planned volume is 80×4=320 mL. Actual delivery is 290 mL; discrepancy is 30 mL less. Reconcile the interruption and report implications according to the therapy order; do not independently compensate.
+- **D.** Incorrect: 80 mL is the hourly rate, not the actual discrepancy.
 
-**Exam clue:** Planned aur actual delivery reconcile karo.
+**Exam clue:** Compare delivered volume with planned volume; reconcile differences safely.
 
 **Academic reference:** [Direct source](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3065,20 +3065,20 @@
 - **C.** Manual pressure cuff
 - **D.** Volumetric urine meter
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Syringe infusion pump**
 
-- **A.** Sahi: Syringe pump plunger ko controlled speed se move karke measured fluid delivery karta hai.
-- **B.** Galat: Oximeter blood oxygen saturation estimate karta hai.
-- **C.** Galat: Pressure cuff blood pressure measurement se related hai.
-- **D.** Galat: Urine meter output measure karta hai, infusion deliver nahi karta hai.
+- **A.** Correct: A syringe infusion pump mechanically advances the syringe plunger at a controlled rate, enabling precise small-volume delivery when correctly configured and monitored.
+- **B.** Incorrect: Pulse oximetry measures oxygen saturation.
+- **C.** Incorrect: A pressure cuff measures blood pressure.
+- **D.** Incorrect: A urine meter collects and measures urine volume.
 
-**Exam clue:** Syringe pump controlled plunger movement se fluid deliver karta hai.
+**Exam clue:** Syringe pumps control small-volume fluid delivery.
 
 **Academic reference:** [Direct source](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3091,20 +3091,20 @@
 - **C.** Allow others to speak exclusively for the patient despite available communication
 - **D.** Avoid explaining options because gestures are used
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Allow adequate response time and verify the patient's intended meaning using an accessible method**
 
-- **A.** Sahi: Communication slower ho sakti hai, lekin patient ki preferences samajhna important hai.
-- **B.** Galat: Silence automatically consent establish nahi karta hai.
-- **C.** Galat: Patient participation unnecessarily remove ho sakti hai.
-- **D.** Galat: Accessible explanation informed involvement support karti hai.
+- **A.** Correct: Give adequate time, use the agreed gesture or communication aid and confirm the patient's actual meaning. This supports their involvement in decisions.
+- **B.** Incorrect: Silence does not establish agreement or informed consent.
+- **C.** Incorrect: Others can support communication without replacing the patient's available responses.
+- **D.** Incorrect: Using gestures does not remove the right to accessible explanation.
 
-**Exam clue:** Slow communication mein intended meaning verify karo.
+**Exam clue:** Respect patient communication pace and verify meaning.
 
 **Academic reference:** [Direct source](https://www.sccm.org/clinical-resources/iculiberation-home/abcdef-bundles)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3117,19 +3117,19 @@
 - **C.** Speech and language therapist
 - **D.** Medical records clerk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Speech and language therapist**
 
-- **A.** Galat: Engineer device function aur maintenance se related kaam karta hai.
-- **B.** Galat: Meal service nutrition delivery support karta hai, specialist swallow assessment nahi.
-- **C.** Sahi: Speech-language specialist dysphagia aur communication disorders assess aur manage karne mein help karta hai.
-- **D.** Galat: Records clerk documentation administration karta hai, rehabilitation assessment nahi.
+- **A.** Incorrect: Biomedical engineers maintain or evaluate medical equipment.
+- **B.** Incorrect: Meal service staff do not provide specialist swallowing or communication rehabilitation.
+- **C.** Correct: Speech and language therapists assess and treat swallowing and communication difficulties, working with the wider rehabilitation team after critical illness.
+- **D.** Incorrect: Records clerks manage documentation, not swallowing rehabilitation.
 
-**Exam clue:** Swallowing aur communication ke liye appropriate specialist involve karo.
+**Exam clue:** Speech and language therapy supports swallowing and communication recovery.
 
 **Academic reference:** [Direct source](https://www.nice.org.uk/guidance/cg83)
 
-**YouTube MCQ practice:** Is exact item ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact item playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
