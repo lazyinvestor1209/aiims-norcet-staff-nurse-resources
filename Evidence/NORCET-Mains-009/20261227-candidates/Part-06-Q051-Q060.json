@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-051",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Pressure risk from nonmedical objects",
+    "stem": "During a skin inspection, a nurse notices that a confused bedbound patient's remote control has remained beneath the thigh for several hours. Which pressure injury risk should be recognized?",
+    "opts": [
+      "A nonmedical object can cause a device-related pressure injury",
+      "Only invasive medical devices can produce pressure injury",
+      "The object is safe if its surface is smooth",
+      "The risk disappears because no dressing covers the object"
+    ],
+    "rationales": [
+      "An object trapped against skin can exert sustained local pressure and impair tissue perfusion. Bed clutter should be removed and the skin assessed.",
+      "Pressure damage can result from nonmedical objects as well as medical devices.",
+      "Even a smooth object can concentrate pressure over an area of tissue over time.",
+      "A dressing is not required for pressure from an object to cause tissue damage."
+    ],
+    "src": "https://www.internationalguideline.com/drpi"
+  },
+  {
+    "id": "NM09-052",
+    "d": "M",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Heel offloading device removal during edema",
+    "stem": "A patient at high risk of heel pressure injury uses a heel offloading boot and develops changing lower-leg edema. Which nursing adaptation is recommended in the International Guideline?",
+    "opts": [
+      "Remove the device for skin assessment more frequently when swelling changes",
+      "Leave the boot in place continuously until the swelling resolves",
+      "Tighten the boot every time edema increases",
+      "Replace skin assessment with inspection of the device exterior"
+    ],
+    "rationales": [
+      "Edema can change fit and create new pressure points. Increased assessment frequency under the device allows early recognition of tissue compromise and adjustment of prevention.",
+      "Continuous use without skin checks can hide developing injury or poor fit.",
+      "Tightening may increase pressure against swollen tissues and worsen circulation.",
+      "The exterior does not reveal skin or tissue condition underneath the device."
+    ],
+    "src": "https://www.internationalguideline.com/heels"
+  },
+  {
+    "id": "NM09-053",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Child-friendly hydroxyurea formulations in SCD",
+    "stem": "A caregiver has difficulty delivering the precise prescribed hydroxyurea dose to a young child with sickle cell anemia using a formulation designed for adults. The nurse discusses the WHO 2026 target product profile. What is the main aim of age-appropriate formulations?",
+    "opts": [
+      "Improve dosing accuracy and safe administration for children",
+      "Eliminate all need for follow-up blood testing during treatment",
+      "Provide a formulation that cures the inherited disorder permanently",
+      "Make the prescribed dose independent of individual requirements"
+    ],
+    "rationales": [
+      "WHO identifies formulation challenges that affect accurate delivery in children. Age-appropriate products aim to support safe dosing, administration and adherence.",
+      "Hydroxyurea can still require clinical and laboratory monitoring, regardless of formulation.",
+      "Hydroxyurea modifies disease severity but does not remove inherited genetic variation.",
+      "Doses continue to require individualized prescription and clinical oversight."
+    ],
+    "src": "https://www.who.int/publications/i/item/B09727"
+  },
+  {
+    "id": "NM09-054",
+    "d": "D",
+    "chapter": "Endocrine-System",
+    "topic": "Type 1 diabetes transition last basal insulin timing",
+    "stem": "An older adult with type 1 diabetes is transferring from an acute ward to residential care. The receiving staff ask for information to prevent a gap or duplication in basal insulin administration. In addition to the medication list, which specific item is especially useful in the ADA 2027 transition guidance?",
+    "opts": [
+      "The time of the last basal insulin dose",
+      "The date the patient purchased the glucose meter",
+      "The brand of the hospital's bedside telephone",
+      "The time the patient last changed non-diabetes medication packaging"
+    ],
+    "rationales": [
+      "Knowing exactly when the last basal dose was received helps the receiving staff schedule the next dose safely and avoid omission or duplicate dosing. Continuous basal insulin is especially important in type 1 diabetes.",
+      "Meter information can be relevant but does not by itself establish safe basal insulin timing.",
+      "A bedside telephone brand does not inform insulin administration.",
+      "Packaging details without medication administration timing do not resolve the immediate insulin safety problem."
+    ],
+    "src": "https://diabetesjournals.org/care/article-split/50/Supplement_1/S311/173026/13-Older-Adults-Standards-of-Care-in-Diabetes-2027"
+  },
+  {
+    "id": "NM09-055",
+    "d": "E",
+    "chapter": "Pharmacology",
+    "topic": "Glass ampoule shattering injury alert",
+    "stem": "A hospital medication safety notice identifies affected lots of injectable phytonadione glass ampoules that may shatter when opened. Which staff risk should be specifically emphasized?",
+    "opts": [
+      "Cuts or lacerations of the hands and fingers",
+      "Reduced hearing due to vitamin K vapour",
+      "Radiation exposure from the ampoule",
+      "Improved protection from needlestick injuries"
+    ],
+    "rationales": [
+      "The 2026 FDA-posted notice identifies a physical ampoule defect. Broken glass can cut staff and may cause injuries requiring medical attention. Affected lots must be handled according to the recall process.",
+      "The safety problem described is glass breakage, not a medication vapour affecting hearing.",
+      "The ampoule does not contain a radiation source.",
+      "Shattering increases sharps injury risk rather than improving protection."
+    ],
+    "src": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml"
+  },
+  {
+    "id": "NM09-056",
+    "d": "M",
+    "chapter": "Respiratory-System",
+    "topic": "COPD selected PEP device during exacerbation",
+    "stem": "A hospitalized adult with a COPD exacerbation has troublesome retained sputum despite routine prescribed care. The physiotherapist is asked to assess the patient for a positive expiratory pressure device. What is the purpose of this selective intervention?",
+    "opts": [
+      "Assist sputum clearance in suitable patients",
+      "Provide a substitute for all bronchodilator treatment",
+      "Permanently reverse alveolar destruction",
+      "Prevent any future need for reassessment of respiratory failure"
+    ],
+    "rationales": [
+      "NICE identifies selected patients with exacerbation who may benefit from physiotherapy with positive expiratory pressure to help clear sputum. It is used as part of assessed respiratory care.",
+      "The device is not a substitute for indicated medication or oxygen and ventilatory support.",
+      "A secretion-clearance technique does not reverse structural emphysema.",
+      "Clinical monitoring remains necessary, including reassessment if breathing or oxygenation worsens."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=71"
+  },
+  {
+    "id": "NM09-057",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Stroke communication integrated rehabilitation sessions",
+    "stem": "A stroke survivor has aphasia and difficulty engaging in separate mobility exercises because instructions are not understood. Which service arrangement is consistent with NICE stroke rehabilitation guidance?",
+    "opts": [
+      "Consider joint speech and language therapy and physiotherapy sessions",
+      "Stop all physical rehabilitation until aphasia has fully resolved",
+      "Send written exercise instructions only, without assessing comprehension",
+      "Provide physiotherapy exclusively to patients who can speak fluently"
+    ],
+    "rationales": [
+      "Joint sessions can integrate communication support into meaningful motor tasks. The patient can participate in rehabilitation with adaptations rather than waiting for complete language recovery.",
+      "Unnecessary delays can reduce rehabilitation opportunities and independence.",
+      "Written instructions may not be accessible depending on the language impairment.",
+      "Communication difficulty is a reason to tailor rehabilitation, not to exclude patients from it."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-058",
+    "d": "D",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Renal replacement therapy and emergency contrast imaging",
+    "stem": "A patient with a renal transplant who is receiving renal replacement therapy needs urgent iodine-based contrast imaging for a suspected life-threatening condition. NICE AKI guidance calls for nephrology discussion, but the specialist is not immediately available. Which approach is described?",
+    "opts": [
+      "Arrange specialist discussion but do not delay genuinely emergency imaging for it",
+      "Cancel emergency imaging until the routine nephrology appointment",
+      "Assume contrast is safe for every renal patient and omit risk assessment",
+      "Replace essential imaging with a repeat urine dipstick alone"
+    ],
+    "rationales": [
+      "The guideline advises discussing contrast exposure with nephrology in people on renal replacement therapy, including transplant patients, but emergency imaging should not be delayed solely for that discussion. Urgent clinical risks and benefits must be weighed.",
+      "Deferral to a routine appointment could delay diagnosis of a dangerous condition.",
+      "The exception for emergency imaging does not remove the need for risk assessment or appropriate precautions.",
+      "A urine dipstick cannot replace an indicated diagnostic imaging procedure."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-059",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "School support for children with TB",
+    "stem": "A school-aged child is receiving tuberculosis treatment with ongoing clinic visits. With appropriate permission and infection-control advice, what can collaboration between the TB service and school help achieve?",
+    "opts": [
+      "Support attendance and treatment visits using accurate information about TB",
+      "Require all children with TB to leave school permanently",
+      "Publish the child's diagnosis to every parent without consent",
+      "Ask teachers to modify prescribed anti-tuberculosis medicines"
+    ],
+    "rationales": [
+      "WHO encourages appropriate school engagement to help teachers understand disease transmission, clinic attendance and adherence. This can reduce disruption and support continuity of care while protecting privacy.",
+      "Blanket permanent exclusion is unnecessary and can worsen educational and social harms.",
+      "Confidential health information should not be disclosed indiscriminately.",
+      "Teachers can support the child but do not make clinical medication decisions."
+    ],
+    "src": "https://tbksp.who.int/en/node/3047"
+  },
+  {
+    "id": "NM09-060",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Pressure prevention and comfort goals at end of life",
+    "stem": "A dying patient with painful bone metastases asks to avoid repeated full-body turns despite increased pressure injury risk. Which approach is supported by the International Guideline?",
+    "opts": [
+      "Discuss individualized repositioning intervals that respect comfort goals and explain risk",
+      "Apply the same strict schedule without discussion because skin protection always overrides comfort",
+      "Stop all comfort care if the patient declines full turns",
+      "Perform every turn while withholding prescribed analgesia"
+    ],
+    "rationales": [
+      "People receiving end-of-life care may choose intervals aligned with their comfort and goals when aware of pressure injury risk. The team should offer suitable alternatives and ongoing symptom relief.",
+      "A fixed schedule fails to respect the patient's informed preferences and overall care goals.",
+      "Declining a particular intervention does not remove the duty to provide other appropriate care.",
+      "Pain management can enable needed care and improve comfort; withholding it is not justified."
+    ],
+    "src": "https://www.internationalguideline.com/repositioning"
+  }
+]

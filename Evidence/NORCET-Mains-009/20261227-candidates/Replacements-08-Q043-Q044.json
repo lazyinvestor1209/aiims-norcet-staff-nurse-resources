@@ -1,0 +1,42 @@
+[
+  {
+    "id": "NM09-043",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Heat exposure and pregnancy counselling",
+    "stem": "During an antenatal home visit in a hot climate, a woman who works outdoors reports that she becomes dehydrated faster since becoming pregnant. Which physiological issue explains why excessive heat deserves special attention in pregnancy?",
+    "opts": [
+      "Additional thermal demands and dehydration can reduce effective cooling through sweating",
+      "Pregnancy prevents dehydration because plasma volume rises",
+      "Pregnancy always lowers core temperature during physical exertion",
+      "Sweating guarantees that internal temperature cannot rise in pregnancy"
+    ],
+    "rationales": [
+      "Pregnancy increases the body's thermal demands and vulnerability to dehydration. Dehydration may reduce sweating's effectiveness, so a prevention and hydration plan tailored to the woman is important.",
+      "Increased plasma volume does not make a pregnant person immune to fluid loss.",
+      "Core temperature can rise with exertion and very hot environments.",
+      "Sweating is a cooling mechanism but cannot always offset extreme thermal stress."
+    ],
+    "src": "https://www.cdc.gov/extreme-heat/risk-factors/heat-and-pregnancy.html"
+  },
+  {
+    "id": "NM09-044",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Acute PE deep sedation hemodynamic risk",
+    "stem": "An adult with acute pulmonary embolism has right-heart strain and signs of compromised circulation, but is still maintaining the airway and oxygenation on current support. The team considers elective deep sedation before a procedure. Under the 2026 AHA/ACC PE guidance, why should the nurse raise this concern?",
+    "opts": [
+      "Deep sedation and positive-pressure ventilation may precipitate circulatory collapse in higher-risk acute PE",
+      "Sedation routinely corrects obstruction of the pulmonary circulation",
+      "Mechanical ventilation immediately reverses right-heart strain regardless of blood pressure",
+      "Elective deep sedation removes the need for anticoagulation assessment"
+    ],
+    "rationales": [
+      "In clinically significant PE, the right ventricle already faces increased resistance. Deep sedation and mechanical ventilation may further compromise hemodynamics, so these should be avoided where possible and planned with appropriate expertise if necessary.",
+      "Sedation does not remove the clot or correct pulmonary vascular obstruction.",
+      "Positive airway pressure can alter venous return and right ventricular loading; its use needs careful assessment.",
+      "Anticoagulation and other treatment decisions remain based on PE severity, risk and contraindications."
+    ],
+    "src": "https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults/-/media/4D8C4841372445D18D8B2CB31CF4A94E.ashx#page=2"
+  }
+]

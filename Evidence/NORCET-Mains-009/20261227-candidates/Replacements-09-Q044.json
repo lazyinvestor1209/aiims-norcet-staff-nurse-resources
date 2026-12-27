@@ -1,0 +1,22 @@
+[
+  {
+    "id": "NM09-044",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "BVM bellows leak and ventilation response",
+    "stem": "A manual resuscitator being used during emergency ventilation has a possible leak from its bellows. The nurse notes unexpectedly poor delivered ventilation despite a proper mask seal. The device is a ButterflyBVM affected by a 2026 FDA recall. Which interpretation and response are most appropriate?",
+    "opts": [
+      "Gas may be lost through the bellows; obtain a functioning backup BVM promptly",
+      "The leak increases delivered tidal volume; continue with the same device",
+      "The leak indicates adequate ventilation as long as the mask seal is intact",
+      "The bellows defect cannot affect oxygenation if supplemental oxygen is connected"
+    ],
+    "rationales": [
+      "A hole in the bellows can allow tidal volume to escape, causing inadequate ventilation and hypoxia. Use a functioning alternative without delaying respiratory support and follow the device-specific recall instructions.",
+      "A leak reduces delivery of gas rather than reliably increasing it; the affected device should not be relied upon.",
+      "A mask seal alone does not compensate for gas lost elsewhere in the circuit.",
+      "Oxygen flow into a device cannot guarantee effective delivery of tidal volume if the device leaks."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "NM09-043",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Persistent postpartum perineal pain effects",
+    "stem": "A woman attends a postnatal visit with worsening perineal pain affecting sleep, movement and daily care of her baby. Alongside urgent clinical assessment of the wound, what wider impact should the nurse enquire about?",
+    "opts": [
+      "Depressive symptoms, daily functioning and sexual wellbeing",
+      "Only the maternal blood group and Rh status",
+      "Only the newborn's birthweight",
+      "Only the woman's visual acuity"
+    ],
+    "rationales": [
+      "Persistent or increasing perineal pain can affect mood, daily life and sexual wellbeing. These effects deserve sensitive assessment along with evaluation for physical complications.",
+      "Blood group is important in specific obstetric situations, but it does not assess the wider effect of persistent pain.",
+      "The baby's birthweight does not explain how ongoing maternal pain affects wellbeing.",
+      "Visual acuity is not the specific documented wider consequence of this problem."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng194/resources/postnatal-care-pdf-66142082148037#page=18"
+  },
+  {
+    "id": "NM09-044",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Right ventricular gas embolism specialist rescue",
+    "stem": "After an invasive procedure, a critically unstable adult is found to have a large life-threatening gas embolus localized within an accessible region of the right ventricle. Which specialist intervention may be considered in addition to urgent resuscitation and oxygen according to AHA guidance?",
+    "opts": [
+      "Attempted aspiration of the known accessible intracardiac gas by a trained team",
+      "Routine oral anticoagulation as the sole immediate response",
+      "Planned delay until the gas moves into the systemic circulation",
+      "Use of a sedative to replace oxygen therapy"
+    ],
+    "rationales": [
+      "When the gas location is known and accessible, the resuscitation guideline allows specialist needle or catheter aspiration in adults. This is not an independent bedside nursing procedure and does not replace vital resuscitation measures.",
+      "An intracardiac gas bubble is not a routine blood clot; oral anticoagulation cannot immediately remove it.",
+      "A life-threatening embolus may rapidly impair pulmonary blood flow and must not be left to progress.",
+      "Sedation cannot correct gas-related obstruction or hypoxia, and oxygen remains essential."
+    ],
+    "src": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/"
+  },
+  {
+    "id": "NM09-045",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Adjustable bed electrical safety alert",
+    "stem": "An adjustable hospital bed's hand-control pendant has been damaged by fluid ingress. According to the FDA 2026 Medline bed safety communication, what is the appropriate risk to report?",
+    "opts": [
+      "Potential overheating, electrical shock or burns",
+      "A predictable increase in blood pressure from bed motors",
+      "A reduction in patient allergy risk",
+      "Improved safety when extension cords are added"
+    ],
+    "rationales": [
+      "Fluid ingress into affected controls is one condition that may contribute to overheating and associated shock or burn injuries. The bed should be assessed and managed under the facility's device safety process.",
+      "The listed issue concerns electrical component safety, not a predictable physiological blood pressure change.",
+      "Damaged electrical components do not reduce allergy risk.",
+      "Extension cords were among the risk conditions described; they should not be added as a supposed safety correction."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories"
+  },
+  {
+    "id": "NM09-046",
+    "d": "M",
+    "chapter": "Neonatal-Nursing",
+    "topic": "Portex affected tube material neonatal ventilation safety",
+    "stem": "During a neonatal equipment review, a nurse learns that an FDA alert involves specified Portex endotracheal tubes whose material is softer than expected. Which clinical problem is especially relevant when the affected device is used?",
+    "opts": [
+      "Tube kinking or increased resistance can interfere with ventilation",
+      "The tube reliably prevents all aspiration",
+      "The device automatically increases oxygen concentration without a ventilator",
+      "Softness ensures that no unexpected tube replacement is needed"
+    ],
+    "rationales": [
+      "The alert describes excessive softness, which can make intubation difficult and promote kinking or resistance to airflow. Facilities should follow the product-specific notice and monitor ventilation safety.",
+      "An endotracheal tube cannot guarantee complete protection against aspiration.",
+      "The tube is an airway conduit and does not independently control oxygen delivery.",
+      "The defect may actually lead to unplanned tube replacement; softness should not be assumed to be beneficial."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes"
+  }
+]
