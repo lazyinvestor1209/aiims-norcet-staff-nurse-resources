@@ -27,3 +27,29 @@
 #metrics .chapter-video-row>.panel-text-link,.studio-react #metrics .chapter-video-row>.panel-text-link{min-height:36px;padding:4px 7px;font-size:11px}
 #metrics .chapter-video-note{margin:0 0 6px}
 @media (max-width:600px),(pointer:coarse){#metrics .metric-video-actions>.panel-text-link,.studio-react #metrics .metric-video-actions>.panel-text-link,#metrics .chapter-video-row>.panel-text-link,.studio-react #metrics .chapter-video-row>.panel-text-link{min-height:44px}}
+
+/* Read-only annual activity. Seven rows remain compact; only the chart scrolls horizontally. */
+#metrics .streak-year{margin-top:12px;min-width:0;max-width:100%;font-variant-numeric:tabular-nums}
+#metrics .streak-year-header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 8px}
+#metrics .streak-year-heading{font-size:13px;font-weight:700;line-height:1.4;margin:0;color:inherit}
+#metrics .streak-year-count{font-size:12px;line-height:1.4;color:inherit}
+#metrics .streak-year-range{font-size:11px;line-height:1.4;color:var(--muted,#64748b);margin:3px 0 8px}
+#metrics .streak-year-scroll{max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;overscroll-behavior-inline:contain;padding:2px 3px 7px;scrollbar-width:thin;border-radius:4px}
+#metrics .streak-year-scroll:focus-visible{outline:2px solid var(--accent,#4f46e5);outline-offset:1px}
+#metrics .streak-year-chart{--streak-cell:14px;--streak-gap:3px;--streak-week-count:53;display:grid;grid-template-columns:28px max-content;grid-template-rows:16px max-content;gap:4px 6px;width:max-content}
+#metrics .streak-year-months,#metrics .streak-year-grid{display:grid;grid-template-columns:repeat(var(--streak-week-count),var(--streak-cell));column-gap:var(--streak-gap)}
+#metrics .streak-year-months{grid-column:2;grid-row:1;align-items:center;font-size:10px;line-height:1;color:var(--muted,#64748b)}
+#metrics .streak-year-months>span{white-space:nowrap}
+#metrics .streak-year-weekdays{grid-column:1;grid-row:2;display:grid;grid-template-rows:repeat(7,var(--streak-cell));row-gap:var(--streak-gap);align-items:center;font-size:10px;color:var(--muted,#64748b);line-height:1}
+#metrics .streak-year-grid{grid-column:2;grid-row:2;grid-template-rows:repeat(7,var(--streak-cell));row-gap:var(--streak-gap);list-style:none;margin:0;padding:0}
+#metrics .streak-year-day{position:relative;box-sizing:border-box;display:grid;place-items:center;height:var(--streak-cell);width:var(--streak-cell);border:1px solid var(--line,#cbd5e1);border-radius:3px;background:var(--paper,#fff);background:color-mix(in srgb,var(--muted,#64748b) 12%,transparent);margin:0;padding:0;line-height:1}
+#metrics .streak-year-day[data-status="done"]{background:#008000;border-color:#008000;color:#fff}
+#metrics .streak-year-day[aria-current="date"]{outline:2px solid var(--accent,#4f46e5);outline-offset:1px}
+#metrics .streak-year-mark{font-size:10px;font-weight:800;line-height:1;color:inherit}
+#metrics .streak-year-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#metrics .streak-year-legend{display:flex;align-items:center;flex-wrap:wrap;gap:4px 7px;margin:4px 0 0;color:var(--muted,#64748b);font-size:11px;line-height:1.4}
+#metrics .streak-year-swatch{display:inline-grid;place-items:center;width:12px;height:12px;box-sizing:border-box;border-radius:3px;border:1px solid var(--line,#cbd5e1);background:color-mix(in srgb,var(--muted,#64748b) 12%,transparent);flex:none}
+#metrics .streak-year-swatch-done{background:#008000;border-color:#008000;color:white;font-size:10px;font-weight:800;line-height:1}
+#metrics .streak-year-scroll-hint{margin-inline-start:auto}
+@media(max-width:600px){#metrics .streak-year-chart{--streak-cell:15px}#metrics .streak-year-scroll-hint{flex-basis:100%;margin-inline-start:0}}
+@media(forced-colors:active){#metrics .streak-year-day[data-status="done"],#metrics .streak-year-swatch-done{forced-color-adjust:none;background:#008000;color:#fff;border-color:#008000}}
