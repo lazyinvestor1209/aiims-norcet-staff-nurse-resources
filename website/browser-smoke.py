@@ -573,6 +573,10 @@ def verify_master_series(page, inventory):
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+90*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 3 of 4",timeout=10000)
         expect(exam.locator("#exam .palette button").first).to_have_text("81")
+        exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+135*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
+        expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 4 of 4",timeout=10000)
+        expect(exam.locator("#exam .palette button").first).to_have_text("121")
+        expect(exam.locator("#exam .palette button")).to_have_count(40)
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+180*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
         expect(exam.locator("#results")).to_be_visible(timeout=10000)
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
@@ -581,6 +585,46 @@ def verify_master_series(page, inventory):
         saved=exam.evaluate("k=>JSON.parse(localStorage.getItem(k))[0]","nursing-master-series-v1:history:"+rec["path"])
         assert saved["timing"]["durationMs"]==180*60000 and len(saved["timing"]["sectionElapsedMs"])==4
         assert len(saved["subjects"])==35 and sum(saved["timing"]["questionMs"].values())>0
+        assert sum(r["correct"]+r["wrong"]+r["skipped"] for r in saved["subjects"])==160
+        # Regression: the real post-submit answer review must work on narrow phones.
+        review=exam.locator(".answer-review")
+        expect(review.locator(".answer-review-card")).to_have_count(20)
+        for number,state in [(1,"correct"),(2,"incorrect"),(3,"unanswered")]:
+            result=review.locator(f'.answer-review-card[data-question="{number}"]')
+            expect(result).to_have_attribute("data-result",state)
+            result.locator("summary").click()
+            expect(result.locator(".rationale")).to_be_visible()
+            expect(result.locator(".rationale")).not_to_contain_text("[Source](")
+            expect(result.locator('.review-option[data-correct="true"]')).to_contain_text("✓ Correct")
+            if state=="correct":
+                expect(result.locator('.review-option[data-selected="true"][data-correct="true"]')).to_contain_text("Your answer")
+            elif state=="incorrect":
+                expect(result.locator('.review-option[data-selected="true"][data-correct="false"]')).to_contain_text("✕ Your answer")
+            else:
+                expect(result.locator('.review-option[data-selected="true"]')).to_have_count(0)
+                expect(result.locator(".review-answer-note")).to_contain_text("Unanswered")
+            assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+        expect(review.locator('.answer-review-card[data-question="1"] .rationale-option')).to_have_count(4)
+        expect(review.locator('.answer-review-card[data-question="1"] .result-references a').first).to_have_attribute("href",__import__("re").compile(r"^https://www\.cdc\.gov/"))
+        exam.locator(".subject-results summary").click()
+        expect(exam.locator(".subject-list .subject-row")).to_have_count(35)
+        assert exam.locator(".subject-list .subject-row").evaluate_all("els=>els.every(e=>e.scrollWidth<=e.clientWidth+2&&e.innerText.trim().length>0)")
+        expect(review.locator(".review-pager [role=status]")).to_have_text("1–20 of 160")
+        review.get_by_role("button",name="Next review page").click()
+        expect(review.locator(".answer-review-card").first).to_have_attribute("data-question","21")
+        review.get_by_role("button",name="Incorrect 1").click()
+        expect(review.locator(".answer-review-card")).to_have_count(1)
+        expect(review.locator(".answer-review-card").first).to_have_attribute("data-question","2")
+        review.get_by_role("button",name="Unanswered 158").click()
+        expect(review.locator(".answer-review-card")).to_have_count(20)
+        expect(review.locator(".answer-review-card").first).to_have_attribute("data-question","3")
+        assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+        exam.get_by_role("button",name="Back to mock series").click()
+        card.locator(".history summary").click()
+        card.locator(".history button").first.click()
+        expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
+        expect(exam.locator(".answer-review-card")).to_have_count(20)
+        print("Post-submit review: correct/incorrect/unanswered options, explanations, official link, subject rows, pagination and history replay fit at "+str(page.viewport_size),flush=True)
         print("Mains simulator: exact paper, negative score, section locks, timed history, subject accuracy and viewport passed",flush=True)
     finally:
         ctx.close()
