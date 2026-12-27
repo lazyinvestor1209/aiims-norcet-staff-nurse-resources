@@ -16,9 +16,14 @@
  }
  function seriesLabel(){return series?.records?.length&&series.records.every(r=>String(r.profile).startsWith('norcet-'))?'NORCET':'Exam practice'}
  function view(target){const name=seriesLabel();document.querySelector('main h1').textContent=target===exam?name+' timed mock':target===results?'Mock test result':name==='NORCET'?'NORCET mock test series':'Full mock test series';catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;document.querySelector('main').dataset.screen=target.id;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
- function setTheme(dark){document.documentElement.dataset.theme=dark?'dark':'light';byId('theme').textContent=dark?'Light mode':'Dark mode'}
- try{setTheme(localStorage.getItem('nursing-theme')==='dark')}catch{setTheme(false)}
- byId('theme').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';setTheme(dark);try{localStorage.setItem('nursing-theme',dark?'dark':'light')}catch{}};
+ function setTheme(dark){document.documentElement.dataset.theme=dark?'dark':'light';const fallback=byId('theme');if(fallback)fallback.textContent=dark?'Light mode':'Dark mode'}
+ const themeSlot=byId('theme-slot'),sharedThemes=window.SarkariPeThemes;
+ if(themeSlot&&typeof sharedThemes?.mount==='function'){
+  byId('theme')?.remove();sharedThemes.mount(themeSlot)
+ }else{
+  try{setTheme(localStorage.getItem('nursing-theme')==='dark')}catch{setTheme(false)}
+  byId('theme').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';setTheme(dark);try{localStorage.setItem('nursing-theme',dark?'dark':'light')}catch{}}
+ }
  function liveKey(r){return prefix+'active:'+r.path}
  function historyKey(r){return prefix+'history:'+r.path}
  function safePath(p){return /^Mock-Tests\/(?:NORCET-Mains-Test-Series-\d{3}-160|NORCET-12-Staff-Nurse-Test-Series-\d{3}-100)\.md$/.test(p)}
@@ -83,6 +88,10 @@
    if(hist.length){const h=node('details',undefined,'history'),latest=hist[0];h.append(node('summary','Saved results · '+hist.length),node('p','Latest: '+latest.outcome.score.toFixed(2)+' / '+latest.outcome.total+' · '+historyDuration(latest),'latest-score'));for(const row of hist){const score=row.outcome.score.toFixed(2);h.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row)))}card.append(h)}
    grid.append(card);if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'center'});linkedPaper=null}
   }
+  // The approved NORCET-Mains-Series-Plan.md minimum is 50 distinct full tests.
+  // Upcoming is an editorial status only: never add held/pending papers to the grid.
+  const plannedMore=mains.length>0&&mains.length<50,heldMains=Array.isArray(series.held)&&series.held.some(r=>typeof r?.path==='string'&&/^Mock-Tests\/NORCET-Mains-Test-Series-\d{3}-160\.md$/.test(r.path)&&!list.some(p=>p.path===r.path));
+  if(plannedMore||heldMains){const upcoming=node('p',undefined,'series-upcoming');upcoming.append(node('strong','Upcoming'),node('span','More Mains mocks in preparation.'));catalog.append(upcoming)}
  }
  async function open(r,mode,row){
   if(opening)return;opening=true;say('Loading test…');
