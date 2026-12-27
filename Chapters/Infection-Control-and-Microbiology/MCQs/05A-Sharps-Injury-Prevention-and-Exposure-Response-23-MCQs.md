@@ -11,17 +11,17 @@
 - **C.** Eliminate clinically unnecessary sampling
 - **D.** Require thicker gloves for all sampling
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Eliminate clinically unnecessary sampling**
 
-**Kyun sahi hai:** Jab unnecessary sampling hata dete hain toh needle exposure ka mauka hi kam ho jaata hai.
+**Why this is correct:** Elimination is the highest level in the hierarchy of controls because removing an unnecessary procedure removes its associated needle exposure altogether. Avoid clinically unnecessary sampling while continuing tests needed for safe care.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Poster behavior par depend karta hai.
-- **B.** Report form injury ke baad information collect karta hai.
-- **D.** Gloves puncture ko reliably prevent nahi karte.
+- **A.** Posters rely on workers remembering a warning and do not remove the needle hazard.
+- **B.** An additional incident report does not prevent unnecessary punctures.
+- **D.** Gloves can reduce certain exposures but cannot reliably prevent every needlestick.
 
 </details>
 
@@ -34,17 +34,17 @@
 - **C.** Personal protective equipment
 - **D.** Postexposure treatment
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Engineering control**
 
-**Kyun sahi hai:** Device design exposure ke route ko kam karta hai, isliye ye engineering control hai.
+**Why this is correct:** Engineering controls change equipment or the physical work process to reduce a hazard. A needleless access system removes the need to repeatedly puncture the access port with a needle.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Administrative control policies aur training par based hota hai.
-- **C.** PPE body par pehna jaata hai.
-- **D.** Treatment exposure ke baad hota hai.
+- **B.** Administrative controls change rules, procedures or training rather than equipment design alone.
+- **C.** PPE is equipment worn on the body, such as gloves or goggles.
+- **D.** Postexposure treatment is offered after an exposure occurs.
 
 </details>
 
@@ -57,17 +57,17 @@
 - **C.** Compare purchase prices without evaluating usability
 - **D.** Observe frontline staff using the devices in simulated clinical tasks
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Observe frontline staff using the devices in simulated clinical tasks**
 
-**Kyun sahi hai:** Actual users se usability aur activation errors samajh aate hain. Isse safer design choose kar sakte hain.
+**Why this is correct:** Frontline staff can identify whether a safety device fits the actual clinical workflow and can be activated correctly without placing fingers near the sharp. Simulated use helps compare designs and discover practical failure points before widespread deployment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Package size safety establish nahi karta.
-- **B.** Supplier claim independent assessment replace nahi karta.
-- **C.** Price alone injury risk capture nahi karti.
+- **A.** Package size does not establish injury prevention performance.
+- **B.** Supplier claims alone cannot establish suitability for real clinical tasks.
+- **C.** Price comparison does not reveal whether the device is usable safely.
 
 </details>
 
@@ -80,17 +80,17 @@
 - **C.** Require staff to activate it more rapidly
 - **D.** Tell staff to omit activation whenever busy
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Assess a safer one-handed or passive design and train users**
 
-**Kyun sahi hai:** Safety design aur actual workflow dono review karo, kyunki activation ke dauran bhi injury ho sakti hai.
+**Why this is correct:** Near misses indicate that the activation process itself may expose staff to the sharp. Review reports with users and consider a safer workable design, such as an appropriate one-handed or passive protection mechanism, with device-specific training.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Near misses important warning hain.
-- **C.** Speed alone hazard remove nahi karti.
-- **D.** Activation omit karne se unprotected sharp remain karta hai.
+- **A.** Ignoring reports leaves a known workflow hazard unresolved.
+- **C.** Moving faster may increase errors and does not address the design problem.
+- **D.** Skipping required activation leaves an exposed sharp unprotected.
 
 </details>
 
@@ -103,17 +103,17 @@
 - **C.** Ask an untrained visitor to hold the needle
 - **D.** Proceed before positioning the child
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Plan age-appropriate explanation and trained assistance before the procedure**
 
-**Kyun sahi hai:** Patient preparation aur trained assistance uncontrolled movement kam kar sakti hai.
+**Why this is correct:** Preparing the child with an age-appropriate explanation and obtaining trained assistance can improve cooperation and positioning without unnecessary restraint. Anticipating movement helps protect both the patient and the clinician during needle handling.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Larger needle movement ka solution nahi hai.
-- **C.** Visitor ko exposed sharp handle nahi karna chahiye.
-- **D.** Positioning procedure se pehle important hai.
+- **A.** A larger needle may cause additional injury and does not prevent movement.
+- **C.** An untrained visitor should not handle an exposed needle.
+- **D.** Starting before safe positioning increases the chance of unexpected movement.
 
 </details>
 
@@ -126,17 +126,17 @@
 - **C.** Send the blanket to laundry without notifying staff
 - **D.** Keep others away and arrange safe retrieval with approved tools and sharps containment
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Keep others away and arrange safe retrieval with approved tools and sharps containment**
 
-**Kyun sahi hai:** Hidden sharp ko direct hand contact ke bina trained procedure se contain karna chahiye.
+**Why this is correct:** A hidden used needle can puncture anyone reaching into or moving the blanket. Prevent access, arrange retrieval by trained staff with the approved equipment, and place the sharp directly into suitable containment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Gloves puncture-proof nahi hote.
-- **B.** Shaking se injury ka risk badhta hai.
-- **C.** Laundry staff ko exposure ho sakta hai.
+- **A.** Gloves cannot reliably protect hands from a hidden sharp.
+- **B.** Shaking the blanket could send the needle toward nearby people.
+- **C.** Passing the blanket to laundry exposes additional workers to injury.
 
 </details>
 
@@ -149,17 +149,17 @@
 - **C.** Introduce routine two-handed recapping before transport
 - **D.** Increase the frequency of staff reminders alone
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Provide a stable sharps container at the point of use**
 
-**Kyun sahi hai:** Point-of-use container used sharp ko carry karne ki need kam karta hai.
+**Why this is correct:** Disposal at the point of use reduces the time exposed needles remain in trays or are carried through the ward. Place a stable accessible sharps container near the procedure so used devices can be discarded promptly according to the approved method.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Tray transport additional handling create karta hai.
-- **C.** Recapping injury risk badhati hai.
-- **D.** Reminder alone poor layout solve nahi karta.
+- **B.** Carrying used needles extends the exposure and transport risk.
+- **C.** Two-handed recapping is an avoidable needlestick hazard.
+- **D.** Reminders alone do not remove the problem of distant disposal.
 
 </details>
 
@@ -172,17 +172,17 @@
 - **C.** Mount it at an accessible height with a visible opening and fill level
 - **D.** Retain it and provide a step stool during each procedure
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Mount it at an accessible height with a visible opening and fill level**
 
-**Kyun sahi hai:** Accessible opening safe disposal aur fill-level observation support karti hai.
+**Why this is correct:** A sharps container should be easily accessible, stable and positioned so users can see the opening and fill level. Correct placement helps staff discard needles without reaching blindly near previously disposed sharps.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Hand se push karna injury risk hai.
-- **B.** Distant storage handling badhata hai.
-- **D.** Step stool extra movement aur fall risk create karta hai.
+- **A.** Hands should not be pushed into a sharps container.
+- **B.** A locked distant location delays disposal.
+- **D.** Needing a stool for routine disposal introduces an unnecessary access and safety obstacle.
 
 </details>
 
@@ -195,17 +195,17 @@
 - **C.** Hide the sharp beneath sterile gauze
 - **D.** Leave it beside unopened syringes
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Designate a visible neutral zone or immediate safe containment appropriate to the task**
 
-**Kyun sahi hai:** Neutral zone aur clear communication unexpected hand contact reduce karte hain.
+**Why this is correct:** A clearly designated neutral zone or immediate containment method helps team members see and manage sharps safely without unexpected contact. The exact arrangement should suit the procedure and avoid interference with emergency care.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Memory alone reliable engineering ya workflow control nahi hai.
-- **C.** Gauze sharp ko hide karti hai.
-- **D.** Clean supplies contaminate ho sakti hain.
+- **A.** Memory alone is unreliable during urgent care.
+- **C.** Hiding a sharp under gauze creates a concealed puncture risk.
+- **D.** Leaving a used sharp next to clean supplies increases exposure and contamination risk.
 
 </details>
 
@@ -218,17 +218,17 @@
 - **C.** Reusable needles without validated reprocessing
 - **D.** Larger needles regardless of tissue type
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Blunt-tip suture needles**
 
-**Kyun sahi hai:** Suitable tissue mein blunt-tip needle puncture risk reduce kar sakti hai. Surgeon clinical suitability assess karta hai.
+**Why this is correct:** Blunt-tip suture needles can reduce accidental glove punctures during appropriate muscle and fascia closure while still passing through suitable tissue. Their use depends on clinical suitability rather than replacing sharp needles in every situation.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Cutting needle universal choice nahi hai.
-- **C.** Unprocessed reuse infection risk hai.
-- **D.** Needle size tissue aur procedure ke according choose hoti hai.
+- **B.** Sharper cutting needles may increase puncture risk when a blunt device is suitable.
+- **C.** Reusable needles require validated reprocessing where their reuse is permitted.
+- **D.** Needle size should match tissue and task, not be increased arbitrarily.
 
 </details>
 
@@ -241,17 +241,17 @@
 - **C.** They allow routine manual needle bending
 - **D.** They reduce some blood contact and inner-glove perforation risk but do not eliminate sharps hazards
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. They reduce some blood contact and inner-glove perforation risk but do not eliminate sharps hazards**
 
-**Kyun sahi hai:** Double gloving additional barrier de sakti hai, lekin sharp injury possible hai.
+**Why this is correct:** Double gloving can reduce inner-glove perforation and some direct contact with blood during surgery, but a sharp can still penetrate both gloves. Continue safer instrument handling, disposal and immediate reporting of exposures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Safe passing still important hai.
-- **B.** Puncture assessment urgent hai.
-- **C.** Manual bending unsafe hai.
+- **A.** Protective gloves do not replace safe sharps passing.
+- **B.** A puncture still requires assessment and reporting.
+- **C.** Needles must not be manually bent as a routine precaution.
 
 </details>
 
@@ -264,17 +264,17 @@
 - **C.** Place the entire device into the designated sharps container
 - **D.** Place it in a general waste bag because the shield is locked
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Place the entire device into the designated sharps container**
 
-**Kyun sahi hai:** Activated sharp bhi used sharp hai. Approved container mein dispose karo.
+**Why this is correct:** An activated safety shield reduces risk from the used needle but does not make it ordinary waste. Dispose of the complete device in the designated approved sharps container without unnecessary manual disassembly.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Manual disassembly risk create karti hai.
-- **B.** Used device demonstration ke liye reuse nahi karna hai.
-- **D.** Shield waste classification change nahi karta.
+- **A.** Removing a contaminated needle by hand creates a new injury opportunity.
+- **B.** Retention for demonstration exposes others to an unnecessary used sharp.
+- **D.** A safety shield does not change the required sharps waste category.
 
 </details>
 
@@ -287,17 +287,17 @@
 - **C.** The worker need not report if the glove has no visible hole
 - **D.** The glove material confirms that the source is infection-free
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. PPE can reduce exposure but cannot guarantee protection against penetration**
 
-**Kyun sahi hai:** Utility gloves protective hain but needle penetrate kar sakti hai. Actual injury assess karo.
+**Why this is correct:** Utility gloves provide a barrier against some forms of contact and mechanical injury, but sharp objects can still penetrate them. A reported puncture requires prompt first aid, exposure assessment and reporting regardless of glove appearance.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Glove wearing exposure exclude nahi karti.
-- **C.** Visible hole absent hone se injury rule out nahi hoti.
-- **D.** Glove source infection status nahi batata.
+- **B.** A glove does not rule out a clinically significant exposure.
+- **C.** An invisible puncture in the glove does not justify withholding a report.
+- **D.** Glove material reveals nothing about the infection status of the source.
 
 </details>
 
@@ -310,17 +310,17 @@
 - **C.** The nurse's dominant hand
 - **D.** The color of the uniform
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Disrupted skin barrier**
 
-**Kyun sahi hai:** Eczema skin barrier damage kar sakta hai. Blood contact nonintact skin exposure ban sakta hai.
+**Why this is correct:** Eczema can disrupt the skin's protective barrier through cracking or inflammation. Blood contact with nonintact skin therefore requires assessment as a possible bloodborne exposure, unlike blood contacting intact healthy skin.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Shift timing barrier integrity change nahi karti.
-- **C.** Dominant hand infection route decide nahi karta.
-- **D.** Uniform color irrelevant hai.
+- **A.** The next shift timing does not determine the exposure route.
+- **C.** Hand dominance does not determine whether the skin barrier was intact.
+- **D.** Uniform color has no relevance to skin exposure risk.
 
 </details>
 
@@ -333,17 +333,17 @@
 - **C.** Ignore any wound because the needle was unused
 - **D.** Assess the injury and verify whether infectious material was involved
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Assess the injury and verify whether infectious material was involved**
 
-**Kyun sahi hai:** Sterile unused needle mein bloodborne exposure ordinarily nahi hoti, but wound care aur reporting policy follow karo.
+**Why this is correct:** A puncture from a verified sterile unused needle causes physical injury, but without exposure to infectious material it is not the same as a used contaminated needle incident. Provide appropriate wound care and assess occupational health needs based on the actual circumstances.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Previous patient contact ka evidence nahi hai.
-- **B.** PEP infectious exposure risk par based hai.
-- **C.** Physical injury ko assess karna important hai.
+- **A.** A genuinely unused sterile needle does not contain the previous patient's blood.
+- **B.** HIV PEP depends on a credible exposure to potentially infectious material.
+- **C.** Even a sterile needle can cause a wound requiring care and assessment.
 
 </details>
 
@@ -356,17 +356,17 @@
 - **C.** Stop the caustic application, rinse and obtain prompt occupational health assessment
 - **D.** Continue until the wound becomes pale
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Stop the caustic application, rinse and obtain prompt occupational health assessment**
 
-**Kyun sahi hai:** Caustic chemicals tissue damage kar sakte hain. Appropriate first aid aur urgent evaluation chahiye.
+**Why this is correct:** Concentrated bleach can cause chemical tissue injury and is not appropriate first aid for a blood exposure wound. Stop the chemical application, rinse the area appropriately and obtain timely occupational health assessment for the original exposure and any chemical injury.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Unapproved chemical mixing unsafe hai.
-- **B.** Trapped chemical injury worsen kar sakti hai.
-- **D.** Skin color change desired endpoint nahi hai.
+- **A.** Mixing disinfectants can cause additional hazardous reactions.
+- **B.** An occlusive dressing can trap a caustic chemical against the skin.
+- **D.** Continuing until skin changes color risks worsening tissue damage.
 
 </details>
 
@@ -379,17 +379,17 @@
 - **C.** Delay all irrigation until a specialist removes the lenses
 - **D.** Use concentrated skin antiseptic in the eye
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Begin irrigation promptly and remove lenses as feasible without delaying flushing**
 
-**Kyun sahi hai:** Eye irrigation exposure reduce karti hai. Lenses ko safely remove karo but flushing delay mat karo.
+**Why this is correct:** Begin flushing the exposed eye promptly with clean water, saline or a suitable sterile irrigant. Remove contact lenses as soon as practical during the process without postponing initial flushing, and arrange occupational exposure assessment.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Rubbing eye surface damage kar sakti hai.
-- **C.** Specialist wait unnecessary delay create karta hai.
-- **D.** Skin antiseptic ocular injury cause kar sakta hai.
+- **A.** Rubbing can injure the eye and spread contamination.
+- **C.** Waiting for a specialist delays essential immediate care.
+- **D.** Concentrated skin antiseptic can cause serious eye injury.
 
 </details>
 
@@ -402,17 +402,17 @@
 - **C.** Require completion of every administrative form before clinical assessment
 - **D.** Give a routine appointment after the next weekly meeting
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Provide immediate access to an emergency exposure assessment pathway**
 
-**Kyun sahi hai:** Time-sensitive exposure management ke liye round-the-clock pathway essential hai.
+**Why this is correct:** A time-sensitive exposure requires clinical assessment even outside employee-health office hours. Maintain a defined emergency pathway so staff can receive immediate first aid, risk evaluation and indicated prophylaxis without unnecessary delay.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Next day wait prophylaxis delay kar sakta hai.
-- **C.** Paperwork urgent assessment ko block nahi karni chahiye.
-- **D.** Weekly meeting clinically appropriate timing nahi hai.
+- **B.** Waiting until the next working day can delay time-sensitive interventions.
+- **C.** Administrative forms should not delay initial clinical care.
+- **D.** A routine later appointment is inappropriate for an urgent exposure.
 
 </details>
 
@@ -425,17 +425,17 @@
 - **C.** It identifies a hazardous workflow before someone is injured
 - **D.** It proves the worker acquired a bloodborne infection
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. It identifies a hazardous workflow before someone is injured**
 
-**Kyun sahi hai:** Near miss system risk reveal karta hai aur prevention improve karne mein help karta hai.
+**Why this is correct:** A near miss identifies a hazardous situation that could have injured someone under slightly different circumstances. Recording it allows the team to review equipment, organization and workflow and correct hazards before a future injury occurs.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Near miss aur actual injury separate categories hain.
-- **B.** Inspection still useful hai.
-- **D.** No injury means infection proof nahi hai.
+- **A.** A near miss should be recorded accurately, not counted as an actual puncture.
+- **B.** Documentation supports rather than replaces investigation of the device.
+- **D.** No injury or infection is established by the event alone.
 
 </details>
 
@@ -448,17 +448,17 @@
 - **C.** Require the worker to prove infection before reporting
 - **D.** Provide confidential timely reporting and a nonpunitive learning process
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Provide confidential timely reporting and a nonpunitive learning process**
 
-**Kyun sahi hai:** Confidential nonpunitive reporting early clinical care aur system improvement support karti hai.
+**Why this is correct:** Confidential reporting and a fair, nonpunitive learning approach encourage workers to seek time-sensitive assessment and report unsafe conditions. The organization can then improve equipment and practices while protecting worker privacy.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Public disclosure privacy harm karti hai.
-- **B.** Minor-looking injury bhi relevant ho sakti hai.
-- **C.** Infection prove hone ka wait unsafe hai.
+- **A.** Public naming can discourage reporting and breach privacy.
+- **B.** Injuries that do not require admission may still pose important infection risks.
+- **C.** Waiting until infection is proven defeats the purpose of exposure management.
 
 </details>
 
@@ -471,17 +471,17 @@
 - **C.** Only the purchase price of gloves
 - **D.** Only the total number of patients discharged
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Procedure phase, device design and circumstances of each incident**
 
-**Kyun sahi hai:** Incident pattern se pata chal sakta hai ki insertion, activation ya disposal mein problem hai.
+**Why this is correct:** Understanding the circumstances of each incident can show whether injury occurs during insertion, activation, passing, disposal or another specific step. Combined with device type and exposure denominator data, this helps target practical prevention measures.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **B.** Uniform color cause identify nahi karta.
-- **C.** Glove price alone exposure explain nahi karti.
-- **D.** Discharge count task-specific hazard describe nahi karta.
+- **B.** Uniform color does not explain device-related injury patterns.
+- **C.** Glove cost alone does not identify the unsafe workflow step.
+- **D.** Discharge totals do not describe the circumstances of the incidents.
 
 </details>
 
@@ -494,17 +494,17 @@
 - **C.** Conclude immediately that safety devices cause all injuries
 - **D.** Stop collecting near-miss data
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Assess true injury trends and changes in reporting completeness before judging effectiveness**
 
-**Kyun sahi hai:** Better reporting previously missed events reveal kar sakti hai. Actual hazards bhi review karo.
+**Why this is correct:** A rise in reports may reflect improved detection rather than an increase in actual injuries. Examine reporting completeness, exposure denominators, device use and trends over time before drawing conclusions about prevention effectiveness.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Infection-only counting injury burden underestimate karti hai.
-- **C.** Causation trend alone prove nahi hoti.
-- **D.** Near misses useful data hain.
+- **A.** Confirmed infection is not required for an injury to be counted.
+- **C.** An immediate causal conclusion ignores changes in reporting behavior.
+- **D.** Near-miss information helps identify risks and should continue to be collected.
 
 </details>
 
@@ -517,17 +517,17 @@
 - **C.** Use authorized confidential channels and share only necessary information
 - **D.** Post source and worker test results with names
 
-<details><summary>Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Use authorized confidential channels and share only necessary information**
 
-**Kyun sahi hai:** Confidentiality ke saath authorized occupational health reporting zaroori hai. Minimum necessary details share karo.
+**Why this is correct:** Occupational exposure needs prompt communication through the designated confidential medical and safety pathways. Share only the information necessary for assessment and follow-up, protecting the worker's and source patient's personal health details.
 
-**Baaki options kyun galat hain?**
+**Why are the other options incorrect?**
 
-- **A.** Chart photo unauthorized disclosure ho sakti hai.
-- **B.** Privacy ka matlab needed clinical reporting avoid karna nahi hai.
-- **D.** Public identifiable results privacy breach hain.
+- **A.** Sharing chart photographs broadly can disclose private information without authorization.
+- **B.** Privacy does not justify withholding necessary clinical notification.
+- **D.** Posting identifiable test results publicly is inappropriate.
 
 </details>
 
