@@ -1,0 +1,402 @@
+[
+  {
+    "id": "NM08-081",
+    "d": "M",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "WHO supported self-help for depression",
+    "stem": "A primary-care nurse is planning evidence-based structured self-help for adults with depression using the WHO 2026 implementation manual. Which of the two WHO interventions specifically targets depression?",
+    "opts": [
+      "Step-by-Step",
+      "Doing What Matters in Times of Stress",
+      "Emergency cardiac defibrillation training",
+      "Universal newborn screening"
+    ],
+    "rationales": [
+      "Step-by-Step is an evidence-based psychological self-help intervention developed for depression, available in digital or other formats. It can be integrated into appropriate clinical pathways with assessment and referral.",
+      "Doing What Matters focuses on stress management and acceptance-based skills.",
+      "Resuscitation training is not a depression intervention.",
+      "Newborn screening is unrelated to psychological self-help."
+    ],
+    "src": "https://www.who.int/publications/i/item/B09738"
+  },
+  {
+    "id": "NM08-082",
+    "d": "E",
+    "chapter": "Psychology-and-Sociology",
+    "topic": "WHO Doing What Matters therapeutic foundation",
+    "stem": "A trained helper introduces WHO's Doing What Matters in Times of Stress programme during a community session. Which therapeutic approach underpins it?",
+    "opts": [
+      "Acceptance and commitment therapy",
+      "Electroconvulsive therapy",
+      "Psychodynamic dream interpretation as the sole technique",
+      "Aversion treatment as the sole technique"
+    ],
+    "rationales": [
+      "The WHO June 2026 implementation guide describes Doing What Matters as stress management based on acceptance and commitment therapy. Exercises help people relate more flexibly to difficult thoughts and act on what matters to them.",
+      "Electroconvulsive therapy is a specialist medical procedure, not this self-help programme.",
+      "Dream interpretation is not the foundation of this programme.",
+      "The approach is not designed as aversive conditioning."
+    ],
+    "src": "https://www.who.int/news/item/01-06-2026-who-launches-new-guide-to-help-scale-psychological-self-help"
+  },
+  {
+    "id": "NM08-083",
+    "d": "M",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Psychological intervention programme dropout follow-up",
+    "stem": "A manualized psychological support service reports that many participants stop attending midway through treatment. Under WHO's implementation manual, which service process should be established in advance?",
+    "opts": [
+      "An appropriate follow-up protocol for participants who stop attending or finish treatment",
+      "Automatic classification of every dropout as recovered",
+      "Deletion of all dropout records from monitoring",
+      "A policy preventing participants from withdrawing consent"
+    ],
+    "rationales": [
+      "The implementation checklist includes a follow-up process after dropout or completion. With consent and appropriate safeguards, the service can check ongoing needs, support continuity and arrange referral if indicated.",
+      "Stopping attendance does not establish recovery.",
+      "Removing dropout information prevents accurate understanding of engagement and service quality.",
+      "Participants retain the right to withdraw; follow-up should respect autonomy and confidentiality."
+    ],
+    "src": "https://iris.who.int/bitstream/handle/10665/376208/9789240087149-eng.pdf"
+  },
+  {
+    "id": "NM08-084",
+    "d": "D",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "B3 low-volume dialysis bloodline risk in small body mass",
+    "stem": "During a review of the December 2026 B3 Low Volume Bloodlines recall, a renal nurse notes that the affected devices were intended for children of relatively low body weight. Why is an unnoticed external blood leak especially concerning in that population?",
+    "opts": [
+      "A given volume lost can represent a larger proportion of circulating blood volume",
+      "Small patients have unlimited ability to replace blood loss during dialysis",
+      "Extracorporeal blood loss does not affect circulating volume",
+      "Bloodline leaks can only cause discomfort at the insertion site"
+    ],
+    "rationales": [
+      "The FDA alert highlights that the intended users weigh about 15–26 kg and may be particularly vulnerable to blood loss. Smaller circulating volume means a similar absolute loss can produce proportionally greater effects. Follow the recall and approved patient-safety procedures.",
+      "Children have finite circulating volume and cannot compensate indefinitely.",
+      "Loss from an extracorporeal blood circuit can reduce the patient's blood volume.",
+      "Leaking bloodlines can cause systemic harm, not merely local discomfort."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines"
+  },
+  {
+    "id": "NM08-085",
+    "d": "M",
+    "chapter": "Nursing-Foundations",
+    "topic": "Needle-free access valve correction bonded extension set",
+    "stem": "An affected Caresite Micro needle-free valve is bonded to an IV extension set and cannot be separated as an independent component. Under the December 2026 FDA correction record, which replacement principle applies?",
+    "opts": [
+      "Replace the entire affected extension set using the approved hospital procedure",
+      "Detach the bonded valve by cutting the sterile extension tubing",
+      "Continue using the affected device after wrapping the junction with tape",
+      "Leave the defective valve in place and replace only the dressing"
+    ],
+    "rationales": [
+      "The correction distinguishes stand-alone valves from valves bonded to extension sets. A bonded device requires replacement of its full extension set, using standard approved practices and maintaining safe therapy.",
+      "Cutting bonded sterile tubing is not an approved correction and can introduce contamination or leakage.",
+      "Tape does not correct the device failure mechanism.",
+      "Changing a dressing does not resolve an affected valve or bonded set."
+    ],
+    "src": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=223876"
+  },
+  {
+    "id": "NM08-086",
+    "d": "E",
+    "chapter": "Perioperative-Nursing",
+    "topic": "Fluid warmer overheating clinical warning",
+    "stem": "During use of an affected Warrior Lite blood and fluid warmer, staff notice casing deformation and vapor. What should the nurse do with these observations under the FDA December 2026 recall notice?",
+    "opts": [
+      "Recognize potential overheating and thermal injury risk and initiate the manufacturer-directed safety response",
+      "Treat the vapor as proof that every infusion is sterile",
+      "Increase warming intensity to restore normal flow",
+      "Ignore these findings because the external casing does not matter"
+    ],
+    "rationales": [
+      "The recall identifies severe overheating as a potential source of hot fluid or steam escaping the casing. Staff should protect the patient, safely follow the correction instructions and notify qualified personnel.",
+      "Visible vapor cannot establish sterility.",
+      "Greater heating can increase the hazard rather than correct it.",
+      "Casing damage and vapor are important warning signs."
+    ],
+    "src": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=224167"
+  },
+  {
+    "id": "NM08-087",
+    "d": "D",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Midwifery models scope and care network",
+    "stem": "A maternity service plans to introduce the WHO 2026 midwifery model of care. It has trained midwives but lacks an effective referral arrangement for complications. Which additional implementation feature is emphasized in the new policy brief?",
+    "opts": [
+      "Integrate midwives' defined scope of practice with collaborative networks for continuity and timely referral",
+      "Provide isolated maternity services without referral to specialist obstetric care",
+      "Replace every specialist service regardless of clinical needs",
+      "Require all clients to change caregiver at each routine contact"
+    ],
+    "rationales": [
+      "WHO emphasizes a context-specific model with defined midwifery scope, integrated networks, continuity, quality and collaboration. Safe referral access is essential when needs exceed local capability.",
+      "Isolation can delay escalation and compromise mother and newborn safety.",
+      "Midwifery models do not eliminate the need for specialist care for complications.",
+      "Continuity of care is a key goal, not deliberately disrupted."
+    ],
+    "src": "https://www.who.int/publications/i/item/B09983"
+  },
+  {
+    "id": "NM08-088",
+    "d": "M",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Healthcare respiratory barrier airflow effect",
+    "stem": "A clinic installs protective screens around triage desks. The engineering team finds stagnant air pockets behind a screen. Under CDC's October 2026 ventilation guidance, what action is appropriate?",
+    "opts": [
+      "Have airflow evaluated and adjust barrier placement or design as needed without compromising safety",
+      "Assume any barrier always improves ventilation regardless of placement",
+      "Increase the size of every barrier without examining airflow",
+      "Block emergency exits to keep all air within each enclosed desk area"
+    ],
+    "rationales": [
+      "CDC explains that barriers can disrupt airflow and allow aerosol accumulation when poorly positioned. Qualified assessment and redesign can support directional airflow while preserving safe access.",
+      "A screen may help or hinder ventilation depending on placement.",
+      "Larger screens may worsen stagnation rather than improve it.",
+      "Emergency egress and other building safety functions must remain unobstructed."
+    ],
+    "src": "https://www.cdc.gov/niosh/ventilation/faq/"
+  },
+  {
+    "id": "NM08-089",
+    "d": "E",
+    "chapter": "Child-Health-Nursing",
+    "topic": "WHO newborn screening linked follow-up",
+    "stem": "A newborn-screening programme identifies an infant with a potential metabolic disorder. The nurse explains why the programme should include care after the first test. What is the core public-health purpose of this linkage?",
+    "opts": [
+      "Connect screen-positive infants to confirmation, timely treatment and ongoing support",
+      "Count positive results without arranging clinical follow-up",
+      "Treat all screen-positive results as definitively diagnosed disorders",
+      "Stop supporting affected families once the first screening report is filed"
+    ],
+    "rationales": [
+      "WHO's June 2026 newborn-screening update emphasizes diagnosis, treatment and support after detection, including long-term services where indicated. Screening only benefits infants when appropriate follow-up occurs.",
+      "A detected concern without access to follow-up does not achieve early-intervention benefits.",
+      "Screening can identify risk but may need confirmatory tests.",
+      "Long-term care and family support can be necessary."
+    ],
+    "src": "https://www.who.int/news/item/23-06-2026-who-urges-scale-up-of-newborn-screening-to-improve-early-detection-and-care-of-birth-defects"
+  },
+  {
+    "id": "NM08-090",
+    "d": "M",
+    "chapter": "Neonatal-Nursing",
+    "topic": "WHO baseline hearing and language advice after pass",
+    "stem": "A family is pleased that the baby passed universal newborn hearing screening. Under WHO's maternal-health recommendations, which counselling should still be provided?",
+    "opts": [
+      "Explain age-appropriate hearing, communication and language development to every family",
+      "Tell the family that future hearing changes are impossible",
+      "Advise families to report developmental delays only if the newborn failed the screen",
+      "Avoid all hearing-related education after a normal result"
+    ],
+    "rationales": [
+      "WHO recommends informing families about expected hearing and language development irrespective of screening result. A passed screen does not exclude every delayed or later-onset condition.",
+      "Hearing loss may emerge after birth.",
+      "Developmental concerns warrant assessment even after a pass.",
+      "Routine counselling helps caregivers recognize later difficulties."
+    ],
+    "src": "https://iris.who.int/bitstream/handle/10665/380666/9789240080591-eng.pdf"
+  },
+  {
+    "id": "NM08-091",
+    "d": "M",
+    "chapter": "Respiratory-System",
+    "topic": "CPAP and excessive daytime sleepiness",
+    "stem": "A patient with confirmed obstructive sleep apnoea has marked daytime sleepiness affecting work and driving. The patient asks whether CPAP has meaningful support in the new 2026 ERS/ESRS guideline. Which answer reflects the guideline's recommendation?",
+    "opts": [
+      "CPAP has a strong recommendation in adults with OSA and excessive daytime sleepiness",
+      "CPAP is strongly recommended only if the patient is completely without symptoms",
+      "The guideline excludes CPAP for excessive sleepiness",
+      "CPAP is recommended only after every patient develops respiratory arrest"
+    ],
+    "rationales": [
+      "The 2026 guideline gives a strong recommendation for CPAP compared with no treatment in adults whose OSA is accompanied by excessive daytime sleepiness. Appropriate fitting and follow-up help support use; driving safety needs separate clinical advice.",
+      "In non-sleepy patients the recommendation is conditional and individualized.",
+      "Symptomatic sleepy OSA is specifically the group with strong support.",
+      "Treatment is intended to address OSA and symptoms rather than wait for an emergency."
+    ],
+    "src": "https://publications.ersnet.org/lookup/pmid/42860272"
+  },
+  {
+    "id": "NM08-092",
+    "d": "D",
+    "chapter": "Cardiovascular-System",
+    "topic": "CPAP evidence for atrial fibrillation recurrence",
+    "stem": "A patient with obstructive sleep apnoea and atrial fibrillation asks whether CPAP must be prescribed solely to prevent every future atrial-arrhythmia episode. What position does the 2026 ERS/ESRS guideline take for this specific outcome?",
+    "opts": [
+      "Either CPAP or no CPAP may be considered with individualized discussion because evidence for reducing AF recurrence is very uncertain",
+      "CPAP has a guaranteed effect eliminating all recurrence",
+      "CPAP automatically replaces anticoagulants used for stroke prevention",
+      "CPAP is contraindicated in everyone with atrial fibrillation"
+    ],
+    "rationales": [
+      "The task force gives a conditional recommendation for either approach for the specific goal of reducing atrial fibrillation recurrence. OSA symptoms and other indications may independently favor CPAP, and AF treatment requires its own clinical assessment.",
+      "The evidence does not establish a guaranteed elimination of recurrence.",
+      "CPAP cannot replace indicated anticoagulation.",
+      "Atrial fibrillation does not create a universal contraindication to CPAP."
+    ],
+    "src": "https://publications.ersnet.org/lookup/pmid/42860272"
+  },
+  {
+    "id": "NM08-093",
+    "d": "E",
+    "chapter": "Geriatric-Nursing",
+    "topic": "OSA age and CPAP eligibility",
+    "stem": "A 70-year-old with confirmed obstructive sleep apnoea asks whether age alone excludes CPAP treatment. According to the ERS/ESRS 2026 guideline, what is the answer?",
+    "opts": [
+      "CPAP is conditionally supported in adults over 65 with OSA; individual suitability matters",
+      "People over 65 are specifically excluded from CPAP",
+      "CPAP should be used only by adults below the age of 40",
+      "Age alone guarantees CPAP will cause harm"
+    ],
+    "rationales": [
+      "The task force separately assessed older adults and conditionally recommends CPAP in those over 65 with OSA. Individual health status, symptoms, equipment use and preferences should guide care.",
+      "Older age is not an exclusion from the recommendation.",
+      "The recommendation does not impose an upper age limit of 40.",
+      "Age alone does not establish harm."
+    ],
+    "src": "https://publications.ersnet.org/content/erj/early/2026/10/23/1399300301186-2026.full"
+  },
+  {
+    "id": "NM08-094",
+    "d": "M",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "PASI90 versus PASI75",
+    "stem": "A dermatology nurse monitors treatment response in moderate-to-severe plaque psoriasis. The 2026 Saudi guideline favors PASI90 over PASI75 as a primary goal. What does PASI90 mean?",
+    "opts": [
+      "At least a 90% improvement from the baseline psoriasis area and severity index",
+      "Psoriasis now affects 90% of the body's surface",
+      "A patient has completed exactly 90 days of treatment",
+      "A serum inflammatory marker is below 90 units"
+    ],
+    "rationales": [
+      "PASI90 describes a relative improvement of at least 90% in the baseline area-and-severity index. The guideline considers it a preferred primary treatment target in the stated population.",
+      "It describes improvement, not a percentage of total skin currently affected.",
+      "The number is not treatment duration.",
+      "PASI combines clinical skin findings and is not a serum test."
+    ],
+    "src": "https://pubmed.ncbi.nlm.nih.gov/42704198/"
+  },
+  {
+    "id": "NM08-095",
+    "d": "M",
+    "chapter": "Immunology-Allergy-and-Rheumatology",
+    "topic": "Axial spondyloarthritis activity measurement",
+    "stem": "A rheumatology team is applying the updated 2026 Korean axial spondyloarthritis guideline using a treat-to-target approach. Which disease-activity instrument should the nurse expect to see documented?",
+    "opts": [
+      "Axial Spondyloarthritis Disease Activity Score",
+      "Glasgow Coma Scale",
+      "Apgar score",
+      "Braden pressure injury assessment"
+    ],
+    "rationales": [
+      "The guideline identifies the Axial Spondyloarthritis Disease Activity Score to assess activity and inform treatment monitoring in this inflammatory spinal condition.",
+      "The Glasgow Coma Scale evaluates consciousness.",
+      "Apgar describes newborn transition shortly after birth.",
+      "Braden assesses pressure injury risk rather than spondyloarthritis activity."
+    ],
+    "src": "https://pubmed.ncbi.nlm.nih.gov/42815559/"
+  },
+  {
+    "id": "NM08-096",
+    "d": "E",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Nummular eczema consensus evidence gap",
+    "stem": "A nurse wants to describe evidence quality in the 2026 European nummular eczema consensus study. The recommendations call for additional well-designed systemic-treatment trials. What is the valid interpretation?",
+    "opts": [
+      "Expert consensus provides practical guidance, while effectiveness and safety evidence still require better trials",
+      "Consensus proves every systemic option works equally well",
+      "Consensus means that no need for future trials exists",
+      "Consensus alone establishes exact adverse event rates for each systemic treatment"
+    ],
+    "rationales": [
+      "The paper used expert consensus for a practical framework and explicitly identifies the need for trials and validated assessment instruments. Consensus should not be represented as comparative trial proof.",
+      "Agreement does not establish equal comparative effectiveness.",
+      "The authors identify further evidence needs.",
+      "Exact adverse-event estimates require relevant data and appropriate study methods."
+    ],
+    "src": "https://pubmed.ncbi.nlm.nih.gov/42411804/"
+  },
+  {
+    "id": "NM08-097",
+    "d": "M",
+    "chapter": "Hepatobiliary-and-Pancreatic-System",
+    "topic": "Clinical hepatitis A indistinguishable from other viral hepatitis",
+    "stem": "A patient presents with jaundice, nausea and a plausible foodborne exposure. A trainee identifies hepatitis A solely from these findings. Which principle should the nurse reinforce under the CDC diagnostic guidance?",
+    "opts": [
+      "Symptoms and epidemiology alone cannot reliably distinguish hepatitis A from other viral hepatitis; appropriate laboratory assessment is needed",
+      "The pattern proves hepatitis A without laboratory testing",
+      "The absence of recent transfusion proves hepatitis A",
+      "Only the intensity of jaundice distinguishes hepatitis A from hepatitis B"
+    ],
+    "rationales": [
+      "Clinical presentation and exposure history can raise suspicion but do not alone distinguish viral hepatitis types. Appropriate laboratory testing helps establish the diagnosis and relevant public-health action.",
+      "The findings are not unique to HAV infection.",
+      "Many routes and causes are possible; lack of transfusion does not establish the type.",
+      "The depth of jaundice is not a reliable etiological test."
+    ],
+    "src": "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/"
+  },
+  {
+    "id": "NM08-098",
+    "d": "D",
+    "chapter": "Fluids-Electrolytes-and-Acid-Base",
+    "topic": "Magnesium salts osmotic diarrhoea mechanism",
+    "stem": "A patient develops watery stools after taking large doses of a magnesium-containing supplement, without other signs indicating an established infection. Which mechanism described by NIH ODS best explains the potential medication effect?",
+    "opts": [
+      "Unabsorbed magnesium salts retain water osmotically in the intestine and can stimulate motility",
+      "Magnesium blocks all movement of water into the bowel",
+      "Magnesium directly destroys intestinal epithelium at every dose",
+      "Magnesium produces diarrhoea solely by inhibiting renal urine production"
+    ],
+    "rationales": [
+      "Unabsorbed magnesium salts exert an osmotic effect and can promote bowel motility. The nurse should also assess severity, hydration, renal function, medication use and other possible causes.",
+      "Osmotic retention of water in the bowel is the opposite of this statement.",
+      "Routine doses do not universally destroy intestinal tissue.",
+      "The described laxative mechanism occurs mainly in the gastrointestinal tract."
+    ],
+    "src": "https://ods.od.nih.gov/factsheets/magnesium-HealthProfessional/"
+  },
+  {
+    "id": "NM08-099",
+    "d": "E",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "WHO fiber target in children ages 6–9",
+    "stem": "A nurse provides nutrition education to parents of a healthy eight-year-old. Under WHO's updated healthy diet fact sheet, what amount of naturally occurring dietary fibre is the daily reference target for children aged six to nine?",
+    "opts": [
+      "At least 21 g daily",
+      "At least 2 g daily",
+      "Exactly 60 g daily for every child",
+      "A fibre-free diet until adolescence"
+    ],
+    "rationales": [
+      "WHO gives a target of at least 21 g naturally occurring dietary fibre daily for children aged six to nine. A varied diet of appropriate plant foods and adequate fluid supports normal bowel function.",
+      "This is substantially below the stated reference amount.",
+      "The WHO target is not a universal fixed 60 g.",
+      "Age-appropriate fibre is part of healthy eating during childhood."
+    ],
+    "src": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+  },
+  {
+    "id": "NM08-100",
+    "d": "M",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "GLP1 dispensing unauthorized informal channels",
+    "stem": "A person without an assessed clinical indication asks a nurse to source GLP-1 medicines from an unauthorized social-media seller. Under WHO's July 2026 safety committee statement, what professional response is appropriate?",
+    "opts": [
+      "Advise against unauthorized supply and direct the person to a qualified clinician for assessment, lawful supply and monitoring",
+      "Recommend the informal seller if the medicine is cheaper",
+      "Confirm social-media testimonials establish safety and indication",
+      "Supply a dosing plan without a patient-specific clinical assessment"
+    ],
+    "rationales": [
+      "The WHO advisory committees emphasize evidence-based use under qualified supervision and the risks of unauthorized or informal sources. A valid prescription, reliable product and follow-up are needed where the medicine is appropriate.",
+      "Low price does not establish authenticity or safe supply.",
+      "Testimonials cannot substitute for clinical or regulatory evidence.",
+      "Providing an individualized dosing plan without appropriate assessment may expose the person to avoidable harm."
+    ],
+    "src": "https://www.who.int/news/item/30-07-2026-statement-from-the-joint-meeting-of-the-advisory-committee-on-safety-of-medicinal-products-%28acsomp%29-and-the-global-advisory-committee-on-vaccine-safety-%28gacvs%29-on-the-safe-and-appropriate-use-of-glp-1-receptor-agonists/"
+  }
+]
