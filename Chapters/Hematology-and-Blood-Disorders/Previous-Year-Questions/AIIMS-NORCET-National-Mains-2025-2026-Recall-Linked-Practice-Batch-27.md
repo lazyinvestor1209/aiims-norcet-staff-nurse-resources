@@ -29,7 +29,7 @@
 
 **Exam clue:** AABB Fundamental Standards 2nd edition table: thawed plasma 1–6°C, five days or original expiry if sooner, functionally closed system.
 
-**Source locator:** [NextNurse reported NORCET8 Q132 FFP storage](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q132 FFP storage. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 

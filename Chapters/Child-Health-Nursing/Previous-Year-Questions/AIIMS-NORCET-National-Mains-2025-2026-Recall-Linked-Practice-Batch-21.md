@@ -29,7 +29,7 @@
 
 **Exam clue:** A routine bowel study may become unsafe when acute enterocolitis is suspected.
 
-**Source locator:** [NextNurse Q142 Hirschsprung contrast enema](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q142 Hirschsprung contrast enema. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported contrast enema assessment; independent acute-disease contraindication.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Chloramphenicol injectable label, precautions and blood dyscrasias: normal monitored counts cannot exclude later aplastic anaemia.
 
-**Source locator:** [NextNurse NORCET8 Mains reported Q82 chloramphenicol adverse effects](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported Q82 chloramphenicol adverse effects. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical or programme application inspired by a reported national NORCET8 Mains topic; neither official wording nor an official answer key.
 

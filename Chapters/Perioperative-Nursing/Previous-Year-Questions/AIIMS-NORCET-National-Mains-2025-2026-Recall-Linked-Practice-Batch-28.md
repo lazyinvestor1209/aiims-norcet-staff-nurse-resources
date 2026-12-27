@@ -29,7 +29,7 @@
 
 **Exam clue:** WHO Surgical Safety Checklist sign-out, specimen labeling.
 
-**Source locator:** [NextNurse reported NORCET8 Q84 WHO sign-out specimen related topic](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported NORCET8 Q84 WHO sign-out specimen related topic. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application inspired by a national NORCET8 Mains reported topic; not actual exam wording or official answer key.
 

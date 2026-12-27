@@ -29,7 +29,7 @@
 
 **Exam clue:** AAP DDH clinical report identifies three weeks of nonreduction as a reason to stop the ineffective harness course.
 
-**Source locator:** [NextNurse NORCET8 Mains reported hip dysplasia recognition](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported hip dysplasia recognition. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application of a reported NORCET8 Mains nursing topic, not verbatim and not an official AIIMS key.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** NASPGHAN/ESPGHAN reflux guideline on breastmilk thickening and amylase; do not improvise thickener or discontinue breastfeeding.
 
-**Source locator:** [NextNurse NORCET8 Mains reported infant reflux feeding](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported infant reflux feeding. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical application of a reported NORCET8 Mains nursing topic, not verbatim and not an official AIIMS key.
 

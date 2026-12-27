@@ -29,7 +29,7 @@
 
 **Exam clue:** EPOGEN label section 2.2: inadequate response after 12-week escalation.
 
-**Source locator:** [NextNurse NORCET8 Mains reported Q44 epoetin alfa therapy response](https://nextnurse.in/pyq/norcet/norcet-norcet-8-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse NORCET8 Mains reported Q44 epoetin alfa therapy response. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical or programme application inspired by a reported national NORCET8 Mains topic; neither official wording nor an official answer key.
 

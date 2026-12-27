@@ -29,7 +29,7 @@
 
 **Exam clue:** RCOG CVS consent advice section 4.3: additional testing may be advised when placental mosaicism is suspected.
 
-**Source locator:** [Adda247 NORCET10 Mains reported topics: OBG: prenatal diagnostic procedures](https://www.adda247.com/exams/nursing/aiims-norcet-10-exam-analysis/). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** Adda247 NORCET10 Mains reported topics: OBG: prenatal diagnostic procedures. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Original clinical decision inspired by the reported topic; no verbatim exam content or official key claimed.
 
