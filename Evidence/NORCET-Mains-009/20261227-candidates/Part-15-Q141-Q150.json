@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-141",
+    "d": "M",
+    "chapter": "Hematology-and-Blood-Disorders",
+    "topic": "Hereditary thrombophilia testing during continued anticoagulation",
+    "stem": "A patient with unprovoked DVT plans to continue prescribed anticoagulation indefinitely. What does NICE say about hereditary thrombophilia testing in this situation?",
+    "opts": [
+      "Do not offer the test while anticoagulation continues",
+      "Test every patient receiving anticoagulation",
+      "Interrupt treatment without specialist review",
+      "Test only during active bleeding"
+    ],
+    "rationales": [
+      "NICE advises against hereditary thrombophilia testing during continuing treatment. The result may not change management and some tests are affected by anticoagulants.",
+      "Anticoagulation is not an indication for universal testing.",
+      "Interrupting necessary treatment can increase thrombosis risk.",
+      "Active bleeding is not a prerequisite for thrombophilia testing."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-142",
+    "d": "E",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Asymptomatic group A strep exposure restrictions",
+    "stem": "A nurse was exposed to group A streptococcal infection but is asymptomatic. What is CDC's routine recommendation solely for this exposure?",
+    "opts": [
+      "No routine prophylaxis or work restriction needed",
+      "Permanent exclusion from clinical work",
+      "Prolonged antibiotics for all exposed staff",
+      "Routine emergency hospital admission"
+    ],
+    "rationales": [
+      "CDC recommends neither routine prophylaxis nor work restrictions for exposure alone. Any new symptoms require review.",
+      "Exposure does not justify permanent exclusion.",
+      "Universal prolonged antibiotics are unnecessary in this setting.",
+      "Asymptomatic exposure is not an emergency admission indication."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/group-a-streptococcus.html"
+  },
+  {
+    "id": "NM09-143",
+    "d": "D",
+    "chapter": "Neurological-System",
+    "topic": "Delayed arrival head trauma anticoagulation CT",
+    "stem": "A person on a direct oral anticoagulant arrives ten hours after a head injury, with no other indication for head CT. What timing does NICE advise considering?",
+    "opts": [
+      "Within one hour of presentation",
+      "After seven days",
+      "Only if symptoms arise at home",
+      "Eight hours after a future appointment"
+    ],
+    "rationales": [
+      "NICE recommends considering CT within eight hours of injury or one hour of presentation if arrival occurs after eight hours. Anticoagulation increases concern for intracranial bleeding.",
+      "Seven days exceeds the suggested interval.",
+      "Symptoms can be absent early despite a bleeding risk.",
+      "The timing starts from the injury or delayed presentation, not a later appointment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng232/resources/imaging-algorithm-pdf-13061125549#page=1"
+  },
+  {
+    "id": "NM09-144",
+    "d": "M",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Suspected meningitis prearrival notification",
+    "stem": "An ambulance crew transfers a person with suspected bacterial meningitis. Which notification is specifically recommended by NICE?",
+    "opts": [
+      "Alert the receiving hospital to suspected meningitis and need for senior assessment",
+      "Notify the hospital only once culture results return",
+      "Report the patient's seating position alone",
+      "Wait until hospital discharge"
+    ],
+    "rationales": [
+      "The receiving hospital needs early notification of suspected bacterial meningitis and the need for a senior decision maker. This supports time-critical assessment.",
+      "Laboratory confirmation should not delay alerting the hospital.",
+      "Seating position is insufficient to prepare for clinical care.",
+      "Communication after discharge cannot help with urgent admission assessment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-145",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Pertussis low-risk-contact daily monitoring",
+    "stem": "An asymptomatic vaccinated healthcare worker was exposed to pertussis and is not likely to see people at increased risk of severe disease. Which alternative to prophylaxis is described by CDC?",
+    "opts": [
+      "Daily symptom checks for 21 days after last exposure",
+      "No monitoring because vaccination prevents every infection",
+      "Monitor for one work shift",
+      "Monitor annually for ten years"
+    ],
+    "rationales": [
+      "CDC allows daily monitoring over 21 days after the last exposure in this defined situation. Vaccination status does not remove the recommendation.",
+      "Vaccination reduces risk but does not guarantee that infection cannot occur.",
+      "A single shift does not cover the potential incubation period.",
+      "Annual monitoring would not identify symptoms promptly during the relevant period."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/pertussis.html"
+  },
+  {
+    "id": "NM09-146",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Cancer-associated anticoagulation selection factors",
+    "stem": "A patient undergoing active cancer treatment has confirmed proximal DVT. Which factors does NICE specify when selecting anticoagulation?",
+    "opts": [
+      "Tumour location, medication interactions and bleeding risk",
+      "Tumour location without medication review",
+      "Body height alone",
+      "Preferred brand name alone"
+    ],
+    "rationales": [
+      "Tumour location, drug interactions including cancer therapies and bleeding risk influence the safest anticoagulant choice.",
+      "Other medicines can change the effects or bleeding risks of treatment.",
+      "Height alone cannot define the correct treatment.",
+      "Preferences matter but do not replace clinical risk assessment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=27"
+  },
+  {
+    "id": "NM09-147",
+    "d": "M",
+    "chapter": "Nursing-Foundations",
+    "topic": "IV infusion set reverse assembly alert",
+    "stem": "An affected infusion set in a manufacturer recall has the drip chamber and Luer connector fitted in reversed positions. What clinical consequence is described in the FDA alert?",
+    "opts": [
+      "Unexpected medicine delivery or delays from reverse flow",
+      "Guaranteed more accurate flow",
+      "Prevention of all occlusions",
+      "No possible effect on infusion delivery"
+    ],
+    "rationales": [
+      "The FDA warns of reversed flow and delayed or unexpected delivery in the affected devices. Staff need to follow the recall procedures.",
+      "A misassembled device cannot be assumed to deliver correctly.",
+      "Assembly defects do not guarantee freedom from occlusion.",
+      "The device design can affect fluid and medication delivery."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/infusion-pump-recall-fresenius-kabi-removes-ivenix-large-volume-pumps"
+  },
+  {
+    "id": "NM09-148",
+    "d": "D",
+    "chapter": "Pharmacology",
+    "topic": "Meningitis delayed adjunct dexamethasone",
+    "stem": "An adult with bacterial meningitis received antibiotics fourteen hours previously but dexamethasone was not given. What does NICE recommend about the delayed adjunct?",
+    "opts": [
+      "Seek infection specialist advice about whether dexamethasone is still likely to benefit the patient",
+      "Automatically administer a double dose",
+      "Stop antibiotics until dexamethasone is available",
+      "Discontinue antibacterial care entirely"
+    ],
+    "rationales": [
+      "NICE recommends specialist advice after a delay exceeding twelve hours following antibiotics. The specialist evaluates potential benefit.",
+      "A delay does not justify doubling a dose.",
+      "Antibiotics must not be held solely to wait for dexamethasone.",
+      "Missing an adjunct does not negate the need for antibiotics."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=43"
+  },
+  {
+    "id": "NM09-149",
+    "d": "E",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Objective postpartum blood loss tool",
+    "stem": "A maternity team wants to measure blood loss objectively rather than estimate it visually. Which tool is emphasized in WHO's 2025 PPH communication?",
+    "opts": [
+      "Calibrated blood collection drape",
+      "Thermometer alone",
+      "Abdominal measuring tape alone",
+      "Fetal stethoscope alone"
+    ],
+    "rationales": [
+      "A calibrated drape collects blood and makes the volume easier to assess. Objective measurement helps support rapid PPH recognition.",
+      "Temperature does not measure blood volume lost.",
+      "Abdominal size alone does not quantify collected blood.",
+      "A fetal stethoscope measures fetal sounds rather than maternal blood loss."
+    ],
+    "src": "https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage"
+  },
+  {
+    "id": "NM09-150",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Head trauma observation intermediate risk",
+    "stem": "A child under 16 after head injury has exactly one of the risk factors listed in NICE recommendation 1.5.11 and no immediate CT indication. Which minimum observation duration is recommended?",
+    "opts": [
+      "Four hours from injury",
+      "One minute from arrival",
+      "Universal admission for 48 hours",
+      "No observation needed"
+    ],
+    "rationales": [
+      "NICE recommends at least four hours of observation from injury in this situation. Deterioration requires reassessment and potentially imaging.",
+      "One minute cannot adequately detect evolving symptoms.",
+      "The minimum is four hours and more observation depends on clinical findings.",
+      "One specified risk factor still requires observation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng232/resources/head-injury-assessment-and-early-management-pdf-66143892774085#page=21"
+  }
+]

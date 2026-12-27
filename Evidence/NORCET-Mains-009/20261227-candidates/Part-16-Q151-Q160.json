@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-151",
+    "d": "E",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Falls risk continuity discharge referral",
+    "stem": "An older inpatient has fall risk factors that will remain relevant after returning home. What action does NICE suggest at discharge?",
+    "opts": [
+      "Consider referral to community services to address the remaining risks",
+      "Close the falls plan solely because discharge is occurring",
+      "Require every patient to stay in hospital indefinitely",
+      "Document only the bed number"
+    ],
+    "rationales": [
+      "NICE advises considering community referral when risks identified in hospital will be relevant at the discharge destination. This supports continuity of falls prevention.",
+      "Discharge does not eliminate underlying risks.",
+      "An ongoing hospital stay is not automatically required.",
+      "Bed number does not describe the patient's risks or prevention plan."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-152",
+    "d": "M",
+    "chapter": "Immunology-Allergy-and-Rheumatology",
+    "topic": "Recurrent meningococcal illness specialist review",
+    "stem": "A child has recovered from a second episode of meningococcal disease. Which further review is indicated to address susceptibility to recurrence?",
+    "opts": [
+      "Pediatric immunology and infection specialist review",
+      "Discontinue follow-up because the infection resolved",
+      "Assess only refractive errors",
+      "No assessment until adulthood"
+    ],
+    "rationales": [
+      "NICE recommends appropriate immunology and infectious disease review after recurrent meningococcal disease. Repeated illness may indicate an underlying susceptibility that requires specialist assessment.",
+      "Recovery does not exclude a continuing predisposition.",
+      "A routine vision assessment does not investigate susceptibility to infection.",
+      "Prompt assessment may reduce the risk of further episodes."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng240/evidence/j2-factors-associated-with-recurrent-meningococcal-disease-pdf-481072534237#page=10"
+  },
+  {
+    "id": "NM09-153",
+    "d": "D",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Varicella exposure single-dose vaccination exception",
+    "stem": "An asymptomatic health worker received one varicella vaccine dose before exposure but not the second dose. Under CDC occupational guidance, which condition allows the worker to avoid work restriction after exposure?",
+    "opts": [
+      "Receive the second vaccine dose within five days of exposure",
+      "Receive unrelated influenza vaccine",
+      "Delay the second dose for six months regardless of exposure",
+      "Use antibiotics instead of the missing vaccine dose"
+    ],
+    "rationales": [
+      "CDC describes a specific exception for personnel with one prior dose if the second dose is administered within five days of exposure. Follow occupational health guidance, including appropriate monitoring.",
+      "Influenza vaccination does not establish varicella immunity.",
+      "Delaying the dose fails the specified exception timing.",
+      "Antibiotics do not substitute for viral vaccination."
+    ],
+    "src": "https://www.cdc.gov/infection-control/media/pdfs/HCP-GL-Update-Selected-Infections-H.pdf#page=60"
+  },
+  {
+    "id": "NM09-154",
+    "d": "M",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Leg ulcer sampling after nonresponse",
+    "stem": "A patient receiving treatment for an infected leg ulcer has worsening signs. Which specimen decision does NICE recommend considering?",
+    "opts": [
+      "Obtain a microbiological sample after cleaning the ulcer",
+      "Obtain routine stool culture instead",
+      "Do not investigate regardless of deterioration",
+      "Use the previous dressing as the specimen without cleaning"
+    ],
+    "rationales": [
+      "NICE recommends considering a sample after cleaning the ulcer if infection has worsened or failed to improve as expected. Results can inform review of antibiotic therapy.",
+      "A stool sample does not establish wound microbiology.",
+      "Deterioration warrants reassessment and may justify microbial investigation.",
+      "Contaminated dressing material may not represent the organisms responsible for the wound infection."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng152/chapter/recommendations"
+  },
+  {
+    "id": "NM09-155",
+    "d": "E",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "Pregnant healthcare staff restriction nonautomatic",
+    "stem": "A healthcare worker reports a planned pregnancy and asks whether this alone means they must be excluded from care of patients with infections that may affect a fetus. Which general CDC principle applies?",
+    "opts": [
+      "Do not routinely exclude staff solely because of pregnancy or intent to become pregnant",
+      "Automatically exclude every pregnant staff member from all patient contact",
+      "Ignore specific immunity and exposure risks",
+      "Require the worker to disclose pregnancy to every patient"
+    ],
+    "rationales": [
+      "CDC states pregnancy or plans for pregnancy alone are not grounds for routinely excluding staff from care of such patients. Occupational health assessment and infection precautions remain appropriate.",
+      "Blanket exclusion based only on pregnancy is not the recommended approach.",
+      "Individual risk assessment still matters.",
+      "Personal health information should be handled confidentially through appropriate occupational processes."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/summary-recommendations.html"
+  },
+  {
+    "id": "NM09-156",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Post-meningitis review hearing results unavailable",
+    "stem": "A person who had bacterial meningitis attends the planned overall review, but the audiology results are not yet available. What does NICE's rationale advise?",
+    "opts": [
+      "Do not delay the overall review solely because hearing results are pending",
+      "Cancel all follow-up until every hearing result arrives",
+      "Assume hearing is normal because the result is unavailable",
+      "Replace the overall review with a hearing test alone"
+    ],
+    "rationales": [
+      "NICE notes that audiology may not be available by the time of overall review. The other health and functional needs should still be assessed without delay.",
+      "Missing one result does not justify delaying broader care.",
+      "An unavailable result is not evidence of normal hearing.",
+      "Audiology is only one component of the broader follow-up."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng240/chapter/Rationale-and-impact"
+  },
+  {
+    "id": "NM09-157",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Leg ulcer antibiotic route review",
+    "stem": "A patient with an infected leg ulcer started IV antimicrobial treatment because of illness severity. When should the team review the intravenous course for a possible oral switch under NICE NG152?",
+    "opts": [
+      "By 48 hours, if switching is clinically possible",
+      "Only after six months",
+      "Immediately after every individual drop of medication",
+      "Never, because all IV treatment must continue throughout admission"
+    ],
+    "rationales": [
+      "NICE recommends reviewing IV antibiotics by 48 hours and considering an oral switch when clinically appropriate. This supports safe antimicrobial stewardship.",
+      "Six months would be far beyond the recommended review.",
+      "Review timing is based on clinical assessment rather than each drop of an infusion.",
+      "IV treatment may not be necessary once the patient is clinically suitable for oral therapy."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng152/resources/visual-summary-pdf-7079583997#page=1"
+  },
+  {
+    "id": "NM09-158",
+    "d": "D",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Falls inpatient vitamin D evidence interpretation",
+    "stem": "A quality team claims that vitamin D supplements alone are proven to prevent hospital falls. Which evidence interpretation is supported by NICE NG249?",
+    "opts": [
+      "Insufficient evidence for a specific inpatient falls-prevention effect; bone and muscle health advice remains relevant",
+      "Strong evidence that supplements replace individualized assessment",
+      "No biological role for vitamin D in bone health",
+      "A need to stop vitamin D in every inpatient"
+    ],
+    "rationales": [
+      "NICE distinguishes insufficient evidence for inpatient falls prevention from broader advice about bone and muscle health. Falls care should remain individualized.",
+      "Falls risk assessment and other preventive measures remain necessary.",
+      "Vitamin D contributes to healthy bones and muscles.",
+      "Insufficient evidence for one indication does not establish a universal contraindication."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-159",
+    "d": "E",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "Rubella immune staff symptom surveillance",
+    "stem": "A nurse with presumptive immunity is exposed to rubella and remains asymptomatic. Which CDC monitoring interval is recommended?",
+    "opts": [
+      "Day 7 after first exposure through day 23 after last exposure",
+      "Only the first hour after exposure",
+      "Day 30 to day 60 regardless of exposures",
+      "No monitoring solely because immunity is documented"
+    ],
+    "rationales": [
+      "CDC recommends daily symptom monitoring over days 7 to 23 with timing tied to first and last exposure. No routine work restriction is needed for this immune asymptomatic worker.",
+      "The incubation period extends beyond the initial hour.",
+      "The specified monitoring interval is different and linked to actual exposure.",
+      "Presumptive immunity does not remove the recommendation to monitor for symptoms."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/rubella.html"
+  },
+  {
+    "id": "NM09-160",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Osteoarthritis planned followup clinical need",
+    "stem": "A clinic plans review frequency for people with osteoarthritis. Which approach is consistent with NICE NG226?",
+    "opts": [
+      "Base frequency on clinical need and individual circumstances",
+      "Require weekly specialist review for everyone permanently",
+      "Avoid further review regardless of symptoms",
+      "Use age alone as the only follow-up criterion"
+    ],
+    "rationales": [
+      "NICE advises basing review frequency on clinical need. Symptoms, treatment response, function and individual circumstances help guide the plan.",
+      "A uniform weekly schedule is not indicated for every person.",
+      "Worsening symptoms or treatment issues may require review.",
+      "Age alone does not capture the patient's full clinical needs."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng226/resources/visual-summary-on-the-management-of-osteoarthritis-pdf-11251842157#page=1"
+  }
+]
